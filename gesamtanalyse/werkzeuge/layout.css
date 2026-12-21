@@ -100,3 +100,5 @@ figcaption sup.fn{color:var(--muted);font-weight:400;margin-left:.3mm}
 .grundrechnung td.s{font-weight:600}
 .grundrechnung .gr-notiz{font-size:7.8pt;color:var(--muted);margin-top:1.2mm}
 .grundrechnung .ue{font-size:.8em;color:var(--muted)}
+
+.rb-zeile{font-size:9pt;color:var(--muted);margin:-2mm 0 3mm}

@@ -1,0 +1,1512 @@
+{
+ "id": "D07-HZE",
+ "erzeugt_von": "gesamtanalyse/werkzeuge/erzeuge_d07_hze.py",
+ "titel": "Hilfen zur Erziehung, Eingliederungshilfe § 35a und junge Volljährige",
+ "produkte": [
+  "36331",
+  "36343",
+  "36341"
+ ],
+ "grundrechnung": {
+  "kosten_2020": 27.4993,
+  "kosten_2025": 40.2025,
+  "zuschuss_2020": 24.0691,
+  "zuschuss_2025": 35.5854,
+  "uebertragung": {
+   "17": {
+    "quote_2018": 1.1714,
+    "quote_2021": 1.0942,
+    "quote_2020": 1.1199,
+    "wert": 27.499297307986556
+   },
+   "25": {
+    "quote_2018": 1.0327,
+    "quote_2021": 0.9539,
+    "quote_2020": 0.9802,
+    "wert": 24.069096871127833
+   }
+  },
+  "hilfen_2020": 24.5551,
+  "hilfen_2025": 36.5059,
+  "kosten_steigerung_prozent": 46.2,
+  "kosten_prozent_je_jahr": 7.9,
+  "zuschuss_steigerung_prozent": 47.8,
+  "zuschuss_prozent_je_jahr": 8.1
+ },
+ "produktwerte": {
+  "2018_17": {
+   "mio": 20.512,
+   "art": "Ergebnis",
+   "belege": [
+    "36331: HH2020_HP S. 599",
+    "36343: HH2020_HP S. 608",
+    "36341: HH2020_HP S. 606"
+   ]
+  },
+  "2018_25": {
+   "mio": -18.0838,
+   "art": "Ergebnis",
+   "belege": [
+    "36331: HH2020_HP S. 600",
+    "36343: HH2020_HP S. 609",
+    "36341: HH2020_HP S. 606"
+   ]
+  },
+  "2021_17": {
+   "mio": 29.8443,
+   "art": "Ergebnis",
+   "belege": [
+    "36331: HH2023_HP S. 624",
+    "36343: HH2023_HP S. 636",
+    "36341: HH2023_HP S. 630"
+   ]
+  },
+  "2021_25": {
+   "mio": -26.02,
+   "art": "Ergebnis",
+   "belege": [
+    "36331: HH2023_HP S. 624",
+    "36343: HH2023_HP S. 636",
+    "36341: HH2023_HP S. 630"
+   ]
+  },
+  "2023_17": {
+   "mio": 31.2013,
+   "art": "Ergebnis",
+   "belege": [
+    "36331: HH2025_T1 S. 659",
+    "36343: HH2025_T1 S. 672",
+    "36341: HH2025_T1 S. 666"
+   ]
+  },
+  "2023_25": {
+   "mio": -27.5627,
+   "art": "Ergebnis",
+   "belege": [
+    "36331: HH2025_T1 S. 660",
+    "36343: HH2025_T1 S. 672",
+    "36341: HH2025_T1 S. 666"
+   ]
+  },
+  "2024_17": {
+   "mio": 34.3509,
+   "art": "Ergebnis",
+   "belege": [
+    "36331: HH2026_T1 S. 655",
+    "36343: HH2026_T1 S. 668",
+    "36341: HH2026_T1 S. 662"
+   ]
+  },
+  "2024_25": {
+   "mio": -29.9566,
+   "art": "Ergebnis",
+   "belege": [
+    "36331: HH2026_T1 S. 656",
+    "36343: HH2026_T1 S. 668",
+    "36341: HH2026_T1 S. 662"
+   ]
+  },
+  "2025_17": {
+   "mio": 40.2025,
+   "art": "Ergebnis",
+   "belege": [
+    "36331: HH2027_T1 S. 647",
+    "36343: HH2027_T1 S. 660",
+    "36341: HH2027_T1 S. 654"
+   ]
+  },
+  "2025_25": {
+   "mio": -35.5854,
+   "art": "Ergebnis",
+   "belege": [
+    "36331: HH2027_T1 S. 648",
+    "36343: HH2027_T1 S. 660",
+    "36341: HH2027_T1 S. 654"
+   ]
+  },
+  "2026_17": {
+   "mio": 44.609,
+   "art": "Ansatz",
+   "belege": [
+    "36331: HH2027_T1 S. 647",
+    "36343: HH2027_T1 S. 660",
+    "36341: HH2027_T1 S. 654"
+   ]
+  },
+  "2026_25": {
+   "mio": -41.7429,
+   "art": "Ansatz",
+   "belege": [
+    "36331: HH2027_T1 S. 648",
+    "36343: HH2027_T1 S. 660",
+    "36341: HH2027_T1 S. 654"
+   ]
+  },
+  "2027_17": {
+   "mio": 48.7225,
+   "art": "Ansatz",
+   "belege": [
+    "36331: HH2027_T1 S. 647",
+    "36343: HH2027_T1 S. 660",
+    "36341: HH2027_T1 S. 654"
+   ]
+  },
+  "2027_25": {
+   "mio": -45.4364,
+   "art": "Ansatz",
+   "belege": [
+    "36331: HH2027_T1 S. 648",
+    "36343: HH2027_T1 S. 660",
+    "36341: HH2027_T1 S. 654"
+   ]
+  },
+  "2028_17": {
+   "mio": 51.1924,
+   "art": "Finanzplanung",
+   "belege": [
+    "36331: HH2027_T1 S. 647",
+    "36343: HH2027_T1 S. 660",
+    "36341: HH2027_T1 S. 654"
+   ]
+  },
+  "2028_25": {
+   "mio": -47.9073,
+   "art": "Finanzplanung",
+   "belege": [
+    "36331: HH2027_T1 S. 648",
+    "36343: HH2027_T1 S. 660",
+    "36341: HH2027_T1 S. 654"
+   ]
+  },
+  "2029_17": {
+   "mio": 54.1389,
+   "art": "Finanzplanung",
+   "belege": [
+    "36331: HH2027_T1 S. 647",
+    "36343: HH2027_T1 S. 660",
+    "36341: HH2027_T1 S. 654"
+   ]
+  },
+  "2029_25": {
+   "mio": -51.0998,
+   "art": "Finanzplanung",
+   "belege": [
+    "36331: HH2027_T1 S. 648",
+    "36343: HH2027_T1 S. 660",
+    "36341: HH2027_T1 S. 654"
+   ]
+  },
+  "2030_17": {
+   "mio": 57.3898,
+   "art": "Finanzplanung",
+   "belege": [
+    "36331: HH2027_T1 S. 647",
+    "36343: HH2027_T1 S. 660",
+    "36341: HH2027_T1 S. 654"
+   ]
+  },
+  "2030_25": {
+   "mio": -54.3467,
+   "art": "Finanzplanung",
+   "belege": [
+    "36331: HH2027_T1 S. 648",
+    "36343: HH2027_T1 S. 660",
+    "36341: HH2027_T1 S. 654"
+   ]
+  }
+ },
+ "hilfen_summe": {
+  "2016": 12.948,
+  "2017": 14.657,
+  "2018": 17.511,
+  "2019": 21.269,
+  "2020": 24.555,
+  "2021": 27.276,
+  "2022": 27.18,
+  "2023": 28.928,
+  "2024": 31.285,
+  "2025": 36.506,
+  "2026": 41.725,
+  "2027": 45.615,
+  "2028": 48.007,
+  "2029": 50.848,
+  "2030": 54.02
+ },
+ "faelle_summe": {
+  "2016": 765.2,
+  "2017": 779.2,
+  "2018": 856.4,
+  "2019": 929.9,
+  "2020": 964.1,
+  "2021": 1006.2,
+  "2022": 965.6,
+  "2023": 954.6,
+  "2024": 916.0,
+  "2025": 947.0,
+  "2026": 982.0,
+  "2027": 997.0,
+  "2028": 994.0,
+  "2029": 988.0,
+  "2030": 988.0
+ },
+ "trend": {
+  "wachstum_hilfen_2020_2025": 8.25,
+  "faelle_2020_2025": -0.36,
+  "je_fall_2016_2025": 8.2,
+  "je_fall_2020_2025": 8.21,
+  "tarif_2016_2025": 3.0,
+  "tarif_2020_2025": 3.47,
+  "drift_punkte": 5.2,
+  "index_je_fall": {
+   "2016": 100.0,
+   "2017": 108.1,
+   "2018": 115.0,
+   "2019": 126.1,
+   "2020": 137.0,
+   "2021": 145.5,
+   "2022": 149.7,
+   "2023": 164.5,
+   "2024": 181.0,
+   "2025": 203.3
+  }
+ },
+ "korridor": {
+  "tarif_kuenftig": 3.5000000000000004,
+  "real_prozent": 6.1,
+  "best_prozent": 4.5,
+  "trendpfad": {
+   "2025": 40.2,
+   "2026": 43.52,
+   "2027": 47.11,
+   "2028": 51.0,
+   "2029": 55.21,
+   "2030": 59.77,
+   "2031": 64.7,
+   "2032": 70.04
+  },
+  "pfad_real": {
+   "2025": 40.2,
+   "2026": 43.52,
+   "2027": 47.11,
+   "2028": 49.99,
+   "2029": 53.04,
+   "2030": 56.27,
+   "2031": 59.71,
+   "2032": 63.35
+  },
+  "pfad_best": {
+   "2025": 40.2,
+   "2026": 43.52,
+   "2027": 47.11,
+   "2028": 49.23,
+   "2029": 51.45,
+   "2030": 53.76,
+   "2031": 56.18,
+   "2032": 58.71
+  },
+  "wirkung_real": {
+   "2028": 1.01,
+   "2029": 2.17,
+   "2030": 3.5,
+   "2031": 5.0,
+   "2032": 6.69
+  },
+  "wirkung_best": {
+   "2028": 1.77,
+   "2029": 3.76,
+   "2030": 6.0,
+   "2031": 8.52,
+   "2032": 11.33
+  },
+  "wirkung_2032_real": 6.69,
+  "wirkung_2032_best": 11.33
+ },
+ "zerlegung": {
+  "jahre": {
+   "2017": {
+    "faelle": 0.612,
+    "tarif": 0.313,
+    "ueber_tarif": 0.783
+   },
+   "2018": {
+    "faelle": 1.795,
+    "tarif": 0.478,
+    "ueber_tarif": 0.581
+   },
+   "2019": {
+    "faelle": 1.9,
+    "tarif": 0.548,
+    "ueber_tarif": 1.311
+   },
+   "2020": {
+    "faelle": 1.322,
+    "tarif": 0.367,
+    "ueber_tarif": 1.597
+   },
+   "2021": {
+    "faelle": 1.122,
+    "tarif": 0.308,
+    "ueber_tarif": 1.291
+   },
+   "2022": {
+    "faelle": -0.857,
+    "tarif": 0.444,
+    "ueber_tarif": 0.317
+   },
+   "2023": {
+    "faelle": -0.856,
+    "tarif": 0.128,
+    "ueber_tarif": 2.475
+   },
+   "2024": {
+    "faelle": -0.481,
+    "tarif": 3.219,
+    "ueber_tarif": -0.381
+   },
+   "2025": {
+    "faelle": 1.214,
+    "tarif": 0.988,
+    "ueber_tarif": 3.019
+   }
+  },
+  "summe_2017_2025": {
+   "faelle": 5.77,
+   "tarif": 6.79,
+   "ueber_tarif": 10.99
+  },
+  "summe_2021_2025": {
+   "faelle": 0.14,
+   "tarif": 5.09,
+   "ueber_tarif": 6.72
+  }
+ },
+ "bloecke_2025": {
+  "stat": 23.345,
+  "amb": 5.925,
+  "pfl": 4.496,
+  "schule": 2.741
+ },
+ "bloecke_2032": {
+  "stat": 40.672,
+  "amb": 10.322,
+  "pfl": 7.833,
+  "schule": 4.775
+ },
+ "massnahmen": {
+  "M3": {
+   "titel": "Entgelte prüfen und nachverhandeln",
+   "art": "Trendhebel",
+   "block": "stationär",
+   "real": 1.84,
+   "best": 3.62,
+   "annahme": "Kosten je stationärem Fall ab 2028 1 (Best 2) Punkte langsamer"
+  },
+  "M7": {
+   "titel": "Richtwerte und Kontingente ambulant",
+   "art": "Prozenthebel",
+   "block": "ambulant",
+   "real": 0.52,
+   "best": 1.55,
+   "annahme": "5 % (Best 15 %) des ambulanten Aufwands 2032"
+  },
+  "M8": {
+   "titel": "Pflegefamilie statt Heim",
+   "art": "Mengenhebel",
+   "block": "Heim/Pflege",
+   "real": 1.42,
+   "best": 2.84,
+   "annahme": "Pflegeanteil von 48 % auf 52 % (Best 56 %, Stand 2016)",
+   "faelle_real": 18.9,
+   "faelle_best": 37.8
+  },
+  "M9": {
+   "titel": "Unabhängige Revision der Heimfälle",
+   "art": "Prozenthebel",
+   "block": "stationär",
+   "real": 1.22,
+   "best": 2.44,
+   "annahme": "3 % (Best 6 %) des stationären Aufwands 2032"
+  },
+  "M11": {
+   "titel": "Schulbegleitung: Vorrang Schule, Pool",
+   "art": "Prozenthebel",
+   "block": "§ 35a ambulant",
+   "real": 0.48,
+   "best": 1.19,
+   "annahme": "10 % (Best 25 %) des Aufwands 2032"
+  }
+ },
+ "werkzeuge_summe": {
+  "real": 5.48,
+  "best": 11.64
+ },
+ "stueckkosten_2025": {
+  "heim_jahr": 0.0783,
+  "pflege_jahr": 0.0192
+ },
+ "pflegeanteil": {
+  "2016": 55.7,
+  "2017": 56.5,
+  "2018": 53.6,
+  "2019": 51.4,
+  "2020": 49.3,
+  "2021": 49.2,
+  "2022": 51.0,
+  "2023": 51.7,
+  "2024": 50.0,
+  "2025": 47.7,
+  "2026": 50.5,
+  "2027": 44.9,
+  "2028": 44.9,
+  "2029": 44.9,
+  "2030": 44.9
+ },
+ "gegenprobe": {
+  "2026": {
+   "plan": 44.61,
+   "trend": 43.52,
+   "differenz": 1.09
+  },
+  "2027": {
+   "plan": 48.72,
+   "trend": 47.11,
+   "differenz": 1.61
+  },
+  "2028": {
+   "plan": 51.19,
+   "trend": 51.0,
+   "differenz": 0.19
+  },
+  "2029": {
+   "plan": 54.14,
+   "trend": 55.21,
+   "differenz": -1.07
+  },
+  "2030": {
+   "plan": 57.39,
+   "trend": 59.77,
+   "differenz": -2.38
+  }
+ },
+ "plan_wachstum_2027_2030": 5.61,
+ "plan_wachstum_2025_2027": 10.09,
+ "bez_fag": {
+  "2025": {
+   "mio": 10.3,
+   "seite": 765
+  },
+  "2026": {
+   "mio": 10.435,
+   "seite": 765
+  },
+  "2027": {
+   "mio": 10.46,
+   "seite": 765
+  },
+  "2028": {
+   "mio": 10.5,
+   "seite": 765
+  },
+  "2029": {
+   "mio": 10.55,
+   "seite": 765
+  },
+  "2030": {
+   "mio": 10.6,
+   "seite": 765
+  }
+ },
+ "eigenanteil_2025": 25.29,
+ "kennzahlen_hilfearten": {
+  "HzE-stat": {
+   "produkt": "36331",
+   "name": "Heim",
+   "reihe": {
+    "2016": {
+     "faelle": 170.7,
+     "aufwand": 6.445,
+     "je_fall_monat": 3145.0,
+     "art": "Ist",
+     "beleg": "REG_2020_HH_Plan_Textfassung S. 57"
+    },
+    "2017": {
+     "faelle": 172.8,
+     "aufwand": 7.073,
+     "je_fall_monat": 3410.0,
+     "art": "Ist",
+     "beleg": "raw/text/2022_plan.txt (Teilextrakt) S. 65"
+    },
+    "2018": {
+     "faelle": 195.9,
+     "aufwand": 9.071,
+     "je_fall_monat": 3858.0,
+     "art": "Ist",
+     "beleg": "raw/text/2023_plan.txt (Teilextrakt) S. 64"
+    },
+    "2019": {
+     "faelle": 212.0,
+     "aufwand": 10.37,
+     "je_fall_monat": 4077.0,
+     "art": "Ist",
+     "beleg": "REG_2024_Beschluss_HH_Plan_Kurzfassung S. 69"
+    },
+    "2020": {
+     "faelle": 232.8,
+     "aufwand": 12.886,
+     "je_fall_monat": 4612.0,
+     "art": "Ist",
+     "beleg": "REG_2025_Beschluss_HH_Plan_Teil_I S. 72"
+    },
+    "2021": {
+     "faelle": 249.0,
+     "aufwand": 14.209,
+     "je_fall_monat": 4755.0,
+     "art": "Ist",
+     "beleg": "REG_2025_Beschluss_HH_Plan_Teil_I S. 72"
+    },
+    "2022": {
+     "faelle": 238.3,
+     "aufwand": 13.892,
+     "je_fall_monat": 4857.0,
+     "art": "Ist",
+     "beleg": "REG_2025_Beschluss_HH_Plan_Teil_I S. 72"
+    },
+    "2023": {
+     "faelle": 233.5,
+     "aufwand": 15.033,
+     "je_fall_monat": 5365.0,
+     "art": "Ist",
+     "beleg": "HH2027_T1 S. 81"
+    },
+    "2024": {
+     "faelle": 231.0,
+     "aufwand": 16.324,
+     "je_fall_monat": 5889.0,
+     "art": "Ist",
+     "beleg": "HH2027_T1 S. 81"
+    },
+    "2025": {
+     "faelle": 247.0,
+     "aufwand": 19.339,
+     "je_fall_monat": 6525.0,
+     "art": "Ist",
+     "beleg": "HH2027_T1 S. 645"
+    },
+    "2026": {
+     "faelle": 242.0,
+     "aufwand": 22.53,
+     "je_fall_monat": 7758.0,
+     "art": "Plan",
+     "beleg": "HH2027_T1 S. 645"
+    },
+    "2027": {
+     "faelle": 268.0,
+     "aufwand": 24.5,
+     "je_fall_monat": 7618.0,
+     "art": "Plan",
+     "beleg": "HH2027_T1 S. 645"
+    },
+    "2028": {
+     "faelle": 268.0,
+     "aufwand": 26.63,
+     "je_fall_monat": 8280.0,
+     "art": "Plan",
+     "beleg": "HH2027_T1 S. 645"
+    },
+    "2029": {
+     "faelle": 268.0,
+     "aufwand": 29.25,
+     "je_fall_monat": 9095.0,
+     "art": "Plan",
+     "beleg": "HH2027_T1 S. 645"
+    },
+    "2030": {
+     "faelle": 268.0,
+     "aufwand": 32.19,
+     "je_fall_monat": 10009.0,
+     "art": "Plan",
+     "beleg": "HH2027_T1 S. 645"
+    }
+   }
+  },
+  "HzE-amb": {
+   "produkt": "36331",
+   "name": "ambulant",
+   "reihe": {
+    "2016": {
+     "faelle": 290.3,
+     "aufwand": 2.576,
+     "je_fall_monat": 739.0,
+     "art": "Ist",
+     "beleg": "REG_2020_HH_Plan_Textfassung S. 57"
+    },
+    "2017": {
+     "faelle": 278.7,
+     "aufwand": 2.499,
+     "je_fall_monat": 747.0,
+     "art": "Ist",
+     "beleg": "raw/text/2022_plan.txt (Teilextrakt) S. 65"
+    },
+    "2018": {
+     "faelle": 296.3,
+     "aufwand": 2.678,
+     "je_fall_monat": 753.0,
+     "art": "Ist",
+     "beleg": "raw/text/2023_plan.txt (Teilextrakt) S. 64"
+    },
+    "2019": {
+     "faelle": 320.5,
+     "aufwand": 3.363,
+     "je_fall_monat": 874.0,
+     "art": "Ist",
+     "beleg": "REG_2024_Beschluss_HH_Plan_Kurzfassung S. 69"
+    },
+    "2020": {
+     "faelle": 332.1,
+     "aufwand": 3.874,
+     "je_fall_monat": 972.0,
+     "art": "Ist",
+     "beleg": "REG_2025_Beschluss_HH_Plan_Teil_I S. 72"
+    },
+    "2021": {
+     "faelle": 333.1,
+     "aufwand": 4.684,
+     "je_fall_monat": 1172.0,
+     "art": "Ist",
+     "beleg": "REG_2025_Beschluss_HH_Plan_Teil_I S. 72"
+    },
+    "2022": {
+     "faelle": 288.9,
+     "aufwand": 4.167,
+     "je_fall_monat": 1202.0,
+     "art": "Ist",
+     "beleg": "REG_2025_Beschluss_HH_Plan_Teil_I S. 72"
+    },
+    "2023": {
+     "faelle": 276.2,
+     "aufwand": 4.676,
+     "je_fall_monat": 1411.0,
+     "art": "Ist",
+     "beleg": "HH2027_T1 S. 81"
+    },
+    "2024": {
+     "faelle": 249.0,
+     "aufwand": 4.669,
+     "je_fall_monat": 1563.0,
+     "art": "Ist",
+     "beleg": "HH2027_T1 S. 81"
+    },
+    "2025": {
+     "faelle": 265.0,
+     "aufwand": 5.65,
+     "je_fall_monat": 1777.0,
+     "art": "Ist",
+     "beleg": "HH2027_T1 S. 645"
+    },
+    "2026": {
+     "faelle": 284.0,
+     "aufwand": 6.228,
+     "je_fall_monat": 1827.0,
+     "art": "Plan",
+     "beleg": "HH2027_T1 S. 645"
+    },
+    "2027": {
+     "faelle": 280.0,
+     "aufwand": 6.928,
+     "je_fall_monat": 2062.0,
+     "art": "Plan",
+     "beleg": "HH2027_T1 S. 645"
+    },
+    "2028": {
+     "faelle": 280.0,
+     "aufwand": 6.952,
+     "je_fall_monat": 2069.0,
+     "art": "Plan",
+     "beleg": "HH2027_T1 S. 645"
+    },
+    "2029": {
+     "faelle": 280.0,
+     "aufwand": 6.976,
+     "je_fall_monat": 2076.0,
+     "art": "Plan",
+     "beleg": "HH2027_T1 S. 645"
+    },
+    "2030": {
+     "faelle": 280.0,
+     "aufwand": 7.003,
+     "je_fall_monat": 2084.0,
+     "art": "Plan",
+     "beleg": "HH2027_T1 S. 645"
+    }
+   }
+  },
+  "HzE-pfl": {
+   "produkt": "36331",
+   "name": "Pflegefamilie",
+   "reihe": {
+    "2016": {
+     "faelle": 214.4,
+     "aufwand": 2.233,
+     "je_fall_monat": 868.0,
+     "art": "Ist",
+     "beleg": "REG_2020_HH_Plan_Textfassung S. 57"
+    },
+    "2017": {
+     "faelle": 224.5,
+     "aufwand": 2.546,
+     "je_fall_monat": 945.0,
+     "art": "Ist",
+     "beleg": "raw/text/2022_plan.txt (Teilextrakt) S. 65"
+    },
+    "2018": {
+     "faelle": 226.6,
+     "aufwand": 2.646,
+     "je_fall_monat": 973.0,
+     "art": "Ist",
+     "beleg": "raw/text/2023_plan.txt (Teilextrakt) S. 64"
+    },
+    "2019": {
+     "faelle": 224.2,
+     "aufwand": 2.786,
+     "je_fall_monat": 1035.0,
+     "art": "Ist",
+     "beleg": "REG_2024_Beschluss_HH_Plan_Kurzfassung S. 69"
+    },
+    "2020": {
+     "faelle": 226.2,
+     "aufwand": 2.963,
+     "je_fall_monat": 1091.0,
+     "art": "Ist",
+     "beleg": "REG_2025_Beschluss_HH_Plan_Teil_I S. 72"
+    },
+    "2021": {
+     "faelle": 241.6,
+     "aufwand": 3.125,
+     "je_fall_monat": 1078.0,
+     "art": "Ist",
+     "beleg": "REG_2025_Beschluss_HH_Plan_Teil_I S. 72"
+    },
+    "2022": {
+     "faelle": 248.5,
+     "aufwand": 3.4,
+     "je_fall_monat": 1140.0,
+     "art": "Ist",
+     "beleg": "REG_2025_Beschluss_HH_Plan_Teil_I S. 72"
+    },
+    "2023": {
+     "faelle": 250.0,
+     "aufwand": 3.593,
+     "je_fall_monat": 1198.0,
+     "art": "Ist",
+     "beleg": "HH2027_T1 S. 81"
+    },
+    "2024": {
+     "faelle": 231.0,
+     "aufwand": 3.458,
+     "je_fall_monat": 1247.0,
+     "art": "Ist",
+     "beleg": "HH2027_T1 S. 81"
+    },
+    "2025": {
+     "faelle": 225.0,
+     "aufwand": 4.328,
+     "je_fall_monat": 1603.0,
+     "art": "Ist",
+     "beleg": "HH2027_T1 S. 645"
+    },
+    "2026": {
+     "faelle": 247.0,
+     "aufwand": 4.302,
+     "je_fall_monat": 1451.0,
+     "art": "Plan",
+     "beleg": "HH2027_T1 S. 645"
+    },
+    "2027": {
+     "faelle": 218.0,
+     "aufwand": 4.392,
+     "je_fall_monat": 1679.0,
+     "art": "Plan",
+     "beleg": "HH2027_T1 S. 645"
+    },
+    "2028": {
+     "faelle": 218.0,
+     "aufwand": 4.57,
+     "je_fall_monat": 1747.0,
+     "art": "Plan",
+     "beleg": "HH2027_T1 S. 645"
+    },
+    "2029": {
+     "faelle": 218.0,
+     "aufwand": 4.757,
+     "je_fall_monat": 1818.0,
+     "art": "Plan",
+     "beleg": "HH2027_T1 S. 645"
+    },
+    "2030": {
+     "faelle": 218.0,
+     "aufwand": 4.952,
+     "je_fall_monat": 1893.0,
+     "art": "Plan",
+     "beleg": "HH2027_T1 S. 645"
+    }
+   }
+  },
+  "EGH-amb": {
+   "produkt": "36343",
+   "name": "ambulant/Schule",
+   "reihe": {
+    "2016": {
+     "faelle": 52.5,
+     "aufwand": 0.392,
+     "je_fall_monat": 622.0,
+     "art": "Ist",
+     "beleg": "REG_2020_HH_Plan_Textfassung S. 60"
+    },
+    "2017": {
+     "faelle": 51.0,
+     "aufwand": 0.445,
+     "je_fall_monat": 728.0,
+     "art": "Ist",
+     "beleg": "raw/text/2022_plan.txt (Teilextrakt) S. 66"
+    },
+    "2018": {
+     "faelle": 75.0,
+     "aufwand": 0.721,
+     "je_fall_monat": 801.0,
+     "art": "Ist",
+     "beleg": "raw/text/2023_plan.txt (Teilextrakt) S. 64"
+    },
+    "2019": {
+     "faelle": 94.3,
+     "aufwand": 0.949,
+     "je_fall_monat": 838.0,
+     "art": "Ist",
+     "beleg": "REG_2024_Beschluss_HH_Plan_Kurzfassung S. 70"
+    },
+    "2020": {
+     "faelle": 96.7,
+     "aufwand": 0.837,
+     "je_fall_monat": 722.0,
+     "art": "Ist",
+     "beleg": "REG_2025_Beschluss_HH_Plan_Teil_I S. 73"
+    },
+    "2021": {
+     "faelle": 96.8,
+     "aufwand": 1.078,
+     "je_fall_monat": 928.0,
+     "art": "Ist",
+     "beleg": "REG_2025_Beschluss_HH_Plan_Teil_I S. 73"
+    },
+    "2022": {
+     "faelle": 101.3,
+     "aufwand": 1.222,
+     "je_fall_monat": 1005.0,
+     "art": "Ist",
+     "beleg": "REG_2025_Beschluss_HH_Plan_Teil_I S. 73"
+    },
+    "2023": {
+     "faelle": 120.7,
+     "aufwand": 1.604,
+     "je_fall_monat": 1108.0,
+     "art": "Ist",
+     "beleg": "HH2027_T1 S. 81"
+    },
+    "2024": {
+     "faelle": 122.0,
+     "aufwand": 2.164,
+     "je_fall_monat": 1478.0,
+     "art": "Ist",
+     "beleg": "HH2027_T1 S. 81"
+    },
+    "2025": {
+     "faelle": 135.0,
+     "aufwand": 2.741,
+     "je_fall_monat": 1692.0,
+     "art": "Ist",
+     "beleg": "HH2027_T1 S. 658"
+    },
+    "2026": {
+     "faelle": 132.0,
+     "aufwand": 3.53,
+     "je_fall_monat": 2229.0,
+     "art": "Plan",
+     "beleg": "HH2027_T1 S. 658"
+    },
+    "2027": {
+     "faelle": 155.0,
+     "aufwand": 4.2,
+     "je_fall_monat": 2258.0,
+     "art": "Plan",
+     "beleg": "HH2027_T1 S. 658"
+    },
+    "2028": {
+     "faelle": 155.0,
+     "aufwand": 4.2,
+     "je_fall_monat": 2258.0,
+     "art": "Plan",
+     "beleg": "HH2027_T1 S. 658"
+    },
+    "2029": {
+     "faelle": 150.0,
+     "aufwand": 4.2,
+     "je_fall_monat": 2333.0,
+     "art": "Plan",
+     "beleg": "HH2027_T1 S. 658"
+    },
+    "2030": {
+     "faelle": 150.0,
+     "aufwand": 4.2,
+     "je_fall_monat": 2333.0,
+     "art": "Plan",
+     "beleg": "HH2027_T1 S. 658"
+    }
+   }
+  },
+  "EGH-stat": {
+   "produkt": "36343",
+   "name": "stationär",
+   "reihe": {
+    "2016": {
+     "faelle": 15.8,
+     "aufwand": 1.044,
+     "je_fall_monat": 5522.0,
+     "art": "Ist",
+     "beleg": "REG_2020_HH_Plan_Textfassung S. 60"
+    },
+    "2017": {
+     "faelle": 21.7,
+     "aufwand": 1.642,
+     "je_fall_monat": 6315.0,
+     "art": "Ist",
+     "beleg": "raw/text/2022_plan.txt (Teilextrakt) S. 66"
+    },
+    "2018": {
+     "faelle": 27.8,
+     "aufwand": 1.931,
+     "je_fall_monat": 5798.0,
+     "art": "Ist",
+     "beleg": "raw/text/2023_plan.txt (Teilextrakt) S. 64"
+    },
+    "2019": {
+     "faelle": 37.2,
+     "aufwand": 3.17,
+     "je_fall_monat": 7092.0,
+     "art": "Ist",
+     "beleg": "REG_2024_Beschluss_HH_Plan_Kurzfassung S. 70"
+    },
+    "2020": {
+     "faelle": 38.7,
+     "aufwand": 3.272,
+     "je_fall_monat": 7051.0,
+     "art": "Ist",
+     "beleg": "REG_2025_Beschluss_HH_Plan_Teil_I S. 73"
+    },
+    "2021": {
+     "faelle": 38.5,
+     "aufwand": 3.418,
+     "je_fall_monat": 7397.0,
+     "art": "Ist",
+     "beleg": "REG_2025_Beschluss_HH_Plan_Teil_I S. 73"
+    },
+    "2022": {
+     "faelle": 37.2,
+     "aufwand": 3.405,
+     "je_fall_monat": 7619.0,
+     "art": "Ist",
+     "beleg": "REG_2025_Beschluss_HH_Plan_Teil_I S. 73"
+    },
+    "2023": {
+     "faelle": 34.1,
+     "aufwand": 3.16,
+     "je_fall_monat": 7724.0,
+     "art": "Ist",
+     "beleg": "HH2027_T1 S. 81"
+    },
+    "2024": {
+     "faelle": 35.0,
+     "aufwand": 3.435,
+     "je_fall_monat": 8179.0,
+     "art": "Ist",
+     "beleg": "HH2027_T1 S. 81"
+    },
+    "2025": {
+     "faelle": 31.0,
+     "aufwand": 3.096,
+     "je_fall_monat": 8323.0,
+     "art": "Ist",
+     "beleg": "HH2027_T1 S. 658"
+    },
+    "2026": {
+     "faelle": 31.0,
+     "aufwand": 3.275,
+     "je_fall_monat": 8804.0,
+     "art": "Plan",
+     "beleg": "HH2027_T1 S. 658"
+    },
+    "2027": {
+     "faelle": 29.0,
+     "aufwand": 3.575,
+     "je_fall_monat": 10273.0,
+     "art": "Plan",
+     "beleg": "HH2027_T1 S. 658"
+    },
+    "2028": {
+     "faelle": 26.0,
+     "aufwand": 3.575,
+     "je_fall_monat": 11458.0,
+     "art": "Plan",
+     "beleg": "HH2027_T1 S. 658"
+    },
+    "2029": {
+     "faelle": 25.0,
+     "aufwand": 3.575,
+     "je_fall_monat": 11917.0,
+     "art": "Plan",
+     "beleg": "HH2027_T1 S. 658"
+    },
+    "2030": {
+     "faelle": 25.0,
+     "aufwand": 3.575,
+     "je_fall_monat": 11917.0,
+     "art": "Plan",
+     "beleg": "HH2027_T1 S. 658"
+    }
+   }
+  },
+  "JV-amb": {
+   "produkt": "36341",
+   "name": "ambulant",
+   "reihe": {
+    "2016": {
+     "faelle": 9.8,
+     "aufwand": 0.064,
+     "je_fall_monat": 546.0,
+     "art": "Ist",
+     "beleg": "REG_2020_HH_Plan_Textfassung S. 58"
+    },
+    "2017": {
+     "faelle": 12.1,
+     "aufwand": 0.091,
+     "je_fall_monat": 631.0,
+     "art": "Ist",
+     "beleg": "raw/text/2022_plan.txt (Teilextrakt) S. 66"
+    },
+    "2018": {
+     "faelle": 17.2,
+     "aufwand": 0.136,
+     "je_fall_monat": 655.0,
+     "art": "Ist",
+     "beleg": "raw/text/2023_plan.txt (Teilextrakt) S. 64"
+    },
+    "2019": {
+     "faelle": 18.2,
+     "aufwand": 0.137,
+     "je_fall_monat": 626.0,
+     "art": "Ist",
+     "beleg": "REG_2024_Beschluss_HH_Plan_Kurzfassung S. 69"
+    },
+    "2020": {
+     "faelle": 14.3,
+     "aufwand": 0.128,
+     "je_fall_monat": 744.0,
+     "art": "Ist",
+     "beleg": "REG_2025_Beschluss_HH_Plan_Teil_I S. 72"
+    },
+    "2021": {
+     "faelle": 28.5,
+     "aufwand": 0.279,
+     "je_fall_monat": 816.0,
+     "art": "Ist",
+     "beleg": "REG_2025_Beschluss_HH_Plan_Teil_I S. 72"
+    },
+    "2022": {
+     "faelle": 25.2,
+     "aufwand": 0.247,
+     "je_fall_monat": 815.0,
+     "art": "Ist",
+     "beleg": "REG_2025_Beschluss_HH_Plan_Teil_I S. 72"
+    },
+    "2023": {
+     "faelle": 20.9,
+     "aufwand": 0.269,
+     "je_fall_monat": 1073.0,
+     "art": "Ist",
+     "beleg": "HH2027_T1 S. 81"
+    },
+    "2024": {
+     "faelle": 24.0,
+     "aufwand": 0.318,
+     "je_fall_monat": 1105.0,
+     "art": "Ist",
+     "beleg": "HH2027_T1 S. 81"
+    },
+    "2025": {
+     "faelle": 19.0,
+     "aufwand": 0.274,
+     "je_fall_monat": 1204.0,
+     "art": "Ist",
+     "beleg": "HH2027_T1 S. 652"
+    },
+    "2026": {
+     "faelle": 22.0,
+     "aufwand": 0.37,
+     "je_fall_monat": 1402.0,
+     "art": "Plan",
+     "beleg": "HH2027_T1 S. 652"
+    },
+    "2027": {
+     "faelle": 19.0,
+     "aufwand": 0.26,
+     "je_fall_monat": 1140.0,
+     "art": "Plan",
+     "beleg": "HH2027_T1 S. 652"
+    },
+    "2028": {
+     "faelle": 19.0,
+     "aufwand": 0.31,
+     "je_fall_monat": 1360.0,
+     "art": "Plan",
+     "beleg": "HH2027_T1 S. 652"
+    },
+    "2029": {
+     "faelle": 19.0,
+     "aufwand": 0.31,
+     "je_fall_monat": 1360.0,
+     "art": "Plan",
+     "beleg": "HH2027_T1 S. 652"
+    },
+    "2030": {
+     "faelle": 19.0,
+     "aufwand": 0.31,
+     "je_fall_monat": 1360.0,
+     "art": "Plan",
+     "beleg": "HH2027_T1 S. 652"
+    }
+   }
+  },
+  "JV-stat": {
+   "produkt": "36341",
+   "name": "stationär",
+   "reihe": {
+    "2016": {
+     "faelle": 3.2,
+     "aufwand": 0.096,
+     "je_fall_monat": 2534.0,
+     "art": "Ist",
+     "beleg": "REG_2020_HH_Plan_Textfassung S. 58"
+    },
+    "2017": {
+     "faelle": 6.1,
+     "aufwand": 0.211,
+     "je_fall_monat": 2890.0,
+     "art": "Ist",
+     "beleg": "raw/text/2022_plan.txt (Teilextrakt) S. 66"
+    },
+    "2018": {
+     "faelle": 4.8,
+     "aufwand": 0.173,
+     "je_fall_monat": 3028.0,
+     "art": "Ist",
+     "beleg": "raw/text/2023_plan.txt (Teilextrakt) S. 64"
+    },
+    "2019": {
+     "faelle": 6.4,
+     "aufwand": 0.282,
+     "je_fall_monat": 3664.0,
+     "art": "Ist",
+     "beleg": "REG_2024_Beschluss_HH_Plan_Kurzfassung S. 69"
+    },
+    "2020": {
+     "faelle": 7.8,
+     "aufwand": 0.406,
+     "je_fall_monat": 4369.0,
+     "art": "Ist",
+     "beleg": "REG_2025_Beschluss_HH_Plan_Teil_I S. 72"
+    },
+    "2021": {
+     "faelle": 6.7,
+     "aufwand": 0.334,
+     "je_fall_monat": 4174.0,
+     "art": "Ist",
+     "beleg": "REG_2025_Beschluss_HH_Plan_Teil_I S. 72"
+    },
+    "2022": {
+     "faelle": 14.2,
+     "aufwand": 0.683,
+     "je_fall_monat": 3995.0,
+     "art": "Ist",
+     "beleg": "REG_2025_Beschluss_HH_Plan_Teil_I S. 72"
+    },
+    "2023": {
+     "faelle": 7.8,
+     "aufwand": 0.42,
+     "je_fall_monat": 4471.0,
+     "art": "Ist",
+     "beleg": "HH2027_T1 S. 81"
+    },
+    "2024": {
+     "faelle": 13.0,
+     "aufwand": 0.754,
+     "je_fall_monat": 4833.0,
+     "art": "Ist",
+     "beleg": "HH2027_T1 S. 81"
+    },
+    "2025": {
+     "faelle": 15.0,
+     "aufwand": 0.909,
+     "je_fall_monat": 5050.0,
+     "art": "Ist",
+     "beleg": "HH2027_T1 S. 652"
+    },
+    "2026": {
+     "faelle": 15.0,
+     "aufwand": 1.315,
+     "je_fall_monat": 7306.0,
+     "art": "Plan",
+     "beleg": "HH2027_T1 S. 652"
+    },
+    "2027": {
+     "faelle": 19.0,
+     "aufwand": 1.565,
+     "je_fall_monat": 6864.0,
+     "art": "Plan",
+     "beleg": "HH2027_T1 S. 652"
+    },
+    "2028": {
+     "faelle": 19.0,
+     "aufwand": 1.565,
+     "je_fall_monat": 6864.0,
+     "art": "Plan",
+     "beleg": "HH2027_T1 S. 652"
+    },
+    "2029": {
+     "faelle": 19.0,
+     "aufwand": 1.565,
+     "je_fall_monat": 6864.0,
+     "art": "Plan",
+     "beleg": "HH2027_T1 S. 652"
+    },
+    "2030": {
+     "faelle": 19.0,
+     "aufwand": 1.565,
+     "je_fall_monat": 6864.0,
+     "art": "Plan",
+     "beleg": "HH2027_T1 S. 652"
+    }
+   }
+  },
+  "JV-pfl": {
+   "produkt": "36341",
+   "name": "Pflegefamilie",
+   "reihe": {
+    "2016": {
+     "faelle": 8.4,
+     "aufwand": 0.099,
+     "je_fall_monat": 983.0,
+     "art": "Ist",
+     "beleg": "REG_2020_HH_Plan_Textfassung S. 58"
+    },
+    "2017": {
+     "faelle": 12.4,
+     "aufwand": 0.148,
+     "je_fall_monat": 995.0,
+     "art": "Ist",
+     "beleg": "raw/text/2022_plan.txt (Teilextrakt) S. 66"
+    },
+    "2018": {
+     "faelle": 12.8,
+     "aufwand": 0.157,
+     "je_fall_monat": 1016.0,
+     "art": "Ist",
+     "beleg": "raw/text/2023_plan.txt (Teilextrakt) S. 64"
+    },
+    "2019": {
+     "faelle": 16.9,
+     "aufwand": 0.212,
+     "je_fall_monat": 1043.0,
+     "art": "Ist",
+     "beleg": "REG_2024_Beschluss_HH_Plan_Kurzfassung S. 69"
+    },
+    "2020": {
+     "faelle": 15.5,
+     "aufwand": 0.189,
+     "je_fall_monat": 1013.0,
+     "art": "Ist",
+     "beleg": "REG_2025_Beschluss_HH_Plan_Teil_I S. 72"
+    },
+    "2021": {
+     "faelle": 12.0,
+     "aufwand": 0.149,
+     "je_fall_monat": 1035.0,
+     "art": "Ist",
+     "beleg": "REG_2025_Beschluss_HH_Plan_Teil_I S. 72"
+    },
+    "2022": {
+     "faelle": 11.8,
+     "aufwand": 0.164,
+     "je_fall_monat": 1160.0,
+     "art": "Ist",
+     "beleg": "REG_2025_Beschluss_HH_Plan_Teil_I S. 72"
+    },
+    "2023": {
+     "faelle": 11.3,
+     "aufwand": 0.172,
+     "je_fall_monat": 1265.0,
+     "art": "Ist",
+     "beleg": "HH2027_T1 S. 81"
+    },
+    "2024": {
+     "faelle": 11.0,
+     "aufwand": 0.163,
+     "je_fall_monat": 1232.0,
+     "art": "Ist",
+     "beleg": "HH2027_T1 S. 81"
+    },
+    "2025": {
+     "faelle": 10.0,
+     "aufwand": 0.168,
+     "je_fall_monat": 1396.0,
+     "art": "Ist",
+     "beleg": "HH2027_T1 S. 652"
+    },
+    "2026": {
+     "faelle": 9.0,
+     "aufwand": 0.175,
+     "je_fall_monat": 1620.0,
+     "art": "Plan",
+     "beleg": "HH2027_T1 S. 652"
+    },
+    "2027": {
+     "faelle": 9.0,
+     "aufwand": 0.195,
+     "je_fall_monat": 1806.0,
+     "art": "Plan",
+     "beleg": "HH2027_T1 S. 652"
+    },
+    "2028": {
+     "faelle": 9.0,
+     "aufwand": 0.205,
+     "je_fall_monat": 1898.0,
+     "art": "Plan",
+     "beleg": "HH2027_T1 S. 652"
+    },
+    "2029": {
+     "faelle": 9.0,
+     "aufwand": 0.215,
+     "je_fall_monat": 1991.0,
+     "art": "Plan",
+     "beleg": "HH2027_T1 S. 652"
+    },
+    "2030": {
+     "faelle": 9.0,
+     "aufwand": 0.225,
+     "je_fall_monat": 2083.0,
+     "art": "Plan",
+     "beleg": "HH2027_T1 S. 652"
+    }
+   }
+  }
+ },
+ "kennzahlen_produkte": {
+  "36331": {
+   "2016": {
+    "faelle": 676.0,
+    "aufwand": 11.25,
+    "je_fall_monat": 1388.0
+   },
+   "2020": {
+    "faelle": 791.0,
+    "aufwand": 19.72,
+    "je_fall_monat": 2077.0
+   },
+   "2025": {
+    "faelle": 737.0,
+    "aufwand": 29.32,
+    "je_fall_monat": 3315.0
+   },
+   "2027": {
+    "faelle": 766.0,
+    "aufwand": 35.82,
+    "je_fall_monat": 3897.0
+   }
+  },
+  "36343": {
+   "2016": {
+    "faelle": 68.0,
+    "aufwand": 1.44,
+    "je_fall_monat": 1753.0
+   },
+   "2020": {
+    "faelle": 135.0,
+    "aufwand": 4.11,
+    "je_fall_monat": 2530.0
+   },
+   "2025": {
+    "faelle": 166.0,
+    "aufwand": 5.84,
+    "je_fall_monat": 2930.0
+   },
+   "2027": {
+    "faelle": 184.0,
+    "aufwand": 7.78,
+    "je_fall_monat": 3521.0
+   }
+  },
+  "36341": {
+   "2016": {
+    "faelle": 21.0,
+    "aufwand": 0.26,
+    "je_fall_monat": 1011.0
+   },
+   "2020": {
+    "faelle": 38.0,
+    "aufwand": 0.72,
+    "je_fall_monat": 1603.0
+   },
+   "2025": {
+    "faelle": 44.0,
+    "aufwand": 1.35,
+    "je_fall_monat": 2559.0
+   },
+   "2027": {
+    "faelle": 47.0,
+    "aufwand": 2.02,
+    "je_fall_monat": 3582.0
+   }
+  }
+ },
+ "kennzahlen_gesamt": {
+  "2016": {
+   "faelle": 765.0,
+   "hilfen": 12.95,
+   "je_fall_monat": 1410.0,
+   "tarif_2016_100": 100.0
+  },
+  "2020": {
+   "faelle": 964.0,
+   "hilfen": 24.56,
+   "je_fall_monat": 2122.0,
+   "tarif_2016_100": 110.0
+  },
+  "2025": {
+   "faelle": 947.0,
+   "hilfen": 36.51,
+   "je_fall_monat": 3212.0,
+   "tarif_2016_100": 130.5
+  },
+  "2027": {
+   "faelle": 997.0,
+   "hilfen": 45.62,
+   "je_fall_monat": 3813.0,
+   "tarif_2016_100": null
+  }
+ },
+ "plan_zuschuss": {
+  "2026": 41.74,
+  "2027": 45.44,
+  "2028": 47.91,
+  "2029": 51.1,
+  "2030": 54.35
+ },
+ "eigenanteil_plus10": 15.9
+}

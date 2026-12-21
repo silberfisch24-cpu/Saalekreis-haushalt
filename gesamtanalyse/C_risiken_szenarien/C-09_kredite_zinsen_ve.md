@@ -27,7 +27,7 @@ Die Kreditschulden steigen von 38,9 Mio. EUR Ende 2026 auf 72,8 Mio. EUR 2029, w
 
 ## Chancen (Best Case)
 
-- Verpflichtungsermächtigungen an die tatsächliche Abflussquote koppeln (C-07) und freie Mittel des Sondervermögens statt Krediten nutzen (C-08) [KI]. Jede vermiedene Million Fehlbetrag senkt den Kassenkredit unmittelbar (GG2 in Teil 0).
+- Verpflichtungsermächtigungen an die tatsächliche Abflussquote koppeln (V-03) und freie Mittel des Sondervermögens statt Krediten nutzen (V-04) [KI]. Jede vermiedene Million Fehlbetrag senkt den Kassenkredit unmittelbar (GG2 in Teil 0).
 
 [^q1]: HH2027_T1 S. 36, 94, 124; T10 V1.
 [^q2]: HH2027_T1 S. 767.

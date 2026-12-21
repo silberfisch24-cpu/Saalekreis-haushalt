@@ -12,7 +12,7 @@ Quellen:
     Merge; Inhalts-PRs committen register/* nicht mit.
   - YAML-Köpfe aller Dokumente (*.md mit Kopf `---` … `---` und Feld `id`) unter gesamtanalyse/ (DOKUPRAXIS §5):
     Steckbrief = Teil D oder Kopffeld `rechtsbindung` → voller Kopf Pflicht;
-    Kapiteldokument (Teil 0, A, B, C, E, F) → Mindestkopf id, teil, titel, status.
+    Kapiteldokument (Teil 0, A, B, C, V, E, F) → Mindestkopf id, teil, titel, status.
     Kapitelanfang (`00_kapitelanfang.md`, id A-00, B-00, C-00 bzw. Dxx-00 in THxx/) → Mindestkopf, wird nicht
     als Diskussionspunkt gezählt, sondern in STAND.md gesondert geführt (DOKUPRAXIS §6, T20).
     Die Sammelzeile Dxx-REST steht im Kapitelanfang (Daten daten/Dxx-REST.json) und gilt als belegt, sobald beides vorliegt.
@@ -40,7 +40,7 @@ PFLICHT_ANHANG = PFLICHT_KAPITEL + ["dient"]        # DOKUPRAXIS §8
 BILDER = {".svg", ".png", ".jpg", ".jpeg", ".webp"}
 
 ERLAUBT = {
-    "teil": ["1", "2", "3", "4", "5", "6", "0", "A", "B", "C", "D", "E", "F", "AH"],
+    "teil": ["1", "2", "3", "4", "5", "6", "0", "A", "B", "C", "V", "D", "E", "F", "AH"],
     "rechtsbindung": ["echte Pflicht", "Pflicht mit Spielraum", "freiwillig"],
     "ampel": ["grün", "gelb", "rot"],
     "status": ["Entwurf", "QA", "P", "gemergt", "abgenommen"],
@@ -54,8 +54,8 @@ UEBERSICHT = ("0_einleitung/00_uebersicht.md", "0-00")   # Wegweiser vor Teil 1 
 HORIZONT = 2032                            # Zielhorizont der Konsolidierung
 EINLEITUNG = {"1": "1_problemstellung", "2": "2_zielsetzung", "3": "3_handlungsrahmen", "4": "4_leitlinien",
               "5": "5_grundprinzipien", "6": "6_grundannahmen"}         # Einleitungsteil 1–6 (Christian 17.12.; 3/4 getauscht 18.12.)
-REIHENFOLGE = "1234560ABCDEF"
-TEILE_ORDNER = {**{n: f"0_einleitung/{o}" for n, o in EINLEITUNG.items()}, "0": "0_massstab", "AH": "anhang", "A": "A_datenlage", "B": "B_gesamtlage", "C": "C_risiken_szenarien",
+REIHENFOLGE = "1234560ABCVDEF"                       # V = Vermögen, Investitionen, Förderung (Christian 20.12.2026)
+TEILE_ORDNER = {**{n: f"0_einleitung/{o}" for n, o in EINLEITUNG.items()}, "0": "0_massstab", "AH": "anhang", "A": "A_datenlage", "B": "B_gesamtlage", "C": "C_risiken_szenarien", "V": "V_vermoegen",
                 "D": "D_einzelanalysen", "E": "E_querschnitt", "F": "F_gesamtdokument"}
 
 

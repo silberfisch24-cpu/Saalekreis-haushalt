@@ -30,7 +30,7 @@ import yaml
 REPO = Path(__file__).resolve().parents[2]
 QA = Path(__file__).resolve().parent
 INHALT = ["0_einleitung", "0_massstab", "anhang", "A_datenlage", "B_gesamtlage", "C_risiken_szenarien",
-          "D_einzelanalysen", "E_querschnitt"]
+          "V_vermoegen", "D_einzelanalysen", "E_querschnitt"]
 
 NICHT_LIEFERUNG = {"qa", "00_steuerung", "register", "werkzeuge"}  # Steuerung T20, Register maschinell
 STECKBRIEF_FELDER = {"rechtsbindung"}  # T20 17.12.: Steckbrief = Teil D oder Kopf mit rechtsbindung (DOKUPRAXIS §5)
@@ -42,7 +42,7 @@ PFLICHTFELDER = ["id", "teil", "th", "produkt", "titel", "rechtsbindung",
 # Blockierend bleibt allein Regel 11 (--oeffentlich); Gate/Drift prüft scripts/pruefen.py. Zur Abnahme auf False setzen.
 AUFBAUPHASE = True
 EINLEITUNG = {"1", "2", "3", "4", "5", "6"}  # Einleitungsteil 1–6 unter 0_einleitung/<n>_…/ (17.12.2026, #292)
-TEILE = EINLEITUNG | {"0", "A", "B", "C", "D", "E", "AH"}  # AH = Anhang (DOKUPRAXIS §8, #308)
+TEILE = EINLEITUNG | {"0", "A", "B", "C", "V", "D", "E", "AH"}  # V = Vermögen, Investitionen, Förderung (20.12.2026)  # AH = Anhang (DOKUPRAXIS §8, #308)
 RECHTSBINDUNG = {"echte Pflicht", "Pflicht mit Spielraum", "freiwillig"}
 AMPEL = {"grün", "gelb", "rot"}
 STATUS = {"Entwurf", "QA", "P", "gemergt", "abgenommen"}
@@ -284,7 +284,7 @@ def pruefe_kopf(b, kopf_roh, text):
         if fehlt:
             b.F(1, "Kopf: Felder fehlen: " + ", ".join(fehlt))
         if teil not in TEILE:
-            b.F(1, f"Kopf: teil „{teil}“ ungültig (1–6, 0, A–E)")
+            b.F(1, f"Kopf: teil „{teil}“ ungültig (1–6, 0, A–E, V)")
         if "status" in kopf and kopf["status"] not in STATUS:
             b.P(1, f"Kopf: status „{kopf['status']}“ nicht im Steckbrief-Wertebereich ({' | '.join(sorted(STATUS))})")
         if not str(kopf["id"]).startswith(teil):
@@ -301,7 +301,7 @@ def pruefe_kopf(b, kopf_roh, text):
     if fehlt:
         b.F(1, "Kopf: Felder fehlen: " + ", ".join(fehlt))
     if teil not in TEILE:
-        b.F(1, f"Kopf: teil „{teil}“ ungültig (1–6, 0, A–E)")
+        b.F(1, f"Kopf: teil „{teil}“ ungültig (1–6, 0, A–E, V)")
     if kopf.get("rechtsbindung") not in RECHTSBINDUNG:
         b.F(1, f"Kopf: rechtsbindung „{kopf.get('rechtsbindung')}“ ungültig ({' | '.join(sorted(RECHTSBINDUNG))})")
     if kopf.get("ampel") not in AMPEL:

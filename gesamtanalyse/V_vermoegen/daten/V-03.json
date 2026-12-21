@@ -1,6 +1,6 @@
 {
- "id": "C-07",
- "erzeugt_von": "gesamtanalyse/werkzeuge/erzeuge_c.py",
+ "id": "V-03",
+ "erzeugt_von": "gesamtanalyse/werkzeuge/erzeuge_v.py",
  "investitionen_mio": [
   {
    "jahr": 2019,
@@ -66,5 +66,27 @@
   "beleg": "HH2027_T1 S. 20; HH2026_NT1 S. 52 (T9 A4)"
  },
  "ansatz_2027_mio": 33.4,
- "beleg_2027": "HH2027_T1 S. 9"
+ "beleg_2027": "HH2027_T1 S. 9",
+ "zahlungsmittel_31_12_2025_mio": 109.2,
+ "gebunden_pct": 80,
+ "finanzmittelbestand_mio": {
+  "2025": 109.2,
+  "2026": 67.2,
+  "2027": 31.7,
+  "2028": -7.2,
+  "2029": -40.4,
+  "2030": -85.1
+ },
+ "beleg_liquiditaet": "HH2027_T1 S. 35",
+ "sonderruecklage_mio": {
+  "31_12_2025": 24.6,
+  "fuer_uebertrag_2025": 22.8,
+  "31_12_2026": 2.2,
+  "beleg": "HH2027_T1 S. 92"
+ },
+ "ve_2027_mio": 34.1,
+ "ve_hochbau_mio": 30.1,
+ "beleg_ve": "HH2027_T1 S. 34",
+ "foerdergeld_offene_projekte_2024_mio": 51.8,
+ "beleg_foerdergeld": "JA 2024 S. 13 (Sonderposten aus Anzahlungen; neuere Aufteilung erst JA 2025)"
 }

@@ -14,3 +14,4 @@ Was die normierte Form sprengen würde (Recherche, Herleitung, Fallsammlung, lä
 | AH-01 | Recherche: Kommunen, Rechnungshöfe, Land | 4 | T23 |
 | AH-02 | Kreisumlage: Rechtsprechung im Einzelnen (aus 3-03) | 3 | T24 |
 | AH-03 | Vollständige Liste der Grundannahmen | 6 | T19 |
+| AH-05 | Vermögen, Investitionen und Förderung (Spiegel zu Teil V) | V | T26 |

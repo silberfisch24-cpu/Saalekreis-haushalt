@@ -80,6 +80,7 @@ Bewertung [E]: Der Unterschied zwischen günstig und ungünstig beträgt 2032 ru
 
 Diese Risiken bedrohen nicht die Lücke, sondern den Weg zu ihrer Schließung [E]:
 - **Kreisumlage:** Es gibt keine feste Punktgrenze. Nach § 99 Abs. 3 KVG LSA darf die Festsetzung aber höchstens bei 5 von 20 Gemeinden dazu führen, dass sie weniger als drei ausgeglichene Salden in neun Jahren haben. Bei 10 Punkten mehr ab 2028 wären es 2030 rechnerisch 7 Gemeinden [R][^13]. Je später die Lücke über Aufwand geschlossen wird, desto mehr verschiebt sich die Last auf die Umlage.
+- **Genehmigung:** Die Kommunalaufsicht hat die Haushalte 2020–2025 ohne Auflagen genehmigt. Ihre Milde begründet sie jedes Jahr damit, dass die Jahresabschlüsse besser ausfallen als die Planung. Seit 2026 verlangt sie ein Konsolidierungskonzept nach § 100 Abs. 5 KVG LSA [F][^20]. Schrumpft das Polster zwischen Plan und Ist weiter (siehe Gegenrisiken), entfällt diese Begründung. Dann ist mit Auflagen zu rechnen, etwa zu Krediten, Verpflichtungsermächtigungen oder einer Haushaltssperre [E]. Schon 2021 hielt die Aufsicht die Ansätze für den Finanzausgleich 2022–2024 für rund 12,5 Mio. EUR zu hoch. Das stützt die Einstufung von B4 [F][^20].
 - **Liquidität:** Der Finanzmittelbestand fällt nach Plan bis 2030 auf −85,1 Mio. EUR. Die Verwaltung räumt ein, dass der Höchstbetrag der Liquiditätskredite 2030 überschritten wird [F][^14]. In allen drei Fällen geschieht das früher [E].
 - **Bundes- und Landesrecht:**
   - Die dritte Stufe der inklusiven Kinder- und Jugendhilfe ist für 2028 vorgesehen, das Bundesgesetz dazu steht noch aus [F][^15].
@@ -151,4 +152,5 @@ Für die Haushaltsplanung 2028 [E]:
 [^16]: HH2027_T1 S. 51.
 [^17]: T19 S1 (Preis/Struktur Personal +4,9 % je Jahr); TVöD-Abschluss 2025 laut HH2027_T2WP S. 25, 74.
 [^19]: T30 `out/TABELLEN.md` R6; Werterhaltung V-02 (HH2027_T1 Anl. 2, S. 97–102, 743); Mehrbedarf Teil V als Einschätzung (V-02).
+[^20]: Genehmigungsverfügungen des Landesverwaltungsamts zu den Haushalten 2021 (S. 2–3), 2022–2025 und 2026 (S. 2–4); Übersicht der Fundstellen T29.
 [^18]: T15 `analysen/langfristlinien/` (Abweichung Ist gegen Plan); C-10.

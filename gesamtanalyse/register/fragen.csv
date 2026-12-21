@@ -37,9 +37,6 @@ C-04,2,"Welche Gemeinkosten rechnet die Verwaltung den übertragenen Aufgaben zu
 C-05,1,"Hat das Land die volle Kostenübernahme für 2026 und 2027 zugesagt, und wie groß war die Lücke im Ist 2025?",C_risiken_szenarien/C-05_asyl_pauschale.md
 C-06,1,Auf welcher Fallzahl und welchen Entgelten beruht der niedrigere Aufwand je stationärer Hilfe 2027?,C_risiken_szenarien/C-06_jugendhilfe_kostenrisiko.md
 C-06,2,Wie hoch ist der Aufwand der Hilfen zur Erziehung im Ist 2026 nach aktueller Hochrechnung?,C_risiken_szenarien/C-06_jugendhilfe_kostenrisiko.md
-C-07,1,"Welche der 51,3 Mio. EUR Übertrag sind vertraglich gebunden, welche könnten entfallen?",C_risiken_szenarien/C-07_investitionen_mittelabfluss.md
-C-07,2,Mit welcher Abflussquote rechnet die Verwaltung 2026 und 2027?,C_risiken_szenarien/C-07_investitionen_mittelabfluss.md
-C-08,1,"Für welche Vorhaben und bis wann sollen die freien 23,8 Mio. EUR eingesetzt werden?",C_risiken_szenarien/C-08_sondervermoegen.md
 C-09,1,Welchen Zinssatz und welchen Höchstbetrag für Liquiditätskredite legt die Verwaltung 2028 bis 2030 zugrunde?,C_risiken_szenarien/C-09_kredite_zinsen_ve.md
 C-09,2,Welche Verpflichtungsermächtigungen 2027 sind bereits durch Verträge gebunden?,C_risiken_szenarien/C-09_kredite_zinsen_ve.md
 C-10,1,"Mit welchen Maßnahmen begründet die Verwaltung, dass Personal und übrige Bereiche ab 2028 deutlich langsamer wachsen als im Ist?",C_risiken_szenarien/C-10_korrigierte_planung.md
@@ -62,3 +59,8 @@ D05-28121,1,"Wann laufen die Verträge aus, und gibt es Kündigungs- oder Anpass
 D05-53611,1,"Wie lange laufen die Abschreibungen noch, und welcher Eigenanteil steckt darin?",D_einzelanalysen/TH05/53611_breitband.md
 D05-57111,1,"Welche zusätzlichen Stellen sind 2027 geplant, und welche messbaren Ziele haben sie?",D_einzelanalysen/TH05/57111_wirtschaftsfoerderung.md
 D05-57511,1,"Ist die Radwege-Initiative befristet, und welche Gemeinden erhalten wie viel?",D_einzelanalysen/TH05/57511_tourismus.md
+V-02,1,"Ist der Rückgang der Werterhaltung und des Straßenunterhalts ab 2028 eine beschlossene Kürzung oder noch nicht geplanter Bedarf, und welcher Bedarf ergibt sich aus Gebäude- und Straßenzustand?",V_vermoegen/V-02_nicht_im_plan.md
+V-03,1,"Liste der offenen Investitionsvorhaben zum 31.12.2025: übertragener Betrag, Fördermittel, Ende der Zweckbindung oder Verwendungsfrist, Auftrag vergeben ja oder nein (zuerst im Jahresabschluss 2025 nachsehen).",V_vermoegen/V-03_mittelabfluss_gebundenes_geld.md
+V-03,2,Mit welcher Abflussquote rechnet die Verwaltung 2026 und 2027?,V_vermoegen/V-03_mittelabfluss_gebundenes_geld.md
+V-04,1,"Für welche Vorhaben und bis wann sollen die freien 23,8 Mio. EUR eingesetzt werden?",V_vermoegen/V-04_sondervermoegen.md
+V-05,1,"Hat der Kreistag eine Wertgrenze für Wirtschaftlichkeitsvergleiche festgesetzt, und wo liegen die Vergleiche zu den Vorhaben 2027?",V_vermoegen/V-05_foerderquote_pflichtangaben.md

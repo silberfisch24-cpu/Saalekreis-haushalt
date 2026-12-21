@@ -78,6 +78,8 @@ def main():
                  "---\nid: 5-01\nteil: 5\ntitel: Prinzip\nstatus: Entwurf\n---\n")
         schreibe(ga / "anhang" / "AH-01_recherche.md",
                  "---\nid: AH-01\nteil: AH\ntitel: Anhang 1 – Recherche\nstatus: Entwurf\ndient: \"3\"\n---\n")
+        schreibe(ga / "anhang" / "AH-D05_kultur.md", "---\nid: AH-D05\nteil: AH\ntitel: Anhang D05 – Kultur\n"
+                 "status: vorläufig abgeschlossen\ndient: D05-00\n---\n")
         schreibe(ga / "anhang" / "AH-02_ohne.md", "---\nid: AH-2\nteil: AH\ntitel: Anhang 2 – X\nstatus: Entwurf\n---\n")
         schreibe(ga / "B_gesamtlage" / "kapitel.md", "---\nid: B-00\nteil: B\ntitel: Lage\nstatus: Entwurf\n---\n")
         schreibe(ga / "A_datenlage" / "00_kapitelanfang.md", "---\nid: A-01\nteil: A\ntitel: Daten\nstatus: Entwurf\n---\n")
@@ -111,7 +113,7 @@ def main():
         check("0-00" not in ids and "0-00" in [z["id"] for z in kap], f"Übersicht als Kapitelanfang: {kap}")
         check(not any("00_uebersicht" in f for f in fehler), f"Übersicht ohne Fehler: {fehler}")
         check("3-01" in ids and ids["3-01"]["teil"] == "3", "Einleitungsteil 3 im Register")
-        check("AH-01" not in ids and [z["id"] for z in kap][-2:] == ["AH-01", "AH-2"], f"Anhänge nicht als Punkte: {kap}")
+        check("AH-01" not in ids and [z["id"] for z in kap][-3:] == ["AH-01", "AH-2", "AH-D05"], f"Anhänge nicht als Punkte: {kap}")
         check(not any("AH-01_recherche" in f for f in fehler), f"AH-01 ohne Fehler: {fehler}")
         check(any("AH-02_ohne.md: Kopffeld `dient` fehlt" in f for f in fehler), "dient Pflicht")
         check(any("AH-02_ohne.md: id eines Anhangs" in f for f in fehler), "AH-id geprüft")
@@ -132,6 +134,7 @@ def main():
         check("gehört nach `D_einzelanalysen/TH05/`" in text, "Ablage TH falsch erkannt")
         check("Dateiname soll `27111_" in text, "Dateiname erkannt")
         check("ampel" not in text and "pruefstand" not in text, "ampel/pruefstand werden ignoriert (C1)")
+        check(not any(f.startswith("anhang/AH-D05") for f in fehler), f"AH-<Kapitel-ID> erlaubt: {fehler}")
         check("grafiken/D05-27111_1.svg` fehlt" in text, "fehlende Grafik erkannt")
         check("Verweis `fehlt.md` ins Leere" in text, "toter Verweis erkannt")
         check(not any("26311_musikschule" in f for f in fehler), f"korrekter Steckbrief ohne Fehler: {fehler}")

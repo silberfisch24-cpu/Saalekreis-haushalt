@@ -18,6 +18,7 @@ def lauf(wurzel):
     codes = pf.lade_massstab(T / "gut/0_massstab/MASSSTAB.md")
     bef = [pf.pruefe_datei(p, wurzel, pf.lade_begriffe(), codes, {}) for p in korpus]
     pf.querschnitt(bef, korpus)
+    pf.verweise_anhang(bef, korpus)
     return {b.datei.name: b for b in bef}
 
 
@@ -166,7 +167,7 @@ with tempfile.TemporaryDirectory() as tmp7:
     schlecht_ah.write_text(AH.format(i="AH-2", t="Recherche", d="", e="Satz eins. Satz zwei. Satz drei. Satz vier."),
                            encoding="utf-8")
     t7 = " | ".join(t for _, t in pf.pruefe_datei(schlecht_ah, w, [], set(), {}).fehler)
-    erwarte("erwartet AH-<nr>" in t7 and "Feld dient fehlt" in t7,
+    erwarte("erwartet AH-<Kapitel-ID>" in t7 and "Feld dient fehlt" in t7,
             f"Anhang-Fehler nicht erkannt: {t7}")
 
 # DOKUPRAXIS A5/A6 (21.12.2026): Sonderkapitel, Teilseite, Kopfverweis auf genau einen Anhang
@@ -198,7 +199,22 @@ with tempfile.TemporaryDirectory() as tmp8:
     t8 = " | ".join(t for _, t in bef["D99-ZWEI_x.md"].fehler + bef["D99-ZWEI_x.md"].pruefen)
     erwarte("produkte muss eine Liste" in t8 and "nennt 2 Anhänge" in t8, f"Sonderkapitel schlecht: {t8}")
     erwarte(any("AH-09 – Anhang nicht gefunden" in t for _, t in bef["D99-OHNE_x.md"].pruefen), "Anhangziel fehlt")
-erwarte(any("anhang fehlt" in t for _, t in k.pruefen), "A6: Kapitelanfang ohne anhang nicht gemeldet")
+erwarte(any("kein Anhang" in t for _, t in k.pruefen), f"A6: Kapitelanfang ohne anhang nicht gemeldet: {k.pruefen}")
+# Spiegelanhang AH-<Kapitel-ID> und Status „vorläufig abgeschlossen“ (T20, 21.12.)
+with tempfile.TemporaryDirectory() as tmp9:
+    w = Path(tmp9)
+    (w / "D_einzelanalysen/TH98").mkdir(parents=True)
+    (w / "anhang").mkdir()
+    ka = w / "D_einzelanalysen/TH98/00_kapitelanfang.md"
+    ka.write_text("---\nid: D98-00\nteil: D\ntitel: TH 98 – Test\nstatus: vorläufig abgeschlossen\n---\n\n"
+                  "## Kernaussage\n\nEin Satz.\n", encoding="utf-8")
+    ah = w / "anhang/AH-D98_test.md"
+    ah.write_text("---\nid: AH-D98\nteil: AH\ntitel: Anhang D98 – Test\nstatus: vorläufig abgeschlossen\n"
+                  "dient: D98-00\n---\n\nText.\n", encoding="utf-8")
+    bef = [pf.pruefe_datei(x, w, [], set(), {}) for x in (ka, ah)]
+    pf.verweise_anhang(bef, [ka, ah])
+    alle = [t for b9 in bef for _, t in b9.fehler + b9.pruefen]
+    erwarte(not any(("AH-" in t and "kein Hauptdokument" not in t) or "status" in t or "kein Anhang" in t for t in alle), f"AH-D98/Status beanstandet: {alle}")
 
 # Regel 11: öffentliches Repo
 import tempfile  # noqa: E402

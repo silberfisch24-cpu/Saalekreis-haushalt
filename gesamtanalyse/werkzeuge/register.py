@@ -39,6 +39,7 @@ PFLICHT_STECKBRIEF = ["id", "teil", "titel", "rechtsbindung", "status"]
 PFLICHT_SONDERKAPITEL = PFLICHT_STECKBRIEF + ["produkte"]
 PFLICHT_TEILSEITE = ["id", "teil", "titel"]                   # Status und Rechtsbindung führt das Sonderkapitel   # DOKUPRAXIS A5: Bereich über mehrere Produkte
 SONDERKAPITEL_ID = re.compile(r"D(\d\d)-([A-Z][A-Z0-9]*)")     # z. B. D07-HZE
+ANHANG_ID = re.compile(r"AH-(?:\d\d|[A-Z][A-Z0-9]*)")             # DOKUPRAXIS D: AH-<Kapitel-ID>, alt AH-01…03
 TEILSEITE_ID = re.compile(r"(D\d\d-[A-Z][A-Z0-9]*)-(\d+)")     # weitere Seite eines Sonderkapitels, z. B. D07-HZE-2
 PFLICHT_KAPITEL = ["id", "teil", "titel", "status"]
 PFLICHT_ANHANG = PFLICHT_KAPITEL + ["dient"]        # DOKUPRAXIS §8
@@ -47,7 +48,7 @@ BILDER = {".svg", ".png", ".jpg", ".jpeg", ".webp"}
 ERLAUBT = {
     "teil": ["1", "2", "3", "4", "5", "6", "0", "A", "B", "C", "D", "E", "F", "AH"],
     "rechtsbindung": ["echte Pflicht", "Pflicht mit Spielraum", "freiwillig"],
-    "status": ["Entwurf", "QA", "P", "gemergt", "abgenommen"],
+    "status": ["Entwurf", "QA", "P", "vorläufig abgeschlossen", "gemergt", "abgenommen"],
     "stufe": ["voll", "kurz", "Sammelzeile", "Sonderkapitel"],
     "quellenstand": ["original", "teilweise", "suchauszug"],
 }
@@ -288,8 +289,8 @@ def baue(ga=GA):
             continue
         gesehen[pid] = rel
         if ist_anhang(k):
-            if not re.fullmatch(r"AH-\d\d", pid):
-                fehler.append(f"{rel}: id eines Anhangs soll `AH-<nr>` lauten (z. B. AH-01)")
+            if not ANHANG_ID.fullmatch(pid):
+                fehler.append(f"{rel}: id eines Anhangs soll `AH-<Kapitel-ID>` lauten (z. B. AH-D05; bisherige AH-01 bis AH-03)")
             if len(rel.parts) != 2:
                 fehler.append(f"{rel}: Anhang gehört direkt nach `anhang/`")
         pflicht = (PFLICHT_ANHANG if ist_anhang(k) else PFLICHT_SONDERKAPITEL if ist_sonderkapitel(k)
@@ -355,7 +356,7 @@ def baue(ga=GA):
     for pid, (rel, ziel) in verweise.items():              # DOKUPRAXIS A6: Verweis auf den eigenen Anhang
         for a in (ziel if isinstance(ziel, list) else [ziel]):
             if als_text(a) not in ah_ids:
-                hinweise.append(f"{rel}: anhang {als_text(a)} – Anhang nicht gefunden (anhang/AH-<nr>_….md)")
+                hinweise.append(f"{rel}: anhang {als_text(a)} – Anhang nicht gefunden (anhang/{als_text(a)}_….md)")
 
     for pid, z in plan.items():                                # geplant, noch ohne eigenes Dokument
         z = dict(z, **{s: "" for s in KOPF_SPALTEN}, fragen="0", datei="")

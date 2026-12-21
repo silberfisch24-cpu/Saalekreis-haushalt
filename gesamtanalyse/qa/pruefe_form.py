@@ -50,7 +50,8 @@ AUFBAUPHASE = True
 EINLEITUNG = {"1", "2", "3", "4", "5", "6"}  # Einleitungsteil 1–6 unter 0_einleitung/<n>_…/ (17.12.2026, #292)
 TEILE = EINLEITUNG | {"0", "A", "B", "C", "D", "E", "AH"}  # AH = Anhang (DOKUPRAXIS §8, #308)
 RECHTSBINDUNG = {"echte Pflicht", "Pflicht mit Spielraum", "freiwillig"}
-STATUS = {"Entwurf", "QA", "P", "gemergt", "abgenommen"}
+STATUS = {"Entwurf", "QA", "P", "vorläufig abgeschlossen", "gemergt", "abgenommen"}
+ANHANG_ID = re.compile(r"AH-(\d{2}|[A-Z][A-Z0-9]*)")  # DOKUPRAXIS D: AH-<Kapitel-ID> (AH-D05, AH-V, AH-G), alt AH-01…03
 KENNZEICHEN = {"R", "E", "M", "KI"}  # dazu ◇ = nur Suchauszug (DOKUPRAXIS Abschnitt 3)
 # data/aufgabenart.csv (T5, E-010) -> erwartete Rechtsbindung
 T5_ZUORDNUNG = {"Pflicht_uebertragen": "echte Pflicht", "Pflicht_eigen_gebunden": "echte Pflicht",
@@ -243,11 +244,11 @@ def pruefe_anhang_feld(b, kopf):
     a = kopf.get("anhang")
     liste = a if isinstance(a, list) else [a] if a not in (None, "") else []
     if not liste:
-        b.P("A6", "Kopf: anhang fehlt – jedes Kapitel hat genau einen Anhang (anhang: AH-nn)")
+        b.info["a6_ohne"] = str(kopf["id"])  # erledigt, wenn ein Spiegelanhang AH-<Kapitel-ID> dient (verweise_anhang)
     elif len(liste) > 1:
         b.P("A6", f"Kopf: anhang nennt {len(liste)} Anhänge – genau einer je Kapitel (A6)")
-    elif not re.fullmatch(r"AH-\d{2}", str(liste[0])):
-        b.P("A6", f"Kopf: anhang „{liste[0]}“ – erwartet AH-nn")
+    elif not ANHANG_ID.fullmatch(str(liste[0])):
+        b.P("A6", f"Kopf: anhang „{liste[0]}“ – erwartet AH-<Kapitel-ID>")
     else:
         b.info["anhang_ziel"] = str(liste[0])
 
@@ -279,11 +280,14 @@ def pruefe_kopf(b, kopf_roh, text):
         b.info["anhang_ah"] = str(kopf["id"])
         if b.datei.parent.name != "anhang":
             b.F(1, "Ablage: Anhang gehört direkt nach anhang/ (§8)")
-        m = re.fullmatch(r"AH-(\d{2})", str(kopf["id"]))
+        m = ANHANG_ID.fullmatch(str(kopf["id"]))
         if not m:
-            b.F(1, f"Kopf: id „{kopf['id']}“ – erwartet AH-<nr>, z. B. AH-01 (§8)")
-        elif not re.match(rf"Anhang {int(m.group(1))} – \S|Anhang {m.group(1)} – \S", str(kopf.get("titel", ""))):
-            b.F(1, f"Kopf: titel „{kopf.get('titel', '')}“ – erwartet „Anhang {int(m.group(1))} – …“ (§8)")
+            b.F(1, f"Kopf: id „{kopf['id']}“ – erwartet AH-<Kapitel-ID>, z. B. AH-D05 (alt AH-01) (§8)")
+        else:
+            nr = str(int(m.group(1))) if m.group(1).isdigit() else m.group(1)
+            if not re.match(rf"Anhang (?:{re.escape(nr)}|{re.escape(m.group(1))}) – \S", str(kopf.get("titel", ""))):
+                b.F(1, f"Kopf: titel „{kopf.get('titel', '')}“ – erwartet „Anhang {nr} – …“ (§8)")
+        b.info["dient_ziel"] = str(kopf.get("dient") or "").strip()
         if not str(kopf.get("dient") or "").strip():
             b.F(1, "Kopf: Feld dient fehlt (Teil oder id, dem der Anhang dient, §8)")
     elif teil in EINLEITUNG:
@@ -450,11 +454,19 @@ def pruefe_svg(b, ziel, alt, wurzel):
 def verweise_anhang(befunde, korpus):
     """§8: Der Hauptteil verweist an einer Stelle auf jeden Anhang (id AH-nn im Text eines anderen Dokuments).
     A6: Ein Kopfverweis `anhang: AH-nn` zeigt auf einen vorhandenen Anhang."""
-    vorhanden = {p.name[:5] for p in korpus if p.parent.name == "anhang" and re.match(r"AH-\d{2}_", p.name)}
+    vorhanden = {m.group(0)[:-1] for p in korpus if p.parent.name == "anhang"
+                 for m in [re.match(r"AH-(?:\d{2}|[A-Z][A-Z0-9]*)_", p.name)] if m}
+    dient = {str(b.info.get("dient_ziel")) for b in befunde if b.info.get("dient_ziel")}
     for b in befunde:
         ziel = b.info.get("anhang_ziel")
         if ziel and vorhanden and ziel not in vorhanden:
             b.P("A6", f"Kopf: anhang {ziel} – Anhang nicht gefunden (anhang/{ziel}_….md)")
+        ohne = b.info.get("a6_ohne")
+        if ohne:
+            kap = re.sub(r"-00$", "", ohne)
+            spiegel = "AH-" + (kap.split("-")[0] if re.match(r"D\d\d-", kap) else kap)
+            if spiegel not in vorhanden and ohne not in dient:
+                b.P("A6", f"kein Anhang: Kopf anhang: AH-<Kapitel-ID> oder Spiegelanhang {spiegel} fehlt (A6)")
     for b in befunde:
         ah = b.info.get("anhang_ah")
         if not ah:

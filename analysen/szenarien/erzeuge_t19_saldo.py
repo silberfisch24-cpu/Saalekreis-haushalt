@@ -1,6 +1,6 @@
 """T19 – Saldo aus laufender Verwaltungstätigkeit: Ist 2020–2025 und Verlauf 2026–2032 nach dem Dämpfungsmodell.
 
-Auftrag Christian 21.12.2026 13:19 (über Koordinator): Analyse, noch KEIN neues Ziel. Die Kommunalaufsicht verweist auf den
+Auftrag Auftraggeber 21.12.2026 13:19 (über Koordinator): Analyse, noch KEIN neues Ziel. Die Kommunalaufsicht verweist auf den
 negativen Saldo aus laufender Verwaltungstätigkeit (Genehmigung HH 2025, S. 4: negative Verwaltungstätigkeitsquote ab 2026).
 
 Fakten: Jahresabschlüsse 2020–2024 (data/ja/ja_eckwerte.csv), Ist 2025 laut HH 2027 (HH2027_T1 S. 120/121, JA 2025 liegt
@@ -145,7 +145,7 @@ korr, plan = ERG['korrigiert, ohne Maßnahmen'], ERG['Plan (HH 2027)']
 erst_pos = lambda sal: min((j for j in JAHRE if sal[j] >= 0), default=None)
 
 w('# Saldo aus laufender Verwaltungstätigkeit 2020–2032 (T19, Analyse, kein Ziel)\n')
-w('Stand 21.12.2026. Auftrag: Christian 21.12.2026 (Analyse vor einer Zielentscheidung). Beträge in Mio. EUR. '
+w('Stand 21.12.2026. Auftrag: Auftraggeber 21.12.2026 (Analyse vor einer Zielentscheidung). Beträge in Mio. EUR. '
   '[F] Fakt, [R] Rechnung, [M] Modell, [A] Annahme, [E] Einschätzung.\n')
 w('## Kernaussage\n')
 w(f'- 2020 bis 2024 war der Saldo stets positiv, aber klein: {f(min(IST[j]["saldo"][0] for j in range(2020, 2025)))} bis '

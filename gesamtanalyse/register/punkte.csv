@@ -97,17 +97,17 @@ D04-42411,D,04,42411,Merseburger Rischmühlen-Halle,kurz,D04,G2 1.2 (Hallen und 
 D04-42412,D,04,42412,Mehrzweckhalle Querfurt,kurz,D04,G2 1.2 (Hallen und Wohnheime); G6 2.7 (Mischnutzung),,,,,,,,geplant,,0,
 D04-42414,D,04,42414,Sporthalle Wettin,kurz,D04,G2 1.2 (Hallen; Rettungsweg Wettin); G6 2.7 (Mischnutzung),,,,,,,,geplant,,0,
 D04-42415,D,04,42415,Sporthalle Landsberg,kurz,D04,G2 1.2 (Hallen und Wohnheime); G6 2.7 (Mischnutzung),,,,,,,,geplant,,0,
-D05-REST,D,05,,Kleinere Produkte TH 05,Sammelzeile,D05,G3 1.2 (42111 Sportförderung),,,,,,,,QA,,0,D_einzelanalysen/TH05/00_kapitelanfang.md#weitere-details
-D05-25211,D,05,25211,Museum Schloss Merseburg,voll,D05,G2 1.2 (je Besucher Gegencheck); G3 1.2 (Normierung),freiwillig,1,0.09,0.32,2028,2032,GG1; GG8; K4,QA,,3,D_einzelanalysen/TH05/25211_museum_merseburg.md
-D05-25212,D,05,25212,Burg Querfurt,voll,D05,G2 1.2 (Burg Investitionen Besucher Gegencheck); G2 1.3; G2 6 Nr. 3; G3 1.2; G4 T2 3; G6 2.6,freiwillig,1.72,0.14,0.54,2028,2032,GG1; GG8; GG9,QA,,3,D_einzelanalysen/TH05/25212_burg_querfurt.md
-D05-25213,D,05,25213,Kreisbauernmuseum,kurz,D05,G2 1.2 (Bauernmuseum Gegencheck); G2 6 Nr. 4,freiwillig,0.4,0.03,0.12,2028,2032,GG1; GG8,QA,,1,D_einzelanalysen/TH05/25213_kreisbauernmuseum.md
-D05-26311,D,05,26311,Musikschule Merseburg,voll,D05,G2 2 (T14 Musikschulen); G1 T4 2 (Honorarkräfte); G3 1.2; G2 5.2 (A-16); G6 2.6,freiwillig,1.16,0.54,0.69,2028,2032,GG1; GG6; K4,QA,,3,D_einzelanalysen/TH05/26311_musikschule_merseburg.md
-D05-26312,D,05,26312,Musikschule Querfurt,kurz,D05,G2 2 (T14 Musikschulen); G6 2.6,freiwillig,0.78,0.37,0.47,2028,2032,GG1; GG6,QA,,1,D_einzelanalysen/TH05/26312_musikschule_querfurt.md
-D05-26313,D,05,26313,Musikschule Halle,kurz,D05,G2 2 (T14 Musikschulen; Halle); G6 2.6,freiwillig,0.77,0.35,0.46,2028,2032,GG1; GG6,QA,,1,D_einzelanalysen/TH05/26313_musikschule_halle.md
-D05-28121,D,05,28121,Kulturförderung,kurz,D05,G2 3 (Goethe-Theater Petersberg); G2 6 Nr. 6; G2 1.2,freiwillig,0.96,0,0.24,2028,,GG3; K5,QA,,1,D_einzelanalysen/TH05/28121_kulturfoerderung.md
-D05-53611,D,05,53611,Breitband,kurz,D05,G3 4.2 (Breitband); G1 T12 2 (Bezeichnung),freiwillig,0.37,0,0,2028,,GG9,QA,,1,D_einzelanalysen/TH05/53611_breitband.md
-D05-57111,D,05,57111,Wirtschaftsförderung,kurz,D05,G1 T4 2 (Besetzung); G2 1.3 (Nutzerzahlen),freiwillig,0.48,0,0.12,2028,,GG3; GG8,QA,,1,D_einzelanalysen/TH05/57111_wirtschaftsfoerderung.md
-D05-57511,D,05,57511,Tourismus,kurz,D05,G2 1.2 (Anstieg); G1 T13 2 (Reserve-Gruppe),freiwillig,0.59,0,0.15,2028,,GG3; GG8,QA,,1,D_einzelanalysen/TH05/57511_tourismus.md
+D05-REST,D,05,,Kleinere Produkte TH 05,Sammelzeile,D05,G3 1.2 (42111 Sportförderung),,,,,,,,vorläufig abgeschlossen,,0,D_einzelanalysen/TH05/00_kapitelanfang.md#weitere-details
+D05-25211,D,05,25211,Museum Schloss Merseburg,voll,D05,G2 1.2 (je Besucher Gegencheck); G3 1.2 (Normierung),freiwillig,1,0.13,0.4,2028,2030,GG1; GG6; GG8,vorläufig abgeschlossen,,1,D_einzelanalysen/TH05/25211_museum_merseburg.md
+D05-25212,D,05,25212,Burg Querfurt,voll,D05,G2 1.2 (Burg Investitionen Besucher Gegencheck); G2 1.3; G2 6 Nr. 3; G3 1.2; G4 T2 3; G6 2.6,freiwillig,1.72,0.15,0.61,2028,2030,GG1; GG8; GG9,vorläufig abgeschlossen,,2,D_einzelanalysen/TH05/25212_burg_querfurt.md
+D05-25213,D,05,25213,Kreisbauernmuseum,kurz,D05,G2 1.2 (Bauernmuseum Gegencheck); G2 6 Nr. 4,freiwillig,0.4,0.04,0.14,2028,2030,GG1; GG8,vorläufig abgeschlossen,,0,D_einzelanalysen/TH05/25213_kreisbauernmuseum.md
+D05-26311,D,05,26311,Musikschule Merseburg,voll,D05,G2 2 (T14 Musikschulen); G1 T4 2 (Honorarkräfte); G3 1.2; G2 5.2 (A-16); G6 2.6,freiwillig,1.16,0.44,0.63,2028,2032,GG1; GG6; K4,vorläufig abgeschlossen,,2,D_einzelanalysen/TH05/26311_musikschule_merseburg.md
+D05-26312,D,05,26312,Musikschule Querfurt,kurz,D05,G2 2 (T14 Musikschulen); G6 2.6,freiwillig,0.78,0.35,0.5,2028,2032,GG1; GG6,vorläufig abgeschlossen,,0,D_einzelanalysen/TH05/26312_musikschule_querfurt.md
+D05-26313,D,05,26313,Musikschule Halle,kurz,D05,G2 2 (T14 Musikschulen; Halle); G6 2.6,freiwillig,0.77,0.36,0.5,2028,2032,GG1; GG6,vorläufig abgeschlossen,,0,D_einzelanalysen/TH05/26313_musikschule_halle.md
+D05-28121,D,05,28121,Kulturförderung,kurz,D05,G2 3 (Goethe-Theater Petersberg); G2 6 Nr. 6; G2 1.2,freiwillig,0.96,0,0.28,2028,2032,GG7,vorläufig abgeschlossen,,0,D_einzelanalysen/TH05/28121_kulturfoerderung.md
+D05-53611,D,05,53611,Breitband,kurz,D05,G3 4.2 (Breitband); G1 T12 2 (Bezeichnung),freiwillig,0.37,0,0,2028,,GG9,vorläufig abgeschlossen,,0,D_einzelanalysen/TH05/53611_breitband.md
+D05-57111,D,05,57111,Wirtschaftsförderung,kurz,D05,G1 T4 2 (Besetzung); G2 1.3 (Nutzerzahlen),freiwillig,0.48,0,0.12,2028,2032,GG1; GG8,vorläufig abgeschlossen,,0,D_einzelanalysen/TH05/57111_wirtschaftsfoerderung.md
+D05-57511,D,05,57511,Tourismus,kurz,D05,G2 1.2 (Anstieg); G1 T13 2 (Reserve-Gruppe),freiwillig,0.59,0,0.08,2028,2032,GG3,vorläufig abgeschlossen,,0,D_einzelanalysen/TH05/57511_tourismus.md
 D06-REST,D,06,,Kleinere Produkte TH 06,Sammelzeile,D06,G1 T12 2 (31341 AGH AsylbLG); G2 5.2 (A-1); G3 1.2 (Asyl 31311 31321),,,,,,,,geplant,,0,
 D06-12281,D,06,12281,Aufenthalt von Ausländern,voll,D06,"DB (Zeile 25 ≥ 0,25 Mio.)",,,,,,,,geplant,,0,
 D06-31111,D,06,31111,Hilfe zum Lebensunterhalt,voll,D06,G1 T13 2 (Reserve Hilfe zum Lebensunterhalt),,,,,,,,geplant,,0,

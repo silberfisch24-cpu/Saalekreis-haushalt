@@ -35,17 +35,23 @@ INHALT = ["0_einleitung", "0_massstab", "anhang", "A_datenlage", "B_gesamtlage",
 NICHT_LIEFERUNG = {"qa", "00_steuerung", "register", "werkzeuge"}  # Steuerung T20, Register maschinell
 STECKBRIEF_FELDER = {"rechtsbindung"}  # T20 17.12.: Steckbrief = Teil D oder Kopf mit rechtsbindung (DOKUPRAXIS §5)
 QUELLENSTAND = {"original", "teilweise", "suchauszug"}  # optionales Kopffeld
+# ampel und pruefstand entfallen (DOKUPRAXIS C1, 21.12.2026): nirgends Pflicht, werden ignoriert
 PFLICHTFELDER = ["id", "teil", "th", "produkt", "titel", "rechtsbindung",
                  "zuschussbedarf_2027_mio", "hebel_real_mio", "hebel_best_mio", "hebel_ab",
-                 "ampel", "massstab", "status", "pruefstand"]
+                 "massstab", "status"]
+# DOKUPRAXIS A5: Sonderkapitel über mehrere Produkte (Kopf seitentyp: sonderkapitel, produkte: [...]),
+# weitere Seiten davon mit id Dxx-<KÜRZEL>-<n> und Mindestkopf
+SONDERKAPITEL_FELDER = ["id", "teil", "titel", "rechtsbindung", "status", "produkte"]
+SONDERKAPITEL_ID = re.compile(r"D(\d{2})-[A-Z][A-Z0-9]*")
+TEILSEITE_ID = re.compile(r"(D(\d{2})-[A-Z][A-Z0-9]*)-\d+")
 # Aufbauphase (Christian 18.12.2026, DOKUPRAXIS §9): Formfehler sind bis zur Abnahme nur Hinweise.
 # Blockierend bleibt allein Regel 11 (--oeffentlich); Gate/Drift prüft scripts/pruefen.py. Zur Abnahme auf False setzen.
 AUFBAUPHASE = True
 EINLEITUNG = {"1", "2", "3", "4", "5", "6"}  # Einleitungsteil 1–6 unter 0_einleitung/<n>_…/ (17.12.2026, #292)
 TEILE = EINLEITUNG | {"0", "A", "B", "C", "V", "D", "E", "AH"}  # V = Vermögen, Investitionen, Förderung (20.12.2026)  # AH = Anhang (DOKUPRAXIS §8, #308)
 RECHTSBINDUNG = {"echte Pflicht", "Pflicht mit Spielraum", "freiwillig"}
-AMPEL = {"grün", "gelb", "rot"}
-STATUS = {"Entwurf", "QA", "P", "gemergt", "abgenommen"}
+STATUS = {"Entwurf", "QA", "P", "vorläufig abgeschlossen", "gemergt", "abgenommen"}
+ANHANG_ID = re.compile(r"AH-(\d{2}|[A-Z][A-Z0-9]*)")  # DOKUPRAXIS D: AH-<Kapitel-ID> (AH-D05, AH-V, AH-G), alt AH-01…03
 KENNZEICHEN = {"R", "E", "M", "KI"}  # dazu ◇ = nur Suchauszug (DOKUPRAXIS Abschnitt 3)
 # data/aufgabenart.csv (T5, E-010) -> erwartete Rechtsbindung
 T5_ZUORDNUNG = {"Pflicht_uebertragen": "echte Pflicht", "Pflicht_eigen_gebunden": "echte Pflicht",
@@ -233,6 +239,20 @@ def pruefe_quellenstand(b, kopf):
         b.F(1, f"Kopf: quellenstand „{kopf['quellenstand']}“ ungültig (original | teilweise | suchauszug)")
 
 
+def pruefe_anhang_feld(b, kopf):
+    """DOKUPRAXIS A6: Jedes Kapitel verweist per Kopf `anhang: AH-nn` auf genau einen Anhang."""
+    a = kopf.get("anhang")
+    liste = a if isinstance(a, list) else [a] if a not in (None, "") else []
+    if not liste:
+        b.info["a6_ohne"] = str(kopf["id"])  # erledigt, wenn ein Spiegelanhang AH-<Kapitel-ID> dient (verweise_anhang)
+    elif len(liste) > 1:
+        b.P("A6", f"Kopf: anhang nennt {len(liste)} Anhänge – genau einer je Kapitel (A6)")
+    elif not ANHANG_ID.fullmatch(str(liste[0])):
+        b.P("A6", f"Kopf: anhang „{liste[0]}“ – erwartet AH-<Kapitel-ID>")
+    else:
+        b.info["anhang_ziel"] = str(liste[0])
+
+
 def pruefe_kopf(b, kopf_roh, text):
     try:
         kopf = yaml.safe_load(kopf_roh) or {}
@@ -260,11 +280,14 @@ def pruefe_kopf(b, kopf_roh, text):
         b.info["anhang_ah"] = str(kopf["id"])
         if b.datei.parent.name != "anhang":
             b.F(1, "Ablage: Anhang gehört direkt nach anhang/ (§8)")
-        m = re.fullmatch(r"AH-(\d{2})", str(kopf["id"]))
+        m = ANHANG_ID.fullmatch(str(kopf["id"]))
         if not m:
-            b.F(1, f"Kopf: id „{kopf['id']}“ – erwartet AH-<nr>, z. B. AH-01 (§8)")
-        elif not re.match(rf"Anhang {int(m.group(1))} – \S|Anhang {m.group(1)} – \S", str(kopf.get("titel", ""))):
-            b.F(1, f"Kopf: titel „{kopf.get('titel', '')}“ – erwartet „Anhang {int(m.group(1))} – …“ (§8)")
+            b.F(1, f"Kopf: id „{kopf['id']}“ – erwartet AH-<Kapitel-ID>, z. B. AH-D05 (alt AH-01) (§8)")
+        else:
+            nr = str(int(m.group(1))) if m.group(1).isdigit() else m.group(1)
+            if not re.match(rf"Anhang (?:{re.escape(nr)}|{re.escape(m.group(1))}) – \S", str(kopf.get("titel", ""))):
+                b.F(1, f"Kopf: titel „{kopf.get('titel', '')}“ – erwartet „Anhang {nr} – …“ (§8)")
+        b.info["dient_ziel"] = str(kopf.get("dient") or "").strip()
         if not str(kopf.get("dient") or "").strip():
             b.F(1, "Kopf: Feld dient fehlt (Teil oder id, dem der Anhang dient, §8)")
     elif teil in EINLEITUNG:
@@ -277,6 +300,35 @@ def pruefe_kopf(b, kopf_roh, text):
           and not (b.datei.name == "00_uebersicht.md" and b.datei.parent.name == "0_einleitung" and teil == "0")):
         # Ausnahme: Wegweiser 0_einleitung/00_uebersicht.md (id 0-00, teil 0) vor Teil 1
         b.F(1, f"Ablage: unter 0_einleitung/ nur Teile 1–6 (Kopf teil: „{teil}“)")
+    sonder = str(kopf.get("seitentyp", "")).strip().lower() == "sonderkapitel"
+    teilseite = not sonder and TEILSEITE_ID.fullmatch(str(kopf["id"]))
+    if sonder or teilseite:
+        m = (SONDERKAPITEL_ID if sonder else TEILSEITE_ID).fullmatch(str(kopf["id"]))
+        b.info["kapitel"] = True
+        b.info["sonderkapitel" if sonder else "teilseite"] = str(kopf["id"])
+        felder = SONDERKAPITEL_FELDER if sonder else ["id", "teil", "titel"]
+        fehlt = [f for f in felder if f not in kopf]
+        if fehlt:
+            b.F(1, "Kopf: Felder fehlen: " + ", ".join(fehlt))
+        if teil != "D" or not m:
+            b.F(1, f"Kopf: Sonderkapitel braucht teil D und id Dxx-<KÜRZEL>, z. B. D07-HZE (A5)")
+        elif b.datei.parent.name != f"TH{m.group(2) if teilseite else m.group(1)}":
+            b.F(1, f"Ablage: Sonderkapitel gehört nach D_einzelanalysen/TH{m.group(2) if teilseite else m.group(1)}/")
+        if sonder:
+            if kopf.get("rechtsbindung") not in RECHTSBINDUNG:
+                b.F(1, f"Kopf: rechtsbindung „{kopf.get('rechtsbindung')}“ ungültig ({' | '.join(sorted(RECHTSBINDUNG))})")
+            if kopf.get("status") not in STATUS:
+                b.F(1, f"Kopf: status „{kopf.get('status')}“ ungültig ({' | '.join(sorted(STATUS))})")
+            pr = kopf.get("produkte")
+            if not isinstance(pr, list) or not pr or not all(re.fullmatch(r"\d{5}", str(x)) for x in pr):
+                b.F(1, "Kopf: produkte muss eine Liste fünfstelliger Produktnummern sein, z. B. [36331, 36343]")
+            elif len(pr) < 2:
+                b.P(1, "Sonderkapitel mit nur einem Produkt – Steckbrief genügt (A5: Geld über mehrere Produkte)")
+            pruefe_anhang_feld(b, kopf)
+        pruefe_quellenstand(b, kopf)
+        return None
+    if kapitelanfang:
+        pruefe_anhang_feld(b, kopf)
     if kapitelanfang or (teil != "D" and not STECKBRIEF_FELDER & set(kopf)):
         # Kapitel- oder Arbeitsdokument (Teil 0, A–C, E ohne Steckbriefkopf): nur Grundfelder
         b.info["kapitel"] = True
@@ -290,8 +342,6 @@ def pruefe_kopf(b, kopf_roh, text):
         if not str(kopf["id"]).startswith(teil):
             b.P(1, f"Kopf: id „{kopf['id']}“ beginnt nicht mit dem Teil „{teil}“")
         pruefe_quellenstand(b, kopf)
-        if "ampel" in kopf and kopf["ampel"] not in AMPEL:
-            b.F(1, f"Kopf: ampel „{kopf['ampel']}“ ungültig (grün | gelb | rot)")
         if "massstab" in kopf:
             b.info["massstab"] = kopf["massstab"]
         return None
@@ -304,8 +354,6 @@ def pruefe_kopf(b, kopf_roh, text):
         b.F(1, f"Kopf: teil „{teil}“ ungültig (1–6, 0, A–E, V)")
     if kopf.get("rechtsbindung") not in RECHTSBINDUNG:
         b.F(1, f"Kopf: rechtsbindung „{kopf.get('rechtsbindung')}“ ungültig ({' | '.join(sorted(RECHTSBINDUNG))})")
-    if kopf.get("ampel") not in AMPEL:
-        b.F(1, f"Kopf: ampel „{kopf.get('ampel')}“ ungültig (grün | gelb | rot)")
     if kopf.get("status") not in STATUS:
         b.F(1, f"Kopf: status „{kopf.get('status')}“ ungültig ({' | '.join(sorted(STATUS))})")
     for feld in ["zuschussbedarf_2027_mio", "hebel_real_mio", "hebel_best_mio"]:
@@ -329,8 +377,6 @@ def pruefe_kopf(b, kopf_roh, text):
         falsch = [m for m in ms if not re.fullmatch(r"[A-Z]{1,3}\d{1,2}", str(m))]
         if falsch:
             b.F(8, "Kopf: massstab-Kürzel ungültig: " + ", ".join(map(str, falsch)))
-    if kopf.get("status") in ("gemergt", "abgenommen") and not kopf.get("pruefstand"):
-        b.P(1, f"Kopf: status „{kopf.get('status')}“, aber pruefstand leer")
     # Teil D: ID, TH, Produkt, Ablageort
     if teil == "D":
         th, prod = str(kopf.get("th", "")), str(kopf.get("produkt", ""))
@@ -406,7 +452,21 @@ def pruefe_svg(b, ziel, alt, wurzel):
 
 
 def verweise_anhang(befunde, korpus):
-    """§8: Der Hauptteil verweist an einer Stelle auf jeden Anhang (id AH-nn im Text eines anderen Dokuments)."""
+    """§8: Der Hauptteil verweist an einer Stelle auf jeden Anhang (id AH-nn im Text eines anderen Dokuments).
+    A6: Ein Kopfverweis `anhang: AH-nn` zeigt auf einen vorhandenen Anhang."""
+    vorhanden = {m.group(0)[:-1] for p in korpus if p.parent.name == "anhang"
+                 for m in [re.match(r"AH-(?:\d{2}|[A-Z][A-Z0-9]*)_", p.name)] if m}
+    dient = {str(b.info.get("dient_ziel")) for b in befunde if b.info.get("dient_ziel")}
+    for b in befunde:
+        ziel = b.info.get("anhang_ziel")
+        if ziel and vorhanden and ziel not in vorhanden:
+            b.P("A6", f"Kopf: anhang {ziel} – Anhang nicht gefunden (anhang/{ziel}_….md)")
+        ohne = b.info.get("a6_ohne")
+        if ohne:
+            kap = re.sub(r"-00$", "", ohne)
+            spiegel = "AH-" + (kap.split("-")[0] if re.match(r"D\d\d-", kap) else kap)
+            if spiegel not in vorhanden and ohne not in dient:
+                b.P("A6", f"kein Anhang: Kopf anhang: AH-<Kapitel-ID> oder Spiegelanhang {spiegel} fehlt (A6)")
     for b in befunde:
         ah = b.info.get("anhang_ah")
         if not ah:
@@ -440,12 +500,14 @@ def pruefe_datei(pfad, wurzel, begriffe, massstab_codes, t5):
                 b.F(3, f"{art} bei Zuschussbedarf {zb} Mio. – erwartet {soll}")
     if art == "Dokument" and {"Befund", "Fragen an die Verwaltung"} <= set(teile):
         art = "Punkt"  # Diskussionspunkt der Teile 0, A–C, E mit Befund/Fragen/Chancen, ohne Rechtsbindung
+    if b.info.get("sonderkapitel") or b.info.get("teilseite"):
+        art = "Sonderkapitel" if b.info.get("sonderkapitel") else "Teilseite"  # A5: bis 4 Seiten, kein Wortbudget
     b.info.update(art=art, woerter=woerter(sichtbar))
 
     if re.search(r"kapitelanfang", pfad.name, re.I) and kopf_roh is None:
         b.F(1, "Kapitelanfang ohne Kopf – Mindestkopf id: X-00 bzw. Dxx-00, teil, titel, status (§6)")
     if "D_einzelanalysen" in pfad.parts:
-        lose = [p.name for p in pfad.parent.iterdir() if p.is_file() and p.suffix != ".md"]
+        lose = [p.name for p in pfad.parent.iterdir() if p.is_file() and p.suffix != ".md" and p.name != ".gitkeep"]
         if lose:
             b.P(1, "lose Dateien neben den Steckbriefen (nach daten/ mit Präfix Dxx- oder nach werkzeuge/): "
                    + ", ".join(sorted(lose)))
@@ -457,8 +519,8 @@ def pruefe_datei(pfad, wurzel, begriffe, massstab_codes, t5):
 
     # Regel 2: Kernaussage
     kern = teile.get("Kernaussage")
-    if b.info.get("anhang_ah"):
-        pass  # §8/§9: Anhang schlank – nur Kopf und Verweis, keine Einleitungs- oder Längenprüfung
+    if b.info.get("anhang_ah") or art == "Teilseite":
+        pass  # §8/§9: Anhang schlank; Teilseite eines Sonderkapitels: Kernaussage steht auf dessen erster Seite
     elif kern is None:
         (b.F if art != "Anhang" else b.P)(2, "Abschnitt „## Kernaussage“ fehlt")
     else:
@@ -610,7 +672,7 @@ def pruefe_datei(pfad, wurzel, begriffe, massstab_codes, t5):
         if "Frage:" in bfc and not re.search(r"Frage:\s*\d+\.", bfc):
             b.F(10, "Kurzsteckbrief: Frage nicht nummeriert („Frage: 1. …“)")
 
-    # Querschnitt je Datei: Rechtsbindung gegen T5, Ampel gegen Hebel
+    # Querschnitt je Datei: Rechtsbindung gegen T5, Hebelregel echte Pflicht
     if kopf is not None:
         prod = str(kopf.get("produkt") or "")
         rb, erwartet = kopf.get("rechtsbindung"), T5_ZUORDNUNG.get(t5.get(prod, ""))
@@ -618,13 +680,6 @@ def pruefe_datei(pfad, wurzel, begriffe, massstab_codes, t5):
             b.P("Q", f"Rechtsbindung „{rb}“, T5-Einstufung (aufgabenart.csv) „{t5[prod]}“ → „{erwartet}“: "
                      "Abweichung in Details 1 begründet? (Rechtsansprüche wie HzE = Pflicht mit Spielraum + Zusatz)")
         hb, hr = kopf.get("hebel_best_mio"), kopf.get("hebel_real_mio")
-        fragen_da = bool(listenpunkte(teile.get("Fragen an die Verwaltung", ""))) or "Frage:" in sichtbar
-        if isinstance(hb, (int, float)):
-            # Ampelregel DOKUPRAXIS §6: grün = kein Hebel und keine offenen Fragen; gelb = Hebel ≥ 0,25 oder Fragen
-            if kopf.get("ampel") == "grün" and (hb > 0 or fragen_da):
-                b.F("Q", f"Ampel grün, aber Hebel Best Case {hb} Mio. oder offene Fragen (Ampelregel §6)")
-            if kopf.get("ampel") == "gelb" and hb < 0.25 and not fragen_da:
-                b.P("Q", "Ampel gelb ohne Hebel ≥ 0,25 Mio. und ohne Fragen (Ampelregel §6)")
         if rb == "echte Pflicht" and any(isinstance(x, (int, float)) and x > 0 for x in (hr, hb)):
             b.F("Q", "echte Pflicht: Hebel realistisch und Best Case müssen 0 sein (Hebelregel §6)")
     return b
@@ -746,7 +801,7 @@ def protokoll(befunde, pr, kennung, ziel, funde=()):
     z += ["## Handprüfung T20.Q", "",
           "- [ ] Grafiktitel = Aussage, Grafik zeigt genau die Kernaussage (Regel 4)",
           "- [ ] Fakt, Annahme, Bewertung getrennt; Kennzeichen richtig gesetzt (Regel 7)",
-          "- [ ] Einstufung und Ampel stimmig mit anderen Paketen (Querschnitt)",
+          "- [ ] Einstufung stimmig mit anderen Paketen (Querschnitt)",
           "- [ ] Prüfhinweise oben entschieden (abgehakt = in Ordnung, sonst Nachbesserung)", "",
           "**Entscheidung T20.Q:** offen", ""]
     ziel.parent.mkdir(parents=True, exist_ok=True)
@@ -768,8 +823,8 @@ def formstand(befunde, ziel):
               f"{len(b.fehler)} | {len(b.pruefen)} | {b.ergebnis} |" for b in befunde]
         z.append("")
     if sb:
-        z += ["## Querschnitt Steckbriefe", "", "| Teil/TH | Anzahl | echte Pflicht | mit Spielraum | freiwillig | "
-              "grün | gelb | rot |", "|---|---:|---:|---:|---:|---:|---:|---:|"]
+        z += ["## Querschnitt Steckbriefe", "", "| Teil/TH | Anzahl | echte Pflicht | mit Spielraum | freiwillig |",
+              "|---|---:|---:|---:|---:|"]
         gruppen = {}
         for b in sb:
             k = f"{b.kopf.get('teil')}" + (f" TH {b.kopf.get('th')}" if b.kopf.get("teil") == "D" else "")
@@ -778,8 +833,7 @@ def formstand(befunde, ziel):
             g = gruppen[k]
             zaehl = lambda f, w: sum(1 for x in g if x.get(f) == w)
             z.append(f"| {k} | {len(g)} | {zaehl('rechtsbindung', 'echte Pflicht')} | "
-                     f"{zaehl('rechtsbindung', 'Pflicht mit Spielraum')} | {zaehl('rechtsbindung', 'freiwillig')} | "
-                     f"{zaehl('ampel', 'grün')} | {zaehl('ampel', 'gelb')} | {zaehl('ampel', 'rot')} |")
+                     f"{zaehl('rechtsbindung', 'Pflicht mit Spielraum')} | {zaehl('rechtsbindung', 'freiwillig')} |")
         z.append("")
     wiederkehrend = {}
     for b in befunde:

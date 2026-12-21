@@ -4,6 +4,8 @@ Liest die Recherchetabellen analysen/kennzahlen/recherche/vorbilder_A|B|C.md und
 (von erzeuge_inventar.py) und schreibt:
 - vorbilder.csv: eine Zeile je Vorbild-Kennzahl mit Ebene, Beleg (geprüft / ◇ / [KI]) und zugeordneten Produkten
 - produkte_recherche.csv: eine Zeile je Produkt mit Zahl und Art der Vorbilder und dem stärksten Vorbild
+Prüfung am Original (recherche/pruefung_original.tsv, PC-Browser 21.12.2026): „bestätigt …“ setzt den Beleg auf
+geprüft, „nicht bestätigt“ nimmt das Vorbild aus den belegten Vorbildern; „nicht abrufbar“ lässt ◇ stehen.
 Zuordnung: 5-stellige Produktnummern in der Spalte PG gehen vor; sonst Stichworte je Produkt (STICHWORTE);
 ohne Treffer gilt die Zeile für alle Produkte der Produktgruppe („PG-weit“).
 Aufruf aus dem Repo-Root: python3 -I analysen/kennzahlen/erzeuge_produktrecherche.py
@@ -69,6 +71,11 @@ def lies_vorbilder():
     return zeilen
 
 
+def lies_pruefung():
+    with open(REC / "pruefung_original.tsv", encoding="utf-8") as f:
+        return {z["id"]: z for z in csv.DictReader(f, delimiter="\t")}
+
+
 def main():
     with open(OUT / "produkte_inventar.csv", encoding="utf-8") as f:
         produkte = list(csv.DictReader(f, delimiter=";"))
@@ -76,6 +83,7 @@ def main():
     for p in produkte:
         je_pg.setdefault(p["produktgruppe"], []).append(p["produkt_nr"])
 
+    pruefung = lies_pruefung()
     vorbilder = []
     for i, (pg, name, formel, eb, wert, vorbild, quelle, bel) in enumerate(lies_vorbilder(), 1):
         gruppen = re.findall(r"\b(\d{3})\b", pg.split("(")[0])
@@ -89,7 +97,17 @@ def main():
         vorbilder.append({
             "id": f"V{i:03d}", "produktgruppen": "/".join(gruppen), "produkte": " ".join(nrs), "zuordnung": art,
             "kennzahl": name, "formel": formel, "ebene": ebene(eb), "ebene_quelle": eb, "beispielwert": wert,
-            "vorbild": vorbild, "quelle": quelle, "beleg": beleg(bel), "beleg_text": bel})
+            "vorbild": vorbild, "quelle": quelle, "beleg": beleg(bel), "beleg_text": bel,
+            "pruefung": "", "pruefung_befund": ""})
+    for v in vorbilder:
+        z = pruefung.get(v["id"])
+        if not z:
+            continue
+        v["pruefung"], v["pruefung_befund"] = z["ergebnis"], f'{z["befund"]} ({z["seite"]})'.replace(" ()", "")
+        if z["ergebnis"].startswith("bestätigt"):
+            v["beleg"] = "geprüft"
+        elif z["ergebnis"] == "nicht bestätigt":
+            v["beleg"] = "nicht bestätigt"
 
     with open(OUT / "vorbilder.csv", "w", encoding="utf-8", newline="") as f:
         w = csv.DictWriter(f, fieldnames=list(vorbilder[0]), delimiter=";")
@@ -102,7 +120,7 @@ def main():
         eigen = [v for v in vorbilder if nr in v["produkte"].split() and v["zuordnung"] == "Produkt"]
         pgweit = [v for v in vorbilder if nr in v["produkte"].split() and v["zuordnung"] == "PG-weit"]
         alle = eigen + pgweit
-        belegt = [v for v in alle if v["beleg"] != "[KI]"]
+        belegt = [v for v in alle if v["beleg"] not in ("[KI]", "nicht bestätigt")]
         rang = {"Wirkung": 0, "Output": 1, "Prozess": 2, "Finanz": 3, "Input": 4, "Recht": 5}
         bestes = sorted(belegt or alle, key=lambda v: (v["beleg"] != "geprüft", rang[v["ebene"]], v["id"]))
         zeilen.append({

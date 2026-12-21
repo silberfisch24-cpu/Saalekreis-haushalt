@@ -14,9 +14,9 @@ stand: 2026-12-21
 2. Die Vorbilder messen vor allem **Wirkung und Leistung**, nicht Kosten: Von 166 gefundenen Kennzahlen sind 47
    Wirkungs-, 49 Leistungs-, 33 Prozess- und nur 28 Finanzkennzahlen [R]. Der Haushalt 2027 hat dagegen fast nur
    Mengen und Kosten (Wissensbasis W7).
-3. Die **Beleglage ist schwach**: Nur 11 Vorbilder sind am Original geprüft, 120 stützen sich auf Suchauszüge (◇),
-   35 sind eigene Vorschläge [KI]. Die meisten kommunalen Quellen (Ratsinformationssysteme, gpaNRW) sind aus der
-   Cloud gesperrt. Für den Bericht prüfe ich die Vorbilder der großen und freiwilligen Produkte am PC-Browser nach.
+3. Die **Beleglage** ist besser geworden: 27 Vorbilder sind am Original geprüft (22 Produkte, 53 % des
+   Zuschussbedarfs), 103 stützen sich auf Suchauszüge (◇), 35 sind eigene Vorschläge [KI], eines war nicht belegt.
+   Prüfprotokoll: recherche/pruefung_original.tsv (PC-Browser, 21.12.2026).
 4. **Keine Vorbilder mit Quelle** gibt es vor allem für Querschnittsprodukte (Steuerung, Organisation, Recht,
    Kommunikation), kleine Ordnungsaufgaben und einzelne Sozialprodukte (Einmalige Leistungen, AsylbLG Krankheit,
    unbegleitete Minderjährige). Fünf der 39 vertieft untersuchten Produkte gehören dazu: 11111, 11114, 11183, 24321, 31331.
@@ -35,7 +35,7 @@ stand: 2026-12-21
 ## Übersicht je Produktgruppe
 
 W/O/P/F = Zahl der Vorbilder Wirkung/Output/Prozess/Finanz. „Grund-/Kennzahlen im HH“ = Zahl im Produktteil HH 2027.
-Stärkstes Vorbild = geprüft vor ◇, Wirkung vor Output vor Prozess vor Finanz.
+Stärkstes Vorbild = geprüft vor ◇, Wirkung vor Output vor Prozess vor Finanz. Die Spalte „geprüft“ zeigt den Stand vor der Prüfung am Original; aktuell gilt `vorbilder.csv` (Spalte pruefung).
 
 | PG | Produkte | Zuschuss 2027 Mio. EUR | Grund-/Kennzahlen im HH | Vorbilder W/O/P/F | davon belegt (geprüft) | Stärkstes Vorbild |
 |---|---:|---:|---:|---|---:|---|

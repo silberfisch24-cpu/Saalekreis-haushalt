@@ -9,7 +9,6 @@
 | Teil | 1: 3 · 2: 1 · 3: 2 · 4: 1 · 5: 1 · 6: 1 · 0: 3 · A: 5 · B: 11 · C: 9 · V: 5 · D: 119 · E: 14 |
 | Teilhaushalt (Teil D) | 01: 5 · 02: 11 · 03: 5 · 04: 35 · 05: 11 · 06: 19 · 07: 14 · 08: 6 · 09: 13 |
 | Status | geplant: 122 · Entwurf: 42 · QA: 11 |
-| Ampel (Dokumente mit Ampel) | gelb: 20 · rot: 13 |
 | Rechtsbindung (Steckbriefe: 11) | freiwillig: 10 · –: 1 |
 | Stufe | voll: 76 · kurz: 80 · Sammelzeile: 10 · –: 9 |
 

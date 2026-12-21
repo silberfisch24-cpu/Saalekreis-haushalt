@@ -15,11 +15,32 @@ produkte: 26311, 26312, 26313
    Früherziehung, Ensembles und Klassenmusizieren mitzählt. Nur im Instrumental- und Gesangsunterricht sind es
    **rund 60 Belegungen** [R]. Der Saalekreis liegt also auf dem Niveau einer Schule, die fast nur Instrumentalunterricht
    gibt, und weit unter dem Bundesmix.
-3. Ob das Verhältnis passt, **lässt sich mit dem Haushalt nicht entscheiden**: Der Plan nennt nur Schüler, nicht die
-   tatsächlich erteilten Jahreswochenstunden. Die Zahl liegt der Verwaltung aber vor, weil das Land je
+3. Ob das Verhältnis passt, **lässt sich mit dem Haushalt nur für Halle prüfen**: Nur dort nennt der Plan die erteilten
+   Jahreswochenstunden (350, 2,1 Schüler je Stunde, siehe Nachtrag). Für Merseburg und Querfurt fehlen sie. Die Zahl liegt der Verwaltung aber vor, weil das Land je
    Jahreswochenstunde fördert.[^q5] Mit ihr lässt sich die Auslastung der Lehrkräfte sofort berechnen (Abschnitt 4).
 4. Seit 2021 ist das Lehrpersonal von 25,8 auf 41,6 Stellen gewachsen (+61 %), die Schülerzahl im Ist nur von 2.064
    auf 2.098 (+2 %) [R]. Der größte Teil des Zuwachses ersetzt frühere Honorarstunden; wie viele, sagt der Haushalt nicht.
+
+## Nachtrag: Halle nennt seine Jahreswochenstunden
+
+Nur die Carl-Loewe-Schule (Halle, 26313) nennt in ihren Zielen eine Stundenzahl: „Erhalt der aktuell 350
+Jahresunterrichtswochenstunden, Erhöhung der JWS auf 380“ (HH2027_T1 S. 516, gleich HH2026_T1 S. 480). Im HH 2025
+standen dort noch 390 Wochenstunden (HH2025_T1 S. 477). Daraus folgt für Halle [R]:
+
+| Kennzahl Halle | Wert | Vergleich |
+|---|---:|---|
+| Schüler je Jahreswochenstunde (750 Schüler Ist 2025 ÷ 350 JWS) | 2,1 | Bund alle Fächer 3,35; Instrumental/Gesang 2,0 Belegungen |
+| Benötigte Vollzeitlehrkräfte (350 ÷ 30) | 11,7 | unbefristet in Halle 7,8 Stellen; rund 3,9 kommen also aus den befristeten Stellen |
+| Personalaufwand je JWS (942.900 EUR Plan 2027 ÷ 350) | 2.694 EUR | Bund Lehrkräfte 2.142 EUR je WStd (2023, ohne Leitung und Verwaltung) |
+| Zuschuss je JWS (771.300 EUR ÷ 350) | 2.204 EUR | – |
+
+Die Stunden sind von 390 auf 350 gesunken (−10 %), während der Kreis die Honorarkräfte fest angestellt hat [R].
+
+**Hochrechnung für alle drei Schulen [KI]:** Hätten Merseburg und Querfurt dasselbe Verhältnis wie Halle (2,1 Schüler je
+JWS), bräuchten 2.098 Schüler rund 980 Wochenstunden, also rund 33 Vollzeitlehrkräfte. Der Kreis hat 41,6 Stellen
+(38,1 besetzt). Die Auslastung läge dann bei rund 79 % der Stellen bzw. 86 % der besetzten Stellen. Das ist eine
+Schätzung: Merseburg bietet mehr Früherziehung und Gruppenunterricht (Ziele S. 509, 512), dann wären noch weniger
+Stunden je Schüler nötig. Die echten Stunden je Schule stehen im Förderantrag an das Land.
 
 ## 1. Daten des Saalekreises
 

@@ -1,0 +1,148 @@
+produkt_nr;bezeichnung;zielsaetze;messbar_zahl;mit_richtung;aufgabe_massnahme;art;smart;mit_kennzahl_gemessen;beleg
+11111;Verwaltungssteuerung, Kreistag;2;0;1;0;Ziel mit Richtung, ohne Maß;nein;nein;HH2027_T1 S. 284–286, Ziele S. 284
+11112;Beschäftigtenvertretung;9;1;0;1;Aufgabe/Maßnahme;teilweise;nein;HH2027_T1 S. 287–289, Ziele S. 287
+11114;Demografiebeauftragter;3;0;0;0;Aufgabe/Maßnahme;nein;nein;HH2027_T1 S. 290–292, Ziele S. 290
+11115;Controlling;1;0;0;1;Aufgabe/Maßnahme;nein;nein;HH2027_T1 S. 306–307, Ziele S. 306
+11121;Finanzmanagement;0;0;0;0;kein Ziel;;nein;HH2027_T1 S. 308–310
+11122;Rechnungsprüfung;7;0;2;4;Ziel mit Richtung, ohne Maß;nein;ja;HH2027_T1 S. 293–296, Ziele S. 293
+11131;Zentrale Dienste;3;0;0;0;Aufgabe/Maßnahme;nein;nein;HH2027_T1 S. 711–713, Ziele S. 711
+11132;Vergabestelle;1;0;0;0;Aufgabe/Maßnahme;nein;nein;HH2027_T1 S. 311–313, Ziele S. 311
+11141;Personalmanagement;4;0;0;1;Aufgabe/Maßnahme;nein;nein;HH2027_T1 S. 314–316, Ziele S. 314
+11142;Rechtsangelegenheiten;1;0;0;0;Aufgabe/Maßnahme;nein;nein;HH2027_T1 S. 317–319, Ziele S. 317
+11151;Kommunalaufsicht;5;0;0;2;Aufgabe/Maßnahme;nein;nein;HH2027_T1 S. 320–322, Ziele S. 320
+11161;Informationsverarbeitung;2;0;1;2;Ziel mit Richtung, ohne Maß;nein;nein;HH2027_T1 S. 323–325, Ziele S. 323
+11162;Stabsstelle Organisation;5;0;1;2;Ziel mit Richtung, ohne Maß;nein;nein;HH2027_T1 S. 326–328, Ziele S. 326
+11163;Datenschutz;4;0;0;2;Aufgabe/Maßnahme;nein;nein;HH2027_T1 S. 329–330, Ziele S. 329
+11164;Stabsstelle für Informationssicherheit und Informationsfreiheit;1;0;0;1;Aufgabe/Maßnahme;nein;nein;HH2027_T1 S. 331–332, Ziele S. 331
+11171;Immobilienmanagement;1;0;0;0;Aufgabe/Maßnahme;nein;nein;HH2027_T1 S. 714–717, Ziele S. 714
+11172;Hochbaumanagement;1;0;0;0;Aufgabe/Maßnahme;nein;nein;HH2027_T1 S. 718–719, Ziele S. 718
+11182;Bürgerinformationsdienste;1;0;0;0;Aufgabe/Maßnahme;nein;nein;HH2027_T1 S. 720–721, Ziele S. 720
+11183;Kommunikation/Öffentlichkeitsarbeit;0;0;0;0;kein Ziel;;nein;HH2027_T1 S. 297–299
+12121;Wahlen;2;0;0;1;Aufgabe/Maßnahme;nein;nein;HH2027_T1 S. 333–335, Ziele S. 333
+12211;Öffentliche Ordnungsangelegenheiten und Gewerbewesen;15;0;0;2;Aufgabe/Maßnahme;nein;nein;HH2027_T1 S. 336–338, Ziele S. 336
+12212;Jagd- und Fischereiwesen, Waffen;12;0;0;2;Aufgabe/Maßnahme;nein;nein;HH2027_T1 S. 339–341, Ziele S. 339
+12231;Lebensmittelüberwachung;1;0;0;0;Aufgabe/Maßnahme;nein;nein;HH2027_T1 S. 680–682, Ziele S. 680
+12232;Schlachttier- und Fleischuntersuchung;1;0;0;0;Aufgabe/Maßnahme;nein;nein;HH2027_T1 S. 683–685, Ziele S. 683
+12241;Tierseuchenbekämpfung und Tierschutz;1;0;0;0;Aufgabe/Maßnahme;nein;nein;HH2027_T1 S. 686–688, Ziele S. 686
+12251;Angelegenheiten des Straßenverkehrs;5;2;2;2;Leistungs-/Wirkungsziel;teilweise;ja;HH2027_T1 S. 352–354, Ziele S. 352
+12261;Fahrerlaubnisse, Kfz-Angelegenheiten;5;1;1;1;Leistungs-/Wirkungsziel;teilweise;ja;HH2027_T1 S. 355–357, Ziele S. 355
+12271;Personenstand;3;0;0;3;Aufgabe/Maßnahme;nein;nein;HH2027_T1 S. 342–344, Ziele S. 342
+12272;Staatsangehörigkeitsangelegenheiten;1;0;0;0;Aufgabe/Maßnahme;nein;nein;HH2027_T1 S. 538–540, Ziele S. 538
+12281;Aufenthalt von Ausländern;3;0;0;1;Aufgabe/Maßnahme;nein;nein;HH2027_T1 S. 541–543, Ziele S. 541
+12621;Brandschutz;3;0;0;1;Aufgabe/Maßnahme;nein;nein;HH2027_T1 S. 358–360, Ziele S. 358
+12622;Brandsicherheitsschauen/-schutzprüfung;6;0;0;2;Aufgabe/Maßnahme;nein;nein;HH2027_T1 S. 722–724, Ziele S. 722
+12711;Rettungsdienst;6;1;0;3;Aufgabe/Maßnahme;teilweise;nein;HH2027_T1 S. 361–363, Ziele S. 361
+12811;Katastrophenschutz;3;0;0;1;Aufgabe/Maßnahme;nein;nein;HH2027_T1 S. 364–366, Ziele S. 364
+21611;"Sekundarschule ""Quer-Bunt"" - teilweise gebundene";1;0;0;1;Aufgabe/Maßnahme;nein;nein;HH2027_T1 S. 372–375, Ziele S. 372
+21612;"Sekundarschule ""Adolf Holst"" - offene Ganztagsschule";1;0;0;1;Aufgabe/Maßnahme;nein;nein;HH2027_T1 S. 376–378, Ziele S. 376
+21613;"Sekundarschule ""Saale-Elster-Auen"" Schkopau";1;0;0;1;Aufgabe/Maßnahme;nein;nein;HH2027_T1 S. 379–381, Ziele S. 379
+21615;"Sekundarschule ""August Bebel""";14;4;3;1;Leistungs-/Wirkungsziel;teilweise;ja;HH2027_T1 S. 382–385, Ziele S. 382
+21616;Sekundarschule Unteres Geiseltal;1;0;0;1;Aufgabe/Maßnahme;nein;nein;HH2027_T1 S. 386–389, Ziele S. 386
+21619;"Sekundarschule ""Johann Wolfgang von Goethe"" - offene";1;0;0;1;Aufgabe/Maßnahme;nein;nein;HH2027_T1 S. 390–392, Ziele S. 390
+21620;"Sekundarschule ""Albrecht Dürer"" - offene Ganztagsschule";1;0;0;1;Aufgabe/Maßnahme;nein;nein;HH2027_T1 S. 393–395, Ziele S. 393
+21621;"Sekundarschule ""Prof. Otto Schmeil"" - offene Ganztagsschule";1;0;0;1;Aufgabe/Maßnahme;nein;nein;HH2027_T1 S. 396–398, Ziele S. 396
+21622;"Sekundarschule ""An der Doppelkapelle"" - teilgebundene";1;0;0;1;Aufgabe/Maßnahme;nein;nein;HH2027_T1 S. 399–401, Ziele S. 399
+21624;"Sekundarschule ""An der Weinstraße"" - teilweise gebundene";1;0;0;1;Aufgabe/Maßnahme;nein;nein;HH2027_T1 S. 402–405, Ziele S. 402
+21625;"Sekundarschule ""Am Petersberg"" - vollständig gebundene";1;0;0;1;Aufgabe/Maßnahme;nein;nein;HH2027_T1 S. 406–408, Ziele S. 406
+21711;"Gymnasium ""J. G. Herder""";1;0;0;1;Aufgabe/Maßnahme;nein;nein;HH2027_T1 S. 409–411, Ziele S. 409
+21712;Domgymnasium - offene Ganztagsschule;1;0;0;1;Aufgabe/Maßnahme;nein;nein;HH2027_T1 S. 412–414, Ziele S. 412
+21713;Burgstadt Gymnasium Querfurt;1;1;0;1;Aufgabe/Maßnahme;teilweise;nein;HH2027_T1 S. 415–417, Ziele S. 415
+21714;Burg-Gymnasium Wettin;1;1;0;1;Aufgabe/Maßnahme;teilweise;nein;HH2027_T1 S. 418–421, Ziele S. 418
+21715;Gymnasium Landsberg - teilweise gebundene Ganztagsschule;1;0;0;1;Aufgabe/Maßnahme;nein;nein;HH2027_T1 S. 422–424, Ziele S. 422
+21911;Gemeinschaftsschule J. G. Borlach - offene Ganztagsschule -;1;0;0;1;Aufgabe/Maßnahme;nein;nein;HH2027_T1 S. 425–427, Ziele S. 425
+21912;"Gemeinschaftsschule ""Goethe-Schule Bad Lauchstädt"" -";1;0;0;1;Aufgabe/Maßnahme;nein;nein;HH2027_T1 S. 428–430, Ziele S. 428
+21913;"Gemeinschaftsschule ""Bertolt Brecht"" - Ganztagsschule";1;0;0;1;Aufgabe/Maßnahme;nein;nein;HH2027_T1 S. 431–433, Ziele S. 431
+21914;"Gemeinschaftsschule ""Würdetal"" Teutschenthal";2;1;0;1;Aufgabe/Maßnahme;teilweise;nein;HH2027_T1 S. 434–436, Ziele S. 434
+22111;Schule am Südpark Förderschule (L);1;0;0;1;Aufgabe/Maßnahme;nein;nein;HH2027_T1 S. 437–439, Ziele S. 437
+22116;"Förderschule ""Heinrich Kielhorn"" Großkayna";1;0;0;1;Aufgabe/Maßnahme;nein;nein;HH2027_T1 S. 440–442, Ziele S. 440
+22117;Regenbogenschule Landsberg;1;0;0;1;Aufgabe/Maßnahme;nein;nein;HH2027_T1 S. 443–446, Ziele S. 444
+22118;GB Schule Merseburg/ Mücheln;1;0;0;1;Aufgabe/Maßnahme;nein;nein;HH2027_T1 S. 447–449, Ziele S. 447
+23111;Berufsbildende Schulen des Landkreises Saalekreis;1;0;0;1;Aufgabe/Maßnahme;nein;nein;HH2027_T1 S. 450–452, Ziele S. 450
+24111;Schülerbeförderung;2;0;0;0;Aufgabe/Maßnahme;nein;nein;HH2027_T1 S. 453–455, Ziele S. 453
+24211;Ausbildungsförderung;3;0;0;1;Aufgabe/Maßnahme;nein;nein;HH2027_T1 S. 456–457, Ziele S. 456
+24321;Zentrale schulbezogene Leistungen;2;0;0;1;Aufgabe/Maßnahme;nein;nein;HH2027_T1 S. 458–461, Ziele S. 458
+24322;Medienzentrum;0;0;0;0;kein Ziel;;nein;HH2027_T1 S. 462–464
+25211;Kulturhistorisches Museum Schloss Merseburg;6;0;2;1;Ziel mit Richtung, ohne Maß;nein;ja;HH2027_T1 S. 497–500, Ziele S. 497
+25212;Burg Querfurt;9;3;0;0;Aufgabe/Maßnahme;teilweise;nein;HH2027_T1 S. 501–504, Ziele S. 501
+25213;Kreisbauernmuseum;5;0;2;1;Ziel mit Richtung, ohne Maß;nein;nein;HH2027_T1 S. 505–508, Ziele S. 505
+26311;"Kreismusikschule ""J. J. Quantz"" Merseburg";9;0;0;1;Aufgabe/Maßnahme;nein;nein;HH2027_T1 S. 509–511, Ziele S. 509
+26312;"Kreismusikschule ""J. J. Quantz"" Außenstelle Querfurt";11;6;2;1;Leistungs-/Wirkungsziel;teilweise;ja;HH2027_T1 S. 512–515, Ziele S. 512
+26313;"Kreismusikschule ""Carl Loewe"" Halle";10;5;4;3;Leistungs-/Wirkungsziel;teilweise;ja;HH2027_T1 S. 516–518, Ziele S. 516
+27111;Kreisvolkshochschule Saalekreis;1;0;1;1;Ziel mit Richtung, ohne Maß;nein;nein;HH2027_T1 S. 465–468, Ziele S. 465
+28121;Kulturförderung;4;0;1;0;Ziel mit Richtung, ohne Maß;nein;nein;HH2027_T1 S. 519–521, Ziele S. 519
+31111;Hilfe zum Lebensunterhalt (3. Kap. SGB XII);1;0;0;0;Aufgabe/Maßnahme;nein;nein;HH2027_T1 S. 544–546, Ziele S. 544
+31121;Hilfe zur Pflege (7. Kap. SGB XII);1;0;1;0;Ziel mit Richtung, ohne Maß;nein;nein;HH2027_T1 S. 547–549, Ziele S. 547
+31141;Hilfe zur Gesundheit (5. Kap. SGB XII);1;1;0;0;Aufgabe/Maßnahme;teilweise;nein;HH2027_T1 S. 550–552, Ziele S. 550
+31151;Hilfe zur Überwindung besonderer sozialer Schwierigkeiten und;1;1;1;0;Leistungs-/Wirkungsziel;teilweise;nein;HH2027_T1 S. 553–555, Ziele S. 553
+31161;Grundsicherung im Alter und bei Erwerbsminderung (4. Kap.;1;1;0;1;Aufgabe/Maßnahme;teilweise;nein;HH2027_T1 S. 556–560, Ziele S. 556
+31211;Leistungen für Unterkunft und Heizung;2;0;1;0;Ziel mit Richtung, ohne Maß;nein;nein;HH2027_T1 S. 561–563, Ziele S. 561
+31221;Eingliederungsleistungen;1;0;0;0;Aufgabe/Maßnahme;nein;nein;HH2027_T1 S. 564–565, Ziele S. 564
+31231;Einmalige Leistungen;1;0;0;0;Aufgabe/Maßnahme;nein;nein;HH2027_T1 S. 566–567, Ziele S. 566
+31241;Arbeitslosengeld II (ohne KdU)/Optionsgemeinde;1;0;0;0;Aufgabe/Maßnahme;nein;nein;HH2027_T1 S. 568–569, Ziele S. 568
+31251;Eingliederungsleistungen/Optionsgemeinde;1;0;0;0;Aufgabe/Maßnahme;nein;nein;HH2027_T1 S. 570–571, Ziele S. 570
+31261;Leistungen für Bildung und Teilhabe nach § 28 SGB II;1;0;0;0;Aufgabe/Maßnahme;nein;nein;HH2027_T1 S. 572–573, Ziele S. 572
+31311;Leistungen in besonderen Fällen nach § 2 AsylbLG;1;0;0;0;Aufgabe/Maßnahme;nein;nein;HH2027_T1 S. 574–577, Ziele S. 574
+31321;Grundleistungen nach § 3 AsylbLG;1;0;0;0;Aufgabe/Maßnahme;nein;nein;HH2027_T1 S. 578–581, Ziele S. 578
+31322;ZAST Grundleistungen nach § 3 AsylbLG - notwendiger;0;0;0;0;kein Ziel;;nein;HH2027_T1 S. 582–583
+31331;Leistungen bei Krankheit, Schwangerschaft und Geburt nach § 4;1;0;0;0;Aufgabe/Maßnahme;nein;nein;HH2027_T1 S. 584–586, Ziele S. 584
+31341;Arbeitsangelegenheiten nach § 5 AsylbLG;0;0;0;0;kein Ziel;;nein;HH2027_T1 S. 587–588
+31342;ZAST Arbeitsangelegenheiten nach § 5 AsylbLG;0;0;0;0;kein Ziel;;nein;HH2027_T1 S. 589–590
+31351;Sonstige Leistungen nach § 6 AsylbLG;1;0;0;1;Aufgabe/Maßnahme;nein;nein;HH2027_T1 S. 591–593, Ziele S. 591
+31411;Eingliederungshilfe nach SGB IX;1;1;1;0;Leistungs-/Wirkungsziel;teilweise;nein;HH2027_T1 S. 594–596, Ziele S. 594
+33111;Förderung von Trägern der Wohlfahrtspflege: laufende;1;0;0;1;Aufgabe/Maßnahme;nein;nein;HH2027_T1 S. 597–599, Ziele S. 597
+34111;Unterhaltsvorschussleistungen;2;0;0;1;Aufgabe/Maßnahme;nein;nein;HH2027_T1 S. 625–627, Ziele S. 625
+34311;Betreuungsleistungen;3;0;0;2;Aufgabe/Maßnahme;nein;nein;HH2027_T1 S. 600–602, Ziele S. 600
+34411;Hilfen für politische Häftlinge;1;0;1;0;Ziel mit Richtung, ohne Maß;nein;nein;HH2027_T1 S. 603–604, Ziele S. 603
+34511;Leistungen für Bildung und Teilhabe nach BKGG;1;1;0;1;Aufgabe/Maßnahme;teilweise;ja;HH2027_T1 S. 605–607, Ziele S. 605
+34611;Wohngeld;0;0;0;0;kein Ziel;;nein;HH2027_T1 S. 608–610
+35171;Sonstige soziale Angelegenheiten - Schuldnerberatung;5;2;1;1;Leistungs-/Wirkungsziel;teilweise;nein;HH2027_T1 S. 611–613, Ziele S. 611
+35172;Sonstige soziale Angelegenheiten - Stabstelle Soziale Steuerung;4;0;0;2;Aufgabe/Maßnahme;nein;nein;HH2027_T1 S. 614–616, Ziele S. 614
+36111;Förderung von Kindern in Tageseinrichtungen/Tagespflege §§;8;1;1;3;Leistungs-/Wirkungsziel;teilweise;ja;HH2027_T1 S. 628–631, Ziele S. 628
+36231;Internationale Jugendarbeit;1;0;0;0;Aufgabe/Maßnahme;nein;nein;HH2027_T1 S. 632–634, Ziele S. 632
+36251;Sonstige Jugendarbeit;2;0;0;0;Aufgabe/Maßnahme;nein;nein;HH2027_T1 S. 635–637, Ziele S. 635
+36311;Jugendsozialarbeit, erzieherischer Kinder- und Jugendschutz;5;2;2;1;Leistungs-/Wirkungsziel;teilweise;ja;HH2027_T1 S. 638–640, Ziele S. 638
+36321;Weitere Maßnahmen der Kinder-, Jugend- und Familienhilfe;4;0;0;2;Aufgabe/Maßnahme;nein;ja;HH2027_T1 S. 641–643, Ziele S. 641
+36331;Hilfen zur Erziehung;13;1;4;1;Leistungs-/Wirkungsziel;teilweise;ja;HH2027_T1 S. 644–648, Ziele S. 644
+36332;Hilfen für unbegleitete minderjährige Flüchtlinge;1;0;0;0;Aufgabe/Maßnahme;nein;nein;HH2027_T1 S. 649–651, Ziele S. 649
+36341;Hilfen für junge Volljährige, Inobhutnahme;1;1;0;0;Aufgabe/Maßnahme;teilweise;nein;HH2027_T1 S. 652–654, Ziele S. 652
+36342;Vorläufige Maßnahmen zum Schutz von Kindern und Jugendlichen,;4;3;0;1;Aufgabe/Maßnahme;teilweise;nein;HH2027_T1 S. 655–657, Ziele S. 655
+36343;Eingliederungshilfe für seelisch behinderte Kinder und;1;1;0;0;Aufgabe/Maßnahme;teilweise;nein;HH2027_T1 S. 658–660, Ziele S. 658
+36351;Beistandschaft;1;0;0;0;Aufgabe/Maßnahme;nein;ja;HH2027_T1 S. 661–663, Ziele S. 661
+36352;Adoptionsvermittlung;1;1;0;0;Aufgabe/Maßnahme;teilweise;ja;HH2027_T1 S. 664–665, Ziele S. 664
+36353;Jugendgerichtshilfen;1;0;0;0;Aufgabe/Maßnahme;nein;nein;HH2027_T1 S. 666–668, Ziele S. 666
+36354;Amtspflegschaft, Amtsvormundschaft;1;0;0;1;Aufgabe/Maßnahme;nein;nein;HH2027_T1 S. 669–671, Ziele S. 669
+36363;Ausgaben für sonstige Maßnahmen;1;0;0;1;Aufgabe/Maßnahme;nein;nein;HH2027_T1 S. 672–673, Ziele S. 672
+36371;Bundeselterngeld;1;1;0;1;Aufgabe/Maßnahme;teilweise;ja;HH2027_T1 S. 674–676, Ziele S. 674
+36711;Schülerwohnheim Leuna;1;0;0;1;Aufgabe/Maßnahme;nein;nein;HH2027_T1 S. 469–471, Ziele S. 469
+36712;Schülerwohnheim Burg Wettin;1;1;0;1;Aufgabe/Maßnahme;teilweise;nein;HH2027_T1 S. 472–474, Ziele S. 472
+41411;Gesundheitsförderung;14;4;5;3;Leistungs-/Wirkungsziel;teilweise;nein;HH2027_T1 S. 689–693, Ziele S. 689
+41431;Gesundheitshilfe;11;4;6;4;Leistungs-/Wirkungsziel;teilweise;ja;HH2027_T1 S. 694–699, Ziele S. 695
+41441;Gesundheitsschutz;6;4;1;1;Leistungs-/Wirkungsziel;teilweise;ja;HH2027_T1 S. 700–703, Ziele S. 700
+41442;Impfzentrum;0;0;0;0;kein Ziel;;nein;HH2027_T1 S. 704–705
+42111;Förderung des Sports;1;0;1;0;Ziel mit Richtung, ohne Maß;nein;nein;HH2027_T1 S. 522–523, Ziele S. 522
+42411;Merseburger Rischmühlen-Halle;2;0;0;0;Aufgabe/Maßnahme;nein;nein;HH2027_T1 S. 475–477, Ziele S. 475
+42412;Mehrzweckhalle Querfurt;2;0;0;0;Aufgabe/Maßnahme;nein;nein;HH2027_T1 S. 478–480, Ziele S. 478
+42413;Turnhalle Dürerstraße Merseburg;2;0;0;0;Aufgabe/Maßnahme;nein;nein;HH2027_T1 S. 481–483, Ziele S. 481
+42414;Sporthalle Wettin;2;0;0;0;Aufgabe/Maßnahme;nein;nein;HH2027_T1 S. 484–486, Ziele S. 484
+42415;Sporthalle Landsberg;2;0;0;0;Aufgabe/Maßnahme;nein;nein;HH2027_T1 S. 487–489, Ziele S. 487
+42416;Zweifeldsporthalle Bad Dürrenberg;2;0;0;0;Aufgabe/Maßnahme;nein;nein;HH2027_T1 S. 490–492, Ziele S. 490
+51111;Räumliche Planung;1;0;0;0;Aufgabe/Maßnahme;nein;nein;HH2027_T1 S. 725–726, Ziele S. 725
+51151;Grundstücksneuordnung und grundstücksbezogene;1;0;0;0;Aufgabe/Maßnahme;nein;nein;HH2027_T1 S. 345–347, Ziele S. 345
+52111;Aufgaben der Bauordnung und Bauaufsicht;2;0;0;2;Aufgabe/Maßnahme;nein;nein;HH2027_T1 S. 727–729, Ziele S. 727
+52211;Wohnungsbauförderung;1;0;0;1;Aufgabe/Maßnahme;nein;nein;HH2027_T1 S. 730–731, Ziele S. 730
+52311;Denkmalschutz und Denkmalpflege;1;0;1;0;Ziel mit Richtung, ohne Maß;nein;ja;HH2027_T1 S. 732–734, Ziele S. 732
+53611;Breitband;1;0;1;1;Ziel mit Richtung, ohne Maß;nein;nein;HH2027_T1 S. 524–525, Ziele S. 524
+53710;Abfallwirtschaft;5;0;1;1;Ziel mit Richtung, ohne Maß;nein;nein;HH2027_T1 S. 735–738, Ziele S. 735
+53711;BgA duale Systeme;4;0;1;1;Ziel mit Richtung, ohne Maß;nein;nein;HH2027_T1 S. 739–741, Ziele S. 739
+54211;Bau und Unterhaltung der Kreisstraßen;1;1;1;1;Leistungs-/Wirkungsziel;teilweise;ja;HH2027_T1 S. 742–744, Ziele S. 742
+54711;ÖPNV;4;0;0;1;Aufgabe/Maßnahme;nein;nein;HH2027_T1 S. 617–619, Ziele S. 617
+55211;Öffentliche Gewässer / Wasserbauliche Anlagen;2;0;0;1;Aufgabe/Maßnahme;nein;ja;HH2027_T1 S. 745–747, Ziele S. 745
+55411;Naturschutz und Landschaftspflege;5;0;0;0;Aufgabe/Maßnahme;nein;nein;HH2027_T1 S. 748–750, Ziele S. 748
+55511;Land- und Forstwirtschaft;4;0;0;0;Aufgabe/Maßnahme;nein;nein;HH2027_T1 S. 751–753, Ziele S. 751
+56141;Immissionsschutz;1;0;0;0;Aufgabe/Maßnahme;nein;ja;HH2027_T1 S. 754–756, Ziele S. 754
+56151;Altlastbedingte Gefahren, Bodenschutz und Abfall;4;0;1;0;Ziel mit Richtung, ohne Maß;nein;nein;HH2027_T1 S. 757–759, Ziele S. 757
+57111;Wirtschaftsförderung;1;0;1;1;Ziel mit Richtung, ohne Maß;nein;nein;HH2027_T1 S. 526–528, Ziele S. 526
+57311;Wirtschaftliche Unternehmen;8;0;0;6;Aufgabe/Maßnahme;nein;nein;HH2027_T1 S. 300–301, Ziele S. 300
+57511;Tourismus;1;0;1;0;Ziel mit Richtung, ohne Maß;nein;nein;HH2027_T1 S. 529–531, Ziele S. 529
+61111;Steuern, allgemeine Zuweisungen, allgemeine Umlagen;1;0;0;0;Aufgabe/Maßnahme;nein;nein;HH2027_T1 S. 764–765, Ziele S. 764
+61211;Sonstige allgemeine Finanzwirtschaft;1;1;0;0;Aufgabe/Maßnahme;teilweise;nein;HH2027_T1 S. 766–767, Ziele S. 766

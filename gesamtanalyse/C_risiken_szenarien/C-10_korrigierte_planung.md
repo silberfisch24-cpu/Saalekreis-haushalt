@@ -19,7 +19,8 @@ Rechnet man ab 2028 mit dem Wachstum, das Personal, Jugend, Soziales und die üb
 - Der Plan rechnet mit einer Bremse, die es im Ist nie gab [KI]: Personal +2,1 % statt +5,9 % im Jahr, die übrigen Bereiche sinken ab 2028[^q4]. Vom Abstand 2029 entfallen 16,0 Mio. EUR auf die übrigen Bereiche, 6,3 auf Personal, 4,8 auf Soziales und 3,0 auf Jugend [R][^q5].
 - Gegenbewegung: Das Ist lag 2019–2025 im Mittel 11,7 Mio. EUR besser als der Plan (T15), vor allem durch nicht verausgabte Mittel; das Polster schrumpft seit 2024 und ist nicht eingerechnet [R].
 - Unsicherheit: Schreibt man die übrigen Bereiche wie im Plan fort, sind die Fehlbeträge 2028 rund 9 und 2032 rund 22 Mio. EUR kleiner; am Bild ändert das nichts [R][^q5].
-- Zusätzlich möglich [E]: Mehrbedarf ab 2028, der weder im Plan noch in der korrigierten Planung steht – Werterhaltung der Gebäude 3–6, Kreisstraßen bis 5, Ersatz der Schul-IT rund 1 und auslaufende Förderungen rund 0,9 Mio. EUR, zusammen etwa 10–13 Mio. EUR im Jahr (Teil V „Vermögen, Investitionen, Förderung“). Die Werte sind Einschätzungen ohne Beleg und deshalb nicht eingerechnet; sie würden die Lücke 2032 entsprechend vergrößern.
+- Werterhaltung von Gebäuden und Kreisstraßen (Teil V: 3–12 Mio. EUR im Jahr [E]) ist ab 2029 kein Zuschlag: Sie steckt schon im Trend der übrigen Bereiche, die 2029 12,6 und 2032 18,5 Mio. EUR über dem Plan liegen. Nur 2028 können bis 4,4 Mio. EUR zusätzlich anfallen [R][^q6].
+- Zusätzlich möglich ist das Ende von Förderungen: Schulsozialarbeit nach dem Ende von ESF+ rund 3 Mio. EUR im Jahr ab 2029, übrige Förderprojekte 0–1,5 Mio. EUR [E][^q6]. Das ist nicht eingerechnet und gilt als Risikoband über der Lücke.
 
 ## Fragen an die Verwaltung
 
@@ -35,6 +36,7 @@ Rechnet man ab 2028 mit dem Wachstum, das Personal, Jugend, Soziales und die üb
 [^q3]: Plan HH2027_T1 S. 120; korrigierte Planung und Ausgleichspfad T19 S3/S4b [R][M].
 [^q4]: T19 S1.
 [^q5]: T19 S3.
+[^q6]: T30 Risikoregister (A4, B6, B7) und Gegenprobe Werterhaltung; Teil V „Vermögen, Investitionen, Förderung“.
 
 <details><summary>Weitere Details</summary>
 

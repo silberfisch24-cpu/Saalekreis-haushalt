@@ -1,9 +1,4 @@
 id,nr,frage,datei
-6-01,1,"Mit welchen Wachstumsraten für Personal, Jugendhilfe und Soziales rechnet die Verwaltung für 2028–2032, und warum weichen sie vom Ist 2020–2025 ab?",0_einleitung/6_grundannahmen/6-01_rahmen_trend.md
-6-02,1,Mit welcher Gewerbesteuer und Umlagekraft Leunas rechnet die Verwaltung für 2030–2032?,0_einleitung/6_grundannahmen/6-02_einnahmen.md
-6-02,2,Welche Umlagegrundlagen je Gemeinde erwartet sie für 2028?,0_einleitung/6_grundannahmen/6-02_einnahmen.md
-6-03,1,Wie viele Beschäftigte gehen 2028–2032 in Ruhestand oder scheiden befristet aus?,0_einleitung/6_grundannahmen/6-03_ausgaben.md
-6-03,2,Mit welchem Zins rechnet die Kämmerei für Liquiditätskredite 2028–2032?,0_einleitung/6_grundannahmen/6-03_ausgaben.md
 A-01,1,"Kann die Verwaltung den vollständigen Teil I 2024 und den Jahresabschluss 2025 bereitstellen, sobald er festgestellt ist?",A_datenlage/A-01_datenbestand.md
 A-02,1,Bitte die Genehmigungsverfügungen 2020 bis 2025 und die Niederschriften des Finanzausschusses ab August 2026 bereitstellen.,A_datenlage/A-02_luecken_quellen.md
 A-03,1,"Wie erklärt sich der Unterschied von 4,9 Mio. EUR [R] beim Finanzmittelbestand Ende 2023 zwischen Plan 2025 und Jahresabschluss?",A_datenlage/A-03_fehler_planwerk.md

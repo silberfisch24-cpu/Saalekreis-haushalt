@@ -48,3 +48,8 @@ oder durchgereicht, Personal 3 Varianten. 11:31: Good-Governance-Leitlinie (T18)
 - Empfindlichkeit: Trend ±1 Pp ≈ ±12; übrige Bereiche nach Plan +22,4; Einnahmen c −15,1; Leuna ±5 → ±5,3; Zins 5 % −3,0;
   Stellen/Fluktuation/echte Pflicht ohne Wirkung auf B1. Rückrechnung: Trend 2020–2023 lag für 2025 15,6 zu niedrig.
 - PR erst nach Merge #292 (Struktur 0_einleitung); bis dahin rot nur wegen „teil 6“ im Register/Formprüfung.
+
+## 18.12.2026 – Basisjahr Ist 2025 + Plausibilitätslauf
+- Prüfung Basisjahr: Modell (erzeuge_t19.py, IST_DB 2025 = HH 2027), Teil 6 und AH-03 rechnen bereits mit Ist 2025 aus HH 2027 („Ergebnis 2025“); keine 2024-Basis gefunden, keine Zahl geändert.
+- Neuer Prüflauf `gesamtanalyse/werkzeuge/pruefe_ist2025_t19.py` (in GENERATOREN): je Produkt Zuschussbedarf (−Zeile 25) und Aufwand (Zeile 17), Ist 2025 gegen Ist 2024 und linearen Trend aus Produkt-Ist 2021/2023/2024 (2020/2022 nicht auf Produktebene vorhanden); Schwelle ≥ 0,25 Mio. EUR und ≥ 20 % gegen beide Bezüge.
+- Ergebnis: 37 Zeilen (gemeldet_von=T19) in `gesamtanalyse/qa/AUFFAELLIGKEITEN_IST2025.csv`; Prüfung gegen JA 2025 und Kämmerei-Fragen offen.

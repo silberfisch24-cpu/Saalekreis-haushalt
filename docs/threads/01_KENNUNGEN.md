@@ -18,6 +18,7 @@
 | T25 / T25.x | Personalkosten-Stellschrauben (T25.1 Stellenplan je Entgeltgruppe, T25.R Recherche) | `analysen/personalkosten/` |
 | T27 | Teil D Hilfen zur Erziehung neu fassen | `gesamtanalyse/D_einzelanalysen/` |
 | T28 | Kennzahlen der Haushaltsprodukte (Nebenrecherche, eigenständig) | `analysen/kennzahlen/` |
+| T30 | Risiken der Finanzplanung bis 2032 (übergreifendes Risikoregister) | `analysen/risiken/` |
 | P | Unabhängige Prüfung (prüft und merged PRs) | `docs/pruefung/` |
 | R | Rechtsgrundlagen LSA | `docs/06_RECHTSGRUNDLAGEN.md`, `docs/recht/` |
 | A | Aufräumlauf alle 2 Nächte (Struktur, keine Inhalte) | `docs/` (Struktur), `docs/archiv/` |

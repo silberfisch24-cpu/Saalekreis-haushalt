@@ -16,6 +16,7 @@
 | T21 / T22 | Controlling vier Ebenen / Rahmenverträge Pflichtleistungen | `analysen/controlling/`, `rahmenvertraege/` |
 | T23 / T24 | Leitlinien und Handlungsrahmen / Kreisumlage § 99 KVG LSA (Teile der Gesamtanalyse) | `gesamtanalyse/0_einleitung/`, `gesamtanalyse/anhang/` |
 | T25 / T25.x | Personalkosten-Stellschrauben (T25.1 Stellenplan je Entgeltgruppe, T25.R Recherche) | `analysen/personalkosten/` |
+| T27 | Teil D Hilfen zur Erziehung neu fassen | `gesamtanalyse/D_einzelanalysen/` |
 | P | Unabhängige Prüfung (prüft und merged PRs) | `docs/pruefung/` |
 | R | Rechtsgrundlagen LSA | `docs/06_RECHTSGRUNDLAGEN.md`, `docs/recht/` |
 | A | Aufräumlauf alle 2 Nächte (Struktur, keine Inhalte) | `docs/` (Struktur), `docs/archiv/` |

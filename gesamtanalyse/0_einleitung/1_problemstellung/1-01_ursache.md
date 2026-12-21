@@ -26,4 +26,4 @@ Die Kosten der Fachbereiche sind von 2020 bis 2025 um 8,2 % im Jahr gewachsen, v
 [^q2]: Eigene Darstellung; korrigierte Planung als Modellrechnung (Teil 6).
 [^q3]: Teilhaushalt 10, Zeile 18, HH2022_HP S. 302 bis HH2027_T1 S. 762.
 [^q4]: HH2022_HP S. 112; HH2027_T1 S. 120.
-[^q5]: HH2027_T1, Personalaufwand, ab 2031 fortgeschrieben; Trend nach der Personalkostenanalyse (Projektion 2032).
+[^q5]: HH2027_T1 S. 120, Zeile 10 (Finanzplanung 2028–2030: 83,8 / 85,5 / 87,2 Mio. EUR), ab 2031 fortgeschrieben; Trend nach der Personalkostenanalyse (Projektion 2032, Fall ohne Maßnahmen).

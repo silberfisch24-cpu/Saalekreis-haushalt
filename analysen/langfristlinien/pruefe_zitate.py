@@ -9,7 +9,8 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[2]
 DOK = {"HH2020_HP": "2020_Beschluss_HH-Plan.pdf", "HH2021_T1": "2021_Beschluss_HH-Plan_Teil-I.pdf",
        "HH2022_HP": "2022_Beschluss_HH-Plan.pdf", "HH2023_HP": "2023_Beschluss_HH-Plan.pdf",
-       "HH2024_KF": "2024_Beschluss_HH-Plan_Kurzfassung.pdf", "HH2025_T1": "2025_Beschluss_HH-Plan_Teil-I.pdf",
+       "HH2024_KF": "2024_Beschluss_HH-Plan_Kurzfassung.pdf",
+       "HH2024_HP": "2024_Beschluss_HH-Plan_Teil-I-II_vollstaendig.pdf", "HH2025_T1": "2025_Beschluss_HH-Plan_Teil-I.pdf",
        "HH2026_T1": "2026_Beschluss_HH-Plan_Teil-I.pdf",
        "HH2026_ANL3": "2026_Beschluss_Anl3_Abwaegung-Kreisumlage.pdf", "HH2027_T1": "2027_Vorlage_HH-Plan_Teil-I.pdf",
        "HH2020_NT1": "2020_NT1_Haushaltsplan.pdf", "HH2022_NT1": "2022_NT1_HH-Plan_Lesefassung.pdf",

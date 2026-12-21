@@ -24,8 +24,8 @@
     "Gesamtfinanzplan 153/180 Zellen, Teilfinanzpläne fehlen (data/hh2023)"
    ],
    "2024": [
-    "teil",
-    "nur Kurzfassung (HH2024_KF)"
+    "voll",
+    "1662 Werte"
    ],
    "2025": [
     "voll",
@@ -62,8 +62,8 @@
     "20850 Produktwerte"
    ],
    "2024": [
-    "fehlt",
-    "Teil I ohne Produktpläne bzw. nur Kurzfassung"
+    "voll",
+    "22800 Produktwerte"
    ],
    "2025": [
     "voll",
@@ -254,7 +254,10 @@
   },
   "2024": {
    "budget": 1350,
-   "gesamt": 312
+   "gesamt": 312,
+   "konto": 28082,
+   "massnahme": 2470,
+   "produkt": 22800
   },
   "2025": {
    "budget": 3465,

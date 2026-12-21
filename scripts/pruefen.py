@@ -19,6 +19,7 @@ BEKANNT = ROOT / "tests" / "bekannte_befunde.csv"
 VORJAHRE = [2020, 2021, 2022, 2023, 2024, 2025, 2026]
 # Reihenfolge: Grundlagen vor Auswertungen, die deren Ausgaben lesen
 GENERATOREN = """
+scripts/ueberleitung_produkte_2024.py
 analysen/aufgabenart/erzeuge_liste.py
 analysen/aufgabenart/verteilung/erzeuge_grunddaten.py
 analysen/aufgabenart/verteilung/erzeuge_verteilung.py

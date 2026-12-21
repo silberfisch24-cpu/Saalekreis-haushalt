@@ -1,16 +1,16 @@
 ebene;schluessel;zeile_nr;zeile;zieljahr;vorlauf;planwert;dok_plan;seite_plan;ist;dok_ist;seite_ist
 gesamt;gesamt;9;Ordentliche Erträge;2020;0;353.489;HH2020_HP;103;358.547;HH2022_HP;112
 gesamt;gesamt;9;Ordentliche Erträge;2021;0;371.732;HH2021_T1;108;369.178;HH2023_HP;106
-gesamt;gesamt;9;Ordentliche Erträge;2022;0;368.489;HH2022_HP;112;380.127;HH2024_KF;116
+gesamt;gesamt;9;Ordentliche Erträge;2022;0;368.489;HH2022_HP;112;380.127;HH2024_HP;116
 gesamt;gesamt;9;Ordentliche Erträge;2023;0;399.413;HH2023_HP;106;394.502;HH2025_T1;122
-gesamt;gesamt;9;Ordentliche Erträge;2024;0;427.657;HH2024_KF;116;439.397;HH2026_T1;128
+gesamt;gesamt;9;Ordentliche Erträge;2024;0;427.657;HH2024_HP;116;439.397;HH2026_T1;128
 gesamt;gesamt;9;Ordentliche Erträge;2025;0;494.76;HH2025_T1;122;499.463;HH2027_T1;120
 gesamt;gesamt;9;Ordentliche Erträge;2021;1;354.832;HH2020_HP;103;369.178;HH2023_HP;106
-gesamt;gesamt;9;Ordentliche Erträge;2022;1;372.577;HH2021_T1;108;380.127;HH2024_KF;116
+gesamt;gesamt;9;Ordentliche Erträge;2022;1;372.577;HH2021_T1;108;380.127;HH2024_HP;116
 gesamt;gesamt;9;Ordentliche Erträge;2023;1;364.006;HH2022_HP;112;394.502;HH2025_T1;122
 gesamt;gesamt;9;Ordentliche Erträge;2024;1;407.075;HH2023_HP;106;439.397;HH2026_T1;128
-gesamt;gesamt;9;Ordentliche Erträge;2025;1;442.23;HH2024_KF;116;499.463;HH2027_T1;120
-gesamt;gesamt;9;Ordentliche Erträge;2022;2;358.474;HH2020_HP;103;380.127;HH2024_KF;116
+gesamt;gesamt;9;Ordentliche Erträge;2025;1;442.23;HH2024_HP;116;499.463;HH2027_T1;120
+gesamt;gesamt;9;Ordentliche Erträge;2022;2;358.474;HH2020_HP;103;380.127;HH2024_HP;116
 gesamt;gesamt;9;Ordentliche Erträge;2023;2;372.207;HH2021_T1;108;394.502;HH2025_T1;122
 gesamt;gesamt;9;Ordentliche Erträge;2024;2;368.754;HH2022_HP;112;439.397;HH2026_T1;128
 gesamt;gesamt;9;Ordentliche Erträge;2025;2;404.706;HH2023_HP;106;499.463;HH2027_T1;120
@@ -19,16 +19,16 @@ gesamt;gesamt;9;Ordentliche Erträge;2024;3;376.333;HH2021_T1;108;439.397;HH2026
 gesamt;gesamt;9;Ordentliche Erträge;2025;3;372.91;HH2022_HP;112;499.463;HH2027_T1;120
 gesamt;gesamt;2;davon Zuwendungen/allg. Umlagen;2020;0;267.644;HH2020_HP;103;266.225;HH2022_HP;112
 gesamt;gesamt;2;davon Zuwendungen/allg. Umlagen;2021;0;280.191;HH2021_T1;108;269.895;HH2023_HP;106
-gesamt;gesamt;2;davon Zuwendungen/allg. Umlagen;2022;0;279.154;HH2022_HP;112;277.366;HH2024_KF;116
+gesamt;gesamt;2;davon Zuwendungen/allg. Umlagen;2022;0;279.154;HH2022_HP;112;277.366;HH2024_HP;116
 gesamt;gesamt;2;davon Zuwendungen/allg. Umlagen;2023;0;296.058;HH2023_HP;106;289.925;HH2025_T1;122
-gesamt;gesamt;2;davon Zuwendungen/allg. Umlagen;2024;0;323.455;HH2024_KF;116;323.653;HH2026_T1;128
+gesamt;gesamt;2;davon Zuwendungen/allg. Umlagen;2024;0;323.455;HH2024_HP;116;323.653;HH2026_T1;128
 gesamt;gesamt;2;davon Zuwendungen/allg. Umlagen;2025;0;375.519;HH2025_T1;122;374.246;HH2027_T1;120
 gesamt;gesamt;2;davon Zuwendungen/allg. Umlagen;2021;1;268.985;HH2020_HP;103;269.895;HH2023_HP;106
-gesamt;gesamt;2;davon Zuwendungen/allg. Umlagen;2022;1;284.341;HH2021_T1;108;277.366;HH2024_KF;116
+gesamt;gesamt;2;davon Zuwendungen/allg. Umlagen;2022;1;284.341;HH2021_T1;108;277.366;HH2024_HP;116
 gesamt;gesamt;2;davon Zuwendungen/allg. Umlagen;2023;1;272.684;HH2022_HP;112;289.925;HH2025_T1;122
 gesamt;gesamt;2;davon Zuwendungen/allg. Umlagen;2024;1;303.288;HH2023_HP;106;323.653;HH2026_T1;128
-gesamt;gesamt;2;davon Zuwendungen/allg. Umlagen;2025;1;335.212;HH2024_KF;116;374.246;HH2027_T1;120
-gesamt;gesamt;2;davon Zuwendungen/allg. Umlagen;2022;2;272.49;HH2020_HP;103;277.366;HH2024_KF;116
+gesamt;gesamt;2;davon Zuwendungen/allg. Umlagen;2025;1;335.212;HH2024_HP;116;374.246;HH2027_T1;120
+gesamt;gesamt;2;davon Zuwendungen/allg. Umlagen;2022;2;272.49;HH2020_HP;103;277.366;HH2024_HP;116
 gesamt;gesamt;2;davon Zuwendungen/allg. Umlagen;2023;2;284.122;HH2021_T1;108;289.925;HH2025_T1;122
 gesamt;gesamt;2;davon Zuwendungen/allg. Umlagen;2024;2;276.96;HH2022_HP;112;323.653;HH2026_T1;128
 gesamt;gesamt;2;davon Zuwendungen/allg. Umlagen;2025;2;300.449;HH2023_HP;106;374.246;HH2027_T1;120
@@ -37,16 +37,16 @@ gesamt;gesamt;2;davon Zuwendungen/allg. Umlagen;2024;3;288.191;HH2021_T1;108;323
 gesamt;gesamt;2;davon Zuwendungen/allg. Umlagen;2025;3;281.081;HH2022_HP;112;374.246;HH2027_T1;120
 gesamt;gesamt;17;Ordentliche Aufwendungen;2020;0;358.118;HH2020_HP;103;347.814;HH2022_HP;112
 gesamt;gesamt;17;Ordentliche Aufwendungen;2021;0;378.282;HH2021_T1;108;363.377;HH2023_HP;106
-gesamt;gesamt;17;Ordentliche Aufwendungen;2022;0;374.098;HH2022_HP;112;374.689;HH2024_KF;116
+gesamt;gesamt;17;Ordentliche Aufwendungen;2022;0;374.098;HH2022_HP;112;374.689;HH2024_HP;116
 gesamt;gesamt;17;Ordentliche Aufwendungen;2023;0;417.168;HH2023_HP;106;395.735;HH2025_T1;122
-gesamt;gesamt;17;Ordentliche Aufwendungen;2024;0;429.768;HH2024_KF;116;433.915;HH2026_T1;128
+gesamt;gesamt;17;Ordentliche Aufwendungen;2024;0;429.768;HH2024_HP;116;433.915;HH2026_T1;128
 gesamt;gesamt;17;Ordentliche Aufwendungen;2025;0;477.593;HH2025_T1;122;470.766;HH2027_T1;120
 gesamt;gesamt;17;Ordentliche Aufwendungen;2021;1;359.215;HH2020_HP;103;363.377;HH2023_HP;106
-gesamt;gesamt;17;Ordentliche Aufwendungen;2022;1;376.051;HH2021_T1;108;374.689;HH2024_KF;116
+gesamt;gesamt;17;Ordentliche Aufwendungen;2022;1;376.051;HH2021_T1;108;374.689;HH2024_HP;116
 gesamt;gesamt;17;Ordentliche Aufwendungen;2023;1;381.722;HH2022_HP;112;395.735;HH2025_T1;122
 gesamt;gesamt;17;Ordentliche Aufwendungen;2024;1;419.507;HH2023_HP;106;433.915;HH2026_T1;128
-gesamt;gesamt;17;Ordentliche Aufwendungen;2025;1;442.23;HH2024_KF;116;470.766;HH2027_T1;120
-gesamt;gesamt;17;Ordentliche Aufwendungen;2022;2;360.152;HH2020_HP;103;374.689;HH2024_KF;116
+gesamt;gesamt;17;Ordentliche Aufwendungen;2025;1;442.23;HH2024_HP;116;470.766;HH2027_T1;120
+gesamt;gesamt;17;Ordentliche Aufwendungen;2022;2;360.152;HH2020_HP;103;374.689;HH2024_HP;116
 gesamt;gesamt;17;Ordentliche Aufwendungen;2023;2;375.927;HH2021_T1;108;395.735;HH2025_T1;122
 gesamt;gesamt;17;Ordentliche Aufwendungen;2024;2;385.661;HH2022_HP;112;433.915;HH2026_T1;128
 gesamt;gesamt;17;Ordentliche Aufwendungen;2025;2;423.099;HH2023_HP;106;470.766;HH2027_T1;120
@@ -55,16 +55,16 @@ gesamt;gesamt;17;Ordentliche Aufwendungen;2024;3;376.333;HH2021_T1;108;433.915;H
 gesamt;gesamt;17;Ordentliche Aufwendungen;2025;3;390.611;HH2022_HP;112;470.766;HH2027_T1;120
 gesamt;gesamt;10;davon Personal;2020;0;54.75;HH2020_HP;103;55.347;HH2022_HP;112
 gesamt;gesamt;10;davon Personal;2021;0;59.556;HH2021_T1;108;57.447;HH2023_HP;106
-gesamt;gesamt;10;davon Personal;2022;0;63.602;HH2022_HP;112;60.738;HH2024_KF;116
+gesamt;gesamt;10;davon Personal;2022;0;63.602;HH2022_HP;112;60.738;HH2024_HP;116
 gesamt;gesamt;10;davon Personal;2023;0;66.29;HH2023_HP;106;63.116;HH2025_T1;122
-gesamt;gesamt;10;davon Personal;2024;0;70.62;HH2024_KF;116;68.393;HH2026_T1;128
+gesamt;gesamt;10;davon Personal;2024;0;70.62;HH2024_HP;116;68.393;HH2026_T1;128
 gesamt;gesamt;10;davon Personal;2025;0;74.84;HH2025_T1;122;73.799;HH2027_T1;120
 gesamt;gesamt;10;davon Personal;2021;1;54.42;HH2020_HP;103;57.447;HH2023_HP;106
-gesamt;gesamt;10;davon Personal;2022;1;60.431;HH2021_T1;108;60.738;HH2024_KF;116
+gesamt;gesamt;10;davon Personal;2022;1;60.431;HH2021_T1;108;60.738;HH2024_HP;116
 gesamt;gesamt;10;davon Personal;2023;1;66.004;HH2022_HP;112;63.116;HH2025_T1;122
 gesamt;gesamt;10;davon Personal;2024;1;67.616;HH2023_HP;106;68.393;HH2026_T1;128
-gesamt;gesamt;10;davon Personal;2025;1;71.959;HH2024_KF;116;73.799;HH2027_T1;120
-gesamt;gesamt;10;davon Personal;2022;2;53.906;HH2020_HP;103;60.738;HH2024_KF;116
+gesamt;gesamt;10;davon Personal;2025;1;71.959;HH2024_HP;116;73.799;HH2027_T1;120
+gesamt;gesamt;10;davon Personal;2022;2;53.906;HH2020_HP;103;60.738;HH2024_HP;116
 gesamt;gesamt;10;davon Personal;2023;2;60.412;HH2021_T1;108;63.116;HH2025_T1;122
 gesamt;gesamt;10;davon Personal;2024;2;68.373;HH2022_HP;112;68.393;HH2026_T1;128
 gesamt;gesamt;10;davon Personal;2025;2;68.968;HH2023_HP;106;73.799;HH2027_T1;120
@@ -73,16 +73,16 @@ gesamt;gesamt;10;davon Personal;2024;3;60.412;HH2021_T1;108;68.393;HH2026_T1;128
 gesamt;gesamt;10;davon Personal;2025;3;69.292;HH2022_HP;112;73.799;HH2027_T1;120
 gesamt;gesamt;12;davon Sach- und Dienstleistungen;2020;0;34.501;HH2020_HP;103;31.785;HH2022_HP;112
 gesamt;gesamt;12;davon Sach- und Dienstleistungen;2021;0;34.325;HH2021_T1;108;34.492;HH2023_HP;106
-gesamt;gesamt;12;davon Sach- und Dienstleistungen;2022;0;35.218;HH2022_HP;112;35.754;HH2024_KF;116
+gesamt;gesamt;12;davon Sach- und Dienstleistungen;2022;0;35.218;HH2022_HP;112;35.754;HH2024_HP;116
 gesamt;gesamt;12;davon Sach- und Dienstleistungen;2023;0;42.429;HH2023_HP;106;33.78;HH2025_T1;122
-gesamt;gesamt;12;davon Sach- und Dienstleistungen;2024;0;47.285;HH2024_KF;116;46.017;HH2026_T1;128
+gesamt;gesamt;12;davon Sach- und Dienstleistungen;2024;0;47.285;HH2024_HP;116;46.017;HH2026_T1;128
 gesamt;gesamt;12;davon Sach- und Dienstleistungen;2025;0;61.66;HH2025_T1;122;55.231;HH2027_T1;120
 gesamt;gesamt;12;davon Sach- und Dienstleistungen;2021;1;34.853;HH2020_HP;103;34.492;HH2023_HP;106
-gesamt;gesamt;12;davon Sach- und Dienstleistungen;2022;1;32.706;HH2021_T1;108;35.754;HH2024_KF;116
+gesamt;gesamt;12;davon Sach- und Dienstleistungen;2022;1;32.706;HH2021_T1;108;35.754;HH2024_HP;116
 gesamt;gesamt;12;davon Sach- und Dienstleistungen;2023;1;33.717;HH2022_HP;112;33.78;HH2025_T1;122
 gesamt;gesamt;12;davon Sach- und Dienstleistungen;2024;1;43.729;HH2023_HP;106;46.017;HH2026_T1;128
-gesamt;gesamt;12;davon Sach- und Dienstleistungen;2025;1;46.55;HH2024_KF;116;55.231;HH2027_T1;120
-gesamt;gesamt;12;davon Sach- und Dienstleistungen;2022;2;34.047;HH2020_HP;103;35.754;HH2024_KF;116
+gesamt;gesamt;12;davon Sach- und Dienstleistungen;2025;1;46.55;HH2024_HP;116;55.231;HH2027_T1;120
+gesamt;gesamt;12;davon Sach- und Dienstleistungen;2022;2;34.047;HH2020_HP;103;35.754;HH2024_HP;116
 gesamt;gesamt;12;davon Sach- und Dienstleistungen;2023;2;32.705;HH2021_T1;108;33.78;HH2025_T1;122
 gesamt;gesamt;12;davon Sach- und Dienstleistungen;2024;2;33.975;HH2022_HP;112;46.017;HH2026_T1;128
 gesamt;gesamt;12;davon Sach- und Dienstleistungen;2025;2;43.348;HH2023_HP;106;55.231;HH2027_T1;120
@@ -91,16 +91,16 @@ gesamt;gesamt;12;davon Sach- und Dienstleistungen;2024;3;32.376;HH2021_T1;108;46
 gesamt;gesamt;12;davon Sach- und Dienstleistungen;2025;3;36.012;HH2022_HP;112;55.231;HH2027_T1;120
 gesamt;gesamt;13;davon Transfer;2020;0;130.081;HH2020_HP;103;129.998;HH2022_HP;112
 gesamt;gesamt;13;davon Transfer;2021;0;138.561;HH2021_T1;108;139.201;HH2023_HP;106
-gesamt;gesamt;13;davon Transfer;2022;0;145.039;HH2022_HP;112;145.305;HH2024_KF;116
+gesamt;gesamt;13;davon Transfer;2022;0;145.039;HH2022_HP;112;145.305;HH2024_HP;116
 gesamt;gesamt;13;davon Transfer;2023;0;159.697;HH2023_HP;106;156.943;HH2025_T1;122
-gesamt;gesamt;13;davon Transfer;2024;0;158.526;HH2024_KF;116;172.289;HH2026_T1;128
+gesamt;gesamt;13;davon Transfer;2024;0;158.526;HH2024_HP;116;172.289;HH2026_T1;128
 gesamt;gesamt;13;davon Transfer;2025;0;179.54;HH2025_T1;122;187.719;HH2027_T1;120
 gesamt;gesamt;13;davon Transfer;2021;1;130.63;HH2020_HP;103;139.201;HH2023_HP;106
-gesamt;gesamt;13;davon Transfer;2022;1;140.578;HH2021_T1;108;145.305;HH2024_KF;116
+gesamt;gesamt;13;davon Transfer;2022;1;140.578;HH2021_T1;108;145.305;HH2024_HP;116
 gesamt;gesamt;13;davon Transfer;2023;1;150.084;HH2022_HP;112;156.943;HH2025_T1;122
 gesamt;gesamt;13;davon Transfer;2024;1;159.96;HH2023_HP;106;172.289;HH2026_T1;128
-gesamt;gesamt;13;davon Transfer;2025;1;164.826;HH2024_KF;116;187.719;HH2027_T1;120
-gesamt;gesamt;13;davon Transfer;2022;2;132.165;HH2020_HP;103;145.305;HH2024_KF;116
+gesamt;gesamt;13;davon Transfer;2025;1;164.826;HH2024_HP;116;187.719;HH2027_T1;120
+gesamt;gesamt;13;davon Transfer;2022;2;132.165;HH2020_HP;103;145.305;HH2024_HP;116
 gesamt;gesamt;13;davon Transfer;2023;2;142.936;HH2021_T1;108;156.943;HH2025_T1;122
 gesamt;gesamt;13;davon Transfer;2024;2;152.214;HH2022_HP;112;172.289;HH2026_T1;128
 gesamt;gesamt;13;davon Transfer;2025;2;162.482;HH2023_HP;106;187.719;HH2027_T1;120
@@ -109,16 +109,16 @@ gesamt;gesamt;13;davon Transfer;2024;3;145.922;HH2021_T1;108;172.289;HH2026_T1;1
 gesamt;gesamt;13;davon Transfer;2025;3;154.839;HH2022_HP;112;187.719;HH2027_T1;120
 gesamt;gesamt;18;Ordentliches Ergebnis;2020;0;-4.628;HH2020_HP;103;10.733;HH2022_HP;112
 gesamt;gesamt;18;Ordentliches Ergebnis;2021;0;-6.55;HH2021_T1;108;5.801;HH2023_HP;106
-gesamt;gesamt;18;Ordentliches Ergebnis;2022;0;-5.609;HH2022_HP;112;5.439;HH2024_KF;116
+gesamt;gesamt;18;Ordentliches Ergebnis;2022;0;-5.609;HH2022_HP;112;5.439;HH2024_HP;116
 gesamt;gesamt;18;Ordentliches Ergebnis;2023;0;-17.755;HH2023_HP;106;-1.233;HH2025_T1;122
-gesamt;gesamt;18;Ordentliches Ergebnis;2024;0;-2.111;HH2024_KF;116;5.481;HH2026_T1;128
+gesamt;gesamt;18;Ordentliches Ergebnis;2024;0;-2.111;HH2024_HP;116;5.481;HH2026_T1;128
 gesamt;gesamt;18;Ordentliches Ergebnis;2025;0;17.167;HH2025_T1;122;28.697;HH2027_T1;120
 gesamt;gesamt;18;Ordentliches Ergebnis;2021;1;-4.383;HH2020_HP;103;5.801;HH2023_HP;106
-gesamt;gesamt;18;Ordentliches Ergebnis;2022;1;-3.474;HH2021_T1;108;5.439;HH2024_KF;116
+gesamt;gesamt;18;Ordentliches Ergebnis;2022;1;-3.474;HH2021_T1;108;5.439;HH2024_HP;116
 gesamt;gesamt;18;Ordentliches Ergebnis;2023;1;-17.716;HH2022_HP;112;-1.233;HH2025_T1;122
 gesamt;gesamt;18;Ordentliches Ergebnis;2024;1;-12.432;HH2023_HP;106;5.481;HH2026_T1;128
-gesamt;gesamt;18;Ordentliches Ergebnis;2025;1;0.0;HH2024_KF;116;28.697;HH2027_T1;120
-gesamt;gesamt;18;Ordentliches Ergebnis;2022;2;-1.678;HH2020_HP;103;5.439;HH2024_KF;116
+gesamt;gesamt;18;Ordentliches Ergebnis;2025;1;0.0;HH2024_HP;116;28.697;HH2027_T1;120
+gesamt;gesamt;18;Ordentliches Ergebnis;2022;2;-1.678;HH2020_HP;103;5.439;HH2024_HP;116
 gesamt;gesamt;18;Ordentliches Ergebnis;2023;2;-3.72;HH2021_T1;108;-1.233;HH2025_T1;122
 gesamt;gesamt;18;Ordentliches Ergebnis;2024;2;-16.907;HH2022_HP;112;5.481;HH2026_T1;128
 gesamt;gesamt;18;Ordentliches Ergebnis;2025;2;-18.393;HH2023_HP;106;28.697;HH2027_T1;120
@@ -127,54 +127,54 @@ gesamt;gesamt;18;Ordentliches Ergebnis;2024;3;0.0;HH2021_T1;108;5.481;HH2026_T1;
 gesamt;gesamt;18;Ordentliches Ergebnis;2025;3;-17.701;HH2022_HP;112;28.697;HH2027_T1;120
 budget;02;18;TH 02 Interner Service (Zuschuss);2020;0;-11.87;HH2020_HP;283;-11.223;HH2022_HP;266
 budget;02;18;TH 02 Interner Service (Zuschuss);2021;0;-13.328;HH2021_T1;264;-10.786;HH2023_HP;284
-budget;02;18;TH 02 Interner Service (Zuschuss);2022;0;-13.549;HH2022_HP;266;-11.682;HH2024_KF;278
+budget;02;18;TH 02 Interner Service (Zuschuss);2022;0;-13.549;HH2022_HP;266;-11.682;HH2024_HP;296
 budget;02;18;TH 02 Interner Service (Zuschuss);2023;0;-14.377;HH2023_HP;284;-11.282;HH2025_T1;310
-budget;02;18;TH 02 Interner Service (Zuschuss);2024;0;-16.081;HH2024_KF;278;-14.341;HH2026_T1;312
+budget;02;18;TH 02 Interner Service (Zuschuss);2024;0;-16.081;HH2024_HP;296;-14.341;HH2026_T1;312
 budget;02;18;TH 02 Interner Service (Zuschuss);2025;0;-15.581;HH2025_T1;310;-14.418;HH2027_T1;304
 budget;02;18;TH 02 Interner Service (Zuschuss);2021;1;-11.81;HH2020_HP;283;-10.786;HH2023_HP;284
-budget;02;18;TH 02 Interner Service (Zuschuss);2022;1;-13.445;HH2021_T1;264;-11.682;HH2024_KF;278
+budget;02;18;TH 02 Interner Service (Zuschuss);2022;1;-13.445;HH2021_T1;264;-11.682;HH2024_HP;296
 budget;02;18;TH 02 Interner Service (Zuschuss);2023;1;-13.756;HH2022_HP;266;-11.282;HH2025_T1;310
 budget;02;18;TH 02 Interner Service (Zuschuss);2024;1;-15.456;HH2023_HP;284;-14.341;HH2026_T1;312
-budget;02;18;TH 02 Interner Service (Zuschuss);2025;1;-16.787;HH2024_KF;278;-14.418;HH2027_T1;304
-budget;02;18;TH 02 Interner Service (Zuschuss);2022;2;-11.795;HH2020_HP;283;-11.682;HH2024_KF;278
+budget;02;18;TH 02 Interner Service (Zuschuss);2025;1;-16.787;HH2024_HP;296;-14.418;HH2027_T1;304
+budget;02;18;TH 02 Interner Service (Zuschuss);2022;2;-11.795;HH2020_HP;283;-11.682;HH2024_HP;296
 budget;02;18;TH 02 Interner Service (Zuschuss);2023;2;-13.446;HH2021_T1;264;-11.282;HH2025_T1;310
 budget;02;18;TH 02 Interner Service (Zuschuss);2024;2;-13.996;HH2022_HP;266;-14.341;HH2026_T1;312
 budget;02;18;TH 02 Interner Service (Zuschuss);2025;2;-15.176;HH2023_HP;284;-14.418;HH2027_T1;304
 budget;02;18;TH 02 Interner Service (Zuschuss);2023;3;-11.927;HH2020_HP;283;-11.282;HH2025_T1;310
 budget;02;18;TH 02 Interner Service (Zuschuss);2024;3;-13.465;HH2021_T1;264;-14.341;HH2026_T1;312
 budget;02;18;TH 02 Interner Service (Zuschuss);2025;3;-14.533;HH2022_HP;266;-14.418;HH2027_T1;304
-budget;04;18;TH 04 Schulen/Sport (Zuschuss);2022;0;-32.165;HH2022_HP;276;-29.379;HH2024_KF;288
+budget;04;18;TH 04 Schulen/Sport (Zuschuss);2022;0;-32.165;HH2022_HP;276;-29.379;HH2024_HP;362
 budget;04;18;TH 04 Schulen/Sport (Zuschuss);2023;0;-33.909;HH2023_HP;350;-30.859;HH2025_T1;370
-budget;04;18;TH 04 Schulen/Sport (Zuschuss);2024;0;-38.703;HH2024_KF;288;-35.974;HH2026_T1;378
+budget;04;18;TH 04 Schulen/Sport (Zuschuss);2024;0;-38.703;HH2024_HP;362;-35.974;HH2026_T1;378
 budget;04;18;TH 04 Schulen/Sport (Zuschuss);2025;0;-43.039;HH2025_T1;370;-38.46;HH2027_T1;370
 budget;04;18;TH 04 Schulen/Sport (Zuschuss);2023;1;-30.937;HH2022_HP;276;-30.859;HH2025_T1;370
 budget;04;18;TH 04 Schulen/Sport (Zuschuss);2024;1;-33.761;HH2023_HP;350;-35.974;HH2026_T1;378
-budget;04;18;TH 04 Schulen/Sport (Zuschuss);2025;1;-40.605;HH2024_KF;288;-38.46;HH2027_T1;370
+budget;04;18;TH 04 Schulen/Sport (Zuschuss);2025;1;-40.605;HH2024_HP;362;-38.46;HH2027_T1;370
 budget;04;18;TH 04 Schulen/Sport (Zuschuss);2024;2;-31.714;HH2022_HP;276;-35.974;HH2026_T1;378
 budget;04;18;TH 04 Schulen/Sport (Zuschuss);2025;2;-35.73;HH2023_HP;350;-38.46;HH2027_T1;370
 budget;04;18;TH 04 Schulen/Sport (Zuschuss);2025;3;-33.623;HH2022_HP;276;-38.46;HH2027_T1;370
-budget;06;18;TH 06 Soziales (Zuschuss);2022;0;-31.126;HH2022_HP;286;-29.807;HH2024_KF;298
+budget;06;18;TH 06 Soziales (Zuschuss);2022;0;-31.126;HH2022_HP;286;-29.807;HH2024_HP;534
 budget;06;18;TH 06 Soziales (Zuschuss);2023;0;-36.394;HH2023_HP;518;-32.268;HH2025_T1;540
-budget;06;18;TH 06 Soziales (Zuschuss);2024;0;-38.385;HH2024_KF;298;-36.491;HH2026_T1;540
+budget;06;18;TH 06 Soziales (Zuschuss);2024;0;-38.385;HH2024_HP;534;-36.491;HH2026_T1;540
 budget;06;18;TH 06 Soziales (Zuschuss);2025;0;-43.337;HH2025_T1;540;-41.623;HH2027_T1;536
 budget;06;18;TH 06 Soziales (Zuschuss);2023;1;-31.491;HH2022_HP;286;-32.268;HH2025_T1;540
 budget;06;18;TH 06 Soziales (Zuschuss);2024;1;-36.85;HH2023_HP;518;-36.491;HH2026_T1;540
-budget;06;18;TH 06 Soziales (Zuschuss);2025;1;-39.411;HH2024_KF;298;-41.623;HH2027_T1;536
+budget;06;18;TH 06 Soziales (Zuschuss);2025;1;-39.411;HH2024_HP;534;-41.623;HH2027_T1;536
 budget;06;18;TH 06 Soziales (Zuschuss);2024;2;-31.715;HH2022_HP;286;-36.491;HH2026_T1;540
 budget;06;18;TH 06 Soziales (Zuschuss);2025;2;-36.618;HH2023_HP;518;-41.623;HH2027_T1;536
 budget;06;18;TH 06 Soziales (Zuschuss);2025;3;-31.447;HH2022_HP;286;-41.623;HH2027_T1;536
 budget;07;18;TH 07 Jugend (Zuschuss);2020;0;-42.075;HH2020_HP;576;-43.239;HH2022_HP;291
 budget;07;18;TH 07 Jugend (Zuschuss);2021;0;-46.809;HH2021_T1;289;-46.335;HH2023_HP;601
-budget;07;18;TH 07 Jugend (Zuschuss);2022;0;-49.973;HH2022_HP;291;-46.77;HH2024_KF;303
+budget;07;18;TH 07 Jugend (Zuschuss);2022;0;-49.973;HH2022_HP;291;-46.77;HH2024_HP;635
 budget;07;18;TH 07 Jugend (Zuschuss);2023;0;-52.839;HH2023_HP;601;-51.177;HH2025_T1;635
-budget;07;18;TH 07 Jugend (Zuschuss);2024;0;-53.628;HH2024_KF;303;-54.856;HH2026_T1;631
+budget;07;18;TH 07 Jugend (Zuschuss);2024;0;-53.628;HH2024_HP;635;-54.856;HH2026_T1;631
 budget;07;18;TH 07 Jugend (Zuschuss);2025;0;-59.894;HH2025_T1;635;-62.156;HH2027_T1;623
 budget;07;18;TH 07 Jugend (Zuschuss);2021;1;-42.409;HH2020_HP;576;-46.335;HH2023_HP;601
-budget;07;18;TH 07 Jugend (Zuschuss);2022;1;-46.775;HH2021_T1;289;-46.77;HH2024_KF;303
+budget;07;18;TH 07 Jugend (Zuschuss);2022;1;-46.775;HH2021_T1;289;-46.77;HH2024_HP;635
 budget;07;18;TH 07 Jugend (Zuschuss);2023;1;-52.529;HH2022_HP;291;-51.177;HH2025_T1;635
 budget;07;18;TH 07 Jugend (Zuschuss);2024;1;-52.996;HH2023_HP;601;-54.856;HH2026_T1;631
-budget;07;18;TH 07 Jugend (Zuschuss);2025;1;-56.749;HH2024_KF;303;-62.156;HH2027_T1;623
-budget;07;18;TH 07 Jugend (Zuschuss);2022;2;-42.968;HH2020_HP;576;-46.77;HH2024_KF;303
+budget;07;18;TH 07 Jugend (Zuschuss);2025;1;-56.749;HH2024_HP;635;-62.156;HH2027_T1;623
+budget;07;18;TH 07 Jugend (Zuschuss);2022;2;-42.968;HH2020_HP;576;-46.77;HH2024_HP;635
 budget;07;18;TH 07 Jugend (Zuschuss);2023;2;-47.248;HH2021_T1;289;-51.177;HH2025_T1;635
 budget;07;18;TH 07 Jugend (Zuschuss);2024;2;-55.015;HH2022_HP;291;-54.856;HH2026_T1;631
 budget;07;18;TH 07 Jugend (Zuschuss);2025;2;-53.684;HH2023_HP;601;-62.156;HH2027_T1;623
@@ -183,16 +183,16 @@ budget;07;18;TH 07 Jugend (Zuschuss);2024;3;-47.187;HH2021_T1;289;-54.856;HH2026
 budget;07;18;TH 07 Jugend (Zuschuss);2025;3;-56.063;HH2022_HP;291;-62.156;HH2027_T1;623
 budget;09;18;TH 09 Bauen/Umwelt (Zuschuss);2020;0;-15.679;HH2020_HP;644;-11.843;HH2022_HP;299
 budget;09;18;TH 09 Bauen/Umwelt (Zuschuss);2021;0;-15.641;HH2021_T1;297;-14.104;HH2023_HP;679
-budget;09;18;TH 09 Bauen/Umwelt (Zuschuss);2022;0;-15.114;HH2022_HP;299;-14.118;HH2024_KF;311
+budget;09;18;TH 09 Bauen/Umwelt (Zuschuss);2022;0;-15.114;HH2022_HP;299;-14.118;HH2024_HP;717
 budget;09;18;TH 09 Bauen/Umwelt (Zuschuss);2023;0;-17.726;HH2023_HP;679;-15.416;HH2025_T1;717
-budget;09;18;TH 09 Bauen/Umwelt (Zuschuss);2024;0;-19.596;HH2024_KF;311;-19.412;HH2026_T1;715
+budget;09;18;TH 09 Bauen/Umwelt (Zuschuss);2024;0;-19.596;HH2024_HP;717;-19.412;HH2026_T1;715
 budget;09;18;TH 09 Bauen/Umwelt (Zuschuss);2025;0;-28.491;HH2025_T1;717;-24.386;HH2027_T1;709
 budget;09;18;TH 09 Bauen/Umwelt (Zuschuss);2021;1;-16.465;HH2020_HP;644;-14.104;HH2023_HP;679
-budget;09;18;TH 09 Bauen/Umwelt (Zuschuss);2022;1;-15.339;HH2021_T1;297;-14.118;HH2024_KF;311
+budget;09;18;TH 09 Bauen/Umwelt (Zuschuss);2022;1;-15.339;HH2021_T1;297;-14.118;HH2024_HP;717
 budget;09;18;TH 09 Bauen/Umwelt (Zuschuss);2023;1;-16.762;HH2022_HP;299;-15.416;HH2025_T1;717
 budget;09;18;TH 09 Bauen/Umwelt (Zuschuss);2024;1;-19.032;HH2023_HP;679;-19.412;HH2026_T1;715
-budget;09;18;TH 09 Bauen/Umwelt (Zuschuss);2025;1;-18.873;HH2024_KF;311;-24.386;HH2027_T1;709
-budget;09;18;TH 09 Bauen/Umwelt (Zuschuss);2022;2;-15.848;HH2020_HP;644;-14.118;HH2024_KF;311
+budget;09;18;TH 09 Bauen/Umwelt (Zuschuss);2025;1;-18.873;HH2024_HP;717;-24.386;HH2027_T1;709
+budget;09;18;TH 09 Bauen/Umwelt (Zuschuss);2022;2;-15.848;HH2020_HP;644;-14.118;HH2024_HP;717
 budget;09;18;TH 09 Bauen/Umwelt (Zuschuss);2023;2;-15.448;HH2021_T1;297;-15.416;HH2025_T1;717
 budget;09;18;TH 09 Bauen/Umwelt (Zuschuss);2024;2;-16.462;HH2022_HP;299;-19.412;HH2026_T1;715
 budget;09;18;TH 09 Bauen/Umwelt (Zuschuss);2025;2;-17.733;HH2023_HP;679;-24.386;HH2027_T1;709

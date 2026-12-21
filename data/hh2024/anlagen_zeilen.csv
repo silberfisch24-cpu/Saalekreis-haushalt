@@ -1,0 +1,845 @@
+zeile_id,dokument_id,seite,anlage,kontext,bezeichnung,bemerkung,produkt_nr,sachkonto,massnahme_nr,zeilentyp
+1,HH2024_HP,84,Anl2_Erhaltung,VG Schloss Merseburg - 01,11171-521100,Allg. Werterhaltung,11171,521100,,Detail
+2,HH2024_HP,84,Anl2_Erhaltung,VG Schloss Merseburg - 01,,Erneuerung GLT/DDC Ostflügel,,,,Detail
+3,HH2024_HP,84,Anl2_Erhaltung,VG Schloss Merseburg - 01,,"Erneuerung, Sanierung Zugangstüren",,,,Detail
+4,HH2024_HP,84,Anl2_Erhaltung,VG Schloss Merseburg - 01,,Planung/Prüfung der ortsfesten elektr. Anlage/LED Umstellung,,,,Detail
+5,HH2024_HP,84,Anl2_Erhaltung,VG Schloss Merseburg - 01,,Blitzschutzprüfung,,,,Detail
+6,HH2024_HP,84,Anl2_Erhaltung,VG Schloss Merseburg - 01,11171-521100 gesamt,,11171,521100,,Summe
+7,HH2024_HP,84,Anl2_Erhaltung,VG Schloss Merseburg - 01,11171-521101,Wartung baulicher Anlagen (Preisanpassungen),11171,521101,,Detail
+8,HH2024_HP,84,Anl2_Erhaltung,VG Schloss Merseburg - 01,11171-521102-01.0201,Sanierungsarbeiten lt. Gutachten/Sanierung Sandstein- gewände/Restaurierung Sandsteinelemente einschl. Kosten,11171,521102,01.0201,Detail
+9,HH2024_HP,84,Anl2_Erhaltung,VG Schloss Merseburg - 01,11171-521102-01.0301,Sanierung innerer Schlosshof inkl. Entwässerung einschl. archäologische Untersuchungen - 800 T€,11171,521102,01.0301,Detail
+10,HH2024_HP,84,Anl2_Erhaltung,VG Schloss Merseburg - 01,11171-521102-01.0401,Umbau Heizung EG Ostflügel,11171,521102,01.0401,Detail
+11,HH2024_HP,84,Anl2_Erhaltung,VG Schloss Merseburg - 01,11171-521102 gesamt,,11171,521102,,Summe
+12,HH2024_HP,84,Anl2_Erhaltung,VG Vorschloss - 02,11171-521100,Allg. WE,11171,521100,,Detail
+13,HH2024_HP,84,Anl2_Erhaltung,VG Vorschloss - 02,,Planung/Prüfung der ortsfesten elektr. Anlage,,,,Detail
+14,HH2024_HP,84,Anl2_Erhaltung,VG Vorschloss - 02,,Blitzschutzprüfung,,,,Detail
+15,HH2024_HP,84,Anl2_Erhaltung,VG Vorschloss - 02,,Verbesserung der Akustik Kantine,,,,Detail
+16,HH2024_HP,84,Anl2_Erhaltung,VG Vorschloss - 02,11171-521100 gesamt,,11171,521100,,Summe
+17,HH2024_HP,84,Anl2_Erhaltung,VG Vorschloss - 02,11171-521101,Wartung baulicher Anlagen zzgl. Wartung Fettabscheider,11171,521101,,Detail
+18,HH2024_HP,84,Anl2_Erhaltung,VG Amtsvorschloss - 03,11171-521100,Allg. WE,11171,521100,,Detail
+19,HH2024_HP,84,Anl2_Erhaltung,VG Amtsvorschloss - 03,,Erneuerung GLT/DDC AVS / Sanierungsleistungen 2024,,,,Detail
+20,HH2024_HP,84,Anl2_Erhaltung,VG Amtsvorschloss - 03,,Planung/Prüfung der ortsfesten elektr. Anlage,,,,Detail
+21,HH2024_HP,84,Anl2_Erhaltung,VG Amtsvorschloss - 03,,Blitzschutzprüfung,,,,Detail
+22,HH2024_HP,84,Anl2_Erhaltung,VG Amtsvorschloss - 03,11171-521100 gesamt,,11171,521100,,Summe
+23,HH2024_HP,84,Anl2_Erhaltung,VG Amtsvorschloss - 03,11171-521101,Wartung baulicher Anlagen,11171,521101,,Detail
+24,HH2024_HP,84,Anl2_Erhaltung,VG Amtsvorschloss - 03,,Sanierung Sekundärsystem Heizung / Sanierung Sanitärräume / Wasser- Leitungsnetz - 380 T€,,,,Detail
+25,HH2024_HP,84,Anl2_Erhaltung,VG Amtsvorschloss - 03,11171-521102 gesamt,,11171,521102,,Summe
+26,HH2024_HP,85,Anl2_Erhaltung,VG Domplatz 2 - 04,11171-521100,Allg. WE,11171,521100,,Detail
+27,HH2024_HP,85,Anl2_Erhaltung,VG Domplatz 2 - 04,,Blitzschutzprüfung,,,,Detail
+28,HH2024_HP,85,Anl2_Erhaltung,VG Domplatz 2 - 04,,Installation aktive Kühlung Technikraum 103,,,,Detail
+29,HH2024_HP,85,Anl2_Erhaltung,VG Domplatz 2 - 04,,Planung/Prüfung der ortsfesten elektr. Anlage,,,,Detail
+30,HH2024_HP,85,Anl2_Erhaltung,VG Domplatz 2 - 04,11171-521100 gesamt,,11171,521100,,Summe
+31,HH2024_HP,85,Anl2_Erhaltung,VG Domplatz 2 - 04,11171-521101,Wartung baulicher Anlagen (Preisanpassungen),11171,521101,,Detail
+32,HH2024_HP,85,Anl2_Erhaltung,VG Domstraße 4 - 05,11171-521100,Allg. WE,11171,521100,,Detail
+33,HH2024_HP,85,Anl2_Erhaltung,VG Domstraße 4 - 05,,"Installation aktive Kühlung Technikraum 208, 311",,,,Detail
+34,HH2024_HP,85,Anl2_Erhaltung,VG Domstraße 4 - 05,,Instandsetzung Fluchttreppe außen,,,,Detail
+35,HH2024_HP,85,Anl2_Erhaltung,VG Domstraße 4 - 05,,Parkett Treppenhaus,,,,Detail
+36,HH2024_HP,85,Anl2_Erhaltung,VG Domstraße 4 - 05,,Planung/Prüfung der ortsfesten elektr. Anlage,,,,Detail
+37,HH2024_HP,85,Anl2_Erhaltung,VG Domstraße 4 - 05,,Blitzschutzprüfung,,,,Detail
+38,HH2024_HP,85,Anl2_Erhaltung,VG Domstraße 4 - 05,11171-521100 gesamt,,11171,521100,,Summe
+39,HH2024_HP,85,Anl2_Erhaltung,VG Domstraße 4 - 05,11171-521101,Wartung baulicher Anlagen (Dachwartung),11171,521101,,Detail
+40,HH2024_HP,85,Anl2_Erhaltung,VG Oberaltenburg - 07,11171-521100,Allg. WE,11171,521100,,Detail
+41,HH2024_HP,85,Anl2_Erhaltung,VG Oberaltenburg - 07,,Planung/Prüfung der ortsfesten elektr. Anlage,,,,Detail
+42,HH2024_HP,85,Anl2_Erhaltung,VG Oberaltenburg - 07,,Blitzschutzprüfung,,,,Detail
+43,HH2024_HP,85,Anl2_Erhaltung,VG Oberaltenburg - 07,,Erneuerung Lüftungsantriebe Zu- und Abluftanlage,,,,Detail
+44,HH2024_HP,85,Anl2_Erhaltung,VG Oberaltenburg - 07,,Umstellung Heizung von Öl auf Fernwärme,,,,Detail
+45,HH2024_HP,85,Anl2_Erhaltung,VG Oberaltenburg - 07,,Erneuerung GLT/DDC,,,,Detail
+46,HH2024_HP,85,Anl2_Erhaltung,VG Oberaltenburg - 07,11171-521100 gesamt,,11171,521100,,Summe
+47,HH2024_HP,85,Anl2_Erhaltung,VG Oberaltenburg - 07,11171-521101,Wartung baulicher Anlagen (Dachwartung),11171,521101,,Detail
+48,HH2024_HP,85,Anl2_Erhaltung,VG Oberaltenburg - 07,VG Kloster 4 - 08,Allg. WE,,,,Detail
+49,HH2024_HP,85,Anl2_Erhaltung,VG Oberaltenburg - 07,11171-521100,Erneuerung Fußbodenbeläge 10 Räume (Frau Springer),11171,521100,,Detail
+50,HH2024_HP,85,Anl2_Erhaltung,VG Oberaltenburg - 07,,Umstellung Heizung von Gas auf Fernwärne,,,,Detail
+51,HH2024_HP,85,Anl2_Erhaltung,VG Oberaltenburg - 07,,Planung/Prüfung der ortsfesten elektr. Anlage,,,,Detail
+52,HH2024_HP,85,Anl2_Erhaltung,VG Oberaltenburg - 07,,Blitzschutzprüfung,,,,Detail
+53,HH2024_HP,85,Anl2_Erhaltung,VG Oberaltenburg - 07,,Neubau GLT/DDC,,,,Detail
+54,HH2024_HP,85,Anl2_Erhaltung,VG Oberaltenburg - 07,11171-521100 gesamt,,11171,521100,,Summe
+55,HH2024_HP,85,Anl2_Erhaltung,VG Oberaltenburg - 07,11171-521101,Wartung baulicher Anlagen (Dachwartung),11171,521101,,Detail
+56,HH2024_HP,85,Anl2_Erhaltung,VG Oberaltenburg - 07,,"San. Regenwasser/Abdichtung Kelleraußenwände/ barrierefreier Zugang (Planung 2023, Realisierung 2024)",,,,Detail
+57,HH2024_HP,85,Anl2_Erhaltung,VG Oberaltenburg - 07,11171-521102 gesamt,,11171,521102,,Summe
+58,HH2024_HP,86,Anl2_Erhaltung,VG StVA - 09,11171-521100,Allg. WE,11171,521100,,Detail
+59,HH2024_HP,86,Anl2_Erhaltung,VG StVA - 09,11171-521100 gesamt,,11171,521100,,Summe
+60,HH2024_HP,86,Anl2_Erhaltung,VG StVA - 09,11171-521101,Wartung baulicher Anlagen,11171,521101,,Detail
+61,HH2024_HP,86,Anl2_Erhaltung,VG Blösien - 12,11171-521100,Allg. WE,11171,521100,,Detail
+62,HH2024_HP,86,Anl2_Erhaltung,VG Blösien - 12,,Geb. 12 Pflasterarbeiten,,,,Detail
+63,HH2024_HP,86,Anl2_Erhaltung,VG Blösien - 12,,Geb. 12 Malerarbeiten,,,,Detail
+64,HH2024_HP,86,Anl2_Erhaltung,VG Blösien - 12,,Abbruch Geb. 9.1 in 2024/Abbruch Geb. 5 u. Garagen - 2025,,,,Detail
+65,HH2024_HP,86,Anl2_Erhaltung,VG Blösien - 12,,Prüfung der ortsfesten elektr. Anlage,,,,Detail
+66,HH2024_HP,86,Anl2_Erhaltung,VG Blösien - 12,,Blitzschutzprüfung an verschiedenen Gebäuden,,,,Detail
+67,HH2024_HP,86,Anl2_Erhaltung,VG Blösien - 12,11171-521100 gesamt,,11171,521100,,Summe
+68,HH2024_HP,86,Anl2_Erhaltung,VG Blösien - 12,11171-521101,Wartung baulicher Anlagen (Preisanpassung),11171,521101,,Detail
+69,HH2024_HP,86,Anl2_Erhaltung,VG Kirchplan Querfurt - 13,11171-521100,Allg. WE,11171,521100,,Detail
+70,HH2024_HP,86,Anl2_Erhaltung,VG Kirchplan Querfurt - 13,,Heizkörperwechsel,,,,Detail
+71,HH2024_HP,86,Anl2_Erhaltung,VG Kirchplan Querfurt - 13,,Blitzschutzprüfung,,,,Detail
+72,HH2024_HP,86,Anl2_Erhaltung,VG Kirchplan Querfurt - 13,,Prüfung ortsfeste elektrische Anlage/Blitzschutzprüfung,,,,Detail
+73,HH2024_HP,86,Anl2_Erhaltung,VG Kirchplan Querfurt - 13,11171-521100 gesamt,,11171,521100,,Summe
+74,HH2024_HP,86,Anl2_Erhaltung,VG Kirchplan Querfurt - 13,11171-521101,Wartung baulicher Anlagen,11171,521101,,Detail
+75,HH2024_HP,86,Anl2_Erhaltung,VG Roßplatz Querfurt - 14,11171-521100,Allg. WE,11171,521100,,Detail
+76,HH2024_HP,86,Anl2_Erhaltung,VG Roßplatz Querfurt - 14,,Prüfung der ortsfesten elektrischen Anlage,,,,Detail
+77,HH2024_HP,86,Anl2_Erhaltung,VG Roßplatz Querfurt - 14,11171-521100 gesamt,,11171,521100,,Summe
+78,HH2024_HP,86,Anl2_Erhaltung,Deponie Nemsdorf - 15,11171-521100,Allg. WE / Blitzschutzprüfung,11171,521100,,Detail
+79,HH2024_HP,86,Anl2_Erhaltung,Leerstehende Gebäude - 17,11171-521100,Allg. WE,11171,521100,,Detail
+80,HH2024_HP,86,Anl2_Erhaltung,sonst. Grundstücke - 18,11171-521100,Allg. WE,11171,521100,,Detail
+81,HH2024_HP,86,Anl2_Erhaltung,sonst. Grundstücke - 18,11171-521101,Wartung baulicher Anlagen,11171,521101,,Detail
+82,HH2024_HP,86,Anl2_Erhaltung,Hansering Halle - 19,11171-521100,Allg. WE,11171,521100,,Detail
+83,HH2024_HP,86,Anl2_Erhaltung,Hansering Halle - 19,,Malerarbeiten durch Auszug aus Mietobjekt + Einzug Jugendamt,,,,Detail
+84,HH2024_HP,86,Anl2_Erhaltung,Hansering Halle - 19,11171-521100 gesamt,,11171,521100,,Summe
+85,HH2024_HP,87,Anl2_Erhaltung,Fritz-Haber-Str. 7a - 27,11171-521100,Allg. WE / Blitzschutzprüfung,11171,521100,,Detail
+86,HH2024_HP,87,Anl2_Erhaltung,Fritz-Haber-Str. 7a - 27,,Prüfung der ortsfesten elektrischen Anlage,,,,Detail
+87,HH2024_HP,87,Anl2_Erhaltung,Fritz-Haber-Str. 7a - 27,11171-521100 gesamt,,11171,521100,,Summe
+88,HH2024_HP,87,Anl2_Erhaltung,Fritz-Haber-Str. 7a - 27,11171-521101,Wartung baulicher Anlagen (inkl. Dachwartung/Lüftung),11171,521101,,Detail
+89,HH2024_HP,87,Anl2_Erhaltung,Fritz-Haber-Str. 7a - 27,11171-521102-01.0627,"Ertüchtigung von 4 Schaltertrennwänden/Barrieren in den Räumen 116, 117, 119 und 123",11171,521102,01.0627,Detail
+90,HH2024_HP,87,Anl2_Erhaltung,Zentrale Leistungen VWG,11171-521100,allgemeine Havarieleistungen/Umrüstung auf LED,11171,521100,,Detail
+91,HH2024_HP,87,Anl2_Erhaltung,Zentrale Leistungen VWG,,Reparaturen in VwG nach Sachverständigen Prüfung technischer Anlagen (nach Bauordnungsrecht (BauO LSA)),,,,Detail
+92,HH2024_HP,87,Anl2_Erhaltung,Zentrale Leistungen VWG,,Sachverständigen Prüfung technischer Anlagen (nach Bauordnungsrecht (BauO LSA)),,,,Detail
+93,HH2024_HP,87,Anl2_Erhaltung,Zentrale Leistungen VWG,,Malerarbeiten i.Z. mit Auszug Tivoli,,,,Detail
+94,HH2024_HP,87,Anl2_Erhaltung,Zentrale Leistungen VWG,11171-521100 gesamt,,11171,521100,,Summe
+95,HH2024_HP,87,Anl2_Erhaltung,Zentrale Leistungen VWG,Summe 521100,Allgemeine Werterhaltung,,521100,,Summe
+96,HH2024_HP,87,Anl2_Erhaltung,Zentrale Leistungen VWG,Summe 521101,Wartung baulicher Anlagen,,521101,,Summe
+97,HH2024_HP,87,Anl2_Erhaltung,Zentrale Leistungen VWG,Summe 521102,Erhöhter Erhaltungsaufwand nicht investiver Art,,521102,,Summe
+98,HH2024_HP,87,Anl2_Erhaltung,Zentrale Leistungen VWG,Verwaltung gesamt,,,,,Summe
+99,HH2024_HP,87,Anl2_Erhaltung,Museum Merseburg,25211-521100,Allg. WE,25211,521100,,Detail
+100,HH2024_HP,87,Anl2_Erhaltung,Museum Merseburg,,Prüfung der ortsfesten elektrischen Anlage,,,,Detail
+101,HH2024_HP,87,Anl2_Erhaltung,Museum Merseburg,,Blitzschutzprüfung,,,,Detail
+102,HH2024_HP,87,Anl2_Erhaltung,Museum Merseburg,25211-521100 gesamt,,25211,521100,,Summe
+103,HH2024_HP,87,Anl2_Erhaltung,Museum Merseburg,25211-521101,Wartung baulicher Anlagen (Preisanpassung),25211,521101,,Detail
+104,HH2024_HP,87,Anl2_Erhaltung,25211-521102,25211-521102-01.0122,Sanierung Keller-Nordwand,25211,521102,01.0122,Detail
+105,HH2024_HP,87,Anl2_Erhaltung,25211-521102,25211-521102-01.0222,Fortführung Kellersanierung / Innenausbau Altan,25211,521102,01.0222,Detail
+106,HH2024_HP,87,Anl2_Erhaltung,25211-521102,25211-521102-01.0522,Erneuerung EMA,25211,521102,01.0522,Detail
+107,HH2024_HP,87,Anl2_Erhaltung,25211-521102,25211-521102-01.0622,Erweiterung Wasser-/Abwasserinstallation; Einbau Schlammfangbecken,25211,521102,01.0622,Detail
+108,HH2024_HP,87,Anl2_Erhaltung,25211-521102,25211-521102-01.0722,"Handläufe Zugänge Davidspforte, Hofstube",25211,521102,01.0722,Detail
+109,HH2024_HP,87,Anl2_Erhaltung,25211-521102,25211-521102 gesamt,,25211,521102,,Summe
+110,HH2024_HP,88,Anl2_Erhaltung,Burganlage Querfurt,25212-521100,"Allg. WE (Umbau neues Büro Amtshaus DG, Kasse u.a. Baumaterial für Bautrupp, Dachreparatur, sonst. Reparaturen)",25212,521100,,Detail
+111,HH2024_HP,88,Anl2_Erhaltung,Burganlage Querfurt,,Prüfung der ortsfesten elektrischen Anlagen,,,,Detail
+112,HH2024_HP,88,Anl2_Erhaltung,Burganlage Querfurt,,Reparaturen nach Sachverständigen Prüfung technischer,,,,Detail
+113,HH2024_HP,88,Anl2_Erhaltung,Burganlage Querfurt,,Sachverständigen Prüfung technischer Anlagen (nach Bauordnungsrecht (BauO LSA)),,,,Detail
+114,HH2024_HP,88,Anl2_Erhaltung,Burganlage Querfurt,,Mängelbeseitigung nach Prüfung ortsfester elektr. Anlagen,,,,Detail
+115,HH2024_HP,88,Anl2_Erhaltung,Burganlage Querfurt,,Blitzschutzprüfung an verschiedenen Gebäuden,,,,Detail
+116,HH2024_HP,88,Anl2_Erhaltung,Burganlage Querfurt,,Wechsel Rauchmelder,,,,Detail
+117,HH2024_HP,88,Anl2_Erhaltung,Burganlage Querfurt,25212-521100 gesamt,,25212,521100,,Summe
+118,HH2024_HP,88,Anl2_Erhaltung,Burganlage Querfurt,25212-521101,Wartung baulicher Anlagen + Wartung Dächer,25212,521101,,Detail
+119,HH2024_HP,88,Anl2_Erhaltung,25212-521102,25212-521102-01.0323,Sanierung historische westliche Burggartenmauern,25212,521102,01.0323,Detail
+120,HH2024_HP,88,Anl2_Erhaltung,25212-521102,25212-521102-01.0823,Planung und Sanierung Innenbereich und Dach Pariser Turm,25212,521102,01.0823,Detail
+121,HH2024_HP,88,Anl2_Erhaltung,25212-521102,25212-521102.01.0923,Baul. Anpassungen und Sicherungsmaßnahmen im Museum,25212,521102,01.0923,Detail
+122,HH2024_HP,88,Anl2_Erhaltung,25212-521102,25212-521102.01.1023,Schaffung 2. Burgtor am Südtor und Umsetzung des Konzepts zu Toren und Pforten,25212,521102,01.1023,Detail
+123,HH2024_HP,88,Anl2_Erhaltung,25212-521102,25212-521102.01.1423,Kaffee Eselstall - Umsetzung in Investitionshaushalt,25212,521102,01.1423,Detail
+124,HH2024_HP,88,Anl2_Erhaltung,25212-521102,25212-521102.01.1523,Heizungserw. akt. Burgcafé und Rittersaal in Korn-/Rüsthaus,25212,521102,01.1523,Detail
+125,HH2024_HP,88,Anl2_Erhaltung,25212-521102,25212-521102.01.1623,Instandsetzung und Sanierung von Teilbereichen der nördlichen Zwingermauer,25212,521102,01.1623,Detail
+126,HH2024_HP,88,Anl2_Erhaltung,25212-521102,25212-521102.01.1923,Sicherung der eingestürzten Mauer im Bereich Brunnen HH-Vermerk: Ausschreibung Ausführung als Gesamt-,25212,521102,01.1923,Detail
+127,HH2024_HP,88,Anl2_Erhaltung,25212-521102,25212-521102.01.2023,Brandschutzkonzept Korn- und Rüsthaus mit anschl. baul. Umsetzung,25212,521102,01.2023,Detail
+128,HH2024_HP,88,Anl2_Erhaltung,25212-521102,25212-521102.01.2323,Sanierung Ausgabeküche Fürstenhaus,25212,521102,01.2323,Detail
+129,HH2024_HP,88,Anl2_Erhaltung,25212-521102,25212-521102 gesamt,,25212,521102,,Summe
+130,HH2024_HP,88,Anl2_Erhaltung,Bauernmuseum,25213-521100,Allg. WE,25213,521100,,Detail
+131,HH2024_HP,88,Anl2_Erhaltung,Bauernmuseum,,statisch-konstruktives Aufmaß/Bauzustandsanalyse Scheune,,,,Detail
+132,HH2024_HP,88,Anl2_Erhaltung,Bauernmuseum,,Prüfung der ortsfesten elektrischen Anlage,,,,Detail
+133,HH2024_HP,88,Anl2_Erhaltung,Bauernmuseum,25213-521100 gesamt,,25213,521100,,Summe
+134,HH2024_HP,88,Anl2_Erhaltung,Bauernmuseum,25213-521101,Wartung baulicher Anlagen (Zusatz Wartung Tor ELT),25213,521101,,Detail
+135,HH2024_HP,88,Anl2_Erhaltung,Bauernmuseum,Summe 521100,Allgemeine Werterhaltung,,521100,,Summe
+136,HH2024_HP,88,Anl2_Erhaltung,Bauernmuseum,Summe 521101,Wartung baulicher Anlagen,,521101,,Summe
+137,HH2024_HP,88,Anl2_Erhaltung,Bauernmuseum,Summe 521102,Erhöhter Erhaltungsaufwand nicht investiver Art,,521102,,Summe
+138,HH2024_HP,88,Anl2_Erhaltung,Bauernmuseum,Kultureinrichtungen gesamt,,,,,Summe
+139,HH2024_HP,89,Anl2_Erhaltung,"SK ""Quer-Bunt"" Querfurt",21611-521100,Allg. WE,21611,521100,,Detail
+140,HH2024_HP,89,Anl2_Erhaltung,"SK ""Quer-Bunt"" Querfurt",,Blitzschutzprüfung,,,,Detail
+141,HH2024_HP,89,Anl2_Erhaltung,"SK ""Quer-Bunt"" Querfurt",,Prüfung der ortsfesten elektrischen Anlage,,,,Detail
+142,HH2024_HP,89,Anl2_Erhaltung,"SK ""Quer-Bunt"" Querfurt",21611-521100 gesamt,,21611,521100,,Summe
+143,HH2024_HP,89,Anl2_Erhaltung,"SK ""Quer-Bunt"" Querfurt",21611-521101,Wartung baulicher Anlagen (Preisanpassung),21611,521101,,Detail
+144,HH2024_HP,89,Anl2_Erhaltung,"SK ""A. Holst"" Mücheln",21612-521100,Allg. WE,21612,521100,,Detail
+145,HH2024_HP,89,Anl2_Erhaltung,"SK ""A. Holst"" Mücheln",,"Erneuerung Badenbeläge Raum 301, 303, 304, 115",,,,Detail
+146,HH2024_HP,89,Anl2_Erhaltung,"SK ""A. Holst"" Mücheln",,Erneuerung Außentüren,,,,Detail
+147,HH2024_HP,89,Anl2_Erhaltung,"SK ""A. Holst"" Mücheln",,Erstellung/Umsetzung Brandschutzkonzept,,,,Detail
+148,HH2024_HP,89,Anl2_Erhaltung,"SK ""A. Holst"" Mücheln",,Malerarbeiten Flure und Treppenhäuser,,,,Detail
+149,HH2024_HP,89,Anl2_Erhaltung,"SK ""A. Holst"" Mücheln",,Akustikdecken Klassenräume + Malerarbeiten,,,,Detail
+150,HH2024_HP,89,Anl2_Erhaltung,"SK ""A. Holst"" Mücheln",,Prüfung der ortsfesten elektrischen Anlage,,,,Detail
+151,HH2024_HP,89,Anl2_Erhaltung,"SK ""A. Holst"" Mücheln",,Erneuerung Chemiekabinett (Bauleistungen),,,,Detail
+152,HH2024_HP,89,Anl2_Erhaltung,"SK ""A. Holst"" Mücheln",,Blitzschutzprüfung,,,,Detail
+153,HH2024_HP,89,Anl2_Erhaltung,"SK ""A. Holst"" Mücheln",21612-521100 gesamt,,21612,521100,,Summe
+154,HH2024_HP,89,Anl2_Erhaltung,"SK ""A. Holst"" Mücheln",21612-521101,Wartung baulicher Anlagen (Preisanpassungen),21612,521101,,Detail
+155,HH2024_HP,89,Anl2_Erhaltung,"SK ""A. Holst"" Mücheln",21612-521102.0329,Umbau Erste-Hilfe Raum,21612,521102,,Detail
+156,HH2024_HP,89,Anl2_Erhaltung,Schkopau,21613-521100,"Allg. WE / Sicherheitsbeleuchtung, Lüftertausch",21613,521100,,Detail
+157,HH2024_HP,89,Anl2_Erhaltung,Schkopau,,Rauchmeldertausch,,,,Detail
+158,HH2024_HP,89,Anl2_Erhaltung,Schkopau,21613-521100 gesamt,,21613,521100,,Summe
+159,HH2024_HP,89,Anl2_Erhaltung,Schkopau,21613-521101,Wartung baulicher Anlagen,21613,521101,,Detail
+160,HH2024_HP,89,Anl2_Erhaltung,"SK ""August Bebel"" Leuna",21615-521100,Allg. WE,21615,521100,,Detail
+161,HH2024_HP,89,Anl2_Erhaltung,"SK ""August Bebel"" Leuna",,"WC Trennwände , Beschichtung Flure,Treppen",,,,Detail
+162,HH2024_HP,89,Anl2_Erhaltung,"SK ""August Bebel"" Leuna",,Prüfung der ortsfesten elektrischen Anlage,,,,Detail
+163,HH2024_HP,89,Anl2_Erhaltung,"SK ""August Bebel"" Leuna",,Hebeanlage Essenausgabe-Fettabschneider,,,,Detail
+164,HH2024_HP,89,Anl2_Erhaltung,"SK ""August Bebel"" Leuna",,Malerarbeiten,,,,Detail
+165,HH2024_HP,89,Anl2_Erhaltung,"SK ""August Bebel"" Leuna",,Erneuerung Außentür,,,,Detail
+166,HH2024_HP,89,Anl2_Erhaltung,"SK ""August Bebel"" Leuna",,Erneuerung Heizungsmischer,,,,Detail
+167,HH2024_HP,89,Anl2_Erhaltung,"SK ""August Bebel"" Leuna",,Blitzschutzprüfung,,,,Detail
+168,HH2024_HP,89,Anl2_Erhaltung,"SK ""August Bebel"" Leuna",21615-521100 gesamt,,21615,521100,,Summe
+169,HH2024_HP,89,Anl2_Erhaltung,"SK ""August Bebel"" Leuna",21615-521101,Wartung baulicher Anlagen (Preisanpassungen),21615,521101,,Detail
+170,HH2024_HP,90,Anl2_Erhaltung,SK Unteres Geiseltal Braunsbedra,21616-521100,Allg. WE,21616,521100,,Detail
+171,HH2024_HP,90,Anl2_Erhaltung,SK Unteres Geiseltal Braunsbedra,,Blitzschutzprüfung,,,,Detail
+172,HH2024_HP,90,Anl2_Erhaltung,SK Unteres Geiseltal Braunsbedra,,Malerarbeiten Fassade: 2021 Ost- u. Nordfassade / 2022 Westfassade / 2026 - 4 Innenhöfe und Südfassade,,,,Detail
+173,HH2024_HP,90,Anl2_Erhaltung,SK Unteres Geiseltal Braunsbedra,,Austausch Türen zum Innenhof,,,,Detail
+174,HH2024_HP,90,Anl2_Erhaltung,SK Unteres Geiseltal Braunsbedra,,Haupteingangstreppe Nord instandsetzen - Belag,,,,Detail
+175,HH2024_HP,90,Anl2_Erhaltung,SK Unteres Geiseltal Braunsbedra,,Bodenbelag Biologie-Raum,,,,Detail
+176,HH2024_HP,90,Anl2_Erhaltung,SK Unteres Geiseltal Braunsbedra,,Erstellung Brandschutzkonzept,,,,Detail
+177,HH2024_HP,90,Anl2_Erhaltung,SK Unteres Geiseltal Braunsbedra,,Bodenbelag Sporthalle,,,,Detail
+178,HH2024_HP,90,Anl2_Erhaltung,SK Unteres Geiseltal Braunsbedra,,"Linierung Sportplatz und Tartanbahn, ca. 5 Jahre später Erneuerung des Kunstoffbelags (ca. 60,0 T€)",,,,Detail
+179,HH2024_HP,90,Anl2_Erhaltung,SK Unteres Geiseltal Braunsbedra,,Sanierung 2.Teil der Grundleitungen,,,,Detail
+180,HH2024_HP,90,Anl2_Erhaltung,SK Unteres Geiseltal Braunsbedra,,Sanierung 2.Teil der Sanitärinstallation,,,,Detail
+181,HH2024_HP,90,Anl2_Erhaltung,SK Unteres Geiseltal Braunsbedra,,Herstellung 2. Rettungsweg Aula,,,,Detail
+182,HH2024_HP,90,Anl2_Erhaltung,SK Unteres Geiseltal Braunsbedra,,Prüfung der ortsfesten elektrischen Anlage,,,,Detail
+183,HH2024_HP,90,Anl2_Erhaltung,SK Unteres Geiseltal Braunsbedra,21616-521100 gesamt,,21616,521100,,Summe
+184,HH2024_HP,90,Anl2_Erhaltung,SK Unteres Geiseltal Braunsbedra,21616-521101,Wartung baulicher Anlagen,21616,521101,,Detail
+185,HH2024_HP,90,Anl2_Erhaltung,SK Unteres Geiseltal Braunsbedra,21616-521102.01.0133,"Dachsanierung ca. 25 Jahre alt - 800,0 T€",21616,521102,01.0133,Detail
+186,HH2024_HP,90,Anl2_Erhaltung,SK Unteres Geiseltal Braunsbedra,21616-521102.01.0233,neue RLT Aula,21616,521102,01.0233,Detail
+187,HH2024_HP,90,Anl2_Erhaltung,SK Unteres Geiseltal Braunsbedra,21616-521102.01.0333,neue RLT Turnhalle,21616,521102,01.0333,Detail
+188,HH2024_HP,90,Anl2_Erhaltung,SK Unteres Geiseltal Braunsbedra,21616-521102.01.0433,Herstellung 2. Rettungsweg Aula,21616,521102,01.0433,Detail
+189,HH2024_HP,90,Anl2_Erhaltung,SK Unteres Geiseltal Braunsbedra,21616-521102.01.0533,Trinkwassersanierung (Planung 2026/Ausführung 2027),21616,521102,01.0533,Detail
+190,HH2024_HP,90,Anl2_Erhaltung,SK Unteres Geiseltal Braunsbedra,21616-521102 gesamt,,21616,521102,,Summe
+191,HH2024_HP,90,Anl2_Erhaltung,"SK ""J. W. Goethe"" Merseburg",21619-521100,Allg. WE (Glasvordach),21619,521100,,Detail
+192,HH2024_HP,90,Anl2_Erhaltung,"SK ""J. W. Goethe"" Merseburg",,Malerarbeiten Zeitvertrag in Fluren 1. und 4. OG und EG,,,,Detail
+193,HH2024_HP,90,Anl2_Erhaltung,"SK ""J. W. Goethe"" Merseburg",,Blitzschutzprüfung,,,,Detail
+194,HH2024_HP,90,Anl2_Erhaltung,"SK ""J. W. Goethe"" Merseburg",,Prüfung der ortsfesten elektrischen Anlage,,,,Detail
+195,HH2024_HP,90,Anl2_Erhaltung,"SK ""J. W. Goethe"" Merseburg",Brauhaussporthalle,Allg. WE,,,,Detail
+196,HH2024_HP,90,Anl2_Erhaltung,"SK ""J. W. Goethe"" Merseburg",,Blitzschutzprüfung,,,,Detail
+197,HH2024_HP,90,Anl2_Erhaltung,"SK ""J. W. Goethe"" Merseburg",,Dachsanierung / Aufbauten / Eindichtungen,,,,Detail
+198,HH2024_HP,90,Anl2_Erhaltung,"SK ""J. W. Goethe"" Merseburg",,Reparatur Heizung,,,,Detail
+199,HH2024_HP,90,Anl2_Erhaltung,"SK ""J. W. Goethe"" Merseburg",,Prüfung der ortsfesten elektrischen Anlage TH,,,,Detail
+200,HH2024_HP,90,Anl2_Erhaltung,"SK ""J. W. Goethe"" Merseburg",Unteraltenburg 12,Allg. WE,,,,Detail
+201,HH2024_HP,90,Anl2_Erhaltung,"SK ""J. W. Goethe"" Merseburg",,Blitzschutz,,,,Detail
+202,HH2024_HP,90,Anl2_Erhaltung,"SK ""J. W. Goethe"" Merseburg",,Prüfung der ortsfesten elektrischen Anlage,,,,Detail
+203,HH2024_HP,90,Anl2_Erhaltung,"SK ""J. W. Goethe"" Merseburg",21619-521100 gesamt,,21619,521100,,Summe
+204,HH2024_HP,90,Anl2_Erhaltung,"SK ""J. W. Goethe"" Merseburg",21619-521101,Wartung baul. Anlagen - Hauptgebäude (inkl. TH),21619,521101,,Detail
+205,HH2024_HP,90,Anl2_Erhaltung,"SK ""J. W. Goethe"" Merseburg",,Wartung baulicher Anlagen - Brauhausturnhalle,,,,Detail
+206,HH2024_HP,90,Anl2_Erhaltung,"SK ""J. W. Goethe"" Merseburg",,Wartung baulicher Anlagen - Unteraltenburg,,,,Detail
+207,HH2024_HP,90,Anl2_Erhaltung,"SK ""J. W. Goethe"" Merseburg",21619-521101 gesamt,,21619,521101,,Summe
+208,HH2024_HP,91,Anl2_Erhaltung,"SK ""J. W. Goethe"" Merseburg",21619-521102-01.0234,Erweiterung Sanierungsmaßnahme UAB 12 Flachdachsanierung 220 T€ / Fentseraustausch 35T€,21619,521102,01.0234,Detail
+209,HH2024_HP,91,Anl2_Erhaltung,"SK ""J. W. Goethe"" Merseburg",,"Sonnenschutz Südseite 50,0T€",,,,Detail
+210,HH2024_HP,91,Anl2_Erhaltung,"SK ""J. W. Goethe"" Merseburg",,Fassade Nord- und Westseite,,,,Detail
+211,HH2024_HP,91,Anl2_Erhaltung,"SK ""J. W. Goethe"" Merseburg",21619-521102 gesamt,,21619,521102,,Summe
+212,HH2024_HP,91,Anl2_Erhaltung,"SK ""Albrecht Dürer"" Merseburg",21620-521100,Allg. WE,21620,521100,,Detail
+213,HH2024_HP,91,Anl2_Erhaltung,"SK ""Albrecht Dürer"" Merseburg",(Mietobjekt),Erneuerung Leuchten in 16 Klassenräumen,,,,Detail
+214,HH2024_HP,91,Anl2_Erhaltung,"SK ""Albrecht Dürer"" Merseburg",,Außentüren (Sicherheit des Fluchtweges),,,,Detail
+215,HH2024_HP,91,Anl2_Erhaltung,"SK ""Albrecht Dürer"" Merseburg",,Fußbodenerneuerung Flure und Klassenräume - verschoben,,,,Detail
+216,HH2024_HP,91,Anl2_Erhaltung,"SK ""Albrecht Dürer"" Merseburg",,Videosprechanlage Haupteingang,,,,Detail
+217,HH2024_HP,91,Anl2_Erhaltung,"SK ""Albrecht Dürer"" Merseburg",21620-521100 gesamt,,21620,521100,,Summe
+218,HH2024_HP,91,Anl2_Erhaltung,"SK ""Albrecht Dürer"" Merseburg",21620-521101,Wartung baulicher Anlagen (Preisanpassungen),21620,521101,,Detail
+219,HH2024_HP,91,Anl2_Erhaltung,"SK ""Prof. Otto Schmeil"" Gröbers",21621-521100,Allg. WE,21621,521100,,Detail
+220,HH2024_HP,91,Anl2_Erhaltung,"SK ""Prof. Otto Schmeil"" Gröbers",,Tausch Akku Si.-Beleuchtung,,,,Detail
+221,HH2024_HP,91,Anl2_Erhaltung,"SK ""Prof. Otto Schmeil"" Gröbers",,Prüfung der ortsfesten elektrischen Anlage,,,,Detail
+222,HH2024_HP,91,Anl2_Erhaltung,"SK ""Prof. Otto Schmeil"" Gröbers",,Blitzschutzprüfung,,,,Detail
+223,HH2024_HP,91,Anl2_Erhaltung,"SK ""Prof. Otto Schmeil"" Gröbers",21621-521100 gesamt,,21621,521100,,Summe
+224,HH2024_HP,91,Anl2_Erhaltung,"SK ""Prof. Otto Schmeil"" Gröbers",21621-521101,Wartung baulicher Anlagen (Preisanpassungen),21621,521101,,Detail
+225,HH2024_HP,91,Anl2_Erhaltung,"SK ""An der Doppelkapelle"" Landsberg",21622-521100,Allg. WE,21622,521100,,Detail
+226,HH2024_HP,91,Anl2_Erhaltung,"SK ""An der Doppelkapelle"" Landsberg",,Akkutausch Sicherheitsbeleuchtung,,,,Detail
+227,HH2024_HP,91,Anl2_Erhaltung,"SK ""An der Doppelkapelle"" Landsberg",,Blitzschutzprüfung,,,,Detail
+228,HH2024_HP,91,Anl2_Erhaltung,"SK ""An der Doppelkapelle"" Landsberg",,Prüfung der ortsfesten elektrischen Anlage,,,,Detail
+229,HH2024_HP,91,Anl2_Erhaltung,"SK ""An der Doppelkapelle"" Landsberg",21622-521100 gesamt,,21622,521100,,Summe
+230,HH2024_HP,91,Anl2_Erhaltung,"SK ""An der Doppelkapelle"" Landsberg",21622-521101,Wartung baulicher Anlagen (Preisanpassungen),21622,521101,,Detail
+231,HH2024_HP,91,Anl2_Erhaltung,"SK ""An der Doppelkapelle"" Landsberg",21622-521102.01.0337,Umbau Klassenräume,21622,521102,01.0337,Detail
+232,HH2024_HP,91,Anl2_Erhaltung,"SK ""An der Weinstraße"" Höhnstedt",21624-521100,Allg. WE,21624,521100,,Detail
+233,HH2024_HP,91,Anl2_Erhaltung,"SK ""An der Weinstraße"" Höhnstedt",,Blitzschutzprüfung,,,,Detail
+234,HH2024_HP,91,Anl2_Erhaltung,"SK ""An der Weinstraße"" Höhnstedt",,Anbau zusätzlicher Außenraffstoreanlagen,,,,Detail
+235,HH2024_HP,91,Anl2_Erhaltung,"SK ""An der Weinstraße"" Höhnstedt",,Prüfung der ortsfesten elektrischen Anlage,,,,Detail
+236,HH2024_HP,91,Anl2_Erhaltung,"SK ""An der Weinstraße"" Höhnstedt",Sporthalle,Allg. WE,,,,Detail
+237,HH2024_HP,91,Anl2_Erhaltung,"SK ""An der Weinstraße"" Höhnstedt",21624-521100 gesamt,,21624,521100,,Summe
+238,HH2024_HP,91,Anl2_Erhaltung,"SK ""An der Weinstraße"" Höhnstedt",21624-521101,Wartung baulicher Anlagen inkl. TH + Erhöhung Wartung ab 2023 durch Sanierungen,21624,521101,,Detail
+239,HH2024_HP,92,Anl2_Erhaltung,"SK ""Am Petersberg"" Wallwitz",21625-521100,"Allg. WE inklusive Turnhalle (5,0 T€)",21625,521100,,Detail
+240,HH2024_HP,92,Anl2_Erhaltung,"SK ""Am Petersberg"" Wallwitz",,Prüfung der ortsfesten elektrischen Anlage,,,,Detail
+241,HH2024_HP,92,Anl2_Erhaltung,"SK ""Am Petersberg"" Wallwitz",,Akkutausch Sicherheitsbeleuchtung,,,,Detail
+242,HH2024_HP,92,Anl2_Erhaltung,"SK ""Am Petersberg"" Wallwitz",,Blitzschutzprüfung,,,,Detail
+243,HH2024_HP,92,Anl2_Erhaltung,"SK ""Am Petersberg"" Wallwitz",21625-521100 gesamt,,21625,521100,,Summe
+244,HH2024_HP,92,Anl2_Erhaltung,"SK ""Am Petersberg"" Wallwitz",21625-521101,"Wartung baulicher Anlagen+Trennwandsystem, TH Gutenberg)",21625,521101,,Detail
+245,HH2024_HP,92,Anl2_Erhaltung,"SK ""Am Petersberg"" Wallwitz",21625-521102.01.0240,Trennwand Raum 302/303,21625,521102,01.0240,Detail
+246,HH2024_HP,92,Anl2_Erhaltung,"SK ""Am Petersberg"" Wallwitz",21625-521102.01.0340,Umzug Lernwerkstatt,21625,521102,01.0340,Detail
+247,HH2024_HP,92,Anl2_Erhaltung,"SK ""Am Petersberg"" Wallwitz",21625-521102 gesamt,,21625,521102,,Summe
+248,HH2024_HP,92,Anl2_Erhaltung,"Gymnasium ""J.G. Herder"" Merseburg",21711-521100,Allg. WE,21711,521100,,Detail
+249,HH2024_HP,92,Anl2_Erhaltung,"Gymnasium ""J.G. Herder"" Merseburg",,Erneuerung Leuchten 8 Klassenräume,,,,Detail
+250,HH2024_HP,92,Anl2_Erhaltung,"Gymnasium ""J.G. Herder"" Merseburg",,Entfernung Fensterfolien Fachtrakt,,,,Detail
+251,HH2024_HP,92,Anl2_Erhaltung,"Gymnasium ""J.G. Herder"" Merseburg",,Malerarbeiten / Fußboden,,,,Detail
+252,HH2024_HP,92,Anl2_Erhaltung,"Gymnasium ""J.G. Herder"" Merseburg",,Blitzschutzprüfung,,,,Detail
+253,HH2024_HP,92,Anl2_Erhaltung,"Gymnasium ""J.G. Herder"" Merseburg",,Prüfung der ortsfesten elektrischen Anlage,,,,Detail
+254,HH2024_HP,92,Anl2_Erhaltung,"Gymnasium ""J.G. Herder"" Merseburg",21711-521100 gesamt,,21711,521100,,Summe
+255,HH2024_HP,92,Anl2_Erhaltung,"Gymnasium ""J.G. Herder"" Merseburg",21711-521101,Wartung baulicher Anlagen (Preisanpassungen),21711,521101,,Detail
+256,HH2024_HP,92,Anl2_Erhaltung,Domgymnasium Merseburg,21712-521100,Allg. WE,21712,521100,,Detail
+257,HH2024_HP,92,Anl2_Erhaltung,Domgymnasium Merseburg,,H1 - Malerarbeiten nach Brandschutzmaßnahme,,,,Detail
+258,HH2024_HP,92,Anl2_Erhaltung,Domgymnasium Merseburg,,H2 - Malerarbeiten nach Brandschutzmaßnahme,,,,Detail
+259,HH2024_HP,92,Anl2_Erhaltung,Domgymnasium Merseburg,,"H2 - Sicherung, Instandsetzung Fassade (Nord, West)",,,,Detail
+260,HH2024_HP,92,Anl2_Erhaltung,Domgymnasium Merseburg,,H1+2 - Blitzschutzprüfung,,,,Detail
+261,HH2024_HP,92,Anl2_Erhaltung,Domgymnasium Merseburg,,H1+2 - Prüfung der ortsfesten elektrischen Anlage,,,,Detail
+262,HH2024_HP,92,Anl2_Erhaltung,Domgymnasium Merseburg,,H1 - Erneuerung Verdunklungsanlagen,,,,Detail
+263,HH2024_HP,92,Anl2_Erhaltung,Domgymnasium Merseburg,21712-521100 gesamt,,21712,521100,,Summe
+264,HH2024_HP,92,Anl2_Erhaltung,Domgymnasium Merseburg,21712-521101,H1 - Wartung baulicher Anlagen,21712,521101,,Detail
+265,HH2024_HP,92,Anl2_Erhaltung,Domgymnasium Merseburg,,H2 - Wartung baulicher Anlagen,,,,Detail
+266,HH2024_HP,92,Anl2_Erhaltung,Domgymnasium Merseburg,21712-521101 gesamt,Wartung baulicher Anlagen (Preisanpassungen),21712,521101,,Summe
+267,HH2024_HP,92,Anl2_Erhaltung,Domgymnasium Merseburg,21712-521102-01.0342,H1 - Treppenanlage Nordseite,21712,521102,01.0342,Detail
+268,HH2024_HP,92,Anl2_Erhaltung,Domgymnasium Merseburg,21712-521102-01.0442,H2 - Rekonstruktion bestehender Toilettentrakt im KG HH-Vermerk: Ausschreibung Ausführung als Gesamt-,21712,521102,01.0442,Detail
+269,HH2024_HP,92,Anl2_Erhaltung,Domgymnasium Merseburg,21712-521102-01.0642,"maßnahme in 2024 in Höhe von insgesamt 500,0 T€ H2 - Sicherung, Instandsetzung Fassade (Nord, West)",21712,521102,01.0642,Detail
+270,HH2024_HP,92,Anl2_Erhaltung,Domgymnasium Merseburg,21712-521102-01.0742,H2 - Erneuerung Fenster und Tür straßenseitig,21712,521102,01.0742,Detail
+271,HH2024_HP,92,Anl2_Erhaltung,Domgymnasium Merseburg,21712-521102 gesamt,,21712,521102,,Summe
+272,HH2024_HP,93,Anl2_Erhaltung,Gymnasium Querfurt,21713-521100,Allg. WE,21713,521100,,Detail
+273,HH2024_HP,93,Anl2_Erhaltung,Gymnasium Querfurt,,H1+2 - Blitzschutzprüfung,,,,Detail
+274,HH2024_HP,93,Anl2_Erhaltung,Gymnasium Querfurt,,H2 - Lüftung Kunst-/Werkraum Keller,,,,Detail
+275,HH2024_HP,93,Anl2_Erhaltung,Gymnasium Querfurt,,H1+2 - Malerarbeiten Treppenhäuser,,,,Detail
+276,HH2024_HP,93,Anl2_Erhaltung,Gymnasium Querfurt,,H1+2 - Prüfung der ortsfesten elektrischen Anlage,,,,Detail
+277,HH2024_HP,93,Anl2_Erhaltung,Gymnasium Querfurt,21713-521100 gesamt,,21713,521100,,Summe
+278,HH2024_HP,93,Anl2_Erhaltung,Gymnasium Querfurt,21713-521101,H1+2 - Wartung baulicher Anlagen (Preisanpassungen),21713,521101,,Detail
+279,HH2024_HP,93,Anl2_Erhaltung,Gymnasium Querfurt,21713-521102-01.0443,"H1 - Gestaltung und Erneuerung Schulhof, Gebäudezugänge,",21713,521102,01.0443,Detail
+280,HH2024_HP,93,Anl2_Erhaltung,Gymnasium Querfurt,21713-521102-01.0543,Grundleitungen inkl. Abriss Flachbau H2 - Toilettenanlagen Haus 2 und Erneuerung alte,21713,521102,01.0543,Detail
+281,HH2024_HP,93,Anl2_Erhaltung,Gymnasium Querfurt,,"Wasserleitungen - 300,0 T€ H2 - Erneuerung Flachdach (Bitumen) - 100,0 T€",,,,Detail
+282,HH2024_HP,93,Anl2_Erhaltung,Gymnasium Querfurt,21713-521102 gesamt,,21713,521102,,Summe
+283,HH2024_HP,93,Anl2_Erhaltung,Burg-Gymnasium Wettin,21714-521100,Allg. WE,21714,521100,,Detail
+284,HH2024_HP,93,Anl2_Erhaltung,Burg-Gymnasium Wettin,,Prüfung der ortsfesten elektrischen Anlage OB,,,,Detail
+285,HH2024_HP,93,Anl2_Erhaltung,Burg-Gymnasium Wettin,,Prüfung der ortsfesten elektrischen Anlage MB,,,,Detail
+286,HH2024_HP,93,Anl2_Erhaltung,Burg-Gymnasium Wettin,,Prüfung der ortsfesten elektrischen Anlage UB,,,,Detail
+287,HH2024_HP,93,Anl2_Erhaltung,Burg-Gymnasium Wettin,,Prüfung der ortsfesten elektrischen Anlage Haus 5,,,,Detail
+288,HH2024_HP,93,Anl2_Erhaltung,Burg-Gymnasium Wettin,,Blitzschutzprüfung OB,,,,Detail
+289,HH2024_HP,93,Anl2_Erhaltung,Burg-Gymnasium Wettin,,Maler- und weitere Instandhaltungsarbeiten H5 nach Umbau,,,,Detail
+290,HH2024_HP,93,Anl2_Erhaltung,Burg-Gymnasium Wettin,,und Digitalpakt Blitzschutzprüfung MB,,,,Detail
+291,HH2024_HP,93,Anl2_Erhaltung,Burg-Gymnasium Wettin,,Blitzschutzprüfung UB,,,,Detail
+292,HH2024_HP,93,Anl2_Erhaltung,Burg-Gymnasium Wettin,,Blitzschutzprüfung Baracke,,,,Detail
+293,HH2024_HP,93,Anl2_Erhaltung,Burg-Gymnasium Wettin,,Blitzschutzprüfung H5,,,,Detail
+294,HH2024_HP,93,Anl2_Erhaltung,Burg-Gymnasium Wettin,21714-521100 gesamt,,21714,521100,,Summe
+295,HH2024_HP,93,Anl2_Erhaltung,Burg-Gymnasium Wettin,21714-521101,Wartung baulicher Anlagen + Wartung Lüftung,21714,521101,,Detail
+296,HH2024_HP,93,Anl2_Erhaltung,Burg-Gymnasium Wettin,21714-521102-01.0344,"LPH 9 - Umsetzung Brandschutzmaßnahmen; FUR Physik, Chemie + Sanitäranlage Haus V",21714,521102,01.0344,Detail
+297,HH2024_HP,93,Anl2_Erhaltung,Burg-Gymnasium Wettin,21714-521102-01.0544,Bauabschnitt 2.0 - Inspektorwohnhaus Oberburg,21714,521102,01.0544,Detail
+298,HH2024_HP,93,Anl2_Erhaltung,Burg-Gymnasium Wettin,21714-521102-01.0844,Dach Oberburg inkl. 6 Gauben,21714,521102,01.0844,Detail
+299,HH2024_HP,93,Anl2_Erhaltung,Burg-Gymnasium Wettin,21714-521102-01.1244,H5 - Sanierung der Dachflächen,21714,521102,01.1244,Detail
+300,HH2024_HP,93,Anl2_Erhaltung,Burg-Gymnasium Wettin,21714-521102 gesamt,,21714,521102,,Summe
+301,HH2024_HP,94,Anl2_Erhaltung,Gymnasium Landsberg,21715-521100,Allg. WE,21715,521100,,Detail
+302,HH2024_HP,94,Anl2_Erhaltung,Gymnasium Landsberg,,Tausch Akku Si.-Beleuchtung,,,,Detail
+303,HH2024_HP,94,Anl2_Erhaltung,Gymnasium Landsberg,,Erneuerung FB-Belag und Estrich im Chemieraum 010,,,,Detail
+304,HH2024_HP,94,Anl2_Erhaltung,Gymnasium Landsberg,,Blitzschutzprüfung,,,,Detail
+305,HH2024_HP,94,Anl2_Erhaltung,Gymnasium Landsberg,,Prüfung der ortsfesten elektrischen Anlage,,,,Detail
+306,HH2024_HP,94,Anl2_Erhaltung,Gymnasium Landsberg,,Reparatur Fenster,,,,Detail
+307,HH2024_HP,94,Anl2_Erhaltung,Gymnasium Landsberg,21715-521100 gesamt,,21715,521100,,Summe
+308,HH2024_HP,94,Anl2_Erhaltung,Gymnasium Landsberg,21715-521101,Wartung baulicher Anlagen (zus. Wartungen Mensa Küche,21715,521101,,Detail
+309,HH2024_HP,94,Anl2_Erhaltung,Gymnasium Landsberg,21715-521102-01.0245,Planung/Ausführung Schallschutz (akust. Ertüchtigung Flure im 2. OG),21715,521102,01.0245,Detail
+310,HH2024_HP,94,Anl2_Erhaltung,Gymnasium Landsberg,21715-521102-01.0445,"maßnahme in 2024 in Höhe von insgesamt 600,0 T€ Überpr. Leitungsnetz Wasser/Heizung",21715,521102,01.0445,Detail
+311,HH2024_HP,94,Anl2_Erhaltung,Gymnasium Landsberg,21715-521102-01.0545,Errichtung Containeranlage für 6 Klassenräume,21715,521102,01.0545,Detail
+312,HH2024_HP,94,Anl2_Erhaltung,Gymnasium Landsberg,21715-521102 gesamt,,21715,521102,,Summe
+313,HH2024_HP,94,Anl2_Erhaltung,Gemeinschaftsschule,"""J.G. Borlach"" Bad Dürrenberg",Allg. WE,,,,Detail
+314,HH2024_HP,94,Anl2_Erhaltung,Gemeinschaftsschule,21911-521100,Wechsel Rauchmelder,21911,521100,,Detail
+315,HH2024_HP,94,Anl2_Erhaltung,Gemeinschaftsschule,,Inspektion RLT u. Tischtennisplatte,,,,Detail
+316,HH2024_HP,94,Anl2_Erhaltung,Gemeinschaftsschule,,Blitzschutzprüfung,,,,Detail
+317,HH2024_HP,94,Anl2_Erhaltung,Gemeinschaftsschule,,Prüfung der ortsfesten elektrischen Anlage,,,,Detail
+318,HH2024_HP,94,Anl2_Erhaltung,Gemeinschaftsschule,21911-521100 gesamt,,21911,521100,,Summe
+319,HH2024_HP,94,Anl2_Erhaltung,Gemeinschaftsschule,21911-521101,Wartung baul. Anlagen (Erhöhung durch Neubau 2. Gebäude),21911,521101,,Detail
+320,HH2024_HP,94,Anl2_Erhaltung,Gemeinschaftsschule,"""Goethe-Schule Bad Lauchstädt""",Allg. WE,,,,Detail
+321,HH2024_HP,94,Anl2_Erhaltung,Gemeinschaftsschule,21912-521100,Blitzschutzprüfung (Haus 1 + 2 + TH),21912,521100,,Detail
+322,HH2024_HP,94,Anl2_Erhaltung,Gemeinschaftsschule,,H1 - Malerarbeiten 8 Klassenräume,,,,Detail
+323,HH2024_HP,94,Anl2_Erhaltung,Gemeinschaftsschule,,Prüfung der ortsfesten elektrischen Anlage,,,,Detail
+324,HH2024_HP,94,Anl2_Erhaltung,Gemeinschaftsschule,21912-521100 gesamt,,21912,521100,,Summe
+325,HH2024_HP,94,Anl2_Erhaltung,Gemeinschaftsschule,21912-521101,Wartung baulicher Anlagen,21912,521101,,Detail
+326,HH2024_HP,94,Anl2_Erhaltung,Gemeinschaftsschule,21912-521102.01.0447,"H1 - Planung und Sanierung Toiletten Schlossteil - 310, T€",21912,521102,01.0447,Detail
+327,HH2024_HP,94,Anl2_Erhaltung,Gemeinschaftsschule,"""Bertolt Brecht"" Zöschen",Allg. WE,,,,Detail
+328,HH2024_HP,94,Anl2_Erhaltung,Gemeinschaftsschule,21913-521100,Prüfung ortsfeste E.Anlage,21913,521100,,Detail
+329,HH2024_HP,94,Anl2_Erhaltung,Gemeinschaftsschule,,Prüfung der ortsfesten elektrischen Anlage (TH),,,,Detail
+330,HH2024_HP,94,Anl2_Erhaltung,Gemeinschaftsschule,,Malerarbeiten / Fußboden,,,,Detail
+331,HH2024_HP,94,Anl2_Erhaltung,Gemeinschaftsschule,,Blitzschutzprüfung,,,,Detail
+332,HH2024_HP,94,Anl2_Erhaltung,Gemeinschaftsschule,,"Sonnenschutz Aula/Musikraum - 50,0 T€ - verschoben",,,,Detail
+333,HH2024_HP,94,Anl2_Erhaltung,Gemeinschaftsschule,21913-521100 gesamt,,21913,521100,,Summe
+334,HH2024_HP,95,Anl2_Erhaltung,Gemeinschaftsschule,21913-521101,Wartung baulicher Anlagen (Preisanpassungen),21913,521101,,Detail
+335,HH2024_HP,95,Anl2_Erhaltung,Gemeinschaftsschule,21913-521102-01.0531,"maßnahme in 2024 in Höhe von insgesamt 350,0 T€ Erneuerung Heizung Schulgebäude - 350,0 T€",21913,521102,01.0531,Detail
+336,HH2024_HP,95,Anl2_Erhaltung,Gemeinschaftsschule,"""Würdetal"" Teutschenthal",Allg. WE,,,,Detail
+337,HH2024_HP,95,Anl2_Erhaltung,Gemeinschaftsschule,21914-521100,Melderaustausch Brandmeldeanlage (BMA),21914,521100,,Detail
+338,HH2024_HP,95,Anl2_Erhaltung,Gemeinschaftsschule,,Prüfung der ortsfesten elektrischen Anlage,,,,Detail
+339,HH2024_HP,95,Anl2_Erhaltung,Gemeinschaftsschule,,Blitzschutzprüfung,,,,Detail
+340,HH2024_HP,95,Anl2_Erhaltung,Gemeinschaftsschule,21623-521100 gesamt,,21623,521100,,Summe
+341,HH2024_HP,95,Anl2_Erhaltung,Gemeinschaftsschule,21914-521101,Wartung baulicher Anlagen (Preisanpassungen),21914,521101,,Detail
+342,HH2024_HP,95,Anl2_Erhaltung,Gemeinschaftsschule,21914-521102.01.0338,Erneuerung Basketballplatz,21914,521102,01.0338,Detail
+343,HH2024_HP,95,Anl2_Erhaltung,Gemeinschaftsschule,21914-521102.01.0438,Erneuerung alte Fenster in 8 Kl.-Räume,21914,521102,01.0438,Detail
+344,HH2024_HP,95,Anl2_Erhaltung,Gemeinschaftsschule,21623-521102 gesamt,,21623,521102,,Summe
+345,HH2024_HP,95,Anl2_Erhaltung,Schule am Südpark FS (L) Merseburg,22111-521100,Allg. WE,22111,521100,,Detail
+346,HH2024_HP,95,Anl2_Erhaltung,Schule am Südpark FS (L) Merseburg,,Malerarbeiten und Fußbodenerneuerung Klassenräume,,,,Detail
+347,HH2024_HP,95,Anl2_Erhaltung,Schule am Südpark FS (L) Merseburg,,Aufarbeiten Handläufe,,,,Detail
+348,HH2024_HP,95,Anl2_Erhaltung,Schule am Südpark FS (L) Merseburg,,Ertüchtigung Kellerdeckenbereiche,,,,Detail
+349,HH2024_HP,95,Anl2_Erhaltung,Schule am Südpark FS (L) Merseburg,,auto. Spüleinrichtung gg. Legionellen,,,,Detail
+350,HH2024_HP,95,Anl2_Erhaltung,Schule am Südpark FS (L) Merseburg,,Akustikdecken Klassenräume-Planung 2025/Ausführung 2026,,,,Detail
+351,HH2024_HP,95,Anl2_Erhaltung,Schule am Südpark FS (L) Merseburg,,Prüfung der ortsfesten elektrischen Anl./Bliltzschutzprüfung,,,,Detail
+352,HH2024_HP,95,Anl2_Erhaltung,Schule am Südpark FS (L) Merseburg,22111-521100 gesamt,,22111,521100,,Summe
+353,HH2024_HP,95,Anl2_Erhaltung,Schule am Südpark FS (L) Merseburg,22111-521101,Wartung baulicher Anlagen (Preisanpassungen),22111,521101,,Detail
+354,HH2024_HP,95,Anl2_Erhaltung,"FS ""Heinrich Kielhorn"" Großkayna",22116-521100,Allg. WE,22116,521100,,Detail
+355,HH2024_HP,95,Anl2_Erhaltung,"FS ""Heinrich Kielhorn"" Großkayna",,Prüfung ortsfeste elektrische Anlage/Bliltzschutzprüfung,,,,Detail
+356,HH2024_HP,95,Anl2_Erhaltung,"FS ""Heinrich Kielhorn"" Großkayna",,TüV Personenaufzug (alle 2 Jahre),,,,Detail
+357,HH2024_HP,95,Anl2_Erhaltung,"FS ""Heinrich Kielhorn"" Großkayna",,Beschichtung Fluchttreppe,,,,Detail
+358,HH2024_HP,95,Anl2_Erhaltung,"FS ""Heinrich Kielhorn"" Großkayna",,Reparatur Sonnenschutz,,,,Detail
+359,HH2024_HP,95,Anl2_Erhaltung,"FS ""Heinrich Kielhorn"" Großkayna",,Austausch Türen zur Fluchttreppe,,,,Detail
+360,HH2024_HP,95,Anl2_Erhaltung,"FS ""Heinrich Kielhorn"" Großkayna",,Dachgrate sichern,,,,Detail
+361,HH2024_HP,95,Anl2_Erhaltung,"FS ""Heinrich Kielhorn"" Großkayna",,Erstellung Brandschutzkonzept,,,,Detail
+362,HH2024_HP,95,Anl2_Erhaltung,"FS ""Heinrich Kielhorn"" Großkayna",,Malerarbeiten Klassenräume,,,,Detail
+363,HH2024_HP,95,Anl2_Erhaltung,"FS ""Heinrich Kielhorn"" Großkayna",,Malerbeiten Flure / Treppenhaus,,,,Detail
+364,HH2024_HP,95,Anl2_Erhaltung,"FS ""Heinrich Kielhorn"" Großkayna",22116-521100 gesamt,,22116,521100,,Summe
+365,HH2024_HP,95,Anl2_Erhaltung,"FS ""Heinrich Kielhorn"" Großkayna",22116-521101,Wartung baulicher Anlagen,22116,521101,,Detail
+366,HH2024_HP,96,Anl2_Erhaltung,Förderschule GB Merseburg/Mücheln,Merseburg (bisher 22116),Allg. WE,22116,,,Detail
+367,HH2024_HP,96,Anl2_Erhaltung,Förderschule GB Merseburg/Mücheln,22118-521100,Prüfung ortsfeste elektrische Anlage/Bliltzschutzprüfung,22118,521100,,Detail
+368,HH2024_HP,96,Anl2_Erhaltung,Förderschule GB Merseburg/Mücheln,,Malerarbeiten / Schimmelbeseitigung,,,,Detail
+369,HH2024_HP,96,Anl2_Erhaltung,Förderschule GB Merseburg/Mücheln,,Erneuerung 80m Zaun an Spielplatz,,,,Detail
+370,HH2024_HP,96,Anl2_Erhaltung,Förderschule GB Merseburg/Mücheln,Mücheln,Allg. WE,,,,Detail
+371,HH2024_HP,96,Anl2_Erhaltung,Förderschule GB Merseburg/Mücheln,22118-521100,Prüfung der ortsfesten elektrischen Anlage (jrl.),22118,521100,,Detail
+372,HH2024_HP,96,Anl2_Erhaltung,Förderschule GB Merseburg/Mücheln,,Dachreparaturen,,,,Detail
+373,HH2024_HP,96,Anl2_Erhaltung,Förderschule GB Merseburg/Mücheln,,Fassadeninstandsetzung,,,,Detail
+374,HH2024_HP,96,Anl2_Erhaltung,Förderschule GB Merseburg/Mücheln,,Blitzschutzprüfung,,,,Detail
+375,HH2024_HP,96,Anl2_Erhaltung,Förderschule GB Merseburg/Mücheln,22118-521100 gesamt,,22118,521100,,Summe
+376,HH2024_HP,96,Anl2_Erhaltung,Förderschule GB Merseburg/Mücheln,22118-521101,Wartung baul. Anl. - G-MER (Preisanp.),22118,521101,,Detail
+377,HH2024_HP,96,Anl2_Erhaltung,Förderschule GB Merseburg/Mücheln,,Wartung baul. Anlagen - Mücheln (Preisanpassung) + Wartung Containeranlagen,,,,Detail
+378,HH2024_HP,96,Anl2_Erhaltung,Förderschule GB Merseburg/Mücheln,22118-521101 gesamt,Wartung baulicher Anlagen (Preisanpassungen),22118,521101,,Summe
+379,HH2024_HP,96,Anl2_Erhaltung,Mücheln,22118-521102-01.0163,Rückbau Containeranlage 1,22118,521102,01.0163,Detail
+380,HH2024_HP,96,Anl2_Erhaltung,Mücheln,,Rückbau Containeranlage 2,,,,Detail
+381,HH2024_HP,96,Anl2_Erhaltung,Mücheln,22118-521102-01.0363,Errichtung Containeranlage 3 für 6 Klassenräume,22118,521102,01.0363,Detail
+382,HH2024_HP,96,Anl2_Erhaltung,Mücheln,22118-521102 gesamt,,22118,521102,,Summe
+383,HH2024_HP,96,Anl2_Erhaltung,Regenbogenschule Landsberg,22117-521100,"Allg. WE inklusive Therapiebad (5,0 T€)",22117,521100,,Detail
+384,HH2024_HP,96,Anl2_Erhaltung,Regenbogenschule Landsberg,,Wechsel Aktivkohle Ozonfilter,,,,Detail
+385,HH2024_HP,96,Anl2_Erhaltung,Regenbogenschule Landsberg,,Akkutausch Si.-Beleuchtung,,,,Detail
+386,HH2024_HP,96,Anl2_Erhaltung,Regenbogenschule Landsberg,,"Orientierungssystem Raumtüren, Flure, Treppenräume + Eingänge",,,,Detail
+387,HH2024_HP,96,Anl2_Erhaltung,Regenbogenschule Landsberg,,Blitzschutzprüfung,,,,Detail
+388,HH2024_HP,96,Anl2_Erhaltung,Regenbogenschule Landsberg,,Prüfung der ortsfesten elektrischen Anlage,,,,Detail
+389,HH2024_HP,96,Anl2_Erhaltung,Regenbogenschule Landsberg,22117-521100 gesamt,,22117,521100,,Summe
+390,HH2024_HP,96,Anl2_Erhaltung,Regenbogenschule Landsberg,22117-521101,Wartung baulicher Anlagen (zus. Wartungen Mensa Küche + Preisanpassungen),22117,521101,,Detail
+391,HH2024_HP,96,Anl2_Erhaltung,Regenbogenschule Landsberg,22117-521102-01.0151,Erneuerung Fußgängerrampe (Haupteingang),22117,521102,01.0151,Detail
+392,HH2024_HP,96,Anl2_Erhaltung,Regenbogenschule Landsberg,22117-521102-01.0251,"Planung/Ausführung Schallschutz [akust. Ertüchtigung Räume (85,0) und Flure (85,0) im OG]",22117,521102,01.0251,Detail
+393,HH2024_HP,96,Anl2_Erhaltung,Regenbogenschule Landsberg,22117-521102-01.0651,Fliesenerneuerung Becken,22117,521102,01.0651,Detail
+394,HH2024_HP,96,Anl2_Erhaltung,Regenbogenschule Landsberg,22117-521102-01.0751,Austausch/Sanierung Filteranlage Therapiebad,22117,521102,01.0751,Detail
+395,HH2024_HP,96,Anl2_Erhaltung,Regenbogenschule Landsberg,22117-521102-01.0951,RTL Therapiebad,22117,521102,01.0951,Detail
+396,HH2024_HP,96,Anl2_Erhaltung,Regenbogenschule Landsberg,22117-521102 gesamt,,22117,521102,,Summe
+397,HH2024_HP,97,Anl2_Erhaltung,BBS II Landkreis Saalekreis Leuna,23111-521100,"Allg. WE, Fenster",23111,521100,,Detail
+398,HH2024_HP,97,Anl2_Erhaltung,BBS II Landkreis Saalekreis Leuna,,Blitzschutzprüfung Altbau + Neubau,,,,Detail
+399,HH2024_HP,97,Anl2_Erhaltung,BBS II Landkreis Saalekreis Leuna,,Erneuerung Leuchten in Klassenräumen,,,,Detail
+400,HH2024_HP,97,Anl2_Erhaltung,BBS II Landkreis Saalekreis Leuna,,Prüfung der ortsfesten elektrischen Anlage,,,,Detail
+401,HH2024_HP,97,Anl2_Erhaltung,BBS II Landkreis Saalekreis Leuna,,Erneuerung Alarmierungsanlage zur Absicherung Amokfall,,,,Detail
+402,HH2024_HP,97,Anl2_Erhaltung,BBS II Landkreis Saalekreis Leuna,"BBS ""Carl Wentzel"" Halle",Allg. WE,,,,Detail
+403,HH2024_HP,97,Anl2_Erhaltung,BBS II Landkreis Saalekreis Leuna,23111-521100,Prüfung der ortsfesten elektrischen Anlage,23111,521100,,Detail
+404,HH2024_HP,97,Anl2_Erhaltung,BBS II Landkreis Saalekreis Leuna,,Blitzschutzprüfung,,,,Detail
+405,HH2024_HP,97,Anl2_Erhaltung,BBS II Landkreis Saalekreis Leuna,,Malerarbeiten Klassenräume / Flure,,,,Detail
+406,HH2024_HP,97,Anl2_Erhaltung,BBS II Landkreis Saalekreis Leuna,,Erneuerung Blindfenster,,,,Detail
+407,HH2024_HP,97,Anl2_Erhaltung,BBS II Landkreis Saalekreis Leuna,,Erneuerung Fußboden Klassenräume,,,,Detail
+408,HH2024_HP,97,Anl2_Erhaltung,BBS II Landkreis Saalekreis Leuna,23111-521100 gesamt,,23111,521100,,Summe
+409,HH2024_HP,97,Anl2_Erhaltung,BBS II Landkreis Saalekreis Leuna,BBS Wartungen,Wartung baulicher Anlagen BBS Leuna (Preisanpassung),,,,Detail
+410,HH2024_HP,97,Anl2_Erhaltung,BBS II Landkreis Saalekreis Leuna,23111-521101,Wartung baulicher Anlagen BBS Halle (Preisanpassung),23111,521101,,Detail
+411,HH2024_HP,97,Anl2_Erhaltung,BBS II Landkreis Saalekreis Leuna,23111-521101 gesamt,,23111,521101,,Summe
+412,HH2024_HP,97,Anl2_Erhaltung,BBS Leuna,23111-521102-01.0152,Sanierung Klassenräume Altbau inkl. Fenster,23111,521102,01.0152,Detail
+413,HH2024_HP,97,Anl2_Erhaltung,BBS Leuna,23111-521102-01.0452,RZ Bauteil 4 - Erneuerung Wandanschluss Dach,23111,521102,01.0452,Detail
+414,HH2024_HP,97,Anl2_Erhaltung,BBS Leuna,23111-521102-01.0252,"Fassadensanierung - 390,0 T€ (2027/2028)",23111,521102,01.0252,Detail
+415,HH2024_HP,97,Anl2_Erhaltung,BBS Leuna,23111-521102 gesamt,,23111,521102,,Summe
+416,HH2024_HP,97,Anl2_Erhaltung,Zentrale schulbezogene Leistungen,24321-521100,Allg. WE Amt für Bildung und Ausbildungsförderung Budget 4,24321,521100,,Detail
+417,HH2024_HP,97,Anl2_Erhaltung,Zentrale schulbezogene Leistungen,,Reparaturen in Schulen nach Sachverständigen Prüfung technischer Anlagen (nach Bauordnungsrecht (BauO LSA)),,,,Detail
+418,HH2024_HP,97,Anl2_Erhaltung,Zentrale schulbezogene Leistungen,,LED-Umstellung Schulen,,,,Detail
+419,HH2024_HP,97,Anl2_Erhaltung,Zentrale schulbezogene Leistungen,,Ausbau passive Netzwerkstruktur,,,,Detail
+420,HH2024_HP,97,Anl2_Erhaltung,Zentrale schulbezogene Leistungen,,Erweiterung GLT in Schulen,,,,Detail
+421,HH2024_HP,97,Anl2_Erhaltung,Zentrale schulbezogene Leistungen,,Sachverständigenprüfung technischer Anlagen (nach Bauordnungsrecht (BauO LSA)),,,,Detail
+422,HH2024_HP,97,Anl2_Erhaltung,Zentrale schulbezogene Leistungen,,Erneuerung Einbruchmeldeanlagen in Schulen,,,,Detail
+423,HH2024_HP,97,Anl2_Erhaltung,Zentrale schulbezogene Leistungen,24321-521100 gesamt,,24321,521100,,Summe
+424,HH2024_HP,97,Anl2_Erhaltung,Zentrale schulbezogene Leistungen,24321-521102-01.0000,Errichtung Containeranlage für 6 Klassenräume,24321,521102,01.0000,Detail
+425,HH2024_HP,97,Anl2_Erhaltung,Musikschule Merseburg,26311-521100,Allg. WE,26311,521100,,Detail
+426,HH2024_HP,97,Anl2_Erhaltung,Musikschule Merseburg,,Prüfung der ortsfesten elektrischen Anlage,,,,Detail
+427,HH2024_HP,97,Anl2_Erhaltung,Musikschule Merseburg,,Blitzschutzprüfung,,,,Detail
+428,HH2024_HP,97,Anl2_Erhaltung,Musikschule Merseburg,26311-521100 gesamt,,26311,521100,,Summe
+429,HH2024_HP,98,Anl2_Erhaltung,Musikschule Merseburg,26311-521101,Wartung baulicher Anlagen (Preisnapassung),26311,521101,,Detail
+430,HH2024_HP,98,Anl2_Erhaltung,Musikschule Querfurt,26312-521100,Allg. WE,26312,521100,,Detail
+431,HH2024_HP,98,Anl2_Erhaltung,Musikschule Querfurt,,Rauchmelder,,,,Detail
+432,HH2024_HP,98,Anl2_Erhaltung,Musikschule Querfurt,,Erneuerung Schallschutztüren kleiner Saal + Tonstudio,,,,Detail
+433,HH2024_HP,98,Anl2_Erhaltung,Musikschule Querfurt,,Blitzschutzprüfung,,,,Detail
+434,HH2024_HP,98,Anl2_Erhaltung,Musikschule Querfurt,,Prüfung der ortsfesten elektrischen Anlage,,,,Detail
+435,HH2024_HP,98,Anl2_Erhaltung,Musikschule Querfurt,26312-521100 gesamt,,26312,521100,,Summe
+436,HH2024_HP,98,Anl2_Erhaltung,Musikschule Querfurt,26312-521101,Wartung baulicher Anlagen + Aufzugsprüfung,26312,521101,,Detail
+437,HH2024_HP,98,Anl2_Erhaltung,Schülerwohnheim Leuna,36711-521100,Allg. WE,36711,521100,,Detail
+438,HH2024_HP,98,Anl2_Erhaltung,Schülerwohnheim Leuna,,Erneuerung von 17 Kellertüren,,,,Detail
+439,HH2024_HP,98,Anl2_Erhaltung,Schülerwohnheim Leuna,,Mauer zum Nachbargrundstück (Fa. RTR) putzen,,,,Detail
+440,HH2024_HP,98,Anl2_Erhaltung,Schülerwohnheim Leuna,,Prüfung ortsfeste elektrische Anlage/Bliltzschutzprüfung,,,,Detail
+441,HH2024_HP,98,Anl2_Erhaltung,Schülerwohnheim Leuna,36711-521100 gesamt,,36711,521100,,Summe
+442,HH2024_HP,98,Anl2_Erhaltung,Schülerwohnheim Leuna,37611-521101,Wartung baulicher Anlagen (Preisanpassungen),37611,521101,,Detail
+443,HH2024_HP,98,Anl2_Erhaltung,Merseburger Rischmühlenhalle,42411-521100,Allg. WE,42411,521100,,Detail
+444,HH2024_HP,98,Anl2_Erhaltung,Merseburger Rischmühlenhalle,,Nachrüstung Schiebeverriegelung der Tribüne,,,,Detail
+445,HH2024_HP,98,Anl2_Erhaltung,Merseburger Rischmühlenhalle,,Prüfung ortsfeste elektrische Anlage/Bliltzschutzprüfung,,,,Detail
+446,HH2024_HP,98,Anl2_Erhaltung,Merseburger Rischmühlenhalle,42411-521100 gesamt,,42411,521100,,Summe
+447,HH2024_HP,98,Anl2_Erhaltung,Merseburger Rischmühlenhalle,42411-521101,Wartung baulicher Anlagen (Preisanpassungen),42411,521101,,Detail
+448,HH2024_HP,98,Anl2_Erhaltung,Merseburger Rischmühlenhalle,42411-521102-01.0456,Erneuerung Steuerung Lüftungsanlage,42411,521102,01.0456,Detail
+449,HH2024_HP,98,Anl2_Erhaltung,Mehrzweckhalle Querfurt,42412-521100,Allg. WE,42412,521100,,Detail
+450,HH2024_HP,98,Anl2_Erhaltung,Mehrzweckhalle Querfurt,,Prüfung ortsfeste elektrische Anlage/Bliltzschutzprüfung,,,,Detail
+451,HH2024_HP,98,Anl2_Erhaltung,Mehrzweckhalle Querfurt,42412-521100 gesamt,,42412,521100,,Summe
+452,HH2024_HP,98,Anl2_Erhaltung,Mehrzweckhalle Querfurt,42412-521101,Wartung baulicher Anlagen (Preisanpassungen),42412,521101,,Detail
+453,HH2024_HP,98,Anl2_Erhaltung,Mehrzweckhalle Querfurt,42412-521102-01.0257,Erneuerung Flachdach schadhafte Bitumenbahn (670 m²),42412,521102,01.0257,Detail
+454,HH2024_HP,98,Anl2_Erhaltung,Mehrzweckhalle Querfurt,42412-521102-01.0357,Erneuerung Oberlichter Flachdach,42412,521102,01.0357,Detail
+455,HH2024_HP,98,Anl2_Erhaltung,Mehrzweckhalle Querfurt,42412-521102 gesamt,,42412,521102,,Summe
+456,HH2024_HP,98,Anl2_Erhaltung,Turnhalle Dürerstraße Merseburg,42413-521100,Allg. WE,42413,521100,,Detail
+457,HH2024_HP,98,Anl2_Erhaltung,Turnhalle Dürerstraße Merseburg,,Prüfung ortsfeste elektrische Anlage/Bliltzschutzprüfung,,,,Detail
+458,HH2024_HP,98,Anl2_Erhaltung,Turnhalle Dürerstraße Merseburg,42413-521100 gesamt,,42413,521100,,Summe
+459,HH2024_HP,98,Anl2_Erhaltung,Turnhalle Dürerstraße Merseburg,42413-521101,Wartung baulicher Anlagen (Preisanpassungen),42413,521101,,Detail
+460,HH2024_HP,99,Anl2_Erhaltung,Mehrzweckhalle Wettin,42414-521100,"Allg. WE voraussichtliche Ertüchtigung eines 2. Rettungsweges,",42414,521100,,Detail
+461,HH2024_HP,99,Anl2_Erhaltung,Mehrzweckhalle Wettin,,"resultierend aus möglichen Ergebnissen des BS-Gutachtens,",,,,Detail
+462,HH2024_HP,99,Anl2_Erhaltung,Mehrzweckhalle Wettin,,welches im III. Quartal 2022 vorgelegt wird. Prüfung ortsfeste elektrische Anlage/Bliltzschutzprüfung,,,,Detail
+463,HH2024_HP,99,Anl2_Erhaltung,Mehrzweckhalle Wettin,42414-521100 gesamt,,42414,521100,,Summe
+464,HH2024_HP,99,Anl2_Erhaltung,Mehrzweckhalle Wettin,42414-521101,Wartung baulicher Anlagen (Preisanpassungen),42414,521101,,Detail
+465,HH2024_HP,99,Anl2_Erhaltung,Mehrzweckhalle Wettin,42414-521102-01.0159,Belagsarbeiten Kegelbahn,42414,521102,01.0159,Detail
+466,HH2024_HP,99,Anl2_Erhaltung,Mehrzweckhalle Landsberg,42415-521100,Allg. WE,42415,521100,,Detail
+467,HH2024_HP,99,Anl2_Erhaltung,Mehrzweckhalle Landsberg,,Schallschutzgutachten/Planung/Ausführung Schallschutz,,,,Detail
+468,HH2024_HP,99,Anl2_Erhaltung,Mehrzweckhalle Landsberg,,Blitzschutzprüfung,,,,Detail
+469,HH2024_HP,99,Anl2_Erhaltung,Mehrzweckhalle Landsberg,,Prüfung der ortsfesten elektrischen Anlage,,,,Detail
+470,HH2024_HP,99,Anl2_Erhaltung,Mehrzweckhalle Landsberg,42415-521100 gesamt,,42415,521100,,Summe
+471,HH2024_HP,99,Anl2_Erhaltung,Mehrzweckhalle Landsberg,42415-521101,Wartung baulicher Anlagen (Preisanpassungen),42415,521101,,Detail
+472,HH2024_HP,99,Anl2_Erhaltung,Mehrzweckhalle Landsberg,42415-521102-01.560,Instandsetzung Hartplatz,42415,521102,,Detail
+473,HH2024_HP,99,Anl2_Erhaltung,Zweifeldsporthalle Bad Dürrenberg,42416-521100,Allg. WE,42416,521100,,Detail
+474,HH2024_HP,99,Anl2_Erhaltung,Zweifeldsporthalle Bad Dürrenberg,,Wechsel Rauchmelder,,,,Detail
+475,HH2024_HP,99,Anl2_Erhaltung,Zweifeldsporthalle Bad Dürrenberg,,Blitzschutzprüfung,,,,Detail
+476,HH2024_HP,99,Anl2_Erhaltung,Zweifeldsporthalle Bad Dürrenberg,,"Inspektion RWA, RLT u. BMA (alle 3 Jahre)",,,,Detail
+477,HH2024_HP,99,Anl2_Erhaltung,Zweifeldsporthalle Bad Dürrenberg,,Prüfung der ortsfesten elektrischen Anlage,,,,Detail
+478,HH2024_HP,99,Anl2_Erhaltung,Zweifeldsporthalle Bad Dürrenberg,,Hangbefestigung Sporthalle,,,,Detail
+479,HH2024_HP,99,Anl2_Erhaltung,Zweifeldsporthalle Bad Dürrenberg,42416-521100 gesamt,,42416,521100,,Summe
+480,HH2024_HP,99,Anl2_Erhaltung,Zweifeldsporthalle Bad Dürrenberg,42416-521101,Wartung baulicher Anlagen (Preisanpassungen),42416,521101,,Detail
+481,HH2024_HP,99,Anl2_Erhaltung,Zweifeldsporthalle Bad Dürrenberg,Summe 521100,Allgemeine Werterhaltung,,521100,,Summe
+482,HH2024_HP,99,Anl2_Erhaltung,Zweifeldsporthalle Bad Dürrenberg,Summe 521101,Wartung baulicher Anlagen,,521101,,Summe
+483,HH2024_HP,99,Anl2_Erhaltung,Zweifeldsporthalle Bad Dürrenberg,Summe 521102,Erhöhter Erhaltungsaufwand nicht investiver Art,,521102,,Summe
+484,HH2024_HP,99,Anl2_Erhaltung,Zweifeldsporthalle Bad Dürrenberg,Ausgaben Schulen,,,,,Detail
+485,HH2024_HP,99,Anl2_Erhaltung,Zweifeldsporthalle Bad Dürrenberg,Summe 521100,Allgemeine Werterhaltung,,521100,,Summe
+486,HH2024_HP,99,Anl2_Erhaltung,Zweifeldsporthalle Bad Dürrenberg,Summe 521101,Wartung baulicher Anlagen (Preisanpassungen),,521101,,Summe
+487,HH2024_HP,99,Anl2_Erhaltung,Zweifeldsporthalle Bad Dürrenberg,Summe 521102,Erhöhter Erhaltungsaufwand nicht investiver Art,,521102,,Summe
+488,HH2024_HP,99,Anl2_Erhaltung,Zweifeldsporthalle Bad Dürrenberg,Werterhaltung gesamt,,,,,Summe
+489,HH2024_HP,100,Anl2_Erhaltung,02. Kreisstraßen Arbeiten im Rahmen der Verkehrssicherungspflicht,"522100 HH-Vermerk: Ausschreibung für Markierung und Asphaltarbeiten erfolgt jahresübergreifend als Rahmenvertrag im Gesamtumfang von 200,0 T€",,,522100,,Detail
+490,HH2024_HP,100,Anl2_Erhaltung,02. Kreisstraßen Straßenbegleitgrün zur Erhöhung der Verkehrssicherheit,522110,,,522110,,Detail
+491,HH2024_HP,100,Anl2_Erhaltung,02.0000 Unterhaltung unbewegl. Leistungsvertrag Straßenmeisterei,522100 Vermögen,,,522100,02.0000,Detail
+492,HH2024_HP,100,Anl2_Erhaltung,02.0016 K 2119 Wartung Pumpwerk,522100,,,522100,02.0016,Detail
+493,HH2024_HP,100,Anl2_Erhaltung,02.0018 K 2121 Straßenbegleitgrün - Erhaltungspflege 2. BA Straßenbau,522110,,,522110,02.0018,Detail
+494,HH2024_HP,100,Anl2_Erhaltung,02.0023 K 2126 Unterhaltung RW-Kanal Krosigk (RAP aus 2018),522100 als 6. BA,,,522100,02.0023,Detail
+495,HH2024_HP,100,Anl2_Erhaltung,02.0023 K 2126 Straßenbegleitgrün - Erhaltungspflege 2. BA Straßenbau,522110,,,522110,02.0023,Detail
+496,HH2024_HP,100,Anl2_Erhaltung,02.0027 K 2128 Unterhaltung RW-Kanal Schochwitz 1. BA (RAP 2021),522100,,,522100,02.0027,Detail
+497,HH2024_HP,100,Anl2_Erhaltung,02.0032 K 2133 Straßenbegleitgrün,522110 Entwicklungspflege Alleepflanzung 2022,,,522110,02.0032,Detail
+498,HH2024_HP,100,Anl2_Erhaltung,02.0036 K 2137 Straßenbegleitgrün - Erhaltungspflege 2. BA Straßenbau,522110,,,522110,02.0036,Detail
+499,HH2024_HP,100,Anl2_Erhaltung,02.0045 K 2146 Deckensanierung,"522100 2024 FS Röglitz-Großkugel, 2025 OL Beuditz",,,522100,02.0045,Detail
+500,HH2024_HP,100,Anl2_Erhaltung,02.0047 K 2149 Deckensanierung,522100 2027: BW 020 bis Abzweig nach Höhnstedt,,,522100,02.0047,Detail
+501,HH2024_HP,100,Anl2_Erhaltung,02.0050 K 2151 Wartung FGÜ Hohenweiden,522100,,,522100,02.0050,Detail
+502,HH2024_HP,100,Anl2_Erhaltung,02.0050 K 2151 Bekämpfung Eichenprozessionsspinner,522110,,,522110,02.0050,Detail
+503,HH2024_HP,100,Anl2_Erhaltung,02.0060 K 2167 Wartung FGÜ Roßbach,522100,,,522100,02.0060,Detail
+504,HH2024_HP,101,Anl2_Erhaltung,02.0064 K 2174,jährl. Wartung FGÜ Frankleben + Pumpwerk Spergau/ 522100 Deckensanierung 2025: Planung 2026: FS BU Werksbahn- B 91 zur Zeit ist die Umleitungsführung in der Klärungsphase,,,522100,02.0064,Detail
+505,HH2024_HP,101,Anl2_Erhaltung,02.0066 K 2176 Wartung FGÜs Leuna,522100,,,522100,02.0066,Detail
+506,HH2024_HP,101,Anl2_Erhaltung,02.0067 K 2177 Hocheinbau,522100 2027 Planung 2028 B 181 bis L 183 Hocheinbau,,,522100,02.0067,Detail
+507,HH2024_HP,101,Anl2_Erhaltung,02.0072 K 2182 Entwicklungsspflege Goddula Straßenbau,522110,,,522110,02.0072,Detail
+508,HH2024_HP,101,Anl2_Erhaltung,02.0076 K 2266 Deckensanierung,522100 2027: OA Nemsdorf-Göhrendorf - L 172,,,522100,02.0076,Detail
+509,HH2024_HP,101,Anl2_Erhaltung,02.0077 K 2267 Wartung FGÜ Obhausen,522100,,,522100,02.0077,Detail
+510,HH2024_HP,101,Anl2_Erhaltung,02.0079 K 2269 Deckensanierung,522100 2023 FS zwischen Farnstädt und Alberstedt sowie FS Alberstedt - LK MSH 2024 Fertigstellung/ Restleistungen FS Alberstedt - LK MSH,,,522100,02.0079,Detail
+511,HH2024_HP,101,Anl2_Erhaltung,02.0081 K 2271,Unterhaltung RW-Kanal Gatterstädt 522100 (RAP 2019),,,522100,02.0081,Detail
+512,HH2024_HP,101,Anl2_Erhaltung,02.0088 K 2680 Wartung FGÜ Beuna,522100,,,522100,02.0088,Detail
+513,HH2024_HP,101,Anl2_Erhaltung,03.0021 K 2174 BW 005 über 2023-2024 - Sanierung BW - 2. BA,522100 Schienenweg OD Frankleben,,,522100,03.0021,Detail
+514,HH2024_HP,101,Anl2_Erhaltung,05.0002 Entwicklungspflege nach Radwegbau,522110 K 2266,,,522110,05.0002,Detail
+515,HH2024_HP,101,Anl2_Erhaltung,13.0095,522100 Touristische Wegweisung Geiseltalsee Jährl. Wartung Hinweisschilder,,,522100,13.0095,Detail
+516,HH2024_HP,101,Anl2_Erhaltung,,5221 Summe,,,,,Summe
+517,HH2024_HP,102,Anl3_Investitionen,VG Schloss,11171-Q096100-01.0501,"Umgestaltung Ostseite Freiflächen, Zuwegung und Fahrradgarage inkl. E-Bike Anschluss",11171,096100,01.0501,Detail
+518,HH2024_HP,102,Anl3_Investitionen,VG Schloss,11171-Q096100-01.0219,"2026 - Planung - 250,0 T€ 2027 -3. BA Neubau Halle B - 1.350,0 T€",11171,096100,01.0219,Detail
+519,HH2024_HP,102,Anl3_Investitionen,VG Schloss,11171-Q096100-01.0227,"2024 - Errichtung abschließbarer Fahrradunterstand 2027 - Planung - 70,0 T€ 2028 - Errichtung - 490,0 T€",11171,096100,01.0227,Detail
+520,HH2024_HP,102,Anl3_Investitionen,VG Schloss,11171-Q096100-01.0527,Restleistung Akustik,11171,096100,01.0527,Detail
+521,HH2024_HP,102,Anl3_Investitionen,VG Schloss,21615-Q096100-01.0132,der ausgelasteten Schulen in Merseburg; Finanzierung im Rahmen eines Förderprogramms geplant; Ausbau Nebengebäude bei Umwandlung in Gemeinschaftsschule,21615,096100,01.0132,Detail
+522,HH2024_HP,102,Anl3_Investitionen,VG Schloss,21619-Q096100-01.0134,- Ausbau Gebäude Unteraltenburg 12,21619,096100,01.0134,Detail
+523,HH2024_HP,102,Anl3_Investitionen,VG Schloss,21621-Q096100-01.0136,"Gestaltung Außenanlagen ab 2028 - 600,0 T€",21621,096100,01.0136,Detail
+524,HH2024_HP,102,Anl3_Investitionen,VG Schloss,21624-Q096100-01.0162,Restleistungen LPH 9 - Sanierung TH,21624,096100,01.0162,Detail
+525,HH2024_HP,102,Anl3_Investitionen,VG Schloss,- TH 21624-Q096100-01.0139,"Komplexsan. Schulgebäude, Außenanlage und FUR",21624,096100,01.0139,Detail
+526,HH2024_HP,102,Anl3_Investitionen,VG Schloss,21624-Q234100-01.0139,"FM nach RL Schulinfrastruktur (4.672,8 T€)",21624,234100,01.0139,Detail
+527,HH2024_HP,102,Anl3_Investitionen,VG Schloss,Zuschuss,,,,,Summe
+528,HH2024_HP,102,Anl3_Investitionen,VG Schloss,21625-Q096100-01.0540,Neubau 1-Feld Sporthalle,21625,096100,01.0540,Detail
+529,HH2024_HP,102,Anl3_Investitionen,VG Schloss,21714-Q096100-01.0144,Ausbau Burg-Gymnasium Wettin 1. BA Mittelburg,21714,096100,01.0144,Detail
+530,HH2024_HP,102,Anl3_Investitionen,VG Schloss,,Fortführung Bauantrag Unter- /Mittelburg,,,,Detail
+531,HH2024_HP,102,Anl3_Investitionen,VG Schloss,21714-Q096100-01.0944,technische Ertüchtigung und Brandschutzmaßnahmen Kunsttrakt,21714,096100,01.0944,Detail
+532,HH2024_HP,102,Anl3_Investitionen,VG Schloss,21714-Q096100-01.1044,Unterburg 1. BA Umbau 5 Klassenräume,21714,096100,01.1044,Detail
+533,HH2024_HP,103,Anl3_Investitionen,VG Schloss,21715-Q096100-01.0645,Kapazitätserweiterung Klassenräume (massivbauweise),21715,096100,01.0645,Detail
+534,HH2024_HP,103,Anl3_Investitionen,VG Schloss,21911.Q096100-01.0246,Sanitäranlage in Massivbauweise,21911,096100,01.0246,Detail
+535,HH2024_HP,103,Anl3_Investitionen,VG Schloss,21911.Q096100-01.0046,LPH 9 - Umbau/Sanierung Gemeinschaftsschule,21911,096100,01.0046,Detail
+536,HH2024_HP,103,Anl3_Investitionen,VG Schloss,21913-Q096100-01.0131,"Maßnahme verschoben in 2027/2028 - 713,5 T€",21913,096100,01.0131,Detail
+537,HH2024_HP,103,Anl3_Investitionen,VG Schloss,21913-Q096100-01.0231,"4. BA - Freianlagen / Parkplätze, Maßnahme verschoben in 2027/2028 - 558,0 T€",21913,096100,01.0231,Detail
+538,HH2024_HP,103,Anl3_Investitionen,VG Schloss,21913-Q096100-01.0331,"2. BA - Außensportanlage - 1.077,0 T€",21913,096100,01.0331,Detail
+539,HH2024_HP,103,Anl3_Investitionen,VG Schloss,21913-Q096100-01.0631,"1. BA - Schulbushaltestelle - 540,0 T€",21913,096100,01.0631,Detail
+540,HH2024_HP,103,Anl3_Investitionen,VG Schloss,21913-Q234100-01.0631,"80 %ige Förderung ÖPNV gesamt 432,0 T€",21913,234100,01.0631,Detail
+541,HH2024_HP,103,Anl3_Investitionen,VG Schloss,Zuschuss,,,,,Summe
+542,HH2024_HP,103,Anl3_Investitionen,VG Schloss,21914.Q096100.01.0238,Erweiterung Lehrküche - Abluft,21914,096100,01.0238,Detail
+543,HH2024_HP,103,Anl3_Investitionen,VG Schloss,"Schule am Südpark FS (L) Merseburg VE 800,0 22111-Q096100-01.0248",Honorar LPH 9 - Ausbau Hausmeisterwohnung,22111,096100,01.0248,Detail
+544,HH2024_HP,103,Anl3_Investitionen,VG Schloss,22111-Q096100-01.0448,Erweiterungsbau gem. Nutzeranforderung + Abriss / Übergangslösung Container,22111,096100,01.0448,Detail
+545,HH2024_HP,103,Anl3_Investitionen,VG Schloss,"FS ""Heinrich Kielhorn"" Großkayna 22116-Q096100-01.0450",Planung und Realisierung Personenaufzug,22116,096100,01.0450,Detail
+546,HH2024_HP,103,Anl3_Investitionen,VG Schloss,"FS GB Merseburg VE 2.400,0 (VE 1.200,0) (VE 1.200,0) 22118-Q096100-01.0263",Planung/Ersatzneubau einschl. Abriss AST Merseburg + Übergangslösung Container,22118,096100,01.0263,Detail
+547,HH2024_HP,103,Anl3_Investitionen,VG Schloss,22118-Q096100-01.0463,Neubau 1-Feld Sporthalle,22118,096100,01.0463,Detail
+548,HH2024_HP,103,Anl3_Investitionen,VG Schloss,24321-Q096100.06.0049,"Klimatisierung Technikräume in Schulen, Folgemaßnahme DigitalPakt",24321,096100,06.0049,Detail
+549,HH2024_HP,103,Anl3_Investitionen,VG Schloss,,"Folierung von Fenstern der Serverräume in Schulen, Folgemaßnahmen infolge Digitalpakt, Sichtschutz der Serverräume in den Erdgeschossen",,,,Detail
+550,HH2024_HP,103,Anl3_Investitionen,VG Schloss,,Umsetzung Digitalpakt Schulen,,,,Detail
+551,HH2024_HP,103,Anl3_Investitionen,VG Schloss,Zuweisungen des Landes 24321-Q234100-06.0049,90% der förderfähigen Gesamtausgaben,24321,234100,06.0049,Detail
+552,HH2024_HP,103,Anl3_Investitionen,VG Schloss,Zuschuss,,,,,Summe
+553,HH2024_HP,103,Anl3_Investitionen,VG Schloss,25212-Q096100-01.1423,Kaffee Eselstall - Planung 2022/Ausführung 2024,25212,096100,01.1423,Detail
+554,HH2024_HP,103,Anl3_Investitionen,VG Schloss,25212-Q096100-01.2623,Fürstenhaus,25212,096100,01.2623,Detail
+555,HH2024_HP,104,Anl3_Investitionen,VG Schloss,Städtebaulicher Denkmalschutz 25212-Q096104-01.0123,Sanierung Wege und Plätze 2. BA incl. Ver-/Entsorgungsleitungen,25212,096104,01.0123,Detail
+556,HH2024_HP,104,Anl3_Investitionen,VG Schloss,Zuweisungen an Stadt Querfurt 25212-Q231201-01.0123,20 % Eigenanteil Städtebaulicher Denkmalschutz,25212,231201,01.0123,Detail
+557,HH2024_HP,104,Anl3_Investitionen,VG Schloss,Zuweisungen von Stadt Querfurt 25212-Q234200-01.0123,85% der förderfähigen Gesamtausgaben,25212,234200,01.0123,Detail
+558,HH2024_HP,104,Anl3_Investitionen,VG Schloss,Zuschuss,,,,,Summe
+559,HH2024_HP,104,Anl3_Investitionen,VG Schloss,"Städtebaulicher Denkmalschutz VE 156,0 25212-Q096104-01.1123",Planung und Sanierung Brücke Westtoranlage,25212,096104,01.1123,Detail
+560,HH2024_HP,104,Anl3_Investitionen,VG Schloss,Zuweisungen an Stadt Querfurt 25212-Q231201-01.1123,20 % Eigenanteil Städtebaulicher Denkmalschutz,25212,231201,01.1123,Detail
+561,HH2024_HP,104,Anl3_Investitionen,VG Schloss,Zuweisungen von Stadt Querfurt 25212-Q234200-01.1123,85% der förderfähigen Gesamtausgaben,25212,234200,01.1123,Detail
+562,HH2024_HP,104,Anl3_Investitionen,VG Schloss,Zuschuss,Instandsetzung und Sanierung von Teilbereichen,,,,Summe
+563,HH2024_HP,104,Anl3_Investitionen,Städtebaulicher Denkmalschutz,25212-Q096104-01.1623,der nördlichen Zwingermauer,25212,096104,01.1623,Detail
+564,HH2024_HP,104,Anl3_Investitionen,VG Schloss,Zuweisungen an Stadt Querfurt 25212-Q231201-01.1623,20 % Eigenanteil Städtebaulicher Denkmalschutz,25212,231201,01.1623,Detail
+565,HH2024_HP,104,Anl3_Investitionen,VG Schloss,Zuweisungen von Stadt Querfurt 25212-Q234200-01.1623,85% der förderfähigen Gesamtausgaben,25212,234200,01.1623,Detail
+566,HH2024_HP,104,Anl3_Investitionen,VG Schloss,Zuschuss,,,,,Summe
+567,HH2024_HP,104,Anl3_Investitionen,VG Schloss,25212-Q096104-01.1723,Sicherung Westtoranlage Gebäudehülle,25212,096104,01.1723,Detail
+568,HH2024_HP,104,Anl3_Investitionen,VG Schloss,Zuweisungen an Stadt Querfurt 25212-Q231201-01.1723,20 % Eigenanteil Städtebaulicher Denkmalschutz,25212,231201,01.1723,Detail
+569,HH2024_HP,104,Anl3_Investitionen,VG Schloss,Zuweisungen von Stadt Querfurt 25212-Q234200-01.1723,85% der förderfähigen Gesamtausgaben,25212,234200,01.1723,Detail
+570,HH2024_HP,104,Anl3_Investitionen,VG Schloss,Zuschuss,,,,,Summe
+571,HH2024_HP,104,Anl3_Investitionen,VG Schloss,Städtebaulicher Denkmalschutz 25212-Q096104-01.1823,Planung und Dachsanierung Scheune Bauernmuseum,25212,096104,01.1823,Detail
+572,HH2024_HP,104,Anl3_Investitionen,VG Schloss,Zuweisungen an Stadt Querfurt 25212-Q231201-01.1823,20 % Eigenanteil Städtebaulicher Denkmalschutz,25212,231201,01.1823,Detail
+573,HH2024_HP,104,Anl3_Investitionen,VG Schloss,Zuweisungen von Stadt Querfurt 25212-Q234200-01.1823,85% der förderfähigen Gesamtausgaben,25212,234200,01.1823,Detail
+574,HH2024_HP,104,Anl3_Investitionen,VG Schloss,Zuschuss,,,,,Summe
+575,HH2024_HP,104,Anl3_Investitionen,VG Schloss,Städtebaulicher Denkmalschutz 25212-Q096104-01.2523,Sanierung Eckpfeiler Westtoranlage,25212,096104,01.2523,Detail
+576,HH2024_HP,104,Anl3_Investitionen,VG Schloss,Zuweisungen an Stadt Querfurt 25212-Q231201-01.2523,20 % Eigenanteil Städtebaulicher Denkmalschutz,25212,231201,01.2523,Detail
+577,HH2024_HP,104,Anl3_Investitionen,VG Schloss,Zuweisungen von Stadt Querfurt 25212-Q234200-01.2523,85% der förderfähigen Gesamtausgaben,25212,234200,01.2523,Detail
+578,HH2024_HP,105,Anl3_Investitionen,VG Schloss,Zuschuss,,,,,Summe
+579,HH2024_HP,105,Anl3_Investitionen,VG Schloss,Schülerwohnheim Leuna 36711-Q096100-01.0454,Bodenbelag,36711,096100,01.0454,Detail
+580,HH2024_HP,105,Anl3_Investitionen,VG Schloss,36711-Q096100-01.0654,Strangsanierung Bäder Rohre aus Friatherm,36711,096100,01.0654,Detail
+581,HH2024_HP,105,Anl3_Investitionen,VG Schloss,"Merseburger Rischmühlenhalle VE 624,0 42411-Q096100-01.0356",Erneuerung Trinkwassernetz,42411,096100,01.0356,Detail
+582,HH2024_HP,105,Anl3_Investitionen,VG Schloss,Zuweisungen vom Land 42411-Q234100-01.0356,Anteil Sportstättenförderung 50%,42411,234100,01.0356,Detail
+583,HH2024_HP,105,Anl3_Investitionen,VG Schloss,Zuschuss,,,,,Summe
+584,HH2024_HP,105,Anl3_Investitionen,VG Schloss,42414-Q096100-01.0359,Neue RLT und Aufbesserung RLT Sozialtrakt ab 2027,42414,096100,01.0359,Detail
+585,HH2024_HP,105,Anl3_Investitionen,VG Schloss,Zuweisungen vom Land 42414-Q234100-01.0359,Anteil Sportstättenförderung 50%,42414,234100,01.0359,Detail
+586,HH2024_HP,105,Anl3_Investitionen,VG Schloss,Zuschuss,,,,,Summe
+587,HH2024_HP,105,Anl3_Investitionen,VG Schloss,Mehrzweckhalle Landsberg 42415-Q096100-01.0260,Erneuerung Hallenbeleuchtung,42415,096100,01.0260,Detail
+588,HH2024_HP,105,Anl3_Investitionen,VG Schloss,42415-Q096100-01.0360,Erneuerung Sporthallenboden,42415,096100,01.0360,Detail
+589,HH2024_HP,105,Anl3_Investitionen,VG Schloss,42415-Q096100-01.0460,"Lüftung Sporthalle, Anpassung RLT ab 2027",42415,096100,01.0460,Detail
+590,HH2024_HP,105,Anl3_Investitionen,VG Schloss,Zuweisungen vom Land 42415-Q234100-01.0260/360/460,Anteil Sportstättenförderung 50%,42415,234100,01.0260,Detail
+591,HH2024_HP,105,Anl3_Investitionen,VG Schloss,Zuschuss,,,,,Summe
+592,HH2024_HP,105,Anl3_Investitionen,VG Schloss,Gesamtausgaben Hochbau,,,,,Summe
+593,HH2024_HP,105,Anl3_Investitionen,VG Schloss,Gesamteinnahmen Hochbau,,,,,Summe
+594,HH2024_HP,105,Anl3_Investitionen,VG Schloss,Zuschuss Hochbau,,,,,Summe
+595,HH2024_HP,106,Anl3_Investitionen,VG Schloss,54211.041100 Grund und Boden des Infrastrukturvermögens,Grunderwerb,54211,041100,,Detail
+596,HH2024_HP,106,Anl3_Investitionen,VG Schloss,54211.096200 K 2121 - L 144 - Löbejün - L,,54211,096200,,Detail
+597,HH2024_HP,106,Anl3_Investitionen,"02.0018 950,0 750,0 0,0 0,0 0,0 FS ab OD in Richtung A 14 inkl. Radweg",02.0018,FS ab OD in Richtung A 14 inkl. Radweg,,,02.0018,Detail
+598,HH2024_HP,106,Anl3_Investitionen,"02.0018 950,0 750,0 0,0 0,0 0,0 FS ab OD in Richtung A 14 inkl. Radweg",Zuwendungen vom Land,,,,02.0018,Detail
+599,HH2024_HP,106,Anl3_Investitionen,"02.0018 950,0 750,0 0,0 0,0 0,0 FS ab OD in Richtung A 14 inkl. Radweg",Anteil Gemeinden/Gemeindeverbänden,,,,02.0018,Detail
+600,HH2024_HP,106,Anl3_Investitionen,"02.0018 950,0 750,0 0,0 0,0 0,0 FS ab OD in Richtung A 14 inkl. Radweg",Zuschuss,5. BA - FS Neue Häuser - Zufahrt Kompostieranlage,54211,096200,02.0018,Summe
+601,HH2024_HP,106,Anl3_Investitionen,54211.096200 K 2126 - L 145 - Kaltenmark - Krosigk - L 147 Merbitz,02.0023 54211.096200 K 2137 -L 143 Landsberg - Gütz - B 100 - Wölls - Petersdorf - Spickendorf,,54211,096200,02.0023,Detail
+602,HH2024_HP,106,Anl3_Investitionen,"02.0036 0,0 0,0 0,0 0,0 0,0",02.0036,,,,02.0036,Detail
+603,HH2024_HP,106,Anl3_Investitionen,"02.0036 0,0 0,0 0,0 0,0 0,0",014100 Immaterielles Vermögen RW-Einleitung,"MW-Kanal Gütz, BM des WAZV Saalkreis",,014100,02.0036,Detail
+604,HH2024_HP,106,Anl3_Investitionen,"02.0036 0,0 0,0 0,0 0,0 0,0",54211.096200 K 2142 - K 2142 - K 2140 Sietzsch OT Lohnsdorf -,2021-2023 Ersatzneubau DL bei Bageritz,54211,096200,02.0036,Detail
+605,HH2024_HP,106,Anl3_Investitionen,"02.0043 Dölbau - LK-Grenze Stadt Halle 650,0 900,0 0,0 0,0 0,0 2022-2024: 2. BA OD Naundorf",02.0043 Dölbau - LK-Grenze Stadt Halle,2022-2024: 2. BA OD Naundorf,,,02.0043,Detail
+606,HH2024_HP,106,Anl3_Investitionen,"02.0043 Dölbau - LK-Grenze Stadt Halle 650,0 900,0 0,0 0,0 0,0 2022-2024: 2. BA OD Naundorf",014100 Immaterielles Vermögen RW-Einleitung,RW-Kanal Kabelsketal i. V. m. Ausbau,,014100,02.0043,Detail
+607,HH2024_HP,106,Anl3_Investitionen,"02.0043 Anteil Gemeinden/Gemeindeverbänden 0,0 0,0 0,0 0,0 0,0",02.0043 Anteil Gemeinden/Gemeindeverbänden,,,,02.0043,Detail
+608,HH2024_HP,106,Anl3_Investitionen,"02.0043 Anteil Gemeinden/Gemeindeverbänden 0,0 0,0 0,0 0,0 0,0",Zuschuss,,,,02.0043,Summe
+609,HH2024_HP,106,Anl3_Investitionen,"02.0043 Anteil Gemeinden/Gemeindeverbänden 0,0 0,0 0,0 0,0 0,0",54211.014100 K 2163 - Immaterielles Vermögen VE:,RW-Kanal Stadt Mücheln R.-Breitscheid-Str. von Freyburger Str. bis Echo (Bau 2024),54211,014100,02.0043,Detail
+610,HH2024_HP,106,Anl3_Investitionen,"02.0057 0,0 0,0 700,0 0,0 0,0",02.0057 54211.096200 K 2174 - L 182 Spergau - B91 - über BAB38 - L181 + L178 Frankleben - Blösien - Geusa,Errichtung einer FGÜ lt. Verkehrsrechtlicher Anordnung von 2021,54211,096200,02.0057,Detail
+611,HH2024_HP,106,Anl3_Investitionen,"02.0064 0,0 100,0 0,0 0,0 0,0",02.0064 54211.096200 K 2268 - LK-Grenze MSH - L176 Schraplau,"Planung und Ausbau OD Schraplau nNK 4535/008/0,418-0,710 i.V.m. der Stützmauer",54211,096200,02.0064,Detail
+612,HH2024_HP,106,Anl3_Investitionen,"02.0078 0,0 0,0 0,0 0,0 0,0",02.0078,,,,02.0078,Detail
+613,HH2024_HP,106,Anl3_Investitionen,"02.0078 0,0 0,0 0,0 0,0 0,0",014100 Immaterielles Vermögen RW-Einleitung,RW-Kanal i.V.m. Ausbau OD Schraplau (TAWL),,014100,02.0078,Detail
+614,HH2024_HP,106,Anl3_Investitionen,"02.0078 0,0 0,0 0,0 0,0 0,0",Zuwendungen vom Land,,,,02.0078,Detail
+615,HH2024_HP,106,Anl3_Investitionen,"02.0078 0,0 0,0 0,0 0,0 0,0",Anteil Gemeinden/Gemeindeverbänden,,,,02.0078,Detail
+616,HH2024_HP,106,Anl3_Investitionen,"02.0078 0,0 0,0 0,0 0,0 0,0",Zuschuss,,,,02.0078,Summe
+617,HH2024_HP,106,Anl3_Investitionen,"02.0078 0,0 0,0 0,0 0,0 0,0",54211.096200 K 2269 - B180(OD Farnstädt)- Alberstedt - LK- VE: Grenze MSH (Richtung Röblingen am See),,54211,096200,02.0078,Detail
+618,HH2024_HP,106,Anl3_Investitionen,"02.0079 84,0 1.881,0 1.893,0 0,0 0,0 OD Alberstedt",02.0079,OD Alberstedt,,,02.0079,Detail
+619,HH2024_HP,106,Anl3_Investitionen,"02.0079 84,0 1.881,0 1.893,0 0,0 0,0 OD Alberstedt",014100 Immaterielles Vermögen RW-Einleitung,RW-Kanal i.V.m. Ausbau OD Alberstedt,,014100,02.0079,Detail
+620,HH2024_HP,106,Anl3_Investitionen,"02.0079 84,0 1.881,0 1.893,0 0,0 0,0 OD Alberstedt",Zuwendungen vom Land,,,,02.0079,Detail
+621,HH2024_HP,106,Anl3_Investitionen,"02.0079 84,0 1.881,0 1.893,0 0,0 0,0 OD Alberstedt",Anteil Gemeinden/Gemeindeverbänden,,,,02.0079,Detail
+622,HH2024_HP,106,Anl3_Investitionen,"02.0079 84,0 1.881,0 1.893,0 0,0 0,0 OD Alberstedt",Zuschuss,,,,02.0079,Summe
+623,HH2024_HP,107,Anl3_Investitionen,,54211.096200 K 2271 - OD Schmon - Leimbach - Lodersleben -,Grundhafter Ausbau der K 2271,54211,096200,,Summe
+624,HH2024_HP,107,Anl3_Investitionen,,014100 Immaterielles Vermögen RW-Einleitung 54211.096200 K 2268 050 - Stützmauer Schraplau,"RW-Kanal Gatterstädt, BM Abwasserbetrieb QFT Bau verschoben auf 2024, Zahlung in 2025",54211,014100,,Summe
+625,HH2024_HP,107,Anl3_Investitionen,,03.0025,2020-2023: Bau einer Stützmauer,,,,Summe
+626,HH2024_HP,107,Anl3_Investitionen,,54211.096200 K 2177 BW 010 - Brücke über die Luppe bei VE: Luppenau/Tragarth,,54211,096200,,Summe
+627,HH2024_HP,107,Anl3_Investitionen,,03.0030 54211.096200 K 2178 BW 010 - Brücke über den Auegraben Dölkau,Planung/ Ersatzneubau (Beseitigung Engstelle),54211,096200,,Summe
+628,HH2024_HP,107,Anl3_Investitionen,,03.0031,Planung/ Ersatzneubau,,,,Summe
+629,HH2024_HP,107,Anl3_Investitionen,,"54211.096200 K 2160 010 - Brücke Schwarzeiche Oberwünsch VE: (VE: 25,0) (VE: 70,0) (VE: 35,0)",,54211,096200,,Summe
+630,HH2024_HP,107,Anl3_Investitionen,,03.0047 54211.096200 K 2127 020 - Abwassergraben Zaschwitz,Planung/ Ersatzneubau,54211,096200,,Summe
+631,HH2024_HP,107,Anl3_Investitionen,,03.0057 54211.096200 K 2130 010 - Salzke Zappendorf,Planung/ Ersatzneubau,54211,096200,,Summe
+632,HH2024_HP,107,Anl3_Investitionen,,03.0059 54211.096200 K 2135 030 - Bach Schwerz,Planung/ Ersatzeubau,54211,096200,,Summe
+633,HH2024_HP,107,Anl3_Investitionen,,03.0063 54211.096200 K 2135 040 - Flutgraben Schwerz,Planung/ Ersatzneubau,54211,096200,,Summe
+634,HH2024_HP,107,Anl3_Investitionen,,03.0064 54211.096200 K 2139 010 - Bach bei Kleinkugel,Planung/ Ersatzneubau,54211,096200,,Summe
+635,HH2024_HP,107,Anl3_Investitionen,,03.0065 54211.096200 K 2151 Radweg Hohenweiden - Röpzig,Planung/ Ersatzneubau,54211,096200,,Summe
+636,HH2024_HP,107,Anl3_Investitionen,,05.0006 54211.096201 Kreuzungsvereinbarung LSBB,Planung/ Ersatzneubau V/75/2021,54211,096201,,Summe
+637,HH2024_HP,107,Anl3_Investitionen,,04.0025,L 176 / K 2268 Havarie bei Schafsee,,,,Summe
+638,HH2024_HP,107,Anl3_Investitionen,,Grund und Boden des Infrastrukturvermögens,,,,,Summe
+639,HH2024_HP,107,Anl3_Investitionen,,Immaterielles Vermögen,,,,,Summe
+640,HH2024_HP,107,Anl3_Investitionen,,Zuwendungen vom Land,,,,,Summe
+641,HH2024_HP,107,Anl3_Investitionen,,Anteil Gemeinden/Gemeindeverbänden,,,,,Summe
+642,HH2024_HP,107,Anl3_Investitionen,,"Zuschuss Tiefbau gesamt VE 3.588,0",,,,,Summe
+643,HH2024_HP,108,Anl4_BeweglichesAV,,"Verwaltungssteuerung, Kreistag 11111 082100",iPads für Kreistagsmitglieder,11111,082100,,Detail
+644,HH2024_HP,108,Anl4_BeweglichesAV,,Informationsverarbeitung 11161 012100,IT-Arbeitsplatzausstattung Software/Lizenzen (mehr als 150 € netto),11161,012100,,Detail
+645,HH2024_HP,108,Anl4_BeweglichesAV,,082107,IT-Arbeitsplatzausstattung Hardware (mehr als 1.000 € netto),11161,082107,,Detail
+646,HH2024_HP,108,Anl4_BeweglichesAV,,082207,IT-Arbeitsplatzausstattung Hardware (mehr als 150 bis 1.000 € netto),11161,082207,,Detail
+647,HH2024_HP,108,Anl4_BeweglichesAV,,082110-13.0102,"Rechenzentrum - Aufrechterhaltung der zentralen Betriebsinfrastruktur 2024: Grafikkarten zur Stabilisierung der VM, LAN Ausstattung, Erweiterung Netzwerksicherheit, Monitoringsysteme, WLAN- und Messtechnik",11161,082110,13.0102,Detail
+648,HH2024_HP,108,Anl4_BeweglichesAV,,Organisation/Controlling 11162 111400,Kauf von Anteilsrechten KIDU,11162,111400,,Detail
+649,HH2024_HP,108,Anl4_BeweglichesAV,,Immobilienmanagement 11171 071100,2024: Kauf 2 Fahrzeuge Jugendamt,11171,071100,,Detail
+650,HH2024_HP,108,Anl4_BeweglichesAV,,073100,2025: Digitales Schließsystem Kloster 4,11171,073100,,Detail
+651,HH2024_HP,108,Anl4_BeweglichesAV,,082100,"2024: Akku-Motorsäge für FTZ Blösien, Rasenmäher für Schlossbereich",11171,082100,,Detail
+652,HH2024_HP,108,Anl4_BeweglichesAV,,082108,"2024: Erneuerung Teeküche Geusaer Straße (2,5); Spüler und Edelstahltische Fürstenhaus (9,5)",11171,082108,,Detail
+653,HH2024_HP,108,Anl4_BeweglichesAV,,082200,Ausstattung Hausmeister,11171,082200,,Detail
+654,HH2024_HP,108,Anl4_BeweglichesAV,,082208,Möbel unter 1.000 € netto für gesamte Verwaltung,11171,082208,,Detail
+655,HH2024_HP,108,Anl4_BeweglichesAV,,Lebensmittelüberwachung 12231 082200,"Eichfähiges Thermometer , in 2024 2 Stück für Azubis LMK",12231,082200,,Detail
+656,HH2024_HP,108,Anl4_BeweglichesAV,,Schlachttier- und Fleischuntersuchung 12232 082200,Beschaffung von Mikroskopen,12232,082200,,Detail
+657,HH2024_HP,108,Anl4_BeweglichesAV,,Tierseuchenbekämpfung/ Tierschutz 12241 082100,Rettungsplattform (als erforderliche Ergänzung zur Fahrzeug-Desinfektions-schleuse) & Einsatzstellenbeleuchtung für Tierseuchenausbruch,12241,082100,,Detail
+658,HH2024_HP,108,Anl4_BeweglichesAV,,082200,Dreibeinstativ f. Einsatzstellenbeleuchtung für Tierseuchenausbruch,12241,082200,,Detail
+659,HH2024_HP,108,Anl4_BeweglichesAV,,Aufenthalt von Ausländern 12281 082200,"12 Übersetzungsgeräte (2x allg. Bereich, 10x Asyl) Kosten je Stück 400 EUR",12281,082200,,Detail
+660,HH2024_HP,108,Anl4_BeweglichesAV,,Brandschutz 12621 234100,2024 und 2025: Fördermittel für GW Gefahrgut,12621,234100,,Detail
+661,HH2024_HP,108,Anl4_BeweglichesAV,,071100,"2024: Anzahlung GWG lt. Vertrag (400,0 T€), Rollcontainer und Ausstattung GW Transport (8,9 T€),VE für 2026 (450,0T€) 2025: Ersatzbeschaffung Gerätewagen Gefahrgut 2026: Beschaffung Gerätewagen Atemschutz/Strahlenschutz",12621,071100,,Detail
+662,HH2024_HP,108,Anl4_BeweglichesAV,,073100,2026: Schlauchpflegeanlage,12621,073100,,Detail
+663,HH2024_HP,108,Anl4_BeweglichesAV,,082100,"2024: Georedundanz Leitstelle (267,0 T€), 7 ex-geschützte Handsprechfunkgeräte, 1 Fahrzeugfunkgerät im Rahmen Beschaffung Gerätewagen Gefahrgut (23,5 T€), 12 Kommunikationseinheiten (21,3 T€), 1 Prüfkoffer (2,6 T€), 13 Pressluftatmer (20,0 T€), Technikumbau FuTrKw Süd von analog nach digital (42,3 T€), 4 Gitterrollwagen BBK Tunnel (11,0 T€), 4 Rollwagen FTZ (12,0 T€), Prüfstand Hebekissen (2,8 T€) 2025: Wärmebildkamera für AB-G (7,5 T€), 20 Pressluftatmer (30,0 T€), 5 Chemikalienschutzanzüge (24,0 T€), AISCO Firetrainer E100 (5,8 T€), Rollcontainer Rettungsgerät (5,2 T€), 3 Wärmebildkameras (4,5 T€), 2 Gitterrollwagen BBk Tunnel(4,8 T€), 4 Rollwagen FTZ (12,0 T€) 2026: HazMat ID Messgerät (52,0 T€), 5 Chemikalienschutzanzüge (25,0 T€), 13 Pressluftatmer (22,0 T€) 2027: Technikumbau FuTrKw Nord (42,3 T€), 5 Chemikalienschutzanzüge (25,0 T€), 13 Pressluftatmer (22,0 T€), Fire&Sound Box (12,3 T€), Rettungspuppe mit beweglichen Gelenken für Kreisausbildung (2,5 T€), Nebelmaschine für Kreisausbildung (2,3 T€)",12621,082100,,Detail
+664,HH2024_HP,108,Anl4_BeweglichesAV,,082200,"2024: 20 Lungenautomaten (8,0T€) 20 Atemschutzmasken (5,0T€) Ausbildungsmaterial für Kreisausbildung (10,0T€) techn. Ausstattung der Einheiten für besondere Einsätze(10,0T€) 2 Gelbatterien für AB-G (1,5T€), 25 Funkgeräte (18,6T€), 12 Schleifkorbtragen (7,8T€), 14 Fahrgestell Schleifkorbtragen (6,3T€), Digitalkamera (0,3T€), Euro Blitz LED (0,5T€), Dekon Planensatz (0,6T€), Moderationskoffer (0,7T€), Power Flare Sets für Kreisausbildung (0,5T€) 3 Brandfluchthauben (0,7T€) 2025: 20 Lungenautomaten (8,0T€) 20 Atemschutzmasken (5,0T€) Ausbildungsmaterial für Kreisausbildung (10,0T€) technische Ausstattung der Einheiten für besondere Einsätze (10,0T€), 2 Schleifkorbtragen (1,3T€), 4 Fahrgestell Schleifkorbtrage (1,8T€) 2026: 20 Lungenautomaten (8,0T€) 20 Atemschutzmasken (5,0T€) Ausbildungsmaterial für Kreisausbildung (10,0T€) techn. Ausstattung der Einheiten für besondere Einsätze (10,0T€), 2 Schleifkorbtragen (1,3T€), 4 Fahrgestell Schleifkorbtrage (1,8T€) 2027: 20 Lungenautomaten (8,0T€) 20 Atemschutzmasken (5,0T€) Ausbildungsmaterial für Kreisausbildung (10,0T€) technische Ausstattung der Einheiten für besondere Einsätze (10,0T€), 2 Schleifkorbtragen (1,3T€), 4 Fahrgestell Schleifkorbtrage (1,8T€)",12621,082200,,Detail
+665,HH2024_HP,108,Anl4_BeweglichesAV,,Rettungsdienst 12711 073100,,12711,073100,,Detail
+666,HH2024_HP,108,Anl4_BeweglichesAV,,082100,"2024: Georedundanz Leitstelle (267,0T€), Life Pack inkl. Zubehör (24,5T€) 2025-2027: Geräte für Behandlungsplatz",12711,082100,,Detail
+667,HH2024_HP,108,Anl4_BeweglichesAV,,082200,"2024: Ausstattung Behandlungsplatz 50 (2,5T€), 3 Laptop (3,0T€) 2025-2027: Ausstattung Behandlungsplatz 50",12711,082200,,Detail
+668,HH2024_HP,109,Anl4_BeweglichesAV,,"12811 (80,0 T€)",,12811,,,Detail
+669,HH2024_HP,109,Anl4_BeweglichesAV,,"082100 2024: 2 Sattelefone (7,2 T€), Stromerzeuger","4 KvA TEL (4,0T€), 2 mobile Tankanlagen (8,5 T€) 1",12811,082100,,Detail
+670,HH2024_HP,109,Anl4_BeweglichesAV,,"082200 2024: 25 Funkgeräte (18,6 T€), Erwerb Sicherheitsverteiler (0,7T€), Spezial-Leitung","Geräte KatS (5,0T€), Leitungsroller (0,7T€), Vollgummi- Industrieflex (0,2T€), 2 Alu-Transportboxen (0,7T€)",12811,082200,,Detail
+671,HH2024_HP,109,Anl4_BeweglichesAV,,"(4,0T€) 2027: Erwerb Geräte und Einsatzausstattung Museum Schloss Merseburg 25211 061100 Ankäufe für die Sammlungen",KatS,25211,061100,,Detail
+672,HH2024_HP,109,Anl4_BeweglichesAV,,"082100 2024: Mobiliar Davidspforte 20,0T€ Davidspforte (1,0T€); Regale für Außenlager","(Maßanfertigungen nach Architektenzeichnungen); Rollo Blösien (3,5T€) ; 2 Schaukästen (3,5T€)",25211,082100,,Detail
+673,HH2024_HP,109,Anl4_BeweglichesAV,,"Burg Querfurt 25212 082100 2024: 4,0T€ (Bereich Bau) Aufzug für","Lasten, Stemmhammer, Putzmschine, Rollgerüst; 5,0T€",25212,082100,,Detail
+674,HH2024_HP,109,Anl4_BeweglichesAV,,"Bohnermaschine und Industriestaubsauger 082200 2024: 3,0T€ Akku Schrauber, Kabeltrommel,","Kernbohrgerät; 8,0T€ 6 Podeste; Vorhängeschlösser",25212,082200,,Detail
+675,HH2024_HP,109,Anl4_BeweglichesAV,,"incl. Halbzylinder; Waschmaschine; Kreisbauernmuseum 25213 082100 2024: 3,0T€ Zaunerneuerung Tiergehege;","Wäschetrockner; 2 Pagodenzelte 1,5T€ Heizung Bauernhaus",25213,082100,,Detail
+676,HH2024_HP,109,Anl4_BeweglichesAV,,082200 4 Bierzeltgarnituren,,25213,082200,,Detail
+677,HH2024_HP,109,Anl4_BeweglichesAV,,"Kreismusikschule ""J. J. Quantz"" Merseburg 26311 082200 Musikinstrumente, Zubehör",,26311,082200,,Detail
+678,HH2024_HP,109,Anl4_BeweglichesAV,,"Kreismusikschule ""J. J. Quantz"" AS Querfurt 26312 082200 Musikinstrumente, Tontechnik",,26312,082200,,Detail
+679,HH2024_HP,109,Anl4_BeweglichesAV,,"Kreismusikschule ""Carl Loewe"" Halle 26313 082100 Musikinstrumente",,26313,082100,,Detail
+680,HH2024_HP,109,Anl4_BeweglichesAV,,082200 Musikzubehör,,26313,082200,,Detail
+681,HH2024_HP,109,Anl4_BeweglichesAV,,"Leist. in besond. Fällen nach § 2 AsylbLG 31311 082200 3 Übersetzungsgeräte (je 1x pro Büro),",Kosten pro Stück 400 EUR,31311,082200,,Detail
+682,HH2024_HP,109,Anl4_BeweglichesAV,,Gesundheitsförderung 41411 082108 Umsetzung ÖGD-Pakt : Mobiliar und,med. Mobiliar,41411,082108,,Detail
+683,HH2024_HP,109,Anl4_BeweglichesAV,,234100 Fördermittel ÖGD-Pakt,,41411,234100,,Detail
+684,HH2024_HP,109,Anl4_BeweglichesAV,,Gesundheitshilfe 41431 082208 Umsetzung ÖGD-Pakt : Mobiliar und,med. Mobiliar,41431,082208,,Detail
+685,HH2024_HP,109,Anl4_BeweglichesAV,,234100 Fördermittel ÖGD-Pakt,,41431,234100,,Detail
+686,HH2024_HP,109,Anl4_BeweglichesAV,,Gesundheitsschutz 41441 071100,,41441,071100,,Detail
+687,HH2024_HP,109,Anl4_BeweglichesAV,,231100,,41441,231100,,Detail
+688,HH2024_HP,109,Anl4_BeweglichesAV,,082108 Umsetzung ÖGD-Pakt : Mobiliar und,med. Mobiliar,41441,082108,,Detail
+689,HH2024_HP,109,Anl4_BeweglichesAV,,234100 Fördermittel ÖGD-Pakt,,41441,234100,,Detail
+690,HH2024_HP,109,Anl4_BeweglichesAV,,ÖPNV 54711 014100-06.0010 Busförderung an PNVG,,54711,014100,06.0010,Detail
+691,HH2024_HP,109,Anl4_BeweglichesAV,,234100-06.0010,,54711,234100,06.0010,Detail
+692,HH2024_HP,109,Anl4_BeweglichesAV,,"Öffentliche Gewässer/wasserbauliche Anlagen 55211 081100 2024: Fortführung Bojenkette ""Geiseltalsee","Nord"" Kernzone und Halden",55211,081100,,Detail
+693,HH2024_HP,109,Anl4_BeweglichesAV,,"234100 2024: Fortführung Bojenkette ""Geiseltalsee","Nord"" Kernzone und Halden",55211,234100,,Detail
+694,HH2024_HP,109,Anl4_BeweglichesAV,,Naturschutz- und Landschaftspflege 55411 072100 2024: Einachs-Mäher,,55411,072100,,Detail
+695,HH2024_HP,109,Anl4_BeweglichesAV,,"082100 2024: Freischneider (1,6 T€), Amphibienschutzzaun","(1,1 T€); 2025-2027: Freischneider,",55411,082100,,Detail
+696,HH2024_HP,109,Anl4_BeweglichesAV,,Amphibienschutzzaun (200m) 082200 2024 und 2026: Einhand-Kettensäge,,55411,082200,,Detail
+697,HH2024_HP,109,Anl4_BeweglichesAV,,"Tourismus 57511 019100-13.0121 Wassertouristik ""Steganlagen""",,57511,019100,13.0121,Detail
+698,HH2024_HP,109,Anl4_BeweglichesAV,,"234100-13.0121 Fördermittel Land Wassertouristik ""Steganlagen""",,57511,234100,13.0121,Detail
+699,HH2024_HP,109,Anl4_BeweglichesAV,,"234200-13.0121 Anteil Gemeinden Wassertouristik ""Steganlagen""",,57511,234200,13.0121,Detail
+700,HH2024_HP,109,Anl4_BeweglichesAV,,081100-13.0122 Knotenpunktwegweisung 2024: Konzepterstellung;,2025: Umsetzung,57511,081100,13.0122,Detail
+701,HH2024_HP,109,Anl4_BeweglichesAV,,234100-13.0122 Fördermittel Land Knotenpunktwegweisung,,57511,234100,13.0122,Detail
+702,HH2024_HP,109,Anl4_BeweglichesAV,,Gesamtausgaben Verwaltung:,,,,,Summe
+703,HH2024_HP,109,Anl4_BeweglichesAV,,Zuwendungen:,,,,,Summe
+704,HH2024_HP,109,Anl4_BeweglichesAV,,Zuschuss:,,,,,Summe
+705,HH2024_HP,110,Anl4_BeweglichesAV,,"Sekundarschule ""Adolf Holst"" 21612 082100",,21612,082100,,Detail
+706,HH2024_HP,110,Anl4_BeweglichesAV,,"Sekundarschule ""August Bebel"" 21615 082200",2024: Ausstattung Lehrerzimmer,21615,082200,,Detail
+707,HH2024_HP,110,Anl4_BeweglichesAV,,Sekundarschule Braunsbedra 21616 082100,,21616,082100,,Detail
+708,HH2024_HP,110,Anl4_BeweglichesAV,,"Sekundarschule ""Albrecht Dürer"" 21620 082200",2024: Ausstattung Lehrerzimmer,21620,082200,,Detail
+709,HH2024_HP,110,Anl4_BeweglichesAV,,Sekundarschule Höhnstedt 21624 082209,,21624,082209,,Detail
+710,HH2024_HP,110,Anl4_BeweglichesAV,,082100,,21624,082100,,Detail
+711,HH2024_HP,110,Anl4_BeweglichesAV,,"Sekundarschule ""Am Petersberg"" 21625 082200","2024: Ausstattung Möbel, Lehrerzimmer, Klassenräume",21625,082200,,Detail
+712,HH2024_HP,110,Anl4_BeweglichesAV,,Burgstadt Gymnasium Querfurt 21713 082200,2025: Ausstattung FUR Chemie Haus 1; 2026: Ausstattung FUR Chemie Haus 2,21713,082200,,Detail
+713,HH2024_HP,110,Anl4_BeweglichesAV,,"Gemeinschaftsschule ""J. G. Borlach"" 21911 082209",,21911,082209,,Detail
+714,HH2024_HP,110,Anl4_BeweglichesAV,,Förderschule Merseburg/Mücheln 22118 082200,2027: Ausstattung Neubau,22118,082200,,Detail
+715,HH2024_HP,110,Anl4_BeweglichesAV,,Zentrale schulbezogene Leistungen 24321 082200,Ausstattung aller schulischen Einrichtungen,24321,082200,,Detail
+716,HH2024_HP,110,Anl4_BeweglichesAV,,082100-06.0048,,24321,082100,06.0048,Detail
+717,HH2024_HP,110,Anl4_BeweglichesAV,,234100-06.0048,,24321,234100,06.0048,Detail
+718,HH2024_HP,110,Anl4_BeweglichesAV,,IT Schulen/ Medienzentrum 24322 012109,Investitionen IT aller schulischen Einrichtungen,24322,012109,,Detail
+719,HH2024_HP,110,Anl4_BeweglichesAV,,082109,Investitionen IT aller schulischen Einrichtungen über 1.000 EUR netto,24322,082109,,Detail
+720,HH2024_HP,110,Anl4_BeweglichesAV,,082209,Investitionen IT aller schulischen Einrichtungen von 150 EUR bis 1.000 EUR netto,24322,082209,,Detail
+721,HH2024_HP,110,Anl4_BeweglichesAV,,Kreisvolkshochschule 27111 012109,Lizenz Zertifizierung AZAV,27111,012109,,Detail
+722,HH2024_HP,110,Anl4_BeweglichesAV,,082100,Ausstattung Mobiliar / mobiles PC Kabinett,27111,082100,,Detail
+723,HH2024_HP,110,Anl4_BeweglichesAV,,082100-06.0052,,27111,082100,06.0052,Detail
+724,HH2024_HP,110,Anl4_BeweglichesAV,,234100-06.0052,,27111,234100,06.0052,Detail
+725,HH2024_HP,110,Anl4_BeweglichesAV,,Gesamtausgaben Schulen:,,,,,Summe
+726,HH2024_HP,110,Anl4_BeweglichesAV,,Zuwendungen Schulen:,,,,,Summe
+727,HH2024_HP,110,Anl4_BeweglichesAV,,Zuschuss Schulen:,,,,,Summe
+728,HH2024_HP,110,Anl4_BeweglichesAV,,"Breitband - ""Graue Flecken"" 53611 014100-13.0096","2024: VE für 2025 (27.000,0 T€) Breitband Ausbau ""Graue Flecken"" inkl. Beratungsleistung von Ausschreibung bis Projektende",53611,014100,13.0096,Detail
+729,HH2024_HP,110,Anl4_BeweglichesAV,,234000-13.0096,"Fördermittel Bund Breitband Ausbau ""Graue Flecken"" inkl. Beratungsleistungen",53611,234000,13.0096,Detail
+730,HH2024_HP,110,Anl4_BeweglichesAV,,234100-13.0096,"Fördermittel Land Breitband Ausbau ""Graue Flecken""",53611,234100,13.0096,Detail
+731,HH2024_HP,110,Anl4_BeweglichesAV,,Gesamtausgaben Breitband:,,,,,Summe
+732,HH2024_HP,110,Anl4_BeweglichesAV,,Zuwendungen Breitband:,,,,,Summe
+733,HH2024_HP,110,Anl4_BeweglichesAV,,Zuschuss Breitband:,,,,,Summe
+734,HH2024_HP,110,Anl4_BeweglichesAV,,Gesamtausgaben:,,,,,Summe
+735,HH2024_HP,110,Anl4_BeweglichesAV,,Zuwendungen:,,,,,Summe
+736,HH2024_HP,110,Anl4_BeweglichesAV,,Zuschuss gesamt:,,,,,Summe
+737,HH2024_HP,111,Anl1_Zuschuesse,,11111.531800 politische Verbände,Ring politischer Jugend,11111,531800,,Detail
+738,HH2024_HP,111,Anl1_Zuschuesse,,11183.527100 Bürgerbeteiligung,Bürgerinnen/Bürger des Saalekreises sollen bei politischen Willensbildungs- und Entscheidungsprozessen auf Landkreisebene beteiligt werden,11183,527100,,Detail
+739,HH2024_HP,111,Anl1_Zuschuesse,,11183.527100 Engagementförderung,"und Wissens- und Erfahrungsaustausch zwischen Ehrenamtlichen zu ermöglichen (u.a. Vereinsforum, Freiwilligentag, Kursangebote",11183,527100,,Detail
+740,HH2024_HP,111,Anl1_Zuschuesse,,11114.527100 Lokales Bündnis für Familie bzw. Bündnismitglieder,"Sommercamp, Kreisfamilientag, Bündniskonferenz, Tag des Ehrenamtes",11114,527100,,Detail
+741,HH2024_HP,111,Anl1_Zuschuesse,,"11114.527113-13.0046 Förderprogramm ""Demografie - Wandel gestalten"" *1","jedes Jahr neues/anderes Fördermittelprojekt mit 80% Förderung (Projektkosten 100,0 TEUR)",11114,527113,13.0046,Detail
+742,HH2024_HP,111,Anl1_Zuschuesse,,12621.531800 Kreisfeuerwehrverband,Zuschuss Kreisfeuerwehrverband,12621,531800,,Detail
+743,HH2024_HP,111,Anl1_Zuschuesse,,12811.531800 Katastrophenschutz,Anträge Hilfsorganisationen; Notfallseelsorge (Vertrag),12811,531800,,Detail
+744,HH2024_HP,111,Anl1_Zuschuesse,,24321.531800 Leseförderung und Planetarium,"Leseförderung (2,0 TEUR); Planetarium (1,5 TEUR)",24321,531800,,Detail
+745,HH2024_HP,111,Anl1_Zuschuesse,,"25211.531800 Verein ""Fünf Ungleiche e.V.""",Anteil zur Residenzforschung,25211,531800,,Detail
+746,HH2024_HP,111,Anl1_Zuschuesse,,"25212.531800 Verein ""Fünf Ungleiche e.V.""",Anteil zur Residenzforschung,25212,531800,,Detail
+747,HH2024_HP,111,Anl1_Zuschuesse,,Schulen/527101 Innovationszuschuss,,,527101,,Detail
+748,HH2024_HP,111,Anl1_Zuschuesse,,27111.531207-13.0114 Errichtung Grundbildungszentrum,Zuschuss an VHS Stadt Halle,27111,531207,13.0114,Detail
+749,HH2024_HP,111,Anl1_Zuschuesse,,27111 - 13.0026 KVHS - talentCAMPus,"100 % Förderung (Projektkosten 3,0 TEUR); (Überschuss Erg. 2022)",27111,,13.0026,Detail
+750,HH2024_HP,111,Anl1_Zuschuesse,,27111 - 13.0027 KVHS - Sprachförderung der Sekundarschüler *1,"(Projektkosten 4,8 TEUR); (Überschuss)",27111,,13.0027,Detail
+751,HH2024_HP,111,Anl1_Zuschuesse,,27111 - 13.0028 KVHS - Alphabetisierung,"100 % Förderung (Projektkosten 8,5 TEUR); (Zuschuss Erg. 2022)",27111,,13.0028,Detail
+752,HH2024_HP,111,Anl1_Zuschuesse,,27111 - 13.0031 KVHS - Integrationskurse *1,"(Projektkosten 161,0 TEUR); (Überschuss)",27111,,13.0031,Detail
+753,HH2024_HP,111,Anl1_Zuschuesse,,27111 - 13.0099 KVHS - Nachhilfeoffensive *1,"(Projektkosten 7,1 TEUR); (Überschuss)",27111,,13.0099,Detail
+754,HH2024_HP,111,Anl1_Zuschuesse,,27111 - 13.0113 KVHS - Ukraine Schülerinnen und Schüler *1,"(Projektkosten 7,4 TEUR); (Überschuss)",27111,,13.0113,Detail
+755,HH2024_HP,111,Anl1_Zuschuesse,,28121.531200 Kultur- und Heimatpflege,Fördermittel an Städte u. Gemeinden für hochwertige Veranstaltungen im Landkreis,28121,531200,,Detail
+756,HH2024_HP,111,Anl1_Zuschuesse,,28121.531703 Kultur- und Heimatpflege (Goethe Theater),,28121,531703,,Detail
+757,HH2024_HP,111,Anl1_Zuschuesse,,28121.531800 Kultur- und Heimatpflege,Fördermittel an Vereine und Sonstige,28121,531800,,Detail
+758,HH2024_HP,111,Anl1_Zuschuesse,,28121.531801 Museum Petersberg,"2001 Übernahme Vertrag in Trägerschaft des LK, auch im Fusionsvertrag LK Rechtsnachfolger vom Museum",28121,531801,,Detail
+759,HH2024_HP,111,Anl1_Zuschuesse,,Projekt „WIR - Netzwerke integrieren Geflüchtete in den 31211.531503 regionalen Arbeitsmarkt“ *1,Projekt gefördert vom EFA und finanziert aus Mitteln des Europäische Sozialfonds; Eigenanteil Landkreis (EFA),31211,531503,,Detail
+760,HH2024_HP,111,Anl1_Zuschuesse,,33111.531810 Wohlfahrtsverbände - Behindertenfahrdienst,,33111,531810,,Detail
+761,HH2024_HP,111,Anl1_Zuschuesse,,33111.531820 Wohlfahrtsverbände - Verträge bzw. langfristige Förderung,,33111,531820,,Detail
+762,HH2024_HP,111,Anl1_Zuschuesse,,33111.531830 Wohlfahrtsverbände - Institutionelle Förderung,,33111,531830,,Detail
+763,HH2024_HP,111,Anl1_Zuschuesse,,33111.531840 Wohlfahrtsverbände - Projektförderung Einzelmaßnahmen,,33111,531840,,Detail
+764,HH2024_HP,111,Anl1_Zuschuesse,,35172 - 13.0047 Stabstelle Soziale Steuerung - örtliches Teilhabemanagement (bis 31.03.2023),"neue Förderperiode 2023 bis 2027 mit 5% Eigenanteil, ACHTUNG neues Projekt! Neue Nummer ab 2023 wird angelegt 13.0151",35172,,13.0047,Detail
+765,HH2024_HP,111,Anl1_Zuschuesse,,35172 - 13.0055 Stabstelle Soziale Steuerung - Koordination für Zugewanderte & Flüchtlinge,"(Projektkosten 88,2 TEUR)",35172,,13.0055,Detail
+766,HH2024_HP,111,Anl1_Zuschuesse,,35172 - 13.0056 Stabstelle Soziale Steuerung - Regionale Koordination (REK),"(Projektkosten 114.4 TEUR) Fortsetzung bis 2028 beantragt, 15% Pauschale für Sachausgaben und somit Eigenmittel",35172,,13.0056,Detail
+767,HH2024_HP,111,Anl1_Zuschuesse,,35172 - 13.0057 Stabstelle Soziale Steuerung - Regionales Übergangsmanagement (RÜMSA),Projekt endet am 30.04.2022,35172,,13.0057,Detail
+768,HH2024_HP,111,Anl1_Zuschuesse,,35172.531809 - 13.0063 Stabstelle Soziale Steuerung - RÜMSA (Comeback),Projekt verlängert bis 30.09.2023,35172,531809,13.0063,Detail
+769,HH2024_HP,111,Anl1_Zuschuesse,,"35172 - 13.0058 Stabstelle Soziale Steuerung - Landesprogramm ""Stabilisierung & Teilhabe am Arb1e1it2s.l3e3b5en,8""0",Projekt endet am 30.09.2022,35172,,13.0058,Detail
+770,HH2024_HP,111,Anl1_Zuschuesse,,35172 - 13.0091 Stabstelle Soziale Steuerung - gesonderte Beratung und Betreuung,"(Projektkosten 242,0 TEUR) kostendeckend",35172,,13.0091,Detail
+771,HH2024_HP,111,Anl1_Zuschuesse,,35172 - 31.1010 Stabstelle Soziale Steuerung - Bildungskoordinator,,35172,,31.1010,Detail
+772,HH2024_HP,111,Anl1_Zuschuesse,,35172 - 31.1011 Stabstelle Soziale Steuerung - Integrationslotsen,"(Projektkosten 45,0 TEUR) kostendeckend",35172,,31.1011,Detail
+773,HH2024_HP,111,Anl1_Zuschuesse,,35172.531809 -13.0014 Stabstelle Soziale Steuerung - Kompetenzagentur,,35172,531809,13.0014,Detail
+774,HH2024_HP,111,Anl1_Zuschuesse,,35172.531809 -13.0034 Stabstelle Soziale Steuerung - Praxis BO (begleitete betriebliche Praktika),"(Projektkosten 497,3 TEUR) Ausgaben sind Kofinanzierung des LK (20 %), Träger erh. Fördermittel direkt vom Zuwendungsgeber",35172,531809,13.0034,Detail
+775,HH2024_HP,111,Anl1_Zuschuesse,,35172 - 13.0150 Stabstelle Soziale Steuerung - Interkulturelle Woche,"(Projektkosten 3,0 TEUR) wurde ab 2024 als eigenständiges Projekt dargestellt",35172,,13.0150,Detail
+776,HH2024_HP,111,Anl1_Zuschuesse,,35172 - 13.0151 Stabstelle Soziale Steuerung - örtliches Teilhabemanagement (ab 01.04.2023),"(Projektkosten 76,2 TEUR) altes Projekt wurde in 2023 beendet (13.0047), Eigenanteil LK 5%",35172,,13.0151,Detail
+777,HH2024_HP,111,Anl1_Zuschuesse,,36111 - 51.0029 Fachberatung Kita,"kostendeckend, (100% Förderung )",36111,,51.0029,Detail
+778,HH2024_HP,111,Anl1_Zuschuesse,,36111.531807 Förderung von Kindern in Tageseinrichtungen,"keine Förderung, Eigenanteil",36111,531807,,Detail
+779,HH2024_HP,111,Anl1_Zuschuesse,,36231.531800 Zuschüsse Projektförderung im Landkreis (Jugendförderung),"keine Förderung , Eigenanteil",36231,531800,,Detail
+780,HH2024_HP,111,Anl1_Zuschuesse,,"36251.531804 Bundesprogramm ""Demokratie leben""*1",Eigenanteil LK (Rest Mittel von Bund und Land),36251,531804,,Detail
+781,HH2024_HP,112,Anl1_Zuschuesse,,36251.531805 Förderung von Kindern und Familien von einkommensschwachen Familien,"keine Förderung, Eigenanteil",36251,531805,,Detail
+782,HH2024_HP,112,Anl1_Zuschuesse,36251.527113/51,Jugendarbeit - Team Prävention (bis 2020 36311.527100),Jugendhilfeausschuss,36311,527100,,Detail
+783,HH2024_HP,112,Anl1_Zuschuesse,36251.527113/51,36311 - 13.0100 Jugendsozialarbeit - Jugendhilfeberater,"neues Projekt ab 01.07.2022, 15% von den PK müssen Sachkosten geplant werden (100 % Förderung der Personalkosten)",36311,527113,13.0100,Detail
+784,HH2024_HP,112,Anl1_Zuschuesse,36251.527113/51,36311-51.0054 Familienintegrationscoach III,Förderung,36311,527113,51.0054,Detail
+785,HH2024_HP,112,Anl1_Zuschuesse,36251.527113/51,36311 - 51.10014 Jugendsozialarbeit - Schulerfolg sichern,Netzwerkstelle Schulerfolg im Saalekreis; 60% Förderung,36311,527113,51.10014,Detail
+786,HH2024_HP,112,Anl1_Zuschuesse,36251.527113/51,36311 - 51.0061 Jugendsozialarbeit - Schulsozialarbeit I,"5 Schulen von der Prioritätenliste, keine Förderung durch ESF (KT-Beschluss für die Förderung)",36311,527113,51.0061,Detail
+787,HH2024_HP,112,Anl1_Zuschuesse,36251.527113/51,36311 - 51.0062 Jugendsozialarbeit - Schulsozialarbeit II,20% anteilige Finanzierung der 35 Stellen für 08/24-12/24,36311,527113,51.0062,Detail
+788,HH2024_HP,112,Anl1_Zuschuesse,36251.527113/51,41411.531701/531800 Zuschüsse Gesundheitsförderung,Maßnahmen zur Ernährungsberatung/ Bewegungsförderung/ Förderung sozialer Kompetenzen - Kinder und Jugendliche betreffend,41411,531701,,Detail
+789,HH2024_HP,112,Anl1_Zuschuesse,36251.527113/51,41431.531701/531801 Gesundheitshilfe - freiwillige Leistungen,,41431,531701,,Summe
+790,HH2024_HP,112,Anl1_Zuschuesse,36251.527113/51,darunter: Schwangerenberatung durch AWO Regionalverband,Sachkostenzuschuss für Außenstelle der Schwangerenberatungsstelle,36251,527113,,Detail
+791,HH2024_HP,112,Anl1_Zuschuesse,36251.527113/51,Gesundheits- und Ernährungsberatung sowie Bewegungsförderung,Einzelprojekte der Ernährungsberatung und Bewegungsförderung sowie Kompetenzförderung,36251,527113,,Detail
+792,HH2024_HP,112,Anl1_Zuschuesse,36251.527113/51,Projekt Aidshilfe,Präventionsveranstaltungen an Schulen und Einrichtungen im Landkreis,36251,527113,,Detail
+793,HH2024_HP,112,Anl1_Zuschuesse,36251.527113/51,Suchtpräventionskraft,Erbringung von Suchtprävention,36251,527113,,Detail
+794,HH2024_HP,112,Anl1_Zuschuesse,36251.527113/51,Hilfen Familienplanung 41431.527100,Leistungen von Gynäkologen nach der VV Finanzierung längerfristiger Verhütungsmaßnahmen,41431,527100,,Detail
+795,HH2024_HP,112,Anl1_Zuschuesse,36251.527113/51,41431.verschiedene SK-13.0101 Patientenfürsprecher *1,"100 % Förderung (Projektkosten 2024: 10,7 TEUR)",41431,527113,13.0101,Detail
+796,HH2024_HP,112,Anl1_Zuschuesse,36251.527113/51,41431.verschiedene SK-13.0106 Fachstelle Psychiatriekoordinatorin *1,"100 % Förderung (Projektkosten 2024: 107,0 TEUR)",41431,527113,13.0106,Detail
+797,HH2024_HP,112,Anl1_Zuschuesse,36251.527113/51,42111.531800 Sportverbände,,42111,531800,,Detail
+798,HH2024_HP,112,Anl1_Zuschuesse,36251.527113/51,52311.531800 Denkmalpflege,,52311,531800,,Detail
+799,HH2024_HP,112,Anl1_Zuschuesse,36251.527113/51,55211.531506 Zuschuss an ASG nach Teilhabechancengesetz,"Vertrag - Rangertätigkeiten im Gebiet Geiseltaler-, Wallendorfer- und Raßnitzer See bis 2025 ; ASG stellt Ende 2023 ihren Betrieb ein",55211,531506,,Detail
+800,HH2024_HP,112,Anl1_Zuschuesse,36251.527113/51,55211.531703 Zuschuss an GESA mbH,Betreibung der Schleuse Bad Dürrenberg,55211,531703,,Detail
+801,HH2024_HP,112,Anl1_Zuschuesse,36251.527113/51,"55411.527113-13.0124 Machbarkeitsstudie Wiederherstellung des Grabhügel Bornhöck, Raßnitz",neu in 2024,55411,527113,13.0124,Detail
+802,HH2024_HP,112,Anl1_Zuschuesse,36251.527113/51,55411.531506 Zuschuss an ASG nach Teilhabechancengesetz,Vertrag - Bekämpfung von Neophyten bis 2025; ASG stellt Ende 2023 ihren Betrieb ein,55411,531506,,Detail
+803,HH2024_HP,112,Anl1_Zuschuesse,36251.527113/51,55411.531800 Zuschuss für naturschutzrechtliche Maßnahmen - Naturparke,Naturschutzgroßprojekt Naturpark Saale-Unstrut-Triasland Zuschuss Eigenanteil; Zuschuss für den Naturpark Unteres Saaletal; Mehrbedarf in 2024 durch Akquise weiterer Fördermittel für Naturschutz-Großprojekt,55411,531800,,Detail
+804,HH2024_HP,112,Anl1_Zuschuesse,36251.527113/51,56141 - 13.0108 Erstellung eines Klimaschutzkonzeptes (inkl. Personalkosten) *1,,56141,527113,13.0108,Detail
+805,HH2024_HP,112,Anl1_Zuschuesse,36251.527113/51,56151.531200 Laufender Zuschuss für die Durchführung der LAGA,,56151,531200,,Detail
+806,HH2024_HP,112,Anl1_Zuschuesse,36251.527113/51,56151.531506 Zuschuss an ASG nach Teilhabechancengesetz,Vertrag - Flurberäumung bis 2025; ASG stellt Ende 2023 ihren Betrieb ein,56151,531506,,Detail
+807,HH2024_HP,112,Anl1_Zuschuesse,36251.527113/51,56151 - 13.0098 Machbarkeitsstudie Addinol *1,,56151,527113,13.0098,Detail
+808,HH2024_HP,112,Anl1_Zuschuesse,36251.527113/51,57111.543113-13.0079 Radverkehrskonzept *1,,57111,543113,13.0079,Detail
+809,HH2024_HP,112,Anl1_Zuschuesse,36251.527113/51,57111.527113-13.0049/527100 Gründerpreis *1 / Wirtschaftskonferenz/ Reg. Projekte,"Gründerpreis alle 2 Jahre (16,3)",57111,527113,13.0049,Detail
+810,HH2024_HP,112,Anl1_Zuschuesse,36251.527113/51,"57111.529125-13.0120 LEADER-Management - ""Saale-Elster-Geiseltalsee"" *1","neu ab 2024, Betreiben der Lokalen Aktionsgruppe (LAG) in der Rechtsform einer juristischen Person, das LAG-Management und die Sensibilisierung der Bevölkerung (Projektkosten 225,0 TEUR)",57111,529125,13.0120,Detail
+811,HH2024_HP,112,Anl1_Zuschuesse,36251.527113/51,"57111.527130 ""Unternehmen Revier""",Personalkostensteigerung berücksichtigt,57111,527130,,Detail
+812,HH2024_HP,112,Anl1_Zuschuesse,36251.527113/51,57111.531800 Zuschuss für Gründungsberater Mitz GmbH,Kündigung mit einer Frist von 3 Monaten zum Ende des Kalenderjahres möglich,57111,531800,,Detail
+813,HH2024_HP,112,Anl1_Zuschuesse,"57111 - 13.0080 für ""Kreisübergreifende Radwegestruktur""","Zuschuss an Geo-Naturpark ""Saale-Unstrut-Triasland"" *1 (57111.531800 in 2020)",(in Kooperartion mit dem BLK) ; LEADER - Kooperationsprojekt mit Förderung; lt. Fachamt Projektabschluss in 2023,57111,531800,13.0080,Detail
+814,HH2024_HP,112,Anl1_Zuschuesse,"57111 - 13.0080 für ""Kreisübergreifende Radwegestruktur""",57511.527113-13.0081 Umsetzung Radverkehrskonzept,"Netzwerktreffen, Tag des Fahrrades/Weltfahrradtag, Infrastrukturentwicklung",57511,527113,13.0081,Detail
+815,HH2024_HP,112,Anl1_Zuschuesse,"57111 - 13.0080 für ""Kreisübergreifende Radwegestruktur""",57511.527113-13.0107 Umsetzung Tourismusstrategie,"Tourismustag, Netzwerktreffen, Infrastrukturentwicklung, zukunftsfitte Betriebe, Ansiedlungsmanagement aktiv fördern",57511,527113,13.0107,Detail
+816,HH2024_HP,112,Anl1_Zuschuesse,"57111 - 13.0080 für ""Kreisübergreifende Radwegestruktur""","Zuschuss für Marketingmaßnahmen zur Bewerbung der Markensäule 57511.531700 ""Himmelswege“ in Sachsen-Anhalt",lt. Kooperationsvereinbarung; Zahlung erfolgt jährlich; Kündigung mit einer Frist von 3 Monaten zum Ende des Kalenderjahres möglich,57511,531700,13.0080,Detail
+817,HH2024_HP,112,Anl1_Zuschuesse,"57111 - 13.0080 für ""Kreisübergreifende Radwegestruktur""",57511 - 13.0084 Tourismusstrategie *1,Projekt ausgelaufen,57511,,13.0084,Detail
+818,HH2024_HP,112,Anl1_Zuschuesse,"57111 - 13.0080 für ""Kreisübergreifende Radwegestruktur""","57511.531506 Ausbau der Beschilderung bedeutsamer Rad- und Wanderwege im Saalekreis - ASG M5.ü9c8h9e,l3n7",Die ASG stellt Ende 2023 ihren Betrieb ein,57511,531506,13.0080,Detail
+819,HH2024_HP,112,Anl1_Zuschuesse,"57111 - 13.0080 für ""Kreisübergreifende Radwegestruktur""",Gesamtzuschuss für freiwillige Aufgaben,,57111,,13.0080,Summe
+820,HH2024_HP,770,Verbindlichkeiten,,1. Anleihen Verbindlichkeiten aus Kreditaufnahmen für,,,,,Detail
+821,HH2024_HP,770,Verbindlichkeiten,,Investititionen und zu bilanzierende 2. Investitionsförderungsmaßnahmen,,,,,Detail
+822,HH2024_HP,770,Verbindlichkeiten,,3. Verbindlichkeiten aus Liquiditätskrediten,,,,,Detail
+823,HH2024_HP,770,Verbindlichkeiten,,"Verbindlichkeiten aus Vorgängen, die 4. Kreditaufaufnahmen wirtschaftlich gleichkommen Verbindlichkeiten aus Lieferungen und",,,,,Detail
+824,HH2024_HP,770,Verbindlichkeiten,,5. Leistungen,,,,,Detail
+825,HH2024_HP,770,Verbindlichkeiten,,6. Verbindlichkeiten aus Transferleistungen,,,,,Detail
+826,HH2024_HP,770,Verbindlichkeiten,,7. Sonstige Verbindlichkeiten,,,,,Detail
+827,HH2024_HP,770,Verbindlichkeiten,,Summe Verbindlichkeiten,,,,,Summe
+828,HH2024_HP,770,Verbindlichkeiten,,1. Haftungsverhältnisse,,,,,Detail
+829,HH2024_HP,770,Verbindlichkeiten,,1.1. Bürgschaften,,,,,Detail
+830,HH2024_HP,770,Verbindlichkeiten,,1.2. Gewährverträge,,,,,Detail
+831,HH2024_HP,770,Verbindlichkeiten,,1.3. ähnliche Verträge,,,,,Detail
+832,HH2024_HP,770,Verbindlichkeiten,,2. Sonstige Vorbelastungen,,,,,Detail
+833,HH2024_HP,771,Ruecklagen,,1.1 Rücklage aus der Eröffnungsbilanz,,,,,Detail
+834,HH2024_HP,771,Ruecklagen,,1.2 Rücklage aus Überschüssen des ordentlichen Ergeb- nisses (nach Haushaltsausgleich),* 1,,,,Detail
+835,HH2024_HP,771,Ruecklagen,,1.2.1 Finanzierung von Investitionen aus Sonderrücklage (Anlagevermögen),,,,,Detail
+836,HH2024_HP,771,Ruecklagen,,1.3 Rücklage aus Überschüssen des außerordentlichen Ergebnisses (nach Haushaltsausgleich),,,,,Detail
+837,HH2024_HP,771,Ruecklagen,,2.1 Kapitalzuschüsse nach § 34 Abs. 5 KomHVO,,,,,Detail
+838,HH2024_HP,771,Ruecklagen,,2.2 für andere Zwecke,* 1,,,,Detail
+839,HH2024_HP,772,Fraktionen,,1. Personelle Ausstattung,,,,,Detail
+840,HH2024_HP,772,Fraktionen,,2. Anmietung von Räumen (einschl. Nebenkosten),,,,,Detail
+841,HH2024_HP,772,Fraktionen,,3. Übernahme laufender oder ein- maliger Kosten für die laufende,,,,,Detail
+842,HH2024_HP,772,Fraktionen,,"4. Fraktionssitzungen, Infor- mationsreisen",,,,,Detail
+843,HH2024_HP,772,Fraktionen,,5. Aufgabenorientierte Fortbil- dungen,,,,,Detail
+844,HH2024_HP,772,Fraktionen,,6. Sonstiges,,,,,Detail

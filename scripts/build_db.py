@@ -26,7 +26,7 @@ from hhlib import page_texts, sha256  # noqa: E402
 JAHRE = {2027: dict(db="haushalt.sqlite", stand="Vorlage", t1="HH2027_T1"),
          2026: dict(db="haushalt_2026.sqlite", stand="Beschluss", t1="HH2026_T1"),
          2025: dict(db="haushalt_2025.sqlite", stand="Beschluss", t1="HH2025_T1"),
-         2024: dict(db="haushalt_2024.sqlite", stand="Beschluss", t1="HH2024_KF"),
+         2024: dict(db="haushalt_2024.sqlite", stand="Beschluss", t1="HH2024_HP"),  # vollständiger Plan seit 21.12.2026 (T29 #360), vorher Kurzfassung
          # Vorjahre 2020/2021 (Freigabe Christian 16.12.2026): Gesamt- und Budgetebene; 2020 zusätzlich Produkte/Konten,
          # 1. Nachtrag 2020 als Änderungsebene (nachtrag_plaene.csv). Extraktion: scripts/extract_vorjahre.py
          # Vorjahr 2022 (Freigabe Christian 16.12.2026): Gesamt- und Budgetebene (Teil I enthält keine Produktpläne);
@@ -46,8 +46,11 @@ NICHT_FREI = {
            "anlage_zeile": "Anl. 1–4 des Vorberichts: Summenprüfungen offen (Druckbild 2025)",
            "kennzahl": "Kennzahlen der Produktblätter nicht unabhängig geprüft"},
     2024: {"wert": ("freigegeben mit Einschränkung",
-                    "Freigegeben (P, 03.12.2026). Budget 10 fehlt (Scan S. 314–315); Gesamtwerte gelten, Budget-10-Werte nur "
-                    "rechnerisch als Lücke Gesamt − Σ Budgets 01–09")},
+                    "Vollständiger Plan (HH2024_HP). Teilergebnisplan Budget 10 S. 764–765 nur als Grafik ohne Textebene: "
+                    "Budgetebene 10 fehlt, Budget 10 über die Produkte 61111/61211 belegt (Gesamt = Σ Budgets 01–09 + Produkte)"),
+           "stelle": "Stellenplan-Parser: Sondervermögen, Summenzeile Arbeitnehmer, Projektstellen (für Stellen T4-Zeitreihe nutzen)",
+           "anlage_zeile": "Anl. 1–4 des Vorberichts: Summenprüfungen offen (Druckbild 2024)",
+           "kennzahl": "Kennzahlen der Produktblätter nicht unabhängig geprüft"},
 }
 PLANJAHR = int(sys.argv[1]) if len(sys.argv) > 1 else 2027
 CFG = JAHRE[PLANJAHR]

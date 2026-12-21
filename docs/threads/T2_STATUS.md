@@ -267,3 +267,9 @@ Alle Befunde sind Fakten aus der Quelle (Dokument + Seite), keine Bewertung.
 - „Ganze Analyse lesen“, „Ganzer Bericht“, „Steckbrief“, „Bericht T7/T4“, „Tabellen und Regeln T3“ öffnen jetzt diese Seiten. Keine Verweise mehr auf github.com in der Leseransicht.
 - Links in Berichten und T8-Texten: auf andere `.md` → Atlas-Seite (auch absolute GitHub-Links des Repos und Dateinamen in Code-Schrift); auf CSV/Skripte → nur Text; fremde Seiten (z. B. Pressemitteilungen) weiter im neuen Fenster.
 - Korrektur nach P (#131): Ankersprung wirkt auch beim ersten Öffnen (nach Laden von berichte.json); Links nur auf Berichte, die im Atlas enthalten sind (`berichte_pfade` in daten.json, eindeutiger Dateiende-Treffer als Rückfall, z. B. `ergebnis_2027/UEBERSICHT.md`); Pfade unter /mnt und nicht exportierte Dateien bleiben Text.
+
+## 2026-12-21 – HH 2024 vollständig (Ist 2022 je Produkt)
+- `db/haushalt_2024.sqlite` jetzt aus dem vollständigen Plan `HH2024_HP` (772 S., T29 #360) statt der Kurzfassung: 152 Produkte mit Konten, Kennzahlen, Stellenplan, Anlagen, Produktinformationen. Damit liegt das Ist 2022 je Produkt vor; die Lücke 2022 ist geschlossen (A-02 angepasst).
+- Abgleich: Satzung 8/8, JA 2022 13/13, Ansatz 2024 = JA 2024 und Plan 2025; Gesamt-/Budgetwerte unverändert gegenüber der Kurzfassung. Budget 10 nur über Produkte (S. 764–765 Grafik), als bekannter Befund dokumentiert. Bericht: `data/hh2024/BERICHT_HH2024.md`.
+- Überleitung 152 → 147 Produkte: `data/hh2024/ueberleitung_produkte_2024_2027.csv` (Generator in GENERATOREN).
+- Folgeänderungen: `sammle_ketten.py`/`pruefe_zitate.py` auf HH2024_HP, `zeitreihe.py` und `build_chronologisch.py` neu gelaufen (2024 jetzt mit Produkten), `erzeuge_ab.py` (A-00/A-01: Ist je Produkt fehlt nur noch 2019/2020). Werte der Auswertungen unverändert, nur Belege HH2024_KF → HH2024_HP.

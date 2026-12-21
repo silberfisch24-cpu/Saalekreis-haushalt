@@ -8,7 +8,7 @@ quellenstand: original
 
 ## Kernaussage
 
-Die Haushalte 2020 bis 2027 sind auf Gesamt- und Teilhaushaltsebene erfasst und gegen Satzung und Jahresabschluss geprüft, die Jahresabschlüsse 2019 bis 2024 als Eckwerte. Produktwerte gibt es nur für 2020 und 2023 bis 2027; Plan-Ist je Produkt ist deshalb für 2022 bis 2025 möglich (Ansatz aus dem Plan des Jahres oder dessen Vorjahresspalte, Ist aus dem Plan zwei Jahre später)[^q1].
+Die Haushalte 2020 bis 2027 sind auf Gesamt- und Teilhaushaltsebene erfasst und gegen Satzung und Jahresabschluss geprüft, die Jahresabschlüsse 2019 bis 2024 als Eckwerte. Produktwerte gibt es nur für 2020 und 2023 bis 2027, dazu das vorläufige Ist 2019 aus dem Entwurf des Plans 2021; Plan-Ist je Produkt ist deshalb für 2022 bis 2025 möglich (Ansatz aus dem Plan des Jahres oder dessen Vorjahresspalte, Ist aus dem Plan zwei Jahre später)[^q1].
 
 ![Haushalte seit 2020 erfasst, Lücken bei Produkten 2021/2022 und Genehmigungen](grafiken/A-01_1.svg)[^q2]
 

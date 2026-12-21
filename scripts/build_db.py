@@ -13,7 +13,7 @@ Inhalt:
 
 Der Prototyp 0.1 (Vorbericht-Teiltexte aus Drive) ist in scripts/build_db_v01_prototyp.py archiviert.
 """
-import csv, json, pathlib, re, sqlite3, sys
+import csv, itertools, json, pathlib, re, sqlite3, sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 sys.path.insert(0, str(ROOT / "scripts"))
@@ -159,7 +159,8 @@ def load_struktur(con):
 
 def load_werte(con):
     konten = {}
-    for r in rows("plaene.csv"):
+    # plaene_entwurf.csv (nur 2021): Ist 2019 je Budget/Produkt/Konto aus dem Entwurf HH 2021, eigener Planstand „Entwurf“
+    for r in itertools.chain(rows("plaene.csv"), rows("plaene_entwurf.csv")):
         e = r["ebene"]
         schl = {"gesamt": "gesamt", "budget": r["budget_kz"], "produkt": r["produkt_nr"],
                 "konto": f"{r['produkt_nr']}.{r['sachkonto']}"}[e]
@@ -167,7 +168,7 @@ def load_werte(con):
             konten.setdefault(r["sachkonto"], r["position"])
         con.execute("""INSERT INTO wert (dokument_id,seite,planjahr,planstand,ebene,schluessel,budget_kz,produkt_nr,sachkonto,
                        plan,bereich,zeile_nr,position,jahr,art,betrag_eur,hinweis) VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?,?)""",
-                    (r["dokument_id"], int(r["seite"]), PLANJAHR, PLANSTAND, e, schl, n(r["budget_kz"]), n(r["produkt_nr"]),
+                    (r["dokument_id"], int(r["seite"]), PLANJAHR, r.get("planstand") or PLANSTAND, e, schl, n(r["budget_kz"]), n(r["produkt_nr"]),
                      n(r["sachkonto"]), r["plan"], n(r["bereich"]), int(r["zeile_nr"]) if r["zeile_nr"] else None,
                      r["position"], int(r["jahr"]), r["art"], float(r["betrag_eur"]), n(r.get("hinweis"))))
     for k, b in konten.items():

@@ -51,7 +51,9 @@ def gesamt(con, plan, zeile, jahr, art):
 
 def main(jahr, ja_csv):
     con = sqlite3.connect(ROOT / "db" / f"haushalt_{jahr}.sqlite")
-    t1 = con.execute("SELECT dokument_id FROM wert GROUP BY dokument_id ORDER BY COUNT(*) DESC").fetchone()[0]
+    # Hauptdokument des Hauptplanstands (2021 enthält zusätzlich Ist 2019 aus dem Entwurf, Planstand „Entwurf“)
+    t1 = con.execute("""SELECT dokument_id FROM wert WHERE planstand=(SELECT MIN(planstand) FROM wert)
+                        GROUP BY dokument_id ORDER BY COUNT(*) DESC""").fetchone()[0]
 
     # 1. Kernprüfungen aus build_db
     for bezug, befund, e in con.execute("""SELECT bezug, befund, ergebnis FROM pruefung WHERE pruef_art='Summenprüfung'
@@ -170,6 +172,32 @@ def main(jahr, ja_csv):
                 ok = abs(v1 - v2[0]) <= TOL
                 erg(6, f"Ansatz {jahr} {plan} Z. {z}: Plan {jahr} ({q}) = Spalte „Ansatz Vorjahr“ Plan {jahr + 1} ({v2[1]} S. {v2[2]})", ok,
                     f"{eur(v1)} / {eur(v2[0])}" + ("" if ok else f" / Differenz {eur(v2[0] - v1)}"))
+
+    # 7. Zusätzlicher Planstand „Entwurf“ (2021: Ist 2019 je Produkt aus dem Entwurf HH 2021): in sich stimmig;
+    #    Abstand zum Beschluss-Druck und zum Jahresabschluss nur als Information (vorläufiges Ist, Abweichung erwartet)
+    if con.execute("SELECT 1 FROM wert WHERE planstand='Entwurf' AND art='Ergebnis' LIMIT 1").fetchone():
+        def summe(sql):
+            return {r[:-1]: r[-1] for r in con.execute(sql)}
+        basis = "FROM wert WHERE planstand='Entwurf' AND plan='Ergebnisplan' AND art='Ergebnis'"
+        pb = summe(f"SELECT budget_kz, zeile_nr, jahr, SUM(betrag_eur) {basis} AND ebene='produkt' GROUP BY 1,2,3")
+        bb = summe(f"SELECT budget_kz, zeile_nr, jahr, betrag_eur {basis} AND ebene='budget'")
+        bad = [k for k in pb if k not in bb or abs(pb[k] - bb[k]) > TOL]
+        erg(7, "Entwurf: Σ Produkte = Teilhaushalt (Ist)", not bad, f"{len(pb)} Summen, {len(bad)} Abweichungen {bad[:3]}")
+        kp = summe(f"SELECT produkt_nr, zeile_nr, jahr, SUM(betrag_eur) {basis} AND ebene='konto' GROUP BY 1,2,3")
+        pp = summe(f"SELECT produkt_nr, zeile_nr, jahr, betrag_eur {basis} AND ebene='produkt'")
+        bad = [k for k in kp if k not in pp or abs(kp[k] - pp[k]) > TOL]
+        erg(7, "Entwurf: Σ Sachkonten = Produktzeile (Ist)", not bad, f"{len(kp)} Summen, {len(bad)} Abweichungen {bad[:3]}")
+        for z in (9, 17, 18):
+            ent = sum(v for (kz, zz, j), v in bb.items() if zz == z)
+            j = next(iter({k[2] for k in bb}))
+            bes, dok, s = gesamt(con, "Ergebnisplan", z, j, "Ergebnis")
+            ja_w = next((float(r["betrag_eur"]) for r in ja if int(r["ja_jahr"]) == j and r["rechenwerk"] == "Ergebnisrechnung"
+                         and (r["abschnitt"], r["position"]) == {9: ("Ordentliches Ergebnis", "Erträge"),
+                                                                 17: ("Ordentliches Ergebnis", "Aufwendungen"),
+                                                                 18: ("Ordentliches Ergebnis", "Ergebnis")}[z]
+                         and r["spalte"] == f"Ergebnis {j}"), None)
+            erg(7, f"Info Ist {j} Z. {z}: Entwurf (Σ Teilhaushalte) / Beschluss ({dok} S. {s}) / Jahresabschluss", True,
+                f"{eur(ent)} / {eur(bes)} / {eur(ja_w)}")
 
     print(f"Plausibilitätsprüfung Vorjahre – Planjahr {jahr} (db/haushalt_{jahr}.sqlite)\n")
     for nr, mark, bezug, befund in ergebnisse:

@@ -36,11 +36,11 @@ C-06,C,,,Kostenrisiko Jugendhilfe in der Finanzplanung,voll,C,G3 4.2 (Jugendhilf
 C-10,C,,,Korrigierte Planung und Lücke bis 2032,voll,C,G6 2.9 (T19); T19-Bericht; ROH 1,,,,,,,GG1; K1,Entwurf,original,2,C_risiken_szenarien/C-10_korrigierte_planung.md
 C-11,C,,,Ausgleichspfad und Best Case,voll,C,G6 2.9 (T19); G6 4 Nr. 2; ROH 29,,,,,,,GG3; GG4; K1; K5,Entwurf,original,2,C_risiken_szenarien/C-11_ausgleichspfad_best_case.md
 C-09,C,10,,Kredite Zinsen Verpflichtungsermächtigungen,voll,C,G1 T10 V1 V3; G3 4.2 (Mittelfristige Themen); G6 2.2; G1 T10 3; ROH 12,,,,,,,GG2; GG3,Entwurf,original,2,C_risiken_szenarien/C-09_kredite_zinsen_ve.md
-V-01,V,,,Feste Folgelast aus Investitionen,voll,V,T26 (Netto-Abschreibung HH2027_T1 S. 37; Zinsen S. 121),,,,,,,,Entwurf,original,0,V_vermoegen/V-01_feste_folgelast.md
-V-02,V,,,Was der Plan nicht enthält,voll,V,T26 (Anlage 2 Werterhaltung; Förderenden),,,,,,,,Entwurf,original,1,V_vermoegen/V-02_nicht_im_plan.md
-V-03,V,,,Mittelabfluss und gebundenes Geld,voll,V,G3 2.2 (A4); G3 4.2 (KV-Antwort 4); G3 9 Nr. 6; G4 T2 3; G6 2.2; ROH 12; ROH Zusatz 3,,,,,,,GG1; K5,Entwurf,original,2,V_vermoegen/V-03_mittelabfluss_gebundenes_geld.md
-V-04,V,,,Sondervermögen Infrastruktur,kurz,V,G1 T10 V2; G2 5.2 (LuKIFG); G3 4.2 (Luppe-Brücke); G6 2.2; ROH 12,,,,,,,GG3,Entwurf,original,1,V_vermoegen/V-04_sondervermoegen.md
-V-05,V,,,Förderquote und Pflichtangaben für Investitionen,voll,V,T26 (HH2027_T1 S. 35; § 11 Abs. 2 KomHVO LSA),,,,,,,,Entwurf,original,1,V_vermoegen/V-05_foerderquote_pflichtangaben.md
+V-01,V,,,Feste Folgelast aus Investitionen,voll,V,T26 (Netto-Abschreibung HH2027_T1 S. 37; Zinsen S. 121),,,,,,,,vorläufig abgeschlossen,original,0,V_vermoegen/V-01_feste_folgelast.md
+V-02,V,,,Was der Plan nicht enthält,voll,V,T26 (Anlage 2 Werterhaltung; Förderenden),,,,,,,,vorläufig abgeschlossen,original,1,V_vermoegen/V-02_nicht_im_plan.md
+V-03,V,,,Mittelabfluss und gebundenes Geld,voll,V,G3 2.2 (A4); G3 4.2 (KV-Antwort 4); G3 9 Nr. 6; G4 T2 3; G6 2.2; ROH 12; ROH Zusatz 3,,,,,,,GG1; K5,vorläufig abgeschlossen,original,2,V_vermoegen/V-03_mittelabfluss_gebundenes_geld.md
+V-04,V,,,Sondervermögen Infrastruktur,kurz,V,G1 T10 V2; G2 5.2 (LuKIFG); G3 4.2 (Luppe-Brücke); G6 2.2; ROH 12,,,,,,,GG3,vorläufig abgeschlossen,original,1,V_vermoegen/V-04_sondervermoegen.md
+V-05,V,,,Förderquote und Pflichtangaben für Investitionen,voll,V,T26 (HH2027_T1 S. 35; § 11 Abs. 2 KomHVO LSA),,,,,,,,vorläufig abgeschlossen,original,1,V_vermoegen/V-05_foerderquote_pflichtangaben.md
 D01-REST,D,01,,Kleinere Produkte TH 01,Sammelzeile,D01-03,G2 1.2 (11114 freiwillig),,,,,,,,geplant,,0,
 D01-11111,D,01,11111,Verwaltungssteuerung und Kreistag,voll,D01-03,G2 1.1 (E-012 Querschnitt),,,,,,,,geplant,,0,
 D01-11112,D,01,11112,Beschäftigtenvertretung,kurz,D01-03,"DB (Zeile 25 ≥ 0,25 Mio.)",,,,,,,,geplant,,0,

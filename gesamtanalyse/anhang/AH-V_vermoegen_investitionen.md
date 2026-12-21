@@ -61,6 +61,7 @@ Ende 2025: Jahresabschluss erstellt, noch nicht geprüft; Werte aus den Bilanzke
 3. Ist der Rückgang von Werterhaltung und Straßenunterhalt ab 2028 Kürzung oder noch nicht geplanter Bedarf (V-02)?
 4. Für welche Vorhaben sollen die freien 23,8 Mio. EUR aus dem Sondervermögen eingesetzt werden (V-04)?
 5. Hat der Kreistag eine Wertgrenze für Wirtschaftlichkeitsvergleiche festgesetzt, und wo liegen die Vergleiche zu den Vorhaben 2027 (V-05)?
+6. Welche geförderten Projekte sollen nach Förderende weitergeführt werden, insbesondere die Schulsozialarbeit nach 07/2028, und mit welchem Eigenanteil (V-02)?
 
 ## 6. Quellen
 
@@ -77,8 +78,26 @@ Die Tabelle belegt V-02 im Einzelnen. Größen ab 2028 sind eigene Einschätzung
 | N3 | Investitionen 2030 (gesamt) | 7,4 Mio. EUR bei 23,9 Mio. EUR Abschreibungen[^q1] | letztes Planjahr als Platzhalter; Ersatz fehlt | Eigenanteil offen |
 | N4 | Schul-IT Digitalpakt (24321) | Investitionen nur 2026 und 2027 (je 0,9 Mio. EUR, 80 % gefördert); Abschreibung 1,62, Auflösung Sonderposten 0,67 Mio. EUR (2030)[^q9] | IT hält etwa fünf Jahre; Ersatz ab etwa 2029 ohne Förderung nicht geplant | ~1 Mio. EUR im Jahr |
 | N5 | Gesundheitsamt, ÖGD-Pakt (41411, 41431, 41441) | Landeszuweisung 0,89 (2026) → 0,09 Mio. EUR (2027); Personal 3,39 → 2,92 → 3,11 Mio. EUR (2030)[^q10] | Förderung endet, Personal sinkt nur zum Teil; Aufgaben sind übertragene Pflicht | ~0,3 Mio. EUR im Jahr |
-| N6 | Schulsozialarbeit ESF+ (36311) | Förderung 0,36 (2027) → 0 (2029); Sachaufwand 0,58 → 0,08, Personal 0,80 → 0,54 Mio. EUR[^q11] | Plan unterstellt Ende der Leistung mit dem Programm; Fortführung ungedeckt | ~0,6 Mio. EUR, falls fortgeführt |
+| N6 | Geförderte Projekte Soziales, Jugend, Gesundheit (35172, 36311, 41431 u. a.) | 14 Projekte mit befristeter Förderung, Förderanteil 4,1 Mio. EUR (2027), davon Schulsozialarbeit 2,8 Mio. EUR; Förderende bis 2028 oder offen[^q12] | Plan unterstellt Ende der Leistung mit dem Programm (Schulsozialarbeit 2029: 0); der Kreistag hat Schulsozialarbeit 2022 und 2024 nach Förderwegfall selbst weiterfinanziert | bis ~4 Mio. EUR, falls fortgeführt |
 | N7 | Befristete Stellen Musikschulen | 15,5 Stellen befristet bis 31.12.2027 | Folgeentscheidung offen (Personalkapitel) | dort beziffert |
+
+## Vertiefung: Geförderte Projekte in Soziales, Jugend und Gesundheit
+
+Die Liste erfasst alle Projekte mit Förderung aus Anlage 1 und Vorbericht HH 2027 in der Stabsstelle Soziale Steuerung, im Jugendamt und im Gesundheitsamt. Der Förderanteil ist der Betrag, der bei Fortführung ohne Förderung zusätzlich im Haushalt stünde (Stand Plan 2027, TEUR)[^q12].
+
+| Gruppe | Projekte | Projektkosten | Eigenanteil | Förderanteil | eigenes Personal |
+|---|---|---|---|---|---|
+| A Soziales: Praxis BO, Koordination Zugewanderte, REK, Teilhabemanagement, JOKO, Ausbildungsmanager, WIR | 7 | 1.094,9 | 230,1 | 899,8 | 7,3 VZÄ |
+| A Jugend: Schulsozialarbeit I und II, Netzwerkstelle Schulerfolg, Kooperation Jugendhilfe–Schule, FAMICO, Jugendhilfeberater | 6 | 3.500,3 | 465,0 | 3.035,3 | 5,5 VZÄ |
+| A Gesundheit: Fachstelle Psychiatriekoordination | 1 | 120,6 | 0,0 | 120,6 | 1,0 Dauerstelle |
+| B dauerhaft: Fachberatung Kita, Frühe Hilfen, Demokratie leben, § 31 KJHG, Beratung nach AufnG, Integrationslotsen | 6 | 1.951,8 | 474,3 | 1.477,5 | 3,5 VZÄ |
+
+- A = Förderung endet bis 2028 oder Ende offen; B = Zuweisung nach Gesetz, Stiftung oder laufendem Bundesprogramm.
+- Größter Block ist die Schulsozialarbeit: 28,5 VbE bei freien Trägern über ESF+ bis 07/2028 mit 10 % Eigenanteil (263,0 TEUR), dazu 3 Schulen mit 40 % Eigenanteil bis 12/2027. Ohne ESF+ fielen rund 2,8 Mio. EUR im Jahr an [R]. Der Plan setzt 2028 noch 151,6 TEUR und ab 2029 nichts mehr an. Ein Teil wird aus der Rückstellung für Bildung und Teilhabe gedeckt (2027: 106,0 TEUR), die aufgebraucht wird.
+- Vorbild für die Folgeentscheidung: Nach Kreistagsbeschluss vom Juli 2022 finanzierte der Kreis Schulsozialarbeit an vier vom Land nicht berücksichtigten Schulen zu 100 %, nach Beschluss vom Mai 2024 weitere 3,5 VbE an sechs abgelehnten Schulen[^q13]. Seit der SGB-VIII-Reform 2021 ist Schulsozialarbeit in § 13a SGB VIII verankert.
+- Gegenprobe: Das eigene Projektpersonal der Liste (12,8 VZÄ in A, 3,0 VZÄ Fachberatung Kita) ergibt die 15,8 Projektstellen 2027 des Stellenplans.
+- Stabsstelle Soziale Steuerung: Seit 2021 liefen mehrere Projekte aus (u. a. RÜMSA, Stabilisierung und Teilhabe, Rückkehrberatung, Bildungskoordination); die Dauerstellen blieben in allen erfassten Jahren 2020–2027 bei 4,1, es folgten Anschlussprojekte statt Übernahme. Die Psychiatriekoordination dagegen erhält 2027 eine Dauerstelle, obwohl das Projekt zu 100 % gefördert ist.
+- § 31 KJHG: Der Kreis plant 38 % Eigenanteil statt der vorgeschriebenen 30 %; der Unterschied beträgt rund 95 TEUR im Jahr [R].
 
 ## Vertiefung: Pflichtangaben für Investitionen (vollständig)
 
@@ -108,3 +127,5 @@ Die Liste konkretisiert § 11 Abs. 2 KomHVO LSA für die Vorlagen an den Kreista
 [^q9]: HH2027_T1 S. 108, 459–460.
 [^q10]: HH2027_T1 S. 691, 697, 702.
 [^q11]: HH2027_T1 S. 96, 639–640.
+[^q12]: HH2027_T1 S. 40, 65–68, 79–86, 95–96, 128, 278–279; Projektkosten Schulsozialarbeit aus Eigenanteil und Eigenanteilsquote zurückgerechnet.
+[^q13]: HH 2023 S. 63; HH 2025 (Entwurf) S. 76; HH2027_T1 S. 79 (Beschluss AN 05/2024); Teilstellenpläne HH 2020–2027 (Produkt 35172).

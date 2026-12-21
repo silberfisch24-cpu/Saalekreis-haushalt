@@ -8,7 +8,7 @@ quellenstand: original
 
 ## Kernaussage
 
-Bei Gebäuden, Kreisstraßen und Ersatzinvestitionen ist die Finanzplanung ab 2028 zu niedrig, und bei drei auslaufenden Förderprogrammen fehlt die Entscheidung, ob die Aufgabe endet [E]. Zusammen geht es um bis zu rund 13 Mio. EUR im Jahr, die in keinem Planjahr stehen [E]. Das ist der wichtigste Befund dieses Teils und gehört in die korrigierte Planung.
+Bei Gebäuden, Kreisstraßen und Ersatzinvestitionen ist die Finanzplanung ab 2028 zu niedrig, und bei auslaufenden Förderprogrammen fehlt die Entscheidung, ob die Aufgabe endet [E]. Zusammen geht es um bis zu rund 16 Mio. EUR im Jahr, die in keinem Planjahr stehen [E]. Das ist der wichtigste Befund dieses Teils und gehört in die korrigierte Planung.
 
 ![Nach dem Abbau des Sanierungsstaus sinkt die geplante Werterhaltung ab 2028 wieder](grafiken/V-02_1.svg)[^q1]
 
@@ -22,19 +22,20 @@ Bei Gebäuden, Kreisstraßen und Ersatzinvestitionen ist die Finanzplanung ab 20
 | Werterhaltung nach Gebäudezustand | Immobilien und Schulen (TH 09, TH 04) | 3–6 Mio. EUR im Jahr |
 | Unterhalt nach Straßenzustand | Kreisstraßen 54211 (TH 09) | bis 5 Mio. EUR im Jahr |
 | Ersatz nach Ende der Nutzungsdauer | Investitionen 2030, Schul-IT 24321 (TH 04) | Schul-IT ~1 Mio. EUR, Rest offen |
-| Entscheidung nach Förderende | Gesundheitsamt ÖGD-Pakt, Schulsozialarbeit ESF+, befristete Musikschulstellen | ~0,9 Mio. EUR im Jahr, Musikschule im Personalkapitel |
+| Entscheidung nach Förderende | Schulsozialarbeit ESF+ (2,8 Mio. EUR), weitere Projekte Soziales und Jugend, Gesundheitsamt ÖGD-Pakt, befristete Musikschulstellen | ~4,4 Mio. EUR im Jahr, Musikschule im Personalkapitel |
 
 Die Einzelfälle mit Zahlen und Belegen stehen in AH-V.
 
 ## Maßnahmen
 
 - Werterhaltung als feste jährliche Pauschale nach Gebäude- und Straßenbestand planen.
-- Bei jedem Förderprogramm vor Beginn festlegen, ob die Aufgabe danach endet oder übernommen wird.
+- Bei jedem Förderprogramm vor Beginn festlegen, ob die Aufgabe danach endet oder übernommen wird; für die Schulsozialarbeit fällt die Entscheidung spätestens mit dem Haushalt 2028, weil die ESF+-Förderung 07/2028 endet.
 - Beides sind Planungsregeln ohne Einsparbetrag; sie verschieben Aufwand in die Planung, der sonst später überrascht [E].
 
 ## Fragen an die Verwaltung
 
-1. Ist der Rückgang der Werterhaltung und des Straßenunterhalts ab 2028 eine beschlossene Kürzung oder noch nicht geplanter Bedarf, und welcher Bedarf ergibt sich aus Gebäude- und Straßenzustand?
+1. Welche geförderten Projekte, vor allem die Schulsozialarbeit, sollen nach Förderende weiterlaufen?
+2. Ist der Rückgang der Werterhaltung und des Straßenunterhalts ab 2028 eine beschlossene Kürzung oder noch nicht geplanter Bedarf, und welcher Bedarf ergibt sich aus Gebäude- und Straßenzustand?
 
 [^q1]: Konten 521100–521102 aller Teilergebnispläne: HH2020_HP, HH2023_HP, HH2025_T1, HH2026_T1 (Ist 2018–2024), HH2027_T1 (Ist 2025, Plan); Anlage 2 S. 97–102.
 [^q2]: Konto 522100: HH2026_T1 S. 748; HH2027_T1 S. 743.

@@ -1,0 +1,21 @@
+nr;bereich;produkt;massnahme;projekt;projektkosten_teur;eigenanteil_teur;foerderung_an;foerderende;lk_personal_vze;stellen_bis;kategorie;dokument_id;seiten;beleg
+S1;Soziales;35172;13.0034;Praxis BO (betriebliche Praktika);505.0;101.0;Träger;2028-09-30 (Verlängerung geplant);0;;A;HH2027_T1;65,95;Projektkosten 505,0 TEUR, Kofinanzierung durch LK mit 20 v.H.
+S2;Soziales;35172;13.0055;Koordination Zugewanderte und Flüchtlinge;91.2;34.9;LK;offen;1.0;2028-12-31;A;HH2027_T1;66,95,278;Koordination für Zugewanderte & Flüchtlinge 36.744,08 37.900 34.900 Projektkosten 91,2 TEUR
+S3;Soziales;35172;13.0056;Regionale Koordination (REK);144.6;18.9;LK;2028-06-30;1.3;2029-12-31;A;HH2027_T1;66,95,278;Regionale Koordination (REK) 3.548,63 20.000 18.900 Projektkosten 144,6 TEUR
+S4;Soziales;35172;13.0151;Örtliches Teilhabemanagement;69.8;3.2;LK;2028-03-31;1.0;2028-03-31;A;HH2027_T1;67,95,278;örtliches Teilhabemanagement (ab 01.04.2023) 2.743,11 3.500 3.200 Projektkosten 69,8 TEUR
+S5;Soziales;35172;13.0152;Jobkoordinator (JOKO);140.3;18.3;LK;2028-06-30;2.0;2028-06-30;A;HH2027_T1;67,95,278;Jobkoordinator (JOKO) -2.325,18 20.100 18.300 Projektkosten 140,3 TEUR
+S6;Soziales;35172;13.0153;Ausbildungsmanager;144.0;18.8;LK;2028-09-30;2.0;2027-12-31;A;HH2027_T1;68,95,278;Ausbildungsmanager -1.912,64 21.600 18.800 Projektkosten 144,0 TEUR
+S7;Soziales;35172;13.0091;Gesonderte Beratung und Betreuung (AufnG);242.0;0.0;offen;offen;0;;B;HH2027_T1;66,95;gesonderte Beratung und Betreuung 0,00 0 0 Projektkosten 242,0 TEUR, kostendeckend
+S8;Soziales;35172;31.1011;Integrationslotsen;41.8;0.0;offen;offen;0;;B;HH2027_T1;68,95;Integrationslotsen 0,00 0 0 Projektkosten 41,8 TEUR, kostendeckend
+S9;Soziales;31211;531503;WIR – Geflüchtete in den Arbeitsmarkt (ESF);;35.0;Träger;2028-09-30;0;;A;HH2027_T1;95;Verlängerung des Projektes bis 30.09.2028
+J1;Jugend;36311;51.0062;Schulsozialarbeit II, 28,5 VbE (ESF+, 10 % Eigenanteil);2630.0;263.0;Träger;2028-07-31;0;;A;HH2027_T1;79,85,96;30 VbE einschl. Sach- und Verwaltungskosten, 08/2024-07/2028, Förderung ESF+-Programm, Eigenanteil 10 v.H.
+J2;Jugend;36311;51.0061;Schulsozialarbeit I, 3 Schulen (40 % Eigenanteil);325.0;130.0;Träger;2027-12-31;0;;A;HH2027_T1;79,85;3 Schulen mit 40 v. H. Eigenanteil
+J3;Jugend;36311;51.10014;Schulerfolg sichern, Netzwerkstelle;190.5;28.6;LK;2028-07-31;2.0;2028-07-31;A;HH2027_T1;85,96,278;Schulerfolg sichern 47.244,49 65.800 28.600 Projektkosten 190,5 TEUR
+J4;Jugend;36311;51.0054;Familienintegrationscoach (FAMICO);208.7;28.0;LK;2027-12-31;2.5;2027-12-31;A;HH2027_T1;85,96,278;Familienintegrationscoach III 13.957,91 32.700 28.000 Projektkosten 208,7 TEUR
+J5;Jugend;36311;13.0100;Jugendhilfeberater (REGIO AKTIV);80.5;8.9;LK;offen;1.0;2027-12-31;A;HH2027_T1;84,96,278;Jugendhilfeberater 502,61 16.600 8.900 Projektkosten 80,5 TEUR
+J6;Jugend;36311;51.0063;Kooperation Jugendhilfe und Schule;65.6;6.5;Träger;2028-07-31;0;;A;HH2027_T1;85,96;Projekt Jugenhilfe und Schulen 8.196,00 6.400 6.500 Projektkosten 65,6 TEUR
+J7;Jugend;36111;51.0029;Fachberatung Kita (§ 22 Abs. 3 KiFöG);204.7;0.0;LK;gesetzliche Zuweisung;3.0;2027-06-30;B;HH2027_T1;82,95,278;Fachberatung Kita 0,00 0 0 Projektkosten 204,7 TEUR
+J8;Jugend;36311;51.1009-11;Frühe Hilfen (Bundesstiftung);122.3;18.3;Träger;dauerhaft (Stiftung);0;;B;HH2027_T1;84,96;Netzwerk "Frühe Hilfen" 9.744,25 0 18.300 Projektkosten 122,3 TEUR
+J9;Jugend;36251;51.1024;Demokratie leben (Bund);156.0;6.0;Träger;Bundesprogramm;0.5;befristet bis 2027-12-31;B;HH2027_T1;83,96,279;Bundesprogramm "Demokratie leben" 6.602,79 5.000 6.000 Projektkosten 156,0 TEUR
+J10;Jugend;36251/36311;51.1003;§ 31 KJHG (ehem. Jugendpauschale);1185.0;450.0;Träger;Landeszuweisung dauerhaft;0;;B;HH2027_T1;85,96;450,0 TEUR Eigenanteil, Projektkosten gesamt 1.185,0 TEUR
+G1;Gesundheit;41431;13.0106;Fachstelle Psychiatriekoordination;120.6;0.0;LK;offen;1.0;Dauerstelle neu 2027;A;HH2027_T1;96;Fachstelle Psychiatriekoordinatorin 4.481,20 0 0 100 v.H. Förderung (Projektkosten 2027: 120,6 TEUR)

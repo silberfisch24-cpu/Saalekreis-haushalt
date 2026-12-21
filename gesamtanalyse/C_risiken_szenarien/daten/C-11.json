@@ -18,16 +18,16 @@
  },
  "ergebnis_2032_mio": {
   "ohne Maßnahmen": -118.1,
-  "Paket 1 Dämpfen": -93.4,
-  "Paket 2 Konsequent": -82.1,
+  "Paket 1 Dämpfen": -93.2,
+  "Paket 2 Konsequent": -81.9,
   "Paket 3 Deckel +2 %": -48.4,
-  "Best Case (Paket 2 plus, Deckel 2 %)": -17.3
+  "Best Case (Paket 2 plus, Deckel 2 %)": -17.1
  },
  "best_case": {
-  "ergebnis_2032_a": -17.3,
-  "ergebnis_2032_c": -31.2,
-  "eigenkapital_ende_2032": -36.6,
-  "hebesatzpunkte_bis_ausgleich_2032": 5.3,
+  "ergebnis_2032_a": -17.1,
+  "ergebnis_2032_c": -31.1,
+  "eigenkapital_ende_2032": -36.0,
+  "hebesatzpunkte_bis_ausgleich_2032": 5.2,
   "hebesatzpunkte_c": 10.6
  },
  "notwendige_daempfung_th01_09_mio": {

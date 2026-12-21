@@ -8,7 +8,7 @@ quellenstand: original
 
 ## Kernaussage
 
-Bei Gebäuden, Kreisstraßen und Ersatzinvestitionen ist die Finanzplanung ab 2028 zu niedrig; die korrigierte Rechnung (C-10) enthält diesen Bedarf ab 2029 schon im Trend der übrigen Bereiche, nur 2028 können bis 4,4 Mio. EUR zusätzlich anfallen [E]. Über die Lücke hinaus kommt das Ende von Förderprogrammen, bei dem die Entscheidung fehlt, ob die Aufgabe endet: Schulsozialarbeit rund 3 Mio. EUR im Jahr ab 2029, übrige Projekte 0 bis 1,5 Mio. EUR [E]. Das ist der wichtigste Befund dieses Teils.
+Die Finanzplanung enthält den Substanzerhalt für Gebäude, Kreisstraßen und Ersatz ab 2028 nicht; die korrigierte Rechnung (C-10) deckt ihn ab 2029 über den Verlauf der übrigen Bereiche ab, weil die Werterhaltung 2025 schon auf 20,5 Mio. EUR gestiegen ist [R]. Zusätzlich kommt das Ende von Förderprogrammen: die Schulsozialarbeit nach ESF+ mit rund 3 Mio. EUR im Jahr ab 2029 (2028 anteilig) und die übrigen Projekte mit 0 bis 1,5 Mio. EUR [E]. Ob darüber hinaus Substanz fehlt, hängt vom Zustand der Gebäude und Straßen ab und ist eine Frage an die Verwaltung.
 
 ![Nach dem Abbau des Sanierungsstaus sinkt die geplante Werterhaltung ab 2028 wieder](grafiken/V-02_1.svg)[^q1]
 

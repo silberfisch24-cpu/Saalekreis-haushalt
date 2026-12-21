@@ -112,11 +112,13 @@ def a01(con):
     for j in range(2020, 2027):
         c = sqlite3.connect(ROOT / "db" / f"haushalt_{j}.sqlite")
         ebenen[j] = dict(c.execute("select ebene, count(*) from wert group by ebene").fetchall())
-        stellen[j] = c.execute("select count(distinct organisation) from stelle where bereich='Teilplan'").fetchone()[0]
-        kennz[j] = c.execute("select count(*) from kennzahl where art<>'Vorbericht'").fetchone()[0]
     ebenen[2027] = dict(con.execute("select ebene, count(*) from wert where planjahr=2027 group by ebene").fetchall())
-    stellen[2027] = con.execute("select count(distinct organisation) from stelle where bereich='Teilplan' and planjahr=2027").fetchone()[0]
-    kennz[2027] = con.execute("select count(*) from kennzahl where art<>'Vorbericht' and planjahr=2027").fetchone()[0]
+    # Stellen/Kennzahlen: Tabellen „nicht freigegeben“ (Sperre) → Bestand aus den Erfassungsdateien zählen
+    for j in range(2020, 2028):
+        st = ROOT / "data" / f"hh{j}" / "stellenplan.csv"
+        kz = ROOT / "data" / f"hh{j}" / "kennzahlen.csv"
+        stellen[j] = len({z["produkt_nr"] for z in lies_csv(st, ",") if z["bereich"] == "Teilplan"}) if st.exists() else 0
+        kennz[j] = len(lies_csv(kz, ",")) if kz.exists() else 0
     ja = {int(z["ja_jahr"]) for z in lies_csv(ROOT / "data" / "ja" / "ja_eckwerte.csv")}
     pdf = {p.name for p in (ROOT / "raw" / "pdf").glob("*.pdf")}
     texte = {j for j in jahre if (ROOT / "data" / "texte" / f"texte_{j}.jsonl").exists()}

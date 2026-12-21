@@ -185,8 +185,8 @@ def main(jahr, ja_csv):
         pb = summe(f"SELECT budget_kz, zeile_nr, jahr, SUM(betrag_eur) {basis} AND ebene='produkt' GROUP BY 1,2,3")
         bb = summe(f"SELECT budget_kz, zeile_nr, jahr, betrag_eur {basis} AND ebene='budget'")
         bad = [k for k in bb if k not in pb or abs(pb[k] - bb[k]) > TOL]
-        erg(7, f"Entwurf: Σ Produkte = Teilhaushalt ({lbl}, {len({k[0] for k in bb})} Teilhaushalte gedruckt)", not bad,
-            f"{len(bb)} Summen, {len(bad)} Abweichungen {bad[:3]}")
+        if bb:  # 2022: Teilhaushalte nur aus dem Beschluss übernommen
+            erg(7, f"Entwurf: Σ Produkte = Teilhaushalt ({lbl})", not bad, f"{len(bb)} Summen, {len(bad)} Abweichungen {bad[:3]}")
         kp = summe(f"SELECT produkt_nr, zeile_nr, jahr, SUM(betrag_eur) {basis} AND ebene='konto' GROUP BY 1,2,3")
         pp = summe(f"SELECT produkt_nr, zeile_nr, jahr, betrag_eur {basis} AND ebene='produkt'")
         bad = [k for k in kp if k not in pp or abs(kp[k] - pp[k]) > TOL]

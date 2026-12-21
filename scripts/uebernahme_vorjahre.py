@@ -14,7 +14,8 @@ Schritt 2 – dieses Skript: python3 -I scripts/uebernahme_vorjahre.py <ex>
   - stellenplan.csv 2020–2023: nur Teilstellenpläne („Anlage zum Teilplan“, bereich Teilplan; Gesamtstellenplan: T25).
     2020: S. 151 trägt keinen Produktkopf (Stellen Brandschutz/Leitstelle) → nicht zugeordnet, nicht übernommen.
   - kennzahlen.csv / kennzahlen_verworfen.csv 2020–2023; 2021 und 2022 aus den Entwürfen mit planstand „Entwurf“.
-  - hh2022/plaene_entwurf.csv: Entwurf HH 2022, nur Ergebnis 2020 (vorläufiges Ist) und Ansatz 2021 (Vorjahresspalte).
+  - hh2022/plaene_entwurf.csv: Entwurf HH 2022, nur Ergebnis 2020 (vorläufiges Ist) und Ansatz 2021 (Vorjahresspalte),
+    nur Produkt- und Kontoebene (Teilhaushalte gelten aus dem Beschluss HH2022_HP).
 Danach: python3 -I scripts/build_db.py 2020 … 2023, python3 -I tests/plausi_vorjahre.py <jahr>.
 """
 import csv, pathlib, sys
@@ -55,8 +56,9 @@ def main(ex):
                     x["planstand"] = "Entwurf"
             schreib(d / f, r, felder)
     r = lies(ex / "plaene_2022e.csv")
+    # nur Produkt- und Kontoebene: die Budgetebene druckt der Entwurf nur für TH 05 und sie steht im Beschluss (HH2022_HP)
     out = [dict(x, planstand="Entwurf", hinweis=HINWEIS_2022E[(x["jahr"], x["art"])]) for x in r
-           if (x["jahr"], x["art"]) in HINWEIS_2022E]
+           if (x["jahr"], x["art"]) in HINWEIS_2022E and x["ebene"] != "budget"]
     schreib(ROOT / "data" / "hh2022" / "plaene_entwurf.csv", out, list(r[0].keys()) + ["planstand", "hinweis"])
 
 

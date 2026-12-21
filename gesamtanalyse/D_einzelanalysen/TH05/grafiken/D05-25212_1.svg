@@ -21,7 +21,8 @@
 <text x="420.3" y="250.0" font-size="11.5" fill="#17211f" text-anchor="middle">2025</text>
 <text x="495.1" y="250.0" font-size="11.5" fill="#17211f" text-anchor="middle">2026</text>
 <text x="570.0" y="250.0" font-size="11.5" fill="#17211f" text-anchor="middle">2027</text>
-<polyline points="120.9,114.4 195.7,99.0 270.6,113.5 345.4,53.4 420.3,86.8" fill="none" stroke="#17211f" stroke-width="2.5"/>
+<polyline points="46.0,146.9 120.9,114.4 195.7,99.0 270.6,113.5 345.4,53.4 420.3,86.8" fill="none" stroke="#17211f" stroke-width="2.5"/>
+<circle cx="46.0" cy="146.9" r="3" fill="#17211f"/>
 <circle cx="120.9" cy="114.4" r="3" fill="#17211f"/>
 <circle cx="195.7" cy="99.0" r="3" fill="#17211f"/>
 <circle cx="270.6" cy="113.5" r="3" fill="#17211f"/>
@@ -31,7 +32,7 @@
 <circle cx="420.3" cy="86.8" r="3" fill="#ffffff" stroke="#6e7b77" stroke-width="2"/>
 <circle cx="495.1" cy="61.6" r="3" fill="#ffffff" stroke="#6e7b77" stroke-width="2"/>
 <circle cx="570.0" cy="70.0" r="3" fill="#ffffff" stroke="#6e7b77" stroke-width="2"/>
-<text x="120.9" y="105.4" font-size="12" fill="#17211f" text-anchor="middle" font-weight="600">1,25</text>
+<text x="46.0" y="137.9" font-size="12" fill="#17211f" text-anchor="middle" font-weight="600">0,91</text>
 <text x="420.3" y="77.8" font-size="12" fill="#17211f" text-anchor="middle" font-weight="600">1,54</text>
 <text x="570.0" y="61.0" font-size="12" fill="#17211f" text-anchor="middle" font-weight="600">1,72</text>
 <line x1="20.0" y1="10.0" x2="42.0" y2="10.0" stroke="#17211f" stroke-width="3"/>

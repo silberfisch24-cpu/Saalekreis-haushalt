@@ -12,6 +12,13 @@
    "seite": 523,
    "reihe_zuschussbedarf_eur": [
     {
+     "jahr": 2020,
+     "art": "Ist",
+     "eur": 82559.5,
+     "quelle": "HH2022_E",
+     "seite": 469
+    },
+    {
      "jahr": 2021,
      "art": "Ist",
      "eur": 84593.0,

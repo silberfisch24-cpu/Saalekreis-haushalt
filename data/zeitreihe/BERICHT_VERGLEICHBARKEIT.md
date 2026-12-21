@@ -24,7 +24,7 @@ stammen aus Entwürfen bzw. Vorjahresspalten, und Kennzahlen sind in keinem Jahr
 Jahresabschluss 2020 weist 10.449.415,12 € aus (REG_2020_2021_JA_Jahresabschluss S. 55); deshalb „vorläufig“.
 Im Entwurf steht der ÖPNV (Produkt 54711) noch im Teilhaushalt 04, im Beschluss in 06 (HH2022_HP S. 45); die
 Vorjahresspalte des Beschlusses weicht darum in TH 04/06 vom Entwurf ab (24 Zeilen), die Gesamtsumme nicht.
-Der Entwurf druckt die Budgetebene nur für Teilhaushalt 05 (übrige Seiten Grafik); dort Σ Produkte = Budget (25 Summen).
+Der Entwurf druckt die Budgetebene nur für Teilhaushalt 05 (übrige Seiten Grafik); Σ Produkte = Budget dort ohne Abweichung (25 Summen). Übernommen sind nur Produkt- und Kontoebene, Teilhaushalte gelten aus dem Beschluss.
 
 **Teilfinanzpläne 2023** (`scripts/ocr_teilfinanzplaene_2023.py`, Protokoll `data/hh2023/ocr_teilfinanzplaene.csv`,
 Summenprobe `data/hh2023/summenprobe_teilfinanzplaene.csv`): Tabellengitter aus dem Seitenbild, je Wertspalte ein

@@ -52,15 +52,13 @@ OK [6] Ansatz 2022 Finanzplan Z. 19: Plan 2022 (HH2022_HP S. 113) = Spalte „An
 OK [6] Ansatz 2022 Finanzplan Z. 22: Plan 2022 (HH2022_HP S. 113) = Spalte „Ansatz Vorjahr“ Plan 2023 (HH2023_HP S. 107): 21.675.800,00 / 21.675.800,00
 OK [6] Ansatz 2022 Finanzplan Z. 25: Plan 2022 (HH2022_HP S. 113) = Spalte „Ansatz Vorjahr“ Plan 2023 (HH2023_HP S. 107): 33.413.800,00 / 33.413.800,00
 OK [6] Ansatz 2022 Finanzplan Z. 26: Plan 2022 (HH2022_HP S. 113) = Spalte „Ansatz Vorjahr“ Plan 2023 (HH2023_HP S. 107): 32.465.000,00 / 32.465.000,00
-OK [7] Entwurf: Σ Produkte = Teilhaushalt (Ist, 1 Teilhaushalte gedruckt): 25 Summen, 0 Abweichungen []
 OK [7] Entwurf: Σ Sachkonten = Produktzeile (Ist): 892 Summen, 0 Abweichungen []
 OK [7] Info Ist 2020 Z. 9: Entwurf (Σ Produkte) / Beschluss (HH2022_HP S. 112) / Jahresabschluss: 358.547.378,76 / 358.547.378,76 / 359.667.261,64
 OK [7] Info Ist 2020 Z. 17: Entwurf (Σ Produkte) / Beschluss (HH2022_HP S. 112) / Jahresabschluss: 347.814.115,67 / 347.814.115,67 / 349.217.846,52
 OK [7] Info Ist 2020 Z. 18: Entwurf (Σ Produkte) / Beschluss (HH2022_HP S. 112) / Jahresabschluss: 10.733.263,09 / 10.733.263,09 / 10.449.415,12
-OK [7] Entwurf: Σ Produkte = Teilhaushalt (Ansatz, 1 Teilhaushalte gedruckt): 25 Summen, 0 Abweichungen []
 OK [7] Entwurf: Σ Sachkonten = Produktzeile (Ansatz): 892 Summen, 0 Abweichungen []
 OK [7] Ansatz 2021 Z. 9: Entwurf (Σ Produkte) = Beschluss (HH2022_HP S. 112): 371.731.700,00 / 371.731.700,00
 OK [7] Ansatz 2021 Z. 17: Entwurf (Σ Produkte) = Beschluss (HH2022_HP S. 112): 378.282.000,00 / 378.282.000,00
 OK [7] Ansatz 2021 Z. 18: Entwurf (Σ Produkte) = Beschluss (HH2022_HP S. 112): -6.550.300,00 / -6.550.300,00
 
-62 Prüfungen, 52 ok, 10 Befunde
+60 Prüfungen, 50 ok, 10 Befunde

@@ -1,5 +1,5 @@
 {
- "id": "1-04",
+ "id": "1-03",
  "erzeugt_von": "gesamtanalyse/werkzeuge/erzeuge_einleitung_12.py",
  "luecke_2030_korrigiert": 84.8,
  "einwaende": [
@@ -20,5 +20,10 @@
   }
  ],
  "punkt_mio_2032": 3.3,
- "punkte_fuer_luecke_2032": 36.0
+ "punkte_fuer_luecke_2032": 36.0,
+ "daempfung": {
+  "pauschal_10_prozent": 23.6,
+  "zuwachs_je_jahr_bei_ist": 19.5,
+  "differenz_2032_bei_3_5": 50.5
+ }
 }

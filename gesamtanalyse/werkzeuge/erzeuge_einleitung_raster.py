@@ -7,7 +7,7 @@ Aufbau (T20, 18.12.2026):
   Pfeil von Zeile 2 nach Zeile 3 („daraus abgeleitet“).
 
 Ausgaben:
-  gesamtanalyse/0_einleitung/grafiken/00_raster.svg          große Fassung für die Übersichtsseite 00_uebersicht.md
+  gesamtanalyse/0_einleitung/grafiken/0-00_1.svg             große Fassung für die Übersichtsseite 00_uebersicht.md
   gesamtanalyse/0_einleitung/grafiken/00_wegweiser_<n>.svg   gleiche Gestalt, Teil n farbig, Rest grau; erzeuge_pdf.py
                                                               setzt sie an den Kopf jedes Kapitelanfangs der Einleitung
 Keine Zahlen; nur Farben aus grafik.py. Aufruf aus dem Repo-Root:
@@ -100,7 +100,7 @@ def raster(ziel, aktiv=None):
 
 
 def main():
-    raster(ZIEL / "00_raster.svg")
+    raster(ZIEL / "0-00_1.svg")
     for n in TEILE:
         raster(ZIEL / f"00_wegweiser_{n}.svg", aktiv=n)
     print(f"Raster und {len(TEILE)} Wegweiser nach {ZIEL.relative_to(REPO)}")

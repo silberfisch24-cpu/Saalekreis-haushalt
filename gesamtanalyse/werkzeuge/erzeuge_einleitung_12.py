@@ -110,31 +110,80 @@ def db_hh2027():
 
 
 # ------------------------------------------------------------------ Teil 1
-def g1(bedarf, deckung):
-    jahre = list(range(2020, 2031))
-    ist = lambda d: {j: (d.get(j) if j <= 2025 else None) for j in jahre}
-    plan = lambda d: {j: (d.get(j) if j >= 2025 else None) for j in jahre}
-    svg = g.Svg("Seit 2026 decken die allgemeinen Mittel den Bedarf der Fachbereiche nicht mehr",
-                "Linien 2020–2030: Zuschussbedarf der Teilhaushalte 01–09 und Deckungsmittel Teilhaushalt 10, "
-                "Ist bis 2025, Plan ab 2026; 2022 fehlt (nur Kurzfassung).", 760, 400)
-    x, y = g.linien(svg, [
-        dict(name="Bedarf Fachbereiche", werte=ist(bedarf), farbe=g.SCHLECHT),
-        dict(name="", werte=plan(bedarf), farbe=g.SCHLECHT, strich=g.STRICH_PLAN, hohl=True),
-        dict(name="Deckungsmittel", werte=ist(deckung), farbe=g.GUT),
-        dict(name="", werte=plan(deckung), farbe=g.GUT, strich=g.STRICH_PLAN, hohl=True),
-    ], jahre, vmin=100, vmax=260, schritt=40, oben=40, unten=320, links=70, rechts=690)
-    for j, d, farbe, dy in [(2025, bedarf, g.SCHLECHT, 18), (2030, bedarf, g.SCHLECHT, -10),
-                            (2025, deckung, g.GUT, -10), (2030, deckung, g.GUT, 18), (2020, bedarf, g.SCHLECHT, 18),
-                            (2020, deckung, g.GUT, -10)]:
-        svg.text(x(j) + (8 if j == 2020 else 0), y(d[j]) + dy, g.de(d[j]), 11.5, farbe, "start" if j == 2020 else "middle", 600)
-    svg.linie(x(2025.5), 40, x(2025.5), 320, g.RASTER, 1, "2 3")
-    svg.text(x(2025.5) + 4, 52, "Plan", 11, g.GEDAEMPFT)
-    svg.text(x(2025.5) - 4, 52, "Ist", 11, g.GEDAEMPFT, "end")
-    g.legende(svg, 70, 350, [("Zuschussbedarf Teilhaushalte 01–09", g.SCHLECHT, "linie"),
-                             ("Deckungsmittel Teilhaushalt 10", g.GUT, "linie"), ("Plan", g.IST, "linie_plan")])
-    svg.quelle("Quelle: Teilergebnispläne Zeile 18, Ist aus dem Plan zwei Jahre später, Plan HH 2027.",
-               "Deckungsmittel 2022 nicht erfasst (Plan 2024 nur Kurzfassung ohne Teilhaushalt 10).")
+def zuschuss_szenario(szenario):
+    """Zuschussbedarf TH 01–09 einschl. Personal je Jahr aus T19 (Personal − Jugend − Soziales − Übrige, ohne Personal)."""
+    out = {}
+    for r in lies(T19 / "t19_szenarien.csv"):
+        if r["szenario"] == szenario:
+            out[int(r["jahr"])] = float(r["personal"]) - float(r["jugend_ohne_personal"]) \
+                - float(r["soziales_ohne_personal"]) - float(r["uebrige_ohne_personal"])
+    return out
+
+
+def deckung_szenario(szenario):
+    return {int(r["jahr"]): float(r["deckungsmittel_th10"]) for r in lies(T19 / "t19_szenarien.csv") if r["szenario"] == szenario}
+
+
+def g1(bedarf, deckung, plan_z, korr_z, korr_d):
+    """Schere: Bedarf Ist 2020–2025, Plan bis 2032 (ab 2031 fortgeschrieben), korrigierte Planung; Deckungsmittel Ist + korrigiert."""
+    jahre = list(range(2020, 2033))
+    ist_z = {j: bedarf[j] for j in range(2020, 2026)}
+    ist_d = {j: deckung.get(j) for j in range(2020, 2026)}
+    svg = g.Svg("Die Kosten laufen den Deckungsmitteln davon, der Plan schreibt zu flach fort",
+                "Linien 2020–2032: Zuschussbedarf der Teilhaushalte 01–09 (Ist, Plan HH 2027, korrigierte Planung) und "
+                "Deckungsmittel Teilhaushalt 10; Deckungsmittel 2022 nicht erfasst.", h=440)
+    reihen = [
+        dict(name="Bedarf korrigiert", werte={2025: bedarf[2025], 2026: plan_z[2026], **{j: korr_z[j] for j in range(2027, 2033)}},
+             farbe=g.SCHLECHT, strich=g.STRICH_PLAN, hohl=True, beschriftung="letzter"),
+        dict(name="Bedarf laut Plan", werte={2025: bedarf[2025], **{j: plan_z[j] for j in range(2026, 2033)}},
+             farbe=g.IST, strich=g.STRICH_PLAN, hohl=True, beschriftung="letzter"),
+        dict(name="Bedarf Ist", werte=ist_z, farbe=g.TEXT),
+        dict(name="Deckungsmittel", werte={**ist_d, **{j: korr_d[j] for j in range(2026, 2033)}}, farbe=g.GUT, beschriftung="letzter"),
+    ]
+    x, y = g.linien(svg, reihen, jahre, vmin=100, vmax=350, schritt=50, rechts=610, nk=0)
+    w_ist = (bedarf[2025] / bedarf[2020]) ** 0.2 - 1
+    w_plan = (plan_z[2030] / plan_z[2027]) ** (1 / 3) - 1
+    svg.text(x(2022.5), y(bedarf[2023]) - 26, f"+{g.de(w_ist * 100)} % je Jahr", 12, g.TEXT, "middle", 600)
+    svg.text(x(2029), y(plan_z[2029]) + 22, f"Plan: +{g.de(w_plan * 100)} % je Jahr", 12, g.IST, "middle", 600)
+    svg.linie(x(2032) + 4, y(korr_z[2032]), x(2032) + 4, y(korr_d[2032]), g.SCHLECHT, 1.5)
+    svg.text(x(2031.8), y(284), "Lücke 118", 12, g.SCHLECHT, "end", 600)
+    g.legende(svg, 70, 418, [("Ist", g.TEXT, "linie"), ("Plan", g.IST, "linie_plan"),
+                             ("korrigierte Planung", g.SCHLECHT, "linie_plan"), ("Deckungsmittel", g.GUT, "linie")])
+    svg.quelle("Teilergebnispläne Zeile 18 (in der Summe der Teilhaushalte gleich Zeile 25); Plan HH 2027, ab 2031 fortgeschrieben;",
+               "korrigierte Planung Modell T19 (B1-a) [M].")
     return svg
+
+
+# Kosten des Abwartens (Abschnitt 1.2): Gegenrechnung der Szenarienrechnung (T19, 20.12.2026) mit B1-a, Best Case B,
+# Kreisumlage gestuft relativ zum Start (+4 im Startjahr, +7 ab Start+2, +10 ab Start+4), Zins 3 % auf Fehlbetrag über Plan.
+# Je Start: höchste Steigerung des Zuschussbedarfs TH 01–09 für Ergebnis 2032 ≥ 0 (%), Ergebnis 2032 und Eigenkapital Ende 2032
+# bei 3,5 % Steigerung (Mio. EUR) [M]. Fehlbeträge bis zum Start rechnet dieses Skript aus B1-a nach.
+ABWARTEN = {2028: (3.4, -1.0, 17.7), 2029: (1.2, -23.1, -86.4), 2030: (-1.2, -37.1, -175.8), 2031: (-7.9, -61.1, -254.3)}
+ZIEL_STEIGERUNG = 3.5
+
+
+def g_abwarten(ist_wachstum):
+    svg = g.Svg("Je später der Kreis beginnt, desto weniger dürfen die Kosten danach noch steigen",
+                "Säulen: höchste Steigerung des Zuschussbedarfs je Jahr bis 2032 nach Startjahr der Konsolidierung", h=355)
+    werte = [(f"Start {s}", v[0], "Ist") for s, v in ABWARTEN.items()]
+    yy = g.saeulen(svg, werte, vmin=-10, vmax=10, schritt=2.5, einheit="% je Jahr", rechts=600)
+    svg.linie(70, yy(ist_wachstum), 600, yy(ist_wachstum), g.TEXT, 1.5, "4 3")
+    svg.text(606, yy(ist_wachstum) + 4, f"bisher (2020–2025): {g.de(ist_wachstum)} %", 12, g.TEXT, "start", 600)
+    svg.text(606, yy(0) + 4, "keine Steigerung", 12, g.GEDAEMPFT, "start", 600)
+    svg.linie(70, yy(ZIEL_STEIGERUNG), 600, yy(ZIEL_STEIGERUNG), g.GUT, 1.5, "4 3")
+    svg.text(606, yy(ZIEL_STEIGERUNG) + 4, f"Ziel: {g.de(ZIEL_STEIGERUNG)} %", 12, g.GUT, "start", 600)
+    svg.quelle("Modellrechnung T19 (B1-a, Best Case B, Kreisumlage gestuft, Zins 3 % auf Fehlbetrag über Plan) [M].")
+    return svg
+
+
+def prognose_2025():
+    """Finanzplanung im HH 2022 (Vorlauf 3) gegen Ist 2025: Aufwendungen und Erträge (T15 L2)."""
+    out = {}
+    for r in lies(ROOT / "analysen" / "langfristlinien" / "out" / "l2_prognosefehler.csv"):
+        if r["ebene"] == "gesamt" and r["zieljahr"] == "2025" and r["vorlauf"] == "3" and r["zeile"] in ("Ordentliche Aufwendungen", "Ordentliche Erträge"):
+            out[r["zeile"]] = dict(plan=float(r["planwert"]), ist=float(r["ist"]), dok_plan=r["dok_plan"], seite_plan=r["seite_plan"],
+                                   dok_ist=r["dok_ist"], seite_ist=r["seite_ist"])
+    return out
 
 
 def g2(ek_plan, ek_korr, ek_pfad_ziel):
@@ -154,37 +203,6 @@ def g2(ek_plan, ek_korr, ek_pfad_ziel):
                              ("Plan HH 2027", g.IST, "linie_plan"), ("korrigiert (Kosten wie 2020–2025)", g.SCHLECHT, "linie_plan")])
     svg.quelle("Quelle: Eigenkapital Ende 2025 HH2027_T1 S. 22 abzüglich Haushaltsreste S. 92; Ergebnisse Plan S. 120,",
                "ab 2031 und korrigiert Modell T19 [M].")
-    return svg
-
-
-def g_real(plan, korr):
-    jahre = list(range(2026, 2033))
-    svg = g.Svg("Die realistische Rechnung liegt ab 2028 jedes Jahr deutlich unter dem Plan",
-                "Linien Jahresergebnis 2026–2032: Plan HH 2027 (2031/2032 fortgeschrieben) und korrigierte Planung "
-                "(Kosten wie 2020–2025, bekannte Leunaer Effekte).", 760, 400)
-    x, y = g.linien(svg, [
-        dict(name="Plan", werte={j: plan[j] for j in jahre}, farbe=g.IST, strich=g.STRICH_PLAN, hohl=True, beschriftung="letzter"),
-        dict(name="korrigiert", werte={j: korr[j] for j in jahre}, farbe=g.SCHLECHT, beschriftung="letzter"),
-    ], jahre, vmin=-140, vmax=0, schritt=20, oben=30, unten=320, links=70, rechts=640)
-    svg.linie(70, y(0), 640, y(0), g.TEXT, 1.2)
-    for j, dx, anker in ((2028, 14, "start"), (2032, -14, "end")):
-        svg.linie(x(j) + dx, y(plan[j]), x(j) + dx, y(korr[j]), g.SCHLECHT, 1.2, "2 2")
-        svg.text(x(j) + dx + (4 if dx > 0 else -4), (y(plan[j]) + y(korr[j])) / 2 + 4, g.de(korr[j] - plan[j]),
-                 11.5, g.SCHLECHT, anker, 600)
-    g.legende(svg, 70, 355, [("Plan HH 2027 (ab 2031 fortgeschrieben)", g.IST, "linie_plan"),
-                             ("korrigiert (Kosten wie 2020–2025, Leuna)", g.SCHLECHT, "linie")])
-    return svg
-
-
-def g3(luecke_2030, einwaende):
-    svg = g.Svg("Keiner der üblichen Einwände schließt mehr als einen kleinen Teil der Lücke",
-                "Balken: Lücke 2030 nach korrigierter Planung gegenüber dem Betrag, den jeder Einwand höchstens erklärt.",
-                760, 24 + 30 * (len(einwaende) + 1) + 60)
-    zeilen = [dict(label="Lücke 2030 (korrigiert)", wert=luecke_2030, farbe=g.SCHLECHT)]
-    zeilen += [dict(label=e["label"], wert=e["wert"], farbe=g.IST) for e in einwaende]
-    g.balken_h(svg, zeilen, oben=24, links=250, rechts=70, zeile=30, nk=1, schritt=20)
-    svg.quelle("Alle Werte für 2030. Lücke: korrigierte Planung [M]; Konnexität: Obergrenze der Lücke bei übertragenen Aufgaben [M];",
-               "Ist besser als Plan: Mittel der Jahre 2019–2025 [R]; Kreisumlage: Wirkung von 10 Hebesatzpunkten [M].")
     return svg
 
 
@@ -256,7 +274,43 @@ def main():
               wachstum_bedarf_2020_2025=round(wachstum, 4), wachstum_deckung_2020_2025=round(wachstum_d, 4),
               umlagegrundlage_gewerbesteuer={"2025": round(gewst[0], 1), "2026": round(gewst[1], 1), "2027": round(gewst[2], 1),
                                              "beleg": "HH2027_ANL3 S. 3"})
-    g.speichere(ORD1, "1-01", d1, g1(bedarf, deckung), VON)
+    plan_z, korr_z, korr_d = zuschuss_szenario("B0"), zuschuss_szenario("B1-a"), deckung_szenario("B1-a")
+    pruefe("Plan 2032 Bedarf", nah(plan_z[2032], 268.4), plan_z[2032])
+    pruefe("korrigiert 2032 Bedarf", nah(korr_z[2032], 331.1), korr_z[2032])
+    pruefe("Deckung 2032", nah(korr_d[2032], 217.2), korr_d[2032])
+    w_plan = (plan_z[2030] / plan_z[2027]) ** (1 / 3) - 1
+    pruefe("Plan-Wachstum 2027–2030", nah(w_plan * 100, 1.9), w_plan)
+    pers = {s: {int(r["jahr"]): float(r["personal"]) for r in lies(T19 / "t19_szenarien.csv") if r["szenario"] == s} for s in ("B0", "B1-a")}
+    pruefe("Personal Plan 2032", nah(pers["B0"][2032], 90.7), pers["B0"][2032])
+    pruefe("Personal Trend 2032", nah(pers["B1-a"][2032], 109.1), pers["B1-a"][2032])
+    prog = prognose_2025()
+    pa, pe = prog["Ordentliche Aufwendungen"], prog["Ordentliche Erträge"]
+    pruefe("Prognose Aufwand 2025", nah(pa["plan"], 390.6) and nah(pa["ist"], 470.8), pa)
+    pruefe("Prognose Erträge 2025", nah(pe["ist"] - pe["plan"], 126.6), pe)
+    d1.update(zuschuss_plan={str(j): round(v, 2) for j, v in sorted(plan_z.items())},
+              zuschuss_korrigiert={str(j): round(v, 2) for j, v in sorted(korr_z.items())},
+              deckungsmittel_korrigiert={str(j): round(v, 2) for j, v in sorted(korr_d.items())},
+              wachstum_plan_2027_2030=round(w_plan, 4),
+              personal_2032={"plan": round(pers["B0"][2032], 1), "trend": round(pers["B1-a"][2032], 1),
+                             "beleg": "Plan HH 2027 ab 2031 fortgeschrieben; Trend 5,9 % je Jahr (T19 B1-a, gleich T25-Projektion)"},
+              finanzplanung_hh2022_fuer_2025=prog,
+              zerlegung_korrigiert_minus_plan={"2028": {k: round(v, 1) + 0.0 for k, v in zerlegung(2028).items()},
+                                               "2032": {k: round(v, 1) + 0.0 for k, v in zerlegung(2032).items()}},
+              hinweis_zeile="Zeile 18; in der Summe der Teilhaushalte 01–09 gleich Zeile 25 (interne Leistungsverrechnung gleicht sich aus)")
+    g.speichere(ORD1, "1-01", d1, g1(bedarf, deckung, plan_z, korr_z, korr_d), VON)
+    fehl = {s: round(sum(sz["B1-a"][j] for j in range(2028, s)), 1) for s in ABWARTEN}
+    pruefe("Fehlbeträge bis Start 2030", nah(fehl[2030], -139.5), fehl)
+    z27 = plan_z[2027]
+    daempf = dict(pauschal_10_prozent=round(0.10 * z27, 1), zuwachs_je_jahr_bei_ist=round(z27 * wachstum, 1),
+                  differenz_2032_bei_3_5=round(korr_z[2032] - z27 * 1.035 ** 5, 1))
+    pruefe("10 % pauschal", nah(daempf["pauschal_10_prozent"], 23.6), daempf)
+    pruefe("Dämpfung 3,5 %", nah(daempf["differenz_2032_bei_3_5"], 50.5, 0.1), daempf)
+    g.speichere(ORD1, "1-02", dict(
+        kosten_des_abwartens={str(s): dict(hoechste_steigerung_prozent=v[0], fehlbetraege_bis_start=fehl[s],
+                                          ergebnis_2032_bei_3_5=v[1], eigenkapital_2032_bei_3_5=v[2]) for s, v in ABWARTEN.items()},
+        ziel_steigerung_prozent=ZIEL_STEIGERUNG, ist_steigerung_prozent=round(wachstum * 100, 1),
+        herkunft="Szenarienrechnung T19 (B1-a, Best Case B, Kreisumlage gestuft +4/+7/+10 relativ zum Start, Zins 3 % auf Fehlbetrag über Plan), Gegenrechnung 20.12.2026 [M]",
+        kennzeichnung="[M]"), g_abwarten(round(wachstum * 100, 1)), VON)
     d2 = dict(ergebnis_plan={str(j): round(v, 2) for j, v in sz["B0"].items()},
               ergebnis_korrigiert={str(j): round(v, 2) for j, v in sz["B1-a"].items()},
               eigenkapital_plan={str(j): round(v, 1) for j, v in ek_plan.items()},
@@ -267,26 +321,13 @@ def main():
               summe_fehlbetraege_2027_2030=round(-sum(erg27[j] for j in range(2027, 2031)), 1),
               kennzeichnung="Plan bis 2030 Fakt (HH2027_T1 S. 120), 2031/2032 und korrigiert Modell T19 [M]")
     g.speichere(ORD1, "1-00", d2, g2(ek_plan, ek_korr, ek_ziel), VON)
-    z28, z32 = zerlegung(2028), zerlegung(2032)
     rr = json.loads((GA / "0_einleitung" / "6_grundannahmen" / "daten" / "6-01.json").read_text(encoding="utf-8"))[
         "rueckrechnung_trend_2020_2023_auf_2025"]
     pruefe("Rückrechnung 15,6", nah(-rr["summe_fehler_mio"], 15.6), rr["summe_fehler_mio"])
-    pruefe("Zerlegung 2028", nah(sum(z28.values()), sz["B1-a"][2028] - sz["B0"][2028], 0.01), sum(z28.values()))
-    pruefe("Zerlegung 2032", nah(sum(z32.values()), sz["B1-a"][2032] - sz["B0"][2032], 0.01), sum(z32.values()))
-    pruefe("Differenz 2028", nah(sz["B1-a"][2028] - sz["B0"][2028], -21.9), "")
     pruefe("Differenz 2032", nah(sz["B1-a"][2032] - sz["B0"][2032], -63.5), "")
-    g.speichere(ORD1, "1-02", dict(
-        ergebnis_plan={str(j): round(sz["B0"][j], 2) for j in range(2026, 2033)},
-        ergebnis_korrigiert={str(j): round(sz["B1-a"][j], 2) for j in range(2026, 2033)},
-        zerlegung_korrigiert_minus_plan={"2028": {k: round(v, 1) + 0.0 for k, v in z28.items()},
-                                         "2032": {k: round(v, 1) + 0.0 for k, v in z32.items()}},
-        rueckrechnung_trend_2020_2023_auf_2025={**{k: round(-v["fehler_mio"], 1) for k, v in rr.items() if isinstance(v, dict)},
-                                                 "summe": round(-rr["summe_fehler_mio"], 1), "beleg": "Teil 6, 6-01"},
-        kennzeichnung="Plan bis 2030 Fakt (HH2027_T1 S. 120), 2031/2032 fortgeschrieben [M]; korrigiert Modell [M], Annahmen Teil 6"),
-        g_real(sz["B0"], sz["B1-a"]), VON)
-    g.speichere(ORD1, "1-04", dict(luecke_2030_korrigiert=round(luecke_2030, 1), einwaende=einwaende,
-                                   punkt_mio_2032=punkt_2032, punkte_fuer_luecke_2032=round(-sz["B1-a"][2032] / punkt_2032, 0)),
-                g3(luecke_2030, einwaende), VON)
+    g.speichere(ORD1, "1-03", dict(luecke_2030_korrigiert=round(luecke_2030, 1), einwaende=einwaende,
+                                   punkt_mio_2032=punkt_2032, punkte_fuer_luecke_2032=round(-sz["B1-a"][2032] / punkt_2032, 0),
+                                   daempfung=daempf), None, VON)
 
     mio = lambda v: g.de(v) + " Mio."
     ziele = [
@@ -309,7 +350,7 @@ def main():
     if FEHLER:
         print("Gegenproben gescheitert:\n  " + "\n  ".join(FEHLER))
         sys.exit(1)
-    print(f"Einleitung 1/2: Daten und Grafiken 1-00, 1-01, 1-02, 1-04, 2-00 erzeugt; Bedarf +{wachstum:.1%}/J, "
+    print(f"Einleitung 1/2: Daten und Grafiken 1-00, 1-01, 1-02, 1-03, 2-00 erzeugt; Bedarf +{wachstum:.1%}/J, "
           f"Deckung +{wachstum_d:.1%}/J, Lücke 2030 korrigiert {luecke_2030:.1f}; alle Gegenproben bestanden.")
 
 

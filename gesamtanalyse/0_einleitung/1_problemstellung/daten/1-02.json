@@ -1,48 +1,34 @@
 {
  "id": "1-02",
  "erzeugt_von": "gesamtanalyse/werkzeuge/erzeuge_einleitung_12.py",
- "ergebnis_plan": {
-  "2026": -38.11,
-  "2027": -35.02,
-  "2028": -40.51,
-  "2029": -44.69,
-  "2030": -47.98,
-  "2031": -51.21,
-  "2032": -54.61
- },
- "ergebnis_korrigiert": {
-  "2026": -38.11,
-  "2027": -35.02,
-  "2028": -62.43,
-  "2029": -77.07,
-  "2030": -84.78,
-  "2031": -100.8,
-  "2032": -118.08
- },
- "zerlegung_korrigiert_minus_plan": {
+ "kosten_des_abwartens": {
   "2028": {
-   "Personal": -2.9,
-   "Jugendhilfe (Teilhaushalt 07)": -1.7,
-   "Soziales (Teilhaushalt 06)": -2.1,
-   "übrige Bereiche": -9.2,
-   "Kreisumlage": -5.9,
-   "Kassenkreditzins": 0.0
+   "hoechste_steigerung_prozent": 3.4,
+   "fehlbetraege_bis_start": 0,
+   "ergebnis_2032_bei_3_5": -1.0,
+   "eigenkapital_2032_bei_3_5": 17.7
   },
-  "2032": {
-   "Personal": -18.5,
-   "Jugendhilfe (Teilhaushalt 07)": -7.5,
-   "Soziales (Teilhaushalt 06)": -16.1,
-   "übrige Bereiche": -20.5,
-   "Kreisumlage": 3.4,
-   "Kassenkreditzins": -4.2
+  "2029": {
+   "hoechste_steigerung_prozent": 1.2,
+   "fehlbetraege_bis_start": -62.4,
+   "ergebnis_2032_bei_3_5": -23.1,
+   "eigenkapital_2032_bei_3_5": -86.4
+  },
+  "2030": {
+   "hoechste_steigerung_prozent": -1.2,
+   "fehlbetraege_bis_start": -139.5,
+   "ergebnis_2032_bei_3_5": -37.1,
+   "eigenkapital_2032_bei_3_5": -175.8
+  },
+  "2031": {
+   "hoechste_steigerung_prozent": -7.9,
+   "fehlbetraege_bis_start": -224.3,
+   "ergebnis_2032_bei_3_5": -61.1,
+   "eigenkapital_2032_bei_3_5": -254.3
   }
  },
- "rueckrechnung_trend_2020_2023_auf_2025": {
-  "Personal": 4.9,
-  "Jugendhilfe TH 07": 5.3,
-  "Soziales TH 06": 5.4,
-  "summe": 15.6,
-  "beleg": "Teil 6, 6-01"
- },
- "kennzeichnung": "Plan bis 2030 Fakt (HH2027_T1 S. 120), 2031/2032 fortgeschrieben [M]; korrigiert Modell [M], Annahmen Teil 6"
+ "ziel_steigerung_prozent": 3.5,
+ "ist_steigerung_prozent": 8.2,
+ "herkunft": "Szenarienrechnung T19 (B1-a, Best Case B, Kreisumlage gestuft +4/+7/+10 relativ zum Start, Zins 3 % auf Fehlbetrag über Plan), Gegenrechnung 20.12.2026 [M]",
+ "kennzeichnung": "[M]"
 }

@@ -423,6 +423,23 @@ def seiten_einleitung():
     return [titelseite] + seiten
 
 
+def seiten_sonder(ordner):
+    """Sonderkapitel Teil D (DOKUPRAXIS A5/A6): Seitendateien <n>_*.md des Ordners, jede auf neuer Seite,
+    erste Seite mit Kapitelband und Kopfleiste (Titel, Rechtsbindung; C1); danach der Spiegel-Anhang anhang/AH-*.md."""
+    dateien = sorted(p for p in ordner.glob("[0-9]_*.md"))
+    seiten = []
+    for i, f in enumerate(dateien):
+        k, _ = trenne_kopf(f.read_text(encoding="utf-8"))
+        _, h = dokument_lesen(f, band=k.get("band") if i == 0 else None)
+        if i == 0 and k.get("rechtsbindung"):
+            h = h.replace("</h1>", f'</h1><div class="rb-zeile">Rechtsbindung: {inline(str(k["rechtsbindung"]))}</div>', 1)
+        seiten.append(f'<section class="seite lesen">{h}</section>')
+    for f in sorted((ordner / "anhang").glob("AH-*.md")):
+        _, h = dokument_lesen(f, band="Anhang")
+        seiten.append(f'<section class="seite lesen">{h}</section>')
+    return seiten
+
+
 # ------------------------------------------------------------------ Dokument
 def css():
     schriften = WZ / "schriften"
@@ -474,6 +491,7 @@ def main():
     ap.add_argument("--th")
     ap.add_argument("--einleitung", action="store_true", help="Lese-PDF Einleitung Teil 1–6 und Anhänge")
     ap.add_argument("--nur-html", action="store_true")
+    ap.add_argument("--sonder", help="Sonderkapitel Teil D: Ordner mit <n>_*.md und anhang/ (relativ zu gesamtanalyse/ oder absolut, z. B. Lesefassung im Projektordner)")
     a = ap.parse_args()
     if a.muster:
         d = GA / "D_einzelanalysen" / "TH05"
@@ -485,6 +503,11 @@ def main():
     elif a.einleitung:
         seiten = seiten_einleitung()
         name, titel = "EINLEITUNG_Teile_1-6_Lesefassung", "Gesamtanalyse – Einleitung Teil 1–6 und Anhänge"
+    elif a.sonder:
+        d = GA / a.sonder
+        seiten = seiten_sonder(d)
+        kopf = trenne_kopf(sorted(d.glob("[0-9]_*.md"))[0].read_text(encoding="utf-8"))[0]
+        name, titel = f"Sonderkapitel_{kopf.get('id', d.name)}", f"Gesamtanalyse – Teil D, {kopf.get('titel', d.name)}"
     elif a.th:
         d = GA / "D_einzelanalysen" / f"TH{a.th}"
         md = sorted(p for p in d.glob("*.md") if re.match(r"\d{5}_", p.name))

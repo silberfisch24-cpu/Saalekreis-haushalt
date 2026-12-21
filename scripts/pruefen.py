@@ -61,6 +61,7 @@ analysen/langfristlinien/sammle_ketten.py
 analysen/langfristlinien/erzeuge_t15.py
 analysen/langfristlinien/pruefe_zitate.py
 analysen/szenarien/erzeuge_t19.py
+analysen/risiken/erzeuge_t30.py
 analysen/personalkosten/modell.py
 analysen/personalkosten/erweiterung.py
 analysen/personalkosten/stellenentwicklung.py

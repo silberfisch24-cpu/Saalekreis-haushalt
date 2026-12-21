@@ -9,34 +9,28 @@ zuschussbedarf_2027_mio: 0.48
 hebel_real_mio: 0.0
 hebel_best_mio: 0.12
 hebel_ab: 2028
+hebel_voll: 2032
+zahlungswirksam: true
 ampel: gelb
-massstab: [GG3, GG8]
-status: QA
+massstab: [GG1, GG8]
+status: vorläufig abgeschlossen
 pruefstand: ""
 ---
 
 ## Kernaussage
-**Die Wirtschaftsförderung braucht 2027 einen Zuschuss von 0,48 Mio. EUR, gut 40 % mehr als im Ist 2025 (S. 528) [R]. Treiber ist das Personal, das von 0,24 auf 0,35 Mio. EUR steigt (S. 527) [R].**
+**Die Wirtschaftsförderung brauchte 2025 einen Zuschuss von 0,34 Mio. EUR, im Plan 2027 0,48 Mio. EUR, gut 40 % mehr. Der Plan rechnet mit voll besetzten Stellen.**
+
+::: grundrechnung [^q9]
+kosten: 0,6064 (ü) | 0,5216
+zuschuss: 0,5664 (ü) | 0,3361
+notiz: (ü) 2020 = Ist 2021 (2020 ohne Werte je Produkt); Steigerung pro Jahr eher zu niedrig.
+:::
 
 ## Befund · Fragen · Chancen
-- Befund: Von 2021 bis 2025 sank der Bedarf von 0,57 auf 0,34 Mio. EUR; der Plan kehrt den Trend um (S. 528; HH2023_HP S. 510) [R].
-- Frage: 1. Welche zusätzlichen Stellen sind 2027 geplant, und welche messbaren Ziele haben sie?
-- Chance: Kein realistischer Hebel ohne Aufgabenkritik; im Best Case 0,12 Mio. EUR je Jahr [M].
+- Befund: Der Stellenplan führt 2025 bis 2027 unverändert sechs Stellen; am 30.06.2026 waren nur drei besetzt ◇.[^1] Personalaufwand Ist 2024 und 2025 je 0,24 Mio. EUR, Plan 2027 0,35 Mio. EUR.
+- Frage: Werden die drei offenen Stellen 2027 besetzt, und mit welchen messbaren Zielen?
+- Chance: Aufwand: offene Stellen nicht nachbesetzen und Sachkosten senken; im Best Case 0,12 Mio. EUR im Jahr 2032.
 
-Maßstab Teil 0: GG3, GG8.
+[^1]: Stellenplan der Wirtschaftsförderung 2027: 6 Stellen, am 30.06.2026 besetzt 3; ◇ aus dem Seitentext gelesen.
 
-<details><summary>Weitere Details</summary>
-
-### 1 Aufgabe und Rechtsbindung
-Stabsstelle Wirtschaftsförderung, 6,0 VbE (S. 526). Unser Verständnis **freiwillig** (`0_massstab/RECHTSBINDUNG.md`).
-
-### 2 Zahlen
-`daten/D05-57111.json`: Ist 2021 0,57, Ist 2025 0,34, Plan 2027 0,48, Plan 2030 0,48 Mio. EUR; Landeszuweisungen 0,21 Mio. EUR 2027 (S. 527–528).
-
-### 6 Hebel
-Realistisch 0. Best Case [M]: 0,25 × 0,485 = 0,121 Mio. EUR (Hebelregel im Kapitelanfang).
-
-### Belege
-- HH2027_T1 S. 526–528; HH2023_HP S. 510
-
-</details>
+[^q9]: HH 2023 S. 510 · HH 2027 S. 528

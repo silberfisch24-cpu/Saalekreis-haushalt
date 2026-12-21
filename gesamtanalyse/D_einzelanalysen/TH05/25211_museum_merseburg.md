@@ -6,65 +6,41 @@ produkt: "25211"
 titel: Museum Schloss Merseburg
 rechtsbindung: freiwillig
 zuschussbedarf_2027_mio: 1.0
-hebel_real_mio: 0.09
-hebel_best_mio: 0.32
+hebel_real_mio: 0.13
+hebel_best_mio: 0.4
 hebel_ab: 2028
 hebel_voll: 2032
+zahlungswirksam: true
 ampel: gelb
-massstab: [GG1, GG8, K4]
-status: QA
+massstab: [GG1, GG6, GG8]
+status: vorläufig abgeschlossen
 pruefstand: ""
 ---
 
 ## Kernaussage
-**Das Kulturhistorische Museum Schloss Merseburg braucht im Plan 2027 einen Zuschuss von 1,00 Mio. EUR; im Ist stieg der Bedarf von 0,80 Mio. EUR (2021) auf 1,02 Mio. EUR (2025), um mehr als ein Viertel (S. 500; HH2023_HP S. 493) [R]. Der leichte Rückgang im Plan 2027 kommt aus der Verlagerung des Gebäudeunterhalts, nicht aus Einsparungen (S. 499) [R]. Die Besucher sanken 2025 auf 12.110, geplant sind 15.000 je Jahr (S. 497).**
+**Das Kulturhistorische Museum Schloss Merseburg brauchte 2025 einen Zuschuss von 1,02 Mio. EUR. Je Besucher sinkt er im Plan 2027 von 78 auf 67 EUR nur, weil der Plan 24 % mehr Besucher annimmt; mit den Besuchern von 2025 wären es 83 EUR. Höhere Entgelte bringen 2032 realistisch 0,13 Mio. EUR, im Best Case 0,40 Mio. EUR.**
 
-![Der Zuschussbedarf des Museums stieg bis 2025 um mehr als ein Viertel](grafiken/D05-25211_1.svg)[^1]
+::: grundrechnung [^q3]
+kosten: 0,6730 (ü) | 1,0149
+zuschuss: 0,6652 (ü) | 1,0250
+notiz: (ü) 2020 = Ist 2021 × Verhältnis Budget Kultur 2020/2021 (für 2020 nur Budgetsumme).
+:::
+
+![Der Zuschuss des Museums stieg von 2021 bis 2025 um ein Fünftel](grafiken/D05-25211_1.svg)[^1]
 
 ## Befund
-- Je Besucher stieg der Zuschuss von 61 EUR (Ist 2023) auf 85 EUR (Ist 2025) (HH2025_T1 S. 512, 515; S. 497, 500) [R].
-- Die Entgelte decken 6,6 % der Kosten von 1,09 Mio. EUR; fast zwei Drittel der Kosten sind Personal (0,69 Mio. EUR) (S. 498–500) [R].
-- Hier passen Eintrittserlöse und gemeldete Besucher zusammen, anders als bei der Burg Querfurt (T5) [R].
+- Die Besucher gingen von 13.759 (2024) auf 12.110 (2025) zurück; deshalb stieg der Zuschuss je Besucher.
+- Als Ziel nennt der Plan zwei Sonderausstellungen „zur Beibehaltung der Besucherzahlen“; die Planzahl von 15.000 liegt aber 24 % über dem Ist 2025.[^q1]
+- Entgelte decken 6,7 % der Kosten; mehr als zwei Drittel der Kosten sind Personal. Alle drei Museen führt dasselbe Amt, eine eigene Einrichtungsleitung nennt der Plan nur für Merseburg.[^q2]
 
 ## Fragen an die Verwaltung
-1. Warum plant das Museum 15.000 Besucher, wenn das Ist 2025 bei 12.110 lag (S. 497)?
-2. Welcher Teil des Gebäudeunterhalts im Immobilienmanagement (11171) entfällt ab 2027 auf das Schloss?
-3. Gibt es eine gemeinsame Leitung oder gemeinsame Dienste mit Burg und Kreisbauernmuseum?
+1. Warum plant das Museum 15.000 Besucher, wenn das Ziel nur das Halten der Zahl von 2025 (12.110) ist?
 
 ## Chancen (Best Case)
-- Entgelte in fünf Stufen ab 2028 auf 15 % Kostendeckung: 0,09 Mio. EUR je Jahr ab 2032 [M].
-- Best Case: zusätzlich ein Viertel des übrigen Zuschusses über einen Museumsverbund der drei Häuser (gemeinsame Kasse, Technik, Ausstellungen), zusammen 0,32 Mio. EUR je Jahr [M]. Ein Verbund ließe sich mit Domstift und Stadt Merseburg abstimmen [E].
+- Aufwand zuerst: gemeinsame Dienste der drei Häuser (Kasse, Technik, Vermittlung), Sachkosten ab 2028 senken, frei werdende Stellen prüfen. Mit den Entgelten zusammen sind im Best Case 0,40 Mio. EUR im Jahr 2032 erreichbar.
+- Entgelte in fünf Stufen ab 2028 auf 15 % Kostendeckung: 0,13 Mio. EUR im Jahr 2032.
 
-Maßstab Teil 0: GG1, GG8, K4.
-
-[^1]: HH2023_HP S. 493, HH2025_T1 S. 515, HH2026_T1 S. 516, HH2027_T1 S. 500 (Zeile 25); Strich 2030: Plan abzüglich Hebel realistisch [M]
-
-<details><summary>Weitere Details</summary>
-
-### 1 Aufgabe und Rechtsbindung
-Museum im Schloss Merseburg, 10,4 VbE (S. 497). Haushalt: „100 % freiwillige Aufgabe im eigenen Wirkungskreis“ (S. 497). Unser Verständnis: **freiwillig** (`0_massstab/RECHTSBINDUNG.md`).
-
-### 2 Zahlen Ist 2020–2025, Plan bis 2030 (Menge/Preis)
-Werte und Seiten in `daten/D05-25211.json`. Zuschussbedarf Ist 2021 0,80, Ist 2023 0,83, Ist 2024 0,90, Ist 2025 1,02, Plan 2027 1,00, Plan 2030 1,08 Mio. EUR. Für 2020 und 2022 keine Produktwerte. Menge: 13.587 Besucher (2023), 13.759 (2024), 12.110 (2025); Plan 15.000. Preis: Zuschuss je Besucher steigt bei sinkender Menge [R].
-
-### 3 Planungsqualität
-Besucherplan 15.000 über allen Ist-Werten 2023–2025 (S. 497; HH2025_T1 S. 512; HH2026_T1 S. 514) [R]. Gebäudeunterhalt (Konten 521100/521101): 78.155 EUR Ist 2025, 24.400 EUR Plan 2026, ab 2027 0 EUR (S. 499).
-
-### 4 Verwaltungstext gegen Zahlen (Faktencheck)
-Die Erläuterungen 2020–2027 nennen nur Ausstellungen und Veranstaltungen, keine Ziele, Kosten oder Besucherwirkung (`analysen/texte_chronologisch/TH05_Kultur.md`, S. 497). Eine Aussage zum Gegenprüfen fehlt [E].
-
-### 5 Vergleich
-Gegencheck Erlöse gegen Zählung 2025: 7.822 bis 15.644 Zahlende bei 12.110 gemeldeten Besuchern (T5, `gegencheck_besucher.csv`) [R].
-
-### 6 Hebel realistisch / Best Case (Rechenweg [R]/[M], Annahmen)
-Rechenweg in `daten/D05-25211.json` (Feld `hebel`). Realistisch [M]: 0,15 × Kosten 1,091 − Entgelte 0,071 = 0,093 Mio. EUR, fünf Stufen 2028–2032 (Szenario-Vorgabe, T19 H2). Best Case [M]: + 0,25 × (1,001 − 0,093) = 0,227 Mio. EUR.
-
-### 7 Prüfung gegen Maßstab Teil 0
-GG1: Besucherplan über Ist [E]. GG8: keine Wirkungsziele in den Erläuterungen [E]. K4: Aufwand (Personal, Verbund) vor Entgelten prüfen [E].
-
-### Belege
-- HH2027_T1 S. 497–500 (Produkt 25211)
-- HH2026_T1 S. 514, 516; HH2025_T1 S. 512, 515; HH2023_HP S. 493
-- T5: `analysen/aufgabenart/freiwillig/MAIN_FINDING_KULTUR.md`, `gegencheck_besucher.csv`
-
-</details>
+[^q1]: HH 2027 S. 497–499
+[^q2]: HH 2027 S. 497, 501, 505
+[^q3]: HH 2022 S. 280 · HH 2023 S. 493 · HH 2027 S. 500
+[^1]: Ohne Gebäudeunterhalt in allen Jahren, weil er ab 2027 im Immobilienmanagement steht.

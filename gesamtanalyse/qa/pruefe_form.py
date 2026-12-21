@@ -45,7 +45,7 @@ EINLEITUNG = {"1", "2", "3", "4", "5", "6"}  # Einleitungsteil 1–6 unter 0_ein
 TEILE = EINLEITUNG | {"0", "A", "B", "C", "D", "E", "AH"}  # AH = Anhang (DOKUPRAXIS §8, #308)
 RECHTSBINDUNG = {"echte Pflicht", "Pflicht mit Spielraum", "freiwillig"}
 AMPEL = {"grün", "gelb", "rot"}
-STATUS = {"Entwurf", "QA", "P", "gemergt", "abgenommen"}
+STATUS = {"Entwurf", "QA", "P", "gemergt", "vorläufig abgeschlossen", "abgenommen"}
 KENNZEICHEN = {"R", "E", "M", "KI"}  # dazu ◇ = nur Suchauszug (DOKUPRAXIS Abschnitt 3)
 # data/aufgabenart.csv (T5, E-010) -> erwartete Rechtsbindung
 T5_ZUORDNUNG = {"Pflicht_uebertragen": "echte Pflicht", "Pflicht_eigen_gebunden": "echte Pflicht",
@@ -260,11 +260,13 @@ def pruefe_kopf(b, kopf_roh, text):
         b.info["anhang_ah"] = str(kopf["id"])
         if b.datei.parent.name != "anhang":
             b.F(1, "Ablage: Anhang gehört direkt nach anhang/ (§8)")
-        m = re.fullmatch(r"AH-(\d{2})", str(kopf["id"]))
+        m = re.fullmatch(r"AH-(\d{2}|D\d{2})", str(kopf["id"]))
         if not m:
             b.F(1, f"Kopf: id „{kopf['id']}“ – erwartet AH-<nr>, z. B. AH-01 (§8)")
-        elif not re.match(rf"Anhang {int(m.group(1))} – \S|Anhang {m.group(1)} – \S", str(kopf.get("titel", ""))):
-            b.F(1, f"Kopf: titel „{kopf.get('titel', '')}“ – erwartet „Anhang {int(m.group(1))} – …“ (§8)")
+        else:
+            nr = m.group(1).lstrip("0") if m.group(1).isdigit() else m.group(1)   # AH-D05: Spiegelprinzip (A6)
+            if not re.match(rf"Anhang ({re.escape(nr)}|{m.group(1)}) – \S", str(kopf.get("titel", ""))):
+                b.F(1, f"Kopf: titel „{kopf.get('titel', '')}“ – erwartet „Anhang {nr} – …“ (§8)")
         if not str(kopf.get("dient") or "").strip():
             b.F(1, "Kopf: Feld dient fehlt (Teil oder id, dem der Anhang dient, §8)")
     elif teil in EINLEITUNG:

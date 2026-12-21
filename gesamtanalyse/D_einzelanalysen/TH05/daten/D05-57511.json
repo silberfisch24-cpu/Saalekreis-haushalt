@@ -14,16 +14,34 @@
   "seite": 531
  },
  "hebel_real_mio": 0.0,
- "hebel_best_mio": 0.15,
+ "hebel_best_mio": 0.08,
  "hebel": {
   "real_mio": 0.0,
-  "best_mio": 0.15,
+  "best_mio": 0.08,
   "ab": 2028,
   "voll_ab": 2032,
-  "stufen_real": {},
+  "zahlungswirksam": true,
+  "euro_von": 2032,
+  "pfad_real": {},
+  "pfad_best": {
+   "2028": 0.015,
+   "2029": 0.031,
+   "2030": 0.046,
+   "2031": 0.061,
+   "2032": 0.077
+  },
+  "basis_2025": {
+   "kosten_mio": 0.265,
+   "entgelte_mio": 0.001,
+   "entgelte_plan_2027_mio": 0.004,
+   "zuschuss_mio": 0.245,
+   "gebaeudeunterhalt_mio": 0.0
+  },
+  "zuschuss_2032_ohne_massnahme_mio": 0.31,
   "regel": "Best Case −25 %",
   "rechenweg": [
-   "Best Case zusätzlich 25% des verbleibenden Zuschussbedarfs: 0.25 × (0.592 − 0.000) = 0.148 Mio. EUR"
+   "Basis Ist 2025 ohne Gebäudeunterhalt: Kosten 0.265, Entgelte 0.001, Zuschuss 0.245 Mio. EUR; Kosten 2032 = (0.265 − Abschreibungen 0.023) × 1.27 + 0.023 = 0.330, Zuschuss 2032 ohne Maßnahme 0.310 Mio. EUR",
+   "Best Case zusätzlich 25% des verbleibenden Zuschusses 2032: 0.25 × 0.307 = 0.077 Mio. EUR"
   ]
  },
  "reihe_zuschussbedarf_eur": [
@@ -129,8 +147,39 @@
    531
   ]
  },
+ "grundrechnung": {
+  "kosten": {
+   "ist_2020": 0.1944,
+   "art_2020": "ü: Ist 2021",
+   "ist_2025": 0.2649,
+   "beleg_2025": {
+    "quelle": "HH2027_T1",
+    "seite": 530
+   },
+   "beleg_2021": {
+    "quelle": "HH2023_HP",
+    "seite": 513
+   }
+  },
+  "zuschuss": {
+   "ist_2020": 0.169,
+   "art_2020": "ü: Ist 2021",
+   "ist_2025": 0.2447,
+   "beleg_2025": {
+    "quelle": "HH2027_T1",
+    "seite": 531
+   },
+   "beleg_2021": {
+    "quelle": "HH2023_HP",
+    "seite": 513
+   }
+  }
+ },
  "gebaeudeunterhalt_eur": [],
  "mengen": {},
- "hinweis": "Ist = vorläufiges Ergebnis laut Plan zwei Jahre später; 2020 und 2022 ohne Produktwerte. Hebel [M] nach hebel_regeln.csv.",
- "zuschuss_je_einheit": {}
+ "hinweis": "Ist = vorläufiges Ergebnis laut Plan zwei Jahre später; 2020 und 2022 ohne Produktwerte. Hebel [M] nach hebel_regeln.csv, Wirkung 2032 in Euro von 2032.",
+ "zuschuss_je_einheit": {},
+ "kennzahlen": {
+  "entgeltdeckung_2025": 0.004
+ }
 }

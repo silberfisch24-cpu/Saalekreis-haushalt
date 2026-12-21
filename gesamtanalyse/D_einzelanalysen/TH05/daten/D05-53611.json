@@ -20,9 +20,22 @@
   "best_mio": 0.0,
   "ab": 2028,
   "voll_ab": 2032,
-  "stufen_real": {},
+  "zahlungswirksam": true,
+  "euro_von": 2032,
+  "pfad_real": {},
+  "pfad_best": {},
+  "basis_2025": {
+   "kosten_mio": 2.921,
+   "entgelte_mio": 0.0,
+   "entgelte_plan_2027_mio": 0.0,
+   "zuschuss_mio": 0.381,
+   "gebaeudeunterhalt_mio": 0.0
+  },
+  "zuschuss_2032_ohne_massnahme_mio": 0.41,
   "regel": "kein Hebel (Abschreibungen geförderter Netze)",
-  "rechenweg": []
+  "rechenweg": [
+   "Basis Ist 2025 ohne Gebäudeunterhalt: Kosten 2.921, Entgelte 0.000, Zuschuss 0.381 Mio. EUR; Kosten 2032 = (2.921 − Abschreibungen 2.822) × 1.27 + 2.822 = 2.947, Zuschuss 2032 ohne Maßnahme 0.407 Mio. EUR"
+  ]
  },
  "reihe_zuschussbedarf_eur": [
   {
@@ -126,8 +139,39 @@
    525
   ]
  },
+ "grundrechnung": {
+  "kosten": {
+   "ist_2020": 0.1198,
+   "art_2020": "ü: Ist 2021",
+   "ist_2025": 2.9205,
+   "beleg_2025": {
+    "quelle": "HH2027_T1",
+    "seite": 525
+   },
+   "beleg_2021": {
+    "quelle": "HH2023_HP",
+    "seite": 507
+   }
+  },
+  "zuschuss": {
+   "ist_2020": 0.1182,
+   "art_2020": "ü: Ist 2021",
+   "ist_2025": 0.3807,
+   "beleg_2025": {
+    "quelle": "HH2027_T1",
+    "seite": 525
+   },
+   "beleg_2021": {
+    "quelle": "HH2023_HP",
+    "seite": 507
+   }
+  }
+ },
  "gebaeudeunterhalt_eur": [],
  "mengen": {},
- "hinweis": "Ist = vorläufiges Ergebnis laut Plan zwei Jahre später; 2020 und 2022 ohne Produktwerte. Hebel [M] nach hebel_regeln.csv.",
- "zuschuss_je_einheit": {}
+ "hinweis": "Ist = vorläufiges Ergebnis laut Plan zwei Jahre später; 2020 und 2022 ohne Produktwerte. Hebel [M] nach hebel_regeln.csv, Wirkung 2032 in Euro von 2032.",
+ "zuschuss_je_einheit": {},
+ "kennzahlen": {
+  "entgeltdeckung_2025": 0.0
+ }
 }

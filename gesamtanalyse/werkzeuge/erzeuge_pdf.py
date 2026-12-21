@@ -259,25 +259,29 @@ def mio(x):
 
 # ------------------------------------------------------------------ Seiten
 def kopfleiste(k, kurz=False):
+    """DOKUPRAXIS C1: Kopfleiste nur mit Titel und Rechtsbindung (keine Ampel, kein Prüfstand)."""
     rb = k.get("rechtsbindung", "")
     return f"""<div class="kopf" style="--rb:{RB_FARBE.get(rb, '#6e7b77')}">
-  <div class="kopf1"><span class="eyebrow">TH {k['th']} · {k['produkt']}</span>
-    <span class="ampel" style="--a:{AMPEL.get(k.get('ampel'), '#999')}">● {k.get('ampel', '')}</span></div>
+  <div class="kopf1"><span class="eyebrow">TH {k['th']} · Produkt {k['produkt']}</span><span class="rb">{html.escape(rb)}</span></div>
   <div class="titel">{html.escape(str(k['titel']))}</div>
-  <div class="kopf2"><span class="rb">{html.escape(rb)}</span>
-    <span>Zuschussbedarf 2027 <b class="zahl">{mio(k['zuschussbedarf_2027_mio'])}</b></span>
-    <span>Hebel <b class="zahl">{mio(k['hebel_real_mio'])}</b> realistisch · <b class="zahl">{mio(k['hebel_best_mio'])}</b> Best Case
-      {'' if kurz else f"· ab {k['hebel_ab']}"}</span></div>
 </div>"""
 
 
-def fusszeile(k, belege, noten=()):
-    """Fußzeile: Fußnoten (Quellen zu Grafiken und Text, DOKUPRAXIS §7), Belege, Prüfstand, Maßstab."""
-    ms = ", ".join(k.get("massstab") or [])
-    pr = k.get("pruefstand") or "offen"
-    bel = " · ".join(inline(b) for b in belege)
-    return (f'<div class="fuss">{fussnoten_html(noten)}<b>Quellen</b> {bel}<br><b>Prüfstand P</b> {html.escape(str(pr))} · '
-            f'<b>Status</b> {html.escape(str(k.get("status", "")))} · <b>Maßstab Teil 0</b> {ms}</div>')
+def massnahmenzeile(k):
+    """DOKUPRAXIS C1/B5: Wirkung 2032 (Euro von 2032) · erstes–volles Wirkungsjahr · zahlungswirksam, aus dem Kopf."""
+    real, best = k.get("hebel_real_mio") or 0, k.get("hebel_best_mio") or 0
+    if not real and not best:
+        return '<div class="massnahme"><b>Maßnahme</b> keine mit Betrag</div>'
+    zw = {True: "zahlungswirksam", False: "nicht zahlungswirksam"}.get(k.get("zahlungswirksam"), "")
+    jahre = f"{k.get('hebel_ab', '')}–{k.get('hebel_voll', '')}".strip("–")
+    teile_ = [f"<b>Wirkung 2032</b> {de(real, 2)} Mio. EUR realistisch · {de(best, 2)} Mio. EUR Best Case",
+              f"ab {jahre}" if jahre else "", zw]
+    return '<div class="massnahme">' + " · ".join(t for t in teile_ if t) + "</div>"
+
+
+def fusszeile(k, belege=(), noten=()):
+    """Fußzeile nur mit Fußnoten (DOKUPRAXIS A7/C1): keine Belegliste, kein Prüfstand, keine Kürzel im Druck."""
+    return f'<div class="fuss">{fussnoten_html(noten)}</div>' if noten else ""
 
 
 def seite_steckbrief(pfad):
@@ -290,6 +294,7 @@ def seite_steckbrief(pfad):
                                    ("Chancen (Best Case)", "Chancen (Best Case)")))
     return f"""<section class="seite steckbrief">{kopfleiste(k)}
 <div class="kern">{kern}</div>
+{massnahmenzeile(k)}
 <div class="bfc">{spalten}</div>
 {fusszeile(k, belege, noten)}</section>"""
 
@@ -307,6 +312,7 @@ def block_kurz(pfad):
                           f"<p>{inline(m.group(2))}</p></div>")
     return f"""<div class="kurz">{kopfleiste(k, kurz=True)}
 <div class="kern">{md_html(ab.get('Kernaussage', ''), pfad.parent)}</div>
+{massnahmenzeile(k)}
 <div class="bfc">{''.join(zeilen)}</div>
 {fusszeile(k, belege, noten)}</div>"""
 
@@ -317,7 +323,12 @@ def seite_kapitel(pfad):
     vorspann, ab, _ = teile(rumpf)
     titel = re.sub(r"^#\s*", "", vorspann.strip().splitlines()[0]) if vorspann.strip() else pfad.stem
     th = re.search(r"TH\s?(\d{2})", titel)
-    inhalt = "".join(f"<h2>{html.escape(n)}</h2>{md_html(v, pfad.parent)}" for n, v in ab.items())
+    inhalt = ""
+    for n, v in ab.items():                # „## Titel {.neue-seite}“ beginnt eine neue Druckseite (Kapitelanfang bis 2 Seiten)
+        neu = n.endswith("{.neue-seite}")
+        n = n.replace("{.neue-seite}", "").strip()
+        klasse = ' class="neue-seite"' if neu else ""
+        inhalt += f"<h2{klasse}>{html.escape(n)}</h2>{md_html(v, pfad.parent)}"
     return f"""<section class="seite kapitel"><div class="kapitelband">{'Teil D · Teilhaushalt ' + th.group(1) if th else 'Teil D'}</div>
 <h1>{html.escape(titel)}</h1>{inhalt}
 {f'<div class="fuss">{fussnoten_html(noten)}</div>' if noten else ''}</section>"""
@@ -493,6 +504,8 @@ def main():
         voll.sort(key=lambda p: -trenne_kopf(p.read_text(encoding="utf-8"))[0].get("zuschussbedarf_2027_mio", 0))
         kurz.sort(key=lambda p: -trenne_kopf(p.read_text(encoding="utf-8"))[0].get("zuschussbedarf_2027_mio", 0))
         seiten = [seite_kapitel(d / "00_kapitelanfang.md")] + [seite_steckbrief(p) for p in voll] + kurz_paare(kurz)
+        for f in sorted(ANHANG.glob(f"AH-D{a.th}_*.md")):     # Anhang des Kapitels (DOKUPRAXIS A6, Spiegelprinzip)
+            seiten.append(f'<section class="seite lesen">{dokument_lesen(f, band=f"Anhang D{a.th}")[1]}</section>')
         name, titel = f"TH{a.th}_Steckbriefe", f"Gesamtanalyse – Teil D, TH {a.th}"
     else:
         ap.error("--muster, --einleitung oder --th angeben")

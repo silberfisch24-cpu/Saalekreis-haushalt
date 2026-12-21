@@ -7,8 +7,31 @@
   "kurz": 7,
   "sammelzeile": 1
  },
- "hebel_real_mio": 1.52,
- "hebel_best_mio": 3.11,
+ "grundrechnung": {
+  "kosten": {
+   "ist_2020": 6.8005,
+   "ist_2025": 11.7544
+  },
+  "zuschuss": {
+   "ist_2020": 5.7572,
+   "ist_2025": 7.4973
+  },
+  "budget_2020": {
+   "kosten": 2.9791,
+   "zuschuss": 2.7716,
+   "quelle": "HH2022_HP",
+   "seite": 280,
+   "produkte": [
+    "25212",
+    "25211",
+    "28121",
+    "25213"
+   ]
+  }
+ },
+ "zuschuss_2032_ohne_massnahme_mio": 9.46,
+ "hebel_real_mio": 1.95,
+ "hebel_best_mio": 3.72,
  "gruppen_mio": {
   "Museen und Burg": 3.12,
   "Musikschulen": 2.71,
@@ -21,8 +44,9 @@
    "produkt": "25212",
    "label": "Burg Querfurt",
    "zb_2027": 1.72,
-   "real": 0.14,
-   "best": 0.54,
+   "zb_2032": 2.0,
+   "real": 0.15,
+   "best": 0.61,
    "stufe": "voll",
    "rechtsbindung": "freiwillig"
   },
@@ -31,8 +55,9 @@
    "produkt": "26311",
    "label": "Musikschule Merseburg",
    "zb_2027": 1.16,
-   "real": 0.54,
-   "best": 0.69,
+   "zb_2032": 1.34,
+   "real": 0.63,
+   "best": 0.81,
    "stufe": "voll",
    "rechtsbindung": "freiwillig"
   },
@@ -41,8 +66,9 @@
    "produkt": "25211",
    "label": "Museum Schloss Merseburg",
    "zb_2027": 1.0,
-   "real": 0.09,
-   "best": 0.32,
+   "zb_2032": 1.22,
+   "real": 0.13,
+   "best": 0.4,
    "stufe": "voll",
    "rechtsbindung": "freiwillig"
   },
@@ -51,8 +77,9 @@
    "produkt": "28121",
    "label": "Kulturförderung",
    "zb_2027": 0.96,
+   "zb_2032": 1.11,
    "real": 0.0,
-   "best": 0.24,
+   "best": 0.28,
    "stufe": "kurz",
    "rechtsbindung": "freiwillig"
   },
@@ -61,8 +88,9 @@
    "produkt": "26312",
    "label": "Musikschule Querfurt",
    "zb_2027": 0.78,
-   "real": 0.37,
-   "best": 0.47,
+   "zb_2032": 1.07,
+   "real": 0.5,
+   "best": 0.64,
    "stufe": "kurz",
    "rechtsbindung": "freiwillig"
   },
@@ -71,8 +99,9 @@
    "produkt": "26313",
    "label": "Musikschule Halle",
    "zb_2027": 0.77,
-   "real": 0.35,
-   "best": 0.46,
+   "zb_2032": 1.06,
+   "real": 0.5,
+   "best": 0.64,
    "stufe": "kurz",
    "rechtsbindung": "freiwillig"
   },
@@ -81,8 +110,9 @@
    "produkt": "57511",
    "label": "Tourismus",
    "zb_2027": 0.59,
+   "zb_2032": 0.31,
    "real": 0.0,
-   "best": 0.15,
+   "best": 0.08,
    "stufe": "kurz",
    "rechtsbindung": "freiwillig"
   },
@@ -91,6 +121,7 @@
    "produkt": "57111",
    "label": "Wirtschaftsförderung",
    "zb_2027": 0.48,
+   "zb_2032": 0.48,
    "real": 0.0,
    "best": 0.12,
    "stufe": "kurz",
@@ -101,8 +132,9 @@
    "produkt": "25213",
    "label": "Kreisbauernmuseum",
    "zb_2027": 0.4,
-   "real": 0.03,
-   "best": 0.12,
+   "zb_2032": 0.46,
+   "real": 0.04,
+   "best": 0.14,
    "stufe": "kurz",
    "rechtsbindung": "freiwillig"
   },
@@ -111,11 +143,149 @@
    "produkt": "53611",
    "label": "Breitband",
    "zb_2027": 0.37,
+   "zb_2032": 0.41,
    "real": 0.0,
    "best": 0.0,
    "stufe": "kurz",
    "rechtsbindung": "freiwillig"
   }
  ],
- "quelle": "HH2027_T1, Ergebnisplan Zeile 25 je Produkt"
+ "quelle": "HH2027_T1, Ergebnisplan Zeile 25 je Produkt",
+ "musikschulen_befristet_09c": {
+  "soll": 15.5,
+  "besetzt": 13.365,
+  "quelle": "HH2027_T1",
+  "seite": 279,
+  "ungeprueft": true
+ },
+ "musikschulen_schueler_je_lehrkraftstelle": {
+  "26311": [
+   {
+    "jahr": 2025,
+    "art": "Ist",
+    "schueler": 751.0,
+    "stellen": 11.276,
+    "je_stelle": 67.0,
+    "ungeprueft": true,
+    "quelle": "HH2026_T1",
+    "seite": 213
+   },
+   {
+    "jahr": 2027,
+    "art": "Plan",
+    "schueler": 775.0,
+    "stellen": 11.765,
+    "je_stelle": 66.0,
+    "ungeprueft": true,
+    "quelle": "HH2027_T1",
+    "seite": 205
+   }
+  ],
+  "26312": [
+   {
+    "jahr": 2025,
+    "art": "Ist",
+    "schueler": 597.0,
+    "stellen": 6.584,
+    "je_stelle": 91.0,
+    "ungeprueft": true,
+    "quelle": "HH2026_T1",
+    "seite": 214
+   },
+   {
+    "jahr": 2027,
+    "art": "Plan",
+    "schueler": 660.0,
+    "stellen": 6.59,
+    "je_stelle": 100.0,
+    "ungeprueft": true,
+    "quelle": "HH2027_T1",
+    "seite": 206
+   }
+  ],
+  "26313": [
+   {
+    "jahr": 2025,
+    "art": "Ist",
+    "schueler": 750.0,
+    "stellen": 7.609,
+    "je_stelle": 99.0,
+    "ungeprueft": true,
+    "quelle": "HH2026_T1",
+    "seite": 215
+   },
+   {
+    "jahr": 2027,
+    "art": "Plan",
+    "schueler": 850.0,
+    "stellen": 7.756,
+    "je_stelle": 110.0,
+    "ungeprueft": true,
+    "quelle": "HH2027_T1",
+    "seite": 207
+   }
+  ]
+ },
+ "kennzahlen": {
+  "25212": {
+   "entgeltdeckung_2025": 0.099
+  },
+  "26311": {
+   "menge": "Schüler",
+   "menge_2025": 751.0,
+   "menge_2027": 775.0,
+   "je_einheit_2025_eur": 1243.0,
+   "je_einheit_2027_eur": 1491.0,
+   "je_einheit_2027_mit_menge_2025_eur": 1539.0,
+   "entgeltdeckung_2025": 0.219
+  },
+  "25211": {
+   "menge": "Besucherzahlen",
+   "menge_2025": 12110.0,
+   "menge_2027": 15000.0,
+   "je_einheit_2025_eur": 78.0,
+   "je_einheit_2027_eur": 67.0,
+   "je_einheit_2027_mit_menge_2025_eur": 83.0,
+   "entgeltdeckung_2025": 0.067
+  },
+  "28121": {
+   "entgeltdeckung_2025": 0.0
+  },
+  "26312": {
+   "menge": "Schüler",
+   "menge_2025": 597.0,
+   "menge_2027": 660.0,
+   "je_einheit_2025_eur": 1268.0,
+   "je_einheit_2027_eur": 1185.0,
+   "je_einheit_2027_mit_menge_2025_eur": 1310.0,
+   "entgeltdeckung_2025": 0.21
+  },
+  "26313": {
+   "menge": "Schüler",
+   "menge_2025": 750.0,
+   "menge_2027": 850.0,
+   "je_einheit_2025_eur": 1007.0,
+   "je_einheit_2027_eur": 907.0,
+   "je_einheit_2027_mit_menge_2025_eur": 1028.0,
+   "entgeltdeckung_2025": 0.195
+  },
+  "57511": {
+   "entgeltdeckung_2025": 0.004
+  },
+  "57111": {
+   "entgeltdeckung_2025": 0.031
+  },
+  "25213": {
+   "menge": "Besucherzahlen",
+   "menge_2025": 1529.0,
+   "menge_2027": 3000.0,
+   "je_einheit_2025_eur": 233.0,
+   "je_einheit_2027_eur": 132.0,
+   "je_einheit_2027_mit_menge_2025_eur": 259.0,
+   "entgeltdeckung_2025": 0.067
+  },
+  "53611": {
+   "entgeltdeckung_2025": 0.0
+  }
+ }
 }

@@ -50,6 +50,8 @@ figure svg{display:block;width:100%;height:auto}
 .bfc .spalte{font-size:9pt}
 .fuss{margin-top:auto;padding-top:2mm;border-top:1px solid var(--line);font-size:7.2pt;color:var(--muted);line-height:1.4}
 .fnote{margin-bottom:.6mm}
+.fnote.quellen{line-height:1.35}
+.qnote{white-space:normal}
 .fnote sup,sup.fn{font-size:.7em;line-height:0}
 figcaption sup.fn{color:var(--muted);font-weight:400;margin-left:.3mm}
 .fuss b{color:var(--fg);font-weight:600}
@@ -70,12 +72,57 @@ figcaption sup.fn{color:var(--muted);font-weight:400;margin-left:.3mm}
 .befunde li{margin-bottom:2mm}
 .muster-hinweis{margin-top:auto;font-size:8pt;color:var(--schlecht);text-transform:uppercase;letter-spacing:.08em}
 .fehlt{border:1px solid var(--schlecht);padding:3mm;color:var(--schlecht)}
+/* Lesefassung Einleitung: Dokumente fließen, je Teil neue Seite */
+.lesen{min-height:auto}
+.lesedok{margin-bottom:6mm}
+.lesedok h1.dok{font-size:15pt;margin:6mm 0 1mm;padding-top:3mm;border-top:1.5px solid var(--line)}
+.lesedok .eyebrow{margin-bottom:2mm}
+.fuss.lesen{margin-top:2mm}
+.inhalt{list-style:none;padding-left:0}
+.inhalt li{margin-bottom:1.5mm}
+.inhalt ul{margin-top:1mm;font-weight:400}
+.wegweiser{width:95mm;margin:1mm 0 3mm}
+.wegweiser svg{display:block;width:100%;height:auto}
+
+.beispiel{background:#eef1f0;border-left:3px solid #6e7b77;padding:6px 10px;margin:8px 0;font-size:0.92em}
+
+/* Lesefassung 18.12.2026: jedes Dokument eigene Seite, Fußnoten am unteren Seitenrand */
+.seite.lesen{min-height:262mm}
+.lesedok{display:flex;flex-direction:column;flex:1;margin:0}
+.lesedok h1.dok{border-top:0;padding-top:0;margin-top:2mm}
+.fuss.lesen{margin-top:auto;padding-top:2mm}
+.wegweiser{width:110mm}
+.seite.lesen figure svg{max-height:85mm}
+
+/* DOKUPRAXIS §12 Grundrechnung (Muster T25, 20.12.2026) */
+.grundrechnung{background:var(--sunken);border-left:1.5mm solid var(--accent);padding:2.5mm 4mm 2mm;margin:2mm 0 4mm;break-inside:avoid}
+.grundrechnung .gr-titel{font-family:var(--f-head);font-weight:600;font-size:10pt;margin-bottom:1mm}
+.grundrechnung .gr-titel .gr-einheit{font-weight:400;color:var(--muted);font-family:var(--f-body);font-size:8.5pt}
+.grundrechnung table{margin:0;font-size:9.4pt;width:auto;min-width:120mm}
+.grundrechnung th,.grundrechnung td{border-bottom:1px solid var(--line);padding:1mm 3mm}
+.grundrechnung tr:last-child td{border-bottom:none}
+.grundrechnung td.z,.grundrechnung th.z{text-align:right;font-variant-numeric:tabular-nums}
+.grundrechnung td.s{font-weight:600}
+.grundrechnung .gr-notiz{font-size:7.8pt;color:var(--muted);margin-top:1.2mm}
+.grundrechnung .ue{font-size:.8em;color:var(--muted)}
+
+/* DOKUPRAXIS C1 (21.12.2026): Kopfleiste nur Titel und Rechtsbindung, Maßnahmenzeile, Kapitelanfang bis 2 Seiten */
+.massnahme{font-size:9pt;color:var(--muted);border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:1.2mm 0;margin:1mm 0 3mm}
+.massnahme b{color:var(--fg);font-family:var(--f-head);font-weight:600}
+h2.neue-seite{break-before:page}
+.kurz .grundrechnung{margin:1mm 0 2mm;padding:1.5mm 3mm}
+.kurz .grundrechnung table{font-size:8.6pt}
+.steckbrief figure svg{max-height:62mm}
+.kapitel figure svg{max-height:72mm}
+.kurz .grundrechnung .gr-notiz{font-size:7pt}
+.kurz .kern p{margin:0 0 1mm}
 </style></head><body>
 <section class="seite kapitel"><div class="kapitelband">Teil D · Teilhaushalt 05</div>
-<h1>TH 05 – Kultur</h1><h2>Kernaussage</h2><p><strong>Der Teilhaushalt 05 braucht 2027 einen Zuschuss von 8,33 Mio. EUR, alles für freiwillige Aufgaben (S. 497–531) <span class="kz">[R]</span>. Museen, Burg und Musikschulen tragen sieben von zehn Euro. Realistisch lassen sich 1,52 Mio. EUR je Jahr über Entgelte gewinnen, im Best Case 3,11 Mio. EUR <span class="kz">[M]</span>.</strong></p>
-<figure><figcaption>Museen, Burg und Musikschulen tragen sieben von zehn Euro des Kulturzuschusses<sup class="fn">1</sup></figcaption><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" width="100%" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12" role="img" aria-labelledby="t d">
+<h1>TH 05 – Kultur</h1><h2>Kernaussage</h2><p><strong>Die Kultur kostete 2025 11,75 Mio. EUR; der Kreis trug davon 7,50 Mio. EUR, alles für freiwillige Aufgaben und zu drei Vierteln für Museen, Burg und Musikschulen. Die Kosten stiegen seit 2020 vor allem durch die Abschreibungen auf das geförderte Breitbandnetz, der Zuschuss deutlich langsamer. Höhere Entgelte bringen 2032 realistisch 1,95 Mio. EUR, im Best Case zusammen 3,72 Mio. EUR.</strong></p>
+<div class="grundrechnung"><div class="gr-titel">Grundrechnung TH 05 Kultur <span class="gr-einheit">· Mio. EUR</span><sup class="fn">q1</sup></div><table><tr><th></th><th class="z">Ist 2020</th><th class="z">Ist 2025</th><th class="z">Steigerung gesamt</th><th class="z">pro Jahr</th></tr><tr><td>Gesamtkosten</td><td class="z">6,8 <span class="ue">(ü)</span></td><td class="z">11,8</td><td class="z s">+72,8 %</td><td class="z s">+11,6 %</td></tr><tr><td>Zuschuss</td><td class="z">5,8 <span class="ue">(ü)</span></td><td class="z">7,5</td><td class="z s">+30,2 %</td><td class="z s">+5,4 %</td></tr></table><div class="gr-notiz"><span class="ue">(ü)</span> 2020 = Ist 2020 des Budgets Kultur plus Ist 2021 der damals anderen Produkte; jeder Wert einmal gezählt.<sup class="fn">1</sup></div></div>
+<figure><figcaption>Museen, Burg und Musikschulen tragen den größten Teil des Zuschusses und der Wirkung<sup class="fn">2</sup></figcaption><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 300" width="100%" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12" role="img" aria-labelledby="t d">
 <title id="t">Museen, Burg und Musikschulen tragen sieben von zehn Euro des Kulturzuschusses</title>
-<desc id="d">Zuschussbedarf 2027 je Produkt in Mio. EUR mit Hebel realistisch und Best Case.</desc>
+<desc id="d">Zuschuss 2032 ohne Maßnahmen je Produkt in Mio. EUR mit Wirkung der Maßnahmen 2032, realistisch und Best Case.</desc>
 <rect width="640" height="300" fill="#ffffff"/>
 <line x1="170.0" y1="30.0" x2="170.0" y2="274.0" stroke="#d5dedb" stroke-width="1"/>
 <text x="170.0" y="288.0" font-size="11" fill="#5b6b67" text-anchor="middle">0,0</text>
@@ -89,217 +136,146 @@ figcaption sup.fn{color:var(--muted);font-weight:400;margin-left:.3mm}
 <text x="580.0" y="288.0" font-size="11" fill="#5b6b67" text-anchor="middle">2,0</text>
 <text x="148.0" y="288.0" font-size="11" fill="#5b6b67" text-anchor="end">Mio. EUR</text>
 <text x="162.0" y="49.0" font-size="12" fill="#17211f" text-anchor="end">Burg Querfurt</text>
-<rect x="170.0" y="38.0" width="352.6" height="16.0" rx="0" fill="#6b4c9a"/>
-<rect x="493.9" y="38.0" width="28.7" height="16.0" rx="0" fill="#0072b2"/>
-<rect x="411.9" y="38.0" width="82.0" height="16.0" rx="0" fill="#9cc9e6"/>
-<text x="527.6" y="49.0" font-size="12" fill="#17211f" text-anchor="start" font-weight="600">1,72</text>
+<rect x="170.0" y="38.0" width="410.0" height="16.0" rx="0" fill="#6b4c9a"/>
+<rect x="549.2" y="38.0" width="30.8" height="16.0" rx="0" fill="#0072b2"/>
+<rect x="455.0" y="38.0" width="94.3" height="16.0" rx="0" fill="#9cc9e6"/>
+<text x="585.0" y="49.0" font-size="12" fill="#17211f" text-anchor="start" font-weight="600">2,00</text>
 <text x="162.0" y="73.0" font-size="12" fill="#17211f" text-anchor="end">Musikschule Merseburg</text>
-<rect x="170.0" y="62.0" width="237.8" height="16.0" rx="0" fill="#6b4c9a"/>
-<rect x="297.1" y="62.0" width="110.7" height="16.0" rx="0" fill="#0072b2"/>
-<rect x="266.4" y="62.0" width="30.7" height="16.0" rx="0" fill="#9cc9e6"/>
-<text x="412.8" y="73.0" font-size="12" fill="#17211f" text-anchor="start" font-weight="600">1,16</text>
+<rect x="170.0" y="62.0" width="274.7" height="16.0" rx="0" fill="#6b4c9a"/>
+<rect x="315.6" y="62.0" width="129.1" height="16.0" rx="0" fill="#0072b2"/>
+<rect x="278.6" y="62.0" width="36.9" height="16.0" rx="0" fill="#9cc9e6"/>
+<text x="449.7" y="73.0" font-size="12" fill="#17211f" text-anchor="start" font-weight="600">1,34</text>
 <text x="162.0" y="97.0" font-size="12" fill="#17211f" text-anchor="end">Museum Schloss Merseburg</text>
-<rect x="170.0" y="86.0" width="205.0" height="16.0" rx="0" fill="#6b4c9a"/>
-<rect x="356.6" y="86.0" width="18.4" height="16.0" rx="0" fill="#0072b2"/>
-<rect x="309.4" y="86.0" width="47.2" height="16.0" rx="0" fill="#9cc9e6"/>
-<text x="380.0" y="97.0" font-size="12" fill="#17211f" text-anchor="start" font-weight="600">1,00</text>
+<rect x="170.0" y="86.0" width="250.1" height="16.0" rx="0" fill="#6b4c9a"/>
+<rect x="393.4" y="86.0" width="26.7" height="16.0" rx="0" fill="#0072b2"/>
+<rect x="338.1" y="86.0" width="55.3" height="16.0" rx="0" fill="#9cc9e6"/>
+<text x="425.1" y="97.0" font-size="12" fill="#17211f" text-anchor="start" font-weight="600">1,22</text>
 <text x="162.0" y="121.0" font-size="12" fill="#17211f" text-anchor="end">Kulturförderung</text>
-<rect x="170.0" y="110.0" width="196.8" height="16.0" rx="0" fill="#6b4c9a"/>
-<rect x="317.6" y="110.0" width="49.2" height="16.0" rx="0" fill="#9cc9e6"/>
-<text x="371.8" y="121.0" font-size="12" fill="#17211f" text-anchor="start" font-weight="600">0,96</text>
+<rect x="170.0" y="110.0" width="227.6" height="16.0" rx="0" fill="#6b4c9a"/>
+<rect x="340.1" y="110.0" width="57.4" height="16.0" rx="0" fill="#9cc9e6"/>
+<text x="402.6" y="121.0" font-size="12" fill="#17211f" text-anchor="start" font-weight="600">1,11</text>
 <text x="162.0" y="145.0" font-size="12" fill="#17211f" text-anchor="end">Musikschule Querfurt</text>
-<rect x="170.0" y="134.0" width="159.9" height="16.0" rx="0" fill="#6b4c9a"/>
-<rect x="254.1" y="134.0" width="75.8" height="16.0" rx="0" fill="#0072b2"/>
-<rect x="233.6" y="134.0" width="20.5" height="16.0" rx="0" fill="#9cc9e6"/>
-<text x="334.9" y="145.0" font-size="12" fill="#17211f" text-anchor="start" font-weight="600">0,78</text>
+<rect x="170.0" y="134.0" width="219.4" height="16.0" rx="0" fill="#6b4c9a"/>
+<rect x="286.9" y="134.0" width="102.5" height="16.0" rx="0" fill="#0072b2"/>
+<rect x="258.1" y="134.0" width="28.7" height="16.0" rx="0" fill="#9cc9e6"/>
+<text x="394.4" y="145.0" font-size="12" fill="#17211f" text-anchor="start" font-weight="600">1,07</text>
 <text x="162.0" y="169.0" font-size="12" fill="#17211f" text-anchor="end">Musikschule Halle</text>
-<rect x="170.0" y="158.0" width="157.9" height="16.0" rx="0" fill="#6b4c9a"/>
-<rect x="256.1" y="158.0" width="71.8" height="16.0" rx="0" fill="#0072b2"/>
-<rect x="233.6" y="158.0" width="22.6" height="16.0" rx="0" fill="#9cc9e6"/>
-<text x="332.9" y="169.0" font-size="12" fill="#17211f" text-anchor="start" font-weight="600">0,77</text>
+<rect x="170.0" y="158.0" width="217.3" height="16.0" rx="0" fill="#6b4c9a"/>
+<rect x="284.8" y="158.0" width="102.5" height="16.0" rx="0" fill="#0072b2"/>
+<rect x="256.1" y="158.0" width="28.7" height="16.0" rx="0" fill="#9cc9e6"/>
+<text x="392.3" y="169.0" font-size="12" fill="#17211f" text-anchor="start" font-weight="600">1,06</text>
 <text x="162.0" y="193.0" font-size="12" fill="#17211f" text-anchor="end">Tourismus</text>
-<rect x="170.0" y="182.0" width="120.9" height="16.0" rx="0" fill="#6b4c9a"/>
-<rect x="260.2" y="182.0" width="30.8" height="16.0" rx="0" fill="#9cc9e6"/>
-<text x="295.9" y="193.0" font-size="12" fill="#17211f" text-anchor="start" font-weight="600">0,59</text>
+<rect x="170.0" y="182.0" width="63.6" height="16.0" rx="0" fill="#6b4c9a"/>
+<rect x="217.2" y="182.0" width="16.4" height="16.0" rx="0" fill="#9cc9e6"/>
+<text x="238.6" y="193.0" font-size="12" fill="#17211f" text-anchor="start" font-weight="600">0,31</text>
 <text x="162.0" y="217.0" font-size="12" fill="#17211f" text-anchor="end">Wirtschaftsförderung</text>
 <rect x="170.0" y="206.0" width="98.4" height="16.0" rx="0" fill="#6b4c9a"/>
 <rect x="243.8" y="206.0" width="24.6" height="16.0" rx="0" fill="#9cc9e6"/>
 <text x="273.4" y="217.0" font-size="12" fill="#17211f" text-anchor="start" font-weight="600">0,48</text>
 <text x="162.0" y="241.0" font-size="12" fill="#17211f" text-anchor="end">Kreisbauernmuseum</text>
-<rect x="170.0" y="230.0" width="82.0" height="16.0" rx="0" fill="#6b4c9a"/>
-<rect x="245.8" y="230.0" width="6.2" height="16.0" rx="0" fill="#0072b2"/>
-<rect x="227.4" y="230.0" width="18.4" height="16.0" rx="0" fill="#9cc9e6"/>
-<text x="257.0" y="241.0" font-size="12" fill="#17211f" text-anchor="start" font-weight="600">0,40</text>
+<rect x="170.0" y="230.0" width="94.3" height="16.0" rx="0" fill="#6b4c9a"/>
+<rect x="256.1" y="230.0" width="8.2" height="16.0" rx="0" fill="#0072b2"/>
+<rect x="235.6" y="230.0" width="20.5" height="16.0" rx="0" fill="#9cc9e6"/>
+<text x="269.3" y="241.0" font-size="12" fill="#17211f" text-anchor="start" font-weight="600">0,46</text>
 <text x="162.0" y="265.0" font-size="12" fill="#17211f" text-anchor="end">Breitband</text>
-<rect x="170.0" y="254.0" width="75.8" height="16.0" rx="0" fill="#6b4c9a"/>
-<text x="250.8" y="265.0" font-size="12" fill="#17211f" text-anchor="start" font-weight="600">0,37</text>
+<rect x="170.0" y="254.0" width="84.1" height="16.0" rx="0" fill="#6b4c9a"/>
+<text x="259.1" y="265.0" font-size="12" fill="#17211f" text-anchor="start" font-weight="600">0,41</text>
 <rect x="20.0" y="4.0" width="12.0" height="10.0" rx="2" fill="#6b4c9a"/>
-<text x="38.0" y="14.0" font-size="11.5" fill="#17211f" text-anchor="start">Zuschussbedarf 2027 (freiwillig)</text>
-<rect x="255.6" y="4.0" width="12.0" height="10.0" rx="2" fill="#0072b2"/>
-<text x="273.6" y="14.0" font-size="11.5" fill="#17211f" text-anchor="start">Hebel realistisch</text>
-<rect x="396.7" y="4.0" width="12.0" height="10.0" rx="2" fill="#9cc9e6"/>
-<text x="414.7" y="14.0" font-size="11.5" fill="#17211f" text-anchor="start">zusätzlich Best Case</text>
+<text x="38.0" y="14.0" font-size="11.5" fill="#17211f" text-anchor="start">Zuschuss 2032 ohne Maßnahmen (freiwillig)</text>
+<rect x="312.3" y="4.0" width="12.0" height="10.0" rx="2" fill="#0072b2"/>
+<text x="330.3" y="14.0" font-size="11.5" fill="#17211f" text-anchor="start">Wirkung realistisch</text>
+<rect x="466.0" y="4.0" width="12.0" height="10.0" rx="2" fill="#9cc9e6"/>
+<text x="484.0" y="14.0" font-size="11.5" fill="#17211f" text-anchor="start">zusätzlich Best Case</text>
 </svg>
-</figure><h2>Worum es geht</h2><p>Zwei Museen und die Burg Querfurt, drei Musikschulstandorte, Zuschüsse an Goethe-Theater und Museum Petersberg sowie Wirtschaftsförderung, Tourismus und Breitband.</p><h2>Rechtsbindung</h2><table><tr><th>Stufe</th><th>Produkte TH 05</th></tr><tr><td>echte Pflicht</td><td>keine</td></tr><tr><td>Pflicht mit Spielraum</td><td>keine</td></tr><tr><td>freiwillig</td><td>alle elf; Verträge binden nur bis zu ihrem Ende</td></tr></table>
-<p>Stufen und Prüfmaßstäbe wie in Teil 0 festgelegt.</p>
-<div class="fuss"><div class="fnote"><sup>1</sup> HH2027_T1 S. 497–531 (Zeile 25 je Produkt); Hebel nach der Hebelregel (Weitere Details) <span class="kz">[M]</span></div></div></section>
+</figure><h2>Was alle Einrichtungen gemeinsam haben</h2><ul>
+<li><strong>Alles freiwillig.</strong> Der Kreis bestimmt Umfang und Preis selbst; Verträge binden nur bis zu ihrem Ende.</li>
+<li><strong>Die Pläne rechnen mit mehr Nutzern als im Ist.</strong> Für 2027 plant jede Einrichtung mehr Besucher oder Schüler als 2025: die Musikschulen 3 bis 13 % mehr, das Museum Merseburg 24 %, das Kreisbauernmuseum fast doppelt so viele. Dadurch sieht der Zuschuss je Nutzer im Plan günstiger aus, als er ist.</li>
+<li><strong>Entgelte decken wenig.</strong> Museen und Burg decken 7 bis 10 % ihrer Kosten, die Musikschulen rund ein Fünftel. Hier liegt die realistische Maßnahme: Entgelte in fünf Stufen ab 2028 auf 15 % (Museen, Burg) und 50 % (Musikschulen) der Kosten.</li>
+<li><strong>Der Gebäudeunterhalt ist verlagert, nicht gespart.</strong> Ab 2027 steht er gesammelt im Immobilienmanagement und steigt dort mit dem bisherigen Anteil der Kulturhäuser von 0,94 auf 1,08 Mio. EUR.<sup class="fn">q2</sup> Alle Rechnungen hier sind deshalb ohne Gebäudeunterhalt.</li>
+</ul><h2 class="neue-seite">Kennzahlen im Vergleich</h2><p><strong>Museen und Burg</strong> (Zuschuss je Besucher ohne Gebäudeunterhalt, EUR)</p>
+<table><tr><th></th><th>Besucher 2025</th><th>Plan 2027</th><th>je Besucher 2025</th><th>Plan 2027</th><th>Entgelte decken</th></tr><tr><td>Museum Schloss Merseburg</td><td>12.110</td><td>15.000</td><td>78</td><td>67</td><td>6,7 %</td></tr><tr><td>Kreisbauernmuseum</td><td>1.529</td><td>3.000</td><td>233</td><td>132</td><td>6,7 %</td></tr><tr><td>Burg Querfurt</td><td>47.830</td><td>–</td><td>–<sup class="fn">3</sup></td><td>–</td><td>9,9 %</td></tr></table>
+<p><strong>Musikschulen</strong> (Zuschuss je Schüler ohne Gebäudeunterhalt, EUR)</p>
+<table><tr><th></th><th>Schüler 2025</th><th>Plan 2027</th><th>je Schüler 2025</th><th>Plan 2027</th><th>Schüler je feste Lehrkraft-Stelle 2025</th><th>Plan 2027</th><th>Entgelte decken</th></tr><tr><td>Merseburg</td><td>751</td><td>775</td><td>1.243</td><td>1.491</td><td>67 ◇</td><td>66 ◇</td><td>21,9 %</td></tr><tr><td>Querfurt</td><td>597</td><td>660</td><td>1.268</td><td>1.185</td><td>91 ◇</td><td>100 ◇</td><td>21 %</td></tr><tr><td>Halle</td><td>750</td><td>850</td><td>1.007</td><td>907</td><td>99 ◇</td><td>110 ◇</td><td>19,5 %</td></tr></table>
+<ul>
+<li>Merseburg ist je Schüler am teuersten und hat je Schüler die meisten festen Lehrkraft-Stellen. Halle betreut je Stelle deutlich mehr Schüler, im Plan 2027 110 gegen 66.<sup class="fn">4</sup></li>
+<li>Querfurt und Halle werden je Schüler im Plan nur günstiger, weil sie mit 11 und 13 % mehr Schülern als 2025 rechnen. Querfurt verfehlt seine Zielzahl von 660 seit Jahren.</li>
+<li>Museum und Kreisbauernmuseum werden je Besucher im Plan nur günstiger, weil der Plan 24 % und 96 % mehr Besucher als 2025 annimmt.</li>
+</ul><h2>Fragen an die Verwaltung für alle Einrichtungen</h2><ol>
+<li>Wie verteilt sich der Gebäudeunterhalt im Immobilienmanagement auf die einzelnen Häuser?</li>
+<li>Wie verteilen sich die 15,5 befristeten Musikschul-Stellen auf die drei Standorte?</li>
+</ol>
+<p>Erst wird der Aufwand gesenkt, dann der Ertrag erhöht. Zeitreihen, Rechenwege mit Jahrespfad, Gegenprobe zum Plan und alle Fragen stehen im Anhang D05; dort steht auch die Förderung des Sports (0,10 Mio. EUR 2027) als Sammelzeile.</p>
+<div class="fuss"><div class="fnote"><sup>1</sup> Für 2020 gibt es nur Budgetsummen; im Budget Kultur standen damals Museum, Burg, Kreisbauernmuseum und Kulturförderung (2,98 Mio. EUR Kosten, 2,77 Mio. EUR Zuschuss).</div><div class="fnote"><sup>2</sup> Balken = Zuschuss 2032 ohne Maßnahmen: Ist 2025 ohne Gebäudeunterhalt, Kosten ohne Abschreibungen mit 3,5 % pro Jahr fortgeschrieben (× 1,27), Erträge gleich. Darin die Wirkung 2032 in Euro von 2032: realistisch Entgelte auf das Ziel, Best Case zusätzlich ein Viertel des übrigen Zuschusses.</div><div class="fnote"><sup>3</sup> Die gemeldeten Besucher passen nicht zu den Eintrittserlösen; nur 27 bis 54 % können bezahlt haben.</div><div class="fnote"><sup>4</sup> Feste Stellen = unbefristete Lehrkraft-Stellen der Schule (2025 besetzt am 30.06., 2027 Soll); die 15,5 befristeten Stellen ordnet der Plan keiner Schule zu. ◇ aus dem Seitentext gelesen.</div><div class="fnote quellen"><span class="qnote"><sup>q1</sup> HH 2022 S. 279–280 · HH 2023 S. 451–513 · HH 2027 S. 495–531</span> · <span class="qnote"><sup>q2</sup> HH 2027 S. 97, 716</span></div></div></section>
 <section class="seite steckbrief"><div class="kopf" style="--rb:#6b4c9a">
-  <div class="kopf1"><span class="eyebrow">TH 05 · 25212</span>
-    <span class="ampel" style="--a:#c0392b">● rot</span></div>
+  <div class="kopf1"><span class="eyebrow">TH 05 · Produkt 25212</span><span class="rb">freiwillig</span></div>
   <div class="titel">Burg Querfurt</div>
-  <div class="kopf2"><span class="rb">freiwillig</span>
-    <span>Zuschussbedarf 2027 <b class="zahl">1,72 Mio. €</b></span>
-    <span>Hebel <b class="zahl">0,14 Mio. €</b> realistisch · <b class="zahl">0,54 Mio. €</b> Best Case
-      · ab 2028</span></div>
 </div>
-<div class="kern"><p><strong>Die Burg Querfurt ist mit 1,72 Mio. EUR Zuschussbedarf im Plan 2027 der größte Posten der Kultur (S. 504). Der Plan 2027 wirkt günstiger, weil der Gebäudeunterhalt ab 2027 im Immobilienmanagement steht, und 2030 springt der Bedarf durch 1,2 Mio. EUR für das Fürstenhaus auf 2,91 Mio. EUR (S. 503–504) <span class="kz">[R]</span>. Die gemeldeten Besucherzahlen sind nicht belastbar, deshalb fehlt eine ehrliche Grundlage für Entscheidungen <span class="kz">[E]</span>.</strong></p>
-<figure><figcaption>Die Sanierung des Fürstenhauses lässt den Zuschussbedarf 2030 springen<sup class="fn">1</sup></figcaption><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 262" width="100%" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12" role="img" aria-labelledby="t d">
-<title id="t">Die Sanierung des Fürstenhauses lässt den Zuschussbedarf 2030 springen</title>
-<desc id="d">Zuschussbedarf je Jahr in Mio. EUR, Ist 2021–2025, Plan HH 2027 bis 2030.</desc>
-<rect width="640" height="262" fill="#ffffff"/>
-<line x1="46.0" y1="232.0" x2="570.0" y2="232.0" stroke="#5b6b67" stroke-width="1"/>
-<text x="38.0" y="236.0" font-size="11" fill="#5b6b67" text-anchor="end">0</text>
-<line x1="46.0" y1="169.3" x2="570.0" y2="169.3" stroke="#d5dedb" stroke-width="1"/>
-<text x="38.0" y="173.3" font-size="11" fill="#5b6b67" text-anchor="end">1</text>
-<line x1="46.0" y1="106.7" x2="570.0" y2="106.7" stroke="#d5dedb" stroke-width="1"/>
-<text x="38.0" y="110.7" font-size="11" fill="#5b6b67" text-anchor="end">2</text>
-<line x1="46.0" y1="44.0" x2="570.0" y2="44.0" stroke="#d5dedb" stroke-width="1"/>
-<text x="38.0" y="48.0" font-size="11" fill="#5b6b67" text-anchor="end">3</text>
-<text x="4.0" y="32.0" font-size="11" fill="#5b6b67" text-anchor="start">Mio. EUR</text>
-<text x="46.0" y="250.0" font-size="11.5" fill="#17211f" text-anchor="middle">2021</text>
-<text x="104.2" y="250.0" font-size="11.5" fill="#17211f" text-anchor="middle">2022</text>
-<text x="162.4" y="250.0" font-size="11.5" fill="#17211f" text-anchor="middle">2023</text>
-<text x="220.7" y="250.0" font-size="11.5" fill="#17211f" text-anchor="middle">2024</text>
-<text x="278.9" y="250.0" font-size="11.5" fill="#17211f" text-anchor="middle">2025</text>
-<text x="337.1" y="250.0" font-size="11.5" fill="#17211f" text-anchor="middle">2026</text>
-<text x="395.3" y="250.0" font-size="11.5" fill="#17211f" text-anchor="middle">2027</text>
-<text x="453.6" y="250.0" font-size="11.5" fill="#17211f" text-anchor="middle">2028</text>
-<text x="511.8" y="250.0" font-size="11.5" fill="#17211f" text-anchor="middle">2029</text>
-<text x="570.0" y="250.0" font-size="11.5" fill="#17211f" text-anchor="middle">2030</text>
-<circle cx="46.0" cy="149.0" r="3" fill="#17211f"/>
-<polyline points="162.4,148.1 220.7,105.0 278.9,125.3" fill="none" stroke="#17211f" stroke-width="2.5"/>
-<circle cx="162.4" cy="148.1" r="3" fill="#17211f"/>
-<circle cx="220.7" cy="105.0" r="3" fill="#17211f"/>
-<circle cx="278.9" cy="125.3" r="3" fill="#17211f"/>
-<polyline points="278.9,125.3 337.1,106.0 395.3,124.0 453.6,119.5 511.8,126.1 570.0,49.9" fill="none" stroke="#6e7b77" stroke-width="2.5" stroke-dasharray="6 4"/>
-<circle cx="278.9" cy="125.3" r="3" fill="#ffffff" stroke="#6e7b77" stroke-width="2"/>
-<circle cx="337.1" cy="106.0" r="3" fill="#ffffff" stroke="#6e7b77" stroke-width="2"/>
-<circle cx="395.3" cy="124.0" r="3" fill="#ffffff" stroke="#6e7b77" stroke-width="2"/>
-<circle cx="453.6" cy="119.5" r="3" fill="#ffffff" stroke="#6e7b77" stroke-width="2"/>
-<circle cx="511.8" cy="126.1" r="3" fill="#ffffff" stroke="#6e7b77" stroke-width="2"/>
-<circle cx="570.0" cy="49.9" r="3" fill="#ffffff" stroke="#6e7b77" stroke-width="2"/>
-<text x="46.0" y="140.0" font-size="12" fill="#17211f" text-anchor="middle" font-weight="600">1,32</text>
-<text x="278.9" y="116.3" font-size="12" fill="#17211f" text-anchor="middle" font-weight="600">1,70</text>
-<text x="395.3" y="115.0" font-size="12" fill="#17211f" text-anchor="middle" font-weight="600">1,72</text>
-<text x="570.0" y="40.9" font-size="12" fill="#17211f" text-anchor="middle" font-weight="600">2,91</text>
-<line x1="558.0" y1="58.7" x2="582.0" y2="58.7" stroke="#0072b2" stroke-width="3"/>
-<text x="586.0" y="62.7" font-size="12" fill="#0072b2" text-anchor="start" font-weight="600">2,77</text>
-<line x1="20.0" y1="10.0" x2="42.0" y2="10.0" stroke="#17211f" stroke-width="3"/>
-<text x="48.0" y="14.0" font-size="11.5" fill="#17211f" text-anchor="start">Ist</text>
-<line x1="82.9" y1="10.0" x2="104.9" y2="10.0" stroke="#6e7b77" stroke-width="3" stroke-dasharray="6 4"/>
-<text x="110.9" y="14.0" font-size="11.5" fill="#17211f" text-anchor="start">Plan HH 2027</text>
-<line x1="202.5" y1="10.0" x2="224.5" y2="10.0" stroke="#0072b2" stroke-width="3"/>
-<text x="230.5" y="14.0" font-size="11.5" fill="#17211f" text-anchor="start">Plan 2030 abzüglich Hebel realistisch</text>
-</svg>
-</figure></div>
-<div class="bfc"><div class="spalte"><h3>Befund</h3><ul>
-<li>Der Gebäudeunterhalt (Konten 521100 und 521101) lag im Ist 2025 bei 0,16 Mio. EUR und im Plan 2026 bei 0,20 Mio. EUR; ab 2027 steht im Produkt 0 EUR (S. 503). Er ist verlagert, nicht gespart <span class="kz">[R]</span>.</li>
-<li>Die gemeldeten Besucher stiegen von 24.515 (Ist 2023) auf 47.830 (Ist 2025); nach den Eintrittserlösen haben 2025 nur 27 bis 54 % davon bezahlt (HH2025_T1 S. 516; S. 501; T5) <span class="kz">[R]</span>.</li>
-<li>Die Entgelte decken 8,8 % der Kosten von 2,32 Mio. EUR; ein Viertel der Kosten sind Abschreibungen (0,60 Mio. EUR) (S. 502–504) <span class="kz">[R]</span>.</li>
-</ul></div><div class="spalte"><h3>Fragen an die Verwaltung</h3><ol>
-<li>Wie werden Besucher gezählt (Museum, Burghof, Veranstaltungen), und wie viele haben 2025 Eintritt gezahlt?</li>
-<li>Welcher Teil des Gebäudeunterhalts im Immobilienmanagement (11171) entfällt ab 2027 auf die Burg?</li>
-<li>Ist die Sanierung des Fürstenhauses (1,2 Mio. EUR, 2030, S. 503) förderfähig, und was geschieht, wenn sie ausbleibt?</li>
-</ol></div><div class="spalte"><h3>Chancen (Best Case)</h3><ul>
-<li>Entgelte in fünf Stufen ab 2028 auf 15 % Kostendeckung: 0,14 Mio. EUR je Jahr ab 2032 <span class="kz">[M]</span>.</li>
-<li>Best Case: zusätzlich ein Viertel des übrigen Zuschusses über ein Betriebs- und Veranstaltungskonzept mit Stadt, Förderverein und Tourismus, zusammen 0,54 Mio. EUR je Jahr <span class="kz">[M]</span>. Voraussetzung ist eine verbindliche Zählregel <span class="kz">[E]</span>.</li>
-</ul></div></div>
-<div class="fuss"><div class="fnote"><sup>1</sup> HH2023_HP S. 497, HH2025_T1 S. 519, HH2026_T1 S. 520, HH2027_T1 S. 504 (Zeile 25); Strich 2030: Plan abzüglich Hebel realistisch <span class="kz">[M]</span></div><b>Quellen</b> HH2027_T1 S. 98, 108–109 (Anlagen), S. 501–504 (Produkt 25212) · HH2026_T1 S. 517–520; HH2025_T1 S. 516–519; HH2023_HP S. 497 · T5: <code>analysen/aufgabenart/freiwillig/MAIN_FINDING_KULTUR.md</code>, <code>gegencheck_besucher.csv</code>, <code>faktencheck.csv</code><br><b>Prüfstand P</b> offen · <b>Status</b> QA · <b>Maßstab Teil 0</b> GG1, GG8, GG9</div></section>
-<section class="seite steckbrief"><div class="kopf" style="--rb:#6b4c9a">
-  <div class="kopf1"><span class="eyebrow">TH 05 · 26311</span>
-    <span class="ampel" style="--a:#c0392b">● rot</span></div>
-  <div class="titel">Musikschule Merseburg</div>
-  <div class="kopf2"><span class="rb">freiwillig</span>
-    <span>Zuschussbedarf 2027 <b class="zahl">1,16 Mio. €</b></span>
-    <span>Hebel <b class="zahl">0,54 Mio. €</b> realistisch · <b class="zahl">0,69 Mio. €</b> Best Case
-      · ab 2028</span></div>
-</div>
-<div class="kern"><p><strong>Die Musikschule Merseburg braucht 2027 einen Zuschuss von 1,16 Mio. EUR; bis 2030 plant der Kreis 1,26 Mio. EUR, fast zwei Drittel mehr als im Ist 2021 (S. 511; HH2023_HP S. 451) <span class="kz">[R]</span>. Die Schülerzahl bleibt fast gleich, der Anstieg kommt aus dem Personal. Entgelte decken nur 19 % der Kosten; 50 % Kostendeckung brächte voll wirksam 0,54 Mio. EUR im Jahr <span class="kz">[M]</span>.</strong></p>
-<figure><figcaption>Der Zuschussbedarf der Musikschule steigt bis 2030 um fast zwei Drittel<sup class="fn">1</sup></figcaption><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 262" width="100%" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12" role="img" aria-labelledby="t d">
-<title id="t">Der Zuschussbedarf der Musikschule steigt bis 2030 um fast zwei Drittel</title>
-<desc id="d">Zuschussbedarf je Jahr in Mio. EUR, Ist 2021–2025, Plan HH 2027 bis 2030.</desc>
+<div class="kern"><p><strong>Die Burg Querfurt ist mit einem Zuschuss von 1,70 Mio. EUR im Ist 2025 der größte Posten der Kultur; ohne den verlagerten Gebäudeunterhalt plant der Kreis 2027 12 % mehr. Die gemeldeten Besucherzahlen sind nicht belastbar, deshalb gibt es keine Kennzahl je Besucher. Höhere Entgelte bringen 2032 realistisch 0,15 Mio. EUR, im Best Case 0,61 Mio. EUR.</strong></p>
+<div class="grundrechnung"><div class="gr-titel">Grundrechnung  <span class="gr-einheit">· Mio. EUR</span><sup class="fn">q3</sup></div><table><tr><th></th><th class="z">Ist 2020</th><th class="z">Ist 2025</th><th class="z">Steigerung gesamt</th><th class="z">pro Jahr</th></tr><tr><td>Gesamtkosten</td><td class="z">1,3 <span class="ue">(ü)</span></td><td class="z">2,0</td><td class="z s">+57,0 %</td><td class="z s">+9,4 %</td></tr><tr><td>Zuschuss</td><td class="z">1,1 <span class="ue">(ü)</span></td><td class="z">1,7</td><td class="z s">+55,2 %</td><td class="z s">+9,2 %</td></tr></table><div class="gr-notiz"><span class="ue">(ü)</span> 2020 = Ist 2021 × Verhältnis Budget Kultur 2020/2021 (für 2020 nur Budgetsumme).</div></div>
+<figure><figcaption>Der Zuschuss der Burg stieg von 2021 bis 2025 um fast ein Viertel<sup class="fn">1</sup></figcaption><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 262" width="100%" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12" role="img" aria-labelledby="t d">
+<title id="t">Der Zuschuss der Burg stieg von 2021 bis 2025 um fast ein Viertel</title>
+<desc id="d">Zuschussbedarf je Jahr ohne Gebäudeunterhalt in Mio. EUR, Ist 2021–2025, Ansatz 2026 und Plan 2027 laut HH 2027.</desc>
 <rect width="640" height="262" fill="#ffffff"/>
 <line x1="46.0" y1="232.0" x2="570.0" y2="232.0" stroke="#5b6b67" stroke-width="1"/>
 <text x="38.0" y="236.0" font-size="11" fill="#5b6b67" text-anchor="end">0,0</text>
-<line x1="46.0" y1="169.3" x2="570.0" y2="169.3" stroke="#d5dedb" stroke-width="1"/>
-<text x="38.0" y="173.3" font-size="11" fill="#5b6b67" text-anchor="end">0,5</text>
-<line x1="46.0" y1="106.7" x2="570.0" y2="106.7" stroke="#d5dedb" stroke-width="1"/>
-<text x="38.0" y="110.7" font-size="11" fill="#5b6b67" text-anchor="end">1,0</text>
+<line x1="46.0" y1="185.0" x2="570.0" y2="185.0" stroke="#d5dedb" stroke-width="1"/>
+<text x="38.0" y="189.0" font-size="11" fill="#5b6b67" text-anchor="end">0,5</text>
+<line x1="46.0" y1="138.0" x2="570.0" y2="138.0" stroke="#d5dedb" stroke-width="1"/>
+<text x="38.0" y="142.0" font-size="11" fill="#5b6b67" text-anchor="end">1,0</text>
+<line x1="46.0" y1="91.0" x2="570.0" y2="91.0" stroke="#d5dedb" stroke-width="1"/>
+<text x="38.0" y="95.0" font-size="11" fill="#5b6b67" text-anchor="end">1,5</text>
 <line x1="46.0" y1="44.0" x2="570.0" y2="44.0" stroke="#d5dedb" stroke-width="1"/>
-<text x="38.0" y="48.0" font-size="11" fill="#5b6b67" text-anchor="end">1,5</text>
+<text x="38.0" y="48.0" font-size="11" fill="#5b6b67" text-anchor="end">2,0</text>
 <text x="4.0" y="32.0" font-size="11" fill="#5b6b67" text-anchor="start">Mio. EUR</text>
-<text x="46.0" y="250.0" font-size="11.5" fill="#17211f" text-anchor="middle">2021</text>
-<text x="104.2" y="250.0" font-size="11.5" fill="#17211f" text-anchor="middle">2022</text>
-<text x="162.4" y="250.0" font-size="11.5" fill="#17211f" text-anchor="middle">2023</text>
-<text x="220.7" y="250.0" font-size="11.5" fill="#17211f" text-anchor="middle">2024</text>
-<text x="278.9" y="250.0" font-size="11.5" fill="#17211f" text-anchor="middle">2025</text>
-<text x="337.1" y="250.0" font-size="11.5" fill="#17211f" text-anchor="middle">2026</text>
-<text x="395.3" y="250.0" font-size="11.5" fill="#17211f" text-anchor="middle">2027</text>
-<text x="453.6" y="250.0" font-size="11.5" fill="#17211f" text-anchor="middle">2028</text>
-<text x="511.8" y="250.0" font-size="11.5" fill="#17211f" text-anchor="middle">2029</text>
-<text x="570.0" y="250.0" font-size="11.5" fill="#17211f" text-anchor="middle">2030</text>
-<circle cx="46.0" cy="135.8" r="3" fill="#17211f"/>
-<polyline points="162.4,131.4 220.7,111.9 278.9,115.0" fill="none" stroke="#17211f" stroke-width="2.5"/>
-<circle cx="162.4" cy="131.4" r="3" fill="#17211f"/>
-<circle cx="220.7" cy="111.9" r="3" fill="#17211f"/>
-<circle cx="278.9" cy="115.0" r="3" fill="#17211f"/>
-<polyline points="278.9,115.0 337.1,127.0 395.3,87.1 453.6,83.3 511.8,76.8 570.0,74.0" fill="none" stroke="#6e7b77" stroke-width="2.5" stroke-dasharray="6 4"/>
-<circle cx="278.9" cy="115.0" r="3" fill="#ffffff" stroke="#6e7b77" stroke-width="2"/>
-<circle cx="337.1" cy="127.0" r="3" fill="#ffffff" stroke="#6e7b77" stroke-width="2"/>
-<circle cx="395.3" cy="87.1" r="3" fill="#ffffff" stroke="#6e7b77" stroke-width="2"/>
-<circle cx="453.6" cy="83.3" r="3" fill="#ffffff" stroke="#6e7b77" stroke-width="2"/>
-<circle cx="511.8" cy="76.8" r="3" fill="#ffffff" stroke="#6e7b77" stroke-width="2"/>
-<circle cx="570.0" cy="74.0" r="3" fill="#ffffff" stroke="#6e7b77" stroke-width="2"/>
-<text x="46.0" y="126.8" font-size="12" fill="#17211f" text-anchor="middle" font-weight="600">0,77</text>
-<text x="278.9" y="106.0" font-size="12" fill="#17211f" text-anchor="middle" font-weight="600">0,93</text>
-<text x="395.3" y="78.1" font-size="12" fill="#17211f" text-anchor="middle" font-weight="600">1,16</text>
-<text x="570.0" y="65.0" font-size="12" fill="#17211f" text-anchor="middle" font-weight="600">1,26</text>
-<line x1="558.0" y1="141.6" x2="582.0" y2="141.6" stroke="#0072b2" stroke-width="3"/>
-<text x="586.0" y="145.6" font-size="12" fill="#0072b2" text-anchor="start" font-weight="600">0,72</text>
+<text x="46.0" y="250.0" font-size="11.5" fill="#17211f" text-anchor="middle">2020</text>
+<text x="120.9" y="250.0" font-size="11.5" fill="#17211f" text-anchor="middle">2021</text>
+<text x="195.7" y="250.0" font-size="11.5" fill="#17211f" text-anchor="middle">2022</text>
+<text x="270.6" y="250.0" font-size="11.5" fill="#17211f" text-anchor="middle">2023</text>
+<text x="345.4" y="250.0" font-size="11.5" fill="#17211f" text-anchor="middle">2024</text>
+<text x="420.3" y="250.0" font-size="11.5" fill="#17211f" text-anchor="middle">2025</text>
+<text x="495.1" y="250.0" font-size="11.5" fill="#17211f" text-anchor="middle">2026</text>
+<text x="570.0" y="250.0" font-size="11.5" fill="#17211f" text-anchor="middle">2027</text>
+<circle cx="120.9" cy="114.4" r="3" fill="#17211f"/>
+<polyline points="270.6,113.5 345.4,53.4 420.3,86.8" fill="none" stroke="#17211f" stroke-width="2.5"/>
+<circle cx="270.6" cy="113.5" r="3" fill="#17211f"/>
+<circle cx="345.4" cy="53.4" r="3" fill="#17211f"/>
+<circle cx="420.3" cy="86.8" r="3" fill="#17211f"/>
+<polyline points="420.3,86.8 495.1,61.6 570.0,70.0" fill="none" stroke="#6e7b77" stroke-width="2.5" stroke-dasharray="6 4"/>
+<circle cx="420.3" cy="86.8" r="3" fill="#ffffff" stroke="#6e7b77" stroke-width="2"/>
+<circle cx="495.1" cy="61.6" r="3" fill="#ffffff" stroke="#6e7b77" stroke-width="2"/>
+<circle cx="570.0" cy="70.0" r="3" fill="#ffffff" stroke="#6e7b77" stroke-width="2"/>
+<text x="120.9" y="105.4" font-size="12" fill="#17211f" text-anchor="middle" font-weight="600">1,25</text>
+<text x="420.3" y="77.8" font-size="12" fill="#17211f" text-anchor="middle" font-weight="600">1,54</text>
+<text x="570.0" y="61.0" font-size="12" fill="#17211f" text-anchor="middle" font-weight="600">1,72</text>
 <line x1="20.0" y1="10.0" x2="42.0" y2="10.0" stroke="#17211f" stroke-width="3"/>
 <text x="48.0" y="14.0" font-size="11.5" fill="#17211f" text-anchor="start">Ist</text>
 <line x1="82.9" y1="10.0" x2="104.9" y2="10.0" stroke="#6e7b77" stroke-width="3" stroke-dasharray="6 4"/>
-<text x="110.9" y="14.0" font-size="11.5" fill="#17211f" text-anchor="start">Plan HH 2027</text>
-<line x1="202.5" y1="10.0" x2="224.5" y2="10.0" stroke="#0072b2" stroke-width="3"/>
-<text x="230.5" y="14.0" font-size="11.5" fill="#17211f" text-anchor="start">Plan 2030 abzüglich Hebel realistisch</text>
+<text x="110.9" y="14.0" font-size="11.5" fill="#17211f" text-anchor="start">Ansatz 2026 und Plan 2027</text>
 </svg>
 </figure></div>
+<div class="massnahme"><b>Wirkung 2032</b> 0,15 Mio. EUR realistisch · 0,61 Mio. EUR Best Case · ab 2028–2032 · zahlungswirksam</div>
 <div class="bfc"><div class="spalte"><h3>Befund</h3><ul>
-<li>Der Zuschuss je Schüler stieg von 1.072 EUR (Ist 2023) auf 1.243 EUR (Ist 2025) und liegt im Plan 2027 bei 1.491 EUR; die Musikschule in Halle plant 907 EUR (S. 509, 511, 516, 518; HH2025_T1 S. 470, 472) <span class="kz">[R]</span>.</li>
-<li>Die 15,5 Stellen der früheren Honorarlehrkräfte sind bis 31.12.2027 befristet (S. 279); die Landesförderung hängt an Richtlinien, die 2027 auslaufen (BV 845/2025, T14).</li>
-<li>Für 50 % Kostendeckung müssten die Entgelte auf das 2,6-Fache steigen (S. 510–511) <span class="kz">[R]</span>; das ist ohne Staffelung kaum durchsetzbar <span class="kz">[E]</span>.</li>
+<li>Die gemeldeten Besucher verdoppelten sich von 24.515 (2023) auf 47.830 (2025). Nach den Eintrittserlösen haben 2025 nur 27 bis 54 % bezahlt.<sup class="fn">2</sup></li>
+<li>Das Fürstenhaus steht 2030 mit 1,2 Mio. EUR ohne Fördermittel im Plan, ebenso der „Dicke Heinrich“ 2026, obwohl der Vorbericht dort Bund und Land nennt.<sup class="fn">q2</sup></li>
+<li>Mehr als die Hälfte der Kosten sind Sachkosten (1,06 Mio. EUR 2025). Entgelte decken 9,9 % der Kosten.<sup class="fn">q1</sup></li>
 </ul></div><div class="spalte"><h3>Fragen an die Verwaltung</h3><ol>
-<li>Werden die 15,5 befristeten Stellen (S. 279) ab 2028 fortgeführt, und was kosten sie je Jahr?</li>
-<li>Welche Schülerzahl gilt für 2025: 751 laut Haushalt (S. 509) oder 578 laut BV 845/2025?</li>
-<li>Ist eine neue Entgeltordnung ab 2028 geplant, und mit welcher Kostendeckung?</li>
+<li>Wie wird gezählt (Museum, Burghof, Veranstaltungen), und wie viele Besucher haben 2025 Eintritt gezahlt?</li>
+<li>Wird für Fürstenhaus und „Dicken Heinrich“ Förderung beantragt, und warum steht sie nicht im Plan?</li>
 </ol></div><div class="spalte"><h3>Chancen (Best Case)</h3><ul>
-<li>Entgelte in fünf Stufen ab 2028 auf 50 % Kostendeckung, mit Sozialstaffel: 0,11 Mio. EUR im ersten Jahr, 0,54 Mio. EUR je Jahr ab 2032 <span class="kz">[M]</span>.</li>
-<li>Best Case: zusätzlich ein Viertel des übrigen Zuschusses über Gruppenunterricht und Kooperationen mit Schulen, zusammen 0,69 Mio. EUR je Jahr <span class="kz">[M]</span>. Die Stufen ließen sich mit Landesverband und Elternvertretung vorbereiten <span class="kz">[E]</span>.</li>
+<li>Aufwand zuerst: Sachkosten ab 2028 senken und frei werdende Stellen prüfen. Mit den Entgelten zusammen sind im Best Case 0,61 Mio. EUR im Jahr 2032 erreichbar.</li>
+<li>Entgelte in fünf Stufen ab 2028 auf 15 % Kostendeckung: 0,15 Mio. EUR im Jahr 2032. Die kleine Erhöhung im Plan 2027 ist abgezogen.</li>
+<li>Voraussetzung ist eine verbindliche Zählregel für Besucher.</li>
 </ul></div></div>
-<div class="fuss"><div class="fnote"><sup>1</sup> HH2023_HP S. 451, HH2025_T1 S. 472, HH2026_T1 S. 476, HH2027_T1 S. 511 (Zeile 25); Strich 2030: Plan abzüglich Hebel realistisch <span class="kz">[M]</span></div><b>Quellen</b> HH2027_T1 S. 279 (Stellenplan), S. 509–511 (Produkt 26311), S. 516–518 (26313, Vergleich) · HH2026_T1 S. 474, 476; HH2025_T1 S. 470, 472; HH2023_HP S. 451 · BV 845/2025 (Kreistag 29.10.2025) und Entgeltordnung BV 517/2023, ausgewertet in T14: <code>analysen/aufgabenart/freiwillig/MUSIKSCHULEN.md</code> · T19: <code>analysen/szenarien/out/GEBUEHREN_KOSTENDECKUNG.md</code> (PR #258)<br><b>Prüfstand P</b> offen · <b>Status</b> QA · <b>Maßstab Teil 0</b> GG1, GG6, K4</div></section>
+<div class="fuss"><div class="fnote"><sup>1</sup> Ohne Gebäudeunterhalt in allen Jahren, weil er ab 2027 im Immobilienmanagement steht.</div><div class="fnote"><sup>2</sup> Eintrittserlöse 2025: 78.195 EUR. Bei 3 bis 6 EUR Eintritt sind das 13.033 bis 26.065 zahlende Besucher, also 27 bis 54 % der gemeldeten 47.830.</div><div class="fnote quellen"><span class="qnote"><sup>q1</sup> HH 2027 S. 501–504</span> · <span class="qnote"><sup>q2</sup> HH 2027 S. 98, 109</span> · <span class="qnote"><sup>q3</sup> HH 2022 S. 280 · HH 2023 S. 497 · HH 2027 S. 504</span></div></div></section>
 <section class="seite steckbrief"><div class="kopf" style="--rb:#6b4c9a">
-  <div class="kopf1"><span class="eyebrow">TH 05 · 25211</span>
-    <span class="ampel" style="--a:#d9a400">● gelb</span></div>
-  <div class="titel">Museum Schloss Merseburg</div>
-  <div class="kopf2"><span class="rb">freiwillig</span>
-    <span>Zuschussbedarf 2027 <b class="zahl">1,00 Mio. €</b></span>
-    <span>Hebel <b class="zahl">0,09 Mio. €</b> realistisch · <b class="zahl">0,32 Mio. €</b> Best Case
-      · ab 2028</span></div>
+  <div class="kopf1"><span class="eyebrow">TH 05 · Produkt 26311</span><span class="rb">freiwillig</span></div>
+  <div class="titel">Musikschule Merseburg</div>
 </div>
-<div class="kern"><p><strong>Das Kulturhistorische Museum Schloss Merseburg braucht im Plan 2027 einen Zuschuss von 1,00 Mio. EUR; im Ist stieg der Bedarf von 0,80 Mio. EUR (2021) auf 1,02 Mio. EUR (2025), um mehr als ein Viertel (S. 500; HH2023_HP S. 493) <span class="kz">[R]</span>. Der leichte Rückgang im Plan 2027 kommt aus der Verlagerung des Gebäudeunterhalts, nicht aus Einsparungen (S. 499) <span class="kz">[R]</span>. Die Besucher sanken 2025 auf 12.110, geplant sind 15.000 je Jahr (S. 497).</strong></p>
-<figure><figcaption>Der Zuschussbedarf des Museums stieg bis 2025 um mehr als ein Viertel<sup class="fn">1</sup></figcaption><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 262" width="100%" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12" role="img" aria-labelledby="t d">
-<title id="t">Der Zuschussbedarf des Museums stieg bis 2025 um mehr als ein Viertel</title>
-<desc id="d">Zuschussbedarf je Jahr in Mio. EUR, Ist 2021–2025, Plan HH 2027 bis 2030.</desc>
+<div class="kern"><p><strong>Die Musikschule Merseburg brauchte 2025 einen Zuschuss von 0,93 Mio. EUR, im Plan 2027 sind es 1,16 Mio. EUR, ein Viertel mehr. Sie ist je Schüler der teuerste Standort (1.491 EUR im Plan 2027, Halle 907 EUR) und hat je Schüler die meisten festen Lehrkraft-Stellen. Entgelte auf 50 % Kostendeckung bringen 2032 realistisch 0,63 Mio. EUR, im Best Case 0,81 Mio. EUR.</strong></p>
+<div class="grundrechnung"><div class="gr-titel">Grundrechnung  <span class="gr-einheit">· Mio. EUR</span><sup class="fn">q2</sup></div><table><tr><th></th><th class="z">Ist 2020</th><th class="z">Ist 2025</th><th class="z">Steigerung gesamt</th><th class="z">pro Jahr</th></tr><tr><td>Gesamtkosten</td><td class="z">1,1 <span class="ue">(ü)</span></td><td class="z">1,4</td><td class="z s">+31,5 %</td><td class="z s">+5,6 %</td></tr><tr><td>Zuschuss</td><td class="z">0,8 <span class="ue">(ü)</span></td><td class="z">0,9</td><td class="z s">+21,7 %</td><td class="z s">+4,0 %</td></tr></table><div class="gr-notiz"><span class="ue">(ü)</span> 2020 = Ist 2021 (2020 ohne Werte je Produkt); Steigerung pro Jahr eher zu niedrig.</div></div>
+<figure><figcaption>Der Zuschuss der Musikschule liegt im Plan 2027 ein Viertel über dem Ist 2025<sup class="fn">q1</sup></figcaption><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 262" width="100%" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12" role="img" aria-labelledby="t d">
+<title id="t">Der Zuschuss der Musikschule liegt im Plan 2027 ein Viertel über dem Ist 2025</title>
+<desc id="d">Zuschussbedarf je Jahr ohne Gebäudeunterhalt in Mio. EUR, Ist 2021–2025, Ansatz 2026 und Plan 2027 laut HH 2027.</desc>
 <rect width="640" height="262" fill="#ffffff"/>
 <line x1="46.0" y1="232.0" x2="570.0" y2="232.0" stroke="#5b6b67" stroke-width="1"/>
 <text x="38.0" y="236.0" font-size="11" fill="#5b6b67" text-anchor="end">0,00</text>
@@ -314,134 +290,194 @@ figcaption sup.fn{color:var(--muted);font-weight:400;margin-left:.3mm}
 <line x1="46.0" y1="44.0" x2="570.0" y2="44.0" stroke="#d5dedb" stroke-width="1"/>
 <text x="38.0" y="48.0" font-size="11" fill="#5b6b67" text-anchor="end">1,25</text>
 <text x="4.0" y="32.0" font-size="11" fill="#5b6b67" text-anchor="start">Mio. EUR</text>
-<text x="46.0" y="250.0" font-size="11.5" fill="#17211f" text-anchor="middle">2021</text>
-<text x="104.2" y="250.0" font-size="11.5" fill="#17211f" text-anchor="middle">2022</text>
-<text x="162.4" y="250.0" font-size="11.5" fill="#17211f" text-anchor="middle">2023</text>
-<text x="220.7" y="250.0" font-size="11.5" fill="#17211f" text-anchor="middle">2024</text>
-<text x="278.9" y="250.0" font-size="11.5" fill="#17211f" text-anchor="middle">2025</text>
-<text x="337.1" y="250.0" font-size="11.5" fill="#17211f" text-anchor="middle">2026</text>
-<text x="395.3" y="250.0" font-size="11.5" fill="#17211f" text-anchor="middle">2027</text>
-<text x="453.6" y="250.0" font-size="11.5" fill="#17211f" text-anchor="middle">2028</text>
-<text x="511.8" y="250.0" font-size="11.5" fill="#17211f" text-anchor="middle">2029</text>
-<text x="570.0" y="250.0" font-size="11.5" fill="#17211f" text-anchor="middle">2030</text>
-<circle cx="46.0" cy="111.3" r="3" fill="#17211f"/>
-<polyline points="162.4,106.6 220.7,96.5 278.9,77.8" fill="none" stroke="#17211f" stroke-width="2.5"/>
-<circle cx="162.4" cy="106.6" r="3" fill="#17211f"/>
-<circle cx="220.7" cy="96.5" r="3" fill="#17211f"/>
-<circle cx="278.9" cy="77.8" r="3" fill="#17211f"/>
-<polyline points="278.9,77.8 337.1,69.1 395.3,81.4 453.6,74.3 511.8,76.0 570.0,68.9" fill="none" stroke="#6e7b77" stroke-width="2.5" stroke-dasharray="6 4"/>
-<circle cx="278.9" cy="77.8" r="3" fill="#ffffff" stroke="#6e7b77" stroke-width="2"/>
-<circle cx="337.1" cy="69.1" r="3" fill="#ffffff" stroke="#6e7b77" stroke-width="2"/>
-<circle cx="395.3" cy="81.4" r="3" fill="#ffffff" stroke="#6e7b77" stroke-width="2"/>
-<circle cx="453.6" cy="74.3" r="3" fill="#ffffff" stroke="#6e7b77" stroke-width="2"/>
-<circle cx="511.8" cy="76.0" r="3" fill="#ffffff" stroke="#6e7b77" stroke-width="2"/>
-<circle cx="570.0" cy="68.9" r="3" fill="#ffffff" stroke="#6e7b77" stroke-width="2"/>
-<text x="46.0" y="102.3" font-size="12" fill="#17211f" text-anchor="middle" font-weight="600">0,80</text>
-<text x="278.9" y="68.8" font-size="12" fill="#17211f" text-anchor="middle" font-weight="600">1,02</text>
-<text x="395.3" y="72.4" font-size="12" fill="#17211f" text-anchor="middle" font-weight="600">1,00</text>
-<text x="570.0" y="59.9" font-size="12" fill="#17211f" text-anchor="middle" font-weight="600">1,08</text>
-<line x1="558.0" y1="82.4" x2="582.0" y2="82.4" stroke="#0072b2" stroke-width="3"/>
-<text x="586.0" y="86.4" font-size="12" fill="#0072b2" text-anchor="start" font-weight="600">0,99</text>
+<text x="46.0" y="250.0" font-size="11.5" fill="#17211f" text-anchor="middle">2020</text>
+<text x="120.9" y="250.0" font-size="11.5" fill="#17211f" text-anchor="middle">2021</text>
+<text x="195.7" y="250.0" font-size="11.5" fill="#17211f" text-anchor="middle">2022</text>
+<text x="270.6" y="250.0" font-size="11.5" fill="#17211f" text-anchor="middle">2023</text>
+<text x="345.4" y="250.0" font-size="11.5" fill="#17211f" text-anchor="middle">2024</text>
+<text x="420.3" y="250.0" font-size="11.5" fill="#17211f" text-anchor="middle">2025</text>
+<text x="495.1" y="250.0" font-size="11.5" fill="#17211f" text-anchor="middle">2026</text>
+<text x="570.0" y="250.0" font-size="11.5" fill="#17211f" text-anchor="middle">2027</text>
+<circle cx="120.9" cy="116.8" r="3" fill="#17211f"/>
+<polyline points="270.6,112.3 345.4,88.2 420.3,91.6" fill="none" stroke="#17211f" stroke-width="2.5"/>
+<circle cx="270.6" cy="112.3" r="3" fill="#17211f"/>
+<circle cx="345.4" cy="88.2" r="3" fill="#17211f"/>
+<circle cx="420.3" cy="91.6" r="3" fill="#17211f"/>
+<polyline points="420.3,91.6 495.1,106.8 570.0,58.2" fill="none" stroke="#6e7b77" stroke-width="2.5" stroke-dasharray="6 4"/>
+<circle cx="420.3" cy="91.6" r="3" fill="#ffffff" stroke="#6e7b77" stroke-width="2"/>
+<circle cx="495.1" cy="106.8" r="3" fill="#ffffff" stroke="#6e7b77" stroke-width="2"/>
+<circle cx="570.0" cy="58.2" r="3" fill="#ffffff" stroke="#6e7b77" stroke-width="2"/>
+<text x="120.9" y="107.8" font-size="12" fill="#17211f" text-anchor="middle" font-weight="600">0,77</text>
+<text x="420.3" y="82.6" font-size="12" fill="#17211f" text-anchor="middle" font-weight="600">0,93</text>
+<text x="570.0" y="49.2" font-size="12" fill="#17211f" text-anchor="middle" font-weight="600">1,16</text>
 <line x1="20.0" y1="10.0" x2="42.0" y2="10.0" stroke="#17211f" stroke-width="3"/>
 <text x="48.0" y="14.0" font-size="11.5" fill="#17211f" text-anchor="start">Ist</text>
 <line x1="82.9" y1="10.0" x2="104.9" y2="10.0" stroke="#6e7b77" stroke-width="3" stroke-dasharray="6 4"/>
-<text x="110.9" y="14.0" font-size="11.5" fill="#17211f" text-anchor="start">Plan HH 2027</text>
-<line x1="202.5" y1="10.0" x2="224.5" y2="10.0" stroke="#0072b2" stroke-width="3"/>
-<text x="230.5" y="14.0" font-size="11.5" fill="#17211f" text-anchor="start">Plan 2030 abzüglich Hebel realistisch</text>
+<text x="110.9" y="14.0" font-size="11.5" fill="#17211f" text-anchor="start">Ansatz 2026 und Plan 2027</text>
 </svg>
 </figure></div>
+<div class="massnahme"><b>Wirkung 2032</b> 0,63 Mio. EUR realistisch · 0,81 Mio. EUR Best Case · ab 2028–2032 · zahlungswirksam</div>
 <div class="bfc"><div class="spalte"><h3>Befund</h3><ul>
-<li>Je Besucher stieg der Zuschuss von 61 EUR (Ist 2023) auf 85 EUR (Ist 2025) (HH2025_T1 S. 512, 515; S. 497, 500) <span class="kz">[R]</span>.</li>
-<li>Die Entgelte decken 6,6 % der Kosten von 1,09 Mio. EUR; fast zwei Drittel der Kosten sind Personal (0,69 Mio. EUR) (S. 498–500) <span class="kz">[R]</span>.</li>
-<li>Hier passen Eintrittserlöse und gemeldete Besucher zusammen, anders als bei der Burg Querfurt (T5) <span class="kz">[R]</span>.</li>
+<li>Zuschuss je Schüler im Plan 2027: Merseburg 1.491 EUR, Querfurt 1.185 EUR, Halle 907 EUR. Die Schülerzahl steigt im Plan nur um 3 %.</li>
+<li>Schüler je feste Lehrkraft-Stelle: Merseburg 67 (Ist 2025) und 66 (Plan 2027), Querfurt 91 und 100, Halle 99 und 110 ◇. Dazu kommen 15,5 befristete Stellen früherer Honorarkräfte für alle Standorte, bis 31.12.2027.<sup class="fn">1</sup></li>
+<li>Entgelte decken 21,9 % der Kosten.</li>
 </ul></div><div class="spalte"><h3>Fragen an die Verwaltung</h3><ol>
-<li>Warum plant das Museum 15.000 Besucher, wenn das Ist 2025 bei 12.110 lag (S. 497)?</li>
-<li>Welcher Teil des Gebäudeunterhalts im Immobilienmanagement (11171) entfällt ab 2027 auf das Schloss?</li>
-<li>Gibt es eine gemeinsame Leitung oder gemeinsame Dienste mit Burg und Kreisbauernmuseum?</li>
+<li>Wie verteilen sich die 15,5 befristeten Stellen auf die drei Standorte?</li>
+<li>Warum braucht Merseburg je Schüler mehr feste Stellen als Halle (Fächer, Einzel- oder Gruppenunterricht)?</li>
+<li>Welche Schülerzahl gilt für 2025: 751 laut Haushalt oder 578 laut Vorlage zur Stellenverlängerung?<sup class="fn">2</sup></li>
 </ol></div><div class="spalte"><h3>Chancen (Best Case)</h3><ul>
-<li>Entgelte in fünf Stufen ab 2028 auf 15 % Kostendeckung: 0,09 Mio. EUR je Jahr ab 2032 <span class="kz">[M]</span>.</li>
-<li>Best Case: zusätzlich ein Viertel des übrigen Zuschusses über einen Museumsverbund der drei Häuser (gemeinsame Kasse, Technik, Ausstellungen), zusammen 0,32 Mio. EUR je Jahr <span class="kz">[M]</span>. Ein Verbund ließe sich mit Domstift und Stadt Merseburg abstimmen <span class="kz">[E]</span>.</li>
+<li>Aufwand zuerst: Die befristeten Stellen enden am 31.12.2027. Werden sie nicht oder nur teilweise verlängert, sinkt der Aufwand; das heißt weniger Unterricht. Im Best Case sind mit den Entgelten zusammen 0,81 Mio. EUR im Jahr 2032 erreichbar.</li>
+<li>Entgelte in fünf Stufen ab 2028 auf 50 % Kostendeckung, mit Sozialstaffel: 0,63 Mio. EUR im Jahr 2032.</li>
 </ul></div></div>
-<div class="fuss"><div class="fnote"><sup>1</sup> HH2023_HP S. 493, HH2025_T1 S. 515, HH2026_T1 S. 516, HH2027_T1 S. 500 (Zeile 25); Strich 2030: Plan abzüglich Hebel realistisch <span class="kz">[M]</span></div><b>Quellen</b> HH2027_T1 S. 497–500 (Produkt 25211) · HH2026_T1 S. 514, 516; HH2025_T1 S. 512, 515; HH2023_HP S. 493 · T5: <code>analysen/aufgabenart/freiwillig/MAIN_FINDING_KULTUR.md</code>, <code>gegencheck_besucher.csv</code><br><b>Prüfstand P</b> offen · <b>Status</b> QA · <b>Maßstab Teil 0</b> GG1, GG8, K4</div></section>
+<div class="fuss"><div class="fnote"><sup>1</sup> Feste Stellen = unbefristete Musikschullehrer-Stellen der Schule (Ist: besetzt am 30.06.2025, Plan: Soll 2027); die befristeten Stellen ordnet der Plan keiner Schule zu. ◇ aus dem Seitentext gelesen.</div><div class="fnote"><sup>2</sup> Die Vorlage zur Stellenverlängerung (Kreistag 29.10.2025) nennt für Merseburg 578 Schüler, dazu 499 in Kooperationen für alle Standorte.</div><div class="fnote quellen"><span class="qnote"><sup>q1</sup> HH 2027 S. 509–518</span> · <span class="qnote"><sup>q2</sup> HH 2023 S. 451 · HH 2027 S. 511</span></div></div></section>
+<section class="seite steckbrief"><div class="kopf" style="--rb:#6b4c9a">
+  <div class="kopf1"><span class="eyebrow">TH 05 · Produkt 25211</span><span class="rb">freiwillig</span></div>
+  <div class="titel">Museum Schloss Merseburg</div>
+</div>
+<div class="kern"><p><strong>Das Kulturhistorische Museum Schloss Merseburg brauchte 2025 einen Zuschuss von 1,02 Mio. EUR. Je Besucher sinkt er im Plan 2027 von 78 auf 67 EUR nur, weil der Plan 24 % mehr Besucher annimmt; mit den Besuchern von 2025 wären es 83 EUR. Höhere Entgelte bringen 2032 realistisch 0,13 Mio. EUR, im Best Case 0,40 Mio. EUR.</strong></p>
+<div class="grundrechnung"><div class="gr-titel">Grundrechnung  <span class="gr-einheit">· Mio. EUR</span><sup class="fn">q3</sup></div><table><tr><th></th><th class="z">Ist 2020</th><th class="z">Ist 2025</th><th class="z">Steigerung gesamt</th><th class="z">pro Jahr</th></tr><tr><td>Gesamtkosten</td><td class="z">0,7 <span class="ue">(ü)</span></td><td class="z">1,0</td><td class="z s">+50,8 %</td><td class="z s">+8,6 %</td></tr><tr><td>Zuschuss</td><td class="z">0,7 <span class="ue">(ü)</span></td><td class="z">1,0</td><td class="z s">+54,1 %</td><td class="z s">+9,0 %</td></tr></table><div class="gr-notiz"><span class="ue">(ü)</span> 2020 = Ist 2021 × Verhältnis Budget Kultur 2020/2021 (für 2020 nur Budgetsumme).</div></div>
+<figure><figcaption>Der Zuschuss des Museums stieg von 2021 bis 2025 um ein Fünftel<sup class="fn">1</sup></figcaption><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 262" width="100%" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12" role="img" aria-labelledby="t d">
+<title id="t">Der Zuschuss des Museums stieg von 2021 bis 2025 um ein Fünftel</title>
+<desc id="d">Zuschussbedarf je Jahr ohne Gebäudeunterhalt in Mio. EUR, Ist 2021–2025, Ansatz 2026 und Plan 2027 laut HH 2027.</desc>
+<rect width="640" height="262" fill="#ffffff"/>
+<line x1="46.0" y1="232.0" x2="570.0" y2="232.0" stroke="#5b6b67" stroke-width="1"/>
+<text x="38.0" y="236.0" font-size="11" fill="#5b6b67" text-anchor="end">0,00</text>
+<line x1="46.0" y1="194.4" x2="570.0" y2="194.4" stroke="#d5dedb" stroke-width="1"/>
+<text x="38.0" y="198.4" font-size="11" fill="#5b6b67" text-anchor="end">0,25</text>
+<line x1="46.0" y1="156.8" x2="570.0" y2="156.8" stroke="#d5dedb" stroke-width="1"/>
+<text x="38.0" y="160.8" font-size="11" fill="#5b6b67" text-anchor="end">0,50</text>
+<line x1="46.0" y1="119.2" x2="570.0" y2="119.2" stroke="#d5dedb" stroke-width="1"/>
+<text x="38.0" y="123.2" font-size="11" fill="#5b6b67" text-anchor="end">0,75</text>
+<line x1="46.0" y1="81.6" x2="570.0" y2="81.6" stroke="#d5dedb" stroke-width="1"/>
+<text x="38.0" y="85.6" font-size="11" fill="#5b6b67" text-anchor="end">1,00</text>
+<line x1="46.0" y1="44.0" x2="570.0" y2="44.0" stroke="#d5dedb" stroke-width="1"/>
+<text x="38.0" y="48.0" font-size="11" fill="#5b6b67" text-anchor="end">1,25</text>
+<text x="4.0" y="32.0" font-size="11" fill="#5b6b67" text-anchor="start">Mio. EUR</text>
+<text x="46.0" y="250.0" font-size="11.5" fill="#17211f" text-anchor="middle">2020</text>
+<text x="120.9" y="250.0" font-size="11.5" fill="#17211f" text-anchor="middle">2021</text>
+<text x="195.7" y="250.0" font-size="11.5" fill="#17211f" text-anchor="middle">2022</text>
+<text x="270.6" y="250.0" font-size="11.5" fill="#17211f" text-anchor="middle">2023</text>
+<text x="345.4" y="250.0" font-size="11.5" fill="#17211f" text-anchor="middle">2024</text>
+<text x="420.3" y="250.0" font-size="11.5" fill="#17211f" text-anchor="middle">2025</text>
+<text x="495.1" y="250.0" font-size="11.5" fill="#17211f" text-anchor="middle">2026</text>
+<text x="570.0" y="250.0" font-size="11.5" fill="#17211f" text-anchor="middle">2027</text>
+<circle cx="120.9" cy="113.1" r="3" fill="#17211f"/>
+<polyline points="270.6,111.2 345.4,100.9 420.3,89.6" fill="none" stroke="#17211f" stroke-width="2.5"/>
+<circle cx="270.6" cy="111.2" r="3" fill="#17211f"/>
+<circle cx="345.4" cy="100.9" r="3" fill="#17211f"/>
+<circle cx="420.3" cy="89.6" r="3" fill="#17211f"/>
+<polyline points="420.3,89.6 495.1,72.8 570.0,81.4" fill="none" stroke="#6e7b77" stroke-width="2.5" stroke-dasharray="6 4"/>
+<circle cx="420.3" cy="89.6" r="3" fill="#ffffff" stroke="#6e7b77" stroke-width="2"/>
+<circle cx="495.1" cy="72.8" r="3" fill="#ffffff" stroke="#6e7b77" stroke-width="2"/>
+<circle cx="570.0" cy="81.4" r="3" fill="#ffffff" stroke="#6e7b77" stroke-width="2"/>
+<text x="120.9" y="104.1" font-size="12" fill="#17211f" text-anchor="middle" font-weight="600">0,79</text>
+<text x="420.3" y="80.6" font-size="12" fill="#17211f" text-anchor="middle" font-weight="600">0,95</text>
+<text x="570.0" y="72.4" font-size="12" fill="#17211f" text-anchor="middle" font-weight="600">1,00</text>
+<line x1="20.0" y1="10.0" x2="42.0" y2="10.0" stroke="#17211f" stroke-width="3"/>
+<text x="48.0" y="14.0" font-size="11.5" fill="#17211f" text-anchor="start">Ist</text>
+<line x1="82.9" y1="10.0" x2="104.9" y2="10.0" stroke="#6e7b77" stroke-width="3" stroke-dasharray="6 4"/>
+<text x="110.9" y="14.0" font-size="11.5" fill="#17211f" text-anchor="start">Ansatz 2026 und Plan 2027</text>
+</svg>
+</figure></div>
+<div class="massnahme"><b>Wirkung 2032</b> 0,13 Mio. EUR realistisch · 0,40 Mio. EUR Best Case · ab 2028–2032 · zahlungswirksam</div>
+<div class="bfc"><div class="spalte"><h3>Befund</h3><ul>
+<li>Die Besucher gingen von 13.759 (2024) auf 12.110 (2025) zurück; deshalb stieg der Zuschuss je Besucher.</li>
+<li>Als Ziel nennt der Plan zwei Sonderausstellungen „zur Beibehaltung der Besucherzahlen“; die Planzahl von 15.000 liegt aber 24 % über dem Ist 2025.<sup class="fn">q1</sup></li>
+<li>Entgelte decken 6,7 % der Kosten; mehr als zwei Drittel der Kosten sind Personal. Alle drei Museen führt dasselbe Amt, eine eigene Einrichtungsleitung nennt der Plan nur für Merseburg.<sup class="fn">q2</sup></li>
+</ul></div><div class="spalte"><h3>Fragen an die Verwaltung</h3><ol>
+<li>Warum plant das Museum 15.000 Besucher, wenn das Ziel nur das Halten der Zahl von 2025 (12.110) ist?</li>
+</ol></div><div class="spalte"><h3>Chancen (Best Case)</h3><ul>
+<li>Aufwand zuerst: gemeinsame Dienste der drei Häuser (Kasse, Technik, Vermittlung), Sachkosten ab 2028 senken, frei werdende Stellen prüfen. Mit den Entgelten zusammen sind im Best Case 0,40 Mio. EUR im Jahr 2032 erreichbar.</li>
+<li>Entgelte in fünf Stufen ab 2028 auf 15 % Kostendeckung: 0,13 Mio. EUR im Jahr 2032.</li>
+</ul></div></div>
+<div class="fuss"><div class="fnote"><sup>1</sup> Ohne Gebäudeunterhalt in allen Jahren, weil er ab 2027 im Immobilienmanagement steht.</div><div class="fnote quellen"><span class="qnote"><sup>q1</sup> HH 2027 S. 497–499</span> · <span class="qnote"><sup>q2</sup> HH 2027 S. 497, 501, 505</span> · <span class="qnote"><sup>q3</sup> HH 2022 S. 280 · HH 2023 S. 493 · HH 2027 S. 500</span></div></div></section>
 <section class="seite kurzseite"><div class="kurz"><div class="kopf" style="--rb:#6b4c9a">
-  <div class="kopf1"><span class="eyebrow">TH 05 · 28121</span>
-    <span class="ampel" style="--a:#d9a400">● gelb</span></div>
+  <div class="kopf1"><span class="eyebrow">TH 05 · Produkt 28121</span><span class="rb">freiwillig</span></div>
   <div class="titel">Kulturförderung</div>
-  <div class="kopf2"><span class="rb">freiwillig</span>
-    <span>Zuschussbedarf 2027 <b class="zahl">0,96 Mio. €</b></span>
-    <span>Hebel <b class="zahl">0,00 Mio. €</b> realistisch · <b class="zahl">0,24 Mio. €</b> Best Case
-      </span></div>
 </div>
-<div class="kern"><p><strong>Die Kulturförderung braucht 2027 0,96 Mio. EUR; fast zwei Drittel davon sind feste Zuschüsse an das Goethe-Theater Bad Lauchstädt (0,41 Mio. EUR) und das Museum Petersberg (0,18 Mio. EUR) (S. 520–521). Beide Beträge stehen bis 2030 unverändert im Plan.</strong></p></div>
-<div class="bfc"><div class="spalte"><h3>Befund</h3><p>Der Zuschuss an das Goethe-Theater beruht auf dem Kreistagsbeschluss 76-08/25 und einem Zuwendungsvertrag, der an Petersberg auf einem Vertrag von 2001 (S. 58, 95).</p></div><div class="spalte"><h3>Frage</h3><p>1. Wann laufen die Verträge aus, und gibt es Kündigungs- oder Anpassungsklauseln?</p></div><div class="spalte"><h3>Chance (Best Case)</h3><p>Kein realistischer Hebel vor Vertragsende; im Best Case 0,24 Mio. EUR je Jahr bei Neuverhandlung <span class="kz">[M]</span>.</p></div></div>
-<div class="fuss"><b>Quellen</b> HH2027_T1 S. 58, 95, 519–521 · T5: <code>analysen/aufgabenart/freiwillig/faktencheck.csv</code><br><b>Prüfstand P</b> offen · <b>Status</b> QA · <b>Maßstab Teil 0</b> GG3, K5</div></div><div class="kurz"><div class="kopf" style="--rb:#6b4c9a">
-  <div class="kopf1"><span class="eyebrow">TH 05 · 26312</span>
-    <span class="ampel" style="--a:#d9a400">● gelb</span></div>
+<div class="kern"><p><strong>Die Kulturförderung brauchte 2025 einen Zuschuss von 0,87 Mio. EUR, im Plan 2027 0,96 Mio. EUR. Knapp zwei Drittel sind zwei feste Zuschüsse: 410 TEUR an das Goethe-Theater Bad Lauchstädt und 184 TEUR an das Museum Petersberg.</strong></p>
+<div class="grundrechnung"><div class="gr-titel">Grundrechnung  <span class="gr-einheit">· Mio. EUR</span><sup class="fn">q9</sup></div><table><tr><th></th><th class="z">Ist 2020</th><th class="z">Ist 2025</th><th class="z">Steigerung gesamt</th><th class="z">pro Jahr</th></tr><tr><td>Gesamtkosten</td><td class="z">0,7 <span class="ue">(ü)</span></td><td class="z">0,9</td><td class="z s">+18,2 %</td><td class="z s">+3,4 %</td></tr><tr><td>Zuschuss</td><td class="z">0,7 <span class="ue">(ü)</span></td><td class="z">0,9</td><td class="z s">+22,2 %</td><td class="z s">+4,1 %</td></tr></table><div class="gr-notiz"><span class="ue">(ü)</span> 2020 = Ist 2021 × Verhältnis Budget Kultur 2020/2021 (für 2020 nur Budgetsumme).</div></div></div>
+<div class="massnahme"><b>Wirkung 2032</b> 0,00 Mio. EUR realistisch · 0,28 Mio. EUR Best Case · ab 2028–2032 · zahlungswirksam</div>
+<div class="bfc"><div class="spalte"><h3>Befund</h3><p>Grundlagen: Zuwendungsvertrag (Festbetrag, Kreistag Mai 2025) und Museumsübernahmevertrag von 2001.<sup class="fn">q1</sup> Eine Menge nennt der Plan nicht.</p></div><div class="spalte"><h3>Frage</h3><p>Wie lange laufen beide Verträge, mit welchen Klauseln, und wie viele Besucher stehen dahinter?</p></div><div class="spalte"><h3>Chance (Best Case)</h3><p>Realistisch nichts, solange die Verträge laufen. Im Best Case Zuschüsse ab Vertragsende um ein Viertel senken: 0,28 Mio. EUR im Jahr 2032.</p></div></div>
+<div class="fuss"><div class="fnote quellen"><span class="qnote"><sup>q1</sup> HH 2027 S. 58, 95, 519–521</span> · <span class="qnote"><sup>q9</sup> HH 2022 S. 280 · HH 2023 S. 502 · HH 2027 S. 521</span></div></div></div><div class="kurz"><div class="kopf" style="--rb:#6b4c9a">
+  <div class="kopf1"><span class="eyebrow">TH 05 · Produkt 26312</span><span class="rb">freiwillig</span></div>
   <div class="titel">Musikschule Querfurt</div>
-  <div class="kopf2"><span class="rb">freiwillig</span>
-    <span>Zuschussbedarf 2027 <b class="zahl">0,78 Mio. €</b></span>
-    <span>Hebel <b class="zahl">0,37 Mio. €</b> realistisch · <b class="zahl">0,47 Mio. €</b> Best Case
-      </span></div>
 </div>
-<div class="kern"><p><strong>Die Außenstelle Querfurt der Musikschule braucht 2027 einen Zuschuss von 0,78 Mio. EUR, ein Viertel mehr als im Ist 2021 (S. 515; HH2023_HP S. 455) <span class="kz">[R]</span>. Entgelte decken 21 % der Kosten; Lage und Fragen wie in Merseburg (Steckbrief D05-26311).</strong></p></div>
-<div class="bfc"><div class="spalte"><h3>Befund</h3><p>Der Ansatz 2026 (0,59 Mio. EUR) lag ein Viertel unter dem Ist 2025 (0,78 Mio. EUR) (S. 515) <span class="kz">[R]</span>.</p></div><div class="spalte"><h3>Frage</h3><p>1. Warum plant Querfurt 660 Schüler, wenn im Ist 2025 597 lernten (S. 512)?</p></div><div class="spalte"><h3>Chance (Best Case)</h3><p>Entgelte in fünf Stufen auf 50 % Kostendeckung bringen 0,37 Mio. EUR, im Best Case 0,47 Mio. EUR je Jahr ab 2032 <span class="kz">[M]</span>.</p></div></div>
-<div class="fuss"><b>Quellen</b> HH2027_T1 S. 512–515; HH2023_HP S. 455; HH2025_T1 S. 473, 476 · T14: <code>analysen/aufgabenart/freiwillig/MUSIKSCHULEN.md</code><br><b>Prüfstand P</b> offen · <b>Status</b> QA · <b>Maßstab Teil 0</b> GG1, GG6</div></div></section>
+<div class="kern"><p><strong>Die Außenstelle Querfurt der Musikschule brauchte 2025 einen Zuschuss von 0,78 Mio. EUR, im Plan 2027 gleich viel. Je Schüler sinkt er im Plan nur, weil 660 Schüler angenommen sind; mit den Schülern von 2025 wären es 1.310 statt 1.185 EUR.</strong></p>
+<div class="grundrechnung"><div class="gr-titel">Grundrechnung  <span class="gr-einheit">· Mio. EUR</span><sup class="fn">q9</sup></div><table><tr><th></th><th class="z">Ist 2020</th><th class="z">Ist 2025</th><th class="z">Steigerung gesamt</th><th class="z">pro Jahr</th></tr><tr><td>Gesamtkosten</td><td class="z">0,9 <span class="ue">(ü)</span></td><td class="z">1,2</td><td class="z s">+32,7 %</td><td class="z s">+5,8 %</td></tr><tr><td>Zuschuss</td><td class="z">0,6 <span class="ue">(ü)</span></td><td class="z">0,8</td><td class="z s">+23,7 %</td><td class="z s">+4,4 %</td></tr></table><div class="gr-notiz"><span class="ue">(ü)</span> 2020 = Ist 2021 (2020 ohne Werte je Produkt); Steigerung pro Jahr eher zu niedrig.</div></div></div>
+<div class="massnahme"><b>Wirkung 2032</b> 0,50 Mio. EUR realistisch · 0,64 Mio. EUR Best Case · ab 2028–2032 · zahlungswirksam</div>
+<div class="bfc"><div class="spalte"><h3>Befund</h3><p>660 Schüler sind seit Jahren das Ziel, erreicht wurden 567 bis 597 (2023–2025). Schüler je feste Lehrkraft-Stelle: 91 (Ist 2025), 100 (Plan 2027) ◇.<sup class="fn">1</sup></p></div><div class="spalte"><h3>Frage</h3><p>Keine eigene; die Fragen zu den befristeten Stellen gelten für alle Standorte.</p></div><div class="spalte"><h3>Chance (Best Case)</h3><p>Aufwand zuerst über die befristeten Stellen; Entgelte auf 50 % Kostendeckung bringen 2032 realistisch 0,50 Mio. EUR, im Best Case 0,64 Mio. EUR.</p></div></div>
+<div class="fuss"><div class="fnote"><sup>1</sup> Unbefristete Lehrkraft-Stellen der Schule; ◇ aus dem Seitentext gelesen.</div><div class="fnote quellen"><span class="qnote"><sup>q9</sup> HH 2023 S. 454 · HH 2027 S. 514</span></div></div></div></section>
 <section class="seite kurzseite"><div class="kurz"><div class="kopf" style="--rb:#6b4c9a">
-  <div class="kopf1"><span class="eyebrow">TH 05 · 26313</span>
-    <span class="ampel" style="--a:#d9a400">● gelb</span></div>
+  <div class="kopf1"><span class="eyebrow">TH 05 · Produkt 26313</span><span class="rb">freiwillig</span></div>
   <div class="titel">Musikschule Halle</div>
-  <div class="kopf2"><span class="rb">freiwillig</span>
-    <span>Zuschussbedarf 2027 <b class="zahl">0,77 Mio. €</b></span>
-    <span>Hebel <b class="zahl">0,35 Mio. €</b> realistisch · <b class="zahl">0,46 Mio. €</b> Best Case
-      </span></div>
 </div>
-<div class="kern"><p><strong>Die Musikschule „Carl Loewe“ in Halle braucht 2027 einen Zuschuss von 0,77 Mio. EUR, knapp ein Fünftel mehr als im Ist 2021 (S. 518; HH2023_HP S. 458) <span class="kz">[R]</span>. Sie ist je Schüler die günstigste der drei Schulen (S. 516, 518) <span class="kz">[R]</span>.</strong></p></div>
-<div class="bfc"><div class="spalte"><h3>Befund</h3><p>Der Zuschuss je Schüler liegt im Plan 2027 bei 907 EUR gegenüber 1.491 EUR in Merseburg (S. 509, 511, 516, 518) <span class="kz">[R]</span>.</p></div><div class="spalte"><h3>Frage</h3><p>1. Was macht Halle günstiger, und lässt es sich auf Merseburg und Querfurt übertragen?</p></div><div class="spalte"><h3>Chance (Best Case)</h3><p>Entgelte in fünf Stufen auf 50 % Kostendeckung bringen 0,35 Mio. EUR, im Best Case 0,46 Mio. EUR je Jahr ab 2032 <span class="kz">[M]</span>.</p></div></div>
-<div class="fuss"><b>Quellen</b> HH2027_T1 S. 509, 511, 516–518; HH2023_HP S. 458 · T14: <code>analysen/aufgabenart/freiwillig/MUSIKSCHULEN.md</code><br><b>Prüfstand P</b> offen · <b>Status</b> QA · <b>Maßstab Teil 0</b> GG1, GG6</div></div><div class="kurz"><div class="kopf" style="--rb:#6b4c9a">
-  <div class="kopf1"><span class="eyebrow">TH 05 · 57511</span>
-    <span class="ampel" style="--a:#d9a400">● gelb</span></div>
+<div class="kern"><p><strong>Die Musikschule „Carl Loewe“ in Halle brauchte 2025 einen Zuschuss von 0,75 Mio. EUR. Sie ist je Schüler der günstigste Standort: 907 EUR im Plan 2027, Merseburg 1.491 EUR.</strong></p>
+<div class="grundrechnung"><div class="gr-titel">Grundrechnung  <span class="gr-einheit">· Mio. EUR</span><sup class="fn">q9</sup></div><table><tr><th></th><th class="z">Ist 2020</th><th class="z">Ist 2025</th><th class="z">Steigerung gesamt</th><th class="z">pro Jahr</th></tr><tr><td>Gesamtkosten</td><td class="z">0,8 <span class="ue">(ü)</span></td><td class="z">1,1</td><td class="z s">+30,2 %</td><td class="z s">+5,4 %</td></tr><tr><td>Zuschuss</td><td class="z">0,7 <span class="ue">(ü)</span></td><td class="z">0,8</td><td class="z s">+15,8 %</td><td class="z s">+3,0 %</td></tr></table><div class="gr-notiz"><span class="ue">(ü)</span> 2020 = Ist 2021 (2020 ohne Werte je Produkt); Steigerung pro Jahr eher zu niedrig.</div></div></div>
+<div class="massnahme"><b>Wirkung 2032</b> 0,50 Mio. EUR realistisch · 0,64 Mio. EUR Best Case · ab 2028–2032 · zahlungswirksam</div>
+<div class="bfc"><div class="spalte"><h3>Befund</h3><p>Halle betreut je feste Lehrkraft-Stelle 99 Schüler (Ist 2025) und plant 110 (2027) ◇.<sup class="fn">1</sup> Der Plan nennt 850 Schüler, das Ziel „ca. 800“, das Ist 2025 waren 750.</p></div><div class="spalte"><h3>Frage</h3><p>Welche Schülerzahl gilt für 2027: 850 laut Grundzahlen oder rund 800 laut Ziel?</p></div><div class="spalte"><h3>Chance (Best Case)</h3><p>Aufwand zuerst über die befristeten Stellen; Entgelte auf 50 % Kostendeckung bringen 2032 realistisch 0,50 Mio. EUR, im Best Case 0,64 Mio. EUR.</p></div></div>
+<div class="fuss"><div class="fnote"><sup>1</sup> Unbefristete Lehrkraft-Stellen der Schule; ◇ aus dem Seitentext gelesen.</div><div class="fnote quellen"><span class="qnote"><sup>q9</sup> HH 2023 S. 458 · HH 2027 S. 518</span></div></div></div><div class="kurz"><div class="kopf" style="--rb:#6b4c9a">
+  <div class="kopf1"><span class="eyebrow">TH 05 · Produkt 57511</span><span class="rb">freiwillig</span></div>
   <div class="titel">Tourismus</div>
-  <div class="kopf2"><span class="rb">freiwillig</span>
-    <span>Zuschussbedarf 2027 <b class="zahl">0,59 Mio. €</b></span>
-    <span>Hebel <b class="zahl">0,00 Mio. €</b> realistisch · <b class="zahl">0,15 Mio. €</b> Best Case
-      </span></div>
 </div>
-<div class="kern"><p><strong>Der Tourismus braucht 2027 einen Zuschuss von 0,59 Mio. EUR, mehr als doppelt so viel wie im Ist 2025 (S. 531) <span class="kz">[R]</span>. Neu sind Zuweisungen an Gemeinden für Radwege von 0,25 Mio. EUR (S. 530).</strong></p></div>
-<div class="bfc"><div class="spalte"><h3>Befund</h3><p>Die Radwege-Zuweisungen sinken von 0,35 Mio. EUR (2026) auf 0,25 Mio. EUR (2027) und stehen bis 2030 im Plan (S. 96, 530).</p></div><div class="spalte"><h3>Frage</h3><p>1. Ist die Radwege-Initiative befristet, und welche Gemeinden erhalten wie viel?</p></div><div class="spalte"><h3>Chance (Best Case)</h3><p>Kein realistischer Hebel ohne Beschluss; im Best Case 0,15 Mio. EUR je Jahr <span class="kz">[M]</span>.</p></div></div>
-<div class="fuss"><b>Quellen</b> HH2027_T1 S. 55, 96, 529–531<br><b>Prüfstand P</b> offen · <b>Status</b> QA · <b>Maßstab Teil 0</b> GG3, GG8</div></div></section>
+<div class="kern"><p><strong>Der Tourismus brauchte 2025 einen Zuschuss von 0,24 Mio. EUR, im Plan 2027 0,59 Mio. EUR, mehr als doppelt so viel. Treiber ist eine neue, dauerhafte Radwege-Zuweisung an Gemeinden.</strong></p>
+<div class="grundrechnung"><div class="gr-titel">Grundrechnung  <span class="gr-einheit">· Mio. EUR</span><sup class="fn">q9</sup></div><table><tr><th></th><th class="z">Ist 2020</th><th class="z">Ist 2025</th><th class="z">Steigerung gesamt</th><th class="z">pro Jahr</th></tr><tr><td>Gesamtkosten</td><td class="z">0,2 <span class="ue">(ü)</span></td><td class="z">0,3</td><td class="z s">+36,3 %</td><td class="z s">+6,4 %</td></tr><tr><td>Zuschuss</td><td class="z">0,2 <span class="ue">(ü)</span></td><td class="z">0,2</td><td class="z s">+44,8 %</td><td class="z s">+7,7 %</td></tr></table><div class="gr-notiz"><span class="ue">(ü)</span> 2020 = Ist 2021 (2020 ohne Werte je Produkt); Steigerung pro Jahr eher zu niedrig.</div></div></div>
+<div class="massnahme"><b>Wirkung 2032</b> 0,00 Mio. EUR realistisch · 0,08 Mio. EUR Best Case · ab 2028–2032 · zahlungswirksam</div>
+<div class="bfc"><div class="spalte"><h3>Befund</h3><p>Die Zuweisung zur Radverkehrsführung beginnt 2026 mit 350 TEUR und steht ab 2027 mit 250 TEUR je Jahr bis 2030 im Plan.<sup class="fn">q1</sup> Empfänger nennt der Plan nicht.</p></div><div class="spalte"><h3>Frage</h3><p>Nach welchen Kriterien geht die Radwege-Zuweisung an welche Gemeinden?</p></div><div class="spalte"><h3>Chance (Best Case)</h3><p>Im Best Case ein Viertel des fortgeschriebenen Zuschusses: 0,08 Mio. EUR im Jahr 2032. Die neue Zuweisung ist darin nicht enthalten; sie zu befristen wäre eine eigene Entscheidung.</p></div></div>
+<div class="fuss"><div class="fnote quellen"><span class="qnote"><sup>q1</sup> HH 2027 S. 96, 529–531</span> · <span class="qnote"><sup>q9</sup> HH 2023 S. 513 · HH 2027 S. 530</span></div></div></div></section>
 <section class="seite kurzseite"><div class="kurz"><div class="kopf" style="--rb:#6b4c9a">
-  <div class="kopf1"><span class="eyebrow">TH 05 · 57111</span>
-    <span class="ampel" style="--a:#d9a400">● gelb</span></div>
+  <div class="kopf1"><span class="eyebrow">TH 05 · Produkt 57111</span><span class="rb">freiwillig</span></div>
   <div class="titel">Wirtschaftsförderung</div>
-  <div class="kopf2"><span class="rb">freiwillig</span>
-    <span>Zuschussbedarf 2027 <b class="zahl">0,48 Mio. €</b></span>
-    <span>Hebel <b class="zahl">0,00 Mio. €</b> realistisch · <b class="zahl">0,12 Mio. €</b> Best Case
-      </span></div>
 </div>
-<div class="kern"><p><strong>Die Wirtschaftsförderung braucht 2027 einen Zuschuss von 0,48 Mio. EUR, gut 40 % mehr als im Ist 2025 (S. 528) <span class="kz">[R]</span>. Treiber ist das Personal, das von 0,24 auf 0,35 Mio. EUR steigt (S. 527) <span class="kz">[R]</span>.</strong></p></div>
-<div class="bfc"><div class="spalte"><h3>Befund</h3><p>Von 2021 bis 2025 sank der Bedarf von 0,57 auf 0,34 Mio. EUR; der Plan kehrt den Trend um (S. 528; HH2023_HP S. 510) <span class="kz">[R]</span>.</p></div><div class="spalte"><h3>Frage</h3><p>1. Welche zusätzlichen Stellen sind 2027 geplant, und welche messbaren Ziele haben sie?</p></div><div class="spalte"><h3>Chance (Best Case)</h3><p>Kein realistischer Hebel ohne Aufgabenkritik; im Best Case 0,12 Mio. EUR je Jahr <span class="kz">[M]</span>.</p></div></div>
-<div class="fuss"><b>Quellen</b> HH2027_T1 S. 526–528; HH2023_HP S. 510<br><b>Prüfstand P</b> offen · <b>Status</b> QA · <b>Maßstab Teil 0</b> GG3, GG8</div></div><div class="kurz"><div class="kopf" style="--rb:#6b4c9a">
-  <div class="kopf1"><span class="eyebrow">TH 05 · 25213</span>
-    <span class="ampel" style="--a:#d9a400">● gelb</span></div>
+<div class="kern"><p><strong>Die Wirtschaftsförderung brauchte 2025 einen Zuschuss von 0,34 Mio. EUR, im Plan 2027 0,48 Mio. EUR, gut 40 % mehr. Der Plan rechnet mit voll besetzten Stellen.</strong></p>
+<div class="grundrechnung"><div class="gr-titel">Grundrechnung  <span class="gr-einheit">· Mio. EUR</span><sup class="fn">q9</sup></div><table><tr><th></th><th class="z">Ist 2020</th><th class="z">Ist 2025</th><th class="z">Steigerung gesamt</th><th class="z">pro Jahr</th></tr><tr><td>Gesamtkosten</td><td class="z">0,6 <span class="ue">(ü)</span></td><td class="z">0,5</td><td class="z s">-14,0 %</td><td class="z s">-3,0 %</td></tr><tr><td>Zuschuss</td><td class="z">0,6 <span class="ue">(ü)</span></td><td class="z">0,3</td><td class="z s">-40,7 %</td><td class="z s">-9,9 %</td></tr></table><div class="gr-notiz"><span class="ue">(ü)</span> 2020 = Ist 2021 (2020 ohne Werte je Produkt); Steigerung pro Jahr eher zu niedrig.</div></div></div>
+<div class="massnahme"><b>Wirkung 2032</b> 0,00 Mio. EUR realistisch · 0,12 Mio. EUR Best Case · ab 2028–2032 · zahlungswirksam</div>
+<div class="bfc"><div class="spalte"><h3>Befund</h3><p>Der Stellenplan führt 2025 bis 2027 unverändert sechs Stellen; am 30.06.2026 waren nur drei besetzt ◇.<sup class="fn">1</sup> Personalaufwand Ist 2024 und 2025 je 0,24 Mio. EUR, Plan 2027 0,35 Mio. EUR.</p></div><div class="spalte"><h3>Frage</h3><p>Werden die drei offenen Stellen 2027 besetzt, und mit welchen messbaren Zielen?</p></div><div class="spalte"><h3>Chance (Best Case)</h3><p>Aufwand: offene Stellen nicht nachbesetzen und Sachkosten senken; im Best Case 0,12 Mio. EUR im Jahr 2032.</p></div></div>
+<div class="fuss"><div class="fnote"><sup>1</sup> Stellenplan der Wirtschaftsförderung 2027: 6 Stellen, am 30.06.2026 besetzt 3; ◇ aus dem Seitentext gelesen.</div><div class="fnote quellen"><span class="qnote"><sup>q9</sup> HH 2023 S. 510 · HH 2027 S. 528</span></div></div></div><div class="kurz"><div class="kopf" style="--rb:#6b4c9a">
+  <div class="kopf1"><span class="eyebrow">TH 05 · Produkt 25213</span><span class="rb">freiwillig</span></div>
   <div class="titel">Kreisbauernmuseum</div>
-  <div class="kopf2"><span class="rb">freiwillig</span>
-    <span>Zuschussbedarf 2027 <b class="zahl">0,40 Mio. €</b></span>
-    <span>Hebel <b class="zahl">0,03 Mio. €</b> realistisch · <b class="zahl">0,12 Mio. €</b> Best Case
-      </span></div>
 </div>
-<div class="kern"><p><strong>Das Kreisbauernmuseum braucht 2027 einen Zuschuss von 0,40 Mio. EUR, gut ein Zehntel mehr als im Ist 2021 (S. 508; HH2023_HP S. 500) <span class="kz">[R]</span>. Geplant sind 3.000 Besucher, gezählt wurden 2025 nur 1.529 (S. 505).</strong></p></div>
-<div class="bfc"><div class="spalte"><h3>Befund</h3><p>Der Zuschuss je gemeldetem Besucher lag 2025 bei 243 EUR; der Eintrittserlös passt nicht zur Zählung (S. 505, 508; T5) <span class="kz">[R]</span>.</p></div><div class="spalte"><h3>Frage</h3><p>1. Wie wird gezählt, und was enthält das Erlöskonto 446102 im Jahr 2025?</p></div><div class="spalte"><h3>Chance (Best Case)</h3><p>Entgelte auf 15 % Kostendeckung bringen 0,03 Mio. EUR, im Best Case mit Museumsverbund 0,12 Mio. EUR je Jahr <span class="kz">[M]</span>.</p></div></div>
-<div class="fuss"><b>Quellen</b> HH2027_T1 S. 505–508; HH2023_HP S. 500; HH2025_T1 S. 520, 522 · T5: <code>analysen/aufgabenart/freiwillig/MAIN_FINDING_KULTUR.md</code><br><b>Prüfstand P</b> offen · <b>Status</b> QA · <b>Maßstab Teil 0</b> GG1, GG8</div></div></section>
+<div class="kern"><p><strong>Das Kreisbauernmuseum brauchte 2025 einen Zuschuss von 0,37 Mio. EUR. Je Besucher sind das 132 EUR im Plan 2027 gegen 233 EUR im Ist 2025, weil der Plan fast doppelt so viele Besucher annimmt (3.000 statt 1.529).</strong></p>
+<div class="grundrechnung"><div class="gr-titel">Grundrechnung  <span class="gr-einheit">· Mio. EUR</span><sup class="fn">q9</sup></div><table><tr><th></th><th class="z">Ist 2020</th><th class="z">Ist 2025</th><th class="z">Steigerung gesamt</th><th class="z">pro Jahr</th></tr><tr><td>Gesamtkosten</td><td class="z">0,3 <span class="ue">(ü)</span></td><td class="z">0,4</td><td class="z s">+23,8 %</td><td class="z s">+4,4 %</td></tr><tr><td>Zuschuss</td><td class="z">0,3 <span class="ue">(ü)</span></td><td class="z">0,4</td><td class="z s">+25,5 %</td><td class="z s">+4,6 %</td></tr></table><div class="gr-notiz"><span class="ue">(ü)</span> 2020 = Ist 2021 × Verhältnis Budget Kultur 2020/2021 (für 2020 nur Budgetsumme).</div></div></div>
+<div class="massnahme"><b>Wirkung 2032</b> 0,04 Mio. EUR realistisch · 0,14 Mio. EUR Best Case · ab 2028–2032 · zahlungswirksam</div>
+<div class="bfc"><div class="spalte"><h3>Befund</h3><p>Das Erlöskonto zeigt 2025 14.665 EUR, also 9,59 EUR je Besucher bei höchstens 6 EUR Eintritt.<sup class="fn">1</sup> Darin steckt also mehr als Eintritt.</p></div><div class="spalte"><h3>Frage</h3><p>Was enthält das Erlöskonto 2025 neben den Eintritten?</p></div><div class="spalte"><h3>Chance (Best Case)</h3><p>Aufwand zuerst über Sachkosten und gemeinsame Dienste der Museen; Entgelte auf 15 % Kostendeckung bringen 2032 realistisch 0,04 Mio. EUR, im Best Case 0,14 Mio. EUR.</p></div></div>
+<div class="fuss"><div class="fnote"><sup>1</sup> Eintrittserlöse 2025: 14.665 EUR ÷ 1.529 Besucher = 9,59 EUR je Besucher; der höchste Eintritt liegt bei 6 EUR.</div><div class="fnote quellen"><span class="qnote"><sup>q9</sup> HH 2022 S. 280 · HH 2023 S. 500 · HH 2027 S. 507</span></div></div></div></section>
 <section class="seite kurzseite"><div class="kurz"><div class="kopf" style="--rb:#6b4c9a">
-  <div class="kopf1"><span class="eyebrow">TH 05 · 53611</span>
-    <span class="ampel" style="--a:#d9a400">● gelb</span></div>
+  <div class="kopf1"><span class="eyebrow">TH 05 · Produkt 53611</span><span class="rb">freiwillig</span></div>
   <div class="titel">Breitband</div>
-  <div class="kopf2"><span class="rb">freiwillig</span>
-    <span>Zuschussbedarf 2027 <b class="zahl">0,37 Mio. €</b></span>
-    <span>Hebel <b class="zahl">0,00 Mio. €</b> realistisch · <b class="zahl">0,00 Mio. €</b> Best Case
-      </span></div>
 </div>
-<div class="kern"><p><strong>Der Breitbandausbau braucht 2027 einen Zuschuss von 0,37 Mio. EUR, dreimal so viel wie im Ist 2021 (S. 525; HH2023_HP S. 507) <span class="kz">[R]</span>. Fast alles sind Abschreibungen der geförderten Netze, die nur zum Teil durch Fördermittel gedeckt sind (S. 525) <span class="kz">[R]</span>.</strong></p></div>
-<div class="bfc"><div class="spalte"><h3>Befund</h3><p>Abschreibungen von 2,82 Mio. EUR stehen Erträgen aus aufgelösten Fördermitteln von 2,54 Mio. EUR gegenüber (S. 525).</p></div><div class="spalte"><h3>Frage</h3><p>1. Wie lange laufen die Abschreibungen noch, und welcher Eigenanteil steckt darin?</p></div><div class="spalte"><h3>Chance (Best Case)</h3><p>Kein Hebel; der Bedarf ist Folge abgeschlossener Investitionen <span class="kz">[E]</span>.</p></div></div>
-<div class="fuss"><b>Quellen</b> HH2027_T1 S. 524–525; HH2023_HP S. 507; HH2026_T1 S. 530<br><b>Prüfstand P</b> offen · <b>Status</b> QA · <b>Maßstab Teil 0</b> GG9</div></div></section>
+<div class="kern"><p><strong>Der Breitbandausbau brauchte 2025 einen Zuschuss von 0,38 Mio. EUR. Fast alles ist der Eigenanteil an den Abschreibungen der geförderten Netze; sie erklären auch den Kostensprung des ganzen Teilhaushalts.</strong></p>
+<div class="grundrechnung"><div class="gr-titel">Grundrechnung  <span class="gr-einheit">· Mio. EUR</span><sup class="fn">q9</sup></div><table><tr><th></th><th class="z">Ist 2020</th><th class="z">Ist 2025</th><th class="z">Steigerung gesamt</th><th class="z">pro Jahr</th></tr><tr><td>Gesamtkosten</td><td class="z">0,1 <span class="ue">(ü)</span></td><td class="z">2,9</td><td class="z s">+2337,8 %</td><td class="z s">+89,4 %</td></tr><tr><td>Zuschuss</td><td class="z">0,1 <span class="ue">(ü)</span></td><td class="z">0,4</td><td class="z s">+222,1 %</td><td class="z s">+26,4 %</td></tr></table><div class="gr-notiz"><span class="ue">(ü)</span> 2020 = Ist 2021 (2020 ohne Werte je Produkt); Steigerung pro Jahr eher zu niedrig.</div></div></div>
+<div class="massnahme"><b>Maßnahme</b> keine mit Betrag</div>
+<div class="bfc"><div class="spalte"><h3>Befund</h3><p>Die Abschreibungen steigen von 2,8 Mio. EUR (2027) auf 6,6 Mio. EUR (2030), die aufgelösten Fördermittel wachsen mit (2,5 auf 6,4 Mio. EUR). Der Eigenanteil bleibt bei 0,26 bis 0,29 Mio. EUR je Jahr.<sup class="fn">1</sup></p></div><div class="spalte"><h3>Frage</h3><p>Keine; Laufzeit und Eigenanteil zeigt der Plan.</p></div><div class="spalte"><h3>Chance (Best Case)</h3><p>Keine Maßnahme: Abschreibungen sind Folge abgeschlossener Investitionen und nicht zahlungswirksam.</p></div></div>
+<div class="fuss"><div class="fnote"><sup>1</sup> Eigenanteil = Abschreibungen minus aufgelöste Fördermittel: 2027 2,82 − 2,54 = 0,29 Mio. EUR, 2030 6,62 − 6,35 = 0,26 Mio. EUR (HH 2027 S. 524–525).</div><div class="fnote quellen"><span class="qnote"><sup>q9</sup> HH 2023 S. 507 · HH 2027 S. 525</span></div></div></div></section>
+<section class="seite lesen"><div class="lesedok"><div class="kapitelband">Anhang D05</div><h1>Anhang D05 – Kultur</h1><p>Dieser Anhang belegt die Zahlen des Kapitels TH 05 Kultur: Zeitreihen, Kennzahlen, Rechenweg jeder Maßnahme mit Jahrespfad, Gegenprobe zum Plan, alle Fragen an die Verwaltung und die Quellen. Alle Beträge in Mio. EUR.</p><h2>1 Zeitreihe Zuschuss</h2><p>Zuschuss nach interner Leistungsverrechnung, ohne Gebäudeunterhalt (ab 2027 im Immobilienmanagement). Für 2020 und 2022 gibt es keine Werte je Produkt.<sup class="fn">q1</sup></p>
+<table><tr><th>Produkt</th><th>Ist 2021</th><th>Ist 2023</th><th>Ist 2024</th><th>Ist 2025</th><th>Ansatz 2026</th><th>Plan 2027</th></tr><tr><td>Burg Querfurt</td><td>1,25</td><td>1,26</td><td>1,90</td><td>1,54</td><td>1,81</td><td>1,72</td></tr><tr><td>Musikschule Merseburg</td><td>0,77</td><td>0,80</td><td>0,96</td><td>0,93</td><td>0,83</td><td>1,16</td></tr><tr><td>Museum Schloss Merseburg</td><td>0,79</td><td>0,80</td><td>0,87</td><td>0,95</td><td>1,06</td><td>1,00</td></tr><tr><td>Kulturförderung</td><td>0,86</td><td>0,88</td><td>0,89</td><td>0,87</td><td>0,95</td><td>0,96</td></tr><tr><td>Musikschule Querfurt</td><td>0,61</td><td>0,60</td><td>0,72</td><td>0,76</td><td>0,56</td><td>0,78</td></tr><tr><td>Musikschule Halle</td><td>0,65</td><td>0,60</td><td>0,72</td><td>0,75</td><td>0,66</td><td>0,77</td></tr><tr><td>Tourismus</td><td>0,17</td><td>0,21</td><td>0,25</td><td>0,24</td><td>0,65</td><td>0,59</td></tr><tr><td>Wirtschaftsförderung</td><td>0,57</td><td>0,45</td><td>0,33</td><td>0,34</td><td>0,42</td><td>0,48</td></tr><tr><td>Kreisbauernmuseum</td><td>0,29</td><td>0,23</td><td>0,28</td><td>0,36</td><td>0,37</td><td>0,40</td></tr><tr><td>Breitband</td><td>0,12</td><td>0,16</td><td>0,16</td><td>0,38</td><td>0,32</td><td>0,37</td></tr></table><h2>2 Kennzahlen und Mengen</h2><p>Zuschuss je Einheit ohne Gebäudeunterhalt in EUR; die Burg Querfurt ohne Kennzahl, weil die gemeldeten Besucher nicht zu den Eintrittserlösen passen.<sup class="fn">q2</sup></p>
+<table><tr><th>Einrichtung</th><th>Menge</th><th>2025</th><th>Plan 2027</th><th>je Einheit 2025</th><th>Plan 2027</th><th>Plan 2027 mit Menge 2025</th><th>Entgelte decken 2025</th></tr><tr><td>Musikschule Merseburg</td><td>Schüler</td><td>751</td><td>775</td><td>1.243</td><td>1.491</td><td>1.539</td><td>21,9 %</td></tr><tr><td>Museum Schloss Merseburg</td><td>Besucher</td><td>12.110</td><td>15.000</td><td>78</td><td>67</td><td>83</td><td>6,7 %</td></tr><tr><td>Musikschule Querfurt</td><td>Schüler</td><td>597</td><td>660</td><td>1.268</td><td>1.185</td><td>1.310</td><td>21 %</td></tr><tr><td>Musikschule Halle</td><td>Schüler</td><td>750</td><td>850</td><td>1.007</td><td>907</td><td>1.028</td><td>19,5 %</td></tr><tr><td>Kreisbauernmuseum</td><td>Besucher</td><td>1.529</td><td>3.000</td><td>233</td><td>132</td><td>259</td><td>6,7 %</td></tr></table>
+<p>Schüler je feste Lehrkraft-Stelle (unbefristete Stellen 09a/09b der Schule; Ist = besetzt am 30.06.2025, Plan = Soll 2027). Dazu kommen 15,5 befristete Stellen (09c, besetzt 13,365), die der Plan keiner Schule zuordnet.<sup class="fn">q3</sup></p>
+<table><tr><th>Musikschule</th><th>Schüler 2025</th><th>feste Stellen 2025</th><th>je Stelle</th><th>Schüler Plan 2027</th><th>feste Stellen 2027</th><th>je Stelle</th></tr><tr><td>Merseburg</td><td>751</td><td>11,276 ◇</td><td>67</td><td>775</td><td>11,765 ◇</td><td>66</td></tr><tr><td>Querfurt</td><td>597</td><td>6,584 ◇</td><td>91</td><td>660</td><td>6,590 ◇</td><td>100</td></tr><tr><td>Halle</td><td>750</td><td>7,609 ◇</td><td>99</td><td>850</td><td>7,756 ◇</td><td>110</td></tr></table><h2>3 Rechenweg der Maßnahmen und Jahrespfad</h2><p>Basis ist das Ist 2025 ohne Gebäudeunterhalt. Kosten (mit interner Leistungsverrechnung) ohne Abschreibungen steigen bis 2032 um 3,5 % pro Jahr (× 1,27), Abschreibungen und Erträge bleiben gleich. Realistisch: Entgelte auf 15 % (Museen, Burg) bzw. 50 % (Musikschulen) der Kosten 2032; enthält der Plan 2027 schon höhere Entgelte als das Ist 2025, zählt nur der Teil darüber. Best Case: zusätzlich ein Viertel des übrigen Zuschusses 2032. Alle Werte in Euro von 2032, zahlungswirksam, in fünf gleichen Stufen ab 2028.</p>
+<table><tr><th>Produkt</th><th>Regel</th><th>Kosten 2025</th><th>Kosten 2032</th><th>Entgelte</th><th>Zuschuss 2032 ohne Maßnahme</th><th>realistisch 2032</th><th>Best Case 2032</th></tr><tr><td>Burg Querfurt</td><td>Entgelte 15 % + Best Case −25 %</td><td>1,90</td><td>2,36</td><td>0,20</td><td>2,00</td><td>0,15</td><td>0,61</td></tr><tr><td>Musikschule Merseburg</td><td>Entgelte 50 % + Best Case −25 %</td><td>1,53</td><td>1,94</td><td>0,33</td><td>1,34</td><td>0,63</td><td>0,81</td></tr><tr><td>Museum Schloss Merseburg</td><td>Entgelte 15 % + Best Case −25 %</td><td>1,05</td><td>1,33</td><td>0,07</td><td>1,22</td><td>0,13</td><td>0,40</td></tr><tr><td>Kulturförderung</td><td>Best Case −25 %</td><td>0,88</td><td>1,11</td><td>0,00</td><td>1,11</td><td>0,00</td><td>0,28</td></tr><tr><td>Musikschule Querfurt</td><td>Entgelte 50 % + Best Case −25 %</td><td>1,22</td><td>1,53</td><td>0,26</td><td>1,07</td><td>0,50</td><td>0,64</td></tr><tr><td>Musikschule Halle</td><td>Entgelte 50 % + Best Case −25 %</td><td>1,14</td><td>1,45</td><td>0,22</td><td>1,06</td><td>0,50</td><td>0,64</td></tr><tr><td>Tourismus</td><td>Best Case −25 %</td><td>0,27</td><td>0,33</td><td>0,00</td><td>0,31</td><td>0,00</td><td>0,08</td></tr><tr><td>Wirtschaftsförderung</td><td>Best Case −25 %</td><td>0,52</td><td>0,66</td><td>0,02</td><td>0,48</td><td>0,00</td><td>0,12</td></tr><tr><td>Kreisbauernmuseum</td><td>Entgelte 15 % + Best Case −25 %</td><td>0,39</td><td>0,49</td><td>0,03</td><td>0,46</td><td>0,04</td><td>0,14</td></tr><tr><td>Breitband</td><td>kein Hebel (Abschreibungen geförderter Netze)</td><td>2,92</td><td>2,95</td><td>0,00</td><td>0,41</td><td>0,00</td><td>0,00</td></tr></table>
+<p>Jahrespfad TH 05 (Summe der Produkte):</p>
+<table><tr><th>Jahr</th><th>2028</th><th>2029</th><th>2030</th><th>2031</th><th>2032</th></tr><tr><td>realistisch</td><td>0,39</td><td>0,78</td><td>1,17</td><td>1,56</td><td>1,95</td></tr><tr><td>Best Case</td><td>0,74</td><td>1,49</td><td>2,23</td><td>2,98</td><td>3,72</td></tr></table><h2>4 Gegenprobe 2026/2027</h2><p>Jede Maßnahme ist gegen den Ansatz 2026 und den Plan 2027 geprüft (Zuschuss ohne Gebäudeunterhalt).</p>
+<table><tr><th>Produkt</th><th>Zuschuss Ist 2025</th><th>Ansatz 2026</th><th>Plan 2027</th><th>Entgelte Ist 2025</th><th>Entgelte Plan 2027</th><th>Ergebnis</th></tr><tr><td>Burg Querfurt</td><td>1,54</td><td>1,81</td><td>1,72</td><td>0,19</td><td>0,20</td><td>zum Teil im Plan: nur der Teil über dem Plan 2027 zählt</td></tr><tr><td>Musikschule Merseburg</td><td>0,93</td><td>0,83</td><td>1,16</td><td>0,33</td><td>0,33</td><td>bestätigt; Plan 2027 deutlich über dem Ist 2025 (Befund)</td></tr><tr><td>Museum Schloss Merseburg</td><td>0,95</td><td>1,06</td><td>1,00</td><td>0,07</td><td>0,07</td><td>bestätigt</td></tr><tr><td>Kulturförderung</td><td>0,87</td><td>0,95</td><td>0,96</td><td>0,00</td><td>0,00</td><td>bestätigt</td></tr><tr><td>Musikschule Querfurt</td><td>0,76</td><td>0,56</td><td>0,78</td><td>0,26</td><td>0,26</td><td>zum Teil im Plan: nur der Teil über dem Plan 2027 zählt</td></tr><tr><td>Musikschule Halle</td><td>0,75</td><td>0,66</td><td>0,77</td><td>0,22</td><td>0,22</td><td>bestätigt</td></tr><tr><td>Tourismus</td><td>0,24</td><td>0,65</td><td>0,59</td><td>0,00</td><td>0,00</td><td>bestätigt; Plan 2027 deutlich über dem Ist 2025 (Befund)</td></tr><tr><td>Wirtschaftsförderung</td><td>0,34</td><td>0,42</td><td>0,48</td><td>0,02</td><td>0,00</td><td>bestätigt; Plan 2027 deutlich über dem Ist 2025 (Befund)</td></tr><tr><td>Kreisbauernmuseum</td><td>0,36</td><td>0,37</td><td>0,40</td><td>0,03</td><td>0,03</td><td>zum Teil im Plan: nur der Teil über dem Plan 2027 zählt</td></tr><tr><td>Breitband</td><td>0,38</td><td>0,32</td><td>0,37</td><td>0,00</td><td>0,00</td><td>keine Maßnahme</td></tr></table><h2>5 Fragen an die Verwaltung</h2><ol>
+<li>Wie verteilt sich der Gebäudeunterhalt im Immobilienmanagement auf die einzelnen Häuser?</li>
+<li>Wie verteilen sich die 15,5 befristeten Musikschul-Stellen auf die drei Standorte?</li>
+<li>Burg Querfurt: Wie wird gezählt (Museum, Burghof, Veranstaltungen), und wie viele Besucher haben 2025 Eintritt gezahlt?</li>
+<li>Burg Querfurt: Wird für Fürstenhaus und „Dicken Heinrich“ Förderung beantragt, und warum steht sie nicht im Plan?</li>
+<li>Museum Merseburg: Warum plant das Museum 15.000 Besucher, wenn das Ziel nur das Halten der Zahl von 2025 ist?</li>
+<li>Musikschule Merseburg: Warum braucht Merseburg je Schüler mehr feste Stellen als Halle?</li>
+<li>Musikschule Merseburg: Welche Schülerzahl gilt für 2025, 751 laut Haushalt oder 578 laut Vorlage zur Stellenverlängerung?</li>
+<li>Musikschule Halle: Welche Schülerzahl gilt für 2027, 850 laut Grundzahlen oder rund 800 laut Ziel?</li>
+<li>Kulturförderung: Wie lange laufen die Verträge mit Goethe-Theater und Museum Petersberg, mit welchen Klauseln, und wie viele Besucher stehen dahinter?</li>
+<li>Tourismus: Nach welchen Kriterien geht die Radwege-Zuweisung an welche Gemeinden?</li>
+<li>Wirtschaftsförderung: Werden die drei offenen Stellen 2027 besetzt, und mit welchen messbaren Zielen?</li>
+<li>Kreisbauernmuseum: Was enthält das Erlöskonto 2025 neben den Eintritten?</li>
+</ol><h2>6 Quellen</h2><p>Zuschuss und Kosten: Ergebnisplan Zeilen 17 und 25 je Produkt; Ist 2021 aus HH 2023, Ist 2023 aus HH 2025, Ist 2024 aus HH 2026, Ist 2025, Ansatz 2026 und Plan 2027 aus HH 2027. Ist 2020 nur als Budgetsumme aus HH 2022. Gebäudeunterhalt: Konten 521100 und 521101 je Produkt. Mengen: Grundzahlen der Produktblätter. Stellen: Anlagen zum Teilplan und Stellenplan.<sup class="fn">q4</sup></p><h2>Vertiefung</h2><p>Dieser Teil belegt die Einzelbefunde der Steckbriefe, die nicht aus den Tabellen folgen.</p>
+<ul>
+<li><strong>Rechtsbindung.</strong> Keine Trägerpflicht für Museen und Musikschulen; wer eine Musikschule betreibt, muss sich angemessen beteiligen, sonst entfällt die Landesförderung (§ 2, § 7 Abs. 1 MSG LSA). Die Verträge der Kulturförderung binden bis zu ihrem Ende.</li>
+<li><strong>Befristete Musikschul-Stellen.</strong> Die früheren Honorarkräfte sind seit April 2024 angestellt, befristet bis 31.12.2027; nach der Rechtsprechung des Bundessozialgerichts sind Honorarverträge kein Ausweg. Die Vorlage zur Stellenverlängerung (Kreistag 29.10.2025) nennt für Merseburg 578 Schüler und 499 in Kooperationen für alle Standorte.</li>
+<li><strong>Besucher der Burg.</strong> Eintrittserlöse 2025 78.195 EUR; bei 3 bis 6 EUR Eintritt sind das 13.033 bis 26.065 zahlende Besucher, 27 bis 54 % der gemeldeten 47.830.</li>
+<li><strong>Breitband.</strong> Eigenanteil = Abschreibungen minus aufgelöste Fördermittel: 2027 2,82 − 2,54 = 0,29, 2030 6,62 − 6,35 = 0,26. Keine Maßnahme.</li>
+<li><strong>Sammelzeile.</strong> Förderung des Sports: 0,10 Mio. EUR im Plan 2027, seit dem Ist 2023 nahezu unverändert; kein Steckbrief.</li>
+</ul><div class="fuss lesen"><div class="fnote quellen"><span class="qnote"><sup>q1</sup> HH 2023 S. 451–513 · HH 2025 S. 470–535 · HH 2026 S. 474–531 · HH 2027 S. 495–531</span> · <span class="qnote"><sup>q2</sup> HH 2027 S. 497, 505, 509–518</span> · <span class="qnote"><sup>q3</sup> HH 2026 S. 213–215 · HH 2027 S. 205–207, 279</span> · <span class="qnote"><sup>q4</sup> HH 2022 S. 279–280 · HH 2027 S. 97, 716</span></div></div></div></section>
 </body></html>

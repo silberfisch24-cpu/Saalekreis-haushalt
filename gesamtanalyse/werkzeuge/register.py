@@ -43,7 +43,7 @@ ERLAUBT = {
     "teil": ["1", "2", "3", "4", "5", "6", "0", "A", "B", "C", "D", "E", "F", "AH"],
     "rechtsbindung": ["echte Pflicht", "Pflicht mit Spielraum", "freiwillig"],
     "ampel": ["grün", "gelb", "rot"],
-    "status": ["Entwurf", "QA", "P", "gemergt", "abgenommen"],
+    "status": ["Entwurf", "QA", "P", "gemergt", "vorläufig abgeschlossen", "abgenommen"],
     "stufe": ["voll", "kurz", "Sammelzeile"],
     "quellenstand": ["original", "teilweise", "suchauszug"],
 }
@@ -263,7 +263,7 @@ def baue(ga=GA):
             continue
         gesehen[pid] = rel
         if ist_anhang(k):
-            if not re.fullmatch(r"AH-\d\d", pid):
+            if not re.fullmatch(r"AH-(\d\d|D\d\d)", pid):
                 fehler.append(f"{rel}: id eines Anhangs soll `AH-<nr>` lauten (z. B. AH-01)")
             if len(rel.parts) != 2:
                 fehler.append(f"{rel}: Anhang gehört direkt nach `anhang/`")

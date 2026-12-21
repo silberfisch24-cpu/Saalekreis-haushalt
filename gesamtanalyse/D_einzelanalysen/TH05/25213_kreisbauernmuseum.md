@@ -6,39 +6,31 @@ produkt: "25213"
 titel: Kreisbauernmuseum
 rechtsbindung: freiwillig
 zuschussbedarf_2027_mio: 0.4
-hebel_real_mio: 0.03
-hebel_best_mio: 0.12
+hebel_real_mio: 0.04
+hebel_best_mio: 0.14
 hebel_ab: 2028
 hebel_voll: 2032
+zahlungswirksam: true
 ampel: gelb
 massstab: [GG1, GG8]
-status: QA
+status: vorläufig abgeschlossen
 pruefstand: ""
 ---
 
 ## Kernaussage
-**Das Kreisbauernmuseum braucht 2027 einen Zuschuss von 0,40 Mio. EUR, gut ein Zehntel mehr als im Ist 2021 (S. 508; HH2023_HP S. 500) [R]. Geplant sind 3.000 Besucher, gezählt wurden 2025 nur 1.529 (S. 505).**
+**Das Kreisbauernmuseum brauchte 2025 einen Zuschuss von 0,37 Mio. EUR. Je Besucher sind das 132 EUR im Plan 2027 gegen 233 EUR im Ist 2025, weil der Plan fast doppelt so viele Besucher annimmt (3.000 statt 1.529).**
+
+::: grundrechnung [^q9]
+kosten: 0,3109 (ü) | 0,3850
+zuschuss: 0,2963 (ü) | 0,3719
+notiz: (ü) 2020 = Ist 2021 × Verhältnis Budget Kultur 2020/2021 (für 2020 nur Budgetsumme).
+:::
 
 ## Befund · Fragen · Chancen
-- Befund: Der Zuschuss je gemeldetem Besucher lag 2025 bei 243 EUR; der Eintrittserlös passt nicht zur Zählung (S. 505, 508; T5) [R].
-- Frage: 1. Wie wird gezählt, und was enthält das Erlöskonto 446102 im Jahr 2025?
-- Chance: Entgelte auf 15 % Kostendeckung bringen 0,03 Mio. EUR, im Best Case mit Museumsverbund 0,12 Mio. EUR je Jahr [M].
+- Befund: Das Erlöskonto zeigt 2025 14.665 EUR, also 9,59 EUR je Besucher bei höchstens 6 EUR Eintritt.[^1] Darin steckt also mehr als Eintritt.
+- Frage: Was enthält das Erlöskonto 2025 neben den Eintritten?
+- Chance: Aufwand zuerst über Sachkosten und gemeinsame Dienste der Museen; Entgelte auf 15 % Kostendeckung bringen 2032 realistisch 0,04 Mio. EUR, im Best Case 0,14 Mio. EUR.
 
-Maßstab Teil 0: GG1, GG8.
+[^1]: Eintrittserlöse 2025: 14.665 EUR ÷ 1.529 Besucher = 9,59 EUR je Besucher; der höchste Eintritt liegt bei 6 EUR.
 
-<details><summary>Weitere Details</summary>
-
-### 1 Aufgabe und Rechtsbindung
-Museum in Querfurt-Lodersleben, 3,25 VbE (S. 505). Haushalt: „100 % freiwillige Aufgabe“ (S. 505); unser Verständnis **freiwillig** (`0_massstab/RECHTSBINDUNG.md`).
-
-### 2 Zahlen
-`daten/D05-25213.json`: Ist 2021 0,36, Ist 2023 0,24, Ist 2025 0,37, Plan 2027 0,40, Plan 2030 0,52 Mio. EUR (S. 508) [R].
-
-### 6 Hebel
-Realistisch [M]: 0,15 × Kosten 0,441 − Entgelte 0,034 = 0,032 Mio. EUR, fünf Stufen 2028–2032. Best Case [M]: + 0,25 × (0,396 − 0,032) = 0,091 Mio. EUR (Hebelregel im Kapitelanfang).
-
-### Belege
-- HH2027_T1 S. 505–508; HH2023_HP S. 500; HH2025_T1 S. 520, 522
-- T5: `analysen/aufgabenart/freiwillig/MAIN_FINDING_KULTUR.md`
-
-</details>
+[^q9]: HH 2022 S. 280 · HH 2023 S. 500 · HH 2027 S. 507

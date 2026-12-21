@@ -14,7 +14,7 @@ Bisher steigen die Kosten der Fachbereiche um 8 % im Jahr; Ziel des Konzepts ist
 ## Befund
 
 - **Pflicht zum Handeln:** Das Defizit 2027 von 35,0 Mio. EUR übersteigt die Rücklage von 19,7 Mio. EUR; ab 2028 zehren die Fehlbeträge am Eigenkapital, laufende Ausgaben werden über Kassenkredite bezahlt. Damit verlangt das Gesetz ein Haushaltskonsolidierungskonzept; die Aufsicht erwartet es schon mit dem Haushalt 2027 [R].[^1]
-- **Das Bündel:** Einsparungen, die bis 2032 auf rund 25 Mio. EUR im Jahr anwachsen, und höchstens 10 Hebesatzpunkte Kreisumlage, die mit Rücksicht auf die Gemeinden nur in Stufen kommen dürfen (Teil 3). Verschoben wird nur der Beginn [M].[^2]
+- **Das Bündel:** Einsparungen, die bis 2032 auf rund 27 Mio. EUR im Jahr anwachsen, und höchstens 10 Hebesatzpunkte Kreisumlage, die mit Rücksicht auf die Gemeinden nur in Stufen kommen dürfen (Teil 3). Verschoben wird nur der Beginn [M].[^2]
 
 | Beginn der Konsolidierung | höchste Kostensteigerung für Ausgleich 2032 | Summe der Fehlbeträge bis zum Beginn | Ergebnis 2032 bei 3,5 % | Eigenkapital Ende 2032 bei 3,5 % |
 |---|---:|---:|---:|---:|
@@ -26,6 +26,6 @@ Bisher steigen die Kosten der Fachbereiche um 8 % im Jahr; Ziel des Konzepts ist
 - **Bewertung [E]:** Nur ein Beginn 2028 lässt mit realistischer Dämpfung eine Chance auf den Ausgleich 2032. Jedes Wartejahr hinterlässt einen Fehlbetrag und hebt den Sockel, von dem aus gespart werden muss.
 
 [^1]: § 100 Abs. 3–5 KVG LSA; Genehmigungsverfügung des Landesverwaltungsamts zum Haushalt 2026, S. 3–4.
-[^2]: Bis zum Beginn gilt die korrigierte Planung, danach wirken die Einsparungen (von rund 18 auf 25 Mio. EUR steigend) und die Kreisumlage in Stufen: +4 Punkte im ersten Jahr, +7 ab dem dritten, +10 ab dem fünften. Zins 3 % auf den Fehlbetrag über Plan. Beträge in Mio. EUR.
+[^2]: Bis zum Beginn gilt die korrigierte Planung, danach wirken die Einsparungen (von rund 17 auf 27 Mio. EUR steigend, nominal) und die Kreisumlage in Stufen: +4 Punkte im ersten Jahr, +7 ab dem dritten, +10 ab dem fünften. Zins 3 % auf den Fehlbetrag über Plan. Beträge in Mio. EUR.
 
 [^q1]: HH2027_T1 S. 92, 94, 122; eigene Modellrechnung auf Grundlage der korrigierten Planung (Teil 6).

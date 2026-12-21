@@ -1,0 +1,110 @@
+---
+id: AH-10
+teil: AH
+titel: "Anhang 10 – Vermögen, Investitionen und Förderung"
+status: Entwurf
+dient: "V"
+quellenstand: original
+---
+
+Dieser Anhang belegt Teil V: Zeitreihen, Bilanzwerte, die Rechenwege der Folgelast, die Einzelfälle der nicht abgebildeten Vorhaben und die vollständigen Pflichtangaben für Investitionen.
+
+## 1. Zeitreihe
+
+| Mio. EUR | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 | 2026 | 2027 | 2028 | 2029 | 2030 |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| Investitionen (Auszahlungen) | 15,2 | 12,5 | 20,1 | 19,3 | 20,7 | 20,6 | 11,8 | 22,2 | 33,4 | 43,3 | 31,1 | 7,4 |
+| Fördermittel und Pauschalen (Einzahlungen) | 8,2 | 8,3 | 11,2 | 16,8 | 12,1 | 12,7 | 19,5 | 17,5 | 19,5 | 26,5 | 14,3 | 6,8 |
+| Abschreibungen | 10,5 | 10,5 | 10,7 | 11,0 | 11,5 | 12,3 | 15,4 | 16,7 | 18,0 | 20,8 | 22,3 | 23,9 |
+| Netto-Belastung aus Anlagen | 5,8 | 5,3 | 5,2 | 5,3 | 5,3 | 5,3 | 5,6 | 6,5 | 7,0 | 7,3 | 7,5 | 7,9 |
+| Zinssaldo (Erträge minus Aufwand) | – | – | – | – | – | – | +1,0 | +0,7 | +0,5 | −1,6 | −2,3 | −2,3 |
+
+2019–2025 Ist, 2026 Ansatz, 2027 Plan, 2028–2030 Finanzplanung HH 2027[^q1]. Zinssaldo vor 2025 nicht erhoben (Kredite und Zinsen der Vorjahre: C-09).
+
+## 2. Kennzahlen und Mengen
+
+| Mio. EUR | Ende 2024 | Ende 2025 (vorläufig) |
+|---|---|---|
+| Anlagevermögen | 273,6 | 268,4 |
+| Liquide Mittel | 45,7 | 109,4 |
+| Eigenkapital | 139,8 | 168,5 |
+| Sonderposten ohne Gebührenausgleich | 169,1 | 167,8 |
+| Investitionskredite | 43,3 | 42,2 |
+
+Ende 2025: Jahresabschluss erstellt, noch nicht geprüft; Werte aus den Bilanzkennzahlen des Vorberichts zurückgerechnet[^1][^q2].
+
+- Förder- und Pauschalquote 2019–2025: 88,8 von 120,2 Mio. EUR = 74 % [R][^q1].
+- Förderquote 2027: projektbezogen 39 %, mit Landespauschalen 58 % [R] (V-05).
+- Einzelmaßnahmen im erhöhten Erhaltungsaufwand Gebäude: 30 (2026), 35 (2027), 18 (2028), 10 (2029), 12 (2030)[^q3].
+- Sondervermögen: 13 Maßnahmen, 32,9 von 56,7 Mio. EUR eingeplant (V-04).
+
+## 3. Rechenweg
+
+- **Netto-Belastung** = Abschreibungen minus Erträge aus der Auflösung von Sonderposten. 2019–2024 laut Jahresabschluss (Querbudget 99-2, 2019–2021 einschließlich Buchverlusten); 2025 Kontenebene 571100 minus 453100, 453103 (Investitionspauschale) und 453400; 2026–2030 „Nettoabschreibungen inkl. Wertveränderungen“ des Vorberichts[^q4].
+- **Feste Folgelast** = Netto-Belastung minus Zinssaldo (Zinserträge Zeile 7 minus Zinsaufwand Zeile 14 des Finanzplans): 4,6 (2025), 5,8, 6,5, 8,9, 9,9, 10,2 Mio. EUR (2030); Anstieg 5,6 Mio. EUR, davon 2,3 Netto-Abschreibung und 3,3 Zinssaldo [R][^q1].
+- **Projektförderung 2027** = Investitionen 33,4 minus Finanzierungsbedarf nach Förderung 20,5 = 12,9 Mio. EUR; der Bedarf wird gedeckt aus Investitionspauschale 4,2, Straßenbaupauschale 2,4, Sonderrücklage 2,2 und Kredit 11,7 Mio. EUR [R][^q5].
+- **Mittelabfluss** = Ist ÷ verfügbar (Ansatz plus Übertrag aus dem Vorjahr), Mittel 2019–2024 als einfacher Durchschnitt der Quoten; 2026 verfügbar 79,5 Mio. EUR laut Satzung, nach dem 1. Nachtrag 73,5 Mio. EUR[^q6].
+- **Sondervermögen** frei = 56,7 minus 32,9 = 23,8 Mio. EUR (Summe je Maßnahme aus Anlage 3)[^q7].
+- **Bilanz Ende 2025:** Sonderposten = (Eigenkapital + Sonderposten) minus Eigenkapital; Investitionskredite = Fremdkapital minus kurzfristige Verbindlichkeiten; kurzfristige Forderungen = (liquide Mittel + kurzfristige Forderungen) minus liquide Mittel[^q2].
+- Maßnahmen in Teil V sind Steuerungsregeln ohne eigenen Einsparbetrag; ihre Wirkung entsteht über den Kredit- und Zinspfad des Modells (C-09, C-11).
+
+## 4. Gegenprobe 2026/2027
+
+- Netto-Belastung laut Kontenebene 6,35 (2026) und 6,81 Mio. EUR (2027), laut Vorbericht 6,53 und 6,98 Mio. EUR; der Unterschied sind die Wertveränderungen (0,18 und 0,17 Mio. EUR)[^q4]. Teil V nutzt die Werte des Vorberichts.
+- Erhaltungsaufwand Gebäude: Summe der Konten 521100–521102 = Anlage 2 „Werterhaltung gesamt“ in jedem Jahr 2026–2030 (10,6 / 12,3 / 6,6 / 3,9 / 5,3 Mio. EUR)[^q3].
+- Bilanz-Rückrechnung: dieselbe Rechnung trifft die Bilanz 2024 exakt[^q2].
+
+## 5. Fragen an die Verwaltung
+
+1. Liste der offenen Investitionsvorhaben zum 31.12.2025: übertragener Betrag, Fördermittel, Ende der Zweckbindung oder Verwendungsfrist, Auftrag vergeben ja oder nein (V-03).
+2. Mit welcher Abflussquote rechnet die Verwaltung 2026 und 2027 (V-03)?
+3. Ist der Rückgang von Werterhaltung und Straßenunterhalt ab 2028 Kürzung oder noch nicht geplanter Bedarf (V-02)?
+4. Für welche Vorhaben sollen die freien 23,8 Mio. EUR aus dem Sondervermögen eingesetzt werden (V-04)?
+5. Hat der Kreistag eine Wertgrenze für Wirtschaftlichkeitsvergleiche festgesetzt, und wo liegen die Vergleiche zu den Vorhaben 2027 (V-05)?
+
+## 6. Quellen
+
+HH2027_T1 S. 13, 22–25, 34, 35, 37, 92, 96, 97–102, 108, 120, 121 und Kontenebene der Teilergebnispläne; HH2020_HP, HH2022_HP S. 112, HH2023_HP, HH2025_T1, HH2026_T1 S. 748; Jahresabschlüsse 2019–2024; § 11 KomHVO LSA, § 35 KomHVO LSA, § 49a VwVfG.
+
+## Vertiefung: Vorhaben, die der Plan nicht nachhaltig abbildet
+
+Die Tabelle belegt V-02 im Einzelnen. Größen ab 2028 sind eigene Einschätzungen aus dem Abstand zum Ist [E].
+
+| Nr. | Vorhaben (Produkt) | Fakt | Warum nicht nachhaltig | Größe ab 2028 [E] |
+|---|---|---|---|---|
+| N1 | Werterhaltung Gebäude (11171 u. a.) | 12,3 Mio. EUR 2027, danach 6,6 / 3,9 / 5,3; Einzelmaßnahmen 35 → 10[^q3] | Maßnahmen laufen aus, keine neuen eingeplant | 3–6 Mio. EUR im Jahr |
+| N2 | Unterhalt Kreisstraßen (54211) | Ist 2024 5,1, 2025 10,2; Plan 4,2–5,8 Mio. EUR[^q8] | Plan am unteren Rand; Bedarf nach Straßenzustand nicht ausgewiesen | bis 5 Mio. EUR im Jahr |
+| N3 | Investitionen 2030 (gesamt) | 7,4 Mio. EUR bei 23,9 Mio. EUR Abschreibungen[^q1] | letztes Planjahr als Platzhalter; Ersatz fehlt | Eigenanteil offen |
+| N4 | Schul-IT Digitalpakt (24321) | Investitionen nur 2026 und 2027 (je 0,9 Mio. EUR, 80 % gefördert); Abschreibung 1,62, Auflösung Sonderposten 0,67 Mio. EUR (2030)[^q9] | IT hält etwa fünf Jahre; Ersatz ab etwa 2029 ohne Förderung nicht geplant | ~1 Mio. EUR im Jahr |
+| N5 | Gesundheitsamt, ÖGD-Pakt (41411, 41431, 41441) | Landeszuweisung 0,89 (2026) → 0,09 Mio. EUR (2027); Personal 3,39 → 2,92 → 3,11 Mio. EUR (2030)[^q10] | Förderung endet, Personal sinkt nur zum Teil; Aufgaben sind übertragene Pflicht | ~0,3 Mio. EUR im Jahr |
+| N6 | Schulsozialarbeit ESF+ (36311) | Förderung 0,36 (2027) → 0 (2029); Sachaufwand 0,58 → 0,08, Personal 0,80 → 0,54 Mio. EUR[^q11] | Plan unterstellt Ende der Leistung mit dem Programm; Fortführung ungedeckt | ~0,6 Mio. EUR, falls fortgeführt |
+| N7 | Befristete Stellen Musikschulen | 15,5 Stellen befristet bis 31.12.2027 | Folgeentscheidung offen (Personalkapitel) | dort beziffert |
+
+## Vertiefung: Pflichtangaben für Investitionen (vollständig)
+
+Die Liste konkretisiert § 11 Abs. 2 KomHVO LSA für die Vorlagen an den Kreistag (V-05).
+
+| Bereich | Pflichtangabe |
+|---|---|
+| 1 Bedarf und Alternativen | Zweck, Rechtsbindung (Pflicht oder freiwillig), Alternativen einschließlich Nichtstun, Sanierung statt Neubau, Miete oder Leasing; Ergebnis des Wirtschaftlichkeitsvergleichs |
+| 2 Kosten und Zeitplan | Gesamtkosten mit Planung, Nebenkosten, Preissteigerung und Risikozuschlag; Jahresraten; Bauzeitplan; nötige Verpflichtungsermächtigungen |
+| 3 Förderung | Programm, Status (beantragt oder bewilligt), förderfähige und nicht förderfähige Kosten, Förderquote, Auszahlungsweg (Abruf oder Erstattung), Höhe und Dauer der Vorfinanzierung |
+| 4 Finanzierung | Eigenanteil und Quelle (Pauschale, Rücklage, Kredit); Zins- und Tilgungslast über die Laufzeit |
+| 5 Bilanz | aktivierter Betrag, Nutzungsdauer, Sonderposten; Restbuchwert und Abgang einer ersetzten Altanlage |
+| 6 Ergebnishaushalt je Jahr | Abschreibung minus Auflösung Sonderposten, Zinsen, Betrieb (Energie, Reinigung, Wartung, Versicherung), Unterhalt, Personal (Stellen, Entgeltgruppe); Einsparungen und Mehrerträge |
+| 7 Bindungen und Risiken | Zweckbindungs- und Verwendungsfrist, Rückforderungsrisiko, Folgekosten nach Programmende |
+| 8 Reinvestition | Jahr und Betrag des Ersatzes nach Ende der Nutzungsdauer, ohne Förderung gerechnet |
+| 9 Kennzahlen und Kontrolle | Jahreskosten netto über die Lebensdauer, Folgekostenquote (jährliche Folgekosten je Euro Investition), Förderquote; Ziel und Zeitpunkt der Erfolgskontrolle |
+
+[^1]: Die Methode trifft die Bilanz 2024 exakt; die Aufteilung der Sonderposten (offene Projekte) und der Rückstellungen nennt erst der Jahresabschluss 2025.
+[^q1]: Investitionstätigkeit JA 2019 S. 73, JA 2020/21 S. 59 und 66, JA 2022 S. 78, JA 2023 S. 88, JA 2024 S. 94; HH2027_T1 S. 37 und S. 121, Zeilen 7, 14, 17, 22; Abschreibungen Ist aus den Plänen HH 2021–2027 (Gesamtergebnisplan Zeile 16).
+[^q2]: HH2027_T1 S. 22–25; JA 2024 S. 12–13.
+[^q3]: HH2027_T1 Anlage 2 Erhaltungsaufwand S. 97–102.
+[^q4]: Jahresabschlüsse 2019–2024 (JA 2019 S. 53, JA 2020/21 S. 55 und 62, JA 2022 S. 50, JA 2023 S. 55, JA 2024 S. 58); HH2027_T1 S. 37 und Kontenebene.
+[^q5]: HH2027_T1 S. 35.
+[^q6]: HH2027_T1 S. 9, 20; HH2026_NT1 S. 52; T9 A4.
+[^q7]: HH2027_T1 S. 94, Anlage 3 S. 106–112; T10 V2.
+[^q8]: HH2026_T1 S. 748; HH2027_T1 S. 743.
+[^q9]: HH2027_T1 S. 108, 459–460.
+[^q10]: HH2027_T1 S. 691, 697, 702.
+[^q11]: HH2027_T1 S. 96, 639–640.

@@ -1,0 +1,47 @@
+{
+ "id": "V-00",
+ "erzeugt_von": "gesamtanalyse/werkzeuge/erzeuge_v.py",
+ "grundrechnung": {
+  "kosten_abschreibungen": [
+   10.54,
+   15.42
+  ],
+  "zuschuss_netto_belastung": [
+   5.26,
+   5.62
+  ],
+  "steigerung_kosten_pct": [
+   46,
+   7.9
+  ],
+  "steigerung_zuschuss_pct": [
+   7,
+   1.3
+  ],
+  "beleg": "HH2022_HP S. 112, HH2027_T1 S. 120; JA 2020/21 S. 55; HH2027_T1 Kontenebene"
+ },
+ "foerder_und_pauschalquote_2019_2025_pct": 74,
+ "investitionen_2019_2025_mio": 120.2,
+ "einzahlungen_2019_2025_mio": 88.8,
+ "bilanz_2024": {
+  "anlagevermoegen": 273.6,
+  "liquide_mittel": 45.7,
+  "eigenkapital": 139.8,
+  "sonderposten_ohne_gebuehrenausgleich": 169.1,
+  "investitionskredite": 43.3,
+  "beleg": "JA 2024 S. 12–13 (data/ja/ja_eckwerte.csv; Sonderposten 2.1 + 2.4 + 2.5)"
+ },
+ "bilanz_2025": {
+  "anlagevermoegen": 268.4,
+  "gesamtkapital": 440.2,
+  "eigenkapital": 168.5,
+  "sonderposten_ohne_gebuehrenausgleich": 167.8,
+  "fremdkapital": 82.9,
+  "liquide_mittel": 109.4,
+  "kurzfristige_forderungen": 50.5,
+  "investitionskredite": 42.2,
+  "passive_rap_rest": 21.0,
+  "eigenkapitalquote_pct": 38.3,
+  "beleg": "HH2027_T1 S. 22–25 (Bilanzkennzahlen 2025 mit Zähler und Nenner; Rückrechnung, Methode an JA 2024 S. 12–13 exakt bestätigt)"
+ }
+}

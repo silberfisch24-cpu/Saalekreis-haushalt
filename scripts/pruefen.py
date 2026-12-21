@@ -65,6 +65,7 @@ analysen/personalkosten/modell.py
 analysen/personalkosten/erweiterung.py
 analysen/personalkosten/stellenentwicklung.py
 analysen/personalkosten/bericht.py
+analysen/kennzahlen/erzeuge_inventar.py
 gesamtanalyse/werkzeuge/erzeuge_punkteliste.py
 gesamtanalyse/werkzeuge/erzeuge_0-01_1.py
 gesamtanalyse/werkzeuge/erzeuge_0-01_2.py

@@ -4,7 +4,7 @@ Aufruf aus dem Repo-Root:  python3 -I gesamtanalyse/werkzeuge/erzeuge_d07_hze.py
 
 Liest
   - db/haushalt*.sqlite: Ergebnisplan Zeile 17 (ordentliche Aufwendungen) und Zeile 25 (Zuschussbedarf nach
-    interner Leistungsverrechnung) je Produkt, Ist 2018 (HH2020_HP), 2021 (HH2023_HP), 2023 (HH2025_T1),
+    interner Leistungsverrechnung) je Produkt, Ist 2018 (HH2020_HP), 2021 (HH2023_HP), 2022 (HH2024_HP), 2023 (HH2025_T1),
     2024 (HH2026_T1), 2025 sowie Ansatz 2026/2027 und Finanzplanung 2028–2030 (HH2027_T1); BEZ § 9 FAG (Konto 411104).
   - analysen/jugendhilfe/out/zeitreihen_hilfearten.csv (Hauptreihe): Fälle und Aufwand je Hilfeart 2016–2030
     aus den Vorberichten bzw. Produktkennzahlen, mit Beleg je Zeile.

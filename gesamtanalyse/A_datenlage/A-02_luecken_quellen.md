@@ -8,16 +8,16 @@ quellenstand: original
 
 ## Kernaussage
 
-Fünf fehlende Unterlagen begrenzen die Analyse: der Jahresabschluss 2025, die Genehmigungsverfügungen 2020 bis 2025, die Unterlagen der Stadt Leuna, die Jahresrechnungsstatistik des Landes und die Niederschriften des Finanzausschusses ab August 2026. Ratsinfo, Landesrecht und die Seiten der Gemeinden sind aus der Arbeitsumgebung nicht erreichbar; Werte von dort sind über einen Rechner außerhalb der Arbeitsumgebung erhoben und hier nur auf Stimmigkeit geprüft. Auf Produktebene fehlt das Ist 2020, das Ist 2019 ist nur vorläufig belegt, so dass Produktreihen dort Lücken haben; die Steckbriefe verweisen dafür hierher.
+Vier fehlende Unterlagen begrenzen die Analyse: der Jahresabschluss 2025, die Unterlagen der Stadt Leuna, die Jahresrechnungsstatistik des Landes und die Niederschriften des Finanzausschusses ab August 2026. Ratsinfo, Landesrecht und die Seiten der Gemeinden sind aus der Arbeitsumgebung nicht erreichbar; Werte von dort sind über einen Rechner außerhalb der Arbeitsumgebung erhoben und hier nur auf Stimmigkeit geprüft. Auf Produktebene fehlt das Ist 2020, das Ist 2019 ist nur vorläufig belegt, so dass Produktreihen dort Lücken haben; die Steckbriefe verweisen dafür hierher.
 
 ## Befund · Fragen · Chancen
 
-- Befund: Auflagen der Kommunalaufsicht sind nur für 2026 belegt[^q1]; ob frühere Genehmigungen schon ein Konzept verlangten, ist offen (B-05).
+- Befund: Die Genehmigungsverfügungen der Kommunalaufsicht liegen seit 21.12.2026 für 2020 bis 2026 vor, für 2020 und 2022 auch zu den Nachträgen[^q1]; ob frühere Genehmigungen schon ein Konzept verlangten, wird für B-05 ausgewertet.
 - Befund: Das Ist eines Jahres steht in der Vorjahresspalte des Plans zwei Jahre später. Teil I 2021 und 2022 enthält keine Produktpläne. Darum gibt es das Ist je Produkt für 2018 und 2021 bis 2025 (2025 vorläufig); 2020 ist nur je Budget und gesamt belegt. Für 2019 gibt es das Ist je Produkt nur aus dem Entwurf des Plans 2021 (Stand 07.10.2020), also vor dem Jahresabschluss 2019: ordentliches Ergebnis 3,70 Mio. € gegenüber 3,74 Mio. € im beschlossenen Plan und 2,90 Mio. € im Jahresabschluss[^q2]. Die Lücke 2022 ist seit 21.12.2026 mit dem vollständigen Plan 2024 geschlossen[^q3].
-- Frage: 1. Bitte die Genehmigungsverfügungen 2020 bis 2025 und die Niederschriften des Finanzausschusses ab August 2026 bereitstellen.
+- Frage: 1. Bitte die Niederschriften des Finanzausschusses ab August 2026 bereitstellen.
 - Chance: Über einen Rechner außerhalb der Arbeitsumgebung lassen sich Ratsinfo, Landesrecht und die Statistik nachholen; die Liste dafür führt Teil 0 (`0_massstab/VERTIEFUNG.md`).
 
-[^q1]: LVwA_GEN_HH2026.
+[^q1]: LVwA_GEN_HH2026; Genehmigungsverfügungen des Landesverwaltungsamts 2020 bis 2025 (raw/pdf, MANIFEST).
 [^q2]: HH2021_E S. 265–711 (Teilergebnispläne, Summe der Teilhaushalte); HH2021_T1 S. 108; REG_2019_JA_Jahresabschluss S. 53.
 [^q3]: HH2024_HP S. 116 (Gesamtergebnisplan, Ergebnis 2022 = JA 2022) und Teilergebnispläne der 152 Produkte; Überleitung auf die Produkte 2027: `data/hh2024/ueberleitung_produkte_2024_2027.csv`.
 

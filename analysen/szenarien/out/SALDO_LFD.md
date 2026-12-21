@@ -1,6 +1,6 @@
 # Saldo aus laufender Verwaltungstätigkeit 2020–2032 (T19, Analyse, kein Ziel)
 
-Stand 21.12.2026. Auftrag: Christian 21.12.2026 (Analyse vor einer Zielentscheidung). Beträge in Mio. EUR. [F] Fakt, [R] Rechnung, [M] Modell, [A] Annahme, [E] Einschätzung.
+Stand 21.12.2026. Auftrag: Auftraggeber 21.12.2026 (Analyse vor einer Zielentscheidung). Beträge in Mio. EUR. [F] Fakt, [R] Rechnung, [M] Modell, [A] Annahme, [E] Einschätzung.
 
 ## Kernaussage
 

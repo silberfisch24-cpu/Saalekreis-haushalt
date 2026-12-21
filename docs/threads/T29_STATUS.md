@@ -9,6 +9,9 @@
 - Stadt Leuna: kein Jahresabschluss veröffentlicht; HH 2026/27, Umsetzungsplan BV-051-2025, Niederschriftsauszug FA 05.03.2026 → `raw/pdf/vergleich/Leuna_*.pdf`.
 - MANIFEST-Einträge (SHA-256, Seiten, Bytes, Herkunft), `docs/04_QUELLEN.md` ergänzt.
 
+## Erledigt (21.12., Upload)
+- Genehmigungsverfügungen LVwA HH 2020–2025, NT 2020, NT 2022 und HH-Plan 2024 vollständig (772 S., 152 Produkte mit Ergebnis 2022) nach `raw/pdf/`.
+
 ## Offen
 - Beschlossene Produktpläne HH 2021 (nur über die Kämmerei).
 - Leuna: JA erst nach Fertigstellung (laut Plan Mitte 2026, Stand Dez. 2025: JA 2021 in Arbeit); 1. NT 2026/27 (BV-177-2026) nicht übernommen.

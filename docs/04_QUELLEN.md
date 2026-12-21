@@ -107,6 +107,14 @@ Nicht gefunden: Nachträge 2021 und 2023 (keine Vorlage im Ratsinfo). WP 2023 Te
   BV-051-2025, Niederschriftsauszug FA 05.03.2026 (`raw/pdf/vergleich/Leuna_*.pdf`). Ratsinfo Leuna: leuna.allris.cloud/public (ALLRIS 4).
   Nicht übernommen: 1. Nachtrag 2026/27 (BV-177-2026, nur online), Satzung 2026/27 einzeln (im Plan enthalten).
 
+### Ergänzung 21.12.2026 (T29, Upload): Genehmigungsverfügungen 2020–2025, HH-Plan 2024 vollständig
+- Genehmigungsverfügungen des LVwA zu HH 2020, 2021, 2022, 2023, 2024, 2025 sowie 1. NT 2020 und 1. NT 2022 →
+  `raw/pdf/20xx_Genehmigung_LVwA-Verfuegung.pdf`, `20xx_NT1_Genehmigung_LVwA-Verfuegung.pdf`. Damit liegen die Verfügungen 2020–2026 vollständig vor
+  (ein NT 2021/2023/2024 existiert nicht). **Scans ohne Textebene:** HH 2020, NT 2020, HH 2021.
+- HH-Plan 2024 vollständig (Teil I + II mit Produkt-Teilplänen, 772 S., Beschlussfassung: Jahresergebnis −2.111.200 EUR = Satzung und Verfügung) →
+  `raw/pdf/2024_Beschluss_HH-Plan_Teil-I-II_vollstaendig.pdf`. Ergänzt die Kurzfassung. Teilhaushalte S. 273–769: 152 Produkte
+  mit Spalte „Ergebnis 2022“ (Ist je Produkt und Konto), Plan 2023/2024, Finanzplanung bis 2027. Damit ist das Ist 2022 je Produkt verfügbar.
+
 ## Google Drive (Bestand Christian)
 | Datei | Drive-ID | Status |
 |---|---|---|

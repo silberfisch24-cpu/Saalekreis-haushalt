@@ -40,7 +40,7 @@ Ein Rechtsanspruch macht eine Leistung nicht zur echten Pflicht. Ob geholfen wir
 
 - *echte Pflicht:* realistisch und im besten Fall 0; nur Fragen zu Erstattung und Konnexität.
 - *Pflicht mit Spielraum:* Wirkung gegenüber dem Trendpfad über Preis, Menge, Form und Dauer; ein Plan über dem erwartbaren Ist ist nur ein Befund ohne Betrag. Im besten Fall zusätzlich der Wert, den Vergleichskreise oder Standards belegen.
-- *freiwillig:* realistisch die Kostendeckung durch Entgelte nach den Vorgaben in Teil 6; im besten Fall zusätzlich 25 % des verbleibenden Zuschussbedarfs.
+- *freiwillig:* realistisch die Kostendeckung durch Entgelte nach den Vorgaben in Teil 6 (Musikschulen 40 %); im besten Fall ein höheres Entgeltziel (Musikschulen 50 %) und zusätzlich 25 % des verbleibenden Zuschussbedarfs.
 
 ### Prüfkürzel für die Steckbriefe
 

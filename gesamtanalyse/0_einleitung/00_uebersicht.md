@@ -22,7 +22,7 @@ Das Konzept beantwortet vier Fragen in fester Reihenfolge: Warum muss der Kreis 
 
 - **Problem:** Die drei Musikschulen brauchen 2027 zusammen 2,7 Mio. EUR Zuschuss, und der Bedarf steigt [R].[^q2]
 - **Maßstab:** Sie sind eine freiwillige Leistung. Ein Konzept muss freiwillige Leistungen zuerst prüfen, und bewährt ist ein Anheben der Entgelte in Stufen statt einer Schließung [E].
-- **Modell:** Wir rechnen mit 50 % Kostendeckung durch Entgelte, in fünf Stufen bis 2032 [M].
+- **Modell:** Wir rechnen realistisch mit 40 % Kostendeckung durch Entgelte, im besten Fall mit 50 %, in fünf Stufen bis 2032 [M].
 - **Maßnahme:** Das bringt ab 2032 rund 1,3 Mio. EUR im Jahr [M].[^q3]
 
 [^q1]: Eigene Darstellung.

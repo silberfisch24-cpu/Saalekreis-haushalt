@@ -533,8 +533,8 @@ def c11(reihen, pfad):
     best = next((z for z in s6a if z[0].startswith("B „Paket 2 plus“") and z[1] == "2 %" and z[2] == "a"), None)
     best_c = next((z for z in s6a if z[0].startswith("B „Paket 2 plus“") and z[1] == "2 %" and z[2] == "c"), None)
     b32, b_ek, b_pkt = (zahl_de(best[7]), zahl_de(best[8]), zahl_de(best[9])) if best else (None,) * 3
-    pruefe("C-11 Paket 1 2032 (T19 S6)", p1, -92.9)
-    pruefe("C-11 Paket 2 2032 (T19 S6)", p2, -81.6)
+    pruefe("C-11 Paket 1 2032 (T19 S6)", p1, -93.4)
+    pruefe("C-11 Paket 2 2032 (T19 S6)", p2, -82.1)
     pruefe("C-11 Paket 3 2032 (T19 S6)", p3, -48.4)
     pruefe("C-11 Best Case 2032 (T19 S6a)", b32, -17.3)
     pruefe("C-11 Best Case Punkte (T19 S6a)", b_pkt, 5.3)

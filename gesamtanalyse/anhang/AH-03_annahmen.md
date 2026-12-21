@@ -27,7 +27,7 @@ Status: **bestätigt** = von der Fraktion bestätigt (zuletzt 17.12.2026) · **g
 | 5 | Bekannte Effekte 2027–2029 wie Plan; danach a) wie bisher, b) Leuna dauerhaft 20 Mio. EUR weniger Gewerbesteuer (8,1 Mio. EUR weniger Kreisumlage), c) b und übrige Gemeinden −5 % | Kreisumlage aus 10 Mio. EUR Gewerbesteuer: 4,05 Mio. EUR brutto; übrige 19 Gemeinden +4,7 % je Jahr wie 2019–2026[^4] | bestätigt | b −8,6; c −15,1 |
 | 6 | Kreisumlage Leuna ab 2030: 23,3 Mio. EUR je Jahr; 2028 12,6 Mio. EUR, 2029 12,34 Mio. EUR | Mittel 2019–2027 ohne 2025 (85,9 Mio. EUR); Einzeljahre 10,1 bis 30,6 Mio. EUR[^5] | bestätigt | ±5 Mio. EUR: ±5,3; 2028 nach Leunas eigenem Plan (5,15 Mio. EUR): Ergebnis −0,2, Eigenkapital −8,4 |
 | 7 | Gebühren konstant; Abfall außen vor (Gebührenhaushalt) | Gebühren der Fachbereiche ohne Abfall Ist 2025: 8,1 Mio. EUR[^6] | bestätigt | +2 % je Jahr: +0,9 |
-| 8 | Entgeltziele: Musikschulen und Volkshochschule 50 % Kostendeckung (Musikschulen in fünf Stufen bis 2032), Museen und Burg Querfurt 15 % | Vorgabe | bestätigt | keine (Maßnahme, wirkt erst in Teil D) |
+| 8 | Entgeltziele: Volkshochschule 50 % Kostendeckung, Musikschulen realistisch 40 % und im Best Case 50 % (in fünf Stufen bis 2032), Museen und Burg Querfurt 15 % | Vorgabe; Musikschulen: bundesweit decken Gebühren 37,4 % (2024), 2010/11 47 %[^11] | bestätigt | keine (Maßnahme, wirkt erst in Teil D) |
 
 ## 3. Ausgaben
 
@@ -74,3 +74,4 @@ Von 2023 bis 2025 wuchsen die drei Blöcke um 8,1 %, 10,9 % und 15,3 % je Jahr. 
 [^8]: HH2027_T1 S. 22 und 92.
 [^9]: HH2027_ANL3 S. 3.
 [^10]: HH2027_T1 S. 41 (Altersabgänge); besetzte Stellen 30.06.2026 nach Teilstellenplänen HH 2027, Fallsteuerung = Produkte 36331–36343 und 36363.
+[^11]: Statistik des Verbands deutscher Musikschulen (VdM), Kostendeckung durch Unterrichtsgebühren.

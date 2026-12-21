@@ -50,7 +50,7 @@ with contextlib.redirect_stdout(io.StringIO()):
     _g = runpy.run_path(str(MODELL))
 M = _g["b1"].__globals__          # echte Modul-Globals: Änderungen hier wirken in den Modellfunktionen
 BEST_B = list(M["BEST"].values())[1]
-SICHER = {k: copy.deepcopy(M[k]) for k in ("A", "RATE", "LIN_NSR", "ziel_abbau", "basis_h4", "ZIEL_LUECKE")}
+SICHER = {k: copy.deepcopy(M[k]) for k in ("A", "RATE", "LIN_NSR", "ziel_abbau", "basis_h4", "ZIEL_LUECKE", "ZIEL_LUECKE_BEST")}
 
 
 def zuruecksetzen():

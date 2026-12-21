@@ -22,7 +22,7 @@ Die Grundlagen sind übernommen, nicht neu erhoben: T15 (Wachstum, Leuna), T7 (K
    Diese Beträge sind gegenüber dem bisherigen Verlauf gerechnet (S4b). Auf dem Pfad bleibt das Eigenkapital knapp positiv (Tiefpunkt 19,7 Mio. EUR Ende 2031).
    2027 lässt sich mit Sperre und Gebühren nur um gut 2 Mio. EUR verbessern (S4a).
 4. **Kein einzelner Hebel und keines der Ausgabenpakete erreicht den Pfad.** Bis 2032 bringen alle freiwilligen Leistungen zusammen
-   höchstens 12 Mio. EUR, höhere Entgelte der freiwilligen Einrichtungen 1,8 und eine Sperre gut 3 Mio. EUR im Jahr. Spürbar wirken nur breite Hebel. Den größten Beitrag liefert eine
+   höchstens 12 Mio. EUR, höhere Entgelte der freiwilligen Einrichtungen 1,3 (Best Case 1,8) und eine Sperre gut 3 Mio. EUR im Jahr. Spürbar wirken nur breite Hebel. Den größten Beitrag liefert eine
    Begrenzung des Zuschussbedarfs auf +2 % im Jahr: 70 Mio. EUR im Jahr 2032. Danach kommen das Einfrieren der stärksten Kostentreiber (38),
    ein nominal konstantes Personalbudget (27) und 10 % Aufgabenkritik in allen nicht fest gebundenen Bereichen (18) (S5).
 5. **Ausgleich 2032 heißt: Der Zuschussbedarf der Fachbereiche darf nicht mehr wachsen, sondern muss leicht sinken.** Er müsste von 237 (2027) auf
@@ -32,7 +32,7 @@ Die Grundlagen sind übernommen, nicht neu erhoben: T15 (Wachstum, Leuna), T7 (K
    halbierten freiwilligen Leistungen und Entgelten nach Zieldeckung. Er bleibt bis 2030 etwas hinter dem Pfad und lässt 2032 rund 16 Mio. EUR offen, das sind knapp 5 Hebesatzpunkte.
    Mit einem Deckel von 4 % sind es 40 Mio. EUR (Abschnitt 5a, S6a).
 7. **Gebühren sind kein großer Hebel.** Fast alle Gebühren der Pflichtaufgaben legen Bund oder Land fest; sie bleiben konstant. Die Zielregel
-   (KVHS und Musikschulen 50 %, Museen 15 % Kostendeckung) bringt voll wirksam 2032 1,8 Mio. EUR im Jahr, gut die Hälfte eines Hebesatzpunkts
+   (KVHS 50 %, Musikschulen 40 %, im Best Case 50 %, Museen 15 % Kostendeckung) bringt voll wirksam 2032 1,3 Mio. EUR im Jahr (Best Case 1,8), weniger als die Hälfte eines Hebesatzpunkts
    ([GEBUEHREN_KOSTENDECKUNG.md](out/GEBUEHREN_KOSTENDECKUNG.md)).
 
 ## Worum es geht
@@ -77,7 +77,7 @@ bewusst nicht eingerechnet. Es kam vor allem aus nicht verausgabten Mitteln und 
 ## 3 2027: nur Sofortmaßnahmen
 
 Eine Haushaltssperre von 5 % auf Sachaufwand und freiwillige Zuschüsse bringt 2027 je nach Vollzug 1,1 bis 2,3 Mio. EUR. Höhere Entgelte der
-freiwilligen Einrichtungen ab 1. Dezember 2027 (erste Stufe) bringen 2027 nur 0,03 Mio. EUR, ab 2032 voll 1,8 Mio. EUR im Jahr (S4a).
+freiwilligen Einrichtungen ab 1. Dezember 2027 (erste Stufe) bringen 2027 nur 0,02 Mio. EUR, ab 2032 voll 1,3 Mio. EUR im Jahr (S4a).
 Gebühren mit Bundes- oder Landessätzen kann der Kreis nicht anheben. Das Jugendamt ist von
 der Sperre ausgenommen (Rechtsansprüche, T18 Regel 10). Gegen den Fehlbetrag 2027 von 35 Mio. EUR ist das wenig. Der Wert für 2027 liegt eher darin,
 dass die Sperre zeigt, wo Mittel tatsächlich verzichtbar sind. Das ist eine Vorbereitung der Aufgabenkritik für 2028 [KI].
@@ -89,7 +89,7 @@ dass die Sperre zeigt, wo Mittel tatsächlich verzichtbar sind. Das ist eine Vor
 | Hebel | Stellschraube | Wirkung 2028 / 2032 | Einordnung |
 |---|---|---:|---|
 | H1 freiwillige Leistungen | 25 / 50 / 100 % weniger | 2028: 2,4 / 4,8 / 9,7; 2032: 3,1 / 6,2 / 12,4 | 15 Produkte (T5), vor allem Kultur, Musikschulen, Museen; mit Personal, ohne Abschreibungen; Basis Ist 2025, wächst mit Sach- und Personalbedarf |
-| H2 Gebühren, Entgelte | Zieldeckung: KVHS/Musikschulen 50 %, Museen und Burg 15 % (Christian 13:06); Musikschulen in fünf Stufen bis 2032 (13:19), übrige in drei Stufen bis 2030 | 0,3 / 1,8 | Lücke Ist 2025 × 1,035 je Jahr; Gebühren mit Bundes-/Landessätzen (8,1 Mio. EUR Ist 2025) konstant; eigene Amtsgebühren ebenfalls konstant (13:21); Abfall außen vor |
+| H2 Gebühren, Entgelte | Zieldeckung: KVHS 50 %, Musikschulen 40 % (Best Case 50 %, Christian 21.12.), Museen und Burg 15 % (Christian 13:06); Musikschulen in fünf Stufen bis 2032 (13:19), übrige in drei Stufen bis 2030 | 0,3 / 1,3 | Lücke Ist 2025 × 1,035 je Jahr; Gebühren mit Bundes-/Landessätzen (8,1 Mio. EUR Ist 2025) konstant; eigene Amtsgebühren ebenfalls konstant (13:21); Abfall außen vor |
 | H3 Kreisumlage | +1 Hebesatzpunkt auf alle Sätze | 2,6 / 3,3 je Punkt | wirkt voll, weil der Satz die Schlüsselzuweisung nicht ändert; Belastung je Gemeinde S11 |
 | H4 Regenschirm | 5 / 10 / 15 / 20 % weniger | 10 %: 13,5 / 17,9 | Basis Ist 2025 105,8 Mio. EUR, wächst wie die korrigierte Planung: alles außer „echter Pflicht“ (S12), ohne Personal und Abschreibungen |
 | H5 Zuschussbedarf der Teilhaushalte deckeln | höchstens +0 / +2 / +3 % im Jahr | 2 %: 11,8 / 69,7 | Gesamtdeckel für TH 01–09 inkl. Personal; Aufteilung nach Anteil S8 (Jugend 31 %, Soziales 20 %, Schulen 20 %) |
@@ -107,8 +107,8 @@ Ein konstantes Budget ist ohne Abbau aber nicht zu halten: Es verlangt rund 45 S
 | Szenario a | Wirkung 2028 | Wirkung 2032 | Hebesatzpunkte bis zum Pfad 2028 / 2032 |
 |---|---:|---:|---:|
 | ohne Maßnahmen | – | – | 13,5 / 36,2 |
-| Paket 1 „Dämpfen“: Personalzuwachs halbiert, 5 % Regenschirm, Entgelte nach Zieldeckung | 9,5 | 25,2 | 9,7 / 28,5 |
-| Paket 2 „Konsequent“: Stellen wie 2022 bis 2032, 10 % Regenschirm, freiwillige Leistungen −50 %, Entgelte nach Zieldeckung | 17,5 | 36,5 | 6,6 / 25,0 |
+| Paket 1 „Dämpfen“: Personalzuwachs halbiert, 5 % Regenschirm, Entgelte nach Zieldeckung | 9,4 | 24,7 | 9,8 / 28,6 |
+| Paket 2 „Konsequent“: Stellen wie 2022 bis 2032, 10 % Regenschirm, freiwillige Leistungen −50 %, Entgelte nach Zieldeckung | 17,4 | 36,0 | 6,6 / 25,2 |
 | Paket 3 „Inflationsdeckel“: Zuschussbedarf TH 01–09 höchstens +2 % im Jahr | 11,8 | 69,7 | 8,8 / 14,8 |
 
 In b und c ist die Lücke ab 2030 um 8 bis 15 Mio. EUR größer. Mit Paket 3 wären es dann 2032 rund 18 bzw. 22 Punkte (S6).
@@ -146,7 +146,7 @@ weil der Stellenabbau erst 2032 voll wirkt. 2032 bleiben rund 17 Mio. EUR offen.
 Für den Ausgleich 2032 fehlen noch gut 5 Hebesatzpunkte (Fall c: gut 10). Der Deckel entscheidet mehr als die Einzelmaßnahmen:
 Zwischen 2 % und 4 % liegen 2032 rund 25 Mio. EUR, mehr als alle Kürzungen in A zusammen. Bei 4 % steigt der Fehlbetrag ab 2031 wieder.
 
-**Auffälligkeit.** Entgelte bringen wenig: Die Zieldeckung liefert 2032 voll 1,8 Mio. EUR, in B nach gekürzten freiwilligen Leistungen 1,3.
+**Auffälligkeit.** Entgelte bringen wenig: Die Zieldeckung liefert 2032 voll 1,3 Mio. EUR (Musikschulen 40 %), im Best Case 1,8 und in B nach gekürzten freiwilligen Leistungen 1,3.
 Die Musikschulen müssten ihre Entgelte dafür über fünf Jahre etwa verdoppeln bis verdreifachen (heute 19–21 % Deckung, je Stufe rund 6 Prozentpunkte); ob die Nachfrage das trägt, ist offen [A].
 Freiwillige Leistungen −25 % bringen rund 2,3 Mio. EUR im Jahr.
 

@@ -19,6 +19,7 @@ Rechnet man ab 2028 mit dem Wachstum, das Personal, Jugend, Soziales und die üb
 - Der Plan rechnet mit einer Bremse, die es im Ist nie gab [KI]: Personal +2,1 % statt +5,9 % im Jahr, die übrigen Bereiche sinken ab 2028[^q4]. Vom Abstand 2029 entfallen 16,0 Mio. EUR auf die übrigen Bereiche, 6,3 auf Personal, 4,8 auf Soziales und 3,0 auf Jugend [R][^q5].
 - Gegenbewegung: Das Ist lag 2019–2025 im Mittel 11,7 Mio. EUR besser als der Plan (T15), vor allem durch nicht verausgabte Mittel; das Polster schrumpft seit 2024 und ist nicht eingerechnet [R].
 - Unsicherheit: Schreibt man die übrigen Bereiche wie im Plan fort, sind die Fehlbeträge 2028 rund 9 und 2032 rund 22 Mio. EUR kleiner; am Bild ändert das nichts [R][^q5].
+- Zusätzlich möglich [E]: Mehrbedarf ab 2028, der weder im Plan noch in der korrigierten Planung steht – Werterhaltung der Gebäude 3–6, Kreisstraßen bis 5, Ersatz der Schul-IT rund 1 und auslaufende Förderungen rund 0,9 Mio. EUR, zusammen etwa 10–13 Mio. EUR im Jahr (Teil V „Vermögen, Investitionen, Förderung“). Die Werte sind Einschätzungen ohne Beleg und deshalb nicht eingerechnet; sie würden die Lücke 2032 entsprechend vergrößern.
 
 ## Fragen an die Verwaltung
 

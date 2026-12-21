@@ -1,4 +1,4 @@
-"""Stellenplan-Entwicklung 2020–2025 (Ausblick 2027) je Teilhaushalt, Amt und Produkt.
+"""Stellenplan-Entwicklung 2020–2026 (Ausblick 2027) je Teilhaushalt, Amt und Produkt.
 
 Fragen:
   1. Wo wurden Stellen aufgebaut, wo abgebaut? Top 3 je Ebene (Teilhaushalt, Amt, Produkt).
@@ -29,7 +29,7 @@ OUT = HIER / "out"
 TSP = ROOT / "analysen/personal/zeitreihe/ergebnis/teilstellenplaene.csv"
 P2027 = ROOT / "analysen/personal/ergebnis_2027/produkt_2027.csv"
 
-VON, BIS, PLAN = 2020, 2025, 2027
+VON, BIS, PLAN = 2020, 2026, 2027   # Stellen bis zum letzten Plan mit bekannter Besetzung (30.06.2026)
 SOLL_QUELLE = {2020: (2020, "soll_hj"), 2021: (2021, "soll_hj"), 2023: (2024, "soll_vj"),
                2024: (2024, "soll_hj"), 2025: (2025, "soll_hj"), 2026: (2026, "soll_hj"), 2027: (2027, "soll_hj")}
 SCHRITTE = [2020, 2021, 2023, 2024, 2025, 2026, 2027]
@@ -54,8 +54,10 @@ UMGLIEDERUNGEN = [
      "31131 entfällt 2021, 31411 neu (Bundesteilhabegesetz): −25,9 / +28,5"),
     ("Leistungen an Asylbewerber", ["31311", "31321", "31322", "31331", "31332", "31341", "31342", "31351", "31352"],
      "31311 bis 2023 auf 31321–31352 aufgeteilt: −11,3 / +9,3"),
-    ("Erziehungshilfen und Inobhutnahme", ["36331", "36332", "36341", "36342", "36343"],
-     "36342 Inobhutnahmen 2023 neu, zugleich 36332 und 36341 gesunken"),
+    ("Erziehungshilfen und Inobhutnahme", ["36331", "36332", "36341", "36342", "36343", "36363"],
+     "36342 Inobhutnahmen 2023 neu, zugleich 36332 und 36341 gesunken; 36363 2026 neu"),
+    ("Organisation, Controlling, Datenschutz", ["11162", "11115", "11163", "11164"],
+     "11163/11164 2025 und 11115 2026 neu, zugleich 11162 gesunken: −3,4 / +2,0 (2026)"),
     ("Beistandschaft und Sonderdienste Jugend", ["36351", "36352", "36353", "36354"],
      "36351 bis 2024 auf 36352–36354 aufgeteilt: −7,7 / +12,1"),
     ("Brandschutz", ["12621", "12622"],
@@ -99,6 +101,9 @@ def zuordnung():
         amtname[r["amt_kz"]] = r["amt"]
     for p, a in AMT_ENTFALLEN.items():
         amt.setdefault(p, a)
+    # 36363 steht 2027 ohne Amt (S. 15), gehört nach Teilhaushalt 07 (HH2027_T1, Produktliste) zum Jugendamt [E]
+    if amt.get("36363") in (None, "ohne"):
+        amt["36363"] = "07"
     con = sqlite3.connect(ROOT / "db/haushalt.sqlite")
     thname = {k: n for k, n in con.execute(
         "select budget_kz, bezeichnung from budget where haushaltsjahr=2027 and art='Fachbudget'")}
@@ -135,8 +140,8 @@ def main():
         prod_rows.append({
             "produkt_nr": p, "produkt": namen.get(p, ""), "amt_kz": amt[p], "th": th[p], "einheit": einh[p],
             **{f"soll_{j}": round(soll[j].get(p, 0.0), 3) for j in SCHRITTE},
-            "diff_2020_2025": round(soll[BIS].get(p, 0) - soll[VON].get(p, 0), 3),
-            "diff_2025_2027": round(soll[PLAN].get(p, 0) - soll[BIS].get(p, 0), 3),
+            "diff": round(soll[BIS].get(p, 0) - soll[VON].get(p, 0), 3),
+            "diff_plan": round(soll[PLAN].get(p, 0) - soll[BIS].get(p, 0), 3),
         })
     schreibe("stellen_produkt_2020-2027.csv", prod_rows)
 
@@ -150,7 +155,7 @@ def main():
         rows = []
         for k, v in d.items():
             rows.append({"ebene": label, "einheit": k, **{f"soll_{j}": round(v[j], 3) for j in SCHRITTE},
-                         "diff_2020_2025": round(v[BIS] - v[VON], 3), "diff_2025_2027": round(v[PLAN] - v[BIS], 3)})
+                         "diff": round(v[BIS] - v[VON], 3), "diff_plan": round(v[PLAN] - v[BIS], 3)})
         return rows
 
     ebenen = {"Teilhaushalt": agg(lambda p: th[p], "Teilhaushalt"),
@@ -168,14 +173,25 @@ def main():
 
     top = []
     for ebene, rows in ebenen.items():
-        auf = [r for r in sorted(rows, key=lambda r: -r["diff_2020_2025"]) if r["diff_2020_2025"] > 0][:3]
-        ab = [r for r in sorted(rows, key=lambda r: r["diff_2020_2025"]) if r["diff_2020_2025"] < 0][:3]
+        auf = [r for r in sorted(rows, key=lambda r: -r["diff"]) if r["diff"] > 0][:3]
+        ab = [r for r in sorted(rows, key=lambda r: r["diff"]) if r["diff"] < 0][:3]
         for richtung, liste in (("Aufbau", auf), ("Abbau", ab)):
             for i, r in enumerate(liste, 1):
                 top.append({"ebene": ebene, "richtung": richtung, "rang": i, "einheit": r["einheit"],
-                            "name": name(ebene, r["einheit"]), "soll_2020": r["soll_2020"], "soll_2025": r["soll_2025"],
-                            "diff_2020_2025": r["diff_2020_2025"]})
+                            "name": name(ebene, r["einheit"]), "soll_von": r[f"soll_{VON}"], "soll_bis": r[f"soll_{BIS}"],
+                            "diff": r["diff"]})
     schreibe("stellen_top3.csv", top)
+    # größte Treiber (Produkte bzw. Umgliederungen) in den drei Ämtern mit dem größten Aufbau
+    treiber = []
+    for r in [t_ for t_ in top if t_["ebene"] == "Amt" and t_["richtung"] == "Aufbau"]:
+        e_ = defaultdict(lambda: [0.0, 0.0])
+        for p in alle:
+            if amt[p] == r["einheit"]:
+                e_[einh[p]][0] += soll[VON].get(p, 0.0)
+                e_[einh[p]][1] += soll[BIS].get(p, 0.0)
+        for k, (a0, a1) in sorted(e_.items(), key=lambda t: -(t[1][1] - t[1][0]))[:2]:
+            treiber.append({"amt_kz": r["einheit"], "einheit": k, "name": name("Produkt", k), "diff": round(a1 - a0, 3)})
+    schreibe("stellen_treiber_aemter.csv", treiber)
     for ebene, rows in ebenen.items():
         for r in rows:
             r["name"] = name(ebene, r["einheit"])
@@ -195,9 +211,9 @@ def main():
         s0 = sum(soll[VON].get(p, 0) for p in ps)
         s1 = sum(soll[BIS].get(p, 0) for p in ps)
         s2 = sum(soll[PLAN].get(p, 0) for p in ps)
-        umg.append({"einheit": name_, "produkte": " ".join(ps), "zeitraum": "2027" if name_ == UMGLIEDERUNG_2027[0] else "2020–2025",
-                    "verschoben_brutto": round(brutto, 2), "soll_2020": round(s0, 2), "soll_2025": round(s1, 2),
-                    "soll_2027": round(s2, 2), "netto_2020_2025": round(s1 - s0, 2), "erkennung": beleg})
+        umg.append({"einheit": name_, "produkte": " ".join(ps), "zeitraum": "2027" if name_ == UMGLIEDERUNG_2027[0] else f"{VON}–{BIS}",
+                    "verschoben_brutto": round(brutto, 2), "soll_2020": round(s0, 2), "soll_bis": round(s1, 2),
+                    "soll_2027": round(s2, 2), "netto": round(s1 - s0, 2), "erkennung": beleg})
     schreibe("stellen_umgliederungen.csv", umg)
 
     # ---- Dauerhaft unbesetzt
@@ -227,8 +243,8 @@ def main():
     # ---- Kennwerte für den Bericht
     ges = {j: sum(soll[j].values()) for j in SCHRITTE}
     kenn = {
-        "soll_2020": ges[VON], "soll_2025": ges[BIS], "soll_2027": ges[PLAN],
-        "umg_brutto": sum(u["verschoben_brutto"] for u in umg if u["zeitraum"] == "2020–2025"),
+        "soll_2020": ges[VON], "soll_2025": ges[2025], "soll_2026": ges[BIS], "soll_2027": ges[PLAN],
+        "umg_brutto": sum(u["verschoben_brutto"] for u in umg if u["zeitraum"] != "2027"),
         "frei_mittel": sum(s["frei"] for s in stich if int(s["stichtag"][-4:]) in DAUERHAFT) / len(DAUERHAFT),
         "frei_proz_mittel": sum(s["frei_proz"] for s in stich if int(s["stichtag"][-4:]) in DAUERHAFT) / len(DAUERHAFT),
         "dauer_n": len(dauer), "dauer_sockel": sum(r["sockel_frei"] for r in dauer), "sockel_alle": sockel_alle,

@@ -89,14 +89,14 @@ Stufe niedrig = Tarif Stufe 3 / Besoldung Stufe 6, hoch = Tarif Stufe 6 / Besold
 ## Wirkung bis 2032
 
 Vergangenheit 2020–2025: Personalaufwand 5,92 %/J = Tarif 3,31 % × besetzte Stellen 1,72 % × Rest 0,80 %.
-Wachstum 2027–2032: B1-a 5,92 %/J, M0 5,60 %/J, Paket 1,18 %/J; nur Stellen eingefroren 3,82 %/J, dazu Drift halbiert 3,41 %/J.
+Wachstum 2027–2032: B1-a 5,92 %/J, M0 5,92 %/J, Paket 1,64 %/J; nur Stellen eingefroren 4,13 %/J, dazu Drift halbiert 3,82 %/J.
 
 | Nr. | Stellschraube | 2032 Mio. EUR | Summe 2028–2032 | Regel |
 |---|---|---:|---:|---|
-| P1 | Stellenzahl ab 2027 einfrieren | -8,78 | -24,8 | besetzte Stellen bleiben bei 920,6 (30.06.2026) |
-| P2 | Stellen einfrieren und bis 2032 auf Soll 2022 senken (über Abgänge) | -18,37 | -52,2 | −89,4 Stellen (Soll 2027 1.021,6 → Soll 2022 932,2) gleichmäßig, höchstens 4 % Abgänge/Jahr; keine Kündigungen |
-| P3 | Einstufung/Struktur: Drift halbiert | -2,11 | -5,9 | Rest 0,80 %/J → 0,40 %/J |
+| P1 | Stellenzahl ab 2027 einfrieren | -8,92 | -25,1 | besetzte Stellen bleiben bei 920,6 (30.06.2026) |
+| P2 | Stellen einfrieren und bis 2032 auf Soll 2022 senken (über Abgänge) | -18,46 | -52,5 | −89,4 Stellen (Soll 2027 1.021,6 → Soll 2022 932,2) gleichmäßig, höchstens so viele wie frei werden (Altersabgänge + 2 % sonstige [E], ohne Fallsteuerung/ASD); keine Kündigungen |
+| P3 | Einstufung/Struktur: Drift halbiert | -1,65 | -4,6 | Rest 0,61 %/J → 0,31 %/J |
 | P4 | Altersabgänge 3 Monate später besetzen | -0,72 | -2,5 | Abgänge HH2027_T1 S. 41 je Jahr |
-| P5 | Befristete Stellen bei Fristende nicht verlängern (ohne Musikschule, ohne Projekte) | -2,50 | -10,3 | besetzte befristete Stellen Plan 2027 nach Fristende (HH2027_T1 Stellenplan) |
-| P6 | Tarif ab 2028 1 Punkt niedriger (nicht steuerbar) | -5,12 | -14,4 | 3 % → 2 % |
-| Paket | Dämpfungspaket P2 + P3 + P4 (P5 steckt in P2) | -20,72 | -58,8 | Summe; befristete Abgänge zählen zum Stellenziel; verzögert besetzt werden nur Altersabgänge, deren Stelle nicht wegfällt |
+| P5 | Befristete Stellen bei Fristende nicht verlängern (ohne Musikschule, ohne Projekte) | -2,48 | -10,3 | besetzte befristete Stellen Plan 2027 nach Fristende (HH2027_T1 Stellenplan) |
+| P6 | Tarif 1 Punkt niedriger (nicht steuerbar) | -5,17 | -14,5 | 3,5 % → 2,5 % |
+| Paket | Dämpfungspaket P2 + P3 + P4 (P5 steckt in P2) | -20,35 | -57,8 | Summe; befristete Abgänge zählen zum Stellenziel; verzögert besetzt werden nur Altersabgänge, deren Stelle nicht wegfällt |

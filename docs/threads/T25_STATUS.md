@@ -12,3 +12,7 @@ Stand 20.12.2026. Pfad `analysen/personalkosten/` (Freigabe Koordinator 20.12.).
 ## 20.12.2026 nachmittags
 - Neu `stellenentwicklung.py`: Stellenplan 2020–2025 je Teilhaushalt/Amt/Produkt, Top 3 Aufbau/Abbau, 7 Umgliederungen (62,5 Stellen verschoben) getrennt, dauerhaft freie Stellen (44,5 über alle Produkte, 4 Stichtage).
 - Bericht nach KISS neu geordnet: Kernaussage, 1 Grundrechnung (Block nach DOKUPRAXIS §12), 2 Treiber, 3 Stellen, 4 freie Stellen, 5 Stellschrauben, 6 bis 2032, 7 Folgerungen, Vertiefungen A–D.
+- 21.12.2026: Abbauweg mit frei werdenden Stellen je Jahr = Altersabgänge (HH2027_T1 S. 41) + sonstige Abgänge 2 % der besetzten Stellen [Einzelannahme];
+  Fallsteuerung Hilfen zur Erziehung (53,2 besetzte Stellen) ausgenommen; die frühere Obergrenze von 4 % Abgängen entfällt.
+  Kompromiss: Ziel 2030 statt 2031, 38,2 statt 30,9 Mio. EUR 2028–2032; Wirkung 2032 unverändert 9,5 Mio. EUR, Paket 88,8.
+  Abschnitt 4: Friktion aus Ist-Abgängen (JA2022 S. 49: 76, JA2023 S. 54: 92) statt 4 %-Annahme → rund 42 statt 20 Stellen.

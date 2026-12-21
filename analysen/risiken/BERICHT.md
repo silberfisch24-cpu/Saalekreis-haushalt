@@ -4,9 +4,9 @@
 
 ## Kernaussage
 
-Die mittelfristige Finanzplanung (HH 2027, Planjahre 2028–2030) bildet die großen Risiken nicht ausreichend ab. Sie rechnet ab 2028 mit einer Kostenbremse, die es im Ist nie gab, und ohne Zinsen für Kassenkredite [E][^1]. Statt der geplanten 55 Mio. EUR fehlen 2032 im günstigen Fall rund 81, erwartbar rund 123 und im ungünstigen Fall rund 149 Mio. EUR. Das Eigenkapital ist in allen drei Fällen schon Ende 2029 aufgebraucht, nach Plan Ende 2030 [R][^2]. Gut zwei Drittel des Risikos stecken bereits in der korrigierten Planung von 118 Mio. EUR. Zusätzlich kommen bis zu rund 31 Mio. EUR im Jahr hinzu, vor allem durch die Schulsozialarbeit nach Ende der Förderung, Leuna ab 2030, das Klinikum und den Unterhaltsvorschuss [R].
+Die mittelfristige Finanzplanung (HH 2027, Planjahre 2028–2030) bildet die großen Risiken nicht ausreichend ab. Sie rechnet ab 2028 mit einer Kostenbremse, die es im Ist nie gab, und ohne Zinsen für Kassenkredite [E][^1]. Statt der geplanten 55 Mio. EUR fehlen 2032 im günstigen Fall rund 92, erwartbar rund 129 und im ungünstigen Fall rund 160 Mio. EUR. Das Eigenkapital ist in allen drei Fällen schon Ende 2029 aufgebraucht, nach Plan Ende 2030 [R][^2]. Rund drei Fünftel des Risikos stecken bereits in der korrigierten Planung von 118 Mio. EUR. Zusätzlich kommen bis zu rund 42 Mio. EUR im Jahr hinzu, vor allem durch Zinsen auf den wachsenden Kassenkredit, die Schulsozialarbeit nach Ende der Förderung, Leuna ab 2030 und das Klinikum [R].
 
-![Selbst im günstigen Fall fehlen 2032 rund 81 statt 55 Mio. EUR](out/t30_faelle_2032.svg)
+![Selbst im günstigen Fall fehlen 2032 rund 92 statt 55 Mio. EUR](out/t30_faelle_2032.svg)
 
 ## Frage und Vorgehen
 
@@ -56,19 +56,20 @@ Abgebildet sind die Zinsen für Investitionskredite, das Ende des ÖGD-Pakts (da
 | B6 | Schulsozialarbeit nach Ende der ESF+-Förderung | hoch | 3,3 | Förderanteil 2,78 Mio. EUR im Jahr (2027), der Plan setzt ab 2029 nichts mehr an. Der Kreistag hat Schulsozialarbeit 2022 und 2024 nach Wegfall der Förderung aus eigenen Mitteln weitergeführt; seit 2021 ist sie Aufgabe nach § 13a SGB VIII [F][^12]. |
 | B7 | Übrige Förderprojekte nach Förderende | mittel | 0–1,5 | 10 weitere Projekte in Soziales, Jugend und Gesundheit mit 1,27 Mio. EUR Förderanteil, Förderung endet bis 2028 oder ist offen. Tritt ein, soweit die Aufgaben weiterlaufen; die Psychiatriekoordination erhält 2027 schon eine Dauerstelle [F][^12]. |
 | B8 | Umlagegrundlagen der übrigen Gemeinden −5 % | niedrig | 0–6,5 | Nur bei breiter Rezession: Die Grundlagen wuchsen 2019–2026 um 4,7 % im Jahr [F]. |
-| B9 | Zins 1 Prozentpunkt über 3 % | niedrig | 0–1,4 | Wirkt mit dem wachsenden Kassenkredit. |
+| B9 | Zins 1 Prozentpunkt über 3 % | niedrig | 0–3,9 | Die Zinsen für Kassenkredite steigen dauerhaft über 4 %. Wirkt auf den ganzen Kassenkredit, der nach der korrigierten Planung bis Ende 2032 auf 388,6 Mio. EUR wächst [R][^21]. |
+| B10 | Zinsen auf den Kassenkredit des Plans | hoch | 5,5–7,5 | Auch nach Plan braucht der Kreis ab 2028 Kassenkredit (Ende 2032 184,4 Mio. EUR), dazu kommt die Tilgung der Darlehen aus Kassenkredit. Zinsen dafür sind nicht veranschlagt. A6 enthält nur den Zins auf den Mehrfehlbetrag. Zusammen mit A6 sind es 2032 rund 11,7 Mio. EUR [R][^21]. |
 
 ## Was das bis 2032 bedeutet
 
 | Fall | Fehlbetrag 2028 | 2030 | 2032 | Summe 2028–2032 | Eigenkapital Ende 2032 | negativ ab |
 |---|---:|---:|---:|---:|---:|---|
 | Finanzplanung | 40,5 | 48,0 | 54,6 | 239,0 | −149,3 | 2030 |
-| günstig | 51,0 | 58,8 | 81,5 | 317,2 | −227,5 | 2029 |
-| erwartbar | 64,7 | 89,0 | 122,7 | 462,6 | −372,9 | 2029 |
-| ungünstig | 79,6 | 111,6 | 149,2 | 578,0 | −488,3 | 2029 |
+| günstig | 53,4 | 65,7 | 91,9 | 350,6 | −260,9 | 2029 |
+| erwartbar | 64,9 | 91,6 | 128,5 | 476,5 | −386,8 | 2029 |
+| ungünstig | 80,8 | 116,6 | 159,7 | 605,1 | −515,4 | 2029 |
 
 So sind die Fälle gebildet [R][A]:
-- **Günstig:** Plan plus Gruppe A unten. Personal nach dem Personalmodell, Jugend und Soziales mit dem halben Abstand zum Ist-Trend [A], übrige Bereiche wie Plan.
+- **Günstig:** Plan plus Gruppe A unten und die hoch wahrscheinlichen Risiken der Gruppe B unten. Personal nach dem Personalmodell, Jugend und Soziales mit dem halben Abstand zum Ist-Trend [A], übrige Bereiche wie Plan.
 - **Erwartbar:** korrigierte Planung plus die hoch wahrscheinlichen Risiken der Gruppe B.
 - **Ungünstig:** Alle Risiken der Gruppe B treten voll ein.
 
@@ -81,7 +82,7 @@ Bewertung [E]: Der Unterschied zwischen günstig und ungünstig beträgt 2032 ru
 Diese Risiken bedrohen nicht die Lücke, sondern den Weg zu ihrer Schließung [E]:
 - **Kreisumlage:** Es gibt keine feste Punktgrenze. Nach § 99 Abs. 3 KVG LSA darf die Festsetzung aber höchstens bei 5 von 20 Gemeinden dazu führen, dass sie weniger als drei ausgeglichene Salden in neun Jahren haben. Bei 10 Punkten mehr ab 2028 wären es 2030 rechnerisch 7 Gemeinden [R][^13]. Je später die Lücke über Aufwand geschlossen wird, desto mehr verschiebt sich die Last auf die Umlage.
 - **Genehmigung:** Die Kommunalaufsicht hat die Haushalte 2020–2025 ohne Auflagen genehmigt. Ihre Milde begründet sie jedes Jahr damit, dass die Jahresabschlüsse besser ausfallen als die Planung. Seit 2026 verlangt sie ein Konsolidierungskonzept nach § 100 Abs. 5 KVG LSA [F][^20]. Schrumpft das Polster zwischen Plan und Ist weiter (siehe Gegenrisiken), entfällt diese Begründung. Dann ist mit Auflagen zu rechnen, etwa zu Krediten, Verpflichtungsermächtigungen oder einer Haushaltssperre [E]. Schon 2021 hielt die Aufsicht die Ansätze für den Finanzausgleich 2022–2024 für rund 12,5 Mio. EUR zu hoch. Das stützt die Einstufung von B4 [F][^20].
-- **Liquidität:** Der Finanzmittelbestand fällt nach Plan bis 2030 auf −85,1 Mio. EUR. Die Verwaltung räumt ein, dass der Höchstbetrag der Liquiditätskredite 2030 überschritten wird [F][^14]. In allen drei Fällen geschieht das früher [E].
+- **Kreditrahmen und Liquidität (Wahrscheinlichkeit hoch):** Die Satzung 2027 erlaubt höchstens 20 Mio. EUR Kassenkredit. Nach Plan wird dieser Betrag 2029 überschritten, nach der korrigierten Planung schon 2028. Nach der korrigierten Planung übersteigt der Kassenkredit 2029 auch die Grenze des § 110 Abs. 3 KVG LSA (92,8 Mio. EUR). Ab dieser Grenze muss die Kommunalaufsicht zustimmen [R][^21]. Die Verwaltung räumt ein, dass der Höchstbetrag 2030 überschritten wird [F][^14]. Ohne Gegensteuern entscheidet damit ab 2029 die Aufsicht über die Zahlungsfähigkeit mit. Das verstärkt das Genehmigungsrisiko [E]. Gering ist der Puffer auch, weil rund 80 % des Finanzmittelbestands Ende 2025 gebunden waren [F][^21].
 - **Bundes- und Landesrecht:**
   - Die dritte Stufe der inklusiven Kinder- und Jugendhilfe ist für 2028 vorgesehen, das Bundesgesetz dazu steht noch aus [F][^15].
   - Das GKV-Beitragssatzstabilisierungsgesetz begrenzt ab 2027 die Krankenhauserlöse (B5) [F][^11].
@@ -115,7 +116,7 @@ Die Förderprojekte zählen zusätzlich [R]:
 
 Für die Gesamtanalyse [E]:
 1. Die Werterhaltung aus Teil V ist ab 2029 kein Zuschlag auf die Lücke, sondern ein benannter Teil der übrigen Bereiche (Gegenprobe oben). Nur 2028 bleiben bis 4,4 Mio. EUR zusätzlich. In der Abschlussrechnung gehört sie deshalb als benannter Teil in den Balken der übrigen Bereiche, nicht als eigener Balken obendrauf.
-2. Die Gruppe B gehört als Risikoband über die Lücke: erwartbar rund 5 Mio. EUR, ungünstig bis rund 31 Mio. EUR im Jahr. Für das Eigenkapital bedeutet das ein Band statt einer Linie.
+2. Die Gruppe B gehört als Risikoband über die Lücke: erwartbar rund 10 Mio. EUR, ungünstig bis rund 42 Mio. EUR im Jahr. Für das Eigenkapital bedeutet das ein Band statt einer Linie.
 3. Neu und bisher nirgends behandelt ist das Klinikum (Beteiligungen, E-13). Mit der Schulsozialarbeit ist es das größte Einzelrisiko außerhalb des Modells.
 
 Für die Haushaltsplanung 2028 [E]:
@@ -153,4 +154,5 @@ Für die Haushaltsplanung 2028 [E]:
 [^17]: T19 S1 (Preis/Struktur Personal +4,9 % je Jahr); TVöD-Abschluss 2025 laut HH2027_T2WP S. 25, 74.
 [^19]: T30 `out/TABELLEN.md` R6; Werterhaltung V-02 (HH2027_T1 Anl. 2, S. 97–102, 743); Mehrbedarf Teil V als Einschätzung (V-02).
 [^20]: Genehmigungsverfügungen des Landesverwaltungsamts zu den Haushalten 2021 (S. 2–3), 2022–2025 und 2026 (S. 2–4); Übersicht der Fundstellen T29.
+[^21]: B-04 (Kassenkredit und Zinsen je Jahr aus der Saldoanalyse zur korrigierten Planung; HH2027_T1 S. 9, 35, 121–122).
 [^18]: T15 `analysen/langfristlinien/` (Abweichung Ist gegen Plan); C-10.

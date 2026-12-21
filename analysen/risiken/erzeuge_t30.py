@@ -276,10 +276,28 @@ rest_c = {j: LUECKE['B1-c'][j] - LUECKE['B1-b'][j] for j in JAHRE}
 risiko('B8', 'B', 'Umlagegrundlagen der übrigen Gemeinden −5 %', 'nein', 'niedrig', null, rest_c,
        'Tritt nur bei einer breiten Rezession ein; die Grundlagen wuchsen 2019–2026 um 4,7 % je Jahr.',
        'T19 S2/S3 Szenario c', 'Plan wie Trend')
-zplus = {j: T19[('B1-a', j)]['zins_kassenkredit'] / ZINS * 0.01 for j in JAHRE}
+# Kassenkredit (B-04, Saldo der laufenden Verwaltung inkl. Tilgung, T19 t19_saldo_lfd.json): Bestand Ende Jahr und Zins 3 %
+B04 = json.load(open(os.path.join(ROOT, 'gesamtanalyse', 'B_gesamtlage', 'daten', 'B-04.json'), encoding='utf-8'))
+kk_plan = {j: B04['kassenkredit_ende_jahr_mio']['plan'][str(j)] for j in JAHRE}
+kk_korr = {j: B04['kassenkredit_ende_jahr_mio']['korrigiert'][str(j)] for j in JAHRE}
+kk_zins_plan = {j: B04['zins_3_prozent_mio']['plan'][str(j)] for j in JAHRE}
+kk_zins_korr = {j: B04['zins_3_prozent_mio']['korrigiert'][str(j)] for j in JAHRE}
+pruefe(abs(kk_korr[2032] - 388.6) < 0.05 and abs(kk_zins_korr[2032] - 11.7) < 0.05, 'B-04 Kassenkredit/Zins 2032 geändert')
+F['kassenkredit'] = {'plan': kk_plan, 'korrigiert': kk_korr, 'zins_plan': kk_zins_plan, 'zins_korrigiert': kk_zins_korr,
+                     'hoechstbetrag_satzung_2027': 20.0, 'grenze_110': B04['grenze_110_mio']}
+# B10: Zins auf den Kassenkredit, soweit nicht schon in A6 (A6 = Zins nur auf den Mehrfehlbetrag gegenüber Plan)
+kk_rest_hi = {j: max(0.0, kk_zins_korr[j] - zk[j]) for j in JAHRE}
+zplus = {j: kk_korr[j] * 0.01 for j in JAHRE}
 risiko('B9', 'B', 'Zins 1 Prozentpunkt über 3 %', 'nein', 'niedrig', null, zplus,
-       'Tritt ein, wenn die Zinsen für Kassenkredite deutlich steigen; wirkt mit dem wachsenden Kassenkredit.',
-       'T19 S3 (Kassenkreditzins B1-a); C-09', 'keine Kassenkreditzinsen geplant')
+       'Tritt ein, wenn die Zinsen für Kassenkredite dauerhaft über 4 % steigen; wirkt auf den ganzen Kassenkredit der '
+       'korrigierten Planung und wächst mit ihm.',
+       'B-04 (Kassenkredit korrigierte Planung); C-09', 'keine Kassenkreditzinsen geplant')
+risiko('B10', 'B', 'Zinsen auf den Kassenkredit des Plans', 'nein', 'hoch', kk_zins_plan, kk_rest_hi,
+       f'Auch nach Plan braucht der Kreis ab 2028 Kassenkredit (Ende 2032 {de(kk_plan[2032])} Mio. EUR), dazu Tilgung aus '
+       f'Kassenkredit; Zinsen dafür sind nicht veranschlagt. Unten: Zins auf den Kassenkredit des Plans; oben: Zins auf den '
+       f'Kassenkredit der korrigierten Planung ({de(kk_korr[2032])} Mio. EUR Ende 2032) ohne den Teil in A6. Tritt ein, sobald '
+       'Kassenkredit gebraucht wird; die Verwaltung will Zinsen erst ab dem HH 2028 veranschlagen.',
+       'B-04 (T19 Saldoanalyse, HH2027_T1 S. 121–122); Antwort Amt für Finanzwesen 07.12.2026', 'keine Kassenkreditzinsen geplant')
 
 # ---------------------------------------------------------------------------
 # 4 Verdichtung: Fälle 2032 und Eigenkapital
@@ -309,7 +327,8 @@ def mit_zins(zusatz):
 FAELLE = {}
 plan = {j: LUECKE['B0'][j] for j in JAHRE}
 FAELLE['Plan (Finanzplanung)'] = plan
-FAELLE['günstig'] = {j: plan[j] + A_lo[j] for j in JAHRE}
+z_guen = mit_zins(B_hoch)
+FAELLE['günstig'] = {j: plan[j] + A_lo[j] + z_guen[j] for j in JAHRE}
 z_erw = mit_zins(B_hoch)
 FAELLE['erwartbar'] = {j: LUECKE['B1-a'][j] + z_erw[j] for j in JAHRE}
 z_ung = mit_zins({j: B_hoch_hi[j] + B_mittel_hi[j] + B_niedrig[j] for j in JAHRE})
@@ -398,7 +417,7 @@ L += ['', '## R3 Fehlbetrag je Fall [R]', '', '| Fall | ' + ' | '.join(map(str, 
       '|---|' + '---:|' * (len(JAHRE) + 1)]
 for k, v in FAELLE.items():
     L.append(f'| {k} | ' + ' | '.join(de(v[j]) for j in JAHRE) + f' | {de(sum(v.values()))} |')
-L += ['', 'Plan = Finanzplanung HH 2027, 2031/32 fortgeschrieben (T19 B0). Günstig = Plan plus Gruppe A unten '
+L += ['', 'Plan = Finanzplanung HH 2027, 2031/32 fortgeschrieben (T19 B0). Günstig = Plan plus Gruppe A unten und Gruppe B „hoch“ unten '
       '(Personal nach T25-Modell, Jugend und Soziales mit halbem Abstand zum Ist-Trend [A], übrige Bereiche wie Plan, '
       'Kreisumlage wie T19, Zins anteilig). Erwartbar = korrigierte '
       'Planung T19 B1-a plus Gruppe B „hoch“ (unten). Ungünstig = B1-a plus alle Risiken der Gruppe B oben. '
@@ -430,6 +449,8 @@ L += ['', f'Start: Eigenkapital Ende 2027 {de(EK0)} (T19 S4).', '',
       + ' | ' + '; '.join(v[1] for v in uvg_ist.values()) + ' |',
       '| Rückgriff Unterhaltsvorschuss, Plan | ' + ', '.join(f'{j}: {de(v, 2)}' for j, v in uvg_plan.items())
       + f' | HH2027_T1 S. {F["uvg"]["seite"]} |',
+      '| Kassenkredit Ende Jahr Plan / korrigiert | ' + ', '.join(f'{j}: {de(kk_plan[j])}/{de(kk_korr[j])}' for j in JAHRE)
+      + ' | B-04 (HH2027_T1 S. 9, 121–122; T19 Saldoanalyse) |',
       f'| Asyl: Lücke Pauschale 2027 (1.300 × (14.652,85 − 13.500)) | {de(asyl_luecke27, 2)} | HH2027_T1 S. 64 |',
       '| Asyl: Zuschussbedarf Produkte 313xx | ' + ', '.join(f'{j}: {de(v, 2)}' for j, v in asyl_zb.items())
       + ' | HH2027_T1 S. 577–593 |',

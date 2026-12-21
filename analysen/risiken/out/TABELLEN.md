@@ -22,7 +22,8 @@
 | B6 | Schulsozialarbeit nach Ende ESF+ | nein (Plan unterstellt Ende mit dem Programm) | hoch | 3,3 | 13,9 |
 | B7 | Übrige Förderprojekte nach Förderende | nein (Plan unterstellt Ende mit dem Programm) | mittel | 0,0 bis 1,5 | 0,0 bis 6,3 |
 | B8 | Umlagegrundlagen der übrigen Gemeinden −5 % | nein (Plan wie Trend) | niedrig | 0,0 bis 6,5 | 0,0 bis 28,3 |
-| B9 | Zins 1 Prozentpunkt über 3 % | nein (keine Kassenkreditzinsen geplant) | niedrig | 0,0 bis 1,4 | 0,0 bis 3,1 |
+| B9 | Zins 1 Prozentpunkt über 3 % | nein (keine Kassenkreditzinsen geplant) | niedrig | 0,0 bis 3,9 | 0,0 bis 9,6 |
+| B10 | Zinsen auf den Kassenkredit des Plans | nein (keine Kassenkreditzinsen geplant) | hoch | 5,5 bis 7,5 | 13,5 bis 19,7 |
 
 Gruppe A oben = korrigierte Planung T19 B1-a minus Plan B0; Summe 2032 = 63,5 = 118,1 − 54,6 [R]. A5 ist bis 2029 eine Belastung, ab 2030 eine Entlastung (Leuna im Mittel, Grundlagen +4,7 %).
 
@@ -44,27 +45,28 @@ Gruppe A oben = korrigierte Planung T19 B1-a minus Plan B0; Summe 2032 = 63,5 = 
 | B6 | 1,3 | 3,0 | 3,1 | 3,2 | 3,3 |
 | B7 | 0,5 | 1,4 | 1,4 | 1,5 | 1,5 |
 | B8 | 4,9 | 5,2 | 5,6 | 6,1 | 6,5 |
-| B9 | 0,0 | 0,2 | 0,5 | 0,9 | 1,4 |
+| B9 | 0,3 | 0,9 | 1,8 | 2,7 | 3,9 |
+| B10 | 0,9 | 2,1 | 3,7 | 5,5 | 7,5 |
 
 ## R3 Fehlbetrag je Fall [R]
 
 | Fall | 2028 | 2029 | 2030 | 2031 | 2032 | Summe 2028–2032 |
 |---|---:|---:|---:|---:|---:|---:|
 | Plan (Finanzplanung) | 40,5 | 44,7 | 48,0 | 51,2 | 54,6 | 239,0 |
-| günstig | 51,0 | 56,2 | 58,8 | 69,7 | 81,5 | 317,2 |
-| erwartbar | 64,7 | 81,0 | 89,0 | 105,2 | 122,7 | 462,6 |
-| ungünstig | 79,6 | 107,9 | 111,6 | 129,7 | 149,2 | 578,0 |
+| günstig | 53,4 | 61,3 | 65,7 | 78,2 | 91,9 | 350,6 |
+| erwartbar | 64,9 | 82,2 | 91,6 | 109,3 | 128,5 | 476,5 |
+| ungünstig | 80,8 | 110,8 | 116,6 | 137,2 | 159,7 | 605,1 |
 
-Plan = Finanzplanung HH 2027, 2031/32 fortgeschrieben (T19 B0). Günstig = Plan plus Gruppe A unten (Personal nach T25-Modell, Jugend und Soziales mit halbem Abstand zum Ist-Trend [A], übrige Bereiche wie Plan, Kreisumlage wie T19, Zins anteilig). Erwartbar = korrigierte Planung T19 B1-a plus Gruppe B „hoch“ (unten). Ungünstig = B1-a plus alle Risiken der Gruppe B oben. Zusätze mit 3 % Kassenkreditzins aufgezinst.
+Plan = Finanzplanung HH 2027, 2031/32 fortgeschrieben (T19 B0). Günstig = Plan plus Gruppe A unten und Gruppe B „hoch“ unten (Personal nach T25-Modell, Jugend und Soziales mit halbem Abstand zum Ist-Trend [A], übrige Bereiche wie Plan, Kreisumlage wie T19, Zins anteilig). Erwartbar = korrigierte Planung T19 B1-a plus Gruppe B „hoch“ (unten). Ungünstig = B1-a plus alle Risiken der Gruppe B oben. Zusätze mit 3 % Kassenkreditzins aufgezinst.
 
 ## R4 Eigenkapital 31.12. [R]
 
 | Fall | 2028 | 2029 | 2030 | 2031 | 2032 | negativ ab |
 |---|---:|---:|---:|---:|---:|---|
 | Plan (Finanzplanung) | 49,2 | 4,5 | −43,5 | −94,7 | −149,3 | 2030 |
-| günstig | 38,7 | −17,5 | −76,3 | −146,0 | −227,5 | 2029 |
-| erwartbar | 25,0 | −56,0 | −144,9 | −250,1 | −372,9 | 2029 |
-| ungünstig | 10,1 | −97,8 | −209,4 | −339,1 | −488,3 | 2029 |
+| günstig | 36,3 | −25,1 | −90,7 | −169,0 | −260,9 | 2029 |
+| erwartbar | 24,8 | −57,4 | −149,0 | −258,3 | −386,8 | 2029 |
+| ungünstig | 8,9 | −101,9 | −218,5 | −355,8 | −515,4 | 2029 |
 
 Start: Eigenkapital Ende 2027 89,7 (T19 S4).
 
@@ -88,6 +90,7 @@ Lesart: Ab 2029 liegt die Werterhaltung im Trendpfad über dem oberen Mehrbedarf
 |---|---|---|
 | Rückgriff Unterhaltsvorschuss, Ist | 2018: 3,56, 2021: 1,96, 2023: 3,33, 2024: 1,44, 2025: 0,92 | HH2020_HP S. 579; HH2023_HP S. 604; HH2025_T1 S. 638; HH2026_T1 S. 634; HH2027_T1 S. 626 |
 | Rückgriff Unterhaltsvorschuss, Plan | 2027: 2,30, 2028: 2,80, 2029: 2,80, 2030: 2,80 | HH2027_T1 S. 626 |
+| Kassenkredit Ende Jahr Plan / korrigiert | 2028: 7,2/29,1, 2029: 40,4/94,7, 2030: 85,1/176,2, 2031: 133,1/273,8, 2032: 184,4/388,6 | B-04 (HH2027_T1 S. 9, 121–122; T19 Saldoanalyse) |
 | Asyl: Lücke Pauschale 2027 (1.300 × (14.652,85 − 13.500)) | 1,50 | HH2027_T1 S. 64 |
 | Asyl: Zuschussbedarf Produkte 313xx | 2025: 1,09, 2027: 1,10, 2030: 1,17 | HH2027_T1 S. 577–593 |
 | Schlüsselzuweisung | 2025: 0,0, 2026: 20,8, 2027: 21,0, 2028: 26,0, 2029: 26,0, 2030: 22,0 | HH2027_T1 S. 765 |

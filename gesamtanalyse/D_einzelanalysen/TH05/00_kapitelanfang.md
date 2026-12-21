@@ -8,7 +8,7 @@ status: vorläufig abgeschlossen
 # TH 05 – Kultur
 
 ## Kernaussage
-**Die Kultur kostete 2025 11,75 Mio. EUR; der Kreis trug davon 7,50 Mio. EUR, alles für freiwillige Aufgaben und zu drei Vierteln für Museen, Burg und Musikschulen. Die Kosten stiegen seit 2020 vor allem durch die Abschreibungen auf das geförderte Breitbandnetz, der Zuschuss deutlich langsamer. Höhere Entgelte bringen 2032 realistisch 1,95 Mio. EUR, im Best Case zusammen 3,72 Mio. EUR.**
+**Die Kultur kostete 2025 11,75 Mio. EUR; der Kreis trug davon 7,50 Mio. EUR, alles für freiwillige Aufgaben und zu drei Vierteln für Museen, Burg und Musikschulen. Die Kosten stiegen seit 2020 vor allem durch die Abschreibungen auf das geförderte Breitbandnetz, der Zuschuss deutlich langsamer. Höhere Entgelte bringen 2032 realistisch 1,47 Mio. EUR, im Best Case zusammen 3,26 Mio. EUR.**
 
 ::: grundrechnung TH 05 Kultur [^q1]
 kosten: 6,8005 (ü) | 11,7544
@@ -21,7 +21,7 @@ notiz: (ü) 2020 = Ist 2020 des Budgets Kultur plus Ist 2021 der damals anderen 
 ## Was alle Einrichtungen gemeinsam haben
 - **Alles freiwillig.** Der Kreis bestimmt Umfang und Preis selbst; Verträge binden nur bis zu ihrem Ende.
 - **Die Pläne rechnen mit mehr Nutzern als im Ist.** Für 2027 plant jede Einrichtung mehr Besucher oder Schüler als 2025: die Musikschulen 3 bis 13 % mehr, das Museum Merseburg 24 %, das Kreisbauernmuseum fast doppelt so viele. Dadurch sieht der Zuschuss je Nutzer im Plan günstiger aus, als er ist.
-- **Entgelte decken wenig.** Museen und Burg decken 7 bis 10 % ihrer Kosten, die Musikschulen rund ein Fünftel. Hier liegt die realistische Maßnahme: Entgelte in fünf Stufen ab 2028 auf 15 % (Museen, Burg) und 50 % (Musikschulen) der Kosten.
+- **Entgelte decken wenig.** Museen und Burg decken 7 bis 10 % ihrer Kosten, die Musikschulen rund ein Fünftel. Hier liegt die realistische Maßnahme: Entgelte in fünf Stufen ab 2028 auf 15 % (Museen, Burg) und 40 % (Musikschulen, im Best Case 50 %) der Kosten. Bei den Musikschulen ist der größte Kostenblock, die Lehrkräfte, nur 2027 regelbar: Dann laufen 15,5 befristete Stellen aus.
 - **Der Gebäudeunterhalt ist verlagert, nicht gespart.** Ab 2027 steht er gesammelt im Immobilienmanagement und steigt dort mit dem bisherigen Anteil der Kulturhäuser von 0,94 auf 1,08 Mio. EUR.[^q2] Alle Rechnungen hier sind deshalb ohne Gebäudeunterhalt.
 
 ## Kennzahlen im Vergleich {.neue-seite}
@@ -47,7 +47,7 @@ notiz: (ü) 2020 = Ist 2020 des Budgets Kultur plus Ist 2021 der damals anderen 
 
 ## Fragen an die Verwaltung für alle Einrichtungen
 1. Wie verteilt sich der Gebäudeunterhalt im Immobilienmanagement auf die einzelnen Häuser?
-2. Wie verteilen sich die 15,5 befristeten Musikschul-Stellen auf die drei Standorte?
+2. Wie verteilen sich die 15,5 befristeten Musikschul-Stellen auf die drei Standorte, und wie viele Jahreswochenstunden erteilt jede Schule?
 
 Erst wird der Aufwand gesenkt, dann der Ertrag erhöht. Zeitreihen, Rechenwege mit Jahrespfad, Gegenprobe zum Plan und alle Fragen stehen im Anhang D05; dort steht auch die Förderung des Sports (0,10 Mio. EUR 2027) als Sammelzeile.
 

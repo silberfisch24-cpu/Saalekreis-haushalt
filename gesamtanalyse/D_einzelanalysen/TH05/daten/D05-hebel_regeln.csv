@@ -2,17 +2,18 @@
 # (Musikschulen 50 % in 5 Stufen, Museen und Burg 15 %, übrige Entgelte konstant; Rechnung wie T19 H2).
 # best_kuerzung = zusätzlicher Anteil des verbleibenden Zuschussbedarfs im Best Case (T19 H1, Stufe −25 %).
 # rechtsbindung nach gesamtanalyse/0_massstab/RECHTSBINDUNG.md; gruppe für den Kapitelanfang.
+# zieldeckung_best = Ziel im Best Case statt „+ 25 % des Rests“ (Musikschulen: Christian 21.12.2026, realistisch 40 %, Best Case 50 %).
 # budget_2020 = ja: Produkt stand 2020 im Budget 5 Kultur (HH 2022 S. 279); nur dafür gibt es ein Ist 2020 (Budgetsumme, S. 280).
 # Wirkung 2032 nominal (DOKUPRAXIS B4/B5): Basis Ist 2025 ohne Gebäudeunterhalt, Kosten × 1,27, Rechnung in erzeuge_steckbrief_daten.py.
-produkt,rechtsbindung,gruppe,label,zieldeckung,best_kuerzung,regel,grafiktitel,budget_2020,normierung
-25211,freiwillig,Museen und Burg,Museum Schloss Merseburg,0.15,0.25,Entgelte 15 % + Best Case −25 %,Der Zuschuss des Museums stieg von 2021 bis 2025 um ein Fünftel,ja
-25212,freiwillig,Museen und Burg,Burg Querfurt,0.15,0.25,Entgelte 15 % + Best Case −25 %,Der Zuschuss der Burg stieg von 2021 bis 2025 um fast ein Viertel,ja,keine
-25213,freiwillig,Museen und Burg,Kreisbauernmuseum,0.15,0.25,Entgelte 15 % + Best Case −25 %,,ja
-26311,freiwillig,Musikschulen,Musikschule Merseburg,0.50,0.25,Entgelte 50 % + Best Case −25 %,Der Zuschuss der Musikschule liegt im Plan 2027 ein Viertel über dem Ist 2025,
-26312,freiwillig,Musikschulen,Musikschule Querfurt,0.50,0.25,Entgelte 50 % + Best Case −25 %,,
-26313,freiwillig,Musikschulen,Musikschule Halle,0.50,0.25,Entgelte 50 % + Best Case −25 %,,
-28121,freiwillig,Förderung Dritter,Kulturförderung,,0.25,Best Case −25 %,,ja
-57511,freiwillig,Wirtschaft und Tourismus,Tourismus,,0.25,Best Case −25 %,,
-57111,freiwillig,Wirtschaft und Tourismus,Wirtschaftsförderung,,0.25,Best Case −25 %,,
-53611,freiwillig,Wirtschaft und Tourismus,Breitband,,0,kein Hebel (Abschreibungen geförderter Netze),,
-42111,freiwillig,Sammelzeile,Förderung des Sports,,0,Sammelzeile,,
+produkt,rechtsbindung,gruppe,label,zieldeckung,best_kuerzung,regel,grafiktitel,budget_2020,normierung,zieldeckung_best
+25211,freiwillig,Museen und Burg,Museum Schloss Merseburg,0.15,0.25,Entgelte 15 % + Best Case −25 %,Der Zuschuss des Museums stieg von 2021 bis 2025 um ein Fünftel,ja,
+25212,freiwillig,Museen und Burg,Burg Querfurt,0.15,0.25,Entgelte 15 % + Best Case −25 %,Der Zuschuss der Burg stieg von 2021 bis 2025 um fast ein Viertel,ja,keine,
+25213,freiwillig,Museen und Burg,Kreisbauernmuseum,0.15,0.25,Entgelte 15 % + Best Case −25 %,,ja,
+26311,freiwillig,Musikschulen,Musikschule Merseburg,0.40,,Entgelte 40 %; Best Case 50 %,Der Zuschuss der Musikschule liegt im Plan 2027 ein Viertel über dem Ist 2025,,,0.50
+26312,freiwillig,Musikschulen,Musikschule Querfurt,0.40,,Entgelte 40 %; Best Case 50 %,,,,0.50
+26313,freiwillig,Musikschulen,Musikschule Halle,0.40,,Entgelte 40 %; Best Case 50 %,,,,0.50
+28121,freiwillig,Förderung Dritter,Kulturförderung,,0.25,Best Case −25 %,,ja,
+57511,freiwillig,Wirtschaft und Tourismus,Tourismus,,0.25,Best Case −25 %,,,
+57111,freiwillig,Wirtschaft und Tourismus,Wirtschaftsförderung,,0.25,Best Case −25 %,,,
+53611,freiwillig,Wirtschaft und Tourismus,Breitband,,0,kein Hebel (Abschreibungen geförderter Netze),,,
+42111,freiwillig,Sammelzeile,Förderung des Sports,,0,Sammelzeile,,,

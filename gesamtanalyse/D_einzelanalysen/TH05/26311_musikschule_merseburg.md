@@ -6,8 +6,8 @@ produkt: "26311"
 titel: Musikschule Merseburg
 rechtsbindung: freiwillig
 zuschussbedarf_2027_mio: 1.16
-hebel_real_mio: 0.63
-hebel_best_mio: 0.81
+hebel_real_mio: 0.44
+hebel_best_mio: 0.63
 hebel_ab: 2028
 hebel_voll: 2032
 zahlungswirksam: true
@@ -18,7 +18,7 @@ pruefstand: ""
 ---
 
 ## Kernaussage
-**Die Musikschule Merseburg brauchte 2025 einen Zuschuss von 0,93 Mio. EUR, im Plan 2027 sind es 1,16 Mio. EUR, ein Viertel mehr. Sie ist je Schüler der teuerste Standort (1.491 EUR im Plan 2027, Halle 907 EUR) und hat je Schüler die meisten festen Lehrkraft-Stellen. Entgelte auf 50 % Kostendeckung bringen 2032 realistisch 0,63 Mio. EUR, im Best Case 0,81 Mio. EUR.**
+**Die Musikschule Merseburg brauchte 2025 einen Zuschuss von 0,93 Mio. EUR, im Plan 2027 sind es 1,16 Mio. EUR, ein Viertel mehr. Sie ist je Schüler der teuerste Standort (1.491 EUR im Plan 2027). Entgelte auf 40 % Kostendeckung bringen 2032 realistisch 0,44 Mio. EUR, auf 50 % im Best Case 0,63 Mio. EUR.**
 
 ::: grundrechnung [^q2]
 kosten: 1,0935 (ü) | 1,4375
@@ -29,20 +29,19 @@ notiz: (ü) 2020 = Ist 2021 (2020 ohne Werte je Produkt); Steigerung pro Jahr eh
 ![Der Zuschuss der Musikschule liegt im Plan 2027 ein Viertel über dem Ist 2025](grafiken/D05-26311_1.svg)[^q1]
 
 ## Befund
-- Zuschuss je Schüler im Plan 2027: Merseburg 1.491 EUR, Querfurt 1.185 EUR, Halle 907 EUR. Die Schülerzahl steigt im Plan nur um 3 %.
-- Schüler je feste Lehrkraft-Stelle: Merseburg 67 (Ist 2025) und 66 (Plan 2027), Querfurt 91 und 100, Halle 99 und 110 ◇. Dazu kommen 15,5 befristete Stellen früherer Honorarkräfte für alle Standorte, bis 31.12.2027.[^1]
+- Alle drei Schulen zusammen haben rund 50 Schüler je Vollzeit-Lehrkraftstelle (Ist 2025, mit den befristeten Stellen); im Bundesschnitt sind es rund 100, im reinen Instrumentalunterricht rund 60. Seit 2021 stiegen die Lehrkraftstellen um 61 %, die Schüler um 2 %.[^q3] Bewertung: Entweder ist je Schüler mehr Lehrkapazität da, oder die Schülerzahl bildet die Stunden nicht ab.
+- Je feste Lehrkraft-Stelle betreut Merseburg 67 Schüler, Halle 99 (Ist 2025) ◇.[^1]
 - Entgelte decken 21,9 % der Kosten.
 
 ## Fragen an die Verwaltung
 1. Wie verteilen sich die 15,5 befristeten Stellen auf die drei Standorte?
-2. Warum braucht Merseburg je Schüler mehr feste Stellen als Halle (Fächer, Einzel- oder Gruppenunterricht)?
-3. Welche Schülerzahl gilt für 2025: 751 laut Haushalt oder 578 laut Vorlage zur Stellenverlängerung?[^2]
+2. Passen Lehrkräfte je Schüler und je Unterrichtsstunde? Dafür fehlen die erteilten Jahreswochenstunden je Schule.
 
 ## Chancen (Best Case)
-- Aufwand zuerst: Die befristeten Stellen enden am 31.12.2027. Werden sie nicht oder nur teilweise verlängert, sinkt der Aufwand; das heißt weniger Unterricht. Im Best Case sind mit den Entgelten zusammen 0,81 Mio. EUR im Jahr 2032 erreichbar.
-- Entgelte in fünf Stufen ab 2028 auf 50 % Kostendeckung, mit Sozialstaffel: 0,63 Mio. EUR im Jahr 2032.
+- Aufwand zuerst, regelbar nur 2027: Die 15,5 befristeten Lehrkraftstellen laufen am 31.12.2027 aus, danach sinkt das Personal nur über Verrentung. Die Verlängerung sollte an der Auslastung der Lehrkräfte hängen.
+- Entgelte in fünf Stufen ab 2028 mit Sozialstaffel: auf 40 % Kostendeckung 0,44 Mio. EUR im Jahr 2032 (realistisch), auf 50 % 0,63 Mio. EUR (Best Case).
 
 [^q1]: HH 2027 S. 509–518
 [^q2]: HH 2023 S. 451 · HH 2027 S. 511
+[^q3]: HH 2023 S. 449–458 · HH 2027 S. 130, 133, 279 · VdM-Jahrbuch 2024 S. 3, 12
 [^1]: Feste Stellen = unbefristete Musikschullehrer-Stellen der Schule (Ist: besetzt am 30.06.2025, Plan: Soll 2027); die befristeten Stellen ordnet der Plan keiner Schule zu. ◇ aus dem Seitentext gelesen.
-[^2]: Die Vorlage zur Stellenverlängerung (Kreistag 29.10.2025) nennt für Merseburg 578 Schüler, dazu 499 in Kooperationen für alle Standorte.

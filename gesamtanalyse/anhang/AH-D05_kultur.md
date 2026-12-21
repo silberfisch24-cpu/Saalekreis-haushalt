@@ -46,16 +46,16 @@ Schüler je feste Lehrkraft-Stelle (unbefristete Stellen 09a/09b der Schule; Ist
 | Halle | 750 | 7,609 ◇ | 99 | 850 | 7,756 ◇ | 110 |
 
 ## 3 Rechenweg der Maßnahmen und Jahrespfad
-Basis ist das Ist 2025 ohne Gebäudeunterhalt. Kosten (mit interner Leistungsverrechnung) ohne Abschreibungen steigen bis 2032 um 3,5 % pro Jahr (× 1,27), Abschreibungen und Erträge bleiben gleich. Realistisch: Entgelte auf 15 % (Museen, Burg) bzw. 50 % (Musikschulen) der Kosten 2032; enthält der Plan 2027 schon höhere Entgelte als das Ist 2025, zählt nur der Teil darüber. Best Case: zusätzlich ein Viertel des übrigen Zuschusses 2032. Alle Werte in Euro von 2032, zahlungswirksam, in fünf gleichen Stufen ab 2028.
+Basis ist das Ist 2025 ohne Gebäudeunterhalt. Kosten (mit interner Leistungsverrechnung) ohne Abschreibungen steigen bis 2032 um 3,5 % pro Jahr (× 1,27), Abschreibungen und Erträge bleiben gleich. Realistisch: Entgelte auf 15 % (Museen, Burg) bzw. 40 % (Musikschulen) der Kosten 2032; enthält der Plan 2027 schon höhere Entgelte als das Ist 2025, zählt nur der Teil darüber. Best Case: Musikschulen Entgelte auf 50 %, sonst zusätzlich ein Viertel des übrigen Zuschusses 2032. Alle Werte in Euro von 2032, zahlungswirksam, in fünf gleichen Stufen ab 2028.
 
 | Produkt | Regel | Kosten 2025 | Kosten 2032 | Entgelte | Zuschuss 2032 ohne Maßnahme | realistisch 2032 | Best Case 2032 |
 |---|---|---|---|---|---|---|---|
 | Burg Querfurt | Entgelte 15 % + Best Case −25 % | 1,90 | 2,36 | 0,20 | 2,00 | 0,15 | 0,61 |
-| Musikschule Merseburg | Entgelte 50 % + Best Case −25 % | 1,53 | 1,94 | 0,33 | 1,34 | 0,63 | 0,81 |
+| Musikschule Merseburg | Entgelte 40 %; Best Case 50 % | 1,53 | 1,94 | 0,33 | 1,34 | 0,44 | 0,63 |
 | Museum Schloss Merseburg | Entgelte 15 % + Best Case −25 % | 1,05 | 1,33 | 0,07 | 1,22 | 0,13 | 0,40 |
 | Kulturförderung | Best Case −25 % | 0,88 | 1,11 | 0,00 | 1,11 | 0,00 | 0,28 |
-| Musikschule Querfurt | Entgelte 50 % + Best Case −25 % | 1,22 | 1,53 | 0,26 | 1,07 | 0,50 | 0,64 |
-| Musikschule Halle | Entgelte 50 % + Best Case −25 % | 1,14 | 1,45 | 0,22 | 1,06 | 0,50 | 0,64 |
+| Musikschule Querfurt | Entgelte 40 %; Best Case 50 % | 1,22 | 1,53 | 0,26 | 1,07 | 0,35 | 0,50 |
+| Musikschule Halle | Entgelte 40 %; Best Case 50 % | 1,14 | 1,45 | 0,22 | 1,06 | 0,36 | 0,50 |
 | Tourismus | Best Case −25 % | 0,27 | 0,33 | 0,00 | 0,31 | 0,00 | 0,08 |
 | Wirtschaftsförderung | Best Case −25 % | 0,52 | 0,66 | 0,02 | 0,48 | 0,00 | 0,12 |
 | Kreisbauernmuseum | Entgelte 15 % + Best Case −25 % | 0,39 | 0,49 | 0,03 | 0,46 | 0,04 | 0,14 |
@@ -65,8 +65,8 @@ Jahrespfad TH 05 (Summe der Produkte):
 
 | Jahr | 2028 | 2029 | 2030 | 2031 | 2032 |
 |---|---|---|---|---|---|
-| realistisch | 0,39 | 0,78 | 1,17 | 1,56 | 1,95 |
-| Best Case | 0,74 | 1,49 | 2,23 | 2,98 | 3,72 |
+| realistisch | 0,29 | 0,59 | 0,88 | 1,18 | 1,47 |
+| Best Case | 0,65 | 1,30 | 1,96 | 2,61 | 3,26 |
 
 ## 4 Gegenprobe 2026/2027
 Jede Maßnahme ist gegen den Ansatz 2026 und den Plan 2027 geprüft (Zuschuss ohne Gebäudeunterhalt).
@@ -90,7 +90,7 @@ Jede Maßnahme ist gegen den Ansatz 2026 und den Plan 2027 geprüft (Zuschuss oh
 3. Burg Querfurt: Wie wird gezählt (Museum, Burghof, Veranstaltungen), und wie viele Besucher haben 2025 Eintritt gezahlt?
 4. Burg Querfurt: Wird für Fürstenhaus und „Dicken Heinrich“ Förderung beantragt, und warum steht sie nicht im Plan?
 5. Museum Merseburg: Warum plant das Museum 15.000 Besucher, wenn das Ziel nur das Halten der Zahl von 2025 ist?
-6. Musikschule Merseburg: Warum braucht Merseburg je Schüler mehr feste Stellen als Halle?
+6. Musikschulen: Wie viele Jahreswochenstunden hat jede Schule 2025 erteilt (laut Förderantrag, nach Unterrichtsform)? Damit lässt sich prüfen, ob Lehrkräfte je Schüler und je Stunde passen. Warum braucht Merseburg je Schüler mehr feste Stellen als Halle?
 7. Musikschule Merseburg: Welche Schülerzahl gilt für 2025, 751 laut Haushalt oder 578 laut Vorlage zur Stellenverlängerung?
 8. Musikschule Halle: Welche Schülerzahl gilt für 2027, 850 laut Grundzahlen oder rund 800 laut Ziel?
 9. Kulturförderung: Wie lange laufen die Verträge mit Goethe-Theater und Museum Petersberg, mit welchen Klauseln, und wie viele Besucher stehen dahinter?
@@ -105,6 +105,7 @@ Zuschuss und Kosten: Ergebnisplan Zeilen 17 und 25 je Produkt; Ist 2021 aus HH 2
 Dieser Teil belegt die Einzelbefunde der Steckbriefe, die nicht aus den Tabellen folgen.
 
 - **Rechtsbindung.** Keine Trägerpflicht für Museen und Musikschulen; wer eine Musikschule betreibt, muss sich angemessen beteiligen, sonst entfällt die Landesförderung (§ 2, § 7 Abs. 1 MSG LSA). Die Verträge der Kulturförderung binden bis zu ihrem Ende.
+- **Lehrkräfte der Musikschulen.** 2027 plant der Kreis 41,6 Lehrkraftstellen (26,1 unbefristet, 15,5 befristet bis 31.12.2027) für 2.098 Schüler (Ist 2025): rund 50 Schüler je Vollzeitstelle. Im Bundesschnitt aller Musikschulen sind es rund 100, im Instrumental- und Gesangsunterricht rund 60. Von 2021 bis 2027 stiegen die Stellen von 25,8 auf 41,6 (+61 %), die Schüler im Ist nur von 2.064 auf 2.098 (+2 %); ein großer Teil ersetzt frühere Honorarstunden.[^q5] Eine volle Stelle sind 30 Unterrichtsstunden je Woche. Die Auslastung (erteilte Jahreswochenstunden ÷ 30 × besetzte Stellen) zeigt, ob bei Auslaufen der Befristung Kapazität frei wird.
 - **Befristete Musikschul-Stellen.** Die früheren Honorarkräfte sind seit April 2024 angestellt, befristet bis 31.12.2027; nach der Rechtsprechung des Bundessozialgerichts sind Honorarverträge kein Ausweg. Die Vorlage zur Stellenverlängerung (Kreistag 29.10.2025) nennt für Merseburg 578 Schüler und 499 in Kooperationen für alle Standorte.
 - **Besucher der Burg.** Eintrittserlöse 2025 78.195 EUR; bei 3 bis 6 EUR Eintritt sind das 13.033 bis 26.065 zahlende Besucher, 27 bis 54 % der gemeldeten 47.830.
 - **Breitband.** Eigenanteil = Abschreibungen minus aufgelöste Fördermittel: 2027 2,82 − 2,54 = 0,29, 2030 6,62 − 6,35 = 0,26. Keine Maßnahme.
@@ -114,3 +115,4 @@ Dieser Teil belegt die Einzelbefunde der Steckbriefe, die nicht aus den Tabellen
 [^q2]: HH 2027 S. 497, 505, 509–518
 [^q3]: HH 2026 S. 213–215 · HH 2027 S. 205–207, 279
 [^q4]: HH 2022 S. 279–280 · HH 2027 S. 97, 716
+[^q5]: HH 2021 S. 119, 121 · HH 2023 S. 449–458 · HH 2027 S. 130, 133, 279, 509–518 · VdM, Statistisches Jahrbuch der Musikschulen 2024, S. 3, 12

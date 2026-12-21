@@ -13,28 +13,28 @@
   "quelle": "HH2027_T1",
   "seite": 515
  },
- "hebel_real_mio": 0.5,
- "hebel_best_mio": 0.64,
+ "hebel_real_mio": 0.35,
+ "hebel_best_mio": 0.5,
  "hebel": {
-  "real_mio": 0.5,
-  "best_mio": 0.64,
+  "real_mio": 0.35,
+  "best_mio": 0.5,
   "ab": 2028,
   "voll_ab": 2032,
   "zahlungswirksam": true,
   "euro_von": 2032,
   "pfad_real": {
+   "2028": 0.07,
+   "2029": 0.14,
+   "2030": 0.21,
+   "2031": 0.28,
+   "2032": 0.35
+  },
+  "pfad_best": {
    "2028": 0.101,
    "2029": 0.201,
    "2030": 0.302,
    "2031": 0.403,
    "2032": 0.504
-  },
-  "pfad_best": {
-   "2028": 0.129,
-   "2029": 0.257,
-   "2030": 0.386,
-   "2031": 0.514,
-   "2032": 0.643
   },
   "basis_2025": {
    "kosten_mio": 1.221,
@@ -44,11 +44,11 @@
    "gebaeudeunterhalt_mio": 0.02
   },
   "zuschuss_2032_ohne_massnahme_mio": 1.07,
-  "regel": "Entgelte 50 % + Best Case −25 %",
+  "regel": "Entgelte 40 %; Best Case 50 %",
   "rechenweg": [
    "Basis Ist 2025 ohne Gebäudeunterhalt: Kosten 1.221, Entgelte 0.256, Zuschuss 0.757 Mio. EUR; Kosten 2032 = (1.221 − Abschreibungen 0.071) × 1.27 + 0.071 = 1.532, Zuschuss 2032 ohne Maßnahme 1.067 Mio. EUR",
-   "Entgelte auf 50% Kostendeckung: 0.50 × 1.532 − Entgelte 0.262 (Plan 2027) = 0.504 Mio. EUR",
-   "Best Case zusätzlich 25% des verbleibenden Zuschusses 2032: 0.25 × 0.557 = 0.139 Mio. EUR"
+   "Entgelte auf 40% Kostendeckung: 0.40 × 1.532 − Entgelte 0.262 (Plan 2027) = 0.350 Mio. EUR",
+   "Best Case Entgelte auf 50% Kostendeckung: 0.50 × 1.532 − Entgelte 0.262 = 0.504 Mio. EUR"
   ]
  },
  "reihe_zuschussbedarf_eur": [

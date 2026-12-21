@@ -311,7 +311,12 @@ def hebel(regel, produkt, gu_2025):
     anteil = float(regel["best_kuerzung"]) if regel.get("best_kuerzung") else 0.0
     rest = max(zuschuss_32 - (entgelte - entgelte_25) - real, 0.0)
     best = real + anteil * rest
-    if anteil:
+    if regel.get("zieldeckung_best"):          # Best Case als höheres Deckungsziel (Musikschulen 50 %)
+        zb_ = float(regel["zieldeckung_best"])
+        best = max(zb_ * kosten_32 - entgelte, real)
+        weg.append(f"Best Case Entgelte auf {zb_:.0%} Kostendeckung: {zb_:.2f} × {kosten_32:.3f} − Entgelte {entgelte:.3f} "
+                   f"= {best:.3f} Mio. EUR")
+    elif anteil:
         weg.append(f"Best Case zusätzlich {anteil:.0%} des verbleibenden Zuschusses 2032: {anteil:.2f} × {rest:.3f} "
                    f"= {anteil * rest:.3f} Mio. EUR")
     pfad = lambda x: {j: r(x * (j - VOLL_AB + 1) / STUFEN) for j in range(VOLL_AB, VOLL_AB + STUFEN)} if x else {}

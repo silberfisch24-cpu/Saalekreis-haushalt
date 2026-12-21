@@ -6,8 +6,8 @@ produkt: "26312"
 titel: Musikschule Querfurt
 rechtsbindung: freiwillig
 zuschussbedarf_2027_mio: 0.78
-hebel_real_mio: 0.5
-hebel_best_mio: 0.64
+hebel_real_mio: 0.35
+hebel_best_mio: 0.5
 hebel_ab: 2028
 hebel_voll: 2032
 zahlungswirksam: true
@@ -27,9 +27,9 @@ notiz: (ü) 2020 = Ist 2021 (2020 ohne Werte je Produkt); Steigerung pro Jahr eh
 :::
 
 ## Befund · Fragen · Chancen
-- Befund: 660 Schüler sind seit Jahren das Ziel, erreicht wurden 567 bis 597 (2023–2025). Schüler je feste Lehrkraft-Stelle: 91 (Ist 2025), 100 (Plan 2027) ◇.[^1]
-- Frage: Keine eigene; die Fragen zu den befristeten Stellen gelten für alle Standorte.
-- Chance: Aufwand zuerst über die befristeten Stellen; Entgelte auf 50 % Kostendeckung bringen 2032 realistisch 0,50 Mio. EUR, im Best Case 0,64 Mio. EUR.
+- Befund: Das Ziel von 660 Schülern wird seit Jahren verfehlt (2023–2025: 567 bis 597). Schüler je feste Lehrkraft-Stelle: 91 (Ist 2025), 100 (Plan 2027) ◇.[^1]
+- Frage: Passen Lehrkräfte je Schüler und je Unterrichtsstunde (erteilte Jahreswochenstunden)?
+- Chance: Regelbar nur 2027, wenn die befristeten Stellen auslaufen. Entgelte auf 40 % Kostendeckung bringen 2032 realistisch 0,35 Mio. EUR, auf 50 % im Best Case 0,50 Mio. EUR.
 
 [^1]: Unbefristete Lehrkraft-Stellen der Schule; ◇ aus dem Seitentext gelesen.
 

@@ -18,6 +18,15 @@ Wie groß die Lücke 2032 wird, hängt vor allem an fünf Annahmen. Setzt man ei
 4. **Die Jugendhilfe allein wächst um 7,4 % im Jahr.** Ein Prozentpunkt mehr oder weniger macht 2032 rund 4,5 Mio. EUR aus [M]. Vorbeugung ist nicht als Einsparung eingerechnet, weil sie erst nach Jahren wirkt.
 5. **Was über den Plan hinaus fehlt, wird zu 3 % Zins geliehen.** Das kostet 2032 zusätzlich 4,2 Mio. EUR; bei 5 % wären es 3,0 Mio. EUR mehr [M].
 
+## Was die realistische Rechnung enthält
+
+Die korrigierte Planung ist das Realszenario dieses Konzepts. Sie schreibt fort, was sich bisher gezeigt hat, und rechnet ein, was ohne neue Entscheidung von selbst eintritt.
+
+- **Enthalten:** die Kosten wie im Verlauf 2020 bis 2025, auch beim Unterhaltsvorschuss und beim Erhalt von Gebäuden und Straßen; die Einnahmen wie bisher mit dem Einbruch bei Leuna 2028 und 2029; die Zinsen für Kassenkredite zum heutigen Satz.
+- **Nicht enthalten:** erhöhte Risiken, etwa höhere Tarifabschlüsse, höhere Zinsen oder schwächere Einnahmen; und Kosten, die erst durch eine politische Entscheidung entstehen, etwa die Fortführung der Schulsozialarbeit nach dem Ende der Förderung oder Zahlungen an das Klinikum. Solche Fortführungen sind heute wahrscheinlicher als ein Ende; der Kreistag entscheidet darüber ab dem Haushalt 2028.
+
+Jedes Risiko mit Betrag, Einschätzung und Entscheidungszeitpunkt steht in der Risikoanalyse (Teil C).
+
 Bewusst streng ist nur ein Punkt: In den übrigen Bereichen wachsen die Kosten nach dem bisherigen Verlauf und nicht nach dem Plan (Abschnitt 1.1). Alle Annahmen stehen in Anhang 3.
 
 Wie der Kreis gegensteuern kann, zeigt Teil D.

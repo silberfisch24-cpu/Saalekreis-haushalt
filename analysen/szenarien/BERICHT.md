@@ -9,6 +9,11 @@ Die Grundlagen sind übernommen, nicht neu erhoben: T15 (Wachstum, Leuna), T7 (K
 
 ![Jahresergebnis](out/t19_ergebnis.svg)
 
+> **Stand 21.12.2026 (gilt vor dem Text unten):** Die korrigierte Planung enthält jetzt Zinsen von 3 % auf den ganzen Kassenkredit
+> (auch den, den schon der Plan braucht; 2032 10,4) und den Unterhaltsvorschuss-Rückgriff nach Ist 2025 (0,9 statt 2,3) [M].
+> Damit: B1-a 2028 −64,4, 2030 −89,3, 2032 −126,6 (Fall c −141,9); Eigenkapital Ende 2032 −378,0. Best Case B 2032 −19,1 (5,9 Punkte),
+> Pakete 1/2/3 2032 −101,7 / −90,2 / −54,6. Maßgeblich sind die Tabellen in `out/TABELLEN.md`; ältere Zahlen im Fließtext werden in der Schlussredaktion angeglichen.
+
 ## Kernaussage
 
 1. **Ohne Gegensteuern wächst das Defizit bis 2032 auf über 100 Mio. EUR im Jahr.** Ab 2028 ist mit dem Wachstum gerechnet, das das Ist

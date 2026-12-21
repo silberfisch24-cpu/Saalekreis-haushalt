@@ -49,14 +49,14 @@
 <circle cx="610.8" cy="152.8" r="3" fill="#6e7b77"/>
 <circle cx="660.0" cy="136.1" r="3" fill="#6e7b77"/>
 <text x="668.0" y="140.1" font-size="11.5" fill="#6e7b77" text-anchor="start" font-weight="600">Plan 82,2</text>
-<polyline points="414.2,208.2 463.3,191.1 512.5,172.5 561.7,152.5 610.8,131.3 660.0,108.3" fill="none" stroke="#c84f00" stroke-width="2.5" stroke-dasharray="6 4"/>
+<polyline points="414.2,208.2 463.3,185.1 512.5,165.8 561.7,145.4 610.8,123.1 660.0,99.3" fill="none" stroke="#c84f00" stroke-width="2.5" stroke-dasharray="6 4"/>
 <circle cx="414.2" cy="208.2" r="3" fill="#c84f00"/>
-<circle cx="463.3" cy="191.1" r="3" fill="#c84f00"/>
-<circle cx="512.5" cy="172.5" r="3" fill="#c84f00"/>
-<circle cx="561.7" cy="152.5" r="3" fill="#c84f00"/>
-<circle cx="610.8" cy="131.3" r="3" fill="#c84f00"/>
-<circle cx="660.0" cy="108.3" r="3" fill="#c84f00"/>
-<text x="668.0" y="112.3" font-size="11.5" fill="#c84f00" text-anchor="start" font-weight="600">korrigiert 89,7</text>
+<circle cx="463.3" cy="185.1" r="3" fill="#c84f00"/>
+<circle cx="512.5" cy="165.8" r="3" fill="#c84f00"/>
+<circle cx="561.7" cy="145.4" r="3" fill="#c84f00"/>
+<circle cx="610.8" cy="123.1" r="3" fill="#c84f00"/>
+<circle cx="660.0" cy="99.3" r="3" fill="#c84f00"/>
+<text x="668.0" y="103.3" font-size="11.5" fill="#c84f00" text-anchor="start" font-weight="600">korrigiert 92,1</text>
 <line x1="20.0" y1="368.0" x2="42.0" y2="368.0" stroke="#0072b2" stroke-width="3"/>
 <text x="48.0" y="372.0" font-size="11.5" fill="#17211f" text-anchor="start">Ist (Ergebnis)</text>
 <line x1="152.2" y1="368.0" x2="174.2" y2="368.0" stroke="#6e7b77" stroke-width="3" stroke-dasharray="6 4"/>

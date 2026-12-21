@@ -7,37 +7,30 @@ titel: Kulturförderung
 rechtsbindung: freiwillig
 zuschussbedarf_2027_mio: 0.96
 hebel_real_mio: 0.0
-hebel_best_mio: 0.24
+hebel_best_mio: 0.28
 hebel_ab: 2028
+hebel_voll: 2032
+zahlungswirksam: true
 ampel: gelb
-massstab: [GG3, K5]
-status: QA
+massstab: [GG7]
+status: vorläufig abgeschlossen
 pruefstand: ""
 ---
 
 ## Kernaussage
-**Die Kulturförderung braucht 2027 0,96 Mio. EUR; fast zwei Drittel davon sind feste Zuschüsse an das Goethe-Theater Bad Lauchstädt (0,41 Mio. EUR) und das Museum Petersberg (0,18 Mio. EUR) (S. 520–521). Beide Beträge stehen bis 2030 unverändert im Plan.**
+**Die Kulturförderung brauchte 2025 einen Zuschuss von 0,87 Mio. EUR, im Plan 2027 0,96 Mio. EUR. Knapp zwei Drittel sind zwei feste Zuschüsse: 410 TEUR an das Goethe-Theater Bad Lauchstädt und 184 TEUR an das Museum Petersberg.**
+
+::: grundrechnung [^q9]
+kosten: 0,7413 (ü) | 0,8762
+zuschuss: 0,7125 (ü) | 0,8708
+notiz: (ü) 2020 = Ist 2021 × Verhältnis Budget Kultur 2020/2021 (für 2020 nur Budgetsumme).
+:::
 
 ## Befund · Fragen · Chancen
-- Befund: Der Zuschuss an das Goethe-Theater beruht auf dem Kreistagsbeschluss 76-08/25 und einem Zuwendungsvertrag, der an Petersberg auf einem Vertrag von 2001 (S. 58, 95).
-- Frage: 1. Wann laufen die Verträge aus, und gibt es Kündigungs- oder Anpassungsklauseln?
-- Chance: Kein realistischer Hebel vor Vertragsende; im Best Case 0,24 Mio. EUR je Jahr bei Neuverhandlung [M].
+- Befund: Grundlagen: Zuwendungsvertrag (Festbetrag, Kreistag Mai 2025) und Museumsübernahmevertrag von 2001.[^q1] Eine Menge nennt der Plan nicht.
+- Frage: Wie lange laufen beide Verträge, mit welchen Klauseln, und wie viele Besucher stehen dahinter?
+- Chance: Realistisch nichts, solange die Verträge laufen. Im Best Case Zuschüsse ab Vertragsende um ein Viertel senken: 0,28 Mio. EUR im Jahr 2032.
 
-Maßstab Teil 0: GG3, K5.
+[^q1]: HH 2027 S. 58, 95, 519–521
 
-<details><summary>Weitere Details</summary>
-
-### 1 Aufgabe und Rechtsbindung
-Zuschüsse an Kultureinrichtungen Dritter, 1,0 VbE (S. 519). Unser Verständnis **freiwillig**; die Verträge binden den Kreis bis zu ihrem Ende (`0_massstab/RECHTSBINDUNG.md`).
-
-### 2 Zahlen
-`daten/D05-28121.json`: Ist 2021 0,86, Ist 2025 0,87, Plan 2027 0,96, Plan 2030 0,97 Mio. EUR (S. 521). Konten 531703 (0,41) und 531801 (0,18) je Jahr (S. 520).
-
-### 6 Hebel
-Realistisch 0 (Verträge). Best Case [M]: 0,25 × 0,957 = 0,239 Mio. EUR (Hebelregel im Kapitelanfang).
-
-### Belege
-- HH2027_T1 S. 58, 95, 519–521
-- T5: `analysen/aufgabenart/freiwillig/faktencheck.csv`
-
-</details>
+[^q9]: HH 2022 S. 280 · HH 2023 S. 502 · HH 2027 S. 521

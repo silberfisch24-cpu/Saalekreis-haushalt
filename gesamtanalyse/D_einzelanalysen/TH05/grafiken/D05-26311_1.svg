@@ -1,48 +1,42 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 262" width="640" height="262" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12" role="img" aria-labelledby="t d">
-<title id="t">Der Zuschussbedarf der Musikschule steigt bis 2030 um fast zwei Drittel</title>
-<desc id="d">Zuschussbedarf je Jahr in Mio. EUR, Ist 2021–2025, Plan HH 2027 bis 2030.</desc>
+<title id="t">Der Zuschuss der Musikschule liegt im Plan 2027 ein Viertel über dem Ist 2025</title>
+<desc id="d">Zuschussbedarf je Jahr ohne Gebäudeunterhalt in Mio. EUR, Ist 2021–2025, Ansatz 2026 und Plan 2027 laut HH 2027.</desc>
 <rect width="640" height="262" fill="#ffffff"/>
 <line x1="46.0" y1="232.0" x2="570.0" y2="232.0" stroke="#5b6b67" stroke-width="1"/>
-<text x="38.0" y="236.0" font-size="11" fill="#5b6b67" text-anchor="end">0,0</text>
-<line x1="46.0" y1="169.3" x2="570.0" y2="169.3" stroke="#d5dedb" stroke-width="1"/>
-<text x="38.0" y="173.3" font-size="11" fill="#5b6b67" text-anchor="end">0,5</text>
-<line x1="46.0" y1="106.7" x2="570.0" y2="106.7" stroke="#d5dedb" stroke-width="1"/>
-<text x="38.0" y="110.7" font-size="11" fill="#5b6b67" text-anchor="end">1,0</text>
+<text x="38.0" y="236.0" font-size="11" fill="#5b6b67" text-anchor="end">0,00</text>
+<line x1="46.0" y1="194.4" x2="570.0" y2="194.4" stroke="#d5dedb" stroke-width="1"/>
+<text x="38.0" y="198.4" font-size="11" fill="#5b6b67" text-anchor="end">0,25</text>
+<line x1="46.0" y1="156.8" x2="570.0" y2="156.8" stroke="#d5dedb" stroke-width="1"/>
+<text x="38.0" y="160.8" font-size="11" fill="#5b6b67" text-anchor="end">0,50</text>
+<line x1="46.0" y1="119.2" x2="570.0" y2="119.2" stroke="#d5dedb" stroke-width="1"/>
+<text x="38.0" y="123.2" font-size="11" fill="#5b6b67" text-anchor="end">0,75</text>
+<line x1="46.0" y1="81.6" x2="570.0" y2="81.6" stroke="#d5dedb" stroke-width="1"/>
+<text x="38.0" y="85.6" font-size="11" fill="#5b6b67" text-anchor="end">1,00</text>
 <line x1="46.0" y1="44.0" x2="570.0" y2="44.0" stroke="#d5dedb" stroke-width="1"/>
-<text x="38.0" y="48.0" font-size="11" fill="#5b6b67" text-anchor="end">1,5</text>
+<text x="38.0" y="48.0" font-size="11" fill="#5b6b67" text-anchor="end">1,25</text>
 <text x="4.0" y="32.0" font-size="11" fill="#5b6b67" text-anchor="start">Mio. EUR</text>
-<text x="46.0" y="250.0" font-size="11.5" fill="#17211f" text-anchor="middle">2021</text>
-<text x="104.2" y="250.0" font-size="11.5" fill="#17211f" text-anchor="middle">2022</text>
-<text x="162.4" y="250.0" font-size="11.5" fill="#17211f" text-anchor="middle">2023</text>
-<text x="220.7" y="250.0" font-size="11.5" fill="#17211f" text-anchor="middle">2024</text>
-<text x="278.9" y="250.0" font-size="11.5" fill="#17211f" text-anchor="middle">2025</text>
-<text x="337.1" y="250.0" font-size="11.5" fill="#17211f" text-anchor="middle">2026</text>
-<text x="395.3" y="250.0" font-size="11.5" fill="#17211f" text-anchor="middle">2027</text>
-<text x="453.6" y="250.0" font-size="11.5" fill="#17211f" text-anchor="middle">2028</text>
-<text x="511.8" y="250.0" font-size="11.5" fill="#17211f" text-anchor="middle">2029</text>
-<text x="570.0" y="250.0" font-size="11.5" fill="#17211f" text-anchor="middle">2030</text>
-<circle cx="46.0" cy="135.8" r="3" fill="#17211f"/>
-<polyline points="162.4,131.4 220.7,111.9 278.9,115.0" fill="none" stroke="#17211f" stroke-width="2.5"/>
-<circle cx="162.4" cy="131.4" r="3" fill="#17211f"/>
-<circle cx="220.7" cy="111.9" r="3" fill="#17211f"/>
-<circle cx="278.9" cy="115.0" r="3" fill="#17211f"/>
-<polyline points="278.9,115.0 337.1,127.0 395.3,87.1 453.6,83.3 511.8,76.8 570.0,74.0" fill="none" stroke="#6e7b77" stroke-width="2.5" stroke-dasharray="6 4"/>
-<circle cx="278.9" cy="115.0" r="3" fill="#ffffff" stroke="#6e7b77" stroke-width="2"/>
-<circle cx="337.1" cy="127.0" r="3" fill="#ffffff" stroke="#6e7b77" stroke-width="2"/>
-<circle cx="395.3" cy="87.1" r="3" fill="#ffffff" stroke="#6e7b77" stroke-width="2"/>
-<circle cx="453.6" cy="83.3" r="3" fill="#ffffff" stroke="#6e7b77" stroke-width="2"/>
-<circle cx="511.8" cy="76.8" r="3" fill="#ffffff" stroke="#6e7b77" stroke-width="2"/>
-<circle cx="570.0" cy="74.0" r="3" fill="#ffffff" stroke="#6e7b77" stroke-width="2"/>
-<text x="46.0" y="126.8" font-size="12" fill="#17211f" text-anchor="middle" font-weight="600">0,77</text>
-<text x="278.9" y="106.0" font-size="12" fill="#17211f" text-anchor="middle" font-weight="600">0,93</text>
-<text x="395.3" y="78.1" font-size="12" fill="#17211f" text-anchor="middle" font-weight="600">1,16</text>
-<text x="570.0" y="65.0" font-size="12" fill="#17211f" text-anchor="middle" font-weight="600">1,26</text>
-<line x1="558.0" y1="141.6" x2="582.0" y2="141.6" stroke="#0072b2" stroke-width="3"/>
-<text x="586.0" y="145.6" font-size="12" fill="#0072b2" text-anchor="start" font-weight="600">0,72</text>
+<text x="46.0" y="250.0" font-size="11.5" fill="#17211f" text-anchor="middle">2020</text>
+<text x="120.9" y="250.0" font-size="11.5" fill="#17211f" text-anchor="middle">2021</text>
+<text x="195.7" y="250.0" font-size="11.5" fill="#17211f" text-anchor="middle">2022</text>
+<text x="270.6" y="250.0" font-size="11.5" fill="#17211f" text-anchor="middle">2023</text>
+<text x="345.4" y="250.0" font-size="11.5" fill="#17211f" text-anchor="middle">2024</text>
+<text x="420.3" y="250.0" font-size="11.5" fill="#17211f" text-anchor="middle">2025</text>
+<text x="495.1" y="250.0" font-size="11.5" fill="#17211f" text-anchor="middle">2026</text>
+<text x="570.0" y="250.0" font-size="11.5" fill="#17211f" text-anchor="middle">2027</text>
+<circle cx="120.9" cy="116.8" r="3" fill="#17211f"/>
+<polyline points="270.6,112.3 345.4,88.2 420.3,91.6" fill="none" stroke="#17211f" stroke-width="2.5"/>
+<circle cx="270.6" cy="112.3" r="3" fill="#17211f"/>
+<circle cx="345.4" cy="88.2" r="3" fill="#17211f"/>
+<circle cx="420.3" cy="91.6" r="3" fill="#17211f"/>
+<polyline points="420.3,91.6 495.1,106.8 570.0,58.2" fill="none" stroke="#6e7b77" stroke-width="2.5" stroke-dasharray="6 4"/>
+<circle cx="420.3" cy="91.6" r="3" fill="#ffffff" stroke="#6e7b77" stroke-width="2"/>
+<circle cx="495.1" cy="106.8" r="3" fill="#ffffff" stroke="#6e7b77" stroke-width="2"/>
+<circle cx="570.0" cy="58.2" r="3" fill="#ffffff" stroke="#6e7b77" stroke-width="2"/>
+<text x="120.9" y="107.8" font-size="12" fill="#17211f" text-anchor="middle" font-weight="600">0,77</text>
+<text x="420.3" y="82.6" font-size="12" fill="#17211f" text-anchor="middle" font-weight="600">0,93</text>
+<text x="570.0" y="49.2" font-size="12" fill="#17211f" text-anchor="middle" font-weight="600">1,16</text>
 <line x1="20.0" y1="10.0" x2="42.0" y2="10.0" stroke="#17211f" stroke-width="3"/>
 <text x="48.0" y="14.0" font-size="11.5" fill="#17211f" text-anchor="start">Ist</text>
 <line x1="82.9" y1="10.0" x2="104.9" y2="10.0" stroke="#6e7b77" stroke-width="3" stroke-dasharray="6 4"/>
-<text x="110.9" y="14.0" font-size="11.5" fill="#17211f" text-anchor="start">Plan HH 2027</text>
-<line x1="202.5" y1="10.0" x2="224.5" y2="10.0" stroke="#0072b2" stroke-width="3"/>
-<text x="230.5" y="14.0" font-size="11.5" fill="#17211f" text-anchor="start">Plan 2030 abzüglich Hebel realistisch</text>
+<text x="110.9" y="14.0" font-size="11.5" fill="#17211f" text-anchor="start">Ansatz 2026 und Plan 2027</text>
 </svg>

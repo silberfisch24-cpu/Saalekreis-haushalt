@@ -7,36 +7,30 @@ titel: Tourismus
 rechtsbindung: freiwillig
 zuschussbedarf_2027_mio: 0.59
 hebel_real_mio: 0.0
-hebel_best_mio: 0.15
+hebel_best_mio: 0.08
 hebel_ab: 2028
+hebel_voll: 2032
+zahlungswirksam: true
 ampel: gelb
-massstab: [GG3, GG8]
-status: QA
+massstab: [GG3]
+status: vorläufig abgeschlossen
 pruefstand: ""
 ---
 
 ## Kernaussage
-**Der Tourismus braucht 2027 einen Zuschuss von 0,59 Mio. EUR, mehr als doppelt so viel wie im Ist 2025 (S. 531) [R]. Neu sind Zuweisungen an Gemeinden für Radwege von 0,25 Mio. EUR (S. 530).**
+**Der Tourismus brauchte 2025 einen Zuschuss von 0,24 Mio. EUR, im Plan 2027 0,59 Mio. EUR, mehr als doppelt so viel. Treiber ist eine neue, dauerhafte Radwege-Zuweisung an Gemeinden.**
+
+::: grundrechnung [^q9]
+kosten: 0,1944 (ü) | 0,2649
+zuschuss: 0,1690 (ü) | 0,2447
+notiz: (ü) 2020 = Ist 2021 (2020 ohne Werte je Produkt); Steigerung pro Jahr eher zu niedrig.
+:::
 
 ## Befund · Fragen · Chancen
-- Befund: Die Radwege-Zuweisungen sinken von 0,35 Mio. EUR (2026) auf 0,25 Mio. EUR (2027) und stehen bis 2030 im Plan (S. 96, 530).
-- Frage: 1. Ist die Radwege-Initiative befristet, und welche Gemeinden erhalten wie viel?
-- Chance: Kein realistischer Hebel ohne Beschluss; im Best Case 0,15 Mio. EUR je Jahr [M].
+- Befund: Die Zuweisung zur Radverkehrsführung beginnt 2026 mit 350 TEUR und steht ab 2027 mit 250 TEUR je Jahr bis 2030 im Plan.[^q1] Empfänger nennt der Plan nicht.
+- Frage: Nach welchen Kriterien geht die Radwege-Zuweisung an welche Gemeinden?
+- Chance: Im Best Case ein Viertel des fortgeschriebenen Zuschusses: 0,08 Mio. EUR im Jahr 2032. Die neue Zuweisung ist darin nicht enthalten; sie zu befristen wäre eine eigene Entscheidung.
 
-Maßstab Teil 0: GG3, GG8.
+[^q1]: HH 2027 S. 96, 529–531
 
-<details><summary>Weitere Details</summary>
-
-### 1 Aufgabe und Rechtsbindung
-Tourismusförderung, 3,0 VbE (S. 529). Unser Verständnis **freiwillig** (`0_massstab/RECHTSBINDUNG.md`).
-
-### 2 Zahlen
-`daten/D05-57511.json`: Ist 2021 0,17, Ist 2025 0,24, Plan 2026 0,66, Plan 2027 0,59, Plan 2030 0,59 Mio. EUR (S. 531) [R].
-
-### 6 Hebel
-Realistisch 0. Best Case [M]: 0,25 × 0,592 = 0,148 Mio. EUR (Hebelregel im Kapitelanfang).
-
-### Belege
-- HH2027_T1 S. 55, 96, 529–531
-
-</details>
+[^q9]: HH 2023 S. 513 · HH 2027 S. 530

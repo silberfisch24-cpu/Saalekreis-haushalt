@@ -101,4 +101,14 @@ figcaption sup.fn{color:var(--muted);font-weight:400;margin-left:.3mm}
 .grundrechnung .gr-notiz{font-size:7.8pt;color:var(--muted);margin-top:1.2mm}
 .grundrechnung .ue{font-size:.8em;color:var(--muted)}
 
+/* DOKUPRAXIS C1 (21.12.2026): Kopfleiste nur Titel und Rechtsbindung, Maßnahmenzeile, Kapitelanfang bis 2 Seiten */
+.massnahme{font-size:9pt;color:var(--muted);border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:1.2mm 0;margin:1mm 0 3mm}
+.massnahme b{color:var(--fg);font-family:var(--f-head);font-weight:600}
+h2.neue-seite{break-before:page}
+.kurz .grundrechnung{margin:1mm 0 2mm;padding:1.5mm 3mm}
+.kurz .grundrechnung table{font-size:8.6pt}
+.steckbrief figure svg{max-height:62mm}
+.kapitel figure svg{max-height:72mm}
+.kurz .grundrechnung .gr-notiz{font-size:7pt}
+.kurz .kern p{margin:0 0 1mm}
 .rb-zeile{font-size:9pt;color:var(--muted);margin:-2mm 0 3mm}

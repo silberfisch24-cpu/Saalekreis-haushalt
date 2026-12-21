@@ -58,3 +58,8 @@ oder durchgereicht, Personal 3 Varianten. 11:31: Good-Governance-Leitlinie (T18)
 - Fluktuation 4 % ersetzt: frei werdende Stellen = Altersabgänge HH2027_T1 S. 41 + 2 % sonstige [E], ohne Fallsteuerung HzE (wie T25, PR #335). Bis 2032 kumuliert 178,1; begrenzt den Stellenabbau nie, daher keine Ergebnisänderung im Modell.
 - 6-ZAHLEN.json Abschlussrechnung: Zinsfaktor je 1 Mio. Wirkung 2032 nach DOKUPRAXIS §13 (Pfad 1,035^(J−2032)) 1,115 statt 1,126; Schlüssel umbenannt in je_1_mio_wirkung_2032_inkl_zins.
 - Anhang 3 Nr. 10 neu gefasst. Offen bei T20.C: C-11 nennt noch „Fluktuation 4 %“ als unbestätigt.
+
+## 21.12.2026 – Hebelbasis Ist 2025 (Regelwerk B1/B5, §13)
+- Alle Hebelbasen aus Ist 2025 (HH 2027, Spalte Ergebnis 2025) statt Plan 2027: Regenschirm 105,8 (bisher 125,5), freiwillige Leistungen 8,0, Sperre 38,4, echte Pflicht 23,9, Gebühren 8,1, Entgeltlücke 1,40.
+- Prozenthebel wachsen mit dem Block der korrigierten Planung ab 2025; Stellen (83,9 T€ je besetzter Stelle 2025, wie T25) und Entgelte nominal × 1,035^(J−2025). Best Case: Prozenthebel mit B1 auf 2027, dann im Deckel; Mengenhebel nominal (best_case_zus, auch von erzeuge_6 genutzt).
+- Wirkung: Teil 6 unverändert; Best Case B nach Regelwerk B4 (freiwillige −25 % des Rests statt −50 %): 2032 −17,3, 5,3 Punkte, zulässiger Anstieg Zielpaket 3,25/2,44/1,85 % (bisher 3,4/2,6/2,0); Sperre 2027 1,1–2,3. C-11 und erzeuge_c-Gegenproben angepasst, BERICHT.md nachgezogen.

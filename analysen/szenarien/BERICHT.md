@@ -125,7 +125,7 @@ Fachbereiche (TH 01–09, inklusive Personal) darf dabei höchstens um 2 % oder 
 einmaligen Kürzungen gesenkt ist. Basis der Maßnahmen ist Ist 2025 (Regelwerk B1); Stellen und Entgelte werden mit 3,5 % je Jahr fortgeschrieben, Prozentkürzungen wachsen mit ihrem Block (DOKUPRAXIS §13). Dazu steigen die Entgelte freiwilliger Einrichtungen bis zur Zieldeckung (Regel vom 17.12. 13:06; S6a).
 
 - **A „Paket 1 plus“:** 5 % Regenschirm, freiwillige Leistungen dauerhaft −25 % (mit Burg, Museen, Theater; bei der Burg bleibt nur die bauliche Unterhaltung ungekürzt, die Bewirtschaftung wird mitgekürzt), Entgelte nach Zieldeckung.
-- **B „Paket 2 plus“:** Stellen wie 2022 bis 2032 (Maximalziel, ohne Entlassungen), 10 % Regenschirm, freiwillige Leistungen −50 %, Entgelte nach Zieldeckung.
+- **B „Paket 2 plus“:** Stellen wie 2022 bis 2032 (Maximalziel, ohne Entlassungen), 10 % Regenschirm, Entgelte nach Zieldeckung, freiwillige Leistungen zusätzlich −25 % des Rests (Regelwerk B4).
 
 Die frühere Annahme „Gebühren +5 % bzw. +10 % je Jahr“ ist ersetzt: Gebühren mit Bundes-/Landessätzen bleiben konstant, nur die freiwilligen Einrichtungen steigen bis zum Ziel.
 
@@ -134,19 +134,19 @@ Der Deckel ersetzt den halbierten Personalzuwachs aus Paket 1; das Personal muss
 | Szenario a (c in Klammern) | Deckel | 2028 | 2030 | 2032 | Eigenkapital Ende 2032 | Hebesatzpunkte bis Ausgleich 2032 |
 |---|---|---:|---:|---:|---:|---:|
 | Ausgleichspfad | | −28,0 | −14,0 | 0,0 | | |
-| B „Paket 2 plus“ | 2 % | −31,6 | −20,5 | −15,1 (−29,1) | −25,5 | 4,6 (9,9) |
+| B „Paket 2 plus“ | 2 % | −33,9 | −22,7 | −17,3 (−31,2) | −36,6 | 5,3 (10,6) |
 | A „Paket 1 plus“ | 2 % | −41,8 | −34,5 | −33,5 (−47,7) | −96,4 | 10,3 (16,2) |
 | nur Deckel | 2 % | −50,6 | −44,8 | −44,4 (−59,5) | −146,7 | 13,6 (20,3) |
-| B „Paket 2 plus“ | 4 % | −36,0 | −34,4 | −39,9 (−53,8) | −96,9 | 12,2 (18,3) |
+| B „Paket 2 plus“ | 4 % | −38,3 | −36,8 | −42,3 (−56,5) | −108,8 | 13,0 (19,2) |
 | A „Paket 1 plus“ | 4 % | −46,3 | −49,4 | −59,8 (−74,9) | −172,0 | 18,3 (25,5) |
 | nur Deckel | 4 % | −55,4 | −60,3 | −72,6 (−87,7) | −226,7 | 22,3 (29,9) |
 
-**Kernaussage [R].** Selbst der beste Fall erreicht den Ausgleich 2032 nicht. Gemeint ist B mit 2 %-Deckel: Er liegt bis 2030 um 4 bis 7 Mio. EUR hinter dem Pfad,
-weil der Stellenabbau erst 2032 voll wirkt. 2032 bleiben rund 15 Mio. EUR offen. Das Eigenkapital ist Ende 2031 aufgebraucht (−10,4) und Ende 2032 negativ (−25,5).
-Für den Ausgleich 2032 fehlen noch knapp 5 Hebesatzpunkte (Fall c: knapp 10). Der Deckel entscheidet mehr als die Einzelmaßnahmen:
+**Kernaussage [R].** Selbst der beste Fall erreicht den Ausgleich 2032 nicht. Gemeint ist B mit 2 %-Deckel: Er liegt bis 2030 um 6 bis 9 Mio. EUR hinter dem Pfad,
+weil der Stellenabbau erst 2032 voll wirkt. 2032 bleiben rund 17 Mio. EUR offen. Das Eigenkapital ist Ende 2031 aufgebraucht (−19,4) und Ende 2032 negativ (−36,6).
+Für den Ausgleich 2032 fehlen noch gut 5 Hebesatzpunkte (Fall c: gut 10). Der Deckel entscheidet mehr als die Einzelmaßnahmen:
 Zwischen 2 % und 4 % liegen 2032 rund 25 Mio. EUR, mehr als alle Kürzungen in A zusammen. Bei 4 % steigt der Fehlbetrag ab 2031 wieder.
 
-**Auffälligkeit.** Entgelte bringen wenig: Die Zieldeckung liefert 2032 voll 1,8 Mio. EUR, in B nach halbierten freiwilligen Leistungen nur 0,9.
+**Auffälligkeit.** Entgelte bringen wenig: Die Zieldeckung liefert 2032 voll 1,8 Mio. EUR, in B nach gekürzten freiwilligen Leistungen 1,3.
 Die Musikschulen müssten ihre Entgelte dafür über fünf Jahre etwa verdoppeln bis verdreifachen (heute 19–21 % Deckung, je Stufe rund 6 Prozentpunkte); ob die Nachfrage das trägt, ist offen [A].
 Freiwillige Leistungen −25 % bringen rund 2,3 Mio. EUR im Jahr.
 

@@ -166,12 +166,12 @@ Niveau-Maßnahmen (Basis Ist 2025; Prozenthebel mit B1 auf 2027, dann mit dem De
 | A „Paket 1 plus“: Regenschirm −5 %, freiwillige Leistungen −25 %, Entgelte nach Zieldeckung | 4 % | a | −46,3 | −51,8 | −49,4 | −54,5 | −59,8 | −172,0 | 18,3 |
 | A „Paket 1 plus“: Regenschirm −5 %, freiwillige Leistungen −25 %, Entgelte nach Zieldeckung | 4 % | b | −46,3 | −51,8 | −57,5 | −62,8 | −68,4 | −197,1 | 22,2 |
 | A „Paket 1 plus“: Regenschirm −5 %, freiwillige Leistungen −25 %, Entgelte nach Zieldeckung | 4 % | c | −51,2 | −57,0 | −63,2 | −68,9 | −74,9 | −225,4 | 25,5 |
-| B „Paket 2 plus“: Stellen wie 2022 bis 2032, Regenschirm −10 %, freiwillige Leistungen −50 %, Entgelte nach Zieldeckung | 2 % | a | −31,6 | −30,1 | −20,5 | −17,9 | −15,1 | −25,5 | 4,6 |
-| B „Paket 2 plus“: Stellen wie 2022 bis 2032, Regenschirm −10 %, freiwillige Leistungen −50 %, Entgelte nach Zieldeckung | 2 % | b | −31,6 | −30,1 | −28,6 | −26,0 | −23,2 | −49,8 | 7,5 |
-| B „Paket 2 plus“: Stellen wie 2022 bis 2032, Regenschirm −10 %, freiwillige Leistungen −50 %, Entgelte nach Zieldeckung | 2 % | c | −36,4 | −35,2 | −33,9 | −31,6 | −29,1 | −76,5 | 9,9 |
-| B „Paket 2 plus“: Stellen wie 2022 bis 2032, Regenschirm −10 %, freiwillige Leistungen −50 %, Entgelte nach Zieldeckung | 4 % | a | −36,0 | −39,2 | −34,4 | −37,1 | −39,9 | −96,9 | 12,2 |
-| B „Paket 2 plus“: Stellen wie 2022 bis 2032, Regenschirm −10 %, freiwillige Leistungen −50 %, Entgelte nach Zieldeckung | 4 % | b | −36,0 | −39,2 | −42,5 | −45,2 | −48,0 | −121,2 | 15,6 |
-| B „Paket 2 plus“: Stellen wie 2022 bis 2032, Regenschirm −10 %, freiwillige Leistungen −50 %, Entgelte nach Zieldeckung | 4 % | c | −40,8 | −44,3 | −47,9 | −50,8 | −53,8 | −147,9 | 18,3 |
+| B „Paket 2 plus“: Stellen wie 2022 bis 2032, Regenschirm −10 %, freiwillige Leistungen −25 % des Rests nach Entgelt-Zieldeckung (Regelwerk B4) | 2 % | a | −33,9 | −32,4 | −22,7 | −20,1 | −17,3 | −36,6 | 5,3 |
+| B „Paket 2 plus“: Stellen wie 2022 bis 2032, Regenschirm −10 %, freiwillige Leistungen −25 % des Rests nach Entgelt-Zieldeckung (Regelwerk B4) | 2 % | b | −33,9 | −32,4 | −30,8 | −28,2 | −25,4 | −60,9 | 8,3 |
+| B „Paket 2 plus“: Stellen wie 2022 bis 2032, Regenschirm −10 %, freiwillige Leistungen −25 % des Rests nach Entgelt-Zieldeckung (Regelwerk B4) | 2 % | c | −38,7 | −37,5 | −36,1 | −33,8 | −31,2 | −87,7 | 10,6 |
+| B „Paket 2 plus“: Stellen wie 2022 bis 2032, Regenschirm −10 %, freiwillige Leistungen −25 % des Rests nach Entgelt-Zieldeckung (Regelwerk B4) | 4 % | a | −38,3 | −41,6 | −36,8 | −39,5 | −42,3 | −108,8 | 13,0 |
+| B „Paket 2 plus“: Stellen wie 2022 bis 2032, Regenschirm −10 %, freiwillige Leistungen −25 % des Rests nach Entgelt-Zieldeckung (Regelwerk B4) | 4 % | b | −38,3 | −41,6 | −44,9 | −47,6 | −50,4 | −133,1 | 16,4 |
+| B „Paket 2 plus“: Stellen wie 2022 bis 2032, Regenschirm −10 %, freiwillige Leistungen −25 % des Rests nach Entgelt-Zieldeckung (Regelwerk B4) | 4 % | c | −43,2 | −46,7 | −50,4 | −53,4 | −56,5 | −160,6 | 19,2 |
 | nur Deckel (Vergleich) | 2 % | a | −50,6 | −51,8 | −44,8 | −44,7 | −44,4 | −146,7 | 13,6 |
 | nur Deckel (Vergleich) | 2 % | b | −50,6 | −51,8 | −52,9 | −53,1 | −53,0 | −171,8 | 17,2 |
 | nur Deckel (Vergleich) | 2 % | c | −55,5 | −57,1 | −58,6 | −59,1 | −59,5 | −200,1 | 20,3 |

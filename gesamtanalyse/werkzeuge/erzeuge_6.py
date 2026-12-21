@@ -218,7 +218,7 @@ def modellzahlen():
             "zielpaket_eigenkapital": {j: r(v) for j, v in ekzp.items()},
         }
     out["zielpaket"] = {"massnahmen": "Best Case B: Stellen bis 2032 auf Stand 2022 (nur Abgänge), Regenschirm −10 % auf "
-                                      "Sach- und Transferbedarf außerhalb echter Pflicht, freiwillige Leistungen −50 %, "
+                                      "Sach- und Transferbedarf außerhalb echter Pflicht, freiwillige Leistungen −25 % des Rests (Regelwerk B4), "
                                       "Entgelte nach Zieldeckung",
                         "kostendeckel_pct": 2, "kreisumlage_punkte_ab_2028": 10}
     return out

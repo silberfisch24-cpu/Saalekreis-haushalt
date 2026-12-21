@@ -21,14 +21,14 @@
   "Paket 1 Dämpfen": -92.9,
   "Paket 2 Konsequent": -81.6,
   "Paket 3 Deckel +2 %": -48.4,
-  "Best Case (Paket 2 plus, Deckel 2 %)": -15.1
+  "Best Case (Paket 2 plus, Deckel 2 %)": -17.3
  },
  "best_case": {
-  "ergebnis_2032_a": -15.1,
-  "ergebnis_2032_c": -29.1,
-  "eigenkapital_ende_2032": -25.5,
-  "hebesatzpunkte_bis_ausgleich_2032": 4.6,
-  "hebesatzpunkte_c": 9.9
+  "ergebnis_2032_a": -17.3,
+  "ergebnis_2032_c": -31.2,
+  "eigenkapital_ende_2032": -36.6,
+  "hebesatzpunkte_bis_ausgleich_2032": 5.3,
+  "hebesatzpunkte_c": 10.6
  },
  "notwendige_daempfung_th01_09_mio": {
   "zulaessig_2032": 213.0,
@@ -36,7 +36,7 @@
   "zuschussbedarf_2027": 236.8,
   "beleg": "[R] T19 S7"
  },
- "best_case_deckel_4_minus_2_pct_2032_mio": -24.8,
+ "best_case_deckel_4_minus_2_pct_2032_mio": -25.0,
  "haushaltssperre_5pct_2027_mio": [
   1.1,
   2.3

@@ -559,8 +559,8 @@ EUR_JE_STELLE = B[2025]['PERS'] / BESETZT_2025                   # Personalaufwa
 BEST = {
     'A „Paket 1 plus“: Regenschirm −5 %, freiwillige Leistungen −25 %, Entgelte nach Zieldeckung':
         {'regenschirm': 0.05, 'frei': 0.25, 'gebuehr': True, 'stellen2022': False},
-    'B „Paket 2 plus“: Stellen wie 2022 bis 2032, Regenschirm −10 %, freiwillige Leistungen −50 %, Entgelte nach Zieldeckung':
-        {'regenschirm': 0.10, 'frei': 0.50, 'gebuehr': True, 'stellen2022': True},
+    'B „Paket 2 plus“: Stellen wie 2022 bis 2032, Regenschirm −10 %, freiwillige Leistungen −25 % des Rests nach Entgelt-Zieldeckung (Regelwerk B4)':
+        {'regenschirm': 0.10, 'frei': 0.25, 'gebuehr': True, 'stellen2022': True},
 }
 
 

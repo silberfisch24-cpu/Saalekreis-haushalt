@@ -69,11 +69,11 @@ Christian 17.12.2026 12:24: Für 2027 kommen nur akute Maßnahmen in Frage, Haus
 
 | Maßnahme 2027 | Wirkung 2027 | Basis |
 |---|---:|---|
-| Haushaltssperre 5 %, Wirkung 50 % | 1,01 | Sachaufwand und freiwillige Zuschüsse außerhalb Jugend und „echter Pflicht“ 2027: 40,5 |
-| Haushaltssperre 5 %, Wirkung 100 % | 2,03 | Sachaufwand und freiwillige Zuschüsse außerhalb Jugend und „echter Pflicht“ 2027: 40,5 |
-| Entgelte freiwillig: erste Stufe Zieldeckung ab 1.12.2027 | 0,03 | Jahreswert erste Stufe 0,37, wirksam 1 Monat [A] |
+| Haushaltssperre 5 %, Wirkung 50 % | 1,13 | Sachaufwand und freiwillige Zuschüsse außerhalb Jugend und „echter Pflicht“ Ist 2025: 38,4, auf 2027 mit B1 |
+| Haushaltssperre 5 %, Wirkung 100 % | 2,26 | Sachaufwand und freiwillige Zuschüsse außerhalb Jugend und „echter Pflicht“ Ist 2025: 38,4, auf 2027 mit B1 |
+| Entgelte freiwillig: erste Stufe Zieldeckung ab 1.12.2027 | 0,03 | Jahreswert erste Stufe 0,35, wirksam 1 Monat [A] |
 
-Gebühren mit Bundes-/Landessätzen bleiben konstant (keine Sofortwirkung). Die Entgelte freiwilliger Einrichtungen steigen ab 2028 in Stufen (H2: Musikschulen fünf Stufen bis 2032, übrige drei bis 2030). Sperre und Gebühren zusammen verbessern 2027 um höchstens 2,1 bei einem geplanten Fehlbetrag von 35,0.
+Gebühren mit Bundes-/Landessätzen bleiben konstant (keine Sofortwirkung). Die Entgelte freiwilliger Einrichtungen steigen ab 2028 in Stufen (H2: Musikschulen fünf Stufen bis 2032, übrige drei bis 2030). Sperre und Gebühren zusammen verbessern 2027 um höchstens 2,3 bei einem geplanten Fehlbetrag von 35,0.
 
 ## S4b Ausgleichspfad über fünf Haushalte 2028–2032 [A/R]
 
@@ -93,29 +93,29 @@ Auf dem Pfad bleibt das Eigenkapital positiv (Tiefpunkt Ende 2031: 19,7). Die au
 
 | Hebel | 2028 | 2029 | 2030 | 2031 | 2032 | Basis |
 |---|---:|---:|---:|---:|---:|---|
-| H1 freiwillige Leistungen −25 % | 2,2 | 2,2 | 2,2 | 2,2 | 2,2 | Zuschussbedarf 2027 der 15 freiwilligen Produkte ohne Abschreibungen: 9,0, davon ohne Personal 2,3 (T5) |
-| H1 freiwillige Leistungen −50 % | 4,5 | 4,5 | 4,5 | 4,5 | 4,5 |  |
-| H1 freiwillige Leistungen −100 % | 9,0 | 9,0 | 9,0 | 9,0 | 9,0 |  |
-| H2 Entgelte freiwillig nach Zieldeckung (KVHS/Musikschulen 50 %, Museen 15 %) | 0,4 | 0,7 | 1,1 | 1,4 | 1,6 | Lücke bis Zieldeckung 1,61 (KVHS/Musikschulen 50 %, Museen und Burg 15 % der Kosten 2027), Musikschulen in fünf Stufen bis 2032 (Christian 13:19), übrige in drei Stufen bis 2030 [A]; Gebühren mit Bundes-/Landessätzen (8,2) konstant; eigene Amtsgebühren konstant (Christian 13:21) |
+| H1 freiwillige Leistungen −25 % | 2,4 | 2,6 | 2,7 | 2,9 | 3,1 | Zuschussbedarf Ist 2025 der 15 freiwilligen Produkte ohne Abschreibungen: 8,0, davon ohne Personal 2,4 (T5) |
+| H1 freiwillige Leistungen −50 % | 4,8 | 5,2 | 5,5 | 5,8 | 6,2 |  |
+| H1 freiwillige Leistungen −100 % | 9,7 | 10,3 | 11,0 | 11,7 | 12,4 |  |
+| H2 Entgelte freiwillig nach Zieldeckung (KVHS/Musikschulen 50 %, Museen 15 %) | 0,3 | 0,7 | 1,1 | 1,4 | 1,8 | Lücke bis Zieldeckung 1,40 (KVHS/Musikschulen 50 %, Museen und Burg 15 % der Kosten Ist 2025, × 1,035 je Jahr ab 2025), Musikschulen in fünf Stufen bis 2032 (Christian 13:19), übrige in drei Stufen bis 2030 [A]; Gebühren mit Bundes-/Landessätzen (8,1) konstant; eigene Amtsgebühren konstant (Christian 13:21) |
 | H3 Kreisumlage +1 Punkte | 2,6 | 2,7 | 3,0 | 3,1 | 3,3 | 1 Punkt auf alle Hebesätze = 1 % von 287,3 Umlagegrundlagen 2027 (HH2027_ANL3 S. 3) = 2,87, wächst mit der Kreisumlage |
 | H3 Kreisumlage +3 Punkte | 7,7 | 8,0 | 9,1 | 9,4 | 9,8 |  |
 | H3 Kreisumlage +5 Punkte | 12,8 | 13,3 | 15,1 | 15,7 | 16,3 |  |
-| H4 Regenschirm −5 % | 6,8 | 7,3 | 7,8 | 8,4 | 9,0 | Bedarf ohne Personal/Abschreibungen außerhalb „echter Pflicht“: 125,5 (2027), wächst wie B1 |
-| H4 Regenschirm −10 % | 13,5 | 14,6 | 15,7 | 16,8 | 18,0 |  |
-| H4 Regenschirm −15 % | 20,3 | 21,9 | 23,5 | 25,2 | 27,1 |  |
-| H4 Regenschirm −20 % | 27,1 | 29,2 | 31,3 | 33,6 | 36,1 |  |
+| H4 Regenschirm −5 % | 6,7 | 7,2 | 7,8 | 8,4 | 9,0 | Bedarf ohne Personal/Abschreibungen außerhalb „echter Pflicht“: 105,8 (Ist 2025), wächst wie B1 |
+| H4 Regenschirm −10 % | 13,5 | 14,5 | 15,6 | 16,7 | 17,9 |  |
+| H4 Regenschirm −15 % | 20,2 | 21,7 | 23,4 | 25,1 | 26,9 |  |
+| H4 Regenschirm −20 % | 26,9 | 29,0 | 31,2 | 33,5 | 35,9 |  |
 | H5 Zuschussbedarf TH 01–09 höchstens +0 %/J | 16,5 | 34,5 | 53,3 | 73,3 | 94,3 | Zuschussbedarf TH 01–09 inkl. Personal 2027: 236,8 |
 | H5 Zuschussbedarf TH 01–09 höchstens +2 %/J | 11,8 | 24,9 | 38,9 | 53,8 | 69,7 |  |
 | H5 Zuschussbedarf TH 01–09 höchstens +3 %/J | 9,4 | 20,0 | 31,4 | 43,6 | 56,6 |  |
-| H6 Top-10-Zuschussprodukte −10 % | 10,9 | 11,7 | 12,6 | 13,5 | 14,5 | zehn größte Zuschussprodukte, ohne „echte Pflicht“, ohne Personal/Abschreibungen: 100,7 |
-| H6 Top-10-Zuschussprodukte −20 % | 21,7 | 23,4 | 25,1 | 27,0 | 28,9 |  |
+| H6 Top-10-Zuschussprodukte −10 % | 10,2 | 11,0 | 11,8 | 12,7 | 13,6 | zehn größte Zuschussprodukte, ohne „echte Pflicht“, ohne Personal/Abschreibungen: 80,1 |
+| H6 Top-10-Zuschussprodukte −20 % | 20,4 | 22,0 | 23,6 | 25,3 | 27,2 |  |
 | H7 Top-10-Anstiegsprodukte höchstens +2 %/J | 5,7 | 11,4 | 17,1 | 22,7 | 28,3 | eigener Ist-Anstieg 2021–2025 je Jahr, fortgeschrieben, gegen Deckel |
 | H7 Top-10-Anstiegsprodukte eingefroren | 7,5 | 15,0 | 22,5 | 30,0 | 37,5 |  |
 | H8-1 Personal: Zuwachs halbiert | 2,4 | 5,1 | 7,9 | 11,0 | 14,4 | Personal B1 (+5,9 %/J); Preis +4,9 %/J; Abgänge = Renten (HH2027_T1 S. 41) + 2,0 % sonstige von 867,4 besetzten Stellen ohne Fallsteuerung; Ziel −89,4 Stellen |
 | H8-2 Personal: nominal konstant (Stand 2027) | 4,8 | 10,0 | 15,4 | 21,2 | 27,3 |  |
 | H8-3 Personal: Stellen auf 2022 bis 2032 (Abgänge, Digitalisierung) | 2,5 | 5,2 | 8,2 | 11,5 | 15,2 |  |
-| H9 Haushaltssperre 5 %, Wirkung 50 % (einmalig je Jahr) | 1,1 | 1,2 | 1,3 | 1,4 | 1,5 | Sachaufwand und freiwillige Zuschüsse außerhalb Jugend und „echter Pflicht“: 40,5 |
-| H9 Haushaltssperre 5 %, Wirkung 100 % (einmalig je Jahr) | 2,2 | 2,4 | 2,5 | 2,7 | 2,9 |  |
+| H9 Haushaltssperre 5 %, Wirkung 50 % (einmalig je Jahr) | 1,2 | 1,3 | 1,4 | 1,5 | 1,6 | Sachaufwand und freiwillige Zuschüsse außerhalb Jugend und „echter Pflicht“: 38,4 |
+| H9 Haushaltssperre 5 %, Wirkung 100 % (einmalig je Jahr) | 2,4 | 2,6 | 2,8 | 3,0 | 3,3 |  |
 
 ## S6 Lücke bis zum Ausgleich und Pakete [R]
 
@@ -127,20 +127,20 @@ Auf dem Pfad bleibt das Eigenkapital positiv (Tiefpunkt Ende 2031: 19,7). Die au
 | Fehlbetrag B1-a | 62,4 | 77,1 | 84,8 | 100,8 | 118,1 |
 | Fehlbetrag B1-b | 62,4 | 77,1 | 92,9 | 109,1 | 126,7 |
 | Fehlbetrag B1-c | 67,3 | 82,3 | 98,5 | 115,2 | 133,2 |
-| Paket 1 „Dämpfen“: H8-1 + H4 −5 % + H2 Zieldeckung: Wirkung | 9,6 | 13,1 | 16,9 | 20,8 | 25,1 |
-| → Ergebnis B1-a mit Paket 1 „Dämpfen“ | −52,9 | −64,0 | −67,9 | −80,0 | −93,0 |
+| Paket 1 „Dämpfen“: H8-1 + H4 −5 % + H2 Zieldeckung: Wirkung | 9,5 | 13,0 | 16,8 | 20,8 | 25,2 |
+| → Ergebnis B1-a mit Paket 1 „Dämpfen“ | −52,9 | −64,0 | −67,9 | −80,0 | −92,9 |
 | → Hebesatzpunkte bis zum Pfad (B1-a) | 9,7 | 16,2 | 17,8 | 23,2 | 28,5 |
-| → Ergebnis B1-b mit Paket 1 „Dämpfen“ | −52,9 | −64,0 | −76,0 | −88,3 | −101,6 |
-| → Hebesatzpunkte bis zum Pfad (B1-b) | 9,7 | 16,2 | 21,9 | 27,5 | 33,1 |
-| → Ergebnis B1-c mit Paket 1 „Dämpfen“ | −57,7 | −69,2 | −81,6 | −94,4 | −108,1 |
-| → Hebesatzpunkte bis zum Pfad (B1-c) | 12,2 | 19,0 | 24,9 | 31,0 | 36,8 |
-| Paket 2 „Konsequent“: H8-3 + H4 −10 % + H1 −50 % + H2 Zieldeckung: Wirkung | 17,3 | 21,4 | 25,9 | 30,6 | 35,6 |
-| → Ergebnis B1-a mit Paket 2 „Konsequent“ | −45,1 | −55,6 | −58,9 | −70,2 | −82,4 |
-| → Hebesatzpunkte bis zum Pfad (B1-a) | 6,7 | 13,0 | 14,8 | 20,1 | 25,3 |
-| → Ergebnis B1-b mit Paket 2 „Konsequent“ | −45,1 | −55,6 | −67,0 | −78,6 | −91,0 |
-| → Hebesatzpunkte bis zum Pfad (B1-b) | 6,7 | 13,0 | 18,7 | 24,2 | 29,6 |
-| → Ergebnis B1-c mit Paket 2 „Konsequent“ | −50,0 | −60,9 | −72,6 | −84,6 | −97,5 |
-| → Hebesatzpunkte bis zum Pfad (B1-c) | 9,0 | 15,7 | 21,6 | 27,5 | 33,2 |
+| → Ergebnis B1-b mit Paket 1 „Dämpfen“ | −52,9 | −64,0 | −76,0 | −88,3 | −101,5 |
+| → Hebesatzpunkte bis zum Pfad (B1-b) | 9,7 | 16,2 | 21,9 | 27,5 | 33,0 |
+| → Ergebnis B1-c mit Paket 1 „Dämpfen“ | −57,8 | −69,3 | −81,7 | −94,4 | −108,0 |
+| → Hebesatzpunkte bis zum Pfad (B1-c) | 12,2 | 19,0 | 25,0 | 31,0 | 36,8 |
+| Paket 2 „Konsequent“: H8-3 + H4 −10 % + H1 −50 % + H2 Zieldeckung: Wirkung | 17,5 | 21,8 | 26,4 | 31,2 | 36,5 |
+| → Ergebnis B1-a mit Paket 2 „Konsequent“ | −44,9 | −55,3 | −58,4 | −69,6 | −81,6 |
+| → Hebesatzpunkte bis zum Pfad (B1-a) | 6,6 | 12,9 | 14,7 | 19,9 | 25,0 |
+| → Ergebnis B1-b mit Paket 2 „Konsequent“ | −44,9 | −55,3 | −66,5 | −77,9 | −90,2 |
+| → Hebesatzpunkte bis zum Pfad (B1-b) | 6,6 | 12,9 | 18,5 | 24,0 | 29,3 |
+| → Ergebnis B1-c mit Paket 2 „Konsequent“ | −49,8 | −60,5 | −72,2 | −84,0 | −96,7 |
+| → Hebesatzpunkte bis zum Pfad (B1-c) | 8,9 | 15,6 | 21,4 | 27,3 | 32,9 |
 | Paket 3 „Inflationsdeckel“: Zuschussbedarf TH 01–09 höchstens +2 %/J (H5): Wirkung | 11,8 | 24,9 | 38,9 | 53,8 | 69,7 |
 | → Ergebnis B1-a mit Paket 3 „Inflationsdeckel“ | −50,6 | −52,2 | −45,9 | −47,0 | −48,4 |
 | → Hebesatzpunkte bis zum Pfad (B1-a) | 8,8 | 11,7 | 10,6 | 12,8 | 14,8 |
@@ -153,25 +153,25 @@ Hebesatzpunkte: so viele Punkte auf alle Hebesätze wären nötig, um im Jahr de
 
 ## S6a Best-Case-Varianten unter Kostendeckel [R]
 
-Christian 17.12.2026 12:49. Der Zuschussbedarf der Fachbereiche (TH 01–09, inkl. Personal) wächst ab dem um die Niveau-Maßnahmen gesenkten Stand 2027 höchstens um 2 % bzw. 4 % im Jahr; dazu Entgelte freiwilliger Einrichtungen nach Zieldeckung (Regel 13:06, S. 7 in GEBUEHREN_KOSTENDECKUNG.md). Der Deckel ersetzt die Wachstumsbremse beim Personal (Paket 1: Personalzuwachs halbiert); Personal muss sich in den Deckel einfügen.
+Christian 17.12.2026 12:49. Der Zuschussbedarf der Fachbereiche (TH 01–09, inkl. Personal) wächst ab dem um Regenschirm und freiwillige Leistungen gesenkten Stand 2027 höchstens um 2 % bzw. 4 % im Jahr; Stellenabbau und Entgelte freiwilliger Einrichtungen kommen nominal hinzu (§13); Entgelte freiwilliger Einrichtungen nach Zieldeckung (Regel 13:06, S. 7 in GEBUEHREN_KOSTENDECKUNG.md). Der Deckel ersetzt die Wachstumsbremse beim Personal (Paket 1: Personalzuwachs halbiert); Personal muss sich in den Deckel einfügen.
 
-Niveau-Maßnahmen (Preise 2027): Regenschirm auf 123,2 (ohne freiwillige Leistungen); freiwillige Leistungen auf 9,2 = 15 freiwillige Produkte inkl. Personal ohne Abschreibungen 9,0, ohne bauliche Unterhaltung der Burg Querfurt 0,05 (Bewirtschaftung wird mitgekürzt), zuzüglich freiwilliger Einzelzuschüsse in Pflichtprodukten 0,33 (T5); Theater und Museum Petersberg stecken in 28121, Museen in 25211/25213. Stellen wie 2022: −89,4 Stellen × 88,9 TEUR, gleichmäßig bis 2032 über Altersabgänge und Digitalisierung, ohne Entlassungen (Christian 13:25, Maximalziel). Entgelte: Zieldeckung KVHS/Musikschulen 50 %, Museen und Burg 15 %, Musikschulen in fünf Stufen bis 2032, übrige in drei bis 2030, 2032 voll 1,61 (anteilig gekürzt, soweit die freiwilligen Leistungen sinken); Gebühren mit Bundes-/Landessätzen konstant.
+Niveau-Maßnahmen (Basis Ist 2025; Prozenthebel mit B1 auf 2027, dann mit dem Deckel; Stellen und Entgelte × 1,035^(Jahr−2025)): Regenschirm auf 103,4 (ohne freiwillige Leistungen); freiwillige Leistungen auf 8,3 = 15 freiwillige Produkte inkl. Personal ohne Abschreibungen 8,0, ohne bauliche Unterhaltung der Burg Querfurt 0,05 (Bewirtschaftung wird mitgekürzt), zuzüglich freiwilliger Einzelzuschüsse in Pflichtprodukten 0,33 (T5); Theater und Museum Petersberg stecken in 28121, Museen in 25211/25213. Stellen wie 2022: −89,4 Stellen × 83,9 TEUR (Ist 2025, besetzte Stellen 30.06.2025), gleichmäßig bis 2032 über Altersabgänge und Digitalisierung, ohne Entlassungen (Christian 13:25, Maximalziel). Entgelte: Zieldeckung KVHS/Musikschulen 50 %, Museen und Burg 15 %, Musikschulen in fünf Stufen bis 2032, übrige in drei bis 2030, 2032 voll 1,78 (anteilig gekürzt, soweit die freiwilligen Leistungen sinken); Gebühren mit Bundes-/Landessätzen konstant.
 
 | Variante | Deckel | Szenario | 2028 | 2029 | 2030 | 2031 | 2032 | Eigenkapital Ende 2032 | Hebesatzpunkte bis Pfad 2032 |
 |---|---|---|---:|---:|---:|---:|---:|---:|---:|
 | Ausgleichspfad | | | −28,0 | −21,0 | −14,0 | −7,0 | 0,0 | | |
-| A „Paket 1 plus“: Regenschirm −5 %, freiwillige Leistungen −25 %, Entgelte nach Zieldeckung | 2 % | a | −41,7 | −42,2 | −34,5 | −34,1 | −33,6 | −96,4 | 10,3 |
-| A „Paket 1 plus“: Regenschirm −5 %, freiwillige Leistungen −25 %, Entgelte nach Zieldeckung | 2 % | b | −41,7 | −42,2 | −42,6 | −42,2 | −41,7 | −120,7 | 13,6 |
-| A „Paket 1 plus“: Regenschirm −5 %, freiwillige Leistungen −25 %, Entgelte nach Zieldeckung | 2 % | c | −46,6 | −47,4 | −48,2 | −48,1 | −47,8 | −148,4 | 16,3 |
-| A „Paket 1 plus“: Regenschirm −5 %, freiwillige Leistungen −25 %, Entgelte nach Zieldeckung | 4 % | a | −46,3 | −51,7 | −49,4 | −54,5 | −59,9 | −172,1 | 18,4 |
-| A „Paket 1 plus“: Regenschirm −5 %, freiwillige Leistungen −25 %, Entgelte nach Zieldeckung | 4 % | b | −46,3 | −51,7 | −57,5 | −62,9 | −68,5 | −197,1 | 22,3 |
-| A „Paket 1 plus“: Regenschirm −5 %, freiwillige Leistungen −25 %, Entgelte nach Zieldeckung | 4 % | c | −51,2 | −57,0 | −63,1 | −68,9 | −75,0 | −225,5 | 25,5 |
-| B „Paket 2 plus“: Stellen wie 2022 bis 2032, Regenschirm −10 %, freiwillige Leistungen −50 %, Entgelte nach Zieldeckung | 2 % | a | −31,6 | −30,2 | −20,7 | −18,4 | −15,9 | −27,1 | 4,9 |
-| B „Paket 2 plus“: Stellen wie 2022 bis 2032, Regenschirm −10 %, freiwillige Leistungen −50 %, Entgelte nach Zieldeckung | 2 % | b | −31,6 | −30,2 | −28,8 | −26,5 | −24,0 | −51,4 | 7,8 |
-| B „Paket 2 plus“: Stellen wie 2022 bis 2032, Regenschirm −10 %, freiwillige Leistungen −50 %, Entgelte nach Zieldeckung | 2 % | c | −36,4 | −35,3 | −34,1 | −32,1 | −29,9 | −78,2 | 10,2 |
-| B „Paket 2 plus“: Stellen wie 2022 bis 2032, Regenschirm −10 %, freiwillige Leistungen −50 %, Entgelte nach Zieldeckung | 4 % | a | −35,9 | −39,1 | −34,4 | −37,1 | −39,8 | −96,6 | 12,2 |
-| B „Paket 2 plus“: Stellen wie 2022 bis 2032, Regenschirm −10 %, freiwillige Leistungen −50 %, Entgelte nach Zieldeckung | 4 % | b | −35,9 | −39,1 | −42,5 | −45,2 | −47,9 | −120,9 | 15,6 |
-| B „Paket 2 plus“: Stellen wie 2022 bis 2032, Regenschirm −10 %, freiwillige Leistungen −50 %, Entgelte nach Zieldeckung | 4 % | c | −40,8 | −44,3 | −47,8 | −50,8 | −53,7 | −147,7 | 18,3 |
+| A „Paket 1 plus“: Regenschirm −5 %, freiwillige Leistungen −25 %, Entgelte nach Zieldeckung | 2 % | a | −41,8 | −42,2 | −34,5 | −34,1 | −33,5 | −96,4 | 10,3 |
+| A „Paket 1 plus“: Regenschirm −5 %, freiwillige Leistungen −25 %, Entgelte nach Zieldeckung | 2 % | b | −41,8 | −42,2 | −42,6 | −42,2 | −41,6 | −120,7 | 13,5 |
+| A „Paket 1 plus“: Regenschirm −5 %, freiwillige Leistungen −25 %, Entgelte nach Zieldeckung | 2 % | c | −46,6 | −47,5 | −48,2 | −48,1 | −47,7 | −148,3 | 16,2 |
+| A „Paket 1 plus“: Regenschirm −5 %, freiwillige Leistungen −25 %, Entgelte nach Zieldeckung | 4 % | a | −46,3 | −51,8 | −49,4 | −54,5 | −59,8 | −172,0 | 18,3 |
+| A „Paket 1 plus“: Regenschirm −5 %, freiwillige Leistungen −25 %, Entgelte nach Zieldeckung | 4 % | b | −46,3 | −51,8 | −57,5 | −62,8 | −68,4 | −197,1 | 22,2 |
+| A „Paket 1 plus“: Regenschirm −5 %, freiwillige Leistungen −25 %, Entgelte nach Zieldeckung | 4 % | c | −51,2 | −57,0 | −63,2 | −68,9 | −74,9 | −225,4 | 25,5 |
+| B „Paket 2 plus“: Stellen wie 2022 bis 2032, Regenschirm −10 %, freiwillige Leistungen −25 % des Rests nach Entgelt-Zieldeckung (Regelwerk B4) | 2 % | a | −33,9 | −32,4 | −22,7 | −20,1 | −17,3 | −36,6 | 5,3 |
+| B „Paket 2 plus“: Stellen wie 2022 bis 2032, Regenschirm −10 %, freiwillige Leistungen −25 % des Rests nach Entgelt-Zieldeckung (Regelwerk B4) | 2 % | b | −33,9 | −32,4 | −30,8 | −28,2 | −25,4 | −60,9 | 8,3 |
+| B „Paket 2 plus“: Stellen wie 2022 bis 2032, Regenschirm −10 %, freiwillige Leistungen −25 % des Rests nach Entgelt-Zieldeckung (Regelwerk B4) | 2 % | c | −38,7 | −37,5 | −36,1 | −33,8 | −31,2 | −87,7 | 10,6 |
+| B „Paket 2 plus“: Stellen wie 2022 bis 2032, Regenschirm −10 %, freiwillige Leistungen −25 % des Rests nach Entgelt-Zieldeckung (Regelwerk B4) | 4 % | a | −38,3 | −41,6 | −36,8 | −39,5 | −42,3 | −108,8 | 13,0 |
+| B „Paket 2 plus“: Stellen wie 2022 bis 2032, Regenschirm −10 %, freiwillige Leistungen −25 % des Rests nach Entgelt-Zieldeckung (Regelwerk B4) | 4 % | b | −38,3 | −41,6 | −44,9 | −47,6 | −50,4 | −133,1 | 16,4 |
+| B „Paket 2 plus“: Stellen wie 2022 bis 2032, Regenschirm −10 %, freiwillige Leistungen −25 % des Rests nach Entgelt-Zieldeckung (Regelwerk B4) | 4 % | c | −43,2 | −46,7 | −50,4 | −53,4 | −56,5 | −160,6 | 19,2 |
 | nur Deckel (Vergleich) | 2 % | a | −50,6 | −51,8 | −44,8 | −44,7 | −44,4 | −146,7 | 13,6 |
 | nur Deckel (Vergleich) | 2 % | b | −50,6 | −51,8 | −52,9 | −53,1 | −53,0 | −171,8 | 17,2 |
 | nur Deckel (Vergleich) | 2 % | c | −55,5 | −57,1 | −58,6 | −59,1 | −59,5 | −200,1 | 20,3 |
@@ -209,20 +209,20 @@ Lesart: „Ausgleich 2029 in B1-a verlangt, dass der Zuschussbedarf der Fachbere
 
 TH 05 und TH 02: Personal wurde zwischen Teilhaushalten umgesetzt (Kultur 2020 1,3 → 2025 5,5); Wachstum je TH daher nur Hinweis. Wirkung je TH = Anteil am Gesamtdeckel [R], keine Einzelplanung.
 
-## S9 Zehn Produkte mit dem höchsten Zuschussbedarf 2027 (H6) [F/E]
+## S9 Zehn Produkte mit dem höchsten Zuschussbedarf Ist 2025 (H6) [F/E]
 
-| Produkt | TH | Zuschussbedarf 2027 | davon Personal | ohne Personal/AfA | Einstufung T19 | Beleg |
+| Produkt | TH | Zuschussbedarf Ist 2025 | davon Personal | ohne Personal/AfA | Einstufung T19 | Beleg |
 |---|---|---:|---:|---:|---|---|
-| 36331 Hilfen zur Erziehung | 07 | 34,6 | 2,6 | 32,0 | Aufgabenkritik | HH2027_T1 S. 648 |
-| 36111 Förderung von Kindern in Tageseinrichtungen/T | 07 | 17,8 | 1,4 | 16,4 | echte Pflicht | HH2027_T1 S. 631 |
-| 31211 Leistungen für Unterkunft und Heizung | 06 | 15,1 | 0,5 | 14,6 | Aufgabenkritik | HH2027_T1 S. 563 |
-| 54711 ÖPNV | 06 | 14,8 | 0,2 | 14,3 | Aufgabenkritik | HH2027_T1 S. 619 |
-| 24111 Schülerbeförderung | 04 | 14,2 | 0,2 | 13,9 | Aufgabenkritik | HH2027_T1 S. 455 |
-| 11161 Informationsverarbeitung | 02 | 9,4 | 3,6 | 5,1 | Aufgabenkritik | HH2027_T1 S. 325 |
-| 36343 Eingliederungshilfe für seelisch behinderte K | 07 | 8,5 | 0,8 | 7,6 | Aufgabenkritik | HH2027_T1 S. 660 |
-| 24321 Zentrale schulbezogene Leistungen | 04 | 7,6 | 0,9 | 5,7 | Aufgabenkritik | HH2027_T1 S. 461 |
-| 54211 Bau und Unterhaltung der Kreisstraßen | 09 | 7,6 | 1,1 | 2,7 | Aufgabenkritik | HH2027_T1 S. 744 |
-| 11171 Immobilienmanagement | 09 | 7,1 | 1,4 | 4,8 | Aufgabenkritik | HH2027_T1 S. 717 |
+| 36331 Hilfen zur Erziehung | 07 | 27,4 | 2,3 | 25,1 | Aufgabenkritik | HH2027_T1 S. 648 |
+| 36111 Förderung von Kindern in Tageseinrichtungen/T | 07 | 16,4 | 1,1 | 15,3 | echte Pflicht | HH2027_T1 S. 631 |
+| 31211 Leistungen für Unterkunft und Heizung | 06 | 14,0 | 0,7 | 13,4 | Aufgabenkritik | HH2027_T1 S. 563 |
+| 54211 Bau und Unterhaltung der Kreisstraßen | 09 | 13,2 | 1,1 | 8,8 | Aufgabenkritik | HH2027_T1 S. 744 |
+| 54711 ÖPNV | 06 | 12,3 | 0,2 | 11,8 | Aufgabenkritik | HH2027_T1 S. 619 |
+| 24111 Schülerbeförderung | 04 | 10,6 | 0,2 | 10,4 | Aufgabenkritik | HH2027_T1 S. 455 |
+| 36343 Eingliederungshilfe für seelisch behinderte K | 07 | 6,5 | 0,8 | 5,7 | Aufgabenkritik | HH2027_T1 S. 660 |
+| 11171 Immobilienmanagement | 09 | 5,2 | 1,3 | 3,2 | Aufgabenkritik | HH2027_T1 S. 717 |
+| 11161 Informationsverarbeitung | 02 | 4,6 | 2,1 | 1,8 | Aufgabenkritik | HH2027_T1 S. 325 |
+| 34111 Unterhaltsvorschussleistungen | 07 | 3,5 | 1,1 | 2,4 | echte Pflicht | HH2027_T1 S. 627 |
 
 ## S10 Zehn Produkte mit dem stärksten Anstieg 2021–2025 (H7) [F/R/E]
 
@@ -268,19 +268,20 @@ Näherung: Verteilung nach Anteil an der Kreisumlage 2027 (HH2027_ANL3 S. 3). Ge
 
 ## S12 „Echte Pflicht“ nach Christians Definition (Einstufung T19) [E]
 
-Nur Leistungen, die 1:1 in EUR festgeschrieben oder durchgereicht werden. Bedarf ohne Personal/Abschreibungen 2027 zusammen 27,1; alles andere (125,5) ist Gegenstand der Aufgabenkritik.
+Nur Leistungen, die 1:1 in EUR festgeschrieben oder durchgereicht werden. Bedarf ohne Personal/Abschreibungen 2027 zusammen 23,9; alles andere (105,8) ist Gegenstand der Aufgabenkritik.
 
 | Produkt | Bedarf ohne Personal/AfA 2027 | Begründung |
 |---|---:|---|
-| 36111 Förderung von Kindern in Tageseinrichtun | 16,4 | Kita-Finanzierung: gesetzlicher Finanzierungsanteil nach KiFöG LSA an die Gemeinden |
-| 31331 Leistungen bei Krankheit, Schwangerschaf | 2,7 | AsylbLG § 4 (Leistungsumfang gesetzlich) |
-| 31111 Hilfe zum Lebensunterhalt (3. Kap. SGB X | 2,5 | Hilfe zum Lebensunterhalt: Regelsätze SGB XII |
-| 34111 Unterhaltsvorschussleistungen | 2,0 | Unterhaltsvorschuss: Beträge nach UVG, Kreisanteil gesetzlich (FamBeFöG LSA) |
-| 31141 Hilfe zur Gesundheit (5. Kap. SGB XII) | 1,8 | Hilfe zur Gesundheit: Leistungsumfang wie GKV (SGB XII) |
-| 31231 Einmalige Leistungen | 0,7 | Einmalige Leistungen SGB II (Beträge gesetzlich) |
+| 36111 Förderung von Kindern in Tageseinrichtun | 15,3 | Kita-Finanzierung: gesetzlicher Finanzierungsanteil nach KiFöG LSA an die Gemeinden |
+| 34111 Unterhaltsvorschussleistungen | 2,4 | Unterhaltsvorschuss: Beträge nach UVG, Kreisanteil gesetzlich (FamBeFöG LSA) |
+| 31111 Hilfe zum Lebensunterhalt (3. Kap. SGB X | 2,0 | Hilfe zum Lebensunterhalt: Regelsätze SGB XII |
+| 31141 Hilfe zur Gesundheit (5. Kap. SGB XII) | 1,4 | Hilfe zur Gesundheit: Leistungsumfang wie GKV (SGB XII) |
+| 31331 Leistungen bei Krankheit, Schwangerschaf | 1,3 | AsylbLG § 4 (Leistungsumfang gesetzlich) |
+| 31231 Einmalige Leistungen | 0,6 | Einmalige Leistungen SGB II (Beträge gesetzlich) |
 | 31151 Hilfe zur Überwindung besonderer soziale | 0,3 | Hilfen nach 8./9. Kap. SGB XII (u. a. Blindenhilfe, Beträge gesetzlich) |
-| 31351 Sonstige Leistungen nach § 6 AsylbLG | 0,2 | AsylbLG § 6 (Leistungsumfang gesetzlich) |
-| 31261 Leistungen für Bildung und Teilhabe nach | 0,2 | Bildung und Teilhabe SGB II (Beträge gesetzlich, Bund erstattet) |
+| 36332 Hilfen für unbegleitete minderjährige Fl | 0,2 | UMA: Land erstattet (durchgereicht) |
+| 31261 Leistungen für Bildung und Teilhabe nach | 0,1 | Bildung und Teilhabe SGB II (Beträge gesetzlich, Bund erstattet) |
+| 31351 Sonstige Leistungen nach § 6 AsylbLG | 0,1 | AsylbLG § 6 (Leistungsumfang gesetzlich) |
 | 34511 Leistungen für Bildung und Teilhabe nach | 0,1 | Bildung und Teilhabe BKGG (Beträge gesetzlich, Bund erstattet) |
 | 31161 Grundsicherung im Alter und bei Erwerbsm | 0,0 | Grundsicherung im Alter: 100 % Bundeserstattung (durchgereicht) |
 | 31121 Hilfe zur Pflege (7. Kap. SGB XII) | 0,0 | Hilfe zur Pflege: Leistung nach SGB XII, Kostenbeteiligung nach AG SGB XII LSA |
@@ -290,7 +291,6 @@ Nur Leistungen, die 1:1 in EUR festgeschrieben oder durchgereicht werden. Bedarf
 | 31322 ZAST Grundleistungen nach § 3 AsylbLG -  | 0,0 | AsylbLG § 3 ZAST (Land erstattet) |
 | 31342 ZAST Arbeitsangelegenheiten nach § 5 Asy | 0,0 | AsylbLG § 5 ZAST |
 | 31411 Eingliederungshilfe nach SGB IX | 0,0 | Eingliederungshilfe SGB IX: Land Träger, Kreisbeteiligung gesetzlich |
-| 36332 Hilfen für unbegleitete minderjährige Fl | 0,0 | UMA: Land erstattet (durchgereicht) |
 | 53710 Abfallwirtschaft | 0,0 | Abfallwirtschaft: Gebührenhaushalt, kostendeckend |
 | 53711 BgA duale Systeme | 0,0 | BgA duale Systeme: kostendeckend |
 | 12711 Rettungsdienst | 0,0 | Rettungsdienst: kostendeckend über Entgelte |

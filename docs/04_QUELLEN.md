@@ -84,7 +84,7 @@ Nur Ablage, **keine Datenaufnahme** (Koordinator/Christian 04.12.2026). 49 neue 
 |---|---|---|
 | HH 2020 | 2995 | Vorlage, HH-Plan (696 S.), geänderte Satzung/Gesamtplan, Anl. 2–5, Teil 3 WP |
 | NT 2020 | 3117 | Vorlage (Plan bytegleich vorhanden: `2020_NT1_Haushaltsplan.pdf`) |
-| HH 2021 | 3179 | Vorlage, Teil I (304 S.), Teil II Beteiligungen, Anl. 2–3 |
+| HH 2021 | 3179 | Vorlage, Teil I (304 S.), Teil II Beteiligungen, Anl. 2–3 · **ohne Produktpläne** (verweist auf den Entwurf, siehe Abschnitt 21.12.2026) |
 | HH 2022 | 3367 | Vorlage, HH-Plan (306 S.), Teil II JA 2020/WP (2 Dateien), Anl. 2–3 |
 | NT 2022 | 3528 | Vorlage, 1. NT Lesefassung |
 | HH 2023 | 3581 | Vorlage, HH-Plan (732 S.), WP Teil 2 (4 Dateien), Anl. 2–3 |
@@ -92,6 +92,20 @@ Nur Ablage, **keine Datenaufnahme** (Koordinator/Christian 04.12.2026). 49 neue 
 | JA 2022 | 4919 | Vorlage, Jahresabschluss (Prüfbericht bytegleich mit `2023_JA_Pruefbericht.pdf`, gemeinsamer Bericht 2022–2023) |
 
 Nicht gefunden: Nachträge 2021 und 2023 (keine Vorlage im Ratsinfo). WP 2023 Teil 2 überwiegend Scans ohne Textebene.
+
+### Ergänzung 21.12.2026 (T29): HH 2021 Produktpläne, StaLA 6L202, Stadt Leuna
+- **HH 2021, Produktpläne nur als Entwurf.** Der beschlossene Plan (kvonr 3179, Teil I S. 4) enthält keine Produkt-Teilpläne,
+  sie stehen nur im Entwurf. Der Entwurf ist im Ratsinfo nicht veröffentlicht (Suche „Haushaltsplan(entwurf) 2021“, Sitzungen FA 13.10.2020
+  und KA 25.11.2020 ohne Planentwurf). Übernommen aus Drive: `raw/pdf/2021_Entwurf_HH-Plan_Teil-I-II.pdf` (Teil I + II, 715 S.,
+  PDF zur Textfassung `raw/text/2021_Entwurf_HH-Plan_Textfassung.txt`). **Stand = Entwurf:** Produktwerte so kennzeichnen;
+  Änderungen bis zum Beschluss stehen in `2021_Beschluss_Anl2_Aenderungen-zum-Entwurf.pdf`. Beschlossene Produktpläne 2021 nur über die Kämmerei.
+  Die Drive-Datei „Haushaltsplan 2021.pdf“ (16,5 MB) ist der Plan der Stadt Landsberg, nicht übernommen.
+- **StaLA 6L202** (Jahresrechnungsstatistik, u. a. Landkreise nach Produktklassen in EUR je Einwohner): Jahrgänge 2019–2024
+  (2021 auch Korrekturausgabe = maßgeblich) in `raw/pdf/vergleich/StaLA_6L202_*.pdf`. statistischebibliothek.de ist aus der Cloud erreichbar.
+- **Stadt Leuna:** Kein Jahresabschluss veröffentlicht oder festgestellt. Laut Vorbericht HH 2026/27 (PDF-S. 26–27, 74, Stand Dez. 2025):
+  JA 2013–2020 aufgestellt, 2021 in Prüfung/Verbuchung, 2022–2024 offen. Übernommen: Doppelhaushalt 2026/2027, Umsetzungsplan
+  BV-051-2025, Niederschriftsauszug FA 05.03.2026 (`raw/pdf/vergleich/Leuna_*.pdf`). Ratsinfo Leuna: leuna.allris.cloud/public (ALLRIS 4).
+  Nicht übernommen: 1. Nachtrag 2026/27 (BV-177-2026, nur online), Satzung 2026/27 einzeln (im Plan enthalten).
 
 ## Google Drive (Bestand Christian)
 | Datei | Drive-ID | Status |

@@ -1,0 +1,109 @@
+{
+ "id": "V-01",
+ "erzeugt_von": "gesamtanalyse/werkzeuge/erzeuge_v.py",
+ "netto_abschreibung_mio": {
+  "2019": {
+   "wert": 5.77,
+   "beleg": "JA 2019 S. 53"
+  },
+  "2020": {
+   "wert": 5.26,
+   "beleg": "JA 2020/21 S. 55"
+  },
+  "2021": {
+   "wert": 5.23,
+   "beleg": "JA 2020/21 S. 62"
+  },
+  "2022": {
+   "wert": 5.35,
+   "beleg": "JA 2022 S. 50"
+  },
+  "2023": {
+   "wert": 5.28,
+   "beleg": "JA 2023 S. 55"
+  },
+  "2024": {
+   "wert": 5.26,
+   "beleg": "JA 2024 S. 58"
+  },
+  "2025": {
+   "wert": 5.62,
+   "beleg": "HH2027_T1 Kontenebene 571100 − 453100/453103/453400"
+  },
+  "2026": {
+   "wert": 6.53,
+   "beleg": "HH2027_T1 S. 37 (inkl. Wertveränderungen)"
+  },
+  "2027": {
+   "wert": 6.98,
+   "beleg": "HH2027_T1 S. 37 (inkl. Wertveränderungen)"
+  },
+  "2028": {
+   "wert": 7.26,
+   "beleg": "HH2027_T1 S. 37 (inkl. Wertveränderungen)"
+  },
+  "2029": {
+   "wert": 7.55,
+   "beleg": "HH2027_T1 S. 37 (inkl. Wertveränderungen)"
+  },
+  "2030": {
+   "wert": 7.91,
+   "beleg": "HH2027_T1 S. 37 (inkl. Wertveränderungen)"
+  }
+ },
+ "abschreibungen_mio": {
+  "2025": 15.42,
+  "2026": 16.74,
+  "2027": 17.95,
+  "2028": 20.84,
+  "2029": 22.26,
+  "2030": 23.92
+ },
+ "ertraege_sonderposten_mio": {
+  "2025": 9.8,
+  "2026": 10.39,
+  "2027": 11.14,
+  "2028": 13.58,
+  "2029": 14.71,
+  "2030": 16.02
+ },
+ "zinsertraege_mio": {
+  "2025": 1.61,
+  "2026": 1.45,
+  "2027": 1.34,
+  "2028": 0.04,
+  "2029": 0.04,
+  "2030": 0.04
+ },
+ "zinsaufwand_mio": {
+  "2025": 0.6,
+  "2026": 0.72,
+  "2027": 0.88,
+  "2028": 1.66,
+  "2029": 2.37,
+  "2030": 2.33
+ },
+ "zinssaldo_mio": {
+  "2025": 1.01,
+  "2026": 0.73,
+  "2027": 0.46,
+  "2028": -1.62,
+  "2029": -2.33,
+  "2030": -2.29
+ },
+ "folgelast_mio": {
+  "2025": 4.61,
+  "2026": 5.8,
+  "2027": 6.52,
+  "2028": 8.89,
+  "2029": 9.88,
+  "2030": 10.2
+ },
+ "anstieg_2025_2030_mio": {
+  "netto_abschreibung": 2.3,
+  "zinssaldo": 3.3,
+  "folgelast": 5.6
+ },
+ "kreditaufnahme_2027_mio": 11.7,
+ "beleg": "HH2027_T1 S. 37 (Plan), S. 121 Z. 7/14 (Zinsen), S. 35 (Kredit); Ist 2019–2024 Jahresabschlüsse (Querbudget 99-2)"
+}

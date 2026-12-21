@@ -1,0 +1,491 @@
+produkt_nr;bezeichnung;aufgabenart;tabelle;kennzahl;einheit;ist_2025;plan_2026;plan_2027;plan_2030;plan_konstant_2027_2030;beleg
+11121;Finanzmanagement;Pflicht_eigen_gestaltbar;Grundzahlen;Amtshilfeersuchen EfA;Anzahl;838.0;1000.0;1000.0;1000.0;ja;HH2027_T1 S. 308
+11121;Finanzmanagement;Pflicht_eigen_gestaltbar;Grundzahlen;Anmeldung Insolvenzen;Anzahl;187.0;250.0;200.0;200.0;ja;HH2027_T1 S. 308
+11121;Finanzmanagement;Pflicht_eigen_gestaltbar;Grundzahlen;Mahnungen;Anzahl;16109.0;15000.0;16000.0;16000.0;ja;HH2027_T1 S. 308
+11122;Rechnungsprüfung;Pflicht_eigen_gestaltbar;Grundzahlen;Jahresabschlüsse Kommunen;Anzahl;27.0;30.0;20.0;20.0;ja;HH2027_T1 S. 294
+11122;Rechnungsprüfung;Pflicht_eigen_gestaltbar;Grundzahlen;Jahresabschlüsse u.a. EFA, Zweckverbände;Anzahl;5.0;9.0;9.0;9.0;ja;HH2027_T1 S. 294
+11122;Rechnungsprüfung;Pflicht_eigen_gestaltbar;Grundzahlen;Kassenprüfungen Kommunen;Anzahl;14.0;14.0;14.0;14.0;ja;HH2027_T1 S. 294
+11122;Rechnungsprüfung;Pflicht_eigen_gestaltbar;Grundzahlen;Kassenprüfungen u.a. EFA, Zweckverbände;Anzahl;0.0;9.0;9.0;9.0;ja;HH2027_T1 S. 294
+11122;Rechnungsprüfung;Pflicht_eigen_gestaltbar;Grundzahlen;Prüfungen Kommunen, überörtlich;Anzahl;5.0;5.0;5.0;5.0;ja;HH2027_T1 S. 294
+11122;Rechnungsprüfung;Pflicht_eigen_gestaltbar;Grundzahlen;Prüfungen VWN Kommunen, EFA, ZV;Anzahl;133.0;140.0;140.0;140.0;ja;HH2027_T1 S. 294
+11122;Rechnungsprüfung;Pflicht_eigen_gestaltbar;Grundzahlen;Vergabeprüfungen;Anzahl;59.0;70.0;70.0;70.0;ja;HH2027_T1 S. 294
+11122;Rechnungsprüfung;Pflicht_eigen_gestaltbar;Grundzahlen;sonstige Prüfungen;Anzahl;6.0;5.0;5.0;5.0;ja;HH2027_T1 S. 294
+11132;Vergabestelle;Pflicht_eigen_gestaltbar;Grundzahlen;Vergabeverfahren;Anzahl;261.0;300.0;300.0;300.0;ja;HH2027_T1 S. 311
+11141;Personalmanagement;Pflicht_eigen_gestaltbar;Grundzahlen;Dauerstellen der Kreisverwaltung;Anzahl;1002.497;1021.599;1021.599;1021.599;ja;HH2027_T1 S. 314
+11142;Rechtsangelegenheiten;Pflicht_eigen_gestaltbar;Grundzahlen;Anzahl der geführten Gerichtsverfahren;Anzahl;94.0;100.0;100.0;100.0;ja;HH2027_T1 S. 317
+11151;Kommunalaufsicht;Pflicht_uebertragen;Grundzahlen;Einwohnerzahl;Anzahl;181327.0;179789.0;178534.0;174525.0;nein;HH2027_T1 S. 320
+11171;Immobilienmanagement;Pflicht_eigen_gestaltbar;Grundzahlen;Bewirtschaftungskosten;€;1836674.0;2053800.0;2074500.0;2265388.0;nein;HH2027_T1 S. 714
+11171;Immobilienmanagement;Pflicht_eigen_gestaltbar;Grundzahlen;Bewirtschaftungskosten je qm;€;41.29;46.17;46.63;50.92;nein;HH2027_T1 S. 714
+11171;Immobilienmanagement;Pflicht_eigen_gestaltbar;Grundzahlen;Bruttogrundfläche;qm;44485.43;44485.43;44485.43;44485.43;ja;HH2027_T1 S. 714
+11171;Immobilienmanagement;Pflicht_eigen_gestaltbar;Grundzahlen;Reinigungskosten insgesamt;€;485483.0;640000.0;610000.0;660000.0;nein;HH2027_T1 S. 714
+11171;Immobilienmanagement;Pflicht_eigen_gestaltbar;Grundzahlen;Reinigungskosten je qm;€;10.91;14.39;13.71;14.89;nein;HH2027_T1 S. 714
+11171;Immobilienmanagement;Pflicht_eigen_gestaltbar;Grundzahlen;Stromverbrauch je qm;€;6.41;7.01;6.74;7.87;nein;HH2027_T1 S. 714
+11171;Immobilienmanagement;Pflicht_eigen_gestaltbar;Grundzahlen;Stromverbrauchskosten insgesamt;€;285178.0;312000.0;300000.0;350000.0;nein;HH2027_T1 S. 714
+11171;Immobilienmanagement;Pflicht_eigen_gestaltbar;Grundzahlen;Wärmeverbrauch je qm;€;9.14;8.43;9.89;10.12;nein;HH2027_T1 S. 714
+11171;Immobilienmanagement;Pflicht_eigen_gestaltbar;Grundzahlen;Wärmeverbrauchkosten insgesamt;€;406683.0;375000.0;440000.0;450000.0;nein;HH2027_T1 S. 714
+12231;Lebensmittelüberwachung;Pflicht_uebertragen;Grundzahlen;*1 Lebensmittelkontrollen;Anzahl;1551.0;1808.0;1720.0;1720.0;ja;HH2027_T1 S. 680
+12231;Lebensmittelüberwachung;Pflicht_uebertragen;Grundzahlen;*2 Lebensmittellproben;Anzahl;959.0;962.0;986.0;986.0;ja;HH2027_T1 S. 680
+12232;Schlachttier- und Fleischuntersuchung;Pflicht_uebertragen;Grundzahlen;Ambulante Schlachtungen;Anzahl;866.0;1124.0;990.0;990.0;ja;HH2027_T1 S. 683
+12232;Schlachttier- und Fleischuntersuchung;Pflicht_uebertragen;Grundzahlen;Gewerbliche Schlachtungen;Anzahl;2076.0;1947.0;2000.0;2000.0;ja;HH2027_T1 S. 683
+12251;Angelegenheiten des Straßenverkehrs;Pflicht_uebertragen;Grundzahlen;Ausnahmegenehmigung Schwerbehindertenparken;Anzahl;179.0;250.0;250.0;250.0;ja;HH2027_T1 S. 352
+12251;Angelegenheiten des Straßenverkehrs;Pflicht_uebertragen;Grundzahlen;Ausnahmegenehmigung Sonn- und Feiertag;Anzahl;251.0;300.0;300.0;300.0;ja;HH2027_T1 S. 352
+12251;Angelegenheiten des Straßenverkehrs;Pflicht_uebertragen;Grundzahlen;Beschwerde- und Widerspruchsverfahren;Anzahl;424.0;400.0;400.0;400.0;ja;HH2027_T1 S. 352
+12251;Angelegenheiten des Straßenverkehrs;Pflicht_uebertragen;Grundzahlen;Genehmigungen Schwerlasttransporte;Anzahl;39.0;50.0;60.0;60.0;nein;HH2027_T1 S. 352
+12251;Angelegenheiten des Straßenverkehrs;Pflicht_uebertragen;Grundzahlen;Genehmigungen zu Arbeiten im Straßenraum;Anzahl;989.0;1200.0;1200.0;1200.0;ja;HH2027_T1 S. 352
+12251;Angelegenheiten des Straßenverkehrs;Pflicht_uebertragen;Grundzahlen;Verfahren gewerbl. Güterverkehr;Anzahl;425.0;350.0;350.0;350.0;ja;HH2027_T1 S. 352
+12251;Angelegenheiten des Straßenverkehrs;Pflicht_uebertragen;Grundzahlen;Verfahren gewerbl. Personenverkehr;Anzahl;387.0;400.0;400.0;400.0;ja;HH2027_T1 S. 352
+12251;Angelegenheiten des Straßenverkehrs;Pflicht_uebertragen;Grundzahlen;Überwachung der Baustellenanordnungen;Anzahl;105.0;130.0;130.0;130.0;ja;HH2027_T1 S. 352
+12261;Fahrerlaubnisse, Kfz-Angelegenheiten;Pflicht_uebertragen;Grundzahlen;Ausstellung internationaler Führerscheine;Anzahl;531.0;500.0;500.0;500.0;ja;HH2027_T1 S. 355
+12261;Fahrerlaubnisse, Kfz-Angelegenheiten;Pflicht_uebertragen;Grundzahlen;Erteilung Fahrerlaubnisse;Anzahl;13117.0;13000.0;13000.0;13000.0;ja;HH2027_T1 S. 355
+12261;Fahrerlaubnisse, Kfz-Angelegenheiten;Pflicht_uebertragen;Grundzahlen;Fahrerlaubnis zur Fahrgastbeförderung;Anzahl;388.0;400.0;400.0;400.0;ja;HH2027_T1 S. 355
+12261;Fahrerlaubnisse, Kfz-Angelegenheiten;Pflicht_uebertragen;Grundzahlen;Kfz-Bestand;Anzahl;173787.0;174000.0;174500.0;176000.0;nein;HH2027_T1 S. 355
+12261;Fahrerlaubnisse, Kfz-Angelegenheiten;Pflicht_uebertragen;Grundzahlen;Kfz-Neuzulassung;Anzahl;5750.0;5800.0;5800.0;5800.0;ja;HH2027_T1 S. 355
+12261;Fahrerlaubnisse, Kfz-Angelegenheiten;Pflicht_uebertragen;Grundzahlen;Kfz-Stilllegungen;Anzahl;13898.0;14000.0;14000.0;14000.0;ja;HH2027_T1 S. 355
+12261;Fahrerlaubnisse, Kfz-Angelegenheiten;Pflicht_uebertragen;Grundzahlen;Kfz-Versicherungsanzeigen;Anzahl;2369.0;2500.0;2800.0;2500.0;nein;HH2027_T1 S. 355
+12261;Fahrerlaubnisse, Kfz-Angelegenheiten;Pflicht_uebertragen;Grundzahlen;Kfz-Versicherungswechsel;Anzahl;16128.0;16000.0;16000.0;16000.0;ja;HH2027_T1 S. 355
+12261;Fahrerlaubnisse, Kfz-Angelegenheiten;Pflicht_uebertragen;Grundzahlen;Kfz-Zulassungen gesamt;Anzahl;28891.0;30000.0;30000.0;30000.0;ja;HH2027_T1 S. 355
+12261;Fahrerlaubnisse, Kfz-Angelegenheiten;Pflicht_uebertragen;Grundzahlen;Negativmaßnahmen (Entzug, Maßnahmen, Gutachten usw.);Anzahl;2032.0;;2200.0;2200.0;ja;HH2027_T1 S. 355
+12261;Fahrerlaubnisse, Kfz-Angelegenheiten;Pflicht_uebertragen;Grundzahlen;Umtausch Fahrerlaubnisse;Anzahl;9311.0;8800.0;8800.0;8800.0;ja;HH2027_T1 S. 355
+12261;Fahrerlaubnisse, Kfz-Angelegenheiten;Pflicht_uebertragen;Grundzahlen;Verlängerung Fahrerlaubnisse;Anzahl;572.0;600.0;600.0;600.0;nein;HH2027_T1 S. 355
+12272;Staatsangehörigkeitsangelegenheiten;Pflicht_uebertragen;Grundzahlen;Einbürgerungen;Anzahl;221.0;200.0;300.0;350.0;nein;HH2027_T1 S. 538
+12281;Aufenthalt von Ausländern;Pflicht_uebertragen;Grundzahlen;Aufenthaltserlaubnisse;Anzahl;7321.0;7500.0;7500.0;7750.0;nein;HH2027_T1 S. 541
+12281;Aufenthalt von Ausländern;Pflicht_uebertragen;Grundzahlen;Unionsbürger;Anzahl;3146.0;3500.0;3500.0;3800.0;nein;HH2027_T1 S. 541
+12622;Brandsicherheitsschauen/-schutzprüfung;Pflicht_uebertragen;Grundzahlen;Beratungen/Begehungen;Anzahl;227.0;230.0;230.0;230.0;ja;HH2027_T1 S. 722
+12622;Brandsicherheitsschauen/-schutzprüfung;Pflicht_uebertragen;Grundzahlen;Brandsicherheitsschauen;Anzahl;50.0;50.0;50.0;50.0;ja;HH2027_T1 S. 722
+12622;Brandsicherheitsschauen/-schutzprüfung;Pflicht_uebertragen;Grundzahlen;Stellungnahmen;Anzahl;184.0;180.0;180.0;180.0;ja;HH2027_T1 S. 722
+21611;"Sekundarschule ""Quer-Bunt"" - teilweise gebundene";Pflicht_eigen_gestaltbar;Grundzahlen;Bewirtschaftungskosten;€;-189190.44;-208900.0;-211700.0;-211700.0;ja;HH2027_T1 S. 373
+21611;"Sekundarschule ""Quer-Bunt"" - teilweise gebundene";Pflicht_eigen_gestaltbar;Grundzahlen;Bruttogrundfläche;qm;5211.15;5211.15;5211.15;5211.15;ja;HH2027_T1 S. 373
+21611;"Sekundarschule ""Quer-Bunt"" - teilweise gebundene";Pflicht_eigen_gestaltbar;Grundzahlen;Klassenzahl;Anzahl;22.0;20.0;23.0;23.0;ja;HH2027_T1 S. 373
+21611;"Sekundarschule ""Quer-Bunt"" - teilweise gebundene";Pflicht_eigen_gestaltbar;Grundzahlen;Kosten f. UM;€;-4396.8;-6000.0;-7000.0;-7000.0;ja;HH2027_T1 S. 373
+21611;"Sekundarschule ""Quer-Bunt"" - teilweise gebundene";Pflicht_eigen_gestaltbar;Grundzahlen;Schülerzahl;Anzahl;480.0;500.0;500.0;500.0;ja;HH2027_T1 S. 373
+21611;"Sekundarschule ""Quer-Bunt"" - teilweise gebundene";Pflicht_eigen_gestaltbar;Kennzahlen;Bewirtschaftungskosten je Schüler;€;-351.07;-435.21;-423.4;-423.4;ja;HH2027_T1 S. 373
+21611;"Sekundarschule ""Quer-Bunt"" - teilweise gebundene";Pflicht_eigen_gestaltbar;Kennzahlen;Bewirtschaftungskosten je qm;€;-36.06;-40.09;-40.62;-40.62;ja;HH2027_T1 S. 373
+21611;"Sekundarschule ""Quer-Bunt"" - teilweise gebundene";Pflicht_eigen_gestaltbar;Kennzahlen;Durchschnittl. Klassenstärke;Anzahl;21.74;24.0;21.74;21.74;ja;HH2027_T1 S. 373
+21611;"Sekundarschule ""Quer-Bunt"" - teilweise gebundene";Pflicht_eigen_gestaltbar;Kennzahlen;Kosten Unterrichtsmittel je Schüler;€;-15.0;-14.17;-14.0;-14.0;ja;HH2027_T1 S. 373
+21612;"Sekundarschule ""Adolf Holst"" - offene Ganztagsschule";Pflicht_eigen_gestaltbar;Grundzahlen;Bewirtschaftungskosten;€;-134002.21;-142100.0;-144000.0;-144000.0;ja;HH2027_T1 S. 376
+21612;"Sekundarschule ""Adolf Holst"" - offene Ganztagsschule";Pflicht_eigen_gestaltbar;Grundzahlen;Bruttogrundfläche;qm;3845.22;3845.22;4281.13;4281.13;ja;HH2027_T1 S. 376
+21612;"Sekundarschule ""Adolf Holst"" - offene Ganztagsschule";Pflicht_eigen_gestaltbar;Grundzahlen;Klassenzahl;Anzahl;12.0;12.0;13.0;13.0;ja;HH2027_T1 S. 376
+21612;"Sekundarschule ""Adolf Holst"" - offene Ganztagsschule";Pflicht_eigen_gestaltbar;Grundzahlen;Kosten f. UM;€;-2876.88;-4000.0;-5000.0;-5000.0;ja;HH2027_T1 S. 376
+21612;"Sekundarschule ""Adolf Holst"" - offene Ganztagsschule";Pflicht_eigen_gestaltbar;Grundzahlen;Schülerzahl;Anzahl;261.0;260.0;285.0;285.0;ja;HH2027_T1 S. 376
+21612;"Sekundarschule ""Adolf Holst"" - offene Ganztagsschule";Pflicht_eigen_gestaltbar;Kennzahlen;Bewirtschaftungskosten je Schüler;€;-526.05;-546.54;-505.26;-505.26;ja;HH2027_T1 S. 376
+21612;"Sekundarschule ""Adolf Holst"" - offene Ganztagsschule";Pflicht_eigen_gestaltbar;Kennzahlen;Bewirtschaftungskostene je qm;€;-35.71;-36.95;-41.08;-41.08;ja;HH2027_T1 S. 376
+21612;"Sekundarschule ""Adolf Holst"" - offene Ganztagsschule";Pflicht_eigen_gestaltbar;Kennzahlen;Durchschnittl. Klassenstärke;Anzahl;21.74;21.67;21.92;21.92;ja;HH2027_T1 S. 376
+21612;"Sekundarschule ""Adolf Holst"" - offene Ganztagsschule";Pflicht_eigen_gestaltbar;Kennzahlen;Kosten Unterrichtsmittel je Schüler;€;-15.0;-15.38;-17.54;-17.54;ja;HH2027_T1 S. 376
+21613;"Sekundarschule ""Saale-Elster-Auen"" Schkopau";Pflicht_eigen_gestaltbar;Grundzahlen;Bewirtschaftungskosten;€;-71889.91;-82400.0;-82000.0;-82000.0;ja;HH2027_T1 S. 379
+21613;"Sekundarschule ""Saale-Elster-Auen"" Schkopau";Pflicht_eigen_gestaltbar;Grundzahlen;Bruttogrundfläche;qm;2391.4;2391.4;2391.4;2391.4;ja;HH2027_T1 S. 379
+21613;"Sekundarschule ""Saale-Elster-Auen"" Schkopau";Pflicht_eigen_gestaltbar;Grundzahlen;Klassenzahl;Anzahl;15.0;15.0;16.0;16.0;ja;HH2027_T1 S. 379
+21613;"Sekundarschule ""Saale-Elster-Auen"" Schkopau";Pflicht_eigen_gestaltbar;Grundzahlen;Kosten f. UM;€;-5596.85;-7000.0;-8000.0;-8000.0;ja;HH2027_T1 S. 379
+21613;"Sekundarschule ""Saale-Elster-Auen"" Schkopau";Pflicht_eigen_gestaltbar;Grundzahlen;Schülerzahl;Anzahl;323.0;307.0;376.0;376.0;ja;HH2027_T1 S. 379
+21613;"Sekundarschule ""Saale-Elster-Auen"" Schkopau";Pflicht_eigen_gestaltbar;Kennzahlen;Bewirtschaftungskosten je Schüler;€;-256.03;-235.43;-218.09;-218.09;ja;HH2027_T1 S. 379
+21613;"Sekundarschule ""Saale-Elster-Auen"" Schkopau";Pflicht_eigen_gestaltbar;Kennzahlen;Bewirtschaftungskosten je qm;€;-32.87;-34.46;-34.29;-34.29;ja;HH2027_T1 S. 379
+21613;"Sekundarschule ""Saale-Elster-Auen"" Schkopau";Pflicht_eigen_gestaltbar;Kennzahlen;Durchschnittl. Klassenstärke;Anzahl;20.47;23.33;23.5;23.5;ja;HH2027_T1 S. 379
+21613;"Sekundarschule ""Saale-Elster-Auen"" Schkopau";Pflicht_eigen_gestaltbar;Kennzahlen;Kosten Unterrichtsmittel je Schüler;€;-19.54;-20.0;-21.28;-21.28;ja;HH2027_T1 S. 379
+21615;"Sekundarschule ""August Bebel""";Pflicht_eigen_gestaltbar;Grundzahlen;Bewirtschaftungskosten;€;-159255.47;;-188800.0;-188800.0;ja;HH2027_T1 S. 383
+21615;"Sekundarschule ""August Bebel""";Pflicht_eigen_gestaltbar;Grundzahlen;Bruttogrundfläche;qm;6812.91;7248.82;7248.82;7248.82;ja;HH2027_T1 S. 383
+21615;"Sekundarschule ""August Bebel""";Pflicht_eigen_gestaltbar;Grundzahlen;Klassenzahl;Anzahl;17.0;17.0;17.0;17.0;ja;HH2027_T1 S. 383
+21615;"Sekundarschule ""August Bebel""";Pflicht_eigen_gestaltbar;Grundzahlen;Kosten f. UM;€;-6061.58;-6500.0;-6500.0;-6500.0;nein;HH2027_T1 S. 383
+21615;"Sekundarschule ""August Bebel""";Pflicht_eigen_gestaltbar;Grundzahlen;Schülerzahl;Anzahl;365.0;365.0;371.0;371.0;ja;HH2027_T1 S. 383
+21615;"Sekundarschule ""August Bebel""";Pflicht_eigen_gestaltbar;Kennzahlen;Bewirtschaftungskosten je Schüler;€;-482.47;-500.21;;-508.89;nein;HH2027_T1 S. 383
+21615;"Sekundarschule ""August Bebel""";Pflicht_eigen_gestaltbar;Kennzahlen;Bewirtschaftungskosten je qm;€;-24.29;-28.28;-26.05;-26.05;ja;HH2027_T1 S. 383
+21615;"Sekundarschule ""August Bebel""";Pflicht_eigen_gestaltbar;Kennzahlen;Durchschnittl. Klassenstärke;Anzahl;21.47;23.85;21.82;21.82;ja;HH2027_T1 S. 383
+21615;"Sekundarschule ""August Bebel""";Pflicht_eigen_gestaltbar;Kennzahlen;Kosten Unterrichtsmittel je Schüler;€;-18.36;-17.82;-17.52;-17.52;ja;HH2027_T1 S. 383
+21616;Sekundarschule Unteres Geiseltal;Pflicht_eigen_gestaltbar;Grundzahlen;Bewirtschaftungskosten;€;-131292.01;-147700.0;-149300.0;-149300.0;ja;HH2027_T1 S. 386
+21616;Sekundarschule Unteres Geiseltal;Pflicht_eigen_gestaltbar;Grundzahlen;Bruttogrundfläche;qm;4666.71;4666.71;4666.71;4666.71;ja;HH2027_T1 S. 386
+21616;Sekundarschule Unteres Geiseltal;Pflicht_eigen_gestaltbar;Grundzahlen;Klassenzahl;Anzahl;13.0;14.0;15.0;15.0;ja;HH2027_T1 S. 386
+21616;Sekundarschule Unteres Geiseltal;Pflicht_eigen_gestaltbar;Grundzahlen;Kosten f. UM;€;-2688.09;-5000.0;-5500.0;-5500.0;ja;HH2027_T1 S. 386
+21616;Sekundarschule Unteres Geiseltal;Pflicht_eigen_gestaltbar;Grundzahlen;Schülerzahl;Anzahl;279.0;307.0;340.0;340.0;ja;HH2027_T1 S. 386
+21616;Sekundarschule Unteres Geiseltal;Pflicht_eigen_gestaltbar;Kennzahlen;Bewirtschaftungskosten je Schüler;€;-475.27;-481.11;-439.12;-439.12;ja;HH2027_T1 S. 387
+21616;Sekundarschule Unteres Geiseltal;Pflicht_eigen_gestaltbar;Kennzahlen;Bewirtschaftungskosten je qm;€;-28.41;-31.65;-31.99;-31.99;ja;HH2027_T1 S. 387
+21616;Sekundarschule Unteres Geiseltal;Pflicht_eigen_gestaltbar;Kennzahlen;Durchschnittl. Klassenstärke;Anzahl;21.46;23.85;22.67;22.67;ja;HH2027_T1 S. 387
+21616;Sekundarschule Unteres Geiseltal;Pflicht_eigen_gestaltbar;Kennzahlen;Kosten Unterrichtsmittel je Schüler;€;-16.13;-17.82;-16.18;-16.18;ja;HH2027_T1 S. 387
+21619;"Sekundarschule ""Johann Wolfgang von Goethe"" - offene";Pflicht_eigen_gestaltbar;Grundzahlen;Bewirtschaftungskosten;€;-215236.55;-238600.0;-243000.0;-243000.0;ja;HH2027_T1 S. 390
+21619;"Sekundarschule ""Johann Wolfgang von Goethe"" - offene";Pflicht_eigen_gestaltbar;Grundzahlen;Bruttogrundfläche;qm;8436.07;8436.07;8436.07;8436.07;ja;HH2027_T1 S. 390
+21619;"Sekundarschule ""Johann Wolfgang von Goethe"" - offene";Pflicht_eigen_gestaltbar;Grundzahlen;Klassenzahl;Anzahl;21.0;20.0;21.0;21.0;ja;HH2027_T1 S. 390
+21619;"Sekundarschule ""Johann Wolfgang von Goethe"" - offene";Pflicht_eigen_gestaltbar;Grundzahlen;Kosten f. UM;€;-9548.6;-8500.0;-5000.0;-5000.0;ja;HH2027_T1 S. 390
+21619;"Sekundarschule ""Johann Wolfgang von Goethe"" - offene";Pflicht_eigen_gestaltbar;Grundzahlen;Schülerzahl;Anzahl;540.0;477.0;292.0;292.0;ja;HH2027_T1 S. 390
+21619;"Sekundarschule ""Johann Wolfgang von Goethe"" - offene";Pflicht_eigen_gestaltbar;Kennzahlen;Bewirtschaftungskosten je Schüler;€;-415.0;-500.21;-832.19;-832.19;ja;HH2027_T1 S. 390
+21619;"Sekundarschule ""Johann Wolfgang von Goethe"" - offene";Pflicht_eigen_gestaltbar;Kennzahlen;Bewirtschaftungskosten je qm;€;-26.56;-28.28;-28.8;-28.8;ja;HH2027_T1 S. 390
+21619;"Sekundarschule ""Johann Wolfgang von Goethe"" - offene";Pflicht_eigen_gestaltbar;Kennzahlen;Durchschnittl. Klassenstärke;Anzahl;25.71;23.85;13.9;13.9;ja;HH2027_T1 S. 390
+21619;"Sekundarschule ""Johann Wolfgang von Goethe"" - offene";Pflicht_eigen_gestaltbar;Kennzahlen;Kosten Unterrichtsmittel je Schüler;€;-20.93;-17.82;-17.12;-17.12;ja;HH2027_T1 S. 390
+21620;"Sekundarschule ""Albrecht Dürer"" - offene Ganztagsschule";Pflicht_eigen_gestaltbar;Grundzahlen;Bewirtschaftungskosten;€;-80165.65;-86700.0;-87200.0;-87200.0;ja;HH2027_T1 S. 393
+21620;"Sekundarschule ""Albrecht Dürer"" - offene Ganztagsschule";Pflicht_eigen_gestaltbar;Grundzahlen;Bruttogrundfläche;qm;3279.23;3279.23;3279.23;3279.23;ja;HH2027_T1 S. 393
+21620;"Sekundarschule ""Albrecht Dürer"" - offene Ganztagsschule";Pflicht_eigen_gestaltbar;Grundzahlen;Klassenzahl;Anzahl;18.0;18.0;16.0;16.0;ja;HH2027_T1 S. 393
+21620;"Sekundarschule ""Albrecht Dürer"" - offene Ganztagsschule";Pflicht_eigen_gestaltbar;Grundzahlen;Kosten f. UM;€;-3971.76;-6100.0;-16200.0;-16200.0;ja;HH2027_T1 S. 393
+21620;"Sekundarschule ""Albrecht Dürer"" - offene Ganztagsschule";Pflicht_eigen_gestaltbar;Grundzahlen;Schülerzahl;Anzahl;370.0;389.0;385.0;385.0;ja;HH2027_T1 S. 393
+21620;"Sekundarschule ""Albrecht Dürer"" - offene Ganztagsschule";Pflicht_eigen_gestaltbar;Kennzahlen;Bewirtschaftungskosten je Schüler;€;-221.08;-222.88;-226.49;-226.49;ja;HH2027_T1 S. 393
+21620;"Sekundarschule ""Albrecht Dürer"" - offene Ganztagsschule";Pflicht_eigen_gestaltbar;Kennzahlen;Bewirtschaftungskosten je qm;€;-24.94;-26.44;-26.59;-26.59;ja;HH2027_T1 S. 393
+21620;"Sekundarschule ""Albrecht Dürer"" - offene Ganztagsschule";Pflicht_eigen_gestaltbar;Kennzahlen;Durchschnittl. Klassenstärke;Anzahl;20.56;21.61;24.06;24.06;ja;HH2027_T1 S. 393
+21620;"Sekundarschule ""Albrecht Dürer"" - offene Ganztagsschule";Pflicht_eigen_gestaltbar;Kennzahlen;Kosten Unterrichtsmittel je Schüler;€;-16.4;-16.4;-42.08;-42.08;ja;HH2027_T1 S. 393
+21621;"Sekundarschule ""Prof. Otto Schmeil"" - offene Ganztagsschule";Pflicht_eigen_gestaltbar;Grundzahlen;Bewirtschaftungskosten;€;-123107.67;-138900.0;-139600.0;-139600.0;ja;HH2027_T1 S. 396
+21621;"Sekundarschule ""Prof. Otto Schmeil"" - offene Ganztagsschule";Pflicht_eigen_gestaltbar;Grundzahlen;Bruttogrundfläche;qm;3843.28;3843.28;3843.28;3843.28;ja;HH2027_T1 S. 396
+21621;"Sekundarschule ""Prof. Otto Schmeil"" - offene Ganztagsschule";Pflicht_eigen_gestaltbar;Grundzahlen;Klassenzahl;Anzahl;14.0;14.0;14.0;14.0;ja;HH2027_T1 S. 396
+21621;"Sekundarschule ""Prof. Otto Schmeil"" - offene Ganztagsschule";Pflicht_eigen_gestaltbar;Grundzahlen;Kosten f. UM;€;-5882.54;-6000.0;-7300.0;-7300.0;ja;HH2027_T1 S. 396
+21621;"Sekundarschule ""Prof. Otto Schmeil"" - offene Ganztagsschule";Pflicht_eigen_gestaltbar;Grundzahlen;Schülerzahl;Anzahl;286.0;294.0;323.0;323.0;ja;HH2027_T1 S. 396
+21621;"Sekundarschule ""Prof. Otto Schmeil"" - offene Ganztagsschule";Pflicht_eigen_gestaltbar;Kennzahlen;Bewirtschaftungskosten je Schüler;€;-486.01;-472.45;-432.2;-432.2;ja;HH2027_T1 S. 396
+21621;"Sekundarschule ""Prof. Otto Schmeil"" - offene Ganztagsschule";Pflicht_eigen_gestaltbar;Kennzahlen;Bewirtschaftungskosten je qm;€;-36.17;-36.14;-36.32;-36.32;ja;HH2027_T1 S. 396
+21621;"Sekundarschule ""Prof. Otto Schmeil"" - offene Ganztagsschule";Pflicht_eigen_gestaltbar;Kennzahlen;Durchschnittl. Klassenstärke;Anzahl;20.43;21.0;23.07;23.07;ja;HH2027_T1 S. 396
+21621;"Sekundarschule ""Prof. Otto Schmeil"" - offene Ganztagsschule";Pflicht_eigen_gestaltbar;Kennzahlen;Kosten Unterrichtsmittel je Schüler;€;-19.58;-20.41;-22.6;-22.6;ja;HH2027_T1 S. 396
+21622;"Sekundarschule ""An der Doppelkapelle"" - teilgebundene";Pflicht_eigen_gestaltbar;Grundzahlen;Bewirtschaftungskosten;€;-137065.81;-151400.0;-146800.0;-146800.0;ja;HH2027_T1 S. 399
+21622;"Sekundarschule ""An der Doppelkapelle"" - teilgebundene";Pflicht_eigen_gestaltbar;Grundzahlen;Bruttogrundfläche;qm;4165.71;4165.71;4165.71;4165.71;ja;HH2027_T1 S. 399
+21622;"Sekundarschule ""An der Doppelkapelle"" - teilgebundene";Pflicht_eigen_gestaltbar;Grundzahlen;Klassenzahl;Anzahl;20.0;19.0;18.0;18.0;ja;HH2027_T1 S. 399
+21622;"Sekundarschule ""An der Doppelkapelle"" - teilgebundene";Pflicht_eigen_gestaltbar;Grundzahlen;Kosten f. UM;€;-4751.25;-7900.0;-8500.0;-8500.0;ja;HH2027_T1 S. 399
+21622;"Sekundarschule ""An der Doppelkapelle"" - teilgebundene";Pflicht_eigen_gestaltbar;Grundzahlen;Schülerzahl;Anzahl;455.0;457.0;470.0;470.0;ja;HH2027_T1 S. 399
+21622;"Sekundarschule ""An der Doppelkapelle"" - teilgebundene";Pflicht_eigen_gestaltbar;Kennzahlen;Bewirtschaftungskosten je Schüler;€;-318.24;-331.29;-312.34;-312.34;ja;HH2027_T1 S. 399
+21622;"Sekundarschule ""An der Doppelkapelle"" - teilgebundene";Pflicht_eigen_gestaltbar;Kennzahlen;Bewirtschaftungskosten je qm;€;-34.76;-36.34;-35.24;-35.24;ja;HH2027_T1 S. 399
+21622;"Sekundarschule ""An der Doppelkapelle"" - teilgebundene";Pflicht_eigen_gestaltbar;Kennzahlen;Durchschnittl. Klassenstärke;Anzahl;22.75;36.34;26.11;26.11;ja;HH2027_T1 S. 399
+21622;"Sekundarschule ""An der Doppelkapelle"" - teilgebundene";Pflicht_eigen_gestaltbar;Kennzahlen;Kosten Unterrichtsmittel je Schüler;€;-15.82;-17.29;-18.09;-18.09;ja;HH2027_T1 S. 399
+21624;"Sekundarschule ""An der Weinstraße"" - teilweise gebundene";Pflicht_eigen_gestaltbar;Grundzahlen;Bewirtschaftungskosten;€;-102706.41;-158000.0;-162400.0;-162400.0;ja;HH2027_T1 S. 402
+21624;"Sekundarschule ""An der Weinstraße"" - teilweise gebundene";Pflicht_eigen_gestaltbar;Grundzahlen;Bruttogrundfläche;qm;3757.99;3757.99;3757.99;3757.99;ja;HH2027_T1 S. 402
+21624;"Sekundarschule ""An der Weinstraße"" - teilweise gebundene";Pflicht_eigen_gestaltbar;Grundzahlen;Klassenzahl;Anzahl;16.0;16.0;16.0;16.0;ja;HH2027_T1 S. 402
+21624;"Sekundarschule ""An der Weinstraße"" - teilweise gebundene";Pflicht_eigen_gestaltbar;Grundzahlen;Kosten f. UM;€;-2564.42;-4000.0;-4700.0;-4700.0;ja;HH2027_T1 S. 402
+21624;"Sekundarschule ""An der Weinstraße"" - teilweise gebundene";Pflicht_eigen_gestaltbar;Grundzahlen;Schülerzahl;Anzahl;307.0;306.0;310.0;310.0;ja;HH2027_T1 S. 402
+21624;"Sekundarschule ""An der Weinstraße"" - teilweise gebundene";Pflicht_eigen_gestaltbar;Kennzahlen;Bewirtschaftungskosten je Schüler;€;-399.45;-516.34;-512.3;-512.3;ja;HH2027_T1 S. 403
+21624;"Sekundarschule ""An der Weinstraße"" - teilweise gebundene";Pflicht_eigen_gestaltbar;Kennzahlen;Bewirtschaftungskosten je qm;€;-32.63;-42.04;-43.21;-43.21;ja;HH2027_T1 S. 403
+21624;"Sekundarschule ""An der Weinstraße"" - teilweise gebundene";Pflicht_eigen_gestaltbar;Kennzahlen;Durchschnittliche Klassenstärke;Anzahl;19.19;19.13;18.24;18.24;ja;HH2027_T1 S. 403
+21624;"Sekundarschule ""An der Weinstraße"" - teilweise gebundene";Pflicht_eigen_gestaltbar;Kennzahlen;Kosten Unterrichtsmittel je Schüler;€;-39.01;-13.07;-19.38;-19.38;ja;HH2027_T1 S. 403
+21625;"Sekundarschule ""Am Petersberg"" - vollständig gebundene";Pflicht_eigen_gestaltbar;Grundzahlen;Bewirtschaftungskosten;€;-151707.11;-191500.0;-201800.0;-201800.0;ja;HH2027_T1 S. 406
+21625;"Sekundarschule ""Am Petersberg"" - vollständig gebundene";Pflicht_eigen_gestaltbar;Grundzahlen;Bruttogrundfläche;qm;4386.84;4953.64;4953.64;4953.64;ja;HH2027_T1 S. 406
+21625;"Sekundarschule ""Am Petersberg"" - vollständig gebundene";Pflicht_eigen_gestaltbar;Grundzahlen;Klassenzahl;Anzahl;21.0;21.0;20.0;20.0;ja;HH2027_T1 S. 406
+21625;"Sekundarschule ""Am Petersberg"" - vollständig gebundene";Pflicht_eigen_gestaltbar;Grundzahlen;Kosten f. UM;€;-6542.77;-7000.0;-9000.0;-9000.0;ja;HH2027_T1 S. 406
+21625;"Sekundarschule ""Am Petersberg"" - vollständig gebundene";Pflicht_eigen_gestaltbar;Grundzahlen;Schülerzahl;Anzahl;504.0;451.0;445.0;445.0;ja;HH2027_T1 S. 406
+21625;"Sekundarschule ""Am Petersberg"" - vollständig gebundene";Pflicht_eigen_gestaltbar;Kennzahlen;Bewirtschaftungskosten je Schüler;€;-405.95;-424.61;-453.48;-453.68;nein;HH2027_T1 S. 406
+21625;"Sekundarschule ""Am Petersberg"" - vollständig gebundene";Pflicht_eigen_gestaltbar;Kennzahlen;Bewirtschaftungskosten je qm;€;-41.3;-38.66;-40.74;-40.74;ja;HH2027_T1 S. 406
+21625;"Sekundarschule ""Am Petersberg"" - vollständig gebundene";Pflicht_eigen_gestaltbar;Kennzahlen;Durchschnittl. Klassenstärke;Anzahl;24.0;21.48;22.25;22.25;ja;HH2027_T1 S. 406
+21625;"Sekundarschule ""Am Petersberg"" - vollständig gebundene";Pflicht_eigen_gestaltbar;Kennzahlen;Kosten Unterrichtsmittel je Schüler;€;-19.84;-15.52;-20.22;-20.22;ja;HH2027_T1 S. 406
+21711;"Gymnasium ""J. G. Herder""";Pflicht_eigen_gestaltbar;Grundzahlen;Bewirtschaftungskosten;€;-212003.7;-230600.0;-242200.0;-242200.0;ja;HH2027_T1 S. 409
+21711;"Gymnasium ""J. G. Herder""";Pflicht_eigen_gestaltbar;Grundzahlen;Bruttogrundfläche;qm;7401.95;7401.95;7401.95;7401.95;ja;HH2027_T1 S. 409
+21711;"Gymnasium ""J. G. Herder""";Pflicht_eigen_gestaltbar;Grundzahlen;Klassenzahl;Anzahl;42.0;42.0;45.0;45.0;ja;HH2027_T1 S. 409
+21711;"Gymnasium ""J. G. Herder""";Pflicht_eigen_gestaltbar;Grundzahlen;Kosten f. UM;€;-18500.0;-18500.0;-21300.0;-21300.0;ja;HH2027_T1 S. 409
+21711;"Gymnasium ""J. G. Herder""";Pflicht_eigen_gestaltbar;Grundzahlen;Schülerzahl;Anzahl;931.0;1046.0;1086.0;1086.0;ja;HH2027_T1 S. 409
+21711;"Gymnasium ""J. G. Herder""";Pflicht_eigen_gestaltbar;Kennzahlen;Bewirtschaftungskosten je Schüler;€;-254.56;-220.6;-223.02;-223.02;ja;HH2027_T1 S. 409
+21711;"Gymnasium ""J. G. Herder""";Pflicht_eigen_gestaltbar;Kennzahlen;Bewirtschaftungskosten je qm;€;-32.02;-31.15;-32.72;-32.72;ja;HH2027_T1 S. 409
+21711;"Gymnasium ""J. G. Herder""";Pflicht_eigen_gestaltbar;Kennzahlen;Durchschnittl. Klassenstärke;Anzahl;22.17;24.9;24.13;24.13;ja;HH2027_T1 S. 409
+21711;"Gymnasium ""J. G. Herder""";Pflicht_eigen_gestaltbar;Kennzahlen;Kosten Unterrichtsmittel je Schüler;€;-11.82;-17.69;-19.61;-19.61;ja;HH2027_T1 S. 409
+21712;Domgymnasium - offene Ganztagsschule;Pflicht_eigen_gestaltbar;Grundzahlen;Bewirtschaftungskosten;€;-282585.58;-298100.0;-242200.0;-242200.0;ja;HH2027_T1 S. 412
+21712;Domgymnasium - offene Ganztagsschule;Pflicht_eigen_gestaltbar;Grundzahlen;Bewirtschaftungskosten je Schüler;€;-406.07;-380.72;-305.42;-305.42;ja;HH2027_T1 S. 412
+21712;Domgymnasium - offene Ganztagsschule;Pflicht_eigen_gestaltbar;Grundzahlen;Bewirtschaftungskosten je qm;€;-33.08;-32.77;-26.63;-26.63;ja;HH2027_T1 S. 412
+21712;Domgymnasium - offene Ganztagsschule;Pflicht_eigen_gestaltbar;Grundzahlen;Bruttogrundfläche;qm;9095.65;9095.65;9095.55;9095.55;ja;HH2027_T1 S. 412
+21712;Domgymnasium - offene Ganztagsschule;Pflicht_eigen_gestaltbar;Grundzahlen;Durchschnittliche Klassenstärke;Anzahl;20.03;20.08;23.32;23.32;ja;HH2027_T1 S. 412
+21712;Domgymnasium - offene Ganztagsschule;Pflicht_eigen_gestaltbar;Grundzahlen;Klassenzahl;Anzahl;37.0;39.0;34.0;34.0;ja;HH2027_T1 S. 412
+21712;Domgymnasium - offene Ganztagsschule;Pflicht_eigen_gestaltbar;Grundzahlen;Kosten Unterrichtsmittel je Schüler;€;-28.48;-28.48;-30.26;-30.26;ja;HH2027_T1 S. 412
+21712;Domgymnasium - offene Ganztagsschule;Pflicht_eigen_gestaltbar;Grundzahlen;Kosten f. UM;€;-15068.04;-23100.0;-24000.0;-24000.0;ja;HH2027_T1 S. 412
+21712;Domgymnasium - offene Ganztagsschule;Pflicht_eigen_gestaltbar;Grundzahlen;Schülerzahl;Anzahl;741.0;783.0;793.0;793.0;ja;HH2027_T1 S. 412
+21714;Burg-Gymnasium Wettin;Pflicht_eigen_gestaltbar;Grundzahlen;Bewirtschaftungskosten;€;-370044.23;-452700.0;-474000.0;-474000.0;ja;HH2027_T1 S. 418
+21714;Burg-Gymnasium Wettin;Pflicht_eigen_gestaltbar;Grundzahlen;Bruttogrundfläche;qm;9481.51;11604.9;11604.9;11604.9;ja;HH2027_T1 S. 418
+21714;Burg-Gymnasium Wettin;Pflicht_eigen_gestaltbar;Grundzahlen;Klassenzahl;Anzahl;35.0;36.0;35.0;35.0;ja;HH2027_T1 S. 418
+21714;Burg-Gymnasium Wettin;Pflicht_eigen_gestaltbar;Grundzahlen;Kosten f. UM;€;-26026.78;-22800.0;-25300.0;-25300.0;ja;HH2027_T1 S. 418
+21714;Burg-Gymnasium Wettin;Pflicht_eigen_gestaltbar;Grundzahlen;Schülerzahl;Anzahl;757.0;806.0;820.0;820.0;ja;HH2027_T1 S. 418
+21714;Burg-Gymnasium Wettin;Pflicht_eigen_gestaltbar;Kennzahlen;Bewirtschaftungskosten je Schüler;€;-567.9;-561.66;-578.05;-578.05;ja;HH2027_T1 S. 419
+21714;Burg-Gymnasium Wettin;Pflicht_eigen_gestaltbar;Kennzahlen;Bewirtschaftungskosten je qm;€;-45.34;-39.01;-40.84;-40.84;ja;HH2027_T1 S. 419
+21714;Burg-Gymnasium Wettin;Pflicht_eigen_gestaltbar;Kennzahlen;Durchschnittliche Klassenstärke;Anzahl;21.63;22.39;23.43;23.43;ja;HH2027_T1 S. 419
+21714;Burg-Gymnasium Wettin;Pflicht_eigen_gestaltbar;Kennzahlen;Kosten Unterrichtsmittel je Schüler;€;-21.53;-28.29;-30.85;-30.85;ja;HH2027_T1 S. 419
+21715;Gymnasium Landsberg - teilweise gebundene Ganztagsschule;Pflicht_eigen_gestaltbar;Grundzahlen;Bewirtschaftungskosten;€;-243907.93;-286200.0;-325000.0;-325500.0;nein;HH2027_T1 S. 422
+21715;Gymnasium Landsberg - teilweise gebundene Ganztagsschule;Pflicht_eigen_gestaltbar;Grundzahlen;Bruttogrundfläche;qm;7863.0;8298.91;8298.91;8298.91;ja;HH2027_T1 S. 422
+21715;Gymnasium Landsberg - teilweise gebundene Ganztagsschule;Pflicht_eigen_gestaltbar;Grundzahlen;Klassenzahl;Anzahl;32.0;33.0;35.0;35.0;ja;HH2027_T1 S. 422
+21715;Gymnasium Landsberg - teilweise gebundene Ganztagsschule;Pflicht_eigen_gestaltbar;Grundzahlen;Kosten f. UM;€;-12335.89;-18000.0;-20000.0;-20000.0;ja;HH2027_T1 S. 422
+21715;Gymnasium Landsberg - teilweise gebundene Ganztagsschule;Pflicht_eigen_gestaltbar;Grundzahlen;Schülerzahl;Anzahl;754.0;787.0;774.0;774.0;ja;HH2027_T1 S. 422
+21715;Gymnasium Landsberg - teilweise gebundene Ganztagsschule;Pflicht_eigen_gestaltbar;Kennzahlen;Bewirtschaftungskosten je Schüler;€;-308.49;-361.63;-419.9;-419.9;ja;HH2027_T1 S. 422
+21715;Gymnasium Landsberg - teilweise gebundene Ganztagsschule;Pflicht_eigen_gestaltbar;Kennzahlen;Bewirtschaftungskosten je qm;€;-29.58;-34.29;-39.16;-39.16;ja;HH2027_T1 S. 422
+21715;Gymnasium Landsberg - teilweise gebundene Ganztagsschule;Pflicht_eigen_gestaltbar;Kennzahlen;Durchschnittliche Klassenstärke;Anzahl;23.56;23.85;22.11;22.11;ja;HH2027_T1 S. 422
+21715;Gymnasium Landsberg - teilweise gebundene Ganztagsschule;Pflicht_eigen_gestaltbar;Kennzahlen;Kosten Unterrichtsmittel je Schüler;€;-15.92;-22.87;-25.84;-25.84;ja;HH2027_T1 S. 422
+21911;Gemeinschaftsschule J. G. Borlach - offene Ganztagsschule -;Pflicht_eigen_gestaltbar;Grundzahlen;Bewirtschaftungskosten;€;-173204.57;-196800.0;-196500.0;-196500.0;ja;HH2027_T1 S. 425
+21911;Gemeinschaftsschule J. G. Borlach - offene Ganztagsschule -;Pflicht_eigen_gestaltbar;Grundzahlen;Bruttogrundfläche;qm;6287.0;6748.41;6748.41;6748.41;ja;HH2027_T1 S. 425
+21911;Gemeinschaftsschule J. G. Borlach - offene Ganztagsschule -;Pflicht_eigen_gestaltbar;Grundzahlen;Klassenzahl;Anzahl;24.0;24.0;23.0;23.0;ja;HH2027_T1 S. 425
+21911;Gemeinschaftsschule J. G. Borlach - offene Ganztagsschule -;Pflicht_eigen_gestaltbar;Grundzahlen;Kosten f. UM;€;-14898.12;-10500.0;-12000.0;-12000.0;ja;HH2027_T1 S. 425
+21911;Gemeinschaftsschule J. G. Borlach - offene Ganztagsschule -;Pflicht_eigen_gestaltbar;Grundzahlen;Schülerzahl;Anzahl;569.0;532.0;523.0;523.0;ja;HH2027_T1 S. 425
+21911;Gemeinschaftsschule J. G. Borlach - offene Ganztagsschule -;Pflicht_eigen_gestaltbar;Kennzahlen;Bewirtschaftungskosten je Schüler;€;-363.44;-369.92;-375.72;-375.72;ja;HH2027_T1 S. 425
+21911;Gemeinschaftsschule J. G. Borlach - offene Ganztagsschule -;Pflicht_eigen_gestaltbar;Kennzahlen;Bewirtschaftungskosten je qm;€;-30.64;-29.16;-29.12;-29.12;ja;HH2027_T1 S. 425
+21911;Gemeinschaftsschule J. G. Borlach - offene Ganztagsschule -;Pflicht_eigen_gestaltbar;Kennzahlen;Durchschnittl. Klassenstärke;Anzahl;23.71;22.17;22.74;22.74;ja;HH2027_T1 S. 425
+21911;Gemeinschaftsschule J. G. Borlach - offene Ganztagsschule -;Pflicht_eigen_gestaltbar;Kennzahlen;Kosten Unterrichtsmittel je Schüler;€;-17.57;-19.74;-22.94;-22.94;ja;HH2027_T1 S. 425
+21912;"Gemeinschaftsschule ""Goethe-Schule Bad Lauchstädt"" -";Pflicht_eigen_gestaltbar;Grundzahlen;Bewirtschaftungskosten;€;-205204.61;-217100.0;-225500.0;-225500.0;ja;HH2027_T1 S. 428
+21912;"Gemeinschaftsschule ""Goethe-Schule Bad Lauchstädt"" -";Pflicht_eigen_gestaltbar;Grundzahlen;Bruttogrundfläche;qm;6682.0;6682.0;6682.0;6682.0;ja;HH2027_T1 S. 428
+21912;"Gemeinschaftsschule ""Goethe-Schule Bad Lauchstädt"" -";Pflicht_eigen_gestaltbar;Grundzahlen;Klassenzahl;Anzahl;18.0;18.0;18.0;18.0;ja;HH2027_T1 S. 428
+21912;"Gemeinschaftsschule ""Goethe-Schule Bad Lauchstädt"" -";Pflicht_eigen_gestaltbar;Grundzahlen;Kosten f. UM;€;-7181.29;-8000.0;-10800.0;-10800.0;ja;HH2027_T1 S. 428
+21912;"Gemeinschaftsschule ""Goethe-Schule Bad Lauchstädt"" -";Pflicht_eigen_gestaltbar;Grundzahlen;Schülerzahl;Anzahl;450.0;475.0;494.0;494.0;ja;HH2027_T1 S. 428
+21912;"Gemeinschaftsschule ""Goethe-Schule Bad Lauchstädt"" -";Pflicht_eigen_gestaltbar;Kennzahlen;Bewirtschaftungskosten je Schüler;€;-478.44;-457.05;-456.48;-456.48;ja;HH2027_T1 S. 428
+21912;"Gemeinschaftsschule ""Goethe-Schule Bad Lauchstädt"" -";Pflicht_eigen_gestaltbar;Kennzahlen;Bewirtschaftungskosten je qm;€;-32.22;-32.49;-33.75;-33.75;ja;HH2027_T1 S. 428
+21912;"Gemeinschaftsschule ""Goethe-Schule Bad Lauchstädt"" -";Pflicht_eigen_gestaltbar;Kennzahlen;Durchschnittl. Klassenstärke;Anzahl;25.0;26.39;27.44;27.44;ja;HH2027_T1 S. 428
+21912;"Gemeinschaftsschule ""Goethe-Schule Bad Lauchstädt"" -";Pflicht_eigen_gestaltbar;Kennzahlen;Kosten Unterrichtsmittel je Schüler;€;-24.44;-16.84;-21.86;-21.86;ja;HH2027_T1 S. 428
+21913;"Gemeinschaftsschule ""Bertolt Brecht"" - Ganztagsschule";Pflicht_eigen_gestaltbar;Grundzahlen;Bewirtschaftungskosten;€;-132925.35;-171500.0;-181900.0;-181900.0;ja;HH2027_T1 S. 431
+21913;"Gemeinschaftsschule ""Bertolt Brecht"" - Ganztagsschule";Pflicht_eigen_gestaltbar;Grundzahlen;Bewirtschaftungskosten je Schüler;€;-442.56;-439.74;-466.41;-466.41;ja;HH2027_T1 S. 431
+21913;"Gemeinschaftsschule ""Bertolt Brecht"" - Ganztagsschule";Pflicht_eigen_gestaltbar;Grundzahlen;Bewirtschaftungskosten je qm;€;-35.93;-35.7;-37.86;-37.86;ja;HH2027_T1 S. 431
+21913;"Gemeinschaftsschule ""Bertolt Brecht"" - Ganztagsschule";Pflicht_eigen_gestaltbar;Grundzahlen;Bruttogrundfläche;qm;4804.3;4804.3;4804.3;4804.3;ja;HH2027_T1 S. 431
+21913;"Gemeinschaftsschule ""Bertolt Brecht"" - Ganztagsschule";Pflicht_eigen_gestaltbar;Grundzahlen;Durchschnittliche KlassenstärkeSchülerzahl;Anzahl;21.67;21.67;21.67;21.67;ja;HH2027_T1 S. 431
+21913;"Gemeinschaftsschule ""Bertolt Brecht"" - Ganztagsschule";Pflicht_eigen_gestaltbar;Grundzahlen;Klassenzahl;Anzahl;18.0;18.0;18.0;18.0;ja;HH2027_T1 S. 431
+21913;"Gemeinschaftsschule ""Bertolt Brecht"" - Ganztagsschule";Pflicht_eigen_gestaltbar;Grundzahlen;Kosten Unterrichtsmittel je Schüler;€;-38.46;-27.95;-21.67;-21.67;ja;HH2027_T1 S. 431
+21913;"Gemeinschaftsschule ""Bertolt Brecht"" - Ganztagsschule";Pflicht_eigen_gestaltbar;Grundzahlen;Kosten f. UM;€;-9725.117;-10900.0;-15000.0;-15000.0;ja;HH2027_T1 S. 431
+21913;"Gemeinschaftsschule ""Bertolt Brecht"" - Ganztagsschule";Pflicht_eigen_gestaltbar;Grundzahlen;Schülerzahl;Anzahl;390.0;390.0;390.0;390.0;ja;HH2027_T1 S. 431
+21914;"Gemeinschaftsschule ""Würdetal"" Teutschenthal";Pflicht_eigen_gestaltbar;Grundzahlen;Bewirtschaftungskosten;€;-101509.27;-113600.0;-111500.0;-111500.0;ja;HH2027_T1 S. 434
+21914;"Gemeinschaftsschule ""Würdetal"" Teutschenthal";Pflicht_eigen_gestaltbar;Grundzahlen;Bruttogrundfläche;qm;3843.0;3843.0;3843.0;3843.0;ja;HH2027_T1 S. 434
+21914;"Gemeinschaftsschule ""Würdetal"" Teutschenthal";Pflicht_eigen_gestaltbar;Grundzahlen;Klassenzahl;Anzahl;12.0;12.0;12.0;12.0;ja;HH2027_T1 S. 434
+21914;"Gemeinschaftsschule ""Würdetal"" Teutschenthal";Pflicht_eigen_gestaltbar;Grundzahlen;Kosten f. UM;€;-1772.85;-8300.0;-8000.0;-8000.0;ja;HH2027_T1 S. 434
+21914;"Gemeinschaftsschule ""Würdetal"" Teutschenthal";Pflicht_eigen_gestaltbar;Grundzahlen;Schülerzahl;Anzahl;270.0;260.0;260.0;260.0;ja;HH2027_T1 S. 434
+21914;"Gemeinschaftsschule ""Würdetal"" Teutschenthal";Pflicht_eigen_gestaltbar;Kennzahlen;Bewirtschaftungskosten je Schüler;€;-410.37;-436.92;-428.85;-428.85;ja;HH2027_T1 S. 434
+21914;"Gemeinschaftsschule ""Würdetal"" Teutschenthal";Pflicht_eigen_gestaltbar;Kennzahlen;Bewirtschaftungskosten je qm;€;-28.83;-29.56;-29.01;-29.01;ja;HH2027_T1 S. 434
+21914;"Gemeinschaftsschule ""Würdetal"" Teutschenthal";Pflicht_eigen_gestaltbar;Kennzahlen;Durchschnittl. Klassenstärke;Anzahl;22.5;21.67;21.67;21.67;ja;HH2027_T1 S. 434
+21914;"Gemeinschaftsschule ""Würdetal"" Teutschenthal";Pflicht_eigen_gestaltbar;Kennzahlen;Kosten Unterrichtsmittel je Schüler;€;-27.41;-30.38;-30.77;-30.77;ja;HH2027_T1 S. 434
+22111;Schule am Südpark Förderschule (L);Pflicht_eigen_gestaltbar;Grundzahlen;Bewirtschaftungskosten;€;-298469.41;-311200.0;-322400.0;-322400.0;ja;HH2027_T1 S. 437
+22111;Schule am Südpark Förderschule (L);Pflicht_eigen_gestaltbar;Grundzahlen;Bruttogrundfläche;qm;7574.65;7574.65;7574.65;7574.65;nein;HH2027_T1 S. 437
+22111;Schule am Südpark Förderschule (L);Pflicht_eigen_gestaltbar;Grundzahlen;Klassenzahl;Anzahl;25.0;25.0;25.0;25.0;ja;HH2027_T1 S. 437
+22111;Schule am Südpark Förderschule (L);Pflicht_eigen_gestaltbar;Grundzahlen;Kosten f. UM;€;-18079.58;-21000.0;-23000.0;-23000.0;ja;HH2027_T1 S. 437
+22111;Schule am Südpark Förderschule (L);Pflicht_eigen_gestaltbar;Grundzahlen;Schülerzahl;Anzahl;248.0;237.0;251.0;251.0;ja;HH2027_T1 S. 437
+22111;Schule am Südpark Förderschule (L);Pflicht_eigen_gestaltbar;Kennzahlen;Bewirtschaftungskosten je Schüler;€;-1205.58;-1397.24;-1284.46;-1284.46;ja;HH2027_T1 S. 437
+22111;Schule am Südpark Förderschule (L);Pflicht_eigen_gestaltbar;Kennzahlen;Bewirtschaftungskosten je qm;€;-42.81;-41.08;-42.56;-42.56;ja;HH2027_T1 S. 437
+22111;Schule am Südpark Förderschule (L);Pflicht_eigen_gestaltbar;Kennzahlen;Durchschnittl. Klassenstärke;Anzahl;9.61;9.48;10.04;10.04;ja;HH2027_T1 S. 437
+22111;Schule am Südpark Förderschule (L);Pflicht_eigen_gestaltbar;Kennzahlen;Kosten Unterrichtsmittel je Schüler;€;-78.07;-88.61;-91.63;-91.63;ja;HH2027_T1 S. 437
+22116;"Förderschule ""Heinrich Kielhorn"" Großkayna";Pflicht_eigen_gestaltbar;Grundzahlen;Bewirtschaftungskosten;€;-82139.94;-87300.0;-89900.0;-89900.0;ja;HH2027_T1 S. 440
+22116;"Förderschule ""Heinrich Kielhorn"" Großkayna";Pflicht_eigen_gestaltbar;Grundzahlen;Bruttogrundfläche;qm;2858.0;2858.0;2858.0;2858.0;ja;HH2027_T1 S. 440
+22116;"Förderschule ""Heinrich Kielhorn"" Großkayna";Pflicht_eigen_gestaltbar;Grundzahlen;Klassenzahl;Anzahl;13.0;13.0;15.0;15.0;ja;HH2027_T1 S. 440
+22116;"Förderschule ""Heinrich Kielhorn"" Großkayna";Pflicht_eigen_gestaltbar;Grundzahlen;Kosten f. UM;€;-15683.4;-20000.0;-22000.0;-22000.0;ja;HH2027_T1 S. 440
+22116;"Förderschule ""Heinrich Kielhorn"" Großkayna";Pflicht_eigen_gestaltbar;Grundzahlen;Schülerzahl;Anzahl;93.0;105.0;105.0;105.0;ja;HH2027_T1 S. 440
+22116;"Förderschule ""Heinrich Kielhorn"" Großkayna";Pflicht_eigen_gestaltbar;Kennzahlen;Bewirtschaftungskosten je Schüler;€;-915.05;-831.43;-856.19;-856.19;ja;HH2027_T1 S. 440
+22116;"Förderschule ""Heinrich Kielhorn"" Großkayna";Pflicht_eigen_gestaltbar;Kennzahlen;Bewirtschaftungskosten je qm;€;-29.78;-30.55;-31.46;-31.46;ja;HH2027_T1 S. 440
+22116;"Förderschule ""Heinrich Kielhorn"" Großkayna";Pflicht_eigen_gestaltbar;Kennzahlen;Durchschnittl. Klassenstärke;Anzahl;7.15;8.08;7.0;7.0;ja;HH2027_T1 S. 440
+22116;"Förderschule ""Heinrich Kielhorn"" Großkayna";Pflicht_eigen_gestaltbar;Kennzahlen;Kosten Unterrichtsmittel je Schüler;€;-170.97;-190.48;-209.52;-209.52;ja;HH2027_T1 S. 440
+22117;Regenbogenschule Landsberg;Pflicht_eigen_gestaltbar;Grundzahlen;Bewirtschaftungskosten;€;-152040.38;-171500.0;-151700.0;-151700.0;ja;HH2027_T1 S. 444
+22117;Regenbogenschule Landsberg;Pflicht_eigen_gestaltbar;Grundzahlen;Bruttogrundfläche;qm;2639.0;2639.0;2639.0;2639.0;ja;HH2027_T1 S. 444
+22117;Regenbogenschule Landsberg;Pflicht_eigen_gestaltbar;Grundzahlen;Klassenzahl;Anzahl;12.0;12.0;12.0;12.0;ja;HH2027_T1 S. 444
+22117;Regenbogenschule Landsberg;Pflicht_eigen_gestaltbar;Grundzahlen;Kosten f. UM;€;-3682.45;-9000.0;-9000.0;;nein;HH2027_T1 S. 444
+22117;Regenbogenschule Landsberg;Pflicht_eigen_gestaltbar;Grundzahlen;Schülerzahl;Anzahl;85.0;80.0;80.0;80.0;ja;HH2027_T1 S. 444
+22117;Regenbogenschule Landsberg;Pflicht_eigen_gestaltbar;Kennzahlen;Bewirtschaftungskosten je Schüler;€;-2072.94;-2198.72;-1896.25;-1896.25;ja;HH2027_T1 S. 444
+22117;Regenbogenschule Landsberg;Pflicht_eigen_gestaltbar;Kennzahlen;Bewirtschaftungskosten je qm;€;-66.77;-64.99;-57.48;-57.48;ja;HH2027_T1 S. 444
+22117;Regenbogenschule Landsberg;Pflicht_eigen_gestaltbar;Kennzahlen;Durchschnittl. Klassenstärke;Anzahl;7.08;6.5;6.67;6.67;ja;HH2027_T1 S. 444
+22117;Regenbogenschule Landsberg;Pflicht_eigen_gestaltbar;Kennzahlen;Kosten Unterrichtsmittel je Schüler;€;-112.94;-115.38;-112.5;-112.5;ja;HH2027_T1 S. 444
+22118;GB Schule Merseburg/ Mücheln;Pflicht_eigen_gestaltbar;Grundzahlen;Bewirtschaftungskosten;€;-194832.86;-202600.0;-220100.0;-220100.0;ja;HH2027_T1 S. 447
+22118;GB Schule Merseburg/ Mücheln;Pflicht_eigen_gestaltbar;Grundzahlen;Bruttogrundfläche;qm;2877.32;2877.32;3313.23;3313.23;ja;HH2027_T1 S. 447
+22118;GB Schule Merseburg/ Mücheln;Pflicht_eigen_gestaltbar;Grundzahlen;Klassenzahl;Anzahl;19.0;19.0;22.0;22.0;ja;HH2027_T1 S. 447
+22118;GB Schule Merseburg/ Mücheln;Pflicht_eigen_gestaltbar;Grundzahlen;Kosten f. UM;€;-14386.14;-27000.0;-29000.0;-29000.0;ja;HH2027_T1 S. 447
+22118;GB Schule Merseburg/ Mücheln;Pflicht_eigen_gestaltbar;Grundzahlen;Schülerzahl;Anzahl;135.0;145.0;175.0;175.0;ja;HH2027_T1 S. 447
+22118;GB Schule Merseburg/ Mücheln;Pflicht_eigen_gestaltbar;Kennzahlen;Bewirtschaftungskosten je Schüler;€;-1401.48;-1397.24;-1257.71;1257.71;nein;HH2027_T1 S. 447
+22118;GB Schule Merseburg/ Mücheln;Pflicht_eigen_gestaltbar;Kennzahlen;Bewirtschaftungskosten je qm;€;;-70.41;-66.43;-66.43;ja;HH2027_T1 S. 447
+22118;GB Schule Merseburg/ Mücheln;Pflicht_eigen_gestaltbar;Kennzahlen;Durchschnittl. Klassenstärke;Anzahl;7.11;7.63;7.95;7.95;ja;HH2027_T1 S. 447
+22118;GB Schule Merseburg/ Mücheln;Pflicht_eigen_gestaltbar;Kennzahlen;Kosten Unterrichtsmittel je Schüler;€;-192.59;-186.21;-165.71;-165.71;ja;HH2027_T1 S. 447
+23111;Berufsbildende Schulen des Landkreises Saalekreis;Pflicht_eigen_gestaltbar;Grundzahlen;Bewirtschaftungskosten;€;-552739.89;-608200.0;-640800.0;-640800.0;ja;HH2027_T1 S. 450
+23111;Berufsbildende Schulen des Landkreises Saalekreis;Pflicht_eigen_gestaltbar;Grundzahlen;Bruttogrundfläche;qm;22730.7;22730.7;22730.7;22730.7;ja;HH2027_T1 S. 450
+23111;Berufsbildende Schulen des Landkreises Saalekreis;Pflicht_eigen_gestaltbar;Grundzahlen;Klassenzahl;Anzahl;157.0;157.0;155.0;155.0;ja;HH2027_T1 S. 450
+23111;Berufsbildende Schulen des Landkreises Saalekreis;Pflicht_eigen_gestaltbar;Grundzahlen;Kosten f. UM;€;-33331.05;-22000.0;-28500.0;-28500.0;ja;HH2027_T1 S. 450
+23111;Berufsbildende Schulen des Landkreises Saalekreis;Pflicht_eigen_gestaltbar;Grundzahlen;Schülerzahl;Anzahl;1334.0;1314.0;1970.0;1970.0;ja;HH2027_T1 S. 450
+23111;Berufsbildende Schulen des Landkreises Saalekreis;Pflicht_eigen_gestaltbar;Kennzahlen;Bewirtschaftungskosten je Schüler;€;-459.6;-463.32;-325.28;-325.28;ja;HH2027_T1 S. 450
+23111;Berufsbildende Schulen des Landkreises Saalekreis;Pflicht_eigen_gestaltbar;Kennzahlen;Bewirtschaftungskosten je qm;€;-26.97;-26.78;-28.19;-28.19;ja;HH2027_T1 S. 450
+23111;Berufsbildende Schulen des Landkreises Saalekreis;Pflicht_eigen_gestaltbar;Kennzahlen;Durchschnittl.;Anzahl;8.5;8.37;12.71;12.71;ja;HH2027_T1 S. 450
+23111;Berufsbildende Schulen des Landkreises Saalekreis;Pflicht_eigen_gestaltbar;Kennzahlen;Kosten Unterrichtsmittel je Schüler;€;-16.49;-18.42;-14.47;-14.47;ja;HH2027_T1 S. 450
+24111;Schülerbeförderung;Pflicht_eigen_gestaltbar;Grundzahlen;Schüleranzahl - Insgesamt;Anzahl;17053.0;17053.0;17053.0;17053.0;ja;HH2027_T1 S. 453
+24111;Schülerbeförderung;Pflicht_eigen_gestaltbar;Grundzahlen;davon Fahrschüler - Insges.;Anzahl;10461.0;10461.0;10500.0;10500.0;ja;HH2027_T1 S. 453
+24321;Zentrale schulbezogene Leistungen;Pflicht_eigen_gestaltbar;Grundzahlen;Einrichtungen des SVA;Anzahl;37.0;37.0;37.0;37.0;ja;HH2027_T1 S. 458
+25211;Kulturhistorisches Museum Schloss Merseburg;freiwillig;Grundzahlen;Besucherzahlen;Anzahl;12110.0;15000.0;15000.0;15000.0;ja;HH2027_T1 S. 497
+25212;Burg Querfurt;freiwillig;Grundzahlen;Besucherzahlen;Anzahl;47830.0;50000.0;50000.0;50000.0;ja;HH2027_T1 S. 501
+25213;Kreisbauernmuseum;freiwillig;Grundzahlen;Besucherzahlen;;1529.0;3000.0;3000.0;3000.0;ja;HH2027_T1 S. 505
+26311;"Kreismusikschule ""J. J. Quantz"" Merseburg";freiwillig;Grundzahlen;Schüler;Anzahl;751.0;744.0;775.0;775.0;ja;HH2027_T1 S. 509
+26312;"Kreismusikschule ""J. J. Quantz"" Außenstelle Querfurt";freiwillig;Grundzahlen;Schüler;Anzahl;597.0;660.0;660.0;660.0;ja;HH2027_T1 S. 512
+26313;"Kreismusikschule ""Carl Loewe"" Halle";freiwillig;Grundzahlen;Schüler;Anzahl;750.0;800.0;850.0;900.0;nein;HH2027_T1 S. 516
+27111;Kreisvolkshochschule Saalekreis;freiwillig;Grundzahlen;Anzahl der Kurse;Anzahl;486.0;620.0;450.0;570.0;nein;HH2027_T1 S. 465
+27111;Kreisvolkshochschule Saalekreis;freiwillig;Grundzahlen;Anzahl der Kursteilnehmer;Anzahl;5584.0;6500.0;5300.0;6500.0;nein;HH2027_T1 S. 465
+27111;Kreisvolkshochschule Saalekreis;freiwillig;Grundzahlen;Gesamtkursstunden;Anzahl;10612.0;16000.0;10000.0;12500.0;nein;HH2027_T1 S. 465
+31111;Hilfe zum Lebensunterhalt (3. Kap. SGB XII);Pflicht_eigen_gebunden;Grundzahlen;Bedarfsgemeinschaften (BG) a.v.E.;Anzahl;371.0;350.0;390.0;400.0;nein;HH2027_T1 S. 544
+31121;Hilfe zur Pflege (7. Kap. SGB XII);Pflicht_uebertragen;Grundzahlen;Anzahl der Fälle;Anzahl;1010.0;1030.0;1050.0;1060.0;nein;HH2027_T1 S. 547
+31141;Hilfe zur Gesundheit (5. Kap. SGB XII);Pflicht_eigen_gebunden;Grundzahlen;Fälle (Jahresdurchschnitt);Anzahl;236.0;230.0;250.0;255.0;nein;HH2027_T1 S. 550
+31151;Hilfe zur Überwindung besonderer sozialer Schwierigkeiten und;Pflicht_eigen_gebunden;Grundzahlen;Bestattungskosten - bewilligte Fälle;Anzahl;13.0;25.0;20.0;20.0;ja;HH2027_T1 S. 553
+31151;Hilfe zur Überwindung besonderer sozialer Schwierigkeiten und;Pflicht_eigen_gebunden;Grundzahlen;Blindenhilfe - Fälle;Anzahl;40.0;40.0;40.0;40.0;ja;HH2027_T1 S. 553
+31151;Hilfe zur Überwindung besonderer sozialer Schwierigkeiten und;Pflicht_eigen_gebunden;Grundzahlen;§ 67 SGB XII - Fälle;Anzahl;55.0;56.0;56.0;56.0;ja;HH2027_T1 S. 553
+31161;Grundsicherung im Alter und bei Erwerbsminderung (4. Kap.;Pflicht_uebertragen;Grundzahlen;Bedarfsgemeinschaft (BG) - im Alter (Jahresdurchscnitt);Anzahl;827.0;850.0;880.0;890.0;nein;HH2027_T1 S. 556
+31161;Grundsicherung im Alter und bei Erwerbsminderung (4. Kap.;Pflicht_uebertragen;Grundzahlen;Bedarfsgemeinschaften (BG) - bei Erwersminderung (Jahresdurchschnitt);Anzahl;987.0;1000.0;1000.0;1000.0;ja;HH2027_T1 S. 556
+31211;Leistungen für Unterkunft und Heizung;Pflicht_eigen_gebunden;Grundzahlen;Aufwendungen KdU;€;-29765312.93;-30710000.0;-31150000.0;-32120000.0;nein;HH2027_T1 S. 561
+31211;Leistungen für Unterkunft und Heizung;Pflicht_eigen_gebunden;Grundzahlen;Bedarfsgemeinschaft (BG);Anzahl;6549.0;6650.0;6360.0;6180.0;nein;HH2027_T1 S. 561
+31211;Leistungen für Unterkunft und Heizung;Pflicht_eigen_gebunden;Grundzahlen;Bedarfsgemeinschaft (BG) - nur KdU;Anzahl;6287.0;6384.0;6106.0;5933.0;nein;HH2027_T1 S. 561
+31211;Leistungen für Unterkunft und Heizung;Pflicht_eigen_gebunden;Grundzahlen;Erträge KdU;€;18692616.52;19285800.0;19562200.0;20171300.0;nein;HH2027_T1 S. 561
+31311;Leistungen in besonderen Fällen nach § 2 AsylbLG;Pflicht_uebertragen;Grundzahlen;Leistungsberechtigte nach § 2 AsylbLG;;75.0;50.0;75.0;75.0;ja;HH2027_T1 S. 574
+31321;Grundleistungen nach § 3 AsylbLG;Pflicht_uebertragen;Grundzahlen;Leistungsberechtigte nach §3 AsylbLG;BG;872.0;750.0;1500.0;1500.0;ja;HH2027_T1 S. 578
+31331;Leistungen bei Krankheit, Schwangerschaft und Geburt nach § 4;Pflicht_uebertragen;Grundzahlen;Leistungsberechtigte nach §4 AsylbLG;BG;872.0;750.0;1500.0;1500.0;ja;HH2027_T1 S. 584
+31341;Arbeitsangelegenheiten nach § 5 AsylbLG;Pflicht_uebertragen;Grundzahlen;Leistungsberechtigte nach §4 AsylbLG;BG;31.0;27.0;20.0;20.0;ja;HH2027_T1 S. 587
+31351;Sonstige Leistungen nach § 6 AsylbLG;Pflicht_uebertragen;Grundzahlen;Leistungsberechtigte nach §6 AsylbLG;BG;872.0;750.0;1500.0;1500.0;ja;HH2027_T1 S. 591
+31411;Eingliederungshilfe nach SGB IX;Pflicht_uebertragen;Grundzahlen;Personen (Jahresdurchschnitt);Anzahl;2825.0;2950.0;2900.0;2900.0;ja;HH2027_T1 S. 594
+34111;Unterhaltsvorschussleistungen;Pflicht_uebertragen;Grundzahlen;Aufwendungen für Unter- haltsvorschussleistungen;€;-9352500.0;-9800000.0;-9800000.0;-12270000.0;nein;HH2027_T1 S. 625
+34111;Unterhaltsvorschussleistungen;Pflicht_uebertragen;Grundzahlen;Erträge aus Rückforderungen gem. § 5 UhVorschG;€;194506.0;200000.0;200000.0;200000.0;nein;HH2027_T1 S. 625
+34111;Unterhaltsvorschussleistungen;Pflicht_uebertragen;Grundzahlen;Erträge aus Rückforderungen gem. § 7 UhVorschG;€;919314.0;2500000.0;2300000.0;2800000.0;nein;HH2027_T1 S. 625
+34111;Unterhaltsvorschussleistungen;Pflicht_uebertragen;Grundzahlen;Zahlfälle;Anzahl;28380.0;30300.0;29000.0;30000.0;nein;HH2027_T1 S. 625
+34111;Unterhaltsvorschussleistungen;Pflicht_uebertragen;Kennzahlen;Rückholquote;%;11.28;12.5;12.5;12.5;ja;HH2027_T1 S. 625
+34111;Unterhaltsvorschussleistungen;Pflicht_uebertragen;Kennzahlen;durchschn. Kosten je Zahlfall/ Jahr insgesamt;€;-3955.0;-3881.0;-4055.0;-4908.0;nein;HH2027_T1 S. 625
+34511;Leistungen für Bildung und Teilhabe nach BKGG;Pflicht_uebertragen;Grundzahlen;Anzahl der bearbeiteten Fälle;Anzahl;1442.0;1900.0;1700.0;1700.0;ja;HH2027_T1 S. 605
+34511;Leistungen für Bildung und Teilhabe nach BKGG;Pflicht_uebertragen;Grundzahlen;Klassenfahrten (Monatsdurchschnitt Anzahl Kinder);Anzahl;40.0;50.0;50.0;50.0;ja;HH2027_T1 S. 605
+34511;Leistungen für Bildung und Teilhabe nach BKGG;Pflicht_uebertragen;Grundzahlen;Lernförderung (Monatsdurchschnitt Anzahl Kinder);Anzahl;5.0;8.0;8.0;8.0;ja;HH2027_T1 S. 605
+34511;Leistungen für Bildung und Teilhabe nach BKGG;Pflicht_uebertragen;Grundzahlen;Mittagessen (Monatsdurchschnitt);Anzahl;108.0;130.0;130.0;130.0;ja;HH2027_T1 S. 605
+34511;Leistungen für Bildung und Teilhabe nach BKGG;Pflicht_uebertragen;Grundzahlen;Schulbedarf (Monatsdurchschnitt Anzahl Kinder);Anzahl;116.0;150.0;130.0;130.0;ja;HH2027_T1 S. 605
+34511;Leistungen für Bildung und Teilhabe nach BKGG;Pflicht_uebertragen;Grundzahlen;Schülerbeförderung (Monatsdurchschnitt Anzahl Kinder);Anzahl;1.0;3.0;3.0;3.0;ja;HH2027_T1 S. 605
+34511;Leistungen für Bildung und Teilhabe nach BKGG;Pflicht_uebertragen;Grundzahlen;Teilhabe am kulturellen u. sozialen Leben (Monatsdurchschnitt Anzahl Kinder);Anzahl;28.0;40.0;40.0;40.0;ja;HH2027_T1 S. 605
+34611;Wohngeld;Pflicht_uebertragen;Grundzahlen;Zahlfälle;Anzahl;1157.0;1250.0;1250.0;1250.0;ja;HH2027_T1 S. 608
+35171;Sonstige soziale Angelegenheiten - Schuldnerberatung;Pflicht_eigen_gestaltbar;Grundzahlen;Gläubiger;Anzahl;2450.0;2250.0;2500.0;2500.0;ja;HH2027_T1 S. 611
+35171;Sonstige soziale Angelegenheiten - Schuldnerberatung;Pflicht_eigen_gestaltbar;Grundzahlen;Insolvenzberatungsfälle;Anzahl;225.0;230.0;230.0;230.0;ja;HH2027_T1 S. 611
+36111;Förderung von Kindern in Tageseinrichtungen/Tagespflege §§;Pflicht_eigen_gebunden;Grundzahlen;Erstattung Elternbeitrag je Kind;€;-1339.0;-1530.0;-1716.0;-1716.0;ja;HH2027_T1 S. 628
+36111;Förderung von Kindern in Tageseinrichtungen/Tagespflege §§;Pflicht_eigen_gebunden;Grundzahlen;Gesamtaufwendungen im Produkt (ohne Personalk.);€;-64875329.0;-68211700.0;-66497800.0;-69589700.0;nein;HH2027_T1 S. 628
+36111;Förderung von Kindern in Tageseinrichtungen/Tagespflege §§;Pflicht_eigen_gebunden;Grundzahlen;Kinder, für die eine Erstattung von Elternbeiträgen erfolgt (Jahresdurchschnitt);Anzahl;1371.0;1350.0;1350.0;1400.0;nein;HH2027_T1 S. 628
+36111;Förderung von Kindern in Tageseinrichtungen/Tagespflege §§;Pflicht_eigen_gebunden;Grundzahlen;Summe Erstattung Elternbeitrag;€;-1836315.0;-2066000.0;-2316000.0;-2316000.0;ja;HH2027_T1 S. 628
+36111;Förderung von Kindern in Tageseinrichtungen/Tagespflege §§;Pflicht_eigen_gebunden;Grundzahlen;davon durchlaufende Gelder;€;-49086858.0;-51324500.0;-49674500.0;-51234500.0;nein;HH2027_T1 S. 628
+36231;Internationale Jugendarbeit;Pflicht_eigen_gestaltbar;Grundzahlen;geförderte Projekte;Anzahl;6.0;28.0;28.0;28.0;ja;HH2027_T1 S. 632
+36231;Internationale Jugendarbeit;Pflicht_eigen_gestaltbar;Grundzahlen;jährliche Aufwendungen;€;-14834.0;-30000.0;-30000.0;-30000.0;ja;HH2027_T1 S. 632
+36231;Internationale Jugendarbeit;Pflicht_eigen_gestaltbar;Kennzahlen;durchschn. Aufwendungen je Projekt;€;-2472.0;-1071.0;-1071.0;-1071.0;ja;HH2027_T1 S. 632
+36251;Sonstige Jugendarbeit;Pflicht_eigen_gestaltbar;Grundzahlen;geförderte Projekte - §31 KJHG;Anzahl;233.0;370.0;370.0;370.0;ja;HH2027_T1 S. 635
+36251;Sonstige Jugendarbeit;Pflicht_eigen_gestaltbar;Grundzahlen;jährliche Aufwendungen - §31 KJHG;€;-978.145;-1077600.0;-1050000.0;-1129700.0;nein;HH2027_T1 S. 635
+36251;Sonstige Jugendarbeit;Pflicht_eigen_gestaltbar;Kennzahlen;durchschn. Aufwendungen je Projekt - §31 KJHG;€;-4198.0;-2912.0;-2908.0;-3053.0;nein;HH2027_T1 S. 635
+36311;Jugendsozialarbeit, erzieherischer Kinder- und Jugendschutz;Pflicht_eigen_gestaltbar;Grundzahlen;Projektmittel Schulsozialarbeit an Schulen;€;-292563.0;-380000.0;-393000.0;0.0;nein;HH2027_T1 S. 638
+36311;Jugendsozialarbeit, erzieherischer Kinder- und Jugendschutz;Pflicht_eigen_gestaltbar;Grundzahlen;Projetkmittel Kinderschutz - §31 KJHG;€;-33010.0;-70000.0;-70000.0;-70000.0;ja;HH2027_T1 S. 638
+36311;Jugendsozialarbeit, erzieherischer Kinder- und Jugendschutz;Pflicht_eigen_gestaltbar;Grundzahlen;Schulsozialarbeit an Schulen Anzahl Stellen;Anzahl;32.0;36.0;36.0;0.0;nein;HH2027_T1 S. 638
+36311;Jugendsozialarbeit, erzieherischer Kinder- und Jugendschutz;Pflicht_eigen_gestaltbar;Grundzahlen;berufsvorbereitende Angebote für benachteiligte Jugendliche - § 31 KJHG;Anzahl;7.0;3.0;3.0;3.0;ja;HH2027_T1 S. 638
+36311;Jugendsozialarbeit, erzieherischer Kinder- und Jugendschutz;Pflicht_eigen_gestaltbar;Grundzahlen;geförderte Projekte Kinderschutz - §31 KJHG;Anzahl;4.0;11.0;11.0;11.0;ja;HH2027_T1 S. 638
+36311;Jugendsozialarbeit, erzieherischer Kinder- und Jugendschutz;Pflicht_eigen_gestaltbar;Grundzahlen;jährliche Aufwendungen - §31 KJHG;€;61917.0;60000.0;65000.0;70000.0;nein;HH2027_T1 S. 638
+36321;Weitere Maßnahmen der Kinder-, Jugend- und Familienhilfe;Pflicht_eigen_gestaltbar;Grundzahlen;Aufwendungen - Stat. Hilfen;€;-935479.0;-1200000.0;-1200000.0;-1200000.0;ja;HH2027_T1 S. 641
+36321;Weitere Maßnahmen der Kinder-, Jugend- und Familienhilfe;Pflicht_eigen_gestaltbar;Grundzahlen;Stationäre Hilfen - gemeinsame Wohnform Mutter/Vater-Kind;Anzahl;16.0;16.0;16.0;14.0;nein;HH2027_T1 S. 641
+36321;Weitere Maßnahmen der Kinder-, Jugend- und Familienhilfe;Pflicht_eigen_gestaltbar;Kennzahlen;durchschn. Aufwendungen je stat. Hilfe im Monat;€;-4872.0;-6250.0;-6250.0;-7143.0;nein;HH2027_T1 S. 641
+36331;Hilfen zur Erziehung;Pflicht_eigen_gebunden;Grundzahlen;Ambulante Hilfen zur Erziehung;Anzahl;265.0;284.0;280.0;280.0;ja;HH2027_T1 S. 645
+36331;Hilfen zur Erziehung;Pflicht_eigen_gebunden;Grundzahlen;Aufwendungen - Ambulante Hilfen zur Erziehung;€;-5650077.0;-6228000.0;6928000.0;-7003000.0;nein;HH2027_T1 S. 645
+36331;Hilfen zur Erziehung;Pflicht_eigen_gebunden;Grundzahlen;Aufwendungen - Pflegekinder - minderjährig;€;-4328225.0;-4302000.0;-4392000.0;-4952000.0;nein;HH2027_T1 S. 645
+36331;Hilfen zur Erziehung;Pflicht_eigen_gebunden;Grundzahlen;Aufwendungen - Stationäre Hilfen zur Erziehung;€;-19339355.0;-22530000.0;-24500000.0;-32190000.0;nein;HH2027_T1 S. 645
+36331;Hilfen zur Erziehung;Pflicht_eigen_gebunden;Grundzahlen;Pflegkinder - minderjährig;Anzahl;225.0;247.0;218.0;218.0;ja;HH2027_T1 S. 645
+36331;Hilfen zur Erziehung;Pflicht_eigen_gebunden;Grundzahlen;Sationäre Hilfen zur Erziehung;Anzahl;247.0;242.0;268.0;268.0;ja;HH2027_T1 S. 645
+36331;Hilfen zur Erziehung;Pflicht_eigen_gebunden;Kennzahlen;durchschn. Aufwendungen je Pflegekind im Monat;€;-1603.0;-1451.0;-1679.0;-1893.0;nein;HH2027_T1 S. 645
+36331;Hilfen zur Erziehung;Pflicht_eigen_gebunden;Kennzahlen;durchschn. Aufwendungen je ambulante Hilfe im Monat;€;-1777.0;-1827.0;-2062.0;-2084.0;nein;HH2027_T1 S. 645
+36331;Hilfen zur Erziehung;Pflicht_eigen_gebunden;Kennzahlen;durchschn. Aufwendungen je stationäre Hilfe im Monat;€;-6525.0;-7758.0;-7618.0;-10009.0;nein;HH2027_T1 S. 645
+36332;Hilfen für unbegleitete minderjährige Flüchtlinge;Pflicht_eigen_gebunden;Grundzahlen;Aufwendungen - Hilfen UMA - gesamt;€;-4449506.0;-4180000.0;-4180000.0;-4180000.0;ja;HH2027_T1 S. 649
+36332;Hilfen für unbegleitete minderjährige Flüchtlinge;Pflicht_eigen_gebunden;Grundzahlen;Aufwendungen - Inobhutnahmen UMA;€;-496676.0;-540000.0;-540000.0;-540000.0;ja;HH2027_T1 S. 649
+36332;Hilfen für unbegleitete minderjährige Flüchtlinge;Pflicht_eigen_gebunden;Grundzahlen;Hilfen UMA - gesamt;Anzahl;65.0;55.0;66.0;66.0;ja;HH2027_T1 S. 649
+36332;Hilfen für unbegleitete minderjährige Flüchtlinge;Pflicht_eigen_gebunden;Grundzahlen;Inobhutnahmen UMA;Anzahl;12.0;25.0;25.0;25.0;ja;HH2027_T1 S. 649
+36332;Hilfen für unbegleitete minderjährige Flüchtlinge;Pflicht_eigen_gebunden;Kennzahlen;durchschn. Aufwendungen für Hilfen je UMA im Monat;€;-6330.0;-6330.0;-6330.0;;nein;HH2027_T1 S. 649
+36341;Hilfen für junge Volljährige, Inobhutnahme;Pflicht_eigen_gebunden;Grundzahlen;Ambulante Hilfen für junge Volljährige;Anzahl;19.0;22.0;19.0;19.0;ja;HH2027_T1 S. 652
+36341;Hilfen für junge Volljährige, Inobhutnahme;Pflicht_eigen_gebunden;Grundzahlen;Aufwendungen - Ambulante Hilfen für junge Volljährige;€;-274458.0;-370000.0;-260000.0;-310000.0;nein;HH2027_T1 S. 652
+36341;Hilfen für junge Volljährige, Inobhutnahme;Pflicht_eigen_gebunden;Grundzahlen;Aufwendungen - Pflegekinder - volljährig;€;-167560.0;-175000.0;-195000.0;-225000.0;nein;HH2027_T1 S. 652
+36341;Hilfen für junge Volljährige, Inobhutnahme;Pflicht_eigen_gebunden;Grundzahlen;Aufwendungen - Stationäre Hilfen für junge Volljährige;€;-908926.0;-1315000.0;-1565000.0;-1565000.0;ja;HH2027_T1 S. 652
+36341;Hilfen für junge Volljährige, Inobhutnahme;Pflicht_eigen_gebunden;Grundzahlen;Pflegkinder - volljährig;Anzahl;10.0;9.0;9.0;9.0;ja;HH2027_T1 S. 652
+36341;Hilfen für junge Volljährige, Inobhutnahme;Pflicht_eigen_gebunden;Grundzahlen;Stationäre Hilfen für junge Volljährige;Anzahl;15.0;15.0;19.0;19.0;ja;HH2027_T1 S. 652
+36341;Hilfen für junge Volljährige, Inobhutnahme;Pflicht_eigen_gebunden;Kennzahlen;durchschn. Aufwendungen je Pflegekind im Monat;€;-1396.0;-1620.0;-1806.0;-2083.0;nein;HH2027_T1 S. 652
+36341;Hilfen für junge Volljährige, Inobhutnahme;Pflicht_eigen_gebunden;Kennzahlen;durchschn. Aufwendungen je ambulante Hilfe im Monat;€;-1204.0;-1402.0;-1140.0;-1360.0;nein;HH2027_T1 S. 652
+36341;Hilfen für junge Volljährige, Inobhutnahme;Pflicht_eigen_gebunden;Kennzahlen;durchschn. Aufwendungen je stationäre Hilfe im Monat;€;-5050.0;-7306.0;-6864.0;-6864.0;ja;HH2027_T1 S. 652
+36342;Vorläufige Maßnahmen zum Schutz von Kindern und Jugendlichen,;Pflicht_eigen_gebunden;Grundzahlen;Aufwendungen - Inobhutnahmen in Einrichtungen;€;-726606.0;-750000.0;-900000.0;-900000.0;ja;HH2027_T1 S. 655
+36342;Vorläufige Maßnahmen zum Schutz von Kindern und Jugendlichen,;Pflicht_eigen_gebunden;Grundzahlen;Aufwendungen - Inobhutnahmen in Pflegefamilien;€;-36203.0;-50000.0;-50000.0;-50000.0;ja;HH2027_T1 S. 655
+36342;Vorläufige Maßnahmen zum Schutz von Kindern und Jugendlichen,;Pflicht_eigen_gebunden;Grundzahlen;Inobhutnahmen in Einrichtungen;Anzahl;89.0;100.0;100.0;100.0;ja;HH2027_T1 S. 655
+36342;Vorläufige Maßnahmen zum Schutz von Kindern und Jugendlichen,;Pflicht_eigen_gebunden;Grundzahlen;Inobhutnahmen in Pflegefamilien;Anzahl;15.0;16.0;11.0;11.0;ja;HH2027_T1 S. 655
+36343;Eingliederungshilfe für seelisch behinderte Kinder und;Pflicht_eigen_gebunden;Grundzahlen;Ambulante Eingliederungshilfen;Anzahl;135.0;132.0;155.0;150.0;nein;HH2027_T1 S. 658
+36343;Eingliederungshilfe für seelisch behinderte Kinder und;Pflicht_eigen_gebunden;Grundzahlen;Aufwendungen - Ambulante Eingliederungshilfe;€;-2740979.0;-3530000.0;-4200000.0;-4200000.0;ja;HH2027_T1 S. 658
+36343;Eingliederungshilfe für seelisch behinderte Kinder und;Pflicht_eigen_gebunden;Grundzahlen;Aufwendungen - Stationäre Eingliederungshilfen;€;-3096325.0;-3275000.0;-3575000.0;-3575000.0;ja;HH2027_T1 S. 658
+36343;Eingliederungshilfe für seelisch behinderte Kinder und;Pflicht_eigen_gebunden;Grundzahlen;Sationäre Eingliederungshilfen;Anzahl;31.0;31.0;29.0;25.0;nein;HH2027_T1 S. 658
+36343;Eingliederungshilfe für seelisch behinderte Kinder und;Pflicht_eigen_gebunden;Kennzahlen;durchschn. Aufwendungen je ambulante Eingliedershilfe Monat;€;-1692.0;-2229.0;-2258.0;-2333.0;nein;HH2027_T1 S. 658
+36343;Eingliederungshilfe für seelisch behinderte Kinder und;Pflicht_eigen_gebunden;Kennzahlen;durchschn. Aufwendungen je stationäre im Monat;€;-8323.0;-8804.0;-10273.0;-11917.0;nein;HH2027_T1 S. 658
+36351;Beistandschaft;Pflicht_eigen_gebunden;Grundzahlen;Beistandschaften;Anzahl;1910.0;1800.0;1900.0;1900.0;ja;HH2027_T1 S. 661
+36351;Beistandschaft;Pflicht_eigen_gebunden;Grundzahlen;Beurkundungen Vaterschaft/Unterhalt (kumulativ);Anzahl;484.0;550.0;500.0;500.0;ja;HH2027_T1 S. 661
+36351;Beistandschaft;Pflicht_eigen_gebunden;Grundzahlen;Beurkundungen gemeinsame Sorge (kumulativ);Anzahl;524.0;600.0;550.0;550.0;ja;HH2027_T1 S. 661
+36351;Beistandschaft;Pflicht_eigen_gebunden;Grundzahlen;Unterstützungen;Anzahl;369.0;300.0;350.0;350.0;ja;HH2027_T1 S. 661
+36352;Adoptionsvermittlung;Pflicht_eigen_gebunden;Grundzahlen;Anträge zur Adoption - laufende Adoptionen;Anzahl;13.0;10.0;10.0;10.0;ja;HH2027_T1 S. 664
+36352;Adoptionsvermittlung;Pflicht_eigen_gebunden;Grundzahlen;abgeschlossene Adoptionen;Anzahl;11.0;10.0;10.0;10.0;ja;HH2027_T1 S. 664
+36352;Adoptionsvermittlung;Pflicht_eigen_gebunden;Grundzahlen;nachgehende Beratung/ Herkunftssuche;Anzahl;51.0;40.0;50.0;50.0;ja;HH2027_T1 S. 664
+36353;Jugendgerichtshilfen;Pflicht_eigen_gebunden;Grundzahlen;Ordnungswidrigkeiten;Anzahl;219.0;150.0;200.0;200.0;ja;HH2027_T1 S. 666
+36353;Jugendgerichtshilfen;Pflicht_eigen_gebunden;Grundzahlen;Strafsachen - Anklagen;Anzahl;193.0;200.0;200.0;200.0;ja;HH2027_T1 S. 666
+36353;Jugendgerichtshilfen;Pflicht_eigen_gebunden;Grundzahlen;Strafsachen - Strafbefehle;Anzahl;17.0;30.0;30.0;30.0;ja;HH2027_T1 S. 666
+36353;Jugendgerichtshilfen;Pflicht_eigen_gebunden;Grundzahlen;Strafverfahren - Diversionsverfahren;Anzahl;286.0;350.0;350.0;350.0;ja;HH2027_T1 S. 666
+36354;Amtspflegschaft, Amtsvormundschaft;Pflicht_eigen_gebunden;Grundzahlen;Amtsvormundschaften;Anzahl;292.0;250.0;300.0;300.0;ja;HH2027_T1 S. 669
+36371;Bundeselterngeld;Pflicht_uebertragen;Grundzahlen;Anträge;Anzahl;1328.0;1400.0;1300.0;1400.0;nein;HH2027_T1 S. 674
+36711;Schülerwohnheim Leuna;Pflicht_eigen_gestaltbar;Grundzahlen;Bewirtschaftungskosten;€;-42090.52;-74500.0;-67100.0;-67100.0;ja;HH2027_T1 S. 469
+36711;Schülerwohnheim Leuna;Pflicht_eigen_gestaltbar;Grundzahlen;Bruttogrundfläche;qm;2111.5;2111.5;2111.5;2111.5;ja;HH2027_T1 S. 469
+36711;Schülerwohnheim Leuna;Pflicht_eigen_gestaltbar;Kennzahlen;Bewirtungschaftungskosten je qm;€;-42.24;-35.28;-31.78;-31.78;ja;HH2027_T1 S. 469
+36712;Schülerwohnheim Burg Wettin;Pflicht_eigen_gestaltbar;Kennzahlen;Bewirtungschaftungskoste n je qm;€;-44.39;-41.75;-44.14;-44.14;ja;HH2027_T1 S. 472
+41431;Gesundheitshilfe;Pflicht_uebertragen;Grundzahlen;Amtsgerichtsärztliche Gutachen n. JVEG*;Anzahl;7.0;30.0;30.0;30.0;ja;HH2027_T1 S. 695
+41431;Gesundheitshilfe;Pflicht_uebertragen;Grundzahlen;Amtsärztliche Gutachten nach AIIGO LSA*;Anzahl;31.0;65.0;65.0;65.0;ja;HH2027_T1 S. 695
+41431;Gesundheitshilfe;Pflicht_uebertragen;Grundzahlen;Gesunde Ernährung, Bewegung, Gesundheits- u. Ernährungsberatg., Transf.aufwendungen;€;10500.0;10000.0;10000.0;10000.0;ja;HH2027_T1 S. 695
+41431;Gesundheitshilfe;Pflicht_uebertragen;Grundzahlen;Gutachten, Stellungnahmen i.A. Sozialamt/Ausländerbehörde (Erwachsene);Anzahl;182.0;100.0;100.0;100.0;ja;HH2027_T1 S. 695
+41431;Gesundheitshilfe;Pflicht_uebertragen;Grundzahlen;Impfausweise / Bescheinigungen *;Anzahl;53.0;500.0;100.0;100.0;ja;HH2027_T1 S. 695
+41431;Gesundheitshilfe;Pflicht_uebertragen;Grundzahlen;Impfungen einschl. Beratung, Reisebriefe*;Anzahl;665.0;600.0;600.0;600.0;ja;HH2027_T1 S. 695
+41431;Gesundheitshilfe;Pflicht_uebertragen;Grundzahlen;Kinder und Jugendliche mit seelischen Beeinträchtigungen (KJPD);Anzahl;387.0;400.0;400.0;400.0;ja;HH2027_T1 S. 695
+41431;Gesundheitshilfe;Pflicht_uebertragen;Grundzahlen;Psychisch Kranke;Anzahl;926.0;950.0;950.0;950.0;ja;HH2027_T1 S. 695
+41431;Gesundheitshilfe;Pflicht_uebertragen;Grundzahlen;Schwangerenberatung - Transferaufwendungen;€;1752.8;2250.0;2250.0;2250.0;ja;HH2027_T1 S. 695
+41431;Gesundheitshilfe;Pflicht_uebertragen;Grundzahlen;Suchtberatung - Erträge;€;143551.18;138900.0;143500.0;143500.0;ja;HH2027_T1 S. 695
+41431;Gesundheitshilfe;Pflicht_uebertragen;Grundzahlen;Suchtberatung - Transferaufwendungen;€;504311.34;577700.0;583300.0;619000.0;nein;HH2027_T1 S. 695
+41431;Gesundheitshilfe;Pflicht_uebertragen;Grundzahlen;Suchtkranke (Suchtberatungsstellen);Anzahl;928.0;900.0;1000.0;1000.0;ja;HH2027_T1 S. 695
+41431;Gesundheitshilfe;Pflicht_uebertragen;Grundzahlen;Suchtpräventionskraft;€;61298.67;69700.0;69200.0;73500.0;nein;HH2027_T1 S. 695
+41431;Gesundheitshilfe;Pflicht_uebertragen;Grundzahlen;Zuarbeiten Psychologin f. Gutachten, Stellungnahmen i.A. Sozialamt/Jugendamt/ Landesschulamt (Ki./Ju.);Anzahl;40.0;45.0;45.0;45.0;ja;HH2027_T1 S. 695
+41431;Gesundheitshilfe;Pflicht_uebertragen;Grundzahlen;Ärztliche Gutachten nach GOÄ*;Anzahl;43.0;100.0;100.0;100.0;ja;HH2027_T1 S. 695
+41431;Gesundheitshilfe;Pflicht_uebertragen;Kennzahlen;Kostendeckungsgrad Suchtberatung;%;28.46;24.04;24.6;23.18;nein;HH2027_T1 S. 696
+41441;Gesundheitsschutz;Pflicht_uebertragen;Grundzahlen;- in Präsenz (bis 2026 incl. Online- Belehrungen);Anzahl;1193.0;1500.0;400.0;150.0;nein;HH2027_T1 S. 700
+41441;Gesundheitsschutz;Pflicht_uebertragen;Grundzahlen;- online (getrennte Erfassung im Haushalt ab 2027);Anzahl;;;800.0;950.0;nein;HH2027_T1 S. 700
+41441;Gesundheitsschutz;Pflicht_uebertragen;Grundzahlen;Bestand Heime;Anzahl;79.0;70.0;78.0;78.0;ja;HH2027_T1 S. 700
+41441;Gesundheitsschutz;Pflicht_uebertragen;Grundzahlen;Bestand Kitas/Horte;Anzahl;183.0;180.0;180.0;180.0;ja;HH2027_T1 S. 700
+41441;Gesundheitsschutz;Pflicht_uebertragen;Kennzahlen;Erfüllungsstand kontr. Heime;%;87.14;100.0;100.0;100.0;ja;HH2027_T1 S. 701
+41441;Gesundheitsschutz;Pflicht_uebertragen;Kennzahlen;Erfüllungsstand kontr. Kitas/Horte;%;44.26;100.0;100.0;100.0;ja;HH2027_T1 S. 701
+42411;Merseburger Rischmühlen-Halle;Pflicht_eigen_gestaltbar;Grundzahlen;Bewirtschaftungskosten;€;-127191.96;-161500.0;-167000.0;-167000.0;ja;HH2027_T1 S. 475
+42411;Merseburger Rischmühlen-Halle;Pflicht_eigen_gestaltbar;Grundzahlen;Bruttogrundfläche;qm;2610.0;2610.0;2610.0;2610.0;ja;HH2027_T1 S. 475
+42411;Merseburger Rischmühlen-Halle;Pflicht_eigen_gestaltbar;Kennzahlen;Bewirtschaftungskosten je qm;€;-64.37;-61.88;-63.98;-63.98;ja;HH2027_T1 S. 475
+42412;Mehrzweckhalle Querfurt;Pflicht_eigen_gestaltbar;Grundzahlen;Bewirtschaftungskosten;€;-90124.01;-98800.0;-103400.0;-103400.0;ja;HH2027_T1 S. 478
+42412;Mehrzweckhalle Querfurt;Pflicht_eigen_gestaltbar;Grundzahlen;Bruttogrundfläche;qm;2300.0;2300.0;2300.0;2300.0;ja;HH2027_T1 S. 478
+42412;Mehrzweckhalle Querfurt;Pflicht_eigen_gestaltbar;Kennzahlen;Bewirtschaftungskosten je qm;€;-39.22;-42.96;-44.96;-44.96;ja;HH2027_T1 S. 478
+42413;Turnhalle Dürerstraße Merseburg;Pflicht_eigen_gestaltbar;Grundzahlen;Bewirtschaftungskosten;€;-61904.45;-73400.0;-78800.0;-78800.0;ja;HH2027_T1 S. 481
+42413;Turnhalle Dürerstraße Merseburg;Pflicht_eigen_gestaltbar;Grundzahlen;Bruttogrundfläche;qm;;2320.0;;;nein;HH2027_T1 S. 481
+42413;Turnhalle Dürerstraße Merseburg;Pflicht_eigen_gestaltbar;Kennzahlen;Bewirtschaftungskosten je qm;€;-32.16;-31.64;-33.97;;nein;HH2027_T1 S. 481
+42414;Sporthalle Wettin;Pflicht_eigen_gestaltbar;Grundzahlen;Bewirtschaftungskosten;€;-81159.75;-99200.0;-105300.0;-105300.0;ja;HH2027_T1 S. 484
+42414;Sporthalle Wettin;Pflicht_eigen_gestaltbar;Grundzahlen;Bruttogrundfläche;qm;2582.0;2582.0;2582.0;2582.0;ja;HH2027_T1 S. 484
+42414;Sporthalle Wettin;Pflicht_eigen_gestaltbar;Kennzahlen;Bewirtschaftungskosten je qm;€;-39.81;-38.42;-40.78;-40.78;ja;HH2027_T1 S. 484
+42415;Sporthalle Landsberg;Pflicht_eigen_gestaltbar;Grundzahlen;Bewirtschaftungskosten;€;-114200.22;-121200.0;-119800.0;-119800.0;ja;HH2027_T1 S. 487
+42415;Sporthalle Landsberg;Pflicht_eigen_gestaltbar;Grundzahlen;Bruttogrundfläche;qm;2605.0;2605.0;2605.0;2605.0;ja;HH2027_T1 S. 487
+42415;Sporthalle Landsberg;Pflicht_eigen_gestaltbar;Kennzahlen;Bewirtschaftungskosten je qm;€;-42.15;-46.53;-45.99;-45.99;ja;HH2027_T1 S. 487
+42416;Zweifeldsporthalle Bad Dürrenberg;Pflicht_eigen_gestaltbar;Grundzahlen;Bewirtschaftungskosten;€;-70052.42;-78300.0;-80800.0;-80000.0;nein;HH2027_T1 S. 490
+42416;Zweifeldsporthalle Bad Dürrenberg;Pflicht_eigen_gestaltbar;Grundzahlen;Bruttogrundfläche;qm;2320.3;2320.3;2320.3;2320.3;ja;HH2027_T1 S. 490
+42416;Zweifeldsporthalle Bad Dürrenberg;Pflicht_eigen_gestaltbar;Kennzahlen;Bewirtschaftungskosten je qm;€;-33.75;-33.75;-34.82;-34.82;ja;HH2027_T1 S. 490
+51151;Grundstücksneuordnung und grundstücksbezogene;Pflicht_uebertragen;Grundzahlen;Bearbeitete Landpachtverträge;Anzahl;370.0;500.0;500.0;500.0;ja;HH2027_T1 S. 345
+52311;Denkmalschutz und Denkmalpflege;Pflicht_uebertragen;Grundzahlen;Bewilligte Anträge auf Fördermittel;Anzahl;12.0;12.0;12.0;12.0;ja;HH2027_T1 S. 732
+52311;Denkmalschutz und Denkmalpflege;Pflicht_uebertragen;Grundzahlen;Denkmalrechtl. Genehmigungen;Anzahl;942.0;850.0;850.0;850.0;ja;HH2027_T1 S. 732
+52311;Denkmalschutz und Denkmalpflege;Pflicht_uebertragen;Grundzahlen;ausgereichte Fördermittel;€;-50000.0;-50000.0;-50000.0;-50000.0;ja;HH2027_T1 S. 732
+52311;Denkmalschutz und Denkmalpflege;Pflicht_uebertragen;Kennzahlen;€ Durchschnittl. bewilligte Zuwendungen je Antrag;;-4166.66;-4166.66;-4166.66;-4166.66;ja;HH2027_T1 S. 732
+53710;Abfallwirtschaft;Pflicht_eigen_gebunden;Grundzahlen;Abfallmengen Biomüll;t;3098.9;3500.0;3500.0;3500.0;ja;HH2027_T1 S. 735
+53710;Abfallwirtschaft;Pflicht_eigen_gebunden;Grundzahlen;Abfallmengen Grünschnitt;t;19226.29;19000.0;19000.0;19000.0;ja;HH2027_T1 S. 735
+53710;Abfallwirtschaft;Pflicht_eigen_gebunden;Grundzahlen;Abfallmengen Papier/Pappe;t;8881.91;10000.0;10000.0;10000.0;ja;HH2027_T1 S. 735
+53710;Abfallwirtschaft;Pflicht_eigen_gebunden;Grundzahlen;Abfallmengen Restmüll;t;23750.35;24000.0;24000.0;24000.0;ja;HH2027_T1 S. 735
+53710;Abfallwirtschaft;Pflicht_eigen_gebunden;Grundzahlen;Abfallmengen Sperrmüll;t;11005.0;11000.0;11000.0;11000.0;ja;HH2027_T1 S. 735
+53710;Abfallwirtschaft;Pflicht_eigen_gebunden;Grundzahlen;Rest- u. Biomüllbehälter im Einsatz;Anzahl;81593.0;81000.0;81000.0;81000.0;ja;HH2027_T1 S. 735
+53710;Abfallwirtschaft;Pflicht_eigen_gebunden;Grundzahlen;Veranlagte Gewerbe im Landkreis;Anzahl;4048.0;4400.0;4400.0;4400.0;ja;HH2027_T1 S. 735
+53710;Abfallwirtschaft;Pflicht_eigen_gebunden;Grundzahlen;Veranlagte Haushalte (Objekte) Landkreis;Anzahl;54966.0;55000.0;55000.0;55000.0;ja;HH2027_T1 S. 735
+54211;Bau und Unterhaltung der Kreisstraßen;Pflicht_eigen_gestaltbar;Grundzahlen;Unterhaltung des sonst. unbewegl. Vermögens;€;-10577613.81;-6166700.0;-4613000.0;-6378500.0;nein;HH2027_T1 S. 742
+54211;Bau und Unterhaltung der Kreisstraßen;Pflicht_eigen_gestaltbar;Grundzahlen;km- Länge Kreisstraßen Landkreis gesamt;km;348.81;348.81;348.81;348.81;ja;HH2027_T1 S. 742
+54211;Bau und Unterhaltung der Kreisstraßen;Pflicht_eigen_gestaltbar;Kennzahlen;Durchschnittl. Aufwendungen für Unterhaltung pro Straßenkilometer;€;-30324.86;-17679.25;-163224.96;-18286.46;nein;HH2027_T1 S. 742
+54711;ÖPNV;Pflicht_eigen_gestaltbar;Grundzahlen;Zuweisungen für Investitionen im Bereich des ÖPNV;€;223829.06;400000.0;500000.0;;nein;HH2027_T1 S. 617
+55211;Öffentliche Gewässer / Wasserbauliche Anlagen;Pflicht_uebertragen;Grundzahlen;Anzeigebestätigungen (erlaubnisfreie Benutzungen, wassergefährdende Stoffe, Abscheider);Anzahl;184.0;164.0;150.0;150.0;ja;HH2027_T1 S. 745
+55211;Öffentliche Gewässer / Wasserbauliche Anlagen;Pflicht_uebertragen;Grundzahlen;Genehmigung und Bestätigung von Konzepten;Anzahl;6.0;1.0;3.0;3.0;ja;HH2027_T1 S. 745
+55211;Öffentliche Gewässer / Wasserbauliche Anlagen;Pflicht_uebertragen;Grundzahlen;Kontrollen (Kläranlagenkontrollen, Gewässer- u. Deichschauen, sonstige);Anzahl;357.0;341.0;341.0;341.0;ja;HH2027_T1 S. 745
+55211;Öffentliche Gewässer / Wasserbauliche Anlagen;Pflicht_uebertragen;Grundzahlen;Planfeststellungs- u. Plan- genehmigungsverfahren;Anzahl;3.0;1.0;1.0;1.0;ja;HH2027_T1 S. 745
+55211;Öffentliche Gewässer / Wasserbauliche Anlagen;Pflicht_uebertragen;Grundzahlen;Stellungnahmen;Anzahl;1345.0;1360.0;1360.0;1360.0;ja;HH2027_T1 S. 745
+55211;Öffentliche Gewässer / Wasserbauliche Anlagen;Pflicht_uebertragen;Grundzahlen;Verordnungen (TWSG);Anzahl;0.0;1.0;1.0;1.0;ja;HH2027_T1 S. 745
+55211;Öffentliche Gewässer / Wasserbauliche Anlagen;Pflicht_uebertragen;Grundzahlen;festgestellte Ordnungswidrigkeiten;Anzahl;19.0;19.0;19.0;19.0;ja;HH2027_T1 S. 745
+55211;Öffentliche Gewässer / Wasserbauliche Anlagen;Pflicht_uebertragen;Grundzahlen;sonstige Verwaltungsverfahren (Grundwasserschäden, Gefahrenabwehr, Allgemeinverfügungen usw.);Anzahl;4554.0;6203.0;5000.0;5000.0;ja;HH2027_T1 S. 745
+55211;Öffentliche Gewässer / Wasserbauliche Anlagen;Pflicht_uebertragen;Grundzahlen;wasserrechtliche Befreiungen TWSG);Anzahl;0.0;44.0;20.0;20.0;ja;HH2027_T1 S. 745
+55211;Öffentliche Gewässer / Wasserbauliche Anlagen;Pflicht_uebertragen;Grundzahlen;wasserrechtliche Erlaubnisse (Indirekt-einleiter, Abwasser, Grundwasser usw.);Anzahl;323.0;400.0;400.0;400.0;ja;HH2027_T1 S. 745
+55211;Öffentliche Gewässer / Wasserbauliche Anlagen;Pflicht_uebertragen;Grundzahlen;wasserrechtliche Genehmigungen (Ü-Gebiet, bauliche Anlagen, Schonstreifen);Anzahl;110.0;84.0;100.0;100.0;ja;HH2027_T1 S. 745
+55411;Naturschutz und Landschaftspflege;Pflicht_uebertragen;Grundzahlen;Biotopkartierungen/ Benachrichtigungen gesetzlich geschützte Biotope;Anzahl;204.0;400.0;400.0;400.0;ja;HH2027_T1 S. 748
+55411;Naturschutz und Landschaftspflege;Pflicht_uebertragen;Grundzahlen;CC-Verfahren;Anzahl;2.0;1.0;1.0;1.0;ja;HH2027_T1 S. 748
+55411;Naturschutz und Landschaftspflege;Pflicht_uebertragen;Grundzahlen;Kontrollen;Anzahl;156.0;200.0;250.0;250.0;ja;HH2027_T1 S. 748
+55411;Naturschutz und Landschaftspflege;Pflicht_uebertragen;Grundzahlen;Negativzeugnisse Vorkaufsrecht nach Naturschutzrecht;Anzahl;758.0;700.0;600.0;600.0;ja;HH2027_T1 S. 748
+55411;Naturschutz und Landschaftspflege;Pflicht_uebertragen;Grundzahlen;Ordnungswidrigkeiten;Anzahl;46.0;100.0;100.0;100.0;ja;HH2027_T1 S. 748
+55411;Naturschutz und Landschaftspflege;Pflicht_uebertragen;Grundzahlen;Verordnungen (GLB, LSG usw.);Anzahl;1.0;1.0;0.0;1.0;nein;HH2027_T1 S. 748
+55411;Naturschutz und Landschaftspflege;Pflicht_uebertragen;Grundzahlen;naturschutzfachliche/fa ch-technische Stellungnahmen;Anzahl;1869.0;1900.0;1900.0;1900.0;ja;HH2027_T1 S. 748
+55411;Naturschutz und Landschaftspflege;Pflicht_uebertragen;Grundzahlen;naturschutzrechtliche Befreiungen/Ausnahm en;Anzahl;57.0;60.0;60.0;60.0;ja;HH2027_T1 S. 748
+55411;Naturschutz und Landschaftspflege;Pflicht_uebertragen;Grundzahlen;naturschutzrechtliche Genehmigungen/Erlau bnisse/sonstige Bescheide;Anzahl;125.0;150.0;150.0;150.0;ja;HH2027_T1 S. 748
+55411;Naturschutz und Landschaftspflege;Pflicht_uebertragen;Grundzahlen;ordnungsbehördliche Maßnahmen;Anzahl;6.0;10.0;10.0;10.0;ja;HH2027_T1 S. 748
+55411;Naturschutz und Landschaftspflege;Pflicht_uebertragen;Grundzahlen;praktische Naturschutzmaßnahme n;Anzahl;68.0;30.0;30.0;30.0;ja;HH2027_T1 S. 748
+55411;Naturschutz und Landschaftspflege;Pflicht_uebertragen;Grundzahlen;sonstige Verwaltungsverfahren;Anzahl;548.0;1000.0;1000.0;1000.0;ja;HH2027_T1 S. 748
+55511;Land- und Forstwirtschaft;Pflicht_uebertragen;Grundzahlen;Bescheide nach Landeswaldgesetz Sachsen-Anhalt;Anzahl;4.0;5.0;5.0;5.0;ja;HH2027_T1 S. 751
+55511;Land- und Forstwirtschaft;Pflicht_uebertragen;Grundzahlen;Kontrollen;Anzahl;24.0;30.0;30.0;30.0;ja;HH2027_T1 S. 751
+55511;Land- und Forstwirtschaft;Pflicht_uebertragen;Grundzahlen;Ordnungswidrigkeiten;Anzahl;25.0;15.0;15.0;15.0;ja;HH2027_T1 S. 751
+55511;Land- und Forstwirtschaft;Pflicht_uebertragen;Grundzahlen;fachtechnische Stellungnahmen;Anzahl;50.0;60.0;60.0;60.0;ja;HH2027_T1 S. 751
+55511;Land- und Forstwirtschaft;Pflicht_uebertragen;Grundzahlen;sonstige Verwaltungsverfahren;Anzahl;49.0;35.0;35.0;35.0;ja;HH2027_T1 S. 751
+56141;Immissionsschutz;Pflicht_uebertragen;Grundzahlen;Anlagenüberwachung nach § 52 BImSchG;Anzahl;65.0;65.0;65.0;65.0;ja;HH2027_T1 S. 754
+56141;Immissionsschutz;Pflicht_uebertragen;Grundzahlen;Anordnungen nach BImSchG;Anzahl;3.0;3.0;3.0;3.0;ja;HH2027_T1 S. 754
+56141;Immissionsschutz;Pflicht_uebertragen;Grundzahlen;Anzeigen nach § 15 BImschG;Anzahl;19.0;19.0;19.0;19.0;ja;HH2027_T1 S. 754
+56141;Immissionsschutz;Pflicht_uebertragen;Grundzahlen;Fachtechnische Stellungnahmen;Anzahl;1119.0;1119.0;1119.0;1119.0;ja;HH2027_T1 S. 754
+56141;Immissionsschutz;Pflicht_uebertragen;Grundzahlen;Genehmigungen nach BlmSchG;Anzahl;7.0;7.0;7.0;7.0;ja;HH2027_T1 S. 754
+56141;Immissionsschutz;Pflicht_uebertragen;Grundzahlen;Genehmigungsbedürftige Anlagen;Anzahl;458.0;458.0;458.0;458.0;ja;HH2027_T1 S. 754
+56141;Immissionsschutz;Pflicht_uebertragen;Grundzahlen;Kontrollen;Anzahl;61.0;61.0;61.0;61.0;ja;HH2027_T1 S. 754
+56141;Immissionsschutz;Pflicht_uebertragen;Grundzahlen;OWI;Anzahl;3.0;3.0;3.0;3.0;ja;HH2027_T1 S. 754
+56141;Immissionsschutz;Pflicht_uebertragen;Grundzahlen;Sonstige Stellungnahmen;Anzahl;181.0;181.0;181.0;181.0;ja;HH2027_T1 S. 754
+56141;Immissionsschutz;Pflicht_uebertragen;Grundzahlen;Vorgänge nach VO zum BImSchG, Chemikalienrecht;Anzahl;44.0;44.0;44.0;44.0;ja;HH2027_T1 S. 754
+56141;Immissionsschutz;Pflicht_uebertragen;Grundzahlen;Wesentliche Änderungen nach § 16 BImSchG;Anzahl;1.0;1.0;1.0;1.0;ja;HH2027_T1 S. 754
+56151;Altlastbedingte Gefahren, Bodenschutz und Abfall;Pflicht_uebertragen;Grundzahlen;Anordnungen im Zusammenhang mit Abfallablagerungen;Anzahl;884.0;700.0;800.0;800.0;ja;HH2027_T1 S. 757
+56151;Altlastbedingte Gefahren, Bodenschutz und Abfall;Pflicht_uebertragen;Grundzahlen;Anzeigen nach der Klärschlammverordnung , Düngeverordnung, Cross Compliance;Anzahl;243.0;270.0;250.0;250.0;ja;HH2027_T1 S. 757
+56151;Altlastbedingte Gefahren, Bodenschutz und Abfall;Pflicht_uebertragen;Grundzahlen;Auskünfte aus der Datei schädlicher Bodenveränderungen und Altlasten (DSBA);Anzahl;332.0;280.0;300.0;300.0;ja;HH2027_T1 S. 757
+56151;Altlastbedingte Gefahren, Bodenschutz und Abfall;Pflicht_uebertragen;Grundzahlen;Bearbeitung von schädlichen Bodenveränderungen nach dem BBodSchG;Anzahl;44.0;100.0;60.0;60.0;ja;HH2027_T1 S. 757
+56151;Altlastbedingte Gefahren, Bodenschutz und Abfall;Pflicht_uebertragen;Grundzahlen;Erteilung von Erlaubnissen und Anzeigen;Anzahl;66.0;40.0;50.0;50.0;ja;HH2027_T1 S. 757
+56151;Altlastbedingte Gefahren, Bodenschutz und Abfall;Pflicht_uebertragen;Grundzahlen;Stellungnahmen an das Bauordnungsamt, Schreiben an Dritte nach Antragstellung;Anzahl;1209.0;1000.0;1200.0;1200.0;ja;HH2027_T1 S. 757
+56151;Altlastbedingte Gefahren, Bodenschutz und Abfall;Pflicht_uebertragen;Grundzahlen;Überwachung von Anlagen/Genehmigunge n n. Kreislaufwirtschafts-/Abf allgesetz/Bundesbodens chutzgesetz;Anzahl;342.0;350.0;350.0;350.0;ja;HH2027_T1 S. 757
+61111;Steuern, allgemeine Zuweisungen, allgemeine Umlagen;Pflicht_eigen_gebunden;Grundzahlen;Einwohnerzahl;Anzahl;181327.0;179789.0;178534.0;174525.0;nein;HH2027_T1 S. 764

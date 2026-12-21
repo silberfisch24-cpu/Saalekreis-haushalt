@@ -5,6 +5,8 @@ titel: Teil 1 – Problemstellung
 status: Entwurf
 ---
 
+*Warum muss der Kreis handeln?*
+
 ## Kernaussage
 
 Der Landkreis plant ab 2026 jedes Jahr 35 bis 48 Mio. EUR Fehlbetrag, weil der Bedarf seiner Fachbereiche schneller wächst als seine allgemeinen Deckungsmittel.[^1] Die Rücklage ist 2027 verbraucht, das Eigenkapital nach dem eigenen Plan Ende 2030 aufgezehrt; das ist Überschuldung [R]. Wachsen die Kosten weiter wie 2020 bis 2025, ist das Eigenkapital schon Ende 2029 negativ [M].
@@ -13,9 +15,9 @@ Der Landkreis plant ab 2026 jedes Jahr 35 bis 48 Mio. EUR Fehlbetrag, weil der B
 
 ## Worum es geht
 
-Teil 1 zeigt, warum der Kreis ein Konsolidierungskonzept braucht: die Ursache (1-01), die realistische Rechnung, auf der das ganze Konzept aufbaut (1-02), die Folgen und die Pflicht zum Handeln (1-03) und was die Zahlen zu den erwartbaren Einwänden sagen (1-04). Ziele stehen in Teil 2, Maßnahmen in Teil D.
+Teil 1 zeigt, warum der Kreis jetzt handeln muss: wie die Kosten seit Jahren wachsen und warum die Planung das unterschätzt (Abschnitt 1.1), was jedes Jahr Abwarten kostet (1.2) und was die Zahlen zu den üblichen Einwänden sagen (1.3). Die Ziele stehen in Teil 2, die Maßnahmen in Teil D.
 
-[^1]: HH2027_T1 S. 120 (Ergebnisse), S. 22 und 92 (Eigenkapital, Haushaltsreste); ab 2031 und korrigierte Planung Modellrechnung (1-02, Teil 6) [M]; Rechenweg unter „Weitere Details“.
+[^1]: HH2027_T1 S. 120 (Ergebnisse), S. 22 und 92 (Eigenkapital, Haushaltsreste); ab 2031 und korrigierte Planung Modellrechnung (Abschnitt 1.1, Teil 6) [M]; Rechenweg unter „Weitere Details“.
 
 <details><summary>Weitere Details</summary>
 

@@ -65,6 +65,9 @@ analysen/personalkosten/modell.py
 analysen/personalkosten/erweiterung.py
 analysen/personalkosten/stellenentwicklung.py
 analysen/personalkosten/bericht.py
+analysen/kennzahlen/erzeuge_inventar.py
+analysen/kennzahlen/erzeuge_produktrecherche.py
+analysen/kennzahlen/erzeuge_bewertung.py
 gesamtanalyse/werkzeuge/erzeuge_punkteliste.py
 gesamtanalyse/werkzeuge/erzeuge_0-01_1.py
 gesamtanalyse/werkzeuge/erzeuge_0-01_2.py
@@ -75,6 +78,7 @@ gesamtanalyse/werkzeuge/erzeuge_6.py
 gesamtanalyse/werkzeuge/pruefe_ist2025_t19.py
 gesamtanalyse/werkzeuge/erzeuge_ab.py
 gesamtanalyse/werkzeuge/erzeuge_c.py
+gesamtanalyse/werkzeuge/erzeuge_v.py
 gesamtanalyse/werkzeuge/erzeuge_3-03.py
 gesamtanalyse/werkzeuge/erzeuge_einleitung_raster.py
 gesamtanalyse/werkzeuge/erzeuge_einleitung_12.py

@@ -137,11 +137,11 @@
   {
    "annahme": 7,
    "variante": "Gebühren steigen jährlich um 2 % statt konstant",
-   "erg_2032": -117.22,
-   "ek_2032": -350.92,
+   "erg_2032": -117.23,
+   "ek_2032": -350.95,
    "ek_negativ_ab": 2029,
-   "delta_erg_2032": 0.86,
-   "delta_ek_2032": 2.54
+   "delta_erg_2032": 0.85,
+   "delta_ek_2032": 2.5
   },
   {
    "annahme": 11,
@@ -305,7 +305,7 @@
  "leuna_ku_ab2030": 23.32,
  "leuna_minus_b": 8.1,
  "uebrige_wachstum_pct": 4.69,
- "gebuehren_basis_2027": 8.23,
+ "gebuehren_basis_ist2025": 8.12,
  "stellen": {
   "2020": {
    "stellen": 906.6,
@@ -342,7 +342,7 @@
   "2031": 2.73,
   "2032": 4.22
  },
- "basis_echte_pflicht_2027": 27.09,
+ "basis_echte_pflicht_ist2025": 23.85,
  "echte_pflicht_produkte": 22,
  "eigenkapital_ende_2025": 168.4965,
  "haushaltsreste_2025": 5.6574,

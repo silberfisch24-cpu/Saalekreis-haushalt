@@ -12,5 +12,12 @@ Was die normierte Form sprengen würde (Recherche, Herleitung, Fallsammlung, lä
 | id | Thema | dient | schreibt |
 |---|---|---|---|
 | AH-01 | Recherche: Kommunen, Rechnungshöfe, Land | 4 | T23 |
-| AH-02 | Kreisumlage: Rechtsprechung im Einzelnen (aus 3-03) | 3 | T24 |
+| AH-02 | Kreisumlage: Rechtsprechung im Einzelnen (aus 3-02) | 3 | T24 |
 | AH-03 | Vollständige Liste der Grundannahmen | 6 | T19 |
+| AH-04 | Begriffe (Glossar) | 1–6 | T20.AB |
+| AH-05 | Jugendhilfe (Grobplan Teil D) | D | T27 |
+| AH-06 | Mobilität (Grobplan Teil D) | D | T20 |
+| AH-07 | Schulnetz (Grobplan Teil D) | D | T20 |
+| AH-08 | Gute Praxis Teil D (Grobplan Teil D) | D | T20 |
+| AH-09 | Auffälligkeiten und Fragen (Grobplan Teil D) | D | T20 |
+| AH-10 | Vermögen, Investitionen und Förderung (Spiegel zu Teil V) | V | T26 |

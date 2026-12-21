@@ -23,7 +23,7 @@ Das Konzept beantwortet vier Fragen in fester Reihenfolge: Warum muss der Kreis 
 - **Problem:** Die drei Musikschulen brauchen 2027 zusammen 2,7 Mio. EUR Zuschuss, und der Bedarf steigt [R].[^q2]
 - **Maßstab:** Sie sind eine freiwillige Leistung. Ein Konzept muss freiwillige Leistungen zuerst prüfen, und bewährt ist ein Anheben der Entgelte in Stufen statt einer Schließung [E].
 - **Modell:** Wir rechnen realistisch mit 40 % Kostendeckung durch Entgelte, im besten Fall mit 50 %, in fünf Stufen bis 2032 [M].
-- **Maßnahme:** Im besten Fall (50 %) bringt das ab 2032 rund 1,3 Mio. EUR im Jahr, realistisch (40 %) entsprechend weniger [M].[^q3]
+- **Maßnahme:** Das bringt 2032 realistisch rund 1,15 Mio. EUR, im besten Fall rund 1,64 Mio. EUR [M].[^q3]
 
 [^q1]: Eigene Darstellung.
 [^q2]: HH2027_T1 S. 511, 515, 518.
@@ -34,6 +34,6 @@ Das Konzept beantwortet vier Fragen in fester Reihenfolge: Warum muss der Kreis 
 ### Rechenweg
 
 - Zuschussbedarf 2027: Merseburg 1,16, Querfurt 0,78, Halle 0,77 Mio. EUR, zusammen 2,71 Mio. EUR [R].
-- Entgelte mit 50 % Kostendeckung ab 2032: 0,54 + 0,37 + 0,35 = 1,26 Mio. EUR im Jahr [M]; Stufen und Sozialstaffel in den Steckbriefen.
+- Wirkung 2032 in Euro von 2032 nach den Steckbriefen der Musikschulen (Teil D, TH 05): realistisch 40 %, im besten Fall 50 % Kostendeckung; Stufen und Sozialstaffel dort [M].
 
 </details>

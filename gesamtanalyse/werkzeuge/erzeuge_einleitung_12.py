@@ -158,7 +158,7 @@ def g1(bedarf, deckung, plan_z, korr_z, korr_d):
 # Kreisumlage gestuft relativ zum Start (+4 im Startjahr, +7 ab Start+2, +10 ab Start+4), Zins 3 % auf Fehlbetrag über Plan.
 # Je Start: höchste Steigerung des Zuschussbedarfs TH 01–09 für Ergebnis 2032 ≥ 0 (%), Ergebnis 2032 und Eigenkapital Ende 2032
 # bei 3,5 % Steigerung (Mio. EUR) [M]. Fehlbeträge bis zum Start rechnet dieses Skript aus B1-a nach.
-ABWARTEN = {2028: (3.2, -3.2, 6.2), 2029: (1.2, -23.9, -90.8), 2030: (-1.1, -36.7, -175.5), 2031: (-7.5, -59.7, -251.9)}
+ABWARTEN = {2028: (3.3, -3.1, 6.8), 2029: (1.2, -23.7, -90.3), 2030: (-1.0, -36.5, -175.2), 2031: (-7.5, -59.5, -251.7)}
 ZIEL_STEIGERUNG = 3.5
 
 

@@ -18,28 +18,48 @@
  "hebel": {
   "real_mio": 0.04,
   "best_mio": 0.14,
+  "entgelt_real_mio": 0.04,
+  "entgelt_best_mio": 0.04,
+  "kuerzung_best_mio": 0.103,
+  "stufen_entgelt": 3,
   "ab": 2028,
   "voll_ab": 2032,
+  "voll_ab_real": 2030,
   "zahlungswirksam": true,
   "euro_von": 2032,
   "pfad_real": {
-   "2028": 0.008,
-   "2029": 0.016,
-   "2030": 0.024,
-   "2031": 0.032,
+   "2028": 0.013,
+   "2029": 0.027,
+   "2030": 0.04,
+   "2031": 0.04,
    "2032": 0.04
   },
+  "pfad_entgelt_best": {
+   "2028": 0.013,
+   "2029": 0.027,
+   "2030": 0.04,
+   "2031": 0.04,
+   "2032": 0.04
+  },
+  "pfad_kuerzung_best": {
+   "2028": 0.021,
+   "2029": 0.041,
+   "2030": 0.062,
+   "2031": 0.082,
+   "2032": 0.103
+  },
   "pfad_best": {
-   "2028": 0.029,
-   "2029": 0.057,
-   "2030": 0.086,
-   "2031": 0.114,
+   "2028": 0.034,
+   "2029": 0.068,
+   "2030": 0.102,
+   "2031": 0.122,
    "2032": 0.143
   },
   "basis_2025": {
    "kosten_mio": 0.389,
    "entgelte_mio": 0.026,
    "entgelte_plan_2027_mio": 0.034,
+   "mehrertrag_plan_2027_mio": 0.008,
    "zuschuss_mio": 0.356,
    "gebaeudeunterhalt_mio": 0.016
   },
@@ -47,8 +67,8 @@
   "regel": "Entgelte 15 % + Best Case −25 %",
   "rechenweg": [
    "Basis Ist 2025 ohne Gebäudeunterhalt: Kosten 0.389, Entgelte 0.026, Zuschuss 0.356 Mio. EUR; Kosten 2032 = (0.389 − Abschreibungen 0.009) × 1.27 + 0.009 = 0.492, Zuschuss 2032 ohne Maßnahme 0.459 Mio. EUR",
-   "Entgelte auf 15% Kostendeckung: 0.15 × 0.492 − Entgelte 0.034 (Plan 2027) = 0.040 Mio. EUR",
-   "Best Case zusätzlich 25% des verbleibenden Zuschusses 2032: 0.25 × 0.411 = 0.103 Mio. EUR"
+   "Entgelte real auf 15% Kostendeckung: 0.15 × 0.492 − Entgelte Ist 2025 0.026 − Mehrertrag Plan 2027 0.008 = 0.040 Mio. EUR, 3 Stufen ab 2028, voll 2030",
+   "Best Case Kürzung 25% des übrigen Zuschusses 2032: 0.25 × 0.411 = 0.103 Mio. EUR, fünf Stufen 2028–2032"
   ]
  },
  "reihe_zuschussbedarf_eur": [

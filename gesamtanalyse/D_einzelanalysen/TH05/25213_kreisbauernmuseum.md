@@ -9,7 +9,7 @@ zuschussbedarf_2027_mio: 0.4
 hebel_real_mio: 0.04
 hebel_best_mio: 0.14
 hebel_ab: 2028
-hebel_voll: 2032
+hebel_voll: 2030
 zahlungswirksam: true
 ampel: gelb
 massstab: [GG1, GG8]
@@ -27,9 +27,9 @@ notiz: (ü) 2020 = Ist 2021 × Verhältnis Budget Kultur 2020/2021 (für 2020 nu
 :::
 
 ## Befund · Fragen · Chancen
-- Befund: Das Erlöskonto zeigt 2025 14.665 EUR, also 9,59 EUR je Besucher bei höchstens 6 EUR Eintritt.[^1] Darin steckt also mehr als Eintritt.
+- Befund: Das Erlöskonto zeigt 2025 9,59 EUR je Besucher bei höchstens 6 EUR Eintritt.[^1] Darin steckt mehr als Eintritt.
 - Frage: Was enthält das Erlöskonto 2025 neben den Eintritten?
-- Chance: Aufwand zuerst über Sachkosten und gemeinsame Dienste der Museen; Entgelte auf 15 % Kostendeckung bringen 2032 realistisch 0,04 Mio. EUR, im Best Case 0,14 Mio. EUR.
+- Chance: Aufwand zuerst (gemeinsame Dienste der Museen). Entgelte auf 15 % bis 2030: 0,04 Mio. EUR 2032; Best Case 0,14 Mio. EUR (mit Kürzung 0,10).
 
 [^1]: Eintrittserlöse 2025: 14.665 EUR ÷ 1.529 Besucher = 9,59 EUR je Besucher; der höchste Eintritt liegt bei 6 EUR.
 

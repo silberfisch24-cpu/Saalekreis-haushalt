@@ -18,11 +18,24 @@
  "hebel": {
   "real_mio": 0.0,
   "best_mio": 0.12,
+  "entgelt_real_mio": 0.0,
+  "entgelt_best_mio": 0.0,
+  "kuerzung_best_mio": 0.119,
+  "stufen_entgelt": 5,
   "ab": 2028,
   "voll_ab": 2032,
+  "voll_ab_real": null,
   "zahlungswirksam": true,
   "euro_von": 2032,
   "pfad_real": {},
+  "pfad_entgelt_best": {},
+  "pfad_kuerzung_best": {
+   "2028": 0.024,
+   "2029": 0.048,
+   "2030": 0.072,
+   "2031": 0.095,
+   "2032": 0.119
+  },
   "pfad_best": {
    "2028": 0.024,
    "2029": 0.048,
@@ -34,6 +47,7 @@
    "kosten_mio": 0.522,
    "entgelte_mio": 0.016,
    "entgelte_plan_2027_mio": 0.0,
+   "mehrertrag_plan_2027_mio": 0.0,
    "zuschuss_mio": 0.336,
    "gebaeudeunterhalt_mio": 0.0
   },
@@ -41,7 +55,7 @@
   "regel": "Best Case −25 %",
   "rechenweg": [
    "Basis Ist 2025 ohne Gebäudeunterhalt: Kosten 0.522, Entgelte 0.016, Zuschuss 0.336 Mio. EUR; Kosten 2032 = (0.522 − Abschreibungen 0.001) × 1.27 + 0.001 = 0.662, Zuschuss 2032 ohne Maßnahme 0.477 Mio. EUR",
-   "Best Case zusätzlich 25% des verbleibenden Zuschusses 2032: 0.25 × 0.477 = 0.119 Mio. EUR"
+   "Best Case Kürzung 25% des übrigen Zuschusses 2032: 0.25 × 0.477 = 0.119 Mio. EUR, fünf Stufen 2028–2032"
   ]
  },
  "reihe_zuschussbedarf_eur": [

@@ -285,10 +285,13 @@ def hebel(regel, produkt, gu_2025):
     Basis Ist 2025 laut HH 2027 ohne Gebäudeunterhalt (ab 2027 im Immobilienmanagement, sonst doppelt gezählt).
     Kosten (Zeilen 17 + 24) ohne Abschreibungen wachsen bis 2032 mit FORTSCHREIBUNG (3,5 % pro Jahr); Abschreibungen
     (Zeile 16) und Erträge bleiben konstant.
-    real = Entgelt-Zieldeckung: Ziel × Kosten 2032 − Entgelte (Zeilen 4 + 5; Plan 2027, wenn höher als Ist 2025:
-           der Teil im Plan zählt nicht doppelt).
-    best = real + Anteil (25 %) des verbleibenden Zuschusses 2032.
-    Jahrespfad in fünf gleichen Stufen 2028–2032, zahlungswirksam."""
+    Entgeltwirkung (für alle Produkte gleich): Ziel × Kosten 2032 − Entgelte Ist 2025 (Zeilen 4 + 5) − Mehrertrag,
+           der schon im Plan 2027 steht (Gegenprobe B1; nur wenn positiv). real = Ziel `zieldeckung`, best = Ziel
+           `zieldeckung_best` (sonst wie real).
+    Kürzung (nur Best Case, getrennt ausgewiesen): Anteil `best_kuerzung` (25 %) des Zuschusses 2032, der nach
+           Mehrertrag und Entgeltwirkung real bleibt. T19 liest nur die Entgeltwirkung und rechnet die Kürzung selbst.
+    Jahrespfad: Entgelte in `stufen` gleichen Stufen ab 2028 (Musikschulen 5 bis 2032, Museen und Burg 3 bis 2030),
+           Kürzung in fünf Stufen 2028–2032; zahlungswirksam."""
     z25, z27 = produktzeilen(produkt, 2025), produktzeilen(produkt, 2027)
     w = lambda z, n: z.get(n, (0.0, None))[0]
     kosten_25 = (w(z25, 17) + w(z25, 24) - gu_2025) / 1e6
@@ -296,34 +299,45 @@ def hebel(regel, produkt, gu_2025):
     zuschuss_25 = (-w(z25, 25) - gu_2025) / 1e6
     afa_25 = w(z25, 16) / 1e6
     kosten_32 = (kosten_25 - afa_25) * FORTSCHREIBUNG + afa_25
-    entgelte = max(entgelte_25, entgelte_27)
+    mehrertrag_27 = max(entgelte_27 - entgelte_25, 0.0)
     zuschuss_32 = zuschuss_25 + (kosten_25 - afa_25) * (FORTSCHREIBUNG - 1)
     weg = [f"Basis Ist 2025 ohne Gebäudeunterhalt: Kosten {kosten_25:.3f}, Entgelte {entgelte_25:.3f}, "
            f"Zuschuss {zuschuss_25:.3f} Mio. EUR; Kosten 2032 = ({kosten_25:.3f} − Abschreibungen {afa_25:.3f}) × "
            f"{FORTSCHREIBUNG} + {afa_25:.3f} = {kosten_32:.3f}, "
            f"Zuschuss 2032 ohne Maßnahme {zuschuss_32:.3f} Mio. EUR"]
-    real = 0.0
-    ziel = float(regel["zieldeckung"]) if regel.get("zieldeckung") else None
-    if ziel is not None:
-        real = max(ziel * kosten_32 - entgelte, 0.0)
-        weg.append(f"Entgelte auf {ziel:.0%} Kostendeckung: {ziel:.2f} × {kosten_32:.3f} − Entgelte {entgelte:.3f}"
-                   f"{' (Plan 2027)' if entgelte_27 > entgelte_25 else ' (Ist 2025)'} = {real:.3f} Mio. EUR")
+    stufen = int(regel.get("stufen") or STUFEN)
+    entgelt = {}
+    for fall, feld in (("real", "zieldeckung"), ("best", "zieldeckung_best")):
+        ziel = regel.get(feld) or regel.get("zieldeckung")
+        if not ziel:
+            entgelt[fall] = 0.0
+            continue
+        ziel = float(ziel)
+        entgelt[fall] = max(ziel * kosten_32 - entgelte_25 - mehrertrag_27, 0.0)
+        if fall == "real" or regel.get("zieldeckung_best"):
+            weg.append(f"Entgelte {fall} auf {ziel:.0%} Kostendeckung: {ziel:.2f} × {kosten_32:.3f} − Entgelte Ist 2025 "
+                       f"{entgelte_25:.3f} − Mehrertrag Plan 2027 {mehrertrag_27:.3f} = {entgelt[fall]:.3f} Mio. EUR, "
+                       f"{stufen} Stufen ab {VOLL_AB}, voll {VOLL_AB + stufen - 1}")
     anteil = float(regel["best_kuerzung"]) if regel.get("best_kuerzung") else 0.0
-    rest = max(zuschuss_32 - (entgelte - entgelte_25) - real, 0.0)
-    best = real + anteil * rest
-    if regel.get("zieldeckung_best"):          # Best Case als höheres Deckungsziel (Musikschulen 50 %)
-        zb_ = float(regel["zieldeckung_best"])
-        best = max(zb_ * kosten_32 - entgelte, real)
-        weg.append(f"Best Case Entgelte auf {zb_:.0%} Kostendeckung: {zb_:.2f} × {kosten_32:.3f} − Entgelte {entgelte:.3f} "
-                   f"= {best:.3f} Mio. EUR")
-    elif anteil:
-        weg.append(f"Best Case zusätzlich {anteil:.0%} des verbleibenden Zuschusses 2032: {anteil:.2f} × {rest:.3f} "
-                   f"= {anteil * rest:.3f} Mio. EUR")
-    pfad = lambda x: {j: r(x * (j - VOLL_AB + 1) / STUFEN) for j in range(VOLL_AB, VOLL_AB + STUFEN)} if x else {}
-    return {"real_mio": r(real, 2), "best_mio": r(best, 2), "ab": VOLL_AB, "voll_ab": VOLL_AB + STUFEN - 1,
-            "zahlungswirksam": True, "euro_von": 2032, "pfad_real": pfad(real), "pfad_best": pfad(best),
+    rest = max(zuschuss_32 - mehrertrag_27 - entgelt["real"], 0.0)
+    kuerzung = anteil * rest
+    if anteil:
+        weg.append(f"Best Case Kürzung {anteil:.0%} des übrigen Zuschusses 2032: {anteil:.2f} × {rest:.3f} = {kuerzung:.3f} Mio. EUR, "
+                   f"fünf Stufen 2028–2032")
+    real, best = entgelt["real"], entgelt["best"] + kuerzung
+    pfad = lambda x, n: {j: r(x * min(j - VOLL_AB + 1, n) / n) for j in range(VOLL_AB, 2033)} if x else {}
+    p_real, p_eb, p_k = pfad(real, stufen), pfad(entgelt["best"], stufen), pfad(kuerzung, STUFEN)
+    voll = max([VOLL_AB + stufen - 1 if entgelt["best"] else 0, VOLL_AB + STUFEN - 1 if kuerzung else 0]) or None
+    return {"real_mio": r(real, 2), "best_mio": r(best, 2),
+            "entgelt_real_mio": r(entgelt["real"], 3), "entgelt_best_mio": r(entgelt["best"], 3),
+            "kuerzung_best_mio": r(kuerzung, 3), "stufen_entgelt": stufen,
+            "ab": VOLL_AB, "voll_ab": voll, "voll_ab_real": VOLL_AB + stufen - 1 if real else None,
+            "zahlungswirksam": True, "euro_von": 2032,
+            "pfad_real": p_real, "pfad_entgelt_best": p_eb, "pfad_kuerzung_best": p_k,
+            "pfad_best": {j: r((p_eb.get(j) or 0) + (p_k.get(j) or 0)) for j in range(VOLL_AB, 2033)} if best else {},
             "basis_2025": {"kosten_mio": r(kosten_25), "entgelte_mio": r(entgelte_25), "entgelte_plan_2027_mio":
-                           r(entgelte_27), "zuschuss_mio": r(zuschuss_25), "gebaeudeunterhalt_mio": r(gu_2025 / 1e6)},
+                           r(entgelte_27), "mehrertrag_plan_2027_mio": r(mehrertrag_27), "zuschuss_mio": r(zuschuss_25),
+                           "gebaeudeunterhalt_mio": r(gu_2025 / 1e6)},
             "zuschuss_2032_ohne_massnahme_mio": r(zuschuss_32, 2),
             "regel": regel.get("regel", ""), "rechenweg": weg}
 
@@ -438,7 +452,9 @@ def erzeuge(th):
             bereinigt = [{**e, "eur": r(e["eur"] - gu_j.get(e["jahr"], 0.0), 2)} for e in reihe]
             svg_zeitreihe(bereinigt, regel.get("grafiktitel") or p["bezeichnung"], ordner / "grafiken" / f"{pid}_1.svg")
         uebersicht.append({"id": pid, "produkt": p["produkt"], "label": regel.get("label") or p["bezeichnung"][:30],
-                           "zb_2027": zb, "zb_2032": hb["zuschuss_2032_ohne_massnahme_mio"], "real": hb["real_mio"], "best": hb["best_mio"], "stufe": stufe,
+                           "zb_2027": zb, "zb_2032": hb["zuschuss_2032_ohne_massnahme_mio"], "real": hb["real_mio"],
+                           "entgelt_real": hb["entgelt_real_mio"], "entgelt_best": hb["entgelt_best_mio"],
+                           "kuerzung_best": hb["kuerzung_best_mio"], "voll_ab": hb["voll_ab"], "best": hb["best_mio"], "stufe": stufe,
                            "rechtsbindung": daten["rechtsbindung"]})
     # Sammelzeile
     if rest:
@@ -461,6 +477,9 @@ def erzeuge(th):
                       "kurz": sum(p["stufe"] == "kurz" for p in uebersicht), "sammelzeile": len(rest)},
            "grundrechnung": gr_kapitel,
            "zuschuss_2032_ohne_massnahme_mio": r(sum(p["zb_2032"] for p in uebersicht), 2),
+           "entgelt_real_mio": r(sum(p["entgelt_real"] for p in uebersicht), 3),
+           "entgelt_best_mio": r(sum(p["entgelt_best"] for p in uebersicht), 3),
+           "kuerzung_best_mio": r(sum(p["kuerzung_best"] for p in uebersicht), 3),
            "hebel_real_mio": r(sum(p["real"] for p in uebersicht), 2),
            "hebel_best_mio": r(sum(p["best"] for p in uebersicht), 2),
            "gruppen_mio": {k: r(v, 2) for k, v in sorted(gruppen.items(), key=lambda kv: -kv[1])},

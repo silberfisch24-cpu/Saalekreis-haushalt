@@ -9,7 +9,7 @@ zuschussbedarf_2027_mio: 1.0
 hebel_real_mio: 0.13
 hebel_best_mio: 0.4
 hebel_ab: 2028
-hebel_voll: 2032
+hebel_voll: 2030
 zahlungswirksam: true
 ampel: gelb
 massstab: [GG1, GG6, GG8]
@@ -37,8 +37,9 @@ notiz: (ü) 2020 = Ist 2021 × Verhältnis Budget Kultur 2020/2021 (für 2020 nu
 1. Warum plant das Museum 15.000 Besucher, wenn das Ziel nur das Halten der Zahl von 2025 (12.110) ist?
 
 ## Chancen (Best Case)
-- Aufwand zuerst: gemeinsame Dienste der drei Häuser (Kasse, Technik, Vermittlung), Sachkosten ab 2028 senken, frei werdende Stellen prüfen. Mit den Entgelten zusammen sind im Best Case 0,40 Mio. EUR im Jahr 2032 erreichbar.
-- Entgelte in fünf Stufen ab 2028 auf 15 % Kostendeckung: 0,13 Mio. EUR im Jahr 2032.
+- Aufwand zuerst: gemeinsame Dienste der drei Häuser (Kasse, Technik, Vermittlung), Sachkosten ab 2028 senken, frei werdende Stellen prüfen. Ein Viertel des übrigen Zuschusses sind 2032 0,27 Mio. EUR.
+- Entgelte in drei Stufen bis 2030 auf 15 % Kostendeckung: 0,13 Mio. EUR im Jahr 2032.
+- Best Case zusammen 0,40 Mio. EUR (Entgelte 0,13 plus Kürzung 0,27).
 
 [^q1]: HH 2027 S. 497–499
 [^q2]: HH 2027 S. 497, 501, 505

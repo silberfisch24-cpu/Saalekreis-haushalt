@@ -9,7 +9,7 @@ zuschussbedarf_2027_mio: 1.72
 hebel_real_mio: 0.15
 hebel_best_mio: 0.61
 hebel_ab: 2028
-hebel_voll: 2032
+hebel_voll: 2030
 zahlungswirksam: true
 ampel: rot
 massstab: [GG1, GG8, GG9]
@@ -38,8 +38,9 @@ notiz: (ü) 2020 = Ist 2021 × Verhältnis Budget Kultur 2020/2021 (für 2020 nu
 2. Wird für Fürstenhaus und „Dicken Heinrich“ Förderung beantragt, und warum steht sie nicht im Plan?
 
 ## Chancen (Best Case)
-- Aufwand zuerst: Sachkosten ab 2028 senken und frei werdende Stellen prüfen. Mit den Entgelten zusammen sind im Best Case 0,61 Mio. EUR im Jahr 2032 erreichbar.
-- Entgelte in fünf Stufen ab 2028 auf 15 % Kostendeckung: 0,15 Mio. EUR im Jahr 2032. Die kleine Erhöhung im Plan 2027 ist abgezogen.
+- Aufwand zuerst: Sachkosten ab 2028 senken und frei werdende Stellen prüfen. Ein Viertel des übrigen Zuschusses sind 2032 0,46 Mio. EUR.
+- Entgelte in drei Stufen bis 2030 auf 15 % Kostendeckung: 0,15 Mio. EUR im Jahr 2032. Die kleine Erhöhung im Plan 2027 ist abgezogen.
+- Best Case zusammen 0,61 Mio. EUR (Entgelte 0,15 plus Kürzung 0,46).
 - Voraussetzung ist eine verbindliche Zählregel für Besucher.
 
 [^q1]: HH 2027 S. 501–504

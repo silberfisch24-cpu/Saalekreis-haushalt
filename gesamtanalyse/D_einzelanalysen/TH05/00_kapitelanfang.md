@@ -21,7 +21,7 @@ notiz: (ü) 2020 = Ist 2020 des Budgets Kultur plus Ist 2021 der damals anderen 
 ## Was alle Einrichtungen gemeinsam haben
 - **Alles freiwillig.** Der Kreis bestimmt Umfang und Preis selbst; Verträge binden nur bis zu ihrem Ende.
 - **Die Pläne rechnen mit mehr Nutzern als im Ist.** Für 2027 plant jede Einrichtung mehr Besucher oder Schüler als 2025: die Musikschulen 3 bis 13 % mehr, das Museum Merseburg 24 %, das Kreisbauernmuseum fast doppelt so viele. Dadurch sieht der Zuschuss je Nutzer im Plan günstiger aus, als er ist.
-- **Entgelte decken wenig.** Museen und Burg decken 7 bis 10 % ihrer Kosten, die Musikschulen rund ein Fünftel. Hier liegt die realistische Maßnahme: Entgelte in fünf Stufen ab 2028 auf 15 % (Museen, Burg) und 40 % (Musikschulen, im Best Case 50 %) der Kosten. Bei den Musikschulen ist der größte Kostenblock, die Lehrkräfte, nur 2027 regelbar: Dann laufen 15,5 befristete Stellen aus.
+- **Entgelte decken wenig.** Museen und Burg decken 7 bis 10 % ihrer Kosten, die Musikschulen rund ein Fünftel. Hier liegt die realistische Maßnahme: Entgelte ab 2028 auf 15 % der Kosten (Museen, Burg, in drei Stufen bis 2030) und 40 % (Musikschulen, im Best Case 50 %, in fünf Stufen bis 2032). Bei den Musikschulen ist der größte Kostenblock, die Lehrkräfte, nur 2027 regelbar: Dann laufen 15,5 befristete Stellen aus.
 - **Der Gebäudeunterhalt ist verlagert, nicht gespart.** Ab 2027 steht er gesammelt im Immobilienmanagement und steigt dort mit dem bisherigen Anteil der Kulturhäuser von 0,94 auf 1,08 Mio. EUR.[^q2] Alle Rechnungen hier sind deshalb ohne Gebäudeunterhalt.
 
 ## Kennzahlen im Vergleich {.neue-seite}

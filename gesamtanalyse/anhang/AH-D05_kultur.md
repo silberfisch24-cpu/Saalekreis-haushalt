@@ -46,27 +46,27 @@ Schüler je feste Lehrkraft-Stelle (unbefristete Stellen 09a/09b der Schule; Ist
 | Halle | 750 | 7,609 ◇ | 99 | 850 | 7,756 ◇ | 110 |
 
 ## 3 Rechenweg der Maßnahmen und Jahrespfad
-Basis ist das Ist 2025 ohne Gebäudeunterhalt. Kosten (mit interner Leistungsverrechnung) ohne Abschreibungen steigen bis 2032 um 3,5 % pro Jahr (× 1,27), Abschreibungen und Erträge bleiben gleich. Realistisch: Entgelte auf 15 % (Museen, Burg) bzw. 40 % (Musikschulen) der Kosten 2032; enthält der Plan 2027 schon höhere Entgelte als das Ist 2025, zählt nur der Teil darüber. Best Case: Musikschulen Entgelte auf 50 %, sonst zusätzlich ein Viertel des übrigen Zuschusses 2032. Alle Werte in Euro von 2032, zahlungswirksam, in fünf gleichen Stufen ab 2028.
+Basis ist das Ist 2025 ohne Gebäudeunterhalt. Kosten (mit interner Leistungsverrechnung) ohne Abschreibungen steigen bis 2032 um 3,5 % pro Jahr (× 1,27), Abschreibungen und Erträge bleiben gleich. Realistisch: Entgelte auf 15 % (Museen, Burg) bzw. 40 % (Musikschulen) der Kosten 2032; enthält der Plan 2027 schon höhere Entgelte als das Ist 2025, zählt nur der Teil darüber. Best Case: Musikschulen Entgelte auf 50 %, sonst zusätzlich eine Kürzung um ein Viertel des übrigen Zuschusses 2032; beide Teile sind getrennt ausgewiesen. Alle Werte in Euro von 2032, zahlungswirksam. Entgelte steigen bei Museen und Burg in drei Stufen bis 2030, bei den Musikschulen in fünf Stufen bis 2032; die Kürzung wirkt in fünf Stufen bis 2032.
 
-| Produkt | Regel | Kosten 2025 | Kosten 2032 | Entgelte | Zuschuss 2032 ohne Maßnahme | realistisch 2032 | Best Case 2032 |
+| Produkt | Regel | Kosten 2025 | Kosten 2032 | Entgelte Ist 2025 | Zuschuss 2032 ohne Maßnahme | realistisch 2032 | Best Case 2032 (Entgelte + Kürzung) |
 |---|---|---|---|---|---|---|---|
-| Burg Querfurt | Entgelte 15 % + Best Case −25 % | 1,90 | 2,36 | 0,20 | 2,00 | 0,15 | 0,61 |
-| Musikschule Merseburg | Entgelte 40 %; Best Case 50 % | 1,53 | 1,94 | 0,33 | 1,34 | 0,44 | 0,63 |
-| Museum Schloss Merseburg | Entgelte 15 % + Best Case −25 % | 1,05 | 1,33 | 0,07 | 1,22 | 0,13 | 0,40 |
-| Kulturförderung | Best Case −25 % | 0,88 | 1,11 | 0,00 | 1,11 | 0,00 | 0,28 |
-| Musikschule Querfurt | Entgelte 40 %; Best Case 50 % | 1,22 | 1,53 | 0,26 | 1,07 | 0,35 | 0,50 |
-| Musikschule Halle | Entgelte 40 %; Best Case 50 % | 1,14 | 1,45 | 0,22 | 1,06 | 0,36 | 0,50 |
-| Tourismus | Best Case −25 % | 0,27 | 0,33 | 0,00 | 0,31 | 0,00 | 0,08 |
-| Wirtschaftsförderung | Best Case −25 % | 0,52 | 0,66 | 0,02 | 0,48 | 0,00 | 0,12 |
-| Kreisbauernmuseum | Entgelte 15 % + Best Case −25 % | 0,39 | 0,49 | 0,03 | 0,46 | 0,04 | 0,14 |
-| Breitband | kein Hebel (Abschreibungen geförderter Netze) | 2,92 | 2,95 | 0,00 | 0,41 | 0,00 | 0,00 |
+| Burg Querfurt | Entgelte 15 % + Best Case −25 % | 1,90 | 2,36 | 0,19 | 2,00 | 0,15 | 0,61 (0,15 + 0,46) |
+| Musikschule Merseburg | Entgelte 40 %; Best Case 50 % | 1,53 | 1,94 | 0,33 | 1,34 | 0,44 | 0,63 (0,63 + 0,00) |
+| Museum Schloss Merseburg | Entgelte 15 % + Best Case −25 % | 1,05 | 1,33 | 0,07 | 1,22 | 0,13 | 0,40 (0,13 + 0,27) |
+| Kulturförderung | Best Case −25 % | 0,88 | 1,11 | 0,00 | 1,11 | 0,00 | 0,28 (0,00 + 0,28) |
+| Musikschule Querfurt | Entgelte 40 %; Best Case 50 % | 1,22 | 1,53 | 0,26 | 1,07 | 0,35 | 0,50 (0,50 + 0,00) |
+| Musikschule Halle | Entgelte 40 %; Best Case 50 % | 1,14 | 1,45 | 0,22 | 1,06 | 0,36 | 0,50 (0,50 + 0,00) |
+| Tourismus | Best Case −25 % | 0,27 | 0,33 | 0,00 | 0,31 | 0,00 | 0,08 (0,00 + 0,08) |
+| Wirtschaftsförderung | Best Case −25 % | 0,52 | 0,66 | 0,02 | 0,48 | 0,00 | 0,12 (0,00 + 0,12) |
+| Kreisbauernmuseum | Entgelte 15 % + Best Case −25 % | 0,39 | 0,49 | 0,03 | 0,46 | 0,04 | 0,14 (0,04 + 0,10) |
+| Breitband | kein Hebel (Abschreibungen geförderter Netze) | 2,92 | 2,95 | 0,00 | 0,41 | 0,00 | 0,00 (0,00 + 0,00) |
 
 Jahrespfad TH 05 (Summe der Produkte):
 
 | Jahr | 2028 | 2029 | 2030 | 2031 | 2032 |
 |---|---|---|---|---|---|
-| realistisch | 0,29 | 0,59 | 0,88 | 1,18 | 1,47 |
-| Best Case | 0,65 | 1,30 | 1,96 | 2,61 | 3,26 |
+| realistisch | 0,34 | 0,67 | 1,01 | 1,24 | 1,47 |
+| Best Case | 0,70 | 1,39 | 2,09 | 2,68 | 3,27 |
 
 ## 4 Gegenprobe 2026/2027
 Jede Maßnahme ist gegen den Ansatz 2026 und den Plan 2027 geprüft (Zuschuss ohne Gebäudeunterhalt).

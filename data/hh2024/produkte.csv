@@ -1,0 +1,153 @@
+dokument_id,budget_kz,budget_bez,produkt_nr,bezeichnung,seite_von,seite_bis
+HH2024_HP,01,Verwaltungssteuerung,11111,"Verwaltungssteuerung, Kreistag",276,278
+HH2024_HP,01,Verwaltungssteuerung,11112,Beschäftigtenvertretung,279,281
+HH2024_HP,01,Verwaltungssteuerung,11114,Demografiebeauftragter,282,284
+HH2024_HP,01,Verwaltungssteuerung,11122,Rechnungsprüfung,285,288
+HH2024_HP,01,Verwaltungssteuerung,11183,Kommunikation/Öffentlichkeitsarbeit,289,291
+HH2024_HP,01,Verwaltungssteuerung,57311,Wirtschaftliche Unternehmen,292,293
+HH2024_HP,02,"Interner Service, Finanzmanagement, Kommunalaufsicht",11121,Finanzmanagement,298,300
+HH2024_HP,02,"Interner Service, Finanzmanagement, Kommunalaufsicht",11131,Zentrale Dienste,301,303
+HH2024_HP,02,"Interner Service, Finanzmanagement, Kommunalaufsicht",11132,Vergabestelle,304,306
+HH2024_HP,02,"Interner Service, Finanzmanagement, Kommunalaufsicht",11141,Personalmanagement,307,309
+HH2024_HP,02,"Interner Service, Finanzmanagement, Kommunalaufsicht",11142,Rechtsangelegenheiten,310,312
+HH2024_HP,02,"Interner Service, Finanzmanagement, Kommunalaufsicht",11151,Kommunalaufsicht,313,315
+HH2024_HP,02,"Interner Service, Finanzmanagement, Kommunalaufsicht",11161,Informationsverarbeitung/ eGovernment,316,318
+HH2024_HP,02,"Interner Service, Finanzmanagement, Kommunalaufsicht",11162,Organisation/Controlling,319,321
+HH2024_HP,02,"Interner Service, Finanzmanagement, Kommunalaufsicht",11182,Bürgerinformationsdienste,322,324
+HH2024_HP,02,"Interner Service, Finanzmanagement, Kommunalaufsicht",12121,Wahlen,325,327
+HH2024_HP,02,"Interner Service, Finanzmanagement, Kommunalaufsicht",51151,Grundstücksneuordnung und grundstücksbezogene,328,330
+HH2024_HP,03,"Sicherheit und Ordnung, Verkehrsangelegenheiten",12211,Öffentliche Ordnungsangelegenheiten und Gewerbewesen,334,336
+HH2024_HP,03,"Sicherheit und Ordnung, Verkehrsangelegenheiten",12212,"Jagd- und Fischereiwesen, Waffen",337,339
+HH2024_HP,03,"Sicherheit und Ordnung, Verkehrsangelegenheiten",12251,Angelegenheiten des Straßenverkehrs,340,342
+HH2024_HP,03,"Sicherheit und Ordnung, Verkehrsangelegenheiten",12261,"Fahrerlaubnisse, Kfz-Angelegenheiten",343,345
+HH2024_HP,03,"Sicherheit und Ordnung, Verkehrsangelegenheiten",12271,Personenstand,346,348
+HH2024_HP,03,"Sicherheit und Ordnung, Verkehrsangelegenheiten",12621,Brandschutz,349,352
+HH2024_HP,03,"Sicherheit und Ordnung, Verkehrsangelegenheiten",12711,Rettungsdienst,353,355
+HH2024_HP,03,"Sicherheit und Ordnung, Verkehrsangelegenheiten",12811,Katastrophenschutz,356,358
+HH2024_HP,04,Schulen und Sport,21611,"Sekundarschule ""Quer-Bunt"" - teilweise gebundene",364,367
+HH2024_HP,04,Schulen und Sport,21612,"Sekundarschule ""Adolf Holst"" - offene Ganztagsschule",368,370
+HH2024_HP,04,Schulen und Sport,21613,"Sekundarschule ""Saale-Elster-Auen"" Schkopau",371,373
+HH2024_HP,04,Schulen und Sport,21615,"Sekundarschule ""August Bebel""",374,377
+HH2024_HP,04,Schulen und Sport,21616,Sekundarschule Unteres Geiseltal,378,381
+HH2024_HP,04,Schulen und Sport,21619,"Sekundarschule ""Johann Wolfgang von Goethe"" - offene",382,384
+HH2024_HP,04,Schulen und Sport,21620,"Sekundarschule ""Albrecht Dürer"" - offene Ganztagsschule",385,387
+HH2024_HP,04,Schulen und Sport,21621,"Sekundarschule ""Prof. Otto Schmeil"" - offene Ganztagsschule",388,390
+HH2024_HP,04,Schulen und Sport,21622,"Sekundarschule ""An der Doppelkapelle"" - teilgebundene",391,393
+HH2024_HP,04,Schulen und Sport,21623,"Sekundarschule ""Würdetal"" Teutschenthal (ab 2024 im Produkt",394,396
+HH2024_HP,04,Schulen und Sport,21624,"Sekundarschule ""An der Weinstraße"" - teilweise gebundene",397,400
+HH2024_HP,04,Schulen und Sport,21625,"Sekundarschule ""Am Petersberg"" - vollständig gebundene",401,403
+HH2024_HP,04,Schulen und Sport,21711,"Gymnasium ""J. G. Herder""",404,406
+HH2024_HP,04,Schulen und Sport,21712,Domgymnasium - offene Ganztagsschule,407,409
+HH2024_HP,04,Schulen und Sport,21713,Burgstadt Gymnasium Querfurt,410,412
+HH2024_HP,04,Schulen und Sport,21714,Burg-Gymnasium Wettin,413,416
+HH2024_HP,04,Schulen und Sport,21715,Gymnasium Landsberg - teilweise gebundene Ganztagsschule,417,419
+HH2024_HP,04,Schulen und Sport,21911,Gemeinschaftsschule J. G. Borlach - offene Ganztagsschule -,420,422
+HH2024_HP,04,Schulen und Sport,21912,"Gemeinschaftsschule ""Goethe-Schule Bad Lauchstädt"" -",423,425
+HH2024_HP,04,Schulen und Sport,21913,"Gemeinschaftsschule ""Bertolt Brecht"" - Ganztagsschule",426,428
+HH2024_HP,04,Schulen und Sport,21914,"Gemeinschaftsschule ""Würdetal"" Teutschenthal",429,431
+HH2024_HP,04,Schulen und Sport,22111,Schule am Südpark Förderschule (L),432,434
+HH2024_HP,04,Schulen und Sport,22114,Anne-Frank-Schule - geschlossen 2022,435,437
+HH2024_HP,04,Schulen und Sport,22116,"Förderschule ""Heinrich Kielhorn"" Großkayna",438,440
+HH2024_HP,04,Schulen und Sport,22117,Regenbogenschule Landsberg,441,444
+HH2024_HP,04,Schulen und Sport,22118,GB Schule Merseburg/ Mücheln,445,447
+HH2024_HP,04,Schulen und Sport,23111,Berufsbildende Schulen des Landkreises Saalekreis,448,450
+HH2024_HP,04,Schulen und Sport,24111,Schülerbeförderung,451,453
+HH2024_HP,04,Schulen und Sport,24211,Ausbildungsförderung,454,456
+HH2024_HP,04,Schulen und Sport,24321,Zentrale schulbezogene Leistungen,457,460
+HH2024_HP,04,Schulen und Sport,24322,IT Schulen/Medienzentrum,461,463
+HH2024_HP,04,Schulen und Sport,26311,"Kreismusikschule ""Johann Joachim Quantz"" Merseburg",464,466
+HH2024_HP,04,Schulen und Sport,26312,"Kreismusikschule ""Johann Joachim Quantz"" Außenstelle",467,470
+HH2024_HP,04,Schulen und Sport,26313,"Kreismusikschule ""Carl Loewe"" Halle",471,473
+HH2024_HP,04,Schulen und Sport,27111,Kreisvolkshochschule Saalekreis,474,477
+HH2024_HP,04,Schulen und Sport,36711,Schülerwohnheim Leuna,478,480
+HH2024_HP,04,Schulen und Sport,36712,Schülerwohnheim Burg Wettin,481,483
+HH2024_HP,04,Schulen und Sport,42411,Merseburger Rischmühlen-Halle,484,486
+HH2024_HP,04,Schulen und Sport,42412,Mehrzweckhalle Querfurt,487,489
+HH2024_HP,04,Schulen und Sport,42413,Turnhalle Dürerstraße Merseburg,490,492
+HH2024_HP,04,Schulen und Sport,42414,Sporthalle Wettin,493,495
+HH2024_HP,04,Schulen und Sport,42415,Sporthalle Landsberg,496,498
+HH2024_HP,04,Schulen und Sport,42416,Zweifeldsporthalle Bad Dürrenberg,499,501
+HH2024_HP,05,Kultur,25211,Kulturhistorisches Museum Schloss Merseburg,506,509
+HH2024_HP,05,Kultur,25212,Burg Querfurt,510,513
+HH2024_HP,05,Kultur,25213,Kreisbauernmuseum,514,516
+HH2024_HP,05,Kultur,28121,Kulturförderung,517,519
+HH2024_HP,05,Kultur,42111,Förderung des Sports,520,521
+HH2024_HP,05,Kultur,53611,Breitband,522,523
+HH2024_HP,05,Kultur,57111,Wirtschaftsförderung,524,526
+HH2024_HP,05,Kultur,57511,Tourismus,527,529
+HH2024_HP,06,Soziales,12272,Staatsangehörigkeitsangelegenheiten,536,538
+HH2024_HP,06,Soziales,12281,Aufenthalt von Ausländern,539,541
+HH2024_HP,06,Soziales,31111,Hilfe zum Lebensunterhalt (3. Kap. SGB XII),542,545
+HH2024_HP,06,Soziales,31121,Hilfe zur Pflege (7. Kap. SGB XII),546,548
+HH2024_HP,06,Soziales,31141,Hilfen zur Gesundheit (5. Kap. SGB XII),549,551
+HH2024_HP,06,Soziales,31151,Hilfe zur Überwindung besonderer sozialer Schwierigkeiten und,552,554
+HH2024_HP,06,Soziales,31161,Grundsicherung im Alter und bei Erwerbsminderung (4. Kap.,555,558
+HH2024_HP,06,Soziales,31211,Leistungen für Unterkunft und Heizung,559,561
+HH2024_HP,06,Soziales,31221,Eingliederungsleistungen,562,563
+HH2024_HP,06,Soziales,31231,Einmalige Leistungen,564,565
+HH2024_HP,06,Soziales,31241,Arbeitslosengeld II (ohne KdU)/Optionsgemeinde,566,567
+HH2024_HP,06,Soziales,31251,Eingliederungsleistungen/Optionsgemeinde,568,569
+HH2024_HP,06,Soziales,31261,Leistungen für Bildung und Teilhabe nach § 28 SGB II,570,571
+HH2024_HP,06,Soziales,31311,Leistungen in besonderen Fällen nach § 2 AsylbLG,572,575
+HH2024_HP,06,Soziales,31321,Grundleistungen nach § 3 AsylbLG,576,579
+HH2024_HP,06,Soziales,31322,ZAST Grundleistungen nach § 3 AsylbLG - notwendiger,580,581
+HH2024_HP,06,Soziales,31331,"Leistungen bei Krankheit, Schwangerschaft und Geburt nach § 4",582,584
+HH2024_HP,06,Soziales,31332,"ZAST Leistungen bei Krankheit, Schwangerschaft und Geburt",585,586
+HH2024_HP,06,Soziales,31351,Sonstige Leistungen nach § 6 AsylbLG,587,589
+HH2024_HP,06,Soziales,31352,ZAST Sonstige Leistungen nach § 6 AsylbLG,590,591
+HH2024_HP,06,Soziales,31411,Eingliederungshilfe nach SGB IX,592,594
+HH2024_HP,06,Soziales,31551,Unterbringung Kriegsflüchtlinge Ukraine - Merseburger,595,596
+HH2024_HP,06,Soziales,31552,Unterbringung Kriegsflüchtlinge Ukraine - Gebäudewirtschaft,597,598
+HH2024_HP,06,Soziales,31553,Unterbringung Kriegsflüchtlinge Ukraine - Motel B180,599,600
+HH2024_HP,06,Soziales,31554,Unterbringung Kriegsflüchtlinge Ukraine - Heinrich-Heine-Schule,601,602
+HH2024_HP,06,Soziales,31555,Unterbringung Kriegsflüchtlinge Ukraine - Spendenzentrum Brühl,603,604
+HH2024_HP,06,Soziales,31556,Unterbringung Kriegsflüchtlinge Ukraine - Landhotel Bad,605,606
+HH2024_HP,06,Soziales,31557,Unterbringung Kriegsflüchtlinge Ukraine - Mietvertrag Herr,607,608
+HH2024_HP,06,Soziales,33111,Förderung von Trägern der Wohlfahrtspflege: laufende,609,611
+HH2024_HP,06,Soziales,34311,Betreuungsleistungen,612,614
+HH2024_HP,06,Soziales,34411,Hilfen für politische Häftlinge,615,616
+HH2024_HP,06,Soziales,34511,Leistungen für Bildung und Teilhabe nach BKGG,617,619
+HH2024_HP,06,Soziales,34611,Wohngeld,620,622
+HH2024_HP,06,Soziales,35171,Sonstige soziale Angelegenheiten - Schuldnerberatung,623,625
+HH2024_HP,06,Soziales,35172,Stabstelle Soziale Steuerung,626,628
+HH2024_HP,06,Soziales,54711,ÖPNV,629,631
+HH2024_HP,07,Jugend,34111,Unterhaltsvorschussleistungen,637,639
+HH2024_HP,07,Jugend,36111,Förderung von Kindern in Tageseinrichtungen/Tagespflege §§,640,643
+HH2024_HP,07,Jugend,36231,Internationale Jugendarbeit,644,646
+HH2024_HP,07,Jugend,36251,Sonstige Jugendarbeit,647,649
+HH2024_HP,07,Jugend,36311,"Jugendsozialarbeit, erzieherischer Kinder- und Jugendschutz",650,652
+HH2024_HP,07,Jugend,36321,"Weitere Maßnahmen der Kinder-, Jugend- und Familienhilfe",653,655
+HH2024_HP,07,Jugend,36331,Hilfen zur Erziehung,656,659
+HH2024_HP,07,Jugend,36332,Hilfen für unbegleitete minderjährige Flüchtlinge,660,662
+HH2024_HP,07,Jugend,36341,"Hilfen für junge Volljährige, Inobhutnahme",663,665
+HH2024_HP,07,Jugend,36342,"Vorläufige Maßnahmen zum Schutz von Kindern und Jugendlichen,",666,668
+HH2024_HP,07,Jugend,36343,Eingliederungshilfe für seelisch behinderte Kinder und,669,671
+HH2024_HP,07,Jugend,36351,Beistandschaft,672,674
+HH2024_HP,07,Jugend,36352,Adoptionsvermittlung,675,676
+HH2024_HP,07,Jugend,36353,Jugendgerichtshilfen,677,678
+HH2024_HP,07,Jugend,36354,"Amtspflegschaft, Amtsvormundschaft",679,681
+HH2024_HP,07,Jugend,36371,Bundeselterngeld,682,684
+HH2024_HP,08,"Gesundheit, Veterinär- und Lebensmittelüberwachung",12231,Lebensmittelüberwachung,688,690
+HH2024_HP,08,"Gesundheit, Veterinär- und Lebensmittelüberwachung",12232,Schlachttier- und Fleischuntersuchung,691,693
+HH2024_HP,08,"Gesundheit, Veterinär- und Lebensmittelüberwachung",12241,Tierseuchenbekämpfung und Tierschutz,694,696
+HH2024_HP,08,"Gesundheit, Veterinär- und Lebensmittelüberwachung",41411,Gesundheitsförderung,697,701
+HH2024_HP,08,"Gesundheit, Veterinär- und Lebensmittelüberwachung",41431,Gesundheitshilfe,702,707
+HH2024_HP,08,"Gesundheit, Veterinär- und Lebensmittelüberwachung",41441,Gesundheitsschutz,708,710
+HH2024_HP,08,"Gesundheit, Veterinär- und Lebensmittelüberwachung",41442,Impfzentrum,711,713
+HH2024_HP,09,"Räumliche Planung, Bauen und Umwelt",11171,Immobilienmanagement,719,722
+HH2024_HP,09,"Räumliche Planung, Bauen und Umwelt",11172,Hochbaumanagement,723,725
+HH2024_HP,09,"Räumliche Planung, Bauen und Umwelt",12622,Brandsicherheitsschauen/-schutzprüfung,726,727
+HH2024_HP,09,"Räumliche Planung, Bauen und Umwelt",51111,Räumliche Planung,728,729
+HH2024_HP,09,"Räumliche Planung, Bauen und Umwelt",52111,Aufgaben der Bauordnung und Bauaufsicht,730,732
+HH2024_HP,09,"Räumliche Planung, Bauen und Umwelt",52211,Wohnungsbauförderung,733,734
+HH2024_HP,09,"Räumliche Planung, Bauen und Umwelt",52311,Denkmalschutz und Denkmalpflege,735,737
+HH2024_HP,09,"Räumliche Planung, Bauen und Umwelt",53710,Abfallwirtschaft,738,741
+HH2024_HP,09,"Räumliche Planung, Bauen und Umwelt",53711,BgA duale Systeme,742,744
+HH2024_HP,09,"Räumliche Planung, Bauen und Umwelt",54211,Bau und Unterhaltung der Kreisstraßen,745,747
+HH2024_HP,09,"Räumliche Planung, Bauen und Umwelt",55211,Öffentliche Gewässer / Wasserbauliche Anlagen,748,750
+HH2024_HP,09,"Räumliche Planung, Bauen und Umwelt",55411,Naturschutz und Landschaftspflege,751,753
+HH2024_HP,09,"Räumliche Planung, Bauen und Umwelt",55511,Land- und Forstwirtschaft,754,756
+HH2024_HP,09,"Räumliche Planung, Bauen und Umwelt",56141,Immissionsschutz,757,759
+HH2024_HP,09,"Räumliche Planung, Bauen und Umwelt",56151,"Altlastbedingte Gefahren, Bodenschutz und Abfall",760,762
+HH2024_HP,10,Zentrale Finanzleistungen,61111,"Steuern, allgemeine Zuweisungen, allgemeine Umlagen",766,767
+HH2024_HP,10,Zentrale Finanzleistungen,61211,Sonstige allgemeine Finanzwirtschaft,768,769

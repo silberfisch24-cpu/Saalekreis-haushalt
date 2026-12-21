@@ -14,7 +14,7 @@ PLAENE = {  # planjahr: (db, dokument_id)
     2021: ("db/haushalt_2021.sqlite", "HH2021_T1"),
     2022: ("db/haushalt_2022.sqlite", "HH2022_HP"),
     2023: ("db/haushalt_2023.sqlite", "HH2023_HP"),
-    2024: ("db/haushalt_2024.sqlite", "HH2024_KF"),
+    2024: ("db/haushalt_2024.sqlite", "HH2024_HP"),
     2025: ("db/haushalt_2025.sqlite", "HH2025_T1"),
     2026: ("db/haushalt_2026.sqlite", "HH2026_T1"),
     2027: ("db/haushalt.sqlite", "HH2027_T1"),

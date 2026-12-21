@@ -222,7 +222,7 @@ def main():
             mittel.append(sum(v for _, v in d) / len(d) if d else None)
             if h == 3: einzel3 = d
         md.append(f"| {name} | " + " | ".join(fs(m) for m in mittel) + " | " + ", ".join(f"{j}: {fs(v)}" for j, v in einzel3) + " |")
-    md += ["", "TH 04/06: Planwerte aus den Plänen 2020 und 2021 ausgelassen (alter Zuschnitt vor der ÖPNV-Umsetzung, HH2022_HP S. 45). TH 10: Plan 2024 (Kurzfassung) ohne Teilhaushalt 10.", ""]
+    md += ["", "TH 04/06: Planwerte aus den Plänen 2020 und 2021 ausgelassen (alter Zuschnitt vor der ÖPNV-Umsetzung, HH2022_HP S. 45). TH 10: Plan 2024 ohne Teilergebnisplan Budget 10 (HH2024_HP S. 764–765 nur als Grafik gedruckt).", ""]
     schreibe_csv("l2_prognosefehler.csv", ["ebene", "schluessel", "zeile_nr", "zeile", "zieljahr", "vorlauf", "planwert", "dok_plan", "seite_plan",
                                            "ist", "dok_ist", "seite_ist"], rows)
 
@@ -242,7 +242,7 @@ def main():
                   f"{fs(g(2025)-g(2020)) if g(2025) is not None and g(2020) is not None else '–'} | " + " | ".join(fs(pi[j]) for j in range(2022, 2026)) + " |")
         for j in range(2018, 2026):
             if ist[j]: rows.append([k, j, round(ist[j][0], 3), ist[j][1], ist[j][2]])
-    md += ["", "Ist 2022 TH 10 fehlt (HH2024_KF ohne Teilhaushalt 10). Positiv bei Ist − Ansatz = besser als geplant. "
+    md += ["", "Ist 2022 TH 10 fehlt (HH2024_HP S. 764–765 nur als Grafik gedruckt). Positiv bei Ist − Ansatz = besser als geplant. "
            "Ist 2018 TH 04/06 im alten Zuschnitt (ÖPNV noch in TH 04), daher Änderung ab 2020.", ""]
     schreibe_csv("l3_th_ist.csv", ["th", "jahr", "ist_zuschuss", "dokument_id", "seite"], rows)
 

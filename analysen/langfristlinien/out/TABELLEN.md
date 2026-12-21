@@ -36,7 +36,7 @@ Vorlauf 0 = Ansatz im Plan des Jahres; 1–3 = Finanzplanung im Plan 1–3 Jahre
 | TH 09 Bauen/Umwelt (Zuschuss) | +2,2 | −0,2 | −2,0 | −3,7 | 2023: +0,5, 2024: −4,3, 2025: −7,3 |
 | TH 10 Zentrale Finanzleistungen (Zuschuss) | +1,0 | +10,0 | +38,3 | +38,1 | 2023: +3,1, 2024: +32,3, 2025: +78,9 |
 
-TH 04/06: Planwerte aus den Plänen 2020 und 2021 ausgelassen (alter Zuschnitt vor der ÖPNV-Umsetzung, HH2022_HP S. 45). TH 10: Plan 2024 (Kurzfassung) ohne Teilhaushalt 10.
+TH 04/06: Planwerte aus den Plänen 2020 und 2021 ausgelassen (alter Zuschnitt vor der ÖPNV-Umsetzung, HH2022_HP S. 45). TH 10: Plan 2024 ohne Teilergebnisplan Budget 10 (HH2024_HP S. 764–765 nur als Grafik gedruckt).
 
 ## L3 Teilhaushalte: Ist-Zuschuss 2018–2025 und Abweichung vom Ansatz
 
@@ -53,7 +53,7 @@ TH 04/06: Planwerte aus den Plänen 2020 und 2021 ausgelassen (alter Zuschnitt v
 | 09 Bauen/Umwelt | −13,0 | −11,8 | −14,1 | −19,4 | −24,4 | −12,5 | +1,0 | +2,3 | +0,2 | +4,1 |
 | 10 Zentrale Finanzleistungen | 144,2 | 148,5 | – | 184,8 | 233,4 | +84,9 | – | −0,1 | – | +2,4 |
 
-Ist 2022 TH 10 fehlt (HH2024_KF ohne Teilhaushalt 10). Positiv bei Ist − Ansatz = besser als geplant. Ist 2018 TH 04/06 im alten Zuschnitt (ÖPNV noch in TH 04), daher Änderung ab 2020.
+Ist 2022 TH 10 fehlt (HH2024_HP S. 764–765 nur als Grafik gedruckt). Positiv bei Ist − Ansatz = besser als geplant. Ist 2018 TH 04/06 im alten Zuschnitt (ÖPNV noch in TH 04), daher Änderung ab 2020.
 
 ## L4 Produkte: größte Veränderung des Ist-Zuschusses 2018–2025
 

@@ -32,7 +32,8 @@ TH_REST = ['01', '02', '03', '04', '05', '08', '09']
 # ---------------------------------------------------------------------------
 A = {
     'zins_kassenkredit': 0.03,     # Zins auf den Mehrfehlbetrag gegenüber Plan (Kassenkredit), je Jahr
-    'fluktuation': 0.04,           # Abgänge je Jahr in % der besetzten Stellen (Obergrenze für den Stellenabbau H8-3)
+    'sonstige_abgaenge': 0.02,     # [E] Christian 21.12.2026: sonstige Abgänge je Jahr in % der besetzten Stellen (ohne Fallsteuerung HzE),
+                                   # zusätzlich zu den Altersabgängen HH2027_T1 S. 41; ersetzt die frühere Fluktuation 4 % (wie T25)
     'wachstum_uebrige19': None,    # wird aus T15 L8a gerechnet (2019–2026), s. unten
     'leuna_ku_2028': 12.6,         # Kämmerei 07.12.2026: −18 Mio. ggü. 2027 (T15 Abschnitt 6a)
     'leuna_ku_2028_leunaplan': 5.15,  # Leunas eigener Plan (T15 BELEGE Z. 85, T7 B82–B84) – Empfindlichkeit
@@ -416,9 +417,23 @@ def pers_b1(j):
 ABBAU_JAHRE = 5   # Christian 13:25: Stand 2022 als Maximalziel nach fünf Jahren (2032), nur über Abgänge/Digitalisierung, keine Entlassungen
 
 
+ABGAENGE_ALTER = {2028: 3, 2029: 12, 2030: 26, 2031: 29, 2032: 27}   # Altersabgänge je Jahr, HH2027_T1 S. 41
+AUSGENOMMEN = ("36331", "36332", "36341", "36342", "36343", "36363")  # Fallsteuerung/ASD HzE: wird immer nachbesetzt (wie T25)
+with open(os.path.join(ROOT, "analysen/personal/zeitreihe/ergebnis/teilstellenplaene.csv"), encoding="utf-8") as _fh:
+    BES_AUSGENOMMEN = sum(float(z["ist_30_06_vj"]) for z in csv.DictReader(_fh, delimiter=";")
+                          if z["haushaltsjahr"] == "2027" and z["produkt_nr"] in AUSGENOMMEN)
+ANTEIL_EINSPARBAR = 1 - BES_AUSGENOMMEN / BES27
+
+
+def abgaenge_kum(n):
+    """Frei werdende Stellen bis Jahr 2027+n: Altersabgänge (ohne Fallsteuerung) + sonstige Abgänge [E] (Christian 21.12.2026)."""
+    return sum(ABGAENGE_ALTER.get(2027 + i, 0) * ANTEIL_EINSPARBAR + A['sonstige_abgaenge'] * (BES27 - BES_AUSGENOMMEN)
+               for i in range(1, n + 1))
+
+
 def abbau_stellen(n):
-    """Stellen weniger nach n Jahren: gleichmäßig bis 2032, höchstens so viele wie Abgänge (Fluktuation) frei werden."""
-    return min(ziel_abbau, ziel_abbau * n / ABBAU_JAHRE, A['fluktuation'] * BES27 * n)
+    """Stellen weniger nach n Jahren: gleichmäßig bis 2032, höchstens so viele wie Abgänge frei werden."""
+    return min(ziel_abbau, ziel_abbau * n / ABBAU_JAHRE, abgaenge_kum(n))
 
 
 def p3(j):
@@ -655,7 +670,7 @@ basis_txt = {
     'H5': f'Zuschussbedarf TH 01–09 inkl. Personal 2027: {f(Z27)}',
     'H6': f'zehn größte Zuschussprodukte, ohne „echte Pflicht“, ohne Personal/Abschreibungen: {f(basis_h6)}',
     'H7': 'eigener Ist-Anstieg 2021–2025 je Jahr, fortgeschrieben, gegen Deckel',
-    'H8': f'Personal B1 (+{pz(RATE["PERS"])}/J); Preis +{pz(PREIS)}/J; Abgänge {pz(A["fluktuation"])} von {f(BES27,1)} besetzten Stellen; Ziel −{f(ziel_abbau,1)} Stellen',
+    'H8': f'Personal B1 (+{pz(RATE["PERS"])}/J); Preis +{pz(PREIS)}/J; Abgänge = Renten (HH2027_T1 S. 41) + {pz(A["sonstige_abgaenge"])} sonstige von {f(BES27 - BES_AUSGENOMMEN,1)} besetzten Stellen ohne Fallsteuerung; Ziel −{f(ziel_abbau,1)} Stellen',
     'H9': f'Sachaufwand und freiwillige Zuschüsse außerhalb Jugend und „echter Pflicht“: {f(basis_sperre)}',
 }
 seen = set()

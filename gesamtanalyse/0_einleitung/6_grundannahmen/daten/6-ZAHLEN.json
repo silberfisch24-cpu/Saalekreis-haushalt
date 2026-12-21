@@ -271,25 +271,25 @@
  "abschlussrechnung": {
   "einheit": "Mio. EUR",
   "kennzeichnung": "[M]",
-  "hinweis": "Lücke = Ergebnis 2032 der korrigierten Planung (Ziel: ≥ 0). Maßnahmen aus Teil D als dauerhafte Verbesserung ab 2028 einsetzen; die Zinsentlastung kommt hinzu (je 1 Mio. ab 2028 siehe unten).",
+  "hinweis": "Lücke = Ergebnis 2032 der korrigierten Planung (Ziel: ≥ 0). Maßnahmen aus Teil D mit ihrer Wirkung 2032 (nominal) einsetzen; die Zinsentlastung kommt hinzu (je 1 Mio. Wirkung 2032 siehe unten). Preisstand nach DOKUPRAXIS §13: Wirkung 2032 nominal, Pfad davor 1,035^(Jahr−2032).",
   "szenarien": {
    "a": {
     "luecke_2032": -118.08,
     "mio_je_hebesatzpunkt_2032": 3.26,
     "kreisumlage_10_punkte_ab_2028_wirkung_2032": 36.18,
-    "je_1_mio_ab_2028_wirkung_2032": 1.126
+    "je_1_mio_wirkung_2032_inkl_zins": 1.115
    },
    "b": {
     "luecke_2032": -126.67,
     "mio_je_hebesatzpunkt_2032": 3.07,
     "kreisumlage_10_punkte_ab_2028_wirkung_2032": 34.18,
-    "je_1_mio_ab_2028_wirkung_2032": 1.126
+    "je_1_mio_wirkung_2032_inkl_zins": 1.115
    },
    "c": {
     "luecke_2032": -133.18,
     "mio_je_hebesatzpunkt_2032": 2.94,
     "kreisumlage_10_punkte_ab_2028_wirkung_2032": 32.67,
-    "je_1_mio_ab_2028_wirkung_2032": 1.126
+    "je_1_mio_wirkung_2032_inkl_zins": 1.115
    }
   }
  }

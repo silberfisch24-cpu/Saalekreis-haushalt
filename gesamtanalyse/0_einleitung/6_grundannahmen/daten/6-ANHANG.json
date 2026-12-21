@@ -325,7 +325,16 @@
   }
  },
  "stellen_2027_ueber_2022": 89.4,
- "abgaenge_je_jahr_bei_4pct": 36.8,
+ "abgaenge_kumuliert": {
+  "2028": 20.2,
+  "2029": 48.8,
+  "2030": 90.7,
+  "2031": 135.3,
+  "2032": 178.1
+ },
+ "abgaenge_regel": "Altersabgänge HH2027_T1 S. 41 + 2 % sonstige Abgänge [E], ohne Fallsteuerung HzE (Vorgabe 21.12.2026)",
+ "sonstige_abgaenge_je_jahr": 17.3,
+ "besetzt_ohne_fallsteuerung": 867.4,
  "zins_b1_a": {
   "2028": 0.0,
   "2029": 0.66,

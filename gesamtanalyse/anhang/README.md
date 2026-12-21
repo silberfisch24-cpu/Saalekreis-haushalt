@@ -7,4 +7,4 @@ Jedes Kapitel hat genau einen Anhang (Spiegelprinzip, DOKUPRAXIS A6). Der Hauptt
 - Strukturierter Teil in fester Reihenfolge (A6), danach freier Teil, der mit einem Satz sagt, was er belegt.
 - Anhänge zählen im Register nicht als Diskussionspunkte; im Gesamtdokument stehen sie hinter Teil E.
 
-**Bestand (T20, 21.12.2026):** AH-01 (Recherche, dient 4), AH-02 (Kreisumlage-Rechtsprechung, dient 3), AH-03 (Annahmenliste, dient 6) behalten ihre Nummer bis zur Schlussredaktion. AH-04 bis AH-10 sind nicht mehr vergeben.
+**Bestand (T20, 21.12.2026):** AH-01 (Recherche, dient 4), AH-02 (Kreisumlage-Rechtsprechung, dient 3), AH-03 (Annahmenliste, dient 6) behalten ihre Nummer bis zur Schlussredaktion. AH-04 bis AH-10 sind nicht mehr vergeben; AH-04 (Glossar) wird zu AH-G, AH-10 (Vermögen) zu AH-V umbenannt.

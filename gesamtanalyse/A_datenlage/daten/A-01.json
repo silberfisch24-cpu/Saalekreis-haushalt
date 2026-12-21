@@ -13,7 +13,7 @@
    ],
    "2021": [
     "voll",
-    "3762 Werte"
+    "4012 Werte"
    ],
    "2022": [
     "voll",
@@ -21,7 +21,7 @@
    ],
    "2023": [
     "teil",
-    "Gesamtfinanzplan 153/180 Zellen, Teilfinanzpläne fehlen (data/hh2023)"
+    "Teilfinanzpläne per Texterkennung geprüft, Gesamtfinanzplan 177/180 Zellen (data/hh2023)"
    ],
    "2024": [
     "voll",
@@ -50,12 +50,12 @@
     "19950 Produktwerte"
    ],
    "2021": [
-    "fehlt",
-    "Teil I ohne Produktpläne bzw. nur Kurzfassung"
+    "teil",
+    "Ansatz 2021 aus dem Entwurf HH 2022 (Σ je Teilhaushalt = Beschluss), vorläufiges Ist 2019 aus dem Entwurf HH 2021"
    ],
    "2022": [
-    "fehlt",
-    "Teil I ohne Produktpläne bzw. nur Kurzfassung"
+    "teil",
+    "Ansatz 2022 nur als Vorjahresspalte HH 2023, vorläufiges Ist 2020 aus dem Entwurf HH 2022"
    ],
    "2023": [
     "voll",
@@ -76,6 +76,82 @@
    "2027": [
     "voll",
     "22050 Produktwerte"
+   ]
+  },
+  "Stellen je Produkt": {
+   "2019": [
+    "fehlt",
+    "–"
+   ],
+   "2020": [
+    "voll",
+    "123 Produkte (Teilstellenpläne)"
+   ],
+   "2021": [
+    "voll",
+    "124 Produkte (Teilstellenpläne)"
+   ],
+   "2022": [
+    "voll",
+    "125 Produkte (Teilstellenpläne)"
+   ],
+   "2023": [
+    "voll",
+    "128 Produkte (Teilstellenpläne)"
+   ],
+   "2024": [
+    "voll",
+    "132 Produkte (Teilstellenpläne)"
+   ],
+   "2025": [
+    "voll",
+    "136 Produkte (Teilstellenpläne)"
+   ],
+   "2026": [
+    "voll",
+    "134 Produkte (Teilstellenpläne)"
+   ],
+   "2027": [
+    "voll",
+    "135 Produkte (Teilstellenpläne)"
+   ]
+  },
+  "Kennzahlen und Mengen": {
+   "2019": [
+    "fehlt",
+    "–"
+   ],
+   "2020": [
+    "voll",
+    "2599 Werte (nicht unabhängig geprüft)"
+   ],
+   "2021": [
+    "teil",
+    "Kennzahlen aus dem Entwurf HH 2021 (HH2021_E)"
+   ],
+   "2022": [
+    "teil",
+    "Kennzahlen aus dem Entwurf HH 2022 (HH2022_E)"
+   ],
+   "2023": [
+    "voll",
+    "2858 Werte (nicht unabhängig geprüft)"
+   ],
+   "2024": [
+    "voll",
+    "2954 Werte (nicht unabhängig geprüft)"
+   ],
+   "2025": [
+    "voll",
+    "2782 Werte (nicht unabhängig geprüft)"
+   ],
+   "2026": [
+    "voll",
+    "2951 Werte (nicht unabhängig geprüft)"
+   ],
+   "2027": [
+    "voll",
+    "2924 Werte (nicht unabhängig geprüft)"
    ]
   },
   "Nachtrag": {
@@ -239,16 +315,20 @@
    "produkt": 19950
   },
   "2021": {
-   "budget": 3450,
-   "gesamt": 312
+   "budget": 3700,
+   "gesamt": 312,
+   "konto": 3925,
+   "produkt": 3375
   },
   "2022": {
    "budget": 3447,
-   "gesamt": 312
+   "gesamt": 312,
+   "konto": 7968,
+   "produkt": 6850
   },
   "2023": {
-   "budget": 1500,
-   "gesamt": 306,
+   "budget": 3420,
+   "gesamt": 327,
    "konto": 25872,
    "produkt": 20850
   },

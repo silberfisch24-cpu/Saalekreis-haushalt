@@ -13,21 +13,21 @@ Bisher steigen die Kosten der Fachbereiche um 8 % im Jahr; Ziel des Konzepts ist
 
 ## Befund
 
-- **Pflicht zum Handeln:** Das Defizit 2027 von 35,0 Mio. EUR übersteigt die Rücklage von 19,7 Mio. EUR; ab 2028 zehren die Fehlbeträge am Eigenkapital, laufende Ausgaben werden über Kassenkredite bezahlt. Damit verlangt das Gesetz ein Haushaltskonsolidierungskonzept; die Aufsicht erwartet es schon mit dem Haushalt 2027 [R].[^1]
-- **Kassenkredite und Zinsen [M]:** Der Kassenbestand von 109 Mio. EUR Ende 2025 ist nach Plan 2028 aufgebraucht. Danach bezahlt der Kreis Fehlbeträge und Tilgung mit Kassenkrediten: nach Plan Ende 2032 184 Mio. EUR, nach der korrigierten Planung 389 Mio. EUR, fast das Zwanzigfache des Höchstbetrags von 20 Mio. EUR. Bei 3 % kostet das 2032 allein 5,5 bzw. 11,7 Mio. EUR Zinsen im Jahr, die für Aufgaben fehlen und den Kredit weiter erhöhen. Beginnt die Dämpfung 2028, bleibt er unter 30 Mio. EUR (Jahreswerte: Teil B, Liquidität und Kassenkredite).[^q2]
-- **Das Bündel:** Einsparungen, die bis 2032 auf rund 27 Mio. EUR im Jahr anwachsen, und höchstens 10 Hebesatzpunkte Kreisumlage, die mit Rücksicht auf die Gemeinden nur in Stufen kommen dürfen (Teil 3). Verschoben wird nur der Beginn [M].[^2]
+- **Pflicht zum Handeln:** Das Defizit 2027 (35,0 Mio. EUR) übersteigt die Rücklage (19,7 Mio. EUR), ab 2028 zehren Fehlbeträge am Eigenkapital. Das Gesetz verlangt deshalb ein Konsolidierungskonzept, die Aufsicht schon mit dem Haushalt 2027 [R].[^1]
+- **Kassenkredite und Zinsen [M]:** Ab 2028 bezahlt der Kreis Fehlbeträge und Tilgung mit Kassenkrediten: Ende 2032 nach Plan 184, nach der korrigierten Planung 413 Mio. EUR, mehr als das Zwanzigfache des Höchstbetrags von 20 Mio. EUR. Die Zinsen (2032 rund 12 Mio. EUR) fehlen für Aufgaben. Mit Dämpfung ab 2028 bleibt er bei rund 30 Mio. EUR (Jahreswerte: Teil B).[^q2]
+- **Das Bündel:** Einsparungen, die bis 2032 auf rund 27 Mio. EUR im Jahr anwachsen, und höchstens 10 Hebesatzpunkte Kreisumlage, die mit Rücksicht auf die Gemeinden nur in Stufen kommen dürfen (Teil 3). [M].[^2]
 
 | Beginn der Konsolidierung | höchste Kostensteigerung für Ausgleich 2032 | Summe der Fehlbeträge bis zum Beginn | Ergebnis 2032 bei 3,5 % | Eigenkapital Ende 2032 bei 3,5 % |
 |---|---:|---:|---:|---:|
-| 2028 | 3,3 % | – | −3,1 | +6,8 |
-| 2029 | 1,2 % | −62,4 | −23,7 | −90,3 |
-| 2030 | −1,0 % | −139,5 | −36,5 | −175,2 |
-| 2031 | −7,5 % | −224,3 | −59,5 | −251,7 |
+| 2028 | 3,2 % | – | −4,0 | +4,6 |
+| 2029 | 0,8 % | −64,4 | −29,2 | −107,9 |
+| 2030 | −1,8 % | −144,5 | −43,2 | −195,6 |
+| 2031 | −8,6 % | −233,8 | −66,7 | −273,8 |
 
-- **Bewertung [E]:** Nur ein Beginn 2028 lässt mit realistischer Dämpfung eine Chance auf den Ausgleich 2032. Jedes Wartejahr hinterlässt einen Fehlbetrag und hebt den Sockel, von dem aus gespart werden muss.
+- **Bewertung [E]:** Nur ein Beginn 2028 lässt mit realistischer Dämpfung eine Chance auf den Ausgleich 2032. Jedes Wartejahr hinterlässt einen Fehlbetrag und hebt den Sockel.
 
 [^1]: § 100 Abs. 3–5 KVG LSA; Genehmigungsverfügung des Landesverwaltungsamts zum Haushalt 2026, S. 3–4.
-[^2]: Bis zum Beginn gilt die korrigierte Planung, danach wirken die Einsparungen (von rund 17 auf 27 Mio. EUR steigend, nominal) und die Kreisumlage in Stufen: +4 Punkte im ersten Jahr, +7 ab dem dritten, +10 ab dem fünften. Zins 3 % auf den Fehlbetrag über Plan. Beträge in Mio. EUR.
+[^2]: Ab Beginn Einsparungen 17 → 27 Mio. EUR (nominal), Kreisumlage +4/+7/+10 Punkte im 1./3./5. Jahr; Zins 3 %; Mio. EUR.
 
-[^q1]: HH2027_T1 S. 92, 94, 122; eigene Modellrechnung auf Grundlage der korrigierten Planung (Teil 6).
-[^q2]: HH2027_T1 S. 9 und 122; eigene Modellrechnung zum Saldo der laufenden Verwaltungstätigkeit auf Grundlage der korrigierten Planung.
+[^q1]: HH2027_T1 S. 92, 94, 122; eigene Modellrechnung (Teil 6).
+[^q2]: HH2027_T1 S. 9 und 122; eigene Modellrechnung.

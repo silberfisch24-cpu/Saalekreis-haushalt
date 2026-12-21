@@ -7,9 +7,9 @@ status: Entwurf
 
 ## Kernaussage
 
-Die Haushalte 2020 bis 2027 sind gesamt und je Teilhaushalt erfasst und geprüft, die Jahresabschlüsse 2019 bis 2024 als Eckwerte (A-01). Je Produkt fehlt das Ist für 2019 und 2020, weil diese Pläne keine Produktpläne enthalten; Produktreihen haben dort Lücken (A-02). Die Zahlen des Plans 2027 sind in sich stimmig, Fehler stecken in Nebenrechnungen, Kennzahlen und Texten (A-03).
+Die Haushalte 2020 bis 2027 sind gesamt und je Teilhaushalt erfasst und geprüft, die Jahresabschlüsse 2019 bis 2024 als Eckwerte (A-01). Je Produkt ist das Ist 2018 bis 2025 lückenlos; 2019 und 2020 sind nur vorläufig aus den Entwürfen der Pläne 2021 und 2022 belegt, weil die beschlossenen Pläne keine Produktpläne enthalten (A-02). Die Zahlen des Plans 2027 sind in sich stimmig, Fehler stecken in Nebenrechnungen, Kennzahlen und Texten (A-03).
 
-![Ist je Produkt fehlt für 2019 und 2020](grafiken/A-00_1.svg)[^q1]
+![Ist je Produkt lückenlos 2018–2025, 2019 und 2020 vorläufig](grafiken/A-00_1.svg)[^q1]
 
 ## Worum es geht
 

@@ -273,3 +273,13 @@ Alle Befunde sind Fakten aus der Quelle (Dokument + Seite), keine Bewertung.
 - Abgleich: Satzung 8/8, JA 2022 13/13, Ansatz 2024 = JA 2024 und Plan 2025; Gesamt-/Budgetwerte unverändert gegenüber der Kurzfassung. Budget 10 nur über Produkte (S. 764–765 Grafik), als bekannter Befund dokumentiert. Bericht: `data/hh2024/BERICHT_HH2024.md`.
 - Überleitung 152 → 147 Produkte: `data/hh2024/ueberleitung_produkte_2024_2027.csv` (Generator in GENERATOREN).
 - Folgeänderungen: `sammle_ketten.py`/`pruefe_zitate.py` auf HH2024_HP, `zeitreihe.py` und `build_chronologisch.py` neu gelaufen (2024 jetzt mit Produkten), `erzeuge_ab.py` (A-00/A-01: Ist je Produkt fehlt nur noch 2019/2020). Werte der Auswertungen unverändert, nur Belege HH2024_KF → HH2024_HP.
+
+## 2026-12-21 – Ist 2019 je Produkt (vorläufig, Entwurf HH 2021)
+- Auftrag Koordinator nach Christian: Lücke 2019 schließen. Spalte „Ergebnis 2019“ aus dem Entwurf HH 2021 (HH2021_E, 135 Produkte) als Planstand „Entwurf“ in `db/haushalt_2021.sqlite`; in sich stimmig, Abstand zu Beschluss-Druck und JA 2019 dokumentiert (Bericht `data/hh2020/BERICHT_HH2020_2021.md`).
+- `build_db.py` liest zusätzlich `plaene_entwurf.csv`; `plausi_vorjahre.py` wählt das Hauptdokument im Hauptplanstand und prüft den Entwurf (Prüfung 7); `zeitreihe.py` lässt den Entwurf für 2021 aus. Teil A: Ist je Produkt fehlt nur noch 2020.
+
+## 2026-12-21 – Vergleichbarkeit 2019–2027 (Produkte im Zuschnitt 2027)
+- Auftrag Koordinator nach Christian („Vergleichbarkeit herstellen“), Freigaben: Ansatz 2021 aus Entwurf 2022, Kennzahlen Vorjahre, Texterkennung Teilfinanzpläne 2023.
+- Neu: Ist 2020 und Ansatz 2021 je Produkt aus dem Entwurf HH 2022 (`HH2022_E`, Planstand „Entwurf“ in `db/haushalt_2022.sqlite`; Σ = Beschluss-Gesamtplan, Ansatz 2021 je TH = HH2021_T1 250/250). Teilfinanzpläne 2023 per geprüfter Texterkennung (1.920/1.920). Stellen je Produkt 2020–2023 (Teilstellenpläne), Kennzahlen 2020–2023.
+- Überleitung aller Produkte auf die 147 Produkte 2027: `scripts/ueberleitung_produkte.py` → `data/zeitreihe/ueberleitung_produkte_2027.csv`, `ist_produkt_2027.csv` (2018–2025), `ansatz_produkt_2027.csv` (2020–2027).
+- `plausi_vorjahre.py` Prüfung 7 allgemein für Entwurf-Ist und Entwurf-Ansatz; `zeitreihe.py` lässt den Entwurf auch 2022 aus; Teil A (A-00/A-01/A-02) nachgeführt. Bericht: `data/zeitreihe/BERICHT_VERGLEICHBARKEIT.md`.

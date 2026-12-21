@@ -158,7 +158,7 @@ def g1(bedarf, deckung, plan_z, korr_z, korr_d):
 # Kreisumlage gestuft relativ zum Start (+4 im Startjahr, +7 ab Start+2, +10 ab Start+4), Zins 3 % auf Fehlbetrag über Plan.
 # Je Start: höchste Steigerung des Zuschussbedarfs TH 01–09 für Ergebnis 2032 ≥ 0 (%), Ergebnis 2032 und Eigenkapital Ende 2032
 # bei 3,5 % Steigerung (Mio. EUR) [M]. Fehlbeträge bis zum Start rechnet dieses Skript aus B1-a nach.
-ABWARTEN = {2028: (3.3, -3.1, 6.8), 2029: (1.2, -23.7, -90.3), 2030: (-1.0, -36.5, -175.2), 2031: (-7.5, -59.5, -251.7)}
+ABWARTEN = {2028: (3.2, -4.0, 4.6), 2029: (0.8, -29.2, -107.9), 2030: (-1.8, -43.2, -195.6), 2031: (-8.6, -66.7, -273.8)}
 ZIEL_STEIGERUNG = 3.5
 
 
@@ -256,7 +256,7 @@ def main():
 
     wachstum = (bedarf[2025] / bedarf[2020]) ** (1 / 5) - 1
     wachstum_d = (deckung[2025] / deckung[2020]) ** (1 / 5) - 1
-    punkt_2032 = 3.3   # T19 S5: 1 Hebesatzpunkt 2032 = 3,3 Mio. EUR
+    punkt_2032 = 3.26  # T19 / AH-03: 1 Hebesatzpunkt 2032 = 3,26 Mio. EUR
     luecke_2030 = -sz["B1-a"][2030]
     k = json.loads((T12 / "konnexitaet.json").read_text(encoding="utf-8"))["summen"]
     konnex_2030 = k["ü"]["2030"]["luecke_nach_akp"] / 1e6

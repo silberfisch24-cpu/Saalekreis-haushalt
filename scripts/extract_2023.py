@@ -9,10 +9,13 @@ Vorgehen (keine OCR-Werte in der DB, Regel P: nichts raten):
   2. Teilergebnisplan je Teilhaushalt und Gesamtergebnisplan als Summe der Produkte BERECHNET (Spalte hinweis
      „berechnet: Σ Produkte …; gedruckt nur als Bild S. x“). Seite = Bildseite, auf der der Wert gedruckt steht.
   3. Gesamtfinanzplan, nur Spalte Ansatz 2023: „Quelle Folgeplan“ = Spalte „Ansatz Vorjahr“ des HH 2024 (Kurzfassung,
-     Textebene, db/haushalt_2024.sqlite), dokument_id HH2024_KF mit dessen Seite.
+     Textebene, db/haushalt_2024.sqlite), dokument_id und Seite wie dort (seit 21.12.2026 HH2024_HP, vorher HH2024_KF).
   4. Gesamtfinanzplan, übrige Spalten: Texterkennung nur mit Prüfung (scripts/ocr_gesamtfinanzplan_2023.py,
-     data/hh2023/ocr_gesamtfinanzplan.csv); hinweis „OCR …“ bzw. „Abschrift Bild …“. Ungeprüfte Zellen und
-     Teilfinanzpläne: Lücke.
+     data/hh2023/ocr_gesamtfinanzplan.csv); hinweis „OCR …“ bzw. „Abschrift Bild …“. Ungeprüfte Zellen: Lücke.
+  5. Teilfinanzpläne A je Teilhaushalt: Texterkennung nur mit Prüfung (scripts/ocr_teilfinanzplaene_2023.py,
+     data/hh2023/ocr_teilfinanzplaene.csv); hinweis „OCR Bild S. x, geprüft: …“. Danach Lücken des
+     Gesamtfinanzplans aus Σ Teilfinanzpläne (data/hh2023/summenprobe_teilfinanzplaene.csv): OCR-Wert gleich Σ →
+     „OCR … geprüft: Σ Teilfinanzpläne“, sonst „berechnet: Σ Teilfinanzpläne …“.
 Prüfung der berechneten Werte gegen Satzung § 1, JA 2023 (Spalte Plan), HH 2024 (Spalte Ansatz 2023), HH 2022
 (Finanzplanung 2023), JA 2021 (Ergebnis): tests/plausi_vorjahre.py 2023 und tests/abgleich_2023.py.
 
@@ -52,7 +55,7 @@ if __name__ == "__main__":
     for dok, seite, ber, z, p, v in fp:
         out.append(dict(dokument_id=dok, seite=seite, plan="Finanzplan", ebene="gesamt", budget_kz="", produkt_nr="",
                         sachkonto="", bereich=ber, zeile_nr=z, position=p, jahr=2023, art="Ansatz", betrag_eur=v,
-                        hinweis=f"Quelle Folgeplan: HH 2024 Kurzfassung, Spalte Ansatz 2023 (Vorjahr), S. {seite}; "
+                        hinweis=f"Quelle Folgeplan: HH 2024 ({dok}), Spalte Ansatz 2023 (Vorjahr), S. {seite}; "
                                 f"im HH 2023 nur als Bild S. 107–108"))
     # Gesamtfinanzplan übrige Spalten: nur geprüfte Texterkennungswerte (scripts/ocr_gesamtfinanzplan_2023.py)
     n_ocr = 0
@@ -68,8 +71,41 @@ if __name__ == "__main__":
                         betrag_eur=float(r["betrag_eur"]),
                         hinweis=f"{r['verfahren']} Bild S. {r['seite']}, geprüft: {r['pruefung']}"))
         n_ocr += 1
+    # Teilfinanzpläne A je Teilhaushalt: nur geprüfte Texterkennungswerte (scripts/ocr_teilfinanzplaene_2023.py)
+    pos_tfp = {(b, z): p for b, z, p in sqlite3.connect(ROOT / "db" / "haushalt_2025.sqlite").execute(
+        "SELECT DISTINCT bereich, zeile_nr, position FROM wert WHERE plan='Finanzplan' AND ebene='budget'")}
+    n_tfp = 0
+    for r in csv.DictReader(open(D / "ocr_teilfinanzplaene.csv")):
+        if r["status"] != "geprüft":
+            continue
+        out.append(dict(dokument_id="HH2023_HP", seite=int(r["seite"]), plan="Finanzplan", ebene="budget",
+                        budget_kz=r["budget_kz"], produkt_nr="", sachkonto="", bereich=r["bereich"],
+                        zeile_nr=int(r["zeile_nr"]), position=pos_tfp[(r["bereich"], int(r["zeile_nr"]))],
+                        jahr=int(r["jahr"]), art=r["art"], betrag_eur=float(r["betrag_eur"]),
+                        hinweis=f"OCR Bild S. {r['seite']}, geprüft: {r['pruefung']}"))
+        n_tfp += 1
+    # Lücken des Gesamtfinanzplans aus Σ Teilfinanzpläne
+    vorhanden = {(int(r["zeile_nr"]), int(r["jahr"])) for r in out if r["plan"] == "Finanzplan" and r["ebene"] == "gesamt"}
+    ocr_ges = {(int(r["zeile_nr"]), int(r["jahr"])): r for r in (csv.DictReader(open(ocr)) if ocr.exists() else [])}
+    n_sum = 0
+    for r in csv.DictReader(open(D / "summenprobe_teilfinanzplaene.csv")):
+        z, j = int(r["zeile_nr_gesamt"]), int(r["jahr"])
+        if r["status"] != "Gesamt Lücke" or (z, j) in vorhanden:
+            continue
+        o = ocr_ges.get((z, j), {})
+        s_th = float(r["summe_th"])
+        seite = int(o.get("seite") or 107)
+        gleich = o.get("betrag_eur") not in (None, "") and abs(float(o["betrag_eur"]) - s_th) < 0.005
+        hinweis = (f"{o['verfahren'].replace(' Bild', '')} Bild S. {seite}, geprüft: Σ Teilfinanzpläne TH 01–10 ({r['zeilen_teilfinanzplan']})"
+                   if gleich else f"berechnet: Σ Teilfinanzpläne TH 01–10 ({r['zeilen_teilfinanzplan']}, OCR geprüft); "
+                                  f"gedruckt nur als Bild S. {seite}")
+        out.append(dict(dokument_id="HH2023_HP", seite=seite, plan="Finanzplan", ebene="gesamt", budget_kz="",
+                        produkt_nr="", sachkonto="", bereich="lfd" if z <= 16 else "inv", zeile_nr=z,
+                        position=pos_fp.get(z, ""), jahr=j, art=r["art"], betrag_eur=s_th, hinweis=hinweis))
+        n_sum += 1
     with open(D / "plaene.csv", "w", newline="") as fh:
         wr = csv.DictWriter(fh, fieldnames=FIELDS)
         wr.writeheader()
         wr.writerows(out)
-    print(f"{D / 'plaene.csv'}: {len(out)} Werte, davon berechnet {len(summe)}, Quelle Folgeplan {len(fp)}, OCR/Abschrift geprüft {n_ocr}")
+    print(f"{D / 'plaene.csv'}: {len(out)} Werte, davon berechnet {len(summe)}, Quelle Folgeplan {len(fp)}, OCR/Abschrift geprüft {n_ocr}, "
+          f"Teilfinanzpläne OCR geprüft {n_tfp}, Gesamtfinanzplan aus Σ Teilfinanzpläne {n_sum}")

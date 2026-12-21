@@ -7,14 +7,14 @@ status: Entwurf
 
 ## Kernaussage
 
-Jeder der üblichen Einwände hat einen wahren Kern, aber keiner erklärt mehr als einen kleinen Teil der Lücke von 84,8 Mio. EUR im Jahr 2030 [M]. Auch pauschale Kürzungen und Nullrunden tragen nicht. Der Weg ist eine dauerhaft gedämpfte Kostensteigerung, angesetzt bei den eigenen Ausgaben [E].
+Jeder der üblichen Einwände hat einen wahren Kern, aber keiner erklärt mehr als einen kleinen Teil der Lücke von 89,3 Mio. EUR im Jahr 2030 [M]. Auch pauschale Kürzungen und Nullrunden tragen nicht. Der Weg ist eine dauerhaft gedämpfte Kostensteigerung, angesetzt bei den eigenen Ausgaben [E].
 
 ## Befund
 
 1. **„Das Land ist schuld.“** Bei den übertragenen Aufgaben fehlen 2030 höchstens 7,8 Mio. EUR, gut ein Zehntel der Lücke; die übrigen Lasten liegen im eigenen Wirkungskreis [M].[^1] Die Forderung an das Land gehört ins Konzept, ersetzt es aber nicht.
-2. **„Das Ist ist immer besser als der Plan.“** Im Mittel 2019 bis 2025 lag das Ergebnis 11,7 Mio. EUR über dem Plan [R]. Auch mit diesem Polster blieben 2030 rund 73 Mio. EUR Lücke [M].
+2. **„Das Ist ist immer besser als der Plan.“** Im Mittel 2019 bis 2025 lag das Ergebnis 11,7 Mio. EUR über dem Plan [R]. Auch mit diesem Polster blieben 2030 rund 78 Mio. EUR Lücke [M].
 3. **„Die Gewerbesteuer aus Leuna kommt zurück.“** Das unterstellt die korrigierte Planung bereits: ab 2030 wieder 23,3 Mio. EUR Kreisumlage aus Leuna [M]. Die Lücke besteht trotzdem.
-4. **„Dann erhöhen wir die Kreisumlage.“** Die Lücke 2032 allein über die Umlage zu schließen, verlangte rund 36 Hebesatzpunkte [M]. Die Umlage kann einen Teil tragen, nicht das Ganze (Teil 3).
+4. **„Dann erhöhen wir die Kreisumlage.“** Die Lücke 2032 allein über die Umlage zu schließen, verlangte rund 39 Hebesatzpunkte [M]. Die Umlage kann einen Teil tragen, nicht das Ganze (Teil 3).
 5. **„Das sind alles Pflichtaufgaben.“** Ein Rechtsanspruch legt fest, dass geleistet wird, nicht zu welchem Preis und in welcher Form (Teil 5) [E].
 6. **„Dann sparen wir überall 10 % oder frieren die Ausgaben ein.“** Ein Schnitt von 10 % brächte einmalig rund 24 Mio. EUR; bei der bisherigen Dynamik wächst der Bedarf um rund 20 Mio. EUR im Jahr, der Schnitt wäre nach gut einem Jahr aufgezehrt [R]. Freiwillige Leistungen machen nur rund 4 % des Bedarfs aus, und eine Nullrunde über Jahre ist nicht durchzuhalten: Allein die Personalkosten stiegen zuletzt um 5,9 % im Jahr [R]. Steigen die Kosten dagegen ab 2028 um 3,5 % statt um 8 %, liegen sie 2032 um rund 50 Mio. EUR niedriger, und der Abstand wächst jedes Jahr [M].
 
@@ -26,9 +26,9 @@ Wohin das Konzept führen soll, legt Teil 2 fest.
 
 ### Rechenweg
 
-- Ist besser als Plan: Jahresergebnisse Ist gegen Plan 2019–2025, Mittel 11,7 Mio. EUR (Jahresabschlüsse); 84,8 − 11,7 ≈ 73 Mio. EUR [M].
-- Hebesatzpunkt: 1 % von 287,3 Mio. EUR Umlagegrundlagen 2027 (HH2027_ANL3 S. 3), fortgeschrieben, 2032 rund 3,3 Mio. EUR; 118,1 / 3,3 ≈ 36 Punkte [M].
-- 10 %: 0,10 × 236,3 Mio. EUR Zuschussbedarf 2027 = 23,6; Zuwachs bei 8,2 %: 19,5 Mio. EUR im Jahr [R]. Dämpfung: 331,1 (korrigiert 2032) − 236,3 × 1,035⁵ = 50,5 Mio. EUR [M].
+- Ist besser als Plan: Jahresergebnisse Ist gegen Plan 2019–2025, Mittel 11,7 Mio. EUR (Jahresabschlüsse); 89,3 − 11,7 ≈ 78 Mio. EUR [M].
+- Hebesatzpunkt: 1 % von 287,3 Mio. EUR Umlagegrundlagen 2027 (HH2027_ANL3 S. 3), fortgeschrieben, 2032 rund 3,26 Mio. EUR; 126,6 / 3,26 ≈ 39 Punkte [M].
+- 10 %: 0,10 × 236,3 Mio. EUR Zuschussbedarf 2027 = 23,6; Zuwachs bei 8,2 %: 19,5 Mio. EUR im Jahr [R]. Dämpfung: 333,4 (korrigiert 2032) − 236,3 × 1,035⁵ = 52,8 Mio. EUR [M].
 - Personal 2020–2025: 55,3 → 73,8 Mio. EUR, 5,9 % je Jahr [R].
 
 </details>

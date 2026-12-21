@@ -21,12 +21,12 @@
 <rect x="332.0" y="68.0" width="388.0" height="28.0" rx="2" fill="#c84f00"/>
 <text x="250.0" y="87.0" font-size="12" fill="#17211f" text-anchor="end">ohne Maßnahmen</text>
 <text x="326.0" y="87.0" font-size="12" fill="#17211f" text-anchor="end" font-weight="600">−118,1</text>
-<rect x="414.8" y="114.0" width="305.2" height="28.0" rx="2" fill="#f6dcc9" stroke="#c84f00" stroke-width="1.5"/>
+<rect x="413.1" y="114.0" width="306.9" height="28.0" rx="2" fill="#f6dcc9" stroke="#c84f00" stroke-width="1.5"/>
 <text x="250.0" y="133.0" font-size="12" fill="#17211f" text-anchor="end">Paket 1 Dämpfen</text>
-<text x="408.8" y="133.0" font-size="12" fill="#17211f" text-anchor="end" font-weight="600">−92,9</text>
-<rect x="451.9" y="160.0" width="268.1" height="28.0" rx="2" fill="#f6dcc9" stroke="#c84f00" stroke-width="1.5"/>
+<text x="407.1" y="133.0" font-size="12" fill="#17211f" text-anchor="end" font-weight="600">−93,4</text>
+<rect x="450.2" y="160.0" width="269.8" height="28.0" rx="2" fill="#f6dcc9" stroke="#c84f00" stroke-width="1.5"/>
 <text x="250.0" y="179.0" font-size="12" fill="#17211f" text-anchor="end">Paket 2 Konsequent</text>
-<text x="445.9" y="179.0" font-size="12" fill="#17211f" text-anchor="end" font-weight="600">−81,6</text>
+<text x="444.2" y="179.0" font-size="12" fill="#17211f" text-anchor="end" font-weight="600">−82,1</text>
 <rect x="561.0" y="206.0" width="159.0" height="28.0" rx="2" fill="#f6dcc9" stroke="#c84f00" stroke-width="1.5"/>
 <text x="250.0" y="225.0" font-size="12" fill="#17211f" text-anchor="end">Paket 3 Deckel +2 %</text>
 <text x="555.0" y="225.0" font-size="12" fill="#17211f" text-anchor="end" font-weight="600">−48,4</text>

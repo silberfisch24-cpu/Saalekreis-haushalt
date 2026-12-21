@@ -59,7 +59,8 @@ D05-28121,1,"Wann laufen die Verträge aus, und gibt es Kündigungs- oder Anpass
 D05-53611,1,"Wie lange laufen die Abschreibungen noch, und welcher Eigenanteil steckt darin?",D_einzelanalysen/TH05/53611_breitband.md
 D05-57111,1,"Welche zusätzlichen Stellen sind 2027 geplant, und welche messbaren Ziele haben sie?",D_einzelanalysen/TH05/57111_wirtschaftsfoerderung.md
 D05-57511,1,"Ist die Radwege-Initiative befristet, und welche Gemeinden erhalten wie viel?",D_einzelanalysen/TH05/57511_tourismus.md
-V-02,1,"Ist der Rückgang der Werterhaltung und des Straßenunterhalts ab 2028 eine beschlossene Kürzung oder noch nicht geplanter Bedarf, und welcher Bedarf ergibt sich aus Gebäude- und Straßenzustand?",V_vermoegen/V-02_nicht_im_plan.md
+V-02,1,"Welche geförderten Projekte, vor allem die Schulsozialarbeit, sollen nach Förderende weiterlaufen?",V_vermoegen/V-02_nicht_im_plan.md
+V-02,2,"Ist der Rückgang der Werterhaltung und des Straßenunterhalts ab 2028 eine beschlossene Kürzung oder noch nicht geplanter Bedarf, und welcher Bedarf ergibt sich aus Gebäude- und Straßenzustand?",V_vermoegen/V-02_nicht_im_plan.md
 V-03,1,"Liste der offenen Investitionsvorhaben zum 31.12.2025: übertragener Betrag, Fördermittel, Ende der Zweckbindung oder Verwendungsfrist, Auftrag vergeben ja oder nein (zuerst im Jahresabschluss 2025 nachsehen).",V_vermoegen/V-03_mittelabfluss_gebundenes_geld.md
 V-03,2,Mit welcher Abflussquote rechnet die Verwaltung 2026 und 2027?,V_vermoegen/V-03_mittelabfluss_gebundenes_geld.md
 V-04,1,"Für welche Vorhaben und bis wann sollen die freien 23,8 Mio. EUR eingesetzt werden?",V_vermoegen/V-04_sondervermoegen.md

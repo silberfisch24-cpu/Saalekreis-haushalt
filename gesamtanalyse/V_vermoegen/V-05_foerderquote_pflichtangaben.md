@@ -2,7 +2,7 @@
 id: V-05
 teil: V
 titel: Förderquote und Pflichtangaben für Investitionen
-status: Entwurf
+status: vorläufig abgeschlossen
 quellenstand: original
 ---
 
@@ -21,7 +21,7 @@ Von den 33,4 Mio. EUR Investitionen 2027 sind nur 12,9 Mio. EUR (39 %) projektbe
 ## Maßnahmen
 
 - **Leistungsziel Förderquote:** Die projektbezogene Förderquote wird jährlich ausgewiesen und gesteigert; Vorhaben ohne Pflichtbezug starten nur mit Förderbescheid [E]. Steuerungsmaßnahme ohne eigenen Betrag; jede Million mehr Förderung senkt die Kreditaufnahme um eine Million.
-- **Pflichtangaben** für jede Investition ab 2027 oberhalb der Wertgrenze (vollständige Liste in AH-10):
+- **Pflichtangaben** für jede Investition ab 2027 oberhalb der Wertgrenze (vollständige Liste in AH-V):
 
 | Bereich | Pflichtangabe |
 |---|---|

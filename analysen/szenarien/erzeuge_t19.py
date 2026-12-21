@@ -13,6 +13,7 @@ Kennzeichnung in den Ausgaben: F = Fakt (Plan/Ist mit Beleg), A = Annahme, R = R
 Alle Beträge Mio. EUR. Ergebnisse: analysen/szenarien/out/
 """
 import csv
+import json
 import os
 import sqlite3
 
@@ -368,7 +369,6 @@ ZIEL_DECKUNG_BEST = {**ZIEL_DECKUNG, '26311': 0.50, '26312': 0.50, '26313': 0.50
 # Beleg Größenordnung: VdM-Statistik, Gebühren decken bundesweit 37,4 % 2024, 47 % 2010/11 – Nachrecherche T20 R1–R3)
 GEB_STUFEN = 3   # Ziel in drei gleichen Schritten 2028–2030 erreicht [A]
 MUSIKSCHULEN = ('26311', '26312', '26313')
-STUFEN_JE_PRODUKT = {p: 5 for p in MUSIKSCHULEN}   # Christian 13:19: Musikschulen Stufenprogramm über 5 Jahre, 50 % Ende 2032
 
 
 def einnahme27(p):
@@ -381,10 +381,32 @@ ZIEL_LUECKE_BEST = {p: max(0.0, z * KOSTEN25[p] - einnahme27(p)) for p, z in ZIE
 basis_entgelt_frei = sum(p25(p, 5) for p in frei if p not in NICHT_GEBUEHR)
 
 
+# Regelwerk B7 (eine Zahl, eine Quelle): die Entgeltwirkung je Jahr für Musikschulen, Museen und Burg erzeugt TH 05 (T20.D05);
+# das Modell liest sie nur (ohne die Kürzung −25 % des Rests, die rechnet Best Case B nach Regelwerk B4 selbst).
+D05 = os.path.join(ROOT, 'gesamtanalyse', 'D_einzelanalysen', 'TH05', 'daten')
+
+
+def _d05_pfad(p):
+    with open(os.path.join(D05, f'D05-{p}.json'), encoding='utf-8') as fh:
+        h = json.load(fh)['hebel']
+    return {int(j): v for j, v in h['pfad_real'].items()}, {int(j): v for j, v in h['pfad_entgelt_best'].items()}
+
+
+MUSEEN = ('25211', '25212', '25213')
+PFAD_MS = {p: _d05_pfad(p) for p in MUSIKSCHULEN + MUSEEN}   # {produkt: (real, best)}, Mio. EUR nominal je Jahr 2028–2032
+MS_2032 = sum(PFAD_MS[p][0][2032] for p in MUSIKSCHULEN)
+MS_2032_BEST = sum(PFAD_MS[p][1][2032] for p in MUSIKSCHULEN)
+MUS_2032 = sum(PFAD_MS[p][0][2032] for p in MUSEEN)
+
+
 def gebuehren_ziel(j, best=False):
-    """Mehrertrag im Jahr j aus der Zielkostendeckung: Lücke Ist 2025 × 1,035^(j−2025) (§13), ohne Nachfragerückgang [A]."""
+    """Mehrertrag im Jahr j aus der Zielkostendeckung: Lücke Ist 2025 × 1,035^(j−2025) (§13), ohne Nachfragerückgang [A];
+    Musikschulen, Museen und Burg nach TH 05 (B7)."""
     luecke = ZIEL_LUECKE_BEST if best else ZIEL_LUECKE
-    return preis13(j) * sum(min(1.0, max(0, j - 2027) / STUFEN_JE_PRODUKT.get(p, GEB_STUFEN)) * l for p, l in luecke.items())
+    eigen = preis13(j) * sum(min(1.0, max(0, j - 2027) / GEB_STUFEN) * l for p, l in luecke.items() if p not in PFAD_MS)
+    ms = sum(PFAD_MS[p][1 if best else 0].get(min(j, 2032), 0.0) * (preis13(j) / preis13(2032) if j > 2032 else 1.0)
+             for p in PFAD_MS) if j >= 2028 else 0.0
+    return eigen + ms
 
 
 H2_NAME = 'H2 Entgelte freiwillig nach Zieldeckung (KVHS 50 %, Musikschulen 40 %, Museen 15 %)'
@@ -707,7 +729,7 @@ w('| Hebel | ' + ' | '.join(str(j) for j in jahre_ab()) + ' | Basis |')
 w('|---|' + '---:|' * len(jahre_ab()) + '---|')
 basis_txt = {
     'H1': f'Zuschussbedarf Ist 2025 der 15 freiwilligen Produkte ohne Abschreibungen: {f(basis_h1_voll)}, davon ohne Personal {f(basis_h1)} (T5)',
-    'H2': f'Lücke bis Zieldeckung {f(sum(ZIEL_LUECKE.values()),2)} (KVHS 50 %, Musikschulen 40 % realistisch, Museen und Burg 15 % der Kosten Ist 2025, × 1,035 je Jahr ab 2025), Musikschulen in fünf Stufen bis 2032 (Christian 13:19), übrige in drei Stufen bis 2030 [A]; Gebühren mit Bundes-/Landessätzen ({f(basis_geb)}) konstant; eigene Amtsgebühren konstant (Christian 13:21)',
+    'H2': f'Lücke bis Zieldeckung {f(sum(v for p, v in ZIEL_LUECKE.items() if p not in PFAD_MS),2)} (KVHS 50 % der Kosten Ist 2025, × 1,035 je Jahr ab 2025) in drei Stufen bis 2030 [A]; Museen und Burg 15 % in drei Stufen bis 2030, Wirkung 2032 {f(MUS_2032,2)}, Musikschulen 40 % in fünf Stufen bis 2032 (Christian 13:19), Wirkung 2032 {f(MS_2032,2)}, beide aus TH 05 (Regelwerk B7); Gebühren mit Bundes-/Landessätzen ({f(basis_geb)}) konstant; eigene Amtsgebühren konstant (Christian 13:21)',
     'H3': f'1 Punkt auf alle Hebesätze = 1 % von {f(UMLAGEGRUNDLAGEN_2027)} Umlagegrundlagen 2027 (HH2027_ANL3 S. 3) = {f(UMLAGEGRUNDLAGEN_2027/100,2)}, wächst mit der Kreisumlage',
     'H4': f'Bedarf ohne Personal/Abschreibungen außerhalb „echter Pflicht“: {f(basis_h4)} (Ist 2025), wächst wie B1',
     'H5': f'Zuschussbedarf TH 01–09 inkl. Personal 2027: {f(Z27)}',
@@ -749,7 +771,7 @@ w(f'Niveau-Maßnahmen (Basis Ist 2025; Prozenthebel mit B1 auf 2027, dann mit de
   f'{f(basis_frei_bc)} = 15 freiwillige Produkte inkl. Personal ohne Abschreibungen {f(basis_h1_voll)}, ohne bauliche Unterhaltung '
   f'der Burg Querfurt {f(BURG_UNTERHALT,2)} (Bewirtschaftung wird mitgekürzt), zuzüglich freiwilliger Einzelzuschüsse in Pflichtprodukten {f(TEILPOS_FREI,2)} (T5); Theater und '
   f'Museum Petersberg stecken in 28121, Museen in 25211/25213. Stellen wie 2022: −{f(ziel_abbau,1)} Stellen × {f(EUR_JE_STELLE*1000,1)} TEUR (Ist 2025, besetzte Stellen 30.06.2025), '
-  f'gleichmäßig bis 2032 über Altersabgänge und Digitalisierung, ohne Entlassungen (Christian 13:25, Maximalziel). Entgelte: Zieldeckung KVHS/Musikschulen 50 %, Museen und Burg 15 %, Musikschulen in fünf Stufen bis 2032, übrige in drei bis 2030, 2032 voll '
+  f'gleichmäßig bis 2032 über Altersabgänge und Digitalisierung, ohne Entlassungen (Christian 13:25, Maximalziel). Entgelte: Zieldeckung KVHS 50 %, Musikschulen 40 % (Best Case 50 %, Wirkung nach TH 05), Museen und Burg 15 % (Wirkung nach TH 05), Musikschulen in fünf Stufen bis 2032, übrige in drei bis 2030, 2032 voll '
   f'{f(gebuehren_ziel(2032, best=True),2)} (Musikschulen im Best Case 50 %; anteilig gekürzt, soweit die freiwilligen Leistungen sinken); Gebühren mit Bundes-/Landessätzen konstant.\n')
 w('| Variante | Deckel | Szenario | ' + ' | '.join(str(j) for j in jahre_ab()) + ' | Eigenkapital Ende 2032 | Hebesatzpunkte bis Pfad 2032 |')
 w('|---|---|---|' + '---:|' * (len(jahre_ab()) + 2))
@@ -979,7 +1001,7 @@ kz = [r for r in GEB_ZEILEN if r[1][0] == 'K']
 g(f'Fast alle Gebühren der Pflichtaufgaben entstehen im übertragenen Wirkungskreis. Ihre Sätze legen Bund oder Land fest; sie bleiben im Modell konstant '
   f'({len(bz)} Produkte, {f(sum(r[4] for r in bz),2)} Mio. EUR). Eigenen Einfluss hat der Kreis bei {len(kz)} Pflichtprodukten mit eigener Gebührenregelung '
   f'({f(sum(r[4] for r in kz),2)}) und bei den freiwilligen Einrichtungen ({f(sum(r[4] for r in fz),2)}). '
-  f'Die Zielregel (KVHS 50 %, Musikschulen 40 % realistisch / 50 % Best Case, Museen 15 %) bringt voll wirksam {f(sum(ZIEL_LUECKE.values()),2)} bzw. {f(sum(ZIEL_LUECKE_BEST.values()),2)} Mio. EUR im Jahr (Basis Ist 2025) [R]. '
+  f'Die Zielregel (KVHS 50 %, Musikschulen 40 % realistisch / 50 % Best Case, Museen 15 %) bringt 2032 {f(gebuehren_ziel(2032),2)} bzw. {f(gebuehren_ziel(2032, best=True),2)} Mio. EUR (Preisstand 2032; Musikschulen, Museen und Burg nach TH 05) [R]. '
   f'Das ist weniger als ein Hebesatzpunkt Kreisumlage ({f(UMLAGEGRUNDLAGEN_2027/100,2)}).\n')
 g('## 1 Abfallwirtschaft: warum „Kosten übrig bleiben“\n')
 g('Es bleiben keine Kosten übrig. Das Produkt 53710 schließt 2027 mit einem Ergebnis von rund 0 ab (HH2027_T1 S. 738). Die 87 % in der ersten '
@@ -992,20 +1014,21 @@ g('|---|---|---:|---:|---:|---:|---:|---:|---:|---:|---|---|---|')
 for p, kl, k, afa, e in GEB_ZEILEN:
     ziel, zb = ZIEL_DECKUNG.get(p), ZIEL_DECKUNG_BEST.get(p)
     g(f'| {p} {T5[p]["produkt_bez"][:38]} | {kl[0]} {KL_TXT[kl[0]]} | {f(k,2)} | {f(afa,2)} | {f(e,2)} | {pz(e/k)} | '
-      f'{pz(ziel) if ziel else ("offen" if kl[0] == "K" else "–")} | {f(ZIEL_LUECKE[p],2) if ziel else "–"} | '
-      f'{pz(zb) if zb else "–"} | {f(ZIEL_LUECKE_BEST[p],2) if zb else "–"} | {kl[1]} | {kl[2]} | HH2027_T1 S. {PROD_SEITE.get(p)} |')
+      f'{pz(ziel) if ziel else ("offen" if kl[0] == "K" else "–")} | {(f(PFAD_MS[p][0][2032],2) + "²") if p in PFAD_MS else (f(ZIEL_LUECKE[p],2) if ziel else "–")} | '
+      f'{pz(zb) if zb else "–"} | {(f(PFAD_MS[p][1][2032],2) + "²") if p in PFAD_MS else (f(ZIEL_LUECKE_BEST[p],2) if zb else "–")} | {kl[1]} | {kl[2]} | HH2027_T1 S. {PROD_SEITE.get(p)} |')
 for kn in 'FBK':
     rr = [r for r in GEB_ZEILEN if r[1][0] == kn]
     g(f'| Summe Klasse {kn} | | {f(sum(r[2] for r in rr),2)} | | {f(sum(r[4] for r in rr),2)} | {pz(sum(r[4] for r in rr)/sum(r[2] for r in rr))} | | '
-      f'{f(sum(ZIEL_LUECKE.get(r[0],0) for r in rr),2) if kn == "F" else "–"} | | '
-      f'{f(sum(ZIEL_LUECKE_BEST.get(r[0],0) for r in rr),2) if kn == "F" else "–"} | | | |')
+      f'{f(sum(ZIEL_LUECKE.get(r[0],0) for r in rr if r[0] not in PFAD_MS),2) + " + " + f(MS_2032,2) + "²" if kn == "F" else "–"} | | '
+      f'{f(sum(ZIEL_LUECKE_BEST.get(r[0],0) for r in rr if r[0] not in PFAD_MS),2) + " + " + f(MS_2032_BEST,2) + "²" if kn == "F" else "–"} | | | |')
 g('\nKlassen: A Abfall (außen vor), F freiwillig (Zieldeckung, Christian 13:06 Punkte 5 und 6), B Pflicht mit Sätzen von Bund oder Land '
-  '(konstant, Punkt 2), K Pflicht mit eigener Gebührenregelung des Kreises (individuelles Ziel, Punkt 7).\n')
+  '(konstant, Punkt 2), K Pflicht mit eigener Gebührenregelung des Kreises (individuelles Ziel, Punkt 7). '
+  '² Musikschulen, Museen und Burg: Entgeltwirkung 2032 (Preisstand 2032) aus der Einzelanalyse TH 05 (gesamtanalyse/D_einzelanalysen/TH05/daten/D05-<Produkt>.json, Regelwerk B7); KVHS Jahreswert Basis Ist 2025.\n')
 g('## 3 Wie das Modell rechnet [A]\n')
-g(f'- Klasse F: Entgelte steigen bis zur Zieldeckung, Musikschulen in fünf gleichen Stufen 2028–2032 (Christian 13:19), KVHS, Museen und Burg in drei Stufen 2028–2030 [A], Basis Ist 2025 × 1,035 je Jahr (§13), ohne Nachfragerückgang. Musikschulen realistisch 40 %, im Best Case 50 % (Christian 21.12.2026). Die erste Stufe kann ab 1.12.2027 '
+g(f'- Klasse F: Entgelte steigen bis zur Zieldeckung, Musikschulen in fünf gleichen Stufen 2028–2032 (Christian 13:19), KVHS, Museen und Burg in drei Stufen 2028–2030 [A], Basis Ist 2025 × 1,035 je Jahr (§13), ohne Nachfragerückgang. Musikschulen realistisch 40 %, im Best Case 50 % (Christian 21.12.2026); die Wirkung je Jahr für Musikschulen, Museen und Burg übernimmt das Modell aus TH 05 (Regelwerk B7). Die erste Stufe kann ab 1.12.2027 '
   f'wirken (Sofortmaßnahme, {f(gebuehren_ziel(2028)/12,2)}). Voll wirksam: {f(sum(ZIEL_LUECKE.values()),2)}, davon Musikschulen '
-  f'{f(sum(ZIEL_LUECKE[p] for p in ("26311","26312","26313")),2)} (Best Case {f(sum(ZIEL_LUECKE_BEST[p] for p in ("26311","26312","26313")),2)}), KVHS {f(ZIEL_LUECKE["27111"],2)}, Museen und Burg '
-  f'{f(sum(ZIEL_LUECKE[p] for p in ("25211","25212","25213")),2)}.')
+  f'{f(MS_2032,2)} 2032 (Best Case {f(MS_2032_BEST,2)}; TH 05), KVHS {f(ZIEL_LUECKE["27111"],2)}, Museen und Burg '
+  f'{f(MUS_2032,2)} 2032 (TH 05).')
 g('- Klasse B: konstant. Kein Mehrertrag im Modell.')
 g('- Klasse K: im Modell ebenfalls konstant (Christian 17.12.2026 13:21); individuelle Ziele bleiben eine Aufgabe außerhalb des Modells.')
 g(f'- Klasse K, zur Größenordnung: Schlachttier- und Fleischuntersuchung deckt schon {pz(p25("12232",4)/KOSTEN25["12232"])}; beim Naturschutz würde 50 % rund '

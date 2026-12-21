@@ -32,6 +32,7 @@ MODELL = ROOT / "analysen" / "szenarien" / "erzeuge_t19.py"
 ZIEL = ROOT / "gesamtanalyse" / "0_einleitung" / "6_grundannahmen"
 VON = "gesamtanalyse/werkzeuge/erzeuge_6.py"
 J = range(2028, 2033)
+PREIS13 = 1.035   # DOKUPRAXIS §13: Preisfaktor je Jahr (Tarif Ist 2020–2025)
 FEHLER = []
 
 
@@ -263,17 +264,18 @@ def b1_mit_verbesserung(s, verbesserung):
 def abschlussrechnung():
     """Bausteine für den späteren Wasserfall „Lücke 2032 und was sie schließt“ (nach Teil D)."""
     out = {"einheit": "Mio. EUR", "kennzeichnung": "[M]",
-           "hinweis": "Lücke = Ergebnis 2032 der korrigierten Planung (Ziel: ≥ 0). Maßnahmen aus Teil D als dauerhafte "
-                      "Verbesserung ab 2028 einsetzen; die Zinsentlastung kommt hinzu (je 1 Mio. ab 2028 siehe unten).",
+           "hinweis": "Lücke = Ergebnis 2032 der korrigierten Planung (Ziel: ≥ 0). Maßnahmen aus Teil D mit ihrer Wirkung 2032 (nominal) einsetzen; "
+                      "die Zinsentlastung kommt hinzu (je 1 Mio. Wirkung 2032 siehe unten). "
+                      "Preisstand nach DOKUPRAXIS §13: Wirkung 2032 nominal, Pfad davor 1,035^(Jahr−2032).",
            "szenarien": {}}
     for s in "abc":
-        eins = b1_mit_verbesserung(s, {j: 1.0 for j in J})
+        eins = b1_mit_verbesserung(s, {j: PREIS13 ** (j - 2032) for j in J})   # 1 Mio. Wirkung 2032, davor mit Preisfaktor (§13)
         zehn = b1_mit_verbesserung(s, {j: 10 * M["punkt"](s, j) for j in J})
         out["szenarien"][s] = {
             "luecke_2032": r(M["SZ"][s][2032]["ERG"]),
             "mio_je_hebesatzpunkt_2032": r(M["punkt"](s, 2032)),
             "kreisumlage_10_punkte_ab_2028_wirkung_2032": r(zehn[2032] - M["SZ"][s][2032]["ERG"]),
-            "je_1_mio_ab_2028_wirkung_2032": r(eins[2032] - M["SZ"][s][2032]["ERG"], 3),
+            "je_1_mio_wirkung_2032_inkl_zins": r(eins[2032] - M["SZ"][s][2032]["ERG"], 3),
         }
     return out
 
@@ -368,7 +370,10 @@ def main():
                                "gebuehren_basis_2027": r(geb_basis),
                                "stellen": {j: {"stellen": s[0], "besetzt": s[1]} for j, s in M["STELLEN"].items()},
                                "stellen_2027_ueber_2022": r(SICHER["ziel_abbau"], 1),
-                               "abgaenge_je_jahr_bei_4pct": r(A["fluktuation"] * M["BES27"], 1),
+                               "abgaenge_kumuliert": {2027 + n: r(M["abgaenge_kum"](n), 1) for n in range(1, 6)},
+                               "abgaenge_regel": "Altersabgänge HH2027_T1 S. 41 + 2 % sonstige Abgänge [E], ohne Fallsteuerung HzE (Vorgabe 21.12.2026)",
+                               "sonstige_abgaenge_je_jahr": r(A["sonstige_abgaenge"] * (M["BES27"] - M["BES_AUSGENOMMEN"]), 1),
+                               "besetzt_ohne_fallsteuerung": r(M["BES27"] - M["BES_AUSGENOMMEN"], 1),
                                "zins_b1_a": {j: r(M["SZ"]["a"][j]["ZINS"]) for j in J},
                                "basis_echte_pflicht_2027": r(M["basis_pflicht"]),
                                "echte_pflicht_produkte": len(M["ECHTE_PFLICHT"]),

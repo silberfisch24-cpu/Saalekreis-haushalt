@@ -53,3 +53,8 @@ oder durchgereicht, Personal 3 Varianten. 11:31: Good-Governance-Leitlinie (T18)
 - Prüfung Basisjahr: Modell (erzeuge_t19.py, IST_DB 2025 = HH 2027), Teil 6 und AH-03 rechnen bereits mit Ist 2025 aus HH 2027 („Ergebnis 2025“); keine 2024-Basis gefunden, keine Zahl geändert.
 - Neuer Prüflauf `gesamtanalyse/werkzeuge/pruefe_ist2025_t19.py` (in GENERATOREN): je Produkt Zuschussbedarf (−Zeile 25) und Aufwand (Zeile 17), Ist 2025 gegen Ist 2024 und linearen Trend aus Produkt-Ist 2021/2023/2024 (2020/2022 nicht auf Produktebene vorhanden); Schwelle ≥ 0,25 Mio. EUR und ≥ 20 % gegen beide Bezüge.
 - Ergebnis: 37 Zeilen (gemeldet_von=T19) in `gesamtanalyse/qa/AUFFAELLIGKEITEN_IST2025.csv`; Prüfung gegen JA 2025 und Kämmerei-Fragen offen.
+
+## 21.12.2026 – Abgänge nach Christian 21.12. und Preisstand §13
+- Fluktuation 4 % ersetzt: frei werdende Stellen = Altersabgänge HH2027_T1 S. 41 + 2 % sonstige [E], ohne Fallsteuerung HzE (wie T25, PR #335). Bis 2032 kumuliert 178,1; begrenzt den Stellenabbau nie, daher keine Ergebnisänderung im Modell.
+- 6-ZAHLEN.json Abschlussrechnung: Zinsfaktor je 1 Mio. Wirkung 2032 nach DOKUPRAXIS §13 (Pfad 1,035^(J−2032)) 1,115 statt 1,126; Schlüssel umbenannt in je_1_mio_wirkung_2032_inkl_zins.
+- Anhang 3 Nr. 10 neu gefasst. Offen bei T20.C: C-11 nennt noch „Fluktuation 4 %“ als unbestätigt.

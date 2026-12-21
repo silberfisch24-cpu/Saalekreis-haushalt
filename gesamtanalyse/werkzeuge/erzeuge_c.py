@@ -377,63 +377,8 @@ def c06(sz):
     }, svg)
 
 
-# ------------------------------------------------------------------ C-07 Investitionen Mittelabfluss
-def c07():
-    z = lies_csv(T9 / "a4_mittelabfluss.csv")
-    reihe = [{"jahr": int(r["jahr"]), "verfuegbar": r1(float(r["verfuegbar_teur"]) / 1000),
-              "ist": r1(float(r["ist_teur"]) / 1000), "quote": round(float(r["quote_verfuegbar"]) * 100),
-              "uebertrag": r1(float(r["uebertrag_folgejahr_teur"]) / 1000) if r["uebertrag_folgejahr_teur"] else None,
-              "beleg": r["beleg_ist"]} for r in z if r["ist_teur"]]
-    w = {r["jahr"]: r for r in reihe}
-    pruefe("C-07 verfügbar 2025 (A4)", w[2025]["verfuegbar"], 83.8)
-    pruefe("C-07 Ist 2025 (A4)", w[2025]["ist"], 11.8)
-    pruefe("C-07 Quote 2025 (A4)", w[2025]["quote"], 14, 0.5)
-    pruefe("C-07 Übertrag 2025 (A4)", w[2025]["uebertrag"], 51.3)
-    mittel = sum(r["quote"] for r in reihe if r["jahr"] <= 2024) / len([r for r in reihe if r["jahr"] <= 2024])
-    pruefe("C-07 Quote Mittel 2019–2024 (A4)", round(mittel), 44, 0.5)
-
-    svg = Svg("Höchstens die Hälfte der Investitionsmittel fließt ab, 2025 nur 14 %",
-              "Investive Auszahlungen: verfügbare Mittel (Ansatz plus Übertrag) und Ist 2019–2025 in Mio. EUR.", 760, 440)
-    oben, unten, links, rechts = 70, 330, 70, 740
-    y = achse_y(svg, 0, 90, 15, oben, unten, links, rechts)
-    br = (rechts - links) / len(reihe)
-    for i, r in enumerate(reihe):
-        x0 = links + i * br + br * 0.12
-        bw = br * 0.36
-        svg.rect(x0, y(r["verfuegbar"]), bw, y(0) - y(r["verfuegbar"]), GRAU_H, GRAU, "4 3")
-        svg.rect(x0 + bw + 3, y(r["ist"]), bw, y(0) - y(r["ist"]), BLAU)
-        svg.text(x0 + bw / 2, y(r["verfuegbar"]) - 5, de(r["verfuegbar"]), 10.5, MUTED, "middle")
-        svg.text(x0 + bw * 1.5 + 3, y(r["ist"]) - 5, de(r["ist"]), 10.5, INK, "middle")
-        svg.text(x0 + bw + 1.5, unten + 18, str(r["jahr"]), 11.5, INK, "middle")
-        svg.text(x0 + bw + 1.5, unten + 33, f"{r['quote']} %", 11, ORANGE if r["quote"] < 30 else MUTED, "middle", 600)
-    svg.rect(20, 382, 12, 12, GRAU_H, GRAU, "3 2")
-    svg.text(38, 392, "verfügbar (Ansatz + Übertrag)", 11.5)
-    svg.rect(250, 382, 12, 12, BLAU)
-    svg.text(268, 392, "ausgezahlt (Ist) · Prozent = Abflussquote", 11.5)
-    svg.quelle("Quelle: T9 A4 (analysen/hauptbefunde/out/a4_mittelabfluss.csv) aus Vorberichten und Jahresabschlüssen,",
-               "2025: HH2027_T1 S. 20. Quote = Ist ÷ verfügbar [R].")
-    speichere("C-07", {"investitionen_mio": reihe, "quote_mittel_2019_2024_pct": round(mittel),
-                       "verfuegbar_2026_mio": {"satzung": 79.5, "nach_1_nachtrag": 73.5,
-                                               "beleg": "HH2027_T1 S. 20; HH2026_NT1 S. 52 (T9 A4)"},
-                       "ansatz_2027_mio": 33.4, "beleg_2027": "HH2027_T1 S. 9"}, svg)
-
-
-# ------------------------------------------------------------------ C-08 Sondervermögen (kurz, ohne Grafik)
-def c08():
-    z = lies_csv(T10 / "sv_massnahmen.csv")
-    sv = sum(float(r["sv_2026_2030"]) for r in z) / 1e6
-    n = len({r["massnahme"] for r in z if float(r["sv_2026_2030"]) > 0})
-    pruefe("C-08 eingeplant 2026–2030 (T10 V2)", r1(sv), 32.9)
-    # Gegenprobe Anzahl: Finanzierungsquelle 234600 (Sondervermögen) je Maßnahme in Anlage 3 S. 106–112
-    in_anlage = sum(seite("HH2027_T1", p).count("234600") for p in range(106, 113))
-    pruefe("C-08 Maßnahmen CSV gegen Anlage 3", n, in_anlage, 0)
-    pruefe("C-08 Maßnahmen Anlage 3", in_anlage, 13, 0)
-    speichere("C-08", {
-        "zuteilung_mio": 56.7, "eingeplant_2026_2030_mio": r1(sv), "frei_mio": r1(56.7 - sv), "massnahmen": n,
-        "massnahmen_beleg": "Konto 234600 in HH2027_T1 S. 106–112 13-mal; 12 davon in früheren Plänen (T10 V2 Abschnitt 3.1)",
-        "beleg": "HH2027_T1 S. 94, Anlage 3 S. 106–112 (T10 V2, out/sv_massnahmen.csv) [R]",
-        "kreditaufnahme_2026_gesenkt_mio": 9.6, "beleg_kredit": "HH2027_T1 S. 22 (T10 V2)",
-    })
+# C-07 (Mittelabfluss) und C-08 (Sondervermögen) sind als V-03 und V-04 in den Hauptabschnitt V umgezogen
+# (erzeuge_v.py, Christian 20.12.2026).
 
 
 # ------------------------------------------------------------------ C-09 Kredite, Zinsen, VE
@@ -624,15 +569,13 @@ def main():
     c04()
     c05()
     c06(sz)
-    c07()
-    c08()
     c09()
     reihen, pfad = c10(sz)
     c11(reihen, pfad)
     if FEHLER:
         print("Gegenproben gescheitert:\n- " + "\n- ".join(FEHLER))
         return 1
-    print("C-00 bis C-11: Daten und Grafiken geschrieben, alle Gegenproben bestanden.")
+    print("C-00 bis C-06, C-09 bis C-11: Daten und Grafiken geschrieben, alle Gegenproben bestanden.")
     return 0
 
 

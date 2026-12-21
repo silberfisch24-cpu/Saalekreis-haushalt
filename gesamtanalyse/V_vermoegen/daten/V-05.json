@@ -1,0 +1,17 @@
+{
+ "id": "V-05",
+ "erzeugt_von": "gesamtanalyse/werkzeuge/erzeuge_v.py",
+ "investitionen_2027_mio": 33.43,
+ "finanzierungsbedarf_nach_foerderung_mio": 20.51,
+ "finanzierung_mio": {
+  "Projektförderung": 12.92,
+  "Pauschalen Land": 6.6,
+  "Sonderrücklage": 2.17,
+  "Kredit": 11.75
+ },
+ "foerderquote_projektbezogen_2027_pct": 39,
+ "foerderquote_mit_pauschalen_2027_pct": 58,
+ "beleg": "HH2027_T1 S. 35 (Finanzierung der Investitionen), S. 121 Z. 22",
+ "norm": "§ 11 Abs. 2 und 3 KomHVO LSA (Wirtschaftlichkeitsvergleich mit Folgekosten oberhalb der Wertgrenze)",
+ "wertgrenze_hh2027": "nicht gefunden; einzige Wertgrenze S. 13 (250.000 EUR) betrifft außerplanmäßige Maßnahmen"
+}

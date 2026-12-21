@@ -4,7 +4,7 @@
 
 ## Kernaussage
 
-Fast alle Gebühren der Pflichtaufgaben entstehen im übertragenen Wirkungskreis. Ihre Sätze legen Bund oder Land fest; sie bleiben im Modell konstant (13 Produkte, 7,89 Mio. EUR). Eigenen Einfluss hat der Kreis bei 2 Pflichtprodukten mit eigener Gebührenregelung (0,19) und bei den freiwilligen Einrichtungen (1,65). Die Zielregel (KVHS 50 %, Musikschulen 40 % realistisch / 50 % Best Case, Museen 15 %) bringt voll wirksam 1,01 bzw. 1,40 Mio. EUR im Jahr (Basis Ist 2025) [R]. Das ist weniger als ein Hebesatzpunkt Kreisumlage (2,87).
+Fast alle Gebühren der Pflichtaufgaben entstehen im übertragenen Wirkungskreis. Ihre Sätze legen Bund oder Land fest; sie bleiben im Modell konstant (13 Produkte, 7,89 Mio. EUR). Eigenen Einfluss hat der Kreis bei 2 Pflichtprodukten mit eigener Gebührenregelung (0,19) und bei den freiwilligen Einrichtungen (1,65). Die Zielregel (KVHS 50 %, Musikschulen 40 % realistisch / 50 % Best Case, Museen 15 %) bringt 2032 1,47 bzw. 1,96 Mio. EUR (Preisstand 2032; Musikschulen nach TH 05) [R]. Das ist weniger als ein Hebesatzpunkt Kreisumlage (2,87).
 
 ## 1 Abfallwirtschaft: warum „Kosten übrig bleiben“
 
@@ -16,9 +16,9 @@ Es bleiben keine Kosten übrig. Das Produkt 53710 schließt 2027 mit einem Ergeb
 |---|---|---:|---:|---:|---:|---:|---:|---:|---:|---|---|---|
 | 53710 Abfallwirtschaft | A außen vor (Gebührenhaushalt) | 19,17 | 0,00 | 17,59 | 91,8 % | – | – | – | – | Kreis: Abfallgebührensatzung (KAG LSA, kostendeckend) | Abfallgebührensatzung | HH2027_T1 S. 738 |
 | 27111 Kreisvolkshochschule Saalekreis | F Zieldeckung | 1,10 | 0,02 | 0,55 | 50,3 % | 50,0 % | 0,00 | 50,0 % | 0,00 | Kreis: Entgeltordnung/Satzung | freiwillige Aufgabe | HH2027_T1 S. 468 |
-| 26311 Kreismusikschule "J. J. Quantz" Merseb | F Zieldeckung | 1,53 | 0,01 | 0,33 | 21,9 % | 40,0 % | 0,28 | 50,0 % | 0,43 | Kreis: Entgeltordnung/Satzung | freiwillige Aufgabe | HH2027_T1 S. 511 |
-| 26312 Kreismusikschule "J. J. Quantz" Außens | F Zieldeckung | 1,24 | 0,07 | 0,26 | 20,6 % | 40,0 % | 0,24 | 50,0 % | 0,36 | Kreis: Entgeltordnung/Satzung | freiwillige Aufgabe | HH2027_T1 S. 515 |
-| 26313 Kreismusikschule "Carl Loewe" Halle | F Zieldeckung | 1,14 | 0,01 | 0,22 | 19,6 % | 40,0 % | 0,23 | 50,0 % | 0,35 | Kreis: Entgeltordnung/Satzung | freiwillige Aufgabe | HH2027_T1 S. 518 |
+| 26311 Kreismusikschule "J. J. Quantz" Merseb | F Zieldeckung | 1,53 | 0,01 | 0,33 | 21,9 % | 40,0 % | 0,44² | 50,0 % | 0,63² | Kreis: Entgeltordnung/Satzung | freiwillige Aufgabe | HH2027_T1 S. 511 |
+| 26312 Kreismusikschule "J. J. Quantz" Außens | F Zieldeckung | 1,24 | 0,07 | 0,26 | 20,6 % | 40,0 % | 0,35² | 50,0 % | 0,50² | Kreis: Entgeltordnung/Satzung | freiwillige Aufgabe | HH2027_T1 S. 515 |
+| 26313 Kreismusikschule "Carl Loewe" Halle | F Zieldeckung | 1,14 | 0,01 | 0,22 | 19,6 % | 40,0 % | 0,36² | 50,0 % | 0,50² | Kreis: Entgeltordnung/Satzung | freiwillige Aufgabe | HH2027_T1 S. 518 |
 | 25212 Burg Querfurt | F Zieldeckung | 2,06 | 0,20 | 0,19 | 9,2 % | 15,0 % | 0,12 | 15,0 % | 0,12 | Kreis: Entgeltordnung/Satzung | freiwillige Aufgabe | HH2027_T1 S. 504 |
 | 25211 Kulturhistorisches Museum Schloss Mers | F Zieldeckung | 1,13 | 0,04 | 0,07 | 6,3 % | 15,0 % | 0,10 | 15,0 % | 0,10 | Kreis: Entgeltordnung/Satzung | freiwillige Aufgabe | HH2027_T1 S. 500 |
 | 25213 Kreisbauernmuseum | F Zieldeckung | 0,41 | 0,01 | 0,03 | 6,4 % | 15,0 % | 0,03 | 15,0 % | 0,03 | Kreis: Entgeltordnung/Satzung | freiwillige Aufgabe | HH2027_T1 S. 508 |
@@ -37,15 +37,15 @@ Es bleiben keine Kosten übrig. Das Produkt 53710 schließt 2027 mit einem Ergeb
 | 56151 Altlastbedingte Gefahren, Bodenschutz  | B konstant | 1,01 | 0,00 | 0,04 | 4,5 % | – | – | – | – | Land: AllGO LSA [E] | übertragener Wirkungskreis 100 % | HH2027_T1 S. 759 |
 | 12231 Lebensmittelüberwachung | B konstant | 1,36 | 0,00 | 0,04 | 3,3 % | – | – | – | – | EU 2017/625 + Land: AllGO LSA [E] | übertragener Wirkungskreis 100 % | HH2027_T1 S. 682 |
 | 12241 Tierseuchenbekämpfung und Tierschutz | B konstant | 1,55 | 0,01 | 0,02 | 1,5 % | – | – | – | – | EU 2017/625 + Land: AllGO LSA [E] | Rechtsbindungsgrad nicht angegeben | HH2027_T1 S. 688 |
-| Summe Klasse F | | 8,61 | | 1,65 | 19,2 % | | 1,01 | | 1,40 | | | |
+| Summe Klasse F | | 8,61 | | 1,65 | 19,2 % | | 0,25 + 1,15² | | 0,25 + 1,64² | | | |
 | Summe Klasse B | | 18,23 | | 7,89 | 43,3 % | | – | | – | | | |
 | Summe Klasse K | | 1,01 | | 0,19 | 18,6 % | | – | | – | | | |
 
-Klassen: A Abfall (außen vor), F freiwillig (Zieldeckung, Christian 13:06 Punkte 5 und 6), B Pflicht mit Sätzen von Bund oder Land (konstant, Punkt 2), K Pflicht mit eigener Gebührenregelung des Kreises (individuelles Ziel, Punkt 7).
+Klassen: A Abfall (außen vor), F freiwillig (Zieldeckung, Christian 13:06 Punkte 5 und 6), B Pflicht mit Sätzen von Bund oder Land (konstant, Punkt 2), K Pflicht mit eigener Gebührenregelung des Kreises (individuelles Ziel, Punkt 7). ² Musikschulen: Wirkung 2032 (Preisstand 2032) aus der Einzelanalyse TH 05 (gesamtanalyse/D_einzelanalysen/TH05/daten/D05-2631x.json, Regelwerk B7); übrige Mehrerträge Jahreswert Basis Ist 2025.
 
 ## 3 Wie das Modell rechnet [A]
 
-- Klasse F: Entgelte steigen bis zur Zieldeckung, Musikschulen in fünf gleichen Stufen 2028–2032 (Christian 13:19), KVHS, Museen und Burg in drei Stufen 2028–2030 [A], Basis Ist 2025 × 1,035 je Jahr (§13), ohne Nachfragerückgang. Musikschulen realistisch 40 %, im Best Case 50 % (Christian 21.12.2026). Die erste Stufe kann ab 1.12.2027 wirken (Sofortmaßnahme, 0,02). Voll wirksam: 1,01, davon Musikschulen 0,75 (Best Case 1,14), KVHS 0,00, Museen und Burg 0,25.
+- Klasse F: Entgelte steigen bis zur Zieldeckung, Musikschulen in fünf gleichen Stufen 2028–2032 (Christian 13:19), KVHS, Museen und Burg in drei Stufen 2028–2030 [A], Basis Ist 2025 × 1,035 je Jahr (§13), ohne Nachfragerückgang. Musikschulen realistisch 40 %, im Best Case 50 % (Christian 21.12.2026); ihre Wirkung je Jahr übernimmt das Modell aus TH 05 (Regelwerk B7). Die erste Stufe kann ab 1.12.2027 wirken (Sofortmaßnahme, 0,03). Voll wirksam: 1,01, davon Musikschulen 1,15 2032 (Best Case 1,64; TH 05), KVHS 0,00, Museen und Burg 0,25.
 - Klasse B: konstant. Kein Mehrertrag im Modell.
 - Klasse K: im Modell ebenfalls konstant (Christian 17.12.2026 13:21); individuelle Ziele bleiben eine Aufgabe außerhalb des Modells.
 - Klasse K, zur Größenordnung: Schlachttier- und Fleischuntersuchung deckt schon 102,1 %; beim Naturschutz würde 50 % rund 0,37 bringen (nur zur Größenordnung, nicht eingerechnet).

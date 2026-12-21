@@ -32,22 +32,22 @@ Personal: besetzte Stellen 2020–2025 +1,0 % je Jahr (Menge), daraus Preis/Stru
 |---|---:|---:|---:|---:|---:|---:|---:|
 | 2026 | −38,1 | −38,1 | −38,1 | −38,1 | −38,1 | −38,1 | 0,0 |
 | 2027 | −35,0 | −35,0 | −35,0 | −35,0 | −35,0 | −35,0 | 0,0 |
-| 2028 | −40,5 | −62,4 | −62,4 | −67,3 | −69,9 | −53,2 | 0,0 |
-| 2029 | −44,7 | −77,1 | −77,1 | −82,3 | −77,3 | −60,8 | 0,7 |
-| 2030 | −48,0 | −84,8 | −92,9 | −98,5 | −85,0 | −66,4 | 1,6 |
-| 2031 | −51,2 [A] | −100,8 | −109,1 | −115,2 | −101,0 | −80,3 | 2,7 |
-| 2032 | −54,6 [A] | −118,1 | −126,7 | −133,2 | −118,3 | −95,7 | 4,2 |
+| 2028 | −40,5 | −64,4 | −64,4 | −69,4 | −72,0 | −55,1 | 0,5 |
+| 2029 | −44,7 | −80,1 | −80,1 | −85,4 | −80,3 | −63,6 | 1,9 |
+| 2030 | −48,0 | −89,3 | −97,5 | −103,3 | −89,5 | −70,6 | 4,2 |
+| 2031 | −51,2 [A] | −107,2 | −115,7 | −121,9 | −107,5 | −86,5 | 7,0 |
+| 2032 | −54,6 [A] | −126,6 | −135,3 | −141,9 | −126,9 | −103,9 | 10,4 |
 
 **Zerlegung 2029: B1-a gegenüber Plan** [R]
 
 | Block | Plan 2029 | B1-a 2029 | Unterschied (− = schlechter) |
 |---|---:|---:|---:|
 | Personal | 85,5 | 91,8 | −6,3 |
-| Jugend ohne Personal | −69,4 | −72,4 | −3,0 |
+| Jugend ohne Personal | −69,4 | −74,2 | −4,7 |
 | Soziales ohne Personal | −36,3 | −41,1 | −4,8 |
 | übrige ohne Personal | −49,9 | −65,9 | −16,0 |
 | Deckungsmittel TH 10 (darin Kreisumlage) | 196,5 | 194,8 | −1,6 |
-| Kassenkreditzins | 0,0 | 0,7 | −0,7 |
+| Kassenkreditzins | 0,0 | 1,9 | −1,9 |
 
 ## S4 Eigenkapital 31.12. [R]
 
@@ -55,11 +55,11 @@ Personal: besetzte Stellen 2020–2025 +1,0 % je Jahr (Menge), daraus Preis/Stru
 |---|---:|---:|---:|---:|
 | 2026 | 124,7 | 124,7 | 124,7 | 124,7 |
 | 2027 | 89,7 | 89,7 | 89,7 | 89,7 |
-| 2028 | 49,2 | 27,3 | 27,3 | 22,4 |
-| 2029 | 4,5 | −49,8 | −49,8 | −59,9 |
-| 2030 | −43,5 | −134,6 | −142,7 | −158,4 |
-| 2031 | −94,7 | −235,4 | −251,8 | −273,6 |
-| 2032 | −149,3 | −353,5 | −378,5 | −406,8 |
+| 2028 | 49,2 | 25,3 | 25,3 | 20,3 |
+| 2029 | 4,5 | −54,8 | −54,8 | −65,1 |
+| 2030 | −43,5 | −144,1 | −152,3 | −168,3 |
+| 2031 | −94,7 | −251,3 | −268,0 | −290,2 |
+| 2032 | −149,3 | −378,0 | −403,4 | −432,1 |
 
 Start: Eigenkapital Ende 2025 168,5 (HH2027_T1 S. 22) abzüglich Haushaltsreste 2025 5,7 (S. 92), Rechnung wie T10 V4. Negativ = Überschuldung (§ 98 Abs. 5 KVG LSA).
 
@@ -82,9 +82,9 @@ Ziel (Christian 12:24): Ausgleich spätestens 2032. Pfad [A]: Der Fehlbetrag 202
 | | 2028 | 2029 | 2030 | 2031 | 2032 |
 |---|---:|---:|---:|---:|---:|
 | Zielergebnis laut Pfad | −28,0 | −21,0 | −14,0 | −7,0 | 0,0 |
-| nötige Verbesserung gegenüber B1-a | 34,4 | 56,1 | 70,8 | 93,8 | 118,1 |
-| nötige Verbesserung gegenüber B1-b | 34,4 | 56,1 | 78,9 | 102,1 | 126,7 |
-| nötige Verbesserung gegenüber B1-c | 39,3 | 61,3 | 84,5 | 108,2 | 133,2 |
+| nötige Verbesserung gegenüber B1-a | 36,4 | 59,1 | 75,3 | 100,2 | 126,6 |
+| nötige Verbesserung gegenüber B1-b | 36,4 | 59,1 | 83,5 | 108,7 | 135,3 |
+| nötige Verbesserung gegenüber B1-c | 41,4 | 64,4 | 89,2 | 114,9 | 141,9 |
 | Eigenkapital Ende Jahr auf dem Pfad | 61,7 | 40,7 | 26,7 | 19,7 | 19,7 |
 
 Auf dem Pfad bleibt das Eigenkapital positiv (Tiefpunkt Ende 2031: 19,7). Die aufgelaufenen Fehlbeträge sind damit nicht abgebaut (§ 100 KVG LSA verlangt den Abbau zum nächstmöglichen Zeitpunkt).
@@ -93,61 +93,61 @@ Auf dem Pfad bleibt das Eigenkapital positiv (Tiefpunkt Ende 2031: 19,7). Die au
 
 | Hebel | 2028 | 2029 | 2030 | 2031 | 2032 | Basis |
 |---|---:|---:|---:|---:|---:|---|
-| H1 freiwillige Leistungen −25 % | 2,4 | 2,6 | 2,7 | 2,9 | 3,1 | Zuschussbedarf Ist 2025 der 15 freiwilligen Produkte ohne Abschreibungen: 8,0, davon ohne Personal 2,4 (T5) |
-| H1 freiwillige Leistungen −50 % | 4,8 | 5,2 | 5,5 | 5,8 | 6,2 |  |
-| H1 freiwillige Leistungen −100 % | 9,7 | 10,3 | 11,0 | 11,7 | 12,4 |  |
+| H1 freiwillige Leistungen −25 % | 2,4 | 2,6 | 2,8 | 2,9 | 3,1 | Zuschussbedarf Ist 2025 der 15 freiwilligen Produkte ohne Abschreibungen: 8,0, davon ohne Personal 2,4 (T5) |
+| H1 freiwillige Leistungen −50 % | 4,9 | 5,2 | 5,5 | 5,9 | 6,2 |  |
+| H1 freiwillige Leistungen −100 % | 9,7 | 10,3 | 11,0 | 11,7 | 12,5 |  |
 | H2 Entgelte freiwillig nach Zieldeckung (KVHS 50 %, Musikschulen 40 %, Museen 15 %) | 0,3 | 0,7 | 1,0 | 1,2 | 1,5 | Lücke bis Zieldeckung 0,00 (KVHS 50 % der Kosten Ist 2025, × 1,035 je Jahr ab 2025) in drei Stufen bis 2030 [A]; Museen und Burg 15 % in drei Stufen bis 2030, Wirkung 2032 0,32, Musikschulen 40 % in fünf Stufen bis 2032 (Christian 13:19), Wirkung 2032 1,15, beide aus TH 05 (Regelwerk B7); Gebühren mit Bundes-/Landessätzen (8,1) konstant; eigene Amtsgebühren konstant (Christian 13:21) |
 | H3 Kreisumlage +1 Punkte | 2,6 | 2,7 | 3,0 | 3,1 | 3,3 | 1 Punkt auf alle Hebesätze = 1 % von 287,3 Umlagegrundlagen 2027 (HH2027_ANL3 S. 3) = 2,87, wächst mit der Kreisumlage |
 | H3 Kreisumlage +3 Punkte | 7,7 | 8,0 | 9,1 | 9,4 | 9,8 |  |
 | H3 Kreisumlage +5 Punkte | 12,8 | 13,3 | 15,1 | 15,7 | 16,3 |  |
-| H4 Regenschirm −5 % | 6,7 | 7,2 | 7,8 | 8,4 | 9,0 | Bedarf ohne Personal/Abschreibungen außerhalb „echter Pflicht“: 105,8 (Ist 2025), wächst wie B1 |
-| H4 Regenschirm −10 % | 13,5 | 14,5 | 15,6 | 16,7 | 17,9 |  |
-| H4 Regenschirm −15 % | 20,2 | 21,7 | 23,4 | 25,1 | 26,9 |  |
-| H4 Regenschirm −20 % | 26,9 | 29,0 | 31,2 | 33,5 | 35,9 |  |
-| H5 Zuschussbedarf TH 01–09 höchstens +0 %/J | 16,5 | 34,5 | 53,3 | 73,3 | 94,3 | Zuschussbedarf TH 01–09 inkl. Personal 2027: 236,8 |
-| H5 Zuschussbedarf TH 01–09 höchstens +2 %/J | 11,8 | 24,9 | 38,9 | 53,8 | 69,7 |  |
-| H5 Zuschussbedarf TH 01–09 höchstens +3 %/J | 9,4 | 20,0 | 31,4 | 43,6 | 56,6 |  |
-| H6 Top-10-Zuschussprodukte −10 % | 10,2 | 11,0 | 11,8 | 12,7 | 13,6 | zehn größte Zuschussprodukte, ohne „echte Pflicht“, ohne Personal/Abschreibungen: 80,1 |
-| H6 Top-10-Zuschussprodukte −20 % | 20,4 | 22,0 | 23,6 | 25,3 | 27,2 |  |
+| H4 Regenschirm −5 % | 6,8 | 7,3 | 7,9 | 8,5 | 9,1 | Bedarf ohne Personal/Abschreibungen außerhalb „echter Pflicht“: 105,8 (Ist 2025), wächst wie B1 |
+| H4 Regenschirm −10 % | 13,6 | 14,6 | 15,7 | 16,9 | 18,1 |  |
+| H4 Regenschirm −15 % | 20,4 | 22,0 | 23,6 | 25,4 | 27,2 |  |
+| H4 Regenschirm −20 % | 27,2 | 29,3 | 31,5 | 33,8 | 36,3 |  |
+| H5 Zuschussbedarf TH 01–09 höchstens +0 %/J | 18,1 | 36,2 | 55,3 | 75,4 | 96,7 | Zuschussbedarf TH 01–09 inkl. Personal 2027: 236,8 |
+| H5 Zuschussbedarf TH 01–09 höchstens +2 %/J | 13,3 | 26,6 | 40,8 | 55,9 | 72,0 |  |
+| H5 Zuschussbedarf TH 01–09 höchstens +3 %/J | 11,0 | 21,8 | 33,3 | 45,7 | 59,0 |  |
+| H6 Top-10-Zuschussprodukte −10 % | 10,3 | 11,1 | 11,9 | 12,8 | 13,7 | zehn größte Zuschussprodukte, ohne „echte Pflicht“, ohne Personal/Abschreibungen: 80,1 |
+| H6 Top-10-Zuschussprodukte −20 % | 20,6 | 22,2 | 23,8 | 25,6 | 27,5 |  |
 | H7 Top-10-Anstiegsprodukte höchstens +2 %/J | 5,7 | 11,4 | 17,1 | 22,7 | 28,3 | eigener Ist-Anstieg 2021–2025 je Jahr, fortgeschrieben, gegen Deckel |
 | H7 Top-10-Anstiegsprodukte eingefroren | 7,5 | 15,0 | 22,5 | 30,0 | 37,5 |  |
 | H8-1 Personal: Zuwachs halbiert | 2,4 | 5,1 | 7,9 | 11,0 | 14,4 | Personal B1 (+5,9 %/J); Preis +4,9 %/J; Abgänge = Renten (HH2027_T1 S. 41) + 2,0 % sonstige von 867,4 besetzten Stellen ohne Fallsteuerung; Ziel −89,4 Stellen |
 | H8-2 Personal: nominal konstant (Stand 2027) | 4,8 | 10,0 | 15,4 | 21,2 | 27,3 |  |
 | H8-3 Personal: Stellen auf 2022 bis 2032 (Abgänge, Digitalisierung) | 2,5 | 5,2 | 8,2 | 11,5 | 15,2 |  |
 | H9 Haushaltssperre 5 %, Wirkung 50 % (einmalig je Jahr) | 1,2 | 1,3 | 1,4 | 1,5 | 1,6 | Sachaufwand und freiwillige Zuschüsse außerhalb Jugend und „echter Pflicht“: 38,4 |
-| H9 Haushaltssperre 5 %, Wirkung 100 % (einmalig je Jahr) | 2,4 | 2,6 | 2,8 | 3,0 | 3,3 |  |
+| H9 Haushaltssperre 5 %, Wirkung 100 % (einmalig je Jahr) | 2,5 | 2,7 | 2,9 | 3,1 | 3,3 |  |
 
 ## S6 Lücke bis zum Ausgleich und Pakete [R]
 
 | | 2028 | 2029 | 2030 | 2031 | 2032 |
 |---|---:|---:|---:|---:|---:|
-| Ausgleichspfad: nötige Verbesserung gegenüber B1-a | 34,4 | 56,1 | 70,8 | 93,8 | 118,1 |
-| Ausgleichspfad: nötige Verbesserung gegenüber B1-b | 34,4 | 56,1 | 78,9 | 102,1 | 126,7 |
-| Ausgleichspfad: nötige Verbesserung gegenüber B1-c | 39,3 | 61,3 | 84,5 | 108,2 | 133,2 |
-| Fehlbetrag B1-a | 62,4 | 77,1 | 84,8 | 100,8 | 118,1 |
-| Fehlbetrag B1-b | 62,4 | 77,1 | 92,9 | 109,1 | 126,7 |
-| Fehlbetrag B1-c | 67,3 | 82,3 | 98,5 | 115,2 | 133,2 |
-| Paket 1 „Dämpfen“: H8-1 + H4 −5 % + H2 Zieldeckung: Wirkung | 9,5 | 13,0 | 16,7 | 20,6 | 24,9 |
-| → Ergebnis B1-a mit Paket 1 „Dämpfen“ | −52,9 | −64,1 | −68,1 | −80,2 | −93,2 |
-| → Hebesatzpunkte bis zum Pfad (B1-a) | 9,7 | 16,2 | 17,9 | 23,3 | 28,6 |
-| → Ergebnis B1-b mit Paket 1 „Dämpfen“ | −52,9 | −64,1 | −76,2 | −88,5 | −101,8 |
-| → Hebesatzpunkte bis zum Pfad (B1-b) | 9,7 | 16,2 | 21,9 | 27,6 | 33,1 |
-| → Ergebnis B1-c mit Paket 1 „Dämpfen“ | −57,8 | −69,3 | −81,8 | −94,6 | −108,3 |
-| → Hebesatzpunkte bis zum Pfad (B1-c) | 12,2 | 19,0 | 25,0 | 31,0 | 36,9 |
-| Paket 2 „Konsequent“: H8-3 + H4 −10 % + H1 −50 % + H2 Zieldeckung: Wirkung | 17,5 | 21,7 | 26,3 | 31,0 | 36,2 |
-| → Ergebnis B1-a mit Paket 2 „Konsequent“ | −44,9 | −55,3 | −58,5 | −69,8 | −81,9 |
-| → Hebesatzpunkte bis zum Pfad (B1-a) | 6,6 | 12,9 | 14,7 | 20,0 | 25,1 |
-| → Ergebnis B1-b mit Paket 2 „Konsequent“ | −44,9 | −55,3 | −66,6 | −78,1 | −90,5 |
-| → Hebesatzpunkte bis zum Pfad (B1-b) | 6,6 | 12,9 | 18,6 | 24,1 | 29,4 |
-| → Ergebnis B1-c mit Paket 2 „Konsequent“ | −49,8 | −60,6 | −72,3 | −84,2 | −97,0 |
-| → Hebesatzpunkte bis zum Pfad (B1-c) | 8,9 | 15,6 | 21,5 | 27,3 | 33,0 |
-| Paket 3 „Inflationsdeckel“: Zuschussbedarf TH 01–09 höchstens +2 %/J (H5): Wirkung | 11,8 | 24,9 | 38,9 | 53,8 | 69,7 |
-| → Ergebnis B1-a mit Paket 3 „Inflationsdeckel“ | −50,6 | −52,2 | −45,9 | −47,0 | −48,4 |
-| → Hebesatzpunkte bis zum Pfad (B1-a) | 8,8 | 11,7 | 10,6 | 12,8 | 14,8 |
-| → Ergebnis B1-b mit Paket 3 „Inflationsdeckel“ | −50,6 | −52,2 | −54,0 | −55,4 | −57,0 |
-| → Hebesatzpunkte bis zum Pfad (B1-b) | 8,8 | 11,7 | 14,1 | 16,4 | 18,5 |
-| → Ergebnis B1-c mit Paket 3 „Inflationsdeckel“ | −55,5 | −57,4 | −59,7 | −61,5 | −63,5 |
-| → Hebesatzpunkte bis zum Pfad (B1-c) | 11,2 | 14,3 | 16,8 | 19,3 | 21,6 |
+| Ausgleichspfad: nötige Verbesserung gegenüber B1-a | 36,4 | 59,1 | 75,3 | 100,2 | 126,6 |
+| Ausgleichspfad: nötige Verbesserung gegenüber B1-b | 36,4 | 59,1 | 83,5 | 108,7 | 135,3 |
+| Ausgleichspfad: nötige Verbesserung gegenüber B1-c | 41,4 | 64,4 | 89,2 | 114,9 | 141,9 |
+| Fehlbetrag B1-a | 64,4 | 80,1 | 89,3 | 107,2 | 126,6 |
+| Fehlbetrag B1-b | 64,4 | 80,1 | 97,5 | 115,7 | 135,3 |
+| Fehlbetrag B1-c | 69,4 | 85,4 | 103,3 | 121,9 | 141,9 |
+| Paket 1 „Dämpfen“: H8-1 + H4 −5 % + H2 Zieldeckung: Wirkung | 9,6 | 13,1 | 16,8 | 20,7 | 25,0 |
+| → Ergebnis B1-a mit Paket 1 „Dämpfen“ | −54,9 | −67,0 | −72,5 | −86,5 | −101,7 |
+| → Hebesatzpunkte bis zum Pfad (B1-a) | 10,5 | 17,3 | 19,3 | 25,3 | 31,2 |
+| → Ergebnis B1-b mit Paket 1 „Dämpfen“ | −54,9 | −67,0 | −80,7 | −95,0 | −110,4 |
+| → Hebesatzpunkte bis zum Pfad (B1-b) | 10,5 | 17,3 | 23,5 | 29,8 | 35,9 |
+| → Ergebnis B1-c mit Paket 1 „Dämpfen“ | −59,8 | −72,3 | −86,4 | −101,1 | −117,0 |
+| → Hebesatzpunkte bis zum Pfad (B1-c) | 13,0 | 20,2 | 26,7 | 33,4 | 39,8 |
+| Paket 2 „Konsequent“: H8-3 + H4 −10 % + H1 −50 % + H2 Zieldeckung: Wirkung | 17,7 | 21,9 | 26,4 | 31,2 | 36,4 |
+| → Ergebnis B1-a mit Paket 2 „Konsequent“ | −46,8 | −58,2 | −62,9 | −76,0 | −90,2 |
+| → Hebesatzpunkte bis zum Pfad (B1-a) | 7,3 | 14,0 | 16,2 | 22,0 | 27,7 |
+| → Ergebnis B1-b mit Paket 2 „Konsequent“ | −46,8 | −58,2 | −71,1 | −84,5 | −98,9 |
+| → Hebesatzpunkte bis zum Pfad (B1-b) | 7,3 | 14,0 | 20,1 | 26,2 | 32,2 |
+| → Ergebnis B1-c mit Paket 2 „Konsequent“ | −51,7 | −63,5 | −76,8 | −90,6 | −105,5 |
+| → Hebesatzpunkte bis zum Pfad (B1-c) | 9,7 | 16,7 | 23,2 | 29,6 | 35,9 |
+| Paket 3 „Inflationsdeckel“: Zuschussbedarf TH 01–09 höchstens +2 %/J (H5): Wirkung | 13,3 | 26,6 | 40,8 | 55,9 | 72,0 |
+| → Ergebnis B1-a mit Paket 3 „Inflationsdeckel“ | −51,1 | −53,4 | −48,5 | −51,3 | −54,6 |
+| → Hebesatzpunkte bis zum Pfad (B1-a) | 9,0 | 12,2 | 11,4 | 14,1 | 16,7 |
+| → Ergebnis B1-b mit Paket 3 „Inflationsdeckel“ | −51,1 | −53,4 | −56,7 | −59,8 | −63,3 |
+| → Hebesatzpunkte bis zum Pfad (B1-b) | 9,0 | 12,2 | 15,1 | 17,9 | 20,6 |
+| → Ergebnis B1-c mit Paket 3 „Inflationsdeckel“ | −56,0 | −58,8 | −62,5 | −66,0 | −69,9 |
+| → Hebesatzpunkte bis zum Pfad (B1-c) | 11,5 | 14,9 | 17,9 | 20,9 | 23,8 |
 
 Hebesatzpunkte: so viele Punkte auf alle Hebesätze wären nötig, um im Jahr den Ausgleichspfad (S4b) zu erreichen. Paket-Wirkung für Szenario a gerechnet; die Hebel wirken in b und c fast gleich (nur H3 hängt an der Kreisumlage). Überschneidung H1 ⊂ H4 herausgerechnet; H4 ohne Personal, Personal nur über H8.
 
@@ -160,24 +160,24 @@ Niveau-Maßnahmen (Basis Ist 2025; Prozenthebel mit B1 auf 2027, dann mit dem De
 | Variante | Deckel | Szenario | 2028 | 2029 | 2030 | 2031 | 2032 | Eigenkapital Ende 2032 | Hebesatzpunkte bis Pfad 2032 |
 |---|---|---|---:|---:|---:|---:|---:|---:|---:|
 | Ausgleichspfad | | | −28,0 | −21,0 | −14,0 | −7,0 | 0,0 | | |
-| A „Paket 1 plus“: Regenschirm −5 %, freiwillige Leistungen −25 %, Entgelte nach Zieldeckung | 2 % | a | −41,7 | −42,1 | −34,3 | −33,9 | −33,4 | −95,8 | 10,2 |
-| A „Paket 1 plus“: Regenschirm −5 %, freiwillige Leistungen −25 %, Entgelte nach Zieldeckung | 2 % | b | −41,7 | −42,1 | −42,4 | −42,0 | −41,5 | −120,1 | 13,5 |
-| A „Paket 1 plus“: Regenschirm −5 %, freiwillige Leistungen −25 %, Entgelte nach Zieldeckung | 2 % | c | −46,6 | −47,4 | −48,1 | −47,9 | −47,5 | −147,7 | 16,2 |
-| A „Paket 1 plus“: Regenschirm −5 %, freiwillige Leistungen −25 %, Entgelte nach Zieldeckung | 4 % | a | −46,3 | −51,6 | −49,3 | −54,3 | −59,6 | −171,4 | 18,3 |
-| A „Paket 1 plus“: Regenschirm −5 %, freiwillige Leistungen −25 %, Entgelte nach Zieldeckung | 4 % | b | −46,3 | −51,6 | −57,4 | −62,7 | −68,2 | −196,4 | 22,2 |
-| A „Paket 1 plus“: Regenschirm −5 %, freiwillige Leistungen −25 %, Entgelte nach Zieldeckung | 4 % | c | −51,1 | −56,9 | −63,0 | −68,7 | −74,7 | −224,8 | 25,4 |
-| B „Paket 2 plus“: Stellen wie 2022 bis 2032, Regenschirm −10 %, freiwillige Leistungen −25 % des Rests nach Entgelt-Zieldeckung (Regelwerk B4) | 2 % | a | −33,8 | −32,3 | −22,5 | −20,0 | −17,1 | −36,0 | 5,2 |
-| B „Paket 2 plus“: Stellen wie 2022 bis 2032, Regenschirm −10 %, freiwillige Leistungen −25 % des Rests nach Entgelt-Zieldeckung (Regelwerk B4) | 2 % | b | −33,8 | −32,3 | −30,6 | −28,1 | −25,2 | −60,3 | 8,2 |
-| B „Paket 2 plus“: Stellen wie 2022 bis 2032, Regenschirm −10 %, freiwillige Leistungen −25 % des Rests nach Entgelt-Zieldeckung (Regelwerk B4) | 2 % | c | −38,7 | −37,4 | −36,0 | −33,7 | −31,1 | −87,1 | 10,6 |
-| B „Paket 2 plus“: Stellen wie 2022 bis 2032, Regenschirm −10 %, freiwillige Leistungen −25 % des Rests nach Entgelt-Zieldeckung (Regelwerk B4) | 4 % | a | −38,3 | −41,4 | −36,7 | −39,4 | −42,1 | −108,2 | 12,9 |
-| B „Paket 2 plus“: Stellen wie 2022 bis 2032, Regenschirm −10 %, freiwillige Leistungen −25 % des Rests nach Entgelt-Zieldeckung (Regelwerk B4) | 4 % | b | −38,3 | −41,4 | −44,8 | −47,5 | −50,2 | −132,5 | 16,3 |
-| B „Paket 2 plus“: Stellen wie 2022 bis 2032, Regenschirm −10 %, freiwillige Leistungen −25 % des Rests nach Entgelt-Zieldeckung (Regelwerk B4) | 4 % | c | −43,1 | −46,6 | −50,3 | −53,3 | −56,4 | −159,9 | 19,2 |
-| nur Deckel (Vergleich) | 2 % | a | −50,6 | −51,8 | −44,8 | −44,7 | −44,4 | −146,7 | 13,6 |
-| nur Deckel (Vergleich) | 2 % | b | −50,6 | −51,8 | −52,9 | −53,1 | −53,0 | −171,8 | 17,2 |
-| nur Deckel (Vergleich) | 2 % | c | −55,5 | −57,1 | −58,6 | −59,1 | −59,5 | −200,1 | 20,3 |
-| nur Deckel (Vergleich) | 4 % | a | −55,4 | −61,7 | −60,3 | −66,3 | −72,6 | −226,7 | 22,3 |
-| nur Deckel (Vergleich) | 4 % | b | −55,4 | −61,7 | −68,4 | −74,7 | −81,2 | −251,7 | 26,4 |
-| nur Deckel (Vergleich) | 4 % | c | −60,2 | −67,0 | −74,1 | −80,7 | −87,7 | −280,1 | 29,9 |
+| A „Paket 1 plus“: Regenschirm −5 %, freiwillige Leistungen −25 %, Entgelte nach Zieldeckung | 2 % | a | −41,8 | −42,8 | −36,0 | −36,6 | −37,0 | −104,5 | 11,4 |
+| A „Paket 1 plus“: Regenschirm −5 %, freiwillige Leistungen −25 %, Entgelte nach Zieldeckung | 2 % | b | −41,8 | −42,8 | −44,2 | −45,0 | −45,7 | −129,9 | 14,9 |
+| A „Paket 1 plus“: Regenschirm −5 %, freiwillige Leistungen −25 %, Entgelte nach Zieldeckung | 2 % | c | −46,8 | −48,1 | −50,0 | −51,2 | −52,4 | −158,7 | 17,8 |
+| A „Paket 1 plus“: Regenschirm −5 %, freiwillige Leistungen −25 %, Entgelte nach Zieldeckung | 4 % | a | −46,4 | −52,5 | −51,2 | −57,7 | −64,6 | −182,8 | 19,8 |
+| A „Paket 1 plus“: Regenschirm −5 %, freiwillige Leistungen −25 %, Entgelte nach Zieldeckung | 4 % | b | −46,4 | −52,5 | −59,4 | −66,2 | −73,4 | −208,2 | 23,9 |
+| A „Paket 1 plus“: Regenschirm −5 %, freiwillige Leistungen −25 %, Entgelte nach Zieldeckung | 4 % | c | −51,4 | −57,8 | −65,1 | −72,3 | −80,0 | −236,9 | 27,2 |
+| B „Paket 2 plus“: Stellen wie 2022 bis 2032, Regenschirm −10 %, freiwillige Leistungen −25 % des Rests nach Entgelt-Zieldeckung (Regelwerk B4) | 2 % | a | −33,8 | −32,6 | −23,5 | −21,5 | −19,1 | −40,8 | 5,9 |
+| B „Paket 2 plus“: Stellen wie 2022 bis 2032, Regenschirm −10 %, freiwillige Leistungen −25 % des Rests nach Entgelt-Zieldeckung (Regelwerk B4) | 2 % | b | −33,8 | −32,6 | −31,7 | −29,9 | −27,9 | −66,2 | 9,1 |
+| B „Paket 2 plus“: Stellen wie 2022 bis 2032, Regenschirm −10 %, freiwillige Leistungen −25 % des Rests nach Entgelt-Zieldeckung (Regelwerk B4) | 2 % | c | −38,8 | −37,9 | −37,4 | −36,1 | −34,5 | −95,0 | 11,7 |
+| B „Paket 2 plus“: Stellen wie 2022 bis 2032, Regenschirm −10 %, freiwillige Leistungen −25 % des Rests nach Entgelt-Zieldeckung (Regelwerk B4) | 4 % | a | −38,3 | −42,0 | −38,3 | −42,1 | −46,0 | −117,0 | 14,1 |
+| B „Paket 2 plus“: Stellen wie 2022 bis 2032, Regenschirm −10 %, freiwillige Leistungen −25 % des Rests nach Entgelt-Zieldeckung (Regelwerk B4) | 4 % | b | −38,3 | −42,0 | −46,5 | −50,5 | −54,7 | −142,4 | 17,8 |
+| B „Paket 2 plus“: Stellen wie 2022 bis 2032, Regenschirm −10 %, freiwillige Leistungen −25 % des Rests nach Entgelt-Zieldeckung (Regelwerk B4) | 4 % | c | −43,3 | −47,4 | −52,2 | −56,7 | −61,3 | −171,1 | 20,9 |
+| nur Deckel (Vergleich) | 2 % | a | −50,9 | −52,6 | −46,7 | −48,0 | −49,2 | −157,7 | 15,1 |
+| nur Deckel (Vergleich) | 2 % | b | −50,9 | −52,6 | −54,9 | −56,5 | −57,9 | −183,1 | 18,9 |
+| nur Deckel (Vergleich) | 2 % | c | −55,8 | −58,0 | −60,6 | −62,6 | −64,5 | −211,9 | 22,0 |
+| nur Deckel (Vergleich) | 4 % | a | −55,7 | −62,7 | −62,4 | −69,9 | −77,8 | −238,9 | 23,9 |
+| nur Deckel (Vergleich) | 4 % | b | −55,7 | −62,7 | −70,6 | −78,4 | −86,6 | −264,3 | 28,2 |
+| nur Deckel (Vergleich) | 4 % | c | −60,6 | −68,0 | −76,4 | −84,5 | −93,2 | −293,0 | 31,7 |
 
 Eigenkapital ohne Sofortmaßnahmen 2027. Gebühren mit Bundes-/Landessätzen (Kfz, Aufenthalt, Bauaufsicht u. a.) bleiben konstant; eigene Amtsgebühren des Kreises sind bis zur Zielvereinbarung nicht eingerechnet. Entgelte freiwilliger Einrichtungen ohne Nachfragerückgang gerechnet [A].
 
@@ -185,11 +185,11 @@ Eigenkapital ohne Sofortmaßnahmen 2027. Gebühren mit Bundes-/Landessätzen (Kf
 
 | Ausgleich im Jahr | B1-a | B1-b | B1-c | zulässiger Zuschussbedarf (B1-a) | Zuschussbedarf B1-a ohne Maßnahmen | zum Vergleich Ist 2020–2025 | Inflationsziel |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| 2028 | −19,4 % | −19,4 % | −21,4 % | 190,9 | 253,3 | +8,2 % | +2,0 % |
-| 2029 | −9,4 % | −9,4 % | −10,7 % | 194,2 | 271,2 | +8,2 % | +2,0 % |
-| 2030 | −4,6 % | −5,9 % | −6,8 % | 205,3 | 290,1 | +8,2 % | +2,0 % |
-| 2031 | −3,0 % | −4,0 % | −4,8 % | 209,2 | 310,0 | +8,2 % | +2,0 % |
-| 2032 | −2,1 % | −2,9 % | −3,5 % | 213,0 | 331,1 | +8,2 % | +2,0 % |
+| 2028 | −19,6 % | −19,6 % | −21,7 % | 190,4 | 254,9 | +8,2 % | +2,0 % |
+| 2029 | −9,7 % | −9,7 % | −11,0 % | 192,9 | 273,0 | +8,2 % | +2,0 % |
+| 2030 | −5,0 % | −6,3 % | −7,3 % | 202,7 | 292,1 | +8,2 % | +2,0 % |
+| 2031 | −3,5 % | −4,6 % | −5,3 % | 204,9 | 312,2 | +8,2 % | +2,0 % |
+| 2032 | −2,7 % | −3,5 % | −4,2 % | 206,8 | 333,4 | +8,2 % | +2,0 % |
 
 Lesart: „Ausgleich 2029 in B1-a verlangt, dass der Zuschussbedarf der Fachbereiche von 2027 bis 2029 je Jahr um höchstens x % wächst“ (negativ = er muss sinken). Zuschussbedarf TH 01–09 2027: 236,8; Deckungsmittel TH 10 laut Szenario.
 
@@ -198,14 +198,14 @@ Lesart: „Ausgleich 2029 in B1-a verlangt, dass der Zuschussbedarf der Fachbere
 | TH | Ist 2020 | Ist 2025 | Plan 2027 | Plan 2030 | Ist-Wachstum je Jahr | Anteil 2027 | Wirkung Deckel +2 %/J 2029 [R] |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | 01 | 4,0 | 5,8 | 4,0 | 4,2 | 7,6 % | 1,7 % | 0,4 |
-| 02 | 11,2 | 14,4 | 23,6 | 24,6 | 5,1 % | 10,0 % | 2,5 |
-| 03 | 4,9 | 4,7 | 5,0 | 5,5 | −0,8 % | 2,1 % | 0,5 |
-| 04 | 27,1 | 38,5 | 46,7 | 40,5 | 7,2 % | 19,7 % | 4,9 |
-| 05 | 2,6 | 7,1 | 7,9 | 9,5 | 22,0 % | 3,3 % | 0,8 |
-| 06 | 28,0 | 41,6 | 47,6 | 49,8 | 8,3 % | 20,1 % | 5,0 |
-| 07 | 43,2 | 62,2 | 74,0 | 85,0 | 7,5 % | 31,3 % | 7,8 |
-| 08 | 4,7 | 6,0 | 7,1 | 7,6 | 4,9 % | 3,0 % | 0,7 |
-| 09 | 11,8 | 24,4 | 20,9 | 23,2 | 15,5 % | 8,8 % | 2,2 |
+| 02 | 11,2 | 14,4 | 23,6 | 24,6 | 5,1 % | 10,0 % | 2,7 |
+| 03 | 4,9 | 4,7 | 5,0 | 5,5 | −0,8 % | 2,1 % | 0,6 |
+| 04 | 27,1 | 38,5 | 46,7 | 40,5 | 7,2 % | 19,7 % | 5,3 |
+| 05 | 2,6 | 7,1 | 7,9 | 9,5 | 22,0 % | 3,3 % | 0,9 |
+| 06 | 28,0 | 41,6 | 47,6 | 49,8 | 8,3 % | 20,1 % | 5,4 |
+| 07 | 43,2 | 62,2 | 74,0 | 85,0 | 7,5 % | 31,3 % | 8,3 |
+| 08 | 4,7 | 6,0 | 7,1 | 7,6 | 4,9 % | 3,0 % | 0,8 |
+| 09 | 11,8 | 24,4 | 20,9 | 23,2 | 15,5 % | 8,8 % | 2,4 |
 
 TH 05 und TH 02: Personal wurde zwischen Teilhaushalten umgesetzt (Kultur 2020 1,3 → 2025 5,5); Wachstum je TH daher nur Hinweis. Wirkung je TH = Anteil am Gesamtdeckel [R], keine Einzelplanung.
 

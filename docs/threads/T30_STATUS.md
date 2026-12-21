@@ -5,8 +5,8 @@ Finanzplanung ausreichend abgebildet? Wenn nicht, welche Wirkung auf die Haushal
 Wahrscheinlichkeit (niedrig/mittel/hoch)? Plan, Kennung T30 und Pfad `analysen/risiken/` vom Koordinator freigegeben.
 
 **Stand 21.12.2026:** Bericht `analysen/risiken/BERICHT.md`, Generator `erzeuge_t30.py` (in GENERATOREN), Ausgaben `out/`
-(Register 16 Risiken, Fälle 2032: Plan 54,6 / günstig 91,9 / erwartbar 128,5 / ungünstig 159,7 Mio. EUR; EK negativ ab 2029).
-Ohne Doppelzählung: Gruppe A = Zerlegung T19 B1-a minus B0 (63,5 Mio. 2032), Gruppe B zusätzlich.
+(Register 17 Risiken, Fälle 2032: Plan 54,6 / Realszenario 126,6 / + Fortführung politischer Leistungen 134,2 / ungünstig 163,9 Mio. EUR; EK Ende 2032 −378,0 / −410,2 / −524,7, negativ ab 2029).
+Abgrenzung Christian 21.12.: A = Realszenario T19 B1-a (Trends, Kassenkreditzins 3 %, Unterhaltsvorschuss nach Ist; Zerlegung B1-a minus B0 = 72,0), E = erhöhte Risiken, P = politische Risiken (mit Entscheidung wann/wer, Fortführung wahrscheinlicher). Register-Spalte „im Realszenario“.
 
 **Befunde an T0/T20:**
 - Teil V Werterhaltung (bis ~13 Mio./J) ist nicht additiv zur Lücke, sondern erklärt den größten Teil der übrigen Bereiche
@@ -20,6 +20,8 @@ Ohne Doppelzählung: Gruppe A = Zerlegung T19 B1-a minus B0 (63,5 Mio. 2032), Gr
 - Kassenkredit (Christian 21.12. 14:18, Basis B-04 aus #365): B10 Zinsen auf den Kassenkredit des Plans (hoch, 5,5–7,5 Mio. 2032),
   B9 Zinsänderung +1 Prozentpunkt (niedrig, bis 3,9 Mio. 2032), Kreditrahmen/Aufsicht ohne eigenen Betrag (hoch: Höchstbetrag 20 Mio.
   ab 2028 überschritten, Genehmigungsgrenze ab 2029). Fall „günstig“ enthält jetzt auch die B-Risiken „hoch“ (untere Werte).
+
+- Neuordnung (PR #368, nach T19 #371): B1/B10 ins Realszenario (A2/A6), E1 Zins +1, E2 Tarif +1 über Trend (neu), E7 Klinikum-Darlehen, P1–P4 politisch (Tabelle R7 mit Lücke 2032 und EK).
 
 **Abhängigkeit:** Generator liest `gesamtanalyse/V_vermoegen/eingabe/foerderprojekte_2027.csv` aus PR #354 (T26); Gate erst nach dessen Merge grün.
 **Lokal:** `scripts/pruefen.py` hängt im Container (bekannt), Generator deterministisch geprüft; maßgeblich ist die CI-Action.

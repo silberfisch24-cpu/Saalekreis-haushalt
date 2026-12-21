@@ -36,6 +36,33 @@ Nein [E]. Gegenüber dem Ist 2020–2025 rechnet der Plan ab 2028 in jedem groß
 
 Abgebildet sind die Zinsen für Investitionskredite, das Ende des ÖGD-Pakts (das Personal läuft weiter, die Zuweisung entfällt) und die Bundesergänzungszuweisungen [F][^3]. Es fehlen Zinsen für Kassenkredite, die Leuna-Folgen je Gemeinde, das Klinikum und eine Risikovariante [F][^4].
 
+Einen Puffer für Risiken enthält der Plan nicht [F][^22]:
+- Eine allgemeine Deckungsreserve gibt es 2027 nicht mehr; 2026 waren es noch 0,1 Mio. EUR.
+- Die Personaldeckungsreserve ist negativ, also eine pauschale Kürzung: −1,0 Mio. EUR 2026 und −0,5 Mio. EUR 2027.
+- Die Tarifsteigerung 2027 (3 % Beschäftigte, 2 % Beamte) soll durch unbesetzte Stellen „vollständig“ ausgeglichen werden.
+- Ab 2028 plant die Verwaltung rund 2 % Tarif im Jahr und nennt das selbst „kaum ausreichend“.
+
+**Was Plan und Modell „realistisch“ abdecken** [R][^23]:
+
+| Risiko | im Plan | im Modell realistisch (B1-a) | ungedeckt 2032 |
+|---|---|---|---:|
+| A1 Personal | 32 % des Ist-Anstiegs (+8,8 statt +27,3 bis 2032) | voll | 0 |
+| A2 Jugend | 72 % (+19,4 statt +26,9) | voll | 0 |
+| A3 Soziales | 11 % (+2,0 statt +18,1) | voll | 0 |
+| A4 übrige Bereiche | 9 % (+2,0 statt +22,5) | voll | 0 |
+| A5 Leuna 2028/29 | teilweise (Finanzplanung Leuna) | voll | 0 |
+| A6 Zins auf den Mehrfehlbetrag | nein | voll | 0 |
+| B1 Unterhaltsvorschuss | nein | nein | 0,9–1,9 |
+| B2 Asyl | nein | nein | 0–1,8 |
+| B3 Leuna ab 2030 schwach | nein | nur Variante B1-b | 1,7–8,6 |
+| B4 Schlüsselzuweisung | nein | nein | 0–1,0 |
+| B5 Klinikum | nein | nein | 0–2,1 (2029 +10) |
+| B6/B7 Förderende | nein | nein | 3,3–4,8 |
+| B8 Gemeinden −5 % | nein | nur Variante B1-c | 0–6,5 |
+| B9/B10 Zinsen Kassenkredit | nein (nur Investitionskredite) | nein | 5,5–11,4 |
+
+Das Modell „realistisch“ zählt nichts doppelt, weil der Plan keine Reserve enthält, die einen Teil des Trends schon abfängt [E].
+
 ## Risikoregister
 
 ![Die großen Risiken sind wahrscheinlich und stecken schon in der korrigierten Planung](out/t30_risikomatrix.svg)
@@ -156,3 +183,5 @@ Für die Haushaltsplanung 2028 [E]:
 [^20]: Genehmigungsverfügungen des Landesverwaltungsamts zu den Haushalten 2021 (S. 2–3), 2022–2025 und 2026 (S. 2–4); Übersicht der Fundstellen T29.
 [^21]: B-04 (Kassenkredit und Zinsen je Jahr aus der Saldoanalyse zur korrigierten Planung; HH2027_T1 S. 9, 35, 121–122).
 [^18]: T15 `analysen/langfristlinien/` (Abweichung Ist gegen Plan); C-10.
+[^22]: HH2027_T1 S. 37 (Tarif und Fluktuation), S. 92 (Deckungsreserve), S. 93 (Tarif Finanzplanung), S. 767 (Konto 501999 Personaldeckungsreserve, 551701, 461700).
+[^23]: T19 `out/t19_szenarien.csv`: Anstieg 2027–2032 je Block in B0 (Plan) und B1-a; ungedeckt = Spannen B1–B10 aus dem Risikoregister.

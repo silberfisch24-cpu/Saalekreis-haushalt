@@ -18,10 +18,10 @@ Bisher steigen die Kosten der Fachbereiche um 8 % im Jahr; Ziel des Konzepts ist
 
 | Beginn der Konsolidierung | höchste Kostensteigerung für Ausgleich 2032 | Summe der Fehlbeträge bis zum Beginn | Ergebnis 2032 bei 3,5 % | Eigenkapital Ende 2032 bei 3,5 % |
 |---|---:|---:|---:|---:|
-| 2028 | 3,4 % | – | −1,0 | +17,7 |
-| 2029 | 1,2 % | −62,4 | −23,1 | −86,4 |
-| 2030 | −1,2 % | −139,5 | −37,1 | −175,8 |
-| 2031 | −7,9 % | −224,3 | −61,1 | −254,3 |
+| 2028 | 3,2 % | – | −3,2 | +6,2 |
+| 2029 | 1,2 % | −62,4 | −23,9 | −90,8 |
+| 2030 | −1,1 % | −139,5 | −36,7 | −175,5 |
+| 2031 | −7,5 % | −224,3 | −59,7 | −251,9 |
 
 - **Bewertung [E]:** Nur ein Beginn 2028 lässt mit realistischer Dämpfung eine Chance auf den Ausgleich 2032. Jedes Wartejahr hinterlässt einen Fehlbetrag und hebt den Sockel, von dem aus gespart werden muss.
 

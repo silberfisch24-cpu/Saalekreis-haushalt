@@ -158,7 +158,7 @@ def g1(bedarf, deckung, plan_z, korr_z, korr_d):
 # Kreisumlage gestuft relativ zum Start (+4 im Startjahr, +7 ab Start+2, +10 ab Start+4), Zins 3 % auf Fehlbetrag über Plan.
 # Je Start: höchste Steigerung des Zuschussbedarfs TH 01–09 für Ergebnis 2032 ≥ 0 (%), Ergebnis 2032 und Eigenkapital Ende 2032
 # bei 3,5 % Steigerung (Mio. EUR) [M]. Fehlbeträge bis zum Start rechnet dieses Skript aus B1-a nach.
-ABWARTEN = {2028: (3.4, -1.0, 17.7), 2029: (1.2, -23.1, -86.4), 2030: (-1.2, -37.1, -175.8), 2031: (-7.9, -61.1, -254.3)}
+ABWARTEN = {2028: (3.2, -3.2, 6.2), 2029: (1.2, -23.9, -90.8), 2030: (-1.1, -36.7, -175.5), 2031: (-7.5, -59.7, -251.9)}
 ZIEL_STEIGERUNG = 3.5
 
 
@@ -309,7 +309,7 @@ def main():
         kosten_des_abwartens={str(s): dict(hoechste_steigerung_prozent=v[0], fehlbetraege_bis_start=fehl[s],
                                           ergebnis_2032_bei_3_5=v[1], eigenkapital_2032_bei_3_5=v[2]) for s, v in ABWARTEN.items()},
         ziel_steigerung_prozent=ZIEL_STEIGERUNG, ist_steigerung_prozent=round(wachstum * 100, 1),
-        herkunft="Szenarienrechnung T19 (B1-a, Best Case B, Kreisumlage gestuft +4/+7/+10 relativ zum Start, Zins 3 % auf Fehlbetrag über Plan), Gegenrechnung 20.12.2026 [M]",
+        herkunft="Szenarienrechnung T19 (B1-a, Best Case B, Kreisumlage gestuft +4/+7/+10 relativ zum Start, Zins 3 % auf Fehlbetrag über Plan; Hebelbasis Ist 2025, Regel B4), Stand 21.12.2026 [M]",
         kennzeichnung="[M]"), g_abwarten(round(wachstum * 100, 1)), VON)
     d2 = dict(ergebnis_plan={str(j): round(v, 2) for j, v in sz["B0"].items()},
               ergebnis_korrigiert={str(j): round(v, 2) for j, v in sz["B1-a"].items()},

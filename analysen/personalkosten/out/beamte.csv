@@ -1,0 +1,11 @@
+stufe;baustein;faktor;veraenderung_proz;art;beleg
+6;Veränderung Besoldung 501100 (Ist);0.9055;-9.5;F;"DB wert; Ist 2021 HH2023_HP, Ist 2025 HH2027_T1"
+6;Besoldungstabelle (Besetzung 2021 fest, Stufe 6);1.13;13.0;F/R;daten/besoldung_lsa_A_jahresmittel_2020-2026.csv
+6;Besetzte Beamtenstellen am 30.06. (A-Besoldung);0.9165;-8.3;F;Stellenplan Teil A, Spalte besetzt 30.06.
+6;Gruppenmix der Besetzung, Tabelle 2025;1.0152;1.5;R;Stellenplan Teil A × Tabelle 2025 Stufe 6
+6;Rest: Stufen, Teilzeit, Abwesenheit, Zuschläge, Zeitpunkt der Besetzung;0.8612;-13.9;R;Restgröße
+8;Veränderung Besoldung 501100 (Ist);0.9055;-9.5;F;"DB wert; Ist 2021 HH2023_HP, Ist 2025 HH2027_T1"
+8;Besoldungstabelle (Besetzung 2021 fest, Stufe 8);1.127;12.7;F/R;daten/besoldung_lsa_A_jahresmittel_2020-2026.csv
+8;Besetzte Beamtenstellen am 30.06. (A-Besoldung);0.9165;-8.3;F;Stellenplan Teil A, Spalte besetzt 30.06.
+8;Gruppenmix der Besetzung, Tabelle 2025;1.0153;1.5;R;Stellenplan Teil A × Tabelle 2025 Stufe 8
+8;Rest: Stufen, Teilzeit, Abwesenheit, Zuschläge, Zeitpunkt der Besetzung;0.8635;-13.7;R;Restgröße

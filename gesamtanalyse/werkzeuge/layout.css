@@ -88,3 +88,15 @@ figcaption sup.fn{color:var(--muted);font-weight:400;margin-left:.3mm}
 .fuss.lesen{margin-top:auto;padding-top:2mm}
 .wegweiser{width:110mm}
 .seite.lesen figure svg{max-height:85mm}
+
+/* DOKUPRAXIS §12 Grundrechnung (Muster T25, 20.12.2026) */
+.grundrechnung{background:var(--sunken);border-left:1.5mm solid var(--accent);padding:2.5mm 4mm 2mm;margin:2mm 0 4mm;break-inside:avoid}
+.grundrechnung .gr-titel{font-family:var(--f-head);font-weight:600;font-size:10pt;margin-bottom:1mm}
+.grundrechnung .gr-titel .gr-einheit{font-weight:400;color:var(--muted);font-family:var(--f-body);font-size:8.5pt}
+.grundrechnung table{margin:0;font-size:9.4pt;width:auto;min-width:120mm}
+.grundrechnung th,.grundrechnung td{border-bottom:1px solid var(--line);padding:1mm 3mm}
+.grundrechnung tr:last-child td{border-bottom:none}
+.grundrechnung td.z,.grundrechnung th.z{text-align:right;font-variant-numeric:tabular-nums}
+.grundrechnung td.s{font-weight:600}
+.grundrechnung .gr-notiz{font-size:7.8pt;color:var(--muted);margin-top:1.2mm}
+.grundrechnung .ue{font-size:.8em;color:var(--muted)}

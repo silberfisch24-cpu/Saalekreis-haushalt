@@ -42,6 +42,7 @@ analysen/personal/zeitreihe/befristete.py
 analysen/personal/zeitreihe/ku_vermerke.py
 analysen/personal/zeitreihe/auswertung_zeitreihe.py
 analysen/personal/zeitreihe/grafiken.py
+analysen/personalkosten/stellenplan/erfasse_stellenplan.py
 analysen/jugendhilfe/zeitreihen.py
 analysen/jugendhilfe/vorjahre.py
 analysen/jugendhilfe/normierung.py
@@ -60,6 +61,10 @@ analysen/langfristlinien/sammle_ketten.py
 analysen/langfristlinien/erzeuge_t15.py
 analysen/langfristlinien/pruefe_zitate.py
 analysen/szenarien/erzeuge_t19.py
+analysen/personalkosten/modell.py
+analysen/personalkosten/erweiterung.py
+analysen/personalkosten/stellenentwicklung.py
+analysen/personalkosten/bericht.py
 gesamtanalyse/werkzeuge/erzeuge_punkteliste.py
 gesamtanalyse/werkzeuge/erzeuge_0-01_1.py
 gesamtanalyse/werkzeuge/erzeuge_0-01_2.py

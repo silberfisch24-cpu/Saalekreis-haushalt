@@ -1,0 +1,206 @@
+# Personalkosten: Was treibt den Anstieg?
+
+*T25, Stand 20.12.2026. Erzeugt von `analysen/personalkosten/bericht.py` – nicht von Hand ändern. Modell und Daten: README.md.*
+
+## Kernaussage
+
+Das Personal kostete 2025 73,8 Mio. EUR, ein Drittel mehr als 2020. Gut die Hälfte des Anstiegs bei den Entgelten
+sind Tarifabschlüsse, ein Drittel mehr besetzte Stellen. Die Einstufung erklärt nur 4 bis 5 %.
+Von 2020 bis 2025 kamen 95 Stellen hinzu, gut zwei Drittel davon in Soziales, Jugend und im internen Service. Abgebaut wurde kaum.
+Der Hebel des Kreises ist deshalb die Zahl der Stellen. Läuft der Trend weiter, kostet das Personal 2032 rund 107 Mio. EUR,
+mit einem Abbau über Abgänge rund 87 Mio. EUR.
+
+## 1 Wie stark sind die Kosten gestiegen?
+
+::: grundrechnung Personal [^1]
+kosten: 55,35 | 73,80
+zuschuss: 54,44 | 71,09
+:::
+
+![Anstieg des Personalaufwands 2021–2025 nach Konten und Treibern](grafiken/g0_gesamt.svg)[^2]
+
+Von 2021 bis 2025 stieg der Personalaufwand um 16,4 Mio. EUR. Drei Viertel davon sind Entgelte der
+Tarifbeschäftigten, knapp ein Fünftel Sozialversicherung, die den Entgelten folgt. Gegenbewegungen gibt es kaum: Die Erträge des
+Personalbudgets stiegen nur von 2,37 auf 2,71 Mio. EUR.[^3]
+
+## 2 Was treibt die Entgelte?
+
+![Treiber des Anstiegs der Entgelte 2021–2025](grafiken/g1_treiber.svg)[^4]
+
+**Fakt.** 53 % des Anstiegs der Entgelte kommen aus den Tarifabschlüssen, 32 % aus mehr besetzten
+Stellen, 4 % aus dem Gruppenmix und 3 % aus der Angleichung Ost. Der Rest von 8 % sind vor allem
+mehr weiche Stellen (befristete, Projekt- und Musikschulstellen).
+
+**Bewertung.** Den Tarif kann der Kreis nicht steuern. Die Einstufung ist kein großer Kostentreiber, auch nicht die echten
+Höherbewertungen (Vertiefung A). Steuerbar ist vor allem, wie viele Stellen es gibt und wie viele davon besetzt werden.
+
+## 3 Wo sind die Stellen entstanden?
+
+![Veränderung der Stellen 2020–2025 je Teilhaushalt](grafiken/g4_stellen_th.svg)[^5]
+
+**Fakt.** Die Teilstellenpläne wuchsen von 907,8 Stellen (2020) auf 1.002,5 (2025), also um 94,7.
+Der Plan 2027 hat 1.021,6. Besetzt waren am 30.06.2020 815 und am 30.06.2025 881 Stellen.
+Die drei größten Teilhaushalte tragen 65,0 Stellen, das sind 69 % des Zuwachses.
+
+| Ebene | größter Aufbau 2020–2025 | größter Abbau 2020–2025 |
+|---|---|---|
+| Teilhaushalt | Soziales +27,7; Jugend +20,8; Interner Service, Ordnung +16,5 | Verwaltungssteuerung −5,5 |
+| Amt | Sozialamt +24,8; Jugendamt +20,8; Bildungsamt +15,8 | Rechnungsprüfung, Personalrat −4,0; SGB II −3,0; Straßenverkehrsamt −2,9 |
+| Produkt | IT an Schulen (Medienzentrum) +16,4; Eingliederungshilfe¹ +10,0; Brandschutz¹ +8,0 | Rechnungsprüfung −3,0; Unterkunft und Heizung SGB II −3,0; Kreisvolkshochschule −2,0 |
+
+¹ umgegliedert: mehrere Produktnummern zusammengefasst (Tabelle unten).
+
+**Verschiebungen getrennt ausgewiesen.** Ein Teil der Bewegung zwischen Produkten ist nur Umgliederung: Produkte wurden neu nummeriert,
+geteilt oder zusammengelegt. Zusammen wurden so 62,5 Stellen verschoben. Im Vergleich einzelner Produkte sähe das wie Abbau und Aufbau aus.
+Die Tabelle fasst diese Produkte zusammen und zeigt, was netto bleibt.[^6] Die Ämter sind für alle Jahre nach dem Plan 2027 zugeordnet,
+Umzüge ganzer Produkte zwischen Ämtern sind damit herausgerechnet. 2027 wandern zusätzlich 11,9 Stellen
+der IT an Schulen vom Bildungsamt ins IT-Amt.
+
+| Umgliederung | verschoben | echter Zuwachs 2020–2025 |
+|---|---:|---:|
+| Eingliederungshilfe | 25,9 | +10,0 |
+| Leistungen an Asylbewerber | 9,3 | −0,4 |
+| Erziehungshilfen und Inobhutnahme | 9,7 | +7,4 |
+| Beistandschaft und Sonderdienste Jugend | 7,8 | +7,8 |
+| Brandschutz | 4,0 | +8,0 |
+| Kreisschulen, Umwandlung in Gemeinschaftsschulen | 4,5 | −1,9 |
+| Abfallwirtschaft | 1,4 | −1,6 |
+
+**Bewertung.** Die neuen Stellen sitzen vor allem bei Pflichtaufgaben (Eingliederungshilfe, Hilfen zur Erziehung,
+Ausländerangelegenheiten), beim Brandschutz und in neuen Querschnittsaufgaben (IT an Schulen, Organisation, IT, Personal).
+Abgebaut wurde nur in Einzelfällen, kein Teilhaushalt außer der Verwaltungssteuerung hat 2025 weniger Stellen als 2020.
+
+## 4 Werden alle Stellen gebraucht?
+
+**Fakt.** An jedem Stichtag waren 2023 bis 2026 zwischen 9,8 und 12,1 % der Stellen frei, im Mittel 105 Stellen.[^7]
+In 10 Produkten war an allen vier Stichtagen mindestens eine ganze Stelle frei, zusammen mindestens 26,2 Stellen.
+Über alle Produkte gerechnet sind 44,5 Stellen seit vier Jahren durchgehend frei.
+
+| Produkt | Soll 2026 | durchgehend frei | höchstens frei |
+|---|---:|---:|---:|
+| Personalmanagement | 34,0 | 6,8 | 10,1 |
+| Aufenthalt von Ausländern | 29,2 | 4,3 | 10,6 |
+| Informationsverarbeitung | 27,0 | 2,5 | 3,9 |
+| Eingliederungshilfe nach SGB IX | 37,4 | 2,4 | 6,2 |
+| Fahrerlaubnisse, Kfz-Angelegenheiten | 38,5 | 2,2 | 5,6 |
+
+**Rechnung.** Bei 4 % Abgängen im Jahr und sechs Monaten bis zur Wiederbesetzung wären rund 20 Stellen frei. Tatsächlich sind es
+rund 105. Würden die 44 durchgehend freien Stellen besetzt, kostete das rund
+3,7 Mio. EUR im Jahr.[^8]
+
+**Bewertung.** Die Auswertung ergibt Sinn, aber nicht als Sparbetrag im Plan: Freie Stellen sind dort schon nur zum Teil veranschlagt.[^9]
+Ihr Wert liegt woanders. Eine Stelle, die vier Jahre frei bleibt, ohne dass die Aufgabe liegen bleibt, wird offenbar nicht gebraucht.
+Sie ist zugleich eine Reserve, die jederzeit besetzt werden kann. Für jede solche Stelle sollte die Verwaltung den Bedarf begründen
+oder sie mit dem Vermerk „künftig wegfallend“ versehen. Unsicher bleibt der Grund im Einzelfall: Teilzeit, Elternzeit oder Fachkräftemangel
+sehen in den Zahlen gleich aus. Beim Personalmanagement liegen wahrscheinlich Ausbildungs- oder Poolstellen dahinter, das ist zu klären.
+
+## 5 Was kann der Kreis steuern?
+
+| Stellschraube | Drehung | Wirkung je Jahr | wer entscheidet |
+|---|---|---:|---|
+| Stellenzahl | 10 besetzte Stellen weniger | −0,84 Mio. EUR | Kreistag |
+| Befristete Stellen | 10 von 53 auslaufen lassen | −0,84 Mio. EUR | Verwaltung, Kreistag |
+| Wiederbesetzung | Altersabgänge 3 Monate später besetzen | −0,41 Mio. EUR | Verwaltung |
+| Höherbewertungen 2027 | nicht vollziehen | −0,19 Mio. EUR | Verwaltung, Kreistag |
+| zum Vergleich: Tarifabschluss | +1 Prozentpunkt | +0,62 Mio. EUR | Tarifparteien |
+
+Stand 2025, ohne künftige Tarifsteigerung.[^10]
+
+## 6 Was bringt das bis 2032?
+
+![Personalaufwand: Ist, Plan, Trend und Dämpfung bis 2032](grafiken/g3_pfade_2032.svg)[^11]
+
+**Fakt.** Der Plan 2027 rechnet ab 2028 nur mit 2,1 % Wachstum im Jahr, 2020–2025 waren es 5,9 %.
+Läuft der Trend weiter, kostet das Personal 2032 107,5 Mio. EUR. Werden die Stellen bis 2032 nur über Abgänge
+auf das Soll 2022 zurückgeführt, Altersabgänge drei Monate später besetzt und die Strukturdrift halbiert, sind es 86,8 Mio. EUR,
+20,7 Mio. EUR weniger im Jahr 2032 und 58,8 Mio. EUR weniger in den Jahren 2028–2032.
+Mit eingefrorenen Stellen allein wächst das Personal noch um 3,8 % im Jahr.
+
+**Reihenfolge.** Erst laufen befristete und Projektstellen aus, dann die Musikschulstellen, dann allgemeine Abgänge, zuletzt Renten.
+So sind die 89 Stellen 2030 erreicht, ohne die Musikschule 2031.
+Von den 97 Renten bis 2032 können 58 nachbesetzt werden. Gegenüber eingefrorenen Stellen spart das 2028–2032
+37,3 Mio. EUR, bei gleichmäßigem Abbau 27,4 Mio. EUR.[^12]
+
+| bis | befristete und Projektstellen | Musikschule | Renten | Abbau in dieser Reihenfolge |
+|---|---:|---:|---:|---:|
+| 2028 | 24 | 13 | 3 | 40 |
+| 2030 | 34 | 13 | 41 | 89 |
+| 2032 | 38 | 13 | 97 | 89 |
+
+**Bewertung.** Die Reihenfolge trägt und braucht keine Kündigungen. Wer früh bei den befristeten Stellen ansetzt, spart früher und gewinnt bis zur
+Rentenwelle ab 2030 Zeit, um Aufgaben zu prüfen, Personal umzusetzen und Abläufe so umzubauen, dass sie 2032 mit weniger Personal funktionieren.
+Der Plan 2027 unterstellt ab 2028 schon fast diese Dämpfung. Ohne solche Schritte ist er nicht zu halten.
+
+## 7 Was folgt daraus?
+
+1. **Stellen statt Einstufung.** Der Kreis steuert die Personalkosten über die Zahl der Stellen. Die Einstufung ist ein Nebenschauplatz.
+2. **Fristenden als Entscheidungen nutzen.** Bis 2028 enden die Fristen der meisten befristeten, Projekt- und Musikschulstellen.
+   Jede Verlängerung oder Entfristung braucht eine Begründung.
+3. **Durchgehend freie Stellen prüfen.** Die rund 44 Stellen, die seit vier Jahren frei sind, begründen oder mit „künftig wegfallend“ versehen.
+4. **Neue Stellen nur mit Gegenrechnung.** Seit 2020 kamen fast nur Stellen hinzu. Neue Stellen in Querschnittsaufgaben sollten mit dem
+   Wegfall anderer Stellen oder einer belegten Entlastung verbunden sein.
+
+## Vertiefungen
+
+### A Einstufung und Neubewertungen
+
+![Anteile der Gruppenblöcke im Stellenplan](grafiken/g2_gruppenmix.svg)[^13]
+
+Der Anteil von EG 1–8 an den Beschäftigtenstellen sank von 35,1 % (2021) auf 28,2 % (2027), EG 9a–9c stieg von 37,5 % auf 43,0 %.
+Von 2021 bis 2026 wurden 31 Stellen zu einem festen Termin höher bewertet, im Plan 2027 kommen 35 dazu.
+Das kostet zusammen 0,37 bis 0,55 Mio. EUR im Jahr.[^14] Die Stufenaufstiege allein kosteten 2022 rund 1,0 Mio. EUR.[^15]
+Die Verschiebung ist real, kostet aber wenig, weil die Tabellenwerte der Gruppen 6 bis 9b nahe beieinander liegen.
+
+### B Beamte und Versorgung
+
+Die Besoldung (501100) sank 2021–2025 um 9,5 %, obwohl die Tabelle um 13,0 % stieg.
+Der Grund: 2024 arbeiteten im Mittel 77 Beamte beim Kreis, im Stellenplan waren 127 Planstellen besetzt.
+Rund 50 Beamtenstellen sind mit Tarifbeschäftigten besetzt.[^16] Mit den Köpfen aus dem Jahresabschluss ist der Rest 2021–2024 aufgeklärt
+(Inflationsausgleich, Stufen, weniger Altersteilzeit). Die Versorgungsumlage (502100) stieg von 3,89 auf 5,02 Mio. EUR.
+Sie wird auch für frühere Beamtenstellen erhoben, solange dafür Pensionen laufen. Stellen zu streichen oder umzuwandeln senkt sie deshalb nicht.[^17]
+
+### C Weiche Stellen
+
+Der Plan 2027 hat 37,5 befristete Stellen, 15,5 Musikschulstellen und 15,8 Projektstellen.
+Bei 27,0 befristeten Stellen und allen Musikschulstellen endet die Frist 2027, bei 14,5 Projektstellen 2027 oder 2028.[^18]
+Bei Projektstellen endet oft die Förderung, die Aufgabe bleibt. Die Musikschulstellen ersetzen seit 2025 die Honorare,
+sie kosten 2027 rund 1,15 Mio. EUR bei einer Landesförderung von rund 0,59 Mio. EUR (2025).[^19]
+
+### D Wie gut ist das Modell?
+
+Das Modell wurde nur an 2021 angepasst und dann Jahr für Jahr vorwärts gerechnet.[^20]
+
+| Jahr | Ist Entgelte | Modell | Abweichung |
+|---|---:|---:|---:|
+| 2023 | 41,8 Mio. | 42,4 Mio. | 1,4 % |
+| 2024 | 45,6 Mio. | 45,9 Mio. | 0,7 % |
+| 2025 | 49,3 Mio. | 49,4 Mio. | 0,2 % |
+
+Es trifft jedes Jahr auf höchstens 1,4 % genau, auch mit Stufe 6 statt Stufe 3. Die Anteile der Treiber verschieben sich mit der Bezugsstufe
+um höchstens 3 Punkte. Ein verdeckter Einstufungseffekt ist nicht zu sehen.
+
+Schwächen: Die Stufenverteilung der Beschäftigten ist unbekannt, die Rückrechnung zeigt aber keine Lücke, die sie füllen müsste.
+Der Tarif ab 2028 ist angenommen. Er bestimmt die Höhe 2032 (±5,1 Mio. EUR je Punkt), nicht die Reihenfolge der Stellschrauben.
+Wie viel Förderung an den Projektstellen hängt, steht nicht in den Unterlagen, die Ersparnis dort ist eine Obergrenze.
+Für die Beamten fehlt der Jahresabschluss 2025.
+
+[^1]: Gesamtkosten = Personalaufwand Zeile 10 Gesamtergebnisplan, Ist 2020 HH2022_HP S. 112, Ist 2025 HH2027_T1 S. 120; Zuschuss = Gesamtkosten abzüglich Erträge des Personalbudgets (HH2022_HP S. 35, HH2027_T1 S. 37).
+[^2]: Sachkonten Ist 2021 (HH2023_HP) und 2025 (HH2027_T1), Summe der Teilergebnispläne; Entgelte zerlegt wie in Abschnitt 2, Sozialversicherung mit der Quote 503200/501200 von 2021 aufgeteilt; `out/zerlegung_konten.csv`.
+[^3]: Querbudget 99-1 Personal, Erträge (Ergebnis): HH2023_HP S. 31 (2021), HH2027_T1 S. 37 (2025); Plan 2027 1,79 Mio. EUR (HH2027_T1 S. 37).
+[^4]: Sachkonto 501200, Ist 2021 HH2023_HP, Ist 2025 HH2027_T1; logarithmische Zerlegung, Tarif aus TVöD-VKA- und SuE-Tabellen (Jahresmittel, Stufe 3), Besetzung am 30.06. aus Stellenplan Teil B; `out/zerlegung_501200.csv`.
+[^5]: Teilstellenpläne (Anlagen zu den Teilplänen), Soll: HH 2020 (Textfassung), HH 2025 (HH2025_T1 S. 140–278), Plan 2027 (HH2027_T1 S. 138–277); besetzt am 30.06. aus der Vorjahresspalte des Folgeplans; Ämter nach HH2027_T1 S. 15; `out/stellen_ebenen.csv`, `out/stellen_top3.csv`.
+[^6]: Erkennung: Produktnummer entsteht oder entfällt, im selben Planjahr sinkt ein fachlich gleiches Produkt um etwa denselben Wert; verschoben = je Planjahr das Kleinere aus Abgängen und Zugängen innerhalb der Gruppe; `out/stellen_umgliederungen.csv`.
+[^7]: Frei = Soll minus besetzt am 30.06., jeweils aus der Vorjahresspalte der Teilstellenpläne 2024–2027 (Stellenanteile, Teilzeit zählt anteilig); durchgehend frei = kleinster Wert der vier Stichtage je Produkt; `out/stellen_frei_stichtage.csv`, `out/stellen_dauerhaft_frei.csv`.
+[^8]: Aufwand je besetzter Stelle 2025 = Personalaufwand Zeile 10 (HH2027_T1 S. 120) / 879,862 besetzte Stellen (HH2027_T1 S. 38) = 83,9 TEUR; Abgänge 4 % wie Modellannahme.
+[^9]: Der Ansatz 2025 deckte das Soll nur zu 89 %, gemessen an den Kosten je besetzter Stelle (analysen/personal/zeitreihe/BERICHT_ZEITREIHE.md).
+[^10]: Rechenweg je Zeile: `out/stellschrauben.csv`; Aufwand je besetzter Stelle wie Fußnote 8.
+[^11]: Zeile 10 Gesamtergebnisplan (HH2022_HP bis HH2027_T1); Trend ab Plan 2027 mit 3 % Tarif ab 2028; Dämpfungspaket ohne Doppelzählung; `out/projektion.csv`, `out/projektion_hebel.csv`.
+[^12]: Besetzte befristete und Projektstellen am 01.10.2026 nach Fristende, Musikschule 13,4 besetzte Stellen ab 2028, Renten HH2027_T1 S. 41; Ziel = Rückführung auf Soll 2022; `out/abbaupfad_reihenfolge.csv`.
+[^13]: Stellenplan Teil B, Spalte Soll, HH2022_HP bis HH2027_T1.
+[^14]: Vermerke im Stellenplan HH 2020–2027; Wert je Jahr = Zahl der Stellen × Abstand der Tabellenwerte 2025 (Tarif Stufe 3 bis 6) × 12,75 Monate × Arbeitgeberanteil; `out/neubewertungen.csv`.
+[^15]: HH2022_HP S. 39.
+[^16]: JA2024 S. 36 (durchschnittliche Zahl der Beamten); Stellenplan Teil A, besetzt am 30.06.2024 (HH2025_T1); Inflationsausgleich § 59b LBesG LSA; `out/beamte_koepfe.csv`.
+[^17]: HH2021_T1 S. 40; Satzung Kommunaler Versorgungsverband LSA §§ 31, 33; `out/versorgung.csv`.
+[^18]: Stellenplan 2027, befristete Stellen und Projektstellen mit Frist (HH2027_T1); `out/fristende_2027.csv`.
+[^19]: JA2024 S. 65; BV 845/2025 S. 1–2.
+[^20]: Besetzung am 30.06. aus Stellenplan Teil B, weiche Stellen am 01.10., TVöD- und SuE-Tabellen, Inflationsausgleichsgeld 2023/2024, SuE-Zulage ab 07/2022, Jahressonderzahlung Ost (HH2021_T1 S. 39); `out/rueckrechnung.csv`.

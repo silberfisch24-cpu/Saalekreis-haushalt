@@ -8,7 +8,7 @@ quellenstand: original
 
 ## Kernaussage
 
-Der Kreis hat seine Investitionen 2019–2025 zu rund drei Vierteln aus Fördermitteln und Landespauschalen bezahlt; die Netto-Belastung des Ergebnishaushalts blieb deshalb fast gleich [R][^q1]. Ab 2027 steigt die feste Folgelast aus Anlagen und Zinsen bis 2030 um 5,6 Mio. EUR im Jahr (V-01). Schwerer wiegt, was nicht im Plan steht: Werterhaltung, Ersatz und auslaufende Förderungen ab 2028 (V-02).
+Der Kreis hat seine Investitionen 2019–2025 zu rund drei Vierteln aus Fördermitteln und Landespauschalen bezahlt; die Netto-Belastung des Ergebnishaushalts blieb deshalb fast gleich [R][^q1]. Ab 2027 steigt die feste Folgelast aus Anlagen und Zinsen bis 2030 um 5,6 Mio. EUR im Jahr (V-01). Schwerer wiegt, was nicht im Plan steht: Der Substanzerhalt ab 2028 fehlt in der Finanzplanung, steckt aber ab 2029 im korrigierten Trend; zusätzlich kommt das Ende der Schulsozialarbeit nach ESF+ mit rund 3 Mio. EUR im Jahr (V-02).
 
 ::: grundrechnung Anlagen [^q2]
 kosten: 10,54 | 15,42

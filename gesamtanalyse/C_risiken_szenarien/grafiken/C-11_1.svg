@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 380" width="760" height="380" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12" role="img" aria-labelledby="t d">
-<title id="t">Kein Paket erreicht 2032 den Ausgleich, der Best Case lässt rund 16 Mio. EUR offen</title>
+<title id="t">Kein Paket erreicht 2032 den Ausgleich, der Best Case lässt rund 15 Mio. EUR offen</title>
 <desc id="d">Jahresergebnis 2032 in Mio. EUR im Szenario a (Leuna wie bisher) ohne und mit Maßnahmenpaketen; Ziel 0. Quelle: T19 S6, S6a [R][M] (analysen/szenarien/out/TABELLEN.md). Ausgleichspfad: Fehlbetrag 2027 (35,0 Mio. EUR, HH2027_T1 S. 120) sinkt in fünf gleichen Schritten auf 0 im Jahr 2032.</desc>
 <rect width="760" height="380" fill="#ffffff"/>
 <line x1="260.0" y1="60.0" x2="260.0" y2="290.0" stroke="#d5dedb" stroke-width="1"/>
@@ -21,17 +21,17 @@
 <rect x="332.0" y="68.0" width="388.0" height="28.0" rx="2" fill="#c84f00"/>
 <text x="250.0" y="87.0" font-size="12" fill="#17211f" text-anchor="end">ohne Maßnahmen</text>
 <text x="326.0" y="87.0" font-size="12" fill="#17211f" text-anchor="end" font-weight="600">−118,1</text>
-<rect x="414.4" y="114.0" width="305.6" height="28.0" rx="2" fill="#f6dcc9" stroke="#c84f00" stroke-width="1.5"/>
+<rect x="414.8" y="114.0" width="305.2" height="28.0" rx="2" fill="#f6dcc9" stroke="#c84f00" stroke-width="1.5"/>
 <text x="250.0" y="133.0" font-size="12" fill="#17211f" text-anchor="end">Paket 1 Dämpfen</text>
-<text x="408.4" y="133.0" font-size="12" fill="#17211f" text-anchor="end" font-weight="600">−93,0</text>
-<rect x="449.3" y="160.0" width="270.7" height="28.0" rx="2" fill="#f6dcc9" stroke="#c84f00" stroke-width="1.5"/>
+<text x="408.8" y="133.0" font-size="12" fill="#17211f" text-anchor="end" font-weight="600">−92,9</text>
+<rect x="451.9" y="160.0" width="268.1" height="28.0" rx="2" fill="#f6dcc9" stroke="#c84f00" stroke-width="1.5"/>
 <text x="250.0" y="179.0" font-size="12" fill="#17211f" text-anchor="end">Paket 2 Konsequent</text>
-<text x="443.3" y="179.0" font-size="12" fill="#17211f" text-anchor="end" font-weight="600">−82,4</text>
+<text x="445.9" y="179.0" font-size="12" fill="#17211f" text-anchor="end" font-weight="600">−81,6</text>
 <rect x="561.0" y="206.0" width="159.0" height="28.0" rx="2" fill="#f6dcc9" stroke="#c84f00" stroke-width="1.5"/>
 <text x="250.0" y="225.0" font-size="12" fill="#17211f" text-anchor="end">Paket 3 Deckel +2 %</text>
 <text x="555.0" y="225.0" font-size="12" fill="#17211f" text-anchor="end" font-weight="600">−48,4</text>
-<rect x="667.8" y="252.0" width="52.2" height="28.0" rx="2" fill="#f6dcc9" stroke="#c84f00" stroke-width="1.5"/>
+<rect x="670.4" y="252.0" width="49.6" height="28.0" rx="2" fill="#f6dcc9" stroke="#c84f00" stroke-width="1.5"/>
 <text x="250.0" y="271.0" font-size="12" fill="#17211f" text-anchor="end">Best Case (Paket 2 plus, Deckel 2 %)</text>
-<text x="661.8" y="271.0" font-size="12" fill="#17211f" text-anchor="end" font-weight="600">−15,9</text>
+<text x="664.4" y="271.0" font-size="12" fill="#17211f" text-anchor="end" font-weight="600">−15,1</text>
 <text x="724.0" y="54.0" font-size="11" fill="#5b6b67" text-anchor="middle">Ziel 0</text>
 </svg>

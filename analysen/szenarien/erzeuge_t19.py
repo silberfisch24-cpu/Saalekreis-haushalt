@@ -146,6 +146,11 @@ PROD = {}
 for p, z, v in c27.execute("select produkt_nr,zeile_nr,betrag_eur from wert where planjahr=2027 and plan='Ergebnisplan' "
                            "and ebene='produkt' and jahr=2027 and zeile_nr in (4,5,9,10,12,16,17,25)"):
     PROD.setdefault(p, {})[z] = mio(v)
+# Hebelbasis Ist 2025 aus HH 2027 („Ergebnis 2025“), Regelwerk B1/B5 und DOKUPRAXIS §13 (Christian 21.12.2026)
+PROD25 = {}
+for p, z, v in c27.execute("select produkt_nr,zeile_nr,betrag_eur from wert where planjahr=2027 and plan='Ergebnisplan' "
+                           "and ebene='produkt' and jahr=2025 and art='Ergebnis' and zeile_nr in (4,5,9,10,12,16,17,24,25)"):
+    PROD25.setdefault(p, {})[z] = mio(v)
 PROD_SEITE = {p: s for p, s in c27.execute("select produkt_nr,max(seite) from wert where planjahr=2027 and plan='Ergebnisplan' "
                                             "and ebene='produkt' and zeile_nr=25 group by produkt_nr")}
 IST25 = {p: mio(v) for p, v in c27.execute("select produkt_nr,betrag_eur from wert where planjahr=2027 and plan='Ergebnisplan' "
@@ -290,27 +295,50 @@ def ek_pfad(erg):
 # 3 Hebel – Wirkung gegenüber B1 (positiv = Verbesserung)
 # ---------------------------------------------------------------------------
 def p_wert(p, z):
+    """Plan 2027 (nur für H7 und beschreibende Tabellen)."""
     return PROD.get(p, {}).get(z, 0.0)
 
 
+def p25(p, z):
+    """Ist 2025 aus HH 2027 – Basis aller Hebel."""
+    return PROD25.get(p, {}).get(z, 0.0)
+
+
+PREIS13 = 0.035   # DOKUPRAXIS §13 / Regelwerk B5: Preisfaktor 1,035^(Jahr−2025), Tarif Ist 2020–2025
+
+
+def preis13(j):
+    return (1 + PREIS13) ** (j - 2025)
+
+
 def gestaltbar_netto(p):
-    """Zuschussbedarf 2027 ohne Personal und Abschreibungen (≥ 0), Mio."""
-    return max(0.0, -p_wert(p, 25) - p_wert(p, 10) - p_wert(p, 16))
+    """Zuschussbedarf Ist 2025 ohne Personal und Abschreibungen (≥ 0), Mio."""
+    return max(0.0, -p25(p, 25) - p25(p, 10) - p25(p, 16))
 
 
-fach = [p for p in PROD if T5.get(p, {}).get('teilhaushalt') in TH_FACH]
+fach = [p for p in sorted(set(PROD) | set(PROD25)) if T5.get(p, {}).get('teilhaushalt') in TH_FACH]
 basis_h4 = sum(gestaltbar_netto(p) for p in fach if p not in ECHTE_PFLICHT)
 basis_pflicht = sum(gestaltbar_netto(p) for p in fach if p in ECHTE_PFLICHT)
 frei = [p for p in fach if T5[p]['kennzeichnung'] == 'freiwillig']
 basis_h1 = sum(gestaltbar_netto(p) for p in frei)                       # ohne Personal (Teil der H4-Basis)
-basis_h1_voll = sum(max(0.0, -p_wert(p, 25) - p_wert(p, 16)) for p in frei)  # inkl. Personal (Schließung)
-ns_2027 = -(B0[2027]['NS07'] + B0[2027]['NS06'] + B0[2027]['NSR'])
+basis_h1_voll = sum(max(0.0, -p25(p, 25) - p25(p, 16)) for p in frei)  # inkl. Personal (Schließung)
+ns_2025 = -(B[2025]['NS07'] + B[2025]['NS06'] + B[2025]['NSR'])
 
 
 def ns_faktor(s, j):
-    """Wachstum des Netto-Sachbedarfs in B1 gegenüber 2027 (für Basen, die mitwachsen)."""
+    """Wachstum des Netto-Sachbedarfs in B1 gegenüber Ist 2025 (Prozenthebel = % × Blockwert des Jahres, §13)."""
     d = SZ[s][j]
-    return -(d['NS07'] + d['NS06'] + d['NSR']) / ns_2027
+    return -(d['NS07'] + d['NS06'] + d['NSR']) / ns_2025
+
+
+def pers_faktor(s, j):
+    """Wachstum des Personalaufwands in B1 gegenüber Ist 2025."""
+    return SZ[s][j]['PERS'] / B[2025]['PERS']
+
+
+def h1_wert(x, s, j):
+    """Freiwillige Leistungen −x: Sachteil wächst wie der Sachbedarf, Personalteil wie das Personal (B1)."""
+    return x * (basis_h1 * ns_faktor(s, j) + (basis_h1_voll - basis_h1) * pers_faktor(s, j))
 
 
 HEBEL = {}   # name -> {jahr: wirkung} (Szenario a; Basen wachsen mit B1)
@@ -321,18 +349,18 @@ def jahre_ab():
 
 
 for x in (0.25, 0.5, 1.0):
-    HEBEL[f'H1 freiwillige Leistungen −{int(x*100)} %'] = {j: x * basis_h1_voll for j in jahre_ab()}
+    HEBEL[f'H1 freiwillige Leistungen −{int(x*100)} %'] = {j: h1_wert(x, 'a', j) for j in jahre_ab()}
 
 geb = [p for p in fach if p not in GEBUEHREN_AUSGENOMMEN]
-basis_geb = sum(p_wert(p, 4) for p in geb)
+basis_geb = sum(p25(p, 4) for p in geb)
 
 # Gebührenregel (Christian 17.12.2026 13:06): Abfall außen vor; Gebühren ohne Einfluss des Kreises nur konstant;
 # freiwillige Leistungen mit Zielkostendeckung (KVHS, Musikschulen 50 %, Museen 15 %); eigene Amtsgebühren: Ziele erst
 # zu vereinbaren -> im Modell konstant (Christian 13:21).
-KOSTEN27 = {}   # Aufwand inkl. Abschreibungen (Zeile 17) + Aufwand aus internen Leistungen (Zeile 24)
-for p, v in c27.execute("select produkt_nr,sum(betrag_eur) from wert where planjahr=2027 and jahr=2027 and ebene='produkt' "
-                        "and plan='Ergebnisplan' and zeile_nr in (17,24) group by produkt_nr"):
-    KOSTEN27[p] = mio(v)
+KOSTEN25 = {}   # Ist 2025: Aufwand inkl. Abschreibungen (Zeile 17) + Aufwand aus internen Leistungen (Zeile 24)
+for p, v in c27.execute("select produkt_nr,sum(betrag_eur) from wert where planjahr=2027 and jahr=2025 and art='Ergebnis' "
+                        "and ebene='produkt' and plan='Ergebnisplan' and zeile_nr in (17,24) group by produkt_nr"):
+    KOSTEN25[p] = mio(v)
 NICHT_GEBUEHR = {'35172'}   # Zeile 5 ist dort Kostenerstattung des Landes (Konto 448106, S. 615), kein Entgelt
 ZIEL_DECKUNG = {'27111': 0.50, '26311': 0.50, '26312': 0.50, '26313': 0.50,     # KVHS, Musikschulen
                 '25211': 0.15, '25213': 0.15, '25212': 0.15}                    # Museen; Burg Querfurt 15 % (Christian 13:21)
@@ -342,17 +370,17 @@ STUFEN_JE_PRODUKT = {p: 5 for p in MUSIKSCHULEN}   # Christian 13:19: Musikschul
 
 
 def einnahme27(p):
-    """Deckung durch Nutzer und Kostenträger: Gebühren (Zeile 4) + Entgelte und Kostenerstattungen (Zeile 5)."""
-    return p_wert(p, 4) + p_wert(p, 5)
+    """Deckung durch Nutzer und Kostenträger Ist 2025: Gebühren (Zeile 4) + Entgelte und Kostenerstattungen (Zeile 5)."""
+    return p25(p, 4) + p25(p, 5)
 
 
-ZIEL_LUECKE = {p: max(0.0, z * KOSTEN27[p] - einnahme27(p)) for p, z in ZIEL_DECKUNG.items()}
-basis_entgelt_frei = sum(p_wert(p, 5) for p in frei if p not in NICHT_GEBUEHR)
+ZIEL_LUECKE = {p: max(0.0, z * KOSTEN25[p] - einnahme27(p)) for p, z in ZIEL_DECKUNG.items()}
+basis_entgelt_frei = sum(p25(p, 5) for p in frei if p not in NICHT_GEBUEHR)
 
 
 def gebuehren_ziel(j):
-    """Mehrertrag im Jahr j aus der Zielkostendeckung (Preise 2027, ohne Nachfragerückgang) [A]."""
-    return sum(min(1.0, max(0, j - 2027) / STUFEN_JE_PRODUKT.get(p, GEB_STUFEN)) * l for p, l in ZIEL_LUECKE.items())
+    """Mehrertrag im Jahr j aus der Zielkostendeckung: Lücke Ist 2025 × 1,035^(j−2025) (§13), ohne Nachfragerückgang [A]."""
+    return preis13(j) * sum(min(1.0, max(0, j - 2027) / STUFEN_JE_PRODUKT.get(p, GEB_STUFEN)) * l for p, l in ZIEL_LUECKE.items())
 
 
 H2_NAME = 'H2 Entgelte freiwillig nach Zieldeckung (KVHS/Musikschulen 50 %, Museen 15 %)'
@@ -380,8 +408,8 @@ for dz in (0.0, 0.02, 0.03):
     HEBEL[f'H5 Zuschussbedarf TH 01–09 höchstens +{int(dz*100)} %/J'] = {
         j: zuschuss_fach('a', j) - Z27 * (1 + dz) ** (j - 2027) for j in jahre_ab()}
 
-# H6: zehn Produkte mit dem höchsten Zuschussbedarf 2027
-top_zus = sorted(fach, key=lambda p: p_wert(p, 25))[:10]
+# H6: zehn Produkte mit dem höchsten Zuschussbedarf Ist 2025
+top_zus = sorted(fach, key=lambda p: p25(p, 25))[:10]
 basis_h6 = sum(gestaltbar_netto(p) for p in top_zus if p not in ECHTE_PFLICHT)
 for x in (0.1, 0.2):
     HEBEL[f'H6 Top-10-Zuschussprodukte −{int(x*100)} %'] = {j: x * basis_h6 * ns_faktor('a', j) for j in jahre_ab()}
@@ -445,9 +473,8 @@ HEBEL['H8-1 Personal: Zuwachs halbiert'] = {j: pers_b1(j) - P27 * (1 + RATE['PER
 HEBEL['H8-2 Personal: nominal konstant (Stand 2027)'] = {j: pers_b1(j) - P27 for j in jahre_ab()}
 HEBEL['H8-3 Personal: Stellen auf 2022 bis 2032 (Abgänge, Digitalisierung)'] = {j: pers_b1(j) - p3(j) for j in jahre_ab()}
 
-basis_sperre = sum(p_wert(p, 12) * -1 if p_wert(p, 12) < 0 else p_wert(p, 12) for p in fach
-                   if p not in ECHTE_PFLICHT and T5[p]['teilhaushalt'] != '07')
-basis_sperre += sum(max(0.0, -p_wert(p, 25) - p_wert(p, 10) - p_wert(p, 16) - abs(p_wert(p, 12))) for p in frei)
+basis_sperre = sum(abs(p25(p, 12)) for p in fach if p not in ECHTE_PFLICHT and T5[p]['teilhaushalt'] != '07')
+basis_sperre += sum(max(0.0, -p25(p, 25) - p25(p, 10) - p25(p, 16) - abs(p25(p, 12))) for p in frei)
 for w in A['sperre_wirkung']:
     HEBEL[f'H9 Haushaltssperre 5 %, Wirkung {int(w*100)} % (einmalig je Jahr)'] = {
         j: A['sperre_satz'] * w * basis_sperre * ns_faktor('a', j) for j in jahre_ab()}
@@ -478,7 +505,7 @@ def paket_wirkung(namen, j):
     h8 = [n for n in namen if n.startswith('H8')]
     if h8 and h1:
         x1 = float(h1[0].split('−')[1].split(' ')[0]) / 100
-        w -= x1 * (basis_h1_voll - basis_h1)
+        w -= x1 * (basis_h1_voll - basis_h1) * pers_faktor('a', j)
     return w
 
 
@@ -497,7 +524,7 @@ def pfad_ziel(j):
 # Sofortmaßnahmen 2027 (Christian 12:24): Haushaltssperre und Gebührenanpassung ab Ende 2027
 GEB_MONATE_2027 = 1   # Gebührenanpassung wirksam ab 1.12.2027 [A]
 SOFORT_2027 = {
-    f'Haushaltssperre 5 %, Wirkung {int(w*100)} %': A['sperre_satz'] * w * basis_sperre for w in A['sperre_wirkung']}
+    f'Haushaltssperre 5 %, Wirkung {int(w*100)} %': A['sperre_satz'] * w * basis_sperre * ns_faktor('a', 2027) for w in A['sperre_wirkung']}
 SOFORT_2027['Entgelte freiwillig: erste Stufe Zieldeckung ab 1.12.2027'] = gebuehren_ziel(2028) * GEB_MONATE_2027 / 12
 
 
@@ -514,7 +541,7 @@ def ek_mit(s, verbesserung):
 # ist Teil der freiwilligen Leistung und wird mitgekürzt (Christian 17.12.2026 12:52)
 BURG_UNTERHALT = sum(mio(v) for (v,) in c27.execute(
     "select betrag_eur from wert where planjahr=2027 and ebene='konto' and plan='Ergebnisplan' and jahr=2027 "
-    "and produkt_nr='25212' and sachkonto like '521%'"))
+    "and produkt_nr='25212' and sachkonto like '521%'"))   # Plan 2027: Ist 2025 enthält einmalige Bauunterhaltung (0,46) [Einzelannahme]
 # freiwillige Teilpositionen in Produkten ohne Spielraum (T5, Anl. 1)
 TEILPOS_FREI = 0.0
 with open(os.path.join(ROOT, 'analysen', 'aufgabenart', 'ergebnis_2027', 'teilpositionen_2027.csv'), encoding='utf-8') as fh:
@@ -525,7 +552,8 @@ with open(os.path.join(ROOT, 'analysen', 'aufgabenart', 'ergebnis_2027', 'teilpo
             except ValueError:
                 pass
 basis_frei_bc = basis_h1_voll - BURG_UNTERHALT + TEILPOS_FREI      # freiwillig inkl. Personal, ohne AfA und Burg-Unterhalt
-EUR_JE_STELLE = P27 / BES27                                      # Personalaufwand 2027 je besetzter Stelle
+BESETZT_2025 = 879.862   # besetzte Stellen 30.06.2025, HH2027_T1 S. 38 (wie T25)
+EUR_JE_STELLE = B[2025]['PERS'] / BESETZT_2025                   # Personalaufwand Ist 2025 je besetzter Stelle (§13: × 1,035^(J−2025))
 
 
 BEST = {
@@ -536,16 +564,27 @@ BEST = {
 }
 
 
+def best_case_zus(v, d, s, j, start=2028):
+    """Zuschussbedarf TH 01–09 im Jahr j mit Best Case v unter Deckel d (Regelwerk B5, DOKUPRAXIS §13).
+    Prozenthebel (Regenschirm, freiwillige Leistungen) auf Ist 2025, auf 2027 gebracht mit B1, dann mit dem Deckel;
+    Mengenhebel (Stellen) und Entgelte nominal mit 1,035^(j−2025). Start = erstes Maßnahmenjahr; davor gilt B1."""
+    if j < start:
+        return zuschuss_fach(s, j)
+    n = j - start + 1
+    basis = Z27 if start == 2028 else zuschuss_fach(s, start - 1)
+    proz = (v['regenschirm'] * (basis_h4 - basis_h1) * ns_faktor(s, start - 1)
+            + v['frei'] * ((basis_frei_bc - basis_h1_voll + basis_h1) * ns_faktor(s, start - 1)
+                           + (basis_h1_voll - basis_h1) * pers_faktor(s, start - 1)))
+    menge = abbau_stellen(n) * EUR_JE_STELLE * preis13(j) if v['stellen2022'] else 0.0
+    zus = (basis - proz) * (1 + d) ** n - menge - (gebuehren_ziel(2027 + n) * preis13(j) / preis13(2027 + n) * (1 - v['frei']) if v['gebuehr'] else 0.0)
+    return min(zus, zuschuss_fach(s, j))                       # nie schlechter als ohne Maßnahmen
+
+
 def best_case(v, d, s):
-    """Ergebnis je Jahr: Zuschussbedarf TH 01–09 wächst höchstens um d ab dem um die Niveau-Maßnahmen gesenkten Stand 2027."""
+    """Ergebnis je Jahr: Zuschussbedarf TH 01–09 nach best_case_zus, Zins 3 % auf den Fehlbetrag über Plan."""
     out, mehr = {}, 0.0
     for j in jahre_ab():
-        n = j - 2027
-        niveau = v['regenschirm'] * (basis_h4 - basis_h1) + v['frei'] * basis_frei_bc
-        if v['stellen2022']:
-            niveau += abbau_stellen(n) * EUR_JE_STELLE
-        zus = (Z27 - niveau) * (1 + d) ** n - (gebuehren_ziel(j) * (1 - v['frei']) if v['gebuehr'] else 0.0)
-        zus = min(zus, zuschuss_fach(s, j))                     # nie schlechter als ohne Maßnahmen
+        zus = best_case_zus(v, d, s, j)
         dck = SZ[s][j]['Z10X'] - SZ[s][j]['P10']
         zins = A['zins_kassenkredit'] * max(mehr, 0)
         e = dck - zus - zins
@@ -640,7 +679,7 @@ w('Christian 17.12.2026 12:24: Für 2027 kommen nur akute Maßnahmen in Frage, H
 w('| Maßnahme 2027 | Wirkung 2027 | Basis |')
 w('|---|---:|---|')
 for n, v in SOFORT_2027.items():
-    w(f'| {n} | {f(v, 2)} | ' + (f'Sachaufwand und freiwillige Zuschüsse außerhalb Jugend und „echter Pflicht“ 2027: {f(basis_sperre)}' if n.startswith('Haushalts')
+    w(f'| {n} | {f(v, 2)} | ' + (f'Sachaufwand und freiwillige Zuschüsse außerhalb Jugend und „echter Pflicht“ Ist 2025: {f(basis_sperre)}, auf 2027 mit B1' if n.startswith('Haushalts')
                              else f'Jahreswert erste Stufe {f(gebuehren_ziel(2028),2)}, wirksam {GEB_MONATE_2027} Monat [A]') + ' |')
 w(f'\nGebühren mit Bundes-/Landessätzen bleiben konstant (keine Sofortwirkung). Die Entgelte freiwilliger Einrichtungen steigen ab 2028 in Stufen (H2: Musikschulen fünf Stufen bis 2032, übrige drei bis 2030). Sperre und Gebühren zusammen verbessern 2027 um höchstens '
   f'{f(max(v for n, v in SOFORT_2027.items() if n.startswith("Haushalts")) + max(v for n, v in SOFORT_2027.items() if n.startswith("Entgelte")))} '
@@ -663,10 +702,10 @@ w('## S5 Hebel einzeln: Wirkung gegenüber B1-a [R]\n')
 w('| Hebel | ' + ' | '.join(str(j) for j in jahre_ab()) + ' | Basis |')
 w('|---|' + '---:|' * len(jahre_ab()) + '---|')
 basis_txt = {
-    'H1': f'Zuschussbedarf 2027 der 15 freiwilligen Produkte ohne Abschreibungen: {f(basis_h1_voll)}, davon ohne Personal {f(basis_h1)} (T5)',
-    'H2': f'Lücke bis Zieldeckung {f(sum(ZIEL_LUECKE.values()),2)} (KVHS/Musikschulen 50 %, Museen und Burg 15 % der Kosten 2027), Musikschulen in fünf Stufen bis 2032 (Christian 13:19), übrige in drei Stufen bis 2030 [A]; Gebühren mit Bundes-/Landessätzen ({f(basis_geb)}) konstant; eigene Amtsgebühren konstant (Christian 13:21)',
+    'H1': f'Zuschussbedarf Ist 2025 der 15 freiwilligen Produkte ohne Abschreibungen: {f(basis_h1_voll)}, davon ohne Personal {f(basis_h1)} (T5)',
+    'H2': f'Lücke bis Zieldeckung {f(sum(ZIEL_LUECKE.values()),2)} (KVHS/Musikschulen 50 %, Museen und Burg 15 % der Kosten Ist 2025, × 1,035 je Jahr ab 2025), Musikschulen in fünf Stufen bis 2032 (Christian 13:19), übrige in drei Stufen bis 2030 [A]; Gebühren mit Bundes-/Landessätzen ({f(basis_geb)}) konstant; eigene Amtsgebühren konstant (Christian 13:21)',
     'H3': f'1 Punkt auf alle Hebesätze = 1 % von {f(UMLAGEGRUNDLAGEN_2027)} Umlagegrundlagen 2027 (HH2027_ANL3 S. 3) = {f(UMLAGEGRUNDLAGEN_2027/100,2)}, wächst mit der Kreisumlage',
-    'H4': f'Bedarf ohne Personal/Abschreibungen außerhalb „echter Pflicht“: {f(basis_h4)} (2027), wächst wie B1',
+    'H4': f'Bedarf ohne Personal/Abschreibungen außerhalb „echter Pflicht“: {f(basis_h4)} (Ist 2025), wächst wie B1',
     'H5': f'Zuschussbedarf TH 01–09 inkl. Personal 2027: {f(Z27)}',
     'H6': f'zehn größte Zuschussprodukte, ohne „echte Pflicht“, ohne Personal/Abschreibungen: {f(basis_h6)}',
     'H7': 'eigener Ist-Anstieg 2021–2025 je Jahr, fortgeschrieben, gegen Deckel',
@@ -699,13 +738,13 @@ w('\nHebesatzpunkte: so viele Punkte auf alle Hebesätze wären nötig, um im Ja
   'Überschneidung H1 ⊂ H4 herausgerechnet; H4 ohne Personal, Personal nur über H8.\n')
 
 w('## S6a Best-Case-Varianten unter Kostendeckel [R]\n')
-w('Christian 17.12.2026 12:49. Der Zuschussbedarf der Fachbereiche (TH 01–09, inkl. Personal) wächst ab dem um die Niveau-Maßnahmen gesenkten '
-  'Stand 2027 höchstens um 2 % bzw. 4 % im Jahr; dazu Entgelte freiwilliger Einrichtungen nach Zieldeckung (Regel 13:06, S. 7 in GEBUEHREN_KOSTENDECKUNG.md). Der Deckel ersetzt die Wachstumsbremse beim Personal '
+w('Christian 17.12.2026 12:49. Der Zuschussbedarf der Fachbereiche (TH 01–09, inkl. Personal) wächst ab dem um Regenschirm und freiwillige Leistungen gesenkten '
+  'Stand 2027 höchstens um 2 % bzw. 4 % im Jahr; Stellenabbau und Entgelte freiwilliger Einrichtungen kommen nominal hinzu (§13); Entgelte freiwilliger Einrichtungen nach Zieldeckung (Regel 13:06, S. 7 in GEBUEHREN_KOSTENDECKUNG.md). Der Deckel ersetzt die Wachstumsbremse beim Personal '
   '(Paket 1: Personalzuwachs halbiert); Personal muss sich in den Deckel einfügen.\n')
-w(f'Niveau-Maßnahmen (Preise 2027): Regenschirm auf {f(basis_h4 - basis_h1)} (ohne freiwillige Leistungen); freiwillige Leistungen auf '
+w(f'Niveau-Maßnahmen (Basis Ist 2025; Prozenthebel mit B1 auf 2027, dann mit dem Deckel; Stellen und Entgelte × 1,035^(Jahr−2025)): Regenschirm auf {f(basis_h4 - basis_h1)} (ohne freiwillige Leistungen); freiwillige Leistungen auf '
   f'{f(basis_frei_bc)} = 15 freiwillige Produkte inkl. Personal ohne Abschreibungen {f(basis_h1_voll)}, ohne bauliche Unterhaltung '
   f'der Burg Querfurt {f(BURG_UNTERHALT,2)} (Bewirtschaftung wird mitgekürzt), zuzüglich freiwilliger Einzelzuschüsse in Pflichtprodukten {f(TEILPOS_FREI,2)} (T5); Theater und '
-  f'Museum Petersberg stecken in 28121, Museen in 25211/25213. Stellen wie 2022: −{f(ziel_abbau,1)} Stellen × {f(EUR_JE_STELLE*1000,1)} TEUR, '
+  f'Museum Petersberg stecken in 28121, Museen in 25211/25213. Stellen wie 2022: −{f(ziel_abbau,1)} Stellen × {f(EUR_JE_STELLE*1000,1)} TEUR (Ist 2025, besetzte Stellen 30.06.2025), '
   f'gleichmäßig bis 2032 über Altersabgänge und Digitalisierung, ohne Entlassungen (Christian 13:25, Maximalziel). Entgelte: Zieldeckung KVHS/Musikschulen 50 %, Museen und Burg 15 %, Musikschulen in fünf Stufen bis 2032, übrige in drei bis 2030, 2032 voll '
   f'{f(gebuehren_ziel(2032),2)} (anteilig gekürzt, soweit die freiwilligen Leistungen sinken); Gebühren mit Bundes-/Landessätzen konstant.\n')
 w('| Variante | Deckel | Szenario | ' + ' | '.join(str(j) for j in jahre_ab()) + ' | Eigenkapital Ende 2032 | Hebesatzpunkte bis Pfad 2032 |')
@@ -741,11 +780,11 @@ for t in TH_FACH:
 w('\nTH 05 und TH 02: Personal wurde zwischen Teilhaushalten umgesetzt (Kultur 2020 1,3 → 2025 5,5); Wachstum je TH daher nur Hinweis. '
   'Wirkung je TH = Anteil am Gesamtdeckel [R], keine Einzelplanung.\n')
 
-w('## S9 Zehn Produkte mit dem höchsten Zuschussbedarf 2027 (H6) [F/E]\n')
-w('| Produkt | TH | Zuschussbedarf 2027 | davon Personal | ohne Personal/AfA | Einstufung T19 | Beleg |')
+w('## S9 Zehn Produkte mit dem höchsten Zuschussbedarf Ist 2025 (H6) [F/E]\n')
+w('| Produkt | TH | Zuschussbedarf Ist 2025 | davon Personal | ohne Personal/AfA | Einstufung T19 | Beleg |')
 w('|---|---|---:|---:|---:|---|---|')
 for p in top_zus:
-    w(f'| {p} {T5[p]["produkt_bez"][:45]} | {T5[p]["teilhaushalt"]} | {f(-p_wert(p,25))} | {f(p_wert(p,10))} | '
+    w(f'| {p} {T5[p]["produkt_bez"][:45]} | {T5[p]["teilhaushalt"]} | {f(-p25(p,25))} | {f(p25(p,10))} | '
       f'{f(gestaltbar_netto(p))} | {"echte Pflicht" if p in ECHTE_PFLICHT else "Aufgabenkritik"} | HH2027_T1 S. {PROD_SEITE.get(p)} |')
 
 w('\n## S10 Zehn Produkte mit dem stärksten Anstieg 2021–2025 (H7) [F/R/E]\n')
@@ -914,11 +953,11 @@ for p in fach:
     fr = T5[p]['kennzeichnung'] == 'freiwillig'
     if p in NICHT_GEBUEHR:
         continue
-    e = einnahme27(p) if fr else p_wert(p, 4)
+    e = einnahme27(p) if fr else p25(p, 4)
     if e < 0.02:
         continue
     kl = ('F', 'Kreis: Entgeltordnung/Satzung', 'freiwillige Aufgabe') if fr else GEB_KLASSE.get(p, ('?', 'offen', ''))
-    GEB_ZEILEN.append((p, kl, KOSTEN27[p], p_wert(p, 16), e))
+    GEB_ZEILEN.append((p, kl, KOSTEN25[p], p25(p, 16), e))
 GEB_ZEILEN.sort(key=lambda r: ('AFKB?'.index(r[1][0]), -r[4]))
 KL_TXT = {'A': 'außen vor (Gebührenhaushalt)', 'B': 'konstant', 'K': 'konstant (Ziel außerhalb des Modells)', 'F': 'Zieldeckung', '?': 'offen'}
 
@@ -963,8 +1002,8 @@ g(f'- Klasse F: Entgelte steigen bis zur Zieldeckung, Musikschulen in fünf glei
   f'{f(sum(ZIEL_LUECKE[p] for p in ("25211","25212","25213")),2)}.')
 g('- Klasse B: konstant. Kein Mehrertrag im Modell.')
 g('- Klasse K: im Modell ebenfalls konstant (Christian 17.12.2026 13:21); individuelle Ziele bleiben eine Aufgabe außerhalb des Modells.')
-g(f'- Klasse K, zur Größenordnung: Schlachttier- und Fleischuntersuchung deckt schon {pz(p_wert("12232",4)/KOSTEN27["12232"])}; beim Naturschutz würde 50 % rund '
-  f'{f(max(0, 0.5*KOSTEN27["55411"]-p_wert("55411",4)),2)} bringen (nur zur Größenordnung, nicht eingerechnet).')
+g(f'- Klasse K, zur Größenordnung: Schlachttier- und Fleischuntersuchung deckt schon {pz(p25("12232",4)/KOSTEN25["12232"])}; beim Naturschutz würde 50 % rund '
+  f'{f(max(0, 0.5*KOSTEN25["55411"]-p25("55411",4)),2)} bringen (nur zur Größenordnung, nicht eingerechnet).')
 g('- Burg Querfurt: Ziel 15 %, bestätigt von Christian (17.12.2026 13:21).\n')
 g('## 4 Grenzen und offene Fragen\n')
 g('- Wer die Sätze festlegt, ergibt sich aus der Auftragsgrundlage der Produktseiten und dem Bundesrecht. Die Allgemeine Gebührenordnung LSA gilt nach '

@@ -26,7 +26,7 @@ Status: **bestätigt** = von der Fraktion bestätigt (zuletzt 17.12.2026) · **g
 |---|---|---|---|---|
 | 5 | Bekannte Effekte 2027–2029 wie Plan; danach a) wie bisher, b) Leuna dauerhaft 20 Mio. EUR weniger Gewerbesteuer (8,1 Mio. EUR weniger Kreisumlage), c) b und übrige Gemeinden −5 % | Kreisumlage aus 10 Mio. EUR Gewerbesteuer: 4,05 Mio. EUR brutto; übrige 19 Gemeinden +4,7 % je Jahr wie 2019–2026[^4] | bestätigt | b −8,6; c −15,1 |
 | 6 | Kreisumlage Leuna ab 2030: 23,3 Mio. EUR je Jahr; 2028 12,6 Mio. EUR, 2029 12,34 Mio. EUR | Mittel 2019–2027 ohne 2025 (85,9 Mio. EUR); Einzeljahre 10,1 bis 30,6 Mio. EUR[^5] | bestätigt | ±5 Mio. EUR: ±5,3; 2028 nach Leunas eigenem Plan (5,15 Mio. EUR): Ergebnis −0,2, Eigenkapital −8,4 |
-| 7 | Gebühren konstant; Abfall außen vor (Gebührenhaushalt) | Gebühren der Fachbereiche ohne Abfall 2027: 8,2 Mio. EUR[^6] | bestätigt | +2 % je Jahr: +0,9 |
+| 7 | Gebühren konstant; Abfall außen vor (Gebührenhaushalt) | Gebühren der Fachbereiche ohne Abfall Ist 2025: 8,1 Mio. EUR[^6] | bestätigt | +2 % je Jahr: +0,9 |
 | 8 | Entgeltziele: Musikschulen und Volkshochschule 50 % Kostendeckung (Musikschulen in fünf Stufen bis 2032), Museen und Burg Querfurt 15 % | Vorgabe | bestätigt | keine (Maßnahme, wirkt erst in Teil D) |
 
 ## 3. Ausgaben
@@ -36,7 +36,7 @@ Status: **bestätigt** = von der Fraktion bestätigt (zuletzt 17.12.2026) · **g
 | 9 | Stellen bis 2032 höchstens auf den Stand 2022, nur über Abgänge, keine Entlassungen | 2027 1.021,6 Stellen, 2022 932,2: 89,4 mehr[^7] | bestätigt | keine (Maßnahme) |
 | 10 | Frei werdende Stellen je Jahr = Altersabgänge laut Haushalt 2027 plus 2 % sonstige Abgänge; Fallsteuerung Jugendamt ausgenommen (wird immer nachbesetzt) | Altersabgänge 2028–2032: 3, 12, 26, 29, 27[^10]; sonstige Abgänge 2 % von 867,4 besetzten Stellen ohne Fallsteuerung = 17,3 je Jahr [E]; bis 2032 zusammen rund 178 frei werdende Stellen, mehr als die 89,4 aus Nr. 9 | bestätigt | keine (begrenzt nur Maßnahmen; das Stellenziel bleibt erreichbar) |
 | 11 | Zins 3 % auf den Fehlbetrag, der über den Plan hinausgeht | Annahme für Liquiditätskredite; im Plan enthaltene Zinsen bleiben | bestätigt | 5 %: −3,0; 2 %: +1,4 |
-| 12 | Liste „echte Pflicht“: 22 Produkte mit 27,1 Mio. EUR Sach- und Transferbedarf 2027, die 1:1 durchgereicht werden | Einstufung auf Produktebene [E]; Arbeitsliste, Feinabgrenzung in Teil D | bestätigt | keine (grenzt nur Hebel ab) |
+| 12 | Liste „echte Pflicht“: 22 Produkte mit 23,9 Mio. EUR Sach- und Transferbedarf Ist 2025, die 1:1 durchgereicht werden | Einstufung auf Produktebene [E]; Arbeitsliste, Feinabgrenzung in Teil D | bestätigt | keine (grenzt nur Hebel ab) |
 | 13 | Rechtsansprüche (z. B. Hilfen zur Erziehung): Kosten nach Trend, Hebel nur über Preis und Hilfeform; Vorbeugung nicht als Einsparung | Teil 5 | gesetzt | Jugendhilfe ±1 Prozentpunkt: −4,5 / +4,3 |
 
 ## 4. Bewertungsregeln
@@ -49,6 +49,7 @@ Die Annahmen 14 bis 16 (Hebel bei freiwilligen Leistungen, bei Pflicht mit Spiel
 - **Eigenkapital**: Ende 2025 168,5 Mio. EUR abzüglich Haushaltsreste 2025 von 5,7 Mio. EUR, danach Jahresergebnisse.[^8]
 - **Hebesatzpunkt**: 1 % der Umlagegrundlagen 2027 (287,3 Mio. EUR), mitwachsend mit der Kreisumlage: 2028 2,56, 2032 3,26 Mio. EUR.[^9]
 - **Plan 2031/2032**: je Block mit seiner Veränderung 2029→2030 fortgeschrieben [M].
+- **Basis der Maßnahmen**: Ist 2025 aus dem HH 2027. Prozentmaßnahmen wachsen mit ihrem Block; Stellen und Entgelte werden mit 3,5 % je Jahr ab 2025 fortgeschrieben (Faktor 1,27 bis 2032). Jede Wirkung gilt in Euro von 2032 [M].
 - **Ist 2025** ist vorläufig; der Jahresabschluss 2025 ist noch nicht geprüft.
 
 ## 6. Wie genau war die Trendmethode zuletzt?
@@ -68,7 +69,7 @@ Von 2023 bis 2025 wuchsen die drei Blöcke um 8,1 %, 10,9 % und 15,3 % je Jahr. 
 [^3]: Teilergebnispläne TH 01–10 der Haushalte 2022–2027, u. a. HH2022_HP S. 262 ff. (Ist 2020); alle Fundstellen in der Datendatei zu Teil 6.
 [^4]: Kreisumlage je Gemeinde aus den Anlagen Kreisumlage der Haushaltspläne 2019–2027; Umrechnung Gewerbesteuer → Kreisumlage nach Hebesatz 350 v. H.
 [^5]: Wie [^4]; 2028: Schreiben der Kreisverwaltung vom 07.12.2026 (−18 Mio. EUR gegenüber 2027); 2029 und Leunas Plan 2028: Haushaltsplanung der Stadt Leuna.
-[^6]: HH2027_T1, Ergebnispläne der Produkte, Zeile 4.
+[^6]: HH2027_T1, Ergebnispläne der Produkte, Zeile 4, Spalte Ergebnis 2025.
 [^7]: HH2025_T1 S. 33; HH2027_T1 S. 38.
 [^8]: HH2027_T1 S. 22 und 92.
 [^9]: HH2027_ANL3 S. 3.

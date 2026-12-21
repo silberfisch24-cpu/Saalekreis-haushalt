@@ -533,28 +533,28 @@ def c11(reihen, pfad):
     best = next((z for z in s6a if z[0].startswith("B „Paket 2 plus“") and z[1] == "2 %" and z[2] == "a"), None)
     best_c = next((z for z in s6a if z[0].startswith("B „Paket 2 plus“") and z[1] == "2 %" and z[2] == "c"), None)
     b32, b_ek, b_pkt = (zahl_de(best[7]), zahl_de(best[8]), zahl_de(best[9])) if best else (None,) * 3
-    pruefe("C-11 Paket 1 2032 (T19 S6)", p1, -93.0)
-    pruefe("C-11 Paket 2 2032 (T19 S6)", p2, -82.4)
+    pruefe("C-11 Paket 1 2032 (T19 S6)", p1, -92.9)
+    pruefe("C-11 Paket 2 2032 (T19 S6)", p2, -81.6)
     pruefe("C-11 Paket 3 2032 (T19 S6)", p3, -48.4)
-    pruefe("C-11 Best Case 2032 (T19 S6a)", b32, -15.9)
-    pruefe("C-11 Best Case Punkte (T19 S6a)", b_pkt, 4.9)
+    pruefe("C-11 Best Case 2032 (T19 S6a)", b32, -15.1)
+    pruefe("C-11 Best Case Punkte (T19 S6a)", b_pkt, 4.6)
     s7 = {z[0]: z[1:] for z in t19_tabelle("S7")}
     daempfung = {"zulaessig_2032": zahl_de(s7["2032"][3]), "ohne_massnahmen_2032": zahl_de(s7["2032"][4]),
                  "zuschussbedarf_2027": 236.8, "beleg": "[R] T19 S7"}
     pruefe("C-11 zulässiger Zuschussbedarf 2032 (T19 S7)", daempfung["zulaessig_2032"], 213.0)
     best4 = next((z for z in s6a if z[0].startswith("B „Paket 2 plus“") and z[1] == "4 %" and z[2] == "a"), None)
     deckel_diff = r1(zahl_de(best4[7]) - b32) if best4 and b32 is not None else None
-    pruefe("C-11 Unterschied Deckel 2 %/4 % 2032 (T19 S6a)", deckel_diff, -23.9)
+    pruefe("C-11 Unterschied Deckel 2 %/4 % 2032 (T19 S6a)", deckel_diff, -24.8)
     s4b = {z[0]: z[1:] for z in t19_tabelle("S4b")}
     noetig = {2028 + i: zahl_de(v) for i, v in enumerate(s4b["nötige Verbesserung gegenüber B1-a"])}
     pruefe("C-11 nötige Verbesserung 2032 (T19 S4b)", noetig[2032], 118.1)
     s4a = {z[0]: zahl_de(z[1]) for z in t19_tabelle("S4a") if len(z) == 3 and z[0] != "Maßnahme 2027"}
     sperre27 = [r1(s4a["Haushaltssperre 5 %, Wirkung 50 %"]), r1(s4a["Haushaltssperre 5 %, Wirkung 100 %"])]
-    pruefe("C-11 Sperre 2027 höchstens (T19 S4a)", sperre27[1], 2.0)
+    pruefe("C-11 Sperre 2027 höchstens (T19 S4a)", sperre27[1], 2.3)
 
     balken = [("ohne Maßnahmen", reihen["B1-a"][2032]), ("Paket 1 Dämpfen", p1), ("Paket 2 Konsequent", p2),
               ("Paket 3 Deckel +2 %", p3), ("Best Case (Paket 2 plus, Deckel 2 %)", b32)]
-    svg = Svg("Kein Paket erreicht 2032 den Ausgleich, der Best Case lässt rund 16 Mio. EUR offen",
+    svg = Svg("Kein Paket erreicht 2032 den Ausgleich, der Best Case lässt rund 15 Mio. EUR offen",
               "Jahresergebnis 2032 in Mio. EUR im Szenario a (Leuna wie bisher) ohne und mit Maßnahmenpaketen; Ziel 0.",
               760, 380)
     links, rechts, oben = 260, 720, 60

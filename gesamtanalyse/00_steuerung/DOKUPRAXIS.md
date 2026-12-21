@@ -200,3 +200,17 @@ Alle Analysen (Modell Teil 6, Teil C, Teil D, Querschnitt Personal) rechnen Eins
   - *Prozenthebel auf einen Block* (z. B. −25 % Sachaufwand): Prozentsatz × Wert des Blocks 2032 im Modell.
 - **Wirkung je Jahr 2028–2032**, wo ein Pfad gebraucht wird, ebenfalls nominal im jeweiligen Jahr mit demselben Preisfaktor (1,035^(Jahr−2025)).
 - **Andere Preisraten** (z. B. Entgelte über Tarif) sind Einzelannahmen nach §6 und werden als solche gekennzeichnet.
+
+## 14 Regelvorschläge sammeln und täglich vorlegen (Vorschlag T20, 21.12.2026)
+
+Regeln entstehen aus der Arbeit. Damit sie gebündelt entschieden werden:
+
+- **Sammeln.** Wer bei der Arbeit eine neue Regel braucht oder vorschlägt, trägt sie unten in die Liste „Regelvorschläge“ ein (Anlass, Vorschlag, betroffene Teile) oder meldet sie an T20.
+- **Täglich vorlegen.** T20 legt die offenen Vorschläge einmal täglich gebündelt im Abnahmeblock mit Christian vor (Christian, 21.12.2026: Abnahme eher täglich). Beschlossene Vorschläge werden ein eigener Abschnitt dieser Dokupraxis; abgelehnte werden gestrichen.
+- **Offen:** ob und wie beschlossene Regeln auf fertige Teile zurückwirken. Das entscheidet Christian.
+
+### Regelvorschläge (offen)
+
+| Nr. | Datum | Anlass | Vorschlag | betrifft |
+|---|---|---|---|---|
+| – | – | – | (keine offenen Vorschläge) | – |

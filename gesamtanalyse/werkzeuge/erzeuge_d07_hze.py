@@ -9,7 +9,7 @@ Liest
   - analysen/jugendhilfe/out/zeitreihen_hilfearten.csv (Hauptreihe): Fälle und Aufwand je Hilfeart 2016–2030
     aus den Vorberichten bzw. Produktkennzahlen, mit Beleg je Zeile.
 Schreibt
-  - gesamtanalyse/D_einzelanalysen/TH07/hze/daten/D07-HZE.json  (alle Zahlen des Kapitels und Anhangs AH-05)
+  - gesamtanalyse/D_einzelanalysen/TH07/hze/daten/D07-HZE.json  (alle Zahlen des Kapitels und Anhangs AH-D07)
   - gesamtanalyse/D_einzelanalysen/TH07/hze/grafiken/D07-HZE_1.svg  Aufwand, Trend und Zielkorridor bis 2032
   - gesamtanalyse/D_einzelanalysen/TH07/hze/grafiken/D07-HZE_2.svg  Fälle und Kosten je Fall je Produkt/Hilfeart
   - gesamtanalyse/D_einzelanalysen/TH07/hze/grafiken/D07-HZE_3.svg  Zerlegung des Zuwachses (Fälle/Tarif/über Tarif)

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""T24 – Daten und Grafik für Abschnitt 3-03 „Kreisumlage: rechtliche Grenze und Belastbarkeit der Gemeinden“
+"""T24 – Daten und Grafik für Abschnitt 3-02 „Kreisumlage: rechtliche Grenze und Belastbarkeit der Gemeinden“
 (Einleitungsteil der Gesamtanalyse, Teil 3 Handlungsrahmen).
 
 Rechnet die Belastungsgrenze nach § 99 Abs. 3 Satz 4–6 KVG LSA (Neunjahrestest) und die Gleichrang-Lage für
@@ -13,9 +13,9 @@ der DB und gemergten Ausgaben (kein Abtippen):
   - Wert eines Hebesatzpunkts 2028–2032: Teil 6 Grundannahmen, daten/6-ZAHLEN.json, Szenario a (T19);
     solange 6-ZAHLEN.json nicht auf main liegt, gelten die Konstanten PUNKTWERT_6 (werden gegengeprüft)
 
-Annahmen [A] und Modellrechnungen [M] stehen in daten/3-03.json unter "annahmen".
+Annahmen [A] und Modellrechnungen [M] stehen in daten/3-02.json unter "annahmen".
 Aufruf aus dem Repo-Root:  python3 -I gesamtanalyse/werkzeuge/erzeuge_3-03.py
-Schreibt: gesamtanalyse/0_einleitung/3_handlungsrahmen/{daten/3-03.json, grafiken/3-03_1.svg}
+Schreibt: gesamtanalyse/0_einleitung/3_handlungsrahmen/{daten/3-02.json, grafiken/3-02_1.svg}
 """
 import csv
 import json
@@ -303,7 +303,7 @@ def main():
     if FEHLER:
         print("FEHLER:\n  " + "\n  ".join(FEHLER))
         sys.exit(1)
-    g.speichere(ZIEL, "3-03", daten, svg, erzeugt_von=SKRIPT)
+    g.speichere(ZIEL, "3-02", daten, svg, erzeugt_von=SKRIPT)
     print(json.dumps({"test": {v: {p: [(e["jahr"], e["unter_3"], e["ohne_ausgleich"]) for e in r]
                                    for p, r in t.items()} for v, t in test.items()},
                       "gleichrang": gleichrang, "kreis_2028": kreis_2028, "guete": guete,

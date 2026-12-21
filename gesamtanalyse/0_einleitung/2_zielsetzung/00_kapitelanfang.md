@@ -5,6 +5,8 @@ titel: Teil 2 – Zielsetzung
 status: Entwurf
 ---
 
+*Wohin soll das Konzept führen?*
+
 ## Kernaussage
 
 Das Konzept verfolgt drei Ziele: Der Haushalt 2032 ist ausgeglichen, das Eigenkapital ist Ende 2032 nicht negativ, und die Kreisumlage steigt so wenig und so spät wie möglich, nie mehr als 10 Hebesatzpunkte über 2027. Jedes Ziel hat eine Prüfgröße, die der Kreistag in jedem Plan und Jahresabschluss ablesen kann. Heute sind alle drei Ziele weit verfehlt [M].
@@ -13,7 +15,7 @@ Das Konzept verfolgt drei Ziele: Der Haushalt 2032 ist ausgeglichen, das Eigenka
 
 ## Worum es geht
 
-Teil 2 legt fest, woran das Konzept gemessen wird. Die Ziele nennen bewusst keine Maßnahmen und keine Sparquoten; diese folgen aus Teil D und werden an den drei Prüfgrößen gemessen (2-01). Das Dokument endet mit einer Abschlussrechnung, realistisch und im besten Fall, und mit einer Empfehlung für den Fahrplan auf einer Seite; beide zeigen, wie weit die Maßnahmen an die drei Ziele heranreichen.
+Teil 2 legt fest, woran das Konzept gemessen wird. Die Ziele nennen bewusst keine Maßnahmen und keine Sparquoten; diese folgen aus Teil D und werden an den drei Prüfgrößen gemessen (Abschnitt 2.1). Der Weg dorthin ist eine dauerhaft gedämpfte Kostensteigerung, höchstens 3,5 % statt bisher 8 % im Jahr, ergänzt um Einsparungen dort, wo der Kreis frei entscheidet, um Entgelte bei freiwilligen Leistungen und um Stellenabbau über Abgänge. Nullrunden und pauschale Kürzungen bei Pflichtleistungen sind kein tragfähiger Weg (Abschnitt 1.3) [E]. Das Dokument endet mit einer Abschlussrechnung, realistisch und im besten Fall, und mit einer Empfehlung für den Fahrplan auf einer Seite; beide zeigen, wie weit die Maßnahmen an die drei Ziele heranreichen.
 
 [^1]: HH2027_T1 S. 22, 92, 120; HH2027_VORLAGE S. 2; Werte 2032 Fortschreibung des Plans und korrigierte Planung, Modellrechnung (Teil 6) [M].
 
@@ -21,6 +23,6 @@ Teil 2 legt fest, woran das Konzept gemessen wird. Die Ziele nennen bewusst kein
 
 ### Rechenweg
 
-Herleitung aller Werte der Tafel in 2-01 (Rechenweg dort).
+Herleitung aller Werte der Tafel in Abschnitt 2.1.
 
 </details>

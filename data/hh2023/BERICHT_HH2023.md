@@ -6,7 +6,7 @@ Stand 16.12.2026 · Freigabe Christian 16.12.2026 · Quelle `HH2023_HP` (raw/pdf
 Der Ergebnisplan 2023 ist vollständig erfasst und gegen vier unabhängige Quellen geprüft; alle Prüfungen bestehen.
 Der Gesamtfinanzplan 2023 ist zu 85 % erfasst: Spalte Ansatz 2023 vollständig aus dem Folgeplan HH 2024 (Textebene),
 die übrigen Spalten per Texterkennung – übernommen nur Werte, die eine Prüfung bestehen (153 von 180 Zellen).
-Die Teilfinanzpläne je Teilhaushalt sind nicht erfasst (nur Bild, nur Nicht-Null-Zeilen gedruckt, Zuordnung unsicher).
+Die Teilfinanzpläne je Teilhaushalt sind seit 21.12.2026 per Texterkennung vollständig erfasst und geprüft (1.920 Zellen, s. unten); damit sind 177 von 180 Zellen des Gesamtfinanzplans belegt.
 
 ## Bildseiten (keine Textebene)
 | Inhalt | Seiten |
@@ -29,7 +29,13 @@ Die Teilfinanzpläne je Teilhaushalt sind nicht erfasst (nur Bild, nur Nicht-Nul
   Ergebnis: 153 geprüft, 20 erkannt aber nicht prüfbar (z. B. verlorene Minuszeichen in Z. 23/24 – vom Abgleich mit HH 2024
   erkannt), 7 nicht erkannt (u. a. Zeile 18). Diese 27 Zellen sind Lücke.
   Gegenprobe Spalte Ansatz 2023: 27 von 29 OCR-Werten = HH 2024; die 2 Abweichungen sind die Minuszeichen-Fehler.
-- **Teilfinanzpläne**: Lücke.
+- **Teilfinanzpläne A je Teilhaushalt** (21.12.2026, Freigabe Christian): `scripts/ocr_teilfinanzplaene_2023.py`, Protokoll
+  `data/hh2023/ocr_teilfinanzplaene.csv`. Gitter aus dem Seitenbild, je Wertspalte ein Streifen, tesseract (nur Ziffern).
+  Übernommen nur geprüfte Zellen: Zeilenidentitäten (lfd/inv 8, 15, 16), Σ TH = Gesamtfinanzplan
+  (`summenprobe_teilfinanzplaene.csv`: 117 stimmen, 0 Abweichungen), Spalte Ansatz 2022 auch gegen HH 2022. Ergebnis 1.920/1.920;
+  5 Zellen aus der Zeilenidentität berechnet (3 verlorene Minuszeichen, 2 unlesbar) und durch Σ TH bestätigt.
+  Kennzeichnung in `wert.hinweis` („OCR Bild S. x, geprüft: …“). 21 Lücken des Gesamtfinanzplans aus Σ Teilfinanzpläne
+  geschlossen (14 gleich dem OCR-Wert der Gesamtseite, 7 berechnet); offen bleiben Z. 28–30 der Finanzplanung 2026.
 
 ## Prüfergebnis (`data/hh2023/plausi_vorjahre.txt`, `data/hh2023/abgleich_hh2024.txt`)
 | Prüfung | Ergebnis |
@@ -48,7 +54,7 @@ Weil die gedruckten Gesamt- und Teilhaushaltswerte des HH 2024 (andere Druckquel
 Summen übereinstimmen, gelten die Bildseiten als inhaltlich bestätigt. Stichprobe für P: Bildseite 106 gegen Zeilen 9/17/22.
 
 ## Offen
-- Teilfinanzpläne 2023 je Teilhaushalt (Bildseiten, siehe Liste) und 27 Zellen des Gesamtfinanzplans.
+- Gesamtfinanzplan Z. 28–30, Finanzplanung 2026 (3 Zellen).
 - Abgleich mit HH 2022 (Finanzplanung 2023): Gesamtebene 17 Abweichungen, je TH weitere – erwartbar, weil der HH 2022 ein
   Jahr früher geplant hat (Fortschreibung/Umgliederung); kein Erfassungsfehler.
 
@@ -57,6 +63,7 @@ Summen übereinstimmen, gelten die Bildseiten als inhaltlich bestätigt. Stichpr
 python3 -I scripts/extract_vorjahre.py raw/pdf/2023_Beschluss_HH-Plan.pdf HH2023_HP data/hh2023/plaene_text.csv 2023
 python3 -I scripts/build_db.py 2024   # nur falls db/haushalt_2024.sqlite fehlt
 python3 -I scripts/ocr_gesamtfinanzplan_2023.py   # benötigt tesseract-ocr, tesseract-ocr-deu
+python3 -I scripts/ocr_teilfinanzplaene_2023.py   # nach build_db.py 2023 (liest den Gesamtfinanzplan aus der DB)
 python3 -I scripts/extract_2023.py && python3 -I scripts/build_db.py 2023
 python3 -I tests/plausi_vorjahre.py 2023 && python3 -I tests/abgleich_2023.py
 ```

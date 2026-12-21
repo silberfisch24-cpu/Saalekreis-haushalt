@@ -41,3 +41,8 @@ Die übrigen Prüfzeilen in der Tabelle `pruefung` (Stellenplan, Anlagen, Kennza
 ## Aufbau
 `python3 -I scripts/extract_vorjahre.py raw/pdf/2022_Beschluss_HH-Plan.pdf HH2022_HP data/hh2022/plaene.csv 2022`
 → `python3 -I scripts/build_db.py 2022` → `python3 -I tests/plausi_vorjahre.py 2022 <ja_eckwerte.csv>`
+
+## Nachtrag 21.12.2026: Produktwerte aus dem Entwurf HH 2022
+Ist 2020 (vorläufig) und Ansatz 2021 je Produkt und Sachkonto aus dem Entwurf HH 2022 (`HH2022_E`) als Planstand „Entwurf“
+(`data/hh2022/plaene_entwurf.csv`), dazu Stellen je Produkt (Teilstellenpläne HH2022_HP S. 130–257) und Kennzahlen des
+Entwurfs. Prüfungen und Grenzen: `data/zeitreihe/BERICHT_VERGLEICHBARKEIT.md`.

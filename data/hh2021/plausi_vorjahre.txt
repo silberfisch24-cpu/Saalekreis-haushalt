@@ -40,5 +40,19 @@ OK [4] Ansatz 2021 Finanzplan Z. 23 (HH2021_T1 S. 109) = JA-Spalte „Plan 2021�
 OK [4] Ansatz 2021 Finanzplan Z. 25 (HH2021_T1 S. 109) = JA-Spalte „Plan 2021“ (REG_2020_2021_JA_Jahresabschluss S. 66): Plan 4.216.100,00 / JA 4.216.100,00
 OK [4] Ansatz 2021 Finanzplan Z. 26 (HH2021_T1 S. 109) = JA-Spalte „Plan 2021“ (REG_2020_2021_JA_Jahresabschluss S. 66): Plan 4.467.000,00 / JA 4.467.000,00
 OK [4] Ansatz 2021 Finanzplan Z. 27 (HH2021_T1 S. 109) = JA-Spalte „Plan 2021“ (REG_2020_2021_JA_Jahresabschluss S. 66): Plan -250.900,00 / JA -250.900,00
+OK [6] Ansatz 2021 Ergebnisplan Z. 9: Plan 2021 (HH2021_T1 S. 108) = Spalte „Ansatz Vorjahr“ Plan 2022 (HH2022_HP S. 112): 371.731.700,00 / 371.731.700,00
+OK [6] Ansatz 2021 Ergebnisplan Z. 17: Plan 2021 (HH2021_T1 S. 108) = Spalte „Ansatz Vorjahr“ Plan 2022 (HH2022_HP S. 112): 378.282.000,00 / 378.282.000,00
+OK [6] Ansatz 2021 Ergebnisplan Z. 22: Plan 2021 (HH2021_T1 S. 108) = Spalte „Ansatz Vorjahr“ Plan 2022 (HH2022_HP S. 112): -6.550.300,00 / -6.550.300,00
+OK [6] Ansatz 2021 Finanzplan Z. 8: Plan 2021 (HH2021_T1 S. 109) = Spalte „Ansatz Vorjahr“ Plan 2022 (HH2022_HP S. 113): 362.691.900,00 / 362.691.900,00
+OK [6] Ansatz 2021 Finanzplan Z. 15: Plan 2021 (HH2021_T1 S. 109) = Spalte „Ansatz Vorjahr“ Plan 2022 (HH2022_HP S. 113): 364.122.600,00 / 364.122.600,00
+OK [6] Ansatz 2021 Finanzplan Z. 19: Plan 2021 (HH2021_T1 S. 109) = Spalte „Ansatz Vorjahr“ Plan 2022 (HH2022_HP S. 113): 18.625.700,00 / 18.625.700,00
+OK [6] Ansatz 2021 Finanzplan Z. 22: Plan 2021 (HH2021_T1 S. 109) = Spalte „Ansatz Vorjahr“ Plan 2022 (HH2022_HP S. 113): 25.148.700,00 / 25.148.700,00
+OK [6] Ansatz 2021 Finanzplan Z. 25: Plan 2021 (HH2021_T1 S. 109) = Spalte „Ansatz Vorjahr“ Plan 2022 (HH2022_HP S. 113): 4.216.100,00 / 4.216.100,00
+OK [6] Ansatz 2021 Finanzplan Z. 26: Plan 2021 (HH2021_T1 S. 109) = Spalte „Ansatz Vorjahr“ Plan 2022 (HH2022_HP S. 113): 4.467.000,00 / 4.467.000,00
+OK [7] Entwurf: Σ Produkte = Teilhaushalt (Ist, 10 Teilhaushalte gedruckt): 250 Summen, 0 Abweichungen []
+OK [7] Entwurf: Σ Sachkonten = Produktzeile (Ist): 879 Summen, 0 Abweichungen []
+OK [7] Info Ist 2019 Z. 9: Entwurf (Σ Produkte) / Beschluss (HH2021_T1 S. 108) / Jahresabschluss: 344.997.798,13 / 345.000.819,89 / 346.440.776,28
+OK [7] Info Ist 2019 Z. 17: Entwurf (Σ Produkte) / Beschluss (HH2021_T1 S. 108) / Jahresabschluss: 341.302.375,59 / 341.262.027,24 / 343.542.808,62
+OK [7] Info Ist 2019 Z. 18: Entwurf (Σ Produkte) / Beschluss (HH2021_T1 S. 108) / Jahresabschluss: 3.695.422,54 / 3.738.792,65 / 2.897.967,66
 
-40 Prüfungen, 28 ok, 12 Befunde
+54 Prüfungen, 42 ok, 12 Befunde

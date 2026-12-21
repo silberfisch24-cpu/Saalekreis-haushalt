@@ -14,8 +14,9 @@ import csv, sqlite3, pathlib
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 OUT = ROOT / "data" / "zeitreihe"
 DBS = sorted(p for p in (ROOT / "db").glob("haushalt*.sqlite"))
-# DBs mit zusätzlichem Planstand „Entwurf“ nur für das Ist je Produkt (2021: Ist 2019 aus dem Entwurf HH 2021)
-NUR_IST_ENTWURF = {"haushalt_2021.sqlite"}
+# DBs mit zusätzlichem Planstand „Entwurf“ nur für Produktwerte, die der Beschluss nicht druckt (2021: Ist 2019 aus dem
+# Entwurf HH 2021; 2022: Ist 2020 und Ansatz 2021 aus dem Entwurf HH 2022)
+NUR_IST_ENTWURF = {"haushalt_2021.sqlite", "haushalt_2022.sqlite"}
 
 
 def lade():

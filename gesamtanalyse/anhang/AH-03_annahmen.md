@@ -21,7 +21,7 @@ Ohne Gegensteuern fehlen 2032 nach der korrigierten Planung 118,1 Mio. EUR [M]. 
 | 4 | Die Kosten steigen ab 2028 so schnell wie im Durchschnitt 2020 bis 2025: Personal um 5,9 %, Jugendhilfe um 7,4 %, Soziales um 8,75 % im Jahr. Die übrigen Bereiche brauchen jedes Jahr 4,5 Mio. EUR mehr. | Durchschnittliche Steigerung aus den Jahresergebnissen. Für die übrigen Bereiche ein fester Betrag, weil Sonderfälle 2024 und 2025 eine Prozentrate verzerren würden.[^3] | 1 Prozentpunkt mehr: −12,6; weniger: +12,2. Durchschnitt 2021–2025 statt 2020–2025: −18,5. Übrige Bereiche wie im Plan: +22,4 |
 | 5 | Die Einnahmen entwickeln sich wie bisher. Was für 2027 bis 2029 schon bekannt ist, gilt wie im Plan. **Das Grundmodell rechnet mit Variante a.** Zum Vergleich: b) Leuna zahlt dauerhaft 20 Mio. EUR weniger Gewerbesteuer, das bringt 8,1 Mio. EUR weniger Kreisumlage; c) wie b, zusätzlich zahlen die übrigen Gemeinden 5 % weniger Umlage. | Die Umlage der übrigen 19 Gemeinden stieg 2019 bis 2026 um 4,7 % im Jahr. 10 Mio. EUR Gewerbesteuer ergeben rund 4 Mio. EUR Kreisumlage.[^4] | Variante b: −8,6; Variante c: −15,1 |
 | 6 | Leuna zahlt ab 2030 rund 23,3 Mio. EUR Kreisumlage im Jahr, 2028 12,6 und 2029 12,3 Mio. EUR. | Durchschnitt 2019 bis 2027 ohne das Ausnahmejahr 2025; die Einzeljahre lagen zwischen 10,1 und 30,6 Mio. EUR.[^5] | 5 Mio. EUR mehr oder weniger: ±5,3. Mit Leunas eigener Planung für 2028 (5,2 statt 12,6 Mio. EUR) ändert sich das Ergebnis 2032 kaum (−0,2), das Eigenkapital ist aber um 8,4 Mio. EUR niedriger |
-| 7 | Die Gebühren bleiben gleich. Die Abfallgebühren zählen nicht mit, weil sie ihre Kosten selbst decken. | Gebühren ohne Abfall 2027: 8,2 Mio. EUR.[^6] | Steigen sie um 2 % im Jahr: +0,9 |
+| 7 | Die Gebühren bleiben gleich. Die Abfallgebühren zählen nicht mit, weil sie ihre Kosten selbst decken. | Gebühren ohne Abfall Ist 2025: 8,1 Mio. EUR.[^6] | Steigen sie um 2 % im Jahr: +0,9 |
 | 8 | Was über den Plan hinaus fehlt, wird zu 3 % Zins geliehen. Die Zinsen, die schon im Plan stehen, bleiben unverändert. | Übliche Größenordnung für Kassenkredite. | 5 % Zins: −3,0; 2 % Zins: +1,4 |
 
 ## B. Regeln für die Maßnahmen in Teil D
@@ -33,7 +33,7 @@ Diese Regeln bestimmen, was Teil D als erreichbar rechnet. Die korrigierte Planu
 | 9 | **Entgelte:** Die Musikschulen sollen 2032 realistisch 40 %, im besten Fall die Hälfte ihrer Kosten über Entgelte decken. Das geschieht in fünf gleichen Stufen von 2028 bis 2032, heute sind es 19 bis 21 %. Die Volkshochschule soll ebenfalls 50 % erreichen, Museen und Burg Querfurt 15 %, jeweils in drei Stufen von 2028 bis 2030. | Zusammen bringen die höheren Entgelte ab 2032 rund 1,6 Mio. EUR im Jahr [M]. |
 | 10 | **Stellen:** Die Zahl der Stellen sinkt bis 2032 schrittweise, höchstens bis auf den Stand von 2022. Das geschieht nur über Abgänge, ohne Entlassungen. | 2027 sind es 1.021,6 Stellen, 2022 waren es 932,2, also 89,4 weniger.[^7] |
 | 11 | **Abgänge:** Frei werden jedes Jahr die Stellen derer, die in Rente gehen, plus 2 % sonstige Abgänge. Die Fallsteuerung im Jugendamt wird immer nachbesetzt. Bis 2032 werden so rund 178 Stellen frei, doppelt so viele, wie für das Stellenziel nötig sind. | Altersabgänge 2028–2032: 3, 12, 26, 29 und 27; sonstige Abgänge 2 % von 867,4 besetzten Stellen, rund 17 im Jahr.[^10] |
-| 12 | **Leistungen ohne Spielraum:** 22 Leistungen mit 27,1 Mio. EUR Aufwand 2027 gibt der Kreis nur in fest vorgegebener Höhe weiter. Dort rechnet Teil D keine Einsparung. | Vorläufige Liste nach Leistungen [E]; die genaue Abgrenzung folgt in Teil D. |
+| 12 | **Leistungen ohne Spielraum:** 22 Leistungen mit 23,9 Mio. EUR Sach- und Transferaufwand im Ist 2025 gibt der Kreis nur in fest vorgegebener Höhe weiter. Dort rechnet Teil D keine Einsparung. | Vorläufige Liste nach Leistungen [E]; die genaue Abgrenzung folgt in Teil D. |
 | 13 | **Wie stark sich gegensteuern lässt:** Freiwillige Leistungen lassen sich am stärksten verändern, Pflichtaufgaben mit Spielraum nur teilweise. Bei Leistungen mit Rechtsanspruch, etwa den Hilfen zur Erziehung, wirkt nur der Preis und die Art der Hilfe. Vorbeugung wird nicht als Einsparung gerechnet. | Teil 5. |
 | 14 | **Umfang der Darstellung:** Teil D stellt jeden Bereich ab 1 Mio. EUR Zuschussbedarf ausführlich dar, Bereiche ab 0,25 Mio. EUR kurz. | Damit sind 99 % des Zuschussbedarfs erfasst [R]. |
 
@@ -42,6 +42,7 @@ Diese Regeln bestimmen, was Teil D als erreichbar rechnet. Die korrigierte Planu
 - **Ergebnis:** Einnahmen, die an keine Aufgabe gebunden sind (Kreisumlage, Schlüsselzuweisungen des Landes und übrige), abzüglich Personal, abzüglich des Sach- und Transferaufwands der Fachbereiche, abzüglich der Zinsen auf zusätzliche Kredite [M].
 - **Eigenkapital:** Stand Ende 2025 168,5 Mio. EUR, abzüglich der Haushaltsreste 2025 von 5,7 Mio. EUR; danach kommt jedes Jahresergebnis hinzu oder geht ab.[^8]
 - **Hebesatzpunkt:** 1 % der Umlagegrundlagen. Er wächst mit der Umlage: 2028 2,56 Mio. EUR, 2032 3,26 Mio. EUR.[^9]
+- **Basis der Maßnahmen:** Teil D rechnet vom Ist 2025 aus dem Haushalt 2027. Prozentmaßnahmen wachsen mit ihrem Kostenblock; Stellen und Entgelte werden mit 3,5 % im Jahr ab 2025 fortgeschrieben (bis 2032 Faktor 1,27). Jede Wirkung gilt in Euro von 2032 [M].
 - **2031 und 2032:** Der Plan endet 2030. Für die beiden Jahre danach wird jeder Kostenblock um denselben Betrag fortgeschrieben wie von 2029 auf 2030 [M].
 - **Ist 2025** ist vorläufig, weil der Jahresabschluss 2025 noch nicht geprüft ist.
 
@@ -62,7 +63,7 @@ Von 2023 bis 2025 stiegen die drei Blöcke sogar um 8,1 %, 10,9 % und 15,3 % im 
 [^3]: Teilergebnispläne TH 01–10 der Haushalte 2022–2027, u. a. HH2022_HP S. 262 ff. (Ist 2020); weitere Fundstellen zu Teil 6.
 [^4]: Kreisumlage je Gemeinde aus den Anlagen Kreisumlage der Haushaltspläne 2019–2027; Umrechnung von Gewerbesteuer in Kreisumlage: 10 Mio. EUR ergeben 4,05 Mio. EUR.
 [^5]: Kreisumlage je Gemeinde wie Fußnote 4; 2028: Schreiben der Kreisverwaltung vom 07.12.2026 (−18 Mio. EUR gegenüber 2027); 2029 und Leunas Plan 2028: Haushaltsplanung der Stadt Leuna.
-[^6]: HH2027_T1, Ergebnispläne der Produkte, Zeile 4.
+[^6]: HH2027_T1, Ergebnispläne der Produkte, Zeile 4, Spalte Ergebnis 2025.
 [^7]: HH2025_T1 S. 33; HH2027_T1 S. 38.
 [^8]: HH2027_T1 S. 22 und 92.
 [^9]: HH2027_ANL3 S. 3.

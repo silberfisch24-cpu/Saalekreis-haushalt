@@ -4,9 +4,9 @@
 
 ## Kernaussage
 
-**Die Gesamtanalyse umfasst 163 Punkte, davon 119 in Teil D.** 44 Produkte ab 1 Mio. EUR Zuschussbedarf bekommen einen vollen Steckbrief; sie stehen für 85 % des Zuschussbedarfs der Teilhaushalte 01–09 von 236,8 Mio. EUR (Plan 2027, HH2027_T1 Ergebnisplan Zeile 25 [R]). 66 Produkte zwischen 0,25 und 1 Mio. EUR bekommen einen Kurzsteckbrief, der Rest steht in einer Sammelzeile je Teilhaushalt.
+**Die Gesamtanalyse umfasst 166 Punkte, davon 119 in Teil D.** 44 Produkte ab 1 Mio. EUR Zuschussbedarf bekommen einen vollen Steckbrief; sie stehen für 85 % des Zuschussbedarfs der Teilhaushalte 01–09 von 236,8 Mio. EUR (Plan 2027, HH2027_T1 Ergebnisplan Zeile 25 [R]). 66 Produkte zwischen 0,25 und 1 Mio. EUR bekommen einen Kurzsteckbrief, der Rest steht in einer Sammelzeile je Teilhaushalt.
 
-![Teil D Einzelanalysen trägt 73 % aller Punkte](grafiken/punkte_je_teil.svg)[^1]
+![Teil D Einzelanalysen trägt 72 % aller Punkte](grafiken/punkte_je_teil.svg)[^1]
 
 ## So ist die Liste gebaut
 
@@ -65,11 +65,19 @@
 | C-04 | Konnexität Bund und Land | voll | C |  | G1 T12; G2 5.2 (Konnexität); G6 2.8; ROH 11 |
 | C-05 | Asyl Erstattung über Pauschale | kurz | C |  | G3 1.2; G3 1.3; G1 T12 2 (Faktencheck Asyl); G3 9 Nr. 8; G5 1.2 (AufnG); ROH Zusatz 14 |
 | C-06 | Kostenrisiko Jugendhilfe in der Finanzplanung | voll | C |  | G3 4.2 (Jugendhilfe); G3 4.3; G1 T3 2 (FP 2028–2030); G3 9 Nr. 3; G6 2.4 |
-| C-07 | Investitionen Mittelabfluss und Überträge | voll | C |  | G3 2.2 (A4); G3 4.2 (KV-Antwort 4); G3 9 Nr. 6; G4 T2 3; G6 2.2; ROH 12; ROH Zusatz 3 |
-| C-08 | Sondervermögen Infrastruktur | kurz | C |  | G1 T10 V2; G2 5.2 (LuKIFG); G3 4.2 (Luppe-Brücke); G6 2.2; ROH 12 |
 | C-10 | Korrigierte Planung und Lücke bis 2032 | voll | C |  | G6 2.9 (T19); T19-Bericht; ROH 1 |
 | C-11 | Ausgleichspfad und Best Case | voll | C |  | G6 2.9 (T19); G6 4 Nr. 2; ROH 29 |
 | C-09 | Kredite Zinsen Verpflichtungsermächtigungen | voll | C |  | G1 T10 V1 V3; G3 4.2 (Mittelfristige Themen); G6 2.2; G1 T10 3; ROH 12 |
+
+### Teil V Vermögen, Investitionen
+
+| ID | Titel | Stufe | Paket | Zuschussbedarf 2027 Mio. EUR | Fundstellen |
+|---|---|---|---|---:|---|
+| V-01 | Feste Folgelast aus Investitionen | voll | V |  | T26 (Netto-Abschreibung HH2027_T1 S. 37; Zinsen S. 121) |
+| V-02 | Was der Plan nicht enthält | voll | V |  | T26 (Anlage 2 Werterhaltung; Förderenden) |
+| V-03 | Mittelabfluss und gebundenes Geld | voll | V |  | G3 2.2 (A4); G3 4.2 (KV-Antwort 4); G3 9 Nr. 6; G4 T2 3; G6 2.2; ROH 12; ROH Zusatz 3 |
+| V-04 | Sondervermögen Infrastruktur | kurz | V |  | G1 T10 V2; G2 5.2 (LuKIFG); G3 4.2 (Luppe-Brücke); G6 2.2; ROH 12 |
+| V-05 | Förderquote und Pflichtangaben für Investitionen | voll | V |  | T26 (HH2027_T1 S. 35; § 11 Abs. 2 KomHVO LSA) |
 
 ### Teil D Einzelanalysen
 

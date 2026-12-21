@@ -2,7 +2,7 @@
 
 > Automatisch erzeugt mit `python3 -I gesamtanalyse/werkzeuge/register.py`. Nicht von Hand ändern.
 
-**Kernaussage:** 175 Punkte im Register, davon 53 mit Dokument und 122 noch ohne Dokument. 65 Fragen an die Verwaltung gesammelt. Keine Form- oder Ablagefehler.
+**Kernaussage:** 175 Punkte im Register, davon 53 mit Dokument und 122 noch ohne Dokument. 66 Fragen an die Verwaltung gesammelt. Keine Form- oder Ablagefehler.
 
 | Zählung | Verteilung |
 |---|---|

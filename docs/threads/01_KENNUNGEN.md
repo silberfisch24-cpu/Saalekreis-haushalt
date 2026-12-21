@@ -15,6 +15,7 @@
 | T20 / T20.x | Gesamtanalyse Konsolidierung: T20 Steuerung, T20.V Ablage, T20.Q Qualität, T20.0 Maßstab, T20.I Punkteliste, T20.AB/C/Dxx/E Teile | `gesamtanalyse/` (Unterordner je Kennung: `gesamtanalyse/00_steuerung/AUFTRAEGE.md`) |
 | T21 / T22 | Controlling vier Ebenen / Rahmenverträge Pflichtleistungen | `analysen/controlling/`, `rahmenvertraege/` |
 | T23 / T24 | Leitlinien und Handlungsrahmen / Kreisumlage § 99 KVG LSA (Teile der Gesamtanalyse) | `gesamtanalyse/0_einleitung/`, `gesamtanalyse/anhang/` |
+| T25 / T25.x | Personalkosten-Stellschrauben (T25.1 Stellenplan je Entgeltgruppe, T25.R Recherche) | `analysen/personalkosten/` |
 | P | Unabhängige Prüfung (prüft und merged PRs) | `docs/pruefung/` |
 | R | Rechtsgrundlagen LSA | `docs/06_RECHTSGRUNDLAGEN.md`, `docs/recht/` |
 | A | Aufräumlauf alle 2 Nächte (Struktur, keine Inhalte) | `docs/` (Struktur), `docs/archiv/` |

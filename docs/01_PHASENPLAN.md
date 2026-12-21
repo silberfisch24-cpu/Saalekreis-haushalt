@@ -3,7 +3,7 @@
 > **Leitdokument (≤ 3 KB).** Nur aktueller Stand und nächster Schritt; Historie in `docs/archiv/01_PHASENPLAN_bis_2026-12-16.md`
 > und `CHANGELOG.md`. Versionierung: 0.x nicht durchgängig nutzbar · x.0 nutzbare Stufe · x.y abgenommene Etappe.
 
-## Stand (19.12.2026)
+## Stand (21.12.2026)
 - **Version:** 0.1 im Repo (keine Tags). Neue Versionsnummer für den nutzbaren Stand HH 2027 vergibt der Koordinator mit Christian.
 - **HH 2027** (BV 062/2026, Planstand „Vorlage“): voll in der DB, Haushaltsatlas online (Datenversion unten auf jeder Seite),
   Auswertungen in 5 Kategorien, Prüfung durch P.
@@ -29,6 +29,6 @@ Ausführliche Abnahmekriterien je Phase: Archivfassung (gelten weiter).
 
 ## Nächste Schritte
 1. QA-Gate für Code und Daten (Vorschlag `/mnt/project-files/qa/QA_ANALYSE_2026-12-16.md`) – wartet auf Christian.
-2. Gesamtanalyse Haushaltskonsolidierung (T20, E-022).
+2. Gesamtanalyse Haushaltskonsolidierung (T20, E-022), Personalkostenmodell (T25, `analysen/personalkosten/`).
 3. Offene Punkte und Fragen an die Kämmerei: `05_OFFENE_PUNKTE.md`.
 4. Aufräumlauf alle 2 Nächte (Thread A), Berichte in `/mnt/project-files/a/`.

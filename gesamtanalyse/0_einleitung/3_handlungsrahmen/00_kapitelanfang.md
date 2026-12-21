@@ -3,25 +3,22 @@ id: 3-00
 teil: "3"
 titel: Teil 3 – Handlungsrahmen
 status: Entwurf
-quellenstand: teilweise
+quellenstand: original
 ---
+
+*Was müssen wir, und was dürfen wir?*
 
 ## Kernaussage
 
-Gesetz und Land legen zehn Mindestanforderungen an das Konzept fest; der Saalekreis erfüllt heute eine weitgehend, sechs nicht. Für die Kreisumlage gibt es keine feste Punktgrenze: Die Grenze ist die Leistungsfähigkeit der Gemeinden, und der Zeitpunkt zählt mehr als die Höhe. Was nicht trägt, sind Hoffen auf Einnahmen, Warten auf das Land und pauschale Sperren.
+Gesetz und Land verlangen ein Konsolidierungskonzept mit festem Ausgleichsjahr, bezifferten Maßnahmen und einem Beschluss des Kreistags; daraus ergeben sich zehn Mindestanforderungen. Der Saalekreis erfüllt heute eine weitgehend, drei teilweise und sechs nicht, und alle offenen kann er selbst schließen. Für die Kreisumlage gibt es keine feste Punktgrenze: Die Grenze ist die Leistungsfähigkeit der Gemeinden, und der Zeitpunkt zählt mehr als die Höhe.
+
+![Von zehn Mindestanforderungen erfüllt der Saalekreis heute eine weitgehend](grafiken/3-00_1.svg)[^q1]
 
 ## Worum es geht
 
-Teil 3 steckt den Rahmen ab, in dem das Konzept entsteht: was es mindestens enthalten muss (3-01), was sich darüber hinaus bewährt hat (3-02), wie weit die Kreisumlage tragen kann (3-03) und welche Wege nicht tragen (3-04).
+Teil 3 beschreibt den Rahmen, der nicht verhandelbar ist: wann ein Konzept Pflicht ist und was es mindestens enthalten muss (Abschnitt 3.1) und wie weit die Kreisumlage tragen kann (Abschnitt 3.2). Was sich darüber hinaus bewährt hat, zeigt Teil 4.
 
-![Von zehn Mindestanforderungen erfüllt der Saalekreis eine weitgehend](grafiken/3-00_1.svg)[^q1]
+> **Beispiel Musikschulen.** Sie sind eine freiwillige Leistung. Das Gesetz stellt Entgelte vor die Kreisumlage; in Merseburg und Querfurt decken die Entgelte nach dem Plan 2027 nur rund ein Fünftel der Kosten (19 und 21 %).[^q2]
 
-<details><summary>Weitere Details</summary>
-
-- „Nie über 10 Punkte“ ist rechtlich keine Grenze, sondern eine politische Selbstbindung; tragfähig ist sie nur, wenn der Kreis zuerst seine Aufwandsseite nachweisbar ausschöpft (3-03, K4).
-- Die Leitlinien, aus denen der Rahmen folgt, stehen in Teil 4; wie Hebel in den Steckbriefen gerechnet werden, regelt Teil 5.
-
-
-[^q1]: Prüfliste in 3-01; Stand Haushaltsplan 2027 und Genehmigung 2026; Bewertung [E].
-
-</details>
+[^q1]: § 100 KVG LSA; §§ 20, 26 KomHVO LSA; MI-Hinweise HKK 2024/2026; HH 2027; LVwA_GEN_HH2026. Einstufung [E], Prüfliste in Abschnitt 3.1.
+[^q2]: HH2027_T1 S. 511 und 515 (Entgelte zu Kosten der Produkte 26311 und 26312).

@@ -2,7 +2,7 @@
 id: V-02
 teil: V
 titel: Was der Plan nicht enthält
-status: Entwurf
+status: vorläufig abgeschlossen
 quellenstand: original
 ---
 

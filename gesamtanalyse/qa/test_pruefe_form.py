@@ -18,6 +18,7 @@ def lauf(wurzel):
     codes = pf.lade_massstab(T / "gut/0_massstab/MASSSTAB.md")
     bef = [pf.pruefe_datei(p, wurzel, pf.lade_begriffe(), codes, {}) for p in korpus]
     pf.querschnitt(bef, korpus)
+    pf.verweise_anhang(bef, korpus)
     return {b.datei.name: b for b in bef}
 
 
@@ -37,12 +38,14 @@ erwarte(gut["MASSSTAB.md"].info.get("kapitel"), "Kapiteldokument nicht als solch
 s = lauf(T / "schlecht")["99998_Testfall_schlecht.md"]
 texte = " | ".join(t for _, t in s.fehler)
 for erwartet in ["th „99“ muss zweistellig in Anführungszeichen", "id „D99-99997“ passt nicht", "titel",
-                 "rechtsbindung „Pflicht mit Ermessen“", "ampel „orange“", "hebel_real_mio (0.5) größer",
+                 "rechtsbindung „Pflicht mit Ermessen“", "hebel_real_mio (0.5) größer",
                  "massstab leer", "Platzhalter", "Kernaussage hat 4 Sätze", "nicht als erster Abschnitt",
                  "offene Tabelle", "keine Grafik", "Datendatei fehlt",
                  "nicht nummeriert", "Belege", "Weitere Details", "Ablage"]:
     erwarte(erwartet in texte, f"schlecht: Fehler „{erwartet}“ nicht erkannt")
 erwarte(any("Wertung ohne" in t for _, t in s.pruefen), "schlecht: Wertung ohne Kennzeichen nicht erkannt")
+erwarte(not any("ampel" in t or "pruefstand" in t for _, t in s.fehler + s.pruefen),
+        "C1: ampel/pruefstand werden ignoriert, aber gemeldet")
 
 # Satzzählung mit Abkürzungen und Datumsangaben
 for satz, n in [("Der Bedarf steigt um 1,2 Mio. EUR bis 2030 (HH 2027 S. 12). Das ist viel.", 2),
@@ -69,7 +72,6 @@ with tempfile.TemporaryDirectory() as tmp2:
     b2 = pf.pruefe_datei(f2, ziel, [], {"GG1", "GG3", "K1"}, {})
     t2 = " | ".join(t for _, t in b2.fehler)
     erwarte("echte Pflicht: Hebel" in t2, "Hebelregel echte Pflicht nicht erkannt")
-    erwarte("Ampel grün, aber" in t2, "Ampelregel grün nicht erkannt")
 
 # DOKUPRAXIS §6 (#277): Kapitelanfänge A–C, E einheitlich
 KA = "---\nid: C-00\nteil: C\ntitel: {t}\nstatus: Entwurf\n---\n\n## Kernaussage\n\nEin Satz.\n"
@@ -165,8 +167,54 @@ with tempfile.TemporaryDirectory() as tmp7:
     schlecht_ah.write_text(AH.format(i="AH-2", t="Recherche", d="", e="Satz eins. Satz zwei. Satz drei. Satz vier."),
                            encoding="utf-8")
     t7 = " | ".join(t for _, t in pf.pruefe_datei(schlecht_ah, w, [], set(), {}).fehler)
-    erwarte("erwartet AH-<nr>" in t7 and "Feld dient fehlt" in t7,
+    erwarte("erwartet AH-<Kapitel-ID>" in t7 and "Feld dient fehlt" in t7,
             f"Anhang-Fehler nicht erkannt: {t7}")
+
+# DOKUPRAXIS A5/A6 (21.12.2026): Sonderkapitel, Teilseite, Kopfverweis auf genau einen Anhang
+SK = ("---\nid: D99-SON\nteil: D\nseitentyp: sonderkapitel\ntitel: Sonder\nrechtsbindung: freiwillig\n"
+      "status: Entwurf\nprodukte: {pr}\n{ah}---\n\n## Kernaussage\n\nEin Satz.\n")
+with tempfile.TemporaryDirectory() as tmp8:
+    w = Path(tmp8)
+    (w / "D_einzelanalysen/TH99").mkdir(parents=True)
+    (w / "anhang").mkdir()
+    (w / "anhang/AH-07_x.md").write_text("---\nid: AH-07\nteil: AH\ntitel: Anhang 7 – X\nstatus: Entwurf\n"
+                                         "dient: D99-SON\n---\n", encoding="utf-8")
+    gut_sk = w / "D_einzelanalysen/TH99/D99-SON_sonder.md"
+    gut_sk.write_text(SK.format(pr="[99991, 99992]", ah="anhang: AH-07\n"), encoding="utf-8")
+    teil2 = w / "D_einzelanalysen/TH99/D99-SON_2.md"
+    teil2.write_text("---\nid: D99-SON-2\nteil: D\ntitel: Befund\n---\n\nText.\n", encoding="utf-8")
+    schlecht_sk = w / "D_einzelanalysen/TH99/D99-ZWEI_x.md"
+    schlecht_sk.write_text(SK.format(pr="[123]", ah="anhang: [AH-07, AH-08]\n").replace("D99-SON", "D99-ZWEI"),
+                           encoding="utf-8")
+    ohne = w / "D_einzelanalysen/TH99/D99-OHNE_x.md"
+    ohne.write_text(SK.format(pr="[99991, 99992]", ah="anhang: AH-09\n").replace("D99-SON", "D99-OHNE"),
+                    encoding="utf-8")
+    korpus = [gut_sk, teil2, schlecht_sk, ohne, w / "anhang/AH-07_x.md"]
+    bef = {b.datei.name: b for b in (pf.pruefe_datei(x, w, [], set(), {}) for x in korpus)}
+    pf.verweise_anhang(list(bef.values()), korpus)
+    g8 = bef["D99-SON_sonder.md"]
+    erwarte(not g8.fehler and not g8.pruefen and g8.info.get("art") == "Sonderkapitel",
+            f"Sonderkapitel gut beanstandet: {g8.fehler} {g8.pruefen}")
+    erwarte(not bef["D99-SON_2.md"].fehler, f"Teilseite beanstandet: {bef['D99-SON_2.md'].fehler}")
+    t8 = " | ".join(t for _, t in bef["D99-ZWEI_x.md"].fehler + bef["D99-ZWEI_x.md"].pruefen)
+    erwarte("produkte muss eine Liste" in t8 and "nennt 2 Anhänge" in t8, f"Sonderkapitel schlecht: {t8}")
+    erwarte(any("AH-09 – Anhang nicht gefunden" in t for _, t in bef["D99-OHNE_x.md"].pruefen), "Anhangziel fehlt")
+erwarte(any("kein Anhang" in t for _, t in k.pruefen), f"A6: Kapitelanfang ohne anhang nicht gemeldet: {k.pruefen}")
+# Spiegelanhang AH-<Kapitel-ID> und Status „vorläufig abgeschlossen“ (T20, 21.12.)
+with tempfile.TemporaryDirectory() as tmp9:
+    w = Path(tmp9)
+    (w / "D_einzelanalysen/TH98").mkdir(parents=True)
+    (w / "anhang").mkdir()
+    ka = w / "D_einzelanalysen/TH98/00_kapitelanfang.md"
+    ka.write_text("---\nid: D98-00\nteil: D\ntitel: TH 98 – Test\nstatus: vorläufig abgeschlossen\n---\n\n"
+                  "## Kernaussage\n\nEin Satz.\n", encoding="utf-8")
+    ah = w / "anhang/AH-D98_test.md"
+    ah.write_text("---\nid: AH-D98\nteil: AH\ntitel: Anhang D98 – Test\nstatus: vorläufig abgeschlossen\n"
+                  "dient: D98-00\n---\n\nText.\n", encoding="utf-8")
+    bef = [pf.pruefe_datei(x, w, [], set(), {}) for x in (ka, ah)]
+    pf.verweise_anhang(bef, [ka, ah])
+    alle = [t for b9 in bef for _, t in b9.fehler + b9.pruefen]
+    erwarte(not any(("AH-" in t and "kein Hauptdokument" not in t) or "status" in t or "kein Anhang" in t for t in alle), f"AH-D98/Status beanstandet: {alle}")
 
 # Regel 11: öffentliches Repo
 import tempfile  # noqa: E402

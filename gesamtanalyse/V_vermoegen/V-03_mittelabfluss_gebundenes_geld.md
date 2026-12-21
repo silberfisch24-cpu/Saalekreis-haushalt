@@ -2,7 +2,7 @@
 id: V-03
 teil: V
 titel: Mittelabfluss und gebundenes Geld
-status: Entwurf
+status: vorläufig abgeschlossen
 ampel: gelb
 massstab: [GG1, K5]
 quellenstand: original

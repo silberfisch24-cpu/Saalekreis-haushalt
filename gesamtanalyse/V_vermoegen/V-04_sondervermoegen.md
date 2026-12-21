@@ -2,7 +2,7 @@
 id: V-04
 teil: V
 titel: Sondervermögen Infrastruktur
-status: Entwurf
+status: vorläufig abgeschlossen
 ampel: gelb
 massstab: [GG3]
 quellenstand: original

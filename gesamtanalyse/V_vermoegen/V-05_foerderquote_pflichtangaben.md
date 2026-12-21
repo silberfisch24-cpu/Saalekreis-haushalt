@@ -2,7 +2,7 @@
 id: V-05
 teil: V
 titel: Förderquote und Pflichtangaben für Investitionen
-status: Entwurf
+status: vorläufig abgeschlossen
 quellenstand: original
 ---
 

@@ -69,12 +69,7 @@ def zielpaket(s, d=0.02, pkt=10, v=BEST_B, extra=None):
     Gleiche Rechnung wie best_case() im Modell, zusätzlich mit Kreisumlagepunkten und optionaler Mehreinnahme."""
     out, mehr = {}, 0.0
     for j in J:
-        n = j - 2027
-        niveau = v["regenschirm"] * (M["basis_h4"] - M["basis_h1"]) + v["frei"] * M["basis_frei_bc"]
-        if v["stellen2022"]:
-            niveau += M["abbau_stellen"](n) * M["EUR_JE_STELLE"]
-        zus = (M["Z27"] - niveau) * (1 + d) ** n - (M["gebuehren_ziel"](j) * (1 - v["frei"]) if v["gebuehr"] else 0.0)
-        zus = min(zus, M["zuschuss_fach"](s, j))
+        zus = M["best_case_zus"](v, d, s, j)
         dck = M["SZ"][s][j]["Z10X"] - M["SZ"][s][j]["P10"] + pkt * M["punkt"](s, j) + (extra or {}).get(j, 0.0)
         e = dck - zus - M["A"]["zins_kassenkredit"] * max(mehr, 0)
         mehr += M["erg_b0"](j) - e
@@ -126,7 +121,7 @@ def v_nsr_plan():
     M["_NSR_PLAN"] = True
 
 
-geb_basis = M["basis_geb"]   # Gebühren (Zeile 4) TH 01–09 ohne Abfall und Ausnahmen, Plan 2027
+geb_basis = M["basis_geb"]   # Gebühren (Zeile 4) TH 01–09 ohne Abfall und Ausnahmen, Ist 2025 (HH 2027)
 GEB_PLUS = {j: geb_basis * (1.02 ** (j - 2027) - 1) for j in J}
 
 # (Annahme-Nr., Bezeichnung, Änderung, Szenario, Mehreinnahme, Paketparameter)
@@ -223,7 +218,7 @@ def modellzahlen():
             "zielpaket_eigenkapital": {j: r(v) for j, v in ekzp.items()},
         }
     out["zielpaket"] = {"massnahmen": "Best Case B: Stellen bis 2032 auf Stand 2022 (nur Abgänge), Regenschirm −10 % auf "
-                                      "Sach- und Transferbedarf außerhalb echter Pflicht, freiwillige Leistungen −50 %, "
+                                      "Sach- und Transferbedarf außerhalb echter Pflicht, freiwillige Leistungen −25 % des Rests (Regelwerk B4), "
                                       "Entgelte nach Zieldeckung",
                         "kostendeckel_pct": 2, "kreisumlage_punkte_ab_2028": 10}
     return out
@@ -367,7 +362,7 @@ def main():
                                "leuna_ku_2029": A["leuna_ku_2029"], "leuna_ku_ab2030": r(A["leuna_ku_ab2030_a"]),
                                "leuna_minus_b": r(A["leuna_gewst_minus_b"] * A["ku_je_gewst"]),
                                "uebrige_wachstum_pct": r(A["wachstum_uebrige19"] * 100),
-                               "gebuehren_basis_2027": r(geb_basis),
+                               "gebuehren_basis_ist2025": r(geb_basis),
                                "stellen": {j: {"stellen": s[0], "besetzt": s[1]} for j, s in M["STELLEN"].items()},
                                "stellen_2027_ueber_2022": r(SICHER["ziel_abbau"], 1),
                                "abgaenge_kumuliert": {2027 + n: r(M["abgaenge_kum"](n), 1) for n in range(1, 6)},
@@ -375,7 +370,7 @@ def main():
                                "sonstige_abgaenge_je_jahr": r(A["sonstige_abgaenge"] * (M["BES27"] - M["BES_AUSGENOMMEN"]), 1),
                                "besetzt_ohne_fallsteuerung": r(M["BES27"] - M["BES_AUSGENOMMEN"], 1),
                                "zins_b1_a": {j: r(M["SZ"]["a"][j]["ZINS"]) for j in J},
-                               "basis_echte_pflicht_2027": r(M["basis_pflicht"]),
+                               "basis_echte_pflicht_ist2025": r(M["basis_pflicht"]),
                                "echte_pflicht_produkte": len(M["ECHTE_PFLICHT"]),
                                "eigenkapital_ende_2025": M["EK_2025"], "haushaltsreste_2025": M["HH_RESTE_2025"],
                                "umlagegrundlagen_2027": r(M["UMLAGEGRUNDLAGEN_2027"]),

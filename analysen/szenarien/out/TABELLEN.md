@@ -71,7 +71,7 @@ Christian 17.12.2026 12:24: Für 2027 kommen nur akute Maßnahmen in Frage, Haus
 |---|---:|---|
 | Haushaltssperre 5 %, Wirkung 50 % | 1,13 | Sachaufwand und freiwillige Zuschüsse außerhalb Jugend und „echter Pflicht“ Ist 2025: 38,4, auf 2027 mit B1 |
 | Haushaltssperre 5 %, Wirkung 100 % | 2,26 | Sachaufwand und freiwillige Zuschüsse außerhalb Jugend und „echter Pflicht“ Ist 2025: 38,4, auf 2027 mit B1 |
-| Entgelte freiwillig: erste Stufe Zieldeckung ab 1.12.2027 | 0,03 | Jahreswert erste Stufe 0,35, wirksam 1 Monat [A] |
+| Entgelte freiwillig: erste Stufe Zieldeckung ab 1.12.2027 | 0,02 | Jahreswert erste Stufe 0,26, wirksam 1 Monat [A] |
 
 Gebühren mit Bundes-/Landessätzen bleiben konstant (keine Sofortwirkung). Die Entgelte freiwilliger Einrichtungen steigen ab 2028 in Stufen (H2: Musikschulen fünf Stufen bis 2032, übrige drei bis 2030). Sperre und Gebühren zusammen verbessern 2027 um höchstens 2,3 bei einem geplanten Fehlbetrag von 35,0.
 
@@ -96,7 +96,7 @@ Auf dem Pfad bleibt das Eigenkapital positiv (Tiefpunkt Ende 2031: 19,7). Die au
 | H1 freiwillige Leistungen −25 % | 2,4 | 2,6 | 2,7 | 2,9 | 3,1 | Zuschussbedarf Ist 2025 der 15 freiwilligen Produkte ohne Abschreibungen: 8,0, davon ohne Personal 2,4 (T5) |
 | H1 freiwillige Leistungen −50 % | 4,8 | 5,2 | 5,5 | 5,8 | 6,2 |  |
 | H1 freiwillige Leistungen −100 % | 9,7 | 10,3 | 11,0 | 11,7 | 12,4 |  |
-| H2 Entgelte freiwillig nach Zieldeckung (KVHS/Musikschulen 50 %, Museen 15 %) | 0,3 | 0,7 | 1,1 | 1,4 | 1,8 | Lücke bis Zieldeckung 1,40 (KVHS/Musikschulen 50 %, Museen und Burg 15 % der Kosten Ist 2025, × 1,035 je Jahr ab 2025), Musikschulen in fünf Stufen bis 2032 (Christian 13:19), übrige in drei Stufen bis 2030 [A]; Gebühren mit Bundes-/Landessätzen (8,1) konstant; eigene Amtsgebühren konstant (Christian 13:21) |
+| H2 Entgelte freiwillig nach Zieldeckung (KVHS 50 %, Musikschulen 40 %, Museen 15 %) | 0,3 | 0,5 | 0,8 | 1,1 | 1,3 | Lücke bis Zieldeckung 1,01 (KVHS 50 %, Musikschulen 40 % realistisch, Museen und Burg 15 % der Kosten Ist 2025, × 1,035 je Jahr ab 2025), Musikschulen in fünf Stufen bis 2032 (Christian 13:19), übrige in drei Stufen bis 2030 [A]; Gebühren mit Bundes-/Landessätzen (8,1) konstant; eigene Amtsgebühren konstant (Christian 13:21) |
 | H3 Kreisumlage +1 Punkte | 2,6 | 2,7 | 3,0 | 3,1 | 3,3 | 1 Punkt auf alle Hebesätze = 1 % von 287,3 Umlagegrundlagen 2027 (HH2027_ANL3 S. 3) = 2,87, wächst mit der Kreisumlage |
 | H3 Kreisumlage +3 Punkte | 7,7 | 8,0 | 9,1 | 9,4 | 9,8 |  |
 | H3 Kreisumlage +5 Punkte | 12,8 | 13,3 | 15,1 | 15,7 | 16,3 |  |
@@ -127,20 +127,20 @@ Auf dem Pfad bleibt das Eigenkapital positiv (Tiefpunkt Ende 2031: 19,7). Die au
 | Fehlbetrag B1-a | 62,4 | 77,1 | 84,8 | 100,8 | 118,1 |
 | Fehlbetrag B1-b | 62,4 | 77,1 | 92,9 | 109,1 | 126,7 |
 | Fehlbetrag B1-c | 67,3 | 82,3 | 98,5 | 115,2 | 133,2 |
-| Paket 1 „Dämpfen“: H8-1 + H4 −5 % + H2 Zieldeckung: Wirkung | 9,5 | 13,0 | 16,8 | 20,8 | 25,2 |
-| → Ergebnis B1-a mit Paket 1 „Dämpfen“ | −52,9 | −64,0 | −67,9 | −80,0 | −92,9 |
-| → Hebesatzpunkte bis zum Pfad (B1-a) | 9,7 | 16,2 | 17,8 | 23,2 | 28,5 |
-| → Ergebnis B1-b mit Paket 1 „Dämpfen“ | −52,9 | −64,0 | −76,0 | −88,3 | −101,5 |
-| → Hebesatzpunkte bis zum Pfad (B1-b) | 9,7 | 16,2 | 21,9 | 27,5 | 33,0 |
-| → Ergebnis B1-c mit Paket 1 „Dämpfen“ | −57,8 | −69,3 | −81,7 | −94,4 | −108,0 |
-| → Hebesatzpunkte bis zum Pfad (B1-c) | 12,2 | 19,0 | 25,0 | 31,0 | 36,8 |
-| Paket 2 „Konsequent“: H8-3 + H4 −10 % + H1 −50 % + H2 Zieldeckung: Wirkung | 17,5 | 21,8 | 26,4 | 31,2 | 36,5 |
-| → Ergebnis B1-a mit Paket 2 „Konsequent“ | −44,9 | −55,3 | −58,4 | −69,6 | −81,6 |
-| → Hebesatzpunkte bis zum Pfad (B1-a) | 6,6 | 12,9 | 14,7 | 19,9 | 25,0 |
-| → Ergebnis B1-b mit Paket 2 „Konsequent“ | −44,9 | −55,3 | −66,5 | −77,9 | −90,2 |
-| → Hebesatzpunkte bis zum Pfad (B1-b) | 6,6 | 12,9 | 18,5 | 24,0 | 29,3 |
-| → Ergebnis B1-c mit Paket 2 „Konsequent“ | −49,8 | −60,5 | −72,2 | −84,0 | −96,7 |
-| → Hebesatzpunkte bis zum Pfad (B1-c) | 8,9 | 15,6 | 21,4 | 27,3 | 32,9 |
+| Paket 1 „Dämpfen“: H8-1 + H4 −5 % + H2 Zieldeckung: Wirkung | 9,4 | 12,9 | 16,6 | 20,5 | 24,7 |
+| → Ergebnis B1-a mit Paket 1 „Dämpfen“ | −53,0 | −64,2 | −68,2 | −80,3 | −93,4 |
+| → Hebesatzpunkte bis zum Pfad (B1-a) | 9,8 | 16,3 | 17,9 | 23,4 | 28,6 |
+| → Ergebnis B1-b mit Paket 1 „Dämpfen“ | −53,0 | −64,2 | −76,3 | −88,7 | −102,0 |
+| → Hebesatzpunkte bis zum Pfad (B1-b) | 9,8 | 16,3 | 22,0 | 27,7 | 33,2 |
+| → Ergebnis B1-c mit Paket 1 „Dämpfen“ | −57,9 | −69,5 | −82,0 | −94,7 | −108,5 |
+| → Hebesatzpunkte bis zum Pfad (B1-c) | 12,2 | 19,1 | 25,1 | 31,1 | 36,9 |
+| Paket 2 „Konsequent“: H8-3 + H4 −10 % + H1 −50 % + H2 Zieldeckung: Wirkung | 17,4 | 21,6 | 26,1 | 30,9 | 36,0 |
+| → Ergebnis B1-a mit Paket 2 „Konsequent“ | −45,0 | −55,5 | −58,7 | −69,9 | −82,1 |
+| → Hebesatzpunkte bis zum Pfad (B1-a) | 6,6 | 13,0 | 14,8 | 20,0 | 25,2 |
+| → Ergebnis B1-b mit Paket 2 „Konsequent“ | −45,0 | −55,5 | −66,8 | −78,3 | −90,7 |
+| → Hebesatzpunkte bis zum Pfad (B1-b) | 6,6 | 13,0 | 18,6 | 24,1 | 29,5 |
+| → Ergebnis B1-c mit Paket 2 „Konsequent“ | −49,9 | −60,7 | −72,4 | −84,4 | −97,2 |
+| → Hebesatzpunkte bis zum Pfad (B1-c) | 8,9 | 15,6 | 21,6 | 27,4 | 33,1 |
 | Paket 3 „Inflationsdeckel“: Zuschussbedarf TH 01–09 höchstens +2 %/J (H5): Wirkung | 11,8 | 24,9 | 38,9 | 53,8 | 69,7 |
 | → Ergebnis B1-a mit Paket 3 „Inflationsdeckel“ | −50,6 | −52,2 | −45,9 | −47,0 | −48,4 |
 | → Hebesatzpunkte bis zum Pfad (B1-a) | 8,8 | 11,7 | 10,6 | 12,8 | 14,8 |
@@ -155,7 +155,7 @@ Hebesatzpunkte: so viele Punkte auf alle Hebesätze wären nötig, um im Jahr de
 
 Christian 17.12.2026 12:49. Der Zuschussbedarf der Fachbereiche (TH 01–09, inkl. Personal) wächst ab dem um Regenschirm und freiwillige Leistungen gesenkten Stand 2027 höchstens um 2 % bzw. 4 % im Jahr; Stellenabbau und Entgelte freiwilliger Einrichtungen kommen nominal hinzu (§13); Entgelte freiwilliger Einrichtungen nach Zieldeckung (Regel 13:06, S. 7 in GEBUEHREN_KOSTENDECKUNG.md). Der Deckel ersetzt die Wachstumsbremse beim Personal (Paket 1: Personalzuwachs halbiert); Personal muss sich in den Deckel einfügen.
 
-Niveau-Maßnahmen (Basis Ist 2025; Prozenthebel mit B1 auf 2027, dann mit dem Deckel; Stellen und Entgelte × 1,035^(Jahr−2025)): Regenschirm auf 103,4 (ohne freiwillige Leistungen); freiwillige Leistungen auf 8,3 = 15 freiwillige Produkte inkl. Personal ohne Abschreibungen 8,0, ohne bauliche Unterhaltung der Burg Querfurt 0,05 (Bewirtschaftung wird mitgekürzt), zuzüglich freiwilliger Einzelzuschüsse in Pflichtprodukten 0,33 (T5); Theater und Museum Petersberg stecken in 28121, Museen in 25211/25213. Stellen wie 2022: −89,4 Stellen × 83,9 TEUR (Ist 2025, besetzte Stellen 30.06.2025), gleichmäßig bis 2032 über Altersabgänge und Digitalisierung, ohne Entlassungen (Christian 13:25, Maximalziel). Entgelte: Zieldeckung KVHS/Musikschulen 50 %, Museen und Burg 15 %, Musikschulen in fünf Stufen bis 2032, übrige in drei bis 2030, 2032 voll 1,78 (anteilig gekürzt, soweit die freiwilligen Leistungen sinken); Gebühren mit Bundes-/Landessätzen konstant.
+Niveau-Maßnahmen (Basis Ist 2025; Prozenthebel mit B1 auf 2027, dann mit dem Deckel; Stellen und Entgelte × 1,035^(Jahr−2025)): Regenschirm auf 103,4 (ohne freiwillige Leistungen); freiwillige Leistungen auf 8,3 = 15 freiwillige Produkte inkl. Personal ohne Abschreibungen 8,0, ohne bauliche Unterhaltung der Burg Querfurt 0,05 (Bewirtschaftung wird mitgekürzt), zuzüglich freiwilliger Einzelzuschüsse in Pflichtprodukten 0,33 (T5); Theater und Museum Petersberg stecken in 28121, Museen in 25211/25213. Stellen wie 2022: −89,4 Stellen × 83,9 TEUR (Ist 2025, besetzte Stellen 30.06.2025), gleichmäßig bis 2032 über Altersabgänge und Digitalisierung, ohne Entlassungen (Christian 13:25, Maximalziel). Entgelte: Zieldeckung KVHS/Musikschulen 50 %, Museen und Burg 15 %, Musikschulen in fünf Stufen bis 2032, übrige in drei bis 2030, 2032 voll 1,78 (Musikschulen im Best Case 50 %; anteilig gekürzt, soweit die freiwilligen Leistungen sinken); Gebühren mit Bundes-/Landessätzen konstant.
 
 | Variante | Deckel | Szenario | 2028 | 2029 | 2030 | 2031 | 2032 | Eigenkapital Ende 2032 | Hebesatzpunkte bis Pfad 2032 |
 |---|---|---|---:|---:|---:|---:|---:|---:|---:|

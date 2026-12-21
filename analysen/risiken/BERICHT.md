@@ -92,10 +92,28 @@ Diese Risiken bedrohen nicht die Lücke, sondern den Weg zu ihrer Schließung [E
 - Das Ist lag 2019–2025 im Mittel 11,7 Mio. EUR besser als der Plan, vor allem durch nicht verausgabte Mittel. Dieses Polster schrumpft seit 2024 [F][^18]. Es ist in keinem Fall eingerechnet und verschiebt die Fälle um höchstens diesen Betrag.
 - Der Teil der übrigen Bereiche (A4), der aus der Werterhaltung stammt, ist steuerbar. Bleibt die Werterhaltung auf dem Planniveau, entfällt A4 bis zur Untergrenze. Der Substanzverlust wird dann aber nicht im Haushalt sichtbar, sondern an Gebäuden und Straßen [E].
 
+## Gegenprobe: Werterhaltung und Förderende im Trend oder zusätzlich?
+
+| Jahr | Abstand übrige Bereiche zum Plan | davon Werterhaltung im Trend | Mehrbedarf Teil V [E] | Teil V zusätzlich | Förderende zusätzlich belegt | Förderende zusätzlich Spanne |
+|---|---:|---:|---:|---:|---:|---:|
+| 2028 | 9,2 | 7,6 | 3–12 | 0–4,4 | 1,3 | 0–0,5 |
+| 2029 | 16,0 | 12,6 | 3–12 | 0 | 3,0 | 0–1,4 |
+| 2030 | 17,6 | 13,3 | 3–12 | 0 | 3,1 | 0–1,4 |
+| 2031 | 19,1 | 15,9 | 3–12 | 0 | 3,2 | 0–1,5 |
+| 2032 | 20,5 | 18,5 | 3–12 | 0 | 3,3 | 0–1,5 |
+
+So ist die Tabelle gerechnet [R]: Die Werterhaltung bei Gebäuden und Kreisstraßen stieg von 7,3 Mio. EUR (2020, übertragen aus 2021) auf 20,5 Mio. EUR (2025). Das sind 59 % des Anstiegs der übrigen Bereiche. Mit diesem Anteil steckt sie im Trendpfad der korrigierten Planung. Ab 2029 liegt sie dort über dem oberen Mehrbedarf aus Teil V. Teil V ist dann ganz in der Lücke enthalten und zählt nicht zusätzlich; nur 2028 bleibt ein Rest bis 4,4 Mio. EUR [R][^19].
+
+Der Nachholbedarf ist im Trend enthalten, weil der Kreis ihn 2024/25 tatsächlich ausgegeben hat: Die Werterhaltung stieg von 5,4 Mio. EUR (2023) auf 20,5 Mio. EUR (2025) [F]. Ob darüber hinaus noch Substanz fehlt, zeigen die Haushaltsdaten nicht. Dafür braucht es den Gebäude- und Straßenzustand (Frage 5) [E]. War 2024/25 dagegen nur ein einmaliger Nachholschub (A4 unten = 0), steckt Teil V nicht in der Lücke und käme mit 3 bis 12 Mio. EUR im Jahr hinzu.
+
+Die Förderprojekte zählen zusätzlich [R]:
+- Die ESF+-Mittel der Schulsozialarbeit gehen direkt an die Träger. Im Ist stand nur der Eigenanteil im Haushalt, und nur er steckt im Trend.
+- Bei Projekten mit Förderung an den Kreis setzt die korrigierte Planung auf dem Plan 2027 auf, der die Förderung noch enthält.
+
 ## Was folgt
 
 Für die Gesamtanalyse [E]:
-1. Die Werterhaltung aus Teil V (bis rund 13 Mio. EUR im Jahr) ist kein Zuschlag auf die Lücke. Sie erklärt den größten Teil von A4: Von 18,4 Mio. EUR Anstieg der übrigen Bereiche 2023–2025 entfallen 15,2 auf Werterhaltung bei Gebäuden und Kreisstraßen [R]. In der Abschlussrechnung gehört sie deshalb als benannter Teil in den Balken der übrigen Bereiche, nicht als eigener Balken obendrauf.
+1. Die Werterhaltung aus Teil V ist ab 2029 kein Zuschlag auf die Lücke, sondern ein benannter Teil der übrigen Bereiche (Gegenprobe oben). Nur 2028 bleiben bis 4,4 Mio. EUR zusätzlich. In der Abschlussrechnung gehört sie deshalb als benannter Teil in den Balken der übrigen Bereiche, nicht als eigener Balken obendrauf.
 2. Die Gruppe B gehört als Risikoband über die Lücke: erwartbar rund 5 Mio. EUR, ungünstig bis rund 31 Mio. EUR im Jahr. Für das Eigenkapital bedeutet das ein Band statt einer Linie.
 3. Neu und bisher nirgends behandelt ist das Klinikum (Beteiligungen, E-13). Mit der Schulsozialarbeit ist es das größte Einzelrisiko außerhalb des Modells.
 
@@ -113,6 +131,7 @@ Für die Haushaltsplanung 2028 [E]:
 2. Worauf beruht der Rückgriff beim Unterhaltsvorschuss von 2,8 Mio. EUR ab 2028, wenn das Ist 2025 bei 0,92 Mio. EUR lag?
 3. Wie ist die Schlüsselzuweisung 2028/2029 von 26,0 Mio. EUR berechnet, und enthält sie schon den Ausgleich für den Leuna-Rückgang?
 4. Soll die Schulsozialarbeit nach 07/2028 weitergeführt werden, und warum setzt der Plan ab 2029 nichts an? Ist für die übrigen geförderten Projekte entschieden, ob die Aufgabe mit der Förderung endet?
+5. In welchem Zustand sind Gebäude und Kreisstraßen, und welche jährliche Werterhaltung folgt daraus ab 2028?
 
 [^1]: T19 `analysen/szenarien/out/TABELLEN.md` S1, S3; Plan HH2027_T1 S. 120.
 [^2]: T30 `out/TABELLEN.md` R3, R4; Eigenkapital Ende 2027 nach T19 S4 (HH2027_T1 S. 22, 92).
@@ -131,4 +150,5 @@ Für die Haushaltsplanung 2028 [E]:
 [^15]: Stufenmodell des Kinder- und Jugendstärkungsgesetzes im SGB VIII; Gesetzentwurf BT-Drs. 20/14343 (Stand der Gesetzgebung nicht abschließend geprüft).
 [^16]: HH2027_T1 S. 51.
 [^17]: T19 S1 (Preis/Struktur Personal +4,9 % je Jahr); TVöD-Abschluss 2025 laut HH2027_T2WP S. 25, 74.
+[^19]: T30 `out/TABELLEN.md` R6; Werterhaltung V-02 (HH2027_T1 Anl. 2, S. 97–102, 743); Mehrbedarf Teil V als Einschätzung (V-02).
 [^18]: T15 `analysen/langfristlinien/` (Abweichung Ist gegen Plan); C-10.

@@ -112,6 +112,79 @@
    ]
   }
  },
+ "gegenprobe_werterhaltung": [
+  {
+   "jahr": 2028,
+   "a4": 9.228000000000002,
+   "we_im_trend": 7.606234666666664,
+   "we_plan": 11.51,
+   "we_b1": 19.116234666666664,
+   "v02_lo": 3.0,
+   "v02_hi": 12.0,
+   "v02_im_trend": 7.606234666666664,
+   "v02_zusaetzlich_hi": 4.393765333333336,
+   "v02_zusaetzlich_lo": 0.0,
+   "foerder_zusaetzlich_belegt": 1.3178999999999998,
+   "foerder_zusaetzlich_spanne": 0.503838
+  },
+  {
+   "jahr": 2029,
+   "a4": 15.957999999999991,
+   "we_im_trend": 12.631880888888881,
+   "we_plan": 9.13,
+   "we_b1": 21.761880888888882,
+   "v02_lo": 3.0,
+   "v02_hi": 12.0,
+   "v02_im_trend": 12.0,
+   "v02_zusaetzlich_hi": 0.0,
+   "v02_zusaetzlich_lo": 0.0,
+   "foerder_zusaetzlich_belegt": 2.981219174999999,
+   "foerder_zusaetzlich_spanne": 1.3633480574999999
+  },
+  {
+   "jahr": 2030,
+   "a4": 17.628999999999998,
+   "we_im_trend": 13.258115555555552,
+   "we_plan": 11.149999999999999,
+   "we_b1": 24.40811555555555,
+   "v02_lo": 3.0,
+   "v02_hi": 12.0,
+   "v02_im_trend": 12.0,
+   "v02_zusaetzlich_hi": 0.0,
+   "v02_zusaetzlich_lo": 0.0,
+   "foerder_zusaetzlich_belegt": 3.085561846124999,
+   "foerder_zusaetzlich_spanne": 1.4110652395124996
+  },
+  {
+   "jahr": 2031,
+   "a4": 19.14,
+   "we_im_trend": 15.903761777777778,
+   "we_plan": 11.149999999999999,
+   "we_b1": 27.053761777777776,
+   "v02_lo": 3.0,
+   "v02_hi": 12.0,
+   "v02_im_trend": 12.0,
+   "v02_zusaetzlich_hi": 0.0,
+   "v02_zusaetzlich_lo": 0.0,
+   "foerder_zusaetzlich_belegt": 3.193556510739374,
+   "foerder_zusaetzlich_spanne": 1.4604525228954375
+  },
+  {
+   "jahr": 2032,
+   "a4": 20.483000000000004,
+   "we_im_trend": 18.549996444444446,
+   "we_plan": 11.149999999999999,
+   "we_b1": 29.699996444444444,
+   "v02_lo": 3.0,
+   "v02_hi": 12.0,
+   "v02_im_trend": 12.0,
+   "v02_zusaetzlich_hi": 0.0,
+   "v02_zusaetzlich_lo": 0.0,
+   "foerder_zusaetzlich_belegt": 3.305330988615252,
+   "foerder_zusaetzlich_spanne": 1.511568361196777
+  }
+ ],
+ "werterhaltung_anteil_trend": 0.5884444444444443,
  "faelle_luecke": {
   "Plan (Finanzplanung)": {
    "2028": 40.51,

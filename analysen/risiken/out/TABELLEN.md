@@ -68,6 +68,20 @@ Plan = Finanzplanung HH 2027, 2031/32 fortgeschrieben (T19 B0). Günstig = Plan 
 
 Start: Eigenkapital Ende 2027 89,7 (T19 S4).
 
+## R6 Gegenprobe: Werterhaltung und Förderende – im Trend oder zusätzlich? [R/E]
+
+Werterhaltung (Gebäude + Kreisstraßen) stieg 2020 (ü) bis 2025 von 7,3 auf 20,5 Mio. EUR; das sind 59 % des Anstiegs der übrigen Bereiche (26,0 → 48,5). Mit diesem Anteil enthält der Trendpfad B1 die Werterhaltung; Plan 2031/32 wie 2030 [A].
+
+| Jahr | Abstand übrige B1 zu Plan (A4) | Werterhaltung Plan | Werterhaltung im Trend B1 | davon über Plan (im Trend enthalten) | Mehrbedarf V-02 [E] | V-02 zusätzlich über Trend | Förderende zusätzlich belegt (B6) | Förderende zusätzlich Spanne (B7) |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| 2028 | 9,2 | 11,5 | 19,1 | 7,6 | 3,0–12,0 | 0,0–4,4 | 1,3 | 0–0,5 |
+| 2029 | 16,0 | 9,1 | 21,8 | 12,6 | 3,0–12,0 | 0,0–0,0 | 3,0 | 0–1,4 |
+| 2030 | 17,6 | 11,1 | 24,4 | 13,3 | 3,0–12,0 | 0,0–0,0 | 3,1 | 0–1,4 |
+| 2031 | 19,1 | 11,1 | 27,1 | 15,9 | 3,0–12,0 | 0,0–0,0 | 3,2 | 0–1,5 |
+| 2032 | 20,5 | 11,1 | 29,7 | 18,5 | 3,0–12,0 | 0,0–0,0 | 3,3 | 0–1,5 |
+
+Lesart: Ab 2029 liegt die Werterhaltung im Trendpfad über dem oberen Mehrbedarf aus V-02; der Mehrbedarf ist dann vollständig in der Lücke (A4) enthalten und darf nicht zusätzlich gezählt werden. Nur 2028 bleibt ein Rest. Fällt die Werterhaltung im Trend kleiner aus (A4 unten = 0, Ist 2024/25 nur Nachholbedarf), ist der Mehrbedarf V-02 nicht in der Lücke und käme ganz hinzu [E]. Förderende: Die ESF+-Mittel der Schulsozialarbeit fließen direkt an die Träger; im Ist 2020–2025 stand nur der Eigenanteil im Haushalt, im Trend steckt also nur er. Bei Projekten mit Förderung an den Kreis setzt B1 auf dem Plan 2027 auf, der die Förderung noch enthält; beide Förderanteile sind deshalb zusätzlich.
+
 ## R5 Fakten aus der DB [F]
 
 | Größe | Werte | Beleg |

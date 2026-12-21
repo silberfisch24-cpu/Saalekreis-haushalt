@@ -325,6 +325,29 @@ pruefe(abs(EK['Plan (Finanzplanung)'][2032] + 149.3) < 0.2, 'EK Plan 2032 weicht
 pruefe(abs(EK['erwartbar'][2032] - (-353.5 - sum(z_erw.values()))) < 0.2, 'EK erwartbar inkonsistent')
 EK_NULL = {k: next((j for j in [2027] + JAHRE if (EK0 if j == 2027 else EK[k][j]) < 0), '> 2032') for k in EK}
 
+# ---------------------------------------------------------------------------
+# 4a Gegenprobe T20: Werterhaltung (Teil V) und Förderende – im Trend oder zusätzlich?
+# ---------------------------------------------------------------------------
+# Werterhaltung (WE) = Gebäude + Kreisstraßen (V-02). Ist 2020 fehlt → übertragen aus 2021 (ü) [A].
+WE = {j: V02['gebaeude_mio'][str(j)]['wert'] + V02['kreisstrassen_mio'][str(j)]['wert'] for j in (2021, 2025, 2027, 2028, 2029, 2030)}
+we_2020 = WE[2021]
+uebr = {2020: 26.0, 2025: 48.5}          # Bedarf übrige ohne Personal (T19 S1), gegengeprüft unten
+pruefe(abs(T19[('B0', 2027)]['uebrige_ohne_personal'] + 56.869) < 0.01, 'übrige Plan 2027 weicht von T19 ab')
+we_anteil = (WE[2025] - we_2020) / (uebr[2025] - uebr[2020])      # Anteil der WE am Ist-Anstieg 2020–2025 [R]
+we_plan = {j: WE[min(j, 2030)] for j in JAHRE}                   # Plan 2031/32: wie 2030 fortgeschrieben [A]
+b1_zuwachs = {j: -(T19[('B1-a', j)]['uebrige_ohne_personal'] - T19[('B1-a', 2027)]['uebrige_ohne_personal']) for j in JAHRE}
+we_b1 = {j: WE[2027] + we_anteil * b1_zuwachs[j] for j in JAHRE}  # WE im Trendpfad B1 [R]
+we_im_trend = {j: we_b1[j] - we_plan[j] for j in JAHRE}           # WE-Teil des Abstands A4
+T26_V02 = (3.0, 12.0)   # V-02 [E]: Gebäude 3–6, Kreisstraßen bis 5, Schul-IT ~1 Mio. EUR je Jahr über Plan (ohne Förderende)
+GEGENPROBE = []
+for j in JAHRE:
+    gedeckt_hi = min(T26_V02[1], we_im_trend[j])
+    GEGENPROBE.append({'jahr': j, 'a4': ueb[j], 'we_im_trend': we_im_trend[j], 'we_plan': we_plan[j], 'we_b1': we_b1[j],
+                       'v02_lo': T26_V02[0], 'v02_hi': T26_V02[1],
+                       'v02_im_trend': gedeckt_hi, 'v02_zusaetzlich_hi': max(0.0, T26_V02[1] - we_im_trend[j]),
+                       'v02_zusaetzlich_lo': max(0.0, T26_V02[0] - we_im_trend[j]),
+                       'foerder_zusaetzlich_belegt': foerder['schul'][j], 'foerder_zusaetzlich_spanne': foerder['rest'][j]})
+
 # Anteil Werterhaltung an Gruppe A4 (Erklärung, keine Zusatzzahl)
 we_spr = we[2025] - we[2023]
 ueb_spr = 48.5 - 30.1   # T19 Bedarf übrige ohne Personal Ist 2023 → 2025 (t19_bloecke.csv, gerechnet wie erzeuge_t19.py)
@@ -342,7 +365,8 @@ with open(os.path.join(OUT, 'risikoregister.csv'), 'w', encoding='utf-8', newlin
                    + [f'{r["lo"][j]:.3f}' for j in JAHRE] + [f'{r["hi"][j]:.3f}' for j in JAHRE]
                    + [f'{sum(r["lo"].values()):.3f}', f'{sum(r["hi"].values()):.3f}', r['umstaende'], r['beleg']])
 
-json.dump({'erzeugt_von': 'analysen/risiken/erzeuge_t30.py', 'fakten': F,
+json.dump({'erzeugt_von': 'analysen/risiken/erzeuge_t30.py', 'fakten': F, 'gegenprobe_werterhaltung': GEGENPROBE,
+           'werterhaltung_anteil_trend': we_anteil,
            'faelle_luecke': FAELLE, 'eigenkapital': EK, 'ek_negativ_ab': EK_NULL,
            'werterhaltung_sprung_2023_2025': we_spr, 'uebrige_sprung_2023_2025': ueb_spr},
           open(os.path.join(OUT, 't30_daten.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1,
@@ -384,6 +408,22 @@ L += ['', 'Plan = Finanzplanung HH 2027, 2031/32 fortgeschrieben (T19 B0). Güns
 for k, v in EK.items():
     L.append(f'| {k} | ' + ' | '.join(de(v[j]) for j in JAHRE) + f' | {EK_NULL[k]} |')
 L += ['', f'Start: Eigenkapital Ende 2027 {de(EK0)} (T19 S4).', '',
+      '## R6 Gegenprobe: Werterhaltung und Förderende – im Trend oder zusätzlich? [R/E]', '',
+      f'Werterhaltung (Gebäude + Kreisstraßen) stieg 2020 (ü) bis 2025 von {de(we_2020)} auf {de(WE[2025])} Mio. EUR; '
+      f'das sind {de(100 * we_anteil, 0)} % des Anstiegs der übrigen Bereiche ({de(uebr[2020])} → {de(uebr[2025])}). '
+      'Mit diesem Anteil enthält der Trendpfad B1 die Werterhaltung; Plan 2031/32 wie 2030 [A].', '',
+      '| Jahr | Abstand übrige B1 zu Plan (A4) | Werterhaltung Plan | Werterhaltung im Trend B1 | davon über Plan (im Trend enthalten) '
+      '| Mehrbedarf V-02 [E] | V-02 zusätzlich über Trend | Förderende zusätzlich belegt (B6) | Förderende zusätzlich Spanne (B7) |',
+      '|---|---:|---:|---:|---:|---:|---:|---:|---:|'] + [
+      f'| {g["jahr"]} | {de(g["a4"])} | {de(g["we_plan"])} | {de(g["we_b1"])} | {de(g["we_im_trend"])} '
+      f'| {de(g["v02_lo"])}–{de(g["v02_hi"])} | {de(g["v02_zusaetzlich_lo"])}–{de(g["v02_zusaetzlich_hi"])} '
+      f'| {de(g["foerder_zusaetzlich_belegt"])} | 0–{de(g["foerder_zusaetzlich_spanne"])} |' for g in GEGENPROBE] + [
+      '', 'Lesart: Ab 2029 liegt die Werterhaltung im Trendpfad über dem oberen Mehrbedarf aus V-02; der Mehrbedarf ist '
+      'dann vollständig in der Lücke (A4) enthalten und darf nicht zusätzlich gezählt werden. Nur 2028 bleibt ein Rest. '
+      'Fällt die Werterhaltung im Trend kleiner aus (A4 unten = 0, Ist 2024/25 nur Nachholbedarf), ist der Mehrbedarf V-02 '
+      'nicht in der Lücke und käme ganz hinzu [E]. Förderende: Die ESF+-Mittel der Schulsozialarbeit fließen direkt an die '
+      'Träger; im Ist 2020–2025 stand nur der Eigenanteil im Haushalt, im Trend steckt also nur er. Bei Projekten mit Förderung '
+      'an den Kreis setzt B1 auf dem Plan 2027 auf, der die Förderung noch enthält; beide Förderanteile sind deshalb zusätzlich.', '',
       '## R5 Fakten aus der DB [F]', '',
       '| Größe | Werte | Beleg |', '|---|---|---|',
       '| Rückgriff Unterhaltsvorschuss, Ist | ' + ', '.join(f'{j}: {de(v[0], 2)}' for j, v in uvg_ist.items())

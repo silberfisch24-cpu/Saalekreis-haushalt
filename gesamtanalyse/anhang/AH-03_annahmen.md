@@ -30,7 +30,7 @@ Diese Regeln bestimmen, was Teil D als erreichbar rechnet. Die korrigierte Planu
 
 | Nr. | Regel | Begründung und Beleg |
 |---|---|---|
-| 9 | **Entgelte:** Die Musikschulen sollen 2032 realistisch 40 %, im besten Fall die Hälfte ihrer Kosten über Entgelte decken. Das geschieht in fünf gleichen Stufen von 2028 bis 2032, heute sind es 19 bis 21 %. Die Volkshochschule soll ebenfalls 50 % erreichen, Museen und Burg Querfurt 15 %, jeweils in drei Stufen von 2028 bis 2030. | Zusammen bringen die höheren Entgelte ab 2032 rund 1,6 Mio. EUR im Jahr [M]. |
+| 9 | **Entgelte:** Die Musikschulen sollen 2032 realistisch 40 %, im besten Fall die Hälfte ihrer Kosten über Entgelte decken. Das geschieht in fünf gleichen Stufen von 2028 bis 2032, heute sind es 19 bis 21 %. Bundesweit decken Musikschulen 37,4 % ihrer Kosten über Gebühren (2024), 2010/11 waren es 47 %.[^11] Die Volkshochschule soll ebenfalls 50 % erreichen, Museen und Burg Querfurt 15 %, jeweils in drei Stufen von 2028 bis 2030. | Zusammen bringen die höheren Entgelte 2032 realistisch rund 1,3 Mio. EUR, im besten Fall rund 1,8 Mio. EUR [M]. |
 | 10 | **Stellen:** Die Zahl der Stellen sinkt bis 2032 schrittweise, höchstens bis auf den Stand von 2022. Das geschieht nur über Abgänge, ohne Entlassungen. | 2027 sind es 1.021,6 Stellen, 2022 waren es 932,2, also 89,4 weniger.[^7] |
 | 11 | **Abgänge:** Frei werden jedes Jahr die Stellen derer, die in Rente gehen, plus 2 % sonstige Abgänge. Die Fallsteuerung im Jugendamt wird immer nachbesetzt. Bis 2032 werden so rund 178 Stellen frei, doppelt so viele, wie für das Stellenziel nötig sind. | Altersabgänge 2028–2032: 3, 12, 26, 29 und 27; sonstige Abgänge 2 % von 867,4 besetzten Stellen, rund 17 im Jahr.[^10] |
 | 12 | **Leistungen ohne Spielraum:** 22 Leistungen mit 23,9 Mio. EUR Sach- und Transferaufwand im Ist 2025 gibt der Kreis nur in fest vorgegebener Höhe weiter. Dort rechnet Teil D keine Einsparung. | Vorläufige Liste nach Leistungen [E]; die genaue Abgrenzung folgt in Teil D. |
@@ -68,3 +68,4 @@ Von 2023 bis 2025 stiegen die drei Blöcke sogar um 8,1 %, 10,9 % und 15,3 % im 
 [^8]: HH2027_T1 S. 22 und 92.
 [^9]: HH2027_ANL3 S. 3.
 [^10]: HH2027_T1 S. 41 (Altersabgänge); besetzte Stellen 30.06.2026 nach Teilstellenplänen HH 2027, ohne Fallsteuerung (Produkte 36331–36343 und 36363).
+[^11]: Statistik des Verbands deutscher Musikschulen (VdM), Kostendeckung durch Unterrichtsgebühren.

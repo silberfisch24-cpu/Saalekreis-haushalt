@@ -2,7 +2,7 @@
 # (Musikschulen 50 % in 5 Stufen, Museen und Burg 15 %, übrige Entgelte konstant; Rechnung wie T19 H2).
 # best_kuerzung = zusätzlicher Anteil des verbleibenden Zuschussbedarfs im Best Case (T19 H1, Stufe −25 %).
 # rechtsbindung nach gesamtanalyse/0_massstab/RECHTSBINDUNG.md; gruppe für den Kapitelanfang.
-# zieldeckung_best = Ziel im Best Case statt „+ 25 % des Rests“ (Musikschulen: Christian 21.12.2026, realistisch 40 %, Best Case 50 %).
+# zieldeckung_best = Ziel im Best Case statt „+ 25 % des Rests“ (Musikschulen: Vorgabe des Auftraggebers 21.12.2026, realistisch 40 %, Best Case 50 %).
 # budget_2020 = ja: Produkt stand 2020 im Budget 5 Kultur (HH 2022 S. 279); nur dafür gibt es ein Ist 2020 (Budgetsumme, S. 280).
 # Wirkung 2032 nominal (DOKUPRAXIS B4/B5): Basis Ist 2025 ohne Gebäudeunterhalt, Kosten × 1,27, Rechnung in erzeuge_steckbrief_daten.py.
 produkt,rechtsbindung,gruppe,label,zieldeckung,best_kuerzung,regel,grafiktitel,budget_2020,normierung,zieldeckung_best

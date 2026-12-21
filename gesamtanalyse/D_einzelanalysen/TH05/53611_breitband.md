@@ -9,34 +9,27 @@ zuschussbedarf_2027_mio: 0.37
 hebel_real_mio: 0.0
 hebel_best_mio: 0.0
 hebel_ab: 2028
-ampel: gelb
+zahlungswirksam: false
+ampel: grün
 massstab: [GG9]
-status: QA
+status: vorläufig abgeschlossen
 pruefstand: ""
 ---
 
 ## Kernaussage
-**Der Breitbandausbau braucht 2027 einen Zuschuss von 0,37 Mio. EUR, dreimal so viel wie im Ist 2021 (S. 525; HH2023_HP S. 507) [R]. Fast alles sind Abschreibungen der geförderten Netze, die nur zum Teil durch Fördermittel gedeckt sind (S. 525) [R].**
+**Der Breitbandausbau brauchte 2025 einen Zuschuss von 0,38 Mio. EUR. Fast alles ist der Eigenanteil an den Abschreibungen der geförderten Netze; sie erklären auch den Kostensprung des ganzen Teilhaushalts.**
+
+::: grundrechnung [^q9]
+kosten: 0,1198 (ü) | 2,9205
+zuschuss: 0,1182 (ü) | 0,3807
+notiz: (ü) 2020 = Ist 2021 (2020 ohne Werte je Produkt); Steigerung pro Jahr eher zu niedrig.
+:::
 
 ## Befund · Fragen · Chancen
-- Befund: Abschreibungen von 2,82 Mio. EUR stehen Erträgen aus aufgelösten Fördermitteln von 2,54 Mio. EUR gegenüber (S. 525).
-- Frage: 1. Wie lange laufen die Abschreibungen noch, und welcher Eigenanteil steckt darin?
-- Chance: Kein Hebel; der Bedarf ist Folge abgeschlossener Investitionen [E].
+- Befund: Die Abschreibungen steigen von 2,8 Mio. EUR (2027) auf 6,6 Mio. EUR (2030), die aufgelösten Fördermittel wachsen mit (2,5 auf 6,4 Mio. EUR). Der Eigenanteil bleibt bei 0,26 bis 0,29 Mio. EUR je Jahr.[^1]
+- Frage: Keine; Laufzeit und Eigenanteil zeigt der Plan.
+- Chance: Keine Maßnahme: Abschreibungen sind Folge abgeschlossener Investitionen und nicht zahlungswirksam.
 
-Maßstab Teil 0: GG9.
+[^1]: Eigenanteil = Abschreibungen minus aufgelöste Fördermittel: 2027 2,82 − 2,54 = 0,29 Mio. EUR, 2030 6,62 − 6,35 = 0,26 Mio. EUR (HH 2027 S. 524–525).
 
-<details><summary>Weitere Details</summary>
-
-### 1 Aufgabe und Rechtsbindung
-Geförderter Breitbandausbau, Stabsstelle Wirtschaftsförderung (S. 524). Haushalt: „100 % freiwillige Aufgabe“ (S. 524); unser Verständnis **freiwillig**.
-
-### 2 Zahlen
-`daten/D05-53611.json`: Ist 2021 0,12, Ist 2024 0,17, Ist 2025 0,38, Plan 2027 0,37, Plan 2030 0,36 Mio. EUR (S. 525) [R].
-
-### 6 Hebel
-Kein Hebel: Abschreibungen sind nicht zahlungswirksam und nicht gestaltbar (Hebelregel im Kapitelanfang).
-
-### Belege
-- HH2027_T1 S. 524–525; HH2023_HP S. 507; HH2026_T1 S. 530
-
-</details>
+[^q9]: HH 2023 S. 507 · HH 2027 S. 525

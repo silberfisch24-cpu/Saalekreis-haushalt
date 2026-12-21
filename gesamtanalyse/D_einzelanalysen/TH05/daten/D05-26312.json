@@ -13,24 +13,56 @@
   "quelle": "HH2027_T1",
   "seite": 515
  },
- "hebel_real_mio": 0.37,
- "hebel_best_mio": 0.47,
+ "hebel_real_mio": 0.35,
+ "hebel_best_mio": 0.5,
  "hebel": {
-  "real_mio": 0.37,
-  "best_mio": 0.47,
+  "real_mio": 0.35,
+  "best_mio": 0.5,
+  "entgelt_real_mio": 0.35,
+  "entgelt_best_mio": 0.504,
+  "kuerzung_best_mio": 0.0,
+  "stufen_entgelt": 5,
   "ab": 2028,
   "voll_ab": 2032,
-  "stufen_real": {
-   "2028": 0.073,
-   "2029": 0.147,
-   "2030": 0.22,
-   "2031": 0.293,
-   "2032": 0.366
+  "voll_ab_real": 2032,
+  "zahlungswirksam": true,
+  "euro_von": 2032,
+  "pfad_real": {
+   "2028": 0.07,
+   "2029": 0.14,
+   "2030": 0.21,
+   "2031": 0.28,
+   "2032": 0.35
   },
-  "regel": "Entgelte 50 % + Best Case −25 %",
+  "pfad_entgelt_best": {
+   "2028": 0.101,
+   "2029": 0.201,
+   "2030": 0.302,
+   "2031": 0.403,
+   "2032": 0.504
+  },
+  "pfad_kuerzung_best": {},
+  "pfad_best": {
+   "2028": 0.101,
+   "2029": 0.201,
+   "2030": 0.302,
+   "2031": 0.403,
+   "2032": 0.504
+  },
+  "basis_2025": {
+   "kosten_mio": 1.221,
+   "entgelte_mio": 0.256,
+   "entgelte_plan_2027_mio": 0.262,
+   "mehrertrag_plan_2027_mio": 0.006,
+   "zuschuss_mio": 0.757,
+   "gebaeudeunterhalt_mio": 0.02
+  },
+  "zuschuss_2032_ohne_massnahme_mio": 1.07,
+  "regel": "Entgelte 40 %; Best Case 50 %",
   "rechenweg": [
-   "Entgelte auf 50% Kostendeckung: 0.50 × Kosten 1.257 − Entgelte 0.262 = 0.366 Mio. EUR, in 5 gleichen Stufen ab 2028, voll 2032",
-   "Best Case zusätzlich 25% des verbleibenden Zuschussbedarfs: 0.25 × (0.782 − 0.366) = 0.104 Mio. EUR"
+   "Basis Ist 2025 ohne Gebäudeunterhalt: Kosten 1.221, Entgelte 0.256, Zuschuss 0.757 Mio. EUR; Kosten 2032 = (1.221 − Abschreibungen 0.071) × 1.27 + 0.071 = 1.532, Zuschuss 2032 ohne Maßnahme 1.067 Mio. EUR",
+   "Entgelte real auf 40% Kostendeckung: 0.40 × 1.532 − Entgelte Ist 2025 0.256 − Mehrertrag Plan 2027 0.006 = 0.350 Mio. EUR, 5 Stufen ab 2028, voll 2032",
+   "Entgelte best auf 50% Kostendeckung: 0.50 × 1.532 − Entgelte Ist 2025 0.256 − Mehrertrag Plan 2027 0.006 = 0.504 Mio. EUR, 5 Stufen ab 2028, voll 2032"
   ]
  },
  "reihe_zuschussbedarf_eur": [
@@ -137,7 +169,53 @@
    515
   ]
  },
+ "grundrechnung": {
+  "kosten": {
+   "ist_2020": 0.8881,
+   "art_2020": "ü: Ist 2021",
+   "ist_2025": 1.1789,
+   "beleg_2025": {
+    "quelle": "HH2027_T1",
+    "seite": 514
+   },
+   "beleg_2021": {
+    "quelle": "HH2023_HP",
+    "seite": 454
+   }
+  },
+  "zuschuss": {
+   "ist_2020": 0.6278,
+   "art_2020": "ü: Ist 2021",
+   "ist_2025": 0.7769,
+   "beleg_2025": {
+    "quelle": "HH2027_T1",
+    "seite": 515
+   },
+   "beleg_2021": {
+    "quelle": "HH2023_HP",
+    "seite": 455
+   }
+  }
+ },
  "gebaeudeunterhalt_eur": [
+  {
+   "jahr": 2021,
+   "eur": 16766.76,
+   "quelle": "HH2023_HP",
+   "seite": 454
+  },
+  {
+   "jahr": 2023,
+   "eur": 27763.01,
+   "quelle": "HH2025_T1",
+   "seite": 475
+  },
+  {
+   "jahr": 2024,
+   "eur": 28177.39,
+   "quelle": "HH2026_T1",
+   "seite": 479
+  },
   {
    "jahr": 2025,
    "eur": 20130.13,
@@ -245,7 +323,7 @@
    }
   ]
  },
- "hinweis": "Ist = vorläufiges Ergebnis laut Plan zwei Jahre später; 2020 und 2022 ohne Produktwerte. Hebel [M] nach hebel_regeln.csv.",
+ "hinweis": "Ist = vorläufiges Ergebnis laut Plan zwei Jahre später; 2020 und 2022 ohne Produktwerte. Hebel [M] nach hebel_regeln.csv, Wirkung 2032 in Euro von 2032.",
  "zuschuss_je_einheit": {
   "Schüler": [
    {
@@ -289,5 +367,14 @@
     "eur": 1290.0
    }
   ]
+ },
+ "kennzahlen": {
+  "menge": "Schüler",
+  "menge_2025": 597.0,
+  "menge_2027": 660.0,
+  "je_einheit_2025_eur": 1268.0,
+  "je_einheit_2027_eur": 1185.0,
+  "je_einheit_2027_mit_menge_2025_eur": 1310.0,
+  "entgeltdeckung_2025": 0.21
  }
 }

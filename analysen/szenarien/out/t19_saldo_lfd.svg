@@ -43,11 +43,11 @@
 <rect x="267.4" y="65.9" width="22.2" height="108.8" fill="#9c9c9c"/>
 <text x="278.5" y="59.9" text-anchor="middle" fill="#666666">57,9</text>
 <polyline points="323.0,238.3 367.5,231.0 412.0,240.5 456.5,247.7 501.0,250.8 545.5,256.9 590.0,263.3" fill="none" stroke="#9c9c9c" stroke-width="2.5" stroke-dasharray="6 4"/>
-<polyline points="323.0,238.3 367.5,231.0 412.0,281.7 456.5,308.5 501.0,319.9 545.5,350.0 590.0,382.5" fill="none" stroke="#d63c3c" stroke-width="2.5"/>
-<polyline points="323.0,238.3 367.5,231.0 412.0,215.0 456.5,217.3 501.0,183.1 545.5,184.1 590.0,166.5" fill="none" stroke="#257de0" stroke-width="2.5"/>
+<polyline points="323.0,238.3 367.5,231.0 412.0,285.5 456.5,314.1 501.0,328.4 545.5,362.1 590.0,398.5" fill="none" stroke="#d63c3c" stroke-width="2.5"/>
+<polyline points="323.0,238.3 367.5,231.0 412.0,215.0 456.5,217.6 501.0,184.0 545.5,185.5 590.0,168.2" fill="none" stroke="#257de0" stroke-width="2.5"/>
 <polyline points="323.0,238.3 367.5,231.0 412.0,208.7 456.5,204.4 501.0,163.3 545.5,156.9 590.0,131.6" fill="none" stroke="#7b4fd6" stroke-width="2.5"/>
 <text x="598.0" y="135.6" fill="#7b4fd6">Dämpfung Best Case (2 %): 22,9</text>
-<text x="598.0" y="170.5" fill="#257de0">Dämpfung realistisch (3,5 %): 4,3</text>
+<text x="598.0" y="172.2" fill="#257de0">Dämpfung realistisch (3,5 %): 3,4</text>
 <text x="598.0" y="267.3" fill="#9c9c9c">Plan (HH 2027): −47,2</text>
-<text x="598.0" y="386.5" fill="#d63c3c">korrigiert, ohne Maßnahmen: −110,7</text>
+<text x="598.0" y="402.5" fill="#d63c3c">korrigiert, ohne Maßnahmen: −119,2</text>
 </svg>

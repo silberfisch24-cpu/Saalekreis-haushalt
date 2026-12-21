@@ -98,7 +98,7 @@ def daempfung(d, s='a', st=2028):
         else:
             zus = M['best_case_zus'](BB, d, s, j, start=st)
             dck = M['SZ'][s][j]['Z10X'] - M['SZ'][s][j]['P10'] + stufe(st, j) * M['punkt'](s, j)
-            e = dck - zus - ZINS * max(mehr, 0)
+            e = dck - zus - M['zins_kk'](j, mehr, dck - zus)
         mehr += M['erg_b0'](j) - e
         out[j] = e
     return out

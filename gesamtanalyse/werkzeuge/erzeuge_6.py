@@ -71,7 +71,7 @@ def zielpaket(s, d=0.02, pkt=10, v=BEST_B, extra=None):
     for j in J:
         zus = M["best_case_zus"](v, d, s, j)
         dck = M["SZ"][s][j]["Z10X"] - M["SZ"][s][j]["P10"] + pkt * M["punkt"](s, j) + (extra or {}).get(j, 0.0)
-        e = dck - zus - M["A"]["zins_kassenkredit"] * max(mehr, 0)
+        e = dck - zus - M["zins_kk"](j, mehr, dck - zus)
         mehr += M["erg_b0"](j) - e
         out[j] = e
     return out
@@ -250,7 +250,7 @@ def b1_mit_verbesserung(s, verbesserung):
     out, mehr = {}, 0.0
     for j in J:
         ohne_zins = M["SZ"][s][j]["ERG"] + M["SZ"][s][j]["ZINS"]
-        e = ohne_zins + verbesserung.get(j, 0.0) - M["A"]["zins_kassenkredit"] * max(mehr, 0)
+        e = ohne_zins + verbesserung.get(j, 0.0) - M["zins_kk"](j, mehr, ohne_zins + verbesserung.get(j, 0.0))
         mehr += M["erg_b0"](j) - e
         out[j] = e
     return out

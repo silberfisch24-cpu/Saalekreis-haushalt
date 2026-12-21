@@ -8,52 +8,52 @@
 |---|---|---|---|---:|---:|
 | **A** | **A – in der korrigierten Planung (Lücke 118,1) enthalten** | | | | |
 | A1 | Personalaufwand wächst wie im Ist | nein (Finanzplanung +2,1 %/J) | hoch | 16,8 bis 18,5 | 47,3 bis 51,9 |
-| A2 | Jugendhilfe wächst wie im Ist | teilweise (Finanzplanung +5,4 %/J statt 7,4 %) | hoch | 3,8 bis 7,5 | 11,2 bis 22,4 |
+| A2 | Jugendhilfe wächst wie im Ist | teilweise (Finanzplanung +5,4 %/J statt 7,4 %) | hoch | 5,0 bis 9,9 | 16,1 bis 32,2 |
 | A3 | Soziales wächst wie im Ist | nein (Finanzplanung +1,6 %/J statt 8,8 %) | hoch | 8,1 bis 16,1 | 21,7 bis 43,4 |
 | A4 | Übrige Bereiche: Werterhaltung und Sachkosten | nein (Finanzplanung sinkt −2,5 %/J) | mittel | 0,0 bis 20,5 | 0,0 bis 82,4 |
 | A5 | Kreisumlage: Leuna 2028/29 und Gemeinden | teilweise (Kreisumlage 2028 nicht gemeindescharf) | hoch | −3,4 | −5,2 |
-| A6 | Zinsen für Kassenkredite | nein (keine Kassenkreditzinsen geplant) | hoch | 1,6 bis 4,2 | 3,2 bis 9,2 |
+| A6 | Zinsen für Kassenkredite | nein (keine Kassenkreditzinsen geplant) | hoch | 4,0 bis 10,4 | 8,4 bis 24,0 |
 | **B** | **B – zusätzlich zur korrigierten Planung** | | | | |
 | B1 | Unterhaltsvorschuss: Rückgriff zu hoch geplant | nein (Ansatz über allen Ist-Werten seit 2024) | hoch | 0,9 bis 1,9 | 4,5 bis 9,4 |
 | B2 | Asyl: Landespauschale nicht auskömmlich | nein (Erstattung wie Kosten geplant) | mittel | 0,0 bis 1,8 | 0,0 bis 8,3 |
-| B3 | Leuna bleibt ab 2030 schwach | nein (Kreisumlage 2030 125,0 Mio. EUR) | mittel | 1,7 bis 8,6 | 5,0 bis 25,0 |
+| B3 | Leuna bleibt ab 2030 schwach | nein (Kreisumlage 2030 125,0 Mio. EUR) | mittel | 1,7 bis 8,7 | 5,1 bis 25,4 |
 | B4 | Schlüsselzuweisung und Übergangs-FAG | teilweise (Anstieg ohne Herleitung) | mittel | 0,0 bis 1,0 | 0,0 bis 12,8 |
 | B5 | Klinikum: Verlustausgleich und Darlehen | nein (kein Zuschuss ab 2026 geplant) | mittel | 0,0 bis 2,1 | 0,0 bis 20,4 |
 | B6 | Schulsozialarbeit nach Ende ESF+ | nein (Plan unterstellt Ende mit dem Programm) | hoch | 3,3 | 13,9 |
 | B7 | Übrige Förderprojekte nach Förderende | nein (Plan unterstellt Ende mit dem Programm) | mittel | 0,0 bis 1,5 | 0,0 bis 6,3 |
-| B8 | Umlagegrundlagen der übrigen Gemeinden −5 % | nein (Plan wie Trend) | niedrig | 0,0 bis 6,5 | 0,0 bis 28,3 |
-| B9 | Zins 1 Prozentpunkt über 3 % | nein (keine Kassenkreditzinsen geplant) | niedrig | 0,0 bis 1,4 | 0,0 bis 3,1 |
+| B8 | Umlagegrundlagen der übrigen Gemeinden −5 % | nein (Plan wie Trend) | niedrig | 0,0 bis 6,6 | 0,0 bis 28,8 |
+| B9 | Zins 1 Prozentpunkt über 3 % | nein (keine Kassenkreditzinsen geplant) | niedrig | 0,0 bis 3,5 | 0,0 bis 8,0 |
 
-Gruppe A oben = korrigierte Planung T19 B1-a minus Plan B0; Summe 2032 = 63,5 = 118,1 − 54,6 [R]. A5 ist bis 2029 eine Belastung, ab 2030 eine Entlastung (Leuna im Mittel, Grundlagen +4,7 %).
+Gruppe A oben = korrigierte Planung T19 B1-a minus Plan B0; Summe 2032 = 72,0 = 126,6 − 54,6 [R]. A5 ist bis 2029 eine Belastung, ab 2030 eine Entlastung (Leuna im Mittel, Grundlagen +4,7 %).
 
 ## R2 Jahrespfad je Risiko (oben) [R]
 
 | Nr. | 2028 | 2029 | 2030 | 2031 | 2032 |
 |---|---:|---:|---:|---:|---:|
 | A1 | 2,9 | 6,3 | 10,1 | 14,1 | 18,5 |
-| A2 | 1,7 | 3,0 | 4,3 | 5,8 | 7,5 |
+| A2 | 3,3 | 4,7 | 6,3 | 8,0 | 9,9 |
 | A3 | 2,1 | 4,8 | 8,3 | 12,0 | 16,1 |
 | A4 | 9,2 | 16,0 | 17,6 | 19,1 | 20,5 |
 | A5 | 5,9 | 1,6 | −5,1 | −4,3 | −3,4 |
-| A6 | 0,0 | 0,7 | 1,6 | 2,7 | 4,2 |
+| A6 | 0,5 | 1,9 | 4,2 | 7,0 | 10,4 |
 | B1 | 1,9 | 1,9 | 1,9 | 1,9 | 1,9 |
 | B2 | 1,6 | 1,6 | 1,7 | 1,7 | 1,8 |
-| B3 | 0,0 | 0,0 | 8,1 | 8,3 | 8,6 |
+| B3 | 0,0 | 0,0 | 8,2 | 8,5 | 8,7 |
 | B4 | 5,0 | 5,0 | 1,0 | 1,0 | 1,0 |
 | B5 | 2,1 | 12,1 | 2,1 | 2,1 | 2,1 |
 | B6 | 1,3 | 3,0 | 3,1 | 3,2 | 3,3 |
 | B7 | 0,5 | 1,4 | 1,4 | 1,5 | 1,5 |
-| B8 | 4,9 | 5,2 | 5,6 | 6,1 | 6,5 |
-| B9 | 0,0 | 0,2 | 0,5 | 0,9 | 1,4 |
+| B8 | 4,9 | 5,3 | 5,7 | 6,2 | 6,6 |
+| B9 | 0,2 | 0,6 | 1,4 | 2,3 | 3,5 |
 
 ## R3 Fehlbetrag je Fall [R]
 
 | Fall | 2028 | 2029 | 2030 | 2031 | 2032 | Summe 2028–2032 |
 |---|---:|---:|---:|---:|---:|---:|
 | Plan (Finanzplanung) | 40,5 | 44,7 | 48,0 | 51,2 | 54,6 | 239,0 |
-| günstig | 51,0 | 56,2 | 58,8 | 69,7 | 81,5 | 317,2 |
-| erwartbar | 64,7 | 81,0 | 89,0 | 105,2 | 122,7 | 462,6 |
-| ungünstig | 79,6 | 107,9 | 111,6 | 129,7 | 149,2 | 578,0 |
+| günstig | 51,8 | 57,4 | 60,7 | 72,3 | 85,1 | 327,3 |
+| erwartbar | 66,7 | 84,0 | 93,5 | 111,6 | 131,3 | 487,1 |
+| ungünstig | 81,8 | 111,4 | 117,2 | 137,8 | 160,1 | 608,4 |
 
 Plan = Finanzplanung HH 2027, 2031/32 fortgeschrieben (T19 B0). Günstig = Plan plus Gruppe A unten (Personal nach T25-Modell, Jugend und Soziales mit halbem Abstand zum Ist-Trend [A], übrige Bereiche wie Plan, Kreisumlage wie T19, Zins anteilig). Erwartbar = korrigierte Planung T19 B1-a plus Gruppe B „hoch“ (unten). Ungünstig = B1-a plus alle Risiken der Gruppe B oben. Zusätze mit 3 % Kassenkreditzins aufgezinst.
 
@@ -62,9 +62,9 @@ Plan = Finanzplanung HH 2027, 2031/32 fortgeschrieben (T19 B0). Günstig = Plan 
 | Fall | 2028 | 2029 | 2030 | 2031 | 2032 | negativ ab |
 |---|---:|---:|---:|---:|---:|---|
 | Plan (Finanzplanung) | 49,2 | 4,5 | −43,5 | −94,7 | −149,3 | 2030 |
-| günstig | 38,7 | −17,5 | −76,3 | −146,0 | −227,5 | 2029 |
-| erwartbar | 25,0 | −56,0 | −144,9 | −250,1 | −372,9 | 2029 |
-| ungünstig | 10,1 | −97,8 | −209,4 | −339,1 | −488,3 | 2029 |
+| günstig | 37,9 | −19,6 | −80,2 | −152,5 | −237,6 | 2029 |
+| erwartbar | 23,0 | −61,0 | −154,5 | −266,1 | −397,4 | 2029 |
+| ungünstig | 7,9 | −103,6 | −220,8 | −358,6 | −518,7 | 2029 |
 
 Start: Eigenkapital Ende 2027 89,7 (T19 S4).
 

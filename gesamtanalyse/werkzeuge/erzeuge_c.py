@@ -164,7 +164,7 @@ def c01(hebel, sz):
     # S6 hat je Paket eine Zeile „→ Hebesatzpunkte …“; der Wert für Paket 3 ist die letzte B1-a-Zeile
     zeilen = [z for z in t19_tabelle("S6") if z[0] == "→ Hebesatzpunkte bis zum Pfad (B1-a)"]
     p3 = zahl_de(zeilen[-1][5]) if zeilen else None
-    pruefe("C-01 Paket 3 Punkte 2032 (T19 S6)", p3, 14.8)
+    pruefe("C-01 Paket 3 Punkte 2032 (T19 S6)", p3, 16.7)
 
     svg = Svg("Die übrigen 19 Gemeinden zahlen fast jedes Jahr mehr, Leuna schwankt stark",
               "Kreisumlage 2019–2027 in Mio. EUR, gestapelt: übrige 19 Gemeinden und Stadt Leuna; 2019–2026 "
@@ -219,7 +219,7 @@ def c02(sz):
     pruefe("C-02 Leuna 2027 (ANL3 S. 3)", leuna27, 30.6)
     ergebnis = {z[0]: z[1:] for z in t19_tabelle("S3")}
     erg_leunaplan = zahl_de(ergebnis["2028"][4])
-    pruefe("C-02 Ergebnis 2028 mit Leunas Plan (T19 S3)", erg_leunaplan, -69.9)
+    pruefe("C-02 Ergebnis 2028 mit Leunas Plan (T19 S3)", erg_leunaplan, -72.0)
     werte = [("2027 Planung", 123.7, "Ist"), ("2028 Plan des Kreises", plan28, "Plan"),
              ("2028 mit Angabe Verwaltung zu Leuna", a28, "Risiko"), ("2028 mit Leunas eigenem Plan", leunaplan28, "Risiko")]
     svg = Svg("Kreisumlage 2028: bis zu 13 Mio. EUR weniger als geplant",
@@ -352,7 +352,7 @@ def c06(sz):
     pruefe("C-06 Zuschussbedarf TH 07 2027 (S. 623)", th07[2027], 74.0)
     pruefe("C-06 Zuschussbedarf TH 07 2030 (S. 623)", th07[2030], 85.0)
     luecke = {j: r1(korr[j] - plan[j]) for j in (2028, 2030, 2032)}
-    pruefe("C-06 Lücke 2029 (T19 S3)", r1(korr[2029] - plan[2029]), 3.0)
+    pruefe("C-06 Lücke 2029 (T19 S3)", r1(korr[2029] - plan[2029]), 4.8)
     s1 = {z[0]: z for z in t19_tabelle("S1")}
     rate_ist = s1["Jugend TH 07, Bedarf ohne Personal"][4]
     rate_plan = s1["Jugend TH 07, Bedarf ohne Personal"][5]
@@ -434,9 +434,9 @@ def c10(sz):
     pfad_start = sz["B0"][2027]["ergebnis"]
     pfad = {2027 + i: r1(pfad_start * (1 - i / 5)) + 0.0 for i in range(6)}
     reihen = {k: {j: r1(sz[k][j]["ergebnis"]) for j in jahre} for k in ("B0", "B1-a", "B1-b", "B1-c")}
-    pruefe("C-10 B1-a 2028 (T19)", reihen["B1-a"][2028], -62.4)
-    pruefe("C-10 B1-a 2032 (T19)", reihen["B1-a"][2032], -118.1)
-    pruefe("C-10 B1-c 2032 (T19)", reihen["B1-c"][2032], -133.2)
+    pruefe("C-10 B1-a 2028 (T19)", reihen["B1-a"][2028], -64.4)
+    pruefe("C-10 B1-a 2032 (T19)", reihen["B1-a"][2032], -126.6)
+    pruefe("C-10 B1-c 2032 (T19)", reihen["B1-c"][2032], -141.9)
     pruefe("C-10 Plan 2030 (S. 120)", reihen["B0"][2030], -48.0)
     pruefe("C-10 Pfad 2028 (T19 S4b)", pfad[2028], -28.0)
     s3 = [z for z in t19_tabelle("S3") if len(z) == 4 and z[0] in ("Personal", "Jugend ohne Personal",
@@ -449,9 +449,9 @@ def c10(sz):
     ek = {"B0_2029": zahl_de(s4["2029"][0]), "B1a_2029": zahl_de(s4["2029"][1]), "B0_2030": zahl_de(s4["2030"][0])}
     s3j = {z[0]: z[1:] for z in t19_tabelle("S3") if len(z) == 8}
     wie_plan = {j: r1(zahl_de(s3j[str(j)][5]) - reihen["B1-a"][j]) for j in (2028, 2032)}
-    pruefe("C-10 übrige wie Plan 2028 (T19 S3)", wie_plan[2028], 9.2)
+    pruefe("C-10 übrige wie Plan 2028 (T19 S3)", wie_plan[2028], 9.3)
 
-    svg = Svg("Mit dem bisherigen Kostenwachstum steigt das Defizit bis 2032 auf 118 Mio. EUR",
+    svg = Svg("Mit dem bisherigen Kostenwachstum steigt das Defizit bis 2032 auf 127 Mio. EUR",
               "Jahresergebnis 2026–2032 in Mio. EUR: Plan HH 2027 (ab 2031 fortgeschrieben), korrigierte Planung "
               "Szenario a und c, Ausgleichspfad.", 760, 420)
     linien(svg, [("Pfad", pfad, GRAU, "2 3", "Pfad"), ("Plan", reihen["B0"], GRAU, "6 4", "Plan"),
@@ -478,28 +478,28 @@ def c11(reihen, pfad):
     best = next((z for z in s6a if z[0].startswith("B „Paket 2 plus“") and z[1] == "2 %" and z[2] == "a"), None)
     best_c = next((z for z in s6a if z[0].startswith("B „Paket 2 plus“") and z[1] == "2 %" and z[2] == "c"), None)
     b32, b_ek, b_pkt = (zahl_de(best[7]), zahl_de(best[8]), zahl_de(best[9])) if best else (None,) * 3
-    pruefe("C-11 Paket 1 2032 (T19 S6)", p1, -93.2)
-    pruefe("C-11 Paket 2 2032 (T19 S6)", p2, -81.9)
-    pruefe("C-11 Paket 3 2032 (T19 S6)", p3, -48.4)
-    pruefe("C-11 Best Case 2032 (T19 S6a)", b32, -17.1)
-    pruefe("C-11 Best Case Punkte (T19 S6a)", b_pkt, 5.2)
+    pruefe("C-11 Paket 1 2032 (T19 S6)", p1, -101.7)
+    pruefe("C-11 Paket 2 2032 (T19 S6)", p2, -90.2)
+    pruefe("C-11 Paket 3 2032 (T19 S6)", p3, -54.6)
+    pruefe("C-11 Best Case 2032 (T19 S6a)", b32, -19.1)
+    pruefe("C-11 Best Case Punkte (T19 S6a)", b_pkt, 5.9)
     s7 = {z[0]: z[1:] for z in t19_tabelle("S7")}
     daempfung = {"zulaessig_2032": zahl_de(s7["2032"][3]), "ohne_massnahmen_2032": zahl_de(s7["2032"][4]),
                  "zuschussbedarf_2027": 236.8, "beleg": "[R] T19 S7"}
-    pruefe("C-11 zulässiger Zuschussbedarf 2032 (T19 S7)", daempfung["zulaessig_2032"], 213.0)
+    pruefe("C-11 zulässiger Zuschussbedarf 2032 (T19 S7)", daempfung["zulaessig_2032"], 206.8)
     best4 = next((z for z in s6a if z[0].startswith("B „Paket 2 plus“") and z[1] == "4 %" and z[2] == "a"), None)
     deckel_diff = r1(zahl_de(best4[7]) - b32) if best4 and b32 is not None else None
-    pruefe("C-11 Unterschied Deckel 2 %/4 % 2032 (T19 S6a)", deckel_diff, -25.0)
+    pruefe("C-11 Unterschied Deckel 2 %/4 % 2032 (T19 S6a)", deckel_diff, -26.9)
     s4b = {z[0]: z[1:] for z in t19_tabelle("S4b")}
     noetig = {2028 + i: zahl_de(v) for i, v in enumerate(s4b["nötige Verbesserung gegenüber B1-a"])}
-    pruefe("C-11 nötige Verbesserung 2032 (T19 S4b)", noetig[2032], 118.1)
+    pruefe("C-11 nötige Verbesserung 2032 (T19 S4b)", noetig[2032], 126.6)
     s4a = {z[0]: zahl_de(z[1]) for z in t19_tabelle("S4a") if len(z) == 3 and z[0] != "Maßnahme 2027"}
     sperre27 = [r1(s4a["Haushaltssperre 5 %, Wirkung 50 %"]), r1(s4a["Haushaltssperre 5 %, Wirkung 100 %"])]
     pruefe("C-11 Sperre 2027 höchstens (T19 S4a)", sperre27[1], 2.3)
 
     balken = [("ohne Maßnahmen", reihen["B1-a"][2032]), ("Paket 1 Dämpfen", p1), ("Paket 2 Konsequent", p2),
               ("Paket 3 Deckel +2 %", p3), ("Best Case (Paket 2 plus, Deckel 2 %)", b32)]
-    svg = Svg("Kein Paket erreicht 2032 den Ausgleich, der Best Case lässt rund 17 Mio. EUR offen",
+    svg = Svg("Kein Paket erreicht 2032 den Ausgleich, der Best Case lässt rund 19 Mio. EUR offen",
               "Jahresergebnis 2032 in Mio. EUR im Szenario a (Leuna wie bisher) ohne und mit Maßnahmenpaketen; Ziel 0.",
               760, 380)
     links, rechts, oben = 260, 720, 60

@@ -24,7 +24,7 @@ Bei Gebäuden, Kreisstraßen und Ersatzinvestitionen ist die Finanzplanung ab 20
 | Ersatz nach Ende der Nutzungsdauer | Investitionen 2030, Schul-IT 24321 (TH 04) | Schul-IT ~1 Mio. EUR, Rest offen |
 | Entscheidung nach Förderende | Gesundheitsamt ÖGD-Pakt, Schulsozialarbeit ESF+, befristete Musikschulstellen | ~0,9 Mio. EUR im Jahr, Musikschule im Personalkapitel |
 
-Die Einzelfälle mit Zahlen und Belegen stehen in AH-05.
+Die Einzelfälle mit Zahlen und Belegen stehen in AH-10.
 
 ## Maßnahmen
 

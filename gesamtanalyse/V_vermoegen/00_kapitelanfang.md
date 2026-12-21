@@ -30,7 +30,7 @@ Rechtsbindung: Unterhalt der Kreisstraßen ist Pflicht mit Spielraum; die Gebäu
 
 ## Was unkritisch ist
 
-Die Bilanz Ende 2025 ist solide: Eigenkapital 168,5 Mio. EUR (Quote 38 %), Investitionskredite 42,2 Mio. EUR[^q4]; wie sich das Eigenkapital bis 2030 entwickelt, steht in B-03. Die Buchung einer Förderung selbst belastet nicht, der Ergebnishaushalt trägt nur den Eigenanteil; das Breitband ist dadurch fast kostenneutral[^q5]. Pensionsrückstellungen braucht der Kreis nicht, weil er im Versorgungsverband ist; Bürgschaften gibt es keine[^q6]. Weitergereichte Mittel wie Kita-Zuweisungen sind weitgehend gedeckt und werden in Teil D am Zuschuss gemessen. Das Sondervermögen Infrastruktur entlastet Eigenanteile (V-04). Zeitreihen und Bilanzwerte stehen in Anhang AH-05.
+Die Bilanz Ende 2025 ist solide: Eigenkapital 168,5 Mio. EUR (Quote 38 %), Investitionskredite 42,2 Mio. EUR[^q4]; wie sich das Eigenkapital bis 2030 entwickelt, steht in B-03. Die Buchung einer Förderung selbst belastet nicht, der Ergebnishaushalt trägt nur den Eigenanteil; das Breitband ist dadurch fast kostenneutral[^q5]. Pensionsrückstellungen braucht der Kreis nicht, weil er im Versorgungsverband ist; Bürgschaften gibt es keine[^q6]. Weitergereichte Mittel wie Kita-Zuweisungen sind weitgehend gedeckt und werden in Teil D am Zuschuss gemessen. Das Sondervermögen Infrastruktur entlastet Eigenanteile (V-04). Zeitreihen und Bilanzwerte stehen in Anhang AH-10.
 
 [^q1]: Investitionstätigkeit JA 2019–2024; HH2027_T1 S. 121.
 [^q2]: HH2022_HP S. 112; HH2027_T1 S. 120; JA 2020/21 S. 55; HH2027_T1 Kontenebene.

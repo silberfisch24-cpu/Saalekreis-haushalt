@@ -131,12 +131,35 @@ def main():
         text = "\n".join(fehler)
         check("gehört nach `D_einzelanalysen/TH05/`" in text, "Ablage TH falsch erkannt")
         check("Dateiname soll `27111_" in text, "Dateiname erkannt")
-        check("ampel = „orange“" in text, "Ampelwert erkannt")
+        check("ampel" not in text and "pruefstand" not in text, "ampel/pruefstand werden ignoriert (C1)")
         check("grafiken/D05-27111_1.svg` fehlt" in text, "fehlende Grafik erkannt")
         check("Verweis `fehlt.md` ins Leere" in text, "toter Verweis erkannt")
         check(not any("26311_musikschule" in f for f in fehler), f"korrekter Steckbrief ohne Fehler: {fehler}")
+        # Sonderkapitel (DOKUPRAXIS A5): ein Punkt über mehrere Produkte, Teilseiten ohne eigenen Punkt
+        schreibe(th / "D05-KULT_kulturbetriebe.md",
+                 "---\nid: D05-KULT\nteil: D\nseitentyp: sonderkapitel\ntitel: Kulturbetriebe\n"
+                 "rechtsbindung: freiwillig\nstatus: Entwurf\nprodukte: [25211, 99998]\nanhang: AH-01\n---\n"
+                 "![g](grafiken/D05-KULT_1.svg)\n## Fragen an die Verwaltung\n1. Eins?\n")
+        schreibe(th / "grafiken" / "D05-KULT_1.svg", "<svg/>")
+        schreibe(th / "D05-KULT_2_befund.md", "---\nid: D05-KULT-2\nteil: D\ntitel: Befund\n---\n"
+                 "![g](grafiken/D05-KULT_1.svg)\n## Fragen an die Verwaltung\n1. Zwei?\n")
+        schreibe(th / "D05-WAISE_3.md", "---\nid: D05-WAISE-3\nteil: D\ntitel: Rest\nstatus: Entwurf\n---\n")
+        schreibe(th / "D05-FALSCH.md", "---\nid: D05-FALSCH\nteil: D\nseitentyp: sonderkapitel\ntitel: F\n"
+                 "rechtsbindung: freiwillig\nstatus: Entwurf\nprodukte: [123]\nanhang: AH-09\n---\n")
+        zeilen, kap, fragen, fehler, hinweise = register.baue(ga)
+        ids = {z["id"]: z for z in zeilen}
+        text = "\n".join(fehler)
+        check("D05-KULT" in ids and ids["D05-KULT"]["stufe"] == "Sonderkapitel"
+              and ids["D05-KULT"]["produkt"] == "25211; 99998" and ids["D05-KULT"]["th"] == "05", f"Sonderkapitel: {ids.get('D05-KULT')}")
+        check("D05-KULT-2" not in ids and ids["D05-KULT"]["fragen"] == "2", "Teilseite kein Punkt, Fragen beim Sonderkapitel")
+        check(ids["D05-25211"]["status"] == "im Sonderkapitel D05-KULT", f"Planpunkt abgedeckt: {ids['D05-25211']}")
+        check(not any("D05-KULT" in f for f in fehler), f"Sonderkapitel ohne Fehler: {fehler}")
+        check("Teilseite D05-WAISE-3 – Sonderkapitel D05-WAISE" in text, "Teilseite ohne Sonderkapitel")
+        check("produkte – keine fünfstellige Produktnummer: 123" in text, "produkte geprüft")
+        check(any("anhang AH-09 – Anhang nicht gefunden" in h for h in hinweise), "Anhangverweis geprüft")
+        check(not any("D05-KULT_kulturbetriebe.md: anhang" in h for h in hinweise), "vorhandener Anhang ok")
         md = register.stand_md(zeilen, kap, fragen, fehler, hinweise)
-        check("9 Punkte im Register" in md, "STAND.md Zählung")
+        check("11 Punkte im Register" in md, "STAND.md Zählung")
         # Planliste aus 01_inventar/punkteliste.csv hat Vorrang vor register/punkte.csv (register/* = reine Ausgabe)
         schreibe(ga / "01_inventar" / "punkteliste.csv",
                  "id,teil,th,produkt,titel,stufe,paket,fundstellen,umfang\n"

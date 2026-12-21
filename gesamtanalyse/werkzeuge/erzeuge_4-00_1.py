@@ -1,44 +1,49 @@
-# Erzeugt 0_einleitung/4_leitlinien/grafiken/4-00_1.svg (Wer verlangt was; Einstufung [E], keine Zahlen).
+# Erzeugt 0_einleitung/4_leitlinien/grafiken/4-00_1.svg (Leitlinien „was“ und Steuerung „wie“; Schema, keine Zahlen, Einstufung [E]).
 # Aufruf aus dem Repo-Root: python3 -I gesamtanalyse/werkzeuge/erzeuge_4-00_1.py [zielpfad]
 import sys
 from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from grafik import Svg, TEXT, GEDAEMPFT, IST_HELL, RASTER, IST
+from grafik import Svg, TEXT, GEDAEMPFT, IST_HELL, GUT, GUT_HELL, RASTER
 
-SPALTEN = [["Konzept mit", "Ausgleichsjahr"], ["bezifferte", "Maßnahmen"], ["Beschluss", "des Kreistags"], ["Bericht und", "Kontrolle"]]
-ZEILEN = [  # Stufe, Stelle, je Spalte zwei Zeilen
-    ("muss", "Gesetz", "KVG LSA, KomHVO",
-     [["Pflicht bei Fehlbetrag,", "Ausgleich bis 5. Jahr"], ["verbindlich, keine", "bloßen Prüfaufträge"],
-      ["spätestens mit der", "Haushaltssatzung"], ["Kreistag mehrmals", "im Jahr unterrichten"]]),
-    ("wird erwartet", "Land", "Ministerium, LVwA, LRH",
-     [["früh, solange", "Rücklagen reichen"], ["Aufgabenkritik,", "Personal nach Bedarf"],
-      ["Sperre mit Ziel", "in Euro (Landrat)"], ["Umsetzungsbericht,", "Berichte zur Sperre"]]),
-    ("bewährt anderswo", "Praxis", "Kreise, Rechnungshöfe",
-     [["fester Pfad, Konzept", "vor dem Konzept"], ["Tabelle mit Betrag", "und Verantwortlichem"],
-      ["Grundsatzbeschluss,", "große Mehrheit"], ["3 Berichte im Jahr", "mit Prognose"]]),
+SCHRITTE = [  # Reihenfolge der Leitlinien (4-01)
+    ("1  Aufwand senken", "Aufgaben, Standards, Personal nach Bedarf"),
+    ("2  Entgelte anpassen", "Kosten decken, bevor Umlage steigt"),
+    ("3  zuletzt die Kreisumlage", "nachrangig und rechtlich begrenzt"),
 ]
-B, H = 760, 345
-X0, XS, SW = 20, 175, 146
-Y0, ZH = 66, 78
-svg = Svg("Je verbindlicher die Stelle, desto klarer die Forderung nach Konzept, Zahl, Beschluss und Bericht",
-          "Matrix: drei Verbindlichkeitsstufen (Gesetz, Land, Praxis anderswo) mal vier Forderungen "
-          "(Konzept mit Ausgleichsjahr, bezifferte Maßnahmen, Beschluss des Kreistags, Bericht und Kontrolle). Einstufung T23.",
-          B, H)
-for j, (s1, s2) in enumerate(SPALTEN):
-    svg.text(XS + j * SW, Y0 - 28, s1, 12, TEXT, w=600)
-    svg.text(XS + j * SW, Y0 - 12, s2, 12, TEXT, w=600)
-for i, (stufe, stelle, wer, zellen) in enumerate(ZEILEN):
-    y = Y0 + i * ZH
-    if i % 2 == 0:
-        svg.rect(10, y, B - 20, ZH - 4, IST_HELL, rx=0)
-    svg.text(X0 + 8, y + 24, stufe, 14, TEXT, w=600)
-    svg.text(X0 + 8, y + 43, stelle, 12, IST)
-    svg.text(X0 + 8, y + 60, wer, 11, GEDAEMPFT)
-    for j, (z1, z2) in enumerate(zellen):
-        svg.text(XS + j * SW, y + 30, z1, 11.5, TEXT)
-        svg.text(XS + j * SW, y + 48, z2, 11.5, TEXT)
-svg.linie(10, Y0 + 3 * ZH + 4, B - 10, Y0 + 3 * ZH + 4, RASTER)
-svg.quelle("Einstufung [E] T23. Gesetz: §§ 98–100 KVG LSA, § 26 KomHVO. Land: MI-Hinweise HKK 2024/2026,",
-           "LVwA-Genehmigungen 2024–2026, LRH-Jahresberichte. Praxis: Hessen, Steglitz-Zehlendorf, Limburg-Weilburg u. a.")
+EBENEN = [  # Steuerung (4-01)
+    ("Kreistag", "beschließt Ziel und Maßnahmen, drei Berichte im Jahr"),
+    ("Landrat", "Eckwerte je Dezernat, Zahlen monatlich"),
+    ("Dezernenten", "Gespräch mit jedem Amt im Quartal"),
+    ("Amtsleiter", "Budget, Abweichung früh mit Vorschlag"),
+]
+B, H = 760, 310
+svg = Svg("Was zu tun ist und wie es gesteuert wird",
+          "Schema in zwei Spalten. Links die Leitlinien in ihrer Reihenfolge: Aufwand senken, Entgelte anpassen, "
+          "zuletzt Kreisumlage; darunter Leistungen mit Rechtsanspruch über Preis, Leistungsform und Dauer steuern. "
+          "Rechts die Steuerung auf vier Ebenen: Kreistag, Landrat, Dezernenten, Amtsleiter; darunter ein Zahlenwerk "
+          "und eine Maßnahmentabelle.", B, H)
+# linke Spalte
+svg.text(20, 26, "Was getan wird", 14, TEXT, w=600)
+for i, (kopf, unter) in enumerate(SCHRITTE):
+    y = 40 + i * 62
+    svg.rect(20, y, 340, 50, GUT_HELL)
+    svg.text(34, y + 21, kopf, 13, TEXT, w=600)
+    svg.text(34, y + 39, unter, 11.5, GEDAEMPFT)
+    if i < len(SCHRITTE) - 1:
+        svg.linie(190, y + 50, 190, y + 62, GUT, breite=2)
+svg.rect(20, 240, 340, 58, IST_HELL)
+svg.text(34, 262, "Leistungen mit Rechtsanspruch", 13, TEXT, w=600)
+svg.text(34, 282, "Anspruch bleibt; Preis, Form und Dauer steuern", 11.5, GEDAEMPFT)
+# rechte Spalte
+svg.text(400, 26, "Wie gesteuert wird", 14, TEXT, w=600)
+for i, (ebene, aufgabe) in enumerate(EBENEN):
+    y = 40 + i * 47
+    svg.rect(400, y, 340, 40, IST_HELL)
+    svg.text(414, y + 17, ebene, 13, TEXT, w=600)
+    svg.text(414, y + 33, aufgabe, 11.5, GEDAEMPFT)
+svg.linie(400, 232, 740, 232, RASTER)
+svg.rect(400, 240, 340, 58, GUT_HELL)
+svg.text(414, 262, "ein Zahlenwerk, eine Maßnahmentabelle", 13, TEXT, w=600)
+svg.text(414, 282, "Betrag, Jahr, Verantwortlicher, Prüftermin", 11.5, GEDAEMPFT)
 ziel = sys.argv[1] if len(sys.argv) > 1 else "gesamtanalyse/0_einleitung/4_leitlinien/grafiken/4-00_1.svg"
 svg.schreibe(ziel)

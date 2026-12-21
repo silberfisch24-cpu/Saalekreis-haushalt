@@ -173,30 +173,38 @@ def main(jahr, ja_csv):
                 erg(6, f"Ansatz {jahr} {plan} Z. {z}: Plan {jahr} ({q}) = Spalte „Ansatz Vorjahr“ Plan {jahr + 1} ({v2[1]} S. {v2[2]})", ok,
                     f"{eur(v1)} / {eur(v2[0])}" + ("" if ok else f" / Differenz {eur(v2[0] - v1)}"))
 
-    # 7. Zusätzlicher Planstand „Entwurf“ (2021: Ist 2019 je Produkt aus dem Entwurf HH 2021): in sich stimmig;
-    #    Abstand zum Beschluss-Druck und zum Jahresabschluss nur als Information (vorläufiges Ist, Abweichung erwartet)
-    if con.execute("SELECT 1 FROM wert WHERE planstand='Entwurf' AND art='Ergebnis' LIMIT 1").fetchone():
+    # 7. Zusätzlicher Planstand „Entwurf“ (2021: Ist 2019 je Produkt aus dem Entwurf HH 2021; 2022: Ist 2020 und
+    #    Ansatz 2021 je Produkt aus dem Entwurf HH 2022): in sich stimmig (Σ Sachkonten = Produkt, Σ Produkte =
+    #    Teilhaushalt, soweit im Entwurf gedruckt); Ansatz: Σ Produkte = Gesamtplan des Beschlusses; Ist: Abstand zum
+    #    Beschluss-Druck und zum Jahresabschluss nur als Information (vorläufiges Ist, Abweichung möglich)
+    for art in [r[0] for r in con.execute("SELECT DISTINCT art FROM wert WHERE planstand='Entwurf' ORDER BY art DESC")]:
         def summe(sql):
             return {r[:-1]: r[-1] for r in con.execute(sql)}
-        basis = "FROM wert WHERE planstand='Entwurf' AND plan='Ergebnisplan' AND art='Ergebnis'"
+        basis = f"FROM wert WHERE planstand='Entwurf' AND plan='Ergebnisplan' AND art='{art}'"
+        lbl = "Ist" if art == "Ergebnis" else art
         pb = summe(f"SELECT budget_kz, zeile_nr, jahr, SUM(betrag_eur) {basis} AND ebene='produkt' GROUP BY 1,2,3")
         bb = summe(f"SELECT budget_kz, zeile_nr, jahr, betrag_eur {basis} AND ebene='budget'")
-        bad = [k for k in pb if k not in bb or abs(pb[k] - bb[k]) > TOL]
-        erg(7, "Entwurf: Σ Produkte = Teilhaushalt (Ist)", not bad, f"{len(pb)} Summen, {len(bad)} Abweichungen {bad[:3]}")
+        bad = [k for k in bb if k not in pb or abs(pb[k] - bb[k]) > TOL]
+        if bb:  # 2022: Teilhaushalte nur aus dem Beschluss übernommen
+            erg(7, f"Entwurf: Σ Produkte = Teilhaushalt ({lbl})", not bad, f"{len(bb)} Summen, {len(bad)} Abweichungen {bad[:3]}")
         kp = summe(f"SELECT produkt_nr, zeile_nr, jahr, SUM(betrag_eur) {basis} AND ebene='konto' GROUP BY 1,2,3")
         pp = summe(f"SELECT produkt_nr, zeile_nr, jahr, betrag_eur {basis} AND ebene='produkt'")
         bad = [k for k in kp if k not in pp or abs(kp[k] - pp[k]) > TOL]
-        erg(7, "Entwurf: Σ Sachkonten = Produktzeile (Ist)", not bad, f"{len(kp)} Summen, {len(bad)} Abweichungen {bad[:3]}")
+        erg(7, f"Entwurf: Σ Sachkonten = Produktzeile ({lbl})", not bad, f"{len(kp)} Summen, {len(bad)} Abweichungen {bad[:3]}")
+        j = next(iter({k[2] for k in pb}))
         for z in (9, 17, 18):
-            ent = sum(v for (kz, zz, j), v in bb.items() if zz == z)
-            j = next(iter({k[2] for k in bb}))
-            bes, dok, s = gesamt(con, "Ergebnisplan", z, j, "Ergebnis")
+            ent = sum(v for (kz, zz, jj), v in pb.items() if zz == z)
+            bes, dok, s = gesamt(con, "Ergebnisplan", z, j, art)
+            if art != "Ergebnis":
+                ok = bes is not None and abs(ent - bes) <= TOL
+                erg(7, f"Ansatz {j} Z. {z}: Entwurf (Σ Produkte) = Beschluss ({dok} S. {s})", ok, f"{eur(ent)} / {eur(bes)}")
+                continue
             ja_w = next((float(r["betrag_eur"]) for r in ja if int(r["ja_jahr"]) == j and r["rechenwerk"] == "Ergebnisrechnung"
                          and (r["abschnitt"], r["position"]) == {9: ("Ordentliches Ergebnis", "Erträge"),
                                                                  17: ("Ordentliches Ergebnis", "Aufwendungen"),
                                                                  18: ("Ordentliches Ergebnis", "Ergebnis")}[z]
                          and r["spalte"] == f"Ergebnis {j}"), None)
-            erg(7, f"Info Ist {j} Z. {z}: Entwurf (Σ Teilhaushalte) / Beschluss ({dok} S. {s}) / Jahresabschluss", True,
+            erg(7, f"Info Ist {j} Z. {z}: Entwurf (Σ Produkte) / Beschluss ({dok} S. {s}) / Jahresabschluss", True,
                 f"{eur(ent)} / {eur(bes)} / {eur(ja_w)}")
 
     print(f"Plausibilitätsprüfung Vorjahre – Planjahr {jahr} (db/haushalt_{jahr}.sqlite)\n")

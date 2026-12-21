@@ -73,6 +73,13 @@
  },
  "reihe_zuschussbedarf_eur": [
   {
+   "jahr": 2020,
+   "art": "Ist",
+   "eur": 905827.46,
+   "quelle": "HH2022_E",
+   "seite": 501
+  },
+  {
    "jahr": 2021,
    "art": "Ist",
    "eur": 1323878.76,
@@ -145,11 +152,11 @@
  ],
  "veraenderung": {
   "ist_erstes": {
-   "jahr": 2021,
+   "jahr": 2020,
    "art": "Ist",
-   "eur": 1323878.76,
-   "quelle": "HH2023_HP",
-   "seite": 497
+   "eur": 905827.46,
+   "quelle": "HH2022_E",
+   "seite": 501
   },
   "ist_letztes": {
    "jahr": 2025,
@@ -165,7 +172,7 @@
    "quelle": "HH2027_T1",
    "seite": 504
   },
-  "pct_ist_erstes_bis_plan_2030": 119.5,
+  "pct_ist_erstes_bis_plan_2030": 220.8,
   "pct_ist_2025_bis_plan_2027": 1.2
  },
  "struktur_2027": {

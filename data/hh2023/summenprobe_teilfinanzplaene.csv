@@ -1,0 +1,139 @@
+zeile_nr_gesamt,zeilen_teilfinanzplan,spalte,jahr,art,summe_th,gesamtfinanzplan,status
+1,lfd 1,1,2021,Ergebnis,6751461.6,,Gesamt Lücke
+1,lfd 1,2,2022,Ansatz,6730000.0,6730000.0,stimmt
+1,lfd 1,3,2023,Ansatz,4682000.0,4682000.0,stimmt
+1,lfd 1,4,2024,Finanzplanung,4682000.0,4682000.0,stimmt
+1,lfd 1,5,2025,Finanzplanung,4682000.0,4682000.0,stimmt
+1,lfd 1,6,2026,Finanzplanung,4682000.0,4682000.0,stimmt
+2,lfd 2,1,2021,Ergebnis,268891693.18,,Gesamt Lücke
+2,lfd 2,2,2022,Ansatz,279153900.0,279153900.0,stimmt
+2,lfd 2,3,2023,Ansatz,296057700.0,296057700.0,stimmt
+2,lfd 2,4,2024,Finanzplanung,303287700.0,303287700.0,stimmt
+2,lfd 2,5,2025,Finanzplanung,300449400.0,300449400.0,stimmt
+2,lfd 2,6,2026,Finanzplanung,304776500.0,304776500.0,stimmt
+3,lfd 3,1,2021,Ergebnis,2553812.68,,Gesamt Lücke
+3,lfd 3,2,2022,Ansatz,2568300.0,2568300.0,stimmt
+3,lfd 3,3,2023,Ansatz,4998100.0,4998100.0,stimmt
+3,lfd 3,4,2024,Finanzplanung,4998100.0,4998100.0,stimmt
+3,lfd 3,5,2025,Finanzplanung,4998100.0,4998100.0,stimmt
+3,lfd 3,6,2026,Finanzplanung,4998100.0,4998100.0,stimmt
+4,lfd 4,1,2021,Ergebnis,19962833.18,,Gesamt Lücke
+4,lfd 4,2,2022,Ansatz,20023600.0,20023600.0,stimmt
+4,lfd 4,3,2023,Ansatz,20289600.0,20289600.0,stimmt
+4,lfd 4,4,2024,Finanzplanung,20313600.0,20313600.0,stimmt
+4,lfd 4,5,2025,Finanzplanung,21315900.0,21315900.0,stimmt
+4,lfd 4,6,2026,Finanzplanung,21329100.0,21329100.0,stimmt
+5,lfd 5,1,2021,Ergebnis,54595186.9,,Gesamt Lücke
+5,lfd 5,2,2022,Ansatz,52463300.0,52463300.0,stimmt
+5,lfd 5,3,2023,Ansatz,62407000.0,62407000.0,stimmt
+5,lfd 5,4,2024,Finanzplanung,62692100.0,62692100.0,stimmt
+5,lfd 5,5,2025,Finanzplanung,62827900.0,62827900.0,stimmt
+5,lfd 5,6,2026,Finanzplanung,62621700.0,62621700.0,stimmt
+6,lfd 6,1,2021,Ergebnis,323537.97,,Gesamt Lücke
+6,lfd 6,2,2022,Ansatz,320000.0,320000.0,stimmt
+6,lfd 6,3,2023,Ansatz,323100.0,323100.0,stimmt
+6,lfd 6,4,2024,Finanzplanung,323000.0,323000.0,stimmt
+6,lfd 6,5,2025,Finanzplanung,322600.0,322600.0,stimmt
+6,lfd 6,6,2026,Finanzplanung,322600.0,322600.0,stimmt
+7,lfd 7,1,2021,Ergebnis,441228.49,,Gesamt Lücke
+7,lfd 7,2,2022,Ansatz,129900.0,129900.0,stimmt
+7,lfd 7,3,2023,Ansatz,351600.0,351600.0,stimmt
+7,lfd 7,4,2024,Finanzplanung,173800.0,173800.0,stimmt
+7,lfd 7,5,2025,Finanzplanung,129200.0,129200.0,stimmt
+7,lfd 7,6,2026,Finanzplanung,129000.0,129000.0,stimmt
+8,lfd 8,1,2021,Ergebnis,353519754.0,353519754.0,stimmt
+8,lfd 8,2,2022,Ansatz,361389000.0,361389000.0,stimmt
+8,lfd 8,3,2023,Ansatz,389109100.0,389109100.0,stimmt
+8,lfd 8,4,2024,Finanzplanung,396470300.0,396470300.0,stimmt
+8,lfd 8,5,2025,Finanzplanung,394725100.0,394725100.0,stimmt
+8,lfd 8,6,2026,Finanzplanung,398859000.0,398859000.0,stimmt
+9,lfd 9,1,2021,Ergebnis,57556434.73,57556434.73,stimmt
+9,lfd 9,2,2022,Ansatz,64068000.0,64068000.0,stimmt
+9,lfd 9,3,2023,Ansatz,66672300.0,66672300.0,stimmt
+9,lfd 9,4,2024,Finanzplanung,67810700.0,67810700.0,stimmt
+9,lfd 9,5,2025,Finanzplanung,69146100.0,,Gesamt Lücke
+9,lfd 9,6,2026,Finanzplanung,70460700.0,70460700.0,stimmt
+10,lfd 10,1,2021,Ergebnis,0.0,0.0,stimmt
+10,lfd 10,2,2022,Ansatz,0.0,0.0,stimmt
+10,lfd 10,3,2023,Ansatz,0.0,0.0,stimmt
+10,lfd 10,4,2024,Finanzplanung,0.0,0.0,stimmt
+10,lfd 10,5,2025,Finanzplanung,0.0,,Gesamt Lücke
+10,lfd 10,6,2026,Finanzplanung,0.0,0.0,stimmt
+11,lfd 11,1,2021,Ergebnis,34510281.36,34510281.36,stimmt
+11,lfd 11,2,2022,Ansatz,35252400.0,35252400.0,stimmt
+11,lfd 11,3,2023,Ansatz,42463100.0,42463100.0,stimmt
+11,lfd 11,4,2024,Finanzplanung,43759800.0,43759800.0,stimmt
+11,lfd 11,5,2025,Finanzplanung,43378600.0,,Gesamt Lücke
+11,lfd 11,6,2026,Finanzplanung,42667600.0,42667600.0,stimmt
+12,lfd 12,1,2021,Ergebnis,137884947.26,137884947.26,stimmt
+12,lfd 12,2,2022,Ansatz,145039100.0,145039100.0,stimmt
+12,lfd 12,3,2023,Ansatz,159696700.0,159696700.0,stimmt
+12,lfd 12,4,2024,Finanzplanung,159959800.0,159959800.0,stimmt
+12,lfd 12,5,2025,Finanzplanung,162482100.0,,Gesamt Lücke
+12,lfd 12,6,2026,Finanzplanung,165831500.0,165831500.0,stimmt
+13,lfd 13,1,2021,Ergebnis,114923400.58,114923400.58,stimmt
+13,lfd 13,2,2022,Ansatz,116625200.0,116625200.0,stimmt
+13,lfd 13,3,2023,Ansatz,131205000.0,131205000.0,stimmt
+13,lfd 13,4,2024,Finanzplanung,130128200.0,130128200.0,stimmt
+13,lfd 13,5,2025,Finanzplanung,129187900.0,,Gesamt Lücke
+13,lfd 13,6,2026,Finanzplanung,128546300.0,128546300.0,stimmt
+14,lfd 14,1,2021,Ergebnis,490514.01,490514.01,stimmt
+14,lfd 14,2,2022,Ansatz,480000.0,480000.0,stimmt
+14,lfd 14,3,2023,Ansatz,570000.0,570000.0,stimmt
+14,lfd 14,4,2024,Finanzplanung,620000.0,620000.0,stimmt
+14,lfd 14,5,2025,Finanzplanung,900000.0,,Gesamt Lücke
+14,lfd 14,6,2026,Finanzplanung,1260000.0,1260000.0,stimmt
+15,lfd 15,1,2021,Ergebnis,345365577.94,345365577.94,stimmt
+15,lfd 15,2,2022,Ansatz,361464700.0,361464700.0,stimmt
+15,lfd 15,3,2023,Ansatz,400607100.0,400607100.0,stimmt
+15,lfd 15,4,2024,Finanzplanung,402278500.0,402278500.0,stimmt
+15,lfd 15,5,2025,Finanzplanung,405094700.0,405094700.0,stimmt
+15,lfd 15,6,2026,Finanzplanung,408766100.0,408766100.0,stimmt
+16,lfd 16,1,2021,Ergebnis,8154176.06,8154176.06,stimmt
+16,lfd 16,2,2022,Ansatz,-75700.0,-75700.0,stimmt
+16,lfd 16,3,2023,Ansatz,-11498000.0,-11498000.0,stimmt
+16,lfd 16,4,2024,Finanzplanung,-5808200.0,-5808200.0,stimmt
+16,lfd 16,5,2025,Finanzplanung,-10369600.0,-10369600.0,stimmt
+16,lfd 16,6,2026,Finanzplanung,-9907100.0,-9907100.0,stimmt
+17,inv 1 + inv 5 + inv 6 + inv 7,1,2021,Ergebnis,10358246.58,10358246.58,stimmt
+17,inv 1 + inv 5 + inv 6 + inv 7,2,2022,Ansatz,14754500.0,14754500.0,stimmt
+17,inv 1 + inv 5 + inv 6 + inv 7,3,2023,Ansatz,7135200.0,7135200.0,stimmt
+17,inv 1 + inv 5 + inv 6 + inv 7,4,2024,Finanzplanung,13162500.0,,Gesamt Lücke
+17,inv 1 + inv 5 + inv 6 + inv 7,5,2025,Finanzplanung,9851700.0,,Gesamt Lücke
+17,inv 1 + inv 5 + inv 6 + inv 7,6,2026,Finanzplanung,9009800.0,,Gesamt Lücke
+18,inv 2 + inv 3 + inv 4,1,2021,Ergebnis,865916.09,865916.09,stimmt
+18,inv 2 + inv 3 + inv 4,2,2022,Ansatz,0.0,,Gesamt Lücke
+18,inv 2 + inv 3 + inv 4,3,2023,Ansatz,0.0,0.0,stimmt
+18,inv 2 + inv 3 + inv 4,4,2024,Finanzplanung,0.0,,Gesamt Lücke
+18,inv 2 + inv 3 + inv 4,5,2025,Finanzplanung,0.0,,Gesamt Lücke
+18,inv 2 + inv 3 + inv 4,6,2026,Finanzplanung,0.0,,Gesamt Lücke
+19,inv 8,1,2021,Ergebnis,11224162.67,11224162.67,stimmt
+19,inv 8,2,2022,Ansatz,14754500.0,14754500.0,stimmt
+19,inv 8,3,2023,Ansatz,7135200.0,7135200.0,stimmt
+19,inv 8,4,2024,Finanzplanung,13162500.0,,Gesamt Lücke
+19,inv 8,5,2025,Finanzplanung,9851700.0,9851700.0,stimmt
+19,inv 8,6,2026,Finanzplanung,9009800.0,9009800.0,stimmt
+20,inv 10 + inv 11 + inv 12 + inv 13 + inv 14,1,2021,Ergebnis,19941254.9,19941254.9,stimmt
+20,inv 10 + inv 11 + inv 12 + inv 13 + inv 14,2,2022,Ansatz,21517700.0,21517700.0,stimmt
+20,inv 10 + inv 11 + inv 12 + inv 13 + inv 14,3,2023,Ansatz,14810300.0,14810300.0,stimmt
+20,inv 10 + inv 11 + inv 12 + inv 13 + inv 14,4,2024,Finanzplanung,22735900.0,22735900.0,stimmt
+20,inv 10 + inv 11 + inv 12 + inv 13 + inv 14,5,2025,Finanzplanung,16715400.0,16715400.0,stimmt
+20,inv 10 + inv 11 + inv 12 + inv 13 + inv 14,6,2026,Finanzplanung,14882100.0,14882100.0,stimmt
+21,inv 9,1,2021,Ergebnis,136664.42,136664.42,stimmt
+21,inv 9,2,2022,Ansatz,158100.0,158100.0,stimmt
+21,inv 9,3,2023,Ansatz,170200.0,170200.0,stimmt
+21,inv 9,4,2024,Finanzplanung,397100.0,397100.0,stimmt
+21,inv 9,5,2025,Finanzplanung,130600.0,130600.0,stimmt
+21,inv 9,6,2026,Finanzplanung,84000.0,84000.0,stimmt
+22,inv 15,1,2021,Ergebnis,20077919.32,20077919.32,stimmt
+22,inv 15,2,2022,Ansatz,21675800.0,21675800.0,stimmt
+22,inv 15,3,2023,Ansatz,14980500.0,14980500.0,stimmt
+22,inv 15,4,2024,Finanzplanung,23133000.0,23133000.0,stimmt
+22,inv 15,5,2025,Finanzplanung,16846000.0,16846000.0,stimmt
+22,inv 15,6,2026,Finanzplanung,14966100.0,14966100.0,stimmt
+23,inv 16,1,2021,Ergebnis,-8853756.65,-8853756.65,stimmt
+23,inv 16,2,2022,Ansatz,-6921300.0,-6921300.0,stimmt
+23,inv 16,3,2023,Ansatz,-7845300.0,-7845300.0,stimmt
+23,inv 16,4,2024,Finanzplanung,-9970500.0,-9970500.0,stimmt
+23,inv 16,5,2025,Finanzplanung,-6994300.0,-6994300.0,stimmt
+23,inv 16,6,2026,Finanzplanung,-5956300.0,-5956300.0,stimmt

@@ -8,17 +8,17 @@ quellenstand: original
 
 ## Kernaussage
 
-Die Haushalte 2020 bis 2027 sind auf Gesamt- und Teilhaushaltsebene erfasst und gegen Satzung und Jahresabschluss geprüft, die Jahresabschlüsse 2019 bis 2024 als Eckwerte. Produktwerte gibt es nur für 2020 und 2023 bis 2027, dazu das vorläufige Ist 2019 aus dem Entwurf des Plans 2021; Plan-Ist je Produkt ist deshalb für 2022 bis 2025 möglich (Ansatz aus dem Plan des Jahres oder dessen Vorjahresspalte, Ist aus dem Plan zwei Jahre später)[^q1].
+Die Haushalte 2020 bis 2027 sind auf Gesamt- und Teilhaushaltsebene erfasst und gegen Satzung und Jahresabschluss geprüft, die Jahresabschlüsse 2019 bis 2024 als Eckwerte. Je Produkt liegen Ansatz 2020 bis 2027, Ist 2018 bis 2025, Stellen und Kennzahlen 2020 bis 2027 vor, alle Jahre übergeleitet auf die 147 Produkte 2027; für 2021 und 2022 stammen Produktwerte aus den Entwürfen bzw. Vorjahresspalten, weil Teil I dieser Jahre keine Produktpläne enthält[^q1].
 
-![Haushalte seit 2020 erfasst, Lücken bei Produkten 2021/2022 und Genehmigungen](grafiken/A-01_1.svg)[^q2]
+![Haushalte 2020–2027 gleich tief erfasst, 2021/2022 je Produkt aus den Entwürfen](grafiken/A-01_1.svg)[^q2]
 
 ## Befund · Fragen · Chancen
 
-- Befund: Teil I 2021 und 2022 enthält keine Produktpläne, 2023 fehlen die Teilfinanzpläne; das Ist 2025 ist vorläufig, der Jahresabschluss 2025 liegt beim Rechnungsprüfungsamt[^q3].
+- Befund: Teil I 2021 und 2022 enthält keine Produktpläne, 2023 sind Gesamt- und Teilpläne nur als Bild gedruckt (per Texterkennung erfasst und gegengeprüft); das Ist 2025 ist vorläufig, der Jahresabschluss 2025 liegt beim Rechnungsprüfungsamt[^q3].
 - Frage: 1. Kann die Verwaltung den Jahresabschluss 2025 bereitstellen, sobald er festgestellt ist?
-- Chance: Trends ab 2020 sind auf Gesamt- und Teilhaushaltsebene schon heute belastbar; Teil D nutzt für Produkte Ist 2023 bis 2025 aus den Vergleichsspalten der Folgepläne.
+- Chance: Produktreihen 2020 bis 2025 sind im Zuschnitt 2027 vergleichbar; Teil D kann Plan und Ist je Produkt über sechs Jahre zeigen, 2019 und 2020 mit Kennzeichnung „vorläufig“.
 
-[^q1]: T9 A3.
+[^q1]: T9 A3; Überleitung `data/zeitreihe/ueberleitung_produkte_2027.csv`, Zeitreihen `ist_produkt_2027.csv`, `ansatz_produkt_2027.csv`; Bericht `data/zeitreihe/BERICHT_VERGLEICHBARKEIT.md`.
 [^q2]: Projektdatenbank der Haushalte 2020–2027, erfasste Jahresabschlüsse und Verwaltungstexte, Erfassungsberichte 2020–2023.
 [^q3]: HH2027_T1 S. 22.
 

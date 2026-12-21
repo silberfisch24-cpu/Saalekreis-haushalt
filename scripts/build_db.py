@@ -34,7 +34,8 @@ JAHRE = {2027: dict(db="haushalt.sqlite", stand="Vorlage", t1="HH2027_T1"),
          2022: dict(db="haushalt_2022.sqlite", stand="Beschluss", t1="HH2022_HP"),
          2021: dict(db="haushalt_2021.sqlite", stand="Beschluss", t1="HH2021_T1"),
          2020: dict(db="haushalt_2020.sqlite", stand="Beschluss", t1="HH2020_HP"),
-         # 2023: Gesamt-/Teilpläne nur als Bild gedruckt; Ergebnisplan Budget/Gesamt = Σ Produkte (hinweis), Finanzpläne Lücke
+         # 2023: Gesamt-/Teilpläne nur als Bild gedruckt; Ergebnisplan Budget/Gesamt = Σ Produkte (hinweis), Finanzpläne per
+         # geprüfter Texterkennung (scripts/ocr_*_2023.py, data/hh2023/BERICHT_HH2023.md)
          2023: dict(db="haushalt_2023.sqlite", stand="Beschluss", t1="HH2023_HP")}
 # Freigabestand je Tabelle und Planjahr; ohne Angabe „nicht freigegeben“. Tabellen, deren Inhalt noch nicht geprüft ist (Hinweis P, 03.12.2026): als Prüfzeile
 # „nicht freigegeben“ in pruefung, damit kein Thread sie ungeprüft verwendet. Werte (wert, Ergebnis-/Finanzplan) sind geprüft.
@@ -50,6 +51,19 @@ NICHT_FREI = {
                     "Budgetebene 10 fehlt, Budget 10 über die Produkte 61111/61211 belegt (Gesamt = Σ Budgets 01–09 + Produkte)"),
            "stelle": "Stellenplan-Parser: Sondervermögen, Summenzeile Arbeitnehmer, Projektstellen (für Stellen T4-Zeitreihe nutzen)",
            "anlage_zeile": "Anl. 1–4 des Vorberichts: Summenprüfungen offen (Druckbild 2024)",
+           "kennzahl": "Kennzahlen der Produktblätter nicht unabhängig geprüft"},
+    # Kennzahlen/Mengen der Vorjahre (Freigabe 21.12.2026): Produktblätter HH 2020, Entwurf HH 2021 (HH2021_E,
+    # planstand Entwurf), HH 2023 – wie 2024–2026 nicht unabhängig geprüft
+    # Stellen je Produkt der Vorjahre (Teilstellenpläne „Anlage zum Teilplan“, nur bereich Teilplan; Gesamtstellenplan
+    # siehe T25): Folgejahresabgleich und Summen in data/zeitreihe/BERICHT_VERGLEICHBARKEIT.md
+    2023: {"stelle": "Teilstellenpläne je Produkt: Parser wie 2024, Σ = Gesamtstellenplan ±0,003; nicht unabhängig geprüft",
+           "kennzahl": "Kennzahlen der Produktblätter nicht unabhängig geprüft"},
+    2022: {"stelle": "Teilstellenpläne je Produkt: Parser wie 2024, Σ = Gesamtstellenplan; nicht unabhängig geprüft",
+           "kennzahl": "Kennzahlen der Produktblätter (Entwurf HH 2022, HH2022_E) nicht unabhängig geprüft"},
+    2021: {"stelle": "Teilstellenpläne je Produkt: Σ 909,69 ≠ Gesamtstellenplan 906,141 (Quellbefund); nicht unabhängig geprüft",
+           "kennzahl": "Kennzahlen der Produktblätter (Entwurf HH 2021, HH2021_E) nicht unabhängig geprüft"},
+    2020: {"stelle": "Teilstellenpläne je Produkt: S. 151 ohne Produktkopf (Brandschutz/Leitstelle) nicht zugeordnet, "
+                     "121/122 Produkte = T25 (Textfassung); nicht unabhängig geprüft",
            "kennzahl": "Kennzahlen der Produktblätter nicht unabhängig geprüft"},
 }
 PLANJAHR = int(sys.argv[1]) if len(sys.argv) > 1 else 2027
@@ -255,7 +269,7 @@ def load_stellen(con):
 def load_kennzahlen(con):
     for r in rows("kennzahlen.csv"):
         con.execute("INSERT INTO kennzahl VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?)",
-                    (r["dokument_id"], int(r["seite"]), PLANJAHR, PLANSTAND, r["produkt_nr"], r["tabelle"], int(r["spalte"]),
+                    (r["dokument_id"], int(r["seite"]), PLANJAHR, r.get("planstand") or PLANSTAND, r["produkt_nr"], r["tabelle"], int(r["spalte"]),
                      r["kennzahl"], int(r["jahr"]), r["art"], float(r["wert"]), n(r["einheit"]), r["roh"]))
     for r in rows("vorbericht_zeitreihen.csv"):
         con.execute("INSERT INTO kennzahl VALUES (?,?,?,?,?,?,?,?,?,?,?,?,?)",

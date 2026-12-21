@@ -6,41 +6,18 @@ status: Entwurf
 quellenstand: teilweise
 ---
 
+*Was hat sich anderswo bewährt?*
+
 ## Kernaussage
 
-Das Gesetz verlangt ein Konsolidierungskonzept mit festem Ausgleichsjahr und bezifferten Maßnahmen, das der Kreistag selbst beschließt. Das Land erwartet frühes Handeln, Aufgabenkritik und Personal nach Bedarf und setzt das seit 2024 mit Sperren und Auflagen durch. Wo Kreise es geschafft haben, gab es einen festen Pfad, breiten Rückhalt und laufendes Controlling.
+Wo Kreise und Städte ihren Haushalt verbessert haben, folgten sie wenigen Leitlinien: erst den Aufwand senken, dann Entgelte anpassen, zuletzt die Umlage; Leistungen mit Rechtsanspruch über Preis, Leistungsform und Dauer steuern; gute Jahre für den Schuldenabbau nutzen. Getragen hat das gute Steuerung: ein beschlossenes Ziel, eine Maßnahmentabelle mit Betrag und Verantwortlichem und regelmäßige Berichte auf vier Ebenen. Hoffen auf Einnahmen, Warten auf das Land und pauschale Sperren tragen nicht.
+
+![Was zu tun ist und wie es gesteuert wird](grafiken/4-00_1.svg)[^q1]
 
 ## Worum es geht
 
-Teil 4 ordnet in drei Stufen, was der Kreis muss, was das Land erwartet und was sich anderswo bewährt hat (4-01). Daraus folgen Leitlinien für die Haushaltsführung (4-02), die Steuerung (4-03) und Leistungen mit Rechtsanspruch (4-04); 4-05 beantwortet Einwände gegen das Konzept selbst. Die Kürzel in Klammern sind die Prüfmaßstäbe, an denen jeder Steckbrief gemessen wird: GG gute Haushaltsführung, K Lehren aus der Konsolidierung anderer Kommunen, S Steuerung, L Leistungen mit Rechtsanspruch. Die Liste aller Kürzel steht unter „Weitere Details“. Die Recherche, aus der die Leitlinien abgeleitet sind, zeigt [Anhang 1](../../anhang/AH-01_recherche.md).
+Teil 4 sagt in Abschnitt 4.1, was getan wird, wie es gesteuert wird und welche naheliegenden Wege nicht tragen. Belege und Beispiele stehen in Anhang 1.
 
-![Je verbindlicher die Stelle, desto klarer die Forderung nach Konzept, Zahl, Beschluss und Bericht](grafiken/4-00_1.svg)[^q1]
+> **Beispiel Musikschulen.** Nach den Leitlinien kommt zuerst der Aufwand, etwa Gruppenunterricht und Kooperationen mit Schulen, dann die Entgelte und erst zuletzt die Kreisumlage.
 
-<details><summary>Weitere Details</summary>
-
-### Die Kürzel
-
-| Kürzel | Bedeutung |
-|---|---|
-| GG1–GG10 | gute Haushaltsführung: 1 ehrlich planen, 2 früh handeln, 3 beziffern statt ankündigen, 4 berichten, 5 Bedarf bemessen, 6 Preis und Menge trennen, 7 Verträge mit Prüfrechten, 8 Wirkung messen, 9 offenlegen, 10 Rechtsansprüche wahren |
-| K1–K6 | Lehren aus der Konsolidierung anderer Kommunen: 1 der Abschluss zählt, 2 Eigenleistung getrennt von der Umlage ausweisen, 3 gute Jahre sichern, 4 Aufwand vor Ertrag, 5 Maßnahmen über den ganzen Zeitraum, 6 Landesrahmen einfordern |
-| S1–S5 | Steuerung: 1 Kreistag beschließt und kontrolliert, 2 Landrat steuert das Ganze, 3 Dezernenten bündeln und steuern gegen, 4 Amtsleiter verantworten ihr Budget, 5 ein Zahlenwerk |
-| L1–L6 | Leistungen mit Rechtsanspruch: 1 Fallsteuerung mit Zahlen, 2 günstigste geeignete Leistungsform, 3 Preis verhandeln und prüfen, 4 Dauer steuern, 5 Fallpersonal bemessen, 6 keine Sperren, keine Wunschzahlen |
-
-Die Kürzel sind festgelegt in `gesamtanalyse/0_massstab/MASSSTAB.md`; dort steht je Kürzel die maßgebliche Kurzfassung.
-
-### Wie gelesen wurde
-
-- Grundlage sind die Recherchen T16 (Konsolidierung anderer Kreise), T17 (Jugendhilfe), T18 (Good Governance), T21 (Controlling) und T22 (Rahmenverträge). Ihre Aussagen beruhten auf Suchauszügen; T23 hat die tragenden Quellen am 17.12.2026 am Original nachgelesen. Ohne Zeichen = am Original geprüft, ◇ = nur Suchauszug.
-- Fundstellen stehen als Fußnoten unter jedem Dokument; das vollständige Register mit Seitenzahlen steht in den aktualisierten Berichten T16–T18.
-
-### Belege
-
-- Gesetz: § 98–100 KVG LSA, § 20, § 26 KomHVO (Wortlaut über Thread R).
-- Land: MI-Hinweise HKK 2024/2026; Pressemitteilungen des Landesverwaltungsamts zu 16 Haushaltsgenehmigungen 2024–2026; Landesrechnungshof Jahresberichte 2020–2024 Teil 4, Impulse 2026.
-- Anderswo: Rechnungshöfe Hessen, Niedersachsen, Sachsen, Rheinland-Pfalz; Kreise und Städte laut 4-02 bis 4-04.
-
-
-[^q1]: KVG LSA, KomHVO, MI-Hinweise HKK, LVwA-Genehmigungen 2024–2026, Landesrechnungshof Sachsen-Anhalt; Praxis anderer Kreise laut 4-02 bis 4-04; Einstufung [E].
-
-</details>
+[^q1]: Anhang 1; Einstufung [E].

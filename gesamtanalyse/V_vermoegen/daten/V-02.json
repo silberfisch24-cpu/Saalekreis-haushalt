@@ -1,0 +1,162 @@
+{
+ "id": "V-02",
+ "erzeugt_von": "gesamtanalyse/werkzeuge/erzeuge_v.py",
+ "gebaeude_mio": {
+  "2018": {
+   "wert": 3.4,
+   "beleg": "HH2020_HP"
+  },
+  "2021": {
+   "wert": 3.15,
+   "beleg": "HH2023_HP"
+  },
+  "2023": {
+   "wert": 2.42,
+   "beleg": "HH2025_T1"
+  },
+  "2024": {
+   "wert": 8.6,
+   "beleg": "HH2026_T1"
+  },
+  "2025": {
+   "wert": 10.37,
+   "beleg": "HH2027_T1 Kontenebene"
+  },
+  "2026": {
+   "wert": 10.63,
+   "beleg": "HH2027_T1 Kontenebene"
+  },
+  "2027": {
+   "wert": 12.29,
+   "beleg": "HH2027_T1 Kontenebene"
+  },
+  "2028": {
+   "wert": 6.63,
+   "beleg": "HH2027_T1 Kontenebene"
+  },
+  "2029": {
+   "wert": 3.94,
+   "beleg": "HH2027_T1 Kontenebene"
+  },
+  "2030": {
+   "wert": 5.31,
+   "beleg": "HH2027_T1 Kontenebene"
+  }
+ },
+ "kreisstrassen_mio": {
+  "2018": {
+   "wert": 4.13,
+   "beleg": "HH2020_HP"
+  },
+  "2021": {
+   "wert": 4.15,
+   "beleg": "HH2023_HP"
+  },
+  "2023": {
+   "wert": 2.94,
+   "beleg": "HH2025_T1"
+  },
+  "2024": {
+   "wert": 5.07,
+   "beleg": "HH2026_T1"
+  },
+  "2025": {
+   "wert": 10.17,
+   "beleg": "HH2027_T1 S. 743"
+  },
+  "2026": {
+   "wert": 5.52,
+   "beleg": "HH2027_T1 S. 743"
+  },
+  "2027": {
+   "wert": 4.18,
+   "beleg": "HH2027_T1 S. 743"
+  },
+  "2028": {
+   "wert": 4.88,
+   "beleg": "HH2027_T1 S. 743"
+  },
+  "2029": {
+   "wert": 5.19,
+   "beleg": "HH2027_T1 S. 743"
+  },
+  "2030": {
+   "wert": 5.84,
+   "beleg": "HH2027_T1 S. 743"
+  }
+ },
+ "einzelmassnahmen_521102": {
+  "2026": 30,
+  "2027": 35,
+  "2028": 18,
+  "2029": 10,
+  "2030": 12
+ },
+ "beleg_anlage2": "HH2027_T1 Anlage 2 Erhaltungsaufwand S. 97–102 (Summe „Werterhaltung gesamt“ = Kontensumme)",
+ "oegd_pakt": {
+  "zuweisung_414105_mio": {
+   "2025": 0.89,
+   "2026": 0.89,
+   "2027": 0.09,
+   "2028": 0.09,
+   "2029": 0.09,
+   "2030": 0.09
+  },
+  "personal_501200_mio": {
+   "2025": 2.99,
+   "2026": 3.39,
+   "2027": 2.92,
+   "2028": 2.97,
+   "2029": 3.05,
+   "2030": 3.11
+  },
+  "beleg": "HH2027_T1 S. 691, 697, 702 (Produkte 41411, 41431, 41441)"
+ },
+ "schulsozialarbeit_esf": {
+  "zuweisung_414105_mio": {
+   "2025": 0.28,
+   "2026": 0.31,
+   "2027": 0.36,
+   "2028": 0.25,
+   "2029": 0.0,
+   "2030": 0.0
+  },
+  "sachaufwand_531809_mio": {
+   "2025": 0.44,
+   "2026": 0.57,
+   "2027": 0.58,
+   "2028": 0.39,
+   "2029": 0.08,
+   "2030": 0.08
+  },
+  "personal_501200_mio": {
+   "2025": 0.7,
+   "2026": 0.87,
+   "2027": 0.8,
+   "2028": 0.72,
+   "2029": 0.54,
+   "2030": 0.55
+  },
+  "beleg": "HH2027_T1 S. 96 (ESF+ 08/2024–07/2028), S. 639–640 (Produkt 36311)"
+ },
+ "schul_it_digitalpakt": {
+  "abschreibung_mio": {
+   "2025": 0.05,
+   "2026": 0.38,
+   "2027": 0.97,
+   "2028": 1.37,
+   "2029": 1.5,
+   "2030": 1.62
+  },
+  "aufloesung_sonderposten_mio": {
+   "2025": 0.01,
+   "2026": 0.36,
+   "2027": 0.53,
+   "2028": 0.67,
+   "2029": 0.67,
+   "2030": 0.67
+  },
+  "beleg": "HH2027_T1 S. 108 (Maßnahmen 01.0200, 06.0062, 06.0063), S. 459–460"
+ },
+ "groesse_ab_2028_hinweis": "Einschätzung [E] aus dem Abstand zum Ist 2024–2027; nicht addierbar mit anderen Kapiteln"
+}

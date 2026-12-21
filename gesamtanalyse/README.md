@@ -24,7 +24,7 @@
 **Ablauf:** Lieferung im eigenen Ordner → PR → T20.Q (Form) → P (Zahlen, Merge) → T20.V (Register).
 
 **Namensregeln (T20.V prüft):**
-- Steckbrief Teil D: `D_einzelanalysen/THxx/<Produktnr>_<kurzname>.md` (Kleinbuchstaben, ohne Umlaute), Kopf nach `00_steuerung/VORLAGE_Steckbrief.md`, `id` eindeutig (z. B. `D05-26311`).
+- Steckbrief Teil D: `D_einzelanalysen/THxx/<Produktnr>_<kurzname>.md` (Kleinbuchstaben, ohne Umlaute), Kopf nach `00_steuerung/VORLAGE_Steckbrief.md`, `id` eindeutig (z. B. `D05-26311`). Sonderkapitel (A5): `seitentyp: sonderkapitel`, id `Dxx-<KÜRZEL>`.
 - Daten: `…/daten/<id>.json` · Grafiken: `…/grafiken/<id>_<n>.svg` (neben dem Steckbrief).
 - Kapiteldokumente der Teile 0, A–C, E, F im eigenen Ordner, Mindestkopf `id, teil, titel, status` (DOKUPRAXIS §5).
 - Kapitelanfang: `00_kapitelanfang.md`, id `A-00` usw. bzw. `Dxx-00` in `THxx/`; zählt nicht als Punkt. Sammelzeile `Dxx-REST` darin, Daten `daten/Dxx-REST.json`, Kapiteldaten `daten/Dxx-kapitel.json`.

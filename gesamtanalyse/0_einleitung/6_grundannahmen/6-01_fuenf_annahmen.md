@@ -8,19 +8,19 @@ quellenstand: original
 
 ## Kernaussage
 
-Fünf Annahmen entscheiden, wie groß die Lücke 2032 ausfällt: Einnahmen, Leuna und Zins sind bestätigt, die beiden Kostentrends sind von uns gesetzt. Einzeln verschiebt keine das Ergebnis 2032 der korrigierten Planung (−118,1 Mio. EUR) um mehr als 15,1 Mio. EUR [M]. In allen gerechneten Varianten ist das Eigenkapital Ende 2029 negativ.
+Wie groß die Lücke 2032 wird, hängt vor allem an fünf Annahmen. Setzt man eine davon günstiger oder ungünstiger an, ändert sich das Ergebnis 2032 um höchstens 15 Mio. EUR, bei einer Lücke von 118 Mio. EUR. Auch im günstigen Fall bleiben über 100 Mio. EUR Lücke [M]. In jeder Rechnung ist das Eigenkapital Ende 2029 aufgebraucht.
 
 ## Die fünf Annahmen
 
-1. **Kostenwachstum wie 2020 bis 2025** [M]. Personal +5,9 %, Jugendhilfe +7,4 %, Sozialbereich +8,75 % je Jahr [R]. Ein Prozentpunkt mehr kostet 2032 12,6 Mio. EUR, einer weniger bringt 12,2 Mio. EUR [M]. Eher vorsichtig: Aus 2020 bis 2023 fortgeschrieben, lag der Trend für 2025 um 15,6 Mio. EUR zu niedrig.[^1]
-2. **Einnahmen wie bisher.** Verliert Leuna dauerhaft 20 Mio. EUR Gewerbesteuer, fehlen 2032 8,6 Mio. EUR; sinkt zusätzlich die Umlagekraft der übrigen Gemeinden um 5 %, sind es 15,1 Mio. EUR [M].
-3. **Kreisumlage aus Leuna ab 2030: 23,3 Mio. EUR je Jahr**, das Mittel 2019 bis 2027 ohne den Ausreißer 2025 [R].[^2] Fünf Mio. EUR mehr oder weniger verschieben das Ergebnis 2032 um 5,3 Mio. EUR [M].
-4. **Jugendhilfe wächst um 7,4 % je Jahr.** Ein Prozentpunkt mehr kostet 2032 4,5 Mio. EUR, einer weniger bringt 4,3 Mio. EUR [M]. Vorbeugung ist nicht als Einsparung eingerechnet.
-5. **Zins 3 % für zusätzliche Kassenkredite.** 2032 sind das 4,2 Mio. EUR; bei 5 % kostet es 3,0 Mio. EUR mehr, bei 2 % 1,4 Mio. EUR weniger [M].
+1. **Die Kosten steigen weiter wie bisher.** Personal um 5,9 % im Jahr, Jugendhilfe um 7,4 % und Soziales um 8,75 %, so wie von 2020 bis 2025 [R]. Steigen sie einen Prozentpunkt schneller oder langsamer, ändert sich das Ergebnis 2032 um rund 12 Mio. EUR [M]. Eher ist das zu niedrig angesetzt, denn seit 2023 steigen die Kosten noch schneller.[^1]
+2. **Die Einnahmen entwickeln sich wie bisher.** Damit rechnet das Grundmodell. Verliert Leuna dauerhaft 20 Mio. EUR Gewerbesteuer, fehlen 2032 weitere 8,6 Mio. EUR. Zahlen auch die übrigen Gemeinden 5 % weniger Umlage, sind es 15,1 Mio. EUR [M].
+3. **Leuna zahlt ab 2030 wieder rund 23 Mio. EUR Kreisumlage im Jahr.** So viel war es im Schnitt der Jahre 2019 bis 2027, ohne das Ausnahmejahr 2025 [R].[^2] Fünf Mio. EUR mehr oder weniger ändern das Ergebnis 2032 um gut 5 Mio. EUR [M].
+4. **Die Jugendhilfe allein wächst um 7,4 % im Jahr.** Ein Prozentpunkt mehr oder weniger macht 2032 rund 4,5 Mio. EUR aus [M]. Vorbeugung ist nicht als Einsparung eingerechnet, weil sie erst nach Jahren wirkt.
+5. **Was über den Plan hinaus fehlt, wird zu 3 % Zins geliehen.** Das kostet 2032 zusätzlich 4,2 Mio. EUR; bei 5 % wären es 3,0 Mio. EUR mehr [M].
 
-Streng ist nur der Trend der übrigen Bereiche; was er ausmacht, zeigt die realistische Rechnung in Teil 1 (1-02). Alle 18 Annahmen stehen in Anhang 3 (AH-03).
+Bewusst streng ist nur ein Punkt: In den übrigen Bereichen wachsen die Kosten nach dem bisherigen Verlauf und nicht nach dem Plan (Abschnitt 1.1). Alle Annahmen stehen in Anhang 3.
 
-Weiter geht es mit Teil D: Was kann der Kreis tun?
+Wie der Kreis gegensteuern kann, zeigt Teil D.
 
-[^1]: Personal 4,9, Jugendhilfe 5,3, Sozialbereich 5,4 Mio. EUR; Rechenweg in Anhang 3.
+[^1]: Aus den Jahren 2020 bis 2023 fortgeschrieben, lag der Verlauf für 2025 um 15,6 Mio. EUR zu niedrig: Personal 4,9, Jugendhilfe 5,3, Soziales 5,4 Mio. EUR (Anhang 3).
 [^2]: Kreisumlage je Gemeinde aus den Haushaltsplänen 2019–2027; 2028 laut Schreiben der Kreisverwaltung vom 07.12.2026, 2029 nach Leunas eigener Planung (Anhang 3).

@@ -1,56 +1,41 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" width="760" height="400" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12" role="img" aria-labelledby="t d">
-<title id="t">Die realistische Rechnung liegt ab 2028 jedes Jahr deutlich unter dem Plan</title>
-<desc id="d">Linien Jahresergebnis 2026–2032: Plan HH 2027 (2031/2032 fortgeschrieben) und korrigierte Planung (Kosten wie 2020–2025, bekannte Leunaer Effekte).</desc>
-<rect width="760" height="400" fill="#ffffff"/>
-<line x1="70.0" y1="320.0" x2="640.0" y2="320.0" stroke="#d5dedb" stroke-width="1"/>
-<text x="62.0" y="324.0" font-size="11" fill="#5b6b67" text-anchor="end">−140</text>
-<line x1="70.0" y1="278.6" x2="640.0" y2="278.6" stroke="#d5dedb" stroke-width="1"/>
-<text x="62.0" y="282.6" font-size="11" fill="#5b6b67" text-anchor="end">−120</text>
-<line x1="70.0" y1="237.1" x2="640.0" y2="237.1" stroke="#d5dedb" stroke-width="1"/>
-<text x="62.0" y="241.1" font-size="11" fill="#5b6b67" text-anchor="end">−100</text>
-<line x1="70.0" y1="195.7" x2="640.0" y2="195.7" stroke="#d5dedb" stroke-width="1"/>
-<text x="62.0" y="199.7" font-size="11" fill="#5b6b67" text-anchor="end">−80</text>
-<line x1="70.0" y1="154.3" x2="640.0" y2="154.3" stroke="#d5dedb" stroke-width="1"/>
-<text x="62.0" y="158.3" font-size="11" fill="#5b6b67" text-anchor="end">−60</text>
-<line x1="70.0" y1="112.9" x2="640.0" y2="112.9" stroke="#d5dedb" stroke-width="1"/>
-<text x="62.0" y="116.9" font-size="11" fill="#5b6b67" text-anchor="end">−40</text>
-<line x1="70.0" y1="71.4" x2="640.0" y2="71.4" stroke="#d5dedb" stroke-width="1"/>
-<text x="62.0" y="75.4" font-size="11" fill="#5b6b67" text-anchor="end">−20</text>
-<line x1="70.0" y1="30.0" x2="640.0" y2="30.0" stroke="#5b6b67" stroke-width="1"/>
-<text x="62.0" y="34.0" font-size="11" fill="#5b6b67" text-anchor="end">0</text>
-<text x="62.0" y="18.0" font-size="11" fill="#5b6b67" text-anchor="end">Mio. EUR</text>
-<text x="70.0" y="338.0" font-size="11.5" fill="#17211f" text-anchor="middle">2026</text>
-<text x="165.0" y="338.0" font-size="11.5" fill="#17211f" text-anchor="middle">2027</text>
-<text x="260.0" y="338.0" font-size="11.5" fill="#17211f" text-anchor="middle">2028</text>
-<text x="355.0" y="338.0" font-size="11.5" fill="#17211f" text-anchor="middle">2029</text>
-<text x="450.0" y="338.0" font-size="11.5" fill="#17211f" text-anchor="middle">2030</text>
-<text x="545.0" y="338.0" font-size="11.5" fill="#17211f" text-anchor="middle">2031</text>
-<text x="640.0" y="338.0" font-size="11.5" fill="#17211f" text-anchor="middle">2032</text>
-<polyline points="70.0,108.9 165.0,102.5 260.0,113.9 355.0,122.6 450.0,129.4 545.0,136.1 640.0,143.1" fill="none" stroke="#6e7b77" stroke-width="2.5" stroke-dasharray="6 4"/>
-<circle cx="70.0" cy="108.9" r="3" fill="#ffffff" stroke="#6e7b77" stroke-width="2"/>
-<circle cx="165.0" cy="102.5" r="3" fill="#ffffff" stroke="#6e7b77" stroke-width="2"/>
-<circle cx="260.0" cy="113.9" r="3" fill="#ffffff" stroke="#6e7b77" stroke-width="2"/>
-<circle cx="355.0" cy="122.6" r="3" fill="#ffffff" stroke="#6e7b77" stroke-width="2"/>
-<circle cx="450.0" cy="129.4" r="3" fill="#ffffff" stroke="#6e7b77" stroke-width="2"/>
-<circle cx="545.0" cy="136.1" r="3" fill="#ffffff" stroke="#6e7b77" stroke-width="2"/>
-<circle cx="640.0" cy="143.1" r="3" fill="#ffffff" stroke="#6e7b77" stroke-width="2"/>
-<text x="648.0" y="147.1" font-size="11.5" fill="#6e7b77" text-anchor="start" font-weight="600">Plan −54,6</text>
-<polyline points="70.0,108.9 165.0,102.5 260.0,159.3 355.0,189.6 450.0,205.6 545.0,238.8 640.0,274.6" fill="none" stroke="#c84f00" stroke-width="2.5"/>
-<circle cx="70.0" cy="108.9" r="3" fill="#c84f00"/>
-<circle cx="165.0" cy="102.5" r="3" fill="#c84f00"/>
-<circle cx="260.0" cy="159.3" r="3" fill="#c84f00"/>
-<circle cx="355.0" cy="189.6" r="3" fill="#c84f00"/>
-<circle cx="450.0" cy="205.6" r="3" fill="#c84f00"/>
-<circle cx="545.0" cy="238.8" r="3" fill="#c84f00"/>
-<circle cx="640.0" cy="274.6" r="3" fill="#c84f00"/>
-<text x="648.0" y="278.6" font-size="11.5" fill="#c84f00" text-anchor="start" font-weight="600">korrigiert −118,1</text>
-<line x1="70.0" y1="30.0" x2="640.0" y2="30.0" stroke="#17211f" stroke-width="1.2"/>
-<line x1="274.0" y1="113.9" x2="274.0" y2="159.3" stroke="#c84f00" stroke-width="1.2" stroke-dasharray="2 2"/>
-<text x="278.0" y="140.6" font-size="11.5" fill="#c84f00" text-anchor="start" font-weight="600">−21,9</text>
-<line x1="626.0" y1="143.1" x2="626.0" y2="274.6" stroke="#c84f00" stroke-width="1.2" stroke-dasharray="2 2"/>
-<text x="622.0" y="212.9" font-size="11.5" fill="#c84f00" text-anchor="end" font-weight="600">−63,5</text>
-<line x1="70.0" y1="351.0" x2="92.0" y2="351.0" stroke="#6e7b77" stroke-width="3" stroke-dasharray="6 4"/>
-<text x="98.0" y="355.0" font-size="11.5" fill="#17211f" text-anchor="start">Plan HH 2027 (ab 2031 fortgeschrieben)</text>
-<line x1="353.4" y1="351.0" x2="375.4" y2="351.0" stroke="#c84f00" stroke-width="3"/>
-<text x="381.4" y="355.0" font-size="11.5" fill="#17211f" text-anchor="start">korrigiert (Kosten wie 2020–2025, Leuna)</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 355" width="760" height="355" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12" role="img" aria-labelledby="t d">
+<title id="t">Je später der Kreis beginnt, desto weniger dürfen die Kosten danach noch steigen</title>
+<desc id="d">Säulen: höchste Steigerung des Zuschussbedarfs je Jahr bis 2032 nach Startjahr der Konsolidierung Modellrechnung T19 (B1-a, Best Case B, Kreisumlage gestuft, Zins 3 % auf Fehlbetrag über Plan) [M].</desc>
+<rect width="760" height="355" fill="#ffffff"/>
+<line x1="70.0" y1="330.0" x2="600.0" y2="330.0" stroke="#d5dedb" stroke-width="1"/>
+<text x="62.0" y="334.0" font-size="11" fill="#5b6b67" text-anchor="end">−10,0</text>
+<line x1="70.0" y1="296.2" x2="600.0" y2="296.2" stroke="#d5dedb" stroke-width="1"/>
+<text x="62.0" y="300.2" font-size="11" fill="#5b6b67" text-anchor="end">−7,5</text>
+<line x1="70.0" y1="262.5" x2="600.0" y2="262.5" stroke="#d5dedb" stroke-width="1"/>
+<text x="62.0" y="266.5" font-size="11" fill="#5b6b67" text-anchor="end">−5,0</text>
+<line x1="70.0" y1="228.8" x2="600.0" y2="228.8" stroke="#d5dedb" stroke-width="1"/>
+<text x="62.0" y="232.8" font-size="11" fill="#5b6b67" text-anchor="end">−2,5</text>
+<line x1="70.0" y1="195.0" x2="600.0" y2="195.0" stroke="#5b6b67" stroke-width="1"/>
+<text x="62.0" y="199.0" font-size="11" fill="#5b6b67" text-anchor="end">0,0</text>
+<line x1="70.0" y1="161.2" x2="600.0" y2="161.2" stroke="#d5dedb" stroke-width="1"/>
+<text x="62.0" y="165.2" font-size="11" fill="#5b6b67" text-anchor="end">2,5</text>
+<line x1="70.0" y1="127.5" x2="600.0" y2="127.5" stroke="#d5dedb" stroke-width="1"/>
+<text x="62.0" y="131.5" font-size="11" fill="#5b6b67" text-anchor="end">5,0</text>
+<line x1="70.0" y1="93.8" x2="600.0" y2="93.8" stroke="#d5dedb" stroke-width="1"/>
+<text x="62.0" y="97.8" font-size="11" fill="#5b6b67" text-anchor="end">7,5</text>
+<line x1="70.0" y1="60.0" x2="600.0" y2="60.0" stroke="#d5dedb" stroke-width="1"/>
+<text x="62.0" y="64.0" font-size="11" fill="#5b6b67" text-anchor="end">10,0</text>
+<text x="62.0" y="48.0" font-size="11" fill="#5b6b67" text-anchor="end">% je Jahr</text>
+<text x="136.2" y="348.0" font-size="11.5" fill="#17211f" text-anchor="middle">Start 2028</text>
+<rect x="93.8" y="151.8" width="84.8" height="43.2" rx="2" fill="#0072b2"/>
+<text x="136.2" y="146.8" font-size="11" fill="#17211f" text-anchor="middle">3,2</text>
+<text x="268.8" y="348.0" font-size="11.5" fill="#17211f" text-anchor="middle">Start 2029</text>
+<rect x="226.3" y="178.8" width="84.8" height="16.2" rx="2" fill="#0072b2"/>
+<text x="268.8" y="173.8" font-size="11" fill="#17211f" text-anchor="middle">1,2</text>
+<text x="401.2" y="348.0" font-size="11.5" fill="#17211f" text-anchor="middle">Start 2030</text>
+<rect x="358.9" y="195.0" width="84.8" height="14.8" rx="2" fill="#c84f00"/>
+<text x="401.2" y="223.8" font-size="11" fill="#17211f" text-anchor="middle">−1,1</text>
+<text x="533.8" y="348.0" font-size="11.5" fill="#17211f" text-anchor="middle">Start 2031</text>
+<rect x="491.4" y="195.0" width="84.8" height="101.2" rx="2" fill="#c84f00"/>
+<text x="533.8" y="210.0" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="600">−7,5</text>
+<line x1="70.0" y1="84.3" x2="600.0" y2="84.3" stroke="#17211f" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="606.0" y="88.3" font-size="12" fill="#17211f" text-anchor="start" font-weight="600">bisher (2020–2025): 8,2 %</text>
+<text x="606.0" y="199.0" font-size="12" fill="#5b6b67" text-anchor="start" font-weight="600">keine Steigerung</text>
+<line x1="70.0" y1="147.8" x2="600.0" y2="147.8" stroke="#0072b2" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="606.0" y="151.8" font-size="12" fill="#0072b2" text-anchor="start" font-weight="600">Ziel: 3,5 %</text>
 </svg>

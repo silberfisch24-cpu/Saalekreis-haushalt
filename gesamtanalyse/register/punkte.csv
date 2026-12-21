@@ -133,10 +133,11 @@ D07-36111,D,07,36111,Kindertagesbetreuung (Kita),voll,D07,G1 T3 2 (KiFöG); G2 3
 D07-36251,D,07,36251,Sonstige Jugendarbeit,kurz,D07,G1 T3 2 (§ 31 KJHG-LSA Eigenanteil); G2 5.2,,,,,,,,geplant,,0,
 D07-36311,D,07,36311,Jugendsozialarbeit und Jugendschutz,voll,D07,G2 5.2 (A-2 § 13a SGB VIII); G2 3.2 (Schulsozialarbeit offen),,,,,,,,geplant,,0,
 D07-36321,D,07,36321,Weitere Hilfen (u. a. § 19),voll,D07,G1 T3 3 (§ 19 fehlt im Atlas); G1 T13 2 (Reserve-Gruppe),,,,,,,,geplant,,0,
-D07-36331,D,07,36331,Hilfen zur Erziehung,voll,D07,G1 T3 2; G1 T3 3; G1 T13 2; G3 4.2 (Jugendhilfe); G6 2.4; G4 T1 3 (Halle ORBIT); ROH 13,,,,,,,,geplant,,0,
-D07-36341,D,07,36341,Junge Volljährige,voll,D07,G1 T3 2 (Inobhutnahme Dauer); G1 T3 3,,,,,,,,geplant,,0,
+D07-36331,D,07,36331,Hilfen zur Erziehung,voll,D07,G1 T3 2; G1 T3 3; G1 T13 2; G3 4.2 (Jugendhilfe); G6 2.4; G4 T1 3 (Halle ORBIT); ROH 13,,,,,,,,im Sonderkapitel D07-HZE,,0,D_einzelanalysen/TH07/D07-HZE_1_ueberblick.md
+D07-HZE,D,07,36331; 36343; 36341,"Hilfen zur Erziehung, Eingliederungshilfe und junge Volljährige",Sonderkapitel,,,Pflicht mit Spielraum,,,,,,,Entwurf,,0,D_einzelanalysen/TH07/D07-HZE_1_ueberblick.md
+D07-36341,D,07,36341,Junge Volljährige,voll,D07,G1 T3 2 (Inobhutnahme Dauer); G1 T3 3,,,,,,,,im Sonderkapitel D07-HZE,,0,D_einzelanalysen/TH07/D07-HZE_1_ueberblick.md
 D07-36342,D,07,36342,Inobhutnahme,voll,D07,G3 1.2 (Inobhutnahmen Ist gegen Plan); G1 T3 3,,,,,,,,geplant,,0,
-D07-36343,D,07,36343,Eingliederungshilfe seelisch behinderte Kinder,voll,D07,G1 T3 2 (EGH ambulant); G1 T13 2; G3 4.2,,,,,,,,geplant,,0,
+D07-36343,D,07,36343,Eingliederungshilfe seelisch behinderte Kinder,voll,D07,G1 T3 2 (EGH ambulant); G1 T13 2; G3 4.2,,,,,,,,im Sonderkapitel D07-HZE,,0,D_einzelanalysen/TH07/D07-HZE_1_ueberblick.md
 D07-36351,D,07,36351,Beistandschaft,kurz,D07,"DB (Zeile 25 ≥ 0,25 Mio.)",,,,,,,,geplant,,0,
 D07-36353,D,07,36353,Jugendgerichtshilfen,kurz,D07,"DB (Zeile 25 ≥ 0,25 Mio.)",,,,,,,,geplant,,0,
 D07-36354,D,07,36354,"Amtspflegschaft, Amtsvormundschaft",kurz,D07,"DB (Zeile 25 ≥ 0,25 Mio.)",,,,,,,,geplant,,0,

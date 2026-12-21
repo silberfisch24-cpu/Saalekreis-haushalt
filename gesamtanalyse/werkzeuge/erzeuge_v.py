@@ -465,10 +465,57 @@ def v05(ausz):
     }, svg)
 
 
+# ------------------------------------------------------------------ Geförderte Projekte Soziales, Jugend, Gesundheit (Nachhaltigkeit)
+FOERDER_CSV = ZIEL / "eingabe" / "foerderprojekte_2027.csv"
+
+
+def foerderprojekte():
+    """Liste der geförderten Projekte (Anlage 1 und Vorbericht HH 2027) prüfen und zusammenfassen.
+
+    Jede Zeile trägt einen wörtlichen Beleg; er muss auf einer der genannten Seiten stehen (ohne Leerraum verglichen).
+    Förderanteil = Projektkosten − Eigenanteil = Betrag, der bei Fortführung ohne Förderung zusätzlich anfiele.
+    Kategorie A = befristete Förderung, Ende bis 2028 oder offen; B = dauerhafte Zuweisung (Gesetz, Stiftung, Programm).
+    """
+    norm = lambda s: re.sub(r"\s+", "", s).replace('"', "").replace("„", "").replace("“", "")
+    zeilen = list(csv.DictReader(open(FOERDER_CSV, encoding="utf-8"), delimiter=";"))
+    for z in zeilen:
+        seiten = [int(s) for s in z["seiten"].split(",")]
+        if not any(norm(z["beleg"]) in norm(seite(z["dokument_id"], s)) for s in seiten):
+            FEHLER.append(f"Förderprojekt {z['nr']}: Beleg nicht auf S. {z['seiten']} gefunden")
+    def f(x):
+        return float(x) if x not in ("", None) else 0.0
+    summe = {}
+    for kat in ("A", "B"):
+        for ber in ("Soziales", "Jugend", "Gesundheit"):
+            zz = [z for z in zeilen if z["kategorie"] == kat and z["bereich"] == ber]
+            summe[f"{kat}_{ber}"] = {
+                "projektkosten": r1(sum(f(z["projektkosten_teur"]) for z in zz)),
+                "eigenanteil": r1(sum(f(z["eigenanteil_teur"]) for z in zz)),
+                "foerderanteil": r1(sum(f(z["projektkosten_teur"]) - f(z["eigenanteil_teur"])
+                                        for z in zz if z["projektkosten_teur"])),
+                "lk_personal_vze": r1(sum(f(z["lk_personal_vze"]) for z in zz)),
+                "anzahl": len(zz)}
+    a_foerder = sum(v["foerderanteil"] for k, v in summe.items() if k.startswith("A_"))
+    ssa = sum(f(z["projektkosten_teur"]) - f(z["eigenanteil_teur"]) for z in zeilen if z["nr"] in ("J1", "J2", "J3", "J6"))
+    pruefe("Förderanteil Kategorie A (TEUR)", r1(a_foerder), 4055.7, 0.1)
+    pruefe("davon Schulsozialarbeit (TEUR)", r1(ssa), 2783.0, 0.1)
+    # Gegenprobe: eigenes Projektpersonal (befristete Projektstellen) = Summe Projektstellen 2027 laut S. 40
+    projektstellen = sum(f(z["lk_personal_vze"]) for z in zeilen if z["stellen_bis"][:2] == "20")
+    soll = zahl(re.search(r"Projektstellen\s+[\d,]+\s+[\d,]+\s+[\d,]+\s+[\d,]+\s+[\d,]+\s+([\d,]+)",
+                         seite(HH, 40)).group(1))
+    pruefe("Projektstellen 2027 = Liste", r1(projektstellen), r1(soll), 0.01)
+    return {"zeilen": zeilen, "summe_teur": summe, "foerderanteil_A_teur": r1(a_foerder),
+            "davon_schulsozialarbeit_teur": r1(ssa), "projektstellen_2027": r1(soll),
+            "beleg": f"{HH} S. 40, 65–68, 79–86, 95–96, 278–279 (Anlage 1, Vorbericht, Stellenplan Informationsteil); "
+                     "Schulsozialarbeit II Projektkosten = Eigenanteil 263,0 TEUR / 10 % [R], "
+                     "Schulsozialarbeit I = 130,0 TEUR / 40 % [R]"}
+
+
 # ------------------------------------------------------------------ AH-V Anhang: Zeitreihen
 def anhang(abschr, netto, einz, ausz, zins):
     jahre = list(range(2019, 2031))
     speichere("AH-V", {
+        "foerderprojekte": foerderprojekte(),
         "zeitreihe_mio": {str(j): {"investitionen": r1(ausz[j][0]), "einzahlungen_foerderung_pauschalen": r1(einz[j][0]),
                                    "abschreibungen": r1(abschr[j]), "netto_belastung": r1(netto[j][0]),
                                    "zinssaldo": r1(zins[j]) if j in zins else None} for j in jahre},

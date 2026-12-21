@@ -4,17 +4,17 @@ produkt_nr;bezeichnung;produktgruppe;budget;aufgabenart;zuschuss_plan_2027;reche
 11114;Demografiebeauftragter;111;01-1;freiwillig;146300;tief;0;0;;0;0;0;0;Aufgabe/Maßnahme;
 11115;Controlling;111;02-5;Pflicht_eigen_gestaltbar;132100;gruppe;0;0;;0;0;0;0;Aufgabe/Maßnahme;
 11121;Finanzmanagement;111;02-3;Pflicht_eigen_gestaltbar;1430700;gruppe;3;0;O;1;1;1;3;kein Ziel;1.00
-11122;Rechnungsprüfung;111;01-2;Pflicht_eigen_gestaltbar;935700;gruppe;8;0;O;1;1;2;4;Ziel mit Richtung, ohne Maß;1.00
+11122;Rechnungsprüfung;111;01-2;Pflicht_eigen_gestaltbar;935700;gruppe;8;0;O;1;1;1;3;Ziel mit Richtung, ohne Maß;1.00
 11131;Zentrale Dienste;111;09-2;Pflicht_eigen_gestaltbar;1023000;gruppe;0;0;;0;0;0;0;Aufgabe/Maßnahme;
 11132;Vergabestelle;111;02-5;Pflicht_eigen_gestaltbar;272700;gruppe;1;0;O;1;1;1;3;Aufgabe/Maßnahme;1.00
 11141;Personalmanagement;111;02-1;Pflicht_eigen_gestaltbar;7020500;tief;1;0;O;1;2;1;4;Aufgabe/Maßnahme;1.00
 11142;Rechtsangelegenheiten;111;02-2;Pflicht_eigen_gestaltbar;703000;gruppe;1;0;O;1;2;1;4;Aufgabe/Maßnahme;1.00
-11151;Kommunalaufsicht;111;02-2;Pflicht_uebertragen;776500;gruppe;1;0;K;0;2;0;2;Aufgabe/Maßnahme;0.00
+11151;Kommunalaufsicht;111;02-2;Pflicht_uebertragen;776500;gruppe;1;0;K;0;1;0;1;Aufgabe/Maßnahme;0.00
 11161;Informationsverarbeitung;111;02-4;Pflicht_eigen_gestaltbar;9354100;tief;0;0;;0;0;0;0;Ziel mit Richtung, ohne Maß;
 11162;Stabsstelle Organisation;111;02-5;Pflicht_eigen_gestaltbar;1150700;gruppe;0;0;;0;0;0;0;Ziel mit Richtung, ohne Maß;
 11163;Datenschutz;111;02-5;Pflicht_eigen_gestaltbar;135800;gruppe;0;0;;0;0;0;0;Aufgabe/Maßnahme;
 11164;Stabsstelle für Informationssicherheit und Informationsfreiheit;111;02-5;Pflicht_eigen_gestaltbar;291100;gruppe;0;0;;0;0;0;0;Aufgabe/Maßnahme;
-11171;Immobilienmanagement;111;99-4;Pflicht_eigen_gestaltbar;7132200;tief;9;4;F I K;2;2;1;5;Aufgabe/Maßnahme;0.11
+11171;Immobilienmanagement;111;99-4;Pflicht_eigen_gestaltbar;7132200;tief;9;4;F I K;2;1;1;4;Aufgabe/Maßnahme;0.11
 11172;Hochbaumanagement;111;09-2;Pflicht_eigen_gestaltbar;1254900;gruppe;0;0;;0;0;0;0;Aufgabe/Maßnahme;
 11182;Bürgerinformationsdienste;111;09-2;Pflicht_eigen_gestaltbar;414300;gruppe;0;0;;0;0;0;0;Aufgabe/Maßnahme;
 11183;Kommunikation/Öffentlichkeitsarbeit;111;01-1;freiwillig;512600;tief;0;0;;0;0;0;0;kein Ziel;
@@ -25,7 +25,7 @@ produkt_nr;bezeichnung;produktgruppe;budget;aufgabenart;zuschuss_plan_2027;reche
 12232;Schlachttier- und Fleischuntersuchung;122;08-1;Pflicht_uebertragen;11200;gruppe;2;0;O;1;1;1;3;Aufgabe/Maßnahme;1.00
 12241;Tierseuchenbekämpfung und Tierschutz;122;08-1;Pflicht_uebertragen;1271400;gruppe;0;0;;0;0;0;0;Aufgabe/Maßnahme;
 12251;Angelegenheiten des Straßenverkehrs;122;03-2;Pflicht_uebertragen;524700;gruppe;8;0;O;1;2;2;5;Leistungs-/Wirkungsziel;0.88
-12261;Fahrerlaubnisse, Kfz-Angelegenheiten;122;03-2;Pflicht_uebertragen;484500;gruppe;12;0;K O;1;2;2;5;Leistungs-/Wirkungsziel;0.75
+12261;Fahrerlaubnisse, Kfz-Angelegenheiten;122;03-2;Pflicht_uebertragen;484500;gruppe;12;0;K O;1;2;1;4;Leistungs-/Wirkungsziel;0.75
 12271;Personenstand;122;02-2;Pflicht_uebertragen;105400;gruppe;0;0;;0;0;0;0;Aufgabe/Maßnahme;
 12272;Staatsangehörigkeitsangelegenheiten;122;06-2;Pflicht_uebertragen;156700;gruppe;1;0;O;1;1;1;3;Aufgabe/Maßnahme;0.00
 12281;Aufenthalt von Ausländern;122;06-2;Pflicht_uebertragen;1948500;tief;2;0;O;1;2;1;4;Aufgabe/Maßnahme;0.00
@@ -51,7 +51,7 @@ produkt_nr;bezeichnung;produktgruppe;budget;aufgabenart;zuschuss_plan_2027;reche
 21715;Gymnasium Landsberg - teilweise gebundene Ganztagsschule;217;04-2;Pflicht_eigen_gestaltbar;911600;gruppe;9;4;F I K O;2;2;1;5;Aufgabe/Maßnahme;0.89
 21911;Gemeinschaftsschule J. G. Borlach - offene Ganztagsschule -;219;04-2;Pflicht_eigen_gestaltbar;550100;gruppe;9;4;F I K O;2;2;1;5;Aufgabe/Maßnahme;1.00
 21912;"Gemeinschaftsschule ""Goethe-Schule Bad Lauchstädt"" -";219;04-2;Pflicht_eigen_gestaltbar;554700;gruppe;9;4;F I K O;2;2;1;5;Aufgabe/Maßnahme;1.00
-21913;"Gemeinschaftsschule ""Bertolt Brecht"" - Ganztagsschule";219;04-2;Pflicht_eigen_gestaltbar;470200;gruppe;9;4;F I K O;2;2;1;5;Aufgabe/Maßnahme;1.00
+21913;"Gemeinschaftsschule ""Bertolt Brecht"" - Ganztagsschule";219;04-2;Pflicht_eigen_gestaltbar;470200;gruppe;9;4;F I K O;2;1;1;4;Aufgabe/Maßnahme;1.00
 21914;"Gemeinschaftsschule ""Würdetal"" Teutschenthal";219;04-2;Pflicht_eigen_gestaltbar;397800;gruppe;9;4;F I K O;2;2;1;5;Aufgabe/Maßnahme;1.00
 22111;Schule am Südpark Förderschule (L);221;04-2;Pflicht_eigen_gestaltbar;580100;gruppe;9;4;F I K O;2;2;1;5;Aufgabe/Maßnahme;0.89
 22116;"Förderschule ""Heinrich Kielhorn"" Großkayna";221;04-2;Pflicht_eigen_gestaltbar;430600;gruppe;9;4;F I K O;2;2;1;5;Aufgabe/Maßnahme;1.00
@@ -60,21 +60,21 @@ produkt_nr;bezeichnung;produktgruppe;budget;aufgabenart;zuschuss_plan_2027;reche
 23111;Berufsbildende Schulen des Landkreises Saalekreis;231;04-2;Pflicht_eigen_gestaltbar;2652900;tief;9;4;F I K O;2;2;1;5;Aufgabe/Maßnahme;1.00
 24111;Schülerbeförderung;241;04-1;Pflicht_eigen_gestaltbar;14180900;tief;2;0;O;1;2;1;4;Aufgabe/Maßnahme;1.00
 24211;Ausbildungsförderung;242;04-1;Pflicht_uebertragen;138400;gruppe;0;0;;0;0;0;0;Aufgabe/Maßnahme;
-24321;Zentrale schulbezogene Leistungen;243;04-2;Pflicht_eigen_gestaltbar;7580800;tief;1;0;O;1;2;1;4;Aufgabe/Maßnahme;1.00
+24321;Zentrale schulbezogene Leistungen;243;04-2;Pflicht_eigen_gestaltbar;7580800;tief;1;0;O;1;1;1;3;Aufgabe/Maßnahme;1.00
 24322;Medienzentrum;243;04-1;Pflicht_eigen_gestaltbar;171200;gruppe;0;0;;0;0;0;0;kein Ziel;
-25211;Kulturhistorisches Museum Schloss Merseburg;252;99-4;freiwillig;1001100;tief;1;0;O;1;1;2;4;Ziel mit Richtung, ohne Maß;1.00
+25211;Kulturhistorisches Museum Schloss Merseburg;252;99-4;freiwillig;1001100;tief;1;0;O;1;1;1;3;Ziel mit Richtung, ohne Maß;1.00
 25212;Burg Querfurt;252;99-4;freiwillig;1723100;tief;1;0;O;1;1;1;3;Aufgabe/Maßnahme;1.00
 25213;Kreisbauernmuseum;252;99-4;freiwillig;395900;tief;1;0;O;0;1;1;2;Ziel mit Richtung, ohne Maß;1.00
 26311;"Kreismusikschule ""J. J. Quantz"" Merseburg";263;05-2;freiwillig;1155800;tief;1;0;O;1;2;1;4;Aufgabe/Maßnahme;1.00
-26312;"Kreismusikschule ""J. J. Quantz"" Außenstelle Querfurt";263;99-4;freiwillig;782100;tief;1;0;O;1;1;2;4;Leistungs-/Wirkungsziel;1.00
+26312;"Kreismusikschule ""J. J. Quantz"" Außenstelle Querfurt";263;99-4;freiwillig;782100;tief;1;0;O;1;1;1;3;Leistungs-/Wirkungsziel;1.00
 26313;"Kreismusikschule ""Carl Loewe"" Halle";263;05-2;freiwillig;771300;tief;1;0;O;1;1;2;4;Leistungs-/Wirkungsziel;0.00
 27111;Kreisvolkshochschule Saalekreis;271;04-1;freiwillig;539300;tief;3;0;O;1;1;1;3;Ziel mit Richtung, ohne Maß;0.00
 28121;Kulturförderung;281;05-2;freiwillig;956500;tief;0;0;;0;0;0;0;Ziel mit Richtung, ohne Maß;
 31111;Hilfe zum Lebensunterhalt (3. Kap. SGB XII);311;06-1;Pflicht_eigen_gebunden;3065100;tief;1;0;O;1;1;1;3;Aufgabe/Maßnahme;0.00
 31121;Hilfe zur Pflege (7. Kap. SGB XII);311;06-1;Pflicht_uebertragen;593300;gruppe;1;0;O;1;1;1;3;Ziel mit Richtung, ohne Maß;0.00
-31141;Hilfe zur Gesundheit (5. Kap. SGB XII);311;06-1;Pflicht_eigen_gebunden;1865900;tief;1;1;O;2;1;1;4;Aufgabe/Maßnahme;0.00
+31141;Hilfe zur Gesundheit (5. Kap. SGB XII);311;06-1;Pflicht_eigen_gebunden;1865900;tief;1;0;O;1;1;1;3;Aufgabe/Maßnahme;0.00
 31151;Hilfe zur Überwindung besonderer sozialer Schwierigkeiten und;311;06-1;Pflicht_eigen_gebunden;492200;gruppe;3;0;O;1;2;1;4;Leistungs-/Wirkungsziel;1.00
-31161;Grundsicherung im Alter und bei Erwerbsminderung (4. Kap.;311;06-1;Pflicht_uebertragen;1137400;gruppe;2;1;O;2;1;1;4;Aufgabe/Maßnahme;0.50
+31161;Grundsicherung im Alter und bei Erwerbsminderung (4. Kap.;311;06-1;Pflicht_uebertragen;1137400;gruppe;2;0;O;1;1;1;3;Aufgabe/Maßnahme;0.50
 31211;Leistungen für Unterkunft und Heizung;312;06-4;Pflicht_eigen_gebunden;15063300;tief;4;0;I O;1;2;1;4;Ziel mit Richtung, ohne Maß;0.00
 31221;Eingliederungsleistungen;312;06-4;Pflicht_eigen_gestaltbar;180000;gruppe;0;0;;0;0;0;0;Aufgabe/Maßnahme;
 31231;Einmalige Leistungen;312;06-4;Pflicht_eigen_gebunden;720000;gruppe;0;0;;0;0;0;0;Aufgabe/Maßnahme;
@@ -88,61 +88,61 @@ produkt_nr;bezeichnung;produktgruppe;budget;aufgabenart;zuschuss_plan_2027;reche
 31341;Arbeitsangelegenheiten nach § 5 AsylbLG;313;06-2;Pflicht_uebertragen;106000;gruppe;1;0;O;1;1;1;3;kein Ziel;1.00
 31342;ZAST Arbeitsangelegenheiten nach § 5 AsylbLG;313;06-2;Pflicht_uebertragen;0;gruppe;0;0;;0;0;0;0;kein Ziel;
 31351;Sonstige Leistungen nach § 6 AsylbLG;313;06-2;Pflicht_uebertragen;421000;gruppe;1;0;O;1;1;1;3;Aufgabe/Maßnahme;1.00
-31411;Eingliederungshilfe nach SGB IX;314;06-1;Pflicht_uebertragen;2889400;tief;1;1;O;2;2;1;5;Leistungs-/Wirkungsziel;1.00
+31411;Eingliederungshilfe nach SGB IX;314;06-1;Pflicht_uebertragen;2889400;tief;1;0;O;1;2;1;4;Leistungs-/Wirkungsziel;1.00
 33111;Förderung von Trägern der Wohlfahrtspflege: laufende;331;06-1;Pflicht_eigen_gestaltbar;263300;gruppe;0;0;;0;0;0;0;Aufgabe/Maßnahme;
 34111;Unterhaltsvorschussleistungen;341;07;Pflicht_uebertragen;3256200;tief;6;2;F I O W;2;1;1;4;Aufgabe/Maßnahme;0.17
 34311;Betreuungsleistungen;343;06-1;Pflicht_eigen_gebunden;690400;gruppe;0;0;;0;0;0;0;Aufgabe/Maßnahme;
 34411;Hilfen für politische Häftlinge;344;06-1;Pflicht_uebertragen;20200;gruppe;0;0;;0;0;0;0;Ziel mit Richtung, ohne Maß;
-34511;Leistungen für Bildung und Teilhabe nach BKGG;345;06-1;Pflicht_uebertragen;477500;gruppe;7;6;O;3;1;2;6;Aufgabe/Maßnahme;1.00
+34511;Leistungen für Bildung und Teilhabe nach BKGG;345;06-1;Pflicht_uebertragen;477500;gruppe;7;0;O;1;1;1;3;Aufgabe/Maßnahme;1.00
 34611;Wohngeld;346;06-1;Pflicht_uebertragen;1057700;gruppe;1;0;O;1;1;1;3;kein Ziel;1.00
 35171;Sonstige soziale Angelegenheiten - Schuldnerberatung;351;06-1;Pflicht_eigen_gestaltbar;325400;gruppe;2;0;O;1;1;1;3;Leistungs-/Wirkungsziel;1.00
 35172;Sonstige soziale Angelegenheiten - Stabstelle Soziale Steuerung;351;06-3;freiwillig;601800;tief;0;0;;0;0;0;0;Aufgabe/Maßnahme;
-36111;Förderung von Kindern in Tageseinrichtungen/Tagespflege §§;361;07;Pflicht_eigen_gebunden;17836500;tief;5;2;F I O;3;2;2;7;Leistungs-/Wirkungsziel;0.40
+36111;Förderung von Kindern in Tageseinrichtungen/Tagespflege §§;361;07;Pflicht_eigen_gebunden;17836500;tief;5;1;F I O;2;2;2;6;Leistungs-/Wirkungsziel;0.40
 36231;Internationale Jugendarbeit;362;07;Pflicht_eigen_gestaltbar;77500;gruppe;3;1;F I O;2;1;1;4;Aufgabe/Maßnahme;1.00
 36251;Sonstige Jugendarbeit;362;07;Pflicht_eigen_gestaltbar;696000;gruppe;3;1;F I O;2;1;1;4;Aufgabe/Maßnahme;0.33
-36311;Jugendsozialarbeit, erzieherischer Kinder- und Jugendschutz;363;07;Pflicht_eigen_gestaltbar;1405600;gruppe;6;0;I O;1;1;2;4;Leistungs-/Wirkungsziel;0.50
+36311;Jugendsozialarbeit, erzieherischer Kinder- und Jugendschutz;363;07;Pflicht_eigen_gestaltbar;1405600;gruppe;6;0;I O;1;1;1;3;Leistungs-/Wirkungsziel;0.50
 36321;Weitere Maßnahmen der Kinder-, Jugend- und Familienhilfe;363;07;Pflicht_eigen_gestaltbar;1427800;gruppe;3;1;F I O;2;1;2;5;Aufgabe/Maßnahme;0.33
 36331;Hilfen zur Erziehung;363;07;Pflicht_eigen_gebunden;34646100;tief;9;3;F I O;3;1;2;6;Leistungs-/Wirkungsziel;0.33
 36332;Hilfen für unbegleitete minderjährige Flüchtlinge;363;07;Pflicht_eigen_gebunden;125300;gruppe;5;1;F I O;2;1;1;4;Aufgabe/Maßnahme;0.80
 36341;Hilfen für junge Volljährige, Inobhutnahme;363;07;Pflicht_eigen_gebunden;2303200;tief;9;3;F I O;2;1;1;4;Aufgabe/Maßnahme;0.56
 36342;Vorläufige Maßnahmen zum Schutz von Kindern und Jugendlichen,;363;07;Pflicht_eigen_gebunden;1238900;gruppe;4;0;I O;1;1;1;3;Aufgabe/Maßnahme;1.00
 36343;Eingliederungshilfe für seelisch behinderte Kinder und;363;07;Pflicht_eigen_gebunden;8487100;tief;6;2;F I O;2;1;1;4;Aufgabe/Maßnahme;0.33
-36351;Beistandschaft;363;07;Pflicht_eigen_gebunden;993200;gruppe;4;0;O;1;1;2;4;Aufgabe/Maßnahme;1.00
-36352;Adoptionsvermittlung;363;07;Pflicht_eigen_gebunden;195000;gruppe;3;0;O;1;1;2;4;Aufgabe/Maßnahme;1.00
+36351;Beistandschaft;363;07;Pflicht_eigen_gebunden;993200;gruppe;4;0;O;1;1;1;3;Aufgabe/Maßnahme;1.00
+36352;Adoptionsvermittlung;363;07;Pflicht_eigen_gebunden;195000;gruppe;3;0;O;1;1;1;3;Aufgabe/Maßnahme;1.00
 36353;Jugendgerichtshilfen;363;07;Pflicht_eigen_gebunden;327600;gruppe;4;0;O;1;1;1;3;Aufgabe/Maßnahme;1.00
 36354;Amtspflegschaft, Amtsvormundschaft;363;07;Pflicht_eigen_gebunden;644500;gruppe;1;0;O;1;1;1;3;Aufgabe/Maßnahme;1.00
 36363;Ausgaben für sonstige Maßnahmen;363;07;Pflicht_eigen_gebunden;62500;gruppe;0;0;;0;0;0;0;Aufgabe/Maßnahme;
-36371;Bundeselterngeld;363;07;Pflicht_uebertragen;268500;gruppe;1;0;O;1;1;2;4;Aufgabe/Maßnahme;0.00
-36711;Schülerwohnheim Leuna;367;04-2;Pflicht_eigen_gestaltbar;534800;gruppe;3;1;F I K;2;2;1;5;Aufgabe/Maßnahme;1.00
+36371;Bundeselterngeld;363;07;Pflicht_uebertragen;268500;gruppe;1;0;O;1;1;1;3;Aufgabe/Maßnahme;0.00
+36711;Schülerwohnheim Leuna;367;04-2;Pflicht_eigen_gestaltbar;534800;gruppe;3;1;F I K;2;1;1;4;Aufgabe/Maßnahme;1.00
 36712;Schülerwohnheim Burg Wettin;367;04-2;Pflicht_eigen_gestaltbar;458500;gruppe;1;1;F;2;2;1;5;Aufgabe/Maßnahme;1.00
 41411;Gesundheitsförderung;414;08-2;Pflicht_uebertragen;1065700;gruppe;0;0;;0;0;0;0;Leistungs-/Wirkungsziel;
 41431;Gesundheitshilfe;414;08-2;Pflicht_uebertragen;2241200;tief;16;1;F I O;3;1;2;6;Leistungs-/Wirkungsziel;0.81
 41441;Gesundheitsschutz;414;08-2;Pflicht_uebertragen;1172200;gruppe;6;0;O P;1;2;2;5;Leistungs-/Wirkungsziel;0.67
 41442;Impfzentrum;414;08;Pflicht_uebertragen;0;gruppe;0;0;;0;0;0;0;kein Ziel;
 42111;Förderung des Sports;421;05-2;freiwillig;100000;tief;0;0;;0;0;0;0;Ziel mit Richtung, ohne Maß;
-42411;Merseburger Rischmühlen-Halle;424;04-2;Pflicht_eigen_gestaltbar;375200;gruppe;3;1;F I K;2;2;1;5;Aufgabe/Maßnahme;1.00
+42411;Merseburger Rischmühlen-Halle;424;04-2;Pflicht_eigen_gestaltbar;375200;gruppe;3;1;F I K;2;1;1;4;Aufgabe/Maßnahme;1.00
 42412;Mehrzweckhalle Querfurt;424;04-2;Pflicht_eigen_gestaltbar;262300;gruppe;3;1;F I K;2;2;1;5;Aufgabe/Maßnahme;1.00
 42413;Turnhalle Dürerstraße Merseburg;424;04-2;Pflicht_eigen_gestaltbar;157400;gruppe;3;1;F I K;2;2;1;5;Aufgabe/Maßnahme;0.33
-42414;Sporthalle Wettin;424;04-2;Pflicht_eigen_gestaltbar;622600;gruppe;3;1;F I K;2;2;1;5;Aufgabe/Maßnahme;1.00
+42414;Sporthalle Wettin;424;04-2;Pflicht_eigen_gestaltbar;622600;gruppe;3;1;F I K;2;1;1;4;Aufgabe/Maßnahme;1.00
 42415;Sporthalle Landsberg;424;04-2;Pflicht_eigen_gestaltbar;308700;gruppe;3;1;F I K;2;2;1;5;Aufgabe/Maßnahme;1.00
 42416;Zweifeldsporthalle Bad Dürrenberg;424;04-2;Pflicht_eigen_gestaltbar;170400;gruppe;3;1;F I K;2;2;1;5;Aufgabe/Maßnahme;0.67
 51111;Räumliche Planung;511;09-1;Pflicht_uebertragen;311000;gruppe;0;0;;0;0;0;0;Aufgabe/Maßnahme;
 51151;Grundstücksneuordnung und grundstücksbezogene;511;02-2;Pflicht_uebertragen;173600;gruppe;1;0;O;1;1;1;3;Aufgabe/Maßnahme;1.00
 52111;Aufgaben der Bauordnung und Bauaufsicht;521;09-1;Pflicht_uebertragen;-1134400;gruppe;0;0;;0;0;0;0;Aufgabe/Maßnahme;
 52211;Wohnungsbauförderung;522;09-1;Pflicht_uebertragen;15200;gruppe;0;0;;0;0;0;0;Aufgabe/Maßnahme;
-52311;Denkmalschutz und Denkmalpflege;523;09-1;Pflicht_uebertragen;270500;gruppe;4;1;F I O;1;2;2;5;Ziel mit Richtung, ohne Maß;1.00
+52311;Denkmalschutz und Denkmalpflege;523;09-1;Pflicht_uebertragen;270500;gruppe;4;1;F I O;1;1;1;3;Ziel mit Richtung, ohne Maß;1.00
 53611;Breitband;536;05-1;freiwillig;370600;tief;0;0;;0;0;0;0;Ziel mit Richtung, ohne Maß;
 53710;Abfallwirtschaft;537;09-3;Pflicht_eigen_gebunden;8900;gruppe;8;0;K O;1;2;1;4;Ziel mit Richtung, ohne Maß;1.00
 53711;BgA duale Systeme;537;09-3;Pflicht_eigen_gebunden;84500;gruppe;0;0;;0;0;0;0;Ziel mit Richtung, ohne Maß;
-54211;Bau und Unterhaltung der Kreisstraßen;542;99-7;Pflicht_eigen_gestaltbar;7555900;tief;3;1;F I K;2;2;1;5;Leistungs-/Wirkungsziel;0.33
+54211;Bau und Unterhaltung der Kreisstraßen;542;99-7;Pflicht_eigen_gestaltbar;7555900;tief;3;1;F I K;2;1;1;4;Leistungs-/Wirkungsziel;0.33
 54711;ÖPNV;547;06-3;Pflicht_eigen_gestaltbar;14757400;tief;1;0;I;1;1;1;3;Aufgabe/Maßnahme;0.00
-55211;Öffentliche Gewässer / Wasserbauliche Anlagen;552;09-3;Pflicht_uebertragen;1099700;gruppe;11;0;O;1;2;2;5;Aufgabe/Maßnahme;1.00
+55211;Öffentliche Gewässer / Wasserbauliche Anlagen;552;09-3;Pflicht_uebertragen;1099700;gruppe;11;0;O;1;2;1;4;Aufgabe/Maßnahme;1.00
 55411;Naturschutz und Landschaftspflege;554;09-3;Pflicht_uebertragen;1036700;gruppe;12;0;O;1;1;1;3;Aufgabe/Maßnahme;0.92
 55511;Land- und Forstwirtschaft;555;09-3;Pflicht_uebertragen;84000;gruppe;5;0;O;1;1;1;3;Aufgabe/Maßnahme;1.00
-56141;Immissionsschutz;561;09-3;Pflicht_uebertragen;692900;gruppe;11;0;O;1;2;1;4;Aufgabe/Maßnahme;1.00
+56141;Immissionsschutz;561;09-3;Pflicht_uebertragen;692900;gruppe;11;0;O;1;1;1;3;Aufgabe/Maßnahme;1.00
 56151;Altlastbedingte Gefahren, Bodenschutz und Abfall;561;09-3;Pflicht_uebertragen;976900;gruppe;7;0;O;1;2;1;4;Ziel mit Richtung, ohne Maß;1.00
 57111;Wirtschaftsförderung;571;05-1;freiwillig;484800;tief;0;0;;0;0;0;0;Ziel mit Richtung, ohne Maß;
 57311;Wirtschaftliche Unternehmen;573;01-1;Pflicht_eigen_gestaltbar;55600;gruppe;0;0;;0;0;0;0;Aufgabe/Maßnahme;
 57511;Tourismus;575;05-1;freiwillig;591600;tief;0;0;;0;0;0;0;Ziel mit Richtung, ohne Maß;
-61111;Steuern, allgemeine Zuweisungen, allgemeine Umlagen;611;10;Pflicht_eigen_gebunden;-200790900;gruppe;1;0;K;0;2;0;2;Aufgabe/Maßnahme;0.00
+61111;Steuern, allgemeine Zuweisungen, allgemeine Umlagen;611;10;Pflicht_eigen_gebunden;-200790900;gruppe;1;0;K;0;1;0;1;Aufgabe/Maßnahme;0.00
 61211;Sonstige allgemeine Finanzwirtschaft;612;10;Pflicht_eigen_gebunden;-961900;gruppe;0;0;;0;0;0;0;Aufgabe/Maßnahme;

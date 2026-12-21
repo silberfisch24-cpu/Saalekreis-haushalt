@@ -19,7 +19,9 @@ GRENZE_PLAN_IST = 0.10  # Arbeitsannahme W6, Stufe 2 Vorhersage
 KONTEXT = r"Einwohner|Bruttogrundfläche|km- ?Länge|Kfz-Bestand|Veranlagte|Fläche"
 PROZESS = r"Erfüllungsstand|Bearbeitungs|Dauer|Frist|Prüfungen|Kontrollen|Überwachung"
 WIRKUNG = r"Rückholquote|Quote|Integration|Organisationsgrad"
-VERHAELTNIS = r"\bje\b|pro |durchschn|Durchschnitt|quote|Quote|grad|Grad|Klassenstärke|%"
+VERHAELTNIS = r"\bje\b|pro |durchschn\.|Durchschnittl|quote|Quote|grad|Grad|Klassenstärke|%"
+# Allgemeine Wörter, die keinen Bezug zum Ziele-Text belegen
+ALLGEMEIN = r"(?i)anzahl|insgesamt|durchschn|aufwendungen|transferaufwendungen|kosten|erträge|anträge|leistungen|hilfen"
 
 
 def norm(s):
@@ -56,6 +58,39 @@ def vorjahre():
     return d
 
 
+# Kennzahlen, die sich aus zwei Grundzahlen desselben Produkts nachrechnen lassen (Schulen, Immobilien)
+NACHRECHNEN = {
+    "bewirtschaftungskostenjeschüler": ("bewirtschaftungskosten", "schülerzahl"),
+    "bewirtschaftungskostenjeqm": ("bewirtschaftungskosten", "bruttogrundfläche"),
+    "durchschnittlklassenstärke": ("schülerzahl", "klassenzahl"),
+    "kostenunterrichtsmitteljeschüler": ("kostenfum", "schülerzahl"),
+}
+
+
+def kname(s):
+    """Normierter Name mit Korrektur der Tippfehler im Plan (Bewirtungschaftungskosten u. Ä.)."""
+    n = norm(s)
+    return re.sub(r"bewirtungschaftungskosten|bewirtschaftungskostene", "bewirtschaftungskosten", n)
+
+
+def nachrechnen(kz):
+    """(produkt_nr, kennzahl) -> {'ist_2025': ja/nein, 'plan_2027': ja/nein}: stimmt die Kennzahl mit ihren Grundzahlen?"""
+    je = {}
+    for r in kz:
+        je.setdefault(r["produkt_nr"], {})[kname(r["kennzahl"])] = r
+    erg = {}
+    for nr, d in je.items():
+        for kn, (a, b) in NACHRECHNEN.items():
+            if kn in d and a in d and b in d:
+                res = {}
+                for sp in ("ist_2025", "plan_2027"):
+                    x, y, k = zahl(d[a][sp]), zahl(d[b][sp]), zahl(d[kn][sp])
+                    if None not in (x, y, k) and y:
+                        res[sp] = "ja" if abs(x / y - k) <= max(0.02 * abs(x / y), 0.05) else "nein"
+                erg[(nr, d[kn]["kennzahl"])] = res
+    return erg
+
+
 def abweichung(plan, ist):
     if plan is None or ist is None or ist == 0:
         return None
@@ -81,7 +116,9 @@ def stufen(z, ziele_text):
     treffer = [abs(a) <= GRENZE_PLAN_IST for a in (z["_a24"], z["_a25"]) if a is not None]
     if not werte_da:
         vorhersage = 0
-    elif treffer and all(treffer) and eb in ("O", "I", "F", "K"):
+    elif z["ist_nachrechenbar"] == "nein":
+        vorhersage = 1  # „Ist“ passt nicht zu den eigenen Grundzahlen, Plan-Ist nicht aussagekräftig
+    elif treffer and all(treffer) and eb in ("O", "I", "F") and z["keine_streuung"] == "nein":
         vorhersage = 2
     else:
         vorhersage = 1
@@ -103,6 +140,7 @@ def main():
     with open(OUT / "vorbilder.csv", encoding="utf-8") as f:
         vorbild_worte = {norm(w) for v in csv.DictReader(f, delimiter=";") for w in re.findall(r"\w{6,}", v["kennzahl"])}
     vj = vorjahre()
+    nr_check = nachrechnen(kz)
 
     zeilen = []
     for r in kz:
@@ -112,7 +150,7 @@ def main():
         a24 = abweichung(v.get(("plan", 2024)), v.get(("ist", 2024)))
         a25 = abweichung(v.get(("plan", 2025)), ist25)
         ziele = produkte[nr]["ziele"]
-        worte = [w for w in re.findall(r"\w{6,}", name) if not re.match(r"(?i)anzahl|insgesamt|durchschn", w)]
+        worte = [w for w in re.findall(r"\w{6,}", name) if not re.match(ALLGEMEIN, w)]
         planwerte = [x for x in (p26, p27, p30) if x is not None]
         z = {
             "produkt_nr": nr, "bezeichnung": r["bezeichnung"], "aufgabenart": r["aufgabenart"], "tabelle": r["tabelle"],
@@ -120,15 +158,18 @@ def main():
             "verhaeltniszahl": "ja" if re.search(VERHAELTNIS, name) else "nein",
             "ist_vorhanden": "ja" if ist25 is not None else "nein",
             "plan_konstant_2027_2030": r["plan_konstant_2027_2030"],
-            "zielpfad": "ja" if len(set(planwerte)) > 1 or (ist25 is not None and p27 is not None and p27 != ist25) else "nein",
+            "zielpfad": "nein" if r["plan_konstant_2027_2030"] == "ja" else "ja",
             "keine_streuung": "ja" if len({x for x in [ist25] + planwerte if x is not None}) == 1 else "nein",
             "im_ziele_text": "ja" if any(w.lower() in ziele.lower() for w in worte) else "nein",
             "exogen": "ja" if re.search(KONTEXT, name) else "nein",
-            "vergleichbar_vorbild": "ja" if any(norm(w) in vorbild_worte for w in worte) else "nein",
+            "begriff_in_vorbildern": "ja" if any(norm(w) in vorbild_worte for w in worte) else "nein",
             "ist_2025": r["ist_2025"], "plan_2025_hh2025": v.get(("plan", 2025), ""),
             "abw_plan_ist_2025": f"{a25:.3f}" if a25 is not None else "",
             "plan_2024_hh2025": v.get(("plan", 2024), ""), "ist_2024_hh2026": v.get(("ist", 2024), ""),
             "abw_plan_ist_2024": f"{a24:.3f}" if a24 is not None else "",
+            "ist_nachrechenbar": nr_check.get((nr, name), {}).get("ist_2025", ""),
+            "plan_nachrechenbar": nr_check.get((nr, name), {}).get("plan_2027", ""),
+            "ist_gleich_plan_2025": "ja" if a25 == 0 else ("nein" if a25 is not None else ""),
             "_a24": a24, "_a25": a25, "beleg": r["beleg"],
         }
         z["aussage"], z["vorhersage"], z["steuerung"] = stufen(z, ziele)

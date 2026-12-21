@@ -32,7 +32,7 @@ TH_REST = ['01', '02', '03', '04', '05', '08', '09']
 # Annahmen [A] – an einer Stelle, damit P und Christian sie prüfen können
 # ---------------------------------------------------------------------------
 A = {
-    'zins_kassenkredit': 0.03,     # Zins auf den Mehrfehlbetrag gegenüber Plan (Kassenkredit), je Jahr
+    'zins_kassenkredit': 0.03,     # Zins auf den ganzen Kassenkredit (heutiger Satz), Jahresdurchschnitt (Vorgabe 21.12.2026)
     'sonstige_abgaenge': 0.02,     # [E] Christian 21.12.2026: sonstige Abgänge je Jahr in % der besetzten Stellen (ohne Fallsteuerung HzE),
                                    # zusätzlich zu den Altersabgängen HH2027_T1 S. 41; ersetzt die frühere Fluktuation 4 % (wie T25)
     'wachstum_uebrige19': None,    # wird aus T15 L8a gerechnet (2019–2026), s. unten
@@ -218,6 +218,36 @@ for j in (2031, 2032):
     B0[j]['Z10X'] = B0[2030]['Z10X'] + (KU_PLAN[j] - KU_PLAN[2030])   # übrige Deckungsmittel wie 2030
 
 
+def erg_b0_roh(j):
+    d = B0[j]
+    return d['NS07'] + d['NS06'] + d['NSR'] + d['Z10X'] - d['PERS']
+
+
+# Finanzmittelbestand des Plans (HH2027_T1 S. 121/122, Zeile 30); 2031/32: Plan-Ergebnis + Brücke, Investitions- und
+# Finanzierungssaldo wie 2030 [A]. Ein Szenario liegt um seinen kumulierten Mehrfehlbetrag darunter.
+def _fp(zeile, j):
+    return mio(c27.execute("select sum(betrag_eur) from wert where plan='Finanzplan' and ebene='gesamt' and planjahr=2027 "
+                           "and zeile_nr=? and jahr=?", (zeile, j)).fetchone()[0])
+
+
+PLAN_BESTAND = {j: _fp(30, j) for j in range(2025, 2031)}
+PLAN_BRUECKE_2030 = _fp(16, 2030) - GES[2030]
+for _j in (2031, 2032):
+    PLAN_BESTAND[_j] = PLAN_BESTAND[_j - 1] + erg_b0_roh(_j) + PLAN_BRUECKE_2030 + _fp(23, 2030) + _fp(27, 2030)
+
+# Unterhaltsvorschuss, Rückgriff Konto 34111.421299 (TH 07): Fortschreibung nach Ist statt Plan (Vorgabe 21.12.2026)
+UVG_PLAN27 = mio(c27.execute("select betrag_eur from wert where schluessel='34111.421299' and jahr=2027").fetchone()[0])
+UVG_IST25 = mio(c27.execute("select betrag_eur from wert where schluessel='34111.421299' and jahr=2025 and art='Ergebnis'").fetchone()[0])
+
+
+def zins_kk(j, mehr, e_ohne_zins):
+    """Kassenkreditzins im Jahr j: Satz × Kassenkredit im Jahresmittel (Bestand Vorjahresende und Jahresende ohne Zins).
+    mehr = kumulierter Mehrfehlbetrag gegenüber dem Plan bis Ende j−1."""
+    kk0 = max(0.0, mehr - PLAN_BESTAND[j - 1])
+    kk1 = max(0.0, mehr + erg_b0(j) - e_ohne_zins - PLAN_BESTAND[j])
+    return A['zins_kassenkredit'] * (kk0 + kk1) / 2
+
+
 def ku_szenario(s, leuna2028=None):
     """Kreisumlage je Jahr: (Leuna, übrige 19, gesamt). s in 'a','b','c'."""
     l2028 = A['leuna_ku_2028'] if leuna2028 is None else leuna2028
@@ -254,14 +284,14 @@ def b1(s, leuna2028=None, nsr_plan=False):
             n = j - 2027
             d = {
                 'PERS': B0[2027]['PERS'] * (1 + RATE['PERS']) ** n,
-                'NS07': B0[2027]['NS07'] * (1 + RATE['NS07']) ** n,
+                'NS07': (B0[2027]['NS07'] - UVG_PLAN27) * (1 + RATE['NS07']) ** n + UVG_IST25,
                 'NS06': B0[2027]['NS06'] * (1 + RATE['NS06']) ** n,
                 'NSR': B0[j]['NSR'] if nsr_plan else B0[2027]['NSR'] + LIN_NSR * n,
                 'Z10X': B0[j]['Z10X'] + (ku[j][2] - KU_PLAN[j]),
                 'KU': ku[j][2],
                 'P10': B0[j]['P10'],
             }
-            d['ZINS'] = A['zins_kassenkredit'] * max(mehr, 0)
+            d['ZINS'] = zins_kk(j, mehr, d['NS07'] + d['NS06'] + d['NSR'] + d['Z10X'] - d['PERS'])
         d['ERG'] = d['NS07'] + d['NS06'] + d['NSR'] + d['Z10X'] - d['PERS'] - d['ZINS']
         b0e = B0[j]['NS07'] + B0[j]['NS06'] + B0[j]['NSR'] + B0[j]['Z10X'] - B0[j]['PERS']
         if j >= START:
@@ -607,12 +637,12 @@ def best_case_zus(v, d, s, j, start=2028):
 
 
 def best_case(v, d, s):
-    """Ergebnis je Jahr: Zuschussbedarf TH 01–09 nach best_case_zus, Zins 3 % auf den Fehlbetrag über Plan."""
+    """Ergebnis je Jahr: Zuschussbedarf TH 01–09 nach best_case_zus, Zins 3 % auf den Kassenkredit (zins_kk)."""
     out, mehr = {}, 0.0
     for j in jahre_ab():
         zus = best_case_zus(v, d, s, j)
         dck = SZ[s][j]['Z10X'] - SZ[s][j]['P10']
-        zins = A['zins_kassenkredit'] * max(mehr, 0)
+        zins = zins_kk(j, mehr, dck - zus)
         e = dck - zus - zins
         mehr += erg_b0(j) - e
         out[j] = e

@@ -11,18 +11,18 @@ Dieser Anhang nennt alle Annahmen hinter den Zahlen des Konzepts, mit Begründun
 
 ## A. Annahmen der korrigierten Planung
 
-Ohne Gegensteuern fehlen 2032 nach der korrigierten Planung 118,1 Mio. EUR [M]. Die Spalte „Wirkung 2032“ zeigt, um wie viel sich dieser Betrag ändert, wenn genau eine Annahme anders ausfällt: Plus heißt besser, Minus heißt schlechter. In jeder Variante ist das Eigenkapital Ende 2029 aufgebraucht.
+Ohne Gegensteuern fehlen 2032 nach der korrigierten Planung 126,6 Mio. EUR [M]. Die Spalte „Wirkung 2032“ zeigt, um wie viel sich dieser Betrag ändert, wenn genau eine Annahme anders ausfällt: Plus heißt besser, Minus heißt schlechter. In jeder Variante ist das Eigenkapital Ende 2029 aufgebraucht.
 
 | Nr. | Annahme | Begründung und Beleg | Wirkung 2032 |
 |---|---|---|---|
 | 1 | Das Konzept umfasst die fünf Haushalte 2028 bis 2032. 2027 sind nur Sofortmaßnahmen möglich (Haushaltssperre, höhere Entgelte ab Ende 2027). | Der Ausgleich muss spätestens im fünften Jahr nach dem Finanzplanungszeitraum erreicht sein.[^1] | Rahmen, keine Rechengröße |
-| 2 | Orientierungspfad: Der Fehlbetrag des Plans 2027 von 35,0 Mio. EUR wird bis 2032 in fünf gleichen Schritten abgebaut (2028 −28,0, 2029 −21,0, 2030 −14,0, 2031 −7,0 Mio. EUR, 2032 null). | Nur zur Orientierung, keine Sparvorgabe je Jahr; die Ziele setzt Teil 2.[^2] Weil die Kosten weiter steigen, müssen die Maßnahmen deutlich mehr bringen als diese Schritte: 2028 34,4 Mio. EUR, 2032 118,1 Mio. EUR [M]. | Rahmen, keine Rechengröße |
+| 2 | Orientierungspfad: Der Fehlbetrag des Plans 2027 von 35,0 Mio. EUR wird bis 2032 in fünf gleichen Schritten abgebaut (2028 −28,0, 2029 −21,0, 2030 −14,0, 2031 −7,0 Mio. EUR, 2032 null). | Nur zur Orientierung, keine Sparvorgabe je Jahr; die Ziele setzt Teil 2.[^2] Weil die Kosten weiter steigen, müssen die Maßnahmen deutlich mehr bringen als diese Schritte: 2028 36,4 Mio. EUR, 2032 126,6 Mio. EUR [M]. | Rahmen, keine Rechengröße |
 | 3 | Die Rücklage ist 2027 verbraucht. | Danach zählt nur noch das Eigenkapital insgesamt. | keine |
-| 4 | Die Kosten steigen ab 2028 so schnell wie im Durchschnitt 2020 bis 2025: Personal um 5,9 %, Jugendhilfe um 7,4 %, Soziales um 8,75 % im Jahr. Die übrigen Bereiche brauchen jedes Jahr 4,5 Mio. EUR mehr. | Durchschnittliche Steigerung aus den Jahresergebnissen. Für die übrigen Bereiche ein fester Betrag, weil Sonderfälle 2024 und 2025 eine Prozentrate verzerren würden.[^3] | 1 Prozentpunkt mehr: −12,6; weniger: +12,2. Durchschnitt 2021–2025 statt 2020–2025: −18,5. Übrige Bereiche wie im Plan: +22,4 |
-| 5 | Die Einnahmen entwickeln sich wie bisher. Was für 2027 bis 2029 schon bekannt ist, gilt wie im Plan. **Das Grundmodell rechnet mit Variante a.** Zum Vergleich: b) Leuna zahlt dauerhaft 20 Mio. EUR weniger Gewerbesteuer, das bringt 8,1 Mio. EUR weniger Kreisumlage; c) wie b, zusätzlich zahlen die übrigen Gemeinden 5 % weniger Umlage. | Die Umlage der übrigen 19 Gemeinden stieg 2019 bis 2026 um 4,7 % im Jahr. 10 Mio. EUR Gewerbesteuer ergeben rund 4 Mio. EUR Kreisumlage.[^4] | Variante b: −8,6; Variante c: −15,1 |
-| 6 | Leuna zahlt ab 2030 rund 23,3 Mio. EUR Kreisumlage im Jahr, 2028 12,6 und 2029 12,3 Mio. EUR. | Durchschnitt 2019 bis 2027 ohne das Ausnahmejahr 2025; die Einzeljahre lagen zwischen 10,1 und 30,6 Mio. EUR.[^5] | 5 Mio. EUR mehr oder weniger: ±5,3. Mit Leunas eigener Planung für 2028 (5,2 statt 12,6 Mio. EUR) ändert sich das Ergebnis 2032 kaum (−0,2), das Eigenkapital ist aber um 8,4 Mio. EUR niedriger |
+| 4 | Die Kosten steigen ab 2028 so schnell wie im Durchschnitt 2020 bis 2025: Personal um 5,9 %, Jugendhilfe um 7,4 %, Soziales um 8,75 % im Jahr. Die übrigen Bereiche brauchen jedes Jahr 4,5 Mio. EUR mehr. | Durchschnittliche Steigerung aus den Jahresergebnissen. Für die übrigen Bereiche ein fester Betrag, weil Sonderfälle 2024 und 2025 eine Prozentrate verzerren würden.[^3] | 1 Prozentpunkt mehr: −13,0; weniger: +12,5. Durchschnitt 2021–2025 statt 2020–2025: −18,8. Übrige Bereiche wie im Plan: +22,8 |
+| 5 | Die Einnahmen entwickeln sich wie bisher. Was für 2027 bis 2029 schon bekannt ist, gilt wie im Plan. **Das Grundmodell rechnet mit Variante a.** Zum Vergleich: b) Leuna zahlt dauerhaft 20 Mio. EUR weniger Gewerbesteuer, das bringt 8,1 Mio. EUR weniger Kreisumlage; c) wie b, zusätzlich zahlen die übrigen Gemeinden 5 % weniger Umlage. | Die Umlage der übrigen 19 Gemeinden stieg 2019 bis 2026 um 4,7 % im Jahr. 10 Mio. EUR Gewerbesteuer ergeben rund 4 Mio. EUR Kreisumlage.[^4] | Variante b: −8,7; Variante c: −15,3 |
+| 6 | Leuna zahlt ab 2030 rund 23,3 Mio. EUR Kreisumlage im Jahr, 2028 12,6 und 2029 12,3 Mio. EUR. | Durchschnitt 2019 bis 2027 ohne das Ausnahmejahr 2025; die Einzeljahre lagen zwischen 10,1 und 30,6 Mio. EUR.[^5] | 5 Mio. EUR mehr oder weniger: ±5,4. Mit Leunas eigener Planung für 2028 (5,2 statt 12,6 Mio. EUR) ändert sich das Ergebnis 2032 kaum (−0,3), das Eigenkapital ist aber um 8,5 Mio. EUR niedriger |
 | 7 | Die Gebühren bleiben gleich. Die Abfallgebühren zählen nicht mit, weil sie ihre Kosten selbst decken. | Gebühren ohne Abfall Ist 2025: 8,1 Mio. EUR.[^6] | Steigen sie um 2 % im Jahr: +0,9 |
-| 8 | Was über den Plan hinaus fehlt, wird zu 3 % Zins geliehen. Die Zinsen, die schon im Plan stehen, bleiben unverändert. | Übliche Größenordnung für Kassenkredite. | 5 % Zins: −3,0; 2 % Zins: +1,4 |
+| 8 | Für den ganzen Kassenkredit fallen 3 % Zins an (Jahresmittel), auch für den Kassenkredit, den schon der Plan braucht; 2032 sind das 10,4 Mio. EUR. Die Zinsen für Investitionskredite im Plan bleiben unverändert. Der Rückgriff beim Unterhaltsvorschuss wird mit dem Ist 2025 (0,9 Mio. EUR) fortgeschrieben, nicht mit dem Plan (2,3 bis 2,8 Mio. EUR). | Heutige Größenordnung für Kassenkredite; der Plan setzt dafür nichts an. Rückgriff: Ist 2023–2025 3,3, 1,4 und 0,9 Mio. EUR.[^12] | 5 % Zins: −7,4; 2 % Zins: +3,6 |
 
 ## B. Regeln für die Maßnahmen in Teil D
 
@@ -44,6 +44,7 @@ Diese Regeln bestimmen, was Teil D als erreichbar rechnet. Die korrigierte Planu
 - **Hebesatzpunkt:** 1 % der Umlagegrundlagen. Er wächst mit der Umlage: 2028 2,56 Mio. EUR, 2032 3,26 Mio. EUR.[^9]
 - **Basis der Maßnahmen:** Teil D rechnet vom Ist 2025 aus dem Haushalt 2027. Prozentmaßnahmen wachsen mit ihrem Kostenblock; Stellen und Entgelte werden mit 3,5 % im Jahr ab 2025 fortgeschrieben (bis 2032 Faktor 1,27). Jede Wirkung gilt in Euro von 2032 [M].
 - **2031 und 2032:** Der Plan endet 2030. Für die beiden Jahre danach wird jeder Kostenblock um denselben Betrag fortgeschrieben wie von 2029 auf 2030 [M].
+- **Was in die korrigierte Planung gehört:** der bisherige Verlauf (Trend) und was daraus zu heutigen Bedingungen zwangsläufig folgt, etwa Zinsen auf den Kassenkredit zum heutigen Satz. Nicht hinein gehören erhöhte Risiken (höherer Zins, Tarif über dem Trend, schwächere Steuerkraft, Asyl) und Risiken, die erst durch eine politische Entscheidung entstehen (Förderprojekte weiterführen, Klinikum stützen). Beide stehen im Risikoteil (Teil C).[^13]
 - **Ist 2025** ist vorläufig, weil der Jahresabschluss 2025 noch nicht geprüft ist.
 
 ## D. Wie genau war diese Rechenweise zuletzt?
@@ -69,3 +70,5 @@ Von 2023 bis 2025 stiegen die drei Blöcke sogar um 8,1 %, 10,9 % und 15,3 % im 
 [^9]: HH2027_ANL3 S. 3.
 [^10]: HH2027_T1 S. 41 (Altersabgänge); besetzte Stellen 30.06.2026 nach Teilstellenplänen HH 2027, ohne Fallsteuerung (Produkte 36331–36343 und 36363).
 [^11]: Statistik des Verbands deutscher Musikschulen (VdM), Kostendeckung durch Unterrichtsgebühren.
+[^12]: HH2027_T1 S. 626 (Konto 34111.421299, Plan 2027 2,3, ab 2028 2,8 Mio. EUR); Ist HH2025_T1 S. 638, HH2026_T1 S. 634, HH2027_T1 S. 626.
+[^13]: Vorgabe 21.12.2026; Risikoregister T30 (analysen/risiken/BERICHT.md).

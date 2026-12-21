@@ -84,7 +84,7 @@ def abstand(feld, vz, j, s='B1-a', basis='B0'):
 
 
 LUECKE = {s: {j: -T19[(s, j)]['ergebnis'] for j in range(2026, 2033)} for s in ('B0', 'B1-a', 'B1-b', 'B1-c')}
-pruefe(abs(LUECKE['B1-a'][2032] - 118.078) < 0.01, 'Lücke 2032 B1-a weicht von T19 ab')
+pruefe(abs(LUECKE['B1-a'][2032] - 126.610) < 0.01, 'Lücke 2032 B1-a weicht von T19 ab')
 pruefe(abs(LUECKE['B0'][2032] - 54.613) < 0.01, 'Plan 2032 weicht von T19 ab')
 for j in JAHRE:  # Gegenprobe: Blockzerlegung = Ergebnisunterschied
     summe = sum(abstand(f, vz, j) for f, _, vz in BLOECKE)
@@ -322,7 +322,7 @@ for k, v in FAELLE.items():
         e -= v[j]
         EK[k][j] = e
 pruefe(abs(EK['Plan (Finanzplanung)'][2032] + 149.3) < 0.2, 'EK Plan 2032 weicht von T19 S4 ab')
-pruefe(abs(EK['erwartbar'][2032] - (-353.5 - sum(z_erw.values()))) < 0.2, 'EK erwartbar inkonsistent')
+pruefe(abs(EK['erwartbar'][2032] - (-378.0 - sum(z_erw.values()))) < 0.2, 'EK erwartbar inkonsistent')
 EK_NULL = {k: next((j for j in [2027] + JAHRE if (EK0 if j == 2027 else EK[k][j]) < 0), '> 2032') for k in EK}
 
 # ---------------------------------------------------------------------------

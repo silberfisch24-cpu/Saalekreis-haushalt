@@ -10,19 +10,19 @@
   },
   "2029": {
    "hoechste_steigerung_prozent": 1.2,
-   "fehlbetraege_bis_start": -62.4,
+   "fehlbetraege_bis_start": -64.4,
    "ergebnis_2032_bei_3_5": -23.7,
    "eigenkapital_2032_bei_3_5": -90.3
   },
   "2030": {
    "hoechste_steigerung_prozent": -1.0,
-   "fehlbetraege_bis_start": -139.5,
+   "fehlbetraege_bis_start": -144.5,
    "ergebnis_2032_bei_3_5": -36.5,
    "eigenkapital_2032_bei_3_5": -175.2
   },
   "2031": {
    "hoechste_steigerung_prozent": -7.5,
-   "fehlbetraege_bis_start": -224.3,
+   "fehlbetraege_bis_start": -233.8,
    "ergebnis_2032_bei_3_5": -59.5,
    "eigenkapital_2032_bei_3_5": -251.7
   }

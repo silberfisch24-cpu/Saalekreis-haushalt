@@ -34,7 +34,7 @@ Status: **bestätigt** = von der Fraktion bestätigt (zuletzt 17.12.2026) · **g
 | Nr. | Annahme | Herleitung und Beleg | Status | Wirkung 2032 |
 |---|---|---|---|---|
 | 9 | Stellen bis 2032 höchstens auf den Stand 2022, nur über Abgänge, keine Entlassungen | 2027 1.021,6 Stellen, 2022 932,2: 89,4 mehr[^7] | bestätigt | keine (Maßnahme) |
-| 10 | Fluktuation 4 % je Jahr | bei 920,6 besetzten Stellen rund 36,8 Abgänge je Jahr | bestätigt | keine (begrenzt nur Maßnahmen) |
+| 10 | Frei werdende Stellen je Jahr = Altersabgänge laut Haushalt 2027 plus 2 % sonstige Abgänge; Fallsteuerung Jugendamt ausgenommen (wird immer nachbesetzt) | Altersabgänge 2028–2032: 3, 12, 26, 29, 27[^10]; sonstige Abgänge 2 % von 867,4 besetzten Stellen ohne Fallsteuerung = 17,3 je Jahr [E]; bis 2032 zusammen rund 178 frei werdende Stellen, mehr als die 89,4 aus Nr. 9 | bestätigt | keine (begrenzt nur Maßnahmen; das Stellenziel bleibt erreichbar) |
 | 11 | Zins 3 % auf den Fehlbetrag, der über den Plan hinausgeht | Annahme für Liquiditätskredite; im Plan enthaltene Zinsen bleiben | bestätigt | 5 %: −3,0; 2 %: +1,4 |
 | 12 | Liste „echte Pflicht“: 22 Produkte mit 27,1 Mio. EUR Sach- und Transferbedarf 2027, die 1:1 durchgereicht werden | Einstufung auf Produktebene [E]; Arbeitsliste, Feinabgrenzung in Teil D | bestätigt | keine (grenzt nur Hebel ab) |
 | 13 | Rechtsansprüche (z. B. Hilfen zur Erziehung): Kosten nach Trend, Hebel nur über Preis und Hilfeform; Vorbeugung nicht als Einsparung | Teil 5 | gesetzt | Jugendhilfe ±1 Prozentpunkt: −4,5 / +4,3 |
@@ -72,3 +72,4 @@ Von 2023 bis 2025 wuchsen die drei Blöcke um 8,1 %, 10,9 % und 15,3 % je Jahr. 
 [^7]: HH2025_T1 S. 33; HH2027_T1 S. 38.
 [^8]: HH2027_T1 S. 22 und 92.
 [^9]: HH2027_ANL3 S. 3.
+[^10]: HH2027_T1 S. 41 (Altersabgänge); besetzte Stellen 30.06.2026 nach Teilstellenplänen HH 2027, Fallsteuerung = Produkte 36331–36343 und 36363.

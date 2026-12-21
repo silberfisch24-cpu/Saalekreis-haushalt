@@ -111,7 +111,7 @@ Auf dem Pfad bleibt das Eigenkapital positiv (Tiefpunkt Ende 2031: 19,7). Die au
 | H6 Top-10-Zuschussprodukte −20 % | 21,7 | 23,4 | 25,1 | 27,0 | 28,9 |  |
 | H7 Top-10-Anstiegsprodukte höchstens +2 %/J | 5,7 | 11,4 | 17,1 | 22,7 | 28,3 | eigener Ist-Anstieg 2021–2025 je Jahr, fortgeschrieben, gegen Deckel |
 | H7 Top-10-Anstiegsprodukte eingefroren | 7,5 | 15,0 | 22,5 | 30,0 | 37,5 |  |
-| H8-1 Personal: Zuwachs halbiert | 2,4 | 5,1 | 7,9 | 11,0 | 14,4 | Personal B1 (+5,9 %/J); Preis +4,9 %/J; Abgänge 4,0 % von 920,6 besetzten Stellen; Ziel −89,4 Stellen |
+| H8-1 Personal: Zuwachs halbiert | 2,4 | 5,1 | 7,9 | 11,0 | 14,4 | Personal B1 (+5,9 %/J); Preis +4,9 %/J; Abgänge = Renten (HH2027_T1 S. 41) + 2,0 % sonstige von 867,4 besetzten Stellen ohne Fallsteuerung; Ziel −89,4 Stellen |
 | H8-2 Personal: nominal konstant (Stand 2027) | 4,8 | 10,0 | 15,4 | 21,2 | 27,3 |  |
 | H8-3 Personal: Stellen auf 2022 bis 2032 (Abgänge, Digitalisierung) | 2,5 | 5,2 | 8,2 | 11,5 | 15,2 |  |
 | H9 Haushaltssperre 5 %, Wirkung 50 % (einmalig je Jahr) | 1,1 | 1,2 | 1,3 | 1,4 | 1,5 | Sachaufwand und freiwillige Zuschüsse außerhalb Jugend und „echter Pflicht“: 40,5 |
@@ -300,7 +300,7 @@ Nur Leistungen, die 1:1 in EUR festgeschrieben oder durchgereicht werden. Bedarf
 | Annahme | Wert |
 |---|---|
 | zins_kassenkredit | 0,0300 |
-| fluktuation | 0,0400 |
+| sonstige_abgaenge | 0,0200 |
 | wachstum_uebrige19 | 0,0469 |
 | leuna_ku_2028 | 12,6000 |
 | leuna_ku_2028_leunaplan | 5,1500 |

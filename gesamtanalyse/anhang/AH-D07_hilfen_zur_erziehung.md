@@ -19,9 +19,9 @@ Der Anhang belegt die Zahlen des Sonderkapitels und enthält alles, was für den
 | Aufwand der acht Hilfearten (Vorbericht) | 17,5 | 27,3 | 28,9 | 31,3 | 36,5 | 41,7 | 45,6 |
 | Fälle der acht Hilfearten | 856 | 1.006 | 955 | 916 | 947 | 982 | 997 |
 
-Ist auf Produktebene gibt es für 2018, 2021, 2023, 2024 und 2025; für 2019, 2020 und 2022 nur die Hilfen laut Vorbericht (Linie in Abbildung 1 dort übertragen).[^q1] Finanzplanung: 51,2 (2028), 54,1 (2029), 57,4 Mio. EUR (2030).
+Ist auf Produktebene gibt es für 2018 und 2021 bis 2025; für 2019 und 2020 nur die Hilfen laut Vorbericht (Linie in Abbildung 1 dort übertragen).[^q1] Finanzplanung: 51,2 (2028), 54,1 (2029), 57,4 Mio. EUR (2030).
 
-**Übertragene Rechnung Ist 2020:** Aufwand der acht Hilfearten laut Vorbericht 2020 (24,56 Mio. EUR) mal Verhältnis Produktaufwand zu Hilfen, linear zwischen Ist 2018 (1,171) und Ist 2021 (1,094) interpoliert (1,120) = 27,5 Mio. EUR; Zuschuss ebenso (0,980) = 24,1 Mio. EUR. Die Punkte 2016, 2017, 2019 und 2022 der Abbildung 1 sind auf dieselbe Weise übertragen.
+**Übertragene Rechnung Ist 2020:** Aufwand der acht Hilfearten laut Vorbericht 2020 (24,56 Mio. EUR) mal Verhältnis Produktaufwand zu Hilfen, linear zwischen Ist 2018 (1,171) und Ist 2021 (1,094) interpoliert (1,120) = 27,5 Mio. EUR; Zuschuss ebenso (0,980) = 24,1 Mio. EUR. Die Punkte 2016, 2017 und 2019 der Abbildung 1 sind auf dieselbe Weise übertragen.
 
 ## 2 Kennzahlen und Mengen
 
@@ -160,7 +160,7 @@ Nicht Teil der drei Produkte (Produkt 36342, 2025 104 Fälle in Einrichtungen, 0
 
 [^1]: Verketteter Index: Kosten je Fall jeder Hilfeart, gewogen mit den Fällen des laufenden Jahres; Verschiebungen zwischen Hilfearten wirken nicht. Tarifindex Destatis 2016 90,9, 2020 100, 2024 115,1, 2025 118,6.
 [^2]: Tarif der Zwischenjahre 2017–2019 und 2021–2023 aus den Tabellenschritten des TVöD abgeleitet; die steuerfreie Inflationsprämie 2023 ist nicht enthalten. Deshalb ist für 2023/2024 nur die Summe beider Jahre aussagekräftig.
-[^q1]: HH 2020 S. 599–609; HH 2023 S. 624–636; HH 2025 Teil I S. 659–672; HH 2026 Teil I S. 655–668; HH 2027 Teil I S. 645–660; Vorberichte HH 2020–2027
+[^q1]: HH 2020 S. 599–609; HH 2023 S. 624–636; HH 2024 S. 659–671; HH 2025 Teil I S. 659–672; HH 2026 Teil I S. 655–668; HH 2027 Teil I S. 645–660; Vorberichte HH 2020–2027
 [^q2]: Vorberichte HH 2020–2027 (Fälle, Aufwand je Hilfeart); Destatis Tarifindex
 [^q3]: Statistisches Landesamt Sachsen-Anhalt, Ausgaben und Einnahmen der Kinder- und Jugendhilfe ab 1999 (Stand 2025) und Bericht 6K501
 [^q4]: HH 2027 Teil I S. 765 (Konto 411104)

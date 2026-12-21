@@ -45,7 +45,7 @@ Die Sperren gelten jeweils nur für Auszahlungen, zu denen der Kreis nicht recht
 
 **Sachsen.** Die Kosten je Heimfall stiegen in drei Jahren um 26 %. Die Kreise hatten keine Prüfrechte für die vereinbarten Entgelte; es gab „prüfungsfreie Räume“.[^q16]
 
-**Rheinland-Pfalz.** Der Rechnungshof hat von 2022 bis 2025 sieben der 24 Kreisverwaltungen geprüft und 230 Personalbedarfswerte als Orientierungshilfe veröffentlicht, vor allem für Querschnitts- und Ordnungsbereiche.[^q17] Wie viele Stellen danach über Bedarf lagen, ist nur aus einer Zusammenfassung bekannt ◇.
+**Rheinland-Pfalz.** Der Rechnungshof hat von 2022 bis 2025 in sieben der 24 Kreisverwaltungen 21 Verwaltungsbereiche geprüft und 230 Personalbedarfswerte als Orientierungshilfe veröffentlicht, vor allem für Querschnitts- und Ordnungsbereiche. Gemessen an optimierten Abläufen ergab das rechnerisch 98 Vollzeitstellen zu viel und 30 zu wenig.[^q17]
 
 **Vergleichsring Schleswig-Holstein.** Die Ausgaben je Hilfe zur Erziehung stiegen im Mittel von 13.004 € (2019) auf 19.610 € (2023). Rund 87 % der Ausgaben fließen an freie Träger; die Steuerung der Leistung ist „die zentrale Stellschraube“. Im Mittel gibt es etwa zwölf Stellen im Sozialen Dienst je 10.000 junge Menschen. Die Ausgaben für Schulbegleitung stiegen von 82 € auf 156 € je jungen Einwohner; gesenkt hat sie nur ein Kreis, mit Poolmodellen.[^q18]
 
@@ -104,7 +104,7 @@ Gegen ein Konsolidierungskonzept selbst kommen sechs Einwände immer wieder. Jed
 [^q14]: Hessischer RH, Kreisfinanzbericht 2022, S. 2, 30, 41.
 [^q15]: LRH Niedersachsen, Kommunalbericht 2019, S. 42–44.
 [^q16]: Sächsischer RH, Jahresbericht 2024 Bd. I, Beitrag 17, S. 110–114.
-[^q17]: RH Rheinland-Pfalz, Gutachten Personalbedarf der Kreisverwaltungen (2025), Webseite und FAQ.
+[^q17]: RH Rheinland-Pfalz, Kommunalbericht 2025, Nr. 2, Zusammenfassende Darstellung; Gutachten Personalbedarf der Kreisverwaltungen (2025).
 [^q18]: con_sens, Kennzahlenvergleich Kreise Schleswig-Holstein 2024, S. 36–41, 47–50.
 [^q19]: HMdF Hessen, Der Kommunale Schutzschirm, Zwischenbilanz 2014, S. 16–22.
 [^q20]: LK Vorpommern-Greifswald, Konzept HSK 2025, S. 6 f., 14, 99–113.
@@ -125,6 +125,6 @@ Gegen ein Konsolidierungskonzept selbst kommen sechs Einwände immer wieder. Jed
 - Gegenüber früheren Fassungen berichtigt: Das Zitat, Konzepte würden „nicht zeitnah und nicht immer konsequent“ umgesetzt, stammt aus 2008. Der Befund zur Stadt Burg stammt aus 2007; „Ausgliederungen mitzählen“ betrifft die Landesverwaltung. Zwischen Kreisumlage und Grundsteuer B besteht nur ein mittlerer Zusammenhang. Die hessische Erfolgsfaktoren-Prüfung betraf kleine Gemeinden, keine Kreise.
 - Nur Suchauszug ◇: Regel „drei ausgeglichene Abschlüsse“ im Schutzschirm, RH Mecklenburg-Vorpommern, gpaNRW, Sächsischer RH 2017, LK Lüneburg, LK Leipzig.
 - Zuordnung zu den Prüfmaßstäben: Land Sachsen-Anhalt GG1–GG5, GG8, K4, K5, S1, S2, S5, L6; Hessen GG1, K1–K3; Niedersachsen L2; Sachsen GG7, L3; Rheinland-Pfalz GG5; Vergleichsring L1, L3, L5; Schutzschirm GG3, GG8, K5; Vorpommern-Greifswald K5, K6; Steglitz-Zehlendorf L1, L4, S4; Stendal L1, L5; Controlling-Praxis S1–S5; Verträge GG7, L3.
-- Volltext des RLP-Gutachtens nicht lesbar; Stendal laut Vertiefung zum Maßstab geprüft.
+- Rheinland-Pfalz: Kommunalbericht 2025 Nr. 2 über die Zusammenfassung auf der Webseite geprüft, PDF nur als Bild lesbar. Bertelsmann 4/2017 erneut geprüft: Erfolgsfaktoren S. 2 nennen einen führungsstarken Bürgermeister. Stendal laut Vertiefung zum Maßstab geprüft.
 
 </details>

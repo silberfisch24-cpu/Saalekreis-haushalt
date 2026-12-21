@@ -1,7 +1,7 @@
 ---
-id: AH-10
+id: AH-V
 teil: AH
-titel: "Anhang 10 – Vermögen, Investitionen und Förderung"
+titel: "Anhang V – Vermögen, Investitionen und Förderung"
 status: Entwurf
 dient: "V"
 quellenstand: original

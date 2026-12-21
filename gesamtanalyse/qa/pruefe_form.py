@@ -260,11 +260,13 @@ def pruefe_kopf(b, kopf_roh, text):
         b.info["anhang_ah"] = str(kopf["id"])
         if b.datei.parent.name != "anhang":
             b.F(1, "Ablage: Anhang gehört direkt nach anhang/ (§8)")
-        m = re.fullmatch(r"AH-(\d{2})", str(kopf["id"]))
+        m = re.fullmatch(r"AH-(\d{2}|[A-EV]|D\d{2})", str(kopf["id"]))  # A6: Nummer oder Kapitel-id
         if not m:
-            b.F(1, f"Kopf: id „{kopf['id']}“ – erwartet AH-<nr>, z. B. AH-01 (§8)")
-        elif not re.match(rf"Anhang {int(m.group(1))} – \S|Anhang {m.group(1)} – \S", str(kopf.get("titel", ""))):
-            b.F(1, f"Kopf: titel „{kopf.get('titel', '')}“ – erwartet „Anhang {int(m.group(1))} – …“ (§8)")
+            b.F(1, f"Kopf: id „{kopf['id']}“ – erwartet AH-<nr> oder AH-<Kapitel>, z. B. AH-01, AH-V (§8, A6)")
+        else:
+            nr = str(int(m.group(1))) if m.group(1).isdigit() else m.group(1)
+            if not re.match(rf"Anhang ({re.escape(nr)}|{re.escape(m.group(1))}) – \S", str(kopf.get("titel", ""))):
+                b.F(1, f"Kopf: titel „{kopf.get('titel', '')}“ – erwartet „Anhang {nr} – …“ (§8)")
         if not str(kopf.get("dient") or "").strip():
             b.F(1, "Kopf: Feld dient fehlt (Teil oder id, dem der Anhang dient, §8)")
     elif teil in EINLEITUNG:

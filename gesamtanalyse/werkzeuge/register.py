@@ -263,8 +263,8 @@ def baue(ga=GA):
             continue
         gesehen[pid] = rel
         if ist_anhang(k):
-            if not re.fullmatch(r"AH-\d\d", pid):
-                fehler.append(f"{rel}: id eines Anhangs soll `AH-<nr>` lauten (z. B. AH-01)")
+            if not re.fullmatch(r"AH-(\d\d|[A-EV]|D\d\d)", pid):  # A6: Nummer oder Kapitel-id (AH-V, AH-D05)
+                fehler.append(f"{rel}: id eines Anhangs soll `AH-<nr>` oder `AH-<Kapitel>` lauten (z. B. AH-01, AH-V, AH-D05)")
             if len(rel.parts) != 2:
                 fehler.append(f"{rel}: Anhang gehört direkt nach `anhang/`")
         for s in (PFLICHT_ANHANG if ist_anhang(k) else PFLICHT_STECKBRIEF if ist_steckbrief(k, rel) else PFLICHT_KAPITEL):

@@ -20,4 +20,4 @@ Was die normierte Form sprengen würde (Recherche, Herleitung, Fallsammlung, lä
 | AH-07 | Schulnetz (Grobplan Teil D) | D | T20 |
 | AH-08 | Gute Praxis Teil D (Grobplan Teil D) | D | T20 |
 | AH-09 | Auffälligkeiten und Fragen (Grobplan Teil D) | D | T20 |
-| AH-10 | Vermögen, Investitionen und Förderung (Spiegel zu Teil V) | V | T26 |
+| AH-V | Vermögen, Investitionen und Förderung (Spiegel zu Teil V) | V | T26 |

@@ -465,10 +465,10 @@ def v05(ausz):
     }, svg)
 
 
-# ------------------------------------------------------------------ AH-10 Anhang: Zeitreihen
+# ------------------------------------------------------------------ AH-V Anhang: Zeitreihen
 def anhang(abschr, netto, einz, ausz, zins):
     jahre = list(range(2019, 2031))
-    speichere("AH-10", {
+    speichere("AH-V", {
         "zeitreihe_mio": {str(j): {"investitionen": r1(ausz[j][0]), "einzahlungen_foerderung_pauschalen": r1(einz[j][0]),
                                    "abschreibungen": r1(abschr[j]), "netto_belastung": r1(netto[j][0]),
                                    "zinssaldo": r1(zins[j]) if j in zins else None} for j in jahre},
@@ -489,7 +489,7 @@ def main():
     if FEHLER:
         print("Gegenproben gescheitert:\n- " + "\n- ".join(FEHLER))
         return 1
-    print("V-00 bis V-05 und AH-10: Daten und Grafiken geschrieben, alle Gegenproben bestanden.")
+    print("V-00 bis V-05 und AH-V: Daten und Grafiken geschrieben, alle Gegenproben bestanden.")
     return 0
 
 

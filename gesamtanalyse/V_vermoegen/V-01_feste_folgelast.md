@@ -28,6 +28,6 @@ Keine; die Zahlen stehen im HH 2027.
 
 [^q1]: Jahresabschlüsse 2019–2024 (Querbudget 99-2); HH2027_T1 Kontenebene (2025) und S. 37 (2026–2030).
 [^q2]: HH2027_T1 S. 121, Zeilen 7 und 14.
-[^q3]: HH2027_T1 S. 37 und 121; Jahresabschlüsse 2019–2024; Rechenweg in AH-10.
+[^q3]: HH2027_T1 S. 37 und 121; Jahresabschlüsse 2019–2024; Rechenweg in AH-V.
 [^q4]: HH2027_T1 Kontenebene: S. 743 (Kreisstraßen), 459–460 (Schul-IT), 715 (Immobilien), 359 (Brandschutz).
 [^q5]: HH2027_T1 S. 35.

@@ -1,18 +1,11 @@
 id,teil,th,produkt,titel,stufe,paket,fundstellen,rechtsbindung,zuschussbedarf_2027_mio,hebel_real_mio,hebel_best_mio,hebel_ab,hebel_voll,ampel,massstab,status,pruefstand,quellenstand,fragen,datei
-1-01,1,,,Ursache – der Bedarf wächst schneller als die Deckungsmittel,,,,,,,,,,,,Entwurf,,,0,0_einleitung/1_problemstellung/1-01_ursache.md
-1-02,1,,,Die realistische Rechnung,,,,,,,,,,,,Entwurf,,,0,0_einleitung/1_problemstellung/1-02_realistische_rechnung.md
-1-03,1,,,Folgen und Pflicht zum Handeln,,,,,,,,,,,,Entwurf,,,0,0_einleitung/1_problemstellung/1-03_folgen_pflicht.md
-1-04,1,,,Erwartbare Einwände und was die Zahlen dazu sagen,,,,,,,,,,,,Entwurf,,,0,0_einleitung/1_problemstellung/1-04_einwaende.md
+1-01,1,,,"Ursache – die Kosten wachsen schneller, als der Plan annimmt",,,,,,,,,,,,Entwurf,,,0,0_einleitung/1_problemstellung/1-01_ursache.md
+1-02,1,,,Was Abwarten kostet,,,,,,,,,,,,Entwurf,,,0,0_einleitung/1_problemstellung/1-02_abwarten.md
+1-03,1,,,Erwartbare Einwände und was die Zahlen dazu sagen,,,,,,,,,,,,Entwurf,,,0,0_einleitung/1_problemstellung/1-03_einwaende.md
 2-01,2,,,"Ziele, Prüfgrößen und Abstand heute",,,,,,,,,,,,Entwurf,,,0,0_einleitung/2_zielsetzung/2-01_ziele.md
-3-01,3,,,Mindestanforderungen an das Konsolidierungskonzept,,,,,,,,,,,GG3; GG4; GG5; GG8; GG9; K1; K4; K5; S1,Entwurf,,original,0,0_einleitung/3_handlungsrahmen/3-01_mindestanforderungen.md
-3-02,3,,,Gute Praxis über das Minimum hinaus,,,,,,,,,,,K3; K5; S1; S2; GG7; GG8; L3,Entwurf,,teilweise,0,0_einleitung/3_handlungsrahmen/3-02_gute_praxis.md
-3-03,3,,,Kreisumlage – was das Recht erlaubt und wie belastbar „nie über 10 Punkte“ ist,,,,,,,,,,,K2; K4; GG1; GG9,Entwurf,,teilweise,0,0_einleitung/3_handlungsrahmen/3-03_kreisumlage_grenze.md
-3-04,3,,,Was nicht trägt,,,,,,,,,,,GG1; GG2; GG3; K2; K4; K6; L6,Entwurf,,teilweise,0,0_einleitung/3_handlungsrahmen/3-04_was_nicht_traegt.md
-4-01,4,,,Verbindlichkeit in drei Stufen,,,,,,,,,,,,Entwurf,,original,0,0_einleitung/4_leitlinien/4-01_verbindlichkeit.md
-4-02,4,,,Gute Haushaltsführung,,,,,,,,,,,GG1; GG2; GG3; GG4; GG5; GG8; GG9; K1; K2; K3; K4; K5; K6,Entwurf,,teilweise,0,0_einleitung/4_leitlinien/4-02_haushaltsfuehrung.md
-4-03,4,,,Steuerung in vier Stufen,,,,,,,,,,,S1; S2; S3; S4; S5; GG8; GG9,Entwurf,,teilweise,0,0_einleitung/4_leitlinien/4-03_steuerung.md
-4-04,4,,,Leistungen mit Rechtsanspruch,,,,,,,,,,,L1; L2; L3; L4; L5; L6; GG5; GG6; GG7; GG8; GG10,Entwurf,,teilweise,0,0_einleitung/4_leitlinien/4-04_rechtsanspruch.md
-4-05,4,,,Einwände gegen ein Konzept und Antworten,,,,,,,,,,,GG2; GG3; GG5; K5; K6; L5,Entwurf,,teilweise,0,0_einleitung/4_leitlinien/4-05_einwaende.md
+3-01,3,,,Konzeptpflicht und Mindestanforderungen,,,,,,,,,,,GG3; GG4; GG5; GG8; GG9; K1; K4; K5; S1,Entwurf,,original,0,0_einleitung/3_handlungsrahmen/3-01_konzeptpflicht.md
+3-02,3,,,Kreisumlage – was das Recht erlaubt und wie belastbar „nie über 10 Punkte“ ist,,,,,,,,,,,K2; K4,Entwurf,,original,0,0_einleitung/3_handlungsrahmen/3-02_kreisumlage.md
+4-01,4,,,Leitlinien und gute Steuerung,,,,,,,,,,,GG1; GG2; GG3; GG5; GG6; GG7; GG8; GG9; GG10; K2; K3; K4; K5; K6; L1; L2; L3; L4; L5; L6; S1; S2; S3; S4; S5,Entwurf,,teilweise,0,0_einleitung/4_leitlinien/4-01_leitlinien.md
 5-01,5,,,Die sechs Grundprinzipien,,,,,,,,,,,,Entwurf,,teilweise,0,0_einleitung/5_grundprinzipien/5-01_grundprinzipien.md
 6-01,6,,,"Die fünf Annahmen, die das Ergebnis bewegen",,,,,,,,,,,,Entwurf,,original,0,0_einleitung/6_grundannahmen/6-01_fuenf_annahmen.md
 0-01,0,,,Maßstab Konsolidierung,voll,0,G3 6; G3 7; G3 8; G6 2.4; G6 2.9; G5 übergreifend 10; ROH 28,,,,,,,,,Entwurf,,teilweise,0,0_massstab/MASSSTAB.md
@@ -40,11 +33,14 @@ C-03,C,,,Finanzausgleich und Schlüsselzuweisungen,kurz,C,G1 T7 2 (FAG FC-4); G1
 C-04,C,,,Konnexität Bund und Land,voll,C,G1 T12; G2 5.2 (Konnexität); G6 2.8; ROH 11,,,,,,,gelb,K6; GG3,Entwurf,,original,2,C_risiken_szenarien/C-04_konnexitaet.md
 C-05,C,,,Asyl Erstattung über Pauschale,kurz,C,G3 1.2; G3 1.3; G1 T12 2 (Faktencheck Asyl); G3 9 Nr. 8; G5 1.2 (AufnG); ROH Zusatz 14,,,,,,,gelb,GG1; K6,Entwurf,,original,1,C_risiken_szenarien/C-05_asyl_pauschale.md
 C-06,C,,,Kostenrisiko Jugendhilfe in der Finanzplanung,voll,C,G3 4.2 (Jugendhilfe); G3 4.3; G1 T3 2 (FP 2028–2030); G3 9 Nr. 3; G6 2.4,,,,,,,rot,GG1; L1; L3,Entwurf,,original,2,C_risiken_szenarien/C-06_jugendhilfe_kostenrisiko.md
-C-07,C,,,Investitionen Mittelabfluss und Überträge,voll,C,G3 2.2 (A4); G3 4.2 (KV-Antwort 4); G3 9 Nr. 6; G4 T2 3; G6 2.2; ROH 12; ROH Zusatz 3,,,,,,,gelb,GG1; K5,Entwurf,,original,2,C_risiken_szenarien/C-07_investitionen_mittelabfluss.md
-C-08,C,,,Sondervermögen Infrastruktur,kurz,C,G1 T10 V2; G2 5.2 (LuKIFG); G3 4.2 (Luppe-Brücke); G6 2.2; ROH 12,,,,,,,gelb,GG3,Entwurf,,original,1,C_risiken_szenarien/C-08_sondervermoegen.md
 C-10,C,,,Korrigierte Planung und Lücke bis 2032,voll,C,G6 2.9 (T19); T19-Bericht; ROH 1,,,,,,,rot,GG1; K1,Entwurf,,original,2,C_risiken_szenarien/C-10_korrigierte_planung.md
 C-11,C,,,Ausgleichspfad und Best Case,voll,C,G6 2.9 (T19); G6 4 Nr. 2; ROH 29,,,,,,,rot,GG3; GG4; K1; K5,Entwurf,,original,2,C_risiken_szenarien/C-11_ausgleichspfad_best_case.md
 C-09,C,10,,Kredite Zinsen Verpflichtungsermächtigungen,voll,C,G1 T10 V1 V3; G3 4.2 (Mittelfristige Themen); G6 2.2; G1 T10 3; ROH 12,,,,,,,rot,GG2; GG3,Entwurf,,original,2,C_risiken_szenarien/C-09_kredite_zinsen_ve.md
+V-01,V,,,Feste Folgelast aus Investitionen,voll,V,T26 (Netto-Abschreibung HH2027_T1 S. 37; Zinsen S. 121),,,,,,,,,Entwurf,,original,0,V_vermoegen/V-01_feste_folgelast.md
+V-02,V,,,Was der Plan nicht enthält,voll,V,T26 (Anlage 2 Werterhaltung; Förderenden),,,,,,,,,Entwurf,,original,1,V_vermoegen/V-02_nicht_im_plan.md
+V-03,V,,,Mittelabfluss und gebundenes Geld,voll,V,G3 2.2 (A4); G3 4.2 (KV-Antwort 4); G3 9 Nr. 6; G4 T2 3; G6 2.2; ROH 12; ROH Zusatz 3,,,,,,,gelb,GG1; K5,Entwurf,,original,2,V_vermoegen/V-03_mittelabfluss_gebundenes_geld.md
+V-04,V,,,Sondervermögen Infrastruktur,kurz,V,G1 T10 V2; G2 5.2 (LuKIFG); G3 4.2 (Luppe-Brücke); G6 2.2; ROH 12,,,,,,,gelb,GG3,Entwurf,,original,1,V_vermoegen/V-04_sondervermoegen.md
+V-05,V,,,Förderquote und Pflichtangaben für Investitionen,voll,V,T26 (HH2027_T1 S. 35; § 11 Abs. 2 KomHVO LSA),,,,,,,,,Entwurf,,original,1,V_vermoegen/V-05_foerderquote_pflichtangaben.md
 D01-REST,D,01,,Kleinere Produkte TH 01,Sammelzeile,D01-03,G2 1.2 (11114 freiwillig),,,,,,,,,geplant,,,0,
 D01-11111,D,01,11111,Verwaltungssteuerung und Kreistag,voll,D01-03,G2 1.1 (E-012 Querschnitt),,,,,,,,,geplant,,,0,
 D01-11112,D,01,11112,Beschäftigtenvertretung,kurz,D01-03,"DB (Zeile 25 ≥ 0,25 Mio.)",,,,,,,,,geplant,,,0,

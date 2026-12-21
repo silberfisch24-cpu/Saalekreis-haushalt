@@ -16,3 +16,7 @@ Stand 20.12.2026. Pfad `analysen/personalkosten/` (Freigabe Koordinator 20.12.).
   Fallsteuerung Hilfen zur Erziehung (53,2 besetzte Stellen) ausgenommen; die frühere Obergrenze von 4 % Abgängen entfällt.
   Kompromiss: Ziel 2030 statt 2031, 38,2 statt 30,9 Mio. EUR 2028–2032; Wirkung 2032 unverändert 9,5 Mio. EUR, Paket 88,8.
   Abschnitt 4: Friktion aus Ist-Abgängen (JA2022 S. 49: 76, JA2023 S. 54: 92) statt 4 %-Annahme → rund 42 statt 20 Stellen.
+- 21.12.2026: Bericht auf Regelstand DOKUPRAXIS (#339), „vorläufig abgeschlossen“: Kopf mit Rechtsbindung, Kernaussage 3 Sätze, Hauptteil 2 Seiten
+  (Grundrechnung, 2 Grafiken, Befund, Maßnahmen mit Wirkung 2032 · ab–voll · zahlungswirksam, 3 Fragen), ein Anhang 1–6 + Vertiefungen A–E,
+  Fußnoten getrennt in Erklärungen [^N] und Quellen [^qN], keine Dateipfade im Text. Gegenprobe Plan 2027 (90,7 vs. 88,8; über Plan 1,9 Mio. EUR)
+  im Hauptteil nur ein Satz mit Verweis auf die Einleitung, Tabelle im Anhang 4.

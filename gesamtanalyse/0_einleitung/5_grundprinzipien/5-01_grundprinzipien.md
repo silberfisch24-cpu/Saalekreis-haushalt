@@ -8,56 +8,26 @@ quellenstand: teilweise
 
 ## Kernaussage
 
-Die Rechtsbindung setzt den Spielraum, die Kostenart das Tempo. Personal sinkt nur über Abgänge, gemessen wird am jüngsten Ist, und bei Rechtsansprüchen wirken nur Preis, Menge, Form und Dauer. Eigene Einsparungen gehen immer vor einer höheren Kreisumlage.
+Die Rechtsbindung setzt den Spielraum, die Kostenart das Tempo. Personal sinkt nur über Abgänge, gemessen wird am Ist 2025, und bei Rechtsansprüchen wirken nur Preis, Menge, Form und Dauer. Eigene Einsparungen gehen immer vor einer höheren Kreisumlage.
 
 ## Die sechs Regeln
 
-### GP1 Die Rechtsbindung setzt den Spielraum
+1. **Die Rechtsbindung setzt den Spielraum.** Jeder Posten ist echte Pflicht (das Gesetz legt fest, ob und in welcher Höhe), Pflicht mit Spielraum (die Aufgabe ist fest, wie und zu welchen Kosten sie erfüllt wird, gestaltet der Kreis) oder freiwillig. Bei echter Pflicht rechnen die Steckbriefe keine Einsparung; das Land verlangt aber, auch Pflichtaufgaben zu prüfen.[^q1]
+2. **Die Kostenart bestimmt das Tempo.** Sachkosten und Zuschüsse an Dritte lassen sich ab 2028 senken, Personal nur langsam, Abschreibungen kurzfristig gar nicht. Bei freiwilligen Leistungen rechnet der beste Fall mit dem Entgeltziel und zusätzlich 25 % weniger beim übrigen Aufwand.[^1]
+3. **Keine Entlassungen.** Stellen entfallen nur, wenn jemand in Rente geht, sonst ausscheidet oder eine Befristung endet, höchstens bis zum Stellenstand 2022. Stellen für die Fallsteuerung im Jugendamt sind ausgenommen.[^q2][^2]
+4. **Gemessen wird am Ist 2025.** Ausgangspunkt ist das Ist 2025 aus dem Haushalt 2027. Jeder Vorschlag wird gegen den Plan 2027 und den Ansatz 2026 geprüft: Was der Plan schon enthält, zählt nur, soweit es darüber hinausgeht. Brüche in Zeitreihen werden nicht überbrückt, sondern zur Frage an die Verwaltung.[^q3]
+5. **Bei Rechtsansprüchen wirken Preis, Menge, Form und Dauer.** Bei Hilfen zur Erziehung, Eingliederungshilfe, Hilfe zur Pflege oder Schülerbeförderung sinken die Kosten nur über verhandelte Entgelte, bessere Fallsteuerung, günstigere Hilfeformen und kürzere Dauer; eine Haushaltssperre verschiebt hier nur Rechnungen.[^q4]
+6. **Erst Aufwand, dann Ertrag, zuletzt die Kreisumlage.** Eigene Einsparung und Wirkung über die Kreisumlage stehen nie in einer Zahl.[^q5]
 
-**Regel.** Jeder Posten gehört zu einer von drei Stufen: echte Pflicht (das Gesetz legt fest, ob und in welcher Höhe), Pflicht mit Spielraum (die Aufgabe ist fest, wie und zu welchen Kosten sie erfüllt wird, gestaltet der Kreis) oder freiwillig. Bei einer echten Pflicht hat der Kreis keinen eigenen Hebel, also keinen Betrag, um den er den Posten selbst senken kann.
-**Woher.** Das Land verlangt, auch Pflichtaufgaben zu prüfen, weil dort regelmäßig erhebliches Potenzial liegt (Teil 3).[^q1]
-**Für die Steckbriefe.** Jeder Steckbrief nennt seine Stufe; bei einer echten Pflicht bleibt nur die Frage nach der Erstattung durch Bund oder Land.[^1]
+Jede Maßnahme in Teil D hat damit eine Zahl, ihre Wirkung im Jahr 2032, und einen Jahrespfad ab 2028; daraus entsteht die Abschlussrechnung. Mit welchen Zahlen gerechnet wird, zeigt Teil 6.
 
-### GP2 Die Kostenart bestimmt das Tempo
+[^1]: Gilt für alle Steckbriefe [E]; begründete Werte eines Steckbriefs, etwa aus einem Kreisvergleich, gehen vor.
+[^2]: Abgänge: Altersabgänge laut Haushalt 2027 plus 2 % sonstige Abgänge im Jahr (Anhang 3). Personal muss für die Hilfeplanung reichen, damit teure Hilfen nicht aus Zeitmangel gewählt werden (§ 79 Abs. 3 SGB VIII).
 
-**Regel.** Sachkosten und Zuschüsse an Dritte lassen sich ab 2028 senken, Personal nur langsam; Abschreibungen und interne Verrechnungen sind kurzfristig kein Hebel.
-**Woher.** Verträge und Zuschüsse laufen jährlich aus, Stellen und Gebäude nicht; deshalb gilt diese Regel für alle Steckbriefe gleich.[^2]
-**Für die Steckbriefe.** Der beste Fall wird je Kostenart gerechnet, nicht pauschal je Produkt; die Grafiken zeigen Sachkosten und Personal getrennt.
-
-### GP3 Keine Entlassungen
-
-**Regel.** Stellen entfallen nur, wenn jemand ausscheidet oder eine Befristung endet, höchstens bis zum Stellenstand 2022 und verteilt bis 2032.
-**Woher.** Das ist unsere Festlegung; sie folgt der Empfehlung des Landes, frei werdende Stellen nur nach Prüfung wieder zu besetzen und den Personalbedarf zu bemessen (Teil 3).[^q2]
-**Für die Steckbriefe.** Personaleinsparungen rechnen mit dem Abgangssatz aus Teil 6; Stellen für die Fallsteuerung, etwa im Allgemeinen Sozialen Dienst des Jugendamts, sind ausgenommen.[^3]
-
-### GP4 Gemessen wird am jüngsten Ist
-
-**Regel.** Maßstab ist für alle Bereiche einheitlich das Ist 2025, wie es der Haushaltsplan 2027 ausweist (vorläufiges Ergebnis); Pläne werden daran gemessen, nicht umgekehrt. Auffällige Werte 2025 prüfen wir gegen den Jahresabschluss 2025, sobald er vorliegt; was offen bleibt, wird zur Frage an die Verwaltung. Kennzahlen je Einheit, etwa Kosten je Fall, gibt es nur bei gleicher Zählweise über die Jahre, und Verschiebungen zwischen Haushaltsstellen werden vorher bereinigt.
-**Woher.** Der Landesrechnungshof warnt davor, auf steigende Einnahmen zu hoffen; eine ehrliche Planung schreibt nach dem bisherigen Verlauf fort (Teil 4).[^q3]
-**Für die Steckbriefe.** Bei einer Pflicht mit Spielraum ist die realistische Einsparung der Abstand zwischen Plan und Ist-Niveau. Einen Bruch in der Zeitreihe, der sich nicht bereinigen lässt, überbrücken wir nicht; er wird zur Frage an die Verwaltung.
-
-### GP5 Bei Rechtsansprüchen wirken Preis, Menge, Form und Dauer
-
-**Regel.** Wo Bürgerinnen und Bürger einen Rechtsanspruch haben, etwa bei den Hilfen zur Erziehung, der Eingliederungshilfe, der Hilfe zur Pflege oder der Schülerbeförderung, sinken die Kosten nur über verhandelte Entgelte, bessere Fallsteuerung, günstigere Hilfeformen und kürzere Dauer.
-**Woher.** Eine Haushaltssperre verschiebt hier nur Rechnungen; Rechnungshöfe sehen die Hebel bei Entgelten und Hilfeform, und die Kommunalaufsicht nimmt rechtlich verpflichtete Ausgaben von Sperren aus (Teil 3 und 4).[^q4]
-**Für die Steckbriefe.** Einsparungen werden nur über diese vier Wege begründet; eine Sperre zählt hier mit null.[^4]
-
-### GP6 Erst Aufwand, dann Ertrag, zuletzt die Kreisumlage
-
-**Regel.** Zuerst sinkt der Aufwand, dann steigen Entgelte und Gebühren; die Kreisumlage ist das letzte Mittel und wird immer getrennt ausgewiesen.
-**Woher.** Das Land verlangt, vorrangig den Aufwand zu senken und bei den Erträgen Entgelte vor Steuern zu nutzen (Teil 3); die Kreisumlage belastet die Gemeinden und soll nach der Zielsetzung so gering und so spät wie möglich steigen (Teil 2).[^q5][^5]
-**Für die Steckbriefe.** Eigene Einsparung und Wirkung über die Kreisumlage stehen nie in einer Zahl.
-
-[^1]: Die Hilfen zur Erziehung sind ein Rechtsanspruch, aber Pflicht mit Spielraum, weil der Kreis Hilfeform und Preis mitbestimmt (Abgrenzung unter „Weitere Details“). Prüfkürzel GG10.
-[^2]: Festlegung für alle Steckbriefe [E]: Bei freiwilligen Leistungen ist der beste Fall eine Kürzung des verbleibenden Sach- und Transferaufwands um 25 %; begründete Werte eines Steckbriefs gehen vor.
-[^3]: Personal muss für die Hilfeplanung reichen, damit teure Hilfen nicht aus Zeitmangel gewählt werden (§ 79 Abs. 3 SGB VIII). Prüfkürzel GG5, L5.
-[^4]: Prüfkürzel L1 bis L6, GG6, GG7, GG10.
-[^5]: Dass die Kreisumlage das letzte Mittel ist, nennen die Hinweise des Landes nicht ausdrücklich; es ist unsere Einordnung [E]. Prüfkürzel K2, K4.
-
-[^q1]: MI LSA, Hinweise zum Haushaltskonsolidierungskonzept, Nr. 2.2.
+[^q1]: MI LSA, Hinweise HKK, Nr. 2.2.
 [^q2]: MI LSA, Hinweise HKK, Nr. 2.2.1.1.
 [^q3]: LRH LSA, Jahresbericht 2024 Teil 3, S. 47.
-[^q4]: SRH, Jahresbericht 2024 Band I, S. 110–114; LK Stendal, Vorlage 767/2023; LVwA LSA, Pressemitteilungen 2024–2026.
+[^q4]: SRH, Jahresbericht 2024 Band I, S. 110–114; LK Stendal, Vorlage 767/2023.
 [^q5]: MI LSA, Hinweise HKK, Nr. 2.2 und 2.2.2.
 
 <details><summary>Weitere Details</summary>
@@ -69,8 +39,8 @@ Ein Rechtsanspruch macht eine Leistung nicht zur echten Pflicht. Ob geholfen wir
 ### Rechnung je Stufe
 
 - *echte Pflicht:* realistisch und im besten Fall 0; nur Fragen zu Erstattung und Konnexität.
-- *Pflicht mit Spielraum:* realistisch der Abstand zwischen Plan und Ist-Niveau; im besten Fall zusätzlich der Wert, den Vergleichskreise oder Standards belegen.
-- *freiwillig:* realistisch die Kostendeckung durch Entgelte nach den Vorgaben in Teil 6; im besten Fall zusätzlich 25 % des verbleibenden Zuschussbedarfs.
+- *Pflicht mit Spielraum:* Wirkung gegenüber dem Trendpfad über Preis, Menge, Form und Dauer; ein Plan über dem erwartbaren Ist ist nur ein Befund ohne Betrag. Im besten Fall zusätzlich der Wert, den Vergleichskreise oder Standards belegen.
+- *freiwillig:* realistisch die Kostendeckung durch Entgelte nach den Vorgaben in Teil 6 (Musikschulen 40 %); im besten Fall ein höheres Entgeltziel (Musikschulen 50 %) und zusätzlich 25 % des verbleibenden Zuschussbedarfs.
 
 ### Prüfkürzel für die Steckbriefe
 

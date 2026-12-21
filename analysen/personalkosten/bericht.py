@@ -272,57 +272,112 @@ def main():
     dauer_zeilen = "\n".join(f"| {PROD_KURZ.get(z['produkt_nr'], PROD_NAME.get(z['produkt_nr'], z['produkt']))} | {de(float(z['soll_2026']), 1)} | "
                              f"{de(float(z['sockel_frei']), 1)} | {de(max(float(z[k]) for k in ('frei_2023', 'frei_2024', 'frei_2025', 'frei_2026')), 1)} |"
                              for z in se_dauer[:5])
-    t = f"""# Personalkosten: Was treibt den Anstieg?
+    kv = lambda j, sp: vf('Kompromiss', j, sp)
+    pfad_zeilen = "\n".join(f"| {j} | {de(kv(j, 'befristet_projekt_kum') + kv(j, 'musikschule_kum'), 0)} | {de(kv(j, 'davon_sonstige_genutzt'), 0)} | "
+                            f"{de(kv(j, 'davon_renten_genutzt'), 0)} | {de(kv(j, 'abbau_kum'), 0)} | {de(kv(j, 'ersparnis_mio'), 1)} |" for j in range(2028, 2033))
+    zr_zeilen = "\n".join(f"| {j} | {'Ist' if j <= 2025 else ('Ansatz' if j <= 2027 else 'Finanzplanung')} | {de(z10[j], 1)} |" for j in sorted(z10) if j <= 2030)
+    t = f"""---
+id: Q-PERSONAL
+teil: Querschnitt
+titel: Personalkosten
+rechtsbindung: Pflicht mit Spielraum
+status: vorläufig abgeschlossen
+---
+# Personalkosten
 
-*T25, Stand 20.12.2026. Erzeugt von `analysen/personalkosten/bericht.py` – nicht von Hand ändern. Modell und Daten: README.md.*
+*Was treibt den Anstieg, und wie kann er gedämpft werden?*
 
 ## Kernaussage
 
-Das Personal kostete 2025 {de(z_(2025), 1)} Mio. EUR, ein Drittel mehr als 2020. Gut die Hälfte des Anstiegs bei den Entgelten
-sind Tarifabschlüsse, ein Drittel mehr besetzte Stellen. Die Einstufung erklärt nur {de(ant['Gruppenmix'], 0)} bis {de(ant6['Gruppenmix'], 0)} %.
-Von 2020 bis 2026 kamen {de(d_soll, 0)} Stellen hinzu, rund zwei Drittel davon in Soziales, Jugend und Schulen. Abgebaut wurde kaum.
-Allein im Jahr bis Mitte 2026 wurden {de(d_bes26, 0)} Stellen mehr besetzt.
-Der Hebel des Kreises ist deshalb die Zahl der Stellen. Läuft der Trend weiter, kostet das Personal 2032 rund {de(pj['M0'][2032], 0)} Mio. EUR,
-mit einem Abbau über Abgänge rund {de(pj['Dämpfungspaket'][2032], 0)} Mio. EUR.
+Das Personal kostete 2025 {de(z_(2025), 1)} Mio. EUR, ein Drittel mehr als 2020; getrieben haben das Tarifabschlüsse und {de(d_soll, 0)} neue Stellen bis 2026, kaum die Einstufung.
+Steuern kann der Kreis nur die Zahl der Stellen: Werden {de(arf(2032, 'abbau_gleichmaessig_kum'), 0)} besetzte Stellen über Fristenden und Abgänge abgebaut, kostet das Personal 2032 rund {de(pj['Dämpfungspaket'][2032], 0)} statt {de(pj['M0'][2032], 0)} Mio. EUR.
+Kündigungen braucht es dafür nicht, aber jede Verlängerung, Entfristung oder Nachbesetzung muss sich daran messen lassen.
 
-## 1 Wie stark sind die Kosten gestiegen?
-
-::: grundrechnung Personal [^1]
+::: grundrechnung Personal [^q1]
 kosten: {de(z_(2020), 2)} | {de(z_(2025), 2)}
 zuschuss: {de(zu[2020], 2)} | {de(zu[2025], 2)}
+notiz: Zuschuss = Personalaufwand minus Erträge des Personalbudgets (Querbudget ohne eigene Zeile 25)
 :::
 
-![Anstieg des Personalaufwands 2021–2025 nach Konten und Treibern](grafiken/g0_gesamt.svg)[^2]
+## Befund
 
-Von 2021 bis 2025 stieg der Personalaufwand um {de(float(konten['Zeile 10']['veraenderung']) / 1e6, 1)} Mio. EUR. Drei Viertel davon sind Entgelte der
-Tarifbeschäftigten, knapp ein Fünftel Sozialversicherung, die den Entgelten folgt. Gegenbewegungen gibt es kaum: Die Erträge des
-Personalbudgets stiegen nur von {de(ERTRAEGE_PERSONAL[2021][0], 2)} auf {de(ERTRAEGE_PERSONAL[2025][0], 2)} Mio. EUR.[^3]
+![Tarif und mehr Stellen erklären fast den ganzen Anstieg der Entgelte 2021–2025](grafiken/g1_treiber.svg)[^q2]
 
-## 2 Was treibt die Entgelte?
+**Treiber.** Vom Anstieg der Entgelte kommen {de(ant['Tarif'], 0)} % aus den Tarifabschlüssen und {de(ant['Besetzte Beschäftigtenstellen am 30.06.'], 0)} % aus mehr besetzten Stellen.
+Die Einstufung erklärt nur {de(ant['Gruppenmix'], 0)} bis {de(ant6['Gruppenmix'], 0)} %, der Rest sind vor allem mehr befristete, Projekt- und Musikschulstellen.[^1]
+Den Tarif kann der Kreis nicht steuern, die Zahl der Stellen schon.
 
-![Treiber des Anstiegs der Entgelte 2021–2025](grafiken/g1_treiber.svg)[^4]
+**Stellen.** Von 2020 bis 2026 wuchs der Stellenplan von {de(se_k['soll_2020'], 0)} auf {de(se_k['soll_2026'], 0)} Stellen, besetzt sind {de(d_bes, 0)} mehr.[^q3]
+Rund zwei Drittel des Aufbaus liegen in Soziales, Jugend und Schulen. Allein bis Mitte 2026 wurden {de(d_bes26, 0)} Stellen mehr besetzt,
+rund die Hälfte davon vorher freie Stellen; das kostet rund {de(d_bes26 * se_k['je_stelle'] / 1e6, 1)} Mio. EUR im Jahr mehr.[^2]
 
-**Fakt.** {de(ant['Tarif'], 0)} % des Anstiegs der Entgelte kommen aus den Tarifabschlüssen, {de(ant['Besetzte Beschäftigtenstellen am 30.06.'], 0)} % aus mehr besetzten
-Stellen, {de(ant['Gruppenmix'], 0)} % aus dem Gruppenmix und {de(ant['Arbeitszeit und Jahressonderzahlung Ost'], 0)} % aus der Angleichung Ost. Der Rest von {de(ant['Rest: Stufen netto'], 0)} % sind vor allem
-mehr weiche Stellen (befristete, Projekt- und Musikschulstellen).
+**Freie Stellen.** Im Mittel sind rund {de(se_k['frei_mittel'], 0)} Stellen frei, normal wären bei den tatsächlichen Abgängen rund {de(friktion, 0)}.[^q4]
+{de(se_k['sockel_alle'], 0)} Stellen sind seit vier Jahren durchgehend frei. Eine Stelle, die so lange frei bleibt, ohne dass die Aufgabe liegen bleibt,
+wird offenbar nicht gebraucht, sie kann aber jederzeit besetzt werden.
 
-**Bewertung.** Den Tarif kann der Kreis nicht steuern. Die Einstufung ist kein großer Kostentreiber, auch nicht die echten
-Höherbewertungen (Vertiefung A). Steuerbar ist vor allem, wie viele Stellen es gibt und wie viele davon besetzt werden.
+## Maßnahmen
 
-## 3 Wo sind die Stellen entstanden?
+**Ziel.** Bis 2032 sind {de(arf(2032, 'abbau_gleichmaessig_kum'), 0)} Stellen weniger besetzt als 2027, so viele, wie seit 2022 an Dauerstellen hinzukamen.
+Frei werden bis 2032 rund {de(kv(2032, 'renten_kum'), 0)} Stellen durch Renten und, als *Annahme*, {de(kv(2028, 'sonstige_kum'), 0)} im Jahr durch sonstige Abgänge (2 % der besetzten Stellen).
+Die Fallsteuerung in den Hilfen zur Erziehung wird immer nachbesetzt und zählt nicht mit.[^3]
 
-| Stand | Stellen laut Plan | besetzt am 30.06. | frei |
+| Schritt (Kompromiss) | wann | besetzte Stellen weniger |
+|---|---|---:|
+| 0 Durchgehend freie Stellen streichen | 2027 | 0 ({de(se_k['sockel_alle'], 0)} weniger im Plan) |
+| 1 Hälfte der befristeten und Projektstellen auslaufen lassen | 2027–2031 | {de(kv(2032, 'befristet_projekt_kum'), 0)} |
+| 2 Hälfte der Musikschulstellen auslaufen lassen | Ende 2027 | {de(kv(2032, 'musikschule_kum'), 0)} |
+| 3 Sonstige Abgänge nur nach Prüfung nachbesetzen | 2028–2032 | {de(kv(2032, 'davon_sonstige_genutzt'), 0)} |
+| 4 Renten: Reserve | ab 2029 | {de(kv(2032, 'davon_renten_genutzt'), 0)} |
+| **zusammen** | **{v_erreicht('Kompromiss')} erreicht** | **{de(kv(2032, 'abbau_kum'), 0)}** |
+
+**Wirkung 2032: {de(kv(2032, 'ersparnis_mio'), 1)} Mio. EUR · ab 2028, voll {v_erreicht('Kompromiss')} · zahlungswirksam**[^4]
+
+Zwei Regeln gelten für jeden Schritt. Früher Abbau spart mehr als später: Jede befristete Stelle, die bei Fristende ausläuft, spart bis 2032
+im Schnitt rund {de((v_summe('alle') - v_summe('keine')) / (vf('alle', 2032, 'befristet_projekt_kum') + vf('alle', 2032, 'musikschule_kum')), 2)} Mio. EUR mehr,
+als wenn sie später durch einen anderen Abgang ausgeglichen wird. Und jeder Verbleib hat einen Gegeneffekt: Jede verlängerte oder entfristete Stelle
+kostet einen anderen Abgang, dessen Stelle dann nicht nachbesetzt wird.
+
+Die freien Stellen stehen vorn, obwohl dort heute nichts gespart wird. Ohne Streichung kann die Verwaltung sie jederzeit besetzen, wie 2026 geschehen,
+und jeder Abbau an anderer Stelle würde wieder aufgefüllt.
+
+![Ohne Abbau steigt der Personalaufwand bis 2032 auf rund {de(pj['M0'][2032], 0)} Mio. EUR](grafiken/g3_pfade_2032.svg)[^q5]
+
+Der Plan 2027 rechnet bereits mit {de(pj['B0'][2032], 1)} Mio. EUR für 2032, nennt aber keinen Weg dorthin; über den Plan hinaus zählen deshalb nur {de(pj['B0'][2032] - pj['Dämpfungspaket'][2032], 1)} Mio. EUR (siehe Einleitung).
+
+**Wichtigste Fragen an die Verwaltung**
+
+1. Wie viele Beschäftigte gingen 2022 bis 2025 je Jahr, aus welchem Grund, und wie viele Stellen wurden nachbesetzt?
+2. Warum sind die {de(se_k['sockel_alle'], 0)} durchgehend freien Stellen weiter nötig? Sonst Vermerk „künftig wegfallend“.
+3. Wie viel Förderung hängt an den Projektstellen, und welche Aufgaben bleiben nach Förderende?
+
+Zeitreihen, Rechenwege und Vertiefungen stehen im Anhang.
+
+# Anhang Personalkosten
+
+## 1 Zeitreihe mit Ansatz 2026 und Plan 2027
+
+| Jahr | Art | Personalaufwand Mio. EUR |
+|---|---|---:|
+{zr_zeilen}
+
+| Stand 30.06. | Stellen laut Plan | besetzt | frei |
 |---|---:|---:|---:|
 | 2020 | {de(se_k['soll_2020'], 1)} | {de(besetzt(2020), 1)} | {de(float(se_frei['2020']['frei']), 1)} |
 | 2025 | {de(se_k['soll_2025'], 1)} | {de(besetzt(2025), 1)} | {de(float(se_frei['2025']['frei']), 1)} |
 | 2026 | {de(se_k['soll_2026'], 1)} | {de(besetzt(2026), 1)} | {de(float(se_frei['2026']['frei']), 1)} |
+| Plan 2027 | {de(se_k['soll_2027'], 1)} | | |
 
-**Fakt.** Von 2020 bis 2026 kamen {de(d_soll, 1)} Stellen in den Stellenplan, besetzt sind {de(d_bes, 0)} mehr.[^5]
-Der Sprung im letzten Jahr ist besonders groß: Bis zum 30.06.2026 kamen {de(d_soll26, 1)} Stellen dazu, besetzt wurden {de(d_bes26, 0)} mehr,
-rund die Hälfte davon auf Stellen, die vorher frei waren. Das kostet rechnerisch rund {de(d_bes26 * se_k['je_stelle'] / 1e6, 1)} Mio. EUR im Jahr mehr.
-Es steckt im Plan 2027, im Ist erscheint es erst mit dem Jahresabschluss 2026.[^6]
+![Anstieg des Personalaufwands 2021–2025 nach Konten und Treibern](grafiken/g0_gesamt.svg)[^q6]
 
-![Veränderung der Stellen 2020–2026 je Teilhaushalt](grafiken/g4_stellen_th.svg)
+Von 2021 bis 2025 stieg der Personalaufwand um {de(float(konten['Zeile 10']['veraenderung']) / 1e6, 1)} Mio. EUR, drei Viertel davon Entgelte der Tarifbeschäftigten.
+Die Erträge des Personalbudgets stiegen nur von {de(ERTRAEGE_PERSONAL[2021][0], 2)} auf {de(ERTRAEGE_PERSONAL[2025][0], 2)} Mio. EUR (Plan 2027 {de(ERTRAEGE_PERSONAL[2027][0], 2)}).[^q7]
+
+## 2 Kennzahlen und Mengen
+
+**Treiber der Entgelte 2021–2025:** Tarif {de(ant['Tarif'], 0)} %, besetzte Stellen {de(ant['Besetzte Beschäftigtenstellen am 30.06.'], 0)} %, Gruppenmix {de(ant['Gruppenmix'], 0)} %,
+Angleichung Ost {de(ant['Arbeitszeit und Jahressonderzahlung Ost'], 0)} %, Rest {de(ant['Rest: Stufen netto'], 0)} %.
+
+![Rund zwei Drittel der neuen Stellen entstanden in Soziales, Jugend und Schulen](grafiken/g4_stellen_th.svg)[^q3]
 
 | Ebene | größter Aufbau 2020–2026 | größter Abbau 2020–2026 |
 |---|---|---|
@@ -330,37 +385,19 @@ Es steckt im Plan 2027, im Ist erscheint es erst mit dem Jahresabschluss 2026.[^
 | Amt | {topzelle('Amt', 'Aufbau')} | {topzelle('Amt', 'Abbau')} |
 | Produkt | {topzelle('Produkt', 'Aufbau')} | {topzelle('Produkt', 'Abbau')} |
 
-¹ Mehrere Produktnummern zusammengefasst, weil Produkte neu nummeriert oder geteilt wurden. So zählt keine bloße Umbuchung als Aufbau oder Abbau
-(zusammen {de(se_k['umg_brutto'], 0)} Stellen, Vertiefung E).
+¹ Mehrere Produktnummern zusammengefasst, weil Produkte neu nummeriert oder geteilt wurden (zusammen {de(se_k['umg_brutto'], 0)} Stellen, Vertiefung E).
+Im Sozialamt wuchsen vor allem {tr_satz('06-1')}, im Jugendamt {tr_satz('07')}. Im Bildungsamt ist es fast nur die IT an Schulen, die 2027 ins IT-Amt wechselt.
 
-**Was dahinter steht.** Im Sozialamt wuchsen vor allem {tr_satz('06-1')}. Im Jugendamt waren es {tr_satz('07')}.
-Im Bildungsamt ist es fast nur die IT an Schulen, eine neue Aufgabe seit 2021, die 2027 ins IT-Amt wechselt.
-Abgebaut wurden in einzelnen Produkten höchstens 4 Stellen.
-
-**Bewertung.** Der Aufbau sitzt in wenigen Bereichen, und er geht weiter. 2026 kamen fast doppelt so viele besetzte Stellen dazu wie 2025.
-Dass dabei auch freie Stellen besetzt wurden, zeigt: Freie Stellen im Plan sind keine sichere Einsparung (Abschnitt 4).
-
-## 4 Werden alle Stellen gebraucht?
-
-**Fakt.** An jedem Stichtag waren 2023 bis 2026 zwischen {de(min(frei_quote), 1)} und {de(max(frei_quote), 1)} % der Stellen frei, im Mittel {de(se_k['frei_mittel'], 0)} Stellen.[^7]
-In {de(se_k['dauer_n'], 0)} Produkten war an allen vier Stichtagen mindestens eine ganze Stelle frei, zusammen mindestens {de(se_k['dauer_sockel'], 1)} Stellen.
-Über alle Produkte gerechnet sind {de(se_k['sockel_alle'], 1)} Stellen seit vier Jahren durchgehend frei.
+**Freie Stellen.** An jedem Stichtag 2023 bis 2026 waren {de(min(frei_quote), 1)} bis {de(max(frei_quote), 1)} % der Stellen frei.[^5] Durchgehend frei je Produkt:
 
 | Produkt | Soll 2026 | durchgehend frei | höchstens frei |
 |---|---:|---:|---:|
 {dauer_zeilen}
 
-**Rechnung.** 2022 und 2023 verließen {abg_ist[2022]} und {abg_ist[2023]} Beschäftigte die Verwaltung.[^8] Bei sechs Monaten bis zur Wiederbesetzung wären rund {de(friktion, 0)} Stellen frei. Tatsächlich sind es
-rund {de(se_k['frei_mittel'], 0)}. Würden die {de(se_k['sockel_alle'], 0)} durchgehend freien Stellen besetzt, kostete das rund
-{de(se_k['sockel_alle'] * se_k['je_stelle'] / 1e6, 1)} Mio. EUR im Jahr.[^8]
+Würden die {de(se_k['sockel_alle'], 0)} durchgehend freien Stellen besetzt, kostete das rund {de(se_k['sockel_alle'] * se_k['je_stelle'] / 1e6, 1)} Mio. EUR im Jahr.
+Teilzeit, Elternzeit oder Fachkräftemangel sehen in den Zahlen gleich aus; beim Personalmanagement liegen wahrscheinlich Ausbildungs- oder Poolstellen dahinter.
 
-**Bewertung.** Die Auswertung ergibt Sinn, aber nicht als Sparbetrag im Plan: Freie Stellen sind dort schon nur zum Teil veranschlagt.[^9]
-Ihr Wert liegt woanders. Eine Stelle, die vier Jahre frei bleibt, ohne dass die Aufgabe liegen bleibt, wird offenbar nicht gebraucht.
-Sie ist zugleich eine Reserve, die jederzeit besetzt werden kann. Für jede solche Stelle sollte die Verwaltung den Bedarf begründen
-oder sie mit dem Vermerk „künftig wegfallend“ versehen. Unsicher bleibt der Grund im Einzelfall: Teilzeit, Elternzeit oder Fachkräftemangel
-sehen in den Zahlen gleich aus. Beim Personalmanagement liegen wahrscheinlich Ausbildungs- oder Poolstellen dahinter, das ist zu klären.
-
-## 5 Was kann der Kreis steuern?
+**Stellschrauben einzeln**[^4]
 
 | Stellschraube | Drehung | Wirkung 2032 je Jahr | wer entscheidet |
 |---|---|---:|---|
@@ -370,35 +407,15 @@ sehen in den Zahlen gleich aus. Beim Personalmanagement liegen wahrscheinlich Au
 | Höherbewertungen 2027 | nicht vollziehen | −{eur32('S8')} Mio. EUR | Verwaltung, Kreistag |
 | zum Vergleich: Tarifabschluss | +1 Prozentpunkt | +{eur32('S1')} Mio. EUR | Tarifparteien |
 
-Wirkung im Preisstand 2032, Basis Ist 2025.[^10]
+## 3 Rechenweg mit Jahrespfad
 
-## 6 Wie kann die Stellenzahl bis 2032 sinken?
+Abbau im Kompromiss (die Hälfte der befristeten, Projekt- und Musikschulstellen läuft aus), besetzte Stellen weniger als 2027, kumuliert:[^3]
 
-![Personalaufwand: Ist, Plan, Trend und Dämpfung bis 2032](grafiken/g3_pfade_2032.svg)[^11]
+| Jahr | befristet, Projekt, Musikschule | sonstige Abgänge | Renten | zusammen | Ersparnis Mio. EUR |
+|---|---:|---:|---:|---:|---:|
+{pfad_zeilen}
 
-**Ziel.** Bis 2032 sind {de(arf(2032, 'abbau_gleichmaessig_kum'), 0)} Stellen weniger besetzt als 2027. Das sind so viele, wie seit 2022 an Dauerstellen hinzukamen.
-Kündigungen braucht es dafür nicht, der Abbau läuft über Fristenden und Abgänge. Der Weg unten ist ein Kompromiss:
-Die Hälfte der befristeten, Projekt- und Musikschulstellen läuft aus, die andere Hälfte wird verlängert oder entfristet.
-
-**Was frei wird.** Die Renten sind recht sicher bekannt: bis 2032 {de(vf('Kompromiss', 2032, 'renten_kum'), 0)} Stellen ohne Fallsteuerung.
-Dazu kommen sonstige Abgänge wie Kündigungen und Wechsel. *Annahme: 2 % der besetzten Stellen im Jahr*, also rund
-{de(vf('Kompromiss', 2028, 'sonstige_kum'), 0)} Stellen im Jahr. Stellen der Fallsteuerung in den Hilfen zur Erziehung werden immer nachbesetzt und zählen nicht mit.[^12]
-
-| Schritt | wann | besetzte Stellen weniger |
-|---|---|---:|
-| 0 Durchgehend freie Stellen streichen | 2027 | 0 (aber {de(se_k['sockel_alle'], 0)} Stellen weniger im Plan) |
-| 1 Hälfte der befristeten und Projektstellen bei Fristende auslaufen lassen | 2027–2031 | {de(vf('Kompromiss', 2032, 'befristet_projekt_kum'), 0)} |
-| 2 Hälfte der Musikschulstellen auslaufen lassen | Ende 2027 | {de(vf('Kompromiss', 2032, 'musikschule_kum'), 0)} |
-| 3 Sonstige Abgänge nur nach Prüfung nachbesetzen | 2028–2032 | {de(vf('Kompromiss', 2032, 'davon_sonstige_genutzt'), 0)} von {de(vf('Kompromiss', 2032, 'sonstige_kum'), 0)} |
-| 4 Renten nur bei Bedarf nicht nachbesetzen (Reserve) | 2028–2032 | {de(vf('Kompromiss', 2032, 'davon_renten_genutzt'), 0)} von {de(vf('Kompromiss', 2032, 'renten_kum'), 0)} |
-| **zusammen** | **{v_erreicht('Kompromiss')} erreicht** | **{de(vf('Kompromiss', 2032, 'abbau_kum'), 0)}** |
-
-**Zwei Regeln.**
-1. *Früher Abbau spart mehr als später.* Jede befristete Stelle, die bei Fristende ausläuft, statt später durch einen anderen Abgang ausgeglichen zu werden,
-   spart bis 2032 im Schnitt rund
-   {de((v_summe('alle') - v_summe('keine')) / (vf('alle', 2032, 'befristet_projekt_kum') + vf('alle', 2032, 'musikschule_kum')), 2)} Mio. EUR mehr.
-2. *Jeder Verbleib hat einen Gegeneffekt.* Jede verlängerte oder entfristete Stelle muss durch einen anderen Abgang ausgeglichen werden,
-   dessen Stelle dann nicht nachbesetzt wird.
+Ersparnis = Stellen weniger × Kosten je besetzter Stelle ({de(se_k['je_stelle'] / 1e3, 1)} TEUR Ist 2025, × 1,035 je Jahr, 2032 {de(se_k['je_stelle'] * 1.035 ** 7 / 1e3, 1)} TEUR).[^4]
 
 | Annahme für befristete, Projekt- und Musikschulstellen | Ziel erreicht | Abgänge nachbesetzbar bis 2032 | Ersparnis 2028–2032 |
 |---|---|---:|---:|
@@ -406,60 +423,66 @@ Dazu kommen sonstige Abgänge wie Kündigungen und Wechsel. *Annahme: 2 % der be
 | **Kompromiss: die Hälfte läuft aus** | **{v_erreicht('Kompromiss')}** | **{de(nach_b('Kompromiss', 2032), 0)} von {de(abg_kum('Kompromiss', 2032), 0)}** | **{de(v_summe('Kompromiss'), 1)} Mio. EUR** |
 | keine läuft aus | {v_erreicht('keine')} | {de(nach_b('keine', 2032), 0)} von {de(abg_kum('keine', 2032), 0)} | {de(v_summe('keine'), 1)} Mio. EUR |
 
-Ohne sonstige Abgänge (Annahme 0 %) würde das Ziel erst 2031 erreicht, und die meisten Renten dürften nicht nachbesetzt werden.
+Ohne sonstige Abgänge würde das Ziel erst 2031 erreicht, und die meisten Renten dürften nicht nachbesetzt werden.
+Die Annahme von 2 % ist vorsichtig: 2022 gingen 76 Beschäftigte, nur 26 davon in Rente.[^q4]
 
-**Warum diese Reihenfolge.** Befristete Stellen enden ohnehin, niemand verliert eine Dauerstelle. Sonstige Abgänge gibt es jedes Jahr, sie sind der laufende Hebel:
-Jede Nachbesetzung wird geprüft. Die Annahme von 2 % ist vorsichtig, 2022 gingen 76 Beschäftigte, nur 26 davon in Rente.
-Die Renten kommen erst ab 2029 in großer Zahl. Sie bleiben Reserve, falls weniger Beschäftigte gehen als angenommen,
-und geben Zeit, Aufgaben zu prüfen, Personal umzusetzen und Abläufe umzubauen.
+Läuft der Trend weiter, kostet das Personal 2032 {de(pj['M0'][2032], 1)} Mio. EUR. Mit dem Abbau, einer halbierten Strukturdrift und
+drei Monaten späterer Wiederbesetzung sind es {de(pj['Dämpfungspaket'][2032], 1)} Mio. EUR.[^6]
 
-**Warum die freien Stellen davor stehen.** Sie zählen nicht zu den {de(arf(2032, 'abbau_gleichmaessig_kum'), 0)}, weil dort niemand arbeitet und heute nichts gespart wird.
-Ohne Streichung kann die Verwaltung sie aber jederzeit besetzen, wie 2026 geschehen. Dann würde jeder Abbau an anderer Stelle wieder aufgefüllt.
+## 4 Gegenprobe mit Ansatz 2026 und Plan 2027
 
-**Wirkung.** Gegenüber eingefrorenen Stellen spart der Kompromiss 2028–2032 zusammen {de(v_summe('Kompromiss'), 1)} Mio. EUR, 2032 allein {de(vf('Kompromiss', 2032, 'ersparnis_mio'), 1)} Mio. EUR.[^12]
-Läuft der Trend weiter, kostet das Personal 2032 {de(pj['M0'][2032], 1)} Mio. EUR. Mit dem Abbau, einer halbierten Strukturdrift und späterer
-Wiederbesetzung sind es {de(pj['Dämpfungspaket'][2032], 1)} Mio. EUR. Der Plan 2027 rechnet ab 2028 nur mit {de(wachs(pj['B0']), 1)} % Wachstum im Jahr.
-Ohne diesen Weg ist er nicht zu halten.
+| 2032 | Mio. EUR |
+|---|---:|
+| Trend | {de(pj['M0'][2032], 1)} |
+| Plan 2027, fortgeschrieben ({de(wachs(pj['B0']), 1)} % im Jahr) | {de(pj['B0'][2032], 1)} |
+| mit Abbau und Dämpfung | {de(pj['Dämpfungspaket'][2032], 1)} |
+| zählt über den Plan hinaus | {de(pj['B0'][2032] - pj['Dämpfungspaket'][2032], 1)} |
 
-## 7 Was folgt daraus?
+Ergebnis: schon im Plan enthalten. Der Plan unterstellt fast die ganze Dämpfung, ohne einen Weg zu nennen.
+Der Stellensprung 2026 ({de(d_bes26, 0)} besetzte Stellen mehr) steckt im Ansatz 2027; im Ist erscheint er erst mit dem Jahresabschluss 2026.
 
-1. **Stellen statt Einstufung.** Der Kreis steuert die Personalkosten über die Zahl der Stellen. Die Einstufung ist ein Nebenschauplatz.
-   Der Aufbau hat sich 2026 noch beschleunigt.
-2. **Fristenden als Entscheidungen nutzen.** Bis 2028 enden die Fristen der meisten befristeten, Projekt- und Musikschulstellen.
-   Jede Verlängerung oder Entfristung braucht eine Begründung und kostet einen anderen Abgang, der nicht nachbesetzt wird.
-3. **Durchgehend freie Stellen prüfen.** Die rund {de(se_k['sockel_alle'], 0)} Stellen, die seit vier Jahren frei sind, begründen oder mit „künftig wegfallend“ versehen.
-4. **Neue Stellen nur mit Gegenrechnung.** Seit 2020 kamen fast nur Stellen hinzu. Neue Stellen in Querschnittsaufgaben sollten mit dem
-   Wegfall anderer Stellen oder einer belegten Entlastung verbunden sein.
+## 5 Fragen an die Verwaltung
+
+1. Abgänge 2022 bis 2025 je Jahr und Grund (Rente, Altersteilzeit, Eigenkündigung, Aufhebung, Wechsel, Fristende) und Nachbesetzungen je Jahr.
+2. Begründung je durchgehend freier Stelle oder Vermerk „künftig wegfallend“, zuerst Personalmanagement und Aufenthalt von Ausländern.
+3. Förderung je Projektstelle und Aufgaben nach Förderende.
+4. Verteilung der Beschäftigten auf die Erfahrungsstufen (nur für die Modellprüfung, nachrangig).
+
+## 6 Quellen
+
+Haushaltspläne 2020 bis 2027 (Gesamtergebnisplan Zeile 10, Querbudget Personal, Stellenplan Teil A und B, Teilstellenpläne),
+Jahresabschlüsse 2022 bis 2024, Entgelt- und Besoldungstabellen, Satzung des Kommunalen Versorgungsverbands; Einzelbelege in den Fußnoten.
 
 ## Vertiefungen
 
+Die Vertiefungen belegen, warum Einstufung, Beamte und Modellwahl die Aussagen nicht ändern.
+
 ### A Einstufung und Neubewertungen
 
-![Anteile der Gruppenblöcke im Stellenplan](grafiken/g2_gruppenmix.svg)[^13]
+![Die Gewichte verschieben sich zu EG 9, die Kosten kaum](grafiken/g2_gruppenmix.svg)[^q8]
 
 Der Anteil von EG 1–8 an den Beschäftigtenstellen sank von {a('EG 1–8', j0)} % ({j0}) auf {a('EG 1–8', j1)} % ({j1}), EG 9a–9c stieg von {a('EG 9a–9c', j0)} % auf {a('EG 9a–9c', j1)} %.
 Von 2021 bis 2026 wurden {de(hoch(2021, 2026), 0)} Stellen zu einem festen Termin höher bewertet, im Plan 2027 kommen {de(hoch(2027, 2027), 0)} dazu.
-Das kostet zusammen {de(hoch(2021, 2027, 'eur_jahr_stufe_niedrig') / 1e6, 2)} bis {de(hoch(2021, 2027, 'eur_jahr_stufe_hoch') / 1e6, 2)} Mio. EUR im Jahr.[^14] Die Stufenaufstiege allein kosteten 2022 rund 1,0 Mio. EUR.[^15]
+Das kostet zusammen {de(hoch(2021, 2027, 'eur_jahr_stufe_niedrig') / 1e6, 2)} bis {de(hoch(2021, 2027, 'eur_jahr_stufe_hoch') / 1e6, 2)} Mio. EUR im Jahr.[^q9] Die Stufenaufstiege allein kosteten 2022 rund 1,0 Mio. EUR.[^q10]
 Die Verschiebung ist real, kostet aber wenig, weil die Tabellenwerte der Gruppen 6 bis 9b nahe beieinander liegen.
 
 ### B Beamte und Versorgung
 
-Die Besoldung (501100) sank 2021–2025 um {de(-be['Veränderung Besoldung 501100'], 1)} %, obwohl die Tabelle um {de(be['Besoldungstabelle'], 1)} % stieg.
-Der Grund: 2024 arbeiteten im Mittel {de(float(bk[2024]['beamte_ja_koepfe']), 0)} Beamte beim Kreis, im Stellenplan waren {de(float(bk[2024]['planstellen_a_besetzt_30_06']), 0)} Planstellen besetzt.
-Rund {de(float(bk[2024]['differenz']), 0)} Beamtenstellen sind mit Tarifbeschäftigten besetzt.[^16] Mit den Köpfen aus dem Jahresabschluss ist der Rest 2021–2024 aufgeklärt
-(Inflationsausgleich, Stufen, weniger Altersteilzeit). Die Versorgungsumlage (502100) stieg von {de(float(vs[2021]['umlage_502100_eur']) / 1e6, 2)} auf {de(float(vs[2025]['umlage_502100_eur']) / 1e6, 2)} Mio. EUR.
-Sie wird auch für frühere Beamtenstellen erhoben, solange dafür Pensionen laufen. Stellen zu streichen oder umzuwandeln senkt sie deshalb nicht.[^17]
+Die Besoldung sank 2021–2025 um {de(-be['Veränderung Besoldung 501100'], 1)} %, obwohl die Tabelle um {de(be['Besoldungstabelle'], 1)} % stieg.
+2024 arbeiteten im Mittel {de(float(bk[2024]['beamte_ja_koepfe']), 0)} Beamte beim Kreis, im Stellenplan waren {de(float(bk[2024]['planstellen_a_besetzt_30_06']), 0)} Planstellen besetzt:
+Rund {de(float(bk[2024]['differenz']), 0)} Beamtenstellen sind mit Tarifbeschäftigten besetzt.[^q11] Die Versorgungsumlage stieg von {de(float(vs[2021]['umlage_502100_eur']) / 1e6, 2)} auf {de(float(vs[2025]['umlage_502100_eur']) / 1e6, 2)} Mio. EUR.
+Sie wird auch für frühere Beamtenstellen erhoben, solange dafür Pensionen laufen. Stellen zu streichen oder umzuwandeln senkt sie deshalb nicht.[^q12]
 
 ### C Weiche Stellen
 
 Der Plan 2027 hat {de(frei_vze, 1)} befristete Stellen, 15,5 Musikschulstellen und {de(sum(float(z['vze_soll']) for z in fz if z['art'] == 'Projektstellen'), 1)} Projektstellen.
-Bei {de(frist('Befristete Stellen', 2027), 1)} befristeten Stellen und allen Musikschulstellen endet die Frist 2027, bei {de(frist('Projektstellen', 2027) + frist('Projektstellen', 2028), 1)} Projektstellen 2027 oder 2028.[^18]
+Bei {de(frist('Befristete Stellen', 2027), 1)} befristeten Stellen und allen Musikschulstellen endet die Frist 2027, bei {de(frist('Projektstellen', 2027) + frist('Projektstellen', 2028), 1)} Projektstellen 2027 oder 2028.[^q13]
 Bei Projektstellen endet oft die Förderung, die Aufgabe bleibt. Die Musikschulstellen ersetzen seit 2025 die Honorare,
-sie kosten 2027 rund 1,15 Mio. EUR bei einer Landesförderung von rund 0,59 Mio. EUR (2025).[^19]
+sie kosten 2027 rund 1,15 Mio. EUR bei einer Landesförderung von rund 0,59 Mio. EUR (2025).[^q14]
 
 ### D Wie gut ist das Modell?
 
-Das Modell wurde nur an 2021 angepasst und dann Jahr für Jahr vorwärts gerechnet.[^20]
+Das Modell wurde nur an 2021 angepasst und dann Jahr für Jahr vorwärts gerechnet.[^7]
 
 | Jahr | Ist Entgelte | Modell | Abweichung |
 |---|---:|---:|---:|
@@ -482,29 +505,29 @@ Für die Beamten fehlt der Jahresabschluss 2025.
 {umg_zeilen}
 
 Erkennung: Eine Produktnummer entsteht oder entfällt, und im selben Planjahr sinkt ein fachlich gleiches Produkt um etwa denselben Wert.
-Verschoben ist je Planjahr das Kleinere aus Abgängen und Zugängen innerhalb der Gruppe.[^21]
+Verschoben ist je Planjahr das Kleinere aus Abgängen und Zugängen innerhalb der Gruppe.[^q3]
 
-[^1]: Gesamtkosten = Personalaufwand Zeile 10 Gesamtergebnisplan, Ist 2020 HH2022_HP S. 112, Ist 2025 HH2027_T1 S. 120; Zuschuss = Gesamtkosten abzüglich Erträge des Personalbudgets (HH2022_HP S. 35, HH2027_T1 S. 37).
-[^2]: Sachkonten Ist 2021 (HH2023_HP) und 2025 (HH2027_T1), Summe der Teilergebnispläne; Entgelte zerlegt wie in Abschnitt 2, Sozialversicherung mit der Quote 503200/501200 von 2021 aufgeteilt; `out/zerlegung_konten.csv`.
-[^3]: Querbudget 99-1 Personal, Erträge (Ergebnis): HH2023_HP S. 31 (2021), HH2027_T1 S. 37 (2025); Plan 2027 {de(ERTRAEGE_PERSONAL[2027][0], 2)} Mio. EUR (HH2027_T1 S. 37).
-[^4]: Sachkonto 501200, Ist 2021 HH2023_HP, Ist 2025 HH2027_T1; logarithmische Zerlegung, Tarif aus TVöD-VKA- und SuE-Tabellen (Jahresmittel, Stufe 3), Besetzung am 30.06. aus Stellenplan Teil B; `out/zerlegung_501200.csv`.
-[^5]: Teilstellenpläne (Anlagen zu den Teilplänen), Soll: HH 2020 (Textfassung), HH 2025 (HH2025_T1 S. 140–278), HH 2026 (HH2026_T1 S. 146–284), Plan 2027 (HH2027_T1 S. 138–277); besetzt am 30.06. aus der Vorjahresspalte des Folgeplans; Ämter nach HH2027_T1 S. 15; `out/stellen_ebenen.csv`, `out/stellen_top3.csv`. Die Summen der Teilstellenpläne weichen 2020 leicht vom Gesamtstellenplan ab (906,6 Stellen, 808,9 besetzt, Vorjahresspalte HH2021_T1); für die Aufteilung nach Teilhaushalt, Amt und Produkt gibt es nur die Teilstellenpläne.
-[^6]: Mehr besetzte Stellen 30.06.2025 → 30.06.2026 × Aufwand je besetzter Stelle 2025 (Fußnote 8); Plan 2027 HH2027_T1 S. 120.
-[^7]: Frei = Soll minus besetzt am 30.06., jeweils aus der Vorjahresspalte der Teilstellenpläne 2024–2027 (Stellenanteile, Teilzeit zählt anteilig); durchgehend frei = kleinster Wert der vier Stichtage je Produkt; `out/stellen_frei_stichtage.csv`, `out/stellen_dauerhaft_frei.csv`.
-[^8]: Aufwand je besetzter Stelle 2025 = Personalaufwand Zeile 10 (HH2027_T1 S. 120) / 879,862 besetzte Stellen (HH2027_T1 S. 38) = {de(se_k['je_stelle'] / 1e3, 1)} TEUR. Abgänge insgesamt: 2022 76, davon 26 Renten (JA2022 S. 49); 2023 92 (JA2023 S. 54).
-[^9]: Der Ansatz 2025 deckte das Soll nur zu 89 %, gemessen an den Kosten je besetzter Stelle (analysen/personal/zeitreihe/BERICHT_ZEITREIHE.md).
-[^10]: Wert Ist 2025 (Aufwand je besetzter Stelle wie Fußnote 8, Rechenweg je Zeile `out/stellschrauben.csv`) × 1,035^7 = Preisstand 2032 (Tarifsteigerung 3,5 % im Jahr); 10 Stellen: 0,84 Mio. EUR × 1,27.
-[^11]: Zeile 10 Gesamtergebnisplan (HH2022_HP bis HH2027_T1); Trend ab Plan 2027 wie Teil 6 (Fortschreibung 2020–2025 mit Stellenentwicklung, {pj_(sk[(2020, 'Z10')], sk[(2025, 'Z10')])} % im Jahr); Preisstand nach einheitlicher Regel: Tarif 3,5 % im Jahr, Kosten je Stelle = Ist 2025 × 1,035^(Jahr−2025), 2032 {de(se_k['je_stelle'] * 1.035 ** 7 / 1e3, 1)} TEUR. Der Plan 2027 liegt je besetzter Stelle {de(abs(100 * (z10[2027] * 1e6 / besetzt(2026) / (se_k['je_stelle'] * 1.035 ** 2) - 1)), 1)} % {'unter' if z10[2027] * 1e6 / besetzt(2026) < se_k['je_stelle'] * 1.035 ** 2 else 'über'} diesem Pfad. Dämpfungspaket ohne Doppelzählung; `out/projektion.csv`, `out/projektion_hebel.csv`.
-[^12]: Besetzte befristete und Projektstellen am 01.10.2026 nach Fristende (Kompromiss: die Hälfte), Musikschule 13,4 besetzte Stellen ab 2028 (Kompromiss: 6,7), Renten HH2027_T1 S. 41 (2028 3, 2029 12, 2030 26, 2031 29, 2032 27); sonstige Abgänge [Annahme] 2 % der besetzten Stellen 30.06.2026 ohne Fallsteuerung/ASD Hilfen zur Erziehung (Produkte 36331, 36332, 36341, 36342, 36343, 36363: 53,2 besetzte Stellen, Teilstellenpläne Plan 2027), Renten ebenso anteilig ohne diese Stellen; Ist 2022: 76 Abgänge, davon 26 Renten (JA2022 S. 49); Reihenfolge der Nutzung 1–4; Ziel = Rückführung auf Soll 2022; `out/abbaupfad_reihenfolge.csv`.
-[^13]: Stellenplan Teil B, Spalte Soll, HH2022_HP bis HH2027_T1.
-[^14]: Vermerke im Stellenplan HH 2020–2027; Wert je Jahr = Zahl der Stellen × Abstand der Tabellenwerte 2025 (Tarif Stufe 3 bis 6) × 12,75 Monate × Arbeitgeberanteil; `out/neubewertungen.csv`.
-[^15]: HH2022_HP S. 39.
-[^16]: JA2024 S. 36 (durchschnittliche Zahl der Beamten); Stellenplan Teil A, besetzt am 30.06.2024 (HH2025_T1); Inflationsausgleich § 59b LBesG LSA; `out/beamte_koepfe.csv`.
-[^17]: HH2021_T1 S. 40; Satzung Kommunaler Versorgungsverband LSA §§ 31, 33; `out/versorgung.csv`.
-[^18]: Stellenplan 2027, befristete Stellen und Projektstellen mit Frist (HH2027_T1); `out/fristende_2027.csv`.
-[^19]: JA2024 S. 65; BV 845/2025 S. 1–2.
-[^21]: Teilstellenpläne wie Fußnote 5; `out/stellen_umgliederungen.csv`.
-[^20]: Besetzung am 30.06. aus Stellenplan Teil B, weiche Stellen am 01.10., TVöD- und SuE-Tabellen, Inflationsausgleichsgeld 2023/2024, SuE-Zulage ab 07/2022, Jahressonderzahlung Ost (HH2021_T1 S. 39); `out/rueckrechnung.csv`.
+[^1]: Logarithmische Zerlegung des Sachkontos Entgelte der Tarifbeschäftigten, Tarif aus den Tabellen (Jahresmittel, Stufe 3; mit Stufe 6 {de(ant6['Gruppenmix'], 0)} % Gruppenmix).
+[^2]: Mehr besetzte Stellen 30.06.2025 → 30.06.2026 × Aufwand je besetzter Stelle 2025 ({de(se_k['je_stelle'] / 1e3, 1)} TEUR = Personalaufwand 2025 / 879,862 besetzte Stellen).
+[^3]: Renten laut Haushaltsplan (2028 3, 2029 12, 2030 26, 2031 29, 2032 27); sonstige Abgänge *Annahme* 2 % der besetzten Stellen Mitte 2026; Fallsteuerung Hilfen zur Erziehung ({de(53.205, 1)} besetzte Stellen) ausgenommen, Renten anteilig ebenso; Nutzung in der Reihenfolge 1 bis 4; Ziel = Rückkehr auf das Soll 2022.
+[^4]: Preisstand 2032: Wert Ist 2025 × 1,035^7 = × 1,27 (Tarif 3,5 % im Jahr); Jahrespfad Ist 2025 × 1,035^(Jahr − 2025).
+[^5]: Frei = Soll minus besetzt am 30.06. (Teilzeit anteilig); durchgehend frei = kleinster Wert der vier Stichtage je Produkt.
+[^6]: Trend wie Teil 6 der Einleitung ({pj_(sk[(2020, 'Z10')], sk[(2025, 'Z10')])} % im Jahr); Dämpfung ohne Doppelzählung: verzögert besetzt werden nur Altersabgänge, deren Stelle nicht wegfällt.
+[^7]: Besetzung am 30.06., weiche Stellen am 01.10., Tariftabellen, Inflationsausgleichsgeld 2023/2024, Zulage Sozial- und Erziehungsdienst ab 07/2022, Jahressonderzahlung Ost.
+[^q1]: HH2022_HP S. 112, 35; HH2027_T1 S. 120, 37
+[^q2]: Sachkonto 501200: HH2023_HP, HH2027_T1; TVöD-VKA- und SuE-Tabellen
+[^q3]: Teilstellenpläne HH 2020–2027 (HH2027_T1 S. 138–277); Ämter HH2027_T1 S. 15
+[^q4]: JA2022 S. 49; JA2023 S. 54
+[^q5]: Zeile 10 HH2022_HP–HH2027_T1; Szenarien Teil 6
+[^q6]: Sachkonten HH2023_HP, HH2027_T1
+[^q7]: HH2023_HP S. 31; HH2027_T1 S. 37
+[^q8]: Stellenplan Teil B, HH2022_HP–HH2027_T1
+[^q9]: Stellenplan-Vermerke HH 2020–2027
+[^q10]: HH2022_HP S. 39
+[^q11]: JA2024 S. 36; HH2025_T1 Stellenplan Teil A
+[^q12]: HH2021_T1 S. 40; Satzung KVSA §§ 31, 33
+[^q13]: HH2027_T1 Stellenplan
+[^q14]: JA2024 S. 65; BV 845/2025 S. 1–2
 """
     (HIER / "BERICHT.md").write_text(t, encoding="utf-8")
     print("BERICHT.md und 5 Grafiken geschrieben")

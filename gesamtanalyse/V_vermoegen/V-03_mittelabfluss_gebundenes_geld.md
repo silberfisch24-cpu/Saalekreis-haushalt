@@ -2,7 +2,7 @@
 id: V-03
 teil: V
 titel: Mittelabfluss und gebundenes Geld
-status: Entwurf
+status: vorläufig abgeschlossen
 ampel: gelb
 massstab: [GG1, K5]
 quellenstand: original
@@ -37,7 +37,7 @@ Seit 2019 fließt höchstens die Hälfte der verfügbaren Investitionsmittel ab,
 1. Liste der offenen Investitionsvorhaben zum 31.12.2025: übertragener Betrag, Fördermittel, Ende der Zweckbindung oder Verwendungsfrist, Auftrag vergeben ja oder nein (zuerst im Jahresabschluss 2025 nachsehen).
 2. Mit welcher Abflussquote rechnet die Verwaltung 2026 und 2027?
 
-[^1]: Neuere Aufteilung erst mit dem Jahresabschluss 2025; die Sonderposten insgesamt lagen Ende 2025 mit 167,8 Mio. EUR auf Vorjahresniveau (AH-10).
+[^1]: Neuere Aufteilung erst mit dem Jahresabschluss 2025; die Sonderposten insgesamt lagen Ende 2025 mit 167,8 Mio. EUR auf Vorjahresniveau (AH-V).
 [^q1]: HH2027_T1 S. 20; T9 A4 aus Vorberichten und Jahresabschlüssen.
 [^q2]: HH2027_T1 S. 34, 35, 92; JA 2024 S. 13.
 [^q3]: T9 A4; HH2027_T1 S. 20.

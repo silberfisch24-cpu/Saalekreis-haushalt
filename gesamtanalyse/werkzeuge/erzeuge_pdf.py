@@ -415,7 +415,7 @@ def seiten_einleitung():
         t, h = dokument_lesen(uebersicht, band="Einleitung · Übersicht")
         inhalt.insert(0, (t, []))
         seiten.insert(0, f'<section class="seite lesen">{h}</section>')
-    anhaenge = sorted(ANHANG.glob("AH-*.md")) if ANHANG.exists() else []
+    anhaenge = sorted(f for f in ANHANG.glob("AH-*.md") if re.match(r"AH-\d\d_", f.name)) if ANHANG.exists() else []   # Kapitelanhänge AH-Dxx gehören zum Kapitel
     for f in anhaenge:
         t, h = dokument_lesen(f, band="Anhang")
         inhalt.append((t, []))
@@ -432,6 +432,36 @@ def seiten_einleitung():
 <div class="muster-hinweis">Lesefassung – Weitere Details und Rechenwege stehen in den Quelldateien</div>
 </section>"""
     return [titelseite] + seiten
+
+
+def sonder_dateien(kid):
+    """Seiten eines Sonderkapitels (Kopf `id` = kid oder kid-<n>) in D_einzelanalysen/, nach id sortiert."""
+    treffer = []
+    for f in (GA / "D_einzelanalysen").glob("TH*/*.md"):
+        k, _ = trenne_kopf(f.read_text(encoding="utf-8"))
+        i = str(k.get("id", ""))
+        if i == kid or re.fullmatch(re.escape(kid) + r"-\d+", i):
+            treffer.append((0 if i == kid else int(i.rsplit("-", 1)[1]), f, k))
+    return [(f, k) for _, f, k in sorted(treffer)]
+
+
+def seiten_sonder(kid):
+    """Sonderkapitel Teil D (DOKUPRAXIS A5/A6): jede Seitendatei auf neuer Seite, erste Seite mit Kapitelband und
+    Zeile Rechtsbindung (C1); danach der Spiegel-Anhang anhang/<anhang>_*.md (Kopf `anhang` der ersten Seite)."""
+    dateien = sonder_dateien(kid)
+    if not dateien:
+        raise SystemExit(f"Sonderkapitel {kid}: keine Seiten gefunden")
+    seiten = []
+    for i, (f, k) in enumerate(dateien):
+        _, h = dokument_lesen(f, band=k.get("band") if i == 0 else None)
+        if i == 0 and k.get("rechtsbindung"):
+            h = h.replace("</h1>", f'</h1><div class="rb-zeile">Rechtsbindung: {inline(str(k["rechtsbindung"]))}</div>', 1)
+        seiten.append(f'<section class="seite lesen">{h}</section>')
+    ah = dateien[0][1].get("anhang")
+    for f in sorted(ANHANG.glob(f"{ah}_*.md")) if ah else []:
+        _, h = dokument_lesen(f, band="Anhang")
+        seiten.append(f'<section class="seite lesen">{h}</section>')
+    return seiten, dateien[0][1]
 
 
 # ------------------------------------------------------------------ Dokument
@@ -485,6 +515,7 @@ def main():
     ap.add_argument("--th")
     ap.add_argument("--einleitung", action="store_true", help="Lese-PDF Einleitung Teil 1–6 und Anhänge")
     ap.add_argument("--nur-html", action="store_true")
+    ap.add_argument("--sonder", help="Sonderkapitel Teil D nach id der ersten Seite, z. B. D07-HZE")
     a = ap.parse_args()
     if a.muster:
         d = GA / "D_einzelanalysen" / "TH05"
@@ -496,6 +527,9 @@ def main():
     elif a.einleitung:
         seiten = seiten_einleitung()
         name, titel = "EINLEITUNG_Teile_1-6_Lesefassung", "Gesamtanalyse – Einleitung Teil 1–6 und Anhänge"
+    elif a.sonder:
+        seiten, kopf = seiten_sonder(a.sonder)
+        name, titel = f"Sonderkapitel_{a.sonder}", f"Gesamtanalyse – Teil D, {kopf.get('titel', a.sonder)}"
     elif a.th:
         d = GA / "D_einzelanalysen" / f"TH{a.th}"
         md = sorted(p for p in d.glob("*.md") if re.match(r"\d{5}_", p.name))

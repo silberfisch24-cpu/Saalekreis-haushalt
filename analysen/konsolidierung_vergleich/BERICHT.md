@@ -23,7 +23,7 @@ T16 · Webrecherche · Stand 17.12.2026 · Belege [Q1]–[Q40] am Ende · Quelle
 | Kernaussage 4 (Erfolg hält nicht) | Q15 geprüft; übrige ◇ | Bestätigt für Vorpommern-Greifswald: Konzept HSK 2025 nennt Konsolidierung „derzeit ohne Aussicht auf Erfolg“, Fehlbetrag 2025 108,6 Mio. €, freiwilliger Bereich 14,7 Mio. € gegen 30–40 Mio. € Anstieg im Jahr, Kreisumlage 48,5 Punkte, Ausgleich bräuchte über 70 (S. 99–113). |
 | Kernaussage 5 (kein Erfolgsfall in LSA) | Q26, Q27, Q29–Q33 geprüft; Q28 ◇ | Bestätigt. Die Angabe „12 Maßnahmen, Ausgleich 2034“ zum Burgenlandkreis steht nicht in der LVwA-Mitteilung, nur in der Kreismitteilung (Q28, ◇). Salzlandkreis: Konzept 2025–2033; Harz: 2026–2034. |
 | Tabelle Sachsen-Anhalt, Zitat „nicht zeitnah und nicht immer konsequent“ | Q34 geprüft | Zitat steht im Statement des Präsidenten vom 04.07.2008 zum Jahresbericht 2007 (S. 7), nicht in einem aktuellen Bericht. „Laut Landkreistag kein Ausgleich 2024“ ◇. |
-| Abschnitt 2, Bertelsmann-Arbeitskreis 2018 | Q40 geprüft | **Korrektur Titel:** Bertelsmann Stiftung, „Analysen und Konzepte“ 4/2017 (Dateiname irreführend). Inhalt bestätigt (S. 2, 11, 16). Banner-Zitat „5 % administrativ / 95 % politisch“ steht nicht darin (◇ Springer). |
+| Abschnitt 2, Bertelsmann-Arbeitskreis 2018 | Q40 geprüft (erneut 21.12.2026) | **Korrektur Titel:** Seuberlich/Geißler, Endogene Handlungsansätze nachhaltiger Haushaltspolitik, Bertelsmann Stiftung, „Analysen und Konzepte“ 4/2017 (Dateiname irreführend; ein eigener Arbeitskreisbericht 2018 existiert unter dieser Adresse nicht). Inhalt bestätigt (S. 2, 11, 16). **Korrektur Wortlaut:** S. 2 nennt einen „führungsstarken Bürgermeister“, nicht allgemein die Verwaltungsspitze; S. 5: Zentralisierung auf die Führungsspitze mit „starken“ Kämmereien ist förderlich. Banner-Zitat „5 % administrativ / 95 % politisch“ steht nicht darin (◇ Springer). |
 | Hessen Prüfung 177 | Q38 geprüft | Geprüft wurden 15 kleine Gemeinden, keine Landkreise (KB 2015, S. 122–155); Übertragung nur sinngemäß. |
 | Bayern 10-Punkte-Katalog | Q39 (T20.0 geprüft) | Förderbedingung für Bedarfszuweisungen, kein allgemeiner Maßstab. |
 
@@ -85,7 +85,7 @@ Einwohnerzahlen sind gerundet und nicht einzeln belegt.
 - Kassenkredite wurden aus Überschüssen getilgt, statt die Überschüsse auszugeben (Wetteraukreis bis 2018, Rostock ab 2012) [Q9][Q18].
 
 **E. Steuerung und Politik (Forschung)**
-- Bertelsmann-Arbeitskreis 2018: Entscheidend sind eine entpolitisierte Haushaltsplanung, ein Leitbild nachhaltiger Haushaltsziele, eine starke Kämmerei und eine führungsstarke Verwaltungsspitze [Q40].
+- Bertelsmann Stiftung, Analysen und Konzepte 4/2017 (Seuberlich/Geißler): Entscheidend sind die Entpolitisierung der Haushaltsplanung, ein Leitbild nachhaltiger Haushaltsziele, die Stärkung der Kämmerei und ein führungsstarker Bürgermeister (S. 2) [Q40].
 - Gerhard Banner (früher KGSt): Kürzen ist „zu 5 % ein administratives, zu 95 % ein politisches Problem“ [Q40].
 - Hessischer Rechnungshof: Es gibt keinen einzelnen Erfolgsfaktor, nur das Zusammenspiel mehrerer [Q40].
 - Studienlage: Dauerhafte Konsolidierung gelingt eher über die Ausgaben als über die Einnahmen [Q40].

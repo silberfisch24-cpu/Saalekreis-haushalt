@@ -61,6 +61,7 @@ analysen/langfristlinien/sammle_ketten.py
 analysen/langfristlinien/erzeuge_t15.py
 analysen/langfristlinien/pruefe_zitate.py
 analysen/szenarien/erzeuge_t19.py
+analysen/risiken/erzeuge_t30.py
 analysen/personalkosten/modell.py
 analysen/personalkosten/erweiterung.py
 analysen/personalkosten/stellenentwicklung.py
@@ -83,6 +84,7 @@ gesamtanalyse/werkzeuge/erzeuge_3-03.py
 gesamtanalyse/werkzeuge/erzeuge_einleitung_raster.py
 gesamtanalyse/werkzeuge/erzeuge_einleitung_12.py
 gesamtanalyse/werkzeuge/erzeuge_steckbrief_daten.py
+gesamtanalyse/werkzeuge/erzeuge_d07_hze.py
 """.split()
 # Gesamtanalyse: Generatoren nur in werkzeuge/ (DOKUPRAXIS §5).
 GA_WERKZEUGE = "gesamtanalyse/werkzeuge"

@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 380" width="760" height="380" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12" role="img" aria-labelledby="t d">
+<title id="t">Seit 2021 kommt fast der ganze Zuwachs aus den Kosten je Fall, mehr als die Hälfte davon über Tarif</title>
+<desc id="d">Jährlicher Zuwachs der Hilfen, zerlegt in Fälle, Tarif und Anstieg über Tarif, 2017–2025</desc>
+<rect width="760" height="380" fill="#ffffff"/>
+<line x1="60.0" y1="320.0" x2="740.0" y2="320.0" stroke="#d5dedb" stroke-width="1"/>
+<text x="52.0" y="324.0" font-size="11" fill="#5b6b67" text-anchor="end">−2</text>
+<line x1="60.0" y1="247.5" x2="740.0" y2="247.5" stroke="#5b6b67" stroke-width="1"/>
+<text x="52.0" y="251.5" font-size="11" fill="#5b6b67" text-anchor="end">0</text>
+<line x1="60.0" y1="175.0" x2="740.0" y2="175.0" stroke="#d5dedb" stroke-width="1"/>
+<text x="52.0" y="179.0" font-size="11" fill="#5b6b67" text-anchor="end">2</text>
+<line x1="60.0" y1="102.5" x2="740.0" y2="102.5" stroke="#d5dedb" stroke-width="1"/>
+<text x="52.0" y="106.5" font-size="11" fill="#5b6b67" text-anchor="end">4</text>
+<line x1="60.0" y1="30.0" x2="740.0" y2="30.0" stroke="#d5dedb" stroke-width="1"/>
+<text x="52.0" y="34.0" font-size="11" fill="#5b6b67" text-anchor="end">6</text>
+<text x="52.0" y="18.0" font-size="11" fill="#5b6b67" text-anchor="end">Mio. EUR</text>
+<rect x="70.0" y="225.3" width="52.9" height="22.2" rx="0" fill="#6e7b77"/>
+<rect x="70.0" y="214.0" width="52.9" height="11.3" rx="0" fill="#e7ecea" stroke="#6e7b77" stroke-width="1.5"/>
+<rect x="70.0" y="185.6" width="52.9" height="28.4" rx="0" fill="#c84f00"/>
+<text x="96.4" y="338.0" font-size="11.5" fill="#17211f" text-anchor="middle">2017</text>
+<rect x="145.6" y="182.4" width="52.9" height="65.1" rx="0" fill="#6e7b77"/>
+<rect x="145.6" y="165.1" width="52.9" height="17.3" rx="0" fill="#e7ecea" stroke="#6e7b77" stroke-width="1.5"/>
+<rect x="145.6" y="144.0" width="52.9" height="21.1" rx="0" fill="#c84f00"/>
+<text x="172.0" y="338.0" font-size="11.5" fill="#17211f" text-anchor="middle">2018</text>
+<rect x="221.1" y="178.6" width="52.9" height="68.9" rx="0" fill="#6e7b77"/>
+<rect x="221.1" y="158.8" width="52.9" height="19.9" rx="0" fill="#e7ecea" stroke="#6e7b77" stroke-width="1.5"/>
+<rect x="221.1" y="111.2" width="52.9" height="47.5" rx="0" fill="#c84f00"/>
+<text x="247.6" y="338.0" font-size="11.5" fill="#17211f" text-anchor="middle">2019</text>
+<rect x="296.7" y="199.6" width="52.9" height="47.9" rx="0" fill="#6e7b77"/>
+<rect x="296.7" y="186.3" width="52.9" height="13.3" rx="0" fill="#e7ecea" stroke="#6e7b77" stroke-width="1.5"/>
+<rect x="296.7" y="128.4" width="52.9" height="57.9" rx="0" fill="#c84f00"/>
+<text x="323.1" y="338.0" font-size="11.5" fill="#17211f" text-anchor="middle">2020</text>
+<rect x="372.2" y="206.8" width="52.9" height="40.7" rx="0" fill="#6e7b77"/>
+<rect x="372.2" y="195.7" width="52.9" height="11.2" rx="0" fill="#e7ecea" stroke="#6e7b77" stroke-width="1.5"/>
+<rect x="372.2" y="148.9" width="52.9" height="46.8" rx="0" fill="#c84f00"/>
+<text x="398.7" y="338.0" font-size="11.5" fill="#17211f" text-anchor="middle">2021</text>
+<rect x="447.8" y="247.5" width="52.9" height="31.1" rx="0" fill="#6e7b77"/>
+<rect x="447.8" y="231.4" width="52.9" height="16.1" rx="0" fill="#e7ecea" stroke="#6e7b77" stroke-width="1.5"/>
+<rect x="447.8" y="219.9" width="52.9" height="11.5" rx="0" fill="#c84f00"/>
+<text x="474.2" y="338.0" font-size="11.5" fill="#17211f" text-anchor="middle">2022</text>
+<rect x="523.3" y="247.5" width="52.9" height="31.0" rx="0" fill="#6e7b77"/>
+<rect x="523.3" y="242.9" width="52.9" height="4.6" rx="0" fill="#e7ecea" stroke="#6e7b77" stroke-width="1.5"/>
+<rect x="523.3" y="153.1" width="52.9" height="89.7" rx="0" fill="#c84f00"/>
+<text x="549.8" y="338.0" font-size="11.5" fill="#17211f" text-anchor="middle">2023</text>
+<rect x="598.9" y="247.5" width="52.9" height="17.4" rx="0" fill="#6e7b77"/>
+<rect x="598.9" y="130.8" width="52.9" height="116.7" rx="0" fill="#e7ecea" stroke="#6e7b77" stroke-width="1.5"/>
+<rect x="598.9" y="264.9" width="52.9" height="13.8" rx="0" fill="#c84f00"/>
+<text x="625.3" y="338.0" font-size="11.5" fill="#17211f" text-anchor="middle">2024</text>
+<rect x="674.4" y="203.5" width="52.9" height="44.0" rx="0" fill="#6e7b77"/>
+<rect x="674.4" y="167.7" width="52.9" height="35.8" rx="0" fill="#e7ecea" stroke="#6e7b77" stroke-width="1.5"/>
+<rect x="674.4" y="58.2" width="52.9" height="109.4" rx="0" fill="#c84f00"/>
+<text x="700.9" y="338.0" font-size="11.5" fill="#17211f" text-anchor="middle">2025</text>
+<rect x="60.0" y="360.0" width="12.0" height="10.0" rx="2" fill="#6e7b77"/>
+<text x="78.0" y="370.0" font-size="11.5" fill="#17211f" text-anchor="start">mehr oder weniger Fälle</text>
+<rect x="238.9" y="360.0" width="12.0" height="10.0" rx="2" fill="#e7ecea"/>
+<text x="256.9" y="370.0" font-size="11.5" fill="#17211f" text-anchor="start">Tarif</text>
+<rect x="304.4" y="360.0" width="12.0" height="10.0" rx="2" fill="#c84f00"/>
+<text x="322.4" y="370.0" font-size="11.5" fill="#17211f" text-anchor="start">Anstieg über Tarif</text>
+</svg>

@@ -1,55 +1,128 @@
 ---
 id: T28-B
-titel: Kennzahlen im Haushalt 2027 – was sie aussagen, vorhersagen und steuern
-stand: 2026-12-21 (Entwurf zur Zwischenabnahme)
-daten: bewertung_kennzahlen.csv, bewertung_ziele.csv, bewertung_produkte.csv, produkte_recherche.csv, vorbilder.csv
+titel: Kennzahlen im Haushalt 2027 – welche der Konsolidierung dienen
+stand: 2026-12-21 (Entwurf, Fassung 2 nach Prüfung am Original)
+daten: bewertung_kennzahlen.csv, bewertung_ziele.csv, bewertung_produkte.csv, produkte_recherche.csv, vorbilder.csv, recherche/pruefung_original.tsv
 ---
 
-# Kennzahlen im Haushalt 2027: Aussage, Vorhersage, Steuerungskraft
+# Kennzahlen im Haushalt 2027: welche der Konsolidierung dienen
 
 ## Kernaussage
 
-1. **Der Haushalt 2027 zählt, er steuert nicht.** Von 490 Grund- und Kennzahlen messen 254 Mengen und 195 Kosten;
-   nur 3 messen Qualität oder Wirkung (zwei Kontrollquoten, die Rückholquote beim Unterhaltsvorschuss) [R]. 48 der
-   147 Produkte haben gar keine Zahl; sie tragen 13 % des Zuschussbedarfs, darunter die IT mit 9,4 Mio. EUR [R].[^q1]
-2. **Die Planwerte sind meist fortgeschrieben.** 411 von 490 Planwerten sind von 2027 bis 2030 gleich [R]. Wo ein
-   echter Vergleich Plan 2025 gegen Ist 2025 möglich ist (204 Zahlen), trifft der Plan nur bei 85 auf 10 % genau; die
-   typische Abweichung liegt bei 15 % [R].[^q2] Die Kennzahlen taugen damit kaum zur Vorhersage.
-3. **Die „Ist“-Kennzahlen der Schulen stimmen nicht mit ihren eigenen Grundzahlen.** Nur 23 von 96 Stückkosten- und
-   Klassenstärkewerten für 2025 lassen sich aus den Grundzahlen nachrechnen; im Plan 2027 sind es 92 von 96 [R].
-   Das „Ergebnis“ ist dort offenbar ein Planwert oder Vorjahreswert, kein Ist.
-4. **Die Ziele sind Aufgaben, keine Ziele.** 105 der 139 Produkte mit Zielen beschreiben nur Aufgaben oder Maßnahmen;
-   15 nennen ein messbares Ziel mit Richtung (z. B. Musikschule Halle: 350 auf 380 Jahreswochenstunden) [E]. Nur in
-   20 Produkten taucht eine Kennzahl im Ziele-Text auf [R].
-5. **Bessere Kennzahlen gibt es, und sie sind nicht teuer.** Für 105 Produkte mit 87 % des Zuschussbedarfs fanden sich
-   Vorbilder mit Quelle, überwiegend zu Leistung und Wirkung (PRODUKTE.md).[^q3] Abschnitt 5 schlägt je großem und
-   freiwilligem Produkt eine Leitkennzahl mit Zielwert vor [KI].
+1. **Für die Konsolidierung zählt eine Kennzahl nur, wenn sie einen Kostentreiber misst, den der Kreis beeinflussen
+   kann, und wenn es einen Vergleichswert gibt.** Im Haushalt 2027 erfüllen das 13 von 490 Zahlen in 8 Produkten [E].
+   Der Rest zählt Mengen und Kosten ohne Zielwert (Anhang A).[^q1]
+2. **Vier Kennzahlen zeigen schon heute einen Hebel oder ein Planrisiko** [R]: die Auslastung der
+   Musikschullehrkräfte (rechnerisch rund 8 Stellen über Bedarf, nur geschätzt), die Rückholquote beim
+   Unterhaltsvorschuss (11,3 % gegen 17 % im Bund), der Zuschuss je Fahrschüler (+33 % von 2025 auf 2027) und der
+   Planansatz für Rückforderungen beim Unterhaltsvorschuss (2,7 Mio. EUR geplant, 1,1 Mio. EUR Ist).
+3. **Für die großen Zuschussprodukte gibt es je eine Leitkennzahl mit Vergleichswert**, meist am Original geprüft
+   (Abschnitt 2). Bei den freiwilligen Leistungen sind es Nutzer mit Zielwert und Zuschuss je Nutzer (Abschnitt 3).
+4. **Bei den kleinen und mittleren Produkten lohnen sich sechs Kennzahlen** (Abschnitt 4). Sie sind aus vorhandenen
+   Daten messbar, die Verwaltung kann sie beeinflussen, und es geht jeweils um mehr als 0,25 Mio. EUR.
+5. **Am Original geprüft** sind jetzt 27 von 166 Vorbildern. Sie decken 22 Produkte mit 53 % des Zuschussbedarfs ab.
+   Sechs Vorbilder brauchten eine Korrektur oder Einschränkung, eines war nicht belegt (Abschnitt 5).[^q3]
 
-## 1. Wie bewertet wurde
+## 1. Was eine Kennzahl für die Konsolidierung leisten muss
 
-- **Raster W6** (WISSENSBASIS.md)[^q4]: Ebene (Kontext, Input, Prozess, Output, Wirkung, Finanz) und je 0–3 Punkte für
-  **Aussage** (drückt sie das Ziel aus?), **Vorhersage** (trifft der Plan das Ist, läuft sie dem Aufwand voraus?) und
-  **Steuerung** (beeinflussbar, mit Zielwert, mit einem Ziel verknüpft?).
-- **Regeln** stehen im Generator `erzeuge_bewertung.py` [E]. Kurz: Verhältniszahlen mit Bezug zum Zweck erhalten
-  Aussage 2; Aussage 3 und Steuerung 2 nur, wenn der Plan sich bis 2030 bewegt und die Kennzahl im Ziele-Text steht.
-  Vorhersage 2 heißt: Plan 2025 und Plan 2024 trafen das Ist auf 10 % (Arbeitsannahme). Frühindikatoren (Stufe 3)
-  ließen sich aus dem Haushalt nicht belegen.
-- **Daten**: HH 2027 Teil I (Grund-/Kennzahlen, Ziele), dazu Plan 2024/2025 aus HH 2025 und Ist 2024 aus HH 2026
-  (`vorjahre/`). Zahlen, bei denen das „Ist“ genau dem Plan entspricht (136 Fälle), zählen nicht als echter
-  Plan-Ist-Vergleich.
-- **Grenzen**: Die Regeln sind grob; Grenzfälle sind möglich (z. B. Wortgleichheit mit dem Ziele-Text). Die
-  Vorbilder stützen sich überwiegend auf Suchauszüge (◇).
+Eine Kennzahl hilft dem Ziel „Haushalt 2032 ausgeglichen“ nur, wenn sie drei Dinge erfüllt [E]:
 
-## 2. Ergebnis für alle 490 Grund- und Kennzahlen
+- **Sie misst einen Kostentreiber**, also die Größe, aus der sich der Zuschuss ergibt (Fälle, Stellen, Auslastung,
+  Kosten je Fall, Einnahmequote).
+- **Die Verwaltung kann sie beeinflussen**, durch Organisation, Satzung, Vertrag oder Personal.
+- **Es gibt einen Vergleichswert**, also einen gesetzlichen Wert, einen Bundes- oder Landesschnitt oder einen
+  anderen Kreis.
 
-| Ebene | Anzahl | Beispiel |
-|---|---:|---|
-| Output (Menge, Fälle, Nutzer) | 254 | Schülerzahl, Kfz-Zulassungen, Besucherzahlen |
-| Finanz (Stückkosten, Deckung) | 101 | Bewirtschaftungskosten je qm, durchschn. Aufwendungen je stationäre Hilfe |
-| Input (Kosten absolut) | 94 | Aufwendungen KdU, Bewirtschaftungskosten |
-| Kontext (exogen, Bestand) | 38 | Bruttogrundfläche, Einwohnerzahl, Länge Kreisstraßen |
-| Prozess / Qualität | 2 | Erfüllungsstand kontrollierte Heime bzw. Kitas |
-| Wirkung | 1 | Rückholquote Unterhaltsvorschuss |
+Leistungsziele gehören dazu, wenn sie den Zuschuss bestimmen. Ein Beispiel ist das Ziel „40.000 zahlende Besucher
+Burg Querfurt“: Es ist keine Finanzkennzahl, legt aber die Erlöse fest.
+
+## 2. Die großen Zuschussprodukte
+
+| Produkt | Zuschuss 2027 | Leitkennzahl | Saalekreis | Vergleichswert | Hebel |
+|---|---:|---|---|---|---|
+| 36331 Hilfen zur Erziehung | 34,6 Mio. | Hilfen je 10.000 unter 21 Jahren; Aufwand je stationäre Hilfe und Monat | 6.525 EUR (Ist 2025), 7.618 EUR (Plan 2027) | Quote nach AKJStat (Definition geprüft); Hilfen je 1.000 unter 18 (Peine, geprüft) | Hilfeform und Preis; Vertiefung in Teil D |
+| 36111 Kita | 17,8 Mio. | Betreuungsquote unter 3 Jahren | nicht im Haushalt | Hochsauerlandkreis 44–46 % (2020–2025, geprüft) | Platz-Soll gegen Bedarf |
+| 31211 Kosten der Unterkunft | 15,1 Mio. | Aufwand je Bedarfsgemeinschaft und Monat | 379 EUR brutto, 141 EUR nach Bundesbeteiligung (Ist 2025) [R] | Bund Februar 2025: 502 EUR je Bedarfsgemeinschaft (geprüft) | Angemessenheitsgrenzen; der Saalekreis liegt schon niedrig |
+| 54711 ÖPNV | 14,8 Mio. | Zuschuss je Fahrgast; Abzug bei Qualitätsmängeln | nicht im Haushalt | Jerichower Land: 6,76 Mio. EUR Ausgleich 2025, Abzug 100 EUR je Mangel bis 2 % (geprüft) | Verkehrsvertrag; Fahrgastzahlen liefert der Betreiber |
+| 24111 Schülerbeförderung | 14,2 Mio. | Zuschuss je Fahrschüler | 1.016 EUR (Ist 2025), 1.351 EUR (Plan 2027) [R] | Rendsburg-Eckernförde 699 EUR (2013, ◇) | Satzung (Zumutbarkeit, Eigenanteil), Linienplanung |
+| 34111 Unterhaltsvorschuss | 3,3 Mio. | Rückholquote | 11,3 % (Ist 2025) | Bund 17 % (2020), Baden-Württemberg 24 % (geprüft) | je Prozentpunkt rund 94.000 EUR Mehrertrag (brutto) [R] |
+| 11161 IT | 9,4 Mio. | IT-Kosten je Arbeitsplatz | keine Zahl im Haushalt | gpaNRW-Kennzahlenset (◇) | erst messen |
+
+Belege Saalekreis: HH2027_T1 S. 645 (HzE), 561 (KdU), 453 (Schülerbeförderung), 625 (Unterhaltsvorschuss).
+Vergleichswerte: `vorbilder.csv` mit Fundstelle und Prüfvermerk.
+
+**Zwei Befunde mit Geldwirkung** [R]:
+
+- **Unterhaltsvorschuss:** Der Plan 2027 setzt Rückforderungen von 2,7 Mio. EUR an (§ 7: 2,5 Mio., § 5: 0,2 Mio.).
+  Im Ist 2025 kamen 1,11 Mio. EUR herein. Die im selben Produktblatt genannte Quote von 12,5 % passt nicht zu diesen
+  Grundzahlen; mit ihnen ergäben sich 27,6 %. Entweder ist der Ansatz zu hoch (Planrisiko rund 1,6 Mio. EUR) oder die
+  Quote ist falsch berechnet (S. 625).
+- **Schülerbeförderung:** Der Zuschuss steigt von 10,6 Mio. EUR (Ist 2025) auf 14,2 Mio. EUR (Plan 2027), bei
+  fast gleicher Zahl der Fahrschüler (10.461 und 10.500). Der Zuschuss je Fahrschüler steigt damit um 33 % (S. 453).
+
+## 3. Freiwillige Leistungen
+
+Die 15 freiwilligen Produkte kosten 2027 zusammen 10,1 Mio. EUR Zuschuss [R]. Für die Konsolidierung zählen zwei
+Dinge: wie viele Menschen das Angebot nutzen und welcher Teil der Kosten aus Entgelten kommt.
+
+**Musikschulen (26311–26313):** Der Kreis plant 2027 mit 41,6 Lehrkraftstellen, davon 15,5 befristet bis
+31.12.2027. Die Leitkennzahl ist die **Auslastung**, also die erteilten Jahreswochenstunden geteilt durch 30 mal die
+Stellen. Nur Halle nennt seine Stunden (350). Mit dem Verhältnis von Halle bräuchten alle drei Schulen rund 33
+Stellen, also rund 8 weniger. Bei 72.800 EUR je Stelle wären das rund 0,6 Mio. EUR im Jahr [KI, Schätzung]. Belastbar
+wird das erst mit den echten Wochenstunden aus dem Förderantrag an das Land (VORAB_MUSIKSCHULE.md). Der
+Entgeltanteil liegt bei 18,6 % (Ist 2025), im Bund bei 37,4 % (VdM 2024, geprüft).
+
+| Produkt | Leitkennzahl | Heute | Vergleichswert |
+|---|---|---|---|
+| 25212 Burg Querfurt | zahlende Besucher mit Zielwert; Zuschuss je Besucher | Besucher Ist 2025 47.830, Plan 50.000; zahlende nicht ausgewiesen (S. 501) | Rechnungshof Baden-Württemberg: 70 EUR Zuschuss je Besucher in Landesmuseen (geprüft) |
+| 25211 Schloss Merseburg, 25213 Kreisbauernmuseum | Zuschuss je Besucher | 67 bzw. 132 EUR (T5) | wie oben |
+| 27111 Volkshochschule | Unterrichtsstunden mit Mindestziel; Zuschuss je Stunde | Plan 2025 16.000, Ist 10.612 Stunden (S. 465) | Uelzen: Mindestziel 19.000 Stunden in der Zielvereinbarung, Ist 2018 21.761; Zuschüsse 6,70 EUR je Einwohner (geprüft) |
+| 28121 Kultur, 42111 Sport, 57511 Tourismus | geförderte Personen oder Projekte je Förder-Euro | keine Zahl | nur Suchauszüge (◇) |
+
+## 4. Kleine und mittlere Produkte: sechs Kennzahlen, die sich lohnen
+
+Filter [E]: (a) aus vorhandenen Daten messbar, (b) von der Verwaltung beeinflussbar, (c) mehr als 0,25 Mio. EUR im
+Spiel. Durchgesehen wurden die 108 Produkte ohne Tiefenrecherche, ohne neue Recherche und ohne Prüfung am Original.
+
+| Kennzahl | Produkte | Zuschuss 2027 | Warum sie sich lohnt |
+|---|---|---:|---|
+| Fläche je Schüler und Bewirtschaftung je m² im Vergleich der Schulen | 24 Schulen (216–221) | 18,7 Mio. | Die Grundzahlen stehen im Haushalt; Unterschiede zeigen, wo Fläche teuer ist. Die Ist-Werte sind aber nicht nachrechenbar (Anhang A) |
+| Gebührendeckungsgrad | 9 Ordnungs- und Umweltprodukte (Lebensmittel, Tierseuchen, Kfz, Wasser, Immissionen u. a.) | 7,5 Mio. | Lebensmittelüberwachung 3 % (45.000 EUR Gebühren bei 1,46 Mio. EUR Aufwand) [R]; die Gebührensätze setzt meist das Land, beeinflussbar ist die Erhebung |
+| Fälle je Vollzeitkraft | Wohngeld, Bildung und Teilhabe, Elterngeld, Beistandschaft, Amtsvormundschaft | 3,4 Mio. | Gesetzliche Obergrenze 50 Vormundschaften je Vollzeitkraft (§ 55 Abs. 3 SGB VIII, geprüft); 300 Vormundschaften Plan 2027 (S. 669) |
+| Hallenauslastung (belegte ÷ verfügbare Stunden) und Kostendeckung bei Fremdnutzung | 6 Sporthallen (424) | 1,9 Mio. | Der Haushalt kennt nur Kosten je m²; die Belegungspläne liegen in der Verwaltung |
+| Belegungsquote und Zuschuss je belegtem Platz | 2 Schülerwohnheime | 1,0 Mio. | Der Haushalt kennt nur Kosten je m² |
+| Aufwand je Inobhutnahme und Anteil bis 4 Wochen | 36342 | 1,2 Mio. | 8.164 EUR je Inobhutnahme in Einrichtungen (Ist 2025) [R]; Peine plant 55 % bis 4 Wochen (geprüft) |
+
+Belege: Zuschuss aus `produkte_inventar.csv` (HH2027_T1, Produktseiten), Gebühren und Aufwand aus den
+Ergebnisplänen der Produkte (Zeilen 4 und 17). Die übrigen kleinen Produkte messen am besten Bearbeitungsdauern. Das
+ist für die Qualität wichtig, für die Konsolidierung aber nicht (Anhang B).
+
+## 5. Prüfung am Original
+
+In dieser Runde wurden 26 Vorbilder der großen und freiwilligen Produkte im PC-Browser geprüft; 11 waren schon in
+Fassung 1 geprüft [R].
+
+| Ergebnis dieser Runde | Anzahl |
+|---|---:|
+| bestätigt, auch als Definition | 10 |
+| bestätigt mit Korrektur, Einschränkung oder neuerem Wert | 6 |
+| nicht bestätigt (die Quelle enthält den Wert nicht) | 1 |
+| nicht abrufbar (Seite fehlt oder Schutz vor automatischem Zugriff) | 9 |
+
+Die wichtigsten Korrekturen: Peine nennt 44 % als Grad der Zielerreichung, nicht als Ist. Uelzen hatte 2018
+21.761 Stunden, nicht 24.928. Die bayerische Landtagsanfrage ordnet Fahrgäste nach dem Sitz des
+Verkehrsunternehmens zu und sagt deshalb wenig über einen Landkreis. Der Wert „Bayern 514 auf 746 EUR je Schüler“
+steht nicht in der angegebenen Drucksache. Einzelheiten: `recherche/pruefung_original.tsv`.
+
+## Anhang A: Kennzahlenkritik des Haushalts 2027 (ohne neue Recherche)
+
+- **Der Haushalt zählt, er steuert nicht.** 254 der 490 Zahlen messen Mengen, 195 Kosten, 3 Qualität oder Wirkung.
+  48 der 147 Produkte haben keine Zahl; sie tragen 13 % des Zuschussbedarfs, darunter die IT mit 9,4 Mio. EUR [R].
+- **Planwerte sind fortgeschrieben.** 411 von 490 Planwerten sind von 2027 bis 2030 gleich. Von 204 echten
+  Vergleichen Plan gegen Ist 2025 treffen 85 auf 10 % genau; die typische Abweichung liegt bei 15 % [R].[^q2]
+- **Das Schul-„Ist“ stimmt nicht.** Nur 23 von 96 Stückkosten und Klassenstärken 2025 lassen sich aus den
+  Grundzahlen nachrechnen, im Plan 2027 sind es 92 von 96 [R].
+- **Ziele sind Aufgaben.** 105 von 139 Produkten mit Zielen beschreiben nur Aufgaben, 15 nennen ein messbares Ziel [E].
 
 | Stufe | Aussage | Vorhersage | Steuerung |
 |---|---:|---:|---:|
@@ -58,103 +131,25 @@ daten: bewertung_kennzahlen.csv, bewertung_ziele.csv, bewertung_produkte.csv, pr
 | 2 | 121 | 97 | 13 |
 | 3 | 4 | 0 | 0 |
 
-**Lesart:** Zwei Drittel der Zahlen beschreiben nur Umfang oder Kosten (Aussage 1). Die 125 Zahlen mit Aussage 2
-oder 3 sind fast alle Stückkosten der Schulen und der Jugendhilfe. Steuerungskraft im Sinne von Zielwert plus
-Zielbezug haben 13 Zahlen in 8 Produkten.
+Je Teilhaushalt und Produkt: `bewertung_produkte.csv`, `bewertung_kennzahlen.csv`. Raster und Regeln: WISSENSBASIS.md
+W6 und `erzeuge_bewertung.py`.[^q4]
 
-**Plan gegen Ist 2025** (nur echte Vergleiche, ohne Kontextzahlen und ohne nicht nachrechenbare Schulkennzahlen):
-204 Zahlen, 85 davon (42 %) auf 10 % genau; der Plan lag 50-mal mehr als 10 % zu hoch und 69-mal mehr als 10 % zu
-niedrig [R]. Beispiele: Burg Querfurt plante 2025 mit 30.000 Besuchern, es kamen 47.830 (HH2025_T1 S. 516; HH2027_T1
-S. 501); die Volkshochschule plante 16.000 Kursstunden, es wurden 10.612 (HH2025_T1 S. 480; HH2027_T1 S. 465); beim Kita-Aufwand und bei den Kosten der
-Unterkunft traf der Plan dagegen auf 4 % genau [R].
+## Anhang B: Hinweise für Kennzahlen ab Haushalt 2028 [KI]
 
-**Ziele** (147 Produkte, 394 Zielsätze) [E]:
-
-| Art | Produkte |
-|---|---:|
-| nur Aufgabe oder Maßnahme („Sicherstellung …“, „Durchführung …“) | 105 |
-| Ziel mit Richtung, aber ohne Maß („Verbesserung …“) | 19 |
-| messbares Leistungs- oder Wirkungsziel | 15 |
-| kein Ziel genannt | 8 |
-
-## 3. Heruntergebrochen auf die Teilhaushalte
-
-Je Produkt und Kennzahl: `bewertung_produkte.csv`, `bewertung_kennzahlen.csv`.
-
-| Teilhaushalt | Produkte | Zuschuss 2027 Mio. EUR | mit Grund-/Kennzahlen | Grund-/Kennzahlen | davon Verhältniszahlen | Produkte Aussage ≥ 2 | Produkte Steuerung ≥ 2 |
-|---|---:|---:|---:|---:|---:|---:|---:|
-| 01 Verwaltungssteuerung | 6 | 3,8 | 1 | 8 | 0 | 0 | 0 |
-| 02 Interner Service | 15 | 22,7 | 6 | 8 | 0 | 0 | 0 |
-| 03 Sicherheit und Ordnung | 5 | 5,1 | 2 | 20 | 0 | 0 | 1 |
-| 04 Schulen und Sport | 38 | 46,8 | 35 | 244 | 104 | 32 | 1 |
-| 05 Kultur | 7 | 4,4 | 2 | 2 | 0 | 0 | 1 |
-| 06 Soziales | 29 | 47,6 | 18 | 32 | 0 | 0 | 0 |
-| 07 Jugendamt | 17 | 74,0 | 16 | 72 | 15 | 9 | 3 |
-| 08 Gesundheit | 7 | 7,2 | 4 | 26 | 1 | 1 | 2 |
-| 09 Räumliche Planung | 15 | 6,5 | 8 | 61 | 1 | 0 | 0 |
-| 10 zentrale Finanzleistungen | 2 | -201,8 | 1 | 1 | 0 | 0 | 0 |
-| 99 Querbudgets Hochbau/Tiefbau | 6 | 18,6 | 6 | 16 | 5 | 2 | 0 |
-
-**Lesart:** Nur die Schulen (TH 04) und das Jugendamt (TH 07) haben Verhältniszahlen in nennenswerter Zahl. Soziales
-(TH 06, 47,6 Mio. EUR) hat 32 Zahlen, keine davon eine Verhältniszahl. Die Querschnittsbereiche (TH 01, 02) mit
-26,5 Mio. EUR haben zusammen 16 Zahlen.
-
-## 4. Die großen Zuschussprodukte
-
-| Produkt | Zuschuss 2027 | Heute im Haushalt | Bewertung A/V/S | Lücke |
-|---|---:|---|---|---|
-| 36331 Hilfen zur Erziehung | 34,6 Mio. | Fälle und Aufwand je Hilfeart, Aufwand je Fall und Monat | 3/1/2 | keine Fallquote je 1.000 Einwohner unter 21, keine Dauer, kein Ziel-Ist |
-| 36111 Kita | 17,8 Mio. | Gesamtaufwand, Erstattung Elternbeiträge | 2/2/2 | keine Betreuungsquote, kein Platz-Soll |
-| 31211 Kosten der Unterkunft | 15,1 Mio. | Bedarfsgemeinschaften, Aufwand, Erträge | 1/2/1 | kein Aufwand je Bedarfsgemeinschaft, keine § 48a-Kennzahlen |
-| 54711 ÖPNV | 14,8 Mio. | Investitionszuweisungen | 1/1/1 | keine Fahrgäste, kein Zuschuss je Fahrgast |
-| 24111 Schülerbeförderung | 14,2 Mio. | Schüler, Fahrschüler | 1/2/1 | kein Aufwand je Fahrschüler, keine Fahrzeit |
-| 11161 IT | 9,4 Mio. | nichts | 0/0/0 | keine Zahl |
-| 36343 Eingliederungshilfe § 35a | 8,5 Mio. | Fälle und Aufwand je Fall | 2/1/1 | keine Fallquote, keine Dauer |
-| 24321 Zentrale schulbezogene Leistungen | 7,6 Mio. | Zahl der Einrichtungen | 1/1/1 | kein Bezug zur Leistung |
-| 54211 Kreisstraßen | 7,6 Mio. | Länge, Unterhaltung je km | 2/1/1 | kein Straßenzustand |
-| 11171 Immobilien | 7,1 Mio. | Flächen, Kosten je qm | 2/1/1 | kein Zielwert, kein Zustand |
-| 11141 Personal | 7,0 Mio. | Dauerstellen | 1/2/1 | keine Besetzungsdauer, keine Fluktuation |
-
-Belege: HH2027_T1 Produktseiten (Spalte `beleg` in `bewertung_kennzahlen.csv`); A/V/S = beste Stufe im Produkt.
-
-## 5. Freiwillige Leistungen
-
-Die 15 freiwilligen Produkte kosten 2027 zusammen 10,1 Mio. EUR Zuschuss [R]. Sieben davon haben eine Nutzerzahl
-(drei Museen, drei Musikschulen, Volkshochschule), acht haben keine Zahl. Die Analyse der Kosten je Nutzer liegt bei T5
-(analysen/aufgabenart/freiwillig/je_nutzer.csv); hier geht es um die Kennzahl selbst.
-
-| Produkt | Heute | Zuschuss je Nutzer 2027 | Was fehlt | Vorschlag Leitkennzahl [KI] |
-|---|---|---:|---|---|
-| 25212 Burg Querfurt | Besucher (Ist 2025 47.830, Plan 50.000) | 34 EUR | zahlende Besucher, Eigenfinanzierung | zahlende Besucher mit Zielwert, Erlös je Besucher, Zuschuss je Besucher |
-| 25211 Schloss Merseburg | Besucher (12.110) | 67 EUR | wie oben | wie oben, dazu Schulklassen aus dem Kreis |
-| 25213 Kreisbauernmuseum | Besucher (1.529) | 132 EUR | wie oben | Zuschuss je Besucher mit Obergrenze |
-| 26311–26313 Musikschulen | Schüler | 907–1.491 EUR | Jahreswochenstunden, Auslastung der Lehrkräfte | Auslastung = erteilte Wochenstunden ÷ (30 × Lehrkraftstellen); Warteliste |
-| 27111 Volkshochschule | Kurse, Teilnehmer, Kursstunden | 54 EUR je Kursstunde | Ausfallquote, Reichweite | Kursstunden mit Mindestziel; Ausfallquote |
-| 28121 Kulturförderung | nichts | – | Hebelwirkung | geförderte Projekte und Kofinanzierung je Förder-Euro |
-| 42111 Sportförderung | nichts | – | Reichweite | geförderte Mitglieder, Förderung je Kind |
-| 57511 Tourismus, 57111 Wirtschaftsförderung | nichts | – | Leistung | Übernachtungen; betreute Unternehmen, Ansiedlungen |
-| 53611 Breitband | nichts | – | Wirkung | Anteil Haushalte mit Gigabit |
-| 11114, 11183, 35172 | nichts | – | Leistung | je eine Leistungszahl (Beratungen, Reichweite) |
-
-Zuschuss je Nutzer: T5, je_nutzer.csv (HH2027_T1 S. 497–518, 465–468). **Beispiel aus dem Auftrag:** Ein Ziel
-„40.000 zahlende Besucher Burg Querfurt“ ist ein Leistungsziel (Output) und passt in dieses Raster als Leitkennzahl
-mit Zielwert. Heute zählt der Haushalt alle Besucher und schreibt 50.000 bis 2030 fort; zahlende Besucher weist er
-nicht aus (S. 501). Vertiefung Musikschule: VORAB_MUSIKSCHULE.md.
-
-## 6. Was der Kreis ändern kann [KI]
-
-1. **Je Produkt eine Leitkennzahl mit Zielwert** statt vieler Mengen: Leistung oder Wirkung, mit Zielpfad bis 2030.
-   Vorbilder in `vorbilder.csv`; für SGB II die gesetzlichen Kennzahlen nach § 48a SGB II.
-2. **Ist rechnen, nicht übernehmen:** Kennzahlen im „Ergebnis“ aus den Ist-Grundzahlen bilden (Schulen).
-3. **Ziele als Ziel schreiben:** „von … auf … bis …“ (Muster: Musikschule Halle, Burg Querfurt Besucher).
-4. **Plan-Ist berichten:** Abweichung über 10 % im nächsten Plan kurz begründen.
-5. **Lücken zuerst bei den großen Beträgen schließen:** IT, ÖPNV, Schülerbeförderung, KdU, Hilfen zur Erziehung.
+1. Je Produkt **eine Leitkennzahl mit Zielwert** statt vieler Mengen, mit Zielpfad bis 2030 (Vorbilder in `vorbilder.csv`).
+2. **Ist rechnen, nicht übernehmen**: Kennzahlen im „Ergebnis“ aus den Ist-Grundzahlen bilden.
+3. **Ziele als Ziel schreiben**: „von … auf … bis …“ (Muster: Musikschule Halle, 350 auf 380 Wochenstunden).
+4. **Plan-Ist berichten**: Abweichungen über 10 % im nächsten Plan kurz begründen.
+5. **Lücken zuerst bei großen Beträgen schließen**: IT, ÖPNV, Schülerbeförderung, Kita-Quote, Musikschul-Wochenstunden.
+6. Bearbeitungsdauern und Qualitätsquoten der kleinen Produkte (z. B. Wohngeld, Führerschein, Genehmigungen) gehören
+   ins Verwaltungscontrolling, nicht in den Haushaltsplan.
 
 ## Quellen
 
 [^q1]: Haushaltsplan 2027 Teil I (HH2027_T1, BV 062/2026), Produktseiten; Werte je Zahl in `bewertung_kennzahlen.csv`.
 [^q2]: Haushaltsplan 2025 und 2026 Teil I (HH2025_T1, HH2026_T1), gelesen mit scripts/extract_produkte.py (`vorjahre/`).
-[^q3]: Vorbilder: `recherche/vorbilder_A-C.md` (URLs je Zeile), Auswertung PRODUKTE.md.
+[^q3]: Vorbilder mit URL und Prüfvermerk: `vorbilder.csv`; Prüfprotokoll `recherche/pruefung_original.tsv`; Übersicht PRODUKTE.md.
 [^q4]: Raster: WISSENSBASIS.md, Abschnitt W6.
 
-[R] = eigene Rechnung aus belegten Zahlen. [E] = regelbasierte Einstufung. [KI] = Vorschlag.
+[R] = eigene Rechnung aus belegten Zahlen. [E] = regelbasierte Einstufung. [KI] = Vorschlag oder Schätzung.
+geprüft = am Original gelesen. ◇ = nur Suchauszug.

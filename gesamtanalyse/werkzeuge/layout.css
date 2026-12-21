@@ -111,3 +111,4 @@ h2.neue-seite{break-before:page}
 .kapitel figure svg{max-height:72mm}
 .kurz .grundrechnung .gr-notiz{font-size:7pt}
 .kurz .kern p{margin:0 0 1mm}
+.rb-zeile{font-size:9pt;color:var(--muted);margin:-2mm 0 3mm}

@@ -106,7 +106,8 @@ Ein Muster (Titel, Kapitelanfang, zwei Steckbriefseiten) entsteht mit dem Pilote
 **Quellen zu Abbildungen (Christian, 17.12.2026 21:14):** Auch die Quelle einer Grafik steht nur in der Fußnote; im Markdown steht die Fußnotenmarke direkt hinter dem Bild (Bildverweis, dann sofort `[^n]`), keine Zeile „Quelle: …“ darunter. Kennzeichen wie [M] (Modellrechnung ab 2031) gehören in die Bildunterschrift, wenn sie die Aussage der Grafik betreffen. Ausnahme nur, wenn ohne die Angabe die Grafik missverstanden würde.
 
 **Normierung (Kennzahlen je Einheit):**
-- Bezugsjahr ist das letzte belastbare Ist (derzeit 2024; Ist 2025 vorläufig). Pläne werden daran gemessen, nicht umgekehrt.
+- Bezugsjahr ist einheitlich das Ist 2025 aus dem Haushaltsplan 2027 (Spalte „Ergebnis 2025“, vorläufig; Christian 18.12.2026 11:25). Keine Mischrechnung mit 2024. Pläne werden daran gemessen, nicht umgekehrt.
+- Auffälligkeiten (z. B. 2025 deutlich abweichend vom eigenen Trend oder von Ist 2024) werden nicht im Text umgerechnet, sondern in der Mastertabelle `qa/AUFFAELLIGKEITEN_IST2025.csv` gesammelt und gegen den Jahresabschluss 2025 geprüft; was ungeklärt bleibt, wird Frage an die Kämmerei.
 - Eine Kennzahl wird nur genutzt, wenn Menge und Betrag konsistent und belastbar sind (gleiche Zählweise über die Jahre, keine Widersprüche zwischen Dokumenten). Sonst keine Normierung, sondern Frage an die Verwaltung (Beispiel Burg Querfurt: Besucherzählung verdoppelt, ungeklärt).
 - Sondereffekte durch Verschieben von Ausgaben in andere Haushaltsstellen (z. B. Gebäudeunterhalt ab 2027 ins Immobilienmanagement, ÖPNV TH 04 → 06 ab 2022) werden bereinigt, bevor normiert oder verglichen wird; die Bereinigung steht in den Details.
 - Ein Bruch, der sich nicht bereinigen lässt, beendet die Reihe (Lücke), er wird nicht überbrückt.
@@ -133,3 +134,83 @@ Die Datenbasis ist mehrfach geprüft, die Texte ändern sich laufend. Bis zur En
 **Nicht in der Aufbauphase:** Nachrechnen von DB-Zahlen, Stichproben am PDF, Schleifen wegen Form (Wortzahl, Fußnotenform, Layout). Formhinweise sammelt T20.Q in einer Liste für die Endredaktion, ohne Nachbesserungsauftrag; kein Protokoll je PR nötig, ein Satz im PR genügt.
 
 **Später:** Detailprüfung (Zahlen am Original, Stichproben) und Abnahmeprüfung kommen erst in der Endredaktion nach Abnahme von Teil D. Dann gilt die volle Prüfliste aus §4.
+
+**Sparregeln (Christian, 18.12.2026 07:36), bis zur Abnahme des Grundkonzepts:**
+1. PRs ohne neue oder geänderte Zahlen (Text, Struktur, Umbenennung) merged der Autor-Thread selbst, sobald die Prüfung grün ist. P prüft nur PRs mit neuen oder geänderten Zahlen.
+2. Die Formprüfung meldet nur Hinweise. Blockierend sind nur Gate, Drift und Regel 11.
+3. Je Teil ein gesammelter PR pro Runde, keine Kette kleiner PRs.
+4. Bis Christian das Raster und die Kurzfassungen der Teile 3 bis 6 abgenommen hat, entstehen Entwürfe nur als Skizze oder Lesefassung im Projektordner, kein Umbau im Repo.
+5. Eine Meldung je Ergebnis zwischen den Threads, keine Zwischenstände.
+
+## 10 Leserfassung und zwei Arten von Fußnoten (Christian, 18.12.2026 06:27)
+
+**Leserfassung:** Jeder Text, der in ein Lese-PDF oder das Gesamtdokument geht, ist so geschrieben, wie ihn ein neuer Leser im fertigen Dokument liest. Keine Korrektur- oder Bearbeitungshinweise („korrigiert“, „neu geprüft“, „nicht belegt laut …“), keine Projektbegriffe (Thread, PR, Kennung, Generator, Entwurf), keine Arbeitsliste als Fließtext. Ganze Sätze, Kernaussage zuerst, Fachbegriffe beim ersten Auftreten kurz erklärt. Muster sind Teil 1 und Teil 2 der Einleitung. Prüfstände und Korrekturen gehören in Arbeitsdateien oder eingeklappte Details, nicht in den Lesetext.
+
+**Zielleser und kein Statusvermerk (Christian, 18.12.2026 10:30):** Das Dokument ist ein Entwurf für ein Grundlagengespräch mit Landrat und Dezernentinnen, weder für die Fraktion noch für den Kreistag freigegeben. Im Lesetext und im Druck steht daher kein Status-, Prüf- oder Freigabevermerk (auch nicht in Anhängen oder Tabellenspalten wie „Status“); der Status lebt nur im Kopf der Datei. Ansprache und Begründungstiefe richten sich an die Verwaltungsspitze.
+
+**Zwei Arten von Fußnoten:**
+- **Quellenfußnote** `[^qN]`: nur Fundstelle, kurz (z. B. „HH 2027 Teil 1, S. 120“). Im Druck fortlaufend nebeneinander in einer Zeile.
+- **Anmerkung** `[^N]`: erklärender Satz oder Rechenweg. Im Druck untereinander wie bisher.
+
+## 11 Steckbriefe und Kapitelanfänge in Teil D: nur Fußnoten, die der Leser braucht (Christian, 18.12.2026 07:30)
+
+Gilt für alle Steckbriefe und Kapitelanfänge in Teil D (aus dem Entwurf TH 05, Muster ist die Fassung v4). Geht §6 und §7 vor, soweit sie Fußnoten in Teil D betreffen.
+
+**Fußnoten nur, wenn sie dem Leser etwas sagen.** Eine Anmerkung steht nur dort, wo sie das Verständnis ändert: eine Besonderheit (z. B. eine Umbuchung, ein Sondereffekt) oder der Rechenweg einer Zahl, die nicht direkt im Plan steht. Sie nennt dann die Berechnung selbst, nicht einen Ort, an dem man sie nachlesen kann. Keine Verweise auf andere Werkzeuge oder Auswertungen (z. B. Atlas, Gegencheck, Bericht eines anderen Teils) als Begründung.
+
+**Fundstellen knapp.** Fundstellen aus Haushaltsplänen und Jahresabschlüssen stehen nur als kurze Quellenfußnote `[^qN]`, im Druck in einer Zeile nebeneinander (§10). Belege, Prüfstand und Rohdaten-Hinweise werden nicht gedruckt; die Belegpflicht erfüllen `daten/<id>.json` und das Kopffeld `quellenstand`.
+
+**Kennzahlen gesammelt im Kapitelanfang.** Der Kopfbanner eines Steckbriefs trägt keine Kennzahlen. Die Kennzahlen aller Positionen eines Teilhaushalts stehen gesammelt als Vergleich im Kapitelanfang (dort ist der Vergleich zwischen den Einrichtungen sichtbar); der Steckbrief verweist im Befund höchstens mit einem Satz darauf.
+
+**Kapitelanfang nach Umfang.** Der Kapitelanfang eines Teilhaushalts fasst die nachgeordneten Positionen zusammen (z. B. alle Kultureinrichtungen) und darf dafür zwei Seiten oder mehr haben; bei kleinen Teilhaushalten reicht weniger. Muster: Seite 1 das Gemeinsame, Seite 2 Kennzahlen im Vergleich und Fragen, die alle Positionen betreffen. Seitenumbruch mit `## Titel {.neue-seite}`. Maßstab ist, dass ein Leser nach dem Kapitelanfang das Gesamtbild des Teilhaushalts kennt, ohne jeden Steckbrief zu lesen.
+
+Für die Einleitung (Teil 1–6) und die Teile A–C gilt weiter §10; ob §11 dort ebenfalls gilt, entscheidet Christian bei der Abnahme.
+
+## 12 Grundrechnung am Anfang jeder Analyse (Christian, 20.12.2026)
+
+Jede Analyse in Teil D (Kapitelanfang und Steckbrief) und jede Querschnittsanalyse beginnt mit dem Kasten **„Grundrechnung“**. Er gibt dem Leser in jedem Kapitel denselben Anker und sieht überall gleich aus (Muster T25, verbindlich). Knapp halten: keine weiteren Zeilen oder Spalten, keine Planjahre, kein Fließtext.
+
+**Verbindliche Form.** Im Markdown steht nur der Block, das Druckwerkzeug `erzeuge_pdf.py` setzt Kasten, Tabelle und Steigerungen selbst:
+
+```
+::: grundrechnung Personal [^q3]
+kosten: 55,31 | 73,76
+zuschuss: 2,0 (ü) | 2,6
+notiz: (ü) übertragen: Ist 2020 des Budgets × Anteil des Produkts im Plan 2020, Rechenweg in Anmerkung 4.
+:::
+```
+
+Gedruckt: grauer Kasten mit Titel „Grundrechnung ‹Bereich› · Mio. EUR“ und der Quellenfußnote am Titel; Tabelle mit den Zeilen Gesamtkosten und Zuschuss und den Spalten Ist 2020 | Ist 2025 | Steigerung gesamt | pro Jahr; Werte in Mio. EUR mit einer Nachkommastelle, Steigerungen fett mit einer Nachkommastelle; darunter höchstens eine Notizzeile.
+
+- **Gesamtkosten** = ordentliche Aufwendungen; **Zuschuss** = Zuschussbedarf (Aufwendungen minus Erträge). Gleiche Abgrenzung wie im übrigen Kapitel.
+- **Steigerungen rechnet das Werkzeug**, nicht der Autor: gesamt = Ist 2025 zu Ist 2020; pro Jahr = (2025/2020)^(1/5) − 1. Gerechnet wird mit den im Block angegebenen Stellen, gedruckt gerundet.
+- **Ist 2025** aus HH 2027 (Basisjahr, §7).
+- **Lücken schließen, soweit nachvollziehbar.** Reihenfolge: (1) Ist 2020 aus der Ergebnisspalte eines späteren Plans oder aus dem Jahresabschluss; (2) sonst **übertragene Rechnung**: Ist der nächsthöheren Ebene (Budget, Teilhaushalt) mal Anteil des Produkts im Plan 2020, oder eine eigene Fachzeitreihe der Verwaltung (z. B. Vorbericht). Übertragene Werte tragen „(ü)“, die Notizzeile nennt die Art, der Rechenweg steht in einer Anmerkung `[^N]`; (3) geht beides nicht sinnvoll, steht „–“ (Steigerungen dann ebenfalls „–“) und die Notizzeile sagt in einem Satz, warum.
+- **Keine Doppelrechnung.** Jeder Euro zählt in einer Grundrechnung genau einmal: Umgegliederte Bereiche (z. B. ÖPNV) werden 2020 auf die Abgrenzung 2025 zurückgerechnet, nicht altes und neues Produkt nebeneinander gezählt. Die Grundrechnung eines Kapitelanfangs ist die Summe seiner Positionen, keine zusätzliche Größe; interne Leistungsverrechnungen werden nicht zweimal erfasst.
+
+## 13 Preisstand der Einsparwirkungen (Christian, 20.12.2026)
+
+Alle Analysen (Modell Teil 6, Teil C, Teil D, Querschnitt Personal) rechnen Einsparwirkungen gleich.
+
+- **Eine Zahl: Wirkung 2032 in Euro von 2032.** Maßgeblich ist die Wirkung im Zieljahr 2032, nominal, also im selben Preisstand wie die Lücke 2032 und der Hebesatzpunkt 2032 (Teil 6). Nur diese Zahl steht in Tabellen, Grafiken, Wasserfall und Abschlussrechnung. Werte im Preisstand 2025 werden nie gegen die Lücke 2032 gestellt.
+- **Basis bleibt Ist 2025** (§7). Der Weg von 2025 nach 2032 steht im Rechenweg (Anmerkung), nicht als zweite Spalte.
+- **Fortschreibung nur mit dem Preis, nicht mit der Menge.**
+  - *Mengenhebel* (Stellen, Fälle, Plätze, Stunden): Menge × Stückkosten Ist 2025 × Preisfaktor 2025→2032. Preisfaktor = Tarif Ist 2020–2025 von 3,5 % im Jahr, also 1,035^7 = **1,27** (Beispiel: 83,9 T€ je besetzter Stelle 2025 → 106,7 T€ 2032).
+  - *Hebel auf einen Trend* (Rechtsansprüche, Kostendeckel, Drift über Tarif): Differenz zwischen Trendpfad und Pfad mit Hebel im Jahr 2032; beide Pfade sind schon nominal, kein weiterer Faktor.
+  - *Prozenthebel auf einen Block* (z. B. −25 % Sachaufwand): Prozentsatz × Wert des Blocks 2032 im Modell.
+- **Wirkung je Jahr 2028–2032**, wo ein Pfad gebraucht wird, ebenfalls nominal im jeweiligen Jahr mit demselben Preisfaktor (1,035^(Jahr−2025)).
+- **Andere Preisraten** (z. B. Entgelte über Tarif) sind Einzelannahmen nach §6 und werden als solche gekennzeichnet.
+
+## 14 Regelvorschläge sammeln und täglich vorlegen (Vorschlag T20, 21.12.2026)
+
+Regeln entstehen aus der Arbeit. Damit sie gebündelt entschieden werden:
+
+- **Sammeln.** Wer bei der Arbeit eine neue Regel braucht oder vorschlägt, trägt sie unten in die Liste „Regelvorschläge“ ein (Anlass, Vorschlag, betroffene Teile) oder meldet sie an T20.
+- **Täglich vorlegen.** T20 legt die offenen Vorschläge einmal täglich gebündelt im Abnahmeblock mit Christian vor (Christian, 21.12.2026: Abnahme eher täglich). Beschlossene Vorschläge werden ein eigener Abschnitt dieser Dokupraxis; abgelehnte werden gestrichen.
+- **Offen:** ob und wie beschlossene Regeln auf fertige Teile zurückwirken. Das entscheidet Christian.
+
+### Regelvorschläge (offen)
+
+| Nr. | Datum | Anlass | Vorschlag | betrifft |
+|---|---|---|---|---|
+| – | – | – | (keine offenen Vorschläge) | – |

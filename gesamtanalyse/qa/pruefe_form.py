@@ -38,6 +38,9 @@ QUELLENSTAND = {"original", "teilweise", "suchauszug"}  # optionales Kopffeld
 PFLICHTFELDER = ["id", "teil", "th", "produkt", "titel", "rechtsbindung",
                  "zuschussbedarf_2027_mio", "hebel_real_mio", "hebel_best_mio", "hebel_ab",
                  "ampel", "massstab", "status", "pruefstand"]
+# Aufbauphase (Christian 18.12.2026, DOKUPRAXIS §9): Formfehler sind bis zur Abnahme nur Hinweise.
+# Blockierend bleibt allein Regel 11 (--oeffentlich); Gate/Drift prüft scripts/pruefen.py. Zur Abnahme auf False setzen.
+AUFBAUPHASE = True
 EINLEITUNG = {"1", "2", "3", "4", "5", "6"}  # Einleitungsteil 1–6 unter 0_einleitung/<n>_…/ (17.12.2026, #292)
 TEILE = EINLEITUNG | {"0", "A", "B", "C", "D", "E", "AH"}  # AH = Anhang (DOKUPRAXIS §8, #308)
 RECHTSBINDUNG = {"echte Pflicht", "Pflicht mit Spielraum", "freiwillig"}
@@ -205,7 +208,7 @@ class Befund:
     @property
     def ergebnis(self):
         if self.fehler:
-            return "Nachbesserung"
+            return "bestanden, Formhinweise für die Endredaktion" if AUFBAUPHASE else "Nachbesserung"
         return "bestanden, Hinweise prüfen" if self.pruefen else "bestanden"
 
     @property
@@ -720,7 +723,7 @@ def bericht_text(b):
          f"Grafiken {b.info.get('grafiken')} · Kernaussage {b.info.get('kernsaetze', '–')} Sätze · "
          f"**Ergebnis: {b.ergebnis}**", ""]
     for regel, t in b.fehler:
-        z.append(f"- FEHLER (Regel {regel}): {t}")
+        z.append(f"- {'HINWEIS Form' if AUFBAUPHASE else 'FEHLER'} (Regel {regel}): {t}")
     for regel, t in b.pruefen:
         z.append(f"- [ ] PRÜFEN (Regel {regel}): {t}")
     if not b.fehler and not b.pruefen:
@@ -865,7 +868,7 @@ def main(argv=None):
     if a.stand:
         formstand(befunde, QA / "FORMSTAND.md")
         print("Formstand: gesamtanalyse/qa/FORMSTAND.md")
-    return 1 if any(b.fehler for b in befunde) or any(f[2] == "FEHLER" for f in funde) else 0
+    return 1 if (any(b.fehler for b in befunde) and not AUFBAUPHASE) or any(f[2] == "FEHLER" for f in funde) else 0
 
 
 if __name__ == "__main__":

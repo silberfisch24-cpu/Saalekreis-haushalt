@@ -13,11 +13,8 @@ id,teil,th,produkt,titel,stufe,paket,fundstellen,rechtsbindung,zuschussbedarf_20
 4-03,4,,,Steuerung in vier Stufen,,,,,,,,,,,S1; S2; S3; S4; S5; GG8; GG9,Entwurf,,teilweise,0,0_einleitung/4_leitlinien/4-03_steuerung.md
 4-04,4,,,Leistungen mit Rechtsanspruch,,,,,,,,,,,L1; L2; L3; L4; L5; L6; GG5; GG6; GG7; GG8; GG10,Entwurf,,teilweise,0,0_einleitung/4_leitlinien/4-04_rechtsanspruch.md
 4-05,4,,,Einwände gegen ein Konzept und Antworten,,,,,,,,,,,GG2; GG3; GG5; K5; K6; L5,Entwurf,,teilweise,0,0_einleitung/4_leitlinien/4-05_einwaende.md
-5-01,5,,,Grundprinzipien GP1–GP6,,,,,,,,,,,,Entwurf,,teilweise,0,0_einleitung/5_grundprinzipien/5-01_grundprinzipien.md
-6-01,6,,,Rahmen und Kostentrend (Annahmen 1–4),,,,,,,,,,,,Entwurf,,original,1,0_einleitung/6_grundannahmen/6-01_rahmen_trend.md
-6-02,6,,,Einnahmen (Annahmen 5–8),,,,,,,,,,,,Entwurf,,original,2,0_einleitung/6_grundannahmen/6-02_einnahmen.md
-6-03,6,,,Ausgaben (Annahmen 9–13),,,,,,,,,,,,Entwurf,,original,2,0_einleitung/6_grundannahmen/6-03_ausgaben.md
-6-04,6,,,Rechenregeln des Modells (Annahmen 14–18),,,,,,,,,,,,Entwurf,,original,0,0_einleitung/6_grundannahmen/6-04_rechenregeln.md
+5-01,5,,,Die sechs Grundprinzipien,,,,,,,,,,,,Entwurf,,teilweise,0,0_einleitung/5_grundprinzipien/5-01_grundprinzipien.md
+6-01,6,,,"Die fünf Annahmen, die das Ergebnis bewegen",,,,,,,,,,,,Entwurf,,original,0,0_einleitung/6_grundannahmen/6-01_fuenf_annahmen.md
 0-01,0,,,Maßstab Konsolidierung,voll,0,G3 6; G3 7; G3 8; G6 2.4; G6 2.9; G5 übergreifend 10; ROH 28,,,,,,,,,Entwurf,,teilweise,0,0_massstab/MASSSTAB.md
 0-02,0,,,Drei Rechtsbindungsstufen,kurz,0,G0 K (E-010 E-012); G2 1.1; G2 5.2; G6 3; KONZEPT 2,,,,,,,,,Entwurf,,original,0,0_massstab/RECHTSBINDUNG.md
 0-03,0,,,Vertiefung am PC,kurz,0,G3 6.3; G3 7.3; G3 8.3; G5 übergreifend 10; G6 4 (Daten),,,,,,,,,Entwurf,,teilweise,0,0_massstab/VERTIEFUNG.md

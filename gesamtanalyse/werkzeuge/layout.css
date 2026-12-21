@@ -44,6 +44,11 @@ figure svg{display:block;width:100%;height:auto}
 .bfc{display:grid;grid-template-columns:1fr 1fr 1fr;gap:5mm;margin-top:2mm}
 .bfc .spalte{font-size:9pt}
 .fuss{margin-top:auto;padding-top:2mm;border-top:1px solid var(--line);font-size:7.2pt;color:var(--muted);line-height:1.4}
+.fnote{margin-bottom:.6mm}
+.fnote.quellen{line-height:1.35}
+.qnote{white-space:normal}
+.fnote sup,sup.fn{font-size:.7em;line-height:0}
+figcaption sup.fn{color:var(--muted);font-weight:400;margin-left:.3mm}
 .fuss b{color:var(--fg);font-weight:600}
 /* Kurzsteckbrief: halbe Seite */
 .kurzseite{gap:6mm}
@@ -62,3 +67,36 @@ figure svg{display:block;width:100%;height:auto}
 .befunde li{margin-bottom:2mm}
 .muster-hinweis{margin-top:auto;font-size:8pt;color:var(--schlecht);text-transform:uppercase;letter-spacing:.08em}
 .fehlt{border:1px solid var(--schlecht);padding:3mm;color:var(--schlecht)}
+/* Lesefassung Einleitung: Dokumente fließen, je Teil neue Seite */
+.lesen{min-height:auto}
+.lesedok{margin-bottom:6mm}
+.lesedok h1.dok{font-size:15pt;margin:6mm 0 1mm;padding-top:3mm;border-top:1.5px solid var(--line)}
+.lesedok .eyebrow{margin-bottom:2mm}
+.fuss.lesen{margin-top:2mm}
+.inhalt{list-style:none;padding-left:0}
+.inhalt li{margin-bottom:1.5mm}
+.inhalt ul{margin-top:1mm;font-weight:400}
+.wegweiser{width:95mm;margin:1mm 0 3mm}
+.wegweiser svg{display:block;width:100%;height:auto}
+
+.beispiel{background:#eef1f0;border-left:3px solid #6e7b77;padding:6px 10px;margin:8px 0;font-size:0.92em}
+
+/* Lesefassung 18.12.2026: jedes Dokument eigene Seite, Fußnoten am unteren Seitenrand */
+.seite.lesen{min-height:262mm}
+.lesedok{display:flex;flex-direction:column;flex:1;margin:0}
+.lesedok h1.dok{border-top:0;padding-top:0;margin-top:2mm}
+.fuss.lesen{margin-top:auto;padding-top:2mm}
+.wegweiser{width:110mm}
+.seite.lesen figure svg{max-height:85mm}
+
+/* DOKUPRAXIS §12 Grundrechnung (Muster T25, 20.12.2026) */
+.grundrechnung{background:var(--sunken);border-left:1.5mm solid var(--accent);padding:2.5mm 4mm 2mm;margin:2mm 0 4mm;break-inside:avoid}
+.grundrechnung .gr-titel{font-family:var(--f-head);font-weight:600;font-size:10pt;margin-bottom:1mm}
+.grundrechnung .gr-titel .gr-einheit{font-weight:400;color:var(--muted);font-family:var(--f-body);font-size:8.5pt}
+.grundrechnung table{margin:0;font-size:9.4pt;width:auto;min-width:120mm}
+.grundrechnung th,.grundrechnung td{border-bottom:1px solid var(--line);padding:1mm 3mm}
+.grundrechnung tr:last-child td{border-bottom:none}
+.grundrechnung td.z,.grundrechnung th.z{text-align:right;font-variant-numeric:tabular-nums}
+.grundrechnung td.s{font-weight:600}
+.grundrechnung .gr-notiz{font-size:7.8pt;color:var(--muted);margin-top:1.2mm}
+.grundrechnung .ue{font-size:.8em;color:var(--muted)}

@@ -115,6 +115,14 @@ Nicht gefunden: Nachträge 2021 und 2023 (keine Vorlage im Ratsinfo). WP 2023 Te
   `raw/pdf/2024_Beschluss_HH-Plan_Teil-I-II_vollstaendig.pdf`. Ergänzt die Kurzfassung. Teilhaushalte S. 273–769: 152 Produkte
   mit Spalte „Ergebnis 2022“ (Ist je Produkt und Konto), Plan 2023/2024, Finanzplanung bis 2027. Damit ist das Ist 2022 je Produkt verfügbar.
 
+### Ergänzung 21.12.2026 (T29): HH 2022 Entwurf mit Produktplänen (Ist 2020 je Produkt)
+- Der beschlossene HH-Plan 2022 im Repo enthält nur Teilhaushalte, die Jahresabschlüsse 2019–2021 keine Teilrechnungen je Produkt.
+  Übernommen aus Drive: `raw/pdf/2022_Entwurf_HH-Plan_Lesefassung.pdf` (Entwurf, Stand 13.09.2021, 712 S.).
+  Teilergebnispläne S. 261–709: 137 Produkte mit Spalte „Ergebnis 2020“. **Stand = Entwurf, vor Feststellung JA 2020:**
+  Ergebnis 2020 als vorläufiges Ist kennzeichnen.
+- Ist 2019 je Produkt: `raw/pdf/2021_Entwurf_HH-Plan_Teil-I-II.pdf`, Teilergebnispläne S. 265–711, 135 Produkte mit Spalte „Ergebnis 2019“
+  (Entwurf vom 07.10.2020, vor Feststellung JA 2019: vorläufiges Ist).
+
 ## Google Drive (Bestand Christian)
 | Datei | Drive-ID | Status |
 |---|---|---|

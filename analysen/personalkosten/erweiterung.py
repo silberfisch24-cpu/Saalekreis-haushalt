@@ -27,7 +27,11 @@ BESETZT_2025 = 879.862      # besetzte Stellen 30.06.2025 gesamt, HH2027_T1 S. 3
 ABGAENGE_ALTER = {2028: 3, 2029: 12, 2030: 26, 2031: 29, 2032: 27}   # HH2027_T1 S. 41
 WIEDERBESETZUNG_MONATE = 3
 WEGFALL_VARIANTEN = {"alle": 1.0, "Kompromiss": 0.5, "keine": 0.0}  # Anteil weicher Stellen, der bei Fristende wegfällt
-FLUKTUATION = 0.04          # T19-Annahme (Christian 17.12.): Obergrenze Stellenabbau über Abgänge
+SONSTIGE_ABGAENGE = 0.02    # [E] Einzelannahme (Christian 21.12.2026): sonstige Abgänge je Jahr in % der besetzten Stellen,
+                            # zusätzlich zu den Altersabgängen; Ist 2022: 76 Abgänge, davon 26 Renten (JA2022 S. 49)
+AUSGENOMMEN = ("36331", "36332", "36341", "36342", "36343", "36363")  # Fallsteuerung/ASD Hilfen zur Erziehung:
+                            # frei werdende Stellen werden dort immer nachbesetzt (nicht einsparbar)
+TSP = ROOT / "analysen/personal/zeitreihe/ergebnis/teilstellenplaene.csv"   # T4-Erfassung Teilstellenpläne
 MUSIKSCHULE = "Musikschul"
 # Durchschnittliche Zahl der Beamten (Köpfe) und davon in der Ruhephase der Altersteilzeit, Jahresabschluss Anhang 2.10
 JA_BEAMTE = {2021: (93.00, 8.50, "JA2024 S. 36"), 2022: (89.00, 11.75, "JA2024 S. 36"), 2023: (83.50, 9.25, "JA2024 S. 36"),
@@ -292,7 +296,15 @@ def projektion(k, z10, fz):
 
     m0 = pfad()
     frei = pfad(m=0.0)
-    abbau = {j: min(abbau_ziel * (j - 2027) / 5, FLUKTUATION * b27 * (j - 2027)) for j in jahre}
+    # frei werdende Stellen je Jahr (Christian 21.12.2026): Altersabgänge (S. 41) + sonstige Abgänge [E]; Fallsteuerung/ASD ausgenommen
+    with open(TSP, encoding="utf-8") as fh:
+        tsp = [z for z in csv.DictReader(fh, delimiter=";") if z["haushaltsjahr"] == "2027"]
+    b_ausg = sum(float(z["ist_30_06_vj"]) for z in tsp if z["produkt_nr"] in AUSGENOMMEN)
+    anteil_einsparbar = 1 - b_ausg / b27
+    renten_e = {j: ABGAENGE_ALTER.get(j, 0) * anteil_einsparbar for j in jahre}
+    sonst_e = {j: (SONSTIGE_ABGAENGE * (b27 - b_ausg) if j >= 2028 else 0.0) for j in jahre}
+    optionen_kum = {j: sum(renten_e[i] + sonst_e[i] for i in jahre if i <= j) for j in jahre}
+    abbau = {j: min(abbau_ziel * (j - 2027) / 5, optionen_kum[j]) for j in jahre}
     l_stellen = {j: frei[j] - abbau[j] * je_stelle(j) for j in jahre}
     l_mix = pfad(r=g_r / 2)
     wieder = {}
@@ -321,7 +333,7 @@ def projektion(k, z10, fz):
 
     h("P1", "Stellenzahl ab 2027 einfrieren", frei, f"besetzte Stellen bleiben bei {de(b27, 1)} (30.06.2026)")
     h("P2", "Stellen einfrieren und bis 2032 auf Soll 2022 senken (über Abgänge)", l_stellen,
-      f"−{de(abbau_ziel, 1)} Stellen (Soll 2027 {de(soll[2027], 1)} → Soll 2022 {de(soll[2022], 1)}) gleichmäßig, höchstens {de(100 * FLUKTUATION)} % Abgänge/Jahr; keine Kündigungen")
+      f"−{de(abbau_ziel, 1)} Stellen (Soll 2027 {de(soll[2027], 1)} → Soll 2022 {de(soll[2022], 1)}) gleichmäßig, höchstens so viele wie frei werden (Altersabgänge + {de(100 * SONSTIGE_ABGAENGE)} % sonstige [E], ohne Fallsteuerung/ASD); keine Kündigungen")
     h("P3", "Einstufung/Struktur: Drift halbiert", l_mix, f"Rest {de(100 * g_r, 2)} %/J → {de(50 * g_r, 2)} %/J")
     h("P4", f"Altersabgänge {WIEDERBESETZUNG_MONATE} Monate später besetzen", {j: m0[j] - wieder[j] for j in jahre},
       "Abgänge HH2027_T1 S. 41 je Jahr")
@@ -331,25 +343,26 @@ def projektion(k, z10, fz):
     h("Paket", "Dämpfungspaket P2 + P3 + P4 (P5 steckt in P2)", paket, "Summe; befristete Abgänge zählen zum Stellenziel; verzögert besetzt werden nur Altersabgänge, deren Stelle nicht wegfällt")
     # Abbau in Christians Reihenfolge (20.12.2026): 1 befristete und Projektstellen nach Fristende, 2 Musikschule (Frist 2027),
     # 3 allgemeine Abgänge, 4 Altersabgänge; Ziel −abbau_ziel besetzte Stellen bis 2032, so früh wie die Quellen es zulassen
-    quelle = {j: {"befristet_projekt": 0.0, "musikschule": 0.0, "renten": float(ABGAENGE_ALTER.get(j, 0))} for j in jahre}
+    quelle = {j: {"befristet_projekt": 0.0, "musikschule": 0.0, "sonstige": sonst_e[j], "renten": renten_e[j]} for j in jahre}
     for z in fz:
         if z["befristet_bis_jahr"].isdigit() and int(z["befristet_bis_jahr"]) + 1 in quelle:
             sp = "musikschule" if z["art"] == "Musikschule" else "befristet_projekt"
             quelle[int(z["befristet_bis_jahr"]) + 1][sp] += float(z["vze_besetzt_01_10_2026"])
-    pfad_r, kum, cum = [], {"befristet_projekt": 0.0, "musikschule": 0.0, "renten": 0.0}, 0.0
+    pfad_r, kum, cum = [], {"befristet_projekt": 0.0, "musikschule": 0.0, "sonstige": 0.0, "renten": 0.0}, 0.0
     for j in jahre:
         if j == 2027:
             continue
         for q in kum:
             kum[q] += quelle[j][q]
         rest_ziel_linear = abbau[j]
-        verfuegbar = kum["befristet_projekt"] + kum["musikschule"] + kum["renten"]
-        cum = min(abbau_ziel, verfuegbar)
-        renten_noetig = max(0.0, min(kum["renten"], cum - kum["befristet_projekt"] - kum["musikschule"]))
-        cum_oms = min(abbau_ziel, kum["befristet_projekt"] + kum["renten"])
-        renten_oms = max(0.0, min(kum["renten"], cum_oms - kum["befristet_projekt"]))
+        vorn = kum["befristet_projekt"] + kum["musikschule"] + kum["sonstige"]
+        cum = min(abbau_ziel, vorn + kum["renten"])
+        renten_noetig = max(0.0, min(kum["renten"], cum - vorn))
+        vorn_oms = kum["befristet_projekt"] + kum["sonstige"]
+        cum_oms = min(abbau_ziel, vorn_oms + kum["renten"])
+        renten_oms = max(0.0, min(kum["renten"], cum_oms - vorn_oms))
         pfad_r.append({"jahr": j, "befristet_projekt_kum": round(kum["befristet_projekt"], 1), "musikschule_kum": round(kum["musikschule"], 1),
-                       "renten_kum": round(kum["renten"], 1), "abbau_reihenfolge_kum": round(cum, 1),
+                       "sonstige_kum": round(kum["sonstige"], 1), "renten_kum": round(kum["renten"], 1), "abbau_reihenfolge_kum": round(cum, 1),
                        "abbau_gleichmaessig_kum": round(rest_ziel_linear, 1), "davon_renten_genutzt": round(renten_noetig, 1),
                        "renten_nachbesetzbar": round(kum["renten"] - renten_noetig, 1),
                        "abbau_ohne_musikschule_kum": round(cum_oms, 1), "renten_nachbesetzbar_ohne_musikschule": round(kum["renten"] - renten_oms, 1),
@@ -360,16 +373,19 @@ def projektion(k, z10, fz):
     # Was nicht wegfällt (Entfristung, Verlängerung), muss über Renten ausgeglichen werden.
     pfad_v = []
     for variante, anteil in WEGFALL_VARIANTEN.items():
-        kv = {"befristet_projekt": 0.0, "musikschule": 0.0, "renten": 0.0}
+        kv = {"befristet_projekt": 0.0, "musikschule": 0.0, "sonstige": 0.0, "renten": 0.0}
         for j in jahre:
             if j == 2027:
                 continue
             for q in kv:
-                kv[q] += quelle[j][q] * (anteil if q != "renten" else 1.0)
-            cum_v = min(abbau_ziel, kv["befristet_projekt"] + kv["musikschule"] + kv["renten"])
-            r_v = max(0.0, min(kv["renten"], cum_v - kv["befristet_projekt"] - kv["musikschule"]))
+                kv[q] += quelle[j][q] * (anteil if q in ("befristet_projekt", "musikschule") else 1.0)
+            vorn_v = kv["befristet_projekt"] + kv["musikschule"]
+            cum_v = min(abbau_ziel, vorn_v + kv["sonstige"] + kv["renten"])
+            s_v = max(0.0, min(kv["sonstige"], cum_v - vorn_v))          # 3 sonstige Abgänge vor 4 Renten
+            r_v = max(0.0, min(kv["renten"], cum_v - vorn_v - s_v))
             pfad_v.append({"variante": variante, "anteil_wegfall": anteil, "jahr": j,
                            "befristet_projekt_kum": round(kv["befristet_projekt"], 1), "musikschule_kum": round(kv["musikschule"], 1),
+                           "sonstige_kum": round(kv["sonstige"], 1), "davon_sonstige_genutzt": round(s_v, 1),
                            "renten_kum": round(kv["renten"], 1), "davon_renten_genutzt": round(r_v, 1),
                            "renten_nachbesetzbar": round(kv["renten"] - r_v, 1), "abbau_kum": round(cum_v, 1),
                            "ersparnis_mio": round(cum_v * je_stelle(j) / 1e6, 2)})
@@ -377,6 +393,7 @@ def projektion(k, z10, fz):
     kenn = {"g_p": g_p, "g_t": g_t, "g_m": g_m, "g_r": g_r, "g_r_hist": g_r_hist, "je25": je25, "je32": je_stelle(2032), "je27": je27, "b27": b27, "abbau_ziel": abbau_ziel,
             "bes2020": bes[2020], "bes2025": bes[2025], "g_m0": cagr(m0[2027], m0[2032], 5),
             "g_paket": cagr(paket[2027], paket[2032], 5), "g_frei": cagr(frei[2027], frei[2032], 5),
+            "b_ausgenommen": b_ausg, "anteil_einsparbar": anteil_einsparbar, "sonstige_je_jahr": sonst_e[2028],
             "g_frei_mix": (1 + TARIF_AB_2028) * (1 + g_r / 2) - 1, "g_b1": cagr(t19[("B1-a", 2027)], t19[("B1-a", 2032)], 5)}
     return zeilen, hebel, kenn, pfad_r
 

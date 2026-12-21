@@ -80,7 +80,7 @@ In 10 Produkten war an allen vier Stichtagen mindestens eine ganze Stelle frei, 
 | Eingliederungshilfe nach SGB IX | 37,4 | 2,4 | 6,2 |
 | Fahrerlaubnisse, Kfz-Angelegenheiten | 38,5 | 2,2 | 5,6 |
 
-**Rechnung.** Bei 4 % Abgängen im Jahr und sechs Monaten bis zur Wiederbesetzung wären rund 20 Stellen frei. Tatsächlich sind es
+**Rechnung.** 2022 und 2023 verließen 76 und 92 Beschäftigte die Verwaltung.[^8] Bei sechs Monaten bis zur Wiederbesetzung wären rund 42 Stellen frei. Tatsächlich sind es
 rund 105. Würden die 44 durchgehend freien Stellen besetzt, kostete das rund
 3,7 Mio. EUR im Jahr.[^8]
 
@@ -110,35 +110,43 @@ Wirkung im Preisstand 2032, Basis Ist 2025.[^10]
 Kündigungen braucht es dafür nicht, der Abbau läuft über Fristenden und Abgänge. Der Weg unten ist ein Kompromiss:
 Die Hälfte der befristeten, Projekt- und Musikschulstellen läuft aus, die andere Hälfte wird verlängert oder entfristet.
 
+**Was frei wird.** Die Renten sind recht sicher bekannt: bis 2032 91 Stellen ohne Fallsteuerung.
+Dazu kommen sonstige Abgänge wie Kündigungen und Wechsel. *Annahme: 2 % der besetzten Stellen im Jahr*, also rund
+17 Stellen im Jahr. Stellen der Fallsteuerung in den Hilfen zur Erziehung werden immer nachbesetzt und zählen nicht mit.[^12]
+
 | Schritt | wann | besetzte Stellen weniger |
 |---|---|---:|
 | 0 Durchgehend freie Stellen streichen | 2027 | 0 (aber 44 Stellen weniger im Plan) |
 | 1 Hälfte der befristeten und Projektstellen bei Fristende auslaufen lassen | 2027–2031 | 19 |
 | 2 Hälfte der Musikschulstellen auslaufen lassen | Ende 2027 | 7 |
-| 3 Allgemeine Abgänge nur nach Prüfung nachbesetzen | laufend | Reserve |
-| 4 Renten nur teilweise nachbesetzen | 2028–2031 | 64 von 97 |
-| **zusammen** | **2031 erreicht** | **89** |
+| 3 Sonstige Abgänge nur nach Prüfung nachbesetzen | 2028–2032 | 64 von 87 |
+| 4 Renten nur bei Bedarf nicht nachbesetzen (Reserve) | 2028–2032 | 0 von 91 |
+| **zusammen** | **2030 erreicht** | **89** |
 
 **Zwei Regeln.**
-1. *Früher Abbau spart mehr als später.* Jede befristete Stelle, die bei Fristende ausläuft, statt später durch eine Rente ausgeglichen zu werden,
+1. *Früher Abbau spart mehr als später.* Jede befristete Stelle, die bei Fristende ausläuft, statt später durch einen anderen Abgang ausgeglichen zu werden,
    spart bis 2032 im Schnitt rund
-   0,29 Mio. EUR mehr.
-2. *Jeder Verbleib hat einen Gegeneffekt.* Jede verlängerte oder entfristete Stelle muss durch eine Rente ausgeglichen werden,
-   die dann nicht nachbesetzt wird.
+   0,15 Mio. EUR mehr.
+2. *Jeder Verbleib hat einen Gegeneffekt.* Jede verlängerte oder entfristete Stelle muss durch einen anderen Abgang ausgeglichen werden,
+   dessen Stelle dann nicht nachbesetzt wird.
 
-| Annahme für befristete, Projekt- und Musikschulstellen | Ziel erreicht | Renten nachbesetzbar | Ersparnis 2028–2032 |
+| Annahme für befristete, Projekt- und Musikschulstellen | Ziel erreicht | Abgänge nachbesetzbar bis 2032 | Ersparnis 2028–2032 |
 |---|---|---:|---:|
-| alle laufen aus | 2030 | 58 von 97 | 37,3 Mio. EUR |
-| **Kompromiss: die Hälfte läuft aus** | **2031** | **33 von 97** | **30,9 Mio. EUR** |
-| keine läuft aus | 2032 | 8 von 97 | 22,6 Mio. EUR |
+| alle laufen aus | 2029 | 140 von 178 | 41,6 Mio. EUR |
+| **Kompromiss: die Hälfte läuft aus** | **2030** | **114 von 178** | **38,2 Mio. EUR** |
+| keine läuft aus | 2030 | 89 von 178 | 34,2 Mio. EUR |
 
-**Warum diese Reihenfolge.** Befristete Stellen enden ohnehin, niemand verliert eine Dauerstelle. Die Renten kommen erst ab 2029 in großer Zahl.
-Bis dahin bleibt Zeit, Aufgaben zu prüfen, Personal umzusetzen und Abläufe umzubauen. Allgemeine Abgänge braucht es rechnerisch nicht, sie bleiben Reserve.
+Ohne sonstige Abgänge (Annahme 0 %) würde das Ziel erst 2031 erreicht, und die meisten Renten dürften nicht nachbesetzt werden.
+
+**Warum diese Reihenfolge.** Befristete Stellen enden ohnehin, niemand verliert eine Dauerstelle. Sonstige Abgänge gibt es jedes Jahr, sie sind der laufende Hebel:
+Jede Nachbesetzung wird geprüft. Die Annahme von 2 % ist vorsichtig, 2022 gingen 76 Beschäftigte, nur 26 davon in Rente.
+Die Renten kommen erst ab 2029 in großer Zahl. Sie bleiben Reserve, falls weniger Beschäftigte gehen als angenommen,
+und geben Zeit, Aufgaben zu prüfen, Personal umzusetzen und Abläufe umzubauen.
 
 **Warum die freien Stellen davor stehen.** Sie zählen nicht zu den 89, weil dort niemand arbeitet und heute nichts gespart wird.
 Ohne Streichung kann die Verwaltung sie aber jederzeit besetzen, wie 2026 geschehen. Dann würde jeder Abbau an anderer Stelle wieder aufgefüllt.
 
-**Wirkung.** Gegenüber eingefrorenen Stellen spart der Kompromiss 2028–2032 zusammen 30,9 Mio. EUR, 2032 allein 9,5 Mio. EUR.[^12]
+**Wirkung.** Gegenüber eingefrorenen Stellen spart der Kompromiss 2028–2032 zusammen 38,2 Mio. EUR, 2032 allein 9,5 Mio. EUR.[^12]
 Läuft der Trend weiter, kostet das Personal 2032 109,1 Mio. EUR. Mit dem Abbau, einer halbierten Strukturdrift und späterer
 Wiederbesetzung sind es 88,8 Mio. EUR. Der Plan 2027 rechnet ab 2028 nur mit 2,1 % Wachstum im Jahr.
 Ohne diesen Weg ist er nicht zu halten.
@@ -148,7 +156,7 @@ Ohne diesen Weg ist er nicht zu halten.
 1. **Stellen statt Einstufung.** Der Kreis steuert die Personalkosten über die Zahl der Stellen. Die Einstufung ist ein Nebenschauplatz.
    Der Aufbau hat sich 2026 noch beschleunigt.
 2. **Fristenden als Entscheidungen nutzen.** Bis 2028 enden die Fristen der meisten befristeten, Projekt- und Musikschulstellen.
-   Jede Verlängerung oder Entfristung braucht eine Begründung und kostet eine Rentenstelle, die nicht nachbesetzt wird.
+   Jede Verlängerung oder Entfristung braucht eine Begründung und kostet einen anderen Abgang, der nicht nachbesetzt wird.
 3. **Durchgehend freie Stellen prüfen.** Die rund 44 Stellen, die seit vier Jahren frei sind, begründen oder mit „künftig wegfallend“ versehen.
 4. **Neue Stellen nur mit Gegenrechnung.** Seit 2020 kamen fast nur Stellen hinzu. Neue Stellen in Querschnittsaufgaben sollten mit dem
    Wegfall anderer Stellen oder einer belegten Entlastung verbunden sein.
@@ -220,11 +228,11 @@ Verschoben ist je Planjahr das Kleinere aus Abgängen und Zugängen innerhalb de
 [^5]: Teilstellenpläne (Anlagen zu den Teilplänen), Soll: HH 2020 (Textfassung), HH 2025 (HH2025_T1 S. 140–278), HH 2026 (HH2026_T1 S. 146–284), Plan 2027 (HH2027_T1 S. 138–277); besetzt am 30.06. aus der Vorjahresspalte des Folgeplans; Ämter nach HH2027_T1 S. 15; `out/stellen_ebenen.csv`, `out/stellen_top3.csv`. Die Summen der Teilstellenpläne weichen 2020 leicht vom Gesamtstellenplan ab (906,6 Stellen, 808,9 besetzt, Vorjahresspalte HH2021_T1); für die Aufteilung nach Teilhaushalt, Amt und Produkt gibt es nur die Teilstellenpläne.
 [^6]: Mehr besetzte Stellen 30.06.2025 → 30.06.2026 × Aufwand je besetzter Stelle 2025 (Fußnote 8); Plan 2027 HH2027_T1 S. 120.
 [^7]: Frei = Soll minus besetzt am 30.06., jeweils aus der Vorjahresspalte der Teilstellenpläne 2024–2027 (Stellenanteile, Teilzeit zählt anteilig); durchgehend frei = kleinster Wert der vier Stichtage je Produkt; `out/stellen_frei_stichtage.csv`, `out/stellen_dauerhaft_frei.csv`.
-[^8]: Aufwand je besetzter Stelle 2025 = Personalaufwand Zeile 10 (HH2027_T1 S. 120) / 879,862 besetzte Stellen (HH2027_T1 S. 38) = 83,9 TEUR; Abgänge 4 % wie Modellannahme.
+[^8]: Aufwand je besetzter Stelle 2025 = Personalaufwand Zeile 10 (HH2027_T1 S. 120) / 879,862 besetzte Stellen (HH2027_T1 S. 38) = 83,9 TEUR. Abgänge insgesamt: 2022 76, davon 26 Renten (JA2022 S. 49); 2023 92 (JA2023 S. 54).
 [^9]: Der Ansatz 2025 deckte das Soll nur zu 89 %, gemessen an den Kosten je besetzter Stelle (analysen/personal/zeitreihe/BERICHT_ZEITREIHE.md).
 [^10]: Wert Ist 2025 (Aufwand je besetzter Stelle wie Fußnote 8, Rechenweg je Zeile `out/stellschrauben.csv`) × 1,035^7 = Preisstand 2032 (Tarifsteigerung 3,5 % im Jahr); 10 Stellen: 0,84 Mio. EUR × 1,27.
 [^11]: Zeile 10 Gesamtergebnisplan (HH2022_HP bis HH2027_T1); Trend ab Plan 2027 wie Teil 6 (Fortschreibung 2020–2025 mit Stellenentwicklung, 5,9 % im Jahr); Preisstand nach einheitlicher Regel: Tarif 3,5 % im Jahr, Kosten je Stelle = Ist 2025 × 1,035^(Jahr−2025), 2032 106,7 TEUR. Der Plan 2027 liegt je besetzter Stelle 1,1 % unter diesem Pfad. Dämpfungspaket ohne Doppelzählung; `out/projektion.csv`, `out/projektion_hebel.csv`.
-[^12]: Besetzte befristete und Projektstellen am 01.10.2026 nach Fristende (Kompromiss: die Hälfte), Musikschule 13,4 besetzte Stellen ab 2028 (Kompromiss: 6,7), Renten HH2027_T1 S. 41; Ziel = Rückführung auf Soll 2022; `out/abbaupfad_reihenfolge.csv`.
+[^12]: Besetzte befristete und Projektstellen am 01.10.2026 nach Fristende (Kompromiss: die Hälfte), Musikschule 13,4 besetzte Stellen ab 2028 (Kompromiss: 6,7), Renten HH2027_T1 S. 41 (2028 3, 2029 12, 2030 26, 2031 29, 2032 27); sonstige Abgänge [Annahme] 2 % der besetzten Stellen 30.06.2026 ohne Fallsteuerung/ASD Hilfen zur Erziehung (Produkte 36331, 36332, 36341, 36342, 36343, 36363: 53,2 besetzte Stellen, Teilstellenpläne Plan 2027), Renten ebenso anteilig ohne diese Stellen; Ist 2022: 76 Abgänge, davon 26 Renten (JA2022 S. 49); Reihenfolge der Nutzung 1–4; Ziel = Rückführung auf Soll 2022; `out/abbaupfad_reihenfolge.csv`.
 [^13]: Stellenplan Teil B, Spalte Soll, HH2022_HP bis HH2027_T1.
 [^14]: Vermerke im Stellenplan HH 2020–2027; Wert je Jahr = Zahl der Stellen × Abstand der Tabellenwerte 2025 (Tarif Stufe 3 bis 6) × 12,75 Monate × Arbeitgeberanteil; `out/neubewertungen.csv`.
 [^15]: HH2022_HP S. 39.

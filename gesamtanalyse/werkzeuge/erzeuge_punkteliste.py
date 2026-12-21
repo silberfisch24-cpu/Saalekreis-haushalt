@@ -5,7 +5,7 @@ Aufruf aus dem Repo-Root:  python3 -I gesamtanalyse/werkzeuge/erzeuge_punktelist
 Eingänge
   - db/haushalt.sqlite: Zuschussbedarf je Produkt Plan 2027 = −(Ergebnisplan Zeile 25, Ansatz 2027, HH2027_T1)
   - data/aufgabenart.csv: Einstufung T5 als Vorbefund (nicht die Rechtsbindungsstufe der Gesamtanalyse)
-  - 01_inventar/punkte_themen.csv: Punkte der Teile 0, A, B, C, E (von Hand, Quelle Inventar G0–G6 und PUNKTE_ROH.md)
+  - 01_inventar/punkte_themen.csv: Punkte der Teile 0, A, B, C, V, E (von Hand, Quelle Inventar G0–G6 und PUNKTE_ROH.md)
   - 01_inventar/punkte_produkte.csv: Fundstellen und Kurztitel je Produkt (von Hand, Quelle Inventar)
 Ausgänge
   - 01_inventar/punkteliste.csv (alle Spalten, Arbeitsliste T20.I; Planliste für register.py)
@@ -30,8 +30,8 @@ VOLL, KURZ = 1_000_000, 250_000
 PAKET = {"01": "D01-03", "02": "D01-03", "03": "D01-03", "04": "D04", "05": "D05",
          "06": "D06", "07": "D07", "08": "D08-09", "09": "D08-09"}
 STUFEN = ["voll", "kurz", "Sammelzeile"]
-TEILE = ["0", "A", "B", "C", "D", "E"]
-TEIL_NAME = {"0": "0 Maßstab", "A": "A Datenlage", "B": "B Gesamtlage", "C": "C Risiken, Szenarien",
+TEILE = ["0", "A", "B", "C", "V", "D", "E"]
+TEIL_NAME = {"0": "0 Maßstab", "A": "A Datenlage", "B": "B Gesamtlage", "C": "C Risiken, Szenarien", "V": "V Vermögen, Investitionen",
              "D": "D Einzelanalysen", "E": "E Querschnitt"}
 LISTE_SPALTEN = ["id", "teil", "th", "produkt", "titel", "stufe", "paket", "fundstellen",
                  "zuschussbedarf_2027_mio", "beleg", "einstufung_t5", "umfang"]

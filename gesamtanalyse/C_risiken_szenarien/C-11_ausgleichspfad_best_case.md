@@ -27,7 +27,7 @@ Für einen Ausgleich 2032 muss der Fehlbetrag 2027 von 35,0 Mio. EUR[^q1] in fü
 
 ## Chancen (Best Case)
 
-- Best Case (Szenario a): Stellen auf den Stand 2022 bis 2032 nur über Abgänge, 10 % Aufgabenkritik außerhalb echter Pflichten, freiwillige Leistungen −50 %, Entgelte nach Zieldeckung, Zuschussbedarf höchstens +2 % im Jahr; mit rund 5 Hebesatzpunkten ist der Ausgleich 2032 erreichbar [R][M][^q7]. Noch nicht vom Auftraggeber bestätigt [M]: Abgrenzung echte Pflicht, 4 % Fluktuation, Leuna ab 2030. Voraussetzung: beschlossene Maßnahmenliste mit Betrag und Jahr, halbjährlicher Bericht (GG3, GG4, K5 in Teil 0) [KI].
+- Best Case (Szenario a): Stellen auf den Stand 2022 bis 2032 nur über Abgänge, 10 % Aufgabenkritik außerhalb echter Pflichten, freiwillige Leistungen −50 %, Entgelte nach Zieldeckung, Zuschussbedarf höchstens +2 % im Jahr; mit rund 5 Hebesatzpunkten ist der Ausgleich 2032 erreichbar [R][M][^q7]. Bestätigt sind Leuna ab 2030 und die Abgrenzung echte Pflicht als Arbeitsliste; Stellen werden frei durch die Altersabgänge laut Haushaltsplan 2027 plus 2 % sonstige Abgänge der besetzten Stellen [M]. Das Stellenziel 2032 wird damit ebenso erreicht wie mit der früheren Annahme von 4 %. Voraussetzung: beschlossene Maßnahmenliste mit Betrag und Jahr, halbjährlicher Bericht (GG3, GG4, K5 in Teil 0) [KI].
 
 [^q1]: HH2027_T1 S. 120.
 [^q2]: T19 S4b.
@@ -43,7 +43,7 @@ Für einen Ausgleich 2032 muss der Fehlbetrag 2027 von 35,0 Mio. EUR[^q1] in fü
 
 - Pfad [M]: −35,0 Mio. EUR (2027) linear auf 0 (2032), Schritte von 7,0 Mio. EUR. Nötige Verbesserung = Pfad minus korrigierte Planung (C-10) [R].
 - Pakete [R] (T19 S6): 1 „Dämpfen“ (Personalzuwachs halbiert, 5 % Aufgabenkritik, Entgelte) 2032 −93,0; 2 „Konsequent“ (Stellen wie 2022, 10 % Aufgabenkritik, freiwillige −50 %, Entgelte) −82,4; 3 Deckel +2 % −48,4 Mio. EUR.
-- Best Case [R] (T19 S6a, Variante B, Deckel 2 %): 2032 −15,9 Mio. EUR, im Fall c −29,9 Mio. EUR (gut 10 Punkte). Annahmen [M] (T19 S13): Entgelte ohne Nachfragerückgang; noch nicht vom Auftraggeber bestätigt sind Fluktuation 4 % (T19 S13), Leuna ab 2030 im Mittel 2019–2027 = 23,3 Mio. EUR (T19 S2) und die Einstufung „echte Pflicht“, die vom Regenschirm ausgenommen ist (T19 S12).
+- Best Case [R] (T19 S6a, Variante B, Deckel 2 %): 2032 −15,9 Mio. EUR, im Fall c −29,9 Mio. EUR (gut 10 Punkte). Annahmen [M] (T19 S13): Entgelte ohne Nachfragerückgang; bestätigt sind Leuna ab 2030 im Mittel 2019–2027 = 23,3 Mio. EUR (T19 S2) und die Einstufung „echte Pflicht“, die vom Regenschirm ausgenommen ist (T19 S12). Abgänge: Altersabgänge laut HH 2027 Teil 1, S. 41 (2028–2032 zusammen 97) plus 2 % sonstige Abgänge der besetzten Stellen [M], statt pauschal 4 %; das Stellenziel 2032 wird in beiden Fällen erreicht, der Wert 2032 bleibt.
 - Sperre 2027 [R] (T19 S4a): 5 % auf 40,5 Mio. EUR Sachaufwand und freiwillige Zuschüsse außerhalb Jugend und echter Pflicht, Wirkung 50 bis 100 %.
 
 ### Belege

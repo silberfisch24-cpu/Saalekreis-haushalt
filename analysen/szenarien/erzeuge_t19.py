@@ -47,6 +47,8 @@ A = {
     'sperre_satz': 0.05,           # H9: Haushaltssperre 5 % (wie 2021/2022, T15 Abschnitt 7)
     'sperre_wirkung': (0.5, 1.0),  # Anteil der gesperrten Mittel, der tatsächlich nicht abfließt
     'deckel_inflation': 0.02,      # Inflationsziel als Vergleichsmaßstab
+    'zuweisung_trend': None,       # Vorgabe 22.12.2026: Auftragskostenpauschale und Ergänzungszuweisungen nach Trend wie die Kosten
+                                   # (Ist 2020–2025); linear, weil das Land in Stufen erhöht (2022, 2024) – wie NSR
 }
 
 # "Echte Pflicht" nach Christians Definition (17.12.2026, Antwort 6): nur Leistungen, die 1:1 in EUR
@@ -240,6 +242,42 @@ UVG_PLAN27 = mio(c27.execute("select betrag_eur from wert where schluessel='3411
 UVG_IST25 = mio(c27.execute("select betrag_eur from wert where schluessel='34111.421299' and jahr=2025 and art='Ergebnis'").fetchone()[0])
 
 
+# Landeszuweisungen nach FAG ohne Schlüsselzuweisung (TH 10, Produkt 61111): Auftragskostenpauschale und
+# Ergänzungszuweisungen. Realszenario: Plan 2027 + linearer Trend Ist 2020–2025 (Vorgabe 22.12.2026). Die Schlüsselzuweisung
+# (411101) bleibt beim Plan (Steuerkraft, Leuna-Vergleich im Anhang). Kein Doppelzählen: die Konten liegen in TH 10, nicht in
+# den Zuschussbedarfen der Fachbereiche.
+ZUW_KONTEN = ('413101', '411104', '411105', '411106')
+
+
+def _zuw(f, j, art):
+    return mio(con(f).execute("select sum(betrag_eur) from wert where ebene='konto' and produkt_nr='61111' and art=? and jahr=? "
+                              "and sachkonto in (%s)" % ','.join('?' * len(ZUW_KONTEN)), (art, j, *ZUW_KONTEN)).fetchone()[0])
+
+
+ZUW_IST = {2018: _zuw('haushalt_2020.sqlite', 2018, 'Ergebnis'), 2020: _zuw('haushalt_2022.sqlite', 2020, 'Ergebnis'),
+           2025: _zuw('haushalt.sqlite', 2025, 'Ergebnis')}          # HH2020_HP S. 690; HH2022_E S. 707; HH2027_T1 S. 765
+ZUW_PLAN = {j: _zuw('haushalt.sqlite', j, 'Ansatz' if j <= 2027 else 'Finanzplanung') for j in range(2026, 2031)}
+for _j in (2031, 2032):
+    ZUW_PLAN[_j] = ZUW_PLAN[2030]                                      # wie 2030 (Modell T19)
+ZUW_VARIANTEN = {'linear 2020–2025': (2020, 'lin'), 'prozentual 2020–2025': (2020, 'pct'),
+                 'linear 2018–2025': (2018, 'lin'), 'prozentual 2018–2025': (2018, 'pct')}
+A['zuweisung_trend'] = 'linear 2020–2025'
+
+
+def zuw_zusatz(j, var=None):
+    """Mehrertrag Landeszuweisungen gegenüber Plan im Jahr j: Plan 2027 fortgeschrieben mit dem Ist-Trend (fester Betrag
+    oder Prozentsatz je Jahr)."""
+    if j < START or (var or A['zuweisung_trend']) == 'wie Plan':
+        return 0.0
+    a, art = ZUW_VARIANTEN[var or A['zuweisung_trend']]
+    n = 2025 - a
+    if art == 'lin':
+        wert = ZUW_PLAN[2027] + (ZUW_IST[2025] - ZUW_IST[a]) / n * (j - 2027)
+    else:
+        wert = ZUW_PLAN[2027] * (ZUW_IST[2025] / ZUW_IST[a]) ** ((j - 2027) / n)
+    return wert - ZUW_PLAN[j]
+
+
 def zins_kk(j, mehr, e_ohne_zins):
     """Kassenkreditzins im Jahr j: Satz × Kassenkredit im Jahresmittel (Bestand Vorjahresende und Jahresende ohne Zins).
     mehr = kumulierter Mehrfehlbetrag gegenüber dem Plan bis Ende j−1."""
@@ -287,7 +325,8 @@ def b1(s, leuna2028=None, nsr_plan=False):
                 'NS07': (B0[2027]['NS07'] - UVG_PLAN27) * (1 + RATE['NS07']) ** n + UVG_IST25,
                 'NS06': B0[2027]['NS06'] * (1 + RATE['NS06']) ** n,
                 'NSR': B0[j]['NSR'] if nsr_plan else B0[2027]['NSR'] + LIN_NSR * n,
-                'Z10X': B0[j]['Z10X'] + (ku[j][2] - KU_PLAN[j]),
+                'Z10X': B0[j]['Z10X'] + (ku[j][2] - KU_PLAN[j]) + zuw_zusatz(j),
+                'ZUW': zuw_zusatz(j),
                 'KU': ku[j][2],
                 'P10': B0[j]['P10'],
             }
@@ -308,6 +347,11 @@ def erg_b0(j):
 SZ = {s: b1(s) for s in 'abc'}
 SZ_LEUNAPLAN = b1('a', A['leuna_ku_2028_leunaplan'])
 SZ_NSRPLAN = b1('a', nsr_plan=True)   # Empfindlichkeit: übrige Bereiche wie Plan
+SZ_ZUW = {}                           # Empfindlichkeit: Trend der Landeszuweisungen (Zeitraum, Betrag oder Prozent)
+for _v in ['wie Plan', *ZUW_VARIANTEN]:
+    _alt, A['zuweisung_trend'] = A['zuweisung_trend'], _v
+    SZ_ZUW[_v] = b1('a')
+    A['zuweisung_trend'] = _alt
 
 # Eigenkapital (T10 V4: 168,5 Mio. Ende 2025, HH2027_T1 S. 22)
 EK_2025 = 168.4965
@@ -729,6 +773,23 @@ for j in range(2026, 2033):
     w(f'| {j} | {f(e0[j])} | {f(ea[j])} | {f(eb[j])} | {f(ec[j])} |')
 w('\nStart: Eigenkapital Ende 2025 168,5 (HH2027_T1 S. 22) abzüglich Haushaltsreste 2025 5,7 (S. 92), Rechnung wie T10 V4. '
   'Negativ = Überschuldung (§ 98 Abs. 5 KVG LSA).\n')
+
+w('## S4c Landeszuweisungen nach Trend (Auftragskostenpauschale, Ergänzungszuweisungen) [F/A/R]\n')
+w('Vorgabe 22.12.2026: Kosten und Zuweisungen gleich behandeln. Auftragskostenpauschale (413101) und Ergänzungszuweisungen '
+  '(411104–411106, Produkt 61111, TH 10) werden ab Plan 2027 nach dem Ist-Trend fortgeschrieben; die Schlüsselzuweisung '
+  '(411101) bleibt beim Plan (Steuerkraft; Leuna-Vergleich im Anhang). Fallbezogene Erträge und Gebühren bleiben wie bisher. '
+  'Die Konten liegen in TH 10, nicht in den Zuschussbedarfen der Fachbereiche: keine Doppelzählung.\n')
+w(f'Ist: 2018 {f(ZUW_IST[2018])} (HH2020_HP S. 690), 2020 {f(ZUW_IST[2020])} (HH2022_E S. 707), 2025 {f(ZUW_IST[2025])} '
+  f'(HH2027_T1 S. 765). Plan: 2027 {f(ZUW_PLAN[2027])}, 2030 {f(ZUW_PLAN[2030])} (HH2027_T1 S. 765), 2031/32 wie 2030 [A]. '
+  'Das Land erhöhte in Stufen (2022, 2024); deshalb gilt der lineare Trend (fester Betrag je Jahr) wie bei den übrigen '
+  'Bereichen, nicht der Prozentsatz.\n')
+w('| Trend (B1-a) | Mehrertrag 2028 | Mehrertrag 2032 | Ergebnis 2032 | Eigenkapital Ende 2032 |')
+w('|---|---:|---:|---:|---:|')
+for _v, _d in SZ_ZUW.items():
+    _e = ek_pfad({j: _d[j]['ERG'] for j in range(2026, 2033)})
+    _m = ' (Basis)' if _v == A['zuweisung_trend'] else (' (bis 21.12.)' if _v == 'wie Plan' else '')
+    w(f'| {_v}{_m} | {f(zuw_zusatz(2028, _v))} | {f(zuw_zusatz(2032, _v))} | {f(_d[2032]["ERG"])} | {f(_e[2032])} |')
+w('')
 
 w('## S4a Sofortmaßnahmen 2027 [R]\n')
 w('Christian 17.12.2026 12:24: Für 2027 kommen nur akute Maßnahmen in Frage, Haushaltssperre und Gebührenanpassung ab Ende 2027.\n')

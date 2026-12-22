@@ -10,28 +10,28 @@
   "2032": 0.0
  },
  "noetige_verbesserung_gegen_b1a_mio": {
-  "2028": 36.4,
-  "2029": 59.1,
-  "2030": 75.3,
-  "2031": 100.2,
-  "2032": 126.6
+  "2028": 32.5,
+  "2029": 51.1,
+  "2030": 63.2,
+  "2031": 83.7,
+  "2032": 105.6
  },
  "ergebnis_2032_mio": {
-  "ohne Maßnahmen": -126.6,
-  "Paket 1 Dämpfen": -101.7,
-  "Paket 2 Konsequent": -90.2,
-  "Paket 3 Deckel +2 %": -54.6,
-  "Best Case (Paket 2 plus, Deckel 2 %)": -19.1
+  "ohne Maßnahmen": -105.6,
+  "Paket 1 Dämpfen": -80.6,
+  "Paket 2 Konsequent": -69.2,
+  "Paket 3 Deckel +2 %": -33.5,
+  "Best Case (Paket 2 plus, Deckel 2 %)": 1.9
  },
  "best_case": {
-  "ergebnis_2032_a": -19.1,
-  "ergebnis_2032_c": -34.5,
-  "eigenkapital_ende_2032": -40.8,
-  "hebesatzpunkte_bis_ausgleich_2032": 5.9,
-  "hebesatzpunkte_c": 11.7
+  "ergebnis_2032_a": 1.9,
+  "ergebnis_2032_c": -13.4,
+  "eigenkapital_ende_2032": 20.6,
+  "hebesatzpunkte_bis_ausgleich_2032": 0.0,
+  "hebesatzpunkte_c": 4.6
  },
  "notwendige_daempfung_th01_09_mio": {
-  "zulaessig_2032": 206.8,
+  "zulaessig_2032": 227.9,
   "ohne_massnahmen_2032": 333.4,
   "zuschussbedarf_2027": 236.8,
   "beleg": "[R] T19 S7"

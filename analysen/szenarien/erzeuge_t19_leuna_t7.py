@@ -97,7 +97,8 @@ w(f'- Mit der vollen Mechanik ist das Ergebnis besser: 2028 um {f(lo["zusatz"][2
   f'{f(lo["erg"][2032] - basis[2032])} bis {f(hi["erg"][2032] - basis[2032])} (mit Zinseffekt). Der Fehlbetrag 2032 läge bei '
   f'{f(lo["erg"][2032])} bis {f(hi["erg"][2032])} statt {f(basis[2032])}, das Eigenkapital Ende 2032 bei {f(lo["ek"][2032])} bis '
   f'{f(hi["ek"][2032])} statt {f(ek_basis[2032])} [M].')
-w('- Am Bild ändert das wenig: Die Lücke 2032 bleibt über 115 Mio. EUR, das Eigenkapital ist weiter Ende 2029 aufgebraucht [M].\n')
+w(f'- Am Bild ändert das wenig: Die Lücke 2032 bleibt über {int(-hi["erg"][2032] // 5 * 5)} Mio. EUR, das Eigenkapital ist weiter Ende 2029 aufgebraucht [M].\n')
+assert max(v['ek'][2029] for v in ERG.values()) < 0, 'EK 2029 nicht mehr in allen Varianten negativ'
 w('## 1 Was die Basis heute enthält [F]\n')
 w('| Kanal (T7) | Wirkung | in der Basis B1-a |')
 w('|---|---|---|')

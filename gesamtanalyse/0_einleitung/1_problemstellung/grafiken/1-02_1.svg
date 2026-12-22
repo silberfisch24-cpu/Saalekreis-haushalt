@@ -22,17 +22,17 @@
 <text x="62.0" y="64.0" font-size="11" fill="#5b6b67" text-anchor="end">10,0</text>
 <text x="62.0" y="48.0" font-size="11" fill="#5b6b67" text-anchor="end">% je Jahr</text>
 <text x="136.2" y="348.0" font-size="11.5" fill="#17211f" text-anchor="middle">Start 2028</text>
-<rect x="93.8" y="151.8" width="84.8" height="43.2" rx="2" fill="#0072b2"/>
-<text x="136.2" y="146.8" font-size="11" fill="#17211f" text-anchor="middle">3,2</text>
+<rect x="93.8" y="131.6" width="84.8" height="63.4" rx="2" fill="#0072b2"/>
+<text x="136.2" y="126.6" font-size="11" fill="#17211f" text-anchor="middle">4,7</text>
 <text x="268.8" y="348.0" font-size="11.5" fill="#17211f" text-anchor="middle">Start 2029</text>
-<rect x="226.3" y="184.2" width="84.8" height="10.8" rx="2" fill="#0072b2"/>
-<text x="268.8" y="179.2" font-size="11" fill="#17211f" text-anchor="middle">0,8</text>
+<rect x="226.3" y="157.2" width="84.8" height="37.8" rx="2" fill="#0072b2"/>
+<text x="268.8" y="152.2" font-size="11" fill="#17211f" text-anchor="middle">2,8</text>
 <text x="401.2" y="348.0" font-size="11.5" fill="#17211f" text-anchor="middle">Start 2030</text>
-<rect x="358.9" y="195.0" width="84.8" height="24.3" rx="2" fill="#c84f00"/>
-<text x="401.2" y="210.0" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="600">−1,8</text>
+<rect x="358.9" y="182.8" width="84.8" height="12.2" rx="2" fill="#0072b2"/>
+<text x="401.2" y="177.8" font-size="11" fill="#17211f" text-anchor="middle">0,9</text>
 <text x="533.8" y="348.0" font-size="11.5" fill="#17211f" text-anchor="middle">Start 2031</text>
-<rect x="491.4" y="195.0" width="84.8" height="116.1" rx="2" fill="#c84f00"/>
-<text x="533.8" y="210.0" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="600">−8,6</text>
+<rect x="491.4" y="195.0" width="84.8" height="62.1" rx="2" fill="#c84f00"/>
+<text x="533.8" y="210.0" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="600">−4,6</text>
 <line x1="70.0" y1="84.3" x2="600.0" y2="84.3" stroke="#17211f" stroke-width="1.5" stroke-dasharray="4 3"/>
 <text x="606.0" y="88.3" font-size="12" fill="#17211f" text-anchor="start" font-weight="600">bisher (2020–2025): 8,2 %</text>
 <text x="606.0" y="199.0" font-size="12" fill="#5b6b67" text-anchor="start" font-weight="600">keine Steigerung</text>

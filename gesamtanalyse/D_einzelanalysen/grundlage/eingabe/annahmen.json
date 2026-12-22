@@ -1,0 +1,36 @@
+{
+ "_hinweis": "Nur Modellparameter (Annahmen), keine Tatsachen. Nach einer Änderung genügt ein Lauf von gesamtanalyse/werkzeuge/erzeuge_d_grundlage.py; alle Wirkungen 2032 werden neu gerechnet.",
+ "basisjahr": 2025,
+ "trend_von": 2020,
+ "startjahr": 2028,
+ "zieljahr": 2032,
+ "tarif": 0.035,
+ "_tarif": "3,5 % pro Jahr, DOKUPRAXIS B5; ergibt den Faktor 1,27 von 2025 bis 2032",
+ "trend": {
+  "real_anteil_drift": 0.5,
+  "best_ueber_tarif": 0.01,
+  "_regel": "Muster Hilfen zur Erziehung (D07-HZE): realistisch = Tarif + halbe Drift, Best Case = höchstens Tarif + 1 Punkt; Wirkung = Differenz zum Trendpfad ab Startjahr",
+  "form_je_th": {"06": "prozentual", "07": "prozentual"},
+  "form_je_produkt": {"54711": "linear"},
+  "form_sonst": "linear",
+  "_form": "wie T19: Jugend und Soziales wachsen prozentual, übrige Teilhaushalte linear. ÖPNV liegt zwar im TH 06, der Anstieg kommt aber aus einzelnen Verträgen; prozentual fortgeschrieben ergäbe sich ein überhöhter Trend"
+ },
+ "prozent": {
+  "real": 0.05,
+  "best": 0.10,
+  "_regel": "VORLÄUFIG: DOKUPRAXIS B4 nennt für Pflicht mit Spielraum ohne Rechtsanspruch keinen Satz. Angesetzt sind 5 % und 10 % (Pakete A und B der Szenarien T19) auf den eigenfinanzierten Block ohne Personal und Abschreibungen",
+  "volle_wirkung_ab": 2028
+ },
+ "freiwillig": {
+  "best_kuerzung": 0.25,
+  "volle_wirkung_ab": 2028,
+  "_regel": "DOKUPRAXIS B4: Best Case 25 % des Restzuschusses, hier ohne Personal und Abschreibungen; realistisch nur Entgelte (Zielwerte stehen in den Datendateien TH 05)"
+ },
+ "bagatelle_block_eur": 50000,
+ "_bagatelle": "Produkte mit kleinerem eigenfinanziertem Block ohne Personal bekommen keinen eigenen Hebel (Querschnitt Personal)",
+ "warnzeichen_personal": {"stellen_anstieg": 0.25, "stellen_mindestens": 2, "aufwand_anstieg": 0.5, "aufwand_mindestens_eur": 200000,
+  "frage_allgemein": "Welche Aufgabe kam hinzu, und welchen Umfang verlangt das Gesetz?"},
+ "_warnzeichen_personal": "Schwellen nur zum Auffinden: Stellen 2020 → 2027 oder Personalaufwand Ist 2020 (v) → 2025. Kein Betrag, keine Aussage zur Pflichterfüllung.",
+ "rangliste_oben": 20,
+ "_rangliste_oben": "beide_oben = ja, wenn ein Produkt bei Zuschuss 2025 und beim Anstieg des Zuschusses 2020–2025 (jeweils in EUR) unter den ersten 20 steht"
+}

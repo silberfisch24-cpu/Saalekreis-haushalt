@@ -1,0 +1,18 @@
+gruppe;ursache;jahr;betrag_teur;art;dokument;seite;hinweis
+a Verkehrsbetriebe;PNVG: Tarif +300 EUR je Monat ab 01.01.2025, +5 % ab 01.07.2025;2025;;F;HH2027_T2WP;150;Betrag siehe Zerlegung PNVG, Zeile Personal
+a Verkehrsbetriebe;PNVG: Subunternehmer verlangen höhere Preise wegen eigener Löhne;2025;153;F;HH2027_T2WP;149;Anstieg gegenüber 2024
+a Verkehrsbetriebe;OBS: Personal- und Fahrzeugkosten, Tarif, geringere Einnahmen;2026;1000;F;HH2026_NT1;11;Nachtrag 2026, Aufteilung nicht genannt
+a Verkehrsbetriebe;Linie 5: Tarifabschlüsse 2023 und 2024 beim Fahrpersonal;2025;300;F;HH2025_T1;62;„ca. 300 TEUR“
+b Vorgaben von außen;PNVG: Kraftstoffpreise 2026;2026;942.5;F;HH2026_NT1;11;Nachtrag 2026
+b Vorgaben von außen;Landesmittel nach § 9 ÖPNVG sind fest: 3.441 TEUR pro Jahr, unverändert;2021;0;F;HH2027_T1;69;Anteil an den Zahlungen sinkt, siehe Zerlegung Kreis
+b Vorgaben von außen;Landesmittel nach § 8 ÖPNVG: Sonderzahlung 2026 für 2027 nicht sicher;2027;-374.5;F;HH2027_T1;69;Rückgang der Erträge gegenüber dem Vorjahr
+b Vorgaben von außen;17,5 % der Mittel nach § 8 ÖPNVG müssen in Investitionen fließen;2027;;F;HH2027_T1;69;Haltestellenförderung
+b Vorgaben von außen;OBS: Mindereinnahmen Deutschlandticket und höhere Personalkosten;2025;1205;F;HH2025_NT1;12;Aufteilung nicht genannt, weitgehend aus Landesmitteln gedeckt
+b Vorgaben von außen;PNVG: Ausgleich für das Deutschlandticket sinkt von 2.021,6 auf 1.233,0 TEUR, dafür mehr Ticketerlöse;2025;-788.7;F;HH2027_T2WP;148;Ertrag der PNVG
+b Vorgaben von außen;Linie 5: Sperrung der Saalebrücken, Betriebshof Merseburg-Süd, Schienenersatzverkehr;2026;;F;HH2026_NT1, HH2027_T1;11, 71;Betrag nur zusammen mit Tarif genannt: +374,0 TEUR
+c Eigene Entscheidung;StadtLand+: 3 neue Linien der OBS nach Förderende weitergeführt;2025;800;F;HH2025_T1;61;mindestens 2 Jahre, vorher zu 80 % vom Bund gefördert (HH2023_HP S. 55)
+c Eigene Entscheidung;StadtLand+: 2 neue Stadtlinien der PNVG in Merseburg weitergeführt;2025;500;F;HH2025_T1;61;mindestens 2 Jahre, vorher zu 80 % vom Bund gefördert (HH2023_HP S. 55)
+c Eigene Entscheidung;Neue Zubringerlinien zur S 11 in Braunsbedra und Merseburg;2025;100;F;HH2025_NT1;12;Anlass war die neue Bahnlinie
+c Eigene Entscheidung;Linie 5: Neuvergabe 2025 bis 2039, Fahrplanleistung 349.000 → 389.439 km;2025;;E;HH2025_T1;62;11,6 % mehr Kilometer; offen, ob mehr Fahrten bestellt oder nur die Strecke neu abgegrenzt wurde
+c Eigene Entscheidung;On-Demand-Verkehr, je 4 Fahrzeuge PNVG und OBS;2027;;F;HH2027_T1, HH2027_T2WP;70, 153;Kosten nicht einzeln genannt; OBS +100, PNVG +291 TEUR einschließlich allgemeiner Kostensteigerung
+c Eigene Entscheidung;Nahverkehrsplan 2026: alle Orte anbinden, unter 200 Einwohnern mit On-Demand-Verkehr;2026;;F;Niederschrift Finanzausschuss 16.06.2026;16;Kosten offen

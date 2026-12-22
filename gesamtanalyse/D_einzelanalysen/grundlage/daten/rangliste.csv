@@ -1,0 +1,133 @@
+rang_anstieg_zuschuss;rang_zuschuss_2025;beide_oben;produkt_oder_gruppe;bezeichnung;th;bereich;rechtsbindung;produkte;kosten_ist_2020_v_mio;kosten_ist_2025_mio;kosten_plan_2027_mio;zuschuss_ist_2020_v_mio;zuschuss_ist_2025_mio;zuschuss_plan_2027_mio;zuschuss_2025_bereinigt_mio;eigenanteil_2025_prozent;eigenanteil_2027_prozent;anstieg_kosten_2020_2025_mio;anstieg_kosten_prozent_pro_jahr;anstieg_zuschuss_2020_2025_mio;anstieg_zuschuss_prozent_pro_jahr;davon_beim_kreis_prozent;hinweis_vergleichbarkeit
+1;1;ja;36331;Hilfen zur Erziehung;07;Hilfen zur Erziehung;Pflicht mit Spielraum;36331;21.215;31.632;37.621;18.186;27.416;34.646;27.416;87;92;10.417;8.3;9.229;8.6;89;enthält Vorgänger 36751
+2;4;ja;54711;ÖPNV;06;ÖPNV und Schülerbeförderung;Pflicht mit Spielraum;54711;15.22;26.4;28.864;5.465;12.309;14.757;12.309;47;51;11.18;11.6;6.844;17.6;61;
+3;2;ja;36111;Förderung von Kindern in Tageseinrichtungen/Tagespflege §§;07;Kita;echte Pflicht;36111;54.028;66.038;67.888;13.552;16.434;17.837;16.434;25;26;12.009;4.1;2.882;3.9;24;
+4;7;ja;36343;Eingliederungshilfe für seelisch behinderte Kinder und;07;Hilfen zur Erziehung;Pflicht mit Spielraum;36343;4.331;6.621;8.628;4.211;6.492;8.487;6.492;98;98;2.29;8.9;2.281;9.0;100;
+5;6;ja;54211;Bau und Unterhaltung der Kreisstraßen;09;Bau, Straßen, Umwelt;Pflicht mit Spielraum;54211;8.22;15.241;9.836;5.902;13.236;7.556;8.139;87;77;1.923;4.3;2.236;6.6;116;Einmaleffekt 2025 bereinigt: Straßenunterhaltung 2025 rund doppelt so hoch wie 2024 und Plan 2027, Dauerniveau unklar, daher Ist 2024
+6;8;ja;11171;Immobilienmanagement;09;Verwaltung;Pflicht mit Spielraum;11171;3.947;6.631;7.75;3.073;5.193;7.132;5.193;78;92;2.684;10.9;2.119;11.1;79;2025 einzelne Baumaßnahmen 1,01 Mio. EUR (2020: 0,00, Konto 521102)
+7;21;;24322;Medienzentrum;04;Schulen;Pflicht mit Spielraum;24322;0.076;1.858;0.171;0.07;1.854;0.171;1.854;100;100;1.783;89.8;1.784;92.7;100;Enthält seit 2022 die Schul-IT, die 2027 zur zentralen IT (11161) wechselt. Kein echter Aufwuchs des Medienzentrums.
+8;3;ja;31211;Leistungen für Unterkunft und Heizung;06;Soziales;Pflicht mit Spielraum;31211;44.589;48.41;47.755;12.309;14.041;15.063;14.041;29;32;3.822;1.7;1.732;2.7;45;
+9;5;ja;24111;Schülerbeförderung;04;ÖPNV und Schülerbeförderung;Pflicht mit Spielraum;24111;8.955;10.634;14.181;8.954;10.628;14.181;10.628;100;100;1.679;3.5;1.674;3.5;100;
+10;14;ja;31111;Hilfe zum Lebensunterhalt (3. Kap. SGB XII);06;Soziales;echte Pflicht;31111;1.337;2.635;3.181;1.157;2.488;3.065;2.488;94;96;1.298;14.5;1.331;16.5;103;
+11;27;;31141;Hilfe zur Gesundheit (5. Kap. SGB XII);06;Soziales;echte Pflicht;31141;0.381;1.445;1.866;0.367;1.445;1.866;1.445;100;100;1.063;30.5;1.078;31.5;101;
+12;17;ja;G-JSD;Beistandschaft und Sonderdienste Jugend;07;Übrige Jugend;Pflicht mit Spielraum;36351 36352 36353 36354;1.187;2.155;2.16;1.182;2.133;2.16;2.133;99;100;0.968;12.7;0.951;12.5;98;Ab 2023 aus 36351 aufgeteilt. Nur als Gruppe vergleichbar.
+13;12;ja;11141;Personalmanagement;02;Verwaltung;Pflicht mit Spielraum;11141;2.49;3.54;7.321;2.25;3.176;7.021;3.176;90;96;1.05;7.3;0.926;7.1;88;
+14;15;ja;31411;Eingliederungshilfe nach SGB IX;06;Soziales;echte Pflicht;31411;1.571;2.497;2.971;1.489;2.415;2.889;2.415;97;97;0.926;9.7;0.926;10.2;100;enthält Vorgänger 31131
+15;37;;21913;"Gemeinschaftsschule ""Bertolt Brecht"" - Ganztagsschule";04;Schulen;Pflicht mit Spielraum;21913;0.283;1.163;0.56;0.207;1.079;0.47;1.079;93;84;0.881;32.7;0.873;39.2;99;enthält Vorgänger 21614 | 2025 einzelne Baumaßnahmen 0,63 Mio. EUR (2020: 0,00, Konto 521102)
+16;18;ja;23111;Berufsbildende Schulen des Landkreises Saalekreis;04;Schulen;Pflicht mit Spielraum;23111;1.418;2.438;2.949;1.246;2.099;2.653;2.099;86;90;1.02;11.4;0.853;11.0;84;2025 einzelne Baumaßnahmen 0,45 Mio. EUR (2020: 0,00, Konto 521102)
+17;24;;25212;Burg Querfurt;05;Kultur und freiwillige Leistungen;freiwillig;25212;1.143;1.969;2.207;0.906;1.703;1.723;1.703;87;78;0.825;11.5;0.797;13.5;97;
+18;33;;21715;Gymnasium Landsberg - teilweise gebundene Ganztagsschule;04;Schulen;Pflicht mit Spielraum;21715;0.395;1.299;0.982;0.387;1.183;0.912;1.183;91;93;0.904;26.9;0.796;25.1;88;2025 einzelne Baumaßnahmen 0,57 Mio. EUR (2020: 0,03, Konto 521102)
+19;31;;21619;"Sekundarschule ""Johann Wolfgang von Goethe"" - offene";04;Schulen;Pflicht mit Spielraum;21619;0.615;1.457;0.969;0.46;1.243;0.75;1.243;85;77;0.842;18.8;0.783;22.0;93;2025 einzelne Baumaßnahmen 0,43 Mio. EUR (2020: 0,00, Konto 521102)
+20;43;;56151;Altlastbedingte Gefahren, Bodenschutz und Abfall;09;Bau, Straßen, Umwelt;Pflicht mit Spielraum;56151;0.819;1.005;1.023;0.229;0.965;0.977;0.965;96;96;0.186;4.2;0.735;33.3;394;
+21;38;;36311;Jugendsozialarbeit, erzieherischer Kinder- und Jugendschutz;07;Übrige Jugend;Pflicht mit Spielraum;36311;0.62;1.69;2.108;0.305;1.039;1.406;1.039;62;67;1.069;22.2;0.734;27.8;69;
+22;51;;22117;Regenbogenschule Landsberg;04;Schulen;Pflicht mit Spielraum;22117;0.202;0.838;0.467;0.082;0.813;0.443;0.813;97;95;0.636;32.9;0.731;58.2;115;2025 einzelne Baumaßnahmen 0,49 Mio. EUR (2020: 0,00, Konto 521102)
+23;16;;21714;Burg-Gymnasium Wettin;04;Schulen;Pflicht mit Spielraum;21714;1.586;2.387;2.122;1.485;2.202;2.023;2.202;92;95;0.801;8.5;0.717;8.2;90;
+24;10;;34111;Unterhaltsvorschussleistungen;07;Übrige Jugend;echte Pflicht;34111;10.774;11.986;13.14;2.87;3.548;3.256;3.548;30;25;1.211;2.2;0.678;4.3;56;
+25;28;;12241;Tierseuchenbekämpfung und Tierschutz;08;Ordnung;Pflicht mit Spielraum;12241;0.89;1.545;1.372;0.649;1.326;1.271;1.326;86;93;0.656;11.7;0.677;15.4;103;
+26;11;;G-BRAND;Brandschutz und Leitstelle;03;Ordnung;Pflicht mit Spielraum;12621 12622;2.951;3.374;3.861;2.5;3.176;3.496;3.176;94;91;0.423;2.7;0.676;4.9;160;12622 ist 2024 aus 12621 gelöst.
+27;9;;11161;Informationsverarbeitung;02;Verwaltung;Pflicht mit Spielraum;11161;4.351;4.926;9.746;3.909;4.581;9.354;4.581;93;96;0.574;2.5;0.671;3.2;117;Der Sprung 2027 enthält die Schul-IT aus 24322.
+28;20;;11111;Verwaltungssteuerung, Kreistag;01;Verwaltung;Pflicht mit Spielraum;11111;1.3;1.977;1.88;1.254;1.896;1.815;1.896;96;97;0.677;8.7;0.642;8.6;95;
+29;32;;G-ORG;Organisation, Controlling, Datenschutz;02;Verwaltung;Pflicht mit Spielraum;11162 11115 11163 11164;0.627;1.276;1.8;0.582;1.214;1.71;1.214;95;95;0.649;15.3;0.632;15.8;97;Seit 2025 aus 11162 aufgeteilt. Nur als Gruppe vergleichbar.
+30;96;;36332;Hilfen für unbegleitete minderjährige Flüchtlinge;07;Übrige Jugend;echte Pflicht;36332;1.315;5.161;5.06;-0.29;0.314;0.125;0.314;6;2;3.846;31.4;0.604;;16;
+31;26;;21712;Domgymnasium - offene Ganztagsschule;04;Schulen;Pflicht mit Spielraum;21712;0.979;1.573;1.76;0.904;1.474;1.679;1.474;94;95;0.594;10.0;0.57;10.3;96;2025 einzelne Baumaßnahmen 0,55 Mio. EUR (2020: 0,24, Konto 521102)
+32;23;;12281;Aufenthalt von Ausländern;06;Soziales;Pflicht mit Spielraum;12281;1.382;2.019;2.357;1.25;1.786;1.948;1.786;88;83;0.637;7.9;0.536;7.4;84;
+33;59;;42412;Mehrzweckhalle Querfurt;04;Schulen;Pflicht mit Spielraum;42412;0.204;0.722;0.263;0.203;0.719;0.262;0.719;100;100;0.517;28.7;0.517;28.8;100;2025 einzelne Baumaßnahmen 0,41 Mio. EUR (2020: 0,00, Konto 521102)
+34;63;;42411;Merseburger Rischmühlen-Halle;04;Schulen;Pflicht mit Spielraum;42411;0.3;0.798;0.492;0.194;0.649;0.375;0.649;81;76;0.498;21.6;0.454;27.3;91;2025 einzelne Baumaßnahmen 0,35 Mio. EUR (2020: 0,00, Konto 521102)
+35;30;;11172;Hochbaumanagement;09;Verwaltung;Pflicht mit Spielraum;11172;0.853;1.322;1.272;0.842;1.291;1.255;1.291;98;99;0.47;9.2;0.449;8.9;96;
+36;46;;34611;Wohngeld;06;Soziales;Pflicht mit Spielraum;34611;0.458;0.884;1.058;0.458;0.879;1.058;0.879;99;100;0.426;14.1;0.421;13.9;99;
+37;58;;21612;"Sekundarschule ""Adolf Holst"" - offene Ganztagsschule";04;Schulen;Pflicht mit Spielraum;21612;0.42;0.774;1.728;0.384;0.733;1.691;0.733;95;98;0.353;13.0;0.349;13.8;99;
+38;19;;41431;Gesundheitshilfe;08;Gesundheit;Pflicht mit Spielraum;41431;1.837;2.574;2.554;1.561;1.908;2.241;1.908;74;88;0.736;7.0;0.347;4.1;47;
+39;68;;21616;Sekundarschule Unteres Geiseltal;04;Schulen;Pflicht mit Spielraum;21616;0.347;0.783;0.433;0.278;0.612;0.338;0.612;78;78;0.436;17.7;0.333;17.1;77;
+40;87;;34511;Leistungen für Bildung und Teilhabe nach BKGG;06;Soziales;echte Pflicht;34511;0.378;1.145;1.291;0.078;0.373;0.477;0.373;33;37;0.767;24.8;0.295;36.6;38;
+41;29;;12231;Lebensmittelüberwachung;08;Ordnung;Pflicht mit Spielraum;12231;1.05;1.356;1.458;1.014;1.304;1.41;1.304;96;97;0.306;5.2;0.29;5.2;95;
+42;86;;53611;Breitband;05;Kultur und freiwillige Leistungen;freiwillig;53611;0.106;2.921;2.908;0.106;0.381;0.371;0.381;13;13;2.815;94.1;0.275;29.1;10;
+43;22;;11121;Finanzmanagement;02;Verwaltung;Pflicht mit Spielraum;11121;2.05;2.478;2.023;1.552;1.82;1.431;1.82;73;71;0.428;3.9;0.268;3.2;63;
+44;25;;36341;Hilfen für junge Volljährige, Inobhutnahme;07;Hilfen zur Erziehung;Pflicht mit Spielraum;36341;1.632;1.95;2.473;1.412;1.678;2.303;1.678;86;93;0.318;3.6;0.266;3.5;84;
+45;101;;36371;Bundeselterngeld;07;Übrige Jugend;Pflicht mit Spielraum;36371;0.27;0.284;0.27;0.036;0.284;0.269;0.284;100;99;0.014;1.0;0.248;51.1;;
+46;39;;25211;Kulturhistorisches Museum Schloss Merseburg;05;Kultur und freiwillige Leistungen;freiwillig;25211;0.753;1.015;0.973;0.785;1.025;1.001;1.025;101;103;0.261;6.1;0.24;5.5;92;
+47;54;;34311;Betreuungsleistungen;06;Soziales;Pflicht mit Spielraum;34311;0.545;0.834;0.832;0.545;0.774;0.69;0.774;93;83;0.289;8.9;0.23;7.3;79;
+48;65;;22111;Schule am Südpark Förderschule (L);04;Schulen;Pflicht mit Spielraum;22111;0.434;0.675;0.62;0.4;0.621;0.58;0.621;92;94;0.241;9.2;0.22;9.2;92;
+49;36;;11122;Rechnungsprüfung;01;Verwaltung;Pflicht mit Spielraum;11122;1.067;1.274;1.226;0.876;1.087;0.936;1.087;85;76;0.207;3.6;0.212;4.4;102;
+50;82;;21914;"Gemeinschaftsschule ""Würdetal"" Teutschenthal";04;Schulen;Pflicht mit Spielraum;21914;0.397;0.625;0.539;0.213;0.421;0.398;0.421;67;74;0.227;9.5;0.208;14.6;91;enthält Vorgänger 21623
+51;64;;21611;"Sekundarschule ""Quer-Bunt"" - teilweise gebundene";04;Schulen;Pflicht mit Spielraum;21611;0.537;0.736;0.593;0.434;0.636;0.497;0.636;86;84;0.199;6.5;0.202;8.0;102;
+52;66;;56141;Immissionsschutz;09;Bau, Straßen, Umwelt;Pflicht mit Spielraum;56141;0.635;0.873;0.939;0.419;0.618;0.693;0.618;71;74;0.238;6.6;0.199;8.1;84;
+53;53;;26312;"Kreismusikschule ""J. J. Quantz"" Außenstelle Querfurt";05;Kultur und freiwillige Leistungen;freiwillig;26312;0.843;1.179;1.195;0.579;0.777;0.782;0.777;66;65;0.336;6.9;0.198;6.0;59;
+54;74;;21912;"Gemeinschaftsschule ""Goethe-Schule Bad Lauchstädt"" -";04;Schulen;Pflicht mit Spielraum;21912;0.441;0.684;0.665;0.355;0.551;0.555;0.551;81;83;0.243;9.2;0.195;9.2;80;
+55;50;;41441;Gesundheitsschutz;08;Gesundheit;Pflicht mit Spielraum;41441;0.868;1.391;1.421;0.661;0.85;1.172;0.85;61;83;0.523;9.9;0.189;5.2;36;
+56;52;;12261;Fahrerlaubnisse, Kfz-Angelegenheiten;03;Ordnung;Pflicht mit Spielraum;12261;2.678;3.174;2.99;0.615;0.799;0.484;0.799;25;16;0.496;3.5;0.184;5.4;37;
+57;73;;21911;Gemeinschaftsschule J. G. Borlach - offene Ganztagsschule -;04;Schulen;Pflicht mit Spielraum;21911;0.514;0.726;0.682;0.402;0.583;0.55;0.583;80;81;0.212;7.2;0.181;7.7;85;
+58;13;;24321;Zentrale schulbezogene Leistungen;04;Schulen;Pflicht mit Spielraum;24321;2.878;3.032;8.498;2.464;2.645;7.581;2.645;87;89;0.154;1.0;0.18;1.4;117;
+59;71;;21622;"Sekundarschule ""An der Doppelkapelle"" - teilgebundene";04;Schulen;Pflicht mit Spielraum;21622;0.437;0.66;0.537;0.412;0.592;0.477;0.592;90;89;0.223;8.6;0.18;7.5;81;
+60;44;;26311;"Kreismusikschule ""J. J. Quantz"" Merseburg";05;Kultur und freiwillige Leistungen;freiwillig;26311;1.098;1.438;1.643;0.754;0.934;1.156;0.934;65;70;0.34;5.5;0.18;4.4;53;
+61;72;;36251;Sonstige Jugendarbeit;07;Übrige Jugend;Pflicht mit Spielraum;36251;1.169;1.447;1.607;0.405;0.584;0.696;0.584;40;43;0.277;4.3;0.179;7.6;65;
+62;67;;12811;Katastrophenschutz;03;Ordnung;Pflicht mit Spielraum;12811;0.523;0.745;0.967;0.443;0.613;0.947;0.613;82;98;0.222;7.3;0.17;6.7;77;
+63;60;;55411;Naturschutz und Landschaftspflege;09;Bau, Straßen, Umwelt;Pflicht mit Spielraum;55411;0.748;0.908;1.145;0.547;0.717;1.037;0.717;79;91;0.16;3.9;0.17;5.6;106;
+64;42;;11131;Zentrale Dienste;09;Verwaltung;Pflicht mit Spielraum;11131;0.877;1.012;1.057;0.813;0.971;1.023;0.971;96;97;0.135;2.9;0.158;3.6;117;
+65;80;;36711;Schülerwohnheim Leuna;04;Schulen;Pflicht mit Spielraum;36711;0.392;0.564;0.604;0.33;0.486;0.535;0.486;86;89;0.173;7.6;0.156;8.1;90;
+66;77;;35172;Sonstige soziale Angelegenheiten - Stabstelle Soziale Steuerung;06;Soziales;freiwillig;35172;1.488;1.327;1.384;0.358;0.51;0.602;0.51;38;43;-0.161;-2.3;0.152;7.3;;
+67;48;;21711;"Gymnasium ""J. G. Herder""";04;Schulen;Pflicht mit Spielraum;21711;0.729;0.953;0.903;0.71;0.862;0.825;0.862;90;91;0.224;5.5;0.152;3.9;68;
+68;105;;57511;Tourismus;05;Kultur und freiwillige Leistungen;freiwillig;57511;0.104;0.265;0.615;0.104;0.245;0.592;0.245;92;96;0.16;20.4;0.141;18.7;88;
+69;90;;21615;"Sekundarschule ""August Bebel""";04;Schulen;Pflicht mit Spielraum;21615;0.223;0.452;0.429;0.22;0.36;0.377;0.36;80;88;0.228;15.1;0.14;10.4;61;
+70;98;;21620;"Sekundarschule ""Albrecht Dürer"" - offene Ganztagsschule";04;Schulen;Pflicht mit Spielraum;21620;0.166;0.334;0.669;0.164;0.303;0.646;0.303;91;97;0.169;15.1;0.139;13.1;83;
+71;88;;25213;Kreisbauernmuseum;05;Kultur und freiwillige Leistungen;freiwillig;25213;0.229;0.385;0.42;0.233;0.372;0.396;0.372;97;94;0.156;10.9;0.139;9.8;89;
+72;57;;26313;"Kreismusikschule ""Carl Loewe"" Halle";05;Kultur und freiwillige Leistungen;freiwillig;26313;0.812;1.087;1.081;0.621;0.755;0.771;0.755;69;71;0.275;6.0;0.134;4.0;49;
+73;97;;35171;Sonstige soziale Angelegenheiten - Schuldnerberatung;06;Soziales;Pflicht mit Spielraum;35171;0.379;0.515;0.535;0.175;0.306;0.325;0.306;59;61;0.136;6.3;0.131;11.8;97;
+74;41;;55211;Öffentliche Gewässer / Wasserbauliche Anlagen;09;Bau, Straßen, Umwelt;Pflicht mit Spielraum;55211;1.128;1.286;1.532;0.847;0.978;1.1;0.978;76;72;0.159;2.7;0.13;2.9;82;
+75;69;;31121;Hilfe zur Pflege (7. Kap. SGB XII);06;Soziales;echte Pflicht;31121;0.485;0.611;0.593;0.481;0.61;0.593;0.61;100;100;0.126;4.7;0.129;4.9;102;
+76;61;;11151;Kommunalaufsicht;02;Verwaltung;Pflicht mit Spielraum;11151;0.585;0.704;0.776;0.581;0.704;0.776;0.704;100;100;0.119;3.8;0.123;3.9;103;
+77;89;;11182;Bürgerinformationsdienste;09;Verwaltung;Pflicht mit Spielraum;11182;0.257;0.379;0.436;0.243;0.361;0.414;0.361;95;95;0.122;8.1;0.118;8.2;96;
+78;78;;21625;"Sekundarschule ""Am Petersberg"" - vollständig gebundene";04;Schulen;Pflicht mit Spielraum;21625;0.476;0.623;0.61;0.389;0.506;0.507;0.506;81;83;0.146;5.5;0.116;5.4;79;
+79;79;;21624;"Sekundarschule ""An der Weinstraße"" - teilweise gebundene";04;Schulen;Pflicht mit Spielraum;21624;0.388;0.62;0.62;0.372;0.488;0.402;0.488;79;65;0.232;9.8;0.116;5.6;50;
+80;62;;21713;Burgstadt Gymnasium Querfurt;04;Schulen;Pflicht mit Spielraum;21713;0.575;0.736;0.669;0.537;0.652;0.592;0.652;89;88;0.161;5.1;0.115;3.9;71;
+81;55;;12211;Öffentliche Ordnungsangelegenheiten und Gewerbewesen;02;Ordnung;Pflicht mit Spielraum;12211;0.835;0.899;0.868;0.659;0.77;0.735;0.77;86;85;0.064;1.5;0.111;3.2;173;
+82;70;;31231;Einmalige Leistungen;06;Soziales;echte Pflicht;31231;0.497;0.605;0.72;0.497;0.605;0.72;0.605;100;100;0.108;4.0;0.108;4.0;100;
+83;76;;12251;Angelegenheiten des Straßenverkehrs;03;Ordnung;Pflicht mit Spielraum;12251;0.643;0.78;0.815;0.405;0.513;0.525;0.513;66;64;0.137;3.9;0.108;4.8;79;
+84;81;;21621;"Sekundarschule ""Prof. Otto Schmeil"" - offene Ganztagsschule";04;Schulen;Pflicht mit Spielraum;21621;0.356;0.484;0.423;0.338;0.443;0.389;0.443;92;92;0.128;6.3;0.105;5.5;82;
+85;75;;11142;Rechtsangelegenheiten;02;Verwaltung;Pflicht mit Spielraum;11142;0.482;0.578;0.74;0.452;0.548;0.703;0.548;95;95;0.096;3.7;0.095;3.9;100;
+86;100;;42415;Sporthalle Landsberg;04;Schulen;Pflicht mit Spielraum;42415;0.205;0.294;0.309;0.205;0.293;0.309;0.293;100;100;0.089;7.5;0.089;7.5;100;
+87;83;;31151;Hilfe zur Überwindung besonderer sozialer Schwierigkeiten und;06;Soziales;echte Pflicht;31151;0.326;0.414;0.493;0.326;0.413;0.492;0.413;100;100;0.088;4.9;0.086;4.8;98;
+88;99;;12212;Jagd- und Fischereiwesen, Waffen;02;Ordnung;Pflicht mit Spielraum;12212;0.42;0.562;0.624;0.224;0.298;0.337;0.298;53;54;0.141;6.0;0.074;5.9;52;
+89;102;;52311;Denkmalschutz und Denkmalpflege;09;Bau, Straßen, Umwelt;Pflicht mit Spielraum;52311;0.207;0.329;0.34;0.201;0.268;0.271;0.268;81;80;0.123;9.8;0.067;5.9;55;
+90;104;;33111;Förderung von Trägern der Wohlfahrtspflege: laufende;06;Soziales;Pflicht mit Spielraum;33111;0.18;0.247;0.263;0.18;0.247;0.263;0.247;100;100;0.066;6.5;0.067;6.5;100;
+91;92;;36712;Schülerwohnheim Burg Wettin;04;Schulen;Pflicht mit Spielraum;36712;0.291;0.391;0.481;0.289;0.355;0.459;0.355;91;95;0.1;6.1;0.066;4.2;66;
+92;93;;11112;Beschäftigtenvertretung;01;Verwaltung;Pflicht mit Spielraum;11112;0.293;0.357;0.378;0.278;0.34;0.36;0.34;95;95;0.064;4.0;0.062;4.1;97;
+93;103;;21613;"Sekundarschule ""Saale-Elster-Auen"" Schkopau";04;Schulen;Pflicht mit Spielraum;21613;0.217;0.296;0.329;0.213;0.263;0.304;0.263;89;92;0.078;6.4;0.05;4.3;64;
+94;95;;11183;Kommunikation/Öffentlichkeitsarbeit;01;Verwaltung;freiwillig;11183;0.299;0.339;0.532;0.275;0.324;0.513;0.324;96;96;0.04;2.6;0.049;3.4;;enthält Vorgänger 11181
+95;107;;42416;Zweifeldsporthalle Bad Dürrenberg;04;Schulen;Pflicht mit Spielraum;42416;0.228;0.287;0.218;0.172;0.218;0.17;0.218;76;78;0.059;4.7;0.046;4.9;79;
+96;121;;53710;Abfallwirtschaft;09;Bau, Straßen, Umwelt;echte Pflicht;53710;14.451;18.853;17.897;0.006;0.048;0.009;0.048;0;0;4.401;5.5;0.042;52.9;1;
+97;116;;31261;Leistungen für Bildung und Teilhabe nach § 28 SGB II;06;Soziales;echte Pflicht;31261;1.155;1.673;2.0;0.077;0.117;0.228;0.117;7;11;0.518;7.7;0.04;8.8;8;
+98;119;;12121;Wahlen;02;Ordnung;Pflicht mit Spielraum;12121;0.033;0.073;0.083;0.033;0.073;0.083;0.073;100;100;0.04;17.3;0.04;17.3;;
+99;109;;51151;Grundstücksneuordnung und grundstücksbezogene;02;Bau, Straßen, Umwelt;Pflicht mit Spielraum;51151;0.134;0.169;0.174;0.133;0.168;0.174;0.168;100;100;0.035;4.8;0.035;4.7;;
+100;106;;42414;Sporthalle Wettin;04;Schulen;Pflicht mit Spielraum;42414;0.258;0.509;0.664;0.2;0.231;0.623;0.231;45;94;0.25;14.5;0.031;2.9;12;
+101;110;;31221;Eingliederungsleistungen;06;Soziales;Pflicht mit Spielraum;31221;0.133;0.183;0.209;0.129;0.157;0.18;0.157;85;86;0.05;6.6;0.028;4.0;55;
+102;114;;12272;Staatsangehörigkeitsangelegenheiten;06;Soziales;Pflicht mit Spielraum;12272;0.106;0.179;0.212;0.097;0.124;0.157;0.124;69;74;0.073;11.0;0.028;5.1;38;
+103;115;;11114;Demografiebeauftragter;01;Verwaltung;freiwillig;11114;0.136;0.151;0.226;0.091;0.117;0.146;0.117;78;65;0.016;2.2;0.027;5.3;;
+104;84;;51111;Räumliche Planung;09;Bau, Straßen, Umwelt;Pflicht mit Spielraum;51111;0.38;0.403;0.311;0.38;0.403;0.311;0.403;100;100;0.023;1.2;0.023;1.2;;
+105;47;;28121;Kulturförderung;05;Kultur und freiwillige Leistungen;freiwillig;28121;0.853;0.876;0.964;0.848;0.871;0.957;0.871;99;99;0.023;0.5;0.022;0.5;;
+106;108;;11132;Vergabestelle;02;Verwaltung;Pflicht mit Spielraum;11132;0.201;0.23;0.309;0.17;0.191;0.273;0.191;83;88;0.028;2.7;0.021;2.3;;
+107;111;;42413;Turnhalle Dürerstraße Merseburg;04;Schulen;Pflicht mit Spielraum;42413;0.166;0.194;0.198;0.127;0.147;0.157;0.147;76;80;0.027;3.1;0.02;3.0;;
+108;120;;36231;Internationale Jugendarbeit;07;Übrige Jugend;Pflicht mit Spielraum;36231;0.049;0.067;0.079;0.048;0.066;0.077;0.066;100;98;0.017;6.2;0.018;6.5;;
+109;117;;42111;Förderung des Sports;05;Kultur und freiwillige Leistungen;freiwillig;42111;0.083;0.1;0.1;0.083;0.099;0.1;0.099;100;100;0.017;3.8;0.017;3.8;;
+110;112;;24211;Ausbildungsförderung;04;Schulen;Pflicht mit Spielraum;24211;0.118;0.135;0.138;0.118;0.134;0.138;0.134;99;100;0.017;2.7;0.016;2.6;;
+111;125;;12711;Rettungsdienst;03;Ordnung;echte Pflicht;12711;1.308;1.544;2.33;0.0;0.015;0.0;0.015;1;-0;0.236;3.4;0.015;;6;
+112;118;;55511;Land- und Forstwirtschaft;09;Bau, Straßen, Umwelt;Pflicht mit Spielraum;55511;0.07;0.083;0.087;0.067;0.081;0.084;0.081;98;97;0.014;3.7;0.015;4.1;;
+113;123;;34411;Hilfen für politische Häftlinge;06;Soziales;Pflicht mit Spielraum;34411;0.028;0.034;0.032;0.019;0.023;0.02;0.023;68;63;0.006;4.0;0.004;3.8;;
+114;126;;41442;Impfzentrum;08;Gesundheit;Pflicht mit Spielraum;41442;0.035;0.0;0.0;0.0;0.0;0.0;0.0;;;-0.035;;0.0;;;
+115;127;;31241;Arbeitslosengeld II (ohne KdU)/Optionsgemeinde;06;Soziales;echte Pflicht;31241;49.576;63.046;68.4;0.0;0.0;0.0;0.0;-0;-0;13.47;4.9;0.0;;0;
+116;128;;31251;Eingliederungsleistungen/Optionsgemeinde;06;Soziales;Pflicht mit Spielraum;31251;12.007;4.643;10.146;0.0;0.0;0.0;0.0;-0;-0;-7.364;-17.3;0.0;;;
+117;129;;12232;Schlachttier- und Fleischuntersuchung;08;Ordnung;Pflicht mit Spielraum;12232;0.097;0.093;0.101;0.009;-0.005;0.011;-0.005;-5;11;-0.003;-0.7;-0.014;;;
+118;49;;41411;Gesundheitsförderung;08;Gesundheit;Pflicht mit Spielraum;41411;0.924;1.202;1.211;0.866;0.851;1.066;0.851;71;88;0.278;5.4;-0.015;-0.4;-5;
+119;113;;12271;Personenstand;02;Ordnung;Pflicht mit Spielraum;12271;0.187;0.17;0.151;0.147;0.126;0.105;0.126;74;70;-0.017;-1.9;-0.021;-3.0;;
+120;124;;52211;Wohnungsbauförderung;09;Bau, Straßen, Umwelt;Pflicht mit Spielraum;52211;0.067;0.018;0.015;0.067;0.017;0.015;0.017;100;99;-0.049;-23.5;-0.049;-23.5;;
+121;132;;52111;Aufgaben der Bauordnung und Bauaufsicht;09;Bau, Straßen, Umwelt;Pflicht mit Spielraum;52111;3.463;3.658;2.977;-0.63;-0.751;-1.134;-0.751;-21;-38;0.195;1.1;-0.122;;-62;
+122;91;;27111;Kreisvolkshochschule Saalekreis;04;Schulen;freiwillig;27111;1.023;1.016;1.207;0.479;0.356;0.539;0.356;35;45;-0.007;-0.1;-0.123;-5.8;;
+123;34;;36321;Weitere Maßnahmen der Kinder-, Jugend- und Familienhilfe;07;Übrige Jugend;Pflicht mit Spielraum;36321;1.459;1.169;1.462;1.319;1.139;1.428;1.139;97;98;-0.289;-4.3;-0.18;-2.9;;
+124;35;;G-ASYL;Leistungen an Asylbewerber;06;Soziales;echte Pflicht / Pflicht mit Spielraum;31311 31321 31322 31331 31341 31342 31351;8.319;17.145;20.249;1.285;1.088;1.1;1.088;6;5;8.826;15.6;-0.196;-3.3;-2;Bis 2020 überwiegend in 31311 gebucht, danach auf Einzelprodukte verteilt. Nur als Gruppe vergleichbar.
+125;94;;57111;Wirtschaftsförderung;05;Kultur und freiwillige Leistungen;freiwillig;57111;0.548;0.522;0.695;0.534;0.336;0.485;0.336;64;70;-0.026;-1.0;-0.197;-8.8;;
+126;85;;22116;"Förderschule ""Heinrich Kielhorn"" Großkayna";04;Schulen;Pflicht mit Spielraum;22116;0.73;0.461;0.464;0.704;0.395;0.431;0.395;86;93;-0.269;-8.8;-0.309;-10.9;;
+127;45;;31161;Grundsicherung im Alter und bei Erwerbsminderung (4. Kap.;06;Soziales;echte Pflicht;31161;7.984;14.126;15.202;1.238;0.919;1.137;0.919;7;7;6.142;12.1;-0.319;-5.8;-5;
+128;130;;57311;Wirtschaftliche Unternehmen;01;Verwaltung;Pflicht mit Spielraum;57311;0.537;2.051;0.056;0.41;1.925;0.056;-0.075;94;100;-0.485;-37.5;-0.485;;;Einmaleffekt 2025 bereinigt: Investitionszuschuss Klinikum 2,0 Mio. EUR, einmalig (HH2027_T1 S. 96)
+;40;;36342;Vorläufige Maßnahmen zum Schutz von Kindern und Jugendlichen,;07;Übrige Jugend;Pflicht mit Spielraum;36342;0.0;1.036;1.265;0.0;0.986;1.239;0.986;95;98;1.036;;0.986;;95;2020 kein Wert unter dieser Nummer, Anstieg nicht vergleichbar
+;56;;22118;GB Schule Merseburg/ Mücheln;04;Schulen;Pflicht mit Spielraum;22118;0.0;0.822;2.862;0.0;0.756;2.85;0.756;92;100;0.822;;0.756;;92;2020 kein Wert unter dieser Nummer, Anstieg nicht vergleichbar
+;122;;36363;Ausgaben für sonstige Maßnahmen;07;Übrige Jugend;Pflicht mit Spielraum;36363;0.0;0.043;0.062;0.0;0.043;0.062;0.043;100;100;0.043;;0.043;;;2020 kein Wert unter dieser Nummer, Anstieg nicht vergleichbar
+;131;;53711;BgA duale Systeme;09;Bau, Straßen, Umwelt;echte Pflicht;53711;0.0;1.47;2.009;0.0;-0.276;0.085;-0.276;-19;4;1.47;;-0.276;;-19;2020 kein Wert unter dieser Nummer, Anstieg nicht vergleichbar

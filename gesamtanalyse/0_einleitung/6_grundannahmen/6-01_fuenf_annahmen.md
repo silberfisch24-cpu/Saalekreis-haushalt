@@ -41,7 +41,7 @@ Die korrigierte Planung ist das Realszenario dieses Konzepts. Sie schreibt fort,
 - **Enthalten:** die Kosten und die Zuweisungen des Landes wie im Verlauf 2020 bis 2025, auch beim Unterhaltsvorschuss und beim Erhalt von Gebäuden und Straßen; die Einnahmen wie bisher mit dem Einbruch bei Leuna 2028 und 2029; die Zinsen für Kassenkredite zum heutigen Satz.
 - **Nicht enthalten:** erhöhte Risiken, etwa höhere Tarifabschlüsse, höhere Zinsen oder schwächere Einnahmen; und Kosten, die erst durch eine politische Entscheidung entstehen, etwa die Fortführung der Schulsozialarbeit nach dem Ende der Förderung oder Zahlungen an das Klinikum. Ebenfalls nicht enthalten ist ein neuer Sprung der Gewerbesteuer in Leuna wie 2025: Er ist nicht planbar. Solche Fortführungen sind heute wahrscheinlicher als ein Ende; der Kreistag entscheidet darüber ab dem Haushalt 2028.
 
-Führt der Kreis diese Leistungen fort, fehlen 2032 rund 113 statt 106 Mio. EUR; treten zusätzlich alle erhöhten Risiken ein, rund 146 Mio. EUR [M]. Jedes Risiko mit Betrag, Einschätzung und Entscheidungszeitpunkt steht in der Risikoanalyse (Teil C).
+Führt der Kreis diese Leistungen fort, fehlen 2032 rund 113 statt 106 Mio. EUR; treten zusätzlich alle erhöhten Risiken ein, rund 167 Mio. EUR [M]. Jedes Risiko mit Betrag, Einschätzung und Entscheidungszeitpunkt steht in der Risikoanalyse (Teil C).
 
 Bewusst streng ist nur ein Punkt: In den übrigen Bereichen wachsen die Kosten nach dem bisherigen Verlauf und nicht nach dem Plan (Abschnitt 1.1). Alle Annahmen stehen in Anhang 3.
 

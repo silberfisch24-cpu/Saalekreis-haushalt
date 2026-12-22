@@ -153,8 +153,7 @@ for l in lage:
 T += ['', 'Quelle: HH2027_T1 S. 120–122; realistisch: analysen/szenarien/out/SALDO_LFD.md.', '',
       '## I4 Verzicht auf alle kreditfinanzierten Vorhaben 2027–2030 [M]', '', '| Jahr | ersparter Schuldendienst | aufgelaufen |', '|---|---:|---:|']
 T += [f'| {j} | {de(d)} | {de(s)} |' for j, d, s in verzicht]
-T += ['', f'Finanzmittelbestand Ende 2030: Plan {de(bestand30)}, mit Verzicht {de(bestand30 + kum)}; '
-      f'Kredite nicht genehmigt, aber trotzdem gebaut: {de(bestand30 - sum(KREDIT) + kum)}.',
+T += ['', f'Finanzmittelbestand Ende 2030: Plan {de(bestand30)}, mit Verzicht {de(bestand30 + kum)}.',
       f'Volle Jahreslast der neuen Kredite: Zins {de(voll[0])}, Tilgung {de(voll[1])}.', '',
       '## I5 Eckfälle je 10 Mio. EUR Bauvorhaben [M]', '',
       '| | ' + ' | '.join(f'{k}: {E[k][0]}' for k in E) + ' |', '|---|---:|---:|---:|---:|']

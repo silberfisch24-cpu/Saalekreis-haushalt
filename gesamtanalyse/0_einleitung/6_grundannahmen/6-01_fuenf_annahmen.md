@@ -49,7 +49,7 @@ Wie der Kreis gegensteuern kann, zeigt Teil D.
 
 [^1]: Aus den Jahren 2020 bis 2023 fortgeschrieben, lag der Verlauf für 2025 um 15,6 Mio. EUR zu niedrig: Personal 4,9, Jugendhilfe 5,3, Soziales 5,4 Mio. EUR (Anhang 3).
 [^2]: Kreisumlage je Gemeinde aus den Haushaltsplänen 2019–2027; 2028 laut Schreiben der Kreisverwaltung vom 07.12.2026, 2029 nach Leunas eigener Planung (Anhang 3).
-[^3]: Plan: HH2027_T1 S. 120, ab 2031 fortgeschrieben [M]. Kostenblöcke nach interner Leistungsverrechnung, Jugendhilfe, Soziales und übrige Bereiche ohne Personal. Modellrechnung [M] (Anhang 3). Zinsen 3 % auf den Kassenkredit im Jahresmittel; Teil B nennt für 2032 10,4 Mio. EUR, weil dort der Kassenkredit zum Jahresende auch die Tilgung von Krediten trägt.
+[^3]: Plan: HH2027_T1 S. 120, ab 2031 fortgeschrieben [M]. Kostenblöcke nach interner Leistungsverrechnung, Jugendhilfe, Soziales und übrige Bereiche ohne Personal. Modellrechnung [M] (Anhang 3). Zinsen 3 % auf den Kassenkredit im Jahresmittel; Teil B nennt für 2032 10,3 Mio. EUR, weil dort der Kassenkredit zum Jahresende auch die Tilgung von Krediten trägt.
 [^4]: Allgemeine Deckungsmittel 2032: Plan 213,8, realistisch 237,9 Mio. EUR, darin Kreisumlage 137,0 und 140,4; Landeszuweisungen: Konten 61111.413101 und 411104–411106, HH2027_T1 S. 765, Ist 2020–2025 (Anhang 3, Nr. 5); Leuna 2028/2029 nach Anhang 3 Nr. 6.
 [^5]: HH2027_T1 S. 38, 39 und 93; Belege und bisherige Verlängerungen in Anhang 3, Nr. 4.
 [^6]: Bundesmittel aus dem Sondervermögen des Bundes: Budget des Kreises 56,8, im Haushalt 2026–2030 verplant 32,9 Mio. EUR; welche Vorhaben es trifft, entscheidet der Kreistag (Teil V). Die Zahlen des Haushalts 2027 gelten als richtig [M].

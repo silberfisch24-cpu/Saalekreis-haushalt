@@ -71,5 +71,49 @@
    "wachstum_ist_2023_2025_pct": 15.29
   },
   "summe_fehler_mio": -15.57
+ },
+ "vergleich_plan_real": {
+  "personal": {
+   "plan_2027": 81.8,
+   "plan_2032": 90.7,
+   "real_2032": 109.1
+  },
+  "jugend": {
+   "plan_2027": 62.8,
+   "plan_2032": 82.2,
+   "real_2032": 92.1
+  },
+  "soziales": {
+   "plan_2027": 34.8,
+   "plan_2032": 36.7,
+   "real_2032": 52.9
+  },
+  "uebrige": {
+   "plan_2027": 56.9,
+   "plan_2032": 58.9,
+   "real_2032": 79.4
+  },
+  "zins_kassenkredit": {
+   "plan_2027": 0.0,
+   "plan_2032": 0.0,
+   "real_2032": 10.4
+  },
+  "deckungsmittel_th10": {
+   "plan_2027": 201.3,
+   "plan_2032": 213.8,
+   "real_2032": 217.2
+  },
+  "fehlbetrag": {
+   "plan_2027": 35.0,
+   "plan_2032": 54.6,
+   "real_2032": 126.6
+  },
+  "mehrkosten_ohne_deckung": {
+   "2028": 18.0,
+   "2029": 33.8,
+   "2030": 46.5
+  },
+  "abstand_2032": 72.0,
+  "quelle": "analysen/szenarien/out/t19_szenarien.csv (B0 Plan fortgeschrieben, B1-a Realszenario)"
  }
 }

@@ -18,12 +18,27 @@ Wie groß die Lücke 2032 wird, hängt vor allem an fünf Annahmen. Setzt man ei
 4. **Die Jugendhilfe allein wächst um 7,4 % im Jahr.** Ein Prozentpunkt mehr oder weniger macht 2032 rund 4,6 Mio. EUR aus [M]. Vorbeugung ist nicht als Einsparung eingerechnet, weil sie erst nach Jahren wirkt.
 5. **Für den ganzen Kassenkredit fallen 3 % Zins an, wie heute üblich.** Der Plan setzt dafür nichts an. Das kostet 2032 rund 10,4 Mio. EUR; bei 5 % wären es 7,4 Mio. EUR mehr [M].
 
+## Plan und realistische Rechnung im Vergleich
+
+Beide Rechnungen beginnen beim Plan 2027. Der Plan gilt bis 2030 unverändert und wird für 2031 und 2032 mit dem Zuwachs von 2029 auf 2030 fortgeschrieben.[^3] Die realistische Rechnung lässt die Kosten ab 2028 so wachsen wie im Ist 2020 bis 2025:
+
+| Mio. EUR [M] | Plan 2027 | Plan 2032 | realistisch 2032 | Regel ab 2028 |
+|---|---:|---:|---:|---|
+| Personal | 81,8 | 90,7 | 109,1 | +5,9 % im Jahr |
+| Jugendhilfe ohne Personal | 62,8 | 82,2 | 92,1 | +7,4 % im Jahr |
+| Soziales ohne Personal | 34,8 | 36,7 | 52,9 | +8,75 % im Jahr |
+| übrige Bereiche ohne Personal | 56,9 | 58,9 | 79,4 | +4,5 Mio. EUR im Jahr |
+| Zinsen Kassenkredit | – | – | 10,4 | 3 % |
+| **Fehlbetrag** | **35,0** | **54,6** | **126,6** | |
+
+Die Einnahmen liegen 2032 in beiden Rechnungen fast gleich hoch; 2028 und 2029 rechnet die realistische Rechnung mit weniger Kreisumlage aus Leuna [M].[^4] Befristete Stellen sind nicht einzeln gerechnet: Sie stehen im Plan 2027 und damit im Startwert, und der Personaltrend enthält auch den Stellenzuwachs der letzten Jahre. Die Rechnung unterstellt also, dass sie bleiben; von den Stellen, deren Befristung 2024 bis 2026 endete, blieben zwei von drei. Zusätzlich zählt nur wegfallende Förderung (Teil C). Der Plan zieht ihr Auslaufen nach 2027 ebenfalls nicht als Einsparung ab; er setzt beim Personal nur rund 2 % im Jahr für Tarife an, nach eigener Aussage „kaum ausreichend“ [E].[^5]
+
 ## Was die realistische Rechnung enthält
 
 Die korrigierte Planung ist das Realszenario dieses Konzepts. Sie schreibt fort, was sich bisher gezeigt hat, und rechnet ein, was ohne neue Entscheidung von selbst eintritt.
 
 - **Enthalten:** die Kosten wie im Verlauf 2020 bis 2025, auch beim Unterhaltsvorschuss und beim Erhalt von Gebäuden und Straßen; die Einnahmen wie bisher mit dem Einbruch bei Leuna 2028 und 2029; die Zinsen für Kassenkredite zum heutigen Satz.
-- **Nicht enthalten:** erhöhte Risiken, etwa höhere Tarifabschlüsse, höhere Zinsen oder schwächere Einnahmen; und Kosten, die erst durch eine politische Entscheidung entstehen, etwa die Fortführung der Schulsozialarbeit nach dem Ende der Förderung oder Zahlungen an das Klinikum. Solche Fortführungen sind heute wahrscheinlicher als ein Ende; der Kreistag entscheidet darüber ab dem Haushalt 2028.
+- **Nicht enthalten:** erhöhte Risiken, etwa höhere Tarifabschlüsse, höhere Zinsen oder schwächere Einnahmen; und Kosten, die erst durch eine politische Entscheidung entstehen, etwa die Fortführung der Schulsozialarbeit nach dem Ende der Förderung oder Zahlungen an das Klinikum. Ebenfalls nicht enthalten ist ein neuer Sprung der Gewerbesteuer in Leuna wie 2025: Er ist nicht planbar. Solche Fortführungen sind heute wahrscheinlicher als ein Ende; der Kreistag entscheidet darüber ab dem Haushalt 2028.
 
 Führt der Kreis diese Leistungen fort, fehlen 2032 rund 134 statt 127 Mio. EUR; treten zusätzlich alle erhöhten Risiken ein, rund 164 Mio. EUR [M]. Jedes Risiko mit Betrag, Einschätzung und Entscheidungszeitpunkt steht in der Risikoanalyse (Teil C).
 
@@ -33,3 +48,6 @@ Wie der Kreis gegensteuern kann, zeigt Teil D.
 
 [^1]: Aus den Jahren 2020 bis 2023 fortgeschrieben, lag der Verlauf für 2025 um 15,6 Mio. EUR zu niedrig: Personal 4,9, Jugendhilfe 5,3, Soziales 5,4 Mio. EUR (Anhang 3).
 [^2]: Kreisumlage je Gemeinde aus den Haushaltsplänen 2019–2027; 2028 laut Schreiben der Kreisverwaltung vom 07.12.2026, 2029 nach Leunas eigener Planung (Anhang 3).
+[^3]: Plan: HH2027_T1 S. 120, ab 2031 fortgeschrieben [M]. Kostenblöcke nach interner Leistungsverrechnung, Jugendhilfe, Soziales und übrige Bereiche ohne Personal. Modellrechnung [M] (Anhang 3).
+[^4]: Allgemeine Deckungsmittel 2032: Plan 213,8, realistisch 217,2 Mio. EUR; Leuna 2028/2029 nach Anhang 3 Nr. 6.
+[^5]: HH2027_T1 S. 38, 39 und 93; Belege und bisherige Verlängerungen in Anhang 3, Nr. 4.

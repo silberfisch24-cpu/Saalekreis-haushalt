@@ -105,7 +105,7 @@ def bild(src, basis, alt, marke=""):
 
 def zahl(z):
     """Deutsche Zahl aus einer Zelle lesen; None bei Lücke („–“)."""
-    z = re.sub(r"\[\^\w+\]|\(ü\)", "", z).strip()
+    z = re.sub(r"\[\^\w+\]|\((ü|v)\)", "", z).strip()
     if z in ("–", "-", ""):
         return None
     return float(z.replace(".", "").replace(",", "."))
@@ -122,7 +122,7 @@ def grundrechnung_html(kopfzeile, zeilen):
     Markdown-Form (zwischen `::: grundrechnung <Bereich> [^qN]` und `:::`):
         kosten: 55,31 | 73,76            Ist 2020 | Ist 2025 in Mio. EUR; gedruckt mit einer Nachkommastelle,
                                          gerechnet mit den angegebenen Stellen
-        zuschuss: 2,0 (ü) | 2,6          (ü) = übertragene Rechnung; – = Lücke
+        zuschuss: 2,0 (ü) | 2,6          (ü) = übertragene Rechnung; (v) = vorläufiges Ist (Entwurf); – = Lücke
         notiz: (ü) übertragen: …         höchstens ein Satz zu übertragenen Werten oder Lücken
     Steigerung gesamt und pro Jahr rechnet das Werkzeug aus den beiden Ist-Werten (keine Handrechnung)."""
     felder = {}
@@ -130,7 +130,7 @@ def grundrechnung_html(kopfzeile, zeilen):
         if ":" in z:
             k, v = z.split(":", 1)
             felder[k.strip().lower()] = v.strip()
-    zelle = lambda c: inline(c).replace("(ü)", '<span class="ue">(ü)</span>')
+    zelle = lambda c: inline(c).replace("(ü)", '<span class="ue">(ü)</span>').replace("(v)", '<span class="ue">(v)</span>')
     rumpf = ""
     for schluessel, name in (("kosten", "Gesamtkosten"), ("zuschuss", "Zuschuss")):
         if schluessel not in felder:

@@ -21,9 +21,9 @@ pruefstand: ""
 **Der Tourismus brauchte 2025 einen Zuschuss von 0,24 Mio. EUR, im Plan 2027 0,59 Mio. EUR, mehr als doppelt so viel. Treiber ist eine neue, dauerhafte Radwege-Zuweisung an Gemeinden.**
 
 ::: grundrechnung [^q9]
-kosten: 0,1944 (ü) | 0,2649
-zuschuss: 0,1690 (ü) | 0,2447
-notiz: (ü) 2020 = Ist 2021 (2020 ohne Werte je Produkt); Steigerung pro Jahr eher zu niedrig.
+kosten: 0,1045 | 0,2649
+zuschuss: 0,1040 | 0,2447
+notiz: Ist 2020 vorläufig: Ergebnisspalte des Entwurfs HH 2022.
 :::
 
 ## Befund · Fragen · Chancen
@@ -33,4 +33,4 @@ notiz: (ü) 2020 = Ist 2021 (2020 ohne Werte je Produkt); Steigerung pro Jahr eh
 
 [^q1]: HH 2027 S. 96, 529–531
 
-[^q9]: HH 2023 S. 513 · HH 2027 S. 530
+[^q9]: HH 2022 (Entwurf) S. 287 · HH 2027 S. 530

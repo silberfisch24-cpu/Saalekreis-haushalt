@@ -243,6 +243,15 @@ def budget_2020(th):
     return {z["zeile_nr"]: (z["betrag_eur"], z["seite"]) for z in rows}
 
 
+def ist_2020(produkt):
+    """Zeilen 17 und 25 Ist 2020 je Produkt, vorläufig aus dem Entwurf HH 2022 (HH2022_E, PR #374)."""
+    with con(DB_VORJAHRE[2022]) as c:
+        rows = c.execute("""SELECT zeile_nr, betrag_eur, dokument_id, seite FROM wert WHERE plan = 'Ergebnisplan'
+                            AND ebene = 'produkt' AND produkt_nr = ? AND art = 'Ergebnis' AND jahr = 2020
+                            AND zeile_nr IN (17, 25)""", (produkt,)).fetchall()
+    return {z["zeile_nr"]: (z["betrag_eur"], z["seite"], z["dokument_id"]) for z in rows}
+
+
 def grundrechnung_th(th, produkte, regeln):
     """Grundrechnung (DOKUPRAXIS B3): Gesamtkosten = Zeile 17, Zuschuss = −Zeile 25, Ist 2020 und Ist 2025, Mio. EUR.
 
@@ -250,6 +259,7 @@ def grundrechnung_th(th, produkte, regeln):
     - Produkte, die 2020 im Budget des Teilhaushalts standen (Spalte budget_2020 = ja in hebel_regeln.csv):
       Ist 2021 × (Budget Ist 2020 ÷ Summe derselben Produkte Ist 2021); die Summe ergibt genau den Budgetwert 2020.
     - übrige Produkte (2020 in anderen Budgets ohne Produktwerte): Ist 2021 eingesetzt.
+    Seit PR #374 gibt es ein vorläufiges Ist 2020 je Produkt aus dem Entwurf HH 2022 (HH2022_E); es hat Vorrang.
     Jeder Wert ist genau einmal gezählt."""
     werte, b20 = {}, budget_2020(th)
     imbudget = [p for p in produkte if regeln.get(p, {}).get("budget_2020") == "ja"]
@@ -261,7 +271,10 @@ def grundrechnung_th(th, produkte, regeln):
         for n, name in ((17, "kosten"), (25, "zuschuss")):
             vz = -1 if n == 25 else 1
             w21 = i21[p].get(n, (None, None))[0]
-            if p in imbudget and n in b20 and summe21[n]:
+            v20 = ist_2020(p).get(n)
+            if v20 is not None:            # vorläufiges Ist 2020 je Produkt (Entwurf HH 2022) hat Vorrang
+                w20, art = v20[0], f"vorläufig: {v20[2]} S. {v20[1]}"
+            elif p in imbudget and n in b20 and summe21[n]:
                 w20, art = w21 * b20[n][0] / summe21[n], "ü: Ist 2021 × Budgetverhältnis 2020/2021"
             elif w21 is not None:
                 w20, art = w21, "ü: Ist 2021"

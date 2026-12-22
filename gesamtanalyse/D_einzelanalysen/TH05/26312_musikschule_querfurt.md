@@ -21,9 +21,9 @@ pruefstand: ""
 **Die Außenstelle Querfurt der Musikschule brauchte 2025 einen Zuschuss von 0,78 Mio. EUR, im Plan 2027 gleich viel. Je Schüler sinkt er im Plan nur, weil 660 Schüler angenommen sind; mit den Schülern von 2025 wären es 1.310 statt 1.185 EUR.**
 
 ::: grundrechnung [^q9]
-kosten: 0,8881 (ü) | 1,1789
-zuschuss: 0,6278 (ü) | 0,7769
-notiz: (ü) 2020 = Ist 2021 (2020 ohne Werte je Produkt); Steigerung pro Jahr eher zu niedrig.
+kosten: 0,8426 | 1,1789
+zuschuss: 0,5792 | 0,7769
+notiz: Ist 2020 vorläufig: Ergebnisspalte des Entwurfs HH 2022.
 :::
 
 ## Befund · Fragen · Chancen
@@ -33,4 +33,4 @@ notiz: (ü) 2020 = Ist 2021 (2020 ohne Werte je Produkt); Steigerung pro Jahr eh
 
 [^1]: Unbefristete Lehrkraft-Stellen der Schule; ◇ aus dem Seitentext gelesen.
 
-[^q9]: HH 2023 S. 454 · HH 2027 S. 514
+[^q9]: HH 2022 (Entwurf) S. 455 · HH 2027 S. 514

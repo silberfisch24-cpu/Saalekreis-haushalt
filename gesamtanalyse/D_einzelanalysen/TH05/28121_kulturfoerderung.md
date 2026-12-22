@@ -21,9 +21,9 @@ pruefstand: ""
 **Die Kulturförderung brauchte 2025 einen Zuschuss von 0,87 Mio. EUR, im Plan 2027 0,96 Mio. EUR. Knapp zwei Drittel sind zwei feste Zuschüsse: 410 TEUR an das Goethe-Theater Bad Lauchstädt und 184 TEUR an das Museum Petersberg.**
 
 ::: grundrechnung [^q9]
-kosten: 0,7413 (ü) | 0,8762
-zuschuss: 0,7125 (ü) | 0,8708
-notiz: (ü) 2020 = Ist 2021 × Verhältnis Budget Kultur 2020/2021 (für 2020 nur Budgetsumme).
+kosten: 0,8532 | 0,8762
+zuschuss: 0,8483 | 0,8708
+notiz: Ist 2020 vorläufig: Ergebnisspalte des Entwurfs HH 2022.
 :::
 
 ## Befund · Fragen · Chancen
@@ -33,4 +33,4 @@ notiz: (ü) 2020 = Ist 2021 × Verhältnis Budget Kultur 2020/2021 (für 2020 nu
 
 [^q1]: HH 2027 S. 58, 95, 519–521
 
-[^q9]: HH 2022 S. 280 · HH 2023 S. 502 · HH 2027 S. 521
+[^q9]: HH 2022 (Entwurf) S. 506 · HH 2027 S. 521

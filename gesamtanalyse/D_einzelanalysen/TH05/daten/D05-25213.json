@@ -191,8 +191,8 @@
  },
  "grundrechnung": {
   "kosten": {
-   "ist_2020": 0.3109,
-   "art_2020": "ü: Ist 2021 × Budgetverhältnis 2020/2021",
+   "ist_2020": 0.229,
+   "art_2020": "vorläufig: HH2022_E S. 504",
    "ist_2025": 0.385,
    "beleg_2025": {
     "quelle": "HH2027_T1",
@@ -204,8 +204,8 @@
    }
   },
   "zuschuss": {
-   "ist_2020": 0.2963,
-   "art_2020": "ü: Ist 2021 × Budgetverhältnis 2020/2021",
+   "ist_2020": 0.233,
+   "art_2020": "vorläufig: HH2022_E S. 504",
    "ist_2025": 0.3719,
    "beleg_2025": {
     "quelle": "HH2027_T1",

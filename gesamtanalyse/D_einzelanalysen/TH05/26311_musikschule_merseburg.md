@@ -21,9 +21,9 @@ pruefstand: ""
 **Die Musikschule Merseburg brauchte 2025 einen Zuschuss von 0,93 Mio. EUR, im Plan 2027 sind es 1,16 Mio. EUR, ein Viertel mehr. Sie ist je Schüler der teuerste Standort (1.491 EUR im Plan 2027). Entgelte auf 40 % Kostendeckung bringen 2032 realistisch 0,44 Mio. EUR, auf 50 % im Best Case 0,63 Mio. EUR.**
 
 ::: grundrechnung [^q2]
-kosten: 1,0935 (ü) | 1,4375
-zuschuss: 0,7675 (ü) | 0,9338
-notiz: (ü) 2020 = Ist 2021 (2020 ohne Werte je Produkt); Steigerung pro Jahr eher zu niedrig.
+kosten: 1,0977 | 1,4375
+zuschuss: 0,7537 | 0,9338
+notiz: Ist 2020 vorläufig: Ergebnisspalte des Entwurfs HH 2022.
 :::
 
 ![Der Zuschuss der Musikschule liegt im Plan 2027 ein Viertel über dem Ist 2025](grafiken/D05-26311_1.svg)[^q1]
@@ -42,6 +42,6 @@ notiz: (ü) 2020 = Ist 2021 (2020 ohne Werte je Produkt); Steigerung pro Jahr eh
 - Entgelte in fünf Stufen ab 2028 mit Sozialstaffel: auf 40 % Kostendeckung 0,44 Mio. EUR im Jahr 2032 (realistisch), auf 50 % 0,63 Mio. EUR (Best Case).
 
 [^q1]: HH 2027 S. 509–518
-[^q2]: HH 2023 S. 451 · HH 2027 S. 511
+[^q2]: HH 2022 (Entwurf) S. 452 · HH 2027 S. 511
 [^q3]: HH 2023 S. 449–458 · HH 2027 S. 130, 133, 279 · VdM-Jahrbuch 2024 S. 3, 12
 [^1]: Feste Stellen = unbefristete Musikschullehrer-Stellen der Schule (Ist: besetzt am 30.06.2025, Plan: Soll 2027); die befristeten Stellen ordnet der Plan keiner Schule zu. ◇ aus dem Seitentext gelesen.

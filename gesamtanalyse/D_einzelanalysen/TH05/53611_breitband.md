@@ -20,9 +20,9 @@ pruefstand: ""
 **Der Breitbandausbau brauchte 2025 einen Zuschuss von 0,38 Mio. EUR. Fast alles ist der Eigenanteil an den Abschreibungen der geförderten Netze; sie erklären auch den Kostensprung des ganzen Teilhaushalts.**
 
 ::: grundrechnung [^q9]
-kosten: 0,1198 (ü) | 2,9205
-zuschuss: 0,1182 (ü) | 0,3807
-notiz: (ü) 2020 = Ist 2021 (2020 ohne Werte je Produkt); Steigerung pro Jahr eher zu niedrig.
+kosten: 0,1060 (v) | 2,9205
+zuschuss: 0,1060 (v) | 0,3807
+notiz: (v) vorläufiges Ist laut Entwurf HH 2022.
 :::
 
 ## Befund · Fragen · Chancen
@@ -32,4 +32,4 @@ notiz: (ü) 2020 = Ist 2021 (2020 ohne Werte je Produkt); Steigerung pro Jahr eh
 
 [^1]: Eigenanteil = Abschreibungen minus aufgelöste Fördermittel: 2027 2,82 − 2,54 = 0,29 Mio. EUR, 2030 6,62 − 6,35 = 0,26 Mio. EUR (HH 2027 S. 524–525).
 
-[^q9]: HH 2023 S. 507 · HH 2027 S. 525
+[^q9]: HH 2022 (Entwurf) S. 279 · HH 2027 S. 525

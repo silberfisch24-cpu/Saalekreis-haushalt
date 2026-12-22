@@ -21,9 +21,9 @@ pruefstand: ""
 **Die Burg Querfurt ist mit einem Zuschuss von 1,70 Mio. EUR im Ist 2025 der größte Posten der Kultur; ohne den verlagerten Gebäudeunterhalt plant der Kreis 2027 12 % mehr. Die gemeldeten Besucherzahlen sind nicht belastbar, deshalb gibt es keine Kennzahl je Besucher. Höhere Entgelte bringen 2032 realistisch 0,15 Mio. EUR, im Best Case 0,61 Mio. EUR.**
 
 ::: grundrechnung [^q3]
-kosten: 1,2539 (ü) | 1,9686
-zuschuss: 1,0976 (ü) | 1,7031
-notiz: (ü) 2020 = Ist 2021 × Verhältnis Budget Kultur 2020/2021 (für 2020 nur Budgetsumme).
+kosten: 1,1434 (v) | 1,9686
+zuschuss: 0,9058 (v) | 1,7031
+notiz: (v) vorläufiges Ist laut Entwurf HH 2022.
 :::
 
 ![Der Zuschuss der Burg stieg von 2021 bis 2025 um fast ein Viertel](grafiken/D05-25212_1.svg)[^1]
@@ -45,6 +45,6 @@ notiz: (ü) 2020 = Ist 2021 × Verhältnis Budget Kultur 2020/2021 (für 2020 nu
 
 [^q1]: HH 2027 S. 501–504
 [^q2]: HH 2027 S. 98, 109
-[^q3]: HH 2022 S. 280 · HH 2023 S. 497 · HH 2027 S. 504
+[^q3]: HH 2022 (Entwurf) S. 501 · HH 2027 S. 504
 [^1]: Ohne Gebäudeunterhalt in allen Jahren, weil er ab 2027 im Immobilienmanagement steht.
 [^2]: Eintrittserlöse 2025: 78.195 EUR. Bei 3 bis 6 EUR Eintritt sind das 13.033 bis 26.065 zahlende Besucher, also 27 bis 54 % der gemeldeten 47.830.

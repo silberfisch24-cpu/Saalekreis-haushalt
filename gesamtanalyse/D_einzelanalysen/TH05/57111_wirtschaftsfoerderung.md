@@ -21,9 +21,9 @@ pruefstand: ""
 **Die Wirtschaftsförderung brauchte 2025 einen Zuschuss von 0,34 Mio. EUR, im Plan 2027 0,48 Mio. EUR, gut 40 % mehr. Der Plan rechnet mit voll besetzten Stellen.**
 
 ::: grundrechnung [^q9]
-kosten: 0,6064 (ü) | 0,5216
-zuschuss: 0,5664 (ü) | 0,3361
-notiz: (ü) 2020 = Ist 2021 (2020 ohne Werte je Produkt); Steigerung pro Jahr eher zu niedrig.
+kosten: 0,5480 (v) | 0,5216
+zuschuss: 0,5336 (v) | 0,3361
+notiz: (v) vorläufiges Ist laut Entwurf HH 2022.
 :::
 
 ## Befund · Fragen · Chancen
@@ -33,4 +33,4 @@ notiz: (ü) 2020 = Ist 2021 (2020 ohne Werte je Produkt); Steigerung pro Jahr eh
 
 [^1]: Stellenplan der Wirtschaftsförderung 2027: 6 Stellen, am 30.06.2026 besetzt 3; ◇ aus dem Seitentext gelesen.
 
-[^q9]: HH 2023 S. 510 · HH 2027 S. 528
+[^q9]: HH 2022 (Entwurf) S. 282 · HH 2027 S. 528

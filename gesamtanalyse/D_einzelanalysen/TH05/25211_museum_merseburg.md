@@ -21,9 +21,9 @@ pruefstand: ""
 **Das Kulturhistorische Museum Schloss Merseburg brauchte 2025 einen Zuschuss von 1,02 Mio. EUR. Je Besucher sinkt er im Plan 2027 von 78 auf 67 EUR nur, weil der Plan 24 % mehr Besucher annimmt; mit den Besuchern von 2025 wären es 83 EUR. Höhere Entgelte bringen 2032 realistisch 0,13 Mio. EUR, im Best Case 0,40 Mio. EUR.**
 
 ::: grundrechnung [^q3]
-kosten: 0,6730 (ü) | 1,0149
-zuschuss: 0,6652 (ü) | 1,0250
-notiz: (ü) 2020 = Ist 2021 × Verhältnis Budget Kultur 2020/2021 (für 2020 nur Budgetsumme).
+kosten: 0,7535 (v) | 1,0149
+zuschuss: 0,7845 (v) | 1,0250
+notiz: (v) vorläufiges Ist laut Entwurf HH 2022.
 :::
 
 ![Der Zuschuss des Museums stieg von 2021 bis 2025 um ein Fünftel](grafiken/D05-25211_1.svg)[^1]
@@ -43,5 +43,5 @@ notiz: (ü) 2020 = Ist 2021 × Verhältnis Budget Kultur 2020/2021 (für 2020 nu
 
 [^q1]: HH 2027 S. 497–499
 [^q2]: HH 2027 S. 497, 501, 505
-[^q3]: HH 2022 S. 280 · HH 2023 S. 493 · HH 2027 S. 500
+[^q3]: HH 2022 (Entwurf) S. 497 · HH 2027 S. 500
 [^1]: Ohne Gebäudeunterhalt in allen Jahren, weil er ab 2027 im Immobilienmanagement steht.

@@ -11,7 +11,7 @@ dient: D05-00
 Dieser Anhang belegt die Zahlen des Kapitels TH 05 Kultur: Zeitreihen, Kennzahlen, Rechenweg jeder Maßnahme mit Jahrespfad, Gegenprobe zum Plan, alle Fragen an die Verwaltung und die Quellen. Alle Beträge in Mio. EUR.
 
 ## 1 Zeitreihe Zuschuss
-Zuschuss nach interner Leistungsverrechnung, ohne Gebäudeunterhalt (ab 2027 im Immobilienmanagement). Für 2020 und 2022 gibt es keine Werte je Produkt.[^q1]
+Zuschuss nach interner Leistungsverrechnung, ohne Gebäudeunterhalt (ab 2027 im Immobilienmanagement). Für 2022 gibt es keine Werte je Produkt; das vorläufige Ist 2020 steht in den Grundrechnungen.[^q1]
 
 | Produkt | Ist 2021 | Ist 2023 | Ist 2024 | Ist 2025 | Ansatz 2026 | Plan 2027 |
 |---|---|---|---|---|---|---|
@@ -99,7 +99,7 @@ Jede Maßnahme ist gegen den Ansatz 2026 und den Plan 2027 geprüft (Zuschuss oh
 12. Kreisbauernmuseum: Was enthält das Erlöskonto 2025 neben den Eintritten?
 
 ## 6 Quellen
-Zuschuss und Kosten: Ergebnisplan Zeilen 17 und 25 je Produkt; Ist 2021 aus HH 2023, Ist 2023 aus HH 2025, Ist 2024 aus HH 2026, Ist 2025, Ansatz 2026 und Plan 2027 aus HH 2027. Ist 2020 nur als Budgetsumme aus HH 2022. Gebäudeunterhalt: Konten 521100 und 521101 je Produkt. Mengen: Grundzahlen der Produktblätter. Stellen: Anlagen zum Teilplan und Stellenplan.[^q4]
+Zuschuss und Kosten: Ergebnisplan Zeilen 17 und 25 je Produkt; Ist 2021 aus HH 2023, Ist 2023 aus HH 2025, Ist 2024 aus HH 2026, Ist 2025, Ansatz 2026 und Plan 2027 aus HH 2027. Ist 2020 vorläufig je Produkt aus dem Entwurf HH 2022. Gebäudeunterhalt: Konten 521100 und 521101 je Produkt. Mengen: Grundzahlen der Produktblätter. Stellen: Anlagen zum Teilplan und Stellenplan.[^q4]
 
 ## Vertiefung
 Dieser Teil belegt die Einzelbefunde der Steckbriefe, die nicht aus den Tabellen folgen.

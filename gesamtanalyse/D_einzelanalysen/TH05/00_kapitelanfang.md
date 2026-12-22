@@ -11,9 +11,9 @@ status: vorläufig abgeschlossen
 **Die Kultur kostete 2025 11,75 Mio. EUR; der Kreis trug davon 7,50 Mio. EUR, alles für freiwillige Aufgaben und zu drei Vierteln für Museen, Burg und Musikschulen. Die Kosten stiegen seit 2020 vor allem durch die Abschreibungen auf das geförderte Breitbandnetz, der Zuschuss deutlich langsamer. Höhere Entgelte bringen 2032 realistisch 1,47 Mio. EUR, im Best Case zusammen 3,26 Mio. EUR.**
 
 ::: grundrechnung TH 05 Kultur [^q1]
-kosten: 6,8005 (ü) | 11,7544
-zuschuss: 5,7572 (ü) | 7,4973
-notiz: (ü) 2020 = Ist 2020 des Budgets Kultur plus Ist 2021 der damals anderen Produkte; jeder Wert einmal gezählt.[^1]
+kosten: 6,5725 (v) | 11,7544
+zuschuss: 5,5515 (v) | 7,4973
+notiz: (v) vorläufiges Ist laut Entwurf HH 2022.
 :::
 
 ![Museen, Burg und Musikschulen tragen den größten Teil des Zuschusses und der Wirkung](grafiken/D05-00_1.svg)[^2]
@@ -51,9 +51,8 @@ notiz: (ü) 2020 = Ist 2020 des Budgets Kultur plus Ist 2021 der damals anderen 
 
 Erst wird der Aufwand gesenkt, dann der Ertrag erhöht. Zeitreihen, Rechenwege mit Jahrespfad, Gegenprobe zum Plan und alle Fragen stehen im Anhang D05; dort steht auch die Förderung des Sports (0,10 Mio. EUR 2027) als Sammelzeile.
 
-[^q1]: HH 2022 S. 279–280 · HH 2023 S. 451–513 · HH 2027 S. 495–531
+[^q1]: HH 2022 (Entwurf) S. 279–507 · HH 2027 S. 495–531
 [^q2]: HH 2027 S. 97, 716
-[^1]: Für 2020 gibt es nur Budgetsummen; im Budget Kultur standen damals Museum, Burg, Kreisbauernmuseum und Kulturförderung (2,98 Mio. EUR Kosten, 2,77 Mio. EUR Zuschuss).
 [^2]: Balken = Zuschuss 2032 ohne Maßnahmen: Ist 2025 ohne Gebäudeunterhalt, Kosten ohne Abschreibungen mit 3,5 % pro Jahr fortgeschrieben (× 1,27), Erträge gleich. Darin die Wirkung 2032 in Euro von 2032: realistisch Entgelte auf das Ziel, Best Case zusätzlich ein Viertel des übrigen Zuschusses.
 [^3]: Die gemeldeten Besucher passen nicht zu den Eintrittserlösen; nur 27 bis 54 % können bezahlt haben.
 [^4]: Feste Stellen = unbefristete Lehrkraft-Stellen der Schule (2025 besetzt am 30.06., 2027 Soll); die 15,5 befristeten Stellen ordnet der Plan keiner Schule zu. ◇ aus dem Seitentext gelesen.

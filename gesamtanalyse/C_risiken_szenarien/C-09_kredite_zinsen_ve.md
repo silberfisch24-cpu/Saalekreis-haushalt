@@ -18,7 +18,7 @@ Die Kreditschulden steigen von 38,9 Mio. EUR Ende 2026 auf 72,8 Mio. EUR 2029, w
 
 - Der Finanzmittelbestand fällt bis 2030 auf −85,1 Mio. EUR[^q5]. Die Verwaltung räumt ein, dass der Höchstbetrag der Liquiditätskredite 2030 überschritten wird, und will Zinsen erst mit dem Haushalt 2028 veranschlagen[^q6].
 - Dieselben Großprojekte stehen seit 2025 jedes Jahr mit neuen Verpflichtungsermächtigungen im Plan, allen voran die Sekundarschule Leuna [E][^q7].
-- In der korrigierten Planung kosten Kassenkredite bei 3 % Zins 2032 rund 4,2 Mio. EUR im Jahr [M] (siehe C-10)[^q8].
+- In der korrigierten Planung kosten Kassenkredite bei 3 % Zins 2032 rund 8,9 Mio. EUR im Jahr [M] (siehe C-10)[^q8].
 
 ## Fragen an die Verwaltung
 

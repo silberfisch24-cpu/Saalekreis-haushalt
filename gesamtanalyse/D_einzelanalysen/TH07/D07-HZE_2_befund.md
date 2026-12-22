@@ -23,7 +23,7 @@ titel: Was die Zahlen zeigen
 - **Hilfen zur Erziehung:** Ein Heimfall kostet 6.525 EUR im Monat, 41 % mehr als 2020; eine ambulante Hilfe 1.777 EUR, 83 % mehr. Der Anteil der Pflegefamilien sinkt, obwohl ein Pflegeplatz ein Viertel eines Heimplatzes kostet.
 - **Eingliederungshilfe § 35a:** Hier wächst die Menge. Die ambulanten Fälle, vor allem Schulbegleitung, stiegen von 53 (2016) auf 135, die Kosten je Fall seit 2020 um 134 %.
 - **Junge Volljährige:** klein (1,4 Mio. EUR), aber der Plan 2027 erhöht die Heimfälle von 15 auf 19 und die Kosten je Fall um 36 %.
-- **Der Eigenanteil wächst schneller als der Aufwand.** Vom Zuschuss 2025 (35,6 Mio. EUR) deckt die Ergänzungszuweisung des Landes für Hilfen zur Erziehung 10,3 Mio. EUR; sie bleibt bis 2030 fast gleich (10,6 Mio. EUR). Jede 10 % mehr Aufwand bedeuten deshalb rund 16 % mehr eigene Last.[^q2]
+- **Der Eigenanteil wächst schneller als der Aufwand.** Vom Zuschuss 2025 (35,6 Mio. EUR) deckt die Ergänzungszuweisung des Landes für Hilfen zur Erziehung 10,3 Mio. EUR; nach Plan bleibt sie bis 2030 fast gleich (10,6 Mio. EUR). Jede 10 % mehr Aufwand bedeuten deshalb nach Plan rund 16 % mehr eigene Last.[^q2]
 
 [^1]: Je Hilfeart und Jahr: Fallzahleffekt = Änderung der Fälle × Kosten je Fall des Vorjahres; Tarifeffekt = Fälle × Kosten je Fall des Vorjahres × Tarifsteigerung; Rest = über Tarif. Jahreswerte im Anhang D07, Abschnitt 2.
 [^q1]: Vorberichte HH 2020–2027 und HH 2027 Teil I S. 645–660 (Fälle, Aufwand je Hilfeart); Tarifindex Destatis

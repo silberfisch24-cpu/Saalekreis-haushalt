@@ -19,9 +19,9 @@ Der Anhang belegt die Zahlen des Sonderkapitels und enthält alles, was für den
 | Aufwand der acht Hilfearten (Vorbericht) | 17,5 | 27,3 | 28,9 | 31,3 | 36,5 | 41,7 | 45,6 |
 | Fälle der acht Hilfearten | 856 | 1.006 | 955 | 916 | 947 | 982 | 997 |
 
-Ist auf Produktebene gibt es für 2018 und 2021 bis 2025; für 2019 und 2020 nur die Hilfen laut Vorbericht (Linie in Abbildung 1 dort übertragen).[^q1] Finanzplanung: 51,2 (2028), 54,1 (2029), 57,4 Mio. EUR (2030).
+Ist auf Produktebene gibt es für 2018 bis 2025; 2019 und 2020 sind vorläufig (Ergebnisspalte der Entwürfe HH 2021 und HH 2022, vor Feststellung des Jahresabschlusses): Aufwand 24,3 und 27,2 Mio. EUR, Zuschuss 20,7 und 23,8 Mio. EUR. Bis 2020 ist Produkt 36751 eingerechnet, das 2021 in 36331 aufging (Zuschnitt 2027).[^q1] Finanzplanung: 51,2 (2028), 54,1 (2029), 57,4 Mio. EUR (2030).
 
-**Übertragene Rechnung Ist 2020:** Aufwand der acht Hilfearten laut Vorbericht 2020 (24,56 Mio. EUR) mal Verhältnis Produktaufwand zu Hilfen, linear zwischen Ist 2018 (1,171) und Ist 2021 (1,094) interpoliert (1,120) = 27,5 Mio. EUR; Zuschuss ebenso (0,980) = 24,1 Mio. EUR. Die Punkte 2016, 2017 und 2019 der Abbildung 1 sind auf dieselbe Weise übertragen.
+**Übertragene Rechnung:** Nur noch die Punkte 2016 und 2017 der Abbildung 1 sind übertragen: Aufwand der acht Hilfearten laut Vorbericht mal Verhältnis Produktaufwand zu Hilfen 2018 (1,204). Gegenprobe 2020: Die frühere Übertragung (Verhältnis zwischen 2018 und 2021 interpoliert) ergibt 27,8 Mio. EUR, 2 % über dem vorläufigen Ist.
 
 ## 2 Kennzahlen und Mengen
 
@@ -48,7 +48,7 @@ Ist auf Produktebene gibt es für 2018 und 2021 bis 2025; für 2019 und 2020 nur
 
 **Vergleich mit dem Land** (Hilfen zur Erziehung, § 35a, junge Volljährige): Seit 2016 Saalekreis ×2,8, Land ×2,6; seit 2020 Saalekreis +49 %, Land +74 %. Der Saalekreis ist kein Ausreißer; je Einwohner gibt er für Jugendhilfe ohne Kita am zweitwenigsten unter den elf Landkreisen aus (2023). Ein Vergleich nur der Hilfen je Kreis wird nicht veröffentlicht.[^q3]
 
-**Eigenanteil:** Zuschuss 2025 35,6 Mio. EUR, davon Ergänzungszuweisung § 9 FAG 10,3 Mio. EUR (2030: 10,6), eigene Last 25,3 Mio. EUR. 10 % mehr Aufwand (4,0 Mio. EUR) erhöhen die eigene Last um 16 %.[^q4]
+**Eigenanteil:** Zuschuss 2025 35,6 Mio. EUR, davon Ergänzungszuweisung § 9 FAG 10,3 Mio. EUR (nach Plan 2030: 10,6), eigene Last 25,3 Mio. EUR. 10 % mehr Aufwand (4,0 Mio. EUR) erhöhen die eigene Last nach Plan um 16 %.[^q4]
 
 ## 3 Rechenweg jeder Maßnahme mit Jahrespfad
 
@@ -160,7 +160,7 @@ Nicht Teil der drei Produkte (Produkt 36342, 2025 104 Fälle in Einrichtungen, 0
 
 [^1]: Verketteter Index: Kosten je Fall jeder Hilfeart, gewogen mit den Fällen des laufenden Jahres; Verschiebungen zwischen Hilfearten wirken nicht. Tarifindex Destatis 2016 90,9, 2020 100, 2024 115,1, 2025 118,6.
 [^2]: Tarif der Zwischenjahre 2017–2019 und 2021–2023 aus den Tabellenschritten des TVöD abgeleitet; die steuerfreie Inflationsprämie 2023 ist nicht enthalten. Deshalb ist für 2023/2024 nur die Summe beider Jahre aussagekräftig.
-[^q1]: HH 2020 S. 599–609; HH 2023 S. 624–636; HH 2024 S. 659–671; HH 2025 Teil I S. 659–672; HH 2026 Teil I S. 655–668; HH 2027 Teil I S. 645–660; Vorberichte HH 2020–2027
+[^q1]: HH 2020 S. 599–617; HH 2021 Entwurf S. 617–635; HH 2022 Entwurf S. 611–629; HH 2023 S. 624–636; HH 2024 S. 659–671; HH 2025 Teil I S. 659–672; HH 2026 Teil I S. 655–668; HH 2027 Teil I S. 645–660; Vorberichte HH 2020–2027
 [^q2]: Vorberichte HH 2020–2027 (Fälle, Aufwand je Hilfeart); Destatis Tarifindex
 [^q3]: Statistisches Landesamt Sachsen-Anhalt, Ausgaben und Einnahmen der Kinder- und Jugendhilfe ab 1999 (Stand 2025) und Bericht 6K501
 [^q4]: HH 2027 Teil I S. 765 (Konto 411104)

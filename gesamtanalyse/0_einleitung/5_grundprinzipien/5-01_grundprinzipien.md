@@ -22,7 +22,7 @@ Die Rechtsbindung setzt den Spielraum, die Kostenart das Tempo. Personal sinkt n
 Jede Maßnahme in Teil D hat damit eine Zahl, ihre Wirkung im Jahr 2032, und einen Jahrespfad ab 2028; daraus entsteht die Abschlussrechnung. Mit welchen Zahlen gerechnet wird, zeigt Teil 6.
 
 [^1]: Gilt für alle Steckbriefe [E]; begründete Werte eines Steckbriefs, etwa aus einem Kreisvergleich, gehen vor.
-[^2]: Abgänge: Altersabgänge laut Haushalt 2027 plus 2 % sonstige Abgänge im Jahr (Anhang 3). Personal muss für die Hilfeplanung reichen, damit teure Hilfen nicht aus Zeitmangel gewählt werden (§ 79 Abs. 3 SGB VIII).
+[^2]: Abgänge: Altersabgänge laut Haushalt 2027 plus 2 % sonstige Abgänge im Jahr (Anhang 3). Eine auslaufende Befristung zählt nur, wenn die Stelle wirklich entfällt: Die realistische Rechnung unterstellt, dass befristete Stellen bleiben, weil bisher zwei von drei verlängert oder entfristet wurden (Abschnitt 6.1). Personal muss für die Hilfeplanung reichen, damit teure Hilfen nicht aus Zeitmangel gewählt werden (§ 79 Abs. 3 SGB VIII).
 
 [^q1]: MI LSA, Hinweise HKK, Nr. 2.2.
 [^q2]: MI LSA, Hinweise HKK, Nr. 2.2.1.1.

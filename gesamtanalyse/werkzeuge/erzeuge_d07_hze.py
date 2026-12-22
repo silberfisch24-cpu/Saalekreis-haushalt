@@ -4,7 +4,7 @@ Aufruf aus dem Repo-Root:  python3 -I gesamtanalyse/werkzeuge/erzeuge_d07_hze.py
 
 Liest
   - db/haushalt*.sqlite: Ergebnisplan Zeile 17 (ordentliche Aufwendungen) und Zeile 25 (Zuschussbedarf nach
-    interner Leistungsverrechnung) je Produkt, Ist 2018 (HH2020_HP), 2021 (HH2023_HP), 2022 (HH2024_HP), 2023 (HH2025_T1),
+    interner Leistungsverrechnung) je Produkt, Ist 2018 (HH2020_HP), 2019 (HH2021_E), 2020 (HH2022_E), 2021 (HH2023_HP), 2022 (HH2024_HP), 2023 (HH2025_T1),
     2024 (HH2026_T1), 2025 sowie Ansatz 2026/2027 und Finanzplanung 2028–2030 (HH2027_T1); BEZ § 9 FAG (Konto 411104).
   - analysen/jugendhilfe/out/zeitreihen_hilfearten.csv (Hauptreihe): Fälle und Aufwand je Hilfeart 2016–2030
     aus den Vorberichten bzw. Produktkennzahlen, mit Beleg je Zeile.
@@ -20,8 +20,9 @@ Rechenregeln (DOKUPRAXIS B1–B5):
     B5) plus x Punkte bei gleicher Fallzahl; realistisch x = halbe bisherige Drift, Best Case x = 1.
   - Werkzeug-Maßnahmen: Prozenthebel = % × Blockwert 2032 (Trendpfad); Mengenhebel = Fälle × Stückkosten 2025 × 1,035^7;
     Trendhebel = Differenz der Pfade 2032. Sie sind Mittel zum Korridor und werden nicht addiert.
-  - Ist 2020 auf Produktebene fehlt (HH 2022 nur Budgetebene): übertragene Rechnung (ü) = Hilfen 2020 laut Vorbericht ×
-    Verhältnis Produkt/Hilfen, linear zwischen Ist 2018 und Ist 2021 interpoliert.
+  - Ist 2019/2020 je Produkt = Ergebnisspalte der Entwürfe HH 2021/2022 (HH2021_E, HH2022_E): vorläufiges Ist (v),
+    Vorgänger 36751 in 36331 eingerechnet (Zuschnitt 2027). Die frühere übertragene Rechnung (Hilfen laut Vorbericht ×
+    Verhältnis Produkt/Hilfen, 2018–2021 interpoliert) bleibt als Gegenprobe und für die Grafikpunkte 2016/2017.
 """
 import csv, json, re, sqlite3, sys
 from pathlib import Path
@@ -32,6 +33,8 @@ import grafik as g  # noqa: E402
 
 AUS = REPO / "gesamtanalyse" / "D_einzelanalysen" / "TH07"
 PRODUKTE = ("36331", "36343", "36341")
+VORGAENGER = {"36751": "36331"}   # Zuschnitt 2027: 36751 ab 01.01.2021 in 36331 (data/zeitreihe/ueberleitung_produkte_2027.csv)
+VORLAEUFIG = {"HH2021_E", "HH2022_E"}   # Ergebnisspalte aus Entwürfen vor Feststellung des JA: vorläufiges Ist
 NAME = {"36331": "Hilfen zur Erziehung", "36343": "Eingliederungshilfe § 35a", "36341": "Junge Volljährige § 41"}
 HILFEARTEN = {
     "HzE-stat": ("36331", "Heim", "stat"),
@@ -63,10 +66,17 @@ def produktwerte():
         c = sqlite3.connect(db)
         q = f"""select jahr, art, zeile_nr, produkt_nr, betrag_eur, dokument_id, seite from wert
                 where ebene='produkt' and plan='Ergebnisplan' and zeile_nr in (17,25)
-                and produkt_nr in ({','.join('?' * len(PRODUKTE))})"""
-        for jahr, art, z, p, b, d, s in c.execute(q, PRODUKTE):
+                and produkt_nr in ({','.join('?' * (len(PRODUKTE) + len(VORGAENGER)))})"""
+        zeilen = list(c.execute(q, PRODUKTE + tuple(VORGAENGER)))
+        for jahr, art, z, p, b, d, s in sorted(zeilen, key=lambda x: x[3] in VORGAENGER):
             if art == "Ergebnis" or d == "HH2027_T1":
-                aus.setdefault((jahr, z, art), {})[p] = (b, d, s)
+                je = aus.setdefault((jahr, z, art), {})
+                if p in VORGAENGER:      # Vorgänger in das Nachfolgeprodukt einrechnen (Zuschnitt 2027)
+                    n = VORGAENGER[p]
+                    if n in je:
+                        je[n] = (je[n][0] + b, je[n][1], f"{je[n][2]}, {s} ({p})")
+                else:
+                    je[p] = (b, d, s)
     werte = {}
     for (jahr, z, art), je in aus.items():
         if set(je) != set(PRODUKTE):
@@ -122,8 +132,15 @@ def main():
         q20 = q18 + (q21 - q18) * 2 / 3
         ue[z] = dict(quote_2018=r(q18, 4), quote_2021=r(q21, 4), quote_2020=r(q20, 4), wert=hilfen[2020] * q20)
     kosten25, zuschuss25 = pw[(2025, 17)][0], -pw[(2025, 25)][0]
-    grund = dict(kosten_2020=r(ue[17]["wert"], 4), kosten_2025=r(kosten25, 4),
-                 zuschuss_2020=r(ue[25]["wert"], 4), zuschuss_2025=r(zuschuss25, 4), uebertragung=ue,
+    # B3 Reihenfolge: Ergebnisspalte eines späteren Plans vor übertragener Rechnung; Entwurf = vorläufiges Ist
+    ist20 = (2020, 17) in pw and pw[(2020, 17)][1] == "Ergebnis" and (2020, 25) in pw
+    k20 = pw[(2020, 17)][0] if ist20 else ue[17]["wert"]
+    z20 = -pw[(2020, 25)][0] if ist20 else ue[25]["wert"]
+    grund = dict(kosten_2020=r(k20, 4), kosten_2025=r(kosten25, 4),
+                 zuschuss_2020=r(z20, 4), zuschuss_2025=r(zuschuss25, 4),
+                 art_2020=("vorläufiges Ist" if ist20 and pw[(2020, 17)][2][0][1] in VORLAEUFIG else
+                           ("Ist" if ist20 else "übertragen")),
+                 uebertragung=ue,
                  hilfen_2020=r(hilfen[2020], 4), hilfen_2025=r(hilfen[2025], 4))
     for k in ("kosten", "zuschuss"):
         a, b = grund[f"{k}_2020"], grund[f"{k}_2025"]

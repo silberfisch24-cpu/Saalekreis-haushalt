@@ -8,82 +8,83 @@
   "36341"
  ],
  "grundrechnung": {
-  "kosten_2020": 27.4993,
+  "kosten_2020": 27.1779,
   "kosten_2025": 40.2025,
-  "zuschuss_2020": 24.0691,
+  "zuschuss_2020": 23.8099,
   "zuschuss_2025": 35.5854,
+  "art_2020": "vorläufiges Ist",
   "uebertragung": {
    "17": {
-    "quote_2018": 1.1714,
+    "quote_2018": 1.2038,
     "quote_2021": 1.0942,
-    "quote_2020": 1.1199,
-    "wert": 27.499297307986556
+    "quote_2020": 1.1307,
+    "wert": 27.764179817284642
    },
    "25": {
-    "quote_2018": 1.0327,
+    "quote_2018": 1.062,
     "quote_2021": 0.9539,
-    "quote_2020": 0.9802,
-    "wert": 24.069096871127833
+    "quote_2020": 0.99,
+    "wert": 24.308703984217562
    }
   },
   "hilfen_2020": 24.5551,
   "hilfen_2025": 36.5059,
-  "kosten_steigerung_prozent": 46.2,
-  "kosten_prozent_je_jahr": 7.9,
-  "zuschuss_steigerung_prozent": 47.8,
-  "zuschuss_prozent_je_jahr": 8.1
+  "kosten_steigerung_prozent": 47.9,
+  "kosten_prozent_je_jahr": 8.1,
+  "zuschuss_steigerung_prozent": 49.5,
+  "zuschuss_prozent_je_jahr": 8.4
  },
  "produktwerte": {
   "2018_17": {
-   "mio": 20.512,
+   "mio": 21.0787,
    "art": "Ergebnis",
    "belege": [
-    "36331: HH2020_HP S. 599",
+    "36331: HH2020_HP S. 599, 617 (36751)",
     "36343: HH2020_HP S. 608",
     "36341: HH2020_HP S. 606"
    ]
   },
   "2018_25": {
-   "mio": -18.0838,
+   "mio": -18.5964,
    "art": "Ergebnis",
    "belege": [
-    "36331: HH2020_HP S. 600",
+    "36331: HH2020_HP S. 600, 617 (36751)",
     "36343: HH2020_HP S. 609",
     "36341: HH2020_HP S. 606"
    ]
   },
   "2019_17": {
-   "mio": 23.699,
+   "mio": 24.2813,
    "art": "Ergebnis",
    "belege": [
-    "36331: HH2021_E S. 617",
+    "36331: HH2021_E S. 617, 635 (36751)",
     "36343: HH2021_E S. 626",
     "36341: HH2021_E S. 624"
    ]
   },
   "2019_25": {
-   "mio": -20.1857,
+   "mio": -20.7057,
    "art": "Ergebnis",
    "belege": [
-    "36331: HH2021_E S. 618",
+    "36331: HH2021_E S. 618, 635 (36751)",
     "36343: HH2021_E S. 627",
     "36341: HH2021_E S. 624"
    ]
   },
   "2020_17": {
-   "mio": 26.5683,
+   "mio": 27.1779,
    "art": "Ergebnis",
    "belege": [
-    "36331: HH2022_E S. 611",
+    "36331: HH2022_E S. 611, 629 (36751)",
     "36343: HH2022_E S. 620",
     "36341: HH2022_E S. 618"
    ]
   },
   "2020_25": {
-   "mio": -23.2636,
+   "mio": -23.8099,
    "art": "Ergebnis",
    "belege": [
-    "36331: HH2022_E S. 612",
+    "36331: HH2022_E S. 612, 629 (36751)",
     "36343: HH2022_E S. 621",
     "36341: HH2022_E S. 618"
    ]

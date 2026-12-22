@@ -146,7 +146,8 @@ def g1(bedarf, deckung, plan_z, korr_z, korr_d):
     svg.text(x(2022.5), y(bedarf[2023]) - 26, f"+{g.de(w_ist * 100)} % je Jahr", 12, g.TEXT, "middle", 600)
     svg.text(x(2029), y(plan_z[2029]) + 22, f"Plan: +{g.de(w_plan * 100)} % je Jahr", 12, g.IST, "middle", 600)
     svg.linie(x(2032) + 4, y(korr_z[2032]), x(2032) + 4, y(korr_d[2032]), g.SCHLECHT, 1.5)
-    svg.text(x(2031.8), y(284), "Lücke 118", 12, g.SCHLECHT, "end", 600)
+    luecke = korr_z[2032] - korr_d[2032]  # Bedarf minus Deckungsmittel; Zinsen Kassenkredit kommen im Fehlbetrag hinzu
+    svg.text(x(2032) + 10, y((korr_z[2032] + plan_z[2032]) / 2) + 4, f"Lücke {luecke:.0f} vor Zinsen", 12, g.SCHLECHT, "start", 600)
     g.legende(svg, 70, 418, [("Ist", g.TEXT, "linie"), ("Plan", g.IST, "linie_plan"),
                              ("korrigierte Planung", g.SCHLECHT, "linie_plan"), ("Deckungsmittel", g.GUT, "linie")])
     svg.quelle("Teilergebnispläne Zeile 18 (in der Summe der Teilhaushalte gleich Zeile 25); Plan HH 2027, ab 2031 fortgeschrieben;",

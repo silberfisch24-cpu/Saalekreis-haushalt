@@ -16,10 +16,13 @@ Förderung, ungeförderte Vorhaben mit Förderregeln und freien Bundesmitteln ab
 Ausgabe `out/TABELLEN_UNGEFOERDERT.md` (U1–U6) und `t31b_werte.json`.
 Kernzahlen: frei 23,9; Stufe 1 zum Planpreis 23,7; Merseburg 8,65 (HH 2027) gegen 31,1 (HH 2026); Kredite 46,0 → 22,4 → 10,2.
 
+**Ratssystem ausgewertet (22.12.2026):** Protokolle des Bildungsausschusses 2025/2026, BV 894/2025 und BV 972/2026. Die Förderschule GE „Merseburg“
+soll in Braunsbedra gebaut werden (12.10.2026); Bad Lauchstädt ist entfallen. Kosten nennen die Protokolle nicht. Die Verwaltung kündigt in beiden
+Vorlagen an, die Schule später aus dem Sondervermögen anzumelden. Fundstellen (getfile-Nummern) in den Fußnoten des Berichts.
+
 **Lesefassung:** https://claude.ai/artifact/RQRWqcsDrFAj2AFKdaHpPD
 
 **Offen**
-- Bildungsausschuss (Merseburg, Landsberg) im Ratssystem auswerten; aus der Cloud nicht erreichbar.
-- Neufassung: Prüfung durch P.
+- Protokoll des Bildungsausschusses vom 23.11.2026 (TOP 6 Neubau Förderschule Braunsbedra, TOP 7 Haushalt 2027) nachlesen, sobald veröffentlicht.
 - Zahlen von P geprüft (PR #386, 22.12.2026). Übernahme in die Gesamtanalyse entscheidet Christian.
 - KVG LSA: Wortlaut aus der Broschüre des Ministeriums (Stand 05/2024), Abgleich mit der Fassung vom 17.12.2025 durch Thread R; landesrecht.sachsen-anhalt.de war aus der Cloud nicht erreichbar.

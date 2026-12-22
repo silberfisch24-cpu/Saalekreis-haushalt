@@ -63,7 +63,7 @@ Annahmen [A]: jeder ersetzte Euro senkt den Kredit; 3 % Zins, 25 Jahre Tilgung, 
 | Vorhaben | Summe | Seite HH2027_T1 | Stand | Zeitdruck | Sondervermögen | Vorschlag | Begründung |
 |---|---:|---|---|---|---|---|---|
 | Förderschule Landsberg, Erweiterung | 10,00 | 108 | Planung 2026/2027 | mittel | ja | Sondervermögen | nutzt seit 2023/24 drei Klassenräume des Gymnasiums, Schülerzahl im Plan aber konstant 80 |
-| Förderschule GE Merseburg, Ersatzneubau | 8,55 | 108 | Standort und geprüfte Kosten fehlen | hoch | ja | Sondervermögen | Schülerzahl steigt von 135 auf 175, Unterricht in Mücheln und vier Containeranlagen |
+| Förderschule GE Merseburg, Ersatzneubau | 8,55 | 108 | Beschluss zum Standort Braunsbedra und geprüfte Kosten fehlen | hoch | ja | Sondervermögen | Schülerzahl steigt von 135 auf 175, Unterricht in Mücheln und vier Containeranlagen |
 | Brandschutz Schulen, zweite Rettungswege | 1,80 | 108 | läuft seit 2026, 2027 letzte Rate | hoch | ja | Sondervermögen | Sicherheit, nicht aufschiebbar |
 | Förderschule GE Merseburg, Ausstattung | 1,65 | 116 | folgt dem Neubau | hoch | ja | Sondervermögen | gehört zum Ersatzneubau |
 | Burg-Gymnasium Wettin, fünf Klassenräume | 1,39 | 107 | Zusage im Haushalt 2026, Umsetzung 2027 | hoch | ja | Sondervermögen | Bauabschnitt läuft |

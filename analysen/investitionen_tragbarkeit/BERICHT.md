@@ -1,12 +1,13 @@
 # Investitionen ab 2027: Was gebaut wird, was fehlt, was der Bund bezahlen kann
 
-Stand 22.12.2026. Grundlage ist der Haushaltsplan 2027 in der Fassung der Beschlussvorlage. Beträge in Mio. EUR für 2027 bis 2030, wenn nichts anderes dabeisteht. **Vorläufig:** Die Unterlagen des Bildungsausschusses im Ratssystem sind noch nicht ausgewertet.
+Stand 22.12.2026. Grundlage ist der Haushaltsplan 2027 in der Fassung der Beschlussvorlage. Beträge in Mio. EUR für 2027 bis 2030, wenn nichts anderes dabeisteht. Dazu kommen die öffentlichen Unterlagen des Bildungsausschusses und des Kreistags bis 22.12.2026.
 
 ## Das Wichtigste in Kürze
 
 - **Für 72,6 der 115,3 Mio. EUR gibt es keine Förderung.** Dafür plant der Kreis 46,0 Mio. EUR neue Kredite, obwohl ab 2028 die Kasse leer ist.[^inv]
 - **Aus den Bundesschulden sind noch 23,9 Mio. EUR frei.**[^frei] Damit ließen sich beide Förderschulen und der Brandschutz an Schulen bezahlen (23,7). Übrig bliebe fast nichts.
-- **Der Preis für Merseburg ist nicht belastbar.** 2026 standen dort 31,1 Mio. EUR, 2027 sind es 8,65. Eine Begründung nennt der Haushalt nicht. Gilt der alte Preis, fehlen 22,3 Mio. EUR.
+- **Die „Merseburger“ Förderschule soll in Braunsbedra gebaut werden.** So will es die Verwaltung seit Oktober 2026. Einen Beschluss des Kreistags zum Standort haben wir nicht gefunden.
+- **Ihr Preis ist nicht belastbar.** 2026 standen dort 31,1 Mio. EUR, 2027 sind es 8,65. Weder der Haushalt noch die Protokolle erklären das. Gilt der alte Preis, fehlen 22,3 Mio. EUR.
 - **Vorschlag:** freie Bundesmittel für die Schulen reservieren, erst nach geprüfter Planung bauen und Straßen für 13,1 Mio. EUR verschieben. Mit weiteren kleinen Verschiebungen sinken die Kredite von 46,0 auf rund 10 Mio. EUR.
 
 ## 1. Ist-Stand
@@ -20,9 +21,23 @@ Stand 22.12.2026. Grundlage ist der Haushaltsplan 2027 in der Fassung der Beschl
 
 Die Kasse leert sich durch den laufenden Betrieb, nicht durch die Investitionen. Neue Kredite sind bei leerer Kasse nicht verboten, aber „in der Regel zu versagen“. Zusagen für spätere Jahre genehmigt das Landesverwaltungsamt grundsätzlich nur für unabweisbare oder hoch geförderte Vorhaben.[^recht]
 
-## 2. Merseburg: Was wird zu welchem Preis gebaut?
+## 2. Förderschule „Merseburg“: Was wird zu welchem Preis gebaut?
 
-**Fakten.** Geplant ist ein Ersatzneubau der Förderschule für geistige Entwicklung. Der Unterricht läuft heute in einem Ausweichgebäude in Mücheln und in Containern. Die Schülerzahl steigt laut Plan von 135 (2025) auf 175 (ab 2027).[^mbedarf] Der Preis änderte sich mit jedem Haushalt:
+**Was gebaut werden soll.** Geplant ist ein Ersatzneubau der Förderschule für geistige Entwicklung. „Merseburg“ heißt das Vorhaben nur noch im Haushalt. Der Unterricht läuft heute in einem Ausweichgebäude in Mücheln und in Containern. Die Schülerzahl steigt laut Plan von 135 (2025) auf 175 (ab 2027).[^mbedarf]
+
+**Wo gebaut werden soll.** Der Standort wechselte in knapp zwei Jahren:
+
+| Bildungsausschuss | Stand |
+|---|---|
+| Februar 2025 | Grundstück in Bad Lauchstädt wird geprüft, Kreistag soll bis September 2025 entscheiden |
+| Mai 2025 | Schulen und Landesschulamt sind für Bad Lauchstädt; Förderschule und Sekundarschule Dürer werden wieder getrennt geplant |
+| Oktober 2026 | Bad Lauchstädt entfällt: Baurecht erst in 2 bis 3 Jahren, Grundstück über 1 Mio. EUR. Neuer Standort ist ein eigenes Grundstück des Kreises an der Sekundarschule Braunsbedra |
+
+Quellen: [^bia]
+
+Die Schule soll um 2030 nutzbar sein. In Mücheln kommen 2027 noch einmal Container dazu, danach ist dort laut Verwaltung Schluss. Eine Turnhalle oder ein Sportraum „muss mit geplant werden“. Gezeigt wurde nur ein erster Entwurf. Ein Grundsatzbeschluss des Kreistags war angekündigt; auf den Tagesordnungen vom 28.10. und 09.12.2026 steht er nicht.[^bia]
+
+**Was es kosten soll.** Der Preis änderte sich mit jedem Haushalt:
 
 | Haushalt | Was geplant war | Kosten |
 |---|---|---:|
@@ -39,12 +54,13 @@ Dazu kommen 1,6 Mio. EUR Ausstattung (2029/2030), 1,85 Mio. EUR für eine neue C
 
 **Bewertung**
 
-- **8,65 ist wahrscheinlich ein Platzhalter.** Der Betrag gleicht fast genau dem Ansatz aus dem Haushalt 2025 (8,6). Sporthalle und Außenanlage kommen im Plan 2027 nicht mehr vor. Eine geprüfte Entwurfsplanung wird nicht erwähnt.
+- **8,65 ist wahrscheinlich ein Platzhalter.** Der Betrag gleicht fast genau dem Ansatz aus dem Haushalt 2025 (8,6). Dieser alte Ansatz entstand, bevor Braunsbedra als Standort feststand. Sporthalle und Außenanlage kommen im Plan 2027 nicht mehr vor, obwohl die Verwaltung eine Halle oder einen Sportraum für nötig hält. In den Protokollen steht kein Preis.
 - **Je Schüler sind das 49.000 EUR, nach dem Preis von 2026 178.000 EUR.** Für andere neue Förderschulen meldet die Presse 17,7 Mio. EUR (Freital, derzeit 79 Schüler) und rund 29 Mio. EUR (Senftenberg).[^presse]
-- **Der Standort ist offenbar offen.** Laut Presse schlug die Verwaltung im Herbst einen Platz neben der Sekundarschule Braunsbedra vor und stieß im Bildungsausschuss auf Widerstand.[^presse]
-- **Der Bedarf ist gut belegt, der Bau ist aber nicht baureif.** Die Zusage über 8,0 Mio. EUR für 2028 und 2029 sollte deshalb erst nach geprüfter Planung genutzt werden.
+- **Das eigene Grundstück spart Zeit und den Kaufpreis.** Den Rückgang um 22,5 Mio. EUR erklärt das nicht.
+- **Der Zeitplan ist eng.** Die Fläche ist im Ausschuss umstritten, ein Beschluss und geprüfte Kosten fehlen. Trotzdem soll die Schule um 2030 fertig sein.
+- **Der Bedarf ist gut belegt, das Vorhaben ist aber nicht baureif.** Die Zusage über 8,0 Mio. EUR für 2028 und 2029 sollte deshalb erst nach geprüfter Planung genutzt werden.
 
-**Landsberg zum Vergleich.** Für die Erweiterung sind 10,5 Mio. EUR geplant (2026–2029). Die Schule nutzt seit 2023/24 drei Klassenräume des Gymnasiums. Im Plan bleiben Schülerzahl (80) und Klassen (12) aber gleich.[^land] Der Nachtrag 2026 verschob das Geld vom Gymnasium zur Förderschule; dort waren zuvor 20,0 Mio. EUR für einen Neubau geplant. Welche Räume jetzt für wen entstehen, sagt der Haushalt nicht.
+**Landsberg zum Vergleich.** Für die Erweiterung sind 10,5 Mio. EUR geplant (2026–2029). Die Schule nutzt seit 2023/24 drei Klassenräume des Gymnasiums. Im Plan bleiben Schülerzahl (80) und Klassen (12) aber gleich.[^land] Der Nachtrag 2026 verschob das Geld vom Gymnasium zur Förderschule; dort waren zuvor 20,0 Mio. EUR für einen Neubau geplant. Welche Räume jetzt für wen entstehen, sagt der Haushalt nicht. Im Bildungsausschuss hieß es im Oktober 2025, mehr Platz sei nötig. Eine Ausschreibung der Planung wurde 2025 nach einer Rüge aufgehoben. Im Februar 2026 liefen „Planungen zur Raumoptimierung“ für beide Schulen gemeinsam.[^bialand] Das spricht dafür, vor dem Bau eine gemeinsame Lösung zu prüfen.
 
 ## 3. Investitionen nach Förderung
 
@@ -75,7 +91,7 @@ Hoch gefördert sind vor allem die Schulen in Leuna und Wallwitz und die Feuerwe
 2. **Kein Kredit nötig.** Mit diesen Mitteln hängt der Bau nicht an der Kreditgenehmigung. Mit Beschluss des Kreistags darf der Kreis auch in der vorläufigen Haushaltsführung bauen.[^anz]
 3. **Langfristiger Bedarf.** Das Vorhaben muss auch bei sinkender Bevölkerung gebraucht werden.[^anz] Das ist vor allem für Landsberg zu belegen.
 
-Die Verwaltung sagte im Januar 2026, eine Schule für geistige Entwicklung werde später aus diesen Mitteln angemeldet.[^fina] Im Haushalt 2027 steht dafür noch keine Förderung.
+**Die Verwaltung hat das für die Förderschule selbst angekündigt.** In den Vorlagen vom Januar und Juni 2026 an den Kreistag steht, dass der „Schulneubau einer GE-Schule“ später aus diesen Mitteln angemeldet wird.[^fina] Im Haushalt 2027 ist er trotzdem ohne Förderung geplant.
 
 ## 5. Die Vorhaben ohne Förderung und ein Vorschlag
 
@@ -113,15 +129,15 @@ Die Verwaltung sagte im Januar 2026, eine Schule für geistige Entwicklung werde
 
 ## 7. Empfehlung in dieser Reihenfolge
 
-1. **Merseburg klären:** Standort, Raumprogramm und geprüfte Kosten vor jedem Bauvertrag. Warum sank der Preis von 31,1 auf 8,65?
+1. **Braunsbedra klären:** Beschluss des Kreistags zum Standort, Raumprogramm mit Sporthalle und geprüfte Kosten vor jedem Bauvertrag. Warum sank der Preis von 31,1 auf 8,65?
 2. **Landsberg klären:** Welche Räume entstehen für wen, wenn die Schülerzahl gleich bleibt?
-3. **Freie Bundesmittel reservieren:** zuerst Merseburg und Sicherheit an Schulen, dann Landsberg. Bis dahin keine neuen Vorhaben anmelden.
+3. **Freie Bundesmittel reservieren:** zuerst die Förderschule in Braunsbedra und Sicherheit an Schulen, dann Landsberg. Bis dahin keine neuen Vorhaben anmelden.
 4. **Bedarf für 2028 bis 30.06.2027 melden** und jedes Vorhaben vor dem ersten Auftrag anzeigen.[^anz]
 5. **Zustandsnoten der Brücken und Straßen vorlegen** und erst danach über die Stufen 3 und 4 entscheiden.
 
 ## Grenzen
 
-- Das Ratssystem war aus unserer Arbeitsumgebung nicht erreichbar. Beratungen im Bildungsausschuss zu Merseburg und Landsberg fehlen deshalb noch.
+- Der Bildungsausschuss beriet am 23.11.2026 erneut über Braunsbedra und den Haushalt 2027. Dieses Protokoll und die Präsentation vom 12.10.2026 sind im Ratssystem noch nicht veröffentlicht. Dort könnten Kosten stehen.
 - Presseangaben stammen aus Suchauszügen. Die Artikel selbst wurden nicht gelesen.
 - Ob ein Vorhaben förderfähig ist, entscheidet die Investitionsbank. Bei 21,7 Mio. EUR steht unsere Einstufung auf „prüfen“.
 - Baupreissteigerungen sind nicht eingerechnet, außer im Vergleich für Merseburg.
@@ -134,12 +150,14 @@ Rechtsgrundlagen, Zins und Tilgung bei negativem Saldo und das Eckfall-Modell st
 [^mbedarf]: HH2027_T1 S. 447. Der Text dort nennt aktuell 155 Schüler und vier Containeranlagen.
 [^mpreis]: HH2025_T1 S. 27 und S. 110; HH2026_T1 S. 28 und S. 116; HH2026_NT1 S. 17 und S. 40; HH2027_T1 S. 32 und S. 108.
 [^mneben]: HH2027_T1 S. 116 (Ausstattung), S. 101 (Containeranlage), S. 448 (Mieten und Pachten der Schule, Plan 2027–2030).
-[^presse]: Suchauszüge vom 22.12.2026, Artikel nicht geöffnet: Mitteldeutsche Zeitung über beloud.com (Braunsbedra); freital-heute.de (Freital, Modulbau mit Grundstück); radiocottbus.de (Senftenberg); volksstimme.de (Schulbauprogramm ab 2027). Schülerzahlen und Umfang sind nur begrenzt vergleichbar.
+[^presse]: Suchauszüge vom 22.12.2026, Artikel nicht geöffnet: freital-heute.de (Freital, Modulbau mit Grundstück); radiocottbus.de (Senftenberg); volksstimme.de (Schulbauprogramm ab 2027). Schülerzahlen und Umfang sind nur begrenzt vergleichbar.
 [^land]: HH2027_T1 S. 32, 108, 443 und 444; Gymnasium: HH2026_T1 S. 28, HH2026_NT1 S. 17, HH2027_T1 S. 107.
 [^sv]: § 3 Abs. 1 und 5, § 4 LuKIFG; § 2 und § 4 der Verwaltungsvereinbarung zum LuKIFG vom 11.12.2025 (bewegliche Sachen, digitale Nutzungsrechte, Planung unter 50 %, keine Unterhaltung); § 9 Abs. 5 Infra-SVG. Nach § 4a LuKIFG dürfen die Mittel auch Eigenanteile anderer Bundesprogramme ersetzen.
 [^lsv]: Ministerium für Bildung Sachsen-Anhalt, Seite „Schulinfrastrukturförderung“, und Fördergrundsätze vom 10.03.2026, abgerufen 22.12.2026.
 [^rad]: HH2027_T1 S. 111 (K 2147) und S. 112 (K 2267: 2,75 von 3,06).
 [^anz]: Infra-SVG § 8 Abs. 1, § 9 Abs. 1 und 4, § 10 Abs. 2, § 14.
-[^fina]: Finanzausschuss 13.01.2026, Niederschrift S. 2, zu BV 894/2025.
+[^fina]: BV 894/2025 (Kreistag 14.01.2026, beschlossen) und BV 972/2026 (Kreistag 30.06.2026, TOP 12); ebenso Finanzausschuss 13.01.2026, Niederschrift S. 2.
+[^bia]: Ausschuss für Bildung, Protokolle vom 03.02.2025 S. 3, 12.05.2025 S. 3 und 12.10.2026 S. 4–5 (ratsinfo.saalekreis.de, getfile 64920, 68736, 80959); Tagesordnungen des Kreistags vom 28.10. und 09.12.2026.
+[^bialand]: Ausschuss für Bildung, Protokoll vom 06.10.2025 S. 2 (getfile 71578), Anlage „Investive Maßnahmen“ zum Protokoll vom 18.08.2025 (getfile 70169), Protokoll vom 23.02.2026 S. 2 (getfile 73914).
 [^einst]: `einstufung.csv`; Beträge HH2027_T1 S. 106–116. Schulen: § 64 SchulG LSA, Kreisstraßen: § 42 StrG LSA.
 [^wirk]: `out/TABELLEN_UNGEFOERDERT.md` U4 und U5, je Jahr gerechnet. Annahmen: 3 % Zins, 25 Jahre Tilgung, 50 Jahre Nutzung; jeder ersetzte Euro senkt den Kredit des Jahres.

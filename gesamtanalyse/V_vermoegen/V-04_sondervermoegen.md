@@ -10,7 +10,7 @@ quellenstand: original
 
 ## Kernaussage
 
-Der Kreis erhält 56,7 Mio. EUR aus dem Infrastruktur-Sondervermögen des Bundes; 32,9 Mio. EUR sind 2026–2030 für 13 Maßnahmen eingeplant, 23,8 Mio. EUR noch frei [R][^q1]. Zwölf der Maßnahmen standen schon in früheren Plänen, teils eigen- oder kreditfinanziert; die Kreditaufnahme 2026 sank dadurch um 9,6 Mio. EUR[^q2].
+Der Kreis erhält 56,7 Mio. EUR aus dem Infrastruktur-Sondervermögen des Bundes; 32,9 Mio. EUR sind 2026–2030 für 13 Maßnahmen eingeplant, 23,9 Mio. EUR noch frei [R][^q1]. Zwölf der Maßnahmen standen schon in früheren Plänen, teils eigen- oder kreditfinanziert; die Kreditaufnahme 2026 sank dadurch um 9,6 Mio. EUR[^q2].
 
 ## Befund
 
@@ -22,7 +22,7 @@ Der Kreis erhält 56,7 Mio. EUR aus dem Infrastruktur-Sondervermögen des Bundes
 
 ## Fragen an die Verwaltung
 
-1. Für welche Vorhaben und bis wann sollen die freien 23,8 Mio. EUR eingesetzt werden?
+1. Für welche Vorhaben und bis wann sollen die freien 23,9 Mio. EUR eingesetzt werden?
 
 [^q1]: HH2027_T1 S. 94, Anlage 3 S. 106–112; T10 V2; Rechenweg in AH-V.
 [^q2]: HH2027_T1 S. 22.

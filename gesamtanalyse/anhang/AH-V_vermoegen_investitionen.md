@@ -44,7 +44,7 @@ Ende 2025: Jahresabschluss erstellt, noch nicht geprüft; Werte aus den Bilanzke
 - **Feste Folgelast** = Netto-Belastung minus Zinssaldo (Zinserträge Zeile 7 minus Zinsaufwand Zeile 14 des Finanzplans): 4,6 (2025), 5,8, 6,5, 8,9, 9,9, 10,2 Mio. EUR (2030); Anstieg 5,6 Mio. EUR, davon 2,3 Netto-Abschreibung und 3,3 Zinssaldo [R][^q1].
 - **Projektförderung 2027** = Investitionen 33,4 minus Finanzierungsbedarf nach Förderung 20,5 = 12,9 Mio. EUR; der Bedarf wird gedeckt aus Investitionspauschale 4,2, Straßenbaupauschale 2,4, Sonderrücklage 2,2 und Kredit 11,7 Mio. EUR [R][^q5].
 - **Mittelabfluss** = Ist ÷ verfügbar (Ansatz plus Übertrag aus dem Vorjahr), Mittel 2019–2024 als einfacher Durchschnitt der Quoten; 2026 verfügbar 79,5 Mio. EUR laut Satzung, nach dem 1. Nachtrag 73,5 Mio. EUR[^q6].
-- **Sondervermögen** frei = 56,7 minus 32,9 = 23,8 Mio. EUR (Summe je Maßnahme aus Anlage 3)[^q7].
+- **Sondervermögen** frei = 56,75 minus 32,89 = 23,9 Mio. EUR (Summe je Maßnahme aus Anlage 3)[^q7].
 - **Bilanz Ende 2025:** Sonderposten = (Eigenkapital + Sonderposten) minus Eigenkapital; Investitionskredite = Fremdkapital minus kurzfristige Verbindlichkeiten; kurzfristige Forderungen = (liquide Mittel + kurzfristige Forderungen) minus liquide Mittel[^q2].
 - Maßnahmen in Teil V sind Steuerungsregeln ohne eigenen Einsparbetrag; ihre Wirkung entsteht über den Kredit- und Zinspfad des Modells (C-09, C-11).
 
@@ -59,7 +59,7 @@ Ende 2025: Jahresabschluss erstellt, noch nicht geprüft; Werte aus den Bilanzke
 1. Liste der offenen Investitionsvorhaben zum 31.12.2025: übertragener Betrag, Fördermittel, Ende der Zweckbindung oder Verwendungsfrist, Auftrag vergeben ja oder nein (V-03).
 2. Mit welcher Abflussquote rechnet die Verwaltung 2026 und 2027 (V-03)?
 3. Ist der Rückgang von Werterhaltung und Straßenunterhalt ab 2028 Kürzung oder noch nicht geplanter Bedarf (V-02)?
-4. Für welche Vorhaben sollen die freien 23,8 Mio. EUR aus dem Sondervermögen eingesetzt werden (V-04)?
+4. Für welche Vorhaben sollen die freien 23,9 Mio. EUR aus dem Sondervermögen eingesetzt werden (V-04)?
 5. Hat der Kreistag eine Wertgrenze für Wirtschaftlichkeitsvergleiche festgesetzt, und wo liegen die Vergleiche zu den Vorhaben 2027 (V-05)?
 6. Welche geförderten Projekte sollen nach Förderende weitergeführt werden, insbesondere die Schulsozialarbeit nach 07/2028, und mit welchem Eigenanteil (V-02)?
 

@@ -1,0 +1,54 @@
+produkt_nr;massnahme_nr;name;gruppe;sv_faehig;stand;zeitdruck;vorschlag;begruendung
+22118;01.0263;Förderschule GE Merseburg, Ersatzneubau;Schulen;ja;Beschluss zum Standort Braunsbedra und geprüfte Kosten fehlen;hoch;1 Sondervermögen;Schülerzahl steigt von 135 auf 175, Unterricht in Mücheln und vier Containeranlagen
+22118;-;Förderschule GE Merseburg, Ausstattung;Schulen;ja;folgt dem Neubau;hoch;1 Sondervermögen;gehört zum Ersatzneubau
+22117;01.0851;Förderschule Landsberg, Erweiterung;Schulen;ja;Planung 2026/2027;mittel;1 Sondervermögen;nutzt seit 2023/24 drei Klassenräume des Gymnasiums, Schülerzahl im Plan aber konstant 80
+24321;01.0200;Brandschutz Schulen, zweite Rettungswege;Schulen;ja;läuft seit 2026, 2027 letzte Rate;hoch;1 Sondervermögen;Sicherheit, nicht aufschiebbar
+21714;01.1044;Burg-Gymnasium Wettin, fünf Klassenräume;Schulen;ja;Zusage im Haushalt 2026, Umsetzung 2027;hoch;1 Sondervermögen;Bauabschnitt läuft
+22116;01.0450;Förderschule Großkayna, Aufzug und Brandschutz;Schulen;ja;läuft seit 2026;hoch;1 Sondervermögen;Sicherheit und Barrierefreiheit
+22111;01.0448;Förderschule am Südpark, Sanierung (Planung);Schulen;ja;Sanierung oder Neubau offen;mittel;3 erst klären;zwei Ansätze für dieselbe offene Entscheidung, Baukosten noch nicht im Plan
+22111;01.0648;Förderschule am Südpark, Neubau (Planung);Schulen;ja;Sanierung oder Neubau offen;mittel;3 erst klären;zwei Ansätze für dieselbe offene Entscheidung, Baukosten noch nicht im Plan
+21715;-;Gymnasium Landsberg, Ausstattung;Schulen;prüfen;Erweiterungsbau steht ohne Betrag im Plan;gering;3 erst klären;0,6 Mio. Ausstattung 2029/2030 für einen Bau, der nicht mehr veranschlagt ist
+24321;-;Ausstattung aller Schulen;Schulen;prüfen;laufende Beschaffung;mittel;2 weiterführen;laufender Bedarf, IKT-Landesförderung nutzen
+21913;01.0131;Zöschen, Keller trockenlegen;Schulen;ja;ab 2028;mittel;3 erst klären;Bauschaden, Zustand belegen
+21913;01.0231;Zöschen, Schulhof und Parkplätze;Schulen;ja;ab 2028;gering;4 verschieben;Freianlage
+21621;01.0136;Gröbers, Außenanlagen;Schulen;ja;ab 2029;gering;4 verschieben;Freianlage
+54211;02.0038;K 2139 Klepzig–Reußen;Kreisstraßen;prüfen;läuft seit 2025;hoch;2 weiterführen;Planung und erste Zahlungen seit 2025
+54211;02.0066;K 2176 Leuna, Merseburger Straße;Kreisstraßen;prüfen;Bau 2027 mit Kanal der Stadt;hoch;2 weiterführen;gemeinsamer Bau mit der Stadt Leuna
+54211;02.0079;K 2269 Alberstedt;Kreisstraßen;prüfen;läuft seit 2021, Abschluss 2027;hoch;2 weiterführen;fast fertig, nur als selbständiger Abschnitt förderfähig
+54211;02.0080;K 2270 Alberstedt;Kreisstraßen;prüfen;läuft seit 2024, Abschluss 2027;hoch;2 weiterführen;gehört zu Alberstedt
+54211;02.0081;K 2271 Gatterstädt;Kreisstraßen;prüfen;läuft seit 2025, Abschluss 2027;hoch;2 weiterführen;gemeinsamer Bau mit dem Abwasserbetrieb
+54211;02.0043;K 2144 Naundorf, Regenwasserkanal;Kreisstraßen;prüfen;läuft seit 2023, Abschluss 2027;hoch;2 weiterführen;letzte Rate
+54211;04.0028;K 2176 Bad Dürrenberg, Knoten mit dem Land;Kreisstraßen;prüfen;Vereinbarung mit dem Land, 2027;hoch;2 weiterführen;Kostenbeteiligung
+54211;02.0016;K 2119 Drobitz;Kreisstraßen;prüfen;2027/2028 mit Kanal;hoch;2 weiterführen;gemeinsamer Bau mit dem Zweckverband
+54211;02.0076;K 2266 Nemsdorf-Göhrendorf, neue Decke;Kreisstraßen;ja;2027;mittel;2 weiterführen;ähnliche Decken wurden 2026 aus dem Sondervermögen bezahlt
+54211;02.0000;Grunderwerb Straßen;Kreisstraßen;prüfen;laufend;mittel;2 weiterführen;rückständiger Grunderwerb
+54211;02.0026;K 2127 Amphibienleiteinrichtung;Kreisstraßen;ja;2027;mittel;2 weiterführen;Planung und Bau 2027
+54211;03.0047;K 2160 Brücke Oberwünsch;Kreisstraßen;ja;Planung läuft, Bau 2028;mittel;3 erst klären;Bauwerkszustand entscheidet
+54211;03.0061;K 2135 Brücke Plößnitz;Kreisstraßen;ja;Bau 2030;mittel;3 erst klären;Bauwerkszustand entscheidet
+54211;03.0065;K 2139 Brücke Kleinkugel;Kreisstraßen;ja;Bau 2029;mittel;3 erst klären;Bauwerkszustand entscheidet
+54211;03.0063;K 2135 Brücke Schwerz (Bach);Kreisstraßen;ja;nur Planung;mittel;3 erst klären;Bauwerkszustand entscheidet
+54211;03.0064;K 2135 Brücke Schwerz (Flutgraben);Kreisstraßen;ja;nur Planung;mittel;3 erst klären;Bauwerkszustand entscheidet
+54211;02.0020;K 2123 Beesenstedt, Dammsicherung;Kreisstraßen;ja;Bau 2028;mittel;3 erst klären;Sicherung des Damms, Dringlichkeit belegen
+54211;02.0046;K 2147 Weg Teutschenthal–Freibad;Kreisstraßen;ja;Bau 2028/2029;gering;3 erst klären;Radwegförderung prüfen, der Radweg Dornstedt–Steuden ist mit 90 % geplant
+54211;04.0027;K 2155 Bad Lauchstädt, Kreisel mit dem Land;Kreisstraßen;ja;2029;mittel;3 erst klären;abhängig vom Land
+54211;02.0057;K 2163 Mücheln;Kreisstraßen;ja;nach Baumaßnahme der Stadt, 2029;mittel;4 verschieben;Bau ab 2029, noch kein Baubeginn
+54211;02.0027;K 2128 Krimpe–Gorsleben;Kreisstraßen;ja;Planung wird 2028 überarbeitet, Bau 2029;gering;4 verschieben;größte Straße ohne Förderung, noch nicht baureif
+54211;02.0033;K 2134 Oppin–Gutenberg;Kreisstraßen;ja;Planung 2028, Bau 2029/2030;gering;4 verschieben;noch nicht baureif
+54211;02.0023;K 2126 Kaltenmark;Kreisstraßen;ja;Bau 2028;gering;4 verschieben;noch nicht begonnen
+54211;02.0045;K 2146 Beuditz;Kreisstraßen;ja;Bau 2028/2029;gering;4 verschieben;Bau noch nicht begonnen
+54211;02.0068;K 2178 Horburg-Maßlau, Verbreiterung;Kreisstraßen;ja;Bau 2030;gering;4 verschieben;Verbreiterung
+54211;02.0015;K 2118 Neutz–Deutleben;Kreisstraßen;ja;Bau 2029;gering;4 verschieben;nach Baumaßnahme des Zweckverbands
+54211;02.0021;K 2124 Beesenstedt–Schwittersdorf;Kreisstraßen;ja;Bau 2029;gering;4 verschieben;neue Decke, noch nicht begonnen
+11171;01.0419;Neubau Rechenzentrum;IT;prüfen;läuft seit 2025, letzte Rate 2027;hoch;2 weiterführen;in Umsetzung
+11161;13.0102;Rechenzentrum, Technik und Lizenzen;IT;prüfen;laufende Beschaffung;mittel;2 weiterführen;Digitalisierung ist förderfähig, laufender Betrieb nicht
+11161;-;IT-Arbeitsplätze, Software;IT;prüfen;laufende Beschaffung;mittel;2 weiterführen;laufender Bedarf
+11171;01.0404;Domplatz 2, Backup-Standort;IT;prüfen;Bau 2028;mittel;3 erst klären;Ausfallsicherheit, Wirtschaftlichkeit belegen
+11171;01.0205;Verwaltungsgebäude Domstraße 4;Verwaltungsgebäude;prüfen;2027–2029;gering;4 verschieben;Sanierung, noch nicht begonnen
+11171;01.0103;Verwaltungsgebäude Amtsvorschloss;Verwaltungsgebäude;prüfen;2027/2028;mittel;3 erst klären;Heizung und Wasserleitungen nötig, Umbau verschiebbar
+11171;-;Fuhrpark und Geräte;Verwaltungsgebäude;prüfen;laufende Beschaffung;mittel;2 weiterführen;laufender Bedarf
+12811;-;Katastrophenschutz, Boote und Technik;Brand- und Katastrophenschutz;prüfen;laufende Beschaffung;mittel;3 erst klären;Bevölkerungsschutz ist förderfähig, je Beschaffung mindestens 50.000 EUR
+12621;-;Brandschutz, Technik;Brand- und Katastrophenschutz;prüfen;laufende Beschaffung;mittel;2 weiterführen;laufender Bedarf
+12811;06.0060;Gerätewagen Dekontamination;Brand- und Katastrophenschutz;ja;Zusage 2027, Lieferung 2028;mittel;3 erst klären;Bevölkerungsschutz ist förderfähig
+12621;06.0070;Wechselladerfahrzeug mit Kran;Brand- und Katastrophenschutz;ja;2030;gering;3 erst klären;Bevölkerungsschutz ist förderfähig
+12621;01.0719;Übungsgleis Feuerwehrzentrale;Brand- und Katastrophenschutz;ja;2027;gering;4 verschieben;Übungsanlage
+42415;01.0460;Mehrzweckhalle Landsberg, Lüftung;Kultur und Sport;prüfen;2027/2028;mittel;3 erst klären;Sportstättenförderung prüfen

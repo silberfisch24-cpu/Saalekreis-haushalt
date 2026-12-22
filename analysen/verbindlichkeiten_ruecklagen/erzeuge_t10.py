@@ -881,7 +881,7 @@ def bericht_v2(d, sha, sv, v1, vj):
     zb = {2026: 11319600, 2027: 20510900, 2028: 23370900, 2029: 23384300, 2030: 7245400}   # ANL3 S. 14
     pruefe("Transferaufwendungen 2026 = 198,1 und 2030 = 216,5 Mio. EUR (S. 120)",
            round(d.e(13, 2026) / 1e5) == 1981 and round(d.e(13, 2030) / 1e5) == 2165)
-    rest = 56.7e6 - sv_sum
+    rest = 56752675 - sv_sum   # Budget laut Anlage zu § 7 Abs. 3 Infra-SVG; im Plan gerundet 56,7 Mio. EUR
     vor26 = [m for m in sv if m["beginn"] in ("2023", "2025", "vor 2026")]
     ueber = [m for m in sv if m in vor26 and sum(m["sv"].values()) - sum(m["ausz"].values()) > 1]
     ueber_sum = sum(sum(m["sv"].values()) - sum(m["ausz"].values()) for m in ueber)

@@ -67,6 +67,7 @@ analysen/szenarien/erzeuge_t19_saldo.py
 analysen/szenarien/erzeuge_t19_leuna_t7.py
 analysen/risiken/erzeuge_t30.py
 analysen/investitionen_tragbarkeit/erzeuge_t31.py
+analysen/investitionen_tragbarkeit/erzeuge_t31b.py
 analysen/personalkosten/modell.py
 analysen/personalkosten/erweiterung.py
 analysen/personalkosten/stellenentwicklung.py

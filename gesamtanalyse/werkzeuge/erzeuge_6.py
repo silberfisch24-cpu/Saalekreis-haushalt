@@ -194,6 +194,9 @@ def vergleich_plan_real():
                                       "real_2032": r(M["ZUW_PLAN"][2032] + M["zuw_zusatz"](2032), 1),
                                       "hinweis": "Auftragskostenpauschale und Ergänzungszuweisungen (61111.413101, 411104–411106; "
                                                  "HH2027_T1 S. 765); real: Plan 2027 + linearer Ist-Trend 2020–2025 [M]"}
+    aus["darin_entlastung_bundesmittel"] = {"plan_2027": 0.0, "plan_2032": 0.0, "real_2032": r(M["inv"](2032), 1),
+                                            "hinweis": "freie Bundesmittel 23,9 statt Investitionskredite: Zins und Abschreibung "
+                                                       "(T31 V-06, T19 S4d) [M]"}
     aus["fehlbetrag"] = {"plan_2027": r(-wert("B0", 2027, "ergebnis"), 1), "plan_2032": r(-wert("B0", 2032, "ergebnis"), 1),
                          "real_2032": r(-wert("B1-a", 2032, "ergebnis"), 1)}
     kosten = sum(wert("B1-a", 2032, s) - wert("B0", 2032, s) for s in bloecke.values())

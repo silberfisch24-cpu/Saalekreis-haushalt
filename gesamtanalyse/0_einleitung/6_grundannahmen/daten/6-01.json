@@ -114,6 +114,12 @@
    "real_2032": 69.2,
    "hinweis": "Auftragskostenpauschale und Ergänzungszuweisungen (61111.413101, 411104–411106; HH2027_T1 S. 765); real: Plan 2027 + linearer Ist-Trend 2020–2025 [M]"
   },
+  "darin_entlastung_bundesmittel": {
+   "plan_2027": 0.0,
+   "plan_2032": 0.0,
+   "real_2032": 1.1,
+   "hinweis": "freie Bundesmittel 23,9 statt Investitionskredite: Zins und Abschreibung (T31 V-06, T19 S4d) [M]"
+  },
   "fehlbetrag": {
    "plan_2027": 35.0,
    "plan_2032": 54.6,

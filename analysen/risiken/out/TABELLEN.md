@@ -11,7 +11,7 @@
 | A2 | Jugendhilfe wächst wie im Ist (mit Unterhaltsvorschuss nach Ist) | ja | teilweise (Finanzplanung +5,4 %/J statt 7,4 %; Rückgriff Unterhaltsvorschuss über dem Ist) | hoch | 5,6 bis 9,9 | 19,5 bis 32,2 | – |
 | A3 | Soziales wächst wie im Ist | ja | nein (Finanzplanung +1,6 %/J statt 8,8 %) | hoch | 8,1 bis 16,1 | 21,7 bis 43,4 | – |
 | A4 | Übrige Bereiche: Werterhaltung und Sachkosten | ja | nein (Finanzplanung sinkt −2,5 %/J) | mittel | 0,0 bis 20,5 | 0,0 bis 82,4 | – |
-| A5 | Kreisumlage: Leuna 2028/29 und Gemeinden | ja | teilweise (Kreisumlage 2028 nach Finanzplanung Leuna) | hoch | −22,9 | −63,4 | – |
+| A5 | Deckungsmittel: Kreisumlage und Landeszuweisungen nach Trend | ja | teilweise (Kreisumlage 2028 nach Finanzplanung Leuna; Zuweisungen fast konstant) | hoch | −22,9 | −63,4 | – |
 | A6 | Zinsen für Kassenkredite (3 %) | ja | nein (keine Kassenkreditzinsen geplant) | hoch | 6,8 bis 8,9 | 16,0 bis 20,8 | – |
 | **E** | **E – erhöhte Risiken (schlechter als Trend oder heutiger Zins)** | | | | | | |
 | E1 | Zins 1 Prozentpunkt über 3 % | nein | nein (keine Kassenkreditzinsen geplant) | niedrig | 0,0 bis 3,0 | 0,0 bis 6,9 | – |
@@ -22,6 +22,7 @@
 | E6 | Schlüsselzuweisung und Übergangs-FAG | nein | teilweise (Anstieg ohne Herleitung) | mittel | 0,0 bis 1,0 | 0,0 bis 12,8 | – |
 | E7 | Klinikum zahlt das Liquiditätsdarlehen nicht zurück | nein | nein (Rückzahlung unterstellt) | mittel | 2029: 10,0 einmalig | 0,0 bis 10,0 | – |
 | E8 | Land kürzt die Leistungen aus dem Finanzausgleich | nein | nein (fast konstant fortgeschrieben) | niedrig | 0,0 bis 3,6 | 0,0 bis 18,3 | – |
+| E9 | Land erhöht Pauschale und Ergänzungszuweisungen nicht weiter | nein | nein (Plan fast konstant) | mittel | 0,0 bis 19,5 | 0,0 bis 58,2 | – |
 | **P** | **P – politische Risiken (Mehrbelastung nur durch Beschluss; Fortführung wahrscheinlicher als Beendigung)** | | | | | | |
 | P1 | Schulsozialarbeit nach Ende ESF+ weiterführen | nein | nein (Plan unterstellt Ende mit dem Programm) | hoch | 0,0 bis 3,3 | 0,0 bis 13,9 | Kreistag mit dem Haushalt 2028, spätestens vor dem Schuljahr 2028/29 |
 | P2 | Übrige Förderprojekte nach Förderende weiterführen | nein | nein (Plan unterstellt Ende mit dem Programm) | mittel | 0,0 bis 1,5 | 0,0 bis 6,3 | Kreistag mit den Haushalten 2028 und 2029, je Projekt vor Förderende |
@@ -48,6 +49,7 @@ Gruppe A oben = Realszenario T19 B1-a minus Plan B0; Summe 2032 = 51,0 = 105,6 �
 | E6 | 5,0 | 5,0 | 1,0 | 1,0 | 1,0 |
 | E7 | 0,0 | 10,0 | 0,0 | 0,0 | 0,0 |
 | E8 | 3,8 | 3,8 | 3,6 | 3,6 | 3,6 |
+| E9 | 3,9 | 7,7 | 11,5 | 15,5 | 19,5 |
 | P1 | 1,3 | 3,0 | 3,1 | 3,2 | 3,3 |
 | P2 | 0,5 | 1,4 | 1,4 | 1,5 | 1,5 |
 | P3 | 2,1 | 2,1 | 2,1 | 2,1 | 2,1 |
@@ -60,9 +62,9 @@ Gruppe A oben = Realszenario T19 B1-a minus Plan B0; Summe 2032 = 51,0 = 105,6 �
 | Plan (Finanzplanung) | 40,5 | 44,7 | 48,0 | 51,2 | 54,6 | 239,0 |
 | Realszenario | 60,5 | 72,1 | 77,2 | 90,7 | 105,6 | 406,2 |
 | Realszenario + Fortführung | 64,4 | 78,7 | 84,1 | 98,0 | 113,2 | 438,4 |
-| ungünstig | 80,7 | 107,2 | 109,8 | 127,2 | 146,4 | 571,3 |
+| ungünstig | 84,5 | 115,1 | 121,7 | 143,5 | 167,1 | 631,8 |
 
-Plan = Finanzplanung HH 2027, 2031/32 fortgeschrieben (T19 B0). Realszenario = T19 B1-a (Trends fortgeschrieben, Kassenkreditzins 3 %, Unterhaltsvorschuss nach Ist). Realszenario + Fortführung = zusätzlich die politischen Risiken „hoch“ und „mittel“ (P1–P3) oben. Ungünstig = zusätzlich alle erhöhten Risiken (E1–E8) oben. Zusätze mit 3 % Kassenkreditzins aufgezinst.
+Plan = Finanzplanung HH 2027, 2031/32 fortgeschrieben (T19 B0). Realszenario = T19 B1-a (Trends fortgeschrieben, Kassenkreditzins 3 %, Unterhaltsvorschuss nach Ist). Realszenario + Fortführung = zusätzlich die politischen Risiken „hoch“ und „mittel“ (P1–P3) oben. Ungünstig = zusätzlich alle erhöhten Risiken (E1–E9) oben. Zusätze mit 3 % Kassenkreditzins aufgezinst.
 
 ## R4 Eigenkapital 31.12. [R]
 
@@ -71,7 +73,7 @@ Plan = Finanzplanung HH 2027, 2031/32 fortgeschrieben (T19 B0). Realszenario = T
 | Plan (Finanzplanung) | 49,2 | 4,5 | −43,5 | −94,7 | −149,3 | 2030 |
 | Realszenario | 29,2 | −43,0 | −120,2 | −210,9 | −316,5 | 2029 |
 | Realszenario + Fortführung | 25,3 | −53,4 | −137,5 | −235,5 | −348,7 | 2029 |
-| ungünstig | 9,0 | −98,2 | −208,0 | −335,2 | −481,6 | 2029 |
+| ungünstig | 5,2 | −109,9 | −231,6 | −375,0 | −542,1 | 2029 |
 
 Start: Eigenkapital Ende 2027 89,7 (T19 S4).
 
@@ -93,6 +95,7 @@ Je Risiko oben, mit 3 % Kassenkreditzins aufgezinst; Eigenkapital = Minderung ge
 | E6 | Schlüsselzuweisung und Übergangs-FAG | 1,3 | −14,0 | – |
 | E7 | Klinikum zahlt das Liquiditätsdarlehen nicht zurück | 0,3 | −10,9 | – |
 | E8 | Land kürzt die Leistungen aus dem Finanzausgleich | 4,0 | −19,4 | – |
+| E9 | Land erhöht Pauschale und Ergänzungszuweisungen nicht weiter | 20,7 | −60,6 | – |
 
 ## R6 Gegenprobe: Werterhaltung und Förderende – im Trend oder zusätzlich? [R/E]
 

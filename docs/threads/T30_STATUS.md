@@ -5,7 +5,7 @@ Finanzplanung ausreichend abgebildet? Wenn nicht, welche Wirkung auf die Haushal
 Wahrscheinlichkeit (niedrig/mittel/hoch)? Plan, Kennung T30 und Pfad `analysen/risiken/` vom Koordinator freigegeben.
 
 **Stand 21.12.2026:** Bericht `analysen/risiken/BERICHT.md`, Generator `erzeuge_t30.py` (in GENERATOREN), Ausgaben `out/`
-(Register 18 Risiken, Fälle 2032: Plan 54,6 / Realszenario 126,6 / + Fortführung politischer Leistungen 134,2 / ungünstig 167,9 Mio. EUR; EK Ende 2032 −378,0 / −410,2 / −524,7, negativ ab 2029).
+(Register 19 Risiken, Fälle 2032: Plan 54,6 / Realszenario 105,6 / + Fortführung politischer Leistungen 113,2 / ungünstig 167,1 Mio. EUR; EK Ende 2032 −378,0 / −410,2 / −524,7, negativ ab 2029).
 Abgrenzung Christian 21.12.: A = Realszenario T19 B1-a (Trends, Kassenkreditzins 3 %, Unterhaltsvorschuss nach Ist; Zerlegung B1-a minus B0 = 72,0), E = erhöhte Risiken, P = politische Risiken (mit Entscheidung wann/wer, Fortführung wahrscheinlicher). Register-Spalte „im Realszenario“.
 
 **Befunde an T0/T20:**

@@ -210,10 +210,11 @@ risiko('A4', 'A', 'Übrige Bereiche: Werterhaltung und Sachkosten', 'nein', 'mit
        'Ob der Bedarf wie 2020–2025 weiter steigt, hängt davon ab, ob die hohe Werterhaltung 2024/25 Nachholbedarf war.',
        'T19 S1, S3 (Empfindlichkeit „übrige wie Plan“); V-02', 'Finanzplanung sinkt −2,5 %/J')
 dm = g('deckungsmittel_th10', 1)
-risiko('A5', 'A', 'Kreisumlage: Leuna 2028/29 und Gemeinden', 'teilweise', 'hoch', dm, dm,
+risiko('A5', 'A', 'Deckungsmittel: Kreisumlage und Landeszuweisungen nach Trend', 'teilweise', 'hoch', dm, dm,
        'Leunas Rückgang trifft den Kreis 2028 (Verwaltung: −18 Mio. EUR); ab 2030 rechnet das Modell mit Leuna im Mittel '
-       '2019–2027 und steigenden Grundlagen der übrigen Gemeinden, dann besser als der Plan.',
-       'T19 S2, S3; C-02', 'Kreisumlage 2028 nach Finanzplanung Leuna')
+       '2019–2027 und steigenden Grundlagen der übrigen Gemeinden, dann besser als der Plan. Auftragskostenpauschale und '
+       'Ergänzungszuweisungen wachsen wie 2020–2025 um rund 4 Mio. EUR je Jahr (T19 S4c); die Schlüsselzuweisung bleibt beim Plan.',
+       'T19 S2, S3, S4c; C-02', 'Kreisumlage 2028 nach Finanzplanung Leuna; Zuweisungen fast konstant')
 zk = g('zins_kassenkredit', -1)
 # untere Spanne: Zins auf den Kassenkredit des Plans sicher; der Rest im Verhältnis der unteren zur oberen Mehrbelastung
 _kum_lo = _kum_hi = 0.0
@@ -282,6 +283,29 @@ risiko('E8', 'E', 'Land kürzt die Leistungen aus dem Finanzausgleich', 'nein', 
        'Ergänzungszuweisungen wurden 2018–2025 nie gekürzt, nur in Stufen erhöht (2022, 2024); 2021 hielt die Aufsicht die '
        'FAG-Ansätze aber für rund 12,5 Mio. EUR zu hoch. Unabhängig von E3 und E6 (Steuerkraft).',
        'HH2027_T1 S. 765 (Konten 411101, 411104–411106, 413101); Haushalte 2020–2026 Gesamtplan TH 10', 'fast konstant fortgeschrieben')
+
+# Landeszuweisungen ohne Schlüsselzuweisung: im Realszenario nach linearem Ist-Trend 2020–2025 (T19 S4c, Vorgabe 22.12.2026)
+ZUW = ('413101', '411104', '411105', '411106')
+
+
+def zuw_summe(dbname, jahr, art):
+    c = sqlite3.connect(os.path.join(ROOT, 'db', dbname))
+    return c.execute("select sum(betrag_eur) from wert where ebene='konto' and produkt_nr='61111' and art=? and jahr=? "
+                     "and sachkonto in (?,?,?,?)", (art, jahr, *ZUW)).fetchone()[0] / 1e6
+
+
+zuw_ist20, zuw_ist25 = zuw_summe('haushalt_2022.sqlite', 2020, 'Ergebnis'), zuw_summe('haushalt.sqlite', 2025, 'Ergebnis')
+zuw_plan = {j: zuw_summe('haushalt.sqlite', min(j, 2030), 'Ansatz' if j <= 2027 else 'Finanzplanung') for j in [2027] + JAHRE}
+zuw_schritt = (zuw_ist25 - zuw_ist20) / 5
+zuw_mehr = {j: zuw_plan[2027] + zuw_schritt * (j - 2027) - zuw_plan[j] for j in JAHRE}
+pruefe(abs(zuw_mehr[2032] - 19.5) < 0.05, 'Landeszuweisungen nach Trend 2032 weichen von T19 S4c ab')
+F['fag']['zuweisungen_trend'] = {'ist_2020': zuw_ist20, 'ist_2025': zuw_ist25, 'schritt': zuw_schritt, 'mehrertrag': zuw_mehr}
+risiko('E9', 'E', 'Land erhöht Pauschale und Ergänzungszuweisungen nicht weiter', 'nein', 'mittel', null, zuw_mehr,
+       f'Das Realszenario schreibt Auftragskostenpauschale und Ergänzungszuweisungen wie 2020–2025 fort ({de(zuw_ist20)} auf '
+       f'{de(zuw_ist25)} Mio. EUR, rund {de(zuw_schritt)} Mio. EUR je Jahr, gleichmäßig verteilt). Tritt ein, wenn das Land '
+       'nicht weiter erhöht und die Zuweisungen auf dem Stand des Plans bleiben. Die Erhöhungen 2022 und 2024 kamen mit '
+       'FAG-Revisionen, nicht automatisch. E8 (Kürzung) rechnet auf den Planstand und kommt hinzu.',
+       'T19 S4c; HH2022_E S. 707; HH2027_T1 S. 765', 'Plan fast konstant')
 
 # Gruppe P – politische Risiken (nicht im Realszenario; Fortführung wahrscheinlicher als Beendigung)
 FP = os.path.join(ROOT, 'gesamtanalyse', 'V_vermoegen', 'eingabe', 'foerderprojekte_2027.csv')
@@ -458,7 +482,7 @@ for k, v in FAELLE.items():
     L.append(f'| {k} | ' + ' | '.join(de(v[j]) for j in JAHRE) + f' | {de(sum(v.values()))} |')
 L += ['', 'Plan = Finanzplanung HH 2027, 2031/32 fortgeschrieben (T19 B0). Realszenario = T19 B1-a (Trends fortgeschrieben, '
       'Kassenkreditzins 3 %, Unterhaltsvorschuss nach Ist). Realszenario + Fortführung = zusätzlich die politischen Risiken '
-      '„hoch“ und „mittel“ (P1–P3) oben. Ungünstig = zusätzlich alle erhöhten Risiken (E1–E8) oben. '
+      '„hoch“ und „mittel“ (P1–P3) oben. Ungünstig = zusätzlich alle erhöhten Risiken (E1–E9) oben. '
       'Zusätze mit 3 % Kassenkreditzins aufgezinst.', '',
       '## R4 Eigenkapital 31.12. [R]', '', '| Fall | ' + ' | '.join(map(str, JAHRE)) + ' | negativ ab |',
       '|---|' + '---:|' * len(JAHRE) + '---|']

@@ -43,7 +43,7 @@ Quelle: HH2027_T1 S. 120–122; realistisch: analysen/szenarien/out/SALDO_LFD.md
 | 2029 | 2,0 | 2,8 |
 | 2030 | 3,1 | 5,9 |
 
-Finanzmittelbestand Ende 2030: Plan −85,1, mit Verzicht −79,2; Kredite nicht genehmigt, aber trotzdem gebaut: −125,2.
+Finanzmittelbestand Ende 2030: Plan −85,1, mit Verzicht −79,2.
 Volle Jahreslast der neuen Kredite: Zins 1,4, Tilgung 1,8.
 
 ## I5 Eckfälle je 10 Mio. EUR Bauvorhaben [M]

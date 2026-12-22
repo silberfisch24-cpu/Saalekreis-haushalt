@@ -13,5 +13,5 @@ Verzicht auf alle kreditfinanzierten Vorhaben verbessert die Kasse bis Ende 2030
 **Lesefassung:** https://claude.ai/artifact/RQRWqcsDrFAj2AFKdaHpPD
 
 **Offen**
-- Prüfung der Zahlen durch P. Übernahme in die Gesamtanalyse entscheidet Christian.
+- Zahlen von P geprüft (PR #386, 22.12.2026). Übernahme in die Gesamtanalyse entscheidet Christian.
 - KVG LSA: Wortlaut aus der Broschüre des Ministeriums (Stand 05/2024), Abgleich mit der Fassung vom 17.12.2025 durch Thread R; landesrecht.sachsen-anhalt.de war aus der Cloud nicht erreichbar.

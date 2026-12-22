@@ -44,8 +44,8 @@ Die ordentliche Rücklage (19,7) reicht schon 2027 nicht mehr für den Fehlbetra
 
 - Kredite sind nur zulässig, wenn eine andere Finanzierung nicht möglich oder wirtschaftlich unzweckmäßig ist.[^99]
 - Sie dürfen nur für Investitionen, Investitionsförderung und Umschuldung aufgenommen werden. Der Gesamtbetrag braucht die Genehmigung der Kommunalaufsicht, die auch Bedingungen und Auflagen setzen kann.[^108]
-- Ab 2028 ist der Haushalt nur ausgeglichen, wenn der laufende Saldo mindestens die planmäßige Tilgung deckt oder Liquiditätsreserven die Lücke füllen. Jeder neue Kredit hebt diese Hürde an.[^98]
-- Der Kreis darf sich nicht überschulden. Das ist der Fall, sobald der Plan das Eigenkapital aufbraucht.[^98u]
+- Ab 2028 ist der Haushalt nur ausgeglichen, wenn der laufende Saldo mindestens die planmäßige Tilgung deckt oder Liquiditätsreserven die Lücke füllen.[^98]
+- Der Kreis muss seine Zahlungsfähigkeit und die Finanzierung seiner Investitionen sicherstellen. Er darf sich nicht überschulden. Das ist der Fall, sobald der Plan das Eigenkapital aufbraucht.[^98u]
 - Kassenkredite dienen der rechtzeitigen Zahlung. Ihr Höchstbetrag ist genehmigungspflichtig, wenn er ein Fünftel der laufenden Einzahlungen übersteigt.[^110]
 - Leasing und ähnliche Geschäfte sind kein Ausweg, denn sie sind ebenfalls genehmigungspflichtig.[^108]
 
@@ -59,7 +59,7 @@ Die ordentliche Rücklage (19,7) reicht schon 2027 nicht mehr für den Fehlbetra
 | 2027 | nein | ja | offen, Auflagen oder Teilgenehmigung möglich |
 | ab 2028 | nein | nein | in der Regel zu versagen, Ausnahmen gut zu begründen |
 
-2027 ist damit das Kippjahr. Der Plan sagt für 2028 und 2029 zusammen weitere 34,1 Mio. EUR zu. Davon entfallen 17,4 Mio. EUR auf Vorhaben ohne Förderung, vor allem auf die beiden Förderschulen (15,5).[^ve] Auch genehmigte Zusagen geben keinen Anspruch auf den späteren Kredit. Das Landesverwaltungsamt räumt aber ein, dass sie es faktisch binden.[^lvwa7]
+2027 ist damit das Kippjahr. Ab 2028 hebt jeder neue Kredit zudem die Hürde für den Haushaltsausgleich an, weil die Tilgung steigt. Der Plan sagt für 2028 und 2029 zusammen weitere 34,1 Mio. EUR zu. Davon entfallen 17,4 Mio. EUR auf Vorhaben ohne Förderung, vor allem auf die beiden Förderschulen (15,5).[^ve] Auch genehmigte Zusagen geben keinen Anspruch auf den späteren Kredit. Das Landesverwaltungsamt räumt aber ein, dass sie es faktisch binden.[^lvwa7]
 
 ## 4. Zins, Tilgung und Abschreibung bei negativem Saldo
 
@@ -110,7 +110,7 @@ Fall B ist ein Rechenbeispiel und kein zulässiger Finanzierungsweg. Er zeigt, w
 
 - **Ohne Förderung heißt nicht verzichtbar.** Förderschulen und Brandschutz erfüllen Pflichten. Hier muss der Kreis die Unabweisbarkeit belegen, nicht nur behaupten.
 - **Erst freies Fördergeld, dann Kredit.** Aus dem Sondervermögen des Bundes sind noch 23,8 Mio. EUR nicht verplant. Das entspricht rund der Hälfte der geplanten Kredite.[^sv] Ob sie für die ungeförderten Vorhaben einsetzbar sind, ist je Vorhaben zu prüfen.
-- **Bauen ohne genehmigten Kredit ist der schlechteste Weg.** Würden alle Vorhaben trotzdem aus der Kasse bezahlt, fehlten Ende 2030 rund 125 statt 85 Mio. EUR.[^modell] Das läge über der Genehmigungsgrenze von 94,7.
+- **Zusagen binden, bevor der Kredit sicher ist.** Mit einer genehmigten Verpflichtungsermächtigung kann der Kreis Bauverträge für spätere Jahre schließen. Der Kredit dafür wird erst später geprüft. Wird er versagt, gelten die Verträge trotzdem. Dann bleiben Umplanen, Baustopp oder vorläufige Zahlung aus der Kasse.
 - **Gefördert heißt nicht kostenlos.** Zu tragen sind Eigenanteil, Vorfinanzierung, Folgekosten und Zweckbindung. Bei Verstößen droht die Rückzahlung mit Zinsen.[^49a]
 - **Reine Werterhaltung ist nicht kreditfähig.** Kredite sind Investitionen vorbehalten. Unterhaltung ist laufender Aufwand und verschlechtert den negativen Saldo direkt.[^108]
 - **Folgekosten gehören vor den Beschluss.** Für größere Investitionen verlangt das Haushaltsrecht Wirtschaftlichkeitsvergleich und Folgekosten.[^11]
@@ -140,11 +140,11 @@ Wird Frage 1 oder 2 mit Ja beantwortet, ist das Vorhaben gut begründbar. Sind b
 [^rl]: HH2027_T1 S. 92 und S. 120. Tabelle: S. 120–122; Realszenario: `analysen/szenarien/out/SALDO_LFD.md`.
 [^ek]: `analysen/szenarien/out/TABELLEN.md` S4; Plan Ende 2029 4,5, Ende 2030 −43,5; Realszenario Ende 2029 −43,0.
 [^kkz]: `analysen/verbindlichkeiten_ruecklagen/V3_SCHULDENDIENST_VE.md`; HH2027_T1 S. 767. Im Realszenario sind 3 % eingerechnet.
-[^99]: § 99 Abs. 5 KVG LSA.
-[^108]: § 108 Abs. 1, 2 und 6 KVG LSA.
-[^98]: § 98 Abs. 3 Satz 2 Nr. 2 KVG LSA, anzuwenden ab 01.01.2028.
-[^98u]: § 98 Abs. 5 KVG LSA.
-[^110]: § 110 Abs. 2 und 3 KVG LSA. Dass Kassenkredite Investitionen nicht dauerhaft finanzieren dürfen, ist unsere Lesart von § 108 und § 110.
+[^99]: § 99 Abs. 5 KVG LSA: „Die Kommunen dürfen Kredite nur aufnehmen, wenn eine andere Finanzierung nicht möglich ist oder wirtschaftlich unzweckmäßig wäre.“
+[^108]: § 108 KVG LSA. Abs. 1: „Kredite dürfen unter den Voraussetzungen des § 99 Abs. 5 nur für Investitionen, Investitionsfördermaßnahmen und zur Umschuldung aufgenommen werden. Die daraus übernommenen Verpflichtungen müssen mit der dauernden Leistungsfähigkeit der Kommune in Einklang stehen.“ Abs. 2 Satz 3: „Sie ist in der Regel zu versagen, wenn die Kreditverpflichtungen mit der dauernden Leistungsfähigkeit der Kommune nicht in Einklang stehen.“ Abs. 6: „Die Begründung einer Zahlungsverpflichtung, die wirtschaftlich einer Kreditaufnahme gleichkommt, bedarf der Genehmigung der Kommunalaufsichtsbehörde.“
+[^98]: § 98 Abs. 3 Satz 2 Nr. 2 KVG LSA, in Kraft ab 01.01.2028. Der Haushalt ist ausgeglichen, wenn „im Finanzhaushalt der Saldo der Ein- und Auszahlungen aus laufender Verwaltungstätigkeit ausreicht, um mindestens die Auszahlungen für die planmäßige Tilgung von Krediten für Investitionen und für zu bilanzierende Investitionsfördermaßnahmen zu decken. Dies gilt als erfüllt, wenn ein Fehlbetrag in Planung und Rechnung durch die Inanspruchnahme von Liquiditätsreserven gedeckt werden kann.“
+[^98u]: § 98 Abs. 4 KVG LSA: „Die Kommune hat ihre Zahlungsfähigkeit sowie die Finanzierung der Investitionen und Investitionsfördermaßnahmen sicherzustellen.“ Abs. 5: „Die Kommune darf sich nicht überschulden.“
+[^110]: § 110 KVG LSA. Abs. 2: Liquiditätskredite sind zulässig „zur rechtzeitigen Leistung ihrer Auszahlungen“ und „soweit dafür keine anderen Mittel zur Verfügung stehen“. Abs. 3: „Der Höchstbetrag der Liquiditätskredite bedarf im Rahmen der Haushaltssatzung der Genehmigung der Kommunalaufsichtsbehörde, wenn er ein Fünftel der Einzahlungen aus laufender Verwaltungstätigkeit im Finanzplan übersteigt.“ Dass Kassenkredite Investitionen nicht dauerhaft finanzieren dürfen, ist unsere Lesart von § 108 und § 110.
 [^lvwa]: Landesverwaltungsamt, Verfügung zum Haushalt 2026, Az. 206.4.1, S. 4–6.
 [^lvwa7]: Ebenda, S. 6 (faktische Selbstbindung) und S. 7 (kein Anspruch).
 [^ve]: HH2027_T1 S. 123–124, fällig 25,7 (2028) und 8,4 (2029).

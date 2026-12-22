@@ -4,7 +4,7 @@
 Liest    db/haushalt*.sqlite (Zeilen und Konten je Produkt), data/zeitreihe/ueberleitung_produkte_2027.csv,
          data/aufgabenart.csv, ECHTE_PFLICHT aus analysen/szenarien/erzeuge_t19.py,
          analysen/kennzahlen/vorjahre/*.csv (Mengen Ist 2023/2024), TH05/daten, TH07/daten/D07-HZE.json,
-         D_einzelanalysen/grundlage/eingabe/ (annahmen.json, hebel.csv, bereinigungen.csv, befunde.csv, mengen.csv)
+         D_einzelanalysen/grundlage/eingabe/ (annahmen.json, hebel.csv, befunde.csv, mengen.csv und weitere, siehe README)
 Schreibt D_einzelanalysen/grundlage/daten/ (siehe README dort).
 Aufruf   python3 -I gesamtanalyse/werkzeuge/erzeuge_d_grundlage.py
 """
@@ -280,6 +280,65 @@ def personal_signale(regel, zeilen, mengen, stamm):
     return signal
 
 
+def rangliste(modell, info, zeilen, annahmen):
+    """Zwei Auswahlkriterien je Produkt: Eigenanteil des Kreises und Anstieg des Zuschusses 2020–2025 in EUR. Umgegliederte Produkte als Gruppe."""
+    gruppen = lies(EIN / "rangliste_gruppen.csv")
+    hinweis = {r["produkt"]: r["grund"] for r in modell.b}
+    vorgaenger = defaultdict(list)
+    for u in lies(REPO / "data/zeitreihe/ueberleitung_produkte_2027.csv"):
+        if u["produkt_2027"] and u["produkt"] != u["produkt_2027"]:
+            vorgaenger[u["produkt_2027"]].append(u["produkt"])
+    in_gruppe = {p for g in gruppen for p in g["produkte"].split()}
+    einheiten = [(g["gruppe"], g["bezeichnung"], [p for p in g["produkte"].split() if p in info], g["hinweis"]) for g in gruppen]
+    einheiten += [(p, i["name"], [p], "") for p, i in info.items() if p not in in_gruppe]
+    def rate(a, b):
+        return f"{((b / a) ** 0.2 - 1) * 100:.1f}" if a > 0 and b > 0 else ""
+    tab = []
+    for kennung, name, ps, merk in einheiten:
+        k = {j: sum(zeilen.get((p, 17, j), 0.0) for p in ps) for j in (2020, 2025, 2027)}
+        z = {j: -sum(zeilen.get((p, 25, j), 0.0) for p in ps) for j in (2020, 2025, 2027)}
+        korr = sum(modell.korrektur(p, 2025) for p in ps)               # Einmaleffekte Ist 2025, wie im Trend
+        kb, zb = k[2025] + korr, z[2025] + korr
+        if not any(k.values()) and not any(z.values()):
+            continue
+        dk, dz = kb - k[2020], zb - z[2020]
+        zuschnitt = [merk] if merk else []
+        for p in ps:
+            if vorgaenger[p]:
+                zuschnitt.append(f"enthält Vorgänger {', '.join(sorted(vorgaenger[p]))}")
+        if not k[2020] and k[2025]:
+            zuschnitt.append("2020 kein Wert unter dieser Nummer, Anstieg nicht vergleichbar")
+        if korr:
+            zuschnitt.append("Einmaleffekt 2025 bereinigt: " + "; ".join(hinweis[p] for p in ps if p in hinweis))
+        bau = {j: sum(modell.k.get((p, 12, "521102", j), 0.0) for p in ps) for j in (2020, 2025)}
+        if bau[2025] - bau[2020] > 250000:
+            zuschnitt.append(f"2025 einzelne Baumaßnahmen {bau[2025] / 1e6:.2f} Mio. EUR (2020: {bau[2020] / 1e6:.2f}, Konto 521102)".replace(".", ",").replace("Mio,", "Mio."))
+        i = info[ps[0]]
+        bindung = " / ".join(dict.fromkeys(info[p]["bindung"] for p in ps))
+        tab.append({"e": kennung, "ps": ps, "z": z[2025], "zb": zb, "dz": dz, "vergleichbar": bool(k[2020]) or not k[2025],
+                    "zeile": [kennung, name, i["th"], i["bereich"], bindung, " ".join(ps), mio(k[2020]), mio(k[2025]), mio(k[2027]),
+                              mio(z[2020] + 0.0), mio(z[2025] + 0.0), mio(z[2027] + 0.0), mio(zb + 0.0),
+                              f"{z[2025] / k[2025] * 100:.0f}" if k[2025] else "", f"{z[2027] / k[2027] * 100:.0f}" if k[2027] else "",
+                              mio(dk), rate(k[2020], kb), mio(dz), rate(z[2020], zb),
+                              f"{dz / dk * 100:.0f}" if dk > 50000 else "", " | ".join(zuschnitt)]})
+    n = annahmen["rangliste_oben"]
+    for feld, ziel in (("zb", "r1"), ("dz", "r2")):
+        for r, t in enumerate(sorted((t for t in tab if feld == "zb" or t["vergleichbar"]), key=lambda t: (-t[feld], t["e"])), 1):
+            t[ziel] = r
+    raus, zu = [], {}
+    for t in sorted(tab, key=lambda t: (t.get("r2", 9999), t["r1"])):
+        beide = "ja" if t["r1"] <= n and t.get("r2", 9999) <= n else ""
+        raus.append([t.get("r2", ""), t["r1"], beide] + t["zeile"])
+        for p in t["ps"]:
+            zu[p] = [t["r1"], t.get("r2", ""), beide]
+    schreibe("rangliste.csv", ["rang_anstieg_zuschuss", "rang_zuschuss_2025", "beide_oben", "produkt_oder_gruppe", "bezeichnung", "th", "bereich",
+             "rechtsbindung", "produkte", "kosten_ist_2020_v_mio", "kosten_ist_2025_mio", "kosten_plan_2027_mio", "zuschuss_ist_2020_v_mio",
+             "zuschuss_ist_2025_mio", "zuschuss_plan_2027_mio", "zuschuss_2025_bereinigt_mio", "eigenanteil_2025_prozent", "eigenanteil_2027_prozent",
+             "anstieg_kosten_2020_2025_mio", "anstieg_kosten_prozent_pro_jahr", "anstieg_zuschuss_2020_2025_mio", "anstieg_zuschuss_prozent_pro_jahr",
+             "davon_beim_kreis_prozent", "hinweis_vergleichbarkeit"], raus)
+    return zu
+
+
 def oepnv():
     """Anstieg im ÖPNV zerlegen: Zahlungen nach Geldgeber, Kosten der PNVG nach Posten, eigene Entscheidungen und Bindung."""
     aus, jahre = [], [str(j) for j in range(2021, 2028)]
@@ -393,6 +452,7 @@ def main():
     signal = personal_signale(annahmen["warnzeichen_personal"], zeilen, mengen, stamm)
 
     oepnv()
+    rang = rangliste(modell, info, zeilen, annahmen)
 
     # --- 4 Mastertabelle Produkt × Hebel
     je_produkt = defaultdict(list)
@@ -454,18 +514,19 @@ def main():
             return mio(vz * zeilen[p, n, j] + 0.0) if (p, n, j) in zeilen else ""
         gemein = [p, i["name"], i["th"], i["bereich"], i["bindung"], z(2020, 17, 1), z(2025, 17, 1), z(2027, 17, 1),
                   z(2020), z(2025), z(2026), z(2027), z(2030)]
-        fakt = [treiber(p, konten, namen), " || ".join(bef[p]), beleg_text(belege, p, 2025), signal.get(p, "")]
+        fakt = [treiber(p, konten, namen), " || ".join(bef[p]), beleg_text(belege, p, 2025), signal.get(p, "")] + rang.get(p, ["", "", ""])
         zeilen_h.append([hid] + gemein + [regel, titel, annahme, mio(basiswert) if basiswert is not None else "",
                         mio(real[modell.ziel]), mio(best[modell.ziel]), rechnung, haupt["offene_frage"] if haupt else ""] + fakt)
         wirkung.append({"id": hid, "produkt": p, "bezeichnung": i["name"], "th": i["th"], "bereich": i["bereich"], "rechtsbindung": i["bindung"],
                         "hebelart": regel, "zahlungswirksam": True, "real_mio": {str(j): mio(v) for j, v in real.items()},
                         "best_mio": {str(j): mio(v) for j, v in best.items()}})
         for n, e in enumerate((e for e in eintraege if e is not haupt), 2):   # Prüfaufträge ohne Betrag
-            zeilen_h.append([f"{p}-{n}"] + gemein + [e["hebelart"], e["hebel"], "", "", "", "", "ohne Betrag", e["offene_frage"], "", "", "", ""])
+            zeilen_h.append([f"{p}-{n}"] + gemein + [e["hebelart"], e["hebel"], "", "", "", "", "ohne Betrag", e["offene_frage"], "", "", "", "", "", "", ""])
     kopf_h = ["hebel_id", "produkt", "bezeichnung", "th", "bereich", "rechtsbindung", "kosten_ist_2020_v_mio", "kosten_ist_2025_mio", "kosten_plan_2027_mio",
               "zuschuss_ist_2020_v_mio", "zuschuss_ist_2025_mio", "zuschuss_ansatz_2026_mio", "zuschuss_plan_2027_mio", "zuschuss_plan_2030_mio",
               "hebelart", "hebel", "annahme", "basis_2025_mio", "wirkung_2032_real_mio", "wirkung_2032_best_mio", "rechenweg", "offene_frage",
-              "treiber_konten_2020_2025", "befunde", "beleg_ist_2025", "warnzeichen_personal"]
+              "treiber_konten_2020_2025", "befunde", "beleg_ist_2025", "warnzeichen_personal",
+              "rang_zuschuss_2025", "rang_anstieg_zuschuss", "beide_oben"]
     schreibe("hebeltabelle.csv", kopf_h, zeilen_h)
 
     # --- 5 Obergrenze je Bereich
@@ -498,6 +559,12 @@ def main():
         "gesamt": gesamt, "bereiche": summen, "hebel": [w for w in wirkung if any(w["best_mio"].values())],
         "gegenprobe_zuschuss_th01_09": probe,
         "ohne_nachfolger_2027": [{"produkt": p, "jahr": j, "zuschuss_eur": round(-v, 2)} for (p, j), v in sorted(ohne.items()) if abs(v) > 0.5]})
+    schreibe("obergrenze.csv", ["bereich", "produkte", "zuschuss_ist_2025_mio", "davon_personal_mio", "zuschuss_plan_2027_mio", "wirkung_2032_realistisch_mio",
+                                "wirkung_2032_best_case_mio", "status"],
+             [[b, s["anzahl"], s["zuschuss_ist_2025_mio"], s["davon_personal_2025_mio"], s["zuschuss_plan_2027_mio"], s["real_mio"]["2032"],
+               s["best_mio"]["2032"], "vorläufig"] for b, s in summen.items()]
+             + [["Summe", len(produkte)] + [round(sum(s[k] for s in summen.values()), 3) for k in ("zuschuss_ist_2025_mio", "davon_personal_2025_mio", "zuschuss_plan_2027_mio")]
+                + [gesamt["real_mio"]["2032"], gesamt["best_mio"]["2032"], "vorläufig"]])
     for b, s in summen.items():
         print(f"{b:36s} Zuschuss {s['zuschuss_ist_2025_mio']:7.2f} → 2032 real {s['real_mio']['2032']:6.2f} best {s['best_mio']['2032']:6.2f}")
     print("gesamt", gesamt["real_mio"]["2032"], gesamt["best_mio"]["2032"])

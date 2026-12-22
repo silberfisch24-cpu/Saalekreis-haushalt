@@ -41,7 +41,8 @@
    "aufwand_anstieg": 0.5,
    "aufwand_mindestens_eur": 200000,
    "frage_allgemein": "Welche Aufgabe kam hinzu, und welchen Umfang verlangt das Gesetz?"
-  }
+  },
+  "rangliste_oben": 20
  },
  "gesamt": {
   "real_mio": {

@@ -30,5 +30,7 @@
  "_bagatelle": "Produkte mit kleinerem eigenfinanziertem Block ohne Personal bekommen keinen eigenen Hebel (Querschnitt Personal)",
  "warnzeichen_personal": {"stellen_anstieg": 0.25, "stellen_mindestens": 2, "aufwand_anstieg": 0.5, "aufwand_mindestens_eur": 200000,
   "frage_allgemein": "Welche Aufgabe kam hinzu, und welchen Umfang verlangt das Gesetz?"},
- "_warnzeichen_personal": "Schwellen nur zum Auffinden: Stellen 2020 → 2027 oder Personalaufwand Ist 2020 (v) → 2025. Kein Betrag, keine Aussage zur Pflichterfüllung."
+ "_warnzeichen_personal": "Schwellen nur zum Auffinden: Stellen 2020 → 2027 oder Personalaufwand Ist 2020 (v) → 2025. Kein Betrag, keine Aussage zur Pflichterfüllung.",
+ "rangliste_oben": 20,
+ "_rangliste_oben": "beide_oben = ja, wenn ein Produkt bei Zuschuss 2025 und beim Anstieg des Zuschusses 2020–2025 (jeweils in EUR) unter den ersten 20 steht"
 }

@@ -20,9 +20,9 @@ pruefstand: ""
 **Der Breitbandausbau brauchte 2025 einen Zuschuss von 0,38 Mio. EUR. Fast alles ist der Eigenanteil an den Abschreibungen der geförderten Netze; sie erklären auch den Kostensprung des ganzen Teilhaushalts.**
 
 ::: grundrechnung [^q9]
-kosten: 0,1060 | 2,9205
-zuschuss: 0,1060 | 0,3807
-notiz: Ist 2020 vorläufig: Ergebnisspalte des Entwurfs HH 2022.
+kosten: 0,1060 (v) | 2,9205
+zuschuss: 0,1060 (v) | 0,3807
+notiz: (v) vorläufiges Ist laut Entwurf HH 2022.
 :::
 
 ## Befund · Fragen · Chancen

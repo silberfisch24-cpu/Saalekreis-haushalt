@@ -11,9 +11,9 @@ status: vorläufig abgeschlossen
 **Die Kultur kostete 2025 11,75 Mio. EUR; der Kreis trug davon 7,50 Mio. EUR, alles für freiwillige Aufgaben und zu drei Vierteln für Museen, Burg und Musikschulen. Die Kosten stiegen seit 2020 vor allem durch die Abschreibungen auf das geförderte Breitbandnetz, der Zuschuss deutlich langsamer. Höhere Entgelte bringen 2032 realistisch 1,47 Mio. EUR, im Best Case zusammen 3,26 Mio. EUR.**
 
 ::: grundrechnung TH 05 Kultur [^q1]
-kosten: 6,5725 | 11,7544
-zuschuss: 5,5515 | 7,4973
-notiz: Ist 2020 vorläufig: Ergebnisspalte des Entwurfs HH 2022, je Produkt; jeder Wert einmal gezählt.
+kosten: 6,5725 (v) | 11,7544
+zuschuss: 5,5515 (v) | 7,4973
+notiz: (v) vorläufiges Ist laut Entwurf HH 2022.
 :::
 
 ![Museen, Burg und Musikschulen tragen den größten Teil des Zuschusses und der Wirkung](grafiken/D05-00_1.svg)[^2]

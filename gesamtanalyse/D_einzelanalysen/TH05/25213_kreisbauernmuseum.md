@@ -21,9 +21,9 @@ pruefstand: ""
 **Das Kreisbauernmuseum brauchte 2025 einen Zuschuss von 0,37 Mio. EUR. Je Besucher sind das 132 EUR im Plan 2027 gegen 233 EUR im Ist 2025, weil der Plan fast doppelt so viele Besucher annimmt (3.000 statt 1.529).**
 
 ::: grundrechnung [^q9]
-kosten: 0,2290 | 0,3850
-zuschuss: 0,2330 | 0,3719
-notiz: Ist 2020 vorläufig: Ergebnisspalte des Entwurfs HH 2022.
+kosten: 0,2290 (v) | 0,3850
+zuschuss: 0,2330 (v) | 0,3719
+notiz: (v) vorläufiges Ist laut Entwurf HH 2022.
 :::
 
 ## Befund · Fragen · Chancen

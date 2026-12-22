@@ -21,9 +21,9 @@ pruefstand: ""
 **Die Musikschule Merseburg brauchte 2025 einen Zuschuss von 0,93 Mio. EUR, im Plan 2027 sind es 1,16 Mio. EUR, ein Viertel mehr. Sie ist je Schüler der teuerste Standort (1.491 EUR im Plan 2027). Entgelte auf 40 % Kostendeckung bringen 2032 realistisch 0,44 Mio. EUR, auf 50 % im Best Case 0,63 Mio. EUR.**
 
 ::: grundrechnung [^q2]
-kosten: 1,0977 | 1,4375
-zuschuss: 0,7537 | 0,9338
-notiz: Ist 2020 vorläufig: Ergebnisspalte des Entwurfs HH 2022.
+kosten: 1,0977 (v) | 1,4375
+zuschuss: 0,7537 (v) | 0,9338
+notiz: (v) vorläufiges Ist laut Entwurf HH 2022.
 :::
 
 ![Der Zuschuss der Musikschule liegt im Plan 2027 ein Viertel über dem Ist 2025](grafiken/D05-26311_1.svg)[^q1]

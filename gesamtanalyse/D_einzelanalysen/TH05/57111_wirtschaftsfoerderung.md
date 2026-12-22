@@ -21,9 +21,9 @@ pruefstand: ""
 **Die Wirtschaftsförderung brauchte 2025 einen Zuschuss von 0,34 Mio. EUR, im Plan 2027 0,48 Mio. EUR, gut 40 % mehr. Der Plan rechnet mit voll besetzten Stellen.**
 
 ::: grundrechnung [^q9]
-kosten: 0,5480 | 0,5216
-zuschuss: 0,5336 | 0,3361
-notiz: Ist 2020 vorläufig: Ergebnisspalte des Entwurfs HH 2022.
+kosten: 0,5480 (v) | 0,5216
+zuschuss: 0,5336 (v) | 0,3361
+notiz: (v) vorläufiges Ist laut Entwurf HH 2022.
 :::
 
 ## Befund · Fragen · Chancen

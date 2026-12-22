@@ -21,9 +21,9 @@ pruefstand: ""
 **Die Musikschule „Carl Loewe“ in Halle brauchte 2025 einen Zuschuss von 0,75 Mio. EUR. Sie ist je Schüler der günstigste Standort: 907 EUR im Plan 2027, Merseburg 1.491 EUR.**
 
 ::: grundrechnung [^q9]
-kosten: 0,8120 | 1,0866
-zuschuss: 0,6208 | 0,7550
-notiz: Ist 2020 vorläufig: Ergebnisspalte des Entwurfs HH 2022.
+kosten: 0,8120 (v) | 1,0866
+zuschuss: 0,6208 (v) | 0,7550
+notiz: (v) vorläufiges Ist laut Entwurf HH 2022.
 :::
 
 ## Befund · Fragen · Chancen

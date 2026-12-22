@@ -10,9 +10,9 @@ quellenstand: original
 
 ## Kernaussage
 
-Rechnet man ab 2028 mit dem Wachstum, das Personal, Jugend, Soziales und die übrigen Bereiche im Ist 2020–2025 hatten, fehlen 2028 60,5, 2030 77,2 und 2032 105,6 Mio. EUR statt 40,5, 48,0 und 54,6 Mio. EUR laut Plan [R][^q1]. Im ungünstigen Fall c (Leuna dauerhaft 20 Mio. EUR weniger Gewerbesteuer, übrige Gemeinden −5 %) sind es 2032 120,9 Mio. EUR [M]. Eingerechnet sind Zinsen von 3 % auf den ganzen Kassenkredit (2032 8,9 Mio. EUR), Landeszuweisungen (Auftragskostenpauschale, Ergänzungszuweisungen) nach dem Trend 2020–2025 (2032 +19,5 Mio. EUR) und der Rückgriff beim Unterhaltsvorschuss nach dem Ist 2025 (0,9 statt 2,3 Mio. EUR) [M]. Das Eigenkapital ist damit schon Ende 2029 aufgebraucht, ein Jahr früher als nach Plan [R][^q2].
+Rechnet man ab 2028 mit dem Wachstum, das Personal, Jugend, Soziales und die übrigen Bereiche im Ist 2020–2025 hatten, fehlen 2028 60,2, 2030 76,0 und 2032 104,3 Mio. EUR statt 40,5, 48,0 und 54,6 Mio. EUR laut Plan [R][^q1]. Im ungünstigen Fall c (Leuna dauerhaft 20 Mio. EUR weniger Gewerbesteuer, übrige Gemeinden −5 %) sind es 2032 119,6 Mio. EUR [M]. Eingerechnet sind Zinsen von 3 % auf den ganzen Kassenkredit (2032 8,7 Mio. EUR), die freien Bundesmittel statt Investitionskrediten (2032 +1,1 Mio. EUR), Landeszuweisungen (Auftragskostenpauschale, Ergänzungszuweisungen) nach dem Trend 2020–2025 (2032 +19,5 Mio. EUR) und der Rückgriff beim Unterhaltsvorschuss nach dem Ist 2025 (0,9 statt 2,3 Mio. EUR) [M]. Das Eigenkapital ist damit schon Ende 2029 aufgebraucht, ein Jahr früher als nach Plan [R][^q2].
 
-![Mit dem bisherigen Kostenwachstum steigt das Defizit bis 2032 auf 106 Mio. EUR](grafiken/C-10_1.svg)[^q3]
+![Mit dem bisherigen Kostenwachstum steigt das Defizit bis 2032 auf 104 Mio. EUR](grafiken/C-10_1.svg)[^q3]
 
 ## Befund
 

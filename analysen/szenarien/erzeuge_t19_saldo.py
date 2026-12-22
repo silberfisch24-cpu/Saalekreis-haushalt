@@ -112,8 +112,9 @@ VARIANTEN = {
 }
 
 
-def finanz(erg):
-    saldo = {j: erg[j] + BRUECKE[j] for j in JAHRE}
+def finanz(erg, inv=True):
+    # Bundesmittel statt Kredite (T19 S4d): in der Kasse zählt Tilgung statt Abschreibung
+    saldo = {j: erg[j] + BRUECKE[j] + ((M['inv'](j, 1) - M['inv'](j, 0)) if inv else 0.0) for j in JAHRE}
     best, bestand, kk = BESTAND_2025, {}, {}
     for j in JAHRE:
         best += saldo[j] + PLAN[j]['inv'] + PLAN[j]['fin']
@@ -122,7 +123,7 @@ def finanz(erg):
     return saldo, bestand, kk
 
 
-ERG = {n: finanz(e) for n, e in VARIANTEN.items()}
+ERG = {n: finanz(e, n != 'Plan (HH 2027)') for n, e in VARIANTEN.items()}
 
 
 # ---------------------------------------------------------------- 3 Ausgabe

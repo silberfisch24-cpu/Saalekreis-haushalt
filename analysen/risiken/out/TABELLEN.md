@@ -117,7 +117,7 @@ Lesart: Ab 2029 liegt die Werterhaltung im Trendpfad über dem oberen Mehrbedarf
 |---|---|---|
 | Rückgriff Unterhaltsvorschuss, Ist | 2018: 3,56, 2021: 1,96, 2023: 3,33, 2024: 1,44, 2025: 0,92 | HH2020_HP S. 579; HH2023_HP S. 604; HH2025_T1 S. 638; HH2026_T1 S. 634; HH2027_T1 S. 626 |
 | Rückgriff Unterhaltsvorschuss, Plan | 2027: 2,30, 2028: 2,80, 2029: 2,80, 2030: 2,80 | HH2027_T1 S. 626 |
-| Kassenkredit Ende Jahr Plan / korrigiert | 2028: 7,2/26,9, 2029: 40,4/86,8, 2030: 85,1/159,6, 2031: 133,1/245,8, 2032: 184,4/346,8 | B-04 (HH2027_T1 S. 9, 121–122; T19 Saldoanalyse) |
+| Kassenkredit Ende Jahr Plan / korrigiert | 2028: 7,2/26,8, 2029: 40,4/86,4, 2030: 85,1/158,7, 2031: 133,1/244,4, 2032: 184,4/344,9 | B-04 (HH2027_T1 S. 9, 121–122; T19 Saldoanalyse) |
 | Asyl: Lücke Pauschale 2027 (1.300 × (14.652,85 − 13.500)) | 1,50 | HH2027_T1 S. 64 |
 | Asyl: Zuschussbedarf Produkte 313xx | 2025: 1,09, 2027: 1,10, 2030: 1,17 | HH2027_T1 S. 577–593 |
 | Schlüsselzuweisung | 2025: 0,0, 2026: 20,8, 2027: 21,0, 2028: 26,0, 2029: 26,0, 2030: 22,0 | HH2027_T1 S. 765 |

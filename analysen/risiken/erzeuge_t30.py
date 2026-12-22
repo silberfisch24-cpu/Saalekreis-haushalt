@@ -178,7 +178,7 @@ B04 = json.load(open(os.path.join(ROOT, 'gesamtanalyse', 'B_gesamtlage', 'daten'
 kk_plan = {j: B04['kassenkredit_ende_jahr_mio']['plan'][str(j)] for j in JAHRE}
 kk_korr = {j: B04['kassenkredit_ende_jahr_mio']['korrigiert'][str(j)] for j in JAHRE}
 kk_zins_plan = {j: B04['zins_3_prozent_mio']['plan'][str(j)] for j in JAHRE}
-pruefe(abs(kk_plan[2032] - 184.4) < 0.05 and abs(kk_korr[2032] - 346.8) < 0.05, 'B-04 Kassenkredit 2032 geändert')
+pruefe(abs(kk_plan[2032] - 184.4) < 0.05 and abs(kk_korr[2032] - 344.9) < 0.05, 'B-04 Kassenkredit 2032 geändert')
 F['kassenkredit'] = {'plan': kk_plan, 'korrigiert': kk_korr, 'zins_plan_3_prozent': kk_zins_plan,
                      'hoechstbetrag_satzung_2027': 20.0, 'grenze_110': B04['grenze_110_mio']}
 

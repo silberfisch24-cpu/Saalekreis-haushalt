@@ -10,7 +10,7 @@ quellenstand: original
 
 ## Kernaussage
 
-Die Zahlen dieses Konzepts beruhen auf wenigen Annahmen. Am stärksten wirkt, wie schnell die Kosten steigen (ein Prozentpunkt macht 2032 rund 13 Mio. EUR aus), danach, ob die Einnahmen schwächer ausfallen (bis zu 15 Mio. EUR) [M]. Keine dieser Annahmen ändert das Bild: Ohne Gegensteuern ist das Eigenkapital Ende 2029 aufgebraucht.
+Die Zahlen dieses Konzepts beruhen auf wenigen Annahmen. Am stärksten wirken zwei Annahmen: wie schnell die Kosten steigen (ein Prozentpunkt macht 2032 rund 13 Mio. EUR aus) und ob die Einnahmen schwächer ausfallen (bis zu 15 Mio. EUR) [M]. Keine dieser Annahmen ändert das Bild: Ohne Gegensteuern ist das Eigenkapital Ende 2029 aufgebraucht.
 
 ![Mehr Kostenwachstum und schwächere Einnahmen verschieben das Ergebnis 2032 am stärksten](grafiken/6-00_1.svg)[^1]
 

@@ -3,28 +3,28 @@
  "erzeugt_von": "gesamtanalyse/werkzeuge/erzeuge_einleitung_12.py",
  "kosten_des_abwartens": {
   "2028": {
-   "hoechste_steigerung_prozent": 3.2,
+   "hoechste_steigerung_prozent": 4.7,
    "fehlbetraege_bis_start": 0,
-   "ergebnis_2032_bei_3_5": -4.0,
-   "eigenkapital_2032_bei_3_5": 4.6
+   "ergebnis_2032_bei_3_5": 16.5,
+   "eigenkapital_2032_bei_3_5": 65.0
   },
   "2029": {
-   "hoechste_steigerung_prozent": 0.8,
-   "fehlbetraege_bis_start": -64.4,
-   "ergebnis_2032_bei_3_5": -29.2,
-   "eigenkapital_2032_bei_3_5": -107.9
+   "hoechste_steigerung_prozent": 2.8,
+   "fehlbetraege_bis_start": -60.5,
+   "ergebnis_2032_bei_3_5": -8.2,
+   "eigenkapital_2032_bei_3_5": -46.5
   },
   "2030": {
-   "hoechste_steigerung_prozent": -1.8,
-   "fehlbetraege_bis_start": -144.5,
-   "ergebnis_2032_bei_3_5": -43.2,
-   "eigenkapital_2032_bei_3_5": -195.6
+   "hoechste_steigerung_prozent": 0.9,
+   "fehlbetraege_bis_start": -132.7,
+   "ergebnis_2032_bei_3_5": -22.2,
+   "eigenkapital_2032_bei_3_5": -134.1
   },
   "2031": {
-   "hoechste_steigerung_prozent": -8.6,
-   "fehlbetraege_bis_start": -233.8,
-   "ergebnis_2032_bei_3_5": -66.7,
-   "eigenkapital_2032_bei_3_5": -273.8
+   "hoechste_steigerung_prozent": -4.6,
+   "fehlbetraege_bis_start": -209.9,
+   "ergebnis_2032_bei_3_5": -45.7,
+   "eigenkapital_2032_bei_3_5": -212.4
   }
  },
  "ziel_steigerung_prozent": 3.5,

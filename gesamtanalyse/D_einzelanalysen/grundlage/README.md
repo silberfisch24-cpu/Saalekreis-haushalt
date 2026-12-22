@@ -1,0 +1,31 @@
+# Datengrundlage für Teil D
+
+Eine gemeinsame Tabelle für alle Einzelanalysen: eine Zeile je Produkt und Hebel. Tatsachen und Annahmen stehen in getrennten Dateien. Die Wirkung 2032 wird immer berechnet, nie eingetragen. Stand: vorläufig, noch keine Abnahme der Hebel.
+
+**Neu rechnen:** `python3 -I gesamtanalyse/werkzeuge/erzeuge_d_grundlage.py` (unter einer Sekunde bis wenige Sekunden).
+
+| Was ändert sich? | Datei |
+|---|---|
+| Steigerungsrate, Startjahr, Hebelwerte | `eingabe/annahmen.json` |
+| Hebel, Prüfauftrag oder offene Frage je Produkt | `eingabe/hebel.csv` |
+| Befund aus den Haushaltsunterlagen mit Seite | `eingabe/befunde.csv` |
+| Einmaleffekt im Ist 2025 | `eingabe/bereinigungen.csv` |
+| Zuordnung von Mengen zu Kosten | `eingabe/mengen.csv` |
+
+## Ergebnisse in `daten/`
+
+- `hebeltabelle.csv`: Haupttabelle. Kosten, Zuschuss, Rechtsbindung, Treiber, Befunde, Hebel, Wirkung 2032, offene Frage.
+- `wirkung.json`: Jahreswerte 2028–2032 je Hebel und Bereich, zum Einlesen für die Abschlussrechnung. Jede Zahl in Mio. EUR des jeweiligen Jahres.
+- `produkte_zeitreihe.csv`, `konten_zeitreihe.csv`: Ist 2020–2025, Ansatz 2026, Plan 2027–2030, in EUR. Belege mit Dokument und Seite je Jahr.
+- `mengen.csv`, `menge_preis.csv`: gedruckte Kennzahlen und Zerlegung in Menge und Kosten je Einheit.
+
+## Regeln
+
+- Ist 2020 ist vorläufig (Entwurf HH 2022). Zuschuss = Zeile 25 nach interner Verrechnung.
+- Vorgängerprodukte sind nach der Überleitung eingerechnet. Produkte ohne Nachfolger stehen in `wirkung.json` unter `ohne_nachfolger_2027`.
+- Personal ist in keiner Wirkung enthalten, ausgenommen die übernommenen Werte aus TH 05 und Hilfen zur Erziehung. Abschreibungen sind nicht enthalten.
+- Echte Pflicht: 0. Rechtsanspruch oder Verkehrsvertrag: Trenddämpfung. Übrige Pflicht mit Spielraum: 5 % und 10 % des eigenfinanzierten Blocks (vorläufig, dafür gibt es noch keine Regel). Freiwillig: Best Case 25 %.
+- Der eigenfinanzierte Block ist der Aufwand ohne Personal und Abschreibungen, vermindert um den Anteil aus Zuwendungen und Erstattungen, höchstens der Zuschuss.
+- Kultur und Hilfen zur Erziehung werden aus ihren Datendateien übernommen, nicht neu gerechnet.
+- Mengen stammen aus den gedruckten Kennzahlen und sind nicht unabhängig geprüft.
+- Befunde: [F] Tatsache aus der Quelle, [E] eigene Einstufung oder Rechnung.

@@ -1,0 +1,421 @@
+#!/usr/bin/env python3
+"""Datengrundlage für Teil D: eine Zeile je Produkt und Hebel, Tatsachen und Annahmen getrennt.
+
+Liest    db/haushalt*.sqlite (Zeilen und Konten je Produkt), data/zeitreihe/ueberleitung_produkte_2027.csv,
+         data/aufgabenart.csv, ECHTE_PFLICHT aus analysen/szenarien/erzeuge_t19.py,
+         analysen/kennzahlen/vorjahre/*.csv (Mengen Ist 2023/2024), TH05/daten, TH07/daten/D07-HZE.json,
+         D_einzelanalysen/grundlage/eingabe/ (annahmen.json, hebel.csv, bereinigungen.csv, befunde.csv, mengen.csv)
+Schreibt D_einzelanalysen/grundlage/daten/ (siehe README dort).
+Aufruf   python3 -I gesamtanalyse/werkzeuge/erzeuge_d_grundlage.py
+"""
+import ast
+import csv
+import json
+import sqlite3
+from collections import defaultdict
+from pathlib import Path
+
+REPO = Path(__file__).resolve().parents[2]
+TEIL_D = REPO / "gesamtanalyse" / "D_einzelanalysen"
+EIN = TEIL_D / "grundlage" / "eingabe"
+AUS = TEIL_D / "grundlage" / "daten"
+
+IST_AUS = {2020: "haushalt_2022", 2021: "haushalt_2023", 2022: "haushalt_2024",
+           2023: "haushalt_2025", 2024: "haushalt_2026", 2025: "haushalt"}   # Ist 2020 vorläufig (Entwurf HH 2022)
+IST = list(IST_AUS)
+PLAN = [2026, 2027, 2028, 2029, 2030]
+JAHRE = IST + PLAN
+KULTUR = {"25211", "25212", "25213", "26311", "26312", "26313", "28121", "53611", "57111", "57511"}
+HZE = {"36331", "36341", "36343"}
+BEREICHE = ["Soziales", "ÖPNV und Schülerbeförderung", "Schulen", "Kita", "Übrige Jugend", "Verwaltung", "Ordnung",
+            "Gesundheit", "Bau, Straßen, Umwelt", "Kultur und freiwillige Leistungen", "Hilfen zur Erziehung"]
+GRUPPEN = {"personal": (10, 11), "sach": (12,), "transfer": (13,), "sonstige": (14,), "zinsen": (15,), "afa": (16,)}
+
+
+# ------------------------------------------------------------------ Einlesen
+def con(name):
+    c = sqlite3.connect(f"file:{REPO / 'db' / (name + '.sqlite')}?mode=ro", uri=True)
+    c.row_factory = sqlite3.Row
+    return c
+
+
+def lies(pfad, trenner=";"):
+    with open(pfad, encoding="utf-8-sig", newline="") as f:
+        return list(csv.DictReader(f, delimiter=trenner))
+
+
+def schreibe(name, kopf, zeilen):
+    with open(AUS / name, "w", encoding="utf-8", newline="") as f:
+        w = csv.writer(f, delimiter=";", lineterminator="\n")
+        w.writerow(kopf)
+        w.writerows(zeilen)
+
+
+def schreibe_json(name, daten):
+    (AUS / name).write_text(json.dumps(daten, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
+
+
+def echte_pflicht():
+    baum = ast.parse((REPO / "analysen/szenarien/erzeuge_t19.py").read_text(encoding="utf-8"))
+    for k in baum.body:
+        if isinstance(k, ast.Assign) and getattr(k.targets[0], "id", "") == "ECHTE_PFLICHT":
+            return set(ast.literal_eval(k.value))
+    raise SystemExit("ECHTE_PFLICHT in erzeuge_t19.py nicht gefunden")
+
+
+def lade_werte(stamm):
+    """Zeilen und Konten je Produkt 2027 und Jahr in EUR; Vorgängerprodukte nach Überleitung addiert."""
+    nachfolger = {u["produkt"]: u["produkt_2027"] for u in
+                  lies(REPO / "data/zeitreihe/ueberleitung_produkte_2027.csv") if u["produkt_2027"]}
+    zeilen, konten, belege, namen = defaultdict(float), defaultdict(float), defaultdict(set), {}
+    ohne = defaultdict(float)
+    for jahr, db in IST_AUS.items():
+        with con(db) as c:
+            arten = "art='Ergebnis' AND jahr=?" if jahr < 2025 else "jahr>=? AND art IN ('Ergebnis','Ansatz','Finanzplanung')"
+            for ebene, ziel in (("produkt", zeilen), ("konto", konten)):
+                for w in c.execute(f"""SELECT produkt_nr, sachkonto, zeile_nr, jahr, betrag_eur, dokument_id, seite FROM wert
+                                       WHERE plan='Ergebnisplan' AND ebene='{ebene}' AND anlage_zeile_id IS NULL
+                                       AND {arten} ORDER BY wert_id""", (jahr,)):
+                    p = nachfolger.get(w["produkt_nr"], w["produkt_nr"])
+                    if p not in stamm:
+                        if ebene == "produkt" and w["zeile_nr"] == 25:
+                            ohne[w["produkt_nr"], w["jahr"]] += w["betrag_eur"]
+                        continue
+                    if ebene == "produkt":
+                        ziel[p, w["zeile_nr"], w["jahr"]] += w["betrag_eur"]
+                        if w["zeile_nr"] in (17, 25):
+                            belege[p, w["jahr"]].add((w["dokument_id"], w["seite"]))
+                    else:
+                        ziel[p, w["zeile_nr"], w["sachkonto"], w["jahr"]] += w["betrag_eur"]
+            for k in c.execute("SELECT sachkonto, bezeichnung FROM konto"):
+                namen[k["sachkonto"]] = k["bezeichnung"]
+    return zeilen, konten, belege, namen, ohne
+
+
+def beleg_text(belege, p, jahr):
+    return ", ".join(f"{d} S. {s}" for d, s in sorted(belege.get((p, jahr), ())))
+
+
+def bereich(p, th):
+    if p in HZE:
+        return "Hilfen zur Erziehung"
+    if th == "05":
+        return "Kultur und freiwillige Leistungen"
+    if p in ("54711", "24111"):
+        return "ÖPNV und Schülerbeförderung"
+    if p == "36111":
+        return "Kita"
+    if p.startswith("414"):
+        return "Gesundheit"
+    if th == "04":
+        return "Schulen"
+    if th == "07":
+        return "Übrige Jugend"
+    if th == "06":
+        return "Soziales"
+    if p.startswith("12"):
+        return "Ordnung"
+    if p.startswith("5") and p != "57311":
+        return "Bau, Straßen, Umwelt"
+    return "Verwaltung"
+
+
+# ------------------------------------------------------------------ Rechnen
+class Modell:
+    def __init__(self, annahmen, zeilen, konten, bereinigung):
+        self.a, self.z, self.k, self.b = annahmen, zeilen, konten, bereinigung
+        self.basis, self.von = annahmen["basisjahr"], annahmen["trend_von"]
+        self.start, self.ziel = annahmen["startjahr"], annahmen["zieljahr"]
+        self.wirkjahre = list(range(self.start, self.ziel + 1))
+
+    def korrektur(self, p, jahr):
+        """Bereinigung einzelner Konten: Ist wird durch den Wert des Ersatzjahrs (oder 0) ersetzt."""
+        summe = 0.0
+        for b in self.b:
+            if b["produkt"] == p and int(b["jahr"]) == jahr:
+                z = int(b["zeile"])
+                ersatz = self.k.get((p, z, b["konto"], int(b["ersatzjahr"])), 0.0) if b["ersatzjahr"] else 0.0
+                summe += ersatz - self.k.get((p, z, b["konto"], jahr), 0.0)
+        return summe
+
+    def aufwand_ohne_pers_afa(self, p, jahr):
+        return sum(self.z.get((p, n, jahr), 0.0) for n in (12, 13, 14)) + self.korrektur(p, jahr)
+
+    def eigenquote(self, p, jahr):
+        """Anteil des Aufwands, der nicht durch Zuwendungen, Ersatz und Erstattungen (Zeilen 2, 3, 5) gedeckt ist."""
+        kosten = self.z.get((p, 17, jahr), 0.0) + self.korrektur(p, jahr)
+        if kosten <= 0:
+            return 0.0
+        fremd = sum(self.z.get((p, n, jahr), 0.0) for n in (2, 3, 5))
+        return min(1.0, max(0.0, 1 - fremd / kosten))
+
+    def block(self, p):
+        """Eigenfinanzierter Block ohne Personal und Abschreibungen, Ist im Basisjahr; höchstens der Zuschuss (Zeile 25)."""
+        zuschuss = -self.z.get((p, 25, self.basis), 0.0) + self.korrektur(p, self.basis)
+        return max(0.0, min(zuschuss, self.aufwand_ohne_pers_afa(p, self.basis) * self.eigenquote(p, self.basis)))
+
+    def zuschuss_oP(self, p, jahr):
+        """Zuschuss (Zeile 25) ohne Personal, Versorgung und Abschreibungen."""
+        return (-self.z.get((p, 25, jahr), 0.0) - sum(self.z.get((p, n, jahr), 0.0) for n in (10, 11, 16))
+                + self.korrektur(p, jahr))
+
+    def prozent(self, wert_basis, satz, voll_ab):
+        n = max(1, voll_ab - self.start + 1)
+        return {j: wert_basis * (1 + self.a["tarif"]) ** (j - self.basis) * satz * min(1, (j - self.start + 1) / n)
+                for j in self.wirkjahre}
+
+    def trend(self, p, th):
+        """Trenddämpfung nach dem Muster HzE; gibt Kenngrößen und die Wirkung je Jahr zurück."""
+        t, tarif = self.a["trend"], self.a["tarif"]
+        w0, w1 = self.zuschuss_oP(p, self.von), self.zuschuss_oP(p, self.basis)
+        n = self.basis - self.von
+        form = t["form_je_th"].get(th, t["form_sonst"])
+        if w0 <= 0 or w1 <= 0:
+            return None
+        rate = (w1 / w0) ** (1 / n) - 1
+        pfad = {self.basis: w1}
+        for j in range(self.basis + 1, self.ziel + 1):
+            pfad[j] = pfad[j - 1] * (1 + rate) if form == "prozentual" else w1 + (w1 - w0) / n * (j - self.basis)
+        real, best = dict(pfad), dict(pfad)
+        for j in self.wirkjahre:
+            r = pfad[j] / pfad[j - 1] - 1
+            real[j] = real[j - 1] * (1 + min(r, tarif + max(0, r - tarif) * t["real_anteil_drift"]))
+            best[j] = best[j - 1] * (1 + min(r, tarif + t["best_ueber_tarif"]))
+        return {"form": form, "rate": rate, "w0": w0, "w1": w1, "trend_ziel": pfad[self.ziel], "trend_2027": pfad[2027],
+                "real": {j: pfad[j] - real[j] for j in self.wirkjahre},
+                "best": {j: pfad[j] - best[j] for j in self.wirkjahre}}
+
+
+def uebernahme(p):
+    """Fertige Pfade in EUR aus den abgenommenen Datendateien (nichts wird neu gerechnet)."""
+    if p in KULTUR:
+        name = f"TH05/daten/D05-{p}.json"
+        h = json.loads((TEIL_D / name).read_text(encoding="utf-8"))["hebel"]
+        return name, *({int(j): v * 1e6 for j, v in (h.get(k) or {}).items()} for k in ("pfad_real", "pfad_best"))
+    name = "TH07/daten/D07-HZE.json"
+    h = json.loads((TEIL_D / name).read_text(encoding="utf-8"))["korridor"]
+    return name, *({int(j): v * 1e6 for j, v in h[k].items()} for k in ("wirkung_real", "wirkung_best"))
+
+
+def treiber(p, konten, namen):
+    """Konten mit dem größten Beitrag zur Änderung Ist 2020 → Ist 2025 (ohne Personal und Abschreibungen)."""
+    ks = {(z, k) for (q, z, k, _) in konten if q == p and z in (2, 3, 4, 5, 6, 12, 13, 14)}
+    d = []
+    for z, k in ks:
+        delta = konten.get((p, z, k, 2025), 0.0) - konten.get((p, z, k, 2020), 0.0)
+        d.append(((-1 if z < 9 else 1) * delta, z, k))
+    d = sorted((x for x in d if abs(x[0]) >= 50000), key=lambda x: (-abs(x[0]), x[2]))[:3]
+    return " | ".join(f"{k} {namen.get(k, '')} ({'Ertrag' if z < 9 else 'Aufwand'}, Zuschuss {x / 1e6:+.2f})".replace(".", ",")
+                      for x, z, k in d)
+
+
+# ------------------------------------------------------------------ Mengen
+def lade_mengen():
+    """Kennzahlen Ist 2023/2024 (T28), Ist 2025 bis Plan 2030 (HH 2027). Nicht unabhängig geprüft."""
+    m = {}
+    for dok in ("HH2025_T1", "HH2026_T1"):
+        for r in lies(REPO / f"analysen/kennzahlen/vorjahre/kennzahlen_{dok}.csv", ","):
+            if r["art"].startswith("Ergebnis") and int(r["jahr"]) == int(dok[2:6]) - 2:
+                m[r["produkt_nr"], r["kennzahl"], int(r["jahr"])] = (float(r["wert"]), f"{dok} S. {r['seite']}")
+    with con("haushalt") as c:
+        for r in c.execute("SELECT * FROM kennzahl WHERE planjahr=2027 AND jahr>=2025 ORDER BY rowid"):
+            m[r["produkt_nr"], r["kennzahl"], r["jahr"]] = (r["wert"], f"{r['dokument_id']} S. {r['seite']}")
+    return m
+
+
+def zerlegung(regeln, mengen, konten, namen):
+    aus = []
+    for r in regeln:
+        p, ks = r["produkt"], r["konten"].split()
+        kosten = {j: sum(v for (q, z, k, jj), v in konten.items() if q == p and jj == j and k in ks) for j in JAHRE}
+        werte = {j: mengen.get((p, r.get(f"kennzahl_{j}") or r["kennzahl"], j)) for j in (2023, 2024, 2025, 2026, 2027)}
+        for a, b in ((2023, 2025), (2024, 2025), (2025, 2027)):
+            if not (werte[a] and werte[b] and werte[a][0] and werte[b][0]):
+                continue
+            ma, mb = werte[a][0], werte[b][0]
+            pa, pb = kosten[a] / ma, kosten[b] / mb
+            aus.append([p, r["menge"], f"{a}–{b}", "Ist" if b == 2025 else "Ist/Plan", f"{ma:g}", f"{mb:g}", round(kosten[a]),
+                        round(kosten[b]), round(pa, 2), round(pb, 2), round((mb - ma) * (pa + pb) / 2),
+                        round((pb - pa) * (ma + mb) / 2), f"{werte[a][1]}; {werte[b][1]}",
+                        " ".join(ks), r["hinweis"]])
+    return aus
+
+
+# ------------------------------------------------------------------ Hauptlauf
+def mio(x):
+    return None if x is None else round(x / 1e6, 3) + 0.0
+
+
+def main():
+    AUS.mkdir(parents=True, exist_ok=True)
+    annahmen = json.loads((EIN / "annahmen.json").read_text(encoding="utf-8"))
+    with con("haushalt") as c:
+        stamm = {r["produkt_nr"]: dict(r) for r in c.execute(
+            """SELECT p.*, (SELECT budget_kz FROM wert w WHERE w.produkt_nr=p.produkt_nr AND w.ebene='produkt'
+                            AND w.jahr=2027 LIMIT 1) AS th FROM produkt p WHERE haushaltsjahr=2027 ORDER BY produkt_nr""")}
+    zeilen, konten, belege, namen, ohne = lade_werte(stamm)
+    pflicht = echte_pflicht()
+    freiwillig = {r["schluessel"] for r in lies(REPO / "data/aufgabenart.csv", ",")
+                  if r["ebene"] == "produkt" and r["kategorie"] == "freiwillig"}
+    hebel_ein, bereinigung = lies(EIN / "hebel.csv"), lies(EIN / "bereinigungen.csv")
+    befunde, mengenregeln = lies(EIN / "befunde.csv"), lies(EIN / "mengen.csv")
+    for name, tab in (("hebel", hebel_ein), ("befunde", befunde), ("bereinigungen", bereinigung), ("mengen", mengenregeln)):
+        fremd = {r["produkt"] for r in tab} - set(stamm)
+        if fremd:
+            raise SystemExit(f"{name}.csv: unbekannte Produkte {sorted(fremd)}")
+    modell = Modell(annahmen, zeilen, konten, bereinigung)
+    produkte = [p for p in stamm if stamm[p]["th"] != "10"]      # TH 10 sind Deckungsmittel
+    info = {}
+    for p in produkte:
+        s = stamm[p]
+        info[p] = {"th": s["th"], "name": s["bezeichnung"], "bereich": bereich(p, s["th"]),
+                   "bindung": "echte Pflicht" if p in pflicht else "freiwillig" if p in freiwillig else "Pflicht mit Spielraum"}
+    folge = sorted(produkte, key=lambda p: (BEREICHE.index(info[p]["bereich"]), -(-zeilen.get((p, 25, 2025), 0.0)), p))
+
+    # --- 1 Tatsachen: Zeitreihe je Produkt
+    kopf = ["produkt", "bezeichnung", "th", "bereich", "rechtsbindung", "groesse"] + [
+        f"{'ist' if j < 2026 else 'plan'}_{j}" for j in JAHRE] + ["belege"]
+    tab = []
+    for p in folge:
+        reihen = {"kosten": lambda j: zeilen.get((p, 17, j)), "ertraege": lambda j: zeilen.get((p, 9, j)),
+                  "zuschuss": lambda j: None if (p, 25, j) not in zeilen else -zeilen[p, 25, j]}
+        for g, zn in GRUPPEN.items():
+            reihen[g] = lambda j, zn=zn: sum(zeilen.get((p, n, j), 0.0) for n in zn) if (p, 17, j) in zeilen else None
+        reihen["verrechnung_saldo"] = lambda j: (zeilen.get((p, 24, j), 0.0) - zeilen.get((p, 23, j), 0.0)
+                                                 if (p, 25, j) in zeilen else None)
+        bel = "; ".join(f"{j}: {beleg_text(belege, p, j)}" for j in IST if beleg_text(belege, p, j))
+        for g, f in reihen.items():
+            werte = [f(j) for j in JAHRE]
+            if g in ("kosten", "ertraege", "zuschuss") or any(werte):
+                tab.append([p, info[p]["name"], info[p]["th"], info[p]["bereich"], info[p]["bindung"], g]
+                           + ["" if w is None else round(w + 0.0, 2) for w in werte] + [bel if g in ("kosten", "zuschuss") else ""])
+    schreibe("produkte_zeitreihe.csv", kopf, tab)
+
+    # --- 2 Tatsachen: Konten je Produkt
+    schluessel = sorted({(p, z, k) for (p, z, k, _) in konten if p in info})
+    schreibe("konten_zeitreihe.csv", ["produkt", "zeile", "konto", "bezeichnung"] + [f"{'ist' if j < 2026 else 'plan'}_{j}" for j in JAHRE],
+             [[p, z, k, namen.get(k, "")] + [round(konten[p, z, k, j] + 0.0, 2) if (p, z, k, j) in konten else "" for j in JAHRE]
+              for p, z, k in schluessel if any(konten.get((p, z, k, j)) for j in JAHRE)])
+
+    # --- 3 Tatsachen: Mengen und Zerlegung
+    mengen = lade_mengen()
+    mk = sorted({(p, k) for (p, k, _) in mengen if p in info})
+    mj = list(range(2023, 2031))
+    schreibe("mengen.csv", ["produkt", "kennzahl"] + [f"{'ist' if j < 2026 else 'plan'}_{j}" for j in mj] + ["belege"],
+             [[p, k] + [f"{mengen[p, k, j][0]:.10g}" if (p, k, j) in mengen else "" for j in mj]
+              + ["; ".join(dict.fromkeys(mengen[p, k, j][1] for j in mj if (p, k, j) in mengen))] for p, k in mk])
+    schreibe("menge_preis.csv", ["produkt", "menge", "zeitraum", "art", "menge_von", "menge_bis", "kosten_von_eur", "kosten_bis_eur",
+                                 "kosten_je_einheit_von_eur", "kosten_je_einheit_bis_eur", "effekt_menge_eur", "effekt_preis_eur",
+                                 "beleg_menge", "konten", "hinweis"], zerlegung(mengenregeln, mengen, konten, namen))
+
+    # --- 4 Mastertabelle Produkt × Hebel
+    je_produkt = defaultdict(list)
+    for h in hebel_ein:
+        je_produkt[h["produkt"]].append(h)
+    bef = defaultdict(list)
+    for b in befunde:
+        bef[b["produkt"]].append(f"[{b['art']}] {b['befund']} ({b['dokument']} S. {b['seite']})")
+    zeilen_h, wirkung = [], []
+    for p in folge:
+        i, eintraege = info[p], je_produkt.get(p, [])
+        block = modell.block(p)
+        if p in KULTUR or p == "36331":
+            regel = "Übernahme"
+        elif p in HZE:
+            regel = "in 36331 enthalten"
+        elif i["bindung"] == "echte Pflicht":
+            regel = "kein Hebel"
+        elif any(e["hebelart"] == "Trend" for e in eintraege):
+            regel = "Trend"
+        elif block < annahmen["bagatelle_block_eur"]:
+            regel = "Querschnitt Personal"
+        else:
+            regel = "Freiwillig" if i["bindung"] == "freiwillig" else "Prozent"
+        haupt = next((e for e in eintraege if e["hebelart"] in ("Trend", "Regel")), None)
+        real = best = {}
+        rechnung = {"Querschnitt Personal": "kein nennenswerter eigenfinanzierter Block außerhalb des Personals",
+                    "kein Hebel": "echte Pflicht, Wirkung 0", "in 36331 enthalten": "gemeinsamer Trendpfad der drei Produkte"}.get(regel, "")
+        annahme, basiswert = "", None
+        if regel == "Übernahme":
+            quelle, real, best = uebernahme(p)
+            rechnung, annahme = f"übernommen aus {quelle}", "siehe Datendatei"
+        elif regel == "Trend":
+            t = modell.trend(p, i["th"])
+            annahme = "trend"
+            if t:
+                real, best, basiswert = t["real"], t["best"], t["w1"]
+                rechnung = (f"Zuschuss ohne Personal und Abschreibungen {t['w0'] / 1e6:.2f} (2020) → {t['w1'] / 1e6:.2f} (2025), "
+                            f"{t['rate'] * 100:.1f} % pro Jahr; Trend {t['form']} bis 2032: {t['trend_ziel'] / 1e6:.2f} Mio. EUR").replace(".", ",").replace("Mio, EUR", "Mio. EUR")
+            else:
+                rechnung = "kein durchgehender Trend 2020–2025, Wirkung 0"
+        elif regel in ("Prozent", "Freiwillig"):
+            basiswert = block
+            if regel == "Prozent":
+                s = annahmen["prozent"]
+                real, best, annahme = (modell.prozent(block, s["real"], s["volle_wirkung_ab"]),
+                                       modell.prozent(block, s["best"], s["volle_wirkung_ab"]), "prozent")
+            else:
+                s = annahmen["freiwillig"]
+                real, best, annahme = {}, modell.prozent(block, s["best_kuerzung"], s["volle_wirkung_ab"]), "freiwillig"
+            rechnung = (f"eigenfinanzierter Block ohne Personal und Abschreibungen Ist 2025: {block / 1e6:.2f} Mio. EUR"
+                        ).replace(".", ",").replace("Mio, EUR", "Mio. EUR")
+        real = {j: real.get(j, 0.0) for j in modell.wirkjahre}
+        best = {j: best.get(j, 0.0) for j in modell.wirkjahre}
+        hid = f"{p}-1"
+        titel = haupt["hebel"] if haupt else {"Prozent": "Sach- und Zuschussblock senken", "Freiwillig": "Zuschuss senken",
+                                              "Übernahme": "siehe Datendatei"}.get(regel, "–")
+        def z(j, n=25, vz=-1):
+            return mio(vz * zeilen[p, n, j] + 0.0) if (p, n, j) in zeilen else ""
+        gemein = [p, i["name"], i["th"], i["bereich"], i["bindung"], z(2020, 17, 1), z(2025, 17, 1), z(2027, 17, 1),
+                  z(2020), z(2025), z(2026), z(2027), z(2030)]
+        fakt = [treiber(p, konten, namen), " || ".join(bef[p]), beleg_text(belege, p, 2025)]
+        zeilen_h.append([hid] + gemein + [regel, titel, annahme, mio(basiswert) if basiswert is not None else "",
+                        mio(real[modell.ziel]), mio(best[modell.ziel]), rechnung, haupt["offene_frage"] if haupt else ""] + fakt)
+        wirkung.append({"id": hid, "produkt": p, "bezeichnung": i["name"], "th": i["th"], "bereich": i["bereich"], "rechtsbindung": i["bindung"],
+                        "hebelart": regel, "zahlungswirksam": True, "real_mio": {str(j): mio(v) for j, v in real.items()},
+                        "best_mio": {str(j): mio(v) for j, v in best.items()}})
+        for n, e in enumerate((e for e in eintraege if e is not haupt), 2):   # Prüfaufträge ohne Betrag
+            zeilen_h.append([f"{p}-{n}"] + gemein + [e["hebelart"], e["hebel"], "", "", "", "", "ohne Betrag", e["offene_frage"], "", "", ""])
+    kopf_h = ["hebel_id", "produkt", "bezeichnung", "th", "bereich", "rechtsbindung", "kosten_ist_2020_v_mio", "kosten_ist_2025_mio", "kosten_plan_2027_mio",
+              "zuschuss_ist_2020_v_mio", "zuschuss_ist_2025_mio", "zuschuss_ansatz_2026_mio", "zuschuss_plan_2027_mio", "zuschuss_plan_2030_mio",
+              "hebelart", "hebel", "annahme", "basis_2025_mio", "wirkung_2032_real_mio", "wirkung_2032_best_mio", "rechenweg", "offene_frage",
+              "treiber_konten_2020_2025", "befunde", "beleg_ist_2025"]
+    schreibe("hebeltabelle.csv", kopf_h, zeilen_h)
+
+    # --- 5 Obergrenze je Bereich
+    summen = {}
+    for b in BEREICHE:
+        ps = [p for p in produkte if info[p]["bereich"] == b]
+        ws = [w for w in wirkung if w["bereich"] == b]
+        summen[b] = {"anzahl": len(ps),
+                     "zuschuss_ist_2020_v_mio": mio(-sum(zeilen.get((p, 25, 2020), 0.0) for p in ps)),
+                     "zuschuss_ist_2025_mio": mio(-sum(zeilen.get((p, 25, 2025), 0.0) for p in ps)),
+                     "zuschuss_plan_2027_mio": mio(-sum(zeilen.get((p, 25, 2027), 0.0) for p in ps)),
+                     "davon_personal_2025_mio": mio(sum(zeilen.get((p, n, 2025), 0.0) for p in ps for n in (10, 11))),
+                     "davon_echte_pflicht_2025_mio": mio(-sum(zeilen.get((p, 25, 2025), 0.0) for p in ps if info[p]["bindung"] == "echte Pflicht")),
+                     "real_mio": {str(j): round(sum(w["real_mio"][str(j)] for w in ws), 3) for j in modell.wirkjahre},
+                     "best_mio": {str(j): round(sum(w["best_mio"][str(j)] for w in ws), 3) for j in modell.wirkjahre}}
+    gesamt = {k: {str(j): round(sum(s[k][str(j)] for s in summen.values()), 3) for j in modell.wirkjahre} for k in ("real_mio", "best_mio")}
+    # Gegenprobe gegen die DB: Summe aller Produkte = gedruckte Teilhaushalte
+    with con("haushalt") as c:
+        probe = {}
+        for j in (2025, 2027):
+            soll = -c.execute("""SELECT SUM(betrag_eur) FROM wert WHERE plan='Ergebnisplan' AND ebene='budget' AND zeile_nr=25
+                                 AND jahr=? AND budget_kz IN ('01','02','03','04','05','06','07','08','09')""", (j,)).fetchone()[0]
+            ist = -sum(zeilen.get((p, 25, j), 0.0) for p in produkte)
+            if abs(soll - ist) > 50:
+                raise SystemExit(f"Gegenprobe {j}: Teilhaushalte {soll:.2f} ≠ Produkte {ist:.2f}")
+            probe[str(j)] = {"teilhaushalte_eur": round(soll, 2), "produkte_eur": round(ist, 2)}
+    schreibe_json("wirkung.json", {
+        "erzeugt_von": "gesamtanalyse/werkzeuge/erzeuge_d_grundlage.py", "status": "vorläufig, rechnerische Obergrenze nach den vorhandenen Regeln",
+        "euro_von": "laufendes Jahr", "ohne_personal": True, "annahmen": {k: v for k, v in annahmen.items() if not k.startswith("_")},
+        "gesamt": gesamt, "bereiche": summen, "hebel": [w for w in wirkung if any(w["best_mio"].values())],
+        "gegenprobe_zuschuss_th01_09": probe,
+        "ohne_nachfolger_2027": [{"produkt": p, "jahr": j, "zuschuss_eur": round(-v, 2)} for (p, j), v in sorted(ohne.items()) if abs(v) > 0.5]})
+    for b, s in summen.items():
+        print(f"{b:36s} Zuschuss {s['zuschuss_ist_2025_mio']:7.2f} → 2032 real {s['real_mio']['2032']:6.2f} best {s['best_mio']['2032']:6.2f}")
+    print("gesamt", gesamt["real_mio"]["2032"], gesamt["best_mio"]["2032"])
+
+
+if __name__ == "__main__":
+    main()

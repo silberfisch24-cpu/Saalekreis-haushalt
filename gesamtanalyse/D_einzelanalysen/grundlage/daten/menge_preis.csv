@@ -1,0 +1,18 @@
+produkt;menge;zeitraum;art;menge_von;menge_bis;kosten_von_eur;kosten_bis_eur;kosten_je_einheit_von_eur;kosten_je_einheit_bis_eur;effekt_menge_eur;effekt_preis_eur;beleg_menge;konten;hinweis
+31211;Bedarfsgemeinschaften;2023–2025;Ist;6690;6549;27500782;29765313;4110.73;4545.02;-610230;2874761;"HH2025_T1 S. 565; HH2027_T1 S. 561";546100;Preis enthält Mieten, Heizkosten und Haushaltsgröße
+31211;Bedarfsgemeinschaften;2024–2025;Ist;6637;6549;28453664;29765313;4287.13;4545.02;-388614;1700263;"HH2026_T1 S. 565; HH2027_T1 S. 561";546100;Preis enthält Mieten, Heizkosten und Haushaltsgröße
+31211;Bedarfsgemeinschaften;2025–2027;Ist/Plan;6549;6360;29765313;31150000;4545.02;4897.8;-892346;2277033;"HH2027_T1 S. 561; HH2027_T1 S. 561";546100;Preis enthält Mieten, Heizkosten und Haushaltsgröße
+31111;Bedarfsgemeinschaften außerhalb von Einrichtungen;2023–2025;Ist;318;371;1794190;2021373;5642.11;5448.44;293900;-66716;"HH2025_T1 S. 548; HH2027_T1 S. 544";533100;alle Leistungen des Produkts, auch in Einrichtungen
+31111;Bedarfsgemeinschaften außerhalb von Einrichtungen;2024–2025;Ist;332;371;1755895;2021373;5288.84;5448.44;209377;56101;"HH2026_T1 S. 548; HH2027_T1 S. 544";533100;alle Leistungen des Produkts, auch in Einrichtungen
+31111;Bedarfsgemeinschaften außerhalb von Einrichtungen;2025–2027;Ist/Plan;371;390;2021373;2500000;5448.44;6410.26;112658;365970;"HH2027_T1 S. 544; HH2027_T1 S. 544";533100;alle Leistungen des Produkts, auch in Einrichtungen
+31141;Fälle;2023–2025;Ist;204;236;596639;1376321;2924.7;5831.87;140105;639577;"HH2025_T1 S. 555; HH2027_T1 S. 550";545400;Einzelfälle mit hohen Kosten prägen das Ergebnis
+31141;Fälle;2024–2025;Ist;200;236;1136277;1376321;5681.39;5831.87;207239;32805;"HH2026_T1 S. 554; HH2027_T1 S. 550";545400;Einzelfälle mit hohen Kosten prägen das Ergebnis
+31141;Fälle;2025–2027;Ist/Plan;236;250;1376321;1800000;5831.87;7200.0;91223;332456;"HH2027_T1 S. 550; HH2027_T1 S. 550";545400;Einzelfälle mit hohen Kosten prägen das Ergebnis
+34111;Zahlfälle;2024–2025;Ist;29723;28380;9603581;9352500;323.1;329.55;-438253;187173;"HH2026_T1 S. 633; HH2027_T1 S. 625";533900;Zahlfälle sind Monatszahlungen
+34111;Zahlfälle;2025–2027;Ist/Plan;28380;29000;9352500;9800000;329.55;337.93;206918;240582;"HH2027_T1 S. 625; HH2027_T1 S. 625";533900;Zahlfälle sind Monatszahlungen
+36321;Gemeinsame Wohnformen;2023–2025;Ist;25.25;16;1322893;935479;52391.82;58467.44;-512724;125310;"HH2025_T1 S. 654; HH2027_T1 S. 641";533200;Konto enthält auch ambulante Hilfen
+36321;Gemeinsame Wohnformen;2024–2025;Ist;19;16;936660;935479;49297.88;58467.44;-161648;160467;"HH2026_T1 S. 649; HH2027_T1 S. 641";533200;Konto enthält auch ambulante Hilfen
+36321;Gemeinsame Wohnformen;2025–2027;Ist/Plan;16;16;935479;1200000;58467.44;75000.0;0;264521;"HH2027_T1 S. 641; HH2027_T1 S. 641";533200;Konto enthält auch ambulante Hilfen
+24111;Fahrschüler;2023–2025;Ist;9789;10461;9931146;10382005;1014.52;992.45;674342;-223483;"HH2025_T1 S. 457; HH2027_T1 S. 453";542901 542902;Schülerzahl 2023 und 2024 sowie 2025 und 2026 gleich gedruckt, Aufteilung daher nur Hinweis
+24111;Fahrschüler;2024–2025;Ist;9789;10461;9373139;10382005;957.52;992.45;655189;353677;"HH2026_T1 S. 461; HH2027_T1 S. 453";542901 542902;Schülerzahl 2023 und 2024 sowie 2025 und 2026 gleich gedruckt, Aufteilung daher nur Hinweis
+24111;Fahrschüler;2025–2027;Ist/Plan;10461;10500;10382005;13930000;992.45;1326.67;45223;3502772;"HH2027_T1 S. 453; HH2027_T1 S. 453";542901 542902;Schülerzahl 2023 und 2024 sowie 2025 und 2026 gleich gedruckt, Aufteilung daher nur Hinweis

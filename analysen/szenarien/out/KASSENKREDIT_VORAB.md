@@ -12,17 +12,17 @@ Stand 22.12.2026, Auftrag Auftraggeber 22.12.2026. Mio. EUR, Kassenkredit zum Ja
 | Paket 2 „Konsequent“ | 8,8 | 45,7 | 90,0 | 141,9 | 202,5 | 202,5 (2032) | 11,5 | −64,3 | kein Abbau, wächst weiter |
 | Paket 3 „Inflationsdeckel“ | 13,2 | 45,4 | 75,1 | 101,6 | 124,7 | 124,7 (2032) | 8,8 | −26,9 | kein Abbau, wächst weiter |
 | realistisch (Bündel 1.2), Start 2028 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 (2028) | 0,0 | 18,1 | kein Kassenkredit |
-| realistisch (Bündel 1.2), Start 2029 | 26,7 | 47,4 | 64,8 | 70,3 | 72,9 | 72,9 (2032) | 7,3 | −6,3 | kein Abbau, wächst weiter |
-| realistisch (Bündel 1.2), Start 2030 | 26,7 | 86,2 | 115,9 | 144,0 | 160,5 | 160,5 (2032) | 13,4 | −20,3 | kein Abbau, wächst weiter |
-| Best Case B (Deckel 2 %, ohne Kreisumlage) | 0,0 | 7,4 | 12,8 | 11,6 | 3,6 | 12,8 (2030) | 1,0 | 4,3 | rund 1 Jahr(e) mit dem Überschuss 2032 |
+| realistisch (Bündel 1.2), Start 2029 | 26,7 | 47,3 | 64,5 | 69,7 | 72,0 | 72,0 (2032) | 7,2 | −6,2 | kein Abbau, wächst weiter |
+| realistisch (Bündel 1.2), Start 2030 | 26,7 | 86,1 | 115,5 | 143,4 | 159,7 | 159,7 (2032) | 13,3 | −20,2 | kein Abbau, wächst weiter |
+| Best Case B (Deckel 2 %, ohne Kreisumlage) | 0,0 | 7,1 | 11,9 | 10,3 | 1,8 | 11,9 (2030) | 0,9 | 4,4 | rund 1 Jahr(e) mit dem Überschuss 2032 |
 
 ## 2 Was „vermeiden“ verlangt (Start 2028, Maßnahmen des Best Case B) [M]
 
-| Kreisumlage | höchstes Wachstum des Zuschussbedarfs danach | Ergebnis 2032 |
-|---|---:|---:|
-| ohne Kreisumlage | 0,8 % | 18,1 |
-| Kreisumlage gestuft (+4/+7/+10) | 3,9 % | 13,2 |
-| Kreisumlage +10 ab 2028 | 5,8 % | −13,0 |
+| Kreisumlage | höchstes Wachstum des Zuschussbedarfs danach | Ergebnis 2032 | Hauptziel Ausgleich 2032 |
+|---|---:|---:|---|
+| ohne Kreisumlage | 0,8 % | 17,9 | erreicht |
+| Kreisumlage gestuft (+4/+7/+10) | 3,9 % | 13,0 | erreicht |
+| Kreisumlage +10 ab 2028 | 5,9 % | −13,3 | verfehlt (Kassenkredit beginnt nach 2032) |
 
 ## Annahmen
 

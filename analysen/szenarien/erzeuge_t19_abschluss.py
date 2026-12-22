@@ -41,7 +41,9 @@ PARAMETER = {
     # Nur 2032 liegt vor (/mnt/project-files/t25/varianten/Personalstrategie_2027_2026-12-22.md): realistisch 12,5 + 1,9,
     # Best Case 20,2. Bis T25 Jahreswerte liefert: gleichmäßiger Anstieg 2028→2032 [A].
     'personal_2032': {'realistisch': 12.5 + 1.9, 'best': 20.2},
-    'personal_jahre': None,          # optional {'realistisch': {2028: …}, 'best': {…}} – ersetzt den gleichmäßigen Anstieg
+    # Jahrespfad T25 (Personalstrategie_2027_Jahrespfad.csv, 22.12.2026; Netto-Stopp + kleinere Schritte, Einsparung positiv)
+    'personal_jahre': {'realistisch': {2028: 0.90, 2029: 3.31, 2030: 6.78, 2031: 10.55, 2032: 14.39},
+                       'best': {2028: 2.52, 2029: 6.39, 2030: 10.77, 2031: 15.36, 2032: 20.17}},
     # Kreisumlage: Punkte je Jahr (1 Punkt = 1 % der Umlagegrundlagen, wächst mit der Umlage; T19 punkt()).
     'kreisumlage_punkte': {'realistisch': {2028: 4, 2029: 4, 2030: 7, 2031: 7, 2032: 10},   # gestuft wie Teil 1.2
                            'realistisch ohne Kreisumlage': {2028: 0, 2029: 0, 2030: 0, 2031: 0, 2032: 0},
@@ -169,7 +171,7 @@ else:
     w('\n## Annahmen (vorläufig)\n')
     w(f'- Teil D: `gesamt` aus wirkung.json ({W.get("status", "")}); Kultur und Hilfen zur Erziehung einmal als Übernahme, '
       'nicht erneut gerechnet. Hilfen zur Erziehung ohne Personalabzug (Fallsteuerung vom Stopp ausgenommen).')
-    w('- Personal T25: realistisch 14,4, Best Case 20,2 im Jahr 2032, bis Jahreswerte vorliegen gleichmäßig ab 2028 [A].')
+    w('- Personal T25: Jahrespfad Netto-Stopp ab 04/2027 (realistisch 14,4, Best Case 20,2 im Jahr 2032; Summe 2028–2032 35,9 bzw. 55,2).')
     w('- Kreisumlage realistisch gestuft +4/+7/+10 Punkte ab 2028, Best Case ohne Erhöhung, zum Vergleich auch gestuft; höchstens 10 Punkte.')
     w('- Zins 3 % auf den ganzen Kassenkredit; Kassenkredit und Eigenkapital wie T19 (Plan-Finanzmittelbestand, Bundesmittel kassenwirksam).')
 with open(os.path.join(OUT, 'ABSCHLUSS_VORLAEUFIG.md'), 'w', encoding='utf-8') as fh:

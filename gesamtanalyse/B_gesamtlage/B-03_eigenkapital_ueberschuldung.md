@@ -17,7 +17,7 @@ Die geplanten Fehlbeträge 2026 bis 2030 von 206,3 Mio. EUR[^q1] zehren das Eige
 ## Befund
 
 - Der Vorbericht sagt nur, das Eigenkapital werde sich „verringern“[^q5]; eine Bilanzplanung enthält der Plan nicht.
-- Der Abstand Ende 2029 ist klein: Nicht veranschlagte Zinsen für Kassenkredite kosten je Prozentpunkt rund 0,9 Mio. EUR im Jahr 2028–2030 [M][^q6]. Wenige Mio. EUR mehr Defizit ziehen die Überschuldung auf 2029 vor [KI]. Die realistische Rechnung bestätigt das: Eigenkapital Ende 2029 rund −43 Mio. EUR [M][^q7]; Grundlage und Risiken in Teil C.
+- Der Abstand Ende 2029 ist klein: Nicht veranschlagte Zinsen für Kassenkredite kosten je Prozentpunkt rund 0,9 Mio. EUR im Jahr 2028–2030 [M][^q6]. Wenige Mio. EUR mehr Defizit ziehen die Überschuldung auf 2029 vor [KI]. Die realistische Rechnung bestätigt das: Eigenkapital Ende 2029 rund −42 Mio. EUR [M][^q7]; Grundlage und Risiken in Teil C.
 - Bei Überschuldung ist ein Konsolidierungskonzept aufzustellen, auch wenn der Ausgleich erreicht wird (§ 100 Abs. 4 KVG LSA).
 
 ## Fragen an die Verwaltung

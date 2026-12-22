@@ -52,7 +52,12 @@ def buendel(st, d, ku='gestuft', inv='realistisch'):
         zus = M['best_case_zus'](BB, d, S, j, start=st)
         o[j] = (M['SZ'][S][j]['Z10X'] - M['SZ'][S][j]['P10'] + ku_punkte(st, j, ku) * M['punkt'](S, j) - zus
                 + inv_zusatz(inv)(j))
-    return pfad(o)
+    alt = M['A']['investitionen']
+    M['A']['investitionen'] = {'realistisch': 'realistisch', 'best': 'Best Case'}[inv]   # Kassenvorteil der Variante im Zins
+    try:
+        return pfad(o)
+    finally:
+        M['A']['investitionen'] = alt
 
 
 basis = {j: M['SZ'][S][j]['ERG'] + M['SZ'][S][j]['ZINS'] for j in J}
@@ -102,10 +107,10 @@ for n, (e, k, z) in FAELLE.items():
         ab = 'kein Abbau, wächst weiter'
     w(f'| {n} | ' + ' | '.join(f(k[j]) for j in J) + f' | {f(k[hj])} ({hj}) | {f(sum(z.values()))} | {f(e[2032])} | {ab} |')
 w('\n## 2 Was „vermeiden“ verlangt (Start 2028, Maßnahmen des Best Case B) [M]\n')
-w('| Kreisumlage | höchstes Wachstum des Zuschussbedarfs danach | Ergebnis 2032 |')
-w('|---|---:|---:|')
+w('| Kreisumlage | höchstes Wachstum des Zuschussbedarfs danach | Ergebnis 2032 | Hauptziel Ausgleich 2032 |')
+w('|---|---:|---:|---|')
 for n, (d, e32) in VERMEIDEN.items():
-    w(f'| {n} | {f(100 * d)} % | {f(e32)} |')
+    w(f'| {n} | {f(100 * d)} % | {f(e32)} | {"erreicht" if e32 >= 0 else "verfehlt (Kassenkredit beginnt nach 2032)"} |')
 w('\n## Annahmen\n')
 w('- Realistisch = Bündel aus Teil 1.2: Maßnahmen des Best Case B (Stellen bis 2032 auf Stand 2022 über Abgänge, Regenschirm −10 %, '
   'freiwillige Leistungen −25 %, Entgelte nach Zieldeckung), danach Zuschussbedarf höchstens +3,5 % je Jahr, Kreisumlage +4/+7/+10 '

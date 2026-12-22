@@ -109,7 +109,7 @@ Fall B ist ein Rechenbeispiel und kein zulässiger Finanzierungsweg. Er zeigt, w
 ## 6. Was sonst zu beachten ist
 
 - **Ohne Förderung heißt nicht verzichtbar.** Förderschulen und Brandschutz erfüllen Pflichten. Hier muss der Kreis die Unabweisbarkeit belegen, nicht nur behaupten.
-- **Erst freies Fördergeld, dann Kredit.** Aus dem Sondervermögen des Bundes sind noch 23,8 Mio. EUR nicht verplant. Das entspricht rund der Hälfte der geplanten Kredite.[^sv] Ob sie für die ungeförderten Vorhaben einsetzbar sind, ist je Vorhaben zu prüfen.
+- **Erst freies Fördergeld, dann Kredit.** Aus dem Sondervermögen des Bundes sind noch 23,9 Mio. EUR nicht verplant. Das entspricht rund der Hälfte der geplanten Kredite.[^sv] Ob sie für die ungeförderten Vorhaben einsetzbar sind, ist je Vorhaben zu prüfen.
 - **Zusagen binden, bevor der Kredit sicher ist.** Mit einer genehmigten Verpflichtungsermächtigung kann der Kreis Bauverträge für spätere Jahre schließen. Der Kredit dafür wird erst später geprüft. Wird er versagt, gelten die Verträge trotzdem. Dann bleiben Umplanen, Baustopp oder vorläufige Zahlung aus der Kasse.
 - **Gefördert heißt nicht kostenlos.** Zu tragen sind Eigenanteil, Vorfinanzierung, Folgekosten und Zweckbindung. Bei Verstößen droht die Rückzahlung mit Zinsen.[^49a]
 - **Reine Werterhaltung ist nicht kreditfähig.** Kredite sind Investitionen vorbehalten. Unterhaltung ist laufender Aufwand und verschlechtert den negativen Saldo direkt.[^108]

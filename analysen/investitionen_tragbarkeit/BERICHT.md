@@ -129,7 +129,7 @@ Die Verwaltung sagte im Januar 2026, eine Schule für geistige Entwicklung werde
 Rechtsgrundlagen, Zins und Tilgung bei negativem Saldo und das Eckfall-Modell stehen im [Anhang](ANHANG_RECHT_ECKFAELLE.md). Alle Vorhaben mit Seite und Einstufung: [Tabellen](out/TABELLEN_UNGEFOERDERT.md).
 
 [^inv]: HH2027_T1 S. 106–116 und S. 120–124; Einteilung nach Förderquote, `out/TABELLEN.md` I1–I3. Straßenpauschale: S. 112.
-[^frei]: Budget 56,75 (Anlage zu § 7 Abs. 3 Infra-SVG) abzüglich 32,9 im Haushalt 2026–2030 (HH2027_T1 S. 106–112). Der Haushalt rechnet gerundet mit 56,7; daraus wurden bisher 23,8.
+[^frei]: Budget 56,75 (Anlage zu § 7 Abs. 3 Infra-SVG) abzüglich 32,9 im Haushalt 2026–2030 (HH2027_T1 S. 106–112). Der Haushalt nennt gerundet 56,7.
 [^recht]: § 108 Abs. 2 KVG LSA; Landesverwaltungsamt, Verfügung zum Haushalt 2026, S. 6. Ausführlich im Anhang, Abschnitt 3.
 [^mbedarf]: HH2027_T1 S. 447. Der Text dort nennt aktuell 155 Schüler und vier Containeranlagen.
 [^mpreis]: HH2025_T1 S. 27 und S. 110; HH2026_T1 S. 28 und S. 116; HH2026_NT1 S. 17 und S. 40; HH2027_T1 S. 32 und S. 108.

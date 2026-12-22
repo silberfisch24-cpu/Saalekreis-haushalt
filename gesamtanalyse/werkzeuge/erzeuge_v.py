@@ -420,7 +420,7 @@ def v04():
     pruefe("V-04 Maßnahmen CSV gegen Anlage 3", n, in_anlage, 0)
     pruefe("V-04 Maßnahmen Anlage 3", in_anlage, 13, 0)
     speichere("V-04", {
-        "zuteilung_mio": 56.7, "eingeplant_2026_2030_mio": r1(sv), "frei_mio": r1(56.7 - sv), "massnahmen": n,
+        "zuteilung_mio": 56.7, "eingeplant_2026_2030_mio": r1(sv), "frei_mio": r1(56.752675 - sv), "massnahmen": n,
         "massnahmen_beleg": "Konto 234600 in HH2027_T1 S. 106–112 13-mal; 12 davon in früheren Plänen (T10 V2 Abschnitt 3.1)",
         "beleg": "HH2027_T1 S. 94, Anlage 3 S. 106–112 (T10 V2, out/sv_massnahmen.csv) [R]",
         "kreditaufnahme_2026_gesenkt_mio": 9.6, "beleg_kredit": "HH2027_T1 S. 22 (T10 V2)",

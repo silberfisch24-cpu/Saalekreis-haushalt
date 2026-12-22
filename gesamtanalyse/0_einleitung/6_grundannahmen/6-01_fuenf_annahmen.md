@@ -40,7 +40,7 @@ Die korrigierte Planung ist das Realszenario dieses Konzepts. Sie schreibt fort,
 - **Enthalten:** die Kosten wie im Verlauf 2020 bis 2025, auch beim Unterhaltsvorschuss und beim Erhalt von Gebäuden und Straßen; die Einnahmen wie bisher mit dem Einbruch bei Leuna 2028 und 2029; die Zinsen für Kassenkredite zum heutigen Satz.
 - **Nicht enthalten:** erhöhte Risiken, etwa höhere Tarifabschlüsse, höhere Zinsen oder schwächere Einnahmen; und Kosten, die erst durch eine politische Entscheidung entstehen, etwa die Fortführung der Schulsozialarbeit nach dem Ende der Förderung oder Zahlungen an das Klinikum. Ebenfalls nicht enthalten ist ein neuer Sprung der Gewerbesteuer in Leuna wie 2025: Er ist nicht planbar. Solche Fortführungen sind heute wahrscheinlicher als ein Ende; der Kreistag entscheidet darüber ab dem Haushalt 2028.
 
-Führt der Kreis diese Leistungen fort, fehlen 2032 rund 134 statt 127 Mio. EUR; treten zusätzlich alle erhöhten Risiken ein, rund 164 Mio. EUR [M]. Jedes Risiko mit Betrag, Einschätzung und Entscheidungszeitpunkt steht in der Risikoanalyse (Teil C).
+Führt der Kreis diese Leistungen fort, fehlen 2032 rund 134 statt 127 Mio. EUR; treten zusätzlich alle erhöhten Risiken ein, rund 168 Mio. EUR [M]. Jedes Risiko mit Betrag, Einschätzung und Entscheidungszeitpunkt steht in der Risikoanalyse (Teil C).
 
 Bewusst streng ist nur ein Punkt: In den übrigen Bereichen wachsen die Kosten nach dem bisherigen Verlauf und nicht nach dem Plan (Abschnitt 1.1). Alle Annahmen stehen in Anhang 3.
 
@@ -48,6 +48,6 @@ Wie der Kreis gegensteuern kann, zeigt Teil D.
 
 [^1]: Aus den Jahren 2020 bis 2023 fortgeschrieben, lag der Verlauf für 2025 um 15,6 Mio. EUR zu niedrig: Personal 4,9, Jugendhilfe 5,3, Soziales 5,4 Mio. EUR (Anhang 3).
 [^2]: Kreisumlage je Gemeinde aus den Haushaltsplänen 2019–2027; 2028 laut Schreiben der Kreisverwaltung vom 07.12.2026, 2029 nach Leunas eigener Planung (Anhang 3).
-[^3]: Plan: HH2027_T1 S. 120, ab 2031 fortgeschrieben [M]. Kostenblöcke nach interner Leistungsverrechnung, Jugendhilfe, Soziales und übrige Bereiche ohne Personal. Modellrechnung [M] (Anhang 3).
+[^3]: Plan: HH2027_T1 S. 120, ab 2031 fortgeschrieben [M]. Kostenblöcke nach interner Leistungsverrechnung, Jugendhilfe, Soziales und übrige Bereiche ohne Personal. Modellrechnung [M] (Anhang 3). Zinsen 3 % auf den Kassenkredit im Jahresmittel; Teil B nennt für 2032 12,4 Mio. EUR, weil dort der Kassenkredit zum Jahresende auch die Tilgung von Krediten trägt.
 [^4]: Allgemeine Deckungsmittel 2032: Plan 213,8, realistisch 217,2 Mio. EUR; Leuna 2028/2029 nach Anhang 3 Nr. 6.
 [^5]: HH2027_T1 S. 38, 39 und 93; Belege und bisherige Verlängerungen in Anhang 3, Nr. 4.

@@ -10,7 +10,7 @@ quellenstand: original
 
 ## Kernaussage
 
-Die Kreisumlage bringt 2027 123,7 Mio. EUR[^q1] bei Hebesätzen, die seit 2011 unverändert bei 39, 41 und 45 vom Hundert liegen[^q2]. Die übrigen 19 Gemeinden zahlen 2026 96,5 statt 70,0 Mio. EUR wie 2019, je Einwohner 573 statt 410 EUR [R] (4b)[^q3]. Ein Hebesatzpunkt bringt 2028 rund 2,6 und 2032 rund 3,3 Mio. EUR [R]; selbst mit Kostendeckel fehlen 2032 noch knapp 15 Punkte bis zum Ausgleich [R] (S6)[^q4].
+Die Kreisumlage bringt 2027 123,7 Mio. EUR[^q1] bei Hebesätzen, die seit 2011 unverändert bei 39, 41 und 45 vom Hundert liegen[^q2]. Die übrigen 19 Gemeinden zahlen 2026 96,5 statt 70,0 Mio. EUR wie 2019, je Einwohner 573 statt 410 EUR [R] (4b)[^q3]. Ein Hebesatzpunkt bringt 2028 rund 2,6 und 2032 rund 3,3 Mio. EUR [R]; selbst mit Kostendeckel fehlen 2032 noch rund 10 Punkte bis zum Ausgleich [R] (S6)[^q4].
 
 ![Die übrigen 19 Gemeinden zahlen fast jedes Jahr mehr, Leuna schwankt stark](grafiken/C-01_1.svg)[^q5]
 
@@ -32,7 +32,7 @@ Die Kreisumlage bringt 2027 123,7 Mio. EUR[^q1] bei Hebesätzen, die seit 2011 u
 [^q1]: HH2027_ANL3 S. 3.
 [^q2]: HH2027_T1 S. 9; seit 2011: HH2027_ANL3 S. 2, T7 B150.
 [^q3]: T7 Abschnitt 4a.
-[^q4]: T19 S5.
+[^q4]: T19 S6.
 [^q5]: T7 Abschnitt 4a (Festsetzungen 2019–2026, Planung 2027 HH2027_ANL3 S. 3).
 [^q6]: HH2027_ANL3 S. 15.
 [^q7]: HH2027_ANL3_ANH2 S. 1.

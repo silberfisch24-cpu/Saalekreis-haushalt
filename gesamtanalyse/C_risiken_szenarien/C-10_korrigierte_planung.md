@@ -16,7 +16,7 @@ Rechnet man ab 2028 mit dem Wachstum, das Personal, Jugend, Soziales und die üb
 
 ## Befund
 
-- Der Plan rechnet mit einer Bremse, die es im Ist nie gab [KI]: Personal +2,1 % statt +5,9 % im Jahr, die übrigen Bereiche sinken ab 2028[^q4]. Vom Abstand 2029 entfallen 16,0 Mio. EUR auf die übrigen Bereiche, 6,3 auf Personal, 4,8 auf Soziales, 4,7 auf Jugend und 1,9 auf Zinsen [R][^q5].
+- Der Plan rechnet mit einer Bremse, die es im Ist nie gab [KI]: Personal +2,1 % statt +5,9 % im Jahr, die übrigen Bereiche sinken ab 2028[^q4]. Vom Abstand 2029 (27,4 Mio. EUR) entfallen 16,0 Mio. EUR auf die übrigen Bereiche, 6,3 auf Personal, 4,8 auf Soziales, 4,7 auf Jugend und 1,7 auf Zinsen; höhere Deckungsmittel (Kreisumlage, Landeszuweisungen nach Trend) gleichen 6,1 aus [R][^q5].
 - Gegenbewegung: Das Ist lag 2019–2025 im Mittel 11,7 Mio. EUR besser als der Plan (T15), vor allem durch nicht verausgabte Mittel; das Polster schrumpft seit 2024 und ist nicht eingerechnet [R].
 - Unsicherheit: Schreibt man die übrigen Bereiche wie im Plan fort, sind die Fehlbeträge 2028 rund 9 und 2032 rund 23 Mio. EUR kleiner; am Bild ändert das nichts [R][^q5].
 - Werterhaltung von Gebäuden und Kreisstraßen (Teil V: 3–12 Mio. EUR im Jahr [E]) ist ab 2029 kein Zuschlag: Sie steckt schon im Trend der übrigen Bereiche, die 2029 12,6 und 2032 18,5 Mio. EUR über dem Plan liegen. Nur 2028 können bis 4,4 Mio. EUR zusätzlich anfallen [R][^q6], sofern die Werterhaltung 2024/25 kein einmaliger Nachholschub war; sonst kämen 3–12 Mio. EUR im Jahr hinzu.
@@ -44,7 +44,7 @@ Rechnet man ab 2028 mit dem Wachstum, das Personal, Jugend, Soziales und die üb
 
 - Modell T19 [R][M]: Ausgangspunkt Plan 2027; ab 2028 Personal +5,9 %, Jugend +7,4 %, Soziales +8,8 % je Jahr (ohne Personal), übrige Bereiche linear +4,5 Mio. EUR; Kreisumlage nach C-02 (Leuna 2028/2029 nach Angabe der Verwaltung bzw. Leunas Plan, ab 2030 Mittel 2019–2027 [M]); Unterhaltsvorschuss-Rückgriff nach Ist 2025 (0,9 Mio. EUR) statt Plan; Zins 3 % auf den ganzen Kassenkredit im Jahresmittel (Finanzmittelbestand des Plans minus Mehrfehlbetrag) [M] (T19 Abschnitt 1, S13).
 - Plan 2031/2032 [M]: jeder Block mit seiner Veränderung 2029 auf 2030 fortgeschrieben.
-- Eigenkapital [R]: Ende 2025 168,5 Mio. EUR (S. 22) minus Haushaltsreste 5,7 Mio. EUR (S. 92) minus Fehlbeträge, wie T10 V4; Plan Ende 2029 4,5, korrigiert −54,8 Mio. EUR (T19 S4).
+- Eigenkapital [R]: Ende 2025 168,5 Mio. EUR (S. 22) minus Haushaltsreste 5,7 Mio. EUR (S. 92) minus Fehlbeträge, wie T10 V4; Plan Ende 2029 4,5, korrigiert −43,0 Mio. EUR (T19 S4).
 
 ### Belege
 

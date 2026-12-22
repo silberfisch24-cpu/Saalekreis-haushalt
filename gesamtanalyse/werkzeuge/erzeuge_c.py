@@ -537,23 +537,24 @@ def c00(sz):
     s3 = {z[0]: zahl_de(z[3]) for z in t19_tabelle("S3") if len(z) == 4 and z[0] != "Block"}
     namen = [("übrige Bereiche (Schulen, Straßen, Verwaltung, Kultur)", "übrige ohne Personal"),
              ("Personal", "Personal"), ("Soziales", "Soziales ohne Personal"), ("Jugend", "Jugend ohne Personal"),
-             ("Kreisumlage", "Deckungsmittel TH 10 (darin Kreisumlage)"), ("Zinsen Kassenkredit", "Kassenkreditzins")]
+             ("Deckungsmittel (Kreisumlage, Landeszuweisungen)", "Deckungsmittel TH 10 (darin Kreisumlage)"),
+             ("Zinsen Kassenkredit", "Kassenkreditzins")]
     werte = [(lab, -s3[k]) for lab, k in namen]
     summe = r1(sum(v for _, v in werte))
     pruefe("C-00 Abstand 2029 (T19 S3)", r1(sz["B0"][2029]["ergebnis"] - sz["B1-a"][2029]["ergebnis"]), summe, 0.15)
-    svg = Svg("2029 fehlen 32 Mio. EUR mehr als geplant, vor allem durch Kostenwachstum",
+    svg = Svg(f"2029 fehlen {de(summe, 0)} Mio. EUR mehr als geplant, vor allem durch Kostenwachstum",
               "Abstand korrigierte Planung (Szenario a) zum Plan 2029 nach Blöcken in Mio. EUR.", 760, 330)
     links, rechts, oben = 330, 700, 56
-    vmax = 20
-    for t in range(0, vmax + 1, 5):
-        xx = links + t / vmax * (rechts - links)
-        svg.linie(xx, oben, xx, oben + len(werte) * 36, MUTED if t == 0 else GRID, 1)
-        svg.text(xx, oben + len(werte) * 36 + 16, de(t, 0), 11, MUTED, "middle")
+    vmin, vmax = (-10 if min(v for _, v in werte) < 0 else 0), 20  # negative Werte = Entlastung gegenüber dem Plan
+    xp = lambda t: links + (t - vmin) / (vmax - vmin) * (rechts - links)
+    for t in range(vmin, vmax + 1, 5):
+        svg.linie(xp(t), oben, xp(t), oben + len(werte) * 36, MUTED if t == 0 else GRID, 1)
+        svg.text(xp(t), oben + len(werte) * 36 + 16, de(t, 0), 11, MUTED, "middle")
     for i, (lab, v) in enumerate(werte):
         yy = oben + 6 + i * 36
-        svg.rect(links, yy, v / vmax * (rechts - links), 24, ORANGE)
+        svg.rect(min(xp(0), xp(v)), yy, abs(xp(v) - xp(0)), 24, ORANGE if v >= 0 else BLAU)
         svg.text(links - 10, yy + 17, lab, 12, INK, "end")
-        svg.text(links + v / vmax * (rechts - links) + 6, yy + 17, de(v), 12, INK, "start", 600)
+        svg.text(xp(v) + (6 if v >= 0 else -6), yy + 17, de(v), 12, INK, "start" if v >= 0 else "end", 600)
     svg.quelle(f"Quelle: T19 S3 [R]: Plan HH2027_T1 S. 120 gegen korrigierte Planung (C-10); zusammen {de(summe)} Mio. EUR.")
     speichere("C-00", {"abstand_2029_mio": {lab: r1(v) for lab, v in werte}, "summe_mio": summe,
                        "beleg": "[R] T19 S3 (Zerlegung 2029)"}, svg)

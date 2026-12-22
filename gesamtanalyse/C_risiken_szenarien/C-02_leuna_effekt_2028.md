@@ -17,7 +17,7 @@ Leunas Gewerbesteuer sinkt von 71,6 Mio. EUR (Ergebnis 2024) auf geplante 16,6 M
 ## Befund
 
 - Die Kreisumlage 2028 ist nach Auskunft der Verwaltung nicht gemeindescharf gerechnet[^q7]. Der Rückgang war mit zwei Jahren Vorwarnzeit absehbar [KI][^q8].
-- Mit Leunas eigenem Plan wird das korrigierte Jahresergebnis 2028 −69,9 statt −62,4 Mio. EUR [R] (zur korrigierten Planung C-10)[^q9].
+- Mit Leunas eigenem Plan wird das korrigierte Jahresergebnis 2028 −68,1 statt −60,5 Mio. EUR [R] (zur korrigierten Planung C-10)[^q9].
 - Ab 2030 ist Leuna offen: Bei dauerhaft 20 Mio. EUR weniger Gewerbesteuer sinkt die Kreisumlage brutto um rund 8,1 Mio. EUR im Jahr [M] (Faktor 0,405 aus T7)[^q4].
 
 ## Fragen an die Verwaltung

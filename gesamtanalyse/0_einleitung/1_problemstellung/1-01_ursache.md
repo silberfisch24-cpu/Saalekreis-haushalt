@@ -21,7 +21,7 @@ Die Kosten der Fachbereiche sind von 2020 bis 2025 um 8,2 % im Jahr gewachsen, v
 
 [^1]: Übrige Bereiche plus 4,5 Mio. EUR je Jahr; Auftragskostenpauschale und Ergänzungszuweisungen plus 4,0 Mio. EUR je Jahr wie 2020–2025, Schlüsselzuweisung wie Plan; übrige Gemeinden zahlen wie bisher 4,7 % je Jahr mehr Umlage; 3 % Zins auf den ganzen Kassenkredit. Was die Rechnung enthält und was nicht: Abschnitt 6.1; alle Annahmen: Anhang 3.
 
-[^q1]: Teilergebnispläne 01–09, Zeile 18, HH2022_HP bis HH2027_T1. Zuschuss nach interner Leistungsverrechnung; in der Summe gleich vor und nach Verrechnung.
+[^q1]: Teilergebnispläne 01–09, Zeile 18, HH2022_HP bis HH2027_T1; Ist 2020 vorläufig (vor Jahresabschluss), Ist 2025 vorläufig. Zuschuss nach interner Leistungsverrechnung; in der Summe gleich vor und nach Verrechnung.
 [^q2]: Eigene Darstellung; korrigierte Planung als Modellrechnung (Teil 6).
 [^q3]: Teilhaushalt 10, Zeile 18, HH2022_HP S. 302 bis HH2027_T1 S. 762.
 [^q4]: HH2022_HP S. 112; HH2027_T1 S. 120.

@@ -45,7 +45,7 @@ Diese Regeln bestimmen, was Teil D als erreichbar rechnet. Die korrigierte Planu
 - **Basis der Maßnahmen:** Teil D rechnet vom Ist 2025 aus dem Haushalt 2027. Prozentmaßnahmen wachsen mit ihrem Kostenblock; Stellen und Entgelte werden mit 3,5 % im Jahr ab 2025 fortgeschrieben (bis 2032 Faktor 1,27). Jede Wirkung gilt in Euro von 2032 [M].
 - **2031 und 2032:** Der Plan endet 2030. Für die beiden Jahre danach wird jeder Kostenblock um denselben Betrag fortgeschrieben wie von 2029 auf 2030 [M]. So entsteht der Plan 2032 im Vergleich mit der realistischen Rechnung (Abschnitt 6.1): Fehlbetrag 54,6 statt 105,6 Mio. EUR.
 - **Was in die korrigierte Planung gehört:** der bisherige Verlauf (Trend) und was daraus zu heutigen Bedingungen zwangsläufig folgt, etwa Zinsen auf den Kassenkredit zum heutigen Satz. Nicht hinein gehören erhöhte Risiken (höherer Zins, Tarif über dem Trend, schwächere Steuerkraft, Asyl) und Risiken, die erst durch eine politische Entscheidung entstehen (Förderprojekte weiterführen, Klinikum stützen). Beide stehen im Risikoteil (Teil C).[^13]
-- **Ist 2025** ist vorläufig, weil der Jahresabschluss 2025 noch nicht geprüft ist.
+- **Ist 2025** ist vorläufig, weil der Jahresabschluss 2025 noch nicht geprüft ist. **Ist 2019 und 2020** stammen aus den Haushaltsplänen 2021 und 2022 (je Produkt aus deren Entwürfen) und sind ebenfalls vorläufig; 2020 liegen die ordentlichen Aufwendungen dort 0,4 % unter dem Jahresabschluss (347,8 statt 349,2 Mio. EUR; HH2022_HP S. 112, Jahresabschluss 2020/2021 S. 55) [R].
 
 ## D. Wie genau war diese Rechenweise zuletzt?
 

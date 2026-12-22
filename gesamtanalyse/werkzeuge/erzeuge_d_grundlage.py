@@ -169,7 +169,7 @@ class Modell:
         t, tarif = self.a["trend"], self.a["tarif"]
         w0, w1 = self.zuschuss_oP(p, self.von), self.zuschuss_oP(p, self.basis)
         n = self.basis - self.von
-        form = t["form_je_th"].get(th, t["form_sonst"])
+        form = t["form_je_produkt"].get(p) or t["form_je_th"].get(th, t["form_sonst"])
         if w0 <= 0 or w1 <= 0:
             return None
         rate = (w1 / w0) ** (1 / n) - 1
@@ -241,6 +241,45 @@ def zerlegung(regeln, mengen, konten, namen):
     return aus
 
 
+def personal_signale(regel, zeilen, mengen, stamm):
+    """Warnzeichen je Produkt (umgegliederte Produkte als Gruppe): Stellen und Personalaufwand neben Fallzahl. Keine Wirkung, keine Wertung."""
+    fragen = {r["einheit"]: r for r in lies(EIN / "fallzahlen.csv")}
+    gruppen = {"U:" + r["einheit"]: r["produkte"].split() for r in lies(REPO / "analysen/personalkosten/out/stellen_umgliederungen.csv")}
+    jahre = (2020, 2021, 2023, 2024, 2025, 2026, 2027)
+    soll, name = defaultdict(lambda: [0.0] * len(jahre)), {}
+    for r in lies(REPO / "analysen/personalkosten/out/stellen_produkt_2020-2027.csv"):
+        e = r["einheit"]
+        soll[e] = [a + float(r[f"soll_{j}"] or 0) for a, j in zip(soll[e], jahre)]
+        name[e] = e[2:] if e.startswith("U:") else stamm[e]["bezeichnung"] if e in stamm else r["produkt"].rstrip(",;")
+    aus, signal = [], {}
+    for e, s in sorted(soll.items()):
+        ps = gruppen.get(e, [e])
+        pers = {j: sum(zeilen.get((p, n, j), 0.0) for p in ps for n in (10, 11)) for j in (2020, 2023, 2024, 2025, 2027)}
+        wuchs = [(b - a, f"{ja}–{jb}") for a, b, ja, jb in zip(s, s[1:], jahre, jahre[1:])]
+        grund = []
+        if s[-1] - s[0] >= regel["stellen_mindestens"] and s[-1] >= s[0] * (1 + regel["stellen_anstieg"]):
+            grund.append("Stellen")
+        if pers[2025] - pers[2020] >= regel["aufwand_mindestens_eur"] and pers[2025] >= pers[2020] * (1 + regel["aufwand_anstieg"]):
+            grund.append("Personalaufwand")
+        f = fragen.get(e, {})
+        fall = {j: mengen.get((e, f.get(f"kennzahl_{j}") or f.get("kennzahl"), j), (None, ""))[0] for j in (2023, 2024, 2025, 2027)}
+        je = [f"{fall[j] / s[jahre.index(j)]:.1f}" if fall[j] and s[jahre.index(j)] else "" for j in fall]
+        aus.append([e, name[e], " ".join(ps), "ja" if grund else "", " und ".join(grund)] + [f"{x:.2f}" for x in s]
+                   + [max(wuchs)[1] if grund else ""] + [round(pers[j]) for j in pers]
+                   + [f.get("fallzahl", "")] + [f"{fall[j]:g}" if fall[j] else "" for j in fall] + je
+                   + ["offen" if grund else "", (f.get("frage") or regel["frage_allgemein"]) if grund else ""])
+        if grund:
+            for p in ps:
+                signal[p] = (f"{' und '.join(grund)} stark gestiegen: Stellen {s[0]:.1f} (2020) → {s[-1]:.1f} (2027)"
+                             + (f", Gruppe {name[e]}" if e.startswith("U:") else "")).replace(".", ",")
+    kopf = ["einheit", "bezeichnung", "produkte", "warnzeichen", "ausloeser"] + [f"stellen_soll_{j}" for j in jahre] + ["groesster_anstieg"] \
+        + [f"personalaufwand_{j}{'_v' if j == 2020 else '_plan' if j == 2027 else ''}_eur" for j in (2020, 2023, 2024, 2025, 2027)] \
+        + ["fallzahl"] + [f"faelle_{j}" for j in (2023, 2024, 2025, 2027)] + [f"faelle_je_stelle_{j}" for j in (2023, 2024, 2025, 2027)] \
+        + ["pflichterfuellung", "klaerende_frage"]
+    schreibe("personal_signale.csv", kopf, aus)
+    return signal
+
+
 # ------------------------------------------------------------------ Hauptlauf
 def mio(x):
     return None if x is None else round(x / 1e6, 3) + 0.0
@@ -308,6 +347,8 @@ def main():
                                  "kosten_je_einheit_von_eur", "kosten_je_einheit_bis_eur", "effekt_menge_eur", "effekt_preis_eur",
                                  "beleg_menge", "konten", "hinweis"], zerlegung(mengenregeln, mengen, konten, namen))
 
+    signal = personal_signale(annahmen["warnzeichen_personal"], zeilen, mengen, stamm)
+
     # --- 4 Mastertabelle Produkt × Hebel
     je_produkt = defaultdict(list)
     for h in hebel_ein:
@@ -368,18 +409,18 @@ def main():
             return mio(vz * zeilen[p, n, j] + 0.0) if (p, n, j) in zeilen else ""
         gemein = [p, i["name"], i["th"], i["bereich"], i["bindung"], z(2020, 17, 1), z(2025, 17, 1), z(2027, 17, 1),
                   z(2020), z(2025), z(2026), z(2027), z(2030)]
-        fakt = [treiber(p, konten, namen), " || ".join(bef[p]), beleg_text(belege, p, 2025)]
+        fakt = [treiber(p, konten, namen), " || ".join(bef[p]), beleg_text(belege, p, 2025), signal.get(p, "")]
         zeilen_h.append([hid] + gemein + [regel, titel, annahme, mio(basiswert) if basiswert is not None else "",
                         mio(real[modell.ziel]), mio(best[modell.ziel]), rechnung, haupt["offene_frage"] if haupt else ""] + fakt)
         wirkung.append({"id": hid, "produkt": p, "bezeichnung": i["name"], "th": i["th"], "bereich": i["bereich"], "rechtsbindung": i["bindung"],
                         "hebelart": regel, "zahlungswirksam": True, "real_mio": {str(j): mio(v) for j, v in real.items()},
                         "best_mio": {str(j): mio(v) for j, v in best.items()}})
         for n, e in enumerate((e for e in eintraege if e is not haupt), 2):   # Prüfaufträge ohne Betrag
-            zeilen_h.append([f"{p}-{n}"] + gemein + [e["hebelart"], e["hebel"], "", "", "", "", "ohne Betrag", e["offene_frage"], "", "", ""])
+            zeilen_h.append([f"{p}-{n}"] + gemein + [e["hebelart"], e["hebel"], "", "", "", "", "ohne Betrag", e["offene_frage"], "", "", "", ""])
     kopf_h = ["hebel_id", "produkt", "bezeichnung", "th", "bereich", "rechtsbindung", "kosten_ist_2020_v_mio", "kosten_ist_2025_mio", "kosten_plan_2027_mio",
               "zuschuss_ist_2020_v_mio", "zuschuss_ist_2025_mio", "zuschuss_ansatz_2026_mio", "zuschuss_plan_2027_mio", "zuschuss_plan_2030_mio",
               "hebelart", "hebel", "annahme", "basis_2025_mio", "wirkung_2032_real_mio", "wirkung_2032_best_mio", "rechenweg", "offene_frage",
-              "treiber_konten_2020_2025", "befunde", "beleg_ist_2025"]
+              "treiber_konten_2020_2025", "befunde", "beleg_ist_2025", "warnzeichen_personal"]
     schreibe("hebeltabelle.csv", kopf_h, zeilen_h)
 
     # --- 5 Obergrenze je Bereich

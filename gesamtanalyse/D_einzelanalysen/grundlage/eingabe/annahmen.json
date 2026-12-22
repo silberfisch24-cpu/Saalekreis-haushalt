@@ -11,8 +11,9 @@
   "best_ueber_tarif": 0.01,
   "_regel": "Muster Hilfen zur Erziehung (D07-HZE): realistisch = Tarif + halbe Drift, Best Case = höchstens Tarif + 1 Punkt; Wirkung = Differenz zum Trendpfad ab Startjahr",
   "form_je_th": {"06": "prozentual", "07": "prozentual"},
+  "form_je_produkt": {"54711": "linear"},
   "form_sonst": "linear",
-  "_form": "wie T19: Jugend und Soziales wachsen prozentual, übrige Teilhaushalte linear"
+  "_form": "wie T19: Jugend und Soziales wachsen prozentual, übrige Teilhaushalte linear. ÖPNV liegt zwar im TH 06, der Anstieg kommt aber aus einzelnen Verträgen; prozentual fortgeschrieben ergäbe sich ein überhöhter Trend"
  },
  "prozent": {
   "real": 0.05,
@@ -26,5 +27,8 @@
   "_regel": "DOKUPRAXIS B4: Best Case 25 % des Restzuschusses, hier ohne Personal und Abschreibungen; realistisch nur Entgelte (Zielwerte stehen in den Datendateien TH 05)"
  },
  "bagatelle_block_eur": 50000,
- "_bagatelle": "Produkte mit kleinerem eigenfinanziertem Block ohne Personal bekommen keinen eigenen Hebel (Querschnitt Personal)"
+ "_bagatelle": "Produkte mit kleinerem eigenfinanziertem Block ohne Personal bekommen keinen eigenen Hebel (Querschnitt Personal)",
+ "warnzeichen_personal": {"stellen_anstieg": 0.25, "stellen_mindestens": 2, "aufwand_anstieg": 0.5, "aufwand_mindestens_eur": 200000,
+  "frage_allgemein": "Welche Aufgabe kam hinzu, und welchen Umfang verlangt das Gesetz?"},
+ "_warnzeichen_personal": "Schwellen nur zum Auffinden: Stellen 2020 → 2027 oder Personalaufwand Ist 2020 (v) → 2025. Kein Betrag, keine Aussage zur Pflichterfüllung."
 }

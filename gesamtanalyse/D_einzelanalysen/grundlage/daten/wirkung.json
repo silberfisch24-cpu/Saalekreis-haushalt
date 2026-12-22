@@ -17,8 +17,11 @@
     "06": "prozentual",
     "07": "prozentual"
    },
+   "form_je_produkt": {
+    "54711": "linear"
+   },
    "form_sonst": "linear",
-   "_form": "wie T19: Jugend und Soziales wachsen prozentual, übrige Teilhaushalte linear"
+   "_form": "wie T19: Jugend und Soziales wachsen prozentual, übrige Teilhaushalte linear. ÖPNV liegt zwar im TH 06, der Anstieg kommt aber aus einzelnen Verträgen; prozentual fortgeschrieben ergäbe sich ein überhöhter Trend"
   },
   "prozent": {
    "real": 0.05,
@@ -31,22 +34,29 @@
    "volle_wirkung_ab": 2028,
    "_regel": "DOKUPRAXIS B4: Best Case 25 % des Restzuschusses, hier ohne Personal und Abschreibungen; realistisch nur Entgelte (Zielwerte stehen in den Datendateien TH 05)"
   },
-  "bagatelle_block_eur": 50000
+  "bagatelle_block_eur": 50000,
+  "warnzeichen_personal": {
+   "stellen_anstieg": 0.25,
+   "stellen_mindestens": 2,
+   "aufwand_anstieg": 0.5,
+   "aufwand_mindestens_eur": 200000,
+   "frage_allgemein": "Welche Aufgabe kam hinzu, und welchen Umfang verlangt das Gesetz?"
+  }
  },
  "gesamt": {
   "real_mio": {
-   "2028": 4.696,
-   "2029": 7.938,
-   "2030": 11.84,
-   "2031": 16.394,
-   "2032": 21.856
+   "2028": 3.836,
+   "2029": 5.832,
+   "2030": 8.007,
+   "2031": 10.244,
+   "2032": 12.664
   },
   "best_mio": {
-   "2028": 9.143,
-   "2029": 14.955,
-   "2030": 21.704,
-   "2031": 29.432,
-   "2032": 38.445
+   "2028": 7.445,
+   "2029": 10.965,
+   "2030": 14.712,
+   "2031": 18.595,
+   "2032": 22.76
   }
  },
  "bereiche": {
@@ -80,18 +90,18 @@
    "davon_personal_2025_mio": 0.397,
    "davon_echte_pflicht_2025_mio": 0.0,
    "real_mio": {
-    "2028": 1.29,
-    "2029": 2.969,
-    "2030": 5.127,
-    "2031": 7.873,
-    "2032": 11.338
+    "2028": 0.43,
+    "2029": 0.863,
+    "2030": 1.294,
+    "2031": 1.723,
+    "2032": 2.146
    },
    "best_mio": {
-    "2028": 2.413,
-    "2029": 5.391,
-    "2030": 9.048,
-    "2031": 13.515,
-    "2032": 18.952
+    "2028": 0.715,
+    "2029": 1.401,
+    "2030": 2.056,
+    "2031": 2.678,
+    "2032": 3.267
    }
   },
   "Schulen": {
@@ -472,18 +482,18 @@
    "hebelart": "Trend",
    "zahlungswirksam": true,
    "real_mio": {
-    "2028": 1.29,
-    "2029": 2.969,
-    "2030": 5.127,
-    "2031": 7.873,
-    "2032": 11.338
+    "2028": 0.43,
+    "2029": 0.863,
+    "2030": 1.294,
+    "2031": 1.723,
+    "2032": 2.146
    },
    "best_mio": {
-    "2028": 2.413,
-    "2029": 5.391,
-    "2030": 9.048,
-    "2031": 13.515,
-    "2032": 18.952
+    "2028": 0.715,
+    "2029": 1.401,
+    "2030": 2.056,
+    "2031": 2.678,
+    "2032": 3.267
    }
   },
   {

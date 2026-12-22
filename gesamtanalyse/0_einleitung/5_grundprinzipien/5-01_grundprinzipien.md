@@ -8,21 +8,21 @@ quellenstand: teilweise
 
 ## Kernaussage
 
-Die Rechtsbindung setzt den Spielraum, die Kostenart das Tempo. Personal sinkt nur über Abgänge, gemessen wird am Ist 2025, und bei Rechtsansprüchen wirken nur Preis, Menge, Form und Dauer. Eigene Einsparungen gehen immer vor einer höheren Kreisumlage.
+Gezählt wird nur, was die Kostensteigerung gegenüber der realistischen Rechnung zusätzlich dämpft. Wie viel möglich ist, bestimmt die Rechtsbindung, wie schnell es wirkt, die Kostenart. Personal sinkt nur über Abgänge, und eigene Einsparungen gehen einer höheren Kreisumlage vor.
 
 ## Die sechs Regeln
 
-1. **Die Rechtsbindung setzt den Spielraum.** Jeder Posten ist echte Pflicht (das Gesetz legt fest, ob und in welcher Höhe), Pflicht mit Spielraum (die Aufgabe ist fest, wie und zu welchen Kosten sie erfüllt wird, gestaltet der Kreis) oder freiwillig. Bei echter Pflicht rechnen die Steckbriefe keine Einsparung; das Land verlangt aber, auch Pflichtaufgaben zu prüfen.[^q1]
-2. **Die Kostenart bestimmt das Tempo.** Sachkosten und Zuschüsse an Dritte lassen sich ab 2028 senken, Personal nur langsam, Abschreibungen kurzfristig gar nicht. Bei freiwilligen Leistungen rechnet der beste Fall mit dem Entgeltziel und zusätzlich 25 % weniger beim übrigen Aufwand.[^1]
-3. **Keine Entlassungen.** Stellen entfallen nur, wenn jemand in Rente geht, sonst ausscheidet oder eine Befristung endet, höchstens bis zum Stellenstand 2022. Stellen für die Fallsteuerung im Jugendamt sind ausgenommen.[^q2][^2]
-4. **Gemessen wird am Ist 2025.** Ausgangspunkt ist das Ist 2025 aus dem Haushalt 2027. Jeder Vorschlag wird gegen den Plan 2027 und den Ansatz 2026 geprüft: Was der Plan schon enthält, zählt nur, soweit es darüber hinausgeht. Brüche in Zeitreihen werden nicht überbrückt, sondern zur Frage an die Verwaltung.[^q3]
-5. **Bei Rechtsansprüchen wirken Preis, Menge, Form und Dauer.** Bei Hilfen zur Erziehung, Eingliederungshilfe, Hilfe zur Pflege oder Schülerbeförderung sinken die Kosten nur über verhandelte Entgelte, bessere Fallsteuerung, günstigere Hilfeformen und kürzere Dauer; eine Haushaltssperre verschiebt hier nur Rechnungen.[^q4]
-6. **Erst Aufwand, dann Ertrag, zuletzt die Kreisumlage.** Eigene Einsparung und Wirkung über die Kreisumlage stehen nie in einer Zahl.[^q5]
+1. **Gemessen wird an der realistischen Rechnung.** Ausgangspunkt ist das Ist 2025. Eine Maßnahme zählt mit dem Betrag, um den sie die Kosten unter die realistische Rechnung drückt. Was der Plan 2027 schon einspart, zählt nicht noch einmal.[^q3]
+2. **Die Rechtsbindung bestimmt, wie viel möglich ist.** Bei echter Pflicht legt das Gesetz die Höhe fest, dort wird nichts eingespart. Bei Pflicht mit Spielraum ist die Aufgabe fest, wie und zu welchen Kosten sie erfüllt wird, gestaltet der Kreis. Bei freiwilligen Leistungen entscheidet er auch, ob. Das Land verlangt, auch Pflichtaufgaben zu prüfen.[^q1]
+3. **Wo eine Pflicht Spielraum lässt, wirken Preis, Menge, Form und Dauer.** Das gilt für alle Pflichtleistungen, auch bei Rechtsanspruch: verhandelte Entgelte, gesteuerte Fallzahlen, günstigere Leistungsformen, kürzere Dauer. Eine Haushaltssperre oder eine pauschale Kürzung verschiebt dort nur Rechnungen.[^q4]
+4. **Die Kostenart bestimmt, wie schnell es wirkt.** Sachkosten und Zuschüsse an Dritte lassen sich ab 2028 senken, Personal nur langsam, Abschreibungen kurzfristig gar nicht. Bei freiwilligen Leistungen rechnet der beste Fall mit dem Entgeltziel und zusätzlich 25 % weniger beim übrigen Aufwand.[^1]
+5. **Personal sinkt nur über Abgänge, ohne Entlassungen.** Frei werden Stellen durch Ruhestand und sonstige Abgänge, höchstens bis zum Stellenstand 2022; die Fallsteuerung im Jugendamt wird immer nachbesetzt. Eine endende Befristung spart nur, wenn die Aufgabe tatsächlich wegfällt. Bisher wurden zwei von drei befristeten Stellen verlängert oder entfristet; die realistische Rechnung unterstellt deshalb, dass sie bleiben [M].[^q2][^2]
+6. **Erst eigene Einsparung, dann Entgelte, zuletzt die Kreisumlage.** Was der Kreis selbst einspart und was er über die Kreisumlage holt, steht nie in einer Zahl.[^q5]
 
-Jede Maßnahme in Teil D hat damit eine Zahl, ihre Wirkung im Jahr 2032, und einen Jahrespfad ab 2028; daraus entsteht die Abschlussrechnung. Mit welchen Zahlen gerechnet wird, zeigt Teil 6.
+Jede Maßnahme in Teil D hat damit eine Wirkung im Jahr 2032 und einen Jahrespfad ab 2028; daraus entsteht die Abschlussrechnung.
 
 [^1]: Gilt für alle Steckbriefe [E]; begründete Werte eines Steckbriefs, etwa aus einem Kreisvergleich, gehen vor.
-[^2]: Abgänge: Altersabgänge laut Haushalt 2027 plus 2 % sonstige Abgänge im Jahr (Anhang 3). Eine auslaufende Befristung zählt nur, wenn die Stelle wirklich entfällt: Die realistische Rechnung unterstellt, dass befristete Stellen bleiben, weil bisher zwei von drei verlängert oder entfristet wurden (Abschnitt 6.1). Personal muss für die Hilfeplanung reichen, damit teure Hilfen nicht aus Zeitmangel gewählt werden (§ 79 Abs. 3 SGB VIII).
+[^2]: Abgänge: Altersabgänge laut Haushalt 2027 plus 2 % sonstige Abgänge im Jahr (Anhang 3, Nr. 11). Befristungen 2022–2026: Risikoanalyse, Anhang C Abschnitt 7. Personal muss für die Hilfeplanung reichen, damit teure Hilfen nicht aus Zeitmangel gewählt werden (§ 79 Abs. 3 SGB VIII).
 
 [^q1]: MI LSA, Hinweise HKK, Nr. 2.2.
 [^q2]: MI LSA, Hinweise HKK, Nr. 2.2.1.1.

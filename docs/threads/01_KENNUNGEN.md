@@ -19,6 +19,7 @@
 | T27 | Teil D Hilfen zur Erziehung neu fassen | `gesamtanalyse/D_einzelanalysen/` |
 | T28 | Kennzahlen der Haushaltsprodukte (Nebenrecherche, eigenständig) | `analysen/kennzahlen/` |
 | T30 | Risiken der Finanzplanung bis 2032 (übergreifendes Risikoregister) | `analysen/risiken/` |
+| T31 | Tragbarkeit der Investitionen ab 2027 (Förderung, Kredite, Eckfall-Modell) | `analysen/investitionen_tragbarkeit/` |
 | P | Unabhängige Prüfung (prüft und merged PRs) | `docs/pruefung/` |
 | R | Rechtsgrundlagen LSA | `docs/06_RECHTSGRUNDLAGEN.md`, `docs/recht/` |
 | A | Aufräumlauf alle 2 Nächte (Struktur, keine Inhalte) | `docs/` (Struktur), `docs/archiv/` |

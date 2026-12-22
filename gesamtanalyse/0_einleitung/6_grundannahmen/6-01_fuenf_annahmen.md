@@ -31,7 +31,7 @@ Beide Rechnungen beginnen beim Plan 2027. Der Plan gilt bis 2030 unverändert un
 | Zinsen Kassenkredit | – | – | 10,4 | 3 % |
 | **Fehlbetrag** | **35,0** | **54,6** | **126,6** | |
 
-Die Einnahmen liegen 2032 in beiden Rechnungen fast gleich hoch; 2028 und 2029 rechnet die realistische Rechnung mit weniger Kreisumlage aus Leuna [M].[^4] Befristete Stellen sind nicht einzeln gerechnet: Sie stehen im Plan 2027 und damit im Startwert, und der Personaltrend enthält auch den Stellenzuwachs der letzten Jahre. Die Rechnung unterstellt also, dass sie bleiben, so wie bisher zwei von drei verlängert oder entfristet wurden. Der Plan zieht ihr Auslaufen nach 2027 ebenfalls nicht als Einsparung ab; er setzt beim Personal nur rund 2 % im Jahr für Tarife an, nach eigener Aussage „kaum ausreichend“ [E].[^5]
+Die Einnahmen liegen 2032 in beiden Rechnungen fast gleich hoch; 2028 und 2029 rechnet die realistische Rechnung mit weniger Kreisumlage aus Leuna [M].[^4] Befristete Stellen sind nicht einzeln gerechnet: Sie stehen im Plan 2027 und damit im Startwert, und der Personaltrend enthält auch den Stellenzuwachs der letzten Jahre. Die Rechnung unterstellt also, dass sie bleiben; von den Stellen, deren Befristung 2024 bis 2026 endete, blieben zwei von drei. Zusätzlich zählt nur wegfallende Förderung (Teil C). Der Plan zieht ihr Auslaufen nach 2027 ebenfalls nicht als Einsparung ab; er setzt beim Personal nur rund 2 % im Jahr für Tarife an, nach eigener Aussage „kaum ausreichend“ [E].[^5]
 
 ## Was die realistische Rechnung enthält
 

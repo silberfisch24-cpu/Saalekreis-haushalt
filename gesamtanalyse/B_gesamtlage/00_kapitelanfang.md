@@ -7,7 +7,7 @@ status: Entwurf
 
 ## Kernaussage
 
-Sechs der elf Befunde zur Gesamtlage zeigen deutlichen Handlungsbedarf: Defizit, Ausgleich 2027, Eigenkapital, Liquidität, fehlendes Konsolidierungskonzept und Ankündigungen ohne Umsetzung (B-01 bis B-05, B-11). Die übrigen fünf betreffen die Planungsqualität, also Ist besser als Plan, flache Finanzplanung, Nachträge, Reserven und Aussagen gegen Zahlen (B-06 bis B-10). Alle Befunde messen am Plan 2027; schreibt man die tatsächliche Entwicklung fort, fehlen 2032 rund 127 Mio. EUR, und die Risiken dazu zeigt Teil C [M][^q2].
+Sechs der elf Befunde zur Gesamtlage zeigen deutlichen Handlungsbedarf: Defizit, Ausgleich 2027, Eigenkapital, Liquidität, fehlendes Konsolidierungskonzept und Ankündigungen ohne Umsetzung (B-01 bis B-05, B-11). Die übrigen fünf betreffen die Planungsqualität, also Ist besser als Plan, flache Finanzplanung, Nachträge, Reserven und Aussagen gegen Zahlen (B-06 bis B-10). Alle Befunde messen am Plan 2027; schreibt man die tatsächliche Entwicklung fort, fehlen 2032 rund 106 Mio. EUR, und die Risiken dazu zeigt Teil C [M][^q2].
 
 ![6 von 11 Befunden der Gesamtlage zeigen deutlichen Handlungsbedarf](grafiken/B-00_1.svg)[^q1]
 

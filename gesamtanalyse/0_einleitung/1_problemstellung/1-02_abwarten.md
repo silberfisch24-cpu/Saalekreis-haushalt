@@ -7,22 +7,22 @@ status: Entwurf
 
 ## Kernaussage
 
-Bisher steigen die Kosten der Fachbereiche um 8 % im Jahr; Ziel des Konzepts ist eine Steigerung von höchstens 3,5 % im Jahr, verbunden mit einem Bündel von Einsparungen [M]. Wer 2028 beginnt, erreicht den Ausgleich 2032 damit fast und behält Eigenkapital. Ab einem Beginn 2029 ist das Eigenkapital schon Ende 2029 aufgebraucht [M].
+Bisher steigen die Kosten der Fachbereiche um 8 % im Jahr; Ziel des Konzepts ist eine Steigerung von höchstens 3,5 % im Jahr, verbunden mit einem Bündel von Einsparungen [M]. Wer 2028 beginnt, erreicht den Ausgleich 2032 damit und behält Eigenkapital. Ab einem Beginn 2029 ist das Eigenkapital schon Ende 2029 aufgebraucht [M].
 
 ![Je später der Kreis beginnt, desto weniger dürfen die Kosten danach noch steigen](grafiken/1-02_1.svg)[^q1]
 
 ## Befund
 
 - **Pflicht zum Handeln:** Das Defizit 2027 (35,0 Mio. EUR) übersteigt die Rücklage (19,7 Mio. EUR), ab 2028 zehren Fehlbeträge am Eigenkapital. Das Gesetz verlangt deshalb ein Konsolidierungskonzept, die Aufsicht schon mit dem Haushalt 2027 [R].[^1]
-- **Kassenkredite und Zinsen [M]:** Ab 2028 bezahlt der Kreis Fehlbeträge und Tilgung mit Kassenkrediten: Ende 2032 nach Plan 184, nach der korrigierten Planung 413 Mio. EUR, mehr als das Zwanzigfache des Höchstbetrags von 20 Mio. EUR. Die Zinsen (2032 rund 12 Mio. EUR) fehlen für Aufgaben. Mit Dämpfung ab 2028 bleibt er bei rund 30 Mio. EUR (Jahreswerte: Teil B).[^q2]
+- **Kassenkredite und Zinsen [M]:** Ab 2028 bezahlt der Kreis Fehlbeträge und Tilgung mit Kassenkrediten: Ende 2032 nach Plan 184, nach der korrigierten Planung 352 Mio. EUR, mehr als das Siebzehnfache des Höchstbetrags von 20 Mio. EUR. Die Zinsen (2032 rund 11 Mio. EUR) fehlen für Aufgaben. Mit Dämpfung ab 2028 braucht der Kreis bis 2032 keinen Kassenkredit (Jahreswerte: Teil B).[^q2]
 - **Das Bündel:** Einsparungen, die bis 2032 auf rund 27 Mio. EUR im Jahr anwachsen, und höchstens 10 Hebesatzpunkte Kreisumlage, die mit Rücksicht auf die Gemeinden nur in Stufen kommen dürfen (Teil 3). [M].[^2]
 
 | Beginn der Konsolidierung | höchste Kostensteigerung für Ausgleich 2032 | Summe der Fehlbeträge bis zum Beginn | Ergebnis 2032 bei 3,5 % | Eigenkapital Ende 2032 bei 3,5 % |
 |---|---:|---:|---:|---:|
-| 2028 | 3,2 % | – | −4,0 | +4,6 |
-| 2029 | 0,8 % | −64,4 | −29,2 | −107,9 |
-| 2030 | −1,8 % | −144,5 | −43,2 | −195,6 |
-| 2031 | −8,6 % | −233,8 | −66,7 | −273,8 |
+| 2028 | 4,7 % | – | +16,5 | +65,0 |
+| 2029 | 2,8 % | −60,5 | −8,2 | −46,5 |
+| 2030 | 0,9 % | −132,7 | −22,2 | −134,1 |
+| 2031 | −4,6 % | −209,9 | −45,7 | −212,4 |
 
 - **Bewertung [E]:** Nur ein Beginn 2028 lässt mit realistischer Dämpfung eine Chance auf den Ausgleich 2032. Jedes Wartejahr hinterlässt einen Fehlbetrag und hebt den Sockel.
 

@@ -21,6 +21,7 @@
 | E5 | Asyl: Landespauschale nicht auskömmlich | nein | nein (Erstattung wie Kosten geplant) | mittel | 0,0 bis 1,8 | 0,0 bis 8,3 | – |
 | E6 | Schlüsselzuweisung und Übergangs-FAG | nein | teilweise (Anstieg ohne Herleitung) | mittel | 0,0 bis 1,0 | 0,0 bis 12,8 | – |
 | E7 | Klinikum zahlt das Liquiditätsdarlehen nicht zurück | nein | nein (Rückzahlung unterstellt) | mittel | 2029: 10,0 einmalig | 0,0 bis 10,0 | – |
+| E8 | Land kürzt die Leistungen aus dem Finanzausgleich | nein | nein (fast konstant fortgeschrieben) | niedrig | 0,0 bis 3,6 | 0,0 bis 18,3 | – |
 | **P** | **P – politische Risiken (Mehrbelastung nur durch Beschluss; Fortführung wahrscheinlicher als Beendigung)** | | | | | | |
 | P1 | Schulsozialarbeit nach Ende ESF+ weiterführen | nein | nein (Plan unterstellt Ende mit dem Programm) | hoch | 0,0 bis 3,3 | 0,0 bis 13,9 | Kreistag mit dem Haushalt 2028, spätestens vor dem Schuljahr 2028/29 |
 | P2 | Übrige Förderprojekte nach Förderende weiterführen | nein | nein (Plan unterstellt Ende mit dem Programm) | mittel | 0,0 bis 1,5 | 0,0 bis 6,3 | Kreistag mit den Haushalten 2028 und 2029, je Projekt vor Förderende |
@@ -46,6 +47,7 @@ Gruppe A oben = Realszenario T19 B1-a minus Plan B0; Summe 2032 = 72,0 = 126,6 �
 | E5 | 1,6 | 1,6 | 1,7 | 1,7 | 1,8 |
 | E6 | 5,0 | 5,0 | 1,0 | 1,0 | 1,0 |
 | E7 | 0,0 | 10,0 | 0,0 | 0,0 | 0,0 |
+| E8 | 3,8 | 3,8 | 3,6 | 3,6 | 3,6 |
 | P1 | 1,3 | 3,0 | 3,1 | 3,2 | 3,3 |
 | P2 | 0,5 | 1,4 | 1,4 | 1,5 | 1,5 |
 | P3 | 2,1 | 2,1 | 2,1 | 2,1 | 2,1 |
@@ -58,9 +60,9 @@ Gruppe A oben = Realszenario T19 B1-a minus Plan B0; Summe 2032 = 72,0 = 126,6 �
 | Plan (Finanzplanung) | 40,5 | 44,7 | 48,0 | 51,2 | 54,6 | 239,0 |
 | Realszenario | 64,4 | 80,1 | 89,3 | 107,2 | 126,6 | 467,7 |
 | Realszenario + Fortführung | 68,3 | 86,6 | 96,2 | 114,5 | 134,2 | 499,9 |
-| ungünstig | 80,8 | 111,4 | 118,2 | 140,1 | 163,9 | 614,4 |
+| ungünstig | 84,6 | 115,3 | 122,0 | 144,0 | 167,9 | 633,9 |
 
-Plan = Finanzplanung HH 2027, 2031/32 fortgeschrieben (T19 B0). Realszenario = T19 B1-a (Trends fortgeschrieben, Kassenkreditzins 3 %, Unterhaltsvorschuss nach Ist). Realszenario + Fortführung = zusätzlich die politischen Risiken „hoch“ und „mittel“ (P1–P3) oben. Ungünstig = zusätzlich alle erhöhten Risiken (E1–E7) oben. Zusätze mit 3 % Kassenkreditzins aufgezinst.
+Plan = Finanzplanung HH 2027, 2031/32 fortgeschrieben (T19 B0). Realszenario = T19 B1-a (Trends fortgeschrieben, Kassenkreditzins 3 %, Unterhaltsvorschuss nach Ist). Realszenario + Fortführung = zusätzlich die politischen Risiken „hoch“ und „mittel“ (P1–P3) oben. Ungünstig = zusätzlich alle erhöhten Risiken (E1–E8) oben. Zusätze mit 3 % Kassenkreditzins aufgezinst.
 
 ## R4 Eigenkapital 31.12. [R]
 
@@ -69,7 +71,7 @@ Plan = Finanzplanung HH 2027, 2031/32 fortgeschrieben (T19 B0). Realszenario = T
 | Plan (Finanzplanung) | 49,2 | 4,5 | −43,5 | −94,7 | −149,3 | 2030 |
 | Realszenario | 25,3 | −54,8 | −144,1 | −251,4 | −378,0 | 2029 |
 | Realszenario + Fortführung | 21,4 | −65,3 | −161,5 | −275,9 | −410,2 | 2029 |
-| ungünstig | 8,9 | −102,5 | −220,7 | −360,8 | −524,7 | 2029 |
+| ungünstig | 5,1 | −110,2 | −232,2 | −376,2 | −544,2 | 2029 |
 
 Start: Eigenkapital Ende 2027 89,7 (T19 S4).
 
@@ -90,6 +92,7 @@ Je Risiko oben, mit 3 % Kassenkreditzins aufgezinst; Eigenkapital = Minderung ge
 | E5 | Asyl: Landespauschale nicht auskömmlich | 2,0 | −8,8 | – |
 | E6 | Schlüsselzuweisung und Übergangs-FAG | 1,3 | −14,0 | – |
 | E7 | Klinikum zahlt das Liquiditätsdarlehen nicht zurück | 0,3 | −10,9 | – |
+| E8 | Land kürzt die Leistungen aus dem Finanzausgleich | 4,0 | −19,4 | – |
 
 ## R6 Gegenprobe: Werterhaltung und Förderende – im Trend oder zusätzlich? [R/E]
 

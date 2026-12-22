@@ -1,0 +1,38 @@
+{
+ "budget": 56.752675,
+ "belegt": 32.8857,
+ "frei": 23.867,
+ "stufen": {
+  "1 Sondervermögen": 23.7046,
+  "2 weiterführen": 17.9318,
+  "3 erst klären": 12.3126,
+  "4 verschieben": 15.754
+ },
+ "klein": 2.9205,
+ "faelle": [
+  {
+   "name": "Planpreis HH 2027",
+   "preis": 8.65,
+   "stufe1": 23.705,
+   "rest": 0.162,
+   "rest_ohne_landsberg": 10.162
+  },
+  {
+   "name": "Planpreis plus Sporthalle und Außenanlage aus dem HH 2025",
+   "preis": 14.65,
+   "stufe1": 29.705,
+   "rest": -5.838,
+   "rest_ohne_landsberg": 4.162
+  },
+  {
+   "name": "Neubaupreis HH 2026",
+   "preis": 31.1,
+   "stufe1": 46.155,
+   "rest": -22.288,
+   "rest_ohne_landsberg": -12.288
+  }
+ ],
+ "kredit": 45.9545,
+ "kredit_stufe1": 22.4017,
+ "kredit_stufe1_4": 10.2251
+}

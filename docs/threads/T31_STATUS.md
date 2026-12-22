@@ -10,8 +10,16 @@ zu bewerten sind, was sonst zu beachten ist; dazu ein einfach erklärbares Eckfa
 **Kernzahlen (Mio. EUR, 2027–2030):** Investitionen 115,3; ohne Projektförderung 72,6; Eigenanteil 74,5; neue Kredite 46,0.
 Verzicht auf alle kreditfinanzierten Vorhaben verbessert die Kasse bis Ende 2030 nur um 5,9.
 
+**Neufassung 22.12.2026 (Auftrag Christian):** `BERICHT.md` neu geschrieben: Ist-Stand, Merseburg (was zu welchem Preis), Investitionen nach
+Förderung, ungeförderte Vorhaben mit Förderregeln und freien Bundesmitteln abgeglichen, Vorschlag je Vorhaben. Recht, Zins und Eckfälle stehen jetzt in
+`ANHANG_RECHT_ECKFAELLE.md`. Neuer Generator `erzeuge_t31b.py` mit Handeingabe `einstufung.csv` (Einstufung, keine Fakten),
+Ausgabe `out/TABELLEN_UNGEFOERDERT.md` (U1–U6) und `t31b_werte.json`.
+Kernzahlen: frei 23,9; Stufe 1 zum Planpreis 23,7; Merseburg 8,65 (HH 2027) gegen 31,1 (HH 2026); Kredite 46,0 → 22,4 → 10,2.
+
 **Lesefassung:** https://claude.ai/artifact/RQRWqcsDrFAj2AFKdaHpPD
 
 **Offen**
+- Bildungsausschuss (Merseburg, Landsberg) im Ratssystem auswerten; aus der Cloud nicht erreichbar.
+- Neufassung: Prüfung durch P.
 - Zahlen von P geprüft (PR #386, 22.12.2026). Übernahme in die Gesamtanalyse entscheidet Christian.
 - KVG LSA: Wortlaut aus der Broschüre des Ministeriums (Stand 05/2024), Abgleich mit der Fassung vom 17.12.2025 durch Thread R; landesrecht.sachsen-anhalt.de war aus der Cloud nicht erreichbar.

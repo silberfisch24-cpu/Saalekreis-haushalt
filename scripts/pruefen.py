@@ -65,6 +65,7 @@ analysen/langfristlinien/pruefe_zitate.py
 analysen/szenarien/erzeuge_t19.py
 analysen/szenarien/erzeuge_t19_saldo.py
 analysen/szenarien/erzeuge_t19_leuna_t7.py
+analysen/szenarien/erzeuge_t19_kassenkredit.py
 analysen/risiken/erzeuge_t30.py
 analysen/investitionen_tragbarkeit/erzeuge_t31.py
 analysen/investitionen_tragbarkeit/erzeuge_t31b.py

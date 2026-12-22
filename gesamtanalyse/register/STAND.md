@@ -21,3 +21,4 @@ Dateien: `punkte.csv` (alle Punkte) · `fragen.csv` (alle Fragen an die Verwaltu
 ## Hinweise
 
 - D_einzelanalysen/TH05/ERFAHRUNGEN.md: kein Kopf (nicht im Register; Kapitelanfang und Steckbrief brauchen einen)
+- D_einzelanalysen/grundlage/README.md: kein Kopf (nicht im Register; Kapitelanfang und Steckbrief brauchen einen)

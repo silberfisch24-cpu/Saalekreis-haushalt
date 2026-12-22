@@ -18,6 +18,22 @@ Erzeugt von `analysen/szenarien/erzeuge_t19_abschluss.py`, Auftrag 22.12.2026. M
 
 Kreisumlage-Punkte: 2028: 4, 2029: 4, 2030: 7, 2031: 7, 2032: 10. Kassenkredit: Höchststand 151,0 (2032), Ende 2032 151,0. Noch fehlend 2032: 39,3, das sind 12,0 weitere Hebesatzpunkte.
 
+## Fall realistisch ohne Kreisumlage (vorläufig)
+
+| | 2028 | 2029 | 2030 | 2031 | 2032 |
+|---|---:|---:|---:|---:|---:|
+| Lücke im Realszenario (Fehlbetrag B1-a) | 60,2 | 71,4 | 76,0 | 89,5 | 104,3 |
+| Maßnahmen Teil D (ohne Personal) | 3,8 | 5,8 | 8,0 | 10,2 | 12,7 |
+| Personal (T25) | 2,9 | 5,8 | 8,6 | 11,5 | 14,4 |
+| Investitionen über Bundesmittel hinaus (S4d) | 0,0 | 0,2 | 0,6 | 0,6 | 0,6 |
+| Kreisumlage | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |
+| Zinseffekt Kassenkredit | 0,1 | 0,4 | 0,8 | 1,5 | 2,3 |
+| Ergebnis mit allen Maßnahmen (− = fehlt noch) | −53,4 | −59,2 | −57,9 | −65,7 | −74,4 |
+| Eigenkapital 31.12. | 36,3 | −22,9 | −80,8 | −146,5 | −220,9 |
+| Kassenkredit 31.12. | 19,9 | 67,3 | 121,3 | 182,9 | 253,4 |
+
+Kreisumlage-Punkte: 2028: 0, 2029: 0, 2030: 0, 2031: 0, 2032: 0. Kassenkredit: Höchststand 253,4 (2032), Ende 2032 253,4. Noch fehlend 2032: 74,4, das sind 22,8 weitere Hebesatzpunkte.
+
 ## Fall best (vorläufig)
 
 | | 2028 | 2029 | 2030 | 2031 | 2032 |

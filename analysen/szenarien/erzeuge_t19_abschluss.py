@@ -44,6 +44,7 @@ PARAMETER = {
     'personal_jahre': None,          # optional {'realistisch': {2028: …}, 'best': {…}} – ersetzt den gleichmäßigen Anstieg
     # Kreisumlage: Punkte je Jahr (1 Punkt = 1 % der Umlagegrundlagen, wächst mit der Umlage; T19 punkt()).
     'kreisumlage_punkte': {'realistisch': {2028: 4, 2029: 4, 2030: 7, 2031: 7, 2032: 10},   # gestuft wie Teil 1.2
+                           'realistisch ohne Kreisumlage': {2028: 0, 2029: 0, 2030: 0, 2031: 0, 2032: 0},
                            'best': {2028: 0, 2029: 0, 2030: 0, 2031: 0, 2032: 0},
                            'best mit Kreisumlage': {2028: 4, 2029: 4, 2030: 7, 2031: 7, 2032: 10}},
     'kreisumlage_hoechstens': 10,    # Ziel Teil 2: nie mehr als 10 Punkte
@@ -51,7 +52,7 @@ PARAMETER = {
     'investitionen': {'realistisch': 'realistisch', 'best': 'Best Case'},
 }
 FALL = {'realistisch': 'real_mio', 'best': 'best_mio'}
-BASIS = {'realistisch': 'realistisch', 'best': 'best', 'best mit Kreisumlage': 'best'}   # Fall -> Maßnahmen/Personal/Investitionen
+BASIS = {'realistisch': 'realistisch', 'realistisch ohne Kreisumlage': 'realistisch', 'best': 'best', 'best mit Kreisumlage': 'best'}   # Fall -> Maßnahmen/Personal/Investitionen
 
 with contextlib.redirect_stdout(io.StringIO()):
     M = runpy.run_path(os.path.join(ROOT, 'analysen', 'szenarien', 'erzeuge_t19.py'), run_name='abschluss')['b1'].__globals__

@@ -7,7 +7,7 @@
    "pruefgroesse": "ordentliches Ergebnis im Jahr 2032",
    "heute": -35.0199,
    "plan_2032": -54.613,
-   "korr_2032": -105.569,
+   "korr_2032": -104.287,
    "ziel": 0.0
   },
   {
@@ -15,7 +15,7 @@
    "pruefgroesse": "Eigenkapital zum 31.12., in keinem Jahr negativ",
    "heute": 162.8391,
    "plan_2032": -149.2859,
-   "korr_2032": -316.4939,
+   "korr_2032": -311.65790000000004,
    "ziel": 0.0
   },
   {

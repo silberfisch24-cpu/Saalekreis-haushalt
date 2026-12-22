@@ -43,11 +43,11 @@
 <rect x="267.4" y="65.9" width="22.2" height="108.8" fill="#9c9c9c"/>
 <text x="278.5" y="59.9" text-anchor="middle" fill="#666666">57,9</text>
 <polyline points="323.0,238.3 367.5,231.0 412.0,240.5 456.5,247.7 501.0,250.8 545.5,256.9 590.0,263.3" fill="none" stroke="#9c9c9c" stroke-width="2.5" stroke-dasharray="6 4"/>
-<polyline points="323.0,238.3 367.5,231.0 412.0,278.1 456.5,299.2 501.0,305.7 545.5,331.1 590.0,359.0" fill="none" stroke="#d63c3c" stroke-width="2.5"/>
-<polyline points="323.0,238.3 367.5,231.0 412.0,207.8 456.5,202.8 501.0,161.4 545.5,154.9 590.0,129.8" fill="none" stroke="#257de0" stroke-width="2.5"/>
-<polyline points="323.0,238.3 367.5,231.0 412.0,201.5 456.5,190.0 501.0,141.6 545.5,127.8 590.0,94.9" fill="none" stroke="#7b4fd6" stroke-width="2.5"/>
-<text x="598.0" y="98.9" fill="#7b4fd6">Dämpfung Best Case (2 %): 42,5</text>
-<text x="598.0" y="133.8" fill="#257de0">Dämpfung realistisch (3,5 %): 23,9</text>
+<polyline points="323.0,238.3 367.5,231.0 412.0,277.5 456.5,297.8 501.0,303.4 545.5,328.8 590.0,356.6" fill="none" stroke="#d63c3c" stroke-width="2.5"/>
+<polyline points="323.0,238.3 367.5,231.0 412.0,207.2 456.5,201.4 501.0,159.3 545.5,152.8 590.0,127.7" fill="none" stroke="#257de0" stroke-width="2.5"/>
+<polyline points="323.0,238.3 367.5,231.0 412.0,200.9 456.5,188.6 501.0,139.5 545.5,125.6 590.0,92.9" fill="none" stroke="#7b4fd6" stroke-width="2.5"/>
+<text x="598.0" y="96.9" fill="#7b4fd6">Dämpfung Best Case (2 %): 43,6</text>
+<text x="598.0" y="131.7" fill="#257de0">Dämpfung realistisch (3,5 %): 25,0</text>
 <text x="598.0" y="267.3" fill="#9c9c9c">Plan (HH 2027): −47,2</text>
-<text x="598.0" y="363.0" fill="#d63c3c">korrigiert, ohne Maßnahmen: −98,1</text>
+<text x="598.0" y="360.6" fill="#d63c3c">korrigiert, ohne Maßnahmen: −96,9</text>
 </svg>

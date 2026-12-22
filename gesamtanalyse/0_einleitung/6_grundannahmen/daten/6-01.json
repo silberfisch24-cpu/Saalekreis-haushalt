@@ -2,8 +2,8 @@
  "id": "6-01",
  "erzeugt_von": "gesamtanalyse/werkzeuge/erzeuge_6.py",
  "bezug_b1_a": {
-  "erg_2032": -105.57,
-  "ek_2032": -316.49,
+  "erg_2032": -104.29,
+  "ek_2032": -311.66,
   "ek_negativ_ab": 2029
  },
  "kennzeichnung": "[M] Modellrechnung B1-a ohne Maßnahmen; je Variante genau eine Annahme verändert",
@@ -35,8 +35,8 @@
   {
    "name": "Zins für Kassenkredite",
    "spanne": "5 % / 2 % statt 3 %",
-   "schlecht": -6.33,
-   "gut": 3.04
+   "schlecht": -6.21,
+   "gut": 2.98
   }
  ],
  "trend_pct": {
@@ -46,7 +46,7 @@
  },
  "leuna_ku_ab2030": 23.32,
  "zins_kassenkredit_pct": 3.0,
- "zins_b1_a_2032": 8.88,
+ "zins_b1_a_2032": 8.71,
  "einnahmen_b": -8.72,
  "rueckrechnung_trend_2020_2023_auf_2025": {
   "Personal": {
@@ -96,12 +96,12 @@
   "zins_kassenkredit": {
    "plan_2027": 0.0,
    "plan_2032": 0.0,
-   "real_2032": 8.9
+   "real_2032": 8.7
   },
   "deckungsmittel_th10": {
    "plan_2027": 201.3,
    "plan_2032": 213.8,
-   "real_2032": 236.8
+   "real_2032": 237.9
   },
   "darin_kreisumlage": {
    "plan_2027": 123.7,
@@ -117,14 +117,14 @@
   "fehlbetrag": {
    "plan_2027": 35.0,
    "plan_2032": 54.6,
-   "real_2032": 105.6
+   "real_2032": 104.3
   },
   "mehrkosten_ohne_deckung": {
    "2028": 17.9,
    "2029": 33.5,
    "2030": 45.9
   },
-  "abstand_2032": 51.0,
+  "abstand_2032": 49.7,
   "quelle": "analysen/szenarien/out/t19_szenarien.csv (B0 Plan fortgeschrieben, B1-a Realszenario)"
  }
 }

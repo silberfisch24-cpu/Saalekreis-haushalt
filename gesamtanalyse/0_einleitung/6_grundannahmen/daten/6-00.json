@@ -2,8 +2,8 @@
  "id": "6-00",
  "erzeugt_von": "gesamtanalyse/werkzeuge/erzeuge_6.py",
  "bezug_b1_a": {
-  "erg_2032": -105.57,
-  "ek_2032": -316.49,
+  "erg_2032": -104.29,
+  "ek_2032": -311.66,
   "ek_negativ_ab": 2029
  },
  "kennzeichnung": "[M] Modellrechnung B1-a ohne Maßnahmen; je Variante genau eine Annahme verändert",
@@ -35,8 +35,8 @@
   {
    "name": "Zins für Kassenkredite",
    "spanne": "5 % / 2 % statt 3 %",
-   "schlecht": -6.33,
-   "gut": 3.04
+   "schlecht": -6.21,
+   "gut": 2.98
   }
  ],
  "ek_negativ_ab_in_allen_varianten": [

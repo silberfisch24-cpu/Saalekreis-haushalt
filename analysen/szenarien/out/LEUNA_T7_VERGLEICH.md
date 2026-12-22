@@ -5,7 +5,7 @@ Stand 22.12.2026. Auftrag: Auftraggeber 22.12.2026. Mio. EUR. [F] Fakt, [R] Rech
 ## Kernaussage
 
 - Die Basis enthält das T7-Modell nur teilweise: Die Kreisumlage Leunas ist zeitversetzt angesetzt, die Schlüsselzuweisung des Kreises steht aber auf dem Planwert (26,0 2028/29, 22,0 ab 2030) und reagiert nicht auf Leunas Steuerkraft; der Nachhall der Finanzausgleichsumlage (t+3) ist nicht gesondert gerechnet [F].
-- Mit der vollen Mechanik ist das Ergebnis besser: 2028 um 5,8 bis 9,4, 2032 um 4,0 bis 7,7 (mit Zinseffekt). Der Fehlbetrag 2032 läge bei −101,5 bis −97,8 statt −105,6, das Eigenkapital Ende 2032 bei −292,6 bis −268,1 statt −316,5 [M].
+- Mit der vollen Mechanik ist das Ergebnis besser: 2028 um 5,8 bis 9,4, 2032 um 4,0 bis 7,7 (mit Zinseffekt). Der Fehlbetrag 2032 läge bei −100,3 bis −96,6 statt −104,3, das Eigenkapital Ende 2032 bei −287,8 bis −263,3 statt −311,7 [M].
 - Am Bild ändert das wenig: Die Lücke 2032 bleibt über 95 Mio. EUR, das Eigenkapital ist weiter Ende 2029 aufgebraucht [M].
 
 ## 1 Was die Basis heute enthält [F]
@@ -29,19 +29,19 @@ Stand 22.12.2026. Auftrag: Auftraggeber 22.12.2026. Mio. EUR. [F] Fakt, [R] Rech
 | Mehrertrag ggü. Basis: A mit FAU-Nachhall | 5,8 | 9,9 | 7,3 | 5,0 | 5,0 |
 | Mehrertrag ggü. Basis: B ohne FAU-Nachhall | 9,4 | 9,6 | 4,8 | 4,8 | 4,8 |
 | Mehrertrag ggü. Basis: B mit FAU-Nachhall (oben) | 9,4 | 13,5 | 8,8 | 6,4 | 6,4 |
-| Jahresergebnis Basis B1-a | −60,5 | −72,1 | −77,2 | −90,7 | −105,6 |
-| Jahresergebnis A ohne FAU-Nachhall (unten) | −54,6 | −65,9 | −73,4 | −86,8 | −101,5 |
-| Jahresergebnis A mit FAU-Nachhall | −54,6 | −61,9 | −69,3 | −85,0 | −99,6 |
-| Jahresergebnis B ohne FAU-Nachhall | −51,0 | −62,1 | −71,7 | −85,1 | −99,7 |
-| Jahresergebnis B mit FAU-Nachhall (oben) | −51,0 | −58,1 | −67,6 | −83,2 | −97,8 |
+| Jahresergebnis Basis B1-a | −60,2 | −71,4 | −76,0 | −89,5 | −104,3 |
+| Jahresergebnis A ohne FAU-Nachhall (unten) | −54,3 | −65,1 | −72,2 | −85,6 | −100,3 |
+| Jahresergebnis A mit FAU-Nachhall | −54,3 | −61,2 | −68,1 | −83,7 | −98,4 |
+| Jahresergebnis B ohne FAU-Nachhall | −50,7 | −61,3 | −70,5 | −83,8 | −98,5 |
+| Jahresergebnis B mit FAU-Nachhall (oben) | −50,7 | −57,4 | −66,4 | −82,0 | −96,6 |
 
 | Variante | Ergebnis 2032 | Eigenkapital Ende 2032 | Eigenkapital Ende 2029 |
 |---|---:|---:|---:|
-| Basis B1-a | −105,6 | −316,5 | −43,0 |
-| A ohne FAU-Nachhall (unten) | −101,5 | −292,6 | −30,8 |
-| A mit FAU-Nachhall | −99,6 | −280,8 | −26,9 |
-| B ohne FAU-Nachhall | −99,7 | −279,9 | −23,4 |
-| B mit FAU-Nachhall (oben) | −97,8 | −268,1 | −19,4 |
+| Basis B1-a | −104,3 | −311,7 | −41,9 |
+| A ohne FAU-Nachhall (unten) | −100,3 | −287,8 | −29,7 |
+| A mit FAU-Nachhall | −98,4 | −276,0 | −25,8 |
+| B ohne FAU-Nachhall | −98,5 | −275,1 | −22,3 |
+| B mit FAU-Nachhall (oben) | −96,6 | −263,3 | −18,3 |
 
 ## 3 Rechenweg und Doppelzählung [M]
 

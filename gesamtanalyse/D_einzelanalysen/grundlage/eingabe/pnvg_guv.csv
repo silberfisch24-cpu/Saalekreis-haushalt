@@ -1,0 +1,10 @@
+posten;art;ist_2021;ist_2022;ist_2023;ist_2024;ist_2025;plan_2027;beleg
+Personal;aufwand;5797.5;6160.2;6914.5;7642.7;8546.2;9395.4;2021 und 2022: 2024_Beschluss_HH-Plan_Teil-II-WP_Teil-2.pdf S. 3 | 2023 und 2024: HH2026_T2WP S. 120 | 2025: HH2027_T2WP S. 140 | Plan 2027: HH2027_T2WP S. 159
+Subunternehmer und Fremdleistungen;aufwand;3153.1;3530.8;3536.6;3757.1;4037.2;5140.7;2021 und 2022: 2024_Beschluss_HH-Plan_Teil-II-WP_Teil-2.pdf S. 3 | 2023 und 2024: HH2026_T2WP S. 120 | 2025: HH2027_T2WP S. 140 | Plan 2027: HH2027_T2WP S. 159
+Kraftstoff und Material;aufwand;1633.8;2160.8;1950.2;1866.5;1721.6;2538.3;2021 und 2022: 2024_Beschluss_HH-Plan_Teil-II-WP_Teil-2.pdf S. 3 | 2023 und 2024: HH2026_T2WP S. 120 | 2025: HH2027_T2WP S. 140 | Plan 2027: HH2027_T2WP S. 159
+Abschreibungen;aufwand;1340.2;1394.4;1528.0;1672.2;1554.7;1958.8;2021 und 2022: 2024_Beschluss_HH-Plan_Teil-II-WP_Teil-2.pdf S. 3 | 2023 und 2024: HH2026_T2WP S. 120 | 2025: HH2027_T2WP S. 140 | Plan 2027: HH2027_T2WP S. 159
+Übriger Aufwand, Zinsen, Steuern;aufwand;683.5;976.7;965.8;1043.5;1171.7;1365.0;2021 und 2022: 2024_Beschluss_HH-Plan_Teil-II-WP_Teil-2.pdf S. 3 | 2023 und 2024: HH2026_T2WP S. 120 | 2025: HH2027_T2WP S. 140 | Plan 2027: HH2027_T2WP S. 159
+Erträge insgesamt;ertrag;12737.0;14027.9;15905.1;17409.9;17904.2;20544.6;2021 und 2022: 2024_Beschluss_HH-Plan_Teil-II-WP_Teil-2.pdf S. 3 | 2023 und 2024: HH2026_T2WP S. 120 | 2025: HH2027_T2WP S. 140 | Plan 2027: HH2027_T2WP S. 159
+Jahresergebnis;ergebnis;129.0;-194.9;1010.0;1427.8;872.9;146.3;wie oben
+Zahlung des Kreises (öDA);zahlung;5100;5617.4;6539.75;7052.8;8000;9454.8;siehe oepnv_zahlungen.csv, Plan 2027: HH2027_T2WP S. 159
+Fahrplanleistung im Linienverkehr (Tkm);leistung;4870.9;4973.6;5152;5059;5044;;2024_Beschluss_HH-Plan_Teil-II-WP_Teil-2.pdf S. 11 | HH2026_T2WP S. 128 | HH2027_T2WP S. 147

@@ -11,6 +11,8 @@ Eine gemeinsame Tabelle für alle Einzelanalysen: eine Zeile je Produkt und Hebe
 | Befund aus den Haushaltsunterlagen mit Seite | `eingabe/befunde.csv` |
 | Einmaleffekt im Ist 2025 | `eingabe/bereinigungen.csv` |
 | Zuordnung von Mengen zu Kosten | `eingabe/mengen.csv` |
+| Fallzahl und klärende Frage je Personal-Warnzeichen | `eingabe/fallzahlen.csv` |
+| ÖPNV: Zahlungen, Kosten der PNVG, Ursachen, Bindung, Linie 5 | `eingabe/oepnv_*.csv`, `eingabe/pnvg_guv.csv` |
 
 ## Ergebnisse in `daten/`
 
@@ -18,6 +20,8 @@ Eine gemeinsame Tabelle für alle Einzelanalysen: eine Zeile je Produkt und Hebe
 - `wirkung.json`: Jahreswerte 2028–2032 je Hebel und Bereich, zum Einlesen für die Abschlussrechnung. Jede Zahl in Mio. EUR des jeweiligen Jahres.
 - `produkte_zeitreihe.csv`, `konten_zeitreihe.csv`: Ist 2020–2025, Ansatz 2026, Plan 2027–2030, in EUR. Belege mit Dokument und Seite je Jahr.
 - `mengen.csv`, `menge_preis.csv`: gedruckte Kennzahlen und Zerlegung in Menge und Kosten je Einheit.
+- `personal_signale.csv`: stark gestiegene Stellen oder Personalkosten als Warnzeichen, daneben Fallzahl und Fälle je Stelle. Ob eine Pflicht übererfüllt oder zu wenig erfüllt wird, steht dort als „offen“ mit einer klärenden Frage.
+- `oepnv_zerlegung.csv`: Anstieg nach Geldgeber, Kosten der PNVG nach Posten, eigene Entscheidungen, Bindung der Verträge.
 
 ## Regeln
 

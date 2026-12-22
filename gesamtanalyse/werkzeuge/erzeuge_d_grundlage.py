@@ -280,6 +280,49 @@ def personal_signale(regel, zeilen, mengen, stamm):
     return signal
 
 
+def oepnv():
+    """Anstieg im ÖPNV zerlegen: Zahlungen nach Geldgeber, Kosten der PNVG nach Posten, eigene Entscheidungen und Bindung."""
+    aus, jahre = [], [str(j) for j in range(2021, 2028)]
+    zahl = lies(EIN / "oepnv_zahlungen.csv")
+    summe = {j: {k: sum(float(r[k]) for r in zahl if r["jahr"] == j) for k in zahl[0] if k.endswith("_teur")} for j in jahre}
+    def dazu(teil, posten, von, bis, v, b, bezug, hinweis=""):
+        aus.append([teil, posten, von, bis, round(v, 1), round(b, 1), round(b - v, 1), f"{(b - v) / bezug * 100:.1f}" if bezug else "", hinweis])
+    for von, bis in (("2021", "2025"), ("2025", "2027")):
+        a, b = summe[von], summe[bis]
+        dz, dk = b["zahlung_teur"] - a["zahlung_teur"], b["kreisanteil_teur"] - a["kreisanteil_teur"]
+        dazu("1 Zahlungen an die drei Unternehmen", "insgesamt", von, bis, a["zahlung_teur"], b["zahlung_teur"], dz)
+        dazu("1 Zahlungen an die drei Unternehmen", "davon Landesmittel", von, bis, a["zahlung_teur"] - a["kreisanteil_teur"], b["zahlung_teur"] - b["kreisanteil_teur"], dz)
+        dazu("1 Zahlungen an die drei Unternehmen", "davon Kreisanteil", von, bis, a["kreisanteil_teur"], b["kreisanteil_teur"], dz)
+        for u in dict.fromkeys(r["unternehmen"] for r in zahl):
+            w = {r["jahr"]: float(r["kreisanteil_teur"]) for r in zahl if r["unternehmen"] == u}
+            dazu("2 Kreisanteil je Unternehmen", u, von, bis, w[von], w[bis], dk)
+    guv = lies(EIN / "pnvg_guv.csv")
+    for von, bis in (("ist_2021", "ist_2025"), ("ist_2025", "plan_2027")):
+        x = {r["posten"]: (float(r[von]), float(r[bis] or 0)) for r in guv}
+        dz = x["Zahlung des Kreises (öDA)"][1] - x["Zahlung des Kreises (öDA)"][0]
+        rest = 0.0
+        for r in guv:
+            if r["art"] == "aufwand":
+                dazu("3 PNVG: Was erklärt die höhere Zahlung?", r["posten"], von[-4:], bis[-4:], *x[r["posten"]], dz)
+                rest += x[r["posten"]][1] - x[r["posten"]][0]
+        e = [x["Erträge insgesamt"][i] - x["Zahlung des Kreises (öDA)"][i] for i in (0, 1)]
+        dazu("3 PNVG: Was erklärt die höhere Zahlung?", "Übrige Erträge (Tickets, Ausgleich Bund und Land, NASA)", von[-4:], bis[-4:], -e[0], -e[1], dz, "Mehrertrag senkt die Zahlung")
+        dazu("3 PNVG: Was erklärt die höhere Zahlung?", "Besseres Jahresergebnis der PNVG", von[-4:], bis[-4:], *x["Jahresergebnis"], dz)
+        dazu("3 PNVG: Was erklärt die höhere Zahlung?", "Zahlung des Kreises", von[-4:], bis[-4:], *x["Zahlung des Kreises (öDA)"], dz, "Summe der Zeilen darüber")
+        rest += e[0] - e[1] + x["Jahresergebnis"][1] - x["Jahresergebnis"][0]
+        if abs(rest - dz) > 1:
+            raise SystemExit(f"PNVG {von}–{bis}: Zerlegung {rest:.1f} ≠ Zahlung {dz:.1f}")
+    dk = summe["2025"]["kreisanteil_teur"] - summe["2021"]["kreisanteil_teur"]
+    eigen = [r for r in lies(EIN / "oepnv_ursachen.csv") if r["gruppe"].startswith("c") and r["jahr"] == "2025" and r["betrag_teur"]]
+    dazu("4 Eigene Entscheidungen mit Betrag", "StadtLand+ und Zubringer S 11", "2021", "2025", 0, sum(float(r["betrag_teur"]) for r in eigen), dk,
+         "Untergrenze: Linie 5 (mehr Kilometer) und On-Demand sind im Plan nicht beziffert")
+    k25 = summe["2025"]["kreisanteil_teur"]
+    for r in lies(EIN / "oepnv_bindung.csv"):
+        aus.append(["5 Bindung des Kreisanteils 2025", r["teil"], "", "2025", "", float(r["kreisanteil_2025_teur"]), "",
+                    f"{float(r['kreisanteil_2025_teur']) / k25 * 100:.1f}", f"gebunden bis: {r['gebunden_bis']}. {r['einordnung']}"])
+    schreibe("oepnv_zerlegung.csv", ["teil", "posten", "von", "bis", "wert_von_teur", "wert_bis_teur", "veraenderung_teur", "anteil_prozent", "hinweis"], aus)
+
+
 # ------------------------------------------------------------------ Hauptlauf
 def mio(x):
     return None if x is None else round(x / 1e6, 3) + 0.0
@@ -348,6 +391,8 @@ def main():
                                  "beleg_menge", "konten", "hinweis"], zerlegung(mengenregeln, mengen, konten, namen))
 
     signal = personal_signale(annahmen["warnzeichen_personal"], zeilen, mengen, stamm)
+
+    oepnv()
 
     # --- 4 Mastertabelle Produkt × Hebel
     je_produkt = defaultdict(list)

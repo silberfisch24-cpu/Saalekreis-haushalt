@@ -13,3 +13,13 @@ produkt;art;befund;dokument;seite
 31211;F;Höhere Angemessenheitswerte ab 01.01.2027. Bund trägt 62,8 % der Unterkunftskosten.;HH2027_T1;72–73
 31211;E;2023 bis 2025: weniger Haushalte (−0,61 Mio. EUR), aber höhere Kosten je Haushalt (+2,87 Mio. EUR).;daten/menge_preis.csv;31211
 33111;F;Vier Zuschüsse an Träger: 74, 94, 22 und 35 TEUR.;HH2027_T1;59
+54711;E;Zahlungen an die drei Unternehmen 2021 bis 2025: +7,72 Mio. EUR. Davon trägt das Land 1,02 und der Kreis 6,70 Mio. EUR.;daten/oepnv_zerlegung.csv;Teil 1
+54711;E;PNVG 2021 bis 2025: Zahlung +2,90 Mio. EUR. Personal +2,75, Subunternehmer +0,88, übrige Kosten +0,79, bessere übrige Erträge −2,27, besseres Jahresergebnis +0,74 Mio. EUR.;daten/oepnv_zerlegung.csv;Teil 3
+54711;F;PNVG: Fahrplanleistung 4.871 Tkm (2021) → 5.044 Tkm (2025), +3,6 %. Der Anstieg ist fast nur Preis.;2024_Beschluss_HH-Plan_Teil-II-WP_Teil-2.pdf, HH2027_T2WP;11, 147
+54711;F;PNVG: Überschüsse 1,01 (2023), 1,43 (2024) und 0,87 Mio. EUR (2025). Geplant war 2025 deutlich weniger. Vertraglich steht ihr ein Gewinnaufschlag von 5 % der Kosten zu.;HH2026_T2WP, HH2027_T2WP;120 und 140, 148
+54711;E;Der Wirtschaftsplan der PNVG rechnet ab 2028 mit gleichbleibend 9,5 Mio. EUR vom Kreis. Der Kreishaushalt plant für die PNVG steigende Beträge (Konto 531500). Differenz 2030 rund 0,5 Mio. EUR.;HH2027_T2WP, HH2027_T1;164, 618
+54711;F;Eigene Entscheidungen mit Betrag: StadtLand+-Linien nach Förderende 1,3 Mio. EUR pro Jahr, Zubringer zur S 11 0,1 Mio. EUR.;HH2025_T1, HH2025_NT1;61, 12
+54711;F;Landesmittel nach § 9 ÖPNVG sind mit 3.441 TEUR fest.;HH2027_T1;69
+24111;F;Schülerbeförderung ab Schuljahr 2026/27 neu ausgeschrieben. Preis des Deutschlandtickets steigt von 63 auf 66,80 EUR.;HH2027_T1;51–52
+24111;F;Schüler nutzen seit August 2023 das Deutschlandticket, begründet durch die Satzung des Kreises.;HH2027_T2WP;155
+24111;E;2025 bis 2027: rund 3,5 Mio. EUR Mehrkosten durch höhere Kosten je Schüler, kaum durch mehr Schüler.;daten/menge_preis.csv;24111

@@ -10,15 +10,15 @@ quellenstand: original
 
 ## Kernaussage
 
-Für einen Ausgleich 2032 muss der Fehlbetrag 2027 von 35,0 Mio. EUR[^q1] in fünf gleichen Schritten auf 0 sinken; gegenüber der korrigierten Planung braucht das 36,4 Mio. EUR Verbesserung 2028 und 126,6 Mio. EUR 2032 [R][M][^q2]. Kein Maßnahmenpaket erreicht den Pfad: Ein Deckel von 2 % im Jahr auf den Zuschussbedarf lässt 2032 54,6 Mio. EUR offen, der Best Case 19,1 Mio. EUR, das sind knapp 6 Hebesatzpunkte [R] (S6a)[^q3]. Für 2027 bringt eine Haushaltssperre von 5 % nur 1,1 bis 2,3 Mio. EUR [R][^q4].
+Für einen Ausgleich 2032 muss der Fehlbetrag 2027 von 35,0 Mio. EUR[^q1] in fünf gleichen Schritten auf 0 sinken; gegenüber der korrigierten Planung braucht das 32,5 Mio. EUR Verbesserung 2028 und 105,6 Mio. EUR 2032 [R][M][^q2]. Kein Maßnahmenpaket erreicht den Pfad: Ein Deckel von 2 % im Jahr auf den Zuschussbedarf lässt 2032 33,5 Mio. EUR offen. Nur der Best Case gleicht 2032 knapp aus (+1,9 Mio. EUR) [R] (S6a). Der Ausgleich hängt ganz am Trend der Landeszuweisungen (2032 rund 21 Mio. EUR mit Zinseffekt): Erhöht das Land nicht weiter, läge der Best Case bei rund −19 Mio. EUR (Risiko E9 in Teil C) [M][^q3]. Für 2027 bringt eine Haushaltssperre von 5 % nur 1,1 bis 2,3 Mio. EUR [R][^q4].
 
-![Kein Paket erreicht 2032 den Ausgleich, der Best Case lässt rund 19 Mio. EUR offen](grafiken/C-11_1.svg)[^q5]
+![Kein Paket erreicht 2032 den Ausgleich, nur der Best Case gleicht knapp aus](grafiken/C-11_1.svg)[^q5]
 
 ## Befund
 
-- Ausgleich 2032 heißt: Der Zuschussbedarf der Fachbereiche (TH 01–09) muss von 236,8 Mio. EUR 2027 auf 206,8 Mio. EUR sinken; bei bisherigem Verlauf wären es 333,4 Mio. EUR [R][^q6].
+- Ausgleich 2032 heißt: Der Zuschussbedarf der Fachbereiche (TH 01–09) muss von 236,8 Mio. EUR 2027 auf 227,9 Mio. EUR sinken; bei bisherigem Verlauf wären es 333,4 Mio. EUR [R][^q6].
 - Der Deckel entscheidet mehr als die Einzelmaßnahmen: Zwischen 2 % und 4 % Wachstum liegen im Best Case 2032 rund 27 Mio. EUR [R][^q7].
-- Auch der Best Case lässt das Eigenkapital Ende 2032 bei −40,8 Mio. EUR [R][^q7]; die aufgelaufenen Fehlbeträge sind damit nicht abgebaut, wie § 100 KVG LSA es verlangt.
+- Im Best Case liegt das Eigenkapital Ende 2032 bei +20,6 Mio. EUR [R][^q7]; die Fehlbeträge 2028–2031 sind damit nicht abgebaut, das Eigenkapital ist kleiner als Ende 2025.
 
 ## Fragen an die Verwaltung
 
@@ -27,7 +27,7 @@ Für einen Ausgleich 2032 muss der Fehlbetrag 2027 von 35,0 Mio. EUR[^q1] in fü
 
 ## Chancen (Best Case)
 
-- Best Case (Szenario a): Stellen auf den Stand 2022 bis 2032 nur über Abgänge, 10 % Aufgabenkritik außerhalb echter Pflichten, Entgelte nach Zieldeckung, freiwillige Leistungen zusätzlich −25 % des Rests, Zuschussbedarf höchstens +2 % im Jahr; mit gut 5 Hebesatzpunkten ist der Ausgleich 2032 erreichbar [R][M][^q7]. Bestätigt sind Leuna ab 2030 und die Abgrenzung echte Pflicht als Arbeitsliste; Stellen werden frei durch die Altersabgänge laut Haushaltsplan 2027 plus 2 % sonstige Abgänge der besetzten Stellen [M]. Basis aller Maßnahmen ist Ist 2025. Voraussetzung: beschlossene Maßnahmenliste mit Betrag und Jahr, halbjährlicher Bericht (GG3, GG4, K5 in Teil 0) [KI].
+- Best Case (Szenario a): Stellen auf den Stand 2022 bis 2032 nur über Abgänge, 10 % Aufgabenkritik außerhalb echter Pflichten, Entgelte nach Zieldeckung, freiwillige Leistungen zusätzlich −25 % des Rests, Zuschussbedarf höchstens +2 % im Jahr; damit ist der Ausgleich 2032 ohne zusätzliche Hebesatzpunkte knapp erreichbar [R][M][^q7]. Bestätigt sind Leuna ab 2030 und die Abgrenzung echte Pflicht als Arbeitsliste; Stellen werden frei durch die Altersabgänge laut Haushaltsplan 2027 plus 2 % sonstige Abgänge der besetzten Stellen [M]. Basis aller Maßnahmen ist Ist 2025. Voraussetzung: beschlossene Maßnahmenliste mit Betrag und Jahr, halbjährlicher Bericht (GG3, GG4, K5 in Teil 0) [KI].
 
 [^q1]: HH2027_T1 S. 120.
 [^q2]: T19 S4b.
@@ -42,8 +42,8 @@ Für einen Ausgleich 2032 muss der Fehlbetrag 2027 von 35,0 Mio. EUR[^q1] in fü
 ### Rechenweg
 
 - Pfad [M]: −35,0 Mio. EUR (2027) linear auf 0 (2032), Schritte von 7,0 Mio. EUR. Nötige Verbesserung = Pfad minus korrigierte Planung (C-10) [R].
-- Pakete [R] (T19 S6): 1 „Dämpfen“ (Personalzuwachs halbiert, 5 % Aufgabenkritik, Entgelte) 2032 −101,7; 2 „Konsequent“ (Stellen wie 2022, 10 % Aufgabenkritik, freiwillige −50 %, Entgelte) −90,2; 3 Deckel +2 % −54,6 Mio. EUR.
-- Best Case [R] (T19 S6a, Variante B, Deckel 2 %): 2032 −19,1 Mio. EUR, im Fall c −34,5 Mio. EUR (knapp 12 Punkte). Annahmen [M] (T19 S13): Basis Ist 2025, Stellen und Entgelte mit 3,5 % je Jahr fortgeschrieben; Entgelte ohne Nachfragerückgang; Abgänge: Altersabgänge laut HH 2027 Teil 1, S. 41 (2028–2032 zusammen 97) plus 2 % sonstige Abgänge der besetzten Stellen [M]; Leuna ab 2030 im Mittel 2019–2027 = 23,3 Mio. EUR (T19 S2); bestätigt: Einstufung „echte Pflicht“ als Arbeitsliste, vom Regenschirm ausgenommen (T19 S12).
+- Pakete [R] (T19 S6): 1 „Dämpfen“ (Personalzuwachs halbiert, 5 % Aufgabenkritik, Entgelte) 2032 −80,6; 2 „Konsequent“ (Stellen wie 2022, 10 % Aufgabenkritik, freiwillige −50 %, Entgelte) −69,2; 3 Deckel +2 % −33,5 Mio. EUR.
+- Best Case [R] (T19 S6a, Variante B, Deckel 2 %): 2032 +1,9 Mio. EUR, im Fall c −13,4 Mio. EUR (4,6 Punkte). Annahmen [M] (T19 S13): Basis Ist 2025, Stellen und Entgelte mit 3,5 % je Jahr fortgeschrieben; Entgelte ohne Nachfragerückgang; Abgänge: Altersabgänge laut HH 2027 Teil 1, S. 41 (2028–2032 zusammen 97) plus 2 % sonstige Abgänge der besetzten Stellen [M]; Leuna ab 2030 im Mittel 2019–2027 = 23,3 Mio. EUR (T19 S2); bestätigt: Einstufung „echte Pflicht“ als Arbeitsliste, vom Regenschirm ausgenommen (T19 S12).
 - Sperre 2027 [R] (T19 S4a): 5 % auf 38,4 Mio. EUR Sachaufwand und freiwillige Zuschüsse außerhalb Jugend und echter Pflicht (Ist 2025, mit der korrigierten Planung auf 2027 fortgeschrieben), Wirkung 50 bis 100 %.
 
 ### Belege

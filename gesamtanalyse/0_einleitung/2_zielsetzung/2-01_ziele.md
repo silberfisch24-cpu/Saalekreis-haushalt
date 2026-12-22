@@ -11,9 +11,9 @@ Jedes der drei Ziele hat eine Prüfgröße, die in jedem Haushaltsplan und Jahre
 
 ## Die drei Ziele
 
-1. **Haushalt 2032 ausgeglichen.** Prüfgröße: ordentliches Ergebnis in Plan und Jahresabschluss. Das Ziel ist allein ein Ergebnis von mindestens 0 im Jahr 2032; zur Orientierung, ob der Weg trägt, dient ein Pfad in fünf gleichen Schritten, der keine Sparvorgabe je Jahr ist [M].[^2] Abstand heute: Plan 2027 −35,0 Mio. EUR[^q1]; 2032 nach Plan −54,6, nach korrigierter Planung −126,6 Mio. EUR [M].[^1]
+1. **Haushalt 2032 ausgeglichen.** Prüfgröße: ordentliches Ergebnis in Plan und Jahresabschluss. Das Ziel ist allein ein Ergebnis von mindestens 0 im Jahr 2032; zur Orientierung, ob der Weg trägt, dient ein Pfad in fünf gleichen Schritten, der keine Sparvorgabe je Jahr ist [M].[^2] Abstand heute: Plan 2027 −35,0 Mio. EUR[^q1]; 2032 nach Plan −54,6, nach korrigierter Planung −105,6 Mio. EUR [M].[^1]
 2. **Eigenkapital Ende 2032 nicht negativ.** Prüfgröße: Eigenkapital zum 31.12. in Plan und Jahresabschluss; da Überschuldung in keinem Jahr zulässig ist, gilt sie jährlich als „Eigenkapital ≥ 0“ (Begründung in Teil 3).[^3] Abstand heute: 162,8 Mio. EUR Ende 2025 nach Haushaltsresten [R]; wann es ohne Gegensteuern aufgezehrt ist, zeigt Teil 1.
-3. **Kreisumlage so gering und so spät wie möglich, höchstens 10 Punkte über 2027.** Prüfgröße: Hebesätze in Punkten über den Sätzen 2027 von 39 % (Schlüsselzuweisungen), 41 % (Grundsteuern, Einkommen- und Umsatzsteueranteil) und 45 % (Gewerbesteuer)[^q2]. Abstand heute: 0 Punkte; die Lücke 2032 allein über die Umlage zu schließen, verlangte rund 39 Punkte [M].[^4] Die rechtliche Abwägung steht in Abschnitt 3.2.
+3. **Kreisumlage so gering und so spät wie möglich, höchstens 10 Punkte über 2027.** Prüfgröße: Hebesätze in Punkten über den Sätzen 2027 von 39 % (Schlüsselzuweisungen), 41 % (Grundsteuern, Einkommen- und Umsatzsteueranteil) und 45 % (Gewerbesteuer)[^q2]. Abstand heute: 0 Punkte; die Lücke 2032 allein über die Umlage zu schließen, verlangte rund 32 Punkte [M].[^4] Die rechtliche Abwägung steht in Abschnitt 3.2.
 
 Was der Kreis auf diesem Weg muss und was er darf, zeigt Teil 3.
 
@@ -31,6 +31,6 @@ Was der Kreis auf diesem Weg muss und was er darf, zeigt Teil 3.
 
 - Eigenkapital heute: 168,5 − 5,7 = 162,8 Mio. EUR [R].
 - Orientierungspfad: −35,0 × (2032 − Jahr) / 5, also 2028 −28,0, 2029 −21,0, 2030 −14,0, 2031 −7,0 Mio. EUR; Eigenkapital-Tiefpunkt Ende 2031 19,7 Mio. EUR [M].
-- Punkte 2032: 1 % der Umlagegrundlagen 2027 von 287,3 Mio. EUR (HH2027_ANL3 S. 3), fortgeschrieben ≈ 3,26; 126,6 / 3,26 ≈ 39 [M].
+- Punkte 2032: 1 % der Umlagegrundlagen 2027 von 287,3 Mio. EUR (HH2027_ANL3 S. 3), fortgeschrieben ≈ 3,26; 105,6 / 3,26 ≈ 32 [M].
 
 </details>

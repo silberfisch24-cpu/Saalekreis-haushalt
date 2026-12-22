@@ -12,7 +12,7 @@ Gezählt wird nur, was die Kostensteigerung gegenüber der realistischen Rechnun
 
 ## Die sechs Regeln
 
-1. **Gemessen wird an der realistischen Rechnung.** Ausgangspunkt ist das Ist 2025. Eine Maßnahme zählt mit dem Betrag, um den sie die Kosten unter die realistische Rechnung drückt. Was der Plan 2027 schon einspart, zählt nicht noch einmal.[^q3]
+1. **Gemessen wird an der realistischen Rechnung.** Ausgangspunkt ist das Ist 2025. Eine Maßnahme zählt mit dem Betrag, um den sie die Kosten unter die realistische Rechnung drückt. Was der Plan 2027 schon einspart, zählt nicht noch einmal. Die realistische Rechnung schreibt Kosten und Landeszuweisungen nach demselben Verlauf fort, fallbezogene Einnahmen und Gebühren nicht (Teil 6).[^q3]
 2. **Die Rechtsbindung bestimmt, wie viel möglich ist.** Bei echter Pflicht legt das Gesetz die Höhe fest, dort wird nichts eingespart. Bei Pflicht mit Spielraum ist die Aufgabe fest, wie und zu welchen Kosten sie erfüllt wird, gestaltet der Kreis. Bei freiwilligen Leistungen entscheidet er auch, ob. Das Land verlangt, auch Pflichtaufgaben zu prüfen.[^q1]
 3. **Wo eine Pflicht Spielraum lässt, wirken Preis, Menge, Form und Dauer.** Das gilt für alle Pflichtleistungen, auch bei Rechtsanspruch: verhandelte Entgelte, gesteuerte Fallzahlen, günstigere Leistungsformen, kürzere Dauer. Eine Haushaltssperre oder eine pauschale Kürzung verschiebt dort nur Rechnungen.[^q4]
 4. **Die Kostenart bestimmt, wie schnell es wirkt.** Sachkosten und Zuschüsse an Dritte lassen sich ab 2028 senken, Personal nur langsam, Abschreibungen kurzfristig gar nicht. Bei freiwilligen Leistungen rechnet der beste Fall mit dem Entgeltziel und zusätzlich 25 % weniger beim übrigen Aufwand.[^1]

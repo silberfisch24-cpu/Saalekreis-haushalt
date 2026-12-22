@@ -188,6 +188,12 @@ def vergleich_plan_real():
     aus["deckungsmittel_th10"] = {"plan_2027": r(wert("B0", 2027, "deckungsmittel_th10"), 1),
                                   "plan_2032": r(wert("B0", 2032, "deckungsmittel_th10"), 1),
                                   "real_2032": r(wert("B1-a", 2032, "deckungsmittel_th10"), 1)}
+    aus["darin_kreisumlage"] = {"plan_2027": r(wert("B0", 2027, "kreisumlage"), 1), "plan_2032": r(wert("B0", 2032, "kreisumlage"), 1),
+                                "real_2032": r(wert("B1-a", 2032, "kreisumlage"), 1)}
+    aus["darin_landeszuweisungen"] = {"plan_2027": r(M["ZUW_PLAN"][2027], 1), "plan_2032": r(M["ZUW_PLAN"][2032], 1),
+                                      "real_2032": r(M["ZUW_PLAN"][2032] + M["zuw_zusatz"](2032), 1),
+                                      "hinweis": "Auftragskostenpauschale und Ergänzungszuweisungen (61111.413101, 411104–411106; "
+                                                 "HH2027_T1 S. 765); real: Plan 2027 + linearer Ist-Trend 2020–2025 [M]"}
     aus["fehlbetrag"] = {"plan_2027": r(-wert("B0", 2027, "ergebnis"), 1), "plan_2032": r(-wert("B0", 2032, "ergebnis"), 1),
                          "real_2032": r(-wert("B1-a", 2032, "ergebnis"), 1)}
     kosten = sum(wert("B1-a", 2032, s) - wert("B0", 2032, s) for s in bloecke.values())

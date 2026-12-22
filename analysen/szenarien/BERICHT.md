@@ -9,10 +9,16 @@ Die Grundlagen sind übernommen, nicht neu erhoben: T15 (Wachstum, Leuna), T7 (K
 
 ![Jahresergebnis](out/t19_ergebnis.svg)
 
-> **Stand 21.12.2026 (gilt vor dem Text unten):** Die korrigierte Planung enthält jetzt Zinsen von 3 % auf den ganzen Kassenkredit
-> (auch den, den schon der Plan braucht; 2032 10,4) und den Unterhaltsvorschuss-Rückgriff nach Ist 2025 (0,9 statt 2,3) [M].
-> Damit: B1-a 2028 −64,4, 2030 −89,3, 2032 −126,6 (Fall c −141,9); Eigenkapital Ende 2032 −378,0. Best Case B 2032 −19,1 (5,9 Punkte),
-> Pakete 1/2/3 2032 −101,7 / −90,2 / −54,6. Maßgeblich sind die Tabellen in `out/TABELLEN.md`; ältere Zahlen im Fließtext werden in der Schlussredaktion angeglichen.
+> **Stand 22.12.2026 (gilt vor dem Text unten):** Die korrigierte Planung schreibt jetzt auch die Landeszuweisungen nach Trend fort
+> (Vorgabe 22.12.2026: Kosten und Zuweisungen gleich behandeln). Auftragskostenpauschale und Ergänzungszuweisungen wachsen ab dem
+> Plan 2027 um 4,0 Mio. EUR im Jahr wie 2020–2025 (2032 +19,5); die Schlüsselzuweisung bleibt beim Plan (Steuerkraft), fallbezogene
+> Erträge und Gebühren bleiben unverändert. Personal, Jugend und Soziales werden in Prozent fortgeschrieben, weil sie Jahr für Jahr
+> gleichmäßig gewachsen sind; die Zuweisungen als fester Betrag, weil das Land sie in Stufen (2022, 2024) erhöht hat und ein
+> Prozentsatz diese Sprünge jedes Jahr neu aufzinsen würde (wie bei den übrigen Bereichen). Spanne in `out/TABELLEN.md` S4c:
+> 2032 −89,5 bis −126,6. Seit 21.12. enthalten: 3 % Zins auf den ganzen Kassenkredit (2032 8,9), Unterhaltsvorschuss-Rückgriff nach Ist 2025.
+> Damit: B1-a 2028 −60,5, 2030 −77,2, 2032 −105,6 (Fall c −120,9); Eigenkapital Ende 2029 −43,0, Ende 2032 −316,5. Best Case B 2032 +1,9
+> (ohne Hebesatzpunkte), Pakete 1/2/3 2032 −80,6 / −69,2 / −33,5. Maßgeblich sind die Tabellen in `out/TABELLEN.md`; ältere Zahlen im
+> Fließtext werden in der Schlussredaktion angeglichen.
 
 ## Kernaussage
 

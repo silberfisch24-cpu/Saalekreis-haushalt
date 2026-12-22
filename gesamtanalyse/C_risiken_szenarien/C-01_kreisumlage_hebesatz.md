@@ -27,7 +27,7 @@ Die Kreisumlage bringt 2027 123,7 Mio. EUR[^q1] bei Hebesätzen, die seit 2011 u
 
 ## Chancen (Best Case)
 
-- Erst die Aufwandsseite, dann die Umlage (K4 und K2 in Teil 0): Im Best Case genügen 2032 knapp 5 Punkte statt rund 36 ohne Maßnahmen [R] (S6a; siehe C-11)[^q8]. Ein Konsolidierungskonzept, das Eigenleistung und Umlage getrennt ausweist, macht eine maßvolle Erhöhung gegenüber den Gemeinden begründbar [KI].
+- Erst die Aufwandsseite, dann die Umlage (K4 und K2 in Teil 0): Im Best Case genügen 2032 0 Punkte statt rund 32 ohne Maßnahmen [R] (S6a; siehe C-11)[^q8]. Ein Konsolidierungskonzept, das Eigenleistung und Umlage getrennt ausweist, macht eine maßvolle Erhöhung gegenüber den Gemeinden begründbar [KI].
 
 [^q1]: HH2027_ANL3 S. 3.
 [^q2]: HH2027_T1 S. 9; seit 2011: HH2027_ANL3 S. 2, T7 B150.

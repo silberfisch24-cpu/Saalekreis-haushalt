@@ -10,7 +10,7 @@ quellenstand: original
 
 ## Kernaussage
 
-Der Finanzmittelbestand fällt von 109,2 Mio. EUR Ende 2025 auf −85,1 Mio. EUR Ende 2030[^q1]; 92 % des Rückgangs kommen aus der laufenden Verwaltung, nicht aus Investitionen [R][^q2]. Ab 2028 bezahlt der Kreis laufende Ausgaben mit Kassenkrediten, und 2030 liegt der Bedarf nur noch 9,6 Mio. EUR unter der Genehmigungsgrenze des § 110 Abs. 3 KVG LSA [R]. Wachsen die Kosten weiter wie bisher, steigt der Kassenkredit bis Ende 2032 auf 413,1 Mio. EUR und kostet dann rund 12,4 Mio. EUR Zinsen im Jahr [M].
+Der Finanzmittelbestand fällt von 109,2 Mio. EUR Ende 2025 auf −85,1 Mio. EUR Ende 2030[^q1]; 92 % des Rückgangs kommen aus der laufenden Verwaltung, nicht aus Investitionen [R][^q2]. Ab 2028 bezahlt der Kreis laufende Ausgaben mit Kassenkrediten, und 2030 liegt der Bedarf nur noch 9,6 Mio. EUR unter der Genehmigungsgrenze des § 110 Abs. 3 KVG LSA [R]. Wachsen die Kosten weiter wie bisher, steigt der Kassenkredit bis Ende 2032 auf 351,6 Mio. EUR und kostet dann rund 10,5 Mio. EUR Zinsen im Jahr [M].
 
 ![Ab 2028 bezahlt der Kreis laufende Ausgaben mit Kassenkrediten](grafiken/B-04_1.svg)[^q3]
 
@@ -24,12 +24,12 @@ Der Finanzmittelbestand fällt von 109,2 Mio. EUR Ende 2025 auf −85,1 Mio. EUR
 |---|---:|---:|---:|---:|---:|---:|---:|
 | Plan HH 2027: Kassenkredit | 0,0 | 7,2 | 40,4 | 85,1 | 133,1 | 184,4 | |
 | Zinsen 3 % | 0,0 | 0,2 | 1,2 | 2,6 | 4,0 | 5,5 | 13,5 |
-| Korrigierte Planung: Kassenkredit | 0,0 | 31,1 | 99,7 | 185,8 | 289,8 | 413,1 | |
-| Zinsen 3 % | 0,0 | 0,9 | 3,0 | 5,6 | 8,7 | 12,4 | 30,6 |
-| Dämpfung ab 2028 (3,5 %): Kassenkredit | 0,0 | 0,0 | 10,8 | 19,9 | 29,8 | 30,6 | |
-| Zinsen 3 % | 0,0 | 0,0 | 0,3 | 0,6 | 0,9 | 0,9 | 2,7 |
+| Korrigierte Planung: Kassenkredit | 0,0 | 27,2 | 87,9 | 161,8 | 249,3 | 351,6 | |
+| Zinsen 3 % | 0,0 | 0,8 | 2,6 | 4,9 | 7,5 | 10,5 | 26,3 |
+| Dämpfung ab 2028 (3,5 %): Kassenkredit | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | |
+| Zinsen 3 % | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |
 
-- **Folgen [E]:** Der Höchstbetrag für Kassenkredite in der Satzung 2027 liegt bei 20,0 Mio. EUR;[^q8] nach Plan wird er ab 2029 überschritten, nach der korrigierten Planung schon 2028. Nach der korrigierten Planung übersteigt der Kassenkredit 2029 auch die Grenze des § 110 Abs. 3 KVG LSA (92,8 Mio. EUR), ab der die Aufsicht zustimmen muss [R]. Jeder Prozentpunkt mehr Zins kostet 2032 nach korrigierter Planung weitere 4,1 Mio. EUR [M]. Die Zinsen schmälern das Ergebnis und erhöhen den Kassenkredit weiter. Auch mit Dämpfung ab 2028 bleibt Ende 2032 ein Kassenkredit von rund 31 Mio. EUR, der erst mit späteren Überschüssen abgebaut wird [M].
+- **Folgen [E]:** Der Höchstbetrag für Kassenkredite in der Satzung 2027 liegt bei 20,0 Mio. EUR;[^q8] nach Plan wird er ab 2029 überschritten, nach der korrigierten Planung schon 2028. Nach der korrigierten Planung übersteigt der Kassenkredit 2030 auch die Grenze des § 110 Abs. 3 KVG LSA, ab der die Aufsicht zustimmen muss; 2029 liegt er mit 87,9 Mio. EUR knapp darunter (Grenze 92,8 Mio. EUR) [R]. Jeder Prozentpunkt mehr Zins kostet 2032 nach korrigierter Planung weitere 3,5 Mio. EUR [M]. Die Zinsen schmälern das Ergebnis und erhöhen den Kassenkredit weiter. Mit Dämpfung ab 2028 braucht der Kreis bis 2032 keinen Kassenkredit [M].
 - Die Prognosen lagen bisher zu tief: Für Ende 2025 erwarteten die Pläne 30,2 und 38,4 Mio. EUR[^q6], tatsächlich waren es 109,2 Mio. EUR, vor allem wegen nicht abgeflossener Investitionsmittel (Übertrag 51,3 Mio. EUR)[^q7].
 
 ## Fragen an die Verwaltung
@@ -41,7 +41,7 @@ Der Finanzmittelbestand fällt von 109,2 Mio. EUR Ende 2025 auf −85,1 Mio. EUR
 
 - Der Saldo der laufenden Verwaltung folgt dem Jahresergebnis; jede Ergebnisverbesserung wirkt fast eins zu eins auf die Liquidität [KI]. Ein unterjähriger Liquiditätsbericht an den Finanzausschuss, sofort bei wesentlicher Verschlechterung, macht den Zeitpunkt sichtbar (GG4 in [Teil 0](../0_massstab/MASSSTAB.md)).
 
-[^1]: Kassenkredit = negativer Finanzmittelbestand zum Jahresende; Start Ende 2025 mit 109,2 Mio. EUR, Investitionen und Finanzierung wie Plan, 2031/2032 wie 2030. Dämpfung wie Teil 1, Abschnitt 1.2. Die Zinsen sind hier auf den Stand zum Jahresende gerechnet; die korrigierte Planung rechnet mit dem Jahresmittel (2032: 10,4 Mio. EUR) und enthält sie im Jahresergebnis.
+[^1]: Kassenkredit = negativer Finanzmittelbestand zum Jahresende; Start Ende 2025 mit 109,2 Mio. EUR, Investitionen und Finanzierung wie Plan, 2031/2032 wie 2030. Dämpfung wie Teil 1, Abschnitt 1.2. Die Zinsen sind hier auf den Stand zum Jahresende gerechnet; die korrigierte Planung rechnet mit dem Jahresmittel (2032: 8,9 Mio. EUR) und enthält sie im Jahresergebnis.
 
 [^q1]: HH2027_T1 S. 122.
 [^q2]: T9 A2.

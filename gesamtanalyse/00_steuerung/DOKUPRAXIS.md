@@ -33,7 +33,7 @@ Die Arbeitsweise (Prüfung, Merge, Sparregeln, Regelvorschläge, Rückwirkung ne
   - schon im Plan enthalten (dann zählt nur der Teil darüber)
   - überholt (dann wird neu gerechnet oder gestrichen)
 - **B2 Trend und Stabilität.** Zeitreihen reichen von 2020 bis 2025, wo vorhanden ab 2016. Ansatz 2026 und Plan 2027 werden gestrichelt dazugestellt. Verschiebungen werden vorher bereinigt, Brüche nicht überbrückt.
-- **B3 Grundrechnung** am Anfang jeder Analyse: Gesamtkosten und Zuschuss, Ist 2020 und 2025, Steigerung gesamt und pro Jahr. Der **Zuschuss** gilt überall nach interner Leistungsverrechnung (Zeile 25). Lücken werden geschlossen über (ü) oder „–“. Es gibt keine Doppelrechnung.
+- **B3 Grundrechnung** am Anfang jeder Analyse: Gesamtkosten und Zuschuss, Ist 2020 und 2025, Steigerung gesamt und pro Jahr. Der **Zuschuss** gilt überall nach interner Leistungsverrechnung (Zeile 25). Lücken werden geschlossen über (ü) oder „–“. Vorläufige Werte (Ist vor Jahresabschluss, etwa Ist 2019/2020 aus den Planentwürfen) tragen (v) hinter dem Wert und in der Notiz, z. B. „zuschuss: 23,8099 (v) | 35,5854“. Es gibt keine Doppelrechnung.
 - **B4 Hebel je Rechtsbindung und Kostenart.**
   - Echte Pflicht: 0.
   - Pflicht mit Spielraum und Rechtsanspruch: Wirkung gegenüber dem Trendpfad über Preis, Menge, Form und Dauer. Ein Plan über dem erwartbaren Ist ist nur ein Befund ohne Betrag.

@@ -1,0 +1,41 @@
+{
+ "status": "vorläufig",
+ "eingang_teil_d": null,
+ "parameter": {
+  "personal_2032": {
+   "realistisch": 14.4,
+   "best": 20.2
+  },
+  "personal_jahre": null,
+  "kreisumlage_punkte": {
+   "realistisch": {
+    "2028": 4,
+    "2029": 4,
+    "2030": 7,
+    "2031": 7,
+    "2032": 10
+   },
+   "best": {
+    "2028": 0,
+    "2029": 0,
+    "2030": 0,
+    "2031": 0,
+    "2032": 0
+   },
+   "best mit Kreisumlage": {
+    "2028": 4,
+    "2029": 4,
+    "2030": 7,
+    "2031": 7,
+    "2032": 10
+   }
+  },
+  "kreisumlage_hoechstens": 10,
+  "investitionen": {
+   "realistisch": "realistisch",
+   "best": "Best Case"
+  }
+ },
+ "faelle": {},
+ "bereinigung_kultur_personal": {}
+}

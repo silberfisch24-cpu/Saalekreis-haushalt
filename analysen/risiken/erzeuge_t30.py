@@ -265,6 +265,24 @@ risiko('E7', 'E', 'Klinikum zahlt das Liquiditätsdarlehen nicht zurück', 'nein
        f'und {de(kl_inv, 2)} Mio. EUR Investitionen ohne gesicherte Finanzierung; ohne Rückzahlung ist das Darlehen 2029 '
        'abzuschreiben (einmalig).', 'HH2027_T2WP S. 79, 80, 87', 'Rückzahlung unterstellt')
 
+# Finanzausgleich des Landes: Leistungen nach FAG im Plan (TH 10, S. 765), ab 2030 konstant fortgeschrieben
+FAG_KONTEN = {'411101': 'Schlüsselzuweisung', '411104': 'Ergänzungszuweisung Hilfe zur Erziehung',
+              '411105': 'Ergänzungszuweisung Schülerbeförderung', '411106': 'Ergänzungszuweisung Kreisstraßen',
+              '413101': 'Auftragskostenpauschale'}
+fag = {k: {j: wert('61111.' + k, j)[0] for j in (2025, 2027, 2028, 2029, 2030)} for k in FAG_KONTEN}
+fag_summe = {j: sum(fag[k][min(j, 2030)] for k in FAG_KONTEN) for j in JAHRE}
+pruefe(abs(fag['413101'][2027] - 34.01) < 0.01 and abs(fag['411104'][2027] - 10.46) < 0.01, 'FAG-Konten S. 765 geändert')
+F['fag']['leistungen'] = {FAG_KONTEN[k]: fag[k] for k in FAG_KONTEN}
+FAG_KUERZUNG = 0.05  # [A] Kürzung aller FAG-Leistungen um 5 % ab 2028; 2018–2025 wurde keine nominal gekürzt
+fag_hi = {j: fag_summe[j] * FAG_KUERZUNG for j in JAHRE}
+risiko('E8', 'E', 'Land kürzt die Leistungen aus dem Finanzausgleich', 'nein', 'niedrig', null, fag_hi,
+       f'Der Plan setzt die Leistungen nach FAG bis 2030 fast konstant an ({de(fag_summe[2028])} Mio. EUR 2028: '
+       'Schlüsselzuweisung, Auftragskostenpauschale, Ergänzungszuweisungen); das Realszenario übernimmt sie, die Kosten wachsen. '
+       'Tritt ein, wenn das Land die Finanzausgleichsmasse kürzt; gerechnet mit 5 % ab 2028. Auftragskostenpauschale und '
+       'Ergänzungszuweisungen wurden 2018–2025 nie gekürzt, nur in Stufen erhöht (2022, 2024); 2021 hielt die Aufsicht die '
+       'FAG-Ansätze aber für rund 12,5 Mio. EUR zu hoch. Unabhängig von E3 und E6 (Steuerkraft).',
+       'HH2027_T1 S. 765 (Konten 411101, 411104–411106, 413101); Haushalte 2020–2026 Gesamtplan TH 10', 'fast konstant fortgeschrieben')
+
 # Gruppe P – politische Risiken (nicht im Realszenario; Fortführung wahrscheinlicher als Beendigung)
 FP = os.path.join(ROOT, 'gesamtanalyse', 'V_vermoegen', 'eingabe', 'foerderprojekte_2027.csv')
 
@@ -440,7 +458,7 @@ for k, v in FAELLE.items():
     L.append(f'| {k} | ' + ' | '.join(de(v[j]) for j in JAHRE) + f' | {de(sum(v.values()))} |')
 L += ['', 'Plan = Finanzplanung HH 2027, 2031/32 fortgeschrieben (T19 B0). Realszenario = T19 B1-a (Trends fortgeschrieben, '
       'Kassenkreditzins 3 %, Unterhaltsvorschuss nach Ist). Realszenario + Fortführung = zusätzlich die politischen Risiken '
-      '„hoch“ und „mittel“ (P1–P3) oben. Ungünstig = zusätzlich alle erhöhten Risiken (E1–E7) oben. '
+      '„hoch“ und „mittel“ (P1–P3) oben. Ungünstig = zusätzlich alle erhöhten Risiken (E1–E8) oben. '
       'Zusätze mit 3 % Kassenkreditzins aufgezinst.', '',
       '## R4 Eigenkapital 31.12. [R]', '', '| Fall | ' + ' | '.join(map(str, JAHRE)) + ' | negativ ab |',
       '|---|' + '---:|' * len(JAHRE) + '---|']

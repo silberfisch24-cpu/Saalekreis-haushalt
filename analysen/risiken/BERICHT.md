@@ -4,7 +4,7 @@
 
 ## Kernaussage
 
-Die mittelfristige Finanzplanung (HH 2027, Planjahre 2028–2030) bildet die großen Risiken nicht ab. Sie rechnet ab 2028 mit einer Kostenbremse, die es im Ist nie gab, ohne Zinsen für Kassenkredite und ohne Puffer [E][^1]. Das Realszenario schreibt die Trends fort und rechnet die automatischen Folgen mit. Danach fehlen 2032 statt der geplanten 55 rund 127 Mio. EUR, und das Eigenkapital ist Ende 2029 aufgebraucht, nach Plan Ende 2030 [R][^2]. Führt der Kreistag Schulsozialarbeit, Förderprojekte und die Stützung des Klinikums fort, was heute wahrscheinlicher ist als ihr Ende, sind es rund 134 Mio. EUR. Treten zusätzlich alle erhöhten Risiken ein, rund 164 Mio. EUR [R].
+Die mittelfristige Finanzplanung (HH 2027, Planjahre 2028–2030) bildet die großen Risiken nicht ab. Sie rechnet ab 2028 mit einer Kostenbremse, die es im Ist nie gab, ohne Zinsen für Kassenkredite und ohne Puffer [E][^1]. Das Realszenario schreibt die Trends fort und rechnet die automatischen Folgen mit. Danach fehlen 2032 statt der geplanten 55 rund 127 Mio. EUR, und das Eigenkapital ist Ende 2029 aufgebraucht, nach Plan Ende 2030 [R][^2]. Führt der Kreistag Schulsozialarbeit, Förderprojekte und die Stützung des Klinikums fort, was heute wahrscheinlicher ist als ihr Ende, sind es rund 134 Mio. EUR. Treten zusätzlich alle erhöhten Risiken ein, rund 168 Mio. EUR [R].
 
 ![Im Realszenario fehlen 2032 rund 127 statt 55 Mio. EUR](out/t30_faelle_2032.svg)
 
@@ -65,6 +65,7 @@ Vom Anstieg im Ist-Trend bis 2032 nimmt der Plan nur einen Teil auf: Personal 32
 | E4 | Umlagegrundlagen der übrigen Gemeinden −5 % | nein | niedrig | 0–6,6 | Nur bei breiter Rezession: Die Grundlagen wuchsen 2019–2026 um 4,7 % im Jahr [F]. |
 | E5 | Asylpauschale des Landes nicht auskömmlich | nein | mittel | 0–1,8 | Das Land bleibt bei 13.500 EUR je Person, die Kosten liegen bei 14.652,85 EUR [F][^8]. |
 | E6 | Schlüsselzuweisung und Übergangs-FAG | nein | mittel | 2028/29: 5,0; 2032: 1,0 | Der Plan erhöht die Zuweisung von 21,0 auf 26,0 Mio. EUR ohne Herleitung. Ein FAG für 2027 fehlt [F][^10]. |
+| E8 | Land kürzt die Leistungen aus dem Finanzausgleich | nein | niedrig | 3,6–3,8 im Jahr | Der Plan setzt Schlüsselzuweisung, Auftragskostenpauschale und Ergänzungszuweisungen bis 2030 fast konstant an (75,4 Mio. EUR 2028). Gerechnet mit 5 % Kürzung ab 2028 [A]. Pauschale und Ergänzungszuweisungen wurden 2018–2025 nie gekürzt [F][^25]. Unabhängig von E3 und E6. |
 | E7 | Klinikum zahlt das Liquiditätsdarlehen nicht zurück | nein | mittel | 2029: 10 einmalig | Das Darlehen des Kreises über 10 Mio. EUR läuft Ende 2029 aus. Der Wirtschaftsplan zeigt Fehlbeträge und 31,75 Mio. EUR Investitionen ohne gesicherte Finanzierung [F][^11]. |
 | **P** | **politische Risiken** | | | | |
 | P1 | Schulsozialarbeit nach Ende ESF+ weiterführen | nein | hoch | 0–3,3 | siehe unten |
@@ -98,12 +99,12 @@ Der Landrat bereitet die Beschlüsse vor und legt sie mit dem Haushaltsentwurf v
 | Finanzplanung | 40,5 | 48,0 | 54,6 | 239,0 | −149,3 | 2030 |
 | Realszenario | 64,4 | 89,3 | 126,6 | 467,7 | −378,0 | 2029 |
 | Realszenario + Fortführung | 68,3 | 96,2 | 134,2 | 499,9 | −410,2 | 2029 |
-| ungünstig | 80,8 | 118,2 | 163,9 | 614,4 | −524,7 | 2029 |
+| ungünstig | 84,6 | 122,0 | 167,9 | 633,9 | −544,2 | 2029 |
 
 So sind die Fälle gebildet [R][A]:
 - **Realszenario:** Trends fortgeschrieben, Kassenkreditzins 3 %, Unterhaltsvorschuss nach Ist (T19 B1-a).
 - **Realszenario + Fortführung:** zusätzlich die politischen Risiken P1–P3.
-- **Ungünstig:** zusätzlich alle erhöhten Risiken E1–E7 voll.
+- **Ungünstig:** zusätzlich alle erhöhten Risiken E1–E8 voll.
 
 Zusätzliche Fehlbeträge werden mit 3 % Kassenkreditzins aufgezinst. Einzeln je Risiko: `out/TABELLEN.md` R7.
 
@@ -123,6 +124,7 @@ Diese Risiken bedrohen nicht die Lücke, sondern den Weg zu ihrer Schließung [E
 ## Gegenrisiken
 
 - Das Ist lag 2019–2025 im Mittel 11,7 Mio. EUR besser als der Plan, vor allem durch nicht verausgabte Mittel. Dieses Polster schrumpft seit 2024 [F][^18]. Es ist in keinem Fall eingerechnet und verschiebt die Fälle um höchstens diesen Betrag.
+- Finanzausgleich: Das Land hat Auftragskostenpauschale und Ergänzungszuweisungen in Stufen erhöht, von 27,6 (2018) auf 47,9 Mio. EUR (2025), rund 2,9 Mio. EUR im Jahr [F][^25]. Plan und Realszenario setzen sie bis 2032 fast konstant an. Erhöht das Land weiter wie bisher, wären es 2032 rund 14 Mio. EUR mehr [E]. Rechnet man die Schlüsselzuweisung nach dem Leuna-Modell (T19) statt nach dem Plan, sinkt der Fehlbetrag 2032 um 4,0 bis 7,7 Mio. EUR [R]. Beides ist nicht beschlossen und nicht eingerechnet.
 - Der Teil der übrigen Bereiche (A4), der aus der Werterhaltung stammt, ist steuerbar. Bleibt die Werterhaltung auf dem Planniveau, entfällt A4 bis zur Untergrenze. Der Substanzverlust wird dann aber nicht im Haushalt sichtbar, sondern an Gebäuden und Straßen [E].
 
 ## Gegenprobe: Werterhaltung und Förderende im Trend oder zusätzlich?
@@ -147,7 +149,7 @@ Die Förderprojekte stecken nicht im Trend und zählen als politische Risiken P1
 
 Für die Gesamtanalyse [E]:
 1. Die Werterhaltung aus Teil V ist ab 2029 kein Zuschlag auf die Lücke, sondern ein benannter Teil der übrigen Bereiche (Gegenprobe oben). Nur 2028 bleiben bis 4,4 Mio. EUR zusätzlich. In der Abschlussrechnung gehört sie deshalb als benannter Teil in den Balken der übrigen Bereiche, nicht als eigener Balken obendrauf.
-2. Über die Lücke des Realszenarios gehört ein Risikoband: Fortführung politischer Leistungen rund 8 Mio. EUR, dazu erhöhte Risiken bis rund 30 Mio. EUR im Jahr. Für das Eigenkapital bedeutet das ein Band statt einer Linie.
+2. Über die Lücke des Realszenarios gehört ein Risikoband: Fortführung politischer Leistungen rund 8 Mio. EUR, dazu erhöhte Risiken bis rund 34 Mio. EUR im Jahr. Für das Eigenkapital bedeutet das ein Band statt einer Linie.
 3. Neu und bisher nirgends behandelt ist das Klinikum (Beteiligungen, E-13). Mit Stützung und Darlehen ist es zusammen mit der Schulsozialarbeit das größte Einzelrisiko außerhalb des Realszenarios.
 
 Für die Haushaltsplanung 2028 [E]:
@@ -190,3 +192,4 @@ Für die Haushaltsplanung 2028 [E]:
 [^22]: HH2027_T1 S. 37 (Tarif und Fluktuation), S. 92 (Deckungsreserve), S. 93 (Tarif Finanzplanung), S. 767 (Konto 501999 Personaldeckungsreserve, 551701, 461700).
 [^23]: T19 `out/t19_szenarien.csv`: Anstieg 2027–2032 je Block in B0 (Plan) und B1-a (Realszenario).
 [^24]: T30 `out/TABELLEN.md` R7 (je Risiko oben, mit 3 % aufgezinst); Entscheidungstermine nach Förderende laut Projektliste T26 und Wirtschaftsplan Klinikum (HH2027_T2WP S. 79–80).
+[^25]: HH2027_T1 S. 765 (Konten 411101, 411104–411106, 413101); Ist 2018–2024: HH2020_HP S. 690, HH2021_E S. 709, HH2022_E S. 707, HH2023_HP S. 727, HH2024_HP S. 767, HH2025_T1 S. 773, HH2026_T1 S. 769; Leuna-Modell T19 (PR #377).

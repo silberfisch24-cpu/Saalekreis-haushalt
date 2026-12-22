@@ -8,7 +8,7 @@ quellenstand: original
 
 ## Kernaussage
 
-Wie groß die Lücke 2032 wird, hängt vor allem an fünf Annahmen. Setzt man eine davon günstiger oder ungünstiger an, ändert sich das Ergebnis 2032 um höchstens 15 Mio. EUR, bei einer Lücke von 106 Mio. EUR. Auch im günstigen Fall bleiben über 90 Mio. EUR Lücke [M]. In jeder Rechnung ist das Eigenkapital Ende 2029 aufgebraucht.
+Wie groß die Lücke 2032 wird, hängt vor allem an fünf Annahmen. Setzt man eine davon günstiger oder ungünstiger an, ändert sich das Ergebnis 2032 um höchstens 15 Mio. EUR, bei einer Lücke von 104 Mio. EUR. Auch im günstigen Fall bleiben über 90 Mio. EUR Lücke [M]. In jeder Rechnung ist das Eigenkapital Ende 2029 aufgebraucht.
 
 ## Die fünf Annahmen
 
@@ -16,7 +16,7 @@ Wie groß die Lücke 2032 wird, hängt vor allem an fünf Annahmen. Setzt man ei
 2. **Die Einnahmen entwickeln sich wie bisher.** Damit rechnet das Grundmodell. Auftragskostenpauschale und Ergänzungszuweisungen des Landes steigen wie 2020–2025 um rund 4 Mio. EUR im Jahr, gleichmäßig verteilt, weil offen ist, wann das Land erhöht. Die Schlüsselzuweisung folgt der Steuerkraft der Gemeinden und wird nicht fortgeschrieben. Verliert Leuna dauerhaft 20 Mio. EUR Gewerbesteuer, fehlen 2032 weitere 8,7 Mio. EUR. Zahlen auch die übrigen Gemeinden 5 % weniger Umlage, sind es 15,3 Mio. EUR [M].
 3. **Leuna zahlt ab 2030 wieder rund 23 Mio. EUR Kreisumlage im Jahr.** So viel war es im Schnitt der Jahre 2019 bis 2027, ohne das Ausnahmejahr 2025 [R].[^2] Fünf Mio. EUR mehr oder weniger ändern das Ergebnis 2032 um gut 5 Mio. EUR [M].
 4. **Die Jugendhilfe allein wächst um 7,4 % im Jahr.** Ein Prozentpunkt mehr oder weniger macht 2032 rund 4,6 Mio. EUR aus [M]. Vorbeugung ist nicht als Einsparung eingerechnet, weil sie erst nach Jahren wirkt.
-5. **Für den ganzen Kassenkredit fallen 3 % Zins an, wie heute üblich.** Der Plan setzt dafür nichts an. Das kostet 2032 rund 8,9 Mio. EUR; bei 5 % wären es 6,3 Mio. EUR mehr [M].
+5. **Für den ganzen Kassenkredit fallen 3 % Zins an, wie heute üblich.** Der Plan setzt dafür nichts an. Das kostet 2032 rund 8,7 Mio. EUR; bei 5 % wären es 6,2 Mio. EUR mehr [M].
 
 ## Plan und realistische Rechnung im Vergleich
 
@@ -28,9 +28,9 @@ Beide Rechnungen beginnen beim Plan 2027. Der Plan gilt bis 2030 unverändert un
 | Jugendhilfe ohne Personal | 62,8 | 82,2 | 92,1 | +7,4 % im Jahr |
 | Soziales ohne Personal | 34,8 | 36,7 | 52,9 | +8,75 % im Jahr |
 | übrige Bereiche ohne Personal | 56,9 | 58,9 | 79,4 | +4,5 Mio. EUR im Jahr |
-| Zinsen Kassenkredit | – | – | 8,9 | 3 % |
+| Zinsen Kassenkredit | – | – | 8,7 | 3 % |
 | Landeszuweisungen (Einnahme) | 49,2 | 49,6 | 69,2 | +4,0 Mio. EUR im Jahr |
-| **Fehlbetrag** | **35,0** | **54,6** | **105,6** | |
+| **Fehlbetrag** | **35,0** | **54,6** | **104,3** | |
 
 Personal, Jugend und Soziales werden in Prozent fortgeschrieben, weil sie Jahr für Jahr gleichmäßig gewachsen sind; die Landeszuweisungen als fester Betrag, weil das Land sie in Stufen (2022, 2024) erhöht hat. Einnahmen, die an Fälle gebunden sind, und Gebühren werden nicht fortgeschrieben. Bei der Kreisumlage rechnet die realistische Rechnung 2028 und 2029 mit weniger aus Leuna [M].[^4] Befristete Stellen sind nicht einzeln gerechnet: Sie stehen im Plan 2027 und damit im Startwert, und der Personaltrend enthält auch den Stellenzuwachs der letzten Jahre. Die Rechnung unterstellt also, dass sie bleiben; von den Stellen, deren Befristung 2024 bis 2026 endete, blieben zwei von drei. Zusätzlich zählt nur wegfallende Förderung (Teil C). Der Plan zieht ihr Auslaufen nach 2027 ebenfalls nicht als Einsparung ab; er setzt beim Personal nur rund 2 % im Jahr für Tarife an, nach eigener Aussage „kaum ausreichend“ [E].[^5]
 
@@ -38,10 +38,10 @@ Personal, Jugend und Soziales werden in Prozent fortgeschrieben, weil sie Jahr f
 
 Die korrigierte Planung ist das Realszenario dieses Konzepts. Sie schreibt fort, was sich bisher gezeigt hat, und rechnet ein, was ohne neue Entscheidung von selbst eintritt.
 
-- **Enthalten:** die Kosten und die Zuweisungen des Landes wie im Verlauf 2020 bis 2025, auch beim Unterhaltsvorschuss und beim Erhalt von Gebäuden und Straßen; die Einnahmen wie bisher mit dem Einbruch bei Leuna 2028 und 2029; die Zinsen für Kassenkredite zum heutigen Satz.
-- **Nicht enthalten:** erhöhte Risiken, etwa höhere Tarifabschlüsse, höhere Zinsen oder schwächere Einnahmen; und Kosten, die erst durch eine politische Entscheidung entstehen, etwa die Fortführung der Schulsozialarbeit nach dem Ende der Förderung oder Zahlungen an das Klinikum. Ebenfalls nicht enthalten ist ein neuer Sprung der Gewerbesteuer in Leuna wie 2025: Er ist nicht planbar. Solche Fortführungen sind heute wahrscheinlicher als ein Ende; der Kreistag entscheidet darüber ab dem Haushalt 2028.
+- **Enthalten:** die Kosten und die Zuweisungen des Landes wie im Verlauf 2020 bis 2025, auch beim Unterhaltsvorschuss und beim Erhalt von Gebäuden und Straßen; die Einnahmen wie bisher mit dem Einbruch bei Leuna 2028 und 2029; die Zinsen für Kassenkredite zum heutigen Satz; die Investitionen wie im Haushalt 2027. Die freien 23,9 Mio. EUR Bundesmittel setzt der Kreis vollständig für bisher nicht geförderte Vorhaben ein; die geplanten Investitionskredite sinken von 46,0 auf 22,1 Mio. EUR, das Ergebnis 2032 steigt um 1,1 Mio. EUR. Investitionsbedarf nach 2030 bildet das Modell nicht ab.[^6]
+- **Nicht enthalten:** erhöhte Risiken, etwa höhere Tarifabschlüsse, höhere Zinsen oder schwächere Einnahmen; und Kosten, die erst durch eine politische Entscheidung entstehen, etwa die Fortführung der Schulsozialarbeit nach dem Ende der Förderung oder Zahlungen an das Klinikum, ebenso höhere Kosten der Förderschule, deren Standort und Preis offen sind. Ebenfalls nicht enthalten ist ein neuer Sprung der Gewerbesteuer in Leuna wie 2025: Er ist nicht planbar. Solche Fortführungen sind heute wahrscheinlicher als ein Ende; der Kreistag entscheidet darüber ab dem Haushalt 2028.
 
-Führt der Kreis diese Leistungen fort, fehlen 2032 rund 113 statt 106 Mio. EUR; treten zusätzlich alle erhöhten Risiken ein, rund 167 Mio. EUR [M]. Jedes Risiko mit Betrag, Einschätzung und Entscheidungszeitpunkt steht in der Risikoanalyse (Teil C).
+Führt der Kreis diese Leistungen fort, fehlen 2032 rund 112 statt 104 Mio. EUR; treten zusätzlich alle erhöhten Risiken ein, rund 166 Mio. EUR [M]. Jedes Risiko mit Betrag, Einschätzung und Entscheidungszeitpunkt steht in der Risikoanalyse (Teil C).
 
 Bewusst streng ist nur ein Punkt: In den übrigen Bereichen wachsen die Kosten nach dem bisherigen Verlauf und nicht nach dem Plan (Abschnitt 1.1). Alle Annahmen stehen in Anhang 3.
 
@@ -49,6 +49,7 @@ Wie der Kreis gegensteuern kann, zeigt Teil D.
 
 [^1]: Aus den Jahren 2020 bis 2023 fortgeschrieben, lag der Verlauf für 2025 um 15,6 Mio. EUR zu niedrig: Personal 4,9, Jugendhilfe 5,3, Soziales 5,4 Mio. EUR (Anhang 3).
 [^2]: Kreisumlage je Gemeinde aus den Haushaltsplänen 2019–2027; 2028 laut Schreiben der Kreisverwaltung vom 07.12.2026, 2029 nach Leunas eigener Planung (Anhang 3).
-[^3]: Plan: HH2027_T1 S. 120, ab 2031 fortgeschrieben [M]. Kostenblöcke nach interner Leistungsverrechnung, Jugendhilfe, Soziales und übrige Bereiche ohne Personal. Modellrechnung [M] (Anhang 3). Zinsen 3 % auf den Kassenkredit im Jahresmittel; Teil B nennt für 2032 10,5 Mio. EUR, weil dort der Kassenkredit zum Jahresende auch die Tilgung von Krediten trägt.
-[^4]: Allgemeine Deckungsmittel 2032: Plan 213,8, realistisch 236,8 Mio. EUR, darin Kreisumlage 137,0 und 140,4; Landeszuweisungen: Konten 61111.413101 und 411104–411106, HH2027_T1 S. 765, Ist 2020–2025 (Anhang 3, Nr. 5); Leuna 2028/2029 nach Anhang 3 Nr. 6.
+[^3]: Plan: HH2027_T1 S. 120, ab 2031 fortgeschrieben [M]. Kostenblöcke nach interner Leistungsverrechnung, Jugendhilfe, Soziales und übrige Bereiche ohne Personal. Modellrechnung [M] (Anhang 3). Zinsen 3 % auf den Kassenkredit im Jahresmittel; Teil B nennt für 2032 10,3 Mio. EUR, weil dort der Kassenkredit zum Jahresende auch die Tilgung von Krediten trägt.
+[^4]: Allgemeine Deckungsmittel 2032: Plan 213,8, realistisch 237,9 Mio. EUR, darin Kreisumlage 137,0 und 140,4; Landeszuweisungen: Konten 61111.413101 und 411104–411106, HH2027_T1 S. 765, Ist 2020–2025 (Anhang 3, Nr. 5); Leuna 2028/2029 nach Anhang 3 Nr. 6.
 [^5]: HH2027_T1 S. 38, 39 und 93; Belege und bisherige Verlängerungen in Anhang 3, Nr. 4.
+[^6]: Bundesmittel aus dem Sondervermögen des Bundes: Budget des Kreises 56,8, im Haushalt 2026–2030 verplant 32,9 Mio. EUR; welche Vorhaben es trifft, entscheidet der Kreistag (Teil V). Die Zahlen des Haushalts 2027 gelten als richtig [M].

@@ -6,7 +6,7 @@ Stand 21.12.2026. Auftrag: Auftraggeber 21.12.2026 (Analyse vor einer Zielentsch
 
 - 2020 bis 2024 war der Saldo stets positiv, aber klein: 0,5 bis 14,6; nach ordentlicher Tilgung blieb 2023 nichts übrig (−3,2) [F][R].
 - 2025 (57,9) ist ein Einmaleffekt: Der Gewerbesteuer-Boom in Leuna 2023 hob die Kreisumlage 2025 um 69,2 und strich die Schlüsselzuweisung (21,9 auf 0,0) [F].
-- Der Plan sieht ab 2026 −40,6 bis −30,0 im Jahr vor. Korrigiert ohne Maßnahmen sinkt der Saldo bis 2032 auf −98,1, der Kassenkredit steigt auf 351,6, rund das 18-Fache des Höchstbetrags von 20; schon der Plan überschreitet ihn ab 2029 (40,4) [M].
+- Der Plan sieht ab 2026 −40,6 bis −30,0 im Jahr vor. Korrigiert ohne Maßnahmen sinkt der Saldo bis 2032 auf −96,4, der Kassenkredit steigt auf 344,9, rund das 17-Fache des Höchstbetrags von 20; schon der Plan überschreitet ihn ab 2029 (40,4) [M].
 - Mit dem Dämpfungsmodell wird der Saldo 2030 wieder positiv (realistisch) bzw. 2030 (Best Case). Der Kassenkredit erreicht trotzdem 0,0 bzw. 0,0 und liegt Ende 2032 bei 0,0 bzw. 0,0 [M].
 
 ## 1 Ist 2020–2025 [F][R]
@@ -36,19 +36,19 @@ Stand 21.12.2026. Auftrag: Auftraggeber 21.12.2026 (Analyse vor einer Zielentsch
 | | Saldo nach Tilgung | −37,5 | −33,6 | −39,1 | −43,5 | −44,9 | −48,2 | −51,6 |
 | | Kassenkredit Ende Jahr | 0,0 | 0,0 | 7,2 | 40,4 | 85,1 | 133,1 | 184,4 |
 | | Zins 3 % darauf | 0,00 | 0,00 | 0,22 | 1,21 | 2,55 | 3,99 | 5,53 |
-| korrigiert, ohne Maßnahmen | Jahresergebnis | −38,1 | −35,0 | −60,5 | −72,1 | −77,2 | −90,7 | −105,6 |
-| | Saldo lfd. Verwaltungstätigkeit | −33,9 | −30,0 | −55,1 | −66,3 | −69,8 | −83,3 | −98,1 |
-| | Saldo nach Tilgung | −37,5 | −33,6 | −59,1 | −70,9 | −74,2 | −87,7 | −102,5 |
-| | Kassenkredit Ende Jahr | 0,0 | 0,0 | 27,2 | 87,9 | 161,8 | 249,3 | 351,6 |
-| | Zins 3 % darauf | 0,00 | 0,00 | 0,82 | 2,64 | 4,86 | 7,48 | 10,55 |
-| Dämpfung realistisch (3,5 %) | Jahresergebnis | −38,1 | −35,0 | −23,1 | −20,8 | −0,4 | 3,1 | 16,5 |
-| | Saldo lfd. Verwaltungstätigkeit | −33,9 | −30,0 | −17,6 | −15,0 | 7,0 | 10,5 | 23,9 |
-| | Saldo nach Tilgung | −37,5 | −33,6 | −21,6 | −19,6 | 2,7 | 6,1 | 19,5 |
+| korrigiert, ohne Maßnahmen | Jahresergebnis | −38,1 | −35,0 | −60,2 | −71,4 | −76,0 | −89,5 | −104,3 |
+| | Saldo lfd. Verwaltungstätigkeit | −33,9 | −30,0 | −54,7 | −65,3 | −68,1 | −81,6 | −96,4 |
+| | Saldo nach Tilgung | −37,5 | −33,6 | −58,7 | −69,9 | −72,5 | −86,0 | −100,8 |
+| | Kassenkredit Ende Jahr | 0,0 | 0,0 | 26,8 | 86,4 | 158,7 | 244,4 | 344,9 |
+| | Zins 3 % darauf | 0,00 | 0,00 | 0,80 | 2,59 | 4,76 | 7,33 | 10,35 |
+| Dämpfung realistisch (3,5 %) | Jahresergebnis | −38,1 | −35,0 | −22,7 | −20,1 | 0,8 | 4,2 | 17,6 |
+| | Saldo lfd. Verwaltungstätigkeit | −33,9 | −30,0 | −17,2 | −14,0 | 8,7 | 12,1 | 25,5 |
+| | Saldo nach Tilgung | −37,5 | −33,6 | −21,2 | −18,6 | 4,3 | 7,7 | 21,1 |
 | | Kassenkredit Ende Jahr | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |
 | | Zins 3 % darauf | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
-| Dämpfung Best Case (2 %) | Jahresergebnis | −38,1 | −35,0 | −19,7 | −14,0 | 10,2 | 17,6 | 35,0 |
-| | Saldo lfd. Verwaltungstätigkeit | −33,9 | −30,0 | −14,3 | −8,1 | 17,6 | 25,0 | 42,5 |
-| | Saldo nach Tilgung | −37,5 | −33,6 | −18,3 | −12,7 | 13,2 | 20,6 | 38,1 |
+| Dämpfung Best Case (2 %) | Jahresergebnis | −38,1 | −35,0 | −19,4 | −13,2 | 11,3 | 18,7 | 36,1 |
+| | Saldo lfd. Verwaltungstätigkeit | −33,9 | −30,0 | −13,9 | −7,1 | 19,2 | 26,6 | 44,0 |
+| | Saldo nach Tilgung | −37,5 | −33,6 | −17,9 | −11,7 | 14,8 | 22,2 | 39,7 |
 | | Kassenkredit Ende Jahr | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |
 | | Zins 3 % darauf | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
 
@@ -66,11 +66,11 @@ Die Ziele messen nur das Ergebnis (Haushalt 2032 ausgeglichen, Eigenkapital jede
 | Variante | Jahre mit Tilgung aus Kassenkredit (Saldo nach Tilgung < 0) | Fehlbetrag nach Tilgung 2026–2032 zusammen | höchster Kassenkredit | Kassenkredit Ende 2032 | Jahre über Höchstbetrag 20 |
 |---|---|---:|---:|---:|---|
 | Plan (HH 2027) | 2026, 2027, 2028, 2029, 2030, 2031, 2032 | −298,4 | 184,4 | 184,4 | 2029, 2030, 2031, 2032 |
-| korrigiert, ohne Maßnahmen | 2026, 2027, 2028, 2029, 2030, 2031, 2032 | −465,6 | 351,6 | 351,6 | 2028, 2029, 2030, 2031, 2032 |
-| Dämpfung realistisch (3,5 %) | 2026, 2027, 2028, 2029 | −112,3 | 0,0 | 0,0 | keine |
-| Dämpfung Best Case (2 %) | 2026, 2027, 2028, 2029 | −102,1 | 0,0 | 0,0 | keine |
+| korrigiert, ohne Maßnahmen | 2026, 2027, 2028, 2029, 2030, 2031, 2032 | −458,9 | 344,9 | 344,9 | 2028, 2029, 2030, 2031, 2032 |
+| Dämpfung realistisch (3,5 %) | 2026, 2027, 2028, 2029 | −110,9 | 0,0 | 0,0 | keine |
+| Dämpfung Best Case (2 %) | 2026, 2027, 2028, 2029 | −100,7 | 0,0 | 0,0 | keine |
 
-- Realistisch (Ergebnis 2032 16,5, Eigenkapital bleibt positiv) bleibt Ende 2032 ein Kassenkredit von 0,0; die laufende Verwaltung deckt die Tilgung erst 2032 fast (19,5). Abgebaut würde er erst mit Überschüssen nach 2032 [R].
+- Realistisch (Ergebnis 2032 17,6, Eigenkapital bleibt positiv) bleibt Ende 2032 ein Kassenkredit von 0,0; die laufende Verwaltung deckt die Tilgung erst 2032 fast (21,1). Abgebaut würde er erst mit Überschüssen nach 2032 [R].
 - Der Finanzmittelbestand Ende 2025 (109,2) trägt die Fehlbeträge 2026 und 2027; je nach Variante ist er 2028 oder 2029 verbraucht, danach zahlt der Kassenkredit Fehlbeträge und Tilgung [R].
 - Ein Ziel „Saldo nach Tilgung ≥ 0“ wäre strenger als die bisherigen Ziele: Es verlangt den Ausgleich in Geld, nicht nur im Ergebnis [E].
 

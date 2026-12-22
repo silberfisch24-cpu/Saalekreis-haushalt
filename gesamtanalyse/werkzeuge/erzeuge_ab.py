@@ -364,7 +364,7 @@ def b04(con):
     kk = {k: {j: round(saldo[n]["kassenkredit"][j], 1) for j in saldo[n]["kassenkredit"]} for k, n in namen.items()}
     zins = {k: {j: round(0.03 * saldo[n]["kassenkredit"][j], 1) for j in saldo[n]["kassenkredit"]} for k, n in namen.items()}
     zins_summe = {k: round(sum(0.03 * v for v in saldo[n]["kassenkredit"].values()), 1) for k, n in namen.items()}
-    pruefe("B-04 Kassenkredit 2032 korrigiert (351,6)", kk["korrigiert"]["2032"] == 351.6, kk["korrigiert"]["2032"])
+    pruefe("B-04 Kassenkredit 2032 korrigiert (344,9)", kk["korrigiert"]["2032"] == 344.9, kk["korrigiert"]["2032"])
     pruefe("B-04 Kassenkredit Plan 2028 = −Finanzmittelbestand", round(-fp[2028][0], 1) == kk["plan"]["2028"], (fp[2028][0], kk["plan"]["2028"]))
     pruefe("B-04 korrigiert erst 2030 über Grenze § 110 Abs. 3", kk["korrigiert"]["2029"] < -grenze[2029] and kk["korrigiert"]["2030"] > -grenze[2030],
            (kk["korrigiert"]["2029"], grenze[2029], kk["korrigiert"]["2030"], grenze[2030]))

@@ -28,9 +28,9 @@ Quelle: HH2027_T1 S. 123–124 (Kreditaufnahmen), S. 35.
 | Jahr | Jahresergebnis | Saldo lfd. Verwaltung Plan | Auszahlungen Finanzierung (v. a. Tilgung) | Zinsauszahlungen | Finanzmittel Jahresende Plan | Saldo realistisch | Kassenkredit realistisch | Genehmigungsgrenze § 110 |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
 | 2027 | −35,0 | −30,0 | 3,6 | 0,9 | 31,7 | −30,0 | 0,0 | 93,1 |
-| 2028 | −40,5 | −35,1 | 4,0 | 1,7 | −7,2 | −55,1 | 27,2 | 92,5 |
-| 2029 | −44,7 | −38,9 | 4,6 | 2,4 | −40,4 | −66,3 | 87,9 | 92,8 |
-| 2030 | −48,0 | −40,6 | 4,4 | 2,3 | −85,1 | −69,8 | 161,8 | 94,7 |
+| 2028 | −40,5 | −35,1 | 4,0 | 1,7 | −7,2 | −54,7 | 26,8 | 92,5 |
+| 2029 | −44,7 | −38,9 | 4,6 | 2,4 | −40,4 | −65,3 | 86,4 | 92,8 |
+| 2030 | −48,0 | −40,6 | 4,4 | 2,3 | −85,1 | −68,1 | 158,7 | 94,7 |
 
 Quelle: HH2027_T1 S. 120–122; realistisch: analysen/szenarien/out/SALDO_LFD.md.
 

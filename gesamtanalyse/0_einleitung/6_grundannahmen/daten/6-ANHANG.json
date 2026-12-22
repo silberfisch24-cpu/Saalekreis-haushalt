@@ -2,8 +2,8 @@
  "id": "6-ANHANG",
  "erzeugt_von": "gesamtanalyse/werkzeuge/erzeuge_6.py",
  "bezug_b1_a": {
-  "erg_2032": -105.57,
-  "ek_2032": -316.49,
+  "erg_2032": -104.29,
+  "ek_2032": -311.66,
   "ek_negativ_ab": 2029
  },
  "kennzeichnung": "[M] Modellrechnung B1-a ohne Maßnahmen; je Variante genau eine Annahme verändert",
@@ -11,8 +11,8 @@
   {
    "annahme": 4,
    "variante": "Personal wächst 1 Prozentpunkt schneller",
-   "erg_2032": -111.19,
-   "ek_2032": -331.81,
+   "erg_2032": -109.91,
+   "ek_2032": -326.97,
    "ek_negativ_ab": 2029,
    "delta_erg_2032": -5.62,
    "delta_ek_2032": -15.31
@@ -20,8 +20,8 @@
   {
    "annahme": 4,
    "variante": "Personal wächst 1 Prozentpunkt langsamer",
-   "erg_2032": -100.15,
-   "ek_2032": -301.57,
+   "erg_2032": -98.87,
+   "ek_2032": -296.73,
    "ek_negativ_ab": 2029,
    "delta_erg_2032": 5.42,
    "delta_ek_2032": 14.93
@@ -29,8 +29,8 @@
   {
    "annahme": 4,
    "variante": "Jugendhilfe (TH 07) wächst 1 Prozentpunkt schneller",
-   "erg_2032": -110.28,
-   "ek_2032": -329.14,
+   "erg_2032": -109.0,
+   "ek_2032": -324.3,
    "ek_negativ_ab": 2029,
    "delta_erg_2032": -4.72,
    "delta_ek_2032": -12.65
@@ -38,8 +38,8 @@
   {
    "annahme": 4,
    "variante": "Jugendhilfe (TH 07) wächst 1 Prozentpunkt langsamer",
-   "erg_2032": -101.02,
-   "ek_2032": -304.16,
+   "erg_2032": -99.74,
+   "ek_2032": -299.33,
    "ek_negativ_ab": 2029,
    "delta_erg_2032": 4.55,
    "delta_ek_2032": 12.33
@@ -47,8 +47,8 @@
   {
    "annahme": 4,
    "variante": "Soziales (TH 06) wächst 1 Prozentpunkt schneller",
-   "erg_2032": -108.21,
-   "ek_2032": -323.48,
+   "erg_2032": -106.93,
+   "ek_2032": -318.65,
    "ek_negativ_ab": 2029,
    "delta_erg_2032": -2.64,
    "delta_ek_2032": -6.99
@@ -56,8 +56,8 @@
   {
    "annahme": 4,
    "variante": "alle drei Blöcke 1 Prozentpunkt schneller",
-   "erg_2032": -118.55,
-   "ek_2032": -351.45,
+   "erg_2032": -117.27,
+   "ek_2032": -346.61,
    "ek_negativ_ab": 2029,
    "delta_erg_2032": -12.98,
    "delta_ek_2032": -34.95
@@ -65,8 +65,8 @@
   {
    "annahme": 4,
    "variante": "alle drei Blöcke 1 Prozentpunkt langsamer",
-   "erg_2032": -93.06,
-   "ek_2032": -282.42,
+   "erg_2032": -91.77,
+   "ek_2032": -277.58,
    "ek_negativ_ab": 2029,
    "delta_erg_2032": 12.51,
    "delta_ek_2032": 34.07
@@ -74,8 +74,8 @@
   {
    "annahme": 4,
    "variante": "Trendbasis 2021–2025 statt 2020–2025",
-   "erg_2032": -124.35,
-   "ek_2032": -366.92,
+   "erg_2032": -123.07,
+   "ek_2032": -362.08,
    "ek_negativ_ab": 2029,
    "delta_erg_2032": -18.79,
    "delta_ek_2032": -50.43
@@ -83,8 +83,8 @@
   {
    "annahme": 4,
    "variante": "übrige Bereiche wie Plan statt Trend",
-   "erg_2032": -82.82,
-   "ek_2032": -228.47,
+   "erg_2032": -81.54,
+   "ek_2032": -223.63,
    "ek_negativ_ab": 2029,
    "delta_erg_2032": 22.75,
    "delta_ek_2032": 88.02
@@ -92,8 +92,8 @@
   {
    "annahme": 5,
    "variante": "Einnahmen b: Leuna dauerhaft −20 Mio. Gewerbesteuer",
-   "erg_2032": -114.29,
-   "ek_2032": -341.91,
+   "erg_2032": -113.01,
+   "ek_2032": -337.07,
    "ek_negativ_ab": 2029,
    "delta_erg_2032": -8.72,
    "delta_ek_2032": -25.41
@@ -101,8 +101,8 @@
   {
    "annahme": 5,
    "variante": "Einnahmen c: wie b, übrige Gemeinden −5 %",
-   "erg_2032": -120.9,
-   "ek_2032": -370.67,
+   "erg_2032": -119.61,
+   "ek_2032": -365.83,
    "ek_negativ_ab": 2029,
    "delta_erg_2032": -15.33,
    "delta_ek_2032": -54.17
@@ -110,8 +110,8 @@
   {
    "annahme": 6,
    "variante": "Kreisumlage Leuna ab 2030 5 Mio. höher",
-   "erg_2032": -100.19,
-   "ek_2032": -300.81,
+   "erg_2032": -98.9,
+   "ek_2032": -295.97,
    "ek_negativ_ab": 2029,
    "delta_erg_2032": 5.38,
    "delta_ek_2032": 15.69
@@ -119,8 +119,8 @@
   {
    "annahme": 6,
    "variante": "Kreisumlage Leuna ab 2030 5 Mio. niedriger",
-   "erg_2032": -110.95,
-   "ek_2032": -332.18,
+   "erg_2032": -109.67,
+   "ek_2032": -327.34,
    "ek_negativ_ab": 2029,
    "delta_erg_2032": -5.38,
    "delta_ek_2032": -15.69
@@ -128,8 +128,8 @@
   {
    "annahme": 6,
    "variante": "Kreisumlage Leuna 2028 nach Leunas eigenem Plan",
-   "erg_2032": -105.82,
-   "ek_2032": -325.0,
+   "erg_2032": -104.53,
+   "ek_2032": -320.17,
    "ek_negativ_ab": 2029,
    "delta_erg_2032": -0.25,
    "delta_ek_2032": -8.51
@@ -137,8 +137,8 @@
   {
    "annahme": 7,
    "variante": "Gebühren steigen jährlich um 2 % statt konstant",
-   "erg_2032": -104.72,
-   "ek_2032": -313.99,
+   "erg_2032": -103.44,
+   "ek_2032": -309.15,
    "ek_negativ_ab": 2029,
    "delta_erg_2032": 0.85,
    "delta_ek_2032": 2.5
@@ -146,20 +146,20 @@
   {
    "annahme": 11,
    "variante": "Kassenkreditzins 5 % statt 3 %",
-   "erg_2032": -111.9,
-   "ek_2032": -331.02,
+   "erg_2032": -110.5,
+   "ek_2032": -325.91,
    "ek_negativ_ab": 2029,
-   "delta_erg_2032": -6.33,
-   "delta_ek_2032": -14.52
+   "delta_erg_2032": -6.21,
+   "delta_ek_2032": -14.25
   },
   {
    "annahme": 11,
    "variante": "Kassenkreditzins 2 % statt 3 %",
-   "erg_2032": -102.53,
-   "ek_2032": -309.44,
+   "erg_2032": -101.3,
+   "ek_2032": -304.74,
    "ek_negativ_ab": 2029,
-   "delta_erg_2032": 3.04,
-   "delta_ek_2032": 7.05
+   "delta_erg_2032": 2.98,
+   "delta_ek_2032": 6.92
   }
  ],
  "trend_pct": {
@@ -337,10 +337,10 @@
  "besetzt_ohne_fallsteuerung": 867.4,
  "zins_b1_a": {
   "2028": 0.4,
-  "2029": 1.7,
-  "2030": 3.69,
-  "2031": 6.08,
-  "2032": 8.88
+  "2029": 1.67,
+  "2030": 3.62,
+  "2031": 5.96,
+  "2032": 8.71
  },
  "basis_echte_pflicht_ist2025": 23.85,
  "echte_pflicht_produkte": 22,

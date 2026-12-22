@@ -159,7 +159,7 @@ def g1(bedarf, deckung, plan_z, korr_z, korr_d):
 # Kreisumlage gestuft relativ zum Start (+4 im Startjahr, +7 ab Start+2, +10 ab Start+4), Zins 3 % auf Fehlbetrag über Plan.
 # Je Start: höchste Steigerung des Zuschussbedarfs TH 01–09 für Ergebnis 2032 ≥ 0 (%), Ergebnis 2032 und Eigenkapital Ende 2032
 # bei 3,5 % Steigerung (Mio. EUR) [M]. Fehlbeträge bis zum Start rechnet dieses Skript aus B1-a nach.
-ABWARTEN = {2028: (4.7, 16.5, 65.0), 2029: (2.8, -8.2, -46.5), 2030: (0.9, -22.2, -134.1), 2031: (-4.6, -45.7, -212.4)}
+ABWARTEN = {2028: (4.8, 17.6, 69.5), 2029: (2.9, -6.9, -41.6), 2030: (1.0, -20.9, -129.3), 2031: (-4.4, -44.4, -207.5)}
 ZIEL_STEIGERUNG = 3.5
 
 
@@ -247,8 +247,8 @@ def main():
     ek_ziel = ek_pfad({**sz["B0"], **pfad})
     pruefe("EK Plan 2029", nah(ek_plan[2029], 4.5), ek_plan[2029])
     pruefe("EK Plan 2030", nah(ek_plan[2030], -43.5), ek_plan[2030])
-    pruefe("EK korr 2029", nah(ek_korr[2029], -43.0), ek_korr[2029])
-    pruefe("EK korr 2032", nah(ek_korr[2032], -316.5), ek_korr[2032])
+    pruefe("EK korr 2029", nah(ek_korr[2029], -41.9), ek_korr[2029])
+    pruefe("EK korr 2032", nah(ek_korr[2032], -311.7), ek_korr[2032])
     pruefe("EK Pfad 2031", nah(ek_ziel[2031], 19.7), ek_ziel[2031])
     pruefe("Hebesätze", hebe == [39, 41, 41, 41, 41, 45], hebe)
     pruefe("Umlagegrundlagen 2027", nah(grundl, 287.3), grundl)
@@ -278,7 +278,7 @@ def main():
     plan_z, korr_z, korr_d = zuschuss_szenario("B0"), zuschuss_szenario("B1-a"), deckung_szenario("B1-a")
     pruefe("Plan 2032 Bedarf", nah(plan_z[2032], 268.4), plan_z[2032])
     pruefe("korrigiert 2032 Bedarf", nah(korr_z[2032], 333.4), korr_z[2032])
-    pruefe("Deckung 2032", nah(korr_d[2032], 236.8), korr_d[2032])
+    pruefe("Deckung 2032", nah(korr_d[2032], 237.9), korr_d[2032])
     w_plan = (plan_z[2030] / plan_z[2027]) ** (1 / 3) - 1
     pruefe("Plan-Wachstum 2027–2030", nah(w_plan * 100, 1.9), w_plan)
     pers = {s: {int(r["jahr"]): float(r["personal"]) for r in lies(T19 / "t19_szenarien.csv") if r["szenario"] == s} for s in ("B0", "B1-a")}
@@ -300,7 +300,7 @@ def main():
               hinweis_zeile="Zeile 18; in der Summe der Teilhaushalte 01–09 gleich Zeile 25 (interne Leistungsverrechnung gleicht sich aus)")
     g.speichere(ORD1, "1-01", d1, g1(bedarf, deckung, plan_z, korr_z, korr_d), VON)
     fehl = {s: round(sum(sz["B1-a"][j] for j in range(2028, s)), 1) for s in ABWARTEN}
-    pruefe("Fehlbeträge bis Start 2030", nah(fehl[2030], -132.7), fehl)
+    pruefe("Fehlbeträge bis Start 2030", nah(fehl[2030], -131.6), fehl)
     z27 = plan_z[2027]
     daempf = dict(pauschal_10_prozent=round(0.10 * z27, 1), zuwachs_je_jahr_bei_ist=round(z27 * wachstum, 1),
                   differenz_2032_bei_3_5=round(korr_z[2032] - z27 * 1.035 ** 5, 1))
@@ -325,7 +325,7 @@ def main():
     rr = json.loads((GA / "0_einleitung" / "6_grundannahmen" / "daten" / "6-01.json").read_text(encoding="utf-8"))[
         "rueckrechnung_trend_2020_2023_auf_2025"]
     pruefe("Rückrechnung 15,6", nah(-rr["summe_fehler_mio"], 15.6), rr["summe_fehler_mio"])
-    pruefe("Differenz 2032", nah(sz["B1-a"][2032] - sz["B0"][2032], -51.0), "")
+    pruefe("Differenz 2032", nah(sz["B1-a"][2032] - sz["B0"][2032], -49.7), "")
     g.speichere(ORD1, "1-03", dict(luecke_2030_korrigiert=round(luecke_2030, 1), einwaende=einwaende,
                                    punkt_mio_2032=punkt_2032, punkte_fuer_luecke_2032=round(-sz["B1-a"][2032] / punkt_2032, 0),
                                    daempfung=daempf), None, VON)

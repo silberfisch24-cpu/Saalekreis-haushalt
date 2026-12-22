@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 376" font-family="system-ui,Segoe UI,Arial" font-size="12">
 <rect width="760" height="376" fill="#ffffff"/>
-<text x="16" y="22" font-size="15" font-weight="600" fill="#191919">Was einzelne Hebel 2032 bringen – gegen eine Lücke von 105,6 Mio. EUR</text>
+<text x="16" y="22" font-size="15" font-weight="600" fill="#191919">Was einzelne Hebel 2032 bringen – gegen eine Lücke von 104,3 Mio. EUR</text>
 <text x="16" y="40" fill="#666666">Korrigierte Planung, Szenario a. Hebel nicht addierbar (Überschneidungen), s. Pakete in S6</text>
 <text x="367" y="73" text-anchor="end" fill="#191919">H1 freiwillige Leistungen −100 %</text>
 <rect x="375" y="61" width="32.1" height="16" fill="#257de0" rx="3"/>
@@ -35,6 +35,6 @@
 <text x="367" y="313" text-anchor="end" fill="#191919">H5 Zuschussbedarf TH 01–09 höchstens +2 %/J</text>
 <rect x="375" y="301" width="185.6" height="16" fill="#257de0" rx="3"/>
 <text x="566.6" y="313" fill="#666666">72,0</text>
-<line x1="647.0" x2="647.0" y1="54" y2="322" stroke="#d63c3c" stroke-width="2" stroke-dasharray="5 3"/>
-<text x="643.0" y="338" text-anchor="end" fill="#d63c3c">Lücke 2032: 105,6</text>
+<line x1="643.7" x2="643.7" y1="54" y2="322" stroke="#d63c3c" stroke-width="2" stroke-dasharray="5 3"/>
+<text x="639.7" y="338" text-anchor="end" fill="#d63c3c">Lücke 2032: 104,3</text>
 </svg>

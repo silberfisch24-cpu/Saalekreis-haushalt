@@ -14,15 +14,15 @@ Bisher steigen die Kosten der Fachbereiche um 8 % im Jahr; Ziel des Konzepts ist
 ## Befund
 
 - **Pflicht zum Handeln:** Das Defizit 2027 (35,0 Mio. EUR) übersteigt die Rücklage (19,7 Mio. EUR), ab 2028 zehren Fehlbeträge am Eigenkapital. Das Gesetz verlangt deshalb ein Konsolidierungskonzept, die Aufsicht schon mit dem Haushalt 2027 [R].[^1]
-- **Kassenkredite und Zinsen [M]:** Ab 2028 bezahlt der Kreis Fehlbeträge und Tilgung mit Kassenkrediten: Ende 2032 nach Plan 184, nach der korrigierten Planung 352 Mio. EUR, mehr als das Siebzehnfache des Höchstbetrags von 20 Mio. EUR. Die Zinsen (2032 rund 11 Mio. EUR) fehlen für Aufgaben. Mit Dämpfung ab 2028 braucht der Kreis bis 2032 keinen Kassenkredit (Jahreswerte: Teil B).[^q2]
+- **Kassenkredite und Zinsen [M]:** Ab 2028 bezahlt der Kreis Fehlbeträge und Tilgung mit Kassenkrediten: Ende 2032 nach Plan 184, nach der korrigierten Planung 345 Mio. EUR, mehr als das Siebzehnfache des Höchstbetrags von 20 Mio. EUR. Die Zinsen (2032 rund 10 Mio. EUR) fehlen für Aufgaben. Mit Dämpfung ab 2028 braucht der Kreis bis 2032 keinen Kassenkredit (Jahreswerte: Teil B).[^q2]
 - **Das Bündel:** Einsparungen, die bis 2032 auf rund 27 Mio. EUR im Jahr anwachsen, und höchstens 10 Hebesatzpunkte Kreisumlage, die mit Rücksicht auf die Gemeinden nur in Stufen kommen dürfen (Teil 3). [M].[^2]
 
 | Beginn der Konsolidierung | höchste Kostensteigerung für Ausgleich 2032 | Summe der Fehlbeträge bis zum Beginn | Ergebnis 2032 bei 3,5 % | Eigenkapital Ende 2032 bei 3,5 % |
 |---|---:|---:|---:|---:|
-| 2028 | 4,7 % | – | +16,5 | +65,0 |
-| 2029 | 2,8 % | −60,5 | −8,2 | −46,5 |
-| 2030 | 0,9 % | −132,7 | −22,2 | −134,1 |
-| 2031 | −4,6 % | −209,9 | −45,7 | −212,4 |
+| 2028 | 4,8 % | – | +17,6 | +69,5 |
+| 2029 | 2,9 % | −60,2 | −6,9 | −41,6 |
+| 2030 | 1,0 % | −131,6 | −20,9 | −129,3 |
+| 2031 | −4,4 % | −207,6 | −44,4 | −207,5 |
 
 - **Bewertung [E]:** Nur ein Beginn 2028 lässt mit realistischer Dämpfung eine Chance auf den Ausgleich 2032. Jedes Wartejahr hinterlässt einen Fehlbetrag und hebt den Sockel.
 

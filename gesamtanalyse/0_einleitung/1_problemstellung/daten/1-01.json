@@ -91,11 +91,11 @@
  "deckungsmittel_korrigiert": {
   "2026": 187.06,
   "2027": 201.25,
-  "2028": 194.73,
-  "2029": 202.53,
-  "2030": 218.52,
-  "2031": 227.52,
-  "2032": 236.75
+  "2028": 195.03,
+  "2029": 203.26,
+  "2030": 219.67,
+  "2031": 228.66,
+  "2032": 237.87
  },
  "wachstum_plan_2027_2030": 0.0188,
  "personal_2032": {
@@ -136,7 +136,7 @@
    "Soziales (Teilhaushalt 06)": -16.1,
    "übrige Bereiche": -20.5,
    "Kreisumlage": 3.4,
-   "Kassenkreditzins": -8.9
+   "Kassenkreditzins": -8.7
   }
  },
  "hinweis_zeile": "Zeile 18; in der Summe der Teilhaushalte 01–09 gleich Zeile 25 (interne Leistungsverrechnung gleicht sich aus)"

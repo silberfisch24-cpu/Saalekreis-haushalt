@@ -278,11 +278,36 @@ def zuw_zusatz(j, var=None):
     return wert - ZUW_PLAN[j]
 
 
+# Investitionen (T31, Teil V V-06, Vorgabe 22.12.2026): Zinsen, Tilgung und Abschreibungen der geplanten Investitionskredite
+# (46,0 Mio. EUR 2027–2030) stehen im Plan (Zinsen 61211.551701 in TH 10, HH2027_T1 S. 767; Tilgung Finanzplan Z. 26, S. 122)
+# und damit in B1. Realszenario: die freien 23,9 Mio. EUR Bundesmittel (Sondervermögen Infrastruktur, V-04) ersetzen Kredite,
+# verteilt wie diese. Varianten für die Abschlussrechnung: realistisch (noch nicht begonnene Bauten nur mit Förderung) und
+# Best Case (keine neuen Investitionskredite) – jeweils zusätzlich. Entlastung je Jahr (Ergebnis: Zins + Abschreibung;
+# Kasse: Zins + Tilgung), 3 % Zins, 25 Jahre Tilgung, 50 Jahre Nutzung, ab Folgejahr [M].
+# Quelle: T31 V-06.json / V-06_szenarien.json (Projektordner gesamtanalyse/teil_v/lesefassung/), Stand 22.12.2026.
+INV = {'bundesmittel': {2028: (0.304, 0.426), 2029: (0.734, 1.030), 2030: (1.153, 1.624), 2031: (1.140, 1.617), 2032: (1.111, 1.589)},
+       'realistisch': {2028: (0.03, 0.05), 2029: (0.18, 0.26), 2030: (0.58, 0.82), 2031: (0.58, 0.83), 2032: (0.57, 0.81)},
+       'best': {2028: (0.28, 0.39), 2029: (0.68, 0.95), 2030: (1.07, 1.50), 2031: (1.05, 1.50), 2032: (1.03, 1.47)}}
+INV_STUFEN = {'Plan': (), 'Realszenario (Bundesmittel)': ('bundesmittel',), 'realistisch': ('bundesmittel', 'realistisch'),
+              'Best Case': ('bundesmittel', 'best')}
+A['investitionen'] = 'Realszenario (Bundesmittel)'
+
+
+def inv(j, k=0, stufe=None):
+    """Entlastung aus Investitionen im Jahr j: k=0 Ergebnis, k=1 Kasse."""
+    return sum(INV[t].get(j, (0.0, 0.0))[k] for t in INV_STUFEN[stufe or A['investitionen']])
+
+
+def inv_kasse_mehr(j, stufe=None):
+    """Kumulierter Kassenvorteil über dem Ergebniseffekt bis Ende j (Tilgung statt Abschreibung)."""
+    return sum(inv(i, 1, stufe) - inv(i, 0, stufe) for i in range(START, j + 1))
+
+
 def zins_kk(j, mehr, e_ohne_zins):
     """Kassenkreditzins im Jahr j: Satz × Kassenkredit im Jahresmittel (Bestand Vorjahresende und Jahresende ohne Zins).
     mehr = kumulierter Mehrfehlbetrag gegenüber dem Plan bis Ende j−1."""
-    kk0 = max(0.0, mehr - PLAN_BESTAND[j - 1])
-    kk1 = max(0.0, mehr + erg_b0(j) - e_ohne_zins - PLAN_BESTAND[j])
+    kk0 = max(0.0, mehr - inv_kasse_mehr(j - 1) - PLAN_BESTAND[j - 1])
+    kk1 = max(0.0, mehr - inv_kasse_mehr(j) + erg_b0(j) - e_ohne_zins - PLAN_BESTAND[j])
     return A['zins_kassenkredit'] * (kk0 + kk1) / 2
 
 
@@ -325,7 +350,8 @@ def b1(s, leuna2028=None, nsr_plan=False):
                 'NS07': (B0[2027]['NS07'] - UVG_PLAN27) * (1 + RATE['NS07']) ** n + UVG_IST25,
                 'NS06': B0[2027]['NS06'] * (1 + RATE['NS06']) ** n,
                 'NSR': B0[j]['NSR'] if nsr_plan else B0[2027]['NSR'] + LIN_NSR * n,
-                'Z10X': B0[j]['Z10X'] + (ku[j][2] - KU_PLAN[j]) + zuw_zusatz(j),
+                'Z10X': B0[j]['Z10X'] + (ku[j][2] - KU_PLAN[j]) + zuw_zusatz(j) + inv(j),
+                'INV': inv(j),
                 'ZUW': zuw_zusatz(j),
                 'KU': ku[j][2],
                 'P10': B0[j]['P10'],
@@ -347,6 +373,7 @@ def erg_b0(j):
 SZ = {s: b1(s) for s in 'abc'}
 SZ_LEUNAPLAN = b1('a', A['leuna_ku_2028_leunaplan'])
 SZ_NSRPLAN = b1('a', nsr_plan=True)   # Empfindlichkeit: übrige Bereiche wie Plan
+INV_ERG = {}                          # S4d: Stufe -> (B1-a 2032, EK 2032, Best Case B 2032)
 SZ_ZUW = {}                           # Empfindlichkeit: Trend der Landeszuweisungen (Zeitraum, Betrag oder Prozent)
 for _v in ['wie Plan', *ZUW_VARIANTEN]:
     _alt, A['zuweisung_trend'] = A['zuweisung_trend'], _v
@@ -790,6 +817,35 @@ for _v, _d in SZ_ZUW.items():
     _m = ' (Basis)' if _v == A['zuweisung_trend'] else (' (bis 21.12.)' if _v == 'wie Plan' else '')
     w(f'| {_v}{_m} | {f(zuw_zusatz(2028, _v))} | {f(zuw_zusatz(2032, _v))} | {f(_d[2032]["ERG"])} | {f(_e[2032])} |')
 w('')
+
+w('## S4d Investitionen: freie Bundesmittel und Varianten [F/A/R]\n')
+w('Vorgabe 22.12.2026. Zinsen, Tilgung und Abschreibungen der geplanten Investitionskredite (46,0 Mio. EUR 2027–2030, Teil V V-06) '
+  'stehen im Plan und damit in B1: Zinsen 61211.551701 in TH 10 (2027 0,85, 2030 2,3; HH2027_T1 S. 767), Tilgung im Finanzplan '
+  '(Z. 26, S. 122), Abschreibungen im Trend der Fachbereiche. Nach 2030 enthält das Modell keine neuen Kredite: 2031/32 wie '
+  'Investitions- und Finanzierungssaldo 2030 (Kreditaufnahme 0,9, Tilgung 4,4; S. 122) [A]. Realszenario: Die freien 23,9 Mio. EUR '
+  'Bundesmittel ersetzen Kredite (T31, V-06). Investitionskredite 2027–2030 sind 46,0 (S. 123–124, S. 35), 2028–2030 gleich dem '
+  'negativen Investitionssaldo (Z. 23); Zeile 25 des Finanzplans (56,9) enthält zusätzlich sonstige Einzahlungen aus '
+  'Finanzierungstätigkeit (2029 10,2, vermutlich Rückzahlung des Klinikum-Darlehens, Risiko E7 in Teil C) [E]. Realistisch: zusätzlich noch nicht begonnene Bauten nur mit Förderung; '
+  'Best Case: keine neuen Investitionskredite (T31, V-06). Entlastung Ergebnis = Zins + Abschreibung, Kasse = Zins + Tilgung; '
+  'der Kassenkreditzins rechnet mit der Kasse [M].\n')
+w('| Stufe | Entlastung Ergebnis 2032 | Entlastung Kasse 2032 | B1-a 2032 | Eigenkapital Ende 2032 | Best Case B 2032 |')
+w('|---|---:|---:|---:|---:|---:|')
+_alt, _sz = A['investitionen'], SZ['a']
+for _st in INV_STUFEN:
+    A['investitionen'] = _st
+    SZ['a'] = b1('a')
+    _e = ek_pfad({j: SZ['a'][j]['ERG'] for j in range(2026, 2033)})
+    _b = best_case(BEST[list(BEST)[1]], 0.02, 'a')
+    INV_ERG[_st] = (SZ['a'][2032]['ERG'], _e[2032], _b[2032])
+    _m = ' (Basis)' if _st == _alt else (' (bis 22.12.)' if _st == 'Plan' else ' [Variante]')
+    w(f'| {_st}{_m} | {f(inv(2032, 0))} | {f(inv(2032, 1))} | {f(SZ["a"][2032]["ERG"])} | {f(_e[2032])} | {f(_b[2032])} |')
+A['investitionen'], SZ['a'] = _alt, _sz
+w('\nDie Varianten realistisch und Best Case sind Maßnahmen für die Abschlussrechnung (Teil D), nicht Teil der korrigierten '
+  'Planung; sie stehen als eigene Zeile und lassen sich herausnehmen. Welche Vorhaben entfallen, ist nicht Gegenstand der '
+  'Rechnung. Im Best Case müssten auch Pflichtbauten wie Schulen auf Förderung warten. Risiko Förderschule (31,1 statt 8,65 Mio. EUR): '
+  'Teil C.\n')
+w('**Grenze:** Investitionsbedarf nach 2030 ist nicht abgebildet; der Plan endet 2030 und das Modell schreibt 2031/32 ohne neue '
+  'Vorhaben fort. Neue Kredite nach 2030 würden das Ergebnis mit Zins und Abschreibung zusätzlich belasten [E].\n')
 
 w('## S4a Sofortmaßnahmen 2027 [R]\n')
 w('Christian 17.12.2026 12:24: Für 2027 kommen nur akute Maßnahmen in Frage, Haushaltssperre und Gebührenanpassung ab Ende 2027.\n')

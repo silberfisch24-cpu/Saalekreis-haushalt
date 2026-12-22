@@ -1,18 +1,18 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 300" font-family="system-ui,Segoe UI,Arial" font-size="12">
 <rect width="760" height="300" fill="#ffffff"/>
 <desc>Quelle: T30 TABELLEN.md R3 aus T19 S3 und Risikoregister</desc>
-<text x="16" y="24" font-size="15" font-weight="600" fill="#191919">Im Realszenario fehlen 2032 rund 106 statt 55 Mio. EUR</text>
+<text x="16" y="24" font-size="15" font-weight="600" fill="#191919">Im Realszenario fehlen 2032 rund 104 statt 55 Mio. EUR</text>
 <text x="16" y="44" fill="#666666">Fehlbetrag 2032 in Mio. EUR je Fall, ohne Maßnahmen</text>
 <text x="190" y="98" text-anchor="end" fill="#191919">Plan (Finanzplanung)</text>
 <rect x="200" y="78" width="151.7" height="30" fill="#9c9c9c"/>
 <text x="357.7" y="98" fill="#191919" font-weight="600">54,6</text>
 <text x="190" y="150" text-anchor="end" fill="#191919">Realszenario</text>
-<rect x="200" y="130" width="293.2" height="30" fill="#e3a8a0"/>
-<text x="499.2" y="150" fill="#191919" font-weight="600">105,6</text>
+<rect x="200" y="130" width="289.7" height="30" fill="#e3a8a0"/>
+<text x="495.7" y="150" fill="#191919" font-weight="600">104,3</text>
 <text x="190" y="202" text-anchor="end" fill="#191919">Realszenario + Fortführung</text>
-<rect x="200" y="182" width="314.5" height="30" fill="#c0392b"/>
-<text x="520.5" y="202" fill="#191919" font-weight="600">113,2</text>
+<rect x="200" y="182" width="310.9" height="30" fill="#c0392b"/>
+<text x="516.9" y="202" fill="#191919" font-weight="600">111,9</text>
 <text x="190" y="254" text-anchor="end" fill="#191919">ungünstig</text>
-<rect x="200" y="234" width="464.2" height="30" fill="#7f1d1d"/>
-<text x="670.2" y="254" fill="#191919" font-weight="600">167,1</text>
+<rect x="200" y="234" width="460.4" height="30" fill="#7f1d1d"/>
+<text x="666.4" y="254" fill="#191919" font-weight="600">165,8</text>
 </svg>

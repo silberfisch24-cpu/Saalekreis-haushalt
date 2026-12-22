@@ -84,7 +84,7 @@ def abstand(feld, vz, j, s='B1-a', basis='B0'):
 
 
 LUECKE = {s: {j: -T19[(s, j)]['ergebnis'] for j in range(2026, 2033)} for s in ('B0', 'B1-a', 'B1-b', 'B1-c')}
-pruefe(abs(LUECKE['B1-a'][2032] - 105.569) < 0.01, 'Lücke 2032 B1-a weicht von T19 ab')
+pruefe(abs(LUECKE['B1-a'][2032] - 104.287) < 0.01, 'Lücke 2032 B1-a weicht von T19 ab')
 pruefe(abs(LUECKE['B0'][2032] - 54.613) < 0.01, 'Plan 2032 weicht von T19 ab')
 for j in JAHRE:  # Gegenprobe: Blockzerlegung = Ergebnisunterschied
     summe = sum(abstand(f, vz, j) for f, _, vz in BLOECKE)
@@ -178,7 +178,7 @@ B04 = json.load(open(os.path.join(ROOT, 'gesamtanalyse', 'B_gesamtlage', 'daten'
 kk_plan = {j: B04['kassenkredit_ende_jahr_mio']['plan'][str(j)] for j in JAHRE}
 kk_korr = {j: B04['kassenkredit_ende_jahr_mio']['korrigiert'][str(j)] for j in JAHRE}
 kk_zins_plan = {j: B04['zins_3_prozent_mio']['plan'][str(j)] for j in JAHRE}
-pruefe(abs(kk_plan[2032] - 184.4) < 0.05 and abs(kk_korr[2032] - 351.6) < 0.05, 'B-04 Kassenkredit 2032 geändert')
+pruefe(abs(kk_plan[2032] - 184.4) < 0.05 and abs(kk_korr[2032] - 344.9) < 0.05, 'B-04 Kassenkredit 2032 geändert')
 F['kassenkredit'] = {'plan': kk_plan, 'korrigiert': kk_korr, 'zins_plan_3_prozent': kk_zins_plan,
                      'hoechstbetrag_satzung_2027': 20.0, 'grenze_110': B04['grenze_110_mio']}
 
@@ -397,7 +397,7 @@ for k, v in FAELLE.items():
         e -= v[j]
         EK[k][j] = e
 pruefe(abs(EK['Plan (Finanzplanung)'][2032] + 149.3) < 0.2, 'EK Plan 2032 weicht von T19 S4 ab')
-pruefe(abs(EK['Realszenario'][2032] + 316.5) < 0.2, 'EK Realszenario 2032 weicht von T19 ab')
+pruefe(abs(EK['Realszenario'][2032] + 311.7) < 0.2, 'EK Realszenario 2032 weicht von T19 ab')
 EK_NULL = {k: next((j for j in [2027] + JAHRE if (EK0 if j == 2027 else EK[k][j]) < 0), '> 2032') for k in EK}
 
 # ---------------------------------------------------------------------------

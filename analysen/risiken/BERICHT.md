@@ -4,16 +4,16 @@
 
 ## Kernaussage
 
-Die mittelfristige Finanzplanung (HH 2027, Planjahre 2028–2030) bildet die großen Risiken nicht ab. Sie rechnet ab 2028 mit einer Kostenbremse, die es im Ist nie gab, ohne Zinsen für Kassenkredite und ohne Puffer [E][^1]. Das Realszenario schreibt die Trends der Kosten und der Landeszuweisungen fort und rechnet die automatischen Folgen mit. Danach fehlen 2032 statt der geplanten 55 rund 106 Mio. EUR, und das Eigenkapital ist Ende 2029 aufgebraucht, nach Plan Ende 2030 [R][^2]. Führt der Kreistag Schulsozialarbeit, Förderprojekte und die Stützung des Klinikums fort, was heute wahrscheinlicher ist als ihr Ende, sind es rund 113 Mio. EUR. Treten zusätzlich alle erhöhten Risiken ein, rund 167 Mio. EUR [R]. Das größte erhöhte Risiko ist, dass das Land seine Zuweisungen nicht weiter erhöht (rund 21 Mio. EUR 2032).
+Die mittelfristige Finanzplanung (HH 2027, Planjahre 2028–2030) bildet die großen Risiken nicht ab. Sie rechnet ab 2028 mit einer Kostenbremse, die es im Ist nie gab, ohne Zinsen für Kassenkredite und ohne Puffer [E][^1]. Das Realszenario schreibt die Trends der Kosten und der Landeszuweisungen fort und rechnet die automatischen Folgen mit. Danach fehlen 2032 statt der geplanten 55 rund 104 Mio. EUR, und das Eigenkapital ist Ende 2029 aufgebraucht, nach Plan Ende 2030 [R][^2]. Führt der Kreistag Schulsozialarbeit, Förderprojekte und die Stützung des Klinikums fort, was heute wahrscheinlicher ist als ihr Ende, sind es rund 112 Mio. EUR. Treten zusätzlich alle erhöhten Risiken ein, rund 166 Mio. EUR [R]. Das größte erhöhte Risiko ist, dass das Land seine Zuweisungen nicht weiter erhöht (rund 21 Mio. EUR 2032).
 
-![Im Realszenario fehlen 2032 rund 106 statt 55 Mio. EUR](out/t30_faelle_2032.svg)
+![Im Realszenario fehlen 2032 rund 104 statt 55 Mio. EUR](out/t30_faelle_2032.svg)
 
 ## Frage und Vorgehen
 
 Die Analyse fragt: Welche Risiken bildet die Finanzplanung nicht ab, was bedeuten sie für die Haushalte bis 2032, und wie wahrscheinlich sind sie? Grundlage sind die Haushaltsdaten in der Datenbank und die Analysen der Gesamtanalyse (Modell, Teil C, Teil V, Personal, Hilfen zur Erziehung, Kennzahlen).
 
 Jedes Risiko zählt nur einmal. Die Abgrenzung folgt einer Logik [E]:
-- **A – im Realszenario enthalten:** Fortschreibung der Trends 2020–2025 und automatische Folgen ohne neue Entscheidung, also Zinsen für Kassenkredite zum heutigen Satz von 3 % und der Rückgriff beim Unterhaltsvorschuss nach Ist. Kosten und Landeszuweisungen werden nach demselben Verlauf fortgeschrieben; Einnahmen, die an Fälle gebunden sind, und Gebühren nicht. Die sechs Risiken zerlegen den Abstand von 51,0 Mio. EUR zwischen Realszenario und Finanzplanung 2032 (105,6 − 54,6) [R].
+- **A – im Realszenario enthalten:** Fortschreibung der Trends 2020–2025 und automatische Folgen ohne neue Entscheidung, also Zinsen für Kassenkredite zum heutigen Satz von 3 % und der Rückgriff beim Unterhaltsvorschuss nach Ist. Kosten und Landeszuweisungen werden nach demselben Verlauf fortgeschrieben; Einnahmen, die an Fälle gebunden sind, und Gebühren nicht. Die freien Bundesmittel von 23,9 Mio. EUR ersetzen Investitionskredite (T31, Teil V, V-06) [A][^26]. Die sechs Risiken zerlegen den Abstand von 49,7 Mio. EUR zwischen Realszenario und Finanzplanung 2032 (104,3 − 54,6) [R].
 - **E – erhöhte Risiken:** Die Entwicklung läuft schlechter als der Trend oder der heutige Zins. Nicht im Realszenario.
 - **P – politische Risiken:** Die Mehrbelastung entsteht nur durch einen Beschluss. Nicht im Realszenario, obwohl die Fortführung heute wahrscheinlicher ist als die Beendigung. Deshalb werden sie unten ausführlich behandelt.
 
@@ -56,10 +56,10 @@ Vom Anstieg im Ist-Trend bis 2032 nimmt der Plan nur einen Teil auf: Personal 32
 | A2 | Jugendhilfe wächst wie im Ist, Unterhaltsvorschuss nach Ist | ja | hoch | 5,6–9,9 | Die Ansätze lagen in 5 von 7 Jahren unter dem Ist. Die Kosten je Fall in den Hilfen zur Erziehung steigen seit 2017 um 8,2 % im Jahr [F][^5]. Der Rückgriff beim Unterhaltsvorschuss ist mit 0,92 statt 2,30 Mio. EUR angesetzt, das Ist lag seit 2024 stets unter dem Ansatz [F][^7]. |
 | A3 | Soziales wächst wie im Ist | ja | hoch | 8,1–16,1 | Der Bedarf ist 2021–2025 jedes Jahr gestiegen. Der Plan liegt unter der Preissteigerung [F]. |
 | A4 | Übrige Bereiche, vor allem Werterhaltung | ja | mittel | 0–20,5 | Tritt ein, wenn die hohe Werterhaltung 2024/25 kein einmaliger Nachholbedarf war. |
-| A5 | Deckungsmittel: Kreisumlage und Landeszuweisungen | ja | hoch | 2028: 2,1; 2032: −22,9 | Leuna zahlt 2028 rund 18 Mio. EUR weniger (Verwaltung); ab 2030 rechnet das Modell mit einer Erholung [A][^6]. Auftragskostenpauschale und Ergänzungszuweisungen steigen wie 2020–2025 um rund 4 Mio. EUR im Jahr, gleichmäßig verteilt, weil offen ist, wann das Land erhöht. Die Schlüsselzuweisung folgt der Steuerkraft der Gemeinden und wird nicht fortgeschrieben [R][^25]. |
-| A6 | Zinsen für Kassenkredite (3 %) | ja | hoch | 6,8–8,9 | Schon nach Plan braucht der Kreis ab 2028 Kassenkredit (Ende 2032 184,4 Mio. EUR, im Realszenario 351,6). Zinsen dafür sind nicht veranschlagt. Die Untergrenze ist der Zins auf den Kassenkredit des Plans [R][^21]. |
+| A5 | Deckungsmittel: Kreisumlage und Landeszuweisungen | ja | hoch | 2028: 1,8; 2032: −24,0 | Leuna zahlt 2028 rund 18 Mio. EUR weniger (Verwaltung); ab 2030 rechnet das Modell mit einer Erholung [A][^6]. Auftragskostenpauschale und Ergänzungszuweisungen steigen wie 2020–2025 um rund 4 Mio. EUR im Jahr, gleichmäßig verteilt, weil offen ist, wann das Land erhöht. Die Schlüsselzuweisung folgt der Steuerkraft der Gemeinden und wird nicht fortgeschrieben [R][^25]. |
+| A6 | Zinsen für Kassenkredite (3 %) | ja | hoch | 6,7–8,7 | Schon nach Plan braucht der Kreis ab 2028 Kassenkredit (Ende 2032 184,4 Mio. EUR, im Realszenario 344,9). Zinsen dafür sind nicht veranschlagt. Die Untergrenze ist der Zins auf den Kassenkredit des Plans [R][^21]. |
 | **E** | **erhöhte Risiken** | | | | |
-| E1 | Zins 1 Prozentpunkt über 3 % | nein | niedrig | 0–3,0 | Die Zinsen für Kassenkredite steigen dauerhaft über 4 %. Wirkt auf den ganzen Kassenkredit des Realszenarios [R][^21]. |
+| E1 | Zins 1 Prozentpunkt über 3 % | nein | niedrig | 0–2,9 | Die Zinsen für Kassenkredite steigen dauerhaft über 4 %. Wirkt auf den ganzen Kassenkredit des Realszenarios [R][^21]. |
 | E2 | Tarif 1 Prozentpunkt über dem Trend | nein | niedrig | 0–5,6 | Der Personaltrend enthält die Tarife 2020–2025 schon (Preis und Struktur +4,9 % im Jahr). Zusätzlich zählt nur ein Abschluss, der dauerhaft darüber liegt; die TVöD-Runde beginnt im April 2027 [R][^17]. |
 | E3 | Leuna bleibt ab 2030 schwach | nein | mittel | 1,7–8,7 | Leuna zahlt dauerhaft rund 20 Mio. EUR weniger Gewerbesteuer. Unten gleicht der Finanzausgleich 80 % aus, oben nichts [R][^9]. |
 | E4 | Umlagegrundlagen der übrigen Gemeinden −5 % | nein | niedrig | 0–6,6 | Nur bei breiter Rezession: Die Grundlagen wuchsen 2019–2026 um 4,7 % im Jahr [F]. |
@@ -67,7 +67,7 @@ Vom Anstieg im Ist-Trend bis 2032 nimmt der Plan nur einen Teil auf: Personal 32
 | E6 | Schlüsselzuweisung und Übergangs-FAG | nein | mittel | 2028/29: 5,0; 2032: 1,0 | Der Plan erhöht die Zuweisung von 21,0 auf 26,0 Mio. EUR ohne Herleitung. Ein FAG für 2027 fehlt [F][^10]. |
 | E8 | Land kürzt die Leistungen aus dem Finanzausgleich | nein | niedrig | 3,6–3,8 im Jahr | Der Plan setzt Schlüsselzuweisung, Auftragskostenpauschale und Ergänzungszuweisungen bis 2030 fast konstant an (75,4 Mio. EUR 2028). Gerechnet mit 5 % Kürzung ab 2028 [A]. Pauschale und Ergänzungszuweisungen wurden 2018–2025 nie gekürzt [F][^25]. Unabhängig von E3 und E6; rechnet auf den Planstand und kommt zu E9 hinzu. |
 | E9 | Land erhöht Pauschale und Ergänzungszuweisungen nicht weiter | nein | mittel | 0–19,5 | Das Realszenario schreibt sie wie 2020–2025 fort (28,0 auf 47,9 Mio. EUR, rund 4 Mio. EUR im Jahr). Tritt ein, wenn das Land nicht weiter erhöht; die Erhöhungen 2022 und 2024 kamen mit FAG-Revisionen, nicht automatisch [F][^25]. |
-| E7 | Klinikum zahlt das Liquiditätsdarlehen nicht zurück | nein | mittel | 2029: 10 einmalig | Das Darlehen des Kreises über 10 Mio. EUR läuft Ende 2029 aus. Der Wirtschaftsplan zeigt Fehlbeträge und 31,75 Mio. EUR Investitionen ohne gesicherte Finanzierung [F][^11]. |
+| E7 | Klinikum zahlt das Liquiditätsdarlehen nicht zurück | nein | mittel | 2029: 10 einmalig | Das Darlehen des Kreises über 10 Mio. EUR läuft Ende 2029 aus. Der Wirtschaftsplan zeigt Fehlbeträge und 31,75 Mio. EUR Investitionen ohne gesicherte Finanzierung [F][^11]. Der Finanzplan enthält 2029 rund 10,2 Mio. EUR sonstige Einzahlungen aus Finanzierungstätigkeit, vermutlich die Rückzahlung; der Plan verlässt sich dann auf sie [E][^26]. |
 | **P** | **politische Risiken** | | | | |
 | P1 | Schulsozialarbeit nach Ende ESF+ weiterführen | nein | hoch | 0–3,3 | siehe unten |
 | P2 | Übrige Förderprojekte weiterführen | nein | mittel | 0–1,5 | siehe unten |
@@ -98,25 +98,26 @@ Der Landrat bereitet die Beschlüsse vor und legt sie mit dem Haushaltsentwurf v
 | Fall | Fehlbetrag 2028 | 2030 | 2032 | Summe 2028–2032 | Eigenkapital Ende 2032 | negativ ab |
 |---|---:|---:|---:|---:|---:|---|
 | Finanzplanung | 40,5 | 48,0 | 54,6 | 239,0 | −149,3 | 2030 |
-| Realszenario | 60,5 | 77,2 | 105,6 | 406,2 | −316,5 | 2029 |
-| Realszenario + Fortführung | 64,4 | 84,1 | 113,2 | 438,4 | −348,7 | 2029 |
-| ungünstig | 84,5 | 121,7 | 167,1 | 631,8 | −542,1 | 2029 |
+| Realszenario | 60,2 | 76,0 | 104,3 | 401,4 | −311,7 | 2029 |
+| Realszenario + Fortführung | 64,1 | 82,9 | 111,9 | 433,6 | −343,9 | 2029 |
+| ungünstig | 84,2 | 120,4 | 165,8 | 626,9 | −537,2 | 2029 |
 
 So sind die Fälle gebildet [R][A]:
-- **Realszenario:** Trends der Kosten und Landeszuweisungen fortgeschrieben, Kassenkreditzins 3 %, Unterhaltsvorschuss nach Ist (T19 B1-a).
+- **Realszenario:** Trends der Kosten und Landeszuweisungen fortgeschrieben, Kassenkreditzins 3 %, Unterhaltsvorschuss nach Ist, Bundesmittel statt Kredit (T19 B1-a).
 - **Realszenario + Fortführung:** zusätzlich die politischen Risiken P1–P3.
 - **Ungünstig:** zusätzlich alle erhöhten Risiken E1–E9 voll.
 
 Zusätzliche Fehlbeträge werden mit 3 % Kassenkreditzins aufgezinst. Einzeln je Risiko: `out/TABELLEN.md` R7.
 
-Bewertung [E]: Schon das Realszenario liegt 2032 rund 51 Mio. EUR über dem Plan. Die Fortführung politischer Leistungen und die erhöhten Risiken kommen mit bis zu rund 62 Mio. EUR im Jahr hinzu, davon rund 21 Mio. EUR allein, wenn das Land nicht weiter erhöht. Eine Planung ohne Risikovariante kann den Konsolidierungsbedarf deshalb nicht zeigen.
+Bewertung [E]: Schon das Realszenario liegt 2032 rund 50 Mio. EUR über dem Plan. Die Fortführung politischer Leistungen und die erhöhten Risiken kommen mit bis zu rund 62 Mio. EUR im Jahr hinzu, davon rund 21 Mio. EUR allein, wenn das Land nicht weiter erhöht. Eine Planung ohne Risikovariante kann den Konsolidierungsbedarf deshalb nicht zeigen.
 
 ## Risiken ohne eigenen Betrag
 
 Diese Risiken bedrohen nicht die Lücke, sondern den Weg zu ihrer Schließung [E]:
 - **Kreisumlage:** Es gibt keine feste Punktgrenze. Nach § 99 Abs. 3 KVG LSA darf die Festsetzung aber höchstens bei 5 von 20 Gemeinden dazu führen, dass sie weniger als drei ausgeglichene Salden in neun Jahren haben. Bei 10 Punkten mehr ab 2028 wären es 2030 rechnerisch 7 Gemeinden [R][^13]. Je später die Lücke über Aufwand geschlossen wird, desto mehr verschiebt sich die Last auf die Umlage.
 - **Genehmigung:** Die Kommunalaufsicht hat die Haushalte 2020–2025 ohne Auflagen genehmigt. Ihre Milde begründet sie jedes Jahr damit, dass die Jahresabschlüsse besser ausfallen als die Planung. Seit 2026 verlangt sie ein Konsolidierungskonzept nach § 100 Abs. 5 KVG LSA [F][^20]. Schrumpft das Polster zwischen Plan und Ist weiter (siehe Gegenrisiken), entfällt diese Begründung. Dann ist mit Auflagen zu rechnen, etwa zu Krediten, Verpflichtungsermächtigungen oder einer Haushaltssperre [E]. Schon 2021 hielt die Aufsicht die Ansätze für den Finanzausgleich 2022–2024 für rund 12,5 Mio. EUR zu hoch. Das stützt die Einstufung von E6 [F][^20].
-- **Kreditrahmen und Liquidität (Folge des Realszenarios, Wahrscheinlichkeit hoch):** Die Satzung 2027 erlaubt höchstens 20 Mio. EUR Kassenkredit. Nach Plan wird dieser Betrag 2029 überschritten, im Realszenario schon 2028. Im Realszenario übersteigt der Kassenkredit 2030 auch die Grenze des § 110 Abs. 3 KVG LSA (2029 87,9 bei 92,8 Mio. EUR Grenze, 2030 161,8 bei 94,7). Ab dieser Grenze muss die Kommunalaufsicht zustimmen [R][^21]. Die Verwaltung räumt ein, dass der Höchstbetrag 2030 überschritten wird [F][^14]. Ohne Gegensteuern entscheidet damit spätestens ab 2030 die Aufsicht über die Zahlungsfähigkeit mit. Das verstärkt das Genehmigungsrisiko [E]. Gering ist der Puffer auch, weil rund 80 % des Finanzmittelbestands Ende 2025 gebunden waren [F][^21].
+- **Kreditrahmen und Liquidität (Folge des Realszenarios, Wahrscheinlichkeit hoch):** Die Satzung 2027 erlaubt höchstens 20 Mio. EUR Kassenkredit. Nach Plan wird dieser Betrag 2029 überschritten, im Realszenario schon 2028. Im Realszenario übersteigt der Kassenkredit 2030 auch die Grenze des § 110 Abs. 3 KVG LSA (2029 86,4 bei 92,8 Mio. EUR Grenze, 2030 158,7 bei 94,7). Ab dieser Grenze muss die Kommunalaufsicht zustimmen [R][^21]. Die Verwaltung räumt ein, dass der Höchstbetrag 2030 überschritten wird [F][^14]. Ohne Gegensteuern entscheidet damit spätestens ab 2030 die Aufsicht über die Zahlungsfähigkeit mit. Das verstärkt das Genehmigungsrisiko [E]. Gering ist der Puffer auch, weil rund 80 % des Finanzmittelbestands Ende 2025 gebunden waren [F][^21].
+- **Förderschule Merseburg (Standort Braunsbedra):** Im Plan 2027 stehen 8,65 Mio. EUR, im Haushalt 2026 waren es 31,1. Standort und geprüfte Kosten fehlen; der Kreistag entscheidet frühestens im März 2027 [F][^27]. Wird es teurer, steigen Kredit, Zinsen und Abschreibungen. Kämen die Mehrkosten von 22,45 Mio. EUR 2028/29 aus Kredit, belasteten sie das Ergebnis 2032 mit rund 1,1 Mio. EUR [R][^27]. Die Szenarien rechnen mit den Zahlen des Haushalts 2027 [A].
 - **Bundes- und Landesrecht:**
   - Die dritte Stufe der inklusiven Kinder- und Jugendhilfe ist für 2028 vorgesehen, das Bundesgesetz dazu steht noch aus [F][^15].
   - Das GKV-Beitragssatzstabilisierungsgesetz begrenzt ab 2027 die Krankenhauserlöse (P3, E7) [F][^11].
@@ -194,3 +195,5 @@ Für die Haushaltsplanung 2028 [E]:
 [^23]: T19 `out/t19_szenarien.csv`: Anstieg 2027–2032 je Block in B0 (Plan) und B1-a (Realszenario).
 [^24]: T30 `out/TABELLEN.md` R7 (je Risiko oben, mit 3 % aufgezinst); Entscheidungstermine nach Förderende laut Projektliste T26 und Wirtschaftsplan Klinikum (HH2027_T2WP S. 79–80).
 [^25]: T19 `out/TABELLEN.md` S4c; HH2027_T1 S. 765 (Konten 411101, 411104–411106, 413101); Ist 2018–2024: HH2020_HP S. 690, HH2021_E S. 709, HH2022_E S. 707, HH2023_HP S. 727, HH2024_HP S. 767, HH2025_T1 S. 773, HH2026_T1 S. 769; Leuna-Modell T19 (PR #377).
+[^26]: T19 `out/TABELLEN.md` S4d; HH2027_T1 S. 121–124 (Finanzplan Z. 23, 25, Investitionskredite); Teil V V-06 (T31).
+[^27]: Teil V V-06, Abschnitt 4 (T31); HH2027_T1 S. 447; Standortentscheidung: Auskunft aus dem Kreistag im Dezember 2026, eine Niederschrift lag noch nicht vor.

@@ -1,0 +1,321 @@
+{
+ "status": "vorläufig",
+ "parameter": {
+  "ku_gestuft": {
+   "2028": 4,
+   "2029": 4,
+   "2030": 7,
+   "2031": 7,
+   "2032": 10
+  },
+  "tabelle_variante": [
+   "mit Kreisumlage",
+   2027
+  ],
+  "netto_stopp_2032": 14.39,
+  "erreichbar": {
+   "Hilfen zur Erziehung": [
+    6.1,
+    "D07-HZE korridor real_prozent"
+   ],
+   "ÖPNV und Schülerbeförderung": [
+    null,
+    "T35"
+   ],
+   "Kita": [
+    null,
+    "T36"
+   ],
+   "Soziales": [
+    null,
+    "T37"
+   ]
+  }
+ },
+ "mit_buendel_teil_1_2": {
+  "2027": {
+   "g": 0.04806,
+   "g_nur_ausgleich": 0.04806,
+   "bindend": "Ausgleich 2032",
+   "erg_2032": 0.0,
+   "ek_min": 42.75491,
+   "ek_2032": 42.75491,
+   "basis": 226.1774
+  },
+  "2028": {
+   "g": 0.04808,
+   "g_nur_ausgleich": 0.04808,
+   "bindend": "Ausgleich 2032",
+   "erg_2032": 0.0,
+   "ek_min": 19.5349,
+   "ek_2032": 19.5349,
+   "basis": 236.7727
+  },
+  "2029": {
+   "g": 0.00162,
+   "g_nur_ausgleich": 0.02881,
+   "bindend": "Eigenkapital",
+   "erg_2032": 28.67371,
+   "ek_min": 0.0,
+   "ek_2032": 44.72109,
+   "basis": 254.85413
+  },
+  "2030": {
+   "g": -0.2,
+   "g_nur_ausgleich": 0.0101,
+   "bindend": "Eigenkapital",
+   "erg_2032": 136.40914,
+   "ek_min": -41.88442,
+   "ek_2032": 202.48092,
+   "basis": 272.96427
+  }
+ },
+ "zielpfad": {
+  "ohne Kreisumlage|2027": {
+   "g": 0.00798,
+   "g_nur_ausgleich": 0.00798,
+   "bindend": "Ausgleich 2032",
+   "erg_2032": 0.0,
+   "ek_min": 13.63421,
+   "ek_2032": 13.63421,
+   "basis": 226.1774
+  },
+  "ohne Kreisumlage|2028": {
+   "g": -0.00569,
+   "g_nur_ausgleich": -0.00029,
+   "bindend": "Eigenkapital",
+   "erg_2032": 6.81414,
+   "ek_min": 0.0,
+   "ek_2032": 6.81414,
+   "basis": 236.7727
+  },
+  "ohne Kreisumlage|2029": {
+   "g": -0.09086,
+   "g_nur_ausgleich": -0.02,
+   "bindend": "Eigenkapital",
+   "erg_2032": 63.75713,
+   "ek_min": 0.0,
+   "ek_2032": 108.29078,
+   "basis": 254.85413
+  },
+  "ohne Kreisumlage|2030": {
+   "g": -0.2,
+   "g_nur_ausgleich": -0.05046,
+   "bindend": "Eigenkapital",
+   "erg_2032": 97.69068,
+   "ek_min": -43.10317,
+   "ek_2032": 106.89755,
+   "basis": 272.96427
+  },
+  "mit Kreisumlage|2027": {
+   "g": 0.02954,
+   "g_nur_ausgleich": 0.0296,
+   "bindend": "Eigenkapital",
+   "erg_2032": 0.09516,
+   "ek_min": 0.0,
+   "ek_2032": 0.09516,
+   "basis": 226.1774
+  },
+  "mit Kreisumlage|2028": {
+   "g": 0.02105,
+   "g_nur_ausgleich": 0.02591,
+   "bindend": "Eigenkapital",
+   "erg_2032": 6.78279,
+   "ek_min": 0.0,
+   "ek_2032": 6.78279,
+   "basis": 236.7727
+  },
+  "mit Kreisumlage|2029": {
+   "g": -0.04915,
+   "g_nur_ausgleich": 0.00326,
+   "bindend": "Eigenkapital",
+   "erg_2032": 52.28229,
+   "ek_min": 0.0,
+   "ek_2032": 83.22232,
+   "basis": 254.85413
+  },
+  "mit Kreisumlage|2030": {
+   "g": -0.2,
+   "g_nur_ausgleich": -0.02046,
+   "bindend": "Eigenkapital",
+   "erg_2032": 120.90479,
+   "ek_min": -41.88442,
+   "ek_2032": 155.5048,
+   "basis": 272.96427
+  }
+ },
+ "bereiche": [
+  {
+   "bereich": "Hilfen zur Erziehung",
+   "ist_2020": 23.81,
+   "ist_2025": 35.585,
+   "plan_2027": 41.743,
+   "personal_2027": 3.791,
+   "trend_proz": 8.368,
+   "trend_2032": 67.608,
+   "pfad_2032": 49.711,
+   "differenz": 17.897,
+   "erreichbar_proz": 6.1,
+   "erreichbar_quelle": "D07-HZE korridor real_prozent",
+   "erreichbar_2032": 59.549,
+   "reserve_verbrauch": 9.838
+  },
+  {
+   "bereich": "Verwaltung",
+   "ist_2020": 17.652,
+   "ist_2025": 25.738,
+   "plan_2027": 30.396,
+   "personal_2027": 18.298,
+   "trend_proz": 7.835,
+   "trend_2032": 47.793,
+   "pfad_2032": 36.198,
+   "differenz": 11.595,
+   "erreichbar_proz": null,
+   "erreichbar_quelle": "",
+   "erreichbar_2032": null,
+   "reserve_verbrauch": 0.0
+  },
+  {
+   "bereich": "Soziales",
+   "ist_2020": 22.514,
+   "ist_2025": 29.318,
+   "plan_2027": 34.048,
+   "personal_2027": 13.108,
+   "trend_proz": 5.423,
+   "trend_2032": 46.742,
+   "pfad_2032": 40.547,
+   "differenz": 6.195,
+   "erreichbar_proz": null,
+   "erreichbar_quelle": "T37",
+   "erreichbar_2032": null,
+   "reserve_verbrauch": 0.0
+  },
+  {
+   "bereich": "Schulen",
+   "ist_2020": 16.147,
+   "ist_2025": 27.955,
+   "plan_2027": 29.672,
+   "personal_2027": 8.545,
+   "trend_proz": 11.603,
+   "trend_2032": 57.332,
+   "pfad_2032": 35.336,
+   "differenz": 21.997,
+   "erreichbar_proz": null,
+   "erreichbar_quelle": "",
+   "erreichbar_2032": null,
+   "reserve_verbrauch": 0.0
+  },
+  {
+   "bereich": "ÖPNV und Schülerbeförderung",
+   "ist_2020": 14.419,
+   "ist_2025": 22.937,
+   "plan_2027": 27.154,
+   "personal_2027": 0.497,
+   "trend_proz": 9.728,
+   "trend_2032": 47.396,
+   "pfad_2032": 32.337,
+   "differenz": 15.059,
+   "erreichbar_proz": null,
+   "erreichbar_quelle": "T35",
+   "erreichbar_2032": null,
+   "reserve_verbrauch": 0.0
+  },
+  {
+   "bereich": "Kita",
+   "ist_2020": 13.552,
+   "ist_2025": 16.434,
+   "plan_2027": 17.505,
+   "personal_2027": 1.223,
+   "trend_proz": 3.932,
+   "trend_2032": 22.062,
+   "pfad_2032": 20.847,
+   "differenz": 1.216,
+   "erreichbar_proz": null,
+   "erreichbar_quelle": "T36",
+   "erreichbar_2032": null,
+   "reserve_verbrauch": 0.0
+  },
+  {
+   "bereich": "Bau, Straßen, Umwelt",
+   "ist_2020": 8.168,
+   "ist_2025": 16.471,
+   "plan_2027": 13.07,
+   "personal_2027": 8.317,
+   "trend_proz": 15.06,
+   "trend_2032": 30.326,
+   "pfad_2032": 15.565,
+   "differenz": 14.761,
+   "erreichbar_proz": null,
+   "erreichbar_quelle": "",
+   "erreichbar_2032": null,
+   "reserve_verbrauch": 0.0
+  },
+  {
+   "bereich": "Übrige Jugend",
+   "ist_2020": 5.877,
+   "ist_2025": 10.137,
+   "plan_2027": 10.617,
+   "personal_2027": 5.863,
+   "trend_proz": 11.521,
+   "trend_2032": 20.424,
+   "pfad_2032": 12.644,
+   "differenz": 7.781,
+   "erreichbar_proz": null,
+   "erreichbar_quelle": "",
+   "erreichbar_2032": null,
+   "reserve_verbrauch": 0.0
+  },
+  {
+   "bereich": "Ordnung",
+   "ist_2020": 6.697,
+   "ist_2025": 9.008,
+   "plan_2027": 9.707,
+   "personal_2027": 10.942,
+   "trend_proz": 6.108,
+   "trend_2032": 13.853,
+   "pfad_2032": 11.559,
+   "differenz": 2.294,
+   "erreichbar_proz": null,
+   "erreichbar_quelle": "",
+   "erreichbar_2032": null,
+   "reserve_verbrauch": 0.0
+  },
+  {
+   "bereich": "Kultur und freiwillige Leistungen",
+   "ist_2020": 5.551,
+   "ist_2025": 7.497,
+   "plan_2027": 8.046,
+   "personal_2027": 5.11,
+   "trend_proz": 6.194,
+   "trend_2032": 11.539,
+   "pfad_2032": 9.581,
+   "differenz": 1.957,
+   "erreichbar_proz": null,
+   "erreichbar_quelle": "",
+   "erreichbar_2032": null,
+   "reserve_verbrauch": 0.0
+  },
+  {
+   "bereich": "Gesundheit",
+   "ist_2020": 3.088,
+   "ist_2025": 3.609,
+   "plan_2027": 4.22,
+   "personal_2027": 4.622,
+   "trend_proz": 3.168,
+   "trend_2032": 5.089,
+   "pfad_2032": 5.026,
+   "differenz": 0.063,
+   "erreichbar_proz": null,
+   "erreichbar_quelle": "",
+   "erreichbar_2032": null,
+   "reserve_verbrauch": 0.0
+  }
+ ],
+ "reserve": {
+  "verbrauch": 9.838,
+  "netto_stopp": 14.39,
+  "uebrige_basis_2027": 184.434,
+  "uebrige_2032": 224.193,
+  "uebrige_wachstum_proz": 3.307
+ }
+}

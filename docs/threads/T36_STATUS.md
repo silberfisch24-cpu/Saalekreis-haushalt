@@ -1,20 +1,24 @@
-# T36 – Kita-Kosten vertieft analysieren: Status
+# STATUS T36 – Kita-Kosten vertieft analysieren (Teil D, TH 07, Produkt 36111)
 
-**Stand 23.12.2026: angehalten.** Der Auftrag (Methode Zielpfad, Startjahr) wird berichtigt. Kein PR, T33-Tabelle unverändert.
+**Stand 23.12.2026:** Sonderkapitel D07-KITA fertig, Status „vorläufig“. PR zur Zahlenprüfung (P).
 
-**Gesichert (Arbeitsstand, nicht von P geprüft)**
-- Eingaben mit Belegen: `gesamtanalyse/D_einzelanalysen/TH07/eingabe/kita_*.csv` (Kinder am 1. März 2018–2026, Pauschalen und Zahlungen, Bevölkerungsprognose bis 2032).
-- Generator `gesamtanalyse/werkzeuge/erzeuge_d07_kita.py`, Ausgabe `TH07/daten/D07-KITA.json` und zwei Grafiken (Grafiken noch nicht angesehen).
+## Ergebnis (vorläufig)
+- Zuschuss Ist 2025 16,4 Mio. EUR, +21 % seit 2020. 83 % sind die gesetzliche Pauschale je Kind (§ 12a KiFöG); der Anstieg kommt aus höheren Sätzen, nicht aus mehr Kindern.
+- Erwarteter Zuschuss 2032: 17,3 Mio. EUR, −0,6 % im Jahr ab Plan 2027. Reserve gegenüber dem Zielpfad (3,5 %, 21,2): 3,9 Mio. EUR.
+- Gegenprobe mit der Prognose aus dem Kita-Bedarfsplan 2027+ des Kreises: 17,7 Mio. EUR, −0,1 % im Jahr, Reserve 3,4. Ungünstig: 18,5, Reserve 2,7.
+- Angesetzte Maßnahmen: 0. Satzung nach § 12a Abs. 4 KiFöG nur als Möglichkeit gezeigt (2032 0,3 Mio. EUR), weil sie Kosten auf die Gemeinden verlagert.
+- Abgleich Realszenario: Kita aus dem Block „Jugend ohne Personal“ herausgelöst verbessert 2032 um 2,7 Mio. EUR. Nicht mit der Reserve addieren.
 
-**Methodenunabhängige Ergebnisse**
-- Zuschuss 2020 → 2025: +2,9 Mio. EUR. Davon höhere Sätze der Kreispauschale +2,1, weniger Kinder −0,2, übernommene Elternbeiträge +0,6, geringere Landeszuweisung § 13a +0,3.
-- 83 % des Zuschusses 2025 sind die gesetzliche Pauschale je Kind (§ 12a KiFöG). Satz × Kinder des Vorjahres trifft die Zahlungen 2021–2025 auf 0,6 %.
-- Betreute Kinder 2026 bis 2031 rechnerisch −18 %. Die Finanzplanung ab 2028 bildet das nicht ab (Pauschale +3,5 % im Jahr).
+## Dateien
+- Kapitel `gesamtanalyse/D_einzelanalysen/TH07/D07-KITA_1`–`_4`, Anhang `gesamtanalyse/anhang/AH-D07-KITA_kindertagesbetreuung.md`
+- Generator `gesamtanalyse/werkzeuge/erzeuge_d07_kita.py`, Eingaben `TH07/eingabe/kita_*.csv`, Daten `TH07/daten/D07-KITA.json`
+- Tabelle Teil D: Zeilen 36111 in `grundlage/eingabe/befunde.csv` und `hebel.csv`
 
-**Hängt am berichtigten Auftrag**
-- Vergleich mit dem Zielpfad (3,2 bis 4,2 %, Bezugsjahr) und die Wirkungen der Maßnahmen. Maßnahmen setzen im Modell schon erst ab 2028 an.
+## Befunde für andere Threads
+- T0: Kennung T36 fehlt in `01_KENNUNGEN.md`.
+- T20: `register.py` lässt jetzt Anhangskennungen wie `AH-D07-KITA` zu. § 12a Abs. 4 KiFöG ergänzt die Rechtsgrundlagen zu 36111.
+- T19: Schlüssel `pfade`, `zielpfad`, `realszenario`, `pfad_prognose_kreis` in `D07-KITA.json`.
 
-**Offen danach**
-- Kapitel D07-KITA, Anhang AH-D07-KITA, Zeilen 36111 der T33-Tabelle, Prüflauf, PR.
-- Frage an die Verwaltung: Gibt es eine Satzung nach § 12a Abs. 4 KiFöG oder ist sie geplant? Die Zahlungen bis 2025 passen zum Stichtag des Vorjahres.
-- Kennung T36 fehlt in `01_KENNUNGEN.md` (Koordinator).
+## Offen (Fragen an die Verwaltung)
+- Hat der Saalekreis eine Satzung nach § 12a Abs. 4 KiFöG? Öffentlich nicht gefunden, kein Beweis des Fehlens.
+- Elternbeiträge je Gemeinde, Rückforderungen und digitale Verfahren: keine veröffentlichten Daten.

@@ -7,6 +7,9 @@ Liest
   - TH07/eingabe/kita_kinder.csv: betreute Kinder am 1. März (Statistisches Landesamt, Bericht 6K504, Tabelle 10).
   - TH07/eingabe/kita_pauschalen.csv: Kreispauschalen § 12a KiFöG, Zahlungen, übernommene Elternbeiträge (Haushaltspläne).
   - TH07/eingabe/kita_prognose.csv: Bevölkerung nach Alter (Statistisches Landesamt, 6A111, 8. Prognose).
+  - TH07/eingabe/kita_prognose_kreis.csv: Bevölkerung nach Alter laut Kita-Bedarfsplan 2027+ des Kreises, Tabelle 7 (Gegenprobe).
+  - TH07/eingabe/kita_vergleich.csv: Elternbeiträge und Kreisanteil im Burgenlandkreis und in Mansfeld-Südharz (Planwerte 2026).
+  - analysen/szenarien/out/t19_bloecke.csv: Realszenario Jugend ohne Personal (Abgleich, keine Doppelzählung).
 Schreibt
   - TH07/daten/D07-KITA.json und TH07/grafiken/D07-KITA_1.svg (Zuschuss bis 2032), D07-KITA_2.svg (Kinder und Pauschale)
 
@@ -15,8 +18,10 @@ Rechenregeln
     Schule gehen, zählen zum höheren Satz; ihr Anteil an den 3- bis 6-Jährigen folgt aus den Zahlungen 2023–2025.
   - Kinder bis 2032: Stand 1. März 2026 × Entwicklung der Altersgruppe laut Prognose, Betreuungsquote unverändert. Ende 2025 lebten weniger
     Kinder unter 3 im Kreis als vorausberechnet; dieser Abstand wandert mit den Jahrgängen in die höheren Altersgruppen.
-  - Satz: +3,5 % im Jahr (DOKUPRAXIS B5). Elternbeiträge je Kind: Anstieg 2022–2025 fort; ab 2028 gedämpft (Regel Tarif + halbe
-    Drift bzw. Tarif + 1 Punkt). Übriges: Tarif 3,5 %. Die Zuweisung § 13a endet 2026.
+  - Satz: +3,5 % im Jahr (DOKUPRAXIS B5). Elternbeiträge je Kind: Anstieg 2022–2025 fort. Übriges: Tarif 3,5 %. Die Zuweisung
+    § 13a endet laut Plan 2026.
+  - Maßnahme ist nur, was belegt gestaltbar ist: Auszahlung nach aktuelleren Belegungszahlen (§ 12a Abs. 4 KiFöG), ab 2028, nur Best Case.
+    Die Entlastung durch weniger Kinder ist Entwicklung, keine Maßnahme. Zielpfad: Plan 2027 × 1,035 je Jahr.
   - Personal wird mit dem Tarif fortgeschrieben, eine Einsparung daran steht nur im Querschnitt Personal.
 """
 import csv, json, sqlite3, sys
@@ -28,7 +33,7 @@ import grafik as g  # noqa: E402
 
 AUS = REPO / "gesamtanalyse" / "D_einzelanalysen" / "TH07"
 TARIF, START, ZIEL = 0.035, 2028, 2032
-ZIELPFAD = (0.032, 0.042)      # Vorgabe Christian 23.12.2026, genauer Wert folgt aus der Szenariorechnung
+ZIELPFAD = 0.035               # Steuerungsseite: höchstes Wachstum aller Teilhaushalte zusammen, gemessen ab Plan 2027
 MIO = 1e6
 
 
@@ -39,6 +44,10 @@ def lies(name):
 
 def r(x, n=3):
     return round(x, n) + 0.0
+
+
+def rund_(d, n=4):
+    return {j: r(v, n) for j, v in d.items()}
 
 
 def wachstum(a, b, n):
@@ -131,10 +140,13 @@ def main():
             aus[j][2] *= 1 + hort_plus * (j - 2026)
         return {**K, **aus}
 
+    # Gegenprobe: Prognose des Kreises (Bedarfsplan 2027+). Der Plan stellt Kinder am 1. März der Bevölkerung vom 31.12. davor gegenüber.
+    kreisprog = {int(x["jahr"]): [int(x["unter_3"]), int(x["von_3_bis_6"]), int(x["sechs"]) + int(x["von_7_bis_10"])] for x in lies("kita_prognose_kreis.csv")}
+    ki_kreis = {**K, **{j: [K[2026][i] * kreisprog[j - 1][i] / kreisprog[2025][i] for i in range(3)] for j in range(2027, ZIEL + 1)}}
+
     # ------------------------------------------------ Zuschuss bis 2032
     je_kind = {j: eltern[j] * MIO / ekinder[j] for j in ekinder}
     g_eltern = wachstum(je_kind[2022], je_kind[2025], 3)
-    g_real, g_best = TARIF + max(0, g_eltern - TARIF) / 2, TARIF + 0.01
     e_anteil = ekinder[2025] / sum(K[2025])
     rest_andere = zuschuss[2025] - zahlung[2025] - eltern[2025] - p_netto[2025] - gast[2025] + k(2025, "414115")
 
@@ -153,32 +165,54 @@ def main():
 
     ki = kinderpfad()
     ohne = pfad(ki)
-    real = pfad(ki, eltern_ab=g_real)
-    best = pfad(ki, eltern_ab=g_best, aktuelle_zahlen=True)
-    nur_satzung = pfad(ki, aktuelle_zahlen=True)
-    nur_best_eltern = pfad(ki, eltern_ab=g_best)
+    real = ohne                                                # keine belegte eigene Maßnahme
+    best = pfad(ki, aktuelle_zahlen=True)
+    ein_punkt = pfad(ki, eltern_ab=g_eltern - 0.01)            # Rechengröße: Elternbeiträge je Kind ab 2028 einen Punkt langsamer
     hort_jahr = (float(kinder[2026]["quote_6_bis_11"]) / float(kinder[2020]["quote_6_bis_11"])) ** (1 / 6) - 1
     ungunst = {
-        "satz_4_prozent": pfad(ki, satz_plus=0.04, eltern_ab=g_real),
-        "hortquote_steigt": pfad(kinderpfad(hort_plus=hort_jahr), eltern_ab=g_real),
-        "geburten_erholen_sich": pfad(kinderpfad(erholung=True), eltern_ab=g_real),
-        "kinderzahl_bleibt": pfad({**K, **{j: K[2026] for j in range(2027, ZIEL + 1)}}, eltern_ab=g_real),
-        "alle_drei": pfad(kinderpfad(hort_plus=hort_jahr, erholung=True), satz_plus=0.04, eltern_ab=g_real),
+        "satz_4_prozent": pfad(ki, satz_plus=0.04),
+        "hortquote_steigt": pfad(kinderpfad(hort_plus=hort_jahr)),
+        "geburten_erholen_sich": pfad(kinderpfad(erholung=True)),
+        "kinderzahl_bleibt": pfad({**K, **{j: K[2026] for j in range(2027, ZIEL + 1)}}),
+        "prognose_des_kreises": pfad(ki_kreis),
+        "alle_drei": pfad(kinderpfad(hort_plus=hort_jahr, erholung=True), satz_plus=0.04),
     }
     z = lambda p: {j: v["zuschuss"] for j, v in p.items()}
     trend_rate = wachstum(zuschuss[2020], zuschuss[2025], 5)
     trend = {j: zuschuss[2025] * (1 + trend_rate) ** (j - 2025) for j in range(2025, ZIEL + 1)}
 
+    ziel = {j: zuschuss[2027] * (1 + ZIELPFAD) ** (j - 2027) for j in range(2027, ZIEL + 1)}
+
     def einordnung(p):
-        """Wachstum je Jahr und Reserve 2032 gegenüber dem Zielpfad, ab Ist 2025 und ab Plan 2027."""
+        """Wachstum je Jahr und Reserve 2032 gegenüber dem Zielpfad (ab Plan 2027)."""
         w = p[ZIEL]
         return {"zuschuss_2032": r(w, 2),
                 "wachstum_ab_ist_2025": r(wachstum(zuschuss[2025], w, 7) * 100, 1), "wachstum_ab_plan_2027": r(wachstum(zuschuss[2027], w, 5) * 100, 1),
-                "reserve_2032_ab_ist_2025": [r(zuschuss[2025] * (1 + q) ** 7 - w, 2) for q in ZIELPFAD],
-                "reserve_2032_ab_plan_2027": [r(zuschuss[2027] * (1 + q) ** 5 - w, 2) for q in ZIELPFAD]}
+                "reserve_2032": r(ziel[ZIEL] - w, 2)}
+
+    # Abgleich mit dem Realszenario: dort wächst der Block „Jugend ohne Personal“ ab Plan 2027 mit einer gemeinsamen Rate
+    szen = {(x["jahr"], x["teilhaushalt"], x["zeile"]): float(x["betrag_mio"]) for x in csv.DictReader(
+        (REPO / "analysen/szenarien/out/t19_bloecke.csv").open(encoding="utf-8"), delimiter=";")}
+    jugend = {j: -szen[str(j), "07", "18"] - szen[str(j), "07", "10"] for j in (2020, 2025, 2027)}
+    kita_op = {j: zuschuss[j] - personal[j] for j in (2020, 2025, 2027)}
+    rate_jugend = wachstum(jugend[2020], jugend[2025], 5)
+    rate_rest = wachstum(jugend[2020] - kita_op[2020], jugend[2025] - kita_op[2025], 5)
+    kita_op_2032 = ohne[ZIEL]["zuschuss"] - personal[2025] * (1 + TARIF) ** 7
+    gemeinsam = jugend[2027] * (1 + rate_jugend) ** 5
+    getrennt = (jugend[2027] - kita_op[2027]) * (1 + rate_rest) ** 5 + kita_op_2032
+    szenario = dict(jugend_ohne_personal=rund_(jugend), kita_ohne_personal=rund_(kita_op), rate_jugend_prozent=r(rate_jugend * 100, 1),
+                    rate_jugend_ohne_kita_prozent=r(rate_rest * 100, 1), kita_2032_mit_rate_jugend=r(kita_op[2027] * (1 + rate_jugend) ** 5, 2),
+                    kita_2032_erwartet=r(kita_op_2032, 2), jugend_2032_gemeinsam=r(gemeinsam, 2), jugend_2032_getrennt=r(getrennt, 2),
+                    entlastung_2032=r(gemeinsam - getrennt, 2))
+
+    # Vergleich mit Nachbarkreisen, nur Planwerte 2026: übernommene Elternbeiträge und Kreisanteil je betreutem Kind
+    vergleich = [dict(kreis=v["kreis"], jahr=int(v["jahr"]), art=v["art"], elternbeitrag_je_kind=r(float(v["elternbeitraege_eur"]) / int(v["kinder_1_maerz"]), 0),
+                      kreisanteil_je_kind=r(float(v["kreisanteil_pauschale_eur"]) / int(v["kinder_1_maerz"]), 0)) for v in lies("kita_vergleich.csv")]
+    vergleich.append(dict(kreis="Saalekreis", jahr=2026, art="Plan", elternbeitrag_je_kind=r(k(2026, "545200", "545800", "545801") * MIO / sum(K[2026]), 0),
+                          kreisanteil_je_kind=r(eigen(2026) * MIO / sum(K[2026]), 0)))
 
     wirk = lambda p: {j: r(ohne[j]["zuschuss"] - p[j]["zuschuss"]) for j in range(START, ZIEL + 1)}
-    rund = lambda p, n=2: {j: r(v, n) for j, v in p.items()}
+    rund = lambda p, n=4: {j: r(v, n) for j, v in p.items()}
     daten = dict(
         titel="Kindertagesbetreuung", produkte=["36111"], status="vorläufig",
         grundrechnung=dict(kosten_2020=r(kosten[2020], 4), kosten_2025=r(kosten[2025], 4), zuschuss_2020=r(zuschuss[2020], 4),
@@ -199,68 +233,67 @@ def main():
                     abweichung_prozent={j: r((probe[j] / zahlung[j] - 1) * 100, 1) for j in probe},
                     anteil_mit_zahlen_des_laufenden_jahres={j: r(anteil_aus(j, K[j])) for j in range(2021, 2026)},
                     abstand_geburten=r(abstand, 3), elternbeitrag_wachstum_2022_2025=r(g_eltern * 100, 1),
-                    elternbeitrag_real=r(g_real * 100, 1), elternbeitrag_best=r(g_best * 100, 1), hortquote_je_jahr=r(hort_jahr * 100, 1)),
+                    hortquote_je_jahr=r(hort_jahr * 100, 1)),
         kinder={j: [round(v) for v in ki[j]] + [round(sum(ki[j]))] for j in sorted(ki)},
+        kinder_prognose_kreis={j: [round(v) for v in ki_kreis[j]] + [round(sum(ki_kreis[j]))] for j in range(2026, ZIEL + 1)},
+        pfad_prognose_kreis=rund(z(ungunst["prognose_des_kreises"])),
         kinder_rueckgang_2026_2031_prozent=r((sum(ki[2031]) / sum(ki[2026]) - 1) * 100, 0),
-        pfade=dict(trend=rund(trend), ohne_massnahme=rund(z(ohne)), realistisch=rund(z(real)), best=rund(z(best)),
+        pfade=dict(trend=rund(trend), realistisch=rund(z(real)), best=rund(z(best)),
                    teile_realistisch={j: rund(v) for j, v in real.items()}, teile_best={j: rund(v) for j, v in best.items()}),
-        zielpfad=dict(vorgabe_prozent=[q * 100 for q in ZIELPFAD], trend=einordnung(trend), ohne_massnahme=einordnung(z(ohne)),
+        zielpfad=dict(vorgabe_prozent=r(ZIELPFAD * 100, 1), pfad=rund(ziel), trend=einordnung(trend),
                       realistisch=einordnung(z(real)), best=einordnung(z(best))),
         gegenprobe_unguenstig={n: einordnung(z(p)) for n, p in ungunst.items()},
-        hebel=dict(pfad_real=wirk(real), pfad_best=wirk(best), satzung_best=wirk(nur_satzung), elternbeitraege_best=wirk(nur_best_eltern),
+        hebel=dict(pfad_real=wirk(real), pfad_best=wirk(best), elternbeitraege_je_punkt=wirk(ein_punkt),
                    zahlungswirksam=True),
-        gegenprobe_plan={j: dict(plan=r(zuschuss[j], 2), erwartet=r(ohne[j]["zuschuss"], 2), differenz=r(zuschuss[j] - ohne[j]["zuschuss"], 2),
-                                 pauschale_plan=r(eigen(j), 2), pauschale_erwartet=r(ohne[j]["pauschale"], 2)) for j in range(2026, 2031)},
+        realszenario=szenario, vergleich=vergleich,
+        gegenprobe_plan={j: dict(plan=r(zuschuss[j], 4), erwartet=r(ohne[j]["zuschuss"], 4), differenz=r(zuschuss[j] - ohne[j]["zuschuss"], 4),
+                                 pauschale_plan=r(eigen(j), 4), pauschale_erwartet=r(ohne[j]["pauschale"], 4)) for j in range(2026, 2031)},
     )
     g.speichere(AUS, "D07-KITA", daten, erzeugt_von="gesamtanalyse/werkzeuge/erzeuge_d07_kita.py")
-    grafik_1(zuschuss, z(real), z(best), z(ungunst["alle_drei"]))
+    grafik_1(zuschuss, ziel, z(real), z(best), z(ungunst["alle_drei"]))
     grafik_2(ki, ohne, zahlung)
     print(json.dumps({n: daten[n] for n in ("zusammensetzung_2025", "ursachen_2020_2025", "modell", "kinder", "pfade", "zielpfad", "gegenprobe_unguenstig",
-                                            "hebel", "gegenprobe_plan", "satz_wachstum_2020_2025_prozent", "elternbeitrag_je_kind")}, ensure_ascii=False))
+                                            "hebel", "realszenario", "vergleich", "gegenprobe_plan", "satz_wachstum_2020_2025_prozent", "elternbeitrag_je_kind")}, ensure_ascii=False))
 
 
 # ------------------------------------------------------------------ Grafiken
-def grafik_1(zuschuss, real, best, ungunst):
+def grafik_1(zuschuss, ziel, real, best, ungunst):
     svg = g.Svg("Der Kita-Zuschuss bleibt bis 2032 fast gleich, weil weniger Kinder kommen",
                 "Zuschussbedarf Ist 2020–2025, Plan 2026–2030, Zielpfad und erreichbarer Pfad bis 2032", b=760, h=330)
     jahre = list(range(2020, ZIEL + 1))
     ist = {j: zuschuss[j] for j in range(2020, 2026)}
-    lo, hi = [zuschuss[2025] * (1 + q) ** 7 for q in ZIELPFAD]
-    x, y = g.linien(svg, [dict(name="", werte=ist, farbe=g.TEXT)], jahre, vmin=0, vmax=hi * 1.05, oben=30, unten=280, links=60, rechts=610)
-    oben = [(x(j), y(zuschuss[2025] * (1 + ZIELPFAD[1]) ** (j - 2025))) for j in range(2025, ZIEL + 1)]
-    unten = [(x(j), y(zuschuss[2025] * (1 + ZIELPFAD[0]) ** (j - 2025))) for j in range(ZIEL, 2024, -1)]
-    svg.add(f'<polygon points="{" ".join(f"{a:.1f},{b:.1f}" for a, b in oben + unten)}" fill="{g.IST_HELL}" stroke="none"/>')
+    x, y = g.linien(svg, [dict(name="", werte=ist, farbe=g.TEXT)], jahre, vmin=0, vmax=ziel[ZIEL] * 1.08, oben=30, unten=280, links=60, rechts=610)
+    svg.pfad([(x(j), y(v)) for j, v in ziel.items()], "#0c6466", 2.2)
     svg.pfad([(x(j), y(zuschuss[j])) for j in range(2025, 2031)], g.IST, 2.2, g.STRICH_PLAN)
     for p in (real, best):
         svg.pfad([(x(2025), y(zuschuss[2025]))] + [(x(j), y(p[j])) for j in range(2026, ZIEL + 1)], g.GUT, 2.2)
     svg.pfad([(x(2025), y(zuschuss[2025]))] + [(x(j), y(ungunst[j])) for j in range(2026, ZIEL + 1)], g.SCHLECHT, 1.6, "3 3")
     svg.text(x(ZIEL) + 6, y(ungunst[ZIEL]) - 3, f"ungünstig {g.de(ungunst[ZIEL])}", 11.5, g.SCHLECHT, w=600)
-    svg.text(x(ZIEL) + 6, y(hi) + 4, f"Zielpfad {g.de(lo)}", 11.5, g.IST, w=600)
-    svg.text(x(ZIEL) + 6, y(lo) + 6, f"bis {g.de(hi)}", 11.5, g.IST, w=600)
-    svg.text(x(ZIEL) + 6, y(real[ZIEL]) + 5, f"realistisch {g.de(real[ZIEL])}", 11.5, g.GUT, w=600)
-    svg.text(x(ZIEL) + 6, y(best[ZIEL]) + 17, f"Best Case {g.de(best[ZIEL])}", 11.5, g.GUT, w=600)
-    svg.text(x(2029), y(zuschuss[2030]) - 40, f"Plan 2030: {g.de(zuschuss[2030])}", 11.5, g.IST, "middle")
-    svg.text(x(2020), y(ist[2020]) - 10, g.de(ist[2020]), 11.5, g.TEXT, "middle")
+    svg.text(x(ZIEL) + 6, y(ziel[ZIEL]) + 4, f"Zielpfad {g.de(ziel[ZIEL])}", 11.5, "#0c6466", w=600)
+    svg.text(x(ZIEL) + 6, y(real[ZIEL]) + 5, f"erwartet {g.de(real[ZIEL])}", 11.5, g.GUT, w=600)
+    svg.text(x(ZIEL) + 6, y(best[ZIEL]) + 17, f"mit Satzung {g.de(best[ZIEL])}", 11.5, g.GUT, w=600)
+    svg.text(x(2029), y(zuschuss[2030]) - 16, f"Plan 2030: {g.de(zuschuss[2030])}", 11.5, g.IST, "end")
+    svg.text(x(2020) + 6, y(ist[2020]) + 20, g.de(ist[2020]), 11.5, g.TEXT)
     svg.text(x(2025), y(ist[2025]) + 22, f"Ist 2025: {g.de(ist[2025])}", 11.5, g.TEXT, "middle", 600)
-    g.legende(svg, 60, 322, [("Ist", g.TEXT, "linie"), ("Plan HH 2027", g.IST, "linie_plan"), ("Zielpfad 3,2 bis 4,2 % im Jahr", g.IST_HELL, "flaeche"),
-                             ("erreichbar", g.GUT, "linie"), ("ungünstig", g.SCHLECHT, "linie_plan")])
+    g.legende(svg, 60, 322, [("Ist", g.TEXT, "linie"), ("Plan HH 2027", g.IST, "linie_plan"), ("Zielpfad 3,5 % ab Plan 2027", "#0c6466", "linie"),
+                             ("erwartet", g.GUT, "linie"), ("ungünstig", g.SCHLECHT, "linie_plan")])
     svg.schreibe(AUS / "grafiken" / "D07-KITA_1.svg")
 
 
 def grafik_2(ki, ohne, zahlung):
     svg = g.Svg("Bis 2026 glich der Hort den Rückgang bei den Jüngsten aus, danach sinken alle Altersgruppen",
-                "Betreute Kinder am 1. März nach Alter, 2018–2026 gezählt, danach nach der Bevölkerungsprognose des Landes", b=760, h=310)
+                "Betreute Kinder am 1. März nach Alter, 2018–2026 gezählt, danach nach der Bevölkerungsprognose des Landes", b=760, h=250)
     jahre = list(range(2018, ZIEL + 1))
     farben = (g.GUT, "#0c6466", g.IST)
     reihen = []
     for i, f in enumerate(farben):
         reihen.append(dict(name="", werte={j: ki[j][i] for j in jahre if j <= 2026}, farbe=f))
         reihen.append(dict(name="", werte={j: ki[j][i] for j in jahre if j >= 2026}, farbe=f, strich=g.STRICH_PLAN, hohl=True))
-    x, y = g.linien(svg, reihen, jahre, vmin=0, vmax=7500, oben=30, unten=260, links=60, rechts=610, einheit="Kinder", nk=0)
+    x, y = g.linien(svg, reihen, jahre, vmin=0, vmax=7500, oben=30, unten=205, links=60, rechts=610, einheit="Kinder", nk=0)
     for i, (n, f) in enumerate(zip(("unter 3 Jahre", "3 bis 6 Jahre", "Schulkinder (Hort)"), farben)):
         svg.text(x(ZIEL) + 8, y(ki[ZIEL][i]) + 4, f"{n}: {g.de(ki[ZIEL][i], 0)}", 11.5, f, w=600)
         svg.text(x(2026), y(ki[2026][i]) - 10, g.de(ki[2026][i], 0), 11.5, f, "middle")
-    g.legende(svg, 60, 302, [("gezählt am 1. März", g.TEXT, "linie"), ("Berechnung nach der Prognose", g.TEXT, "linie_plan")])
+    g.legende(svg, 60, 243, [("gezählt am 1. März", g.TEXT, "linie"), ("Berechnung nach der Prognose", g.TEXT, "linie_plan")])
     svg.schreibe(AUS / "grafiken" / "D07-KITA_2.svg")
 
 

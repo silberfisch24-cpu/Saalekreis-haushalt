@@ -32,7 +32,7 @@ produkt;art;befund;dokument;seite
 36711;F;Zuschuss beider Wohnheime zusammen laut Übersicht 926,9 TEUR;HH2027_T1;52
 36111;F;Elternbeiträge übernommen für 1.371 Kinder (Ist 2025), 1,84 Mio. EUR. Plan 2027: 2,32 Mio. EUR.;HH2027_T1;75–76
 36111;F;Das Land zahlt eine Pauschale, im Mittel 51 % der Personalkosten.;HH2027_T1;75–76
-36111;E;Der Kreis reicht den größten Teil nur weiter. Eigener Spielraum ist im Haushalt nicht erkennbar.;HH2027_T1;75–76
+36111;E;83 % des Zuschusses 2025 sind die gesetzliche Pauschale je Kind (§ 12a KiFöG). Eigener Spielraum: nur Satzung zu aktuelleren Kinderzahlen und mittelbar die Elternbeiträge. Einzelheiten in D07-KITA.;HH2027_T1;629–630
 34111;E;Rückgriff auf Unterhaltspflichtige (Einzahlungen § 7 UVG) sank von 3,33 (2023) auf 0,92 Mio. EUR (2025). Der Plan 2027 rechnet mit 2,3 Mio. EUR.;daten/mengen.csv;34111
 36311;F;Schulsozialarbeit: Eigenanteil 438,0 TEUR im Plan 2027, Förderung bis Juli 2028;HH2027_T1;78–79
 36251;F;Eigenanteil an der Jugendförderung 38 %, verlangt sind mindestens 30 %;HH2027_T1;77
@@ -47,3 +47,6 @@ produkt;art;befund;dokument;seite
 54211;E;Ist 2025 enthält einmalig hohe Straßenunterhaltung (10,17 Mio. EUR). Üblich sind 4 bis 5 Mio. EUR, deshalb bereinigt.;daten/konten_zeitreihe.csv;54211
 12241;F;Abschussprämie 35 TEUR;HH2027_T1;86
 31331;E;Der Anstieg von 0 (2020) auf 1,50 Mio. EUR (2025) ist vor allem eine Umbuchung. Für alle Asylprodukte zusammen blieb der Zuschuss bei rund 1,1 Mio. EUR, weil das Land die Mehrkosten von 8,8 Mio. EUR trägt.;daten/rangliste.csv;G-ASYL
+36111;R;Zuschuss 2020 bis 2025 +2,9 Mio. EUR: höhere Sätze der Pauschale +2,1, Elternbeiträge +0,6, geringere Landeszuweisung § 13a +0,3, Kinderzahl −0,2.;HH2022_E, HH2027_T1;595–597, 628–631
+36111;R;Betreute Kinder 13.031 (März 2026), bis 2031 rechnerisch −18 %. Erwarteter Zuschuss 2032 17,3 Mio. EUR, 0,6 % weniger im Jahr ab Plan 2027. Keine Maßnahme, sondern Entwicklung.;StaLA_6K504_2026-A, StaLA_6A111_2022-2040-A;24–25, 118–119
+36111;R;Finanzplanung 2030 liegt 2,6 Mio. EUR über dem erwarteten Wert, weil sie mit gleich vielen Kindern rechnet. Befund ohne Betrag.;HH2027_T1;629–631

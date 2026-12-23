@@ -19,6 +19,9 @@ Rechenregeln
   - Best Case = realistisch: Für keine Dämpfung ist eine Höhe belegt (B4). Die 25 % auf die freiwilligen Produkte 11114 und 11183 zählen im
     Sparbündel der Szenarien und stehen nur nachrichtlich hier.
   - Plan über Ist (Minderausgabe der IT) ist ein Befund, keine Maßnahme (B4); gezeigt als Gegenprobe.
+  - Abstand zum Ist-Trend (abweichung_trend, DOKUPRAXIS B0): Ist 2025 ohne Personal, Fachverfahren aller Ämter bei 11161 gezählt, fortgeschrieben mit
+    dem Wachstum 2020–2025. 11161 hat eine eigene Rate. Die übrigen 16 Produkte nutzen eine gemeinsame, weil sie einzeln klein, teils negativ und
+    neu zugeschnitten sind. Einmaleffekte im Ist sind nicht belegt.
   - Personal steht nur im Querschnitt Personal, der Pfad enthält es nicht.
 """
 import csv, sqlite3, sys
@@ -174,6 +177,26 @@ def main():
 
     vertraege = {int(x["jahr"]): (float(x["plan_eur"]) / MIO, float(x["ergebnis_eur"]) / MIO) for x in lies(AUS / "eingabe" / "it_vertraege.csv")}
     online = {x["merkmal"]: int(x["wert"]) for x in lies(AUS / "eingabe" / "onlinedienste.csv")}
+    basis = {p: {j: it[j] if p == IT else op_p[p][j] - sum(d[j] for (q, z, k), d in konten.items() if q == p and fach(q, z, k)) for j in (2020, 2025)}
+             for p in PRODUKTE}
+    gruppe = {j: sum(b[j] for p, b in basis.items() if p != IT) for j in (2020, 2025)}
+    faktor = lambda p: ((it[2025] / it[2020]) if p == IT else gruppe[2025] / gruppe[2020]) ** (1 / 5)
+    trend = {p: {j: basis[p][2025] * faktor(p) ** (j - 2025) for j in (2027, ZIEL)} for p in PRODUKTE}
+    for p in PRODUKTE:
+        niveau, t32 = r(op_p[p][2027] - trend[p][2027]), r(trend[p][ZIEL])
+        verlauf = r(r(je_produkt[p][ZIEL]) - t32 - niveau)
+        woher = ("eigenes Wachstum; einschließlich Miete und Wartung der Fachverfahren, die im Ist bei den Fachämtern gebucht sind" if p == IT else
+                 "gemeinsames Wachstum der 16 übrigen Produkte; ohne Fachverfahren, die ab Plan 2026 bei 11161 stehen")
+        pfade[p]["abweichung_trend"] = dict(
+            trend_2032=t32, trend_rechnung=f"Ist 2025 {g.de(basis[p][2025], 3)} Mio. EUR ohne Personal × (1 + {g.de((faktor(p) - 1) * 100)} %)^7, Wachstum 2020–2025; {woher}",
+            einmaleffekte=[],
+            posten=[dict(art="fortschreibung", real_mio=niveau, best_mio=niveau, beleg="HH2027_T1, Teilergebnisplan des Produkts",
+                         text="Abstand des Plans 2027 zum Trend 2027 (Sprung im Plan); Gründe genannt, Beträge nicht belegt"),
+                    dict(art="fortschreibung", real_mio=verlauf, best_mio=verlauf, beleg="Rechenregeln des Kapitels (3,5 % im Jahr, Finanzplanung für Abschreibung)",
+                         text="Verlauf 2027 bis 2032 gegenüber dem Trend, einschließlich wegfallender einmaliger Ausgaben 2027")])
+    abstand = {n: dict(trend_2032=r(sum(trend[p][ZIEL] for p in ps)), pfad_2032=r(sum(je_produkt[p][ZIEL] for p in ps)),
+                       sprung_plan_2027=r(sum(op_p[p][2027] - trend[p][2027] for p in ps)),
+                       wachstum_prozent=r((faktor(ps[0]) - 1) * 100, 1)) for n, ps in (("it", [IT]), ("uebrige", [p for p in PRODUKTE if p != IT]))}
     ohne_wahl = lambda konto_liste: summe_konten(lambda p, z, k: k in konto_liste and p != WAHLEN)
     porto, papier = ohne_wahl(PORTO), ohne_wahl(PAPIER)
     pk = lambda p, k: {j: r(sum(d[j] for (q, z, kk), d in konten.items() if q == p and kk == k)) for j in JAHRE}
@@ -211,6 +234,7 @@ def main():
                         wachstum_real_ab_plan_2027=rate(real[2027], real[ZIEL], 5), wachstum_real_2028_2032=rate(real[2028], real[ZIEL], 4),
                         wachstum_real_ab_ist_2025_vergleichbar=rate(vergleichbar[2025], real[ZIEL], 7),
                         wachstum_ist_2020_2025_vergleichbar=rate(vergleichbar[2020], vergleichbar[2025], 5)),
+        abstand_ist_trend=abstand,
         gegenprobe={n: dict(pfad=rund(v), wachstum_ab_plan_2027=rate(v[2027], v[ZIEL], 5), abstand_2032=r(v[ZIEL] - real[ZIEL])) for n, v in gegen.items()},
         nachrichtlich_freiwillig_25_prozent_2032=r(0.25 * sum(je_produkt[p][ZIEL] for p in FREIWILLIG)))
     g.speichere(AUS, "D01-VERW", daten, erzeugt_von="gesamtanalyse/werkzeuge/erzeuge_d01_verw.py")

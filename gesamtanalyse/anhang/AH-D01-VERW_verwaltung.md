@@ -133,6 +133,16 @@ Negative Werte bedeuten: Erträge und Verrechnungen sind höher als die Kosten o
 
 Die erste Zeile zeigt, was der Befund „Plan über Ist“ wert wäre. Sie ist keine Maßnahme und nicht eingerechnet: Wenn die liegen gebliebenen Vorhaben 2027 nachgeholt werden, wird der Ansatz gebraucht. Die 8 % sind eine Rechengröße.
 
+**Gegen den Ist-Trend.** Schreibt man das vergleichbare Ist 2025 mit dem Wachstum der Jahre 2020 bis 2025 fort, ergibt sich 2032 ein niedrigerer Wert als im Pfad:
+
+| Mio. EUR, ohne Personal | Wachstum 2020–2025 | Trend 2032 | Pfad 2032 | Abstand | davon Sprung im Plan 2027 |
+|---|---|---|---|---|---|
+| IT einschließlich Fachverfahren der Ämter | 4,8 % | 5,00 | 7,11 | +2,11 | +1,83 |
+| Übrige 16 Produkte | 5,5 % | 1,10 | 1,76 | +0,66 | +0,99 |
+| **zusammen** |  | **6,10** | **8,87** | **+2,77** | **+2,82** |
+
+Der Abstand ist also der Sprung im Plan 2027. Die Verwaltung nennt dafür Gründe, aber keine Beträge. Er gilt deshalb als unbelegte Fortschreibung des Plans. Die 16 übrigen Produkte haben eine gemeinsame Wachstumsrate, weil sie einzeln klein sind und teils neu zugeschnitten wurden.
+
 **Gegen die Finanzplanung.** Sie nennt für 2030 7,42 Mio. EUR, der Pfad 8,10. Die Finanzplanung schreibt viele Sachkosten ohne Preissteigerung fort.
 
 ## 5 Fragen an die Verwaltung

@@ -8,7 +8,7 @@ status: Entwurf
 
 # Anhang D01-VERW – Verwaltung und Digitalisierung
 
-Der Anhang belegt die Zahlen des Sonderkapitels. Abschnitte 1 bis 6 folgen der festen Reihenfolge; danach folgen IT-Kosten, Versorgung der Beamten, digitale Vorhaben, Rechenzentrum und Vergleich.
+Der Anhang belegt die Zahlen des Sonderkapitels. Abschnitte 1 bis 6 folgen der festen Reihenfolge; danach folgen IT-Kosten, Versorgung der Beamten, digitale Vorhaben, Rechtsrahmen, Rechenzentrum und Vergleich.
 
 ## 1 Zeitreihe mit Ansatz 2026 und Plan 2027
 
@@ -140,6 +140,7 @@ Die erste Zeile zeigt, was der Befund „Plan über Ist“ wert wäre. Sie ist k
 Die Fragen stehen im Hauptteil. Ergänzend:
 
 - Warum werden die Versorgungsbeiträge der Beamten ab 2027 beim Personalmanagement gesammelt, und warum nur ein Teil?
+- Was kostet das geplante zentrale System zur Ablösung von Fachanwendungen, und wann rechnet es sich?
 - Warum werden Fachverfahren zentral geplant, aber in den Ämtern gebucht? Kann die Buchung angeglichen werden?
 - Was kostet der Betrieb des neuen Rechenzentrums im Jahr (Strom, Kühlung, Wartung, Personal)?
 - Warum steigt der Bürobedarf, obwohl Akten digital geführt werden sollen?
@@ -213,8 +214,33 @@ Konto 502100, Beiträge an die Versorgungskasse:[^q8]
 
 - **Digitale Akte:** Seit 2020 im Haushalt, zunächst für Jugendamt und Sozialamt. 2027 läuft noch die hausweite Einführung, dafür sind 150 TEUR Schulungen zusätzlich geplant.[^q9]
 - **Porto und Papier** sanken von 2020 bis 2025 nicht, sie stiegen um 26 und 37 %. Ein Teil davon sind höhere Preise. Mengen nennt der Haushalt nicht.
-- **Onlinezugangsgesetz:** Das Land muss nach der Gesetzesänderung vom April 2026 die Anbindung der Landkreise an den gemeinsamen Portalverbund sicherstellen; so eine Übersicht des Landes, der Gesetzestext ist noch nicht ausgewertet.[^q12] Welche Kosten beim Kreis bleiben, ist offen.
+- **Onlinedienste:** 27 von 177 aufgeführten Leistungen lassen sich online beantragen (15 %), 147 gibt es als PDF-Formular, drei mit Online-Termin. Die Kfz-Zulassung im Netz fehlt, weil die Sicherheitsanforderungen des Bundes noch nicht erfüllt sind.[^q12]
+- **Telearbeit:** 24 Beschäftigte (2019), 191 (2025).[^q12]
+- **Onlinezugangsgesetz:** Das Land muss die Anbindung der Landkreise an den gemeinsamen Portalverbund sicherstellen. Welche Kosten beim Kreis bleiben, ist offen.
 - **Gemeinsamer Einkauf:** Der Kreis trat 2023 der kommunalen IT-Union bei (Beitrag 3 TEUR).[^q10] Was er darüber bezieht, ist nicht veröffentlicht.
+
+**Miete und Wartung der IT-Verträge laut Verwaltung (Mio. EUR)**[^q12]
+
+| Mio. EUR | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
+|---|---|---|---|---|---|---|
+| Ansatz | 0,88 | 1,01 | 0,90 | 0,88 | 1,22 | 1,20 |
+| Ergebnis | 0,66 | 0,82 | 0,87 | 0,84 | 1,01 | 0,98 |
+
+Die Verwaltung bezeichnet die Summe der Unterschiede (0,9 Mio. EUR in sechs Jahren) als Einsparung. Gemessen ist damit nur, dass der Ansatz höher war als das Ergebnis. Das Ergebnis selbst stieg um 48 %. Erstattungen sind hier abgezogen, deshalb liegen die Werte etwas unter denen der Tabelle oben.
+
+## Rechtsrahmen
+
+| Thema | Vorschrift | Bindung für Landkreise |
+|---|---|---|
+| Geltung | EGovG LSA § 1 Abs. 2 und 4 | Landkreise sind erfasst; Verfahren nach dem Sozialgesetzbuch und der Abgabenordnung sind ausgenommen |
+| Sicherer elektronischer Zugang, elektronischer Ausweis | EGovG LSA § 9 Abs. 1 und 2 | Pflicht |
+| Bezahlen im Netz | EGovG LSA § 2, EGovG Bund § 4 | Pflicht bei elektronisch geführten Verfahren |
+| Elektronische Akte | EGovG LSA § 3 | keine Pflicht; wer sie einführt, muss sie ordnungsgemäß führen |
+| Bessere Abläufe | EGovG LSA § 7 | kann |
+| Landesportal und Grundbausteine | EGovG LSA § 20 Abs. 2 | das Land überlässt sie unentgeltlich |
+| Leistungen online | OZG § 1a Abs. 1 und 3 | verpflichtet sind Bund und Länder; die Länder müssen die Kommunen anbinden |
+
+Die Einordnung ist eine Lesart des Wortlauts, keine Rechtsberatung.[^q13] Das Innenministerium zählt auf seiner Internetseite auch die Kommunen zu den Verpflichteten des Onlinezugangsgesetzes.
 
 ## Rechenzentrum
 
@@ -234,7 +260,7 @@ Ein Vergleich ist nicht enthalten. Die IT ist in anderen Kreisen anders zugeordn
 
 [^q1]: HH 2022 Entwurf S. 261–317; HH 2023 S. 265–312; HH 2024 S. 277–324; HH 2025 Teil I S. 287–331 und 720–731; HH 2026 Teil I S. 293–340 und 718–727; HH 2027 Teil I S. 285–332 und 712–721
 [^q2]: HH 2027 Teil I S. 314
-[^q3]: HH 2020 S. 301; HH 2027 Teil I S. 150 und 323
+[^q3]: HH 2027 Teil I S. 150 und 323
 [^q4]: HH 2027 Teil I S. 294
 [^q5]: HH 2027 Teil I S. 284
 [^q6]: HH 2026 Teil I S. 42; HH 2027 Teil I S. 46
@@ -243,4 +269,5 @@ Ein Vergleich ist nicht enthalten. Die IT ist in anderen Kreisen anders zugeordn
 [^q9]: HH 2020 S. 37; HH 2027 Teil I S. 43
 [^q10]: HH 2023 S. 40
 [^q11]: HH 2020 S. 86; HH 2023 S. 40; HH 2025 Teil I S. 27 und 41; Nachtrag 2026 S. 16; HH 2027 Teil I S. 31 und 113; zweiter Standort: S. 31 und 105
-[^q12]: Land Sachsen-Anhalt, Internetseite zum Onlinezugangsgesetz, Meldung „Änderungen des EGovG LSA“ (Suchauszug, 23.12.2026)
+[^q12]: Ausschuss für Wirtschaftsförderung, Bau und Regionalentwicklung 08.04.2026, Präsentation Digitalisierung S. 3–17 und Übersicht der Onlineservices S. 1–3
+[^q13]: EGovG LSA (Stand Gesetz vom 13.05.2026), EGovG Bund und OZG (Stand Gesetz vom 08.12.2026), gelesen 23.12.2026

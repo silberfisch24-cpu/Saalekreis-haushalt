@@ -11,7 +11,7 @@
 
 ## Dateien
 - Kapitel `gesamtanalyse/D_einzelanalysen/TH01/D01-VERW_1`–`_4`, Anhang `gesamtanalyse/anhang/AH-D01-VERW_verwaltung.md`
-- Generator `gesamtanalyse/werkzeuge/erzeuge_d01_verw.py`, Daten `TH01/daten/D01-VERW.json`
+- Generator `gesamtanalyse/werkzeuge/erzeuge_d01_verw.py`, Eingaben `TH01/eingabe/`, Daten `TH01/daten/D01-VERW.json`; Quellen von T34: Projektordner `t34/verwaltung/` (QUELLEN.md)
 - Tabelle Teil D: Zeilen 11161 und 11141 in `grundlage/eingabe/hebel.csv` und `befunde.csv`
 
 ## Befunde für andere Threads
@@ -22,5 +22,6 @@
 - T26/T31: Neubau Rechenzentrum (3,5 Mio. EUR) und zweiter Standort (0,83) ohne Kostenvergleich im Haushalt; Betriebskosten danach fehlen.
 
 ## Offen
-- Gesetzestexte (EGovG LSA, OZG) und Kreistagsunterlagen zu Organisationsuntersuchung, Rechenzentrum, digitaler Akte sind bei T34 bestellt; bis dahin stützt sich die Einstufung „Pflicht oder frei“ auf Übersichten des Landes.
+- Kosten, Umfang und Zeitplan der Organisationsuntersuchung sowie erwartete Einsparungen der Digitalisierung sind nicht veröffentlicht (Fragen an die Verwaltung).
+- Die von der Verwaltung genannten 900 TEUR „Einsparung“ bei IT-Verträgen sind Ansatz minus Ergebnis; nicht als Maßnahme verwenden.
 - Vergleich: IT Burgenlandkreis (Ansatz 2026) wäre ein Kandidat zur Freigabe durch P.

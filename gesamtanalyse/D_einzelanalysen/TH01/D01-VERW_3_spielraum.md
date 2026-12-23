@@ -8,38 +8,40 @@ titel: Spielraum und Maßnahmen
 
 ## Welche IT-Kosten Pflicht sind
 
-Der Haushalt trennt nicht zwischen Pflicht und freiwillig. Die Zuordnung folgt dem Zweck der Ausgabe.[^1]
+Der Haushalt trennt das nicht. Die Zuordnung folgt Gesetz und Zweck.[^1]
 
 | IT-Aufgabe | Bindung | Was der Kreis selbst entscheidet |
 |---|---|---|
-| **Onlinedienste für Bürger** (Onlinezugangsgesetz) | Pflicht: Kommunen müssen Leistungen auch online anbieten[^q1] | eigener Dienst oder Mitnutzung fertiger Dienste anderer Länder |
-| **Elektronische Akte** | für Landesbehörden verbindlich; für Landkreise wurde bisher keine Frist gefunden[^2] | Tempo, Umfang, Reihenfolge der Ämter |
-| **IT-Sicherheit** (Überwachung, Firewall, Datensicherung) | notwendig, um den Betrieb und den Datenschutz zu sichern | selbst betreiben oder gemeinsam einkaufen |
-| **Fachverfahren** (Soziales, Jugend, Kfz, Kasse) | die Aufgabe ist Pflicht, das Programm nicht | Anbieter, Laufzeit, Zahl der Verfahren |
-| **Geräte, Telefon, Telearbeit** | Ausstattung ist nötig, der Standard frei | Nutzungsdauer, Geräte je Arbeitsplatz |
+| **Onlinezugang für Bürger** | Pflicht sind sicherer Zugang, Ausweisfunktion und Bezahlen im Netz. Leistungen online anbieten müssen nach dem Wortlaut Bund und Länder[^q1] | eigener Dienst oder fertiger Dienst; das Landesportal ist für Landkreise kostenlos |
+| **Elektronische Akte** | keine Pflicht für Landkreise; auch für Landesbehörden nur „soll“[^q2] | ob, wann und in welchen Ämtern |
+| **IT-Sicherheit** | notwendig für Betrieb und Datenschutz | selbst betreiben oder gemeinsam einkaufen |
+| **Fachverfahren** | die Aufgabe ist Pflicht, das Programm nicht | Anbieter, Laufzeit, Zahl der Verfahren |
+| **Geräte, Telefon, Telearbeit** | Ausstattung nötig, Standard frei | Nutzungsdauer, Geräte je Arbeitsplatz |
 
-**Die Verwaltung stuft die IT insgesamt als freiwillige Querschnittsaufgabe ein.**[^q2] Das führt in die Irre: Ohne IT ist keine Pflichtaufgabe zu erfüllen. Frei sind Standard, Anbieter und Tempo.
+**Frei sind also vor allem Standard, Anbieter und Tempo, nicht die IT selbst.**[^q3]
 
 ## Wo Digitalisierung Sachkosten senken kann
 
-| Hebel | Was die Zahlen zeigen | Ergebnis |
+| Hebel | Was belegt ist | Ergebnis |
 |---|---|---|
-| **Porto** | 2020 0,28, 2025 0,35 Mio. EUR; Plan 2027 0,32 | leichter Rückgang ist schon im Plan |
-| **Papier, Bürobedarf** | 2020 0,27, 2025 0,36 Mio. EUR; Plan 2027 0,40 | kein Rückgang, offen, Frage 4 |
-| **Verträge bündeln** | laut Verwaltung „erhebliche Einsparungen“, ohne Betrag[^q3] | offen, Frage 3 |
-| **Weniger Fachverfahren** | Kosten steigen 9,4 % im Jahr, eine Übersicht fehlt | offen, Frage 2 |
-| **Rechenzentrum gemeinsam betreiben** | Neubau 3,5 Mio. EUR, kein Kostenvergleich im Haushalt[^q4] | offen, Frage 5 |
+| **Weniger Fachverfahren** | rund 200 Anwendungen, einige sollen durch ein zentrales System abgelöst werden; dafür entstehen zuerst höhere Kosten[^q4] | offen, Frage 2 |
+| **Verträge bündeln** | die Verwaltung nennt 0,9 Mio. EUR Einsparung seit 2020. Das ist aber nur Plan minus Ist; die Kosten selbst stiegen um 48 %[^q5] | offen, Frage 3 |
+| **Porto und Papier** | 0,55 (2020), 0,72 (2025), 0,72 Mio. EUR (Plan 2027) | offen, Frage 4 |
+| **Rechenzentrum gemeinsam betreiben** | Neubau 3,5 Mio. EUR, kein Kostenvergleich gefunden | offen, Frage 5 |
+| **Onlineanträge** | 27 von 177 Leistungen online, sonst fast nur PDF-Formulare[^q6] | offen, Frage 7 |
 
-**Bessere Fallbearbeitung wirkt vor allem außerhalb dieses Kapitels.** Schnellere Verfahren sparen Arbeitszeit; das zählt beim Personal. Genauere Prüfung von Ansprüchen und Rechnungen senkt Leistungskosten; das steht in den Kapiteln Soziales und Hilfen zur Erziehung. Für beides nennt der Haushalt keine Wirkung. Deshalb ist hier nichts angesetzt.
+**Bessere Fallbearbeitung wirkt vor allem außerhalb dieses Kapitels.** Schnellere Verfahren sparen Arbeitszeit; das zählt beim Personal. Genauere Prüfung von Ansprüchen und Rechnungen senkt Leistungskosten; das steht in den Kapiteln Soziales und Hilfen zur Erziehung. Eine Höhe nennt keine Unterlage, deshalb ist hier nichts angesetzt.
 
 ## Die Organisationsuntersuchung ist der Schlüssel
 
-Der Haushalt nennt Organisationsuntersuchungen schon 2020; die umfassende Prüfung steht bis heute aus: Im Nachtrag 2025 kamen 800 TEUR dafür in den Haushalt, sie wurden nicht ausgegeben. 2027 stehen erneut 350 TEUR im Plan, danach 50 TEUR im Jahr.[^q5] Die Verwaltung erwartet, dass sie mit digitalen Abläufen auf Dauer weniger Personal brauchen kann, nennt aber keine Zahl. **Je später die Untersuchung kommt, desto später kann etwas gespart werden.**
+Sie soll prüfen, welche Aufgaben der Kreis in welchem Umfang noch leisten kann.[^q7] Im Nachtrag 2025 kamen 800 TEUR dafür in den Haushalt, sie wurden nicht ausgegeben. 2027 stehen erneut 350 TEUR im Plan, danach 50 TEUR im Jahr.[^q8] Im Herbst 2026 stand das Straßenverkehrsamt im Fokus. Umfang, Kosten und Zeitplan der ganzen Untersuchung sind nicht veröffentlicht. **Je später sie kommt, desto später kann etwas gespart werden.**
 
-[^1]: Einstufung dieser Analyse, keine Rechtsberatung.
-[^2]: Geprüft wurden Übersichten des Landes zum E-Government-Gesetz Sachsen-Anhalt (zuletzt geändert 2026), der Gesetzestext selbst noch nicht.
-[^q1]: Innenministerium Sachsen-Anhalt, Internetseite E-Government-Recht (gelesen 23.12.2026)
-[^q2]: HH 2027 Teil I S. 323
-[^q3]: HH 2027 Teil I S. 43
-[^q4]: HH 2027 Teil I S. 31
-[^q5]: HH 2020 S. 37; Nachtrag 2025 S. 18; HH 2026 Teil I S. 36; HH 2027 Teil I S. 47 und 327
+[^1]: Einstufung dieser Analyse, keine Rechtsberatung. Sozialverfahren sind vom E-Government-Gesetz des Landes ausgenommen; dort gilt Bundesrecht.
+[^q1]: EGovG LSA §§ 2, 9 Abs. 1 und 2, 20 Abs. 2; EGovG Bund § 4; OZG § 1a (gelesen 23.12.2026)
+[^q2]: EGovG LSA § 3 Abs. 1
+[^q3]: Anders HH 2027 Teil I S. 323: „Freiwillig als interne Querschnittsaufgabe“
+[^q4]: Wirtschaftsausschuss 08.04.2026, Präsentation Digitalisierung S. 3–6
+[^q5]: ebenda S. 10
+[^q6]: ebenda, Übersicht der Onlineservices S. 3 (dazu drei Leistungen mit Online-Termin)
+[^q7]: Finanzausschuss 25.11.2025, Niederschrift S. 19; Wirtschaftsausschuss 29.09.2026, Niederschrift S. 4
+[^q8]: Nachtrag 2025 S. 18; HH 2027 Teil I S. 47 und 327

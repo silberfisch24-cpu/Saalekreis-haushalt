@@ -1,39 +1,39 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 250" width="760" height="250" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 205" width="760" height="205" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12" role="img" aria-labelledby="t d">
 <title id="t">Die IT gab jedes Jahr deutlich weniger aus als geplant</title>
 <desc id="d">IT-Kosten ohne Personal in Mio. EUR: Ansatz 2023–2027 und Ist 2023–2025</desc>
-<rect width="760" height="250" fill="#ffffff"/>
-<line x1="60.0" y1="200.0" x2="740.0" y2="200.0" stroke="#5b6b67" stroke-width="1"/>
-<text x="52.0" y="204.0" font-size="11" fill="#5b6b67" text-anchor="end">0</text>
-<line x1="60.0" y1="143.3" x2="740.0" y2="143.3" stroke="#d5dedb" stroke-width="1"/>
-<text x="52.0" y="147.3" font-size="11" fill="#5b6b67" text-anchor="end">2</text>
-<line x1="60.0" y1="86.7" x2="740.0" y2="86.7" stroke="#d5dedb" stroke-width="1"/>
-<text x="52.0" y="90.7" font-size="11" fill="#5b6b67" text-anchor="end">4</text>
+<rect width="760" height="205" fill="#ffffff"/>
+<line x1="60.0" y1="155.0" x2="740.0" y2="155.0" stroke="#5b6b67" stroke-width="1"/>
+<text x="52.0" y="159.0" font-size="11" fill="#5b6b67" text-anchor="end">0</text>
+<line x1="60.0" y1="113.3" x2="740.0" y2="113.3" stroke="#d5dedb" stroke-width="1"/>
+<text x="52.0" y="117.3" font-size="11" fill="#5b6b67" text-anchor="end">2</text>
+<line x1="60.0" y1="71.7" x2="740.0" y2="71.7" stroke="#d5dedb" stroke-width="1"/>
+<text x="52.0" y="75.7" font-size="11" fill="#5b6b67" text-anchor="end">4</text>
 <line x1="60.0" y1="30.0" x2="740.0" y2="30.0" stroke="#d5dedb" stroke-width="1"/>
 <text x="52.0" y="34.0" font-size="11" fill="#5b6b67" text-anchor="end">6</text>
 <text x="52.0" y="18.0" font-size="11" fill="#5b6b67" text-anchor="end">Mio. EUR</text>
-<rect x="93.0" y="79.8" width="40.0" height="120.2" rx="2" fill="#e7ecea" stroke="#6e7b77" stroke-width="1.5" stroke-dasharray="4 3"/>
-<text x="113.0" y="73.8" font-size="11.5" fill="#17211f" text-anchor="middle">4,2</text>
-<rect x="137.0" y="98.6" width="40.0" height="101.4" rx="2" fill="#0c6466"/>
-<text x="157.0" y="92.6" font-size="11.5" fill="#17211f" text-anchor="middle" font-weight="600">3,6</text>
-<text x="135.0" y="217.0" font-size="11.5" fill="#17211f" text-anchor="middle">2023</text>
-<rect x="225.0" y="55.5" width="40.0" height="144.5" rx="2" fill="#e7ecea" stroke="#6e7b77" stroke-width="1.5" stroke-dasharray="4 3"/>
-<text x="245.0" y="49.5" font-size="11.5" fill="#17211f" text-anchor="middle">5,1</text>
-<rect x="269.0" y="80.8" width="40.0" height="119.2" rx="2" fill="#0c6466"/>
-<text x="289.0" y="74.8" font-size="11.5" fill="#17211f" text-anchor="middle" font-weight="600">4,2</text>
-<text x="267.0" y="217.0" font-size="11.5" fill="#17211f" text-anchor="middle">2024</text>
-<rect x="357.0" y="66.6" width="40.0" height="133.4" rx="2" fill="#e7ecea" stroke="#6e7b77" stroke-width="1.5" stroke-dasharray="4 3"/>
-<text x="377.0" y="60.6" font-size="11.5" fill="#17211f" text-anchor="middle">4,7</text>
-<rect x="401.0" y="98.3" width="40.0" height="101.7" rx="2" fill="#0c6466"/>
-<text x="421.0" y="92.3" font-size="11.5" fill="#17211f" text-anchor="middle" font-weight="600">3,6</text>
-<text x="399.0" y="217.0" font-size="11.5" fill="#17211f" text-anchor="middle">2025</text>
-<rect x="489.0" y="40.9" width="40.0" height="159.1" rx="2" fill="#e7ecea" stroke="#6e7b77" stroke-width="1.5" stroke-dasharray="4 3"/>
-<text x="509.0" y="34.9" font-size="11.5" fill="#17211f" text-anchor="middle" font-weight="600">5,6</text>
-<text x="509.0" y="217.0" font-size="11.5" fill="#17211f" text-anchor="middle">2026</text>
-<rect x="621.0" y="36.3" width="40.0" height="163.7" rx="2" fill="#e7ecea" stroke="#6e7b77" stroke-width="1.5" stroke-dasharray="4 3"/>
-<text x="641.0" y="30.3" font-size="11.5" fill="#17211f" text-anchor="middle" font-weight="600">5,8</text>
-<text x="641.0" y="217.0" font-size="11.5" fill="#17211f" text-anchor="middle">2027</text>
-<rect x="60.0" y="233.0" width="12.0" height="10.0" rx="2" fill="#e7ecea"/>
-<text x="78.0" y="243.0" font-size="11.5" fill="#17211f" text-anchor="start">Ansatz im jeweiligen Haushalt</text>
-<rect x="276.7" y="233.0" width="12.0" height="10.0" rx="2" fill="#0c6466"/>
-<text x="294.7" y="243.0" font-size="11.5" fill="#17211f" text-anchor="start">Ist, einschließlich Buchungen in den Fachämtern</text>
+<rect x="93.0" y="66.6" width="40.0" height="88.4" rx="2" fill="#e7ecea" stroke="#6e7b77" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="113.0" y="60.6" font-size="11.5" fill="#17211f" text-anchor="middle">4,2</text>
+<rect x="137.0" y="80.4" width="40.0" height="74.6" rx="2" fill="#0c6466"/>
+<text x="157.0" y="74.4" font-size="11.5" fill="#17211f" text-anchor="middle" font-weight="600">3,6</text>
+<text x="135.0" y="172.0" font-size="11.5" fill="#17211f" text-anchor="middle">2023</text>
+<rect x="225.0" y="48.8" width="40.0" height="106.2" rx="2" fill="#e7ecea" stroke="#6e7b77" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="245.0" y="42.8" font-size="11.5" fill="#17211f" text-anchor="middle">5,1</text>
+<rect x="269.0" y="67.3" width="40.0" height="87.7" rx="2" fill="#0c6466"/>
+<text x="289.0" y="61.3" font-size="11.5" fill="#17211f" text-anchor="middle" font-weight="600">4,2</text>
+<text x="267.0" y="172.0" font-size="11.5" fill="#17211f" text-anchor="middle">2024</text>
+<rect x="357.0" y="56.9" width="40.0" height="98.1" rx="2" fill="#e7ecea" stroke="#6e7b77" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="377.0" y="50.9" font-size="11.5" fill="#17211f" text-anchor="middle">4,7</text>
+<rect x="401.0" y="80.2" width="40.0" height="74.8" rx="2" fill="#0c6466"/>
+<text x="421.0" y="74.2" font-size="11.5" fill="#17211f" text-anchor="middle" font-weight="600">3,6</text>
+<text x="399.0" y="172.0" font-size="11.5" fill="#17211f" text-anchor="middle">2025</text>
+<rect x="489.0" y="38.0" width="40.0" height="117.0" rx="2" fill="#e7ecea" stroke="#6e7b77" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="509.0" y="32.0" font-size="11.5" fill="#17211f" text-anchor="middle" font-weight="600">5,6</text>
+<text x="509.0" y="172.0" font-size="11.5" fill="#17211f" text-anchor="middle">2026</text>
+<rect x="621.0" y="34.6" width="40.0" height="120.4" rx="2" fill="#e7ecea" stroke="#6e7b77" stroke-width="1.5" stroke-dasharray="4 3"/>
+<text x="641.0" y="28.6" font-size="11.5" fill="#17211f" text-anchor="middle" font-weight="600">5,8</text>
+<text x="641.0" y="172.0" font-size="11.5" fill="#17211f" text-anchor="middle">2027</text>
+<rect x="60.0" y="188.0" width="12.0" height="10.0" rx="2" fill="#e7ecea"/>
+<text x="78.0" y="198.0" font-size="11.5" fill="#17211f" text-anchor="start">Ansatz im jeweiligen Haushalt</text>
+<rect x="276.7" y="188.0" width="12.0" height="10.0" rx="2" fill="#0c6466"/>
+<text x="294.7" y="198.0" font-size="11.5" fill="#17211f" text-anchor="start">Ist, einschließlich Buchungen in den Fachämtern</text>
 </svg>

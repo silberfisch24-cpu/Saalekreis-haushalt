@@ -4,6 +4,7 @@ Aufruf aus dem Repo-Root:  python3 -I gesamtanalyse/werkzeuge/erzeuge_d01_verw.p
 
 Liest
   - grundlage/daten/konten_zeitreihe.csv und produkte_zeitreihe.csv: Ist 2020–2025, Ansatz 2026, Plan 2027, Finanzplanung 2028–2030.
+  - TH01/eingabe/it_vertraege.csv und onlinedienste.csv: Angaben der Verwaltung im Ausschuss am 08.04.2026.
   - db/haushalt_2023 … haushalt.sqlite: Ansätze des Produkts 11161 aus dem jeweiligen Haushalt.
 Schreibt
   - TH01/daten/D01-VERW.json, TH01/grafiken/D01-VERW_1.svg (Zuschuss ohne Personal), _2.svg (IT: Ansatz und Ist)
@@ -171,6 +172,8 @@ def main():
     for p in FREIWILLIG:
         pfade[p]["wirkung_bezug"] = "25 % weniger freiwillige Leistungen im Sparbündel der Szenarien, hier nicht enthalten"
 
+    vertraege = {int(x["jahr"]): (float(x["plan_eur"]) / MIO, float(x["ergebnis_eur"]) / MIO) for x in lies(AUS / "eingabe" / "it_vertraege.csv")}
+    online = {x["merkmal"]: int(x["wert"]) for x in lies(AUS / "eingabe" / "onlinedienste.csv")}
     ohne_wahl = lambda konto_liste: summe_konten(lambda p, z, k: k in konto_liste and p != WAHLEN)
     porto, papier = ohne_wahl(PORTO), ohne_wahl(PAPIER)
     pk = lambda p, k: {j: r(sum(d[j] for (q, z, kk), d in konten.items() if q == p and kk == k)) for j in JAHRE}
@@ -195,6 +198,10 @@ def main():
                 groesste_aemter={p: dict(name=namen[p], werte=rund(d)) for p, d in groesste.items()},
                 je_dauerstelle_eur={j: r(it[j] * MIO / s, 0) for j, s in STELLEN.items()},
                 konten_11161={k: pk(IT, k) for k in ("523101", "525500", "543104", "529100", "571100")}),
+        it_vertraege_laut_verwaltung=dict(plan={j: r(v[0]) for j, v in vertraege.items()}, ergebnis={j: r(v[1]) for j, v in vertraege.items()},
+                                          summe_plan_minus_ergebnis=r(sum(a - b for a, b in vertraege.values())),
+                                          zuwachs_ergebnis_prozent=r((vertraege[2025][1] / vertraege[2020][1] - 1) * 100, 0)),
+        onlinedienste=dict(online, anteil_online_prozent=r(online["online_antraege"] / online["leistungen"] * 100, 0)),
         porto_ohne_wahlen=rund(porto), papier_ohne_wahlen=rund(papier),
         porto_papier_zuwachs_prozent=dict(porto=r((porto[2025] / porto[2020] - 1) * 100, 0), papier=r((papier[2025] / papier[2020] - 1) * 100, 0)),
         einmalig_2027={f"{p}.{k}": r(sum(d[2027] - d[2028] for (q, z, kk), d in konten.items() if (q, kk) == (p, k))) for p, k in EINMALIG},
@@ -234,8 +241,8 @@ def grafik_1(op, it, real):
 
 
 def grafik_2(ansatz, it):
-    svg = g.Svg("Die IT gab jedes Jahr deutlich weniger aus als geplant", "IT-Kosten ohne Personal in Mio. EUR: Ansatz 2023–2027 und Ist 2023–2025", b=760, h=250)
-    oben, unten, links = 30, 200, 60
+    svg = g.Svg("Die IT gab jedes Jahr deutlich weniger aus als geplant", "IT-Kosten ohne Personal in Mio. EUR: Ansatz 2023–2027 und Ist 2023–2025", b=760, h=205)
+    oben, unten, links = 30, 155, 60
     g.achse_y(svg, 0, 6, 2, oben, unten, links, 740)
     y = lambda v: unten - v / 6 * (unten - oben)
     for i, j in enumerate(range(2023, 2028)):
@@ -246,7 +253,7 @@ def grafik_2(ansatz, it):
             svg.rect(m + 2, y(it[j]), 40, unten - y(it[j]), IT_FARBE)
             svg.text(m + 22, y(it[j]) - 6, g.de(it[j]), 11.5, g.TEXT, "middle", 600)
         svg.text(m if j < 2026 else m - 22, unten + 17, str(j), 11.5, g.TEXT, "middle")
-    g.legende(svg, 60, 243, [("Ansatz im jeweiligen Haushalt", g.IST_HELL, "flaeche"), ("Ist, einschließlich Buchungen in den Fachämtern", IT_FARBE, "flaeche")])
+    g.legende(svg, 60, 198, [("Ansatz im jeweiligen Haushalt", g.IST_HELL, "flaeche"), ("Ist, einschließlich Buchungen in den Fachämtern", IT_FARBE, "flaeche")])
     svg.schreibe(AUS / "grafiken" / "D01-VERW_2.svg")
 
 

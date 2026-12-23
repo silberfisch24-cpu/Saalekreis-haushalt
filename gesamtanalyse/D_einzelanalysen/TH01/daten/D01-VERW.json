@@ -882,6 +882,35 @@
    }
   }
  },
+ "it_vertraege_laut_verwaltung": {
+  "plan": {
+   "2020": 0.8787,
+   "2021": 1.0059,
+   "2022": 0.9014,
+   "2023": 0.8765,
+   "2024": 1.2218,
+   "2025": 1.2005
+  },
+  "ergebnis": {
+   "2020": 0.6619,
+   "2021": 0.8249,
+   "2022": 0.8659,
+   "2023": 0.8445,
+   "2024": 1.0063,
+   "2025": 0.9806
+  },
+  "summe_plan_minus_ergebnis": 0.9008,
+  "zuwachs_ergebnis_prozent": 48.0
+ },
+ "onlinedienste": {
+  "leistungen": 177,
+  "online_antraege": 27,
+  "pdf_antraege": 147,
+  "fachanwendungen_rund": 200,
+  "telearbeiter_2019": 24,
+  "telearbeiter_2025": 191,
+  "anteil_online_prozent": 15.0
+ },
  "porto_ohne_wahlen": {
   "2020": 0.2815,
   "2021": 0.3347,

@@ -400,6 +400,30 @@ pruefe(abs(EK['Plan (Finanzplanung)'][2032] + 149.3) < 0.2, 'EK Plan 2032 weicht
 pruefe(abs(EK['Realszenario'][2032] + 311.7) < 0.2, 'EK Realszenario 2032 weicht von T19 ab')
 EK_NULL = {k: next((j for j in [2027] + JAHRE if (EK0 if j == 2027 else EK[k][j]) < 0), '> 2032') for k in EK}
 
+# Nebenziel Kassenkredite (Christian 22.12.): Kassenkredit je Fall und Zinsrisiko über seine Höhe
+# Zusätzliche Fehlbeträge der Fälle (inkl. Zins) sind kassenwirksam und erhöhen den Kassenkredit des Realszenarios [R][A].
+KK_FALL = {'Plan (Finanzplanung)': dict(kk_plan), 'Realszenario': dict(kk_korr)}
+for k, z in (('Realszenario + Fortführung', z_pol), ('ungünstig', z_ung)):
+    kum, KK_FALL[k] = 0.0, {}
+    for j in JAHRE:
+        kum += z[j]
+        KK_FALL[k][j] = kk_korr[j] + kum
+KK_HOCH = {k: max(((v[j], j) for j in JAHRE)) for k, v in KK_FALL.items()}
+
+
+def zins_plus(kk, pp):
+    """Mehrzins je Jahr bei +pp Prozentpunkten auf den mittleren Kassenkredit des Jahres."""
+    out, vor = {}, 0.0
+    for j in JAHRE:
+        out[j] = (vor + kk[j]) / 2 * pp / 100
+        vor = kk[j]
+    return out
+
+
+ZINS_PLUS = {k: {pp: zins_plus(v, pp) for pp in (1, 2)} for k, v in KK_FALL.items()}
+pruefe(abs(ZINS_PLUS['Realszenario'][1][2032] - zplus[2032]) < 0.1, 'Zins +1 Realszenario weicht von E1 ab')
+pruefe(abs(KK_FALL['Realszenario'][2032] - 344.9) < 0.05, 'Kassenkredit Realszenario 2032 weicht von T19 KASSENKREDIT_VORAB ab')
+
 # ---------------------------------------------------------------------------
 # 4a Gegenprobe T20: Werterhaltung (Teil V) und Förderende – im Trend oder zusätzlich?
 # ---------------------------------------------------------------------------
@@ -443,6 +467,7 @@ with open(os.path.join(OUT, 'risikoregister.csv'), 'w', encoding='utf-8', newlin
 json.dump({'erzeugt_von': 'analysen/risiken/erzeuge_t30.py', 'fakten': F, 'gegenprobe_werterhaltung': GEGENPROBE,
            'werterhaltung_anteil_trend': we_anteil,
            'faelle_luecke': FAELLE, 'eigenkapital': EK, 'ek_negativ_ab': EK_NULL,
+           'kassenkredit_je_fall': KK_FALL, 'zins_plus_je_fall': ZINS_PLUS,
            'werterhaltung_sprung_2023_2025': we_spr, 'uebrige_sprung_2023_2025': ueb_spr},
           open(os.path.join(OUT, 't30_daten.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1,
           default=lambda o: o)
@@ -489,6 +514,19 @@ L += ['', 'Plan = Finanzplanung HH 2027, 2031/32 fortgeschrieben (T19 B0). Reals
 for k, v in EK.items():
     L.append(f'| {k} | ' + ' | '.join(de(v[j]) for j in JAHRE) + f' | {EK_NULL[k]} |')
 L += ['', f'Start: Eigenkapital Ende 2027 {de(EK0)} (T19 S4).', '',
+      '## R8 Kassenkredit je Fall und Zinsrisiko [R]', '',
+      'Höherer Zins trifft nur, wer Kassenkredit hat. Plan und Realszenario aus T19 (B-04, `analysen/szenarien/out/'
+      'KASSENKREDIT_VORAB.md`); bei Fortführung und ungünstig erhöhen die zusätzlichen Fehlbeträge samt Zins den '
+      'Kassenkredit des Realszenarios [A]. Mehrzins auf den mittleren Kassenkredit des Jahres.', '',
+      '| Fall | Kassenkredit 2028 | 2030 | Ende 2032 | Höchststand (Jahr) | Mehrzins 2032 bei +1 Punkt | bei +2 Punkten |',
+      '|---|---:|---:|---:|---|---:|---:|']
+for k, v in KK_FALL.items():
+    L.append(f'| {k} | {de(v[2028])} | {de(v[2030])} | {de(v[2032])} | {de(KK_HOCH[k][0])} ({KK_HOCH[k][1]}) '
+             f'| {de(ZINS_PLUS[k][1][2032])} | {de(ZINS_PLUS[k][2][2032])} |')
+L += ['', 'Ohne Kassenkredit kein Zinsrisiko: Jeder Euro weniger Kassenkredit senkt das Zinsrisiko mit. Im Register zählt E1 '
+      '(+1 Punkt) auf den Kassenkredit des Realszenarios; +2 Punkte verdoppeln die Wirkung. Im Fall ungünstig ist +1 Punkt '
+      'auf den Kassenkredit des Realszenarios schon enthalten.', '',
+
       '## R7 Politische und erhöhte Risiken einzeln: Wirkung auf Lücke 2032 und Eigenkapital Ende 2032 [R]', '',
       'Je Risiko oben, mit 3 % Kassenkreditzins aufgezinst; Eigenkapital = Minderung gegenüber dem Realszenario.', '',
       '| Nr. | Risiko | Lücke 2032 | Eigenkapital Ende 2032 | Entscheidung (wann, wer) |', '|---|---|---:|---:|---|']

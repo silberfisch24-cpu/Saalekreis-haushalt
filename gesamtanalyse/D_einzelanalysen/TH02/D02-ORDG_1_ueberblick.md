@@ -29,5 +29,5 @@ notiz: (v) vorläufiges Ist laut Entwurf HH 2022. Enthalten sind 13 Produkte der
 **Fast alles ist Pflicht.** Vieles erledigt der Kreis im Auftrag des Landes. Brandschutz und Rettungsdienst sind eigene Pflichtaufgaben. Spielraum gibt es bei der Organisation, kaum beim Ob.
 
 [^1]: Unter null heißt: Gebühren, Entgelte und Erstattungen sind höher als die Kosten ohne Personal. Sie decken dann auch einen Teil des Personals. Plan ab 2026 laut HH 2027.
-[^2]: Ein Prozentwert je Jahr ist hier nicht sinnvoll, weil der Ausgangswert unter null liegt. Die gemeinsame Leitstelle ist nicht eingerechnet. Ungünstig gerechnet entsteht 2032 ein Zuschuss von 0,8 Mio. EUR (Anhang D02-ORDG, Abschnitte 3 und 4).
+[^2]: Wachstum in Prozent und Abstand zum Zielpfad sind hier nicht sinnvoll, weil der Ausgangswert negativ ist. Die gemeinsame Leitstelle ist nicht eingerechnet. Ungünstig gerechnet entsteht 2032 ein Zuschuss von 0,8 Mio. EUR (Anhang D02-ORDG, Abschnitte 3 und 4).
 [^q1]: HH 2022 Entwurf und HH 2027 Teil I, Teilergebnispläne der Produkte (Seiten im Anhang D02-ORDG, Abschnitt 1)

@@ -114,6 +114,8 @@ Bei den Kontrollen von Kitas, Horten und Heimen druckt der Haushalt für 2024 un
 
 **Gemeinsame Leitstelle:** in keinem Pfad enthalten, weil die Unterlagen je nach Rechnung 0,26 Mio. EUR Entlastung oder 0,22 Mio. EUR Mehrkosten im Jahr ergeben. Werden die 18 Stellen in Merseburg im Querschnitt Personal als Abbau gezählt, muss dort die höhere Zahlung an Halle gegengerechnet werden.
 
+**Zielpfad:** Ein Wachstum in Prozent und der Abstand zum Zielpfad von 3,5 % sind hier nicht sinnvoll, weil der Ausgangswert negativ ist. Angegeben ist nur der Betrag.
+
 **Maßnahmen:** angesetzt 0. Der Unterschied zwischen realistisch und Best Case im Pfad ist eine Annahme über die Tierfortnahme.
 
 **Keine doppelte Zählung:** Der Wegfall des Landesgelds für den Gesundheitsdienst steckt schon im Plan 2027 und damit im Pfad. Er darf nicht zusätzlich aus Teil V übernommen werden. Freiwillige Zuschüsse zählen nur in der gemeinsamen Rechnung der freiwilligen Leistungen.
@@ -136,19 +138,23 @@ Für die Fahrzeuge sind 0,65 Mio. EUR und eine Nutzung von zehn Jahren angesetzt
 
 **Gegen die Finanzplanung.** Sie sieht 2030 ohne Personal −0,90 Mio. EUR vor, der realistische Pfad −0,45. Der Unterschied sind Preise, die die Finanzplanung bei den meisten Konten nicht fortschreibt, der Zuschlag zum Trend und die Tierfortnahme.
 
-**Gegen den Ist-Trend.** Trend heißt: Ist 2025 plus siebenmal der mittlere Jahresanstieg 2020 bis 2025, je Produkt und ohne Personal.
+**Gegen den Ist-Trend.** Trend heißt: Ist 2025 plus siebenmal der mittlere Jahresanstieg 2020 bis 2025, je Produkt und ohne Personal. Gerechnet wird in Euro und nicht in Prozent, weil viele Produkte ohne Personal unter null liegen.
 
 | Mio. EUR, 2032 ohne Personal | Wert |
 |---|---|
 | Ist-Trend ohne Bereinigung | −2,17 |
 | Tierfortnahme 2025, Funktionalreform, Wahlen und Impfzentrum bereinigt | −0,82 |
-| **Bereinigter Ist-Trend** | −2,99 |
-| Landesgeld für das Gesundheitsamt endet, der Trend hätte es weiter wachsen lassen | +2,04 |
+| Landesgeld für Personal im Gesundheitsamt bereinigt (0,89 in 2025, ab 2027 noch 0,09) | +2,04 |
+| **Bereinigter Ist-Trend** | −0,94 |
 | Rettungsdienst: Zuschuss bleibt 0 | +0,21 |
 | Übrige Fortschreibung, vor allem Katastrophenschutz | +0,81 |
 | **Pfad realistisch** | 0,08 |
 
-Der Pfad liegt also deutlich über dem Trend. Ein Zuschlag war bei sieben Produkten nötig, zusammen 0,33 Mio. EUR im Jahr 2032: Ordnungsangelegenheiten 0,11, Gesundheitshilfe 0,07, Zulassung 0,06, Straßenverkehr 0,04, Lebensmittelüberwachung 0,03, Brandsicherheitsschau 0,01 und Personenstand 0,00. Die Tierfortnahme von 2025 ist ein Einmaleffekt, weil die Verwaltung ab 2027 keine Kosten mehr plant. Die Mittel nach dem Funktionalreformgesetz sind seit 2022 in einer anderen Zuweisung enthalten.[^q8]
+Der Pfad liegt also über dem Trend. Die +2,04 sind höher als das Landesgeld selbst, weil der unbereinigte Trend dessen Anstieg seit 2020 bis 2032 fortgesetzt hätte.
+
+**Unsicherheit des Trends.** Drei Produkte schwanken stark. Mit einer Ausgleichsgeraden durch alle Jahre statt nur Anfang und Ende läge der Trend 2032 bei Gesundheitsschutz zwischen −0,27 und −0,09, bei Gesundheitsförderung zwischen −0,03 und −0,01 und bei Wahlen zwischen 0,00 und 0,18 Mio. EUR. Bei den Wahlen gilt 0, weil 2032 keine Wahl ansteht, die der Kreis bezahlt. Der Pfad wird nicht geändert.
+
+Ein Zuschlag war bei sieben Produkten nötig, zusammen 0,33 Mio. EUR im Jahr 2032: Ordnungsangelegenheiten 0,11, Gesundheitshilfe 0,07, Zulassung 0,06, Straßenverkehr 0,04, Lebensmittelüberwachung 0,03, Brandsicherheitsschau 0,01 und Personenstand unter 0,01 (Summe der ungerundeten Werte). Die Tierfortnahme von 2025 ist ein Einmaleffekt, weil sie auf einen einzelnen Fall aus 2024 zurückgeht. Die Mittel nach dem Funktionalreformgesetz sind seit 2022 in einer anderen Zuweisung enthalten.[^q8]
 
 ## 5 Fragen an die Verwaltung
 
@@ -167,11 +173,12 @@ Siehe Fußnoten. Daten und Rechenweg: Datendatei D02-ORDG, erzeugt aus der Haush
 | Anteil des Kreises ab 2029, EUR im Jahr | Finanzausschuss | Nach der Kreistagsvorlage |
 |---|---|---|
 | Betrieb (1.786.426 EUR, davon 41,8 % und davon 45 %) | 336.000 | 336.027 |
-| Bau (Anteil 4.612.349 EUR auf 30 Jahre) | 150.000 | 153.745 |
+| Bau (Anteil 4.612.349 EUR, auf 30 Jahre verteilt, Annahme laut Finanzausschuss) | 150.000 | 153.745 |
 | Personal | 804.000 | 1.281.786 |
 | **Summe** | **1.290.000** | **1.771.558** |
 
 - **Heute, Finanzausschuss:** 570.600 EUR für den Norden (2024), dazu die Hälfte der Kosten in Merseburg (Technik 665.000, Personal 1.300.000), zusammen 1.553.100 EUR. Die andere Hälfte gehört zum Rettungsdienst, den die Kostenträger bezahlen.
+- **Ungleiche Basis:** „Heute“ enthält keine Mieten und Abschreibungen der Leitstelle Merseburg, „künftig“ dagegen einen Bauanteil. Der Norden steht dort mit 570.600 EUR für 2024, das Ist 2024 im Haushalt beträgt 511.000 EUR. Der Unterschied ist nicht erklärt.
 - **Woher die 804.000 EUR kommen könnten:** Heute zahlt der Kreis für den Norden 463.500 EUR Personal. Der Anteil des Kreises an den 20 zusätzlichen Stellen wäre 340.174 EUR (1.281.786 minus 941.612). Zusammen sind das 803.674 EUR. Dann fehlt aber, dass der Kreis künftig auch an den vorhandenen 55 Stellen mit 45 % beteiligt ist. Das ist eine Vermutung, keine Auskunft der Verwaltung.
 - **Der Vertrag** teilt die ungedeckten Kosten nach Einwohnern (§ 6 Abs. 3). Er gilt ab Betriebsbereitschaft, frühestens ab 1. Januar 2029, und unbefristet. Eine Kündigung ist nur unter Bedingungen und mit fünf Jahren Frist möglich (§§ 1, 8).
 - **Baukosten:** 37,7 Mio. EUR kostet das ganze Projekt mit Atemschutzzentrum. Auf die Leitstelle entfallen 24,5 Mio. EUR, nur daran beteiligt sich der Kreis.

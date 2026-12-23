@@ -1456,7 +1456,12 @@
       "beleg": "",
       "text": "wie Trend"
      }
-    ]
+    ],
+    "trend_spanne_2032": [
+     0.0,
+     0.1782
+    ],
+    "trend_spanne_text": "Werte schwanken stark; zweiter Wert = Ausgleichsgerade durch alle Jahre 2020–2025 statt nur Anfang und Ende"
    }
   },
   "12211": {
@@ -1634,11 +1639,13 @@
     "trend_rechnung": "Trend ohne Tierfortnahme und ohne die bis 2021 gezahlten Mittel des Funktionalreformgesetzes, dazu Tierfortnahme im Durchschnitt 2020–2025 mit 3,5 % im Jahr",
     "einmaleffekte": [
      {
+      "typ": "einmalig",
       "jahr": 2025,
       "mio": 0.2855,
-      "beleg": "Tierfortnahme aus 2024, ab 2027 nicht mehr geplant (HH2027_T1 S. 86)"
+      "beleg": "Einzelfall: Tierfortnahme aus 2024 (HH2027_T1 S. 86)"
      },
      {
+      "typ": "stufe",
       "jahr": 2020,
       "mio": -0.1097,
       "beleg": "Mittel nach dem 2. Funktionalreformgesetz, ab 2022 in der Auftragskostenpauschale (HH2022 S. 28)"
@@ -1938,17 +1945,17 @@
     }
    },
    "abweichung_trend": {
-    "trend_2032": -0.461,
-    "trend_rechnung": "Ist 2025 −0,179 + 7 × (−0,179 − 0,023) / 5 Mio. EUR, ohne Personal; 2020 vorläufig",
-    "einmaleffekte": [],
-    "posten": [
+    "trend_2032": -0.0093,
+    "trend_rechnung": "Ist 2025 −0,179 + 7 × (−0,179 − 0,023) / 5 Mio. EUR, ohne Personal; 2020 vorläufig; ohne Landesgeld für Personal gerechnet, danach der Restbetrag laut Plan 2027 abgezogen",
+    "einmaleffekte": [
      {
-      "art": "entwicklung",
-      "real_mio": 0.4517,
-      "best_mio": 0.4517,
-      "beleg": "HH2027_T1 S. 37, 86, 689–703 (Konto 414105)",
-      "text": "Landesgeld für Personal aus dem Pakt für den öffentlichen Gesundheitsdienst endet 2026, der Trend hätte es weiter wachsen lassen"
-     },
+      "typ": "einmalig",
+      "jahr": 2025,
+      "mio": -0.1882,
+      "beleg": "Landesgeld für Personal aus dem Pakt für den öffentlichen Gesundheitsdienst (HH2027_T1 S. 37, 86, 689–703, Konto 414105): Teil, der nach 2026 wegfällt"
+     }
+    ],
+    "posten": [
      {
       "art": "fortschreibung",
       "real_mio": 0.0452,
@@ -1956,7 +1963,12 @@
       "beleg": "",
       "text": "Pfad liegt nicht unter dem Trend, keine Entlastung"
      }
-    ]
+    ],
+    "trend_spanne_2032": [
+     -0.0283,
+     -0.0093
+    ],
+    "trend_spanne_text": "Werte schwanken stark; zweiter Wert = Ausgleichsgerade durch alle Jahre 2020–2025 statt nur Anfang und Ende"
    }
   },
   "41431": {
@@ -1982,17 +1994,23 @@
     }
    },
    "abweichung_trend": {
-    "trend_2032": -0.2572,
-    "trend_rechnung": "Ist 2025 0,030 + 7 × (0,030 − 0,234) / 5 Mio. EUR, ohne Personal; 2020 vorläufig",
-    "einmaleffekte": [],
-    "posten": [
+    "trend_2032": 0.6684,
+    "trend_rechnung": "Ist 2025 0,030 + 7 × (0,030 − 0,234) / 5 Mio. EUR, ohne Personal; 2020 vorläufig; ohne Landesgeld für Personal gerechnet, danach der Restbetrag laut Plan 2027 abgezogen",
+    "einmaleffekte": [
      {
-      "art": "entwicklung",
-      "real_mio": 0.9256,
-      "best_mio": 0.9256,
-      "beleg": "HH2027_T1 S. 37, 86, 689–703 (Konto 414105)",
-      "text": "Landesgeld für Personal aus dem Pakt für den öffentlichen Gesundheitsdienst endet 2026, der Trend hätte es weiter wachsen lassen"
+      "typ": "einmalig",
+      "jahr": 2025,
+      "mio": -0.3328,
+      "beleg": "Landesgeld für Personal aus dem Pakt für den öffentlichen Gesundheitsdienst (HH2027_T1 S. 37, 86, 689–703, Konto 414105): Teil, der nach 2026 wegfällt"
      },
+     {
+      "typ": "stufe",
+      "jahr": 2025,
+      "mio": -0.0907,
+      "beleg": "Landesgeld für Personal aus dem Pakt für den öffentlichen Gesundheitsdienst (HH2027_T1 S. 37, 86, 689–703, Konto 414105): Teil, der laut Plan 2027 bleibt"
+     }
+    ],
+    "posten": [
      {
       "art": "fortschreibung",
       "real_mio": 0.0,
@@ -2026,17 +2044,17 @@
     }
    },
    "abweichung_trend": {
-    "trend_2032": -0.7593,
-    "trend_rechnung": "Ist 2025 −0,322 + 7 × (−0,322 − −0,009) / 5 Mio. EUR, ohne Personal; 2020 vorläufig",
-    "einmaleffekte": [],
-    "posten": [
+    "trend_2032": -0.0924,
+    "trend_rechnung": "Ist 2025 −0,322 + 7 × (−0,322 − −0,009) / 5 Mio. EUR, ohne Personal; 2020 vorläufig; ohne Landesgeld für Personal gerechnet, danach der Restbetrag laut Plan 2027 abgezogen",
+    "einmaleffekte": [
      {
-      "art": "entwicklung",
-      "real_mio": 0.6669,
-      "best_mio": 0.6669,
-      "beleg": "HH2027_T1 S. 37, 86, 689–703 (Konto 414105)",
-      "text": "Landesgeld für Personal aus dem Pakt für den öffentlichen Gesundheitsdienst endet 2026, der Trend hätte es weiter wachsen lassen"
-     },
+      "typ": "einmalig",
+      "jahr": 2025,
+      "mio": -0.2779,
+      "beleg": "Landesgeld für Personal aus dem Pakt für den öffentlichen Gesundheitsdienst (HH2027_T1 S. 37, 86, 689–703, Konto 414105): Teil, der nach 2026 wegfällt"
+     }
+    ],
+    "posten": [
      {
       "art": "fortschreibung",
       "real_mio": 0.0879,
@@ -2044,7 +2062,12 @@
       "beleg": "",
       "text": "Pfad liegt nicht unter dem Trend, keine Entlastung"
      }
-    ]
+    ],
+    "trend_spanne_2032": [
+     -0.2721,
+     -0.0924
+    ],
+    "trend_spanne_text": "Werte schwanken stark; zweiter Wert = Ausgleichsgerade durch alle Jahre 2020–2025 statt nur Anfang und Ende"
    }
   },
   "41442": {
@@ -2074,6 +2097,7 @@
     "trend_rechnung": "2032 null, weil das Impfzentrum seit 2024 geschlossen ist",
     "einmaleffekte": [
      {
+      "typ": "einmalig",
       "jahr": 2020,
       "mio": -0.0214,
       "beleg": "Impfzentrum, seit 2024 ohne Kosten (HH2022_E und HH2027_T1, Teilergebnisplan 41442)"
@@ -2119,9 +2143,9 @@
   "hinweis": "Negativ, weil Gebühren, Entgelte und Erstattungen auch Personal decken. Prozentwerte sind deshalb nicht aussagekräftig."
  },
  "trend_summe": {
-  "trend_2032": -2.9874,
+  "trend_2032": -0.9431,
   "unbereinigt_2032": -2.1675,
-  "ende_landesgeld_personal": 2.0442,
+  "ende_landesgeld_personal": 0.7989,
   "zuschlag_real": {
    "12211": 0.107,
    "12231": 0.033,

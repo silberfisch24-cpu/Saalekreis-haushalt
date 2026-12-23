@@ -16,6 +16,5 @@ vertrag_2027;2970.0;TEUR;F;HH2027_T1;103;Leistungsvertrag Straßenmeisterei, Pla
 vertrag_2030;3210.0;TEUR;F;HH2027_T1;103;Leistungsvertrag Straßenmeisterei, Finanzplanung
 decken_2025;7569.0;TEUR;F;HH2025_T1;105–107;Summe der 16 Deckensanierungen und Fahrbahnerneuerungen im Plan 2025 (ohne laufende Wartung)
 energie_real;0;%;A;;;offen, weil Verbrauch und bisherige Ergebnisse des Energiemanagements nicht bekannt sind
-energie_best;10;%;A;Landesrechnungshof Schleswig-Holstein, Kommunalbericht Gebäude- und Energiemanagement 30.09.2022;5, 13;unteres Ende der Spanne 10 bis 16 %, brutto ohne Kosten der Umsetzung
-miete_ab;2030;Jahr;A;;;Rückgabe zusätzlich gemieteter Büros, nur Best Case
+energie_best;10;%;A;Landesrechnungshof Schleswig-Holstein, Kommunalbericht Gebäude- und Energiemanagement 30.09.2022;5, 13;dokumentierte Wirkung (Beleggrad 2), unteres Ende der Spanne 10 bis 16 %, brutto ohne Kosten der Umsetzung
 umstufung_ende;2030;Jahr;A;;;letztes Jahr mit Kosten für Umstufungsverfahren im Best Case (Ende der Finanzplanung)

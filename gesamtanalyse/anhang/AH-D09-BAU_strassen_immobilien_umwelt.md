@@ -74,16 +74,15 @@ Ausgangspunkt ist der Plan 2027 ohne Personal, alle Schritte beginnen mit dem Ha
 | Kreisstraßen laut Finanzplanung, ab 2031 fortgeschrieben | 6,49 | 7,24 | 7,48 | 8,28 | 8,07 | 8,29 |
 | Immobilien laut Finanzplanung | 5,70 | 5,95 | 4,89 | 5,32 | – | – |
 | **Immobilien realistisch** | 5,70 | 5,94 | 6,25 | 6,64 | 6,83 | **7,02** |
-| **Immobilien Best Case** | 5,70 | 5,91 | 6,19 | 6,41 | 6,59 | **6,77** |
+| **Immobilien Best Case** | 5,70 | 5,91 | 6,19 | 6,56 | 6,75 | **6,94** |
 
-Hochbau bleibt ohne Personal bei null (−0,02). Straßen, Immobilien und Hochbau zusammen: Zielpfad 14,47, realistisch 15,63, Best Case 15,11 Mio. EUR im Jahr 2032. Die zehn Produkte Bau und Umwelt bringen ohne Personal einen Überschuss aus Gebühren: 3,16 Mio. EUR (2027), 3,54 Mio. EUR (2032).
+Hochbau bleibt ohne Personal bei null (−0,02). Straßen, Immobilien und Hochbau zusammen: Zielpfad 14,47, realistisch 15,63, Best Case 15,27 Mio. EUR im Jahr 2032. Die zehn Produkte Bau und Umwelt bringen ohne Personal einen Überschuss aus Gebühren: 3,16 Mio. EUR (2027), 3,54 Mio. EUR (2032).
 
 **Wirkung je Maßnahme**, Mio. EUR, realistisch / Best Case; alle zahlungswirksam:
 
 | Maßnahme | 2028 | 2029 | 2030 | 2031 | 2032 |
 |---|---|---|---|---|---|
 | Energie steuern | – / 0,03 | – / 0,05 | – / 0,08 | – / 0,08 | – / 0,09 |
-| Gemietete Büros zurückgeben | – | – | – / 0,15 | – / 0,16 | – / 0,16 |
 | Umstufungen abschließen | – | – | – | – / 0,27 | – / 0,28 |
 
 - **Rechenregel für alle Produkte:** Plan 2027, danach jedes Jahr der bereinigte Anstieg 2020–2025 (ein Fünftel der Differenz beider Eckjahre). Kreisstraßen 0,36, Immobilien 0,20 Mio. EUR im Jahr. Hinzu kommt der belegte Anstieg der Abschreibungen nach 2027, soweit er über ihren eigenen Trend hinausgeht, höchstens der Betrag des letzten Planjahrs 2030: Kreisstraßen 2028 0,19, 2029 0,26, ab 2030 0,35 Mio. EUR; Immobilien 2028 0,04, 2029 0,15, 2030 0,35, 2032 0,34 Mio. EUR. Weitere Abweichungen zählen nur mit Beleg (Abschnitt 4).
@@ -91,8 +90,8 @@ Hochbau bleibt ohne Personal bei null (−0,02). Straßen, Immobilien und Hochba
 - **Immobilien:** Der Plan senkt den Zuschuss 2029, weil der zusätzliche Erhalt (Konto 521102, 2027 0,77 Mio. EUR) endet. Der Pfad folgt dem nicht, weil sonst die Substanz leidet.
 - **Bau und Umwelt:** gleiche Rechenregel. Der Überschuss wächst, weil die Gebühren seit 2020 stärker stiegen als die Kosten ohne Personal, vor allem bei der Bauaufsicht. Die Finanzplanung hält ihn bis 2030 bei 3,17 Mio. EUR; der Pfad liegt 2030 um 0,22 Mio. EUR höher.
 - **Nicht enthalten:** der Mehrbedarf nach Straßenzustand von bis zu 5 Mio. EUR im Jahr, siehe Teil V (V-02).
-- **Energie steuern (Einzelannahme, nur Best Case):** Der Landesrechnungshof Schleswig-Holstein nennt 10 bis 16 % der Energiekosten und bestätigt das aus eigenen Prüfungen. Angesetzt ist das untere Ende, 10 %, ohne die Kosten der Umsetzung, auf Strom und Wärme (0,80 Mio. EUR 2028), je ein Drittel ab 2028, 2029 und 2030. Eine Stelle für Hochbau und Energiemanagement gibt es schon; Verbrauch und bisherige Ergebnisse sind nicht bekannt. Realistisch bleibt die Wirkung deshalb offen.[^q4]
-- **Gemietete Büros zurückgeben (Einzelannahme, nur Best Case):** Anstieg der Mieten 2020 bis 2025, 0,15 Mio. EUR. Voraussetzung ist der im Querschnitt angenommene Stellenabbau. Vertragslaufzeiten sind nicht bekannt.
+- **Energie steuern (Einzelannahme, nur Best Case, dokumentierte Wirkung):** Der Landesrechnungshof Schleswig-Holstein nennt 10 bis 16 % der Energiekosten und bestätigt das aus eigenen Prüfungen. Angesetzt ist das untere Ende, 10 %, ohne die Kosten der Umsetzung, auf Strom und Wärme (0,80 Mio. EUR 2028), je ein Drittel ab 2028, 2029 und 2030. Im Kreis ist die Wirkung nicht gemessen. Eine Stelle für Hochbau und Energiemanagement gibt es schon; Verbrauch und bisherige Ergebnisse sind nicht bekannt. Realistisch bleibt die Wirkung deshalb offen.[^q4]
+- **Gemietete Büros zurückgeben (offen, ohne Betrag):** Die Mieten stiegen von 2020 bis 2025 um 0,15 Mio. EUR. Wie viel davon wegfallen kann, hängt von Flächen, Belegung und Laufzeiten ab; dazu liegt nichts vor.
 - **Umstufungen abschließen (Einzelannahme, nur Best Case):** Die Kosten der Vorbereitung (Bestandsaufnahmen, Studien, Vorplanungen) von 0,25 Mio. EUR im Jahr enden mit der Finanzplanung 2030. Realistisch laufen sie weiter.
 - **Nicht angesetzt:** Je 10 km abgegebener Straße sinken die Vertragskosten rechnerisch um rund 0,1 Mio. EUR im Jahr (2032); der Vertrag sieht die Minderung nach Kilometern ausdrücklich vor (§ 5 Abs. 4). Der vereinbarte Kilometerpreis ist nicht veröffentlicht. Anzahl der Kilometer, Kostenbeteiligung an der Übergabe und die Folge für die Landeszuweisung sind offen.
 
@@ -117,9 +116,9 @@ Hochbau bleibt ohne Personal bei null (−0,02). Straßen, Immobilien und Hochba
 | Anstieg je Jahr | 0,36 | 0,20 |
 | Plan 2027 | 6,49 | 5,70 |
 | **Trend 2032** | **8,28** | **6,69** |
-| Maßnahmen | 0 / −0,28 | 0 / −0,25 |
+| Maßnahmen | 0 / −0,28 | 0 / −0,09 |
 | höhere Abschreibungen, Anstieg nach 2027 aus geplanten Bauten | +0,35 | +0,34 |
-| **Pfad 2032** | **8,63 / 8,35** | **7,02 / 6,77** |
+| **Pfad 2032** | **8,63 / 8,35** | **7,02 / 6,94** |
 
 - **Herausgerechnet, Kreisstraßen:** die Spitze 2025 (5,10 Mio. EUR, Unterhaltung auf den Stand 2024 gesetzt), aufgelöste Rückstellungen (0,43 Mio. EUR 2020, 0,05 Mio. EUR 2025) und Zuweisungen für Radwege (0,24 Mio. EUR 2020).
 - **Herausgerechnet, Immobilien:** aufgelöste Rückstellungen (0,33 Mio. EUR 2020, 0,49 Mio. EUR 2025). Der zusätzliche Erhalt der Gebäude (2025 0,85 Mio. EUR nach Abzug der Landesmittel) besteht aus einzeln benannten Bauvorhaben. Er sprang 2024 einmal nach oben und blieb seither etwa gleich. Deshalb zählt er nicht zum jährlichen Anstieg; im Plan 2027 ist er mit 0,77 Mio. EUR enthalten.
@@ -178,7 +177,7 @@ Der Abschnitt belegt, wann der Kreis Leistung und Preis ändern kann und warum t
 | Plan | 2,45 | 2,59 | 2,66 | 2,77 | 3,10 | 2,97 | 3,09 | 3,21 | 3,21 |
 
 - **Wer:** die Entsorgungsgesellschaft Saalekreis mbH, zu 100 % im Eigentum des Kreises. Vertrag vom 27.04.2017, rückwirkend ab 01.01.2017.[^q6]
-- **Wie lange:** bis 31.12.2026, danach stillschweigend je zwei Jahre länger, wenn nicht zwölf Monate vorher gekündigt wird (§ 8). Eine Kündigung oder ein neuer Beschluss war öffentlich nicht zu finden.[^q12]
+- **Wie lange:** bis 31.12.2026, danach stillschweigend je zwei Jahre länger, wenn nicht zwölf Monate vorher gekündigt wird (§ 8). Eine Kündigung bis 31.12.2027 macht einen neuen Vertrag ab 2029 möglich, ohne sie frühestens ab 2031. Eine Kündigung oder ein neuer Beschluss war öffentlich nicht zu finden.[^q12]
 - **Was der Kreis jedes Jahr ändern kann:** Beide Seiten können bis 31. Mai einen anderen Preis ab dem Folgejahr verlangen, belegt durch eine Kalkulation (§ 5 Abs. 1 bis 3). Für 2028 heißt das: bis 31.05.2027. Bei Umstufungen ändert sich die Pauschale nach Kilometern (§ 5 Abs. 4).[^q12]
 - **Welcher Standard vereinbart ist:** wichtige Straßen von 6 bis 22 Uhr innerhalb von 3 Stunden gestreut und 4 Stunden geräumt, übrige nach Bedarf; Streckenkontrolle jede oder jede zweite Woche; Bankette mähen, bevor das Gras höher als 50 cm ist.[^q13]
 - **Wie teuer:** 2017 waren 2,13 Mio. EUR vereinbart, 2027 sind 2,97 Mio. EUR geplant, 3,4 % mehr im Jahr. 2022 bis 2027 +3,9 % im Jahr, danach bis 2030 +2,6 %. 2026 kamen im Nachtrag 0,24 Mio. EUR für den Winterdienst hinzu.[^q7]

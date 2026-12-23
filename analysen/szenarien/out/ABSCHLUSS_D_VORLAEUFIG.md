@@ -6,8 +6,8 @@ Erzeugt von `analysen/szenarien/erzeuge_t19_abschluss_d.py`. Mio. EUR des jeweil
 
 | Stufe | realistisch ohne KU | realistisch KU gestuft | Best Case ohne KU | Best Case KU gestuft |
 |---|---:|---:|---:|---:|
-| 1 nur belegte Posten | −79,5 / −243,0 / 281,2 | −44,4 / −140,7 / 178,8 | −66,2 / −201,2 / 238,4 | −31,0 / −98,8 / 136,0 |
-| 2 Hauptrechnung: zusätzlich belegte Einmaleffekte | −60,3 / −188,2 / 226,4 | −25,2 / −85,9 / 124,0 | −47,0 / −146,3 / 183,6 | −11,8 / −44,0 / 81,2 |
+| 1 nur belegte Posten | −79,5 / −243,0 / 281,2 | −44,3 / −140,7 / 178,8 | −66,3 / −201,7 / 238,9 | −31,2 / −99,3 / 136,6 |
+| 2 Hauptrechnung: zusätzlich belegte Einmaleffekte | −60,3 / −188,2 / 226,3 | −25,1 / −85,8 / 124,0 | −47,1 / −146,9 / 184,1 | −12,0 / −44,5 / 81,7 |
 
 Einmaleffekte bereinigen nur den Sprung: im linearen Block senken (oder erhöhen) sie den Trend 2032 genau um ihren Betrag, in TH 06/07 wirken sie über die Jahresrate (z. B. ÖPNV 2,18 Sprung → 3,8 im Jahr 2032). Beleg je Effekt, P bestätigt.
 
@@ -17,16 +17,16 @@ Einmaleffekte bereinigen nur den Sprung: im linearen Block senken (oder erhöhen
 |---|---|---:|---:|---:|---:|---:|
 | realistisch, ohne KU | Ergebnis | −53,2 | −56,8 | −52,0 | −55,7 | −60,3 |
 | realistisch, ohne KU | Eigenkapital 31.12. | 36,5 | −20,3 | −72,2 | −127,9 | −188,2 |
-| realistisch, ohne KU | Kassenkredit 31.12. | 25,4 | 70,3 | 118,3 | 170,1 | 226,4 |
-| realistisch, KU gestuft | Ergebnis | −42,8 | −45,7 | −29,8 | −32,1 | −25,2 |
-| realistisch, KU gestuft | Eigenkapital 31.12. | 46,9 | 1,2 | −28,6 | −60,7 | −85,9 |
+| realistisch, ohne KU | Kassenkredit 31.12. | 25,4 | 70,3 | 118,3 | 170,1 | 226,3 |
+| realistisch, KU gestuft | Ergebnis | −42,8 | −45,7 | −29,8 | −32,1 | −25,1 |
+| realistisch, KU gestuft | Eigenkapital 31.12. | 46,9 | 1,2 | −28,6 | −60,7 | −85,8 |
 | realistisch, KU gestuft | Kassenkredit 31.12. | 15,0 | 48,9 | 74,7 | 102,8 | 124,0 |
-| Best Case, ohne KU | Ergebnis | −50,1 | −50,6 | −43,5 | −44,9 | −47,0 |
-| Best Case, ohne KU | Eigenkapital 31.12. | 39,6 | −11,0 | −54,4 | −99,4 | −146,3 |
-| Best Case, ohne KU | Kassenkredit 31.12. | 22,2 | 60,8 | 100,0 | 140,8 | 183,6 |
-| Best Case, KU gestuft | Ergebnis | −39,7 | −39,5 | −21,3 | −21,3 | −11,8 |
-| Best Case, KU gestuft | Eigenkapital 31.12. | 50,0 | 10,5 | −10,8 | −32,1 | −44,0 |
-| Best Case, KU gestuft | Kassenkredit 31.12. | 11,8 | 39,3 | 56,4 | 73,6 | 81,2 |
+| Best Case, ohne KU | Ergebnis | −50,1 | −50,7 | −43,6 | −45,1 | −47,1 |
+| Best Case, ohne KU | Eigenkapital 31.12. | 39,6 | −11,1 | −54,6 | −99,7 | −146,9 |
+| Best Case, ohne KU | Kassenkredit 31.12. | 22,2 | 60,9 | 100,2 | 141,1 | 184,1 |
+| Best Case, KU gestuft | Ergebnis | −39,7 | −39,6 | −21,4 | −21,5 | −12,0 |
+| Best Case, KU gestuft | Eigenkapital 31.12. | 50,0 | 10,4 | −11,0 | −32,5 | −44,5 |
+| Best Case, KU gestuft | Kassenkredit 31.12. | 11,8 | 39,4 | 56,6 | 73,9 | 81,7 |
 
 ## 2 Bereiche 2032 (ohne Personal, mit KU-Fall gleich): eigener Gruppentrend und Blockrest
 
@@ -41,7 +41,7 @@ Abstand = Zielpfad 3,5 % je Jahr ab Plan 2027 − Wert 2032 (+ frei / − verbra
 | Schulen | 1,07 Mio./J | 25,6 | 30,4 | 30,1 | 0,0 / 0,3 | 30,2 |
 | Soziales | 4,06 %/J | 19,0 | 23,1 | 23,1 | −0,6 / −0,6 | 23,1 |
 | Kita | 3,59 %/J | 16,4 | 16,1 | 16,1 | 3,5 / 3,5 | 16,1 |
-| Verwaltung | 0,11 Mio./J | 13,3 | 15,4 | 15,2 | 0,4 / 0,6 | 15,4 |
+| Verwaltung | 0,11 Mio./J | 13,3 | 15,4 | 15,3 | 0,4 / 0,5 | 15,4 |
 | Übrige Jugend | 4,38 %/J | 4,9 | 6,2 | 6,2 | −0,5 / −0,5 | 6,2 |
 | Bau, Straßen, Umwelt | 0,00 Mio./J | 3,3 | 5,1 | 4,8 | −1,1 / −0,9 | 5,1 |
 | Kultur und freiwillige Leistungen (Übernahme) | Wirkung gegen Blocktrend | 1,9 | 0,8 | −0,4 | 1,5 / 2,7 |  |
@@ -64,18 +64,18 @@ Prüfstein (B0): Blockrest gegen den eigenen Ist-Trend der übrigen Produkte des
 
 | Lesart | Ergebnis | EK |
 |---|---:|---:|
-| günstige Grenze, nicht B0: ÖPNV und Schülerbeförderung linear (D06-OEPNV ist_trend) | −22,6 / −9,3 | −79,1 / −37,2 |
-| **Hauptrechnung (Blocksummen)** | −25,2 / −11,8 | −85,9 / −44,0 |
-| Vergleich „aus Teilen“: TH 06 aus eigenen Gruppentrends, 24111 mit Anteil an der Gruppenrate [c] | −25,5 / −12,2 | −86,6 / −44,7 |
-| Risiko: ÖPNV allein 13,4 %/J (Einzelraten je Produkt) | −32,1 / −18,8 | −103,9 / −62,0 |
-| Kreisumlage ein Jahr später (0/4/4/7/7) | −35,7 / −22,4 | −117,3 / −75,4 |
-| Kreisumlage ein Jahr früher (4/7/7/10/10) | −24,6 / −11,3 | −67,2 / −25,3 |
-| Kreisumlage sofort +10 ab 2028 | −23,6 / −10,2 | −31,1 / 10,7 |
-| Einmaleffekte ohne die drei größten (54211, 24321, 54711) | −39,4 / −26,1 | −126,8 / −84,9 |
-| Stufen streng: Preis- und Unterhaltsschritte im Trend (24321 Bau, Unterhaltung, Energie; 11171) [a] | −26,1 / −12,8 | −88,6 / −46,7 |
-| Stufen streng: alle Stufen im Trend, nur „einmalig“ bereinigt [a] | −36,1 / −22,8 | −116,5 / −74,6 |
-| ohne schwach belegte günstige Effekte (Planwert, Schätzung) [a] | −30,5 / −17,2 | −100,0 / −58,2 |
-| ohne schwach belegte ungünstige Effekte (Planwert, Schätzung) | −25,2 / −11,8 | −85,9 / −44,0 |
+| günstige Grenze, nicht B0: ÖPNV und Schülerbeförderung linear (D06-OEPNV ist_trend) | −22,6 / −9,4 | −79,1 / −37,7 |
+| **Hauptrechnung (Blocksummen)** | −25,1 / −12,0 | −85,8 / −44,5 |
+| Vergleich „aus Teilen“: TH 06 aus eigenen Gruppentrends, 24111 mit Anteil an der Gruppenrate [c] | −25,5 / −12,4 | −86,6 / −45,2 |
+| Risiko: ÖPNV allein 13,4 %/J (Einzelraten je Produkt) | −32,1 / −19,0 | −103,9 / −62,5 |
+| Kreisumlage ein Jahr später (0/4/4/7/7) | −35,7 / −22,6 | −117,2 / −75,9 |
+| Kreisumlage ein Jahr früher (4/7/7/10/10) | −24,6 / −11,5 | −67,2 / −25,8 |
+| Kreisumlage sofort +10 ab 2028 | −23,5 / −10,4 | −31,0 / 10,2 |
+| Einmaleffekte ohne die drei größten (54211, 24321, 54711) | −39,4 / −26,3 | −126,8 / −85,4 |
+| Stufen streng: Preis- und Unterhaltsschritte im Trend (24321 Bau, Unterhaltung, Energie; 11171) [a] | −26,1 / −12,9 | −88,6 / −47,2 |
+| Stufen streng: alle Stufen im Trend, nur „einmalig“ bereinigt [a] | −36,1 / −22,9 | −116,5 / −75,2 |
+| ohne schwach belegte günstige Effekte (Planwert, Schätzung) [a] | −30,5 / −17,3 | −100,0 / −58,7 |
+| ohne schwach belegte ungünstige Effekte (Planwert, Schätzung) | −25,1 / −12,0 | −85,8 / −44,5 |
 
 Weitere Spanne aus der tiefen QA (Wirkung auf das Ergebnis 2032, von … bis; + besser, − schlechter; nicht in der Hauptrechnung). Jede Zeile einzeln gegen die Hauptrechnung: [a] überschneiden sich (gleiche Effekte), nicht addieren, die größte gilt; [b] können sich überschneiden; [c] nicht mit „aus Teilen“ addieren; [d] Alternativen, nicht addieren.
 
@@ -97,15 +97,15 @@ Ungünstige Seite der Spanne (offengelegt, nicht in der Hauptrechnung): steigend
 
 ## 3 Wachstum und Überleitung (mit gestufter Kreisumlage)
 
-- Wachstum Zuschussbedarf TH 01–09 je Jahr ab Plan 2027 (236,8), alles in einer Zahl: realistisch 4,45 %, Best Case 3,60 %.
-- Dieselbe Prognose in der Zählweise Teil 1.2 (Personal T25, freiwillige Leistungen −25 % und Entgelte zusätzlich zur Rate, ohne pauschale 10 %): realistisch 5,77 %, Best Case 5,35 %.
+- Wachstum Zuschussbedarf TH 01–09 je Jahr ab Plan 2027 (236,8), alles in einer Zahl: realistisch 4,45 %, Best Case 3,61 %.
+- Dieselbe Prognose in der Zählweise Teil 1.2 (Personal T25, freiwillige Leistungen −25 % und Entgelte zusätzlich zur Rate, ohne pauschale 10 %): realistisch 5,77 %, Best Case 5,36 %.
 - Grenze für den Ausgleich 2032 in dieser Zählweise (Start 2028, KU gestuft, ohne pauschale 10 %): 3,98 % je Jahr. Nur Vergleichsrechnung; Teil 1–6 unverändert.
 
 | Überleitung Ergebnis 2032 | realistisch | Best Case |
 |---|---:|---:|
 | Realszenario B1-a | −104,3 | −104,3 |
 | Personal-Stopp (T25) | 14,4 | 20,2 |
-| belegte Posten der Kapitel | 5,3 | 10,1 |
+| belegte Posten der Kapitel | 5,3 | 9,9 |
 | belegte Einmaleffekte (Trend bereinigt) | 17,9 | 17,9 |
 | Kultur und freiwillige Leistungen (Übernahme) | 1,5 | 2,7 |
 | Investitionsvariante | 0,6 | 1,0 |
@@ -113,7 +113,7 @@ Ungünstige Seite der Spanne (offengelegt, nicht in der Hauptrechnung): steigend
 | K1 UVG nur Kapitelposten (Modellersetzung Rückgriff entfällt) | 2,4 | 2,4 |
 | K2 Umbuchung Landeserstattung → AKP auch im Ist 2020 der Landeszuweisungen | −0,8 | −0,8 |
 | Zinsen auf den Kassenkredit (Rest; enthält K4 Haushaltsreste im Kassenkredit) | 5,4 | 6,4 |
-| **Hauptrechnung** | **−25,2** | **−11,8** |
+| **Hauptrechnung** | **−25,1** | **−12,0** |
 
 ## 4 Vorschlag: Realszenario B1-a nach B0 (ohne Maßnahmen, ohne KU, ohne Kapitelposten; Teil 1–6 unverändert)
 

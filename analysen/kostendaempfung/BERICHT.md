@@ -6,30 +6,30 @@ status: vorläufig, Zahlenprüfung offen
 
 # Was Pflichtleistungen nachweislich günstiger macht
 
-**Gemessene Einsparungen bei Pflichtleistungen sind selten und klein.** Zwei Maßnahmen lassen sich für den Saalekreis mit einem Betrag versehen, zusammen 0,7 Mio. EUR im Jahr 2032 und nur im günstigen Fall. Den Fehlbetrag von 104,3 Mio. EUR, der ohne Maßnahmen für 2032 erwartet wird, senkt das um weniger als ein Prozent.[^q1]
+**Gemessene Einsparungen bei Pflichtleistungen sind selten und klein.** Nur eine Maßnahme lässt sich für den Saalekreis mit einem Betrag versehen: Energiemanagement in Schulen mit 0,3 Mio. EUR im Jahr 2032, und das nur im günstigen Fall. Den Fehlbetrag von 104,3 Mio. EUR, der ohne Maßnahmen für 2032 erwartet wird, senkt das um weniger als ein Prozent.[^q1]
 
 Gesucht wurde nach Maßnahmen, deren Wirkung anderswo gemessen und veröffentlicht ist. Gekürzt wird dabei keine Leistung: Es geht um dieselbe Pflicht zu geringeren Kosten. Ausgewertet sind 20 Berichte von Rechnungshöfen, Forschungsinstituten und Kreisen.
 
-![Nur zwei Maßnahmen haben eine Messung und eine Kostenbasis im Kreis](out/t53_wirkung.svg)[^1]
+![Nur das Energiemanagement lässt sich im günstigen Fall beziffern](out/t53_wirkung.svg)[^1]
 
 ## Rangliste
 
 | Rang | Maßnahme | Was anderswo belegt ist | Wirkung 2032 realistisch | Wirkung 2032 günstig |
 |---|---|---|---|---|
-| 1 | **Schulreinigung** neu ausschreiben, seltener reinigen | Eine Stadt senkte ihre Kosten 2025 um 39 %[^q2] | offen | 0,38 |
-| 2 | **Energie in Schulen** laufend steuern | 10 bis 16 % weniger Energiekosten[^q3] | offen | 0,30 |
+| 1 | **Energie in Schulen** laufend steuern | 10 bis 16 % weniger Energiekosten[^q3] | offen | 0,30 |
+| 2 | **Schulreinigung** neu ausschreiben, seltener reinigen | Eine Stadt senkte ihre Kosten 2025 um 39 %[^q2] | offen | offen |
 | 3 | **Inobhutnahme** schneller klären | Ursachen bekannt, Wirkung nicht gemessen[^q4] | offen | offen |
 | 4 | **Arbeitsvermittlung** verstärken | Mehr Menschen in Arbeit; ob der Kreis spart, ist unklar[^q5] | offen | offen |
-| 5 | **Straßenbetrieb** neu verhandeln | Vergleich zweier Gruppen, keine Messung[^q6] | offen | offen |
+| 5 | **Straßenbetrieb** neu verhandeln | Nur ein alter Vergleich zweier Gruppen, keine Messung[^q6] | offen | offen |
 | 6 | **Unterkunftskosten**: Nachweise prüfen | Jede dritte bis zweite Akte fehlerhaft, kein Betrag[^q7] | offen | offen |
 
 Beträge in Mio. EUR, Preise von 2032. „Offen“ heißt: Erst eine Antwort der Verwaltung zeigt, ob es im Saalekreis etwas zu holen gibt.
 
-## Die zwei Maßnahmen mit Betrag
+## Energie und Reinigung in Schulen
 
-**Schulreinigung.** Eine Stadt in Rheinland-Pfalz schrieb neu aus, passte die Anforderungen an und ließ seltener reinigen. Nach eigener Rechnung spart sie 330.000 EUR im Jahr, 39 % ihrer Reinigungskosten.[^q2] Dieser eine Fall ist nicht übertragbar. Angesetzt sind deshalb 10 %, ab 2029. **Das ist eine Annahme.** Sie passt zu einem eigenen Befund: Die Kosten je Quadratmeter stiegen von 2023 bis 2025 um 24 %, der Mindestlohn nur um 10 %. Der nicht erklärte Teil entspricht 11,5 % der heutigen Kosten.[^q8]
+**Energie in Schulen.** Kommunen, die ihren Verbrauch laufend überwachen und die Anlagen nachstellen, können 10 bis 16 % der Energiekosten sparen. Die Kosten für Personal und Technik des Energiemanagements sind davon noch nicht abgezogen. Der Landesrechnungshof Schleswig-Holstein bestätigt das aus eigenen Prüfungen. Dauerhaft gelang es dort aber nur 4 von 33 Kommunen, meist weil die zuständige Person ging.[^q3] Der Saalekreis hat bereits eine solche Stelle; ihre Ergebnisse sind nicht veröffentlicht. **Angesetzt sind als Annahme 10 %**, der untere Wert, voll ab 2030. Ist er schon erreicht, bleibt nichts mehr übrig.
 
-**Energie in Schulen.** Kommunen, die ihren Verbrauch laufend überwachen und die Anlagen nachstellen, können 10 bis 16 % der Energiekosten sparen. Die Kosten für Personal und Technik des Energiemanagements sind davon noch nicht abgezogen. Der Landesrechnungshof Schleswig-Holstein bestätigt das aus eigenen Prüfungen. Dauerhaft gelang es dort aber nur 4 von 33 Kommunen, meist weil die zuständige Person ging.[^q3] Der Saalekreis hat bereits eine solche Stelle; ihre Ergebnisse sind nicht veröffentlicht. Angesetzt ist der untere Wert, 10 %, voll ab 2030. Ist er schon erreicht, bleibt nichts mehr übrig.
+**Schulreinigung.** Eine Stadt in Rheinland-Pfalz schrieb neu aus, passte die Anforderungen an und ließ seltener reinigen. Nach eigener Rechnung spart sie 330.000 EUR im Jahr, 39 % ihrer Reinigungskosten.[^q2] Ein einzelner Fall ist nicht übertragbar, deshalb ist nichts angesetzt. Zur Größenordnung: 10 % weniger Kosten wären 2032 0,38 Mio. EUR. Dass sich die Prüfung lohnt, zeigt ein eigener Befund: Die Kosten je Quadratmeter stiegen von 2023 bis 2025 um 24 %, der Mindestlohn nur um 10 %. Der nicht erklärte Teil entspricht 11,5 % der heutigen Kosten.[^q8]
 
 ## Die größte offene Frage
 

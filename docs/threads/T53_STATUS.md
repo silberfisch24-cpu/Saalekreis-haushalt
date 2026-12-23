@@ -4,14 +4,14 @@
 
 **Ergebnis:** `analysen/kostendaempfung/` (BERICHT, ANHANG, `out/UEBERGABE.csv`), Generator `erzeuge_t53.py` in GENERATOREN. Lesefassung `/mnt/project-files/t53/`.
 
-**Kernzahlen 2032 (Mio. EUR):** realistisch keine Wirkung ansetzbar; günstiger Fall 0,68 (Schulreinigung 0,38, Energie Schulen 0,30), beides Kapitel D04-SCHULEN.
+**Kernzahlen 2032 (Mio. EUR):** realistisch keine Wirkung ansetzbar; günstiger Fall 0,30 (Energie Schulen, Kapitel D04-SCHULEN; 2028–2032 zusammen 1,13).
 
 **Festlegungen**
 - Beleggrade 1 bis 3 nach vorläufiger Regel T20, noch nicht beschlossen.
-- Reinigung 10 % ist eine Einzelannahme: nur ein gemessener Fall (39 %), keine Spanne.
+- Energie 10 % ist eine Einzelannahme (brutto, unterer Wert von 10–16 %). Reinigung bleibt offen, 0,38 nur Rechengröße (ein gemessener Fall). Straßenbetrieb ohne Betrag. Festgelegt mit Prüfung P2.
 - Hilfen zur Erziehung bleiben beim Zielkorridor, Personal beim Querschnitt.
 
 **Offen**
-- Zahlenprüfung durch P; Übernahme entscheiden die Kapitel.
-- Seitenangaben und Werte aus den Kapiteln Schulen, Übrige Jugendleistungen und Straßen stammen aus noch nicht gemergten Ständen (PR #416, #420, #417). Ändern sie sich, `eingabe/parameter.json` nachziehen.
+- Übernahme entscheiden die Kapitel.
+- Werte aus #416 und #420 nach deren Merge einmal abgleichen (`eingabe/parameter.json`).
 - Kennung T53 in `01_KENNUNGEN.md` trägt T20 ein.

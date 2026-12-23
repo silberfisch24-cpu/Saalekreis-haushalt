@@ -18,23 +18,23 @@ Die Regel ist vorläufig und noch nicht beschlossen.
 | 2 | gemessen und veröffentlicht, Ausgangslage unbekannt | offen | unterer Wert |
 | 3 | nur Ziel, Empfehlung oder Vergleich | offen | offen |
 
-Keine Maßnahme erreicht Stufe 1. Eine Abweichung ist ausgewiesen: Bei der Reinigung gibt es keine Spanne, sondern nur einen gemessenen Fall (39 %). Stattdessen sind 10 % angenommen.
+Keine Maßnahme erreicht Stufe 1. Bei der Energie sind 10 % eine Einzelannahme: der untere Wert der Spanne, ohne Abzug der Kosten des Energiemanagements. Bei der Reinigung gibt es keine Spanne, sondern nur einen gemessenen Fall. Sie bleibt deshalb auch im günstigen Fall offen.
 
 ## 2 Beträge im Zeitverlauf (günstiger Fall)
 
 | Mio. EUR | 2028 | 2029 | 2030 | 2031 | 2032 |
 |---|---|---|---|---|---|
-| Schulreinigung | {{zeile_reinigung}} |
-| Energie in Schulen | {{zeile_energie}} |
+| **Energie in Schulen** (angesetzt) | {{zeile_energie}} |
+| Schulreinigung (nur Rechengröße) | {{zeile_reinigung}} |
 
-Zusammen 2032 {{best2}} Mio. EUR, über fünf Jahre {{best_kum}} Mio. EUR, zahlungswirksam. 2027 ist die Wirkung 0.
+Angesetzt sind 2032 {{best2}} Mio. EUR, über fünf Jahre {{best_kum}} Mio. EUR, zahlungswirksam. Die Reinigung zählt nicht mit. 2027 ist die Wirkung 0.
 
 | Kostenbasis Schulen, Mio. EUR | Ist 2020 | Ist 2025 | Plan 2027 | 2032 |
 |---|---|---|---|---|
 | Reinigung | {{r20}} | {{r25}} | {{r27}} | {{reinigung_2032}} |
 | Energie (Heizung, Strom) | {{e20}} | {{e25}} | {{e27}} | {{energie_2032}} |
 
-2032 = Plan 2027 mit 3,5 % Preissteigerung im Jahr. Wirkung = 10 % davon; bei der Energie 2028 zu 30 %, 2029 zu 70 %, ab 2030 voll.[^q1] Beim oberen Messwert von 16 % wären es bei der Energie {{energie_oben}} Mio. EUR.
+2032 = Plan 2027 mit 3,5 % Preissteigerung im Jahr. Beide Zeilen rechnen mit 10 % davon; bei der Energie 2028 zu 30 %, 2029 zu 70 %, ab 2030 voll.[^q1] Beim oberen Messwert von 16 % wären es bei der Energie {{energie_oben}} Mio. EUR.
 
 ## 3 Schulreinigung
 
@@ -76,27 +76,26 @@ Zusammen 2032 {{best2}} Mio. EUR, über fünf Jahre {{best_kum}} Mio. EUR, zahlu
 
 **Straßenbetrieb (§ 9 Abs. 4 StrG LSA).**
 
-- In Niedersachsen zahlten 13 Landkreise, die den Betrieb dem Land übertragen hatten, 6.503 EUR je Kilometer. Vier Kreise mit eigenen Meistereien zahlten 7.086 EUR. Das sind {{str_abstand}} % Abstand, aber keine Messung einer Umstellung.[^q14]
-- Rechengröße: 2,97 Mio. EUR (Plan 2027), fortgeschrieben auf 2032, mal {{str_abstand}} % = {{str}} Mio. EUR.[^q15]
+- In Niedersachsen zahlten 13 Landkreise, die den Betrieb dem Land übertragen hatten, 6.503 EUR je Kilometer. Vier Kreise mit eigenen Meistereien zahlten 7.086 EUR. Das ist keine Messung einer Umstellung. Die Werte sind alt und stammen aus einem anderen Land; ein Betrag für den Kreis wird daraus nicht abgeleitet.[^q14]
 - Der Saalekreis nutzt ein drittes Modell, die eigene Gesellschaft. Ein niedrigerer Preis senkt dort auch deren Gewinn.
 
 **Unterkunftskosten (§ 22 SGB II).**
 
-- Der Bundesrechnungshof fand 2021 bei kommunalen Trägern 33 bis 44 % Fälle mit fehlerhaften oder fehlenden Nachweisen, 2024 bei gemeinsamen Einrichtungen 48 %. Einen Betrag nennt er nicht.[^q16]
-- Rechengröße: 1 % der Unterkunftskosten entspricht beim Kreis {{kdu1}} Mio. EUR (29,8 Mio. EUR, davon 37 % = {{kdu_kreis}}, Stand 2025).[^q17]
+- Der Bundesrechnungshof fand 2021 bei kommunalen Trägern 33 bis 44 % Fälle mit fehlerhaften oder fehlenden Nachweisen, 2024 bei gemeinsamen Einrichtungen 48 %. Einen Betrag nennt er nicht.[^q15]
+- Rechengröße: 1 % der Unterkunftskosten entspricht beim Kreis {{kdu1}} Mio. EUR (29,8 Mio. EUR, davon 37 % = {{kdu_kreis}}, Stand 2025).[^q16]
 
 **Unterhaltsvorschuss (§ 7 UhVorschG).**
 
-- Rheinland-Pfalz nennt 180 bis 210 laufende Fälle je Vollzeitkraft als Richtwert. Dort sank die Quote des Rückgriffs von 26,9 % (2016) auf 18,7 % (2024). Sachsen fand fehlende Steuerung.[^q18]
+- Rheinland-Pfalz nennt 180 bis 210 laufende Fälle je Vollzeitkraft als Richtwert. Dort sank die Quote des Rückgriffs von 26,9 % (2016) auf 18,7 % (2024). Sachsen fand fehlende Steuerung.[^q17]
 - Ein Prozentpunkt mehr bringt dem Kreis nur 0,03 Mio. EUR im Jahr. Deshalb nicht in der Rangliste.
 
 ## 6 Bewusst nicht gezählt
 
 | Maßnahme | Belegt | Warum nicht hier |
 |---|---|---|
-| Zusammenarbeit mit Nachbarn | Dithmarschen und Steinburg je 370.000 EUR, Nordfriesland 210.000 EUR im Jahr[^q19] | Vor allem Personal, zählt nur im Querschnitt |
-| Pflegefamilie statt Heim | Düren: 927 statt 5.290 EUR je Kind und Monat[^q20] | Im Ziel der Hilfen zur Erziehung enthalten |
-| Schülerbeförderung | Schleswig-Holstein: Linienbus günstiger als Taxi, ohne Betrag[^q21] | Daten von 2003, keine Messung |
+| Zusammenarbeit mit Nachbarn | Dithmarschen und Steinburg je 370.000 EUR, Nordfriesland 210.000 EUR im Jahr[^q18] | Vor allem Personal, zählt nur im Querschnitt |
+| Pflegefamilie statt Heim | Düren: 927 statt 5.290 EUR je Kind und Monat[^q19] | Im Ziel der Hilfen zur Erziehung enthalten |
+| Schülerbeförderung | Schleswig-Holstein: Linienbus günstiger als Taxi, ohne Betrag[^q20] | Daten von 2003, keine Messung |
 | Kindertagesbetreuung | – | Zuschuss gesetzlich fest, kein Spielraum |
 
 ## 7 Grenzen dieser Auswertung
@@ -119,10 +118,9 @@ Zusammen 2032 {{best2}} Mio. EUR, über fünf Jahre {{best_kum}} Mio. EUR, zahlu
 [^q12]: HH 2027 Teil I S. 655; Anhang Übrige Jugendleistungen
 [^q13]: IAB-Forschungsbericht 6/2015, S. 58–59, 65–72
 [^q14]: Landesrechnungshof Niedersachsen, Kommunalbericht 2013, S. 36–38
-[^q15]: HH 2027 Teil I S. 103
-[^q16]: Bundesrechnungshof, Unterkunft und Heizung, 13.09.2024, S. 19
-[^q17]: HH 2027 Teil I, Kennzahlen Produkt 31211; S. 72
-[^q18]: Rechnungshof Rheinland-Pfalz, Kommunalbericht 2025, S. 76, 83; Sächsischer Rechnungshof, Jahresbericht 2025, Band I, S. 151–152
-[^q19]: Landesrechnungshof Schleswig-Holstein, Kommunalbericht 2013, S. 106 (Stand 2010)
-[^q20]: Rechnungsprüfungsamt Kreis Düren, zu Drucksache 314/17, S. 16
-[^q21]: Landesrechnungshof Schleswig-Holstein, Kommunalbericht 2005, Tz. 11
+[^q15]: Bundesrechnungshof, Unterkunft und Heizung, 13.09.2024, S. 19
+[^q16]: HH 2027 Teil I, Kennzahlen Produkt 31211; S. 72
+[^q17]: Rechnungshof Rheinland-Pfalz, Kommunalbericht 2025, S. 76, 83; Sächsischer Rechnungshof, Jahresbericht 2025, Band I, S. 151–152
+[^q18]: Landesrechnungshof Schleswig-Holstein, Kommunalbericht 2013, S. 106 (Stand 2010)
+[^q19]: Rechnungsprüfungsamt Kreis Düren, zu Drucksache 314/17, S. 16
+[^q20]: Landesrechnungshof Schleswig-Holstein, Kommunalbericht 2005, Tz. 11

@@ -46,33 +46,30 @@ def rechne():
     energie, reinigung = konten(P["konten_energie"]), konten(P["konten_reinigung"])
     block = lambda b, j: b["plan_2027"] * Q ** (j - 2027)
     pfad = lambda b, n: {j: block(b, j) * P[f"{n}_anteil"]["wert"] * P[f"{n}_anlauf"][str(j)] for j in JAHRE}
-    m2, lohn, ino, kdu, st = P["reinigung_je_m2"], P["mindestlohn"], P["inobhutnahme"], P["unterkunft"], P["strassen"]
+    m2, lohn, ino, kdu = P["reinigung_je_m2"], P["mindestlohn"], P["inobhutnahme"], P["unterkunft"]
     w = {
         "energie": energie, "reinigung": reinigung,
         "energie_2032": block(energie, 2032), "reinigung_2032": block(reinigung, 2032),
-        "pfad_energie": pfad(energie, "energie"), "pfad_reinigung": pfad(reinigung, "reinigung"),
+        "pfad_energie": pfad(energie, "energie"), "rechengroesse_reinigung": pfad(reinigung, "reinigung"),
         "ungeklaert_m2": 1 - m2["2023"] * lohn["2025"] / lohn["2023"] / m2["2025"],
         "ino_konstant": ino["zuschuss_2025"] * Q ** 7,
         "kdu_kreis": kdu["kosten_2025"] * kdu["kreisanteil"],
-        "strassen_abstand": 1 - st["land_je_km"] / st["eigen_je_km"],
     }
     w["ino_rechengroesse"] = ino["pfad_2032"] - w["ino_konstant"]
     w["kdu_1_prozent"] = w["kdu_kreis"] * 0.01
-    w["strassen_rechengroesse"] = st["vertrag_2027"] * Q ** 5 * w["strassen_abstand"]
-    w["best_2032"] = w["pfad_energie"][2032] + w["pfad_reinigung"][2032]
-    w["best_kumuliert"] = sum(w["pfad_energie"].values()) + sum(w["pfad_reinigung"].values())
+    w["best_2032"] = w["pfad_energie"][2032]          # Reinigung nur Rechengröße (Prüfung P2, B4)
+    w["best_kumuliert"] = sum(w["pfad_energie"].values())
     w["anteil_fehlbetrag"] = w["best_2032"] / P["fehlbetrag_2032"]["wert"]
     return w
 
 
 def grafik_wirkung(w):
-    svg = g.Svg("Nur zwei Maßnahmen haben eine Messung und eine Kostenbasis im Kreis",
+    svg = g.Svg("Nur das Energiemanagement lässt sich im günstigen Fall beziffern",
                 "Balken je Maßnahme, Wirkung 2032 in Mio. EUR: blau nur im günstigen Fall, grau nicht angesetzte Rechengröße",
-                h=212)
-    zeilen = [("Schulreinigung neu vergeben", w["pfad_reinigung"][2032], g.GUT),
-              ("Energiemanagement Schulen", w["pfad_energie"][2032], g.GUT),
+                h=188)
+    zeilen = [("Energiemanagement Schulen", w["pfad_energie"][2032], g.GUT),
+              ("Schulreinigung: 10 % weniger Kosten", w["rechengroesse_reinigung"][2032], g.IST),
               ("Inobhutnahme: Dauer wie 2025 halten", w["ino_rechengroesse"], g.IST),
-              ("Straßenbetrieb: Abstand aus Niedersachsen", w["strassen_rechengroesse"], g.IST),
               ("Unterkunft: je 1 % weniger Kosten", w["kdu_1_prozent"], g.IST)]
     g.balken_h(svg, [dict(label=a, wert=b, farbe=c) for a, b, c in zeilen], oben=44, links=290)
     svg.rect(290, 14, 12, 12, g.GUT)
@@ -88,15 +85,15 @@ def uebergabe(w):
     schul = "21*, 22*, 23*, 24*, 42* (Schulen und Sporthallen des Kreises)"
     leer = [""] * 5
     zeilen = [
-        [1, "Schulreinigung neu ausschreiben, Häufigkeit senken", "D04-SCHULEN", schul, 2, "offen", de(w["pfad_reinigung"][2032]),
-         *[de(v) for v in w["pfad_reinigung"].values()], 2029, 2029, "ja", "ein umgesetzter Fall, von der Stadt errechnet; Anteil 10 % ist Annahme",
+        [1, "Energiemanagement mit festem Personal und jährlichem Bericht", "D04-SCHULEN", schul, 2, "offen", de(w["pfad_energie"][2032]),
+         *[de(v) for v in w["pfad_energie"].values()], 2028, 2030, "ja", "Einzelannahme 10 %; Kosten-Nutzen-Analysen, durch Prüfungen bestätigt; brutto, ohne Abzug der Kosten des Energiemanagements",
+         "Landesrechnungshof Schleswig-Holstein, Gebäude- und Energiemanagement, 30.09.2022, S. 5, 13, 36-39",
+         "Wie hat sich der Verbrauch je Schule seit 2020 entwickelt, und was hat das Energiemanagement erreicht?"],
+        [2, "Schulreinigung neu ausschreiben, Häufigkeit senken", "D04-SCHULEN", schul, 2, "offen", "offen", *leer, "", "", "ja",
+         f"ein umgesetzter Fall, von der Stadt errechnet; Rechengröße 10 % = {de(w['rechengroesse_reinigung'][2032])}, nicht angesetzt",
          "Rechnungshof Rheinland-Pfalz, Kommunalbericht 2026, S. 95, 98",
          "Wann enden die Reinigungsverträge, und wie oft wird welche Fläche gereinigt?"],
-        [2, "Energiemanagement mit festem Personal und jährlichem Bericht", "D04-SCHULEN", schul, 2, "offen", de(w["pfad_energie"][2032]),
-         *[de(v) for v in w["pfad_energie"].values()], 2028, 2030, "ja", "Kosten-Nutzen-Analysen, durch Prüfungen bestätigt; ohne Abzug der Kosten des Energiemanagements",
-         "Landesrechnungshof Schleswig-Holstein, Kommunalbericht 2022, S. 5, 13, 36-39",
-         "Wie hat sich der Verbrauch je Schule seit 2020 entwickelt, und was hat das Energiemanagement erreicht?"],
-        [3, "Inobhutnahme schneller klären", "D07-UEJ", "36341", 3, "offen", "offen", *leer, "", "", "ja", "keine Messung vorher/nachher",
+        [3, "Inobhutnahme schneller klären", "D07-UEJ", "36342", 3, "offen", "offen", *leer, "", "", "ja", "keine Messung vorher/nachher",
          "GISS 2008, S. 30, 50, 301-302; Universität Siegen, Chance Bereitschaftspflege, S. 115",
          "Warum stieg die Dauer von 11 auf 41 Tage: fehlende Plätze, Gerichtsverfahren oder die Klärung der Anschlusshilfe?"],
         [4, "Vermittlung im Jobcenter verstärken", "D06-SOZ", "31211", 2, "offen", "offen", *leer, "", "", "Vorzeichen offen",
@@ -125,18 +122,17 @@ def fuelle(w):
     e, r = w["energie"], w["reinigung"]
     zeile = lambda pf: " | ".join(de(v) for v in pf.values())
     werte = {
-        "best": de(w["best_2032"], 1), "best2": de(w["best_2032"]), "best_kum": de(w["best_kumuliert"], 1),
+        "best": de(w["best_2032"], 1), "best2": de(w["best_2032"]), "best_kum": de(w["best_kumuliert"]),
         "fehlbetrag": de(P["fehlbetrag_2032"]["wert"], 1), "anteil": de(w["anteil_fehlbetrag"] * 100, 1),
         "energie_2032": de(w["energie_2032"]), "reinigung_2032": de(w["reinigung_2032"]),
-        "energie_best": de(w["pfad_energie"][2032]), "reinigung_best": de(w["pfad_reinigung"][2032]),
+        "energie_best": de(w["pfad_energie"][2032]), "reinigung_best": de(w["rechengroesse_reinigung"][2032]),
         "energie_oben": de(w["energie_2032"] * 0.16),
         "e20": de(e["ist_2020"]), "e25": de(e["ist_2025"]), "e27": de(e["plan_2027"]),
         "r20": de(r["ist_2020"]), "r25": de(r["ist_2025"]), "r27": de(r["plan_2027"]),
-        "zeile_energie": zeile(w["pfad_energie"]), "zeile_reinigung": zeile(w["pfad_reinigung"]),
+        "zeile_energie": zeile(w["pfad_energie"]), "zeile_reinigung": zeile(w["rechengroesse_reinigung"]),
         "ungeklaert": de(w["ungeklaert_m2"] * 100, 1),
         "ino": de(w["ino_rechengroesse"], 1), "ino_konstant": de(w["ino_konstant"]), "ino_pfad": de(P["inobhutnahme"]["pfad_2032"]),
         "kdu_kreis": de(w["kdu_kreis"], 1), "kdu1": de(w["kdu_1_prozent"]),
-        "str": de(w["strassen_rechengroesse"]), "str_abstand": de(w["strassen_abstand"] * 100, 1),
     }
     for vorlage, ziel in (("BERICHT.vorlage.md", "BERICHT.md"), ("ANHANG.vorlage.md", "ANHANG.md")):
         t = (HIER / "eingabe" / vorlage).read_text(encoding="utf-8")

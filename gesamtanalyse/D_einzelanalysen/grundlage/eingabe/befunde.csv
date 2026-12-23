@@ -38,7 +38,7 @@ produkt;art;befund;dokument;seite
 36111;F;Elternbeiträge übernommen für 1.371 Kinder (Ist 2025), 1,84 Mio. EUR. Plan 2027: 2,32 Mio. EUR.;HH2027_T1;75–76
 36111;F;Das Land zahlt eine Pauschale, im Mittel 51 % der Personalkosten.;HH2027_T1;75–76
 36111;E;83 % des Zuschusses 2025 sind die gesetzliche Pauschale je Kind (§ 12a KiFöG). Eigener Spielraum: nur Satzung zu aktuelleren Kinderzahlen und mittelbar die Elternbeiträge. Einzelheiten in D07-KITA.;HH2027_T1;629–630
-34111;E;Rückgriff auf Unterhaltspflichtige (Einzahlungen § 7 UVG) sank von 3,33 (2023) auf 0,92 Mio. EUR (2025). Der Plan 2027 rechnet mit 2,3 Mio. EUR.;daten/mengen.csv;34111
+34111;E;Rückgriff auf Unterhaltspflichtige: Der gebuchte Ertrag sank von 3,33 (2023) auf 0,92 Mio. EUR (2025), weil Forderungen berichtigt wurden. Der tatsächliche Eingang (abgeleitet aus der Abführung an das Land) stieg von 0,72 (2020) auf 1,04 Mio. EUR (2025), Rückholquote 11,3 %. Der Plan 2027 bucht 2,3 Mio. EUR.;daten/mengen.csv;34111
 36311;F;Schulsozialarbeit: Eigenanteil 438,0 TEUR im Plan 2027, Förderung bis Juli 2028;HH2027_T1;78–79
 36251;F;Eigenanteil an der Jugendförderung 38 %, verlangt sind mindestens 30 %;HH2027_T1;77
 36342;E;Inobhutnahmen in Einrichtungen stiegen von 49 (2024) auf 89 Fälle (2025).;daten/mengen.csv;36342

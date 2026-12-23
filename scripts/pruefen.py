@@ -100,6 +100,7 @@ gesamtanalyse/werkzeuge/erzeuge_v.py
 gesamtanalyse/werkzeuge/erzeuge_k.py
 gesamtanalyse/werkzeuge/erzeuge_3-03.py
 gesamtanalyse/werkzeuge/erzeuge_einleitung_raster.py
+gesamtanalyse/werkzeuge/erzeuge_e_ertr_bet.py
 gesamtanalyse/werkzeuge/erzeuge_einleitung_12.py
 gesamtanalyse/werkzeuge/erzeuge_steckbrief_daten.py
 gesamtanalyse/werkzeuge/erzeuge_d06_oepnv.py

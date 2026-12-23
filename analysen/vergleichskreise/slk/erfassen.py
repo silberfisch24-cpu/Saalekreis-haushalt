@@ -213,7 +213,8 @@ def produkte_und_leistungen(seiten, pruefe):
     for k in a:
         for i, j in ((0, 3), (1, 4), (2, 5), (3, 6), (4, 7)):
             pruefe("Leistungen: Übersicht S. 80–87 = S. 88–93", f"{k[0]} THH{k[1]} Spalte {i + 1}", f(a[k][3][i]), f(b[k][3][j]), PLAN, b[k][2])
-    text = {9: "Ertrag", 17: "Aufwand", 10: "Personalkosten (PK)", 25: "Ergebnis"}
+    text = {9: "Ertrag", 17: "Aufwand", 10: "Personalkosten (PK)", 25: "Ergebnis",
+            22: "Ergebnis vor Verteilung, gleich Zeile 25 (Teilhaushalt 5 ohne Verteilung)"}
     werte, gruppen = [], defaultdict(list)
     orte = defaultdict(set)
     for (nr, th) in a:
@@ -242,6 +243,8 @@ def produkte_und_leistungen(seiten, pruefe):
         for k in reihen[0]:
             einzeln = len(nrn) == 1
             dazu("produkt", p, t, k[0], k[1], reihen[0][k][0] if einzeln else "", sum(f(r[k][0]) for r in reihen), reihen[0][k][1])
+            if k[0] == 25 and p in F.OHNE_VERTEILUNG:
+                dazu("produkt", p, t, 22, k[1], "", sum(f(r[k][0]) for r in reihen), reihen[0][k][1])
         sa = [a[(n, th)][2] for n in nrn]
         produkte.append(dict(haushaltsjahr=HJ, produkt_nr=p, produkt_nr_druck=f"P1.{p}" if len(nrn) > 1 else f"P1.{nrn[0]}", bezeichnung=F.PRODUKTNAMEN.get(p) or a[(nrn[0], th)][0], th_nr=th,
                              thema=F.thema(p), zustaendig=" | ".join(dict.fromkeys(a[(n, th)][1] for n in nrn)), rechtsbindung_druck=F.rechtsbindung(p),

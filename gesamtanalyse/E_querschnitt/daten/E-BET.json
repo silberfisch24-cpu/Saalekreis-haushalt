@@ -1,0 +1,288 @@
+{
+ "id": "E-BET",
+ "erzeugt_von": "gesamtanalyse/werkzeuge/erzeuge_e_ertr_bet.py",
+ "einheit": "EUR, Wirtschaftspläne der Kreisentwicklungsgesellschaft und des Flugplatzes in TEUR, Pfad in Mio. EUR",
+ "beleg": {
+  "produkt_57311": {
+   "2018": "HH2020_HP S. 280; HH2020_HP S. 281",
+   "2019": "HH2021_E S. 289; HH2021_E S. 290",
+   "2020": "HH2022_E S. 284; HH2022_E S. 285",
+   "2021": "HH2023_HP S. 281",
+   "2022": "HH2024_HP S. 293",
+   "2023": "HH2025_T1 S. 307",
+   "2024": "HH2026_T1 S. 309",
+   "2025": "HH2027_T1 S. 301",
+   "2026": "HH2027_T1 S. 301",
+   "2027": "HH2027_T1 S. 301",
+   "2028": "HH2027_T1 S. 301",
+   "2029": "HH2027_T1 S. 301",
+   "2030": "HH2027_T1 S. 301"
+  },
+  "kreisentwicklung": "HH2027_T2WP S. 190, 199–201",
+  "entsorgung": "HH2027_T2WP S. 249",
+  "flugplatz": "HH2027_T2WP S. 224"
+ },
+ "produkt_57311": {
+  "2018": {
+   "kosten": 53266.39,
+   "personal": 52582.62,
+   "zuschuss": -199413.42,
+   "gewinnanteile": 252525.0,
+   "zuschuss_klinikum": 0.0
+  },
+  "2019": {
+   "kosten": 1051955.83,
+   "personal": 51283.82,
+   "zuschuss": 925467.52,
+   "gewinnanteile": 126262.5,
+   "zuschuss_klinikum": 1000000.0
+  },
+  "2020": {
+   "kosten": 536637.05,
+   "personal": 36451.17,
+   "zuschuss": 410303.28,
+   "gewinnanteile": 126262.5,
+   "zuschuss_klinikum": 500000.0
+  },
+  "2021": {
+   "kosten": 27501.91,
+   "personal": 26426.08,
+   "zuschuss": -98790.89,
+   "gewinnanteile": 126262.5,
+   "zuschuss_klinikum": 0.0
+  },
+  "2022": {
+   "kosten": 9935.79,
+   "personal": 9781.29,
+   "zuschuss": -116326.71,
+   "gewinnanteile": 126262.5,
+   "zuschuss_klinikum": 0.0
+  },
+  "2023": {
+   "kosten": 14935.37,
+   "personal": 14843.98,
+   "zuschuss": -111327.13,
+   "gewinnanteile": 126262.5,
+   "zuschuss_klinikum": 0.0
+  },
+  "2024": {
+   "kosten": 248742.45,
+   "personal": 52301.06,
+   "zuschuss": -16542.85,
+   "gewinnanteile": 126262.5,
+   "zuschuss_klinikum": 0.0
+  },
+  "2025": {
+   "kosten": 2051170.98,
+   "personal": 51079.58,
+   "zuschuss": 1924908.48,
+   "gewinnanteile": 126262.5,
+   "zuschuss_klinikum": 2000000.0
+  },
+  "2026": {
+   "kosten": 85900.0,
+   "personal": 85600.0,
+   "zuschuss": 85900.0,
+   "gewinnanteile": 0.0,
+   "zuschuss_klinikum": 0.0
+  },
+  "2027": {
+   "kosten": 55600.0,
+   "personal": 55300.0,
+   "zuschuss": 55600.0,
+   "gewinnanteile": 0.0,
+   "zuschuss_klinikum": 0.0
+  },
+  "2028": {
+   "kosten": 56700.0,
+   "personal": 56400.0,
+   "zuschuss": 56700.0,
+   "gewinnanteile": 0.0,
+   "zuschuss_klinikum": 0.0
+  },
+  "2029": {
+   "kosten": 58200.0,
+   "personal": 57900.0,
+   "zuschuss": 58200.0,
+   "gewinnanteile": 0.0,
+   "zuschuss_klinikum": 0.0
+  },
+  "2030": {
+   "kosten": 59400.0,
+   "personal": 59100.0,
+   "zuschuss": 59400.0,
+   "gewinnanteile": 0.0,
+   "zuschuss_klinikum": 0.0
+  }
+ },
+ "kreisentwicklungsgesellschaft": {
+  "bilanzsumme": {
+   "2025": 28364.0,
+   "2026": 47587.0,
+   "2027": 65344.0,
+   "2028": 81255.0,
+   "2029": 126118.0,
+   "2030": 185301.0,
+   "2031": 250915.0
+  },
+  "eigenkapital": {
+   "2025": 34.0,
+   "2026": 60.0,
+   "2027": 77.0,
+   "2028": 93.0,
+   "2029": 108.0,
+   "2030": 281.0,
+   "2031": 422.0
+  },
+  "sonderposten_foerdermittel": {
+   "2025": 15194.0,
+   "2026": 37184.0,
+   "2027": 54424.0,
+   "2028": 71762.0,
+   "2029": 108703.0,
+   "2030": 149922.0,
+   "2031": 207046.0
+  },
+  "bankkredite": {
+   "2024": 3642.0,
+   "2025": 12936.0,
+   "2026": 10160.0,
+   "2027": 10664.0,
+   "2028": 9221.0,
+   "2029": 17129.0,
+   "2030": 34853.0,
+   "2031": 43214.0
+  },
+  "grundstuecke_zum_verkauf": {
+   "2025": 17336.0,
+   "2026": 45692.0,
+   "2027": 61706.0,
+   "2028": 75943.0,
+   "2029": 103917.0,
+   "2030": 140042.0,
+   "2031": 181186.0
+  },
+  "zinsen": {
+   "2025": 197.0,
+   "2026": 524.0,
+   "2027": 414.0,
+   "2028": 386.0,
+   "2029": 635.0,
+   "2030": 1257.0,
+   "2031": 1705.0
+  },
+  "ergebnis": {
+   "2025": 18.0,
+   "2026": 26.0,
+   "2027": 17.0,
+   "2028": 16.0,
+   "2029": 15.0,
+   "2030": 173.0,
+   "2031": 142.0
+  },
+  "foerderung_personal_und_sachkosten": {
+   "2025": 969.0,
+   "2026": 968.0,
+   "2027": 981.0,
+   "2028": 1005.0,
+   "2029": 1016.0,
+   "2030": 1017.0,
+   "2031": 1044.0
+  },
+  "laufendes_geschaeft_saldo": {
+   "2025": -37.0,
+   "2026": -688.0,
+   "2027": -577.0,
+   "2028": -547.0,
+   "2029": -801.0,
+   "2030": -1226.0,
+   "2031": -1774.0
+  }
+ },
+ "kreisentwicklung_unterdeckung_2026_2031": 5613.0,
+ "entsorgungsgesellschaft_ergebnis": {
+  "2025": 555674.0,
+  "2026": 228237.0,
+  "2027": 263851.0,
+  "2028": 129713.0,
+  "2029": 130057.0,
+  "2030": 74070.0,
+  "2031": 86254.0
+ },
+ "flugplatz_ergebnis": {
+  "2025": 71.0,
+  "2026": 13.0,
+  "2027": 5.0,
+  "2028": 4.0,
+  "2029": 5.0,
+  "2030": 3.0,
+  "2031": 3.0
+ },
+ "pfad_zuschussbedarf": {
+  "57311": {
+   "personal_2027": 0.0553,
+   "personal_beleg": "HH2027_T1 S. 301",
+   "ohne_personal": {
+    "real": {
+     "2027": 0.0003,
+     "2028": 0.00031,
+     "2029": 0.000321,
+     "2030": 0.000333,
+     "2031": 0.000344,
+     "2032": 0.000356
+    },
+    "best": {
+     "2027": 0.0003,
+     "2028": 0.00031,
+     "2029": 0.000321,
+     "2030": 0.000333,
+     "2031": 0.000344,
+     "2032": 0.000356
+    }
+   },
+   "abweichung_trend": {
+    "trend_2032": -0.126171,
+    "trend_rechnung": "Ist 2025 ohne Personal und ohne Einmaleffekte; 2020 und 2025 gleich hoch, Wachstum 0 %. − = Überschuss",
+    "einmaleffekte": [
+     {
+      "jahr": 2020,
+      "mio": 0.5,
+      "typ": "einmalig",
+      "beleg": "HH2022_E S. 285",
+      "text": "Zuschuss Klinikum"
+     },
+     {
+      "jahr": 2024,
+      "mio": 0.1964,
+      "typ": "einmalig",
+      "beleg": "Jahresabschluss 2024 S. 59",
+      "text": "Gutachten zum Klinikum"
+     },
+     {
+      "jahr": 2024,
+      "mio": -0.139,
+      "typ": "einmalig",
+      "beleg": "Jahresabschluss 2024 S. 59",
+      "text": "Erlös aus der aufgelösten Arbeitsförderungsgesellschaft"
+     },
+     {
+      "jahr": 2025,
+      "mio": 2.0,
+      "typ": "einmalig",
+      "beleg": "HH2027_T1 S. 301",
+      "text": "Zuschuss Klinikum (eigenes Kapitel)"
+     }
+    ],
+    "posten": [
+     {
+      "art": "fortschreibung",
+      "real_mio": 0.126527,
+      "best_mio": 0.126527,
+      "beleg": "HH2027_T1 S. 301",
+      "text": "Plan setzt den Gewinnanteil der Entsorgungsgesellschaft mit 0 an; bis 2025 ging er jedes Jahr ein"
+     }
+    ]
+   }
+  }
+ }
+}

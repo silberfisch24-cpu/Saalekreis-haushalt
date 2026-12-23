@@ -3699,13 +3699,18 @@ haushaltsjahr;fassung;plan;ebene;schluessel;th_nr;zeile_nr;sachkonto;bezeichnung
 2026;Beschluss;Ergebnisplan;produkt;31230;;17;;Aufwand;2025;Ansatz;750000.0;750.000;0;gedruckt;SLK_HH2026_PLAN;93
 2026;Beschluss;Ergebnisplan;produkt;31230;;10;;Personalkosten (PK);2025;Ansatz;0.0;0;0;gedruckt;SLK_HH2026_PLAN;93
 2026;Beschluss;Ergebnisplan;produkt;31230;;25;;Ergebnis;2025;Ansatz;-750000.0;-750.000;0;gedruckt;SLK_HH2026_PLAN;93
+2026;Beschluss;Ergebnisplan;produkt;31230;;22;;Ergebnis vor Verteilung, gleich Zeile 25 (Teilhaushalt 5 ohne Verteilung);2025;Ansatz;-750000.0;nicht gedruckt;0;berechnet;SLK_HH2026_PLAN;93
 2026;Beschluss;Ergebnisplan;produkt;31230;;9;;Ertrag;2026;Ansatz;0.0;0;0;gedruckt;SLK_HH2026_PLAN;87
 2026;Beschluss;Ergebnisplan;produkt;31230;;17;;Aufwand;2026;Ansatz;650000.0;650.000;0;gedruckt;SLK_HH2026_PLAN;87
 2026;Beschluss;Ergebnisplan;produkt;31230;;10;;Personalkosten (PK);2026;Ansatz;0.0;0;0;gedruckt;SLK_HH2026_PLAN;87
 2026;Beschluss;Ergebnisplan;produkt;31230;;25;;Ergebnis;2026;Ansatz;-650000.0;-650.000;0;gedruckt;SLK_HH2026_PLAN;87
+2026;Beschluss;Ergebnisplan;produkt;31230;;22;;Ergebnis vor Verteilung, gleich Zeile 25 (Teilhaushalt 5 ohne Verteilung);2026;Ansatz;-650000.0;nicht gedruckt;0;berechnet;SLK_HH2026_PLAN;87
 2026;Beschluss;Ergebnisplan;produkt;31230;;25;;Ergebnis;2027;Finanzplanung;-650000.0;-650.000;0;gedruckt;SLK_HH2026_PLAN;87
+2026;Beschluss;Ergebnisplan;produkt;31230;;22;;Ergebnis vor Verteilung, gleich Zeile 25 (Teilhaushalt 5 ohne Verteilung);2027;Finanzplanung;-650000.0;nicht gedruckt;0;berechnet;SLK_HH2026_PLAN;87
 2026;Beschluss;Ergebnisplan;produkt;31230;;25;;Ergebnis;2028;Finanzplanung;-650000.0;-650.000;0;gedruckt;SLK_HH2026_PLAN;87
+2026;Beschluss;Ergebnisplan;produkt;31230;;22;;Ergebnis vor Verteilung, gleich Zeile 25 (Teilhaushalt 5 ohne Verteilung);2028;Finanzplanung;-650000.0;nicht gedruckt;0;berechnet;SLK_HH2026_PLAN;87
 2026;Beschluss;Ergebnisplan;produkt;31230;;25;;Ergebnis;2029;Finanzplanung;-650000.0;-650.000;0;gedruckt;SLK_HH2026_PLAN;87
+2026;Beschluss;Ergebnisplan;produkt;31230;;22;;Ergebnis vor Verteilung, gleich Zeile 25 (Teilhaushalt 5 ohne Verteilung);2029;Finanzplanung;-650000.0;nicht gedruckt;0;berechnet;SLK_HH2026_PLAN;87
 2026;Beschluss;Ergebnisplan;leistung;31240.01;;9;;Ertrag;2025;Ansatz;89420300.0;89.420.300;0;gedruckt;SLK_HH2026_PLAN;93
 2026;Beschluss;Ergebnisplan;leistung;31240.01;;17;;Aufwand;2025;Ansatz;89420300.0;89.420.300;0;gedruckt;SLK_HH2026_PLAN;93
 2026;Beschluss;Ergebnisplan;leistung;31240.01;;10;;Personalkosten (PK);2025;Ansatz;0.0;0;0;gedruckt;SLK_HH2026_PLAN;93
@@ -3721,13 +3726,18 @@ haushaltsjahr;fassung;plan;ebene;schluessel;th_nr;zeile_nr;sachkonto;bezeichnung
 2026;Beschluss;Ergebnisplan;produkt;31240;;17;;Aufwand;2025;Ansatz;89420300.0;89.420.300;0;gedruckt;SLK_HH2026_PLAN;93
 2026;Beschluss;Ergebnisplan;produkt;31240;;10;;Personalkosten (PK);2025;Ansatz;0.0;0;0;gedruckt;SLK_HH2026_PLAN;93
 2026;Beschluss;Ergebnisplan;produkt;31240;;25;;Ergebnis;2025;Ansatz;0.0;0;0;gedruckt;SLK_HH2026_PLAN;93
+2026;Beschluss;Ergebnisplan;produkt;31240;;22;;Ergebnis vor Verteilung, gleich Zeile 25 (Teilhaushalt 5 ohne Verteilung);2025;Ansatz;0.0;nicht gedruckt;0;berechnet;SLK_HH2026_PLAN;93
 2026;Beschluss;Ergebnisplan;produkt;31240;;9;;Ertrag;2026;Ansatz;87286200.0;87.286.200;0;gedruckt;SLK_HH2026_PLAN;87
 2026;Beschluss;Ergebnisplan;produkt;31240;;17;;Aufwand;2026;Ansatz;87286200.0;87.286.200;0;gedruckt;SLK_HH2026_PLAN;87
 2026;Beschluss;Ergebnisplan;produkt;31240;;10;;Personalkosten (PK);2026;Ansatz;0.0;0;0;gedruckt;SLK_HH2026_PLAN;87
 2026;Beschluss;Ergebnisplan;produkt;31240;;25;;Ergebnis;2026;Ansatz;0.0;0;0;gedruckt;SLK_HH2026_PLAN;87
+2026;Beschluss;Ergebnisplan;produkt;31240;;22;;Ergebnis vor Verteilung, gleich Zeile 25 (Teilhaushalt 5 ohne Verteilung);2026;Ansatz;0.0;nicht gedruckt;0;berechnet;SLK_HH2026_PLAN;87
 2026;Beschluss;Ergebnisplan;produkt;31240;;25;;Ergebnis;2027;Finanzplanung;0.0;0;0;gedruckt;SLK_HH2026_PLAN;87
+2026;Beschluss;Ergebnisplan;produkt;31240;;22;;Ergebnis vor Verteilung, gleich Zeile 25 (Teilhaushalt 5 ohne Verteilung);2027;Finanzplanung;0.0;nicht gedruckt;0;berechnet;SLK_HH2026_PLAN;87
 2026;Beschluss;Ergebnisplan;produkt;31240;;25;;Ergebnis;2028;Finanzplanung;0.0;0;0;gedruckt;SLK_HH2026_PLAN;87
+2026;Beschluss;Ergebnisplan;produkt;31240;;22;;Ergebnis vor Verteilung, gleich Zeile 25 (Teilhaushalt 5 ohne Verteilung);2028;Finanzplanung;0.0;nicht gedruckt;0;berechnet;SLK_HH2026_PLAN;87
 2026;Beschluss;Ergebnisplan;produkt;31240;;25;;Ergebnis;2029;Finanzplanung;0.0;0;0;gedruckt;SLK_HH2026_PLAN;87
+2026;Beschluss;Ergebnisplan;produkt;31240;;22;;Ergebnis vor Verteilung, gleich Zeile 25 (Teilhaushalt 5 ohne Verteilung);2029;Finanzplanung;0.0;nicht gedruckt;0;berechnet;SLK_HH2026_PLAN;87
 2026;Beschluss;Ergebnisplan;leistung;31250.01;;9;;Ertrag;2025;Ansatz;8719000.0;8.719.000;0;gedruckt;SLK_HH2026_PLAN;93
 2026;Beschluss;Ergebnisplan;leistung;31250.01;;17;;Aufwand;2025;Ansatz;8719000.0;8.719.000;0;gedruckt;SLK_HH2026_PLAN;93
 2026;Beschluss;Ergebnisplan;leistung;31250.01;;10;;Personalkosten (PK);2025;Ansatz;0.0;0;0;gedruckt;SLK_HH2026_PLAN;93
@@ -3743,13 +3753,18 @@ haushaltsjahr;fassung;plan;ebene;schluessel;th_nr;zeile_nr;sachkonto;bezeichnung
 2026;Beschluss;Ergebnisplan;produkt;31250;;17;;Aufwand;2025;Ansatz;8719000.0;8.719.000;0;gedruckt;SLK_HH2026_PLAN;93
 2026;Beschluss;Ergebnisplan;produkt;31250;;10;;Personalkosten (PK);2025;Ansatz;0.0;0;0;gedruckt;SLK_HH2026_PLAN;93
 2026;Beschluss;Ergebnisplan;produkt;31250;;25;;Ergebnis;2025;Ansatz;0.0;0;0;gedruckt;SLK_HH2026_PLAN;93
+2026;Beschluss;Ergebnisplan;produkt;31250;;22;;Ergebnis vor Verteilung, gleich Zeile 25 (Teilhaushalt 5 ohne Verteilung);2025;Ansatz;0.0;nicht gedruckt;0;berechnet;SLK_HH2026_PLAN;93
 2026;Beschluss;Ergebnisplan;produkt;31250;;9;;Ertrag;2026;Ansatz;9479800.0;9.479.800;0;gedruckt;SLK_HH2026_PLAN;87
 2026;Beschluss;Ergebnisplan;produkt;31250;;17;;Aufwand;2026;Ansatz;9479800.0;9.479.800;0;gedruckt;SLK_HH2026_PLAN;87
 2026;Beschluss;Ergebnisplan;produkt;31250;;10;;Personalkosten (PK);2026;Ansatz;0.0;0;0;gedruckt;SLK_HH2026_PLAN;87
 2026;Beschluss;Ergebnisplan;produkt;31250;;25;;Ergebnis;2026;Ansatz;0.0;0;0;gedruckt;SLK_HH2026_PLAN;87
+2026;Beschluss;Ergebnisplan;produkt;31250;;22;;Ergebnis vor Verteilung, gleich Zeile 25 (Teilhaushalt 5 ohne Verteilung);2026;Ansatz;0.0;nicht gedruckt;0;berechnet;SLK_HH2026_PLAN;87
 2026;Beschluss;Ergebnisplan;produkt;31250;;25;;Ergebnis;2027;Finanzplanung;0.0;0;0;gedruckt;SLK_HH2026_PLAN;87
+2026;Beschluss;Ergebnisplan;produkt;31250;;22;;Ergebnis vor Verteilung, gleich Zeile 25 (Teilhaushalt 5 ohne Verteilung);2027;Finanzplanung;0.0;nicht gedruckt;0;berechnet;SLK_HH2026_PLAN;87
 2026;Beschluss;Ergebnisplan;produkt;31250;;25;;Ergebnis;2028;Finanzplanung;0.0;0;0;gedruckt;SLK_HH2026_PLAN;87
+2026;Beschluss;Ergebnisplan;produkt;31250;;22;;Ergebnis vor Verteilung, gleich Zeile 25 (Teilhaushalt 5 ohne Verteilung);2028;Finanzplanung;0.0;nicht gedruckt;0;berechnet;SLK_HH2026_PLAN;87
 2026;Beschluss;Ergebnisplan;produkt;31250;;25;;Ergebnis;2029;Finanzplanung;0.0;0;0;gedruckt;SLK_HH2026_PLAN;87
+2026;Beschluss;Ergebnisplan;produkt;31250;;22;;Ergebnis vor Verteilung, gleich Zeile 25 (Teilhaushalt 5 ohne Verteilung);2029;Finanzplanung;0.0;nicht gedruckt;0;berechnet;SLK_HH2026_PLAN;87
 2026;Beschluss;Ergebnisplan;leistung;31260.01;;9;;Ertrag;2025;Ansatz;2500000.0;2.500.000;0;gedruckt;SLK_HH2026_PLAN;93
 2026;Beschluss;Ergebnisplan;leistung;31260.01;;17;;Aufwand;2025;Ansatz;2500000.0;2.500.000;0;gedruckt;SLK_HH2026_PLAN;93
 2026;Beschluss;Ergebnisplan;leistung;31260.01;;10;;Personalkosten (PK);2025;Ansatz;0.0;0;0;gedruckt;SLK_HH2026_PLAN;93
@@ -3765,13 +3780,18 @@ haushaltsjahr;fassung;plan;ebene;schluessel;th_nr;zeile_nr;sachkonto;bezeichnung
 2026;Beschluss;Ergebnisplan;produkt;31260;;17;;Aufwand;2025;Ansatz;2500000.0;2.500.000;0;gedruckt;SLK_HH2026_PLAN;93
 2026;Beschluss;Ergebnisplan;produkt;31260;;10;;Personalkosten (PK);2025;Ansatz;0.0;0;0;gedruckt;SLK_HH2026_PLAN;93
 2026;Beschluss;Ergebnisplan;produkt;31260;;25;;Ergebnis;2025;Ansatz;0.0;0;0;gedruckt;SLK_HH2026_PLAN;93
+2026;Beschluss;Ergebnisplan;produkt;31260;;22;;Ergebnis vor Verteilung, gleich Zeile 25 (Teilhaushalt 5 ohne Verteilung);2025;Ansatz;0.0;nicht gedruckt;0;berechnet;SLK_HH2026_PLAN;93
 2026;Beschluss;Ergebnisplan;produkt;31260;;9;;Ertrag;2026;Ansatz;2250000.0;2.250.000;0;gedruckt;SLK_HH2026_PLAN;87
 2026;Beschluss;Ergebnisplan;produkt;31260;;17;;Aufwand;2026;Ansatz;2500000.0;2.500.000;0;gedruckt;SLK_HH2026_PLAN;87
 2026;Beschluss;Ergebnisplan;produkt;31260;;10;;Personalkosten (PK);2026;Ansatz;0.0;0;0;gedruckt;SLK_HH2026_PLAN;87
 2026;Beschluss;Ergebnisplan;produkt;31260;;25;;Ergebnis;2026;Ansatz;-250000.0;-250.000;0;gedruckt;SLK_HH2026_PLAN;87
+2026;Beschluss;Ergebnisplan;produkt;31260;;22;;Ergebnis vor Verteilung, gleich Zeile 25 (Teilhaushalt 5 ohne Verteilung);2026;Ansatz;-250000.0;nicht gedruckt;0;berechnet;SLK_HH2026_PLAN;87
 2026;Beschluss;Ergebnisplan;produkt;31260;;25;;Ergebnis;2027;Finanzplanung;-250000.0;-250.000;0;gedruckt;SLK_HH2026_PLAN;87
+2026;Beschluss;Ergebnisplan;produkt;31260;;22;;Ergebnis vor Verteilung, gleich Zeile 25 (Teilhaushalt 5 ohne Verteilung);2027;Finanzplanung;-250000.0;nicht gedruckt;0;berechnet;SLK_HH2026_PLAN;87
 2026;Beschluss;Ergebnisplan;produkt;31260;;25;;Ergebnis;2028;Finanzplanung;-250000.0;-250.000;0;gedruckt;SLK_HH2026_PLAN;87
+2026;Beschluss;Ergebnisplan;produkt;31260;;22;;Ergebnis vor Verteilung, gleich Zeile 25 (Teilhaushalt 5 ohne Verteilung);2028;Finanzplanung;-250000.0;nicht gedruckt;0;berechnet;SLK_HH2026_PLAN;87
 2026;Beschluss;Ergebnisplan;produkt;31260;;25;;Ergebnis;2029;Finanzplanung;-250000.0;-250.000;0;gedruckt;SLK_HH2026_PLAN;87
+2026;Beschluss;Ergebnisplan;produkt;31260;;22;;Ergebnis vor Verteilung, gleich Zeile 25 (Teilhaushalt 5 ohne Verteilung);2029;Finanzplanung;-250000.0;nicht gedruckt;0;berechnet;SLK_HH2026_PLAN;87
 2026;Beschluss;Ergebnisplan;leistung;31310.01.01;;9;;Ertrag;2025;Ansatz;9350479.0;9.350.479;0;gedruckt;SLK_HH2026_PLAN;90
 2026;Beschluss;Ergebnisplan;leistung;31310.01.01;;17;;Aufwand;2025;Ansatz;855292.0;855.292;0;gedruckt;SLK_HH2026_PLAN;90
 2026;Beschluss;Ergebnisplan;leistung;31310.01.01;;10;;Personalkosten (PK);2025;Ansatz;188900.0;188.900;0;gedruckt;SLK_HH2026_PLAN;90

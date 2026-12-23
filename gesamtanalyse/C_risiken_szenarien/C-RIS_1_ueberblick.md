@@ -11,7 +11,7 @@ status: vorläufig abgeschlossen
 
 ## Kernaussage
 
-**Die Finanzplanung unterstellt ab 2028 eine Kostenbremse, die es nie gab, und rechnet ohne Kassenkreditzinsen und ohne Puffer. Geht die Entwicklung weiter wie 2020–2025, fehlen 2032 nicht 55, sondern 104 Mio. EUR; das Eigenkapital ist Ende 2029 aufgebraucht. Mit den Fortführungen, über die der Kreistag entscheidet, sind es 112, im ungünstigen Fall 166 Mio. EUR.**
+**Die Finanzplanung unterstellt ab 2028 eine Kostenbremse, die es nie gab, und rechnet ohne Kassenkreditzinsen und ohne Puffer. Geht die Entwicklung weiter wie 2020–2025, fehlen 2032 nicht 55, sondern 104 Mio. EUR; das Eigenkapital ist Ende 2029 aufgebraucht. Mit den Fortführungen, über die der Kreistag entscheidet, sind es 116, im ungünstigen Fall 169 Mio. EUR.**
 
 ![Im Realszenario fehlen 2032 rund 104 statt 55 Mio. EUR](grafiken/C-RIS_1.svg)[^1][^q1]
 

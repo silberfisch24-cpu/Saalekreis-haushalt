@@ -7,7 +7,7 @@ status: Entwurf
 
 ## Kernaussage
 
-Bisher steigen die Kosten der Fachbereiche um 8 % im Jahr; Ziel des Konzepts ist eine Steigerung von höchstens 3,5 % im Jahr, verbunden mit einem Bündel von Einsparungen [M]. Wer 2028 beginnt, erreicht den Ausgleich 2032 damit und behält Eigenkapital. Ab einem Beginn 2029 ist das Eigenkapital schon Ende 2029 aufgebraucht [M].
+Bisher steigt der Zuschussbedarf der Teilhaushalte 01–09 um 8 % im Jahr; Ziel des Konzepts ist eine Steigerung von höchstens 3,5 % im Jahr ab Plan 2027, verbunden mit einem Bündel von Einsparungen, die vom Ist 2025 aus rechnen [M]. Wer 2028 beginnt, erreicht den Ausgleich 2032 damit und behält Eigenkapital. Ab einem Beginn 2029 ist das Eigenkapital schon Ende 2029 aufgebraucht [M].
 
 ![Je später der Kreis beginnt, desto weniger dürfen die Kosten danach noch steigen](grafiken/1-02_1.svg)[^q1]
 
@@ -17,7 +17,7 @@ Bisher steigen die Kosten der Fachbereiche um 8 % im Jahr; Ziel des Konzepts ist
 - **Kassenkredite und Zinsen [M]:** Ab 2028 bezahlt der Kreis Fehlbeträge und Tilgung mit Kassenkrediten: Ende 2032 nach Plan 184, nach der korrigierten Planung 345 Mio. EUR, mehr als das Siebzehnfache des Höchstbetrags von 20 Mio. EUR. Die Zinsen (2032 rund 10 Mio. EUR) fehlen für Aufgaben. Mit Dämpfung ab 2028 braucht der Kreis bis 2032 keinen Kassenkredit; beginnt er 2029, sind es Ende 2032 rund 72, beginnt er 2030, rund 160 Mio. EUR. Jedes Jahr Warten kostet vor allem Liquidität (Jahreswerte: Teil B).[^q2]
 - **Das Bündel:** Einsparungen, die bis 2032 auf rund 27 Mio. EUR im Jahr anwachsen, und höchstens 10 Hebesatzpunkte Kreisumlage, die mit Rücksicht auf die Gemeinden nur in Stufen kommen dürfen (Teil 3). [M].[^2]
 
-| Beginn der Konsolidierung | höchste Kostensteigerung für Ausgleich 2032 | Summe der Fehlbeträge bis zum Beginn | Ergebnis 2032 bei 3,5 % | Eigenkapital Ende 2032 bei 3,5 % |
+| Beginn der Konsolidierung | höchste Steigerung des Zuschussbedarfs für Ausgleich 2032 | Summe der Fehlbeträge bis zum Beginn | Ergebnis 2032 bei 3,5 % | Eigenkapital Ende 2032 bei 3,5 % |
 |---|---:|---:|---:|---:|
 | 2028 | 4,8 % | – | +17,6 | +69,5 |
 | 2029 | 2,9 % | −60,2 | −6,9 | −41,6 |

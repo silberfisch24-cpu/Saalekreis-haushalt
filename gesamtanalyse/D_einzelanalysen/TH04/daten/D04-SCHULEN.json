@@ -103,23 +103,23 @@
   "27111": {
    "name": "Kreisvolkshochschule Saalekreis",
    "abweichung_trend": {
-    "trend_2032": -0.5682,
-    "trend_rechnung": "Zuschuss ohne Personal linear aus Ist 2020 und 2025, ab Ist 2025",
+    "trend_2032": -0.4905,
+    "trend_rechnung": "Plan 2027 ohne Personal, danach linear mit der bereinigten Ist-Steigung 2020–2025",
     "einmaleffekte": [],
     "posten": [
      {
-      "art": "entwicklung",
-      "real_mio": 0.1473,
-      "best_mio": 0.1473,
-      "beleg": "HH2027_T1 S. 467–468",
-      "text": "Höhere Kosten laut Plan 2027"
-     },
-     {
       "art": "fortschreibung",
-      "real_mio": 0.086,
-      "best_mio": 0.086,
+      "real_mio": 0.1556,
+      "best_mio": 0.1556,
       "beleg": "",
       "text": "Preise mit 3,5 % im Jahr ab Plan 2027"
+     },
+     {
+      "art": "plan_niveau",
+      "real_mio": 0.0777,
+      "best_mio": 0.0777,
+      "beleg": "HH2027_T1 S. 467–468",
+      "text": "Plan 2027 gegen Ist-Trend 2027, zählt nicht"
      }
     ]
    },
@@ -174,8 +174,8 @@
   "36711": {
    "name": "Schülerwohnheim Leuna",
    "abweichung_trend": {
-    "trend_2032": 0.1831,
-    "trend_rechnung": "Zuschuss ohne Personal linear aus Ist 2020 und 2025, ab Ist 2025",
+    "trend_2032": 0.2325,
+    "trend_rechnung": "Plan 2027 ohne Personal, danach linear mit der bereinigten Ist-Steigung 2020–2025",
     "einmaleffekte": [
      {
       "jahr": 2025,
@@ -185,7 +185,15 @@
       "text": "Neue Dienstleistung seit 2023"
      }
     ],
-    "posten": []
+    "posten": [
+     {
+      "art": "plan_niveau",
+      "real_mio": 0.0494,
+      "best_mio": 0.0494,
+      "beleg": "HH2027_T1 S. 471",
+      "text": "Plan 2027 gegen Ist-Trend 2027, zählt nicht"
+     }
+    ]
    },
    "kosten": {
     "2020": 0.3915,
@@ -228,33 +236,33 @@
    },
    "ohne_personal": {
     "2027": 0.193,
-    "2028": 0.2429,
-    "2029": 0.1516,
-    "2030": 0.1614,
-    "2031": 0.1721,
-    "2032": 0.1831
+    "2028": 0.2527,
+    "2029": 0.1714,
+    "2030": 0.1911,
+    "2031": 0.2117,
+    "2032": 0.2325
    }
   },
   "36712": {
    "name": "Schülerwohnheim Burg Wettin",
    "abweichung_trend": {
-    "trend_2032": 0.0707,
-    "trend_rechnung": "Zuschuss ohne Personal linear aus Ist 2020 und 2025, ab Ist 2025",
+    "trend_2032": 0.0957,
+    "trend_rechnung": "Plan 2027 ohne Personal, danach linear mit der bereinigten Ist-Steigung 2020–2025",
     "einmaleffekte": [],
     "posten": [
      {
-      "art": "entwicklung",
-      "real_mio": 0.0214,
-      "best_mio": 0.0214,
-      "beleg": "HH2027_T1 S. 474",
-      "text": "Höhere Kosten laut Plan 2027"
-     },
-     {
       "art": "fortschreibung",
-      "real_mio": 0.0247,
-      "best_mio": 0.0247,
+      "real_mio": 0.0211,
+      "best_mio": 0.0211,
       "beleg": "",
       "text": "Preise mit 3,5 % im Jahr ab Plan 2027"
+     },
+     {
+      "art": "plan_niveau",
+      "real_mio": 0.025,
+      "best_mio": 0.025,
+      "beleg": "HH2027_T1 S. 474",
+      "text": "Plan 2027 gegen Ist-Trend 2027, zählt nicht"
      }
     ]
    },
@@ -887,14 +895,14 @@
     }
    },
    "abweichung_trend": {
-    "trend_2032": 0.3431,
-    "trend_rechnung": "Linear aus Ist 2020 und 2025 der Schulgruppe ab Ist 2025, Sprünge abgezogen, je Kostengruppe nach dem Anteil am Pfad verteilt; Summe aus trend_teile. Nur als Gruppensumme bewerten, weil Unterhaltung 2027 von den Schulen zu 24321 wechselt",
+    "trend_2032": 0.3728,
+    "trend_rechnung": "Plan 2027 der Schulgruppe, danach fünf Jahre linear mit der Ist-Steigung 2020–2025 ohne Sprünge, je Kostengruppe nach dem Anteil am Pfad verteilt; Summe aus trend_teile. Nur als Gruppensumme bewerten, weil Unterhaltung 2027 von den Schulen zu 24321 wechselt",
     "trend_teile": {
      "bau": 0.0,
      "unterhalt": 0.0,
-     "energie": 0.0787,
-     "abschreibung": 0.1026,
-     "uebrige_mit_schul_it": 0.1618
+     "energie": 0.0851,
+     "abschreibung": 0.1065,
+     "uebrige_mit_schul_it": 0.1812
     },
     "ist_ohne_personal": {
      "2020": 0.2831,
@@ -903,32 +911,46 @@
     "einmaleffekte": [],
     "posten": [
      {
-      "art": "entwicklung",
-      "real_mio": 0.0012,
-      "best_mio": 0.0012,
+      "art": "fortschreibung",
+      "real_mio": 0.0098,
+      "best_mio": 0.0098,
+      "beleg": "",
+      "text": "Heizung und Strom: Pfad nach Kostenarten gegen Trend, nicht belegt"
+     },
+     {
+      "art": "plan_niveau",
+      "real_mio": 0.0063,
+      "best_mio": 0.0063,
       "beleg": "HH2027_T1 S. 375–492, Heizung und Strom",
-      "text": "Heizung und Strom: Plan 2027 liegt über dem Trend"
+      "text": "Heizung und Strom: Plan 2027 gegen Ist-Trend 2027, zählt nicht"
      },
      {
       "art": "fortschreibung",
-      "real_mio": 0.015,
-      "best_mio": 0.015,
+      "real_mio": 0.0038,
+      "best_mio": 0.0038,
       "beleg": "",
-      "text": "Heizung und Strom: Preise mit 3,5 % im Jahr ab Plan 2027, kein eigener Beleg"
+      "text": "Abschreibung minus Sonderposten: Pfad nach Kostenarten gegen Trend, nicht belegt"
+     },
+     {
+      "art": "plan_niveau",
+      "real_mio": 0.0039,
+      "best_mio": 0.0039,
+      "beleg": "HH2027_T1 S. 375–492",
+      "text": "Abschreibung minus Sonderposten: Plan 2027 gegen Ist-Trend 2027, zählt nicht"
      },
      {
       "art": "fortschreibung",
-      "real_mio": 0.0077,
-      "best_mio": 0.0077,
+      "real_mio": -0.0038,
+      "best_mio": -0.0038,
       "beleg": "",
-      "text": "Abschreibung minus Sonderposten: Zuwachs wie Finanzplanung 2027–2030, kein eigener Beleg"
+      "text": "Übrige Kosten mit Schul-IT: Pfad nach Kostenarten gegen Trend, nicht belegt"
      },
      {
-      "art": "fortschreibung",
-      "real_mio": 0.0156,
-      "best_mio": 0.0156,
-      "beleg": "",
-      "text": "Übrige Kosten mit Schul-IT: Preise mit 3,5 % im Jahr ab Plan 2027, kein eigener Beleg"
+      "art": "plan_niveau",
+      "real_mio": 0.0194,
+      "best_mio": 0.0194,
+      "beleg": "HH2027_T1 S. 375–492",
+      "text": "Übrige Kosten mit Schul-IT: Plan 2027 gegen Ist-Trend 2027, zählt nicht"
      },
      {
       "art": "massnahme",
@@ -962,14 +984,14 @@
     }
    },
    "abweichung_trend": {
-    "trend_2032": 0.563,
-    "trend_rechnung": "Linear aus Ist 2020 und 2025 der Schulgruppe ab Ist 2025, Sprünge abgezogen, je Kostengruppe nach dem Anteil am Pfad verteilt; Summe aus trend_teile. Nur als Gruppensumme bewerten, weil Unterhaltung 2027 von den Schulen zu 24321 wechselt",
+    "trend_2032": 0.6145,
+    "trend_rechnung": "Plan 2027 der Schulgruppe, danach fünf Jahre linear mit der Ist-Steigung 2020–2025 ohne Sprünge, je Kostengruppe nach dem Anteil am Pfad verteilt; Summe aus trend_teile. Nur als Gruppensumme bewerten, weil Unterhaltung 2027 von den Schulen zu 24321 wechselt",
     "trend_teile": {
      "bau": 0.0,
      "unterhalt": 0.0,
-     "energie": 0.0582,
-     "abschreibung": 0.1669,
-     "uebrige_mit_schul_it": 0.3379
+     "energie": 0.0629,
+     "abschreibung": 0.1732,
+     "uebrige_mit_schul_it": 0.3784
     },
     "ist_ohne_personal": {
      "2020": 0.3095,
@@ -978,32 +1000,46 @@
     "einmaleffekte": [],
     "posten": [
      {
-      "art": "entwicklung",
-      "real_mio": 0.0009,
-      "best_mio": 0.0009,
+      "art": "fortschreibung",
+      "real_mio": 0.0073,
+      "best_mio": 0.0073,
+      "beleg": "",
+      "text": "Heizung und Strom: Pfad nach Kostenarten gegen Trend, nicht belegt"
+     },
+     {
+      "art": "plan_niveau",
+      "real_mio": 0.0047,
+      "best_mio": 0.0047,
       "beleg": "HH2027_T1 S. 375–492, Heizung und Strom",
-      "text": "Heizung und Strom: Plan 2027 liegt über dem Trend"
+      "text": "Heizung und Strom: Plan 2027 gegen Ist-Trend 2027, zählt nicht"
      },
      {
       "art": "fortschreibung",
-      "real_mio": 0.0111,
-      "best_mio": 0.0111,
+      "real_mio": 0.0062,
+      "best_mio": 0.0062,
       "beleg": "",
-      "text": "Heizung und Strom: Preise mit 3,5 % im Jahr ab Plan 2027, kein eigener Beleg"
+      "text": "Abschreibung minus Sonderposten: Pfad nach Kostenarten gegen Trend, nicht belegt"
+     },
+     {
+      "art": "plan_niveau",
+      "real_mio": 0.0063,
+      "best_mio": 0.0063,
+      "beleg": "HH2027_T1 S. 375–492",
+      "text": "Abschreibung minus Sonderposten: Plan 2027 gegen Ist-Trend 2027, zählt nicht"
      },
      {
       "art": "fortschreibung",
-      "real_mio": 0.0125,
-      "best_mio": 0.0125,
+      "real_mio": -0.008,
+      "best_mio": -0.008,
       "beleg": "",
-      "text": "Abschreibung minus Sonderposten: Zuwachs wie Finanzplanung 2027–2030, kein eigener Beleg"
+      "text": "Übrige Kosten mit Schul-IT: Pfad nach Kostenarten gegen Trend, nicht belegt"
      },
      {
-      "art": "fortschreibung",
-      "real_mio": 0.0325,
-      "best_mio": 0.0325,
-      "beleg": "",
-      "text": "Übrige Kosten mit Schul-IT: Preise mit 3,5 % im Jahr ab Plan 2027, kein eigener Beleg"
+      "art": "plan_niveau",
+      "real_mio": 0.0405,
+      "best_mio": 0.0405,
+      "beleg": "HH2027_T1 S. 375–492",
+      "text": "Übrige Kosten mit Schul-IT: Plan 2027 gegen Ist-Trend 2027, zählt nicht"
      },
      {
       "art": "massnahme",
@@ -1037,14 +1073,14 @@
     }
    },
    "abweichung_trend": {
-    "trend_2032": 0.189,
-    "trend_rechnung": "Linear aus Ist 2020 und 2025 der Schulgruppe ab Ist 2025, Sprünge abgezogen, je Kostengruppe nach dem Anteil am Pfad verteilt; Summe aus trend_teile. Nur als Gruppensumme bewerten, weil Unterhaltung 2027 von den Schulen zu 24321 wechselt",
+    "trend_2032": 0.2092,
+    "trend_rechnung": "Plan 2027 der Schulgruppe, danach fünf Jahre linear mit der Ist-Steigung 2020–2025 ohne Sprünge, je Kostengruppe nach dem Anteil am Pfad verteilt; Summe aus trend_teile. Nur als Gruppensumme bewerten, weil Unterhaltung 2027 von den Schulen zu 24321 wechselt",
     "trend_teile": {
      "bau": 0.0,
      "unterhalt": 0.0,
-     "energie": 0.0342,
-     "abschreibung": 0.014,
-     "uebrige_mit_schul_it": 0.1408
+     "energie": 0.0369,
+     "abschreibung": 0.0146,
+     "uebrige_mit_schul_it": 0.1577
     },
     "ist_ohne_personal": {
      "2020": 0.1161,
@@ -1053,32 +1089,46 @@
     "einmaleffekte": [],
     "posten": [
      {
-      "art": "entwicklung",
+      "art": "fortschreibung",
+      "real_mio": 0.0043,
+      "best_mio": 0.0043,
+      "beleg": "",
+      "text": "Heizung und Strom: Pfad nach Kostenarten gegen Trend, nicht belegt"
+     },
+     {
+      "art": "plan_niveau",
+      "real_mio": 0.0028,
+      "best_mio": 0.0028,
+      "beleg": "HH2027_T1 S. 375–492, Heizung und Strom",
+      "text": "Heizung und Strom: Plan 2027 gegen Ist-Trend 2027, zählt nicht"
+     },
+     {
+      "art": "fortschreibung",
       "real_mio": 0.0005,
       "best_mio": 0.0005,
-      "beleg": "HH2027_T1 S. 375–492, Heizung und Strom",
-      "text": "Heizung und Strom: Plan 2027 liegt über dem Trend"
+      "beleg": "",
+      "text": "Abschreibung minus Sonderposten: Pfad nach Kostenarten gegen Trend, nicht belegt"
+     },
+     {
+      "art": "plan_niveau",
+      "real_mio": 0.0005,
+      "best_mio": 0.0005,
+      "beleg": "HH2027_T1 S. 375–492",
+      "text": "Abschreibung minus Sonderposten: Plan 2027 gegen Ist-Trend 2027, zählt nicht"
      },
      {
       "art": "fortschreibung",
-      "real_mio": 0.0065,
-      "best_mio": 0.0065,
+      "real_mio": -0.0033,
+      "best_mio": -0.0033,
       "beleg": "",
-      "text": "Heizung und Strom: Preise mit 3,5 % im Jahr ab Plan 2027, kein eigener Beleg"
+      "text": "Übrige Kosten mit Schul-IT: Pfad nach Kostenarten gegen Trend, nicht belegt"
      },
      {
-      "art": "fortschreibung",
-      "real_mio": 0.0011,
-      "best_mio": 0.0011,
-      "beleg": "",
-      "text": "Abschreibung minus Sonderposten: Zuwachs wie Finanzplanung 2027–2030, kein eigener Beleg"
-     },
-     {
-      "art": "fortschreibung",
-      "real_mio": 0.0136,
-      "best_mio": 0.0136,
-      "beleg": "",
-      "text": "Übrige Kosten mit Schul-IT: Preise mit 3,5 % im Jahr ab Plan 2027, kein eigener Beleg"
+      "art": "plan_niveau",
+      "real_mio": 0.0169,
+      "best_mio": 0.0169,
+      "beleg": "HH2027_T1 S. 375–492",
+      "text": "Übrige Kosten mit Schul-IT: Plan 2027 gegen Ist-Trend 2027, zählt nicht"
      },
      {
       "art": "massnahme",
@@ -1112,14 +1162,14 @@
     }
    },
    "abweichung_trend": {
-    "trend_2032": 0.3988,
-    "trend_rechnung": "Linear aus Ist 2020 und 2025 der Schulgruppe ab Ist 2025, Sprünge abgezogen, je Kostengruppe nach dem Anteil am Pfad verteilt; Summe aus trend_teile. Nur als Gruppensumme bewerten, weil Unterhaltung 2027 von den Schulen zu 24321 wechselt",
+    "trend_2032": 0.4342,
+    "trend_rechnung": "Plan 2027 der Schulgruppe, danach fünf Jahre linear mit der Ist-Steigung 2020–2025 ohne Sprünge, je Kostengruppe nach dem Anteil am Pfad verteilt; Summe aus trend_teile. Nur als Gruppensumme bewerten, weil Unterhaltung 2027 von den Schulen zu 24321 wechselt",
     "trend_teile": {
      "bau": 0.0,
      "unterhalt": 0.0,
-     "energie": 0.0888,
-     "abschreibung": 0.1086,
-     "uebrige_mit_schul_it": 0.2014
+     "energie": 0.0959,
+     "abschreibung": 0.1127,
+     "uebrige_mit_schul_it": 0.2256
     },
     "ist_ohne_personal": {
      "2020": 0.1332,
@@ -1128,32 +1178,46 @@
     "einmaleffekte": [],
     "posten": [
      {
-      "art": "entwicklung",
-      "real_mio": 0.0013,
-      "best_mio": 0.0013,
+      "art": "fortschreibung",
+      "real_mio": 0.0111,
+      "best_mio": 0.0111,
+      "beleg": "",
+      "text": "Heizung und Strom: Pfad nach Kostenarten gegen Trend, nicht belegt"
+     },
+     {
+      "art": "plan_niveau",
+      "real_mio": 0.0072,
+      "best_mio": 0.0072,
       "beleg": "HH2027_T1 S. 375–492, Heizung und Strom",
-      "text": "Heizung und Strom: Plan 2027 liegt über dem Trend"
+      "text": "Heizung und Strom: Plan 2027 gegen Ist-Trend 2027, zählt nicht"
      },
      {
       "art": "fortschreibung",
-      "real_mio": 0.0169,
-      "best_mio": 0.0169,
+      "real_mio": 0.004,
+      "best_mio": 0.004,
       "beleg": "",
-      "text": "Heizung und Strom: Preise mit 3,5 % im Jahr ab Plan 2027, kein eigener Beleg"
+      "text": "Abschreibung minus Sonderposten: Pfad nach Kostenarten gegen Trend, nicht belegt"
+     },
+     {
+      "art": "plan_niveau",
+      "real_mio": 0.0041,
+      "best_mio": 0.0041,
+      "beleg": "HH2027_T1 S. 375–492",
+      "text": "Abschreibung minus Sonderposten: Plan 2027 gegen Ist-Trend 2027, zählt nicht"
      },
      {
       "art": "fortschreibung",
-      "real_mio": 0.0081,
-      "best_mio": 0.0081,
+      "real_mio": -0.0047,
+      "best_mio": -0.0047,
       "beleg": "",
-      "text": "Abschreibung minus Sonderposten: Zuwachs wie Finanzplanung 2027–2030, kein eigener Beleg"
+      "text": "Übrige Kosten mit Schul-IT: Pfad nach Kostenarten gegen Trend, nicht belegt"
      },
      {
-      "art": "fortschreibung",
-      "real_mio": 0.0194,
-      "best_mio": 0.0194,
-      "beleg": "",
-      "text": "Übrige Kosten mit Schul-IT: Preise mit 3,5 % im Jahr ab Plan 2027, kein eigener Beleg"
+      "art": "plan_niveau",
+      "real_mio": 0.0241,
+      "best_mio": 0.0241,
+      "beleg": "HH2027_T1 S. 375–492",
+      "text": "Übrige Kosten mit Schul-IT: Plan 2027 gegen Ist-Trend 2027, zählt nicht"
      },
      {
       "art": "massnahme",
@@ -1187,14 +1251,14 @@
     }
    },
    "abweichung_trend": {
-    "trend_2032": 0.2378,
-    "trend_rechnung": "Linear aus Ist 2020 und 2025 der Schulgruppe ab Ist 2025, Sprünge abgezogen, je Kostengruppe nach dem Anteil am Pfad verteilt; Summe aus trend_teile. Nur als Gruppensumme bewerten, weil Unterhaltung 2027 von den Schulen zu 24321 wechselt",
+    "trend_2032": 0.2584,
+    "trend_rechnung": "Plan 2027 der Schulgruppe, danach fünf Jahre linear mit der Ist-Steigung 2020–2025 ohne Sprünge, je Kostengruppe nach dem Anteil am Pfad verteilt; Summe aus trend_teile. Nur als Gruppensumme bewerten, weil Unterhaltung 2027 von den Schulen zu 24321 wechselt",
     "trend_teile": {
      "bau": 0.0,
      "unterhalt": 0.0,
-     "energie": 0.0577,
-     "abschreibung": 0.0685,
-     "uebrige_mit_schul_it": 0.1116
+     "energie": 0.0624,
+     "abschreibung": 0.0711,
+     "uebrige_mit_schul_it": 0.1249
     },
     "ist_ohne_personal": {
      "2020": 0.1891,
@@ -1203,32 +1267,46 @@
     "einmaleffekte": [],
     "posten": [
      {
-      "art": "entwicklung",
-      "real_mio": 0.0009,
-      "best_mio": 0.0009,
+      "art": "fortschreibung",
+      "real_mio": 0.0072,
+      "best_mio": 0.0072,
+      "beleg": "",
+      "text": "Heizung und Strom: Pfad nach Kostenarten gegen Trend, nicht belegt"
+     },
+     {
+      "art": "plan_niveau",
+      "real_mio": 0.0047,
+      "best_mio": 0.0047,
       "beleg": "HH2027_T1 S. 375–492, Heizung und Strom",
-      "text": "Heizung und Strom: Plan 2027 liegt über dem Trend"
+      "text": "Heizung und Strom: Plan 2027 gegen Ist-Trend 2027, zählt nicht"
      },
      {
       "art": "fortschreibung",
-      "real_mio": 0.011,
-      "best_mio": 0.011,
+      "real_mio": 0.0025,
+      "best_mio": 0.0025,
       "beleg": "",
-      "text": "Heizung und Strom: Preise mit 3,5 % im Jahr ab Plan 2027, kein eigener Beleg"
+      "text": "Abschreibung minus Sonderposten: Pfad nach Kostenarten gegen Trend, nicht belegt"
+     },
+     {
+      "art": "plan_niveau",
+      "real_mio": 0.0026,
+      "best_mio": 0.0026,
+      "beleg": "HH2027_T1 S. 375–492",
+      "text": "Abschreibung minus Sonderposten: Plan 2027 gegen Ist-Trend 2027, zählt nicht"
      },
      {
       "art": "fortschreibung",
-      "real_mio": 0.0051,
-      "best_mio": 0.0051,
+      "real_mio": -0.0026,
+      "best_mio": -0.0026,
       "beleg": "",
-      "text": "Abschreibung minus Sonderposten: Zuwachs wie Finanzplanung 2027–2030, kein eigener Beleg"
+      "text": "Übrige Kosten mit Schul-IT: Pfad nach Kostenarten gegen Trend, nicht belegt"
      },
      {
-      "art": "fortschreibung",
-      "real_mio": 0.0107,
-      "best_mio": 0.0107,
-      "beleg": "",
-      "text": "Übrige Kosten mit Schul-IT: Preise mit 3,5 % im Jahr ab Plan 2027, kein eigener Beleg"
+      "art": "plan_niveau",
+      "real_mio": 0.0134,
+      "best_mio": 0.0134,
+      "beleg": "HH2027_T1 S. 375–492",
+      "text": "Übrige Kosten mit Schul-IT: Plan 2027 gegen Ist-Trend 2027, zählt nicht"
      },
      {
       "art": "massnahme",
@@ -1262,14 +1340,14 @@
     }
    },
    "abweichung_trend": {
-    "trend_2032": 0.4088,
-    "trend_rechnung": "Linear aus Ist 2020 und 2025 der Schulgruppe ab Ist 2025, Sprünge abgezogen, je Kostengruppe nach dem Anteil am Pfad verteilt; Summe aus trend_teile. Nur als Gruppensumme bewerten, weil Unterhaltung 2027 von den Schulen zu 24321 wechselt",
+    "trend_2032": 0.4427,
+    "trend_rechnung": "Plan 2027 der Schulgruppe, danach fünf Jahre linear mit der Ist-Steigung 2020–2025 ohne Sprünge, je Kostengruppe nach dem Anteil am Pfad verteilt; Summe aus trend_teile. Nur als Gruppensumme bewerten, weil Unterhaltung 2027 von den Schulen zu 24321 wechselt",
     "trend_teile": {
      "bau": 0.0,
      "unterhalt": 0.0,
-     "energie": 0.1025,
-     "abschreibung": 0.1348,
-     "uebrige_mit_schul_it": 0.1715
+     "energie": 0.1107,
+     "abschreibung": 0.1399,
+     "uebrige_mit_schul_it": 0.1921
     },
     "ist_ohne_personal": {
      "2020": 0.3771,
@@ -1278,32 +1356,46 @@
     "einmaleffekte": [],
     "posten": [
      {
-      "art": "entwicklung",
-      "real_mio": 0.0015,
-      "best_mio": 0.0015,
+      "art": "fortschreibung",
+      "real_mio": 0.0128,
+      "best_mio": 0.0128,
+      "beleg": "",
+      "text": "Heizung und Strom: Pfad nach Kostenarten gegen Trend, nicht belegt"
+     },
+     {
+      "art": "plan_niveau",
+      "real_mio": 0.0083,
+      "best_mio": 0.0083,
       "beleg": "HH2027_T1 S. 375–492, Heizung und Strom",
-      "text": "Heizung und Strom: Plan 2027 liegt über dem Trend"
+      "text": "Heizung und Strom: Plan 2027 gegen Ist-Trend 2027, zählt nicht"
      },
      {
       "art": "fortschreibung",
-      "real_mio": 0.0195,
-      "best_mio": 0.0195,
+      "real_mio": 0.005,
+      "best_mio": 0.005,
       "beleg": "",
-      "text": "Heizung und Strom: Preise mit 3,5 % im Jahr ab Plan 2027, kein eigener Beleg"
+      "text": "Abschreibung minus Sonderposten: Pfad nach Kostenarten gegen Trend, nicht belegt"
+     },
+     {
+      "art": "plan_niveau",
+      "real_mio": 0.0051,
+      "best_mio": 0.0051,
+      "beleg": "HH2027_T1 S. 375–492",
+      "text": "Abschreibung minus Sonderposten: Plan 2027 gegen Ist-Trend 2027, zählt nicht"
      },
      {
       "art": "fortschreibung",
-      "real_mio": 0.0101,
-      "best_mio": 0.0101,
+      "real_mio": -0.004,
+      "best_mio": -0.004,
       "beleg": "",
-      "text": "Abschreibung minus Sonderposten: Zuwachs wie Finanzplanung 2027–2030, kein eigener Beleg"
+      "text": "Übrige Kosten mit Schul-IT: Pfad nach Kostenarten gegen Trend, nicht belegt"
      },
      {
-      "art": "fortschreibung",
-      "real_mio": 0.0165,
-      "best_mio": 0.0165,
-      "beleg": "",
-      "text": "Übrige Kosten mit Schul-IT: Preise mit 3,5 % im Jahr ab Plan 2027, kein eigener Beleg"
+      "art": "plan_niveau",
+      "real_mio": 0.0205,
+      "best_mio": 0.0205,
+      "beleg": "HH2027_T1 S. 375–492",
+      "text": "Übrige Kosten mit Schul-IT: Plan 2027 gegen Ist-Trend 2027, zählt nicht"
      },
      {
       "art": "massnahme",
@@ -1337,14 +1429,14 @@
     }
    },
    "abweichung_trend": {
-    "trend_2032": 0.2423,
-    "trend_rechnung": "Linear aus Ist 2020 und 2025 der Schulgruppe ab Ist 2025, Sprünge abgezogen, je Kostengruppe nach dem Anteil am Pfad verteilt; Summe aus trend_teile. Nur als Gruppensumme bewerten, weil Unterhaltung 2027 von den Schulen zu 24321 wechselt",
+    "trend_2032": 0.2693,
+    "trend_rechnung": "Plan 2027 der Schulgruppe, danach fünf Jahre linear mit der Ist-Steigung 2020–2025 ohne Sprünge, je Kostengruppe nach dem Anteil am Pfad verteilt; Summe aus trend_teile. Nur als Gruppensumme bewerten, weil Unterhaltung 2027 von den Schulen zu 24321 wechselt",
     "trend_teile": {
      "bau": 0.0,
      "unterhalt": 0.0,
-     "energie": 0.0098,
-     "abschreibung": 0.0199,
-     "uebrige_mit_schul_it": 0.2126
+     "energie": 0.0105,
+     "abschreibung": 0.0207,
+     "uebrige_mit_schul_it": 0.2381
     },
     "ist_ohne_personal": {
      "2020": 0.1583,
@@ -1353,32 +1445,46 @@
     "einmaleffekte": [],
     "posten": [
      {
-      "art": "entwicklung",
-      "real_mio": 0.0001,
-      "best_mio": 0.0001,
+      "art": "fortschreibung",
+      "real_mio": 0.0012,
+      "best_mio": 0.0012,
+      "beleg": "",
+      "text": "Heizung und Strom: Pfad nach Kostenarten gegen Trend, nicht belegt"
+     },
+     {
+      "art": "plan_niveau",
+      "real_mio": 0.0008,
+      "best_mio": 0.0008,
       "beleg": "HH2027_T1 S. 375–492, Heizung und Strom",
-      "text": "Heizung und Strom: Plan 2027 liegt über dem Trend"
+      "text": "Heizung und Strom: Plan 2027 gegen Ist-Trend 2027, zählt nicht"
      },
      {
       "art": "fortschreibung",
-      "real_mio": 0.0019,
-      "best_mio": 0.0019,
+      "real_mio": 0.0007,
+      "best_mio": 0.0007,
       "beleg": "",
-      "text": "Heizung und Strom: Preise mit 3,5 % im Jahr ab Plan 2027, kein eigener Beleg"
+      "text": "Abschreibung minus Sonderposten: Pfad nach Kostenarten gegen Trend, nicht belegt"
+     },
+     {
+      "art": "plan_niveau",
+      "real_mio": 0.0008,
+      "best_mio": 0.0008,
+      "beleg": "HH2027_T1 S. 375–492",
+      "text": "Abschreibung minus Sonderposten: Plan 2027 gegen Ist-Trend 2027, zählt nicht"
      },
      {
       "art": "fortschreibung",
-      "real_mio": 0.0015,
-      "best_mio": 0.0015,
+      "real_mio": -0.005,
+      "best_mio": -0.005,
       "beleg": "",
-      "text": "Abschreibung minus Sonderposten: Zuwachs wie Finanzplanung 2027–2030, kein eigener Beleg"
+      "text": "Übrige Kosten mit Schul-IT: Pfad nach Kostenarten gegen Trend, nicht belegt"
      },
      {
-      "art": "fortschreibung",
-      "real_mio": 0.0205,
-      "best_mio": 0.0205,
-      "beleg": "",
-      "text": "Übrige Kosten mit Schul-IT: Preise mit 3,5 % im Jahr ab Plan 2027, kein eigener Beleg"
+      "art": "plan_niveau",
+      "real_mio": 0.0255,
+      "best_mio": 0.0255,
+      "beleg": "HH2027_T1 S. 375–492",
+      "text": "Übrige Kosten mit Schul-IT: Plan 2027 gegen Ist-Trend 2027, zählt nicht"
      },
      {
       "art": "massnahme",
@@ -1412,14 +1518,14 @@
     }
    },
    "abweichung_trend": {
-    "trend_2032": 0.3244,
-    "trend_rechnung": "Linear aus Ist 2020 und 2025 der Schulgruppe ab Ist 2025, Sprünge abgezogen, je Kostengruppe nach dem Anteil am Pfad verteilt; Summe aus trend_teile. Nur als Gruppensumme bewerten, weil Unterhaltung 2027 von den Schulen zu 24321 wechselt",
+    "trend_2032": 0.3499,
+    "trend_rechnung": "Plan 2027 der Schulgruppe, danach fünf Jahre linear mit der Ist-Steigung 2020–2025 ohne Sprünge, je Kostengruppe nach dem Anteil am Pfad verteilt; Summe aus trend_teile. Nur als Gruppensumme bewerten, weil Unterhaltung 2027 von den Schulen zu 24321 wechselt",
     "trend_teile": {
      "bau": 0.0,
      "unterhalt": 0.0,
-     "energie": 0.0377,
-     "abschreibung": 0.1457,
-     "uebrige_mit_schul_it": 0.141
+     "energie": 0.0408,
+     "abschreibung": 0.1512,
+     "uebrige_mit_schul_it": 0.1579
     },
     "ist_ohne_personal": {
      "2020": 0.2605,
@@ -1428,32 +1534,46 @@
     "einmaleffekte": [],
     "posten": [
      {
-      "art": "entwicklung",
-      "real_mio": 0.0006,
-      "best_mio": 0.0006,
+      "art": "fortschreibung",
+      "real_mio": 0.0047,
+      "best_mio": 0.0047,
+      "beleg": "",
+      "text": "Heizung und Strom: Pfad nach Kostenarten gegen Trend, nicht belegt"
+     },
+     {
+      "art": "plan_niveau",
+      "real_mio": 0.003,
+      "best_mio": 0.003,
       "beleg": "HH2027_T1 S. 375–492, Heizung und Strom",
-      "text": "Heizung und Strom: Plan 2027 liegt über dem Trend"
+      "text": "Heizung und Strom: Plan 2027 gegen Ist-Trend 2027, zählt nicht"
      },
      {
       "art": "fortschreibung",
-      "real_mio": 0.0072,
-      "best_mio": 0.0072,
+      "real_mio": 0.0054,
+      "best_mio": 0.0054,
       "beleg": "",
-      "text": "Heizung und Strom: Preise mit 3,5 % im Jahr ab Plan 2027, kein eigener Beleg"
+      "text": "Abschreibung minus Sonderposten: Pfad nach Kostenarten gegen Trend, nicht belegt"
+     },
+     {
+      "art": "plan_niveau",
+      "real_mio": 0.0055,
+      "best_mio": 0.0055,
+      "beleg": "HH2027_T1 S. 375–492",
+      "text": "Abschreibung minus Sonderposten: Plan 2027 gegen Ist-Trend 2027, zählt nicht"
      },
      {
       "art": "fortschreibung",
-      "real_mio": 0.0109,
-      "best_mio": 0.0109,
+      "real_mio": -0.0033,
+      "best_mio": -0.0033,
       "beleg": "",
-      "text": "Abschreibung minus Sonderposten: Zuwachs wie Finanzplanung 2027–2030, kein eigener Beleg"
+      "text": "Übrige Kosten mit Schul-IT: Pfad nach Kostenarten gegen Trend, nicht belegt"
      },
      {
-      "art": "fortschreibung",
-      "real_mio": 0.0136,
-      "best_mio": 0.0136,
-      "beleg": "",
-      "text": "Übrige Kosten mit Schul-IT: Preise mit 3,5 % im Jahr ab Plan 2027, kein eigener Beleg"
+      "art": "plan_niveau",
+      "real_mio": 0.0169,
+      "best_mio": 0.0169,
+      "beleg": "HH2027_T1 S. 375–492",
+      "text": "Übrige Kosten mit Schul-IT: Plan 2027 gegen Ist-Trend 2027, zählt nicht"
      },
      {
       "art": "massnahme",
@@ -1487,14 +1607,14 @@
     }
    },
    "abweichung_trend": {
-    "trend_2032": 0.2848,
-    "trend_rechnung": "Linear aus Ist 2020 und 2025 der Schulgruppe ab Ist 2025, Sprünge abgezogen, je Kostengruppe nach dem Anteil am Pfad verteilt; Summe aus trend_teile. Nur als Gruppensumme bewerten, weil Unterhaltung 2027 von den Schulen zu 24321 wechselt",
+    "trend_2032": 0.3081,
+    "trend_rechnung": "Plan 2027 der Schulgruppe, danach fünf Jahre linear mit der Ist-Steigung 2020–2025 ohne Sprünge, je Kostengruppe nach dem Anteil am Pfad verteilt; Summe aus trend_teile. Nur als Gruppensumme bewerten, weil Unterhaltung 2027 von den Schulen zu 24321 wechselt",
     "trend_teile": {
      "bau": 0.0,
      "unterhalt": 0.0,
-     "energie": 0.052,
-     "abschreibung": 0.1076,
-     "uebrige_mit_schul_it": 0.1252
+     "energie": 0.0562,
+     "abschreibung": 0.1117,
+     "uebrige_mit_schul_it": 0.1402
     },
     "ist_ohne_personal": {
      "2020": 0.3118,
@@ -1503,32 +1623,46 @@
     "einmaleffekte": [],
     "posten": [
      {
-      "art": "entwicklung",
-      "real_mio": 0.0008,
-      "best_mio": 0.0008,
+      "art": "fortschreibung",
+      "real_mio": 0.0065,
+      "best_mio": 0.0065,
+      "beleg": "",
+      "text": "Heizung und Strom: Pfad nach Kostenarten gegen Trend, nicht belegt"
+     },
+     {
+      "art": "plan_niveau",
+      "real_mio": 0.0042,
+      "best_mio": 0.0042,
       "beleg": "HH2027_T1 S. 375–492, Heizung und Strom",
-      "text": "Heizung und Strom: Plan 2027 liegt über dem Trend"
+      "text": "Heizung und Strom: Plan 2027 gegen Ist-Trend 2027, zählt nicht"
      },
      {
       "art": "fortschreibung",
-      "real_mio": 0.0099,
-      "best_mio": 0.0099,
+      "real_mio": 0.004,
+      "best_mio": 0.004,
       "beleg": "",
-      "text": "Heizung und Strom: Preise mit 3,5 % im Jahr ab Plan 2027, kein eigener Beleg"
+      "text": "Abschreibung minus Sonderposten: Pfad nach Kostenarten gegen Trend, nicht belegt"
+     },
+     {
+      "art": "plan_niveau",
+      "real_mio": 0.0041,
+      "best_mio": 0.0041,
+      "beleg": "HH2027_T1 S. 375–492",
+      "text": "Abschreibung minus Sonderposten: Plan 2027 gegen Ist-Trend 2027, zählt nicht"
      },
      {
       "art": "fortschreibung",
-      "real_mio": 0.0081,
-      "best_mio": 0.0081,
+      "real_mio": -0.0029,
+      "best_mio": -0.0029,
       "beleg": "",
-      "text": "Abschreibung minus Sonderposten: Zuwachs wie Finanzplanung 2027–2030, kein eigener Beleg"
+      "text": "Übrige Kosten mit Schul-IT: Pfad nach Kostenarten gegen Trend, nicht belegt"
      },
      {
-      "art": "fortschreibung",
-      "real_mio": 0.012,
-      "best_mio": 0.012,
-      "beleg": "",
-      "text": "Übrige Kosten mit Schul-IT: Preise mit 3,5 % im Jahr ab Plan 2027, kein eigener Beleg"
+      "art": "plan_niveau",
+      "real_mio": 0.015,
+      "best_mio": 0.015,
+      "beleg": "HH2027_T1 S. 375–492",
+      "text": "Übrige Kosten mit Schul-IT: Plan 2027 gegen Ist-Trend 2027, zählt nicht"
      },
      {
       "art": "massnahme",
@@ -1562,14 +1696,14 @@
     }
    },
    "abweichung_trend": {
-    "trend_2032": 0.2901,
-    "trend_rechnung": "Linear aus Ist 2020 und 2025 der Schulgruppe ab Ist 2025, Sprünge abgezogen, je Kostengruppe nach dem Anteil am Pfad verteilt; Summe aus trend_teile. Nur als Gruppensumme bewerten, weil Unterhaltung 2027 von den Schulen zu 24321 wechselt",
+    "trend_2032": 0.314,
+    "trend_rechnung": "Plan 2027 der Schulgruppe, danach fünf Jahre linear mit der Ist-Steigung 2020–2025 ohne Sprünge, je Kostengruppe nach dem Anteil am Pfad verteilt; Summe aus trend_teile. Nur als Gruppensumme bewerten, weil Unterhaltung 2027 von den Schulen zu 24321 wechselt",
     "trend_teile": {
      "bau": 0.0,
      "unterhalt": 0.0,
-     "energie": 0.0534,
-     "abschreibung": 0.1061,
-     "uebrige_mit_schul_it": 0.1306
+     "energie": 0.0577,
+     "abschreibung": 0.1101,
+     "uebrige_mit_schul_it": 0.1462
     },
     "ist_ohne_personal": {
      "2020": 0.2883,
@@ -1578,32 +1712,46 @@
     "einmaleffekte": [],
     "posten": [
      {
-      "art": "entwicklung",
-      "real_mio": 0.0008,
-      "best_mio": 0.0008,
+      "art": "fortschreibung",
+      "real_mio": 0.0067,
+      "best_mio": 0.0067,
+      "beleg": "",
+      "text": "Heizung und Strom: Pfad nach Kostenarten gegen Trend, nicht belegt"
+     },
+     {
+      "art": "plan_niveau",
+      "real_mio": 0.0043,
+      "best_mio": 0.0043,
       "beleg": "HH2027_T1 S. 375–492, Heizung und Strom",
-      "text": "Heizung und Strom: Plan 2027 liegt über dem Trend"
+      "text": "Heizung und Strom: Plan 2027 gegen Ist-Trend 2027, zählt nicht"
      },
      {
       "art": "fortschreibung",
-      "real_mio": 0.0102,
-      "best_mio": 0.0102,
+      "real_mio": 0.0039,
+      "best_mio": 0.0039,
       "beleg": "",
-      "text": "Heizung und Strom: Preise mit 3,5 % im Jahr ab Plan 2027, kein eigener Beleg"
+      "text": "Abschreibung minus Sonderposten: Pfad nach Kostenarten gegen Trend, nicht belegt"
+     },
+     {
+      "art": "plan_niveau",
+      "real_mio": 0.004,
+      "best_mio": 0.004,
+      "beleg": "HH2027_T1 S. 375–492",
+      "text": "Abschreibung minus Sonderposten: Plan 2027 gegen Ist-Trend 2027, zählt nicht"
      },
      {
       "art": "fortschreibung",
-      "real_mio": 0.0079,
-      "best_mio": 0.0079,
+      "real_mio": -0.0031,
+      "best_mio": -0.0031,
       "beleg": "",
-      "text": "Abschreibung minus Sonderposten: Zuwachs wie Finanzplanung 2027–2030, kein eigener Beleg"
+      "text": "Übrige Kosten mit Schul-IT: Pfad nach Kostenarten gegen Trend, nicht belegt"
      },
      {
-      "art": "fortschreibung",
-      "real_mio": 0.0126,
-      "best_mio": 0.0126,
-      "beleg": "",
-      "text": "Übrige Kosten mit Schul-IT: Preise mit 3,5 % im Jahr ab Plan 2027, kein eigener Beleg"
+      "art": "plan_niveau",
+      "real_mio": 0.0156,
+      "best_mio": 0.0156,
+      "beleg": "HH2027_T1 S. 375–492",
+      "text": "Übrige Kosten mit Schul-IT: Plan 2027 gegen Ist-Trend 2027, zählt nicht"
      },
      {
       "art": "massnahme",
@@ -1637,14 +1785,14 @@
     }
    },
    "abweichung_trend": {
-    "trend_2032": 0.3849,
-    "trend_rechnung": "Linear aus Ist 2020 und 2025 der Schulgruppe ab Ist 2025, Sprünge abgezogen, je Kostengruppe nach dem Anteil am Pfad verteilt; Summe aus trend_teile. Nur als Gruppensumme bewerten, weil Unterhaltung 2027 von den Schulen zu 24321 wechselt",
+    "trend_2032": 0.4143,
+    "trend_rechnung": "Plan 2027 der Schulgruppe, danach fünf Jahre linear mit der Ist-Steigung 2020–2025 ohne Sprünge, je Kostengruppe nach dem Anteil am Pfad verteilt; Summe aus trend_teile. Nur als Gruppensumme bewerten, weil Unterhaltung 2027 von den Schulen zu 24321 wechselt",
     "trend_teile": {
      "bau": 0.0,
      "unterhalt": 0.0,
-     "energie": 0.1025,
-     "abschreibung": 0.1546,
-     "uebrige_mit_schul_it": 0.1278
+     "energie": 0.1107,
+     "abschreibung": 0.1605,
+     "uebrige_mit_schul_it": 0.1431
     },
     "ist_ohne_personal": {
      "2020": 0.2914,
@@ -1653,32 +1801,46 @@
     "einmaleffekte": [],
     "posten": [
      {
-      "art": "entwicklung",
-      "real_mio": 0.0015,
-      "best_mio": 0.0015,
+      "art": "fortschreibung",
+      "real_mio": 0.0128,
+      "best_mio": 0.0128,
+      "beleg": "",
+      "text": "Heizung und Strom: Pfad nach Kostenarten gegen Trend, nicht belegt"
+     },
+     {
+      "art": "plan_niveau",
+      "real_mio": 0.0083,
+      "best_mio": 0.0083,
       "beleg": "HH2027_T1 S. 375–492, Heizung und Strom",
-      "text": "Heizung und Strom: Plan 2027 liegt über dem Trend"
+      "text": "Heizung und Strom: Plan 2027 gegen Ist-Trend 2027, zählt nicht"
      },
      {
       "art": "fortschreibung",
-      "real_mio": 0.0195,
-      "best_mio": 0.0195,
+      "real_mio": 0.0057,
+      "best_mio": 0.0057,
       "beleg": "",
-      "text": "Heizung und Strom: Preise mit 3,5 % im Jahr ab Plan 2027, kein eigener Beleg"
+      "text": "Abschreibung minus Sonderposten: Pfad nach Kostenarten gegen Trend, nicht belegt"
+     },
+     {
+      "art": "plan_niveau",
+      "real_mio": 0.0059,
+      "best_mio": 0.0059,
+      "beleg": "HH2027_T1 S. 375–492",
+      "text": "Abschreibung minus Sonderposten: Plan 2027 gegen Ist-Trend 2027, zählt nicht"
      },
      {
       "art": "fortschreibung",
-      "real_mio": 0.0116,
-      "best_mio": 0.0116,
+      "real_mio": -0.003,
+      "best_mio": -0.003,
       "beleg": "",
-      "text": "Abschreibung minus Sonderposten: Zuwachs wie Finanzplanung 2027–2030, kein eigener Beleg"
+      "text": "Übrige Kosten mit Schul-IT: Pfad nach Kostenarten gegen Trend, nicht belegt"
      },
      {
-      "art": "fortschreibung",
-      "real_mio": 0.0123,
-      "best_mio": 0.0123,
-      "beleg": "",
-      "text": "Übrige Kosten mit Schul-IT: Preise mit 3,5 % im Jahr ab Plan 2027, kein eigener Beleg"
+      "art": "plan_niveau",
+      "real_mio": 0.0153,
+      "best_mio": 0.0153,
+      "beleg": "HH2027_T1 S. 375–492",
+      "text": "Übrige Kosten mit Schul-IT: Plan 2027 gegen Ist-Trend 2027, zählt nicht"
      },
      {
       "art": "massnahme",
@@ -1712,14 +1874,14 @@
     }
    },
    "abweichung_trend": {
-    "trend_2032": 0.5989,
-    "trend_rechnung": "Linear aus Ist 2020 und 2025 der Schulgruppe ab Ist 2025, Sprünge abgezogen, je Kostengruppe nach dem Anteil am Pfad verteilt; Summe aus trend_teile. Nur als Gruppensumme bewerten, weil Unterhaltung 2027 von den Schulen zu 24321 wechselt",
+    "trend_2032": 0.6442,
+    "trend_rechnung": "Plan 2027 der Schulgruppe, danach fünf Jahre linear mit der Ist-Steigung 2020–2025 ohne Sprünge, je Kostengruppe nach dem Anteil am Pfad verteilt; Summe aus trend_teile. Nur als Gruppensumme bewerten, weil Unterhaltung 2027 von den Schulen zu 24321 wechselt",
     "trend_teile": {
      "bau": 0.0,
      "unterhalt": 0.0,
-     "energie": 0.0804,
-     "abschreibung": 0.2853,
-     "uebrige_mit_schul_it": 0.2332
+     "energie": 0.0869,
+     "abschreibung": 0.2962,
+     "uebrige_mit_schul_it": 0.2611
     },
     "ist_ohne_personal": {
      "2020": 0.5546,
@@ -1728,32 +1890,46 @@
     "einmaleffekte": [],
     "posten": [
      {
-      "art": "entwicklung",
-      "real_mio": 0.0012,
-      "best_mio": 0.0012,
+      "art": "fortschreibung",
+      "real_mio": 0.01,
+      "best_mio": 0.01,
+      "beleg": "",
+      "text": "Heizung und Strom: Pfad nach Kostenarten gegen Trend, nicht belegt"
+     },
+     {
+      "art": "plan_niveau",
+      "real_mio": 0.0065,
+      "best_mio": 0.0065,
       "beleg": "HH2027_T1 S. 375–492, Heizung und Strom",
-      "text": "Heizung und Strom: Plan 2027 liegt über dem Trend"
+      "text": "Heizung und Strom: Plan 2027 gegen Ist-Trend 2027, zählt nicht"
      },
      {
       "art": "fortschreibung",
-      "real_mio": 0.0153,
-      "best_mio": 0.0153,
+      "real_mio": 0.0105,
+      "best_mio": 0.0105,
       "beleg": "",
-      "text": "Heizung und Strom: Preise mit 3,5 % im Jahr ab Plan 2027, kein eigener Beleg"
+      "text": "Abschreibung minus Sonderposten: Pfad nach Kostenarten gegen Trend, nicht belegt"
+     },
+     {
+      "art": "plan_niveau",
+      "real_mio": 0.0108,
+      "best_mio": 0.0108,
+      "beleg": "HH2027_T1 S. 375–492",
+      "text": "Abschreibung minus Sonderposten: Plan 2027 gegen Ist-Trend 2027, zählt nicht"
      },
      {
       "art": "fortschreibung",
-      "real_mio": 0.0214,
-      "best_mio": 0.0214,
+      "real_mio": -0.0055,
+      "best_mio": -0.0055,
       "beleg": "",
-      "text": "Abschreibung minus Sonderposten: Zuwachs wie Finanzplanung 2027–2030, kein eigener Beleg"
+      "text": "Übrige Kosten mit Schul-IT: Pfad nach Kostenarten gegen Trend, nicht belegt"
      },
      {
-      "art": "fortschreibung",
-      "real_mio": 0.0224,
-      "best_mio": 0.0224,
-      "beleg": "",
-      "text": "Übrige Kosten mit Schul-IT: Preise mit 3,5 % im Jahr ab Plan 2027, kein eigener Beleg"
+      "art": "plan_niveau",
+      "real_mio": 0.0279,
+      "best_mio": 0.0279,
+      "beleg": "HH2027_T1 S. 375–492",
+      "text": "Übrige Kosten mit Schul-IT: Plan 2027 gegen Ist-Trend 2027, zählt nicht"
      },
      {
       "art": "massnahme",
@@ -1787,14 +1963,14 @@
     }
    },
    "abweichung_trend": {
-    "trend_2032": 0.6537,
-    "trend_rechnung": "Linear aus Ist 2020 und 2025 der Schulgruppe ab Ist 2025, Sprünge abgezogen, je Kostengruppe nach dem Anteil am Pfad verteilt; Summe aus trend_teile. Nur als Gruppensumme bewerten, weil Unterhaltung 2027 von den Schulen zu 24321 wechselt",
+    "trend_2032": 0.7032,
+    "trend_rechnung": "Plan 2027 der Schulgruppe, danach fünf Jahre linear mit der Ist-Steigung 2020–2025 ohne Sprünge, je Kostengruppe nach dem Anteil am Pfad verteilt; Summe aus trend_teile. Nur als Gruppensumme bewerten, weil Unterhaltung 2027 von den Schulen zu 24321 wechselt",
     "trend_teile": {
      "bau": 0.0,
      "unterhalt": 0.0,
-     "energie": 0.1358,
-     "abschreibung": 0.2867,
-     "uebrige_mit_schul_it": 0.2312
+     "energie": 0.1467,
+     "abschreibung": 0.2976,
+     "uebrige_mit_schul_it": 0.2589
     },
     "ist_ohne_personal": {
      "2020": 0.6557,
@@ -1803,32 +1979,46 @@
     "einmaleffekte": [],
     "posten": [
      {
-      "art": "entwicklung",
-      "real_mio": 0.002,
-      "best_mio": 0.002,
+      "art": "fortschreibung",
+      "real_mio": 0.0169,
+      "best_mio": 0.0169,
+      "beleg": "",
+      "text": "Heizung und Strom: Pfad nach Kostenarten gegen Trend, nicht belegt"
+     },
+     {
+      "art": "plan_niveau",
+      "real_mio": 0.0109,
+      "best_mio": 0.0109,
       "beleg": "HH2027_T1 S. 375–492, Heizung und Strom",
-      "text": "Heizung und Strom: Plan 2027 liegt über dem Trend"
+      "text": "Heizung und Strom: Plan 2027 gegen Ist-Trend 2027, zählt nicht"
      },
      {
       "art": "fortschreibung",
-      "real_mio": 0.0259,
-      "best_mio": 0.0259,
+      "real_mio": 0.0106,
+      "best_mio": 0.0106,
       "beleg": "",
-      "text": "Heizung und Strom: Preise mit 3,5 % im Jahr ab Plan 2027, kein eigener Beleg"
+      "text": "Abschreibung minus Sonderposten: Pfad nach Kostenarten gegen Trend, nicht belegt"
+     },
+     {
+      "art": "plan_niveau",
+      "real_mio": 0.0109,
+      "best_mio": 0.0109,
+      "beleg": "HH2027_T1 S. 375–492",
+      "text": "Abschreibung minus Sonderposten: Plan 2027 gegen Ist-Trend 2027, zählt nicht"
      },
      {
       "art": "fortschreibung",
-      "real_mio": 0.0215,
-      "best_mio": 0.0215,
+      "real_mio": -0.0054,
+      "best_mio": -0.0054,
       "beleg": "",
-      "text": "Abschreibung minus Sonderposten: Zuwachs wie Finanzplanung 2027–2030, kein eigener Beleg"
+      "text": "Übrige Kosten mit Schul-IT: Pfad nach Kostenarten gegen Trend, nicht belegt"
      },
      {
-      "art": "fortschreibung",
-      "real_mio": 0.0222,
-      "best_mio": 0.0222,
-      "beleg": "",
-      "text": "Übrige Kosten mit Schul-IT: Preise mit 3,5 % im Jahr ab Plan 2027, kein eigener Beleg"
+      "art": "plan_niveau",
+      "real_mio": 0.0277,
+      "best_mio": 0.0277,
+      "beleg": "HH2027_T1 S. 375–492",
+      "text": "Übrige Kosten mit Schul-IT: Plan 2027 gegen Ist-Trend 2027, zählt nicht"
      },
      {
       "art": "massnahme",
@@ -1862,14 +2052,14 @@
     }
    },
    "abweichung_trend": {
-    "trend_2032": 0.3913,
-    "trend_rechnung": "Linear aus Ist 2020 und 2025 der Schulgruppe ab Ist 2025, Sprünge abgezogen, je Kostengruppe nach dem Anteil am Pfad verteilt; Summe aus trend_teile. Nur als Gruppensumme bewerten, weil Unterhaltung 2027 von den Schulen zu 24321 wechselt",
+    "trend_2032": 0.4272,
+    "trend_rechnung": "Plan 2027 der Schulgruppe, danach fünf Jahre linear mit der Ist-Steigung 2020–2025 ohne Sprünge, je Kostengruppe nach dem Anteil am Pfad verteilt; Summe aus trend_teile. Nur als Gruppensumme bewerten, weil Unterhaltung 2027 von den Schulen zu 24321 wechselt",
     "trend_teile": {
      "bau": 0.0,
      "unterhalt": 0.0,
-     "energie": 0.0807,
-     "abschreibung": 0.096,
-     "uebrige_mit_schul_it": 0.2146
+     "energie": 0.0872,
+     "abschreibung": 0.0997,
+     "uebrige_mit_schul_it": 0.2403
     },
     "ist_ohne_personal": {
      "2020": 0.3573,
@@ -1878,32 +2068,46 @@
     "einmaleffekte": [],
     "posten": [
      {
-      "art": "entwicklung",
-      "real_mio": 0.0012,
-      "best_mio": 0.0012,
+      "art": "fortschreibung",
+      "real_mio": 0.0101,
+      "best_mio": 0.0101,
+      "beleg": "",
+      "text": "Heizung und Strom: Pfad nach Kostenarten gegen Trend, nicht belegt"
+     },
+     {
+      "art": "plan_niveau",
+      "real_mio": 0.0065,
+      "best_mio": 0.0065,
       "beleg": "HH2027_T1 S. 375–492, Heizung und Strom",
-      "text": "Heizung und Strom: Plan 2027 liegt über dem Trend"
+      "text": "Heizung und Strom: Plan 2027 gegen Ist-Trend 2027, zählt nicht"
      },
      {
       "art": "fortschreibung",
-      "real_mio": 0.0154,
-      "best_mio": 0.0154,
+      "real_mio": 0.0035,
+      "best_mio": 0.0035,
       "beleg": "",
-      "text": "Heizung und Strom: Preise mit 3,5 % im Jahr ab Plan 2027, kein eigener Beleg"
+      "text": "Abschreibung minus Sonderposten: Pfad nach Kostenarten gegen Trend, nicht belegt"
+     },
+     {
+      "art": "plan_niveau",
+      "real_mio": 0.0036,
+      "best_mio": 0.0036,
+      "beleg": "HH2027_T1 S. 375–492",
+      "text": "Abschreibung minus Sonderposten: Plan 2027 gegen Ist-Trend 2027, zählt nicht"
      },
      {
       "art": "fortschreibung",
-      "real_mio": 0.0072,
-      "best_mio": 0.0072,
+      "real_mio": -0.0051,
+      "best_mio": -0.0051,
       "beleg": "",
-      "text": "Abschreibung minus Sonderposten: Zuwachs wie Finanzplanung 2027–2030, kein eigener Beleg"
+      "text": "Übrige Kosten mit Schul-IT: Pfad nach Kostenarten gegen Trend, nicht belegt"
      },
      {
-      "art": "fortschreibung",
-      "real_mio": 0.0207,
-      "best_mio": 0.0207,
-      "beleg": "",
-      "text": "Übrige Kosten mit Schul-IT: Preise mit 3,5 % im Jahr ab Plan 2027, kein eigener Beleg"
+      "art": "plan_niveau",
+      "real_mio": 0.0257,
+      "best_mio": 0.0257,
+      "beleg": "HH2027_T1 S. 375–492",
+      "text": "Übrige Kosten mit Schul-IT: Plan 2027 gegen Ist-Trend 2027, zählt nicht"
      },
      {
       "art": "massnahme",
@@ -1937,14 +2141,14 @@
     }
    },
    "abweichung_trend": {
-    "trend_2032": 1.1791,
-    "trend_rechnung": "Linear aus Ist 2020 und 2025 der Schulgruppe ab Ist 2025, Sprünge abgezogen, je Kostengruppe nach dem Anteil am Pfad verteilt; Summe aus trend_teile. Nur als Gruppensumme bewerten, weil Unterhaltung 2027 von den Schulen zu 24321 wechselt",
+    "trend_2032": 1.2588,
+    "trend_rechnung": "Plan 2027 der Schulgruppe, danach fünf Jahre linear mit der Ist-Steigung 2020–2025 ohne Sprünge, je Kostengruppe nach dem Anteil am Pfad verteilt; Summe aus trend_teile. Nur als Gruppensumme bewerten, weil Unterhaltung 2027 von den Schulen zu 24321 wechselt",
     "trend_teile": {
      "bau": 0.0,
      "unterhalt": 0.0,
-     "energie": 0.2144,
-     "abschreibung": 0.6487,
-     "uebrige_mit_schul_it": 0.316
+     "energie": 0.2317,
+     "abschreibung": 0.6733,
+     "uebrige_mit_schul_it": 0.3538
     },
     "ist_ohne_personal": {
      "2020": 1.2622,
@@ -1953,32 +2157,46 @@
     "einmaleffekte": [],
     "posten": [
      {
-      "art": "entwicklung",
-      "real_mio": 0.0032,
-      "best_mio": 0.0032,
+      "art": "fortschreibung",
+      "real_mio": 0.0267,
+      "best_mio": 0.0267,
+      "beleg": "",
+      "text": "Heizung und Strom: Pfad nach Kostenarten gegen Trend, nicht belegt"
+     },
+     {
+      "art": "plan_niveau",
+      "real_mio": 0.0173,
+      "best_mio": 0.0173,
       "beleg": "HH2027_T1 S. 375–492, Heizung und Strom",
-      "text": "Heizung und Strom: Plan 2027 liegt über dem Trend"
+      "text": "Heizung und Strom: Plan 2027 gegen Ist-Trend 2027, zählt nicht"
      },
      {
       "art": "fortschreibung",
-      "real_mio": 0.0408,
-      "best_mio": 0.0408,
+      "real_mio": 0.024,
+      "best_mio": 0.024,
       "beleg": "",
-      "text": "Heizung und Strom: Preise mit 3,5 % im Jahr ab Plan 2027, kein eigener Beleg"
+      "text": "Abschreibung minus Sonderposten: Pfad nach Kostenarten gegen Trend, nicht belegt"
+     },
+     {
+      "art": "plan_niveau",
+      "real_mio": 0.0246,
+      "best_mio": 0.0246,
+      "beleg": "HH2027_T1 S. 375–492",
+      "text": "Abschreibung minus Sonderposten: Plan 2027 gegen Ist-Trend 2027, zählt nicht"
      },
      {
       "art": "fortschreibung",
-      "real_mio": 0.0486,
-      "best_mio": 0.0486,
+      "real_mio": -0.0074,
+      "best_mio": -0.0074,
       "beleg": "",
-      "text": "Abschreibung minus Sonderposten: Zuwachs wie Finanzplanung 2027–2030, kein eigener Beleg"
+      "text": "Übrige Kosten mit Schul-IT: Pfad nach Kostenarten gegen Trend, nicht belegt"
      },
      {
-      "art": "fortschreibung",
-      "real_mio": 0.0304,
-      "best_mio": 0.0304,
-      "beleg": "",
-      "text": "Übrige Kosten mit Schul-IT: Preise mit 3,5 % im Jahr ab Plan 2027, kein eigener Beleg"
+      "art": "plan_niveau",
+      "real_mio": 0.0378,
+      "best_mio": 0.0378,
+      "beleg": "HH2027_T1 S. 375–492",
+      "text": "Übrige Kosten mit Schul-IT: Plan 2027 gegen Ist-Trend 2027, zählt nicht"
      },
      {
       "art": "massnahme",
@@ -2012,14 +2230,14 @@
     }
    },
    "abweichung_trend": {
-    "trend_2032": 0.597,
-    "trend_rechnung": "Linear aus Ist 2020 und 2025 der Schulgruppe ab Ist 2025, Sprünge abgezogen, je Kostengruppe nach dem Anteil am Pfad verteilt; Summe aus trend_teile. Nur als Gruppensumme bewerten, weil Unterhaltung 2027 von den Schulen zu 24321 wechselt",
+    "trend_2032": 0.653,
+    "trend_rechnung": "Plan 2027 der Schulgruppe, danach fünf Jahre linear mit der Ist-Steigung 2020–2025 ohne Sprünge, je Kostengruppe nach dem Anteil am Pfad verteilt; Summe aus trend_teile. Nur als Gruppensumme bewerten, weil Unterhaltung 2027 von den Schulen zu 24321 wechselt",
     "trend_teile": {
      "bau": 0.0,
      "unterhalt": 0.0,
-     "energie": 0.1088,
-     "abschreibung": 0.1382,
-     "uebrige_mit_schul_it": 0.35
+     "energie": 0.1176,
+     "abschreibung": 0.1435,
+     "uebrige_mit_schul_it": 0.3919
     },
     "ist_ohne_personal": {
      "2020": 0.2822,
@@ -2028,32 +2246,46 @@
     "einmaleffekte": [],
     "posten": [
      {
-      "art": "entwicklung",
-      "real_mio": 0.0016,
-      "best_mio": 0.0016,
+      "art": "fortschreibung",
+      "real_mio": 0.0136,
+      "best_mio": 0.0136,
+      "beleg": "",
+      "text": "Heizung und Strom: Pfad nach Kostenarten gegen Trend, nicht belegt"
+     },
+     {
+      "art": "plan_niveau",
+      "real_mio": 0.0088,
+      "best_mio": 0.0088,
       "beleg": "HH2027_T1 S. 375–492, Heizung und Strom",
-      "text": "Heizung und Strom: Plan 2027 liegt über dem Trend"
+      "text": "Heizung und Strom: Plan 2027 gegen Ist-Trend 2027, zählt nicht"
      },
      {
       "art": "fortschreibung",
-      "real_mio": 0.0207,
-      "best_mio": 0.0207,
+      "real_mio": 0.0051,
+      "best_mio": 0.0051,
       "beleg": "",
-      "text": "Heizung und Strom: Preise mit 3,5 % im Jahr ab Plan 2027, kein eigener Beleg"
+      "text": "Abschreibung minus Sonderposten: Pfad nach Kostenarten gegen Trend, nicht belegt"
+     },
+     {
+      "art": "plan_niveau",
+      "real_mio": 0.0053,
+      "best_mio": 0.0053,
+      "beleg": "HH2027_T1 S. 375–492",
+      "text": "Abschreibung minus Sonderposten: Plan 2027 gegen Ist-Trend 2027, zählt nicht"
      },
      {
       "art": "fortschreibung",
-      "real_mio": 0.0104,
-      "best_mio": 0.0104,
+      "real_mio": -0.0082,
+      "best_mio": -0.0082,
       "beleg": "",
-      "text": "Abschreibung minus Sonderposten: Zuwachs wie Finanzplanung 2027–2030, kein eigener Beleg"
+      "text": "Übrige Kosten mit Schul-IT: Pfad nach Kostenarten gegen Trend, nicht belegt"
      },
      {
-      "art": "fortschreibung",
-      "real_mio": 0.0337,
-      "best_mio": 0.0337,
-      "beleg": "",
-      "text": "Übrige Kosten mit Schul-IT: Preise mit 3,5 % im Jahr ab Plan 2027, kein eigener Beleg"
+      "art": "plan_niveau",
+      "real_mio": 0.0419,
+      "best_mio": 0.0419,
+      "beleg": "HH2027_T1 S. 375–492",
+      "text": "Übrige Kosten mit Schul-IT: Plan 2027 gegen Ist-Trend 2027, zählt nicht"
      },
      {
       "art": "massnahme",
@@ -2087,14 +2319,14 @@
     }
    },
    "abweichung_trend": {
-    "trend_2032": 0.4142,
-    "trend_rechnung": "Linear aus Ist 2020 und 2025 der Schulgruppe ab Ist 2025, Sprünge abgezogen, je Kostengruppe nach dem Anteil am Pfad verteilt; Summe aus trend_teile. Nur als Gruppensumme bewerten, weil Unterhaltung 2027 von den Schulen zu 24321 wechselt",
+    "trend_2032": 0.4462,
+    "trend_rechnung": "Plan 2027 der Schulgruppe, danach fünf Jahre linear mit der Ist-Steigung 2020–2025 ohne Sprünge, je Kostengruppe nach dem Anteil am Pfad verteilt; Summe aus trend_teile. Nur als Gruppensumme bewerten, weil Unterhaltung 2027 von den Schulen zu 24321 wechselt",
     "trend_teile": {
      "bau": 0.0,
      "unterhalt": 0.0,
-     "energie": 0.063,
-     "abschreibung": 0.1844,
-     "uebrige_mit_schul_it": 0.1668
+     "energie": 0.068,
+     "abschreibung": 0.1914,
+     "uebrige_mit_schul_it": 0.1868
     },
     "ist_ohne_personal": {
      "2020": 0.3097,
@@ -2103,32 +2335,46 @@
     "einmaleffekte": [],
     "posten": [
      {
-      "art": "entwicklung",
-      "real_mio": 0.0009,
-      "best_mio": 0.0009,
+      "art": "fortschreibung",
+      "real_mio": 0.0079,
+      "best_mio": 0.0079,
+      "beleg": "",
+      "text": "Heizung und Strom: Pfad nach Kostenarten gegen Trend, nicht belegt"
+     },
+     {
+      "art": "plan_niveau",
+      "real_mio": 0.0051,
+      "best_mio": 0.0051,
       "beleg": "HH2027_T1 S. 375–492, Heizung und Strom",
-      "text": "Heizung und Strom: Plan 2027 liegt über dem Trend"
+      "text": "Heizung und Strom: Plan 2027 gegen Ist-Trend 2027, zählt nicht"
      },
      {
       "art": "fortschreibung",
-      "real_mio": 0.012,
-      "best_mio": 0.012,
+      "real_mio": 0.0068,
+      "best_mio": 0.0068,
       "beleg": "",
-      "text": "Heizung und Strom: Preise mit 3,5 % im Jahr ab Plan 2027, kein eigener Beleg"
+      "text": "Abschreibung minus Sonderposten: Pfad nach Kostenarten gegen Trend, nicht belegt"
+     },
+     {
+      "art": "plan_niveau",
+      "real_mio": 0.007,
+      "best_mio": 0.007,
+      "beleg": "HH2027_T1 S. 375–492",
+      "text": "Abschreibung minus Sonderposten: Plan 2027 gegen Ist-Trend 2027, zählt nicht"
      },
      {
       "art": "fortschreibung",
-      "real_mio": 0.0138,
-      "best_mio": 0.0138,
+      "real_mio": -0.0039,
+      "best_mio": -0.0039,
       "beleg": "",
-      "text": "Abschreibung minus Sonderposten: Zuwachs wie Finanzplanung 2027–2030, kein eigener Beleg"
+      "text": "Übrige Kosten mit Schul-IT: Pfad nach Kostenarten gegen Trend, nicht belegt"
      },
      {
-      "art": "fortschreibung",
-      "real_mio": 0.0161,
-      "best_mio": 0.0161,
-      "beleg": "",
-      "text": "Übrige Kosten mit Schul-IT: Preise mit 3,5 % im Jahr ab Plan 2027, kein eigener Beleg"
+      "art": "plan_niveau",
+      "real_mio": 0.02,
+      "best_mio": 0.02,
+      "beleg": "HH2027_T1 S. 375–492",
+      "text": "Übrige Kosten mit Schul-IT: Plan 2027 gegen Ist-Trend 2027, zählt nicht"
      },
      {
       "art": "massnahme",
@@ -2162,14 +2408,14 @@
     }
    },
    "abweichung_trend": {
-    "trend_2032": 0.3246,
-    "trend_rechnung": "Linear aus Ist 2020 und 2025 der Schulgruppe ab Ist 2025, Sprünge abgezogen, je Kostengruppe nach dem Anteil am Pfad verteilt; Summe aus trend_teile. Nur als Gruppensumme bewerten, weil Unterhaltung 2027 von den Schulen zu 24321 wechselt",
+    "trend_2032": 0.3517,
+    "trend_rechnung": "Plan 2027 der Schulgruppe, danach fünf Jahre linear mit der Ist-Steigung 2020–2025 ohne Sprünge, je Kostengruppe nach dem Anteil am Pfad verteilt; Summe aus trend_teile. Nur als Gruppensumme bewerten, weil Unterhaltung 2027 von den Schulen zu 24321 wechselt",
     "trend_teile": {
      "bau": 0.0,
      "unterhalt": 0.0,
-     "energie": 0.0973,
-     "abschreibung": 0.0981,
-     "uebrige_mit_schul_it": 0.1292
+     "energie": 0.1051,
+     "abschreibung": 0.1019,
+     "uebrige_mit_schul_it": 0.1447
     },
     "ist_ohne_personal": {
      "2020": 0.2344,
@@ -2178,32 +2424,46 @@
     "einmaleffekte": [],
     "posten": [
      {
-      "art": "entwicklung",
-      "real_mio": 0.0014,
-      "best_mio": 0.0014,
+      "art": "fortschreibung",
+      "real_mio": 0.0121,
+      "best_mio": 0.0121,
+      "beleg": "",
+      "text": "Heizung und Strom: Pfad nach Kostenarten gegen Trend, nicht belegt"
+     },
+     {
+      "art": "plan_niveau",
+      "real_mio": 0.0078,
+      "best_mio": 0.0078,
       "beleg": "HH2027_T1 S. 375–492, Heizung und Strom",
-      "text": "Heizung und Strom: Plan 2027 liegt über dem Trend"
+      "text": "Heizung und Strom: Plan 2027 gegen Ist-Trend 2027, zählt nicht"
      },
      {
       "art": "fortschreibung",
-      "real_mio": 0.0185,
-      "best_mio": 0.0185,
+      "real_mio": 0.0036,
+      "best_mio": 0.0036,
       "beleg": "",
-      "text": "Heizung und Strom: Preise mit 3,5 % im Jahr ab Plan 2027, kein eigener Beleg"
+      "text": "Abschreibung minus Sonderposten: Pfad nach Kostenarten gegen Trend, nicht belegt"
+     },
+     {
+      "art": "plan_niveau",
+      "real_mio": 0.0037,
+      "best_mio": 0.0037,
+      "beleg": "HH2027_T1 S. 375–492",
+      "text": "Abschreibung minus Sonderposten: Plan 2027 gegen Ist-Trend 2027, zählt nicht"
      },
      {
       "art": "fortschreibung",
-      "real_mio": 0.0074,
-      "best_mio": 0.0074,
+      "real_mio": -0.003,
+      "best_mio": -0.003,
       "beleg": "",
-      "text": "Abschreibung minus Sonderposten: Zuwachs wie Finanzplanung 2027–2030, kein eigener Beleg"
+      "text": "Übrige Kosten mit Schul-IT: Pfad nach Kostenarten gegen Trend, nicht belegt"
      },
      {
-      "art": "fortschreibung",
-      "real_mio": 0.0124,
-      "best_mio": 0.0124,
-      "beleg": "",
-      "text": "Übrige Kosten mit Schul-IT: Preise mit 3,5 % im Jahr ab Plan 2027, kein eigener Beleg"
+      "art": "plan_niveau",
+      "real_mio": 0.0155,
+      "best_mio": 0.0155,
+      "beleg": "HH2027_T1 S. 375–492",
+      "text": "Übrige Kosten mit Schul-IT: Plan 2027 gegen Ist-Trend 2027, zählt nicht"
      },
      {
       "art": "massnahme",
@@ -2237,14 +2497,14 @@
     }
    },
    "abweichung_trend": {
-    "trend_2032": 0.3647,
-    "trend_rechnung": "Linear aus Ist 2020 und 2025 der Schulgruppe ab Ist 2025, Sprünge abgezogen, je Kostengruppe nach dem Anteil am Pfad verteilt; Summe aus trend_teile. Nur als Gruppensumme bewerten, weil Unterhaltung 2027 von den Schulen zu 24321 wechselt",
+    "trend_2032": 0.3911,
+    "trend_rechnung": "Plan 2027 der Schulgruppe, danach fünf Jahre linear mit der Ist-Steigung 2020–2025 ohne Sprünge, je Kostengruppe nach dem Anteil am Pfad verteilt; Summe aus trend_teile. Nur als Gruppensumme bewerten, weil Unterhaltung 2027 von den Schulen zu 24321 wechselt",
     "trend_teile": {
      "bau": 0.0,
      "unterhalt": 0.0,
-     "energie": 0.0934,
-     "abschreibung": 0.1666,
-     "uebrige_mit_schul_it": 0.1047
+     "energie": 0.1009,
+     "abschreibung": 0.1729,
+     "uebrige_mit_schul_it": 0.1173
     },
     "ist_ohne_personal": {
      "2020": 0.157,
@@ -2253,32 +2513,46 @@
     "einmaleffekte": [],
     "posten": [
      {
-      "art": "entwicklung",
-      "real_mio": 0.0014,
-      "best_mio": 0.0014,
-      "beleg": "HH2027_T1 S. 375–492, Heizung und Strom",
-      "text": "Heizung und Strom: Plan 2027 liegt über dem Trend"
-     },
-     {
       "art": "fortschreibung",
-      "real_mio": 0.0178,
-      "best_mio": 0.0178,
+      "real_mio": 0.0117,
+      "best_mio": 0.0117,
       "beleg": "",
-      "text": "Heizung und Strom: Preise mit 3,5 % im Jahr ab Plan 2027, kein eigener Beleg"
+      "text": "Heizung und Strom: Pfad nach Kostenarten gegen Trend, nicht belegt"
+     },
+     {
+      "art": "plan_niveau",
+      "real_mio": 0.0075,
+      "best_mio": 0.0075,
+      "beleg": "HH2027_T1 S. 375–492, Heizung und Strom",
+      "text": "Heizung und Strom: Plan 2027 gegen Ist-Trend 2027, zählt nicht"
      },
      {
       "art": "fortschreibung",
+      "real_mio": 0.0062,
+      "best_mio": 0.0062,
+      "beleg": "",
+      "text": "Abschreibung minus Sonderposten: Pfad nach Kostenarten gegen Trend, nicht belegt"
+     },
+     {
+      "art": "plan_niveau",
+      "real_mio": 0.0063,
+      "best_mio": 0.0063,
+      "beleg": "HH2027_T1 S. 375–492",
+      "text": "Abschreibung minus Sonderposten: Plan 2027 gegen Ist-Trend 2027, zählt nicht"
+     },
+     {
+      "art": "fortschreibung",
+      "real_mio": -0.0025,
+      "best_mio": -0.0025,
+      "beleg": "",
+      "text": "Übrige Kosten mit Schul-IT: Pfad nach Kostenarten gegen Trend, nicht belegt"
+     },
+     {
+      "art": "plan_niveau",
       "real_mio": 0.0125,
       "best_mio": 0.0125,
-      "beleg": "",
-      "text": "Abschreibung minus Sonderposten: Zuwachs wie Finanzplanung 2027–2030, kein eigener Beleg"
-     },
-     {
-      "art": "fortschreibung",
-      "real_mio": 0.0101,
-      "best_mio": 0.0101,
-      "beleg": "",
-      "text": "Übrige Kosten mit Schul-IT: Preise mit 3,5 % im Jahr ab Plan 2027, kein eigener Beleg"
+      "beleg": "HH2027_T1 S. 375–492",
+      "text": "Übrige Kosten mit Schul-IT: Plan 2027 gegen Ist-Trend 2027, zählt nicht"
      },
      {
       "art": "massnahme",
@@ -2312,14 +2586,14 @@
     }
    },
    "abweichung_trend": {
-    "trend_2032": 0.1776,
-    "trend_rechnung": "Linear aus Ist 2020 und 2025 der Schulgruppe ab Ist 2025, Sprünge abgezogen, je Kostengruppe nach dem Anteil am Pfad verteilt; Summe aus trend_teile. Nur als Gruppensumme bewerten, weil Unterhaltung 2027 von den Schulen zu 24321 wechselt",
+    "trend_2032": 0.1887,
+    "trend_rechnung": "Plan 2027 der Schulgruppe, danach fünf Jahre linear mit der Ist-Steigung 2020–2025 ohne Sprünge, je Kostengruppe nach dem Anteil am Pfad verteilt; Summe aus trend_teile. Nur als Gruppensumme bewerten, weil Unterhaltung 2027 von den Schulen zu 24321 wechselt",
     "trend_teile": {
      "bau": 0.0,
      "unterhalt": 0.0,
-     "energie": 0.0397,
-     "abschreibung": 0.1063,
-     "uebrige_mit_schul_it": 0.0316
+     "energie": 0.0429,
+     "abschreibung": 0.1104,
+     "uebrige_mit_schul_it": 0.0354
     },
     "ist_ohne_personal": {
      "2020": 0.1254,
@@ -2328,32 +2602,46 @@
     "einmaleffekte": [],
     "posten": [
      {
-      "art": "entwicklung",
-      "real_mio": 0.0006,
-      "best_mio": 0.0006,
+      "art": "fortschreibung",
+      "real_mio": 0.005,
+      "best_mio": 0.005,
+      "beleg": "",
+      "text": "Heizung und Strom: Pfad nach Kostenarten gegen Trend, nicht belegt"
+     },
+     {
+      "art": "plan_niveau",
+      "real_mio": 0.0032,
+      "best_mio": 0.0032,
       "beleg": "HH2027_T1 S. 375–492, Heizung und Strom",
-      "text": "Heizung und Strom: Plan 2027 liegt über dem Trend"
+      "text": "Heizung und Strom: Plan 2027 gegen Ist-Trend 2027, zählt nicht"
      },
      {
       "art": "fortschreibung",
-      "real_mio": 0.0076,
-      "best_mio": 0.0076,
+      "real_mio": 0.0039,
+      "best_mio": 0.0039,
       "beleg": "",
-      "text": "Heizung und Strom: Preise mit 3,5 % im Jahr ab Plan 2027, kein eigener Beleg"
+      "text": "Abschreibung minus Sonderposten: Pfad nach Kostenarten gegen Trend, nicht belegt"
+     },
+     {
+      "art": "plan_niveau",
+      "real_mio": 0.004,
+      "best_mio": 0.004,
+      "beleg": "HH2027_T1 S. 375–492",
+      "text": "Abschreibung minus Sonderposten: Plan 2027 gegen Ist-Trend 2027, zählt nicht"
      },
      {
       "art": "fortschreibung",
-      "real_mio": 0.008,
-      "best_mio": 0.008,
+      "real_mio": -0.0007,
+      "best_mio": -0.0007,
       "beleg": "",
-      "text": "Abschreibung minus Sonderposten: Zuwachs wie Finanzplanung 2027–2030, kein eigener Beleg"
+      "text": "Übrige Kosten mit Schul-IT: Pfad nach Kostenarten gegen Trend, nicht belegt"
      },
      {
-      "art": "fortschreibung",
-      "real_mio": 0.003,
-      "best_mio": 0.003,
-      "beleg": "",
-      "text": "Übrige Kosten mit Schul-IT: Preise mit 3,5 % im Jahr ab Plan 2027, kein eigener Beleg"
+      "art": "plan_niveau",
+      "real_mio": 0.0038,
+      "best_mio": 0.0038,
+      "beleg": "HH2027_T1 S. 375–492",
+      "text": "Übrige Kosten mit Schul-IT: Plan 2027 gegen Ist-Trend 2027, zählt nicht"
      },
      {
       "art": "massnahme",
@@ -2387,14 +2675,14 @@
     }
    },
    "abweichung_trend": {
-    "trend_2032": 0.4862,
-    "trend_rechnung": "Linear aus Ist 2020 und 2025 der Schulgruppe ab Ist 2025, Sprünge abgezogen, je Kostengruppe nach dem Anteil am Pfad verteilt; Summe aus trend_teile. Nur als Gruppensumme bewerten, weil Unterhaltung 2027 von den Schulen zu 24321 wechselt",
+    "trend_2032": 0.5305,
+    "trend_rechnung": "Plan 2027 der Schulgruppe, danach fünf Jahre linear mit der Ist-Steigung 2020–2025 ohne Sprünge, je Kostengruppe nach dem Anteil am Pfad verteilt; Summe aus trend_teile. Nur als Gruppensumme bewerten, weil Unterhaltung 2027 von den Schulen zu 24321 wechselt",
     "trend_teile": {
      "bau": 0.0,
      "unterhalt": 0.0,
-     "energie": 0.12,
-     "abschreibung": 0.1139,
-     "uebrige_mit_schul_it": 0.2523
+     "energie": 0.1297,
+     "abschreibung": 0.1183,
+     "uebrige_mit_schul_it": 0.2825
     },
     "ist_ohne_personal": {
      "2020": 0.3316,
@@ -2403,32 +2691,46 @@
     "einmaleffekte": [],
     "posten": [
      {
-      "art": "entwicklung",
-      "real_mio": 0.0018,
-      "best_mio": 0.0018,
+      "art": "fortschreibung",
+      "real_mio": 0.015,
+      "best_mio": 0.015,
+      "beleg": "",
+      "text": "Heizung und Strom: Pfad nach Kostenarten gegen Trend, nicht belegt"
+     },
+     {
+      "art": "plan_niveau",
+      "real_mio": 0.0097,
+      "best_mio": 0.0097,
       "beleg": "HH2027_T1 S. 375–492, Heizung und Strom",
-      "text": "Heizung und Strom: Plan 2027 liegt über dem Trend"
+      "text": "Heizung und Strom: Plan 2027 gegen Ist-Trend 2027, zählt nicht"
      },
      {
       "art": "fortschreibung",
-      "real_mio": 0.0229,
-      "best_mio": 0.0229,
+      "real_mio": 0.0042,
+      "best_mio": 0.0042,
       "beleg": "",
-      "text": "Heizung und Strom: Preise mit 3,5 % im Jahr ab Plan 2027, kein eigener Beleg"
+      "text": "Abschreibung minus Sonderposten: Pfad nach Kostenarten gegen Trend, nicht belegt"
+     },
+     {
+      "art": "plan_niveau",
+      "real_mio": 0.0043,
+      "best_mio": 0.0043,
+      "beleg": "HH2027_T1 S. 375–492",
+      "text": "Abschreibung minus Sonderposten: Plan 2027 gegen Ist-Trend 2027, zählt nicht"
      },
      {
       "art": "fortschreibung",
-      "real_mio": 0.0085,
-      "best_mio": 0.0085,
+      "real_mio": -0.0059,
+      "best_mio": -0.0059,
       "beleg": "",
-      "text": "Abschreibung minus Sonderposten: Zuwachs wie Finanzplanung 2027–2030, kein eigener Beleg"
+      "text": "Übrige Kosten mit Schul-IT: Pfad nach Kostenarten gegen Trend, nicht belegt"
      },
      {
-      "art": "fortschreibung",
-      "real_mio": 0.0243,
-      "best_mio": 0.0243,
-      "beleg": "",
-      "text": "Übrige Kosten mit Schul-IT: Preise mit 3,5 % im Jahr ab Plan 2027, kein eigener Beleg"
+      "art": "plan_niveau",
+      "real_mio": 0.0302,
+      "best_mio": 0.0302,
+      "beleg": "HH2027_T1 S. 375–492",
+      "text": "Übrige Kosten mit Schul-IT: Plan 2027 gegen Ist-Trend 2027, zählt nicht"
      },
      {
       "art": "massnahme",
@@ -2462,14 +2764,14 @@
     }
    },
    "abweichung_trend": {
-    "trend_2032": 0.2402,
-    "trend_rechnung": "Linear aus Ist 2020 und 2025 der Schulgruppe ab Ist 2025, Sprünge abgezogen, je Kostengruppe nach dem Anteil am Pfad verteilt; Summe aus trend_teile. Nur als Gruppensumme bewerten, weil Unterhaltung 2027 von den Schulen zu 24321 wechselt",
+    "trend_2032": 0.2606,
+    "trend_rechnung": "Plan 2027 der Schulgruppe, danach fünf Jahre linear mit der Ist-Steigung 2020–2025 ohne Sprünge, je Kostengruppe nach dem Anteil am Pfad verteilt; Summe aus trend_teile. Nur als Gruppensumme bewerten, weil Unterhaltung 2027 von den Schulen zu 24321 wechselt",
     "trend_teile": {
      "bau": 0.0,
      "unterhalt": 0.0,
-     "energie": 0.0244,
-     "abschreibung": 0.0905,
-     "uebrige_mit_schul_it": 0.1253
+     "energie": 0.0264,
+     "abschreibung": 0.0939,
+     "uebrige_mit_schul_it": 0.1403
     },
     "ist_ohne_personal": {
      "2020": 0.5699,
@@ -2478,32 +2780,46 @@
     "einmaleffekte": [],
     "posten": [
      {
-      "art": "entwicklung",
-      "real_mio": 0.0004,
-      "best_mio": 0.0004,
+      "art": "fortschreibung",
+      "real_mio": 0.003,
+      "best_mio": 0.003,
+      "beleg": "",
+      "text": "Heizung und Strom: Pfad nach Kostenarten gegen Trend, nicht belegt"
+     },
+     {
+      "art": "plan_niveau",
+      "real_mio": 0.002,
+      "best_mio": 0.002,
       "beleg": "HH2027_T1 S. 375–492, Heizung und Strom",
-      "text": "Heizung und Strom: Plan 2027 liegt über dem Trend"
+      "text": "Heizung und Strom: Plan 2027 gegen Ist-Trend 2027, zählt nicht"
      },
      {
       "art": "fortschreibung",
-      "real_mio": 0.0047,
-      "best_mio": 0.0047,
+      "real_mio": 0.0033,
+      "best_mio": 0.0033,
       "beleg": "",
-      "text": "Heizung und Strom: Preise mit 3,5 % im Jahr ab Plan 2027, kein eigener Beleg"
+      "text": "Abschreibung minus Sonderposten: Pfad nach Kostenarten gegen Trend, nicht belegt"
+     },
+     {
+      "art": "plan_niveau",
+      "real_mio": 0.0034,
+      "best_mio": 0.0034,
+      "beleg": "HH2027_T1 S. 375–492",
+      "text": "Abschreibung minus Sonderposten: Plan 2027 gegen Ist-Trend 2027, zählt nicht"
      },
      {
       "art": "fortschreibung",
-      "real_mio": 0.0068,
-      "best_mio": 0.0068,
+      "real_mio": -0.0029,
+      "best_mio": -0.0029,
       "beleg": "",
-      "text": "Abschreibung minus Sonderposten: Zuwachs wie Finanzplanung 2027–2030, kein eigener Beleg"
+      "text": "Übrige Kosten mit Schul-IT: Pfad nach Kostenarten gegen Trend, nicht belegt"
      },
      {
-      "art": "fortschreibung",
-      "real_mio": 0.0121,
-      "best_mio": 0.0121,
-      "beleg": "",
-      "text": "Übrige Kosten mit Schul-IT: Preise mit 3,5 % im Jahr ab Plan 2027, kein eigener Beleg"
+      "art": "plan_niveau",
+      "real_mio": 0.015,
+      "best_mio": 0.015,
+      "beleg": "HH2027_T1 S. 375–492",
+      "text": "Übrige Kosten mit Schul-IT: Plan 2027 gegen Ist-Trend 2027, zählt nicht"
      },
      {
       "art": "massnahme",
@@ -2537,14 +2853,14 @@
     }
    },
    "abweichung_trend": {
-    "trend_2032": 0.275,
-    "trend_rechnung": "Linear aus Ist 2020 und 2025 der Schulgruppe ab Ist 2025, Sprünge abgezogen, je Kostengruppe nach dem Anteil am Pfad verteilt; Summe aus trend_teile. Nur als Gruppensumme bewerten, weil Unterhaltung 2027 von den Schulen zu 24321 wechselt",
+    "trend_2032": 0.2961,
+    "trend_rechnung": "Plan 2027 der Schulgruppe, danach fünf Jahre linear mit der Ist-Steigung 2020–2025 ohne Sprünge, je Kostengruppe nach dem Anteil am Pfad verteilt; Summe aus trend_teile. Nur als Gruppensumme bewerten, weil Unterhaltung 2027 von den Schulen zu 24321 wechselt",
     "trend_teile": {
      "bau": 0.0,
      "unterhalt": 0.0,
-     "energie": 0.0835,
-     "abschreibung": 0.1037,
-     "uebrige_mit_schul_it": 0.0878
+     "energie": 0.0902,
+     "abschreibung": 0.1076,
+     "uebrige_mit_schul_it": 0.0983
     },
     "ist_ohne_personal": {
      "2020": 0.029,
@@ -2553,32 +2869,46 @@
     "einmaleffekte": [],
     "posten": [
      {
-      "art": "entwicklung",
-      "real_mio": 0.0012,
-      "best_mio": 0.0012,
+      "art": "fortschreibung",
+      "real_mio": 0.0104,
+      "best_mio": 0.0104,
+      "beleg": "",
+      "text": "Heizung und Strom: Pfad nach Kostenarten gegen Trend, nicht belegt"
+     },
+     {
+      "art": "plan_niveau",
+      "real_mio": 0.0067,
+      "best_mio": 0.0067,
       "beleg": "HH2027_T1 S. 375–492, Heizung und Strom",
-      "text": "Heizung und Strom: Plan 2027 liegt über dem Trend"
+      "text": "Heizung und Strom: Plan 2027 gegen Ist-Trend 2027, zählt nicht"
      },
      {
       "art": "fortschreibung",
-      "real_mio": 0.0159,
-      "best_mio": 0.0159,
+      "real_mio": 0.0038,
+      "best_mio": 0.0038,
       "beleg": "",
-      "text": "Heizung und Strom: Preise mit 3,5 % im Jahr ab Plan 2027, kein eigener Beleg"
+      "text": "Abschreibung minus Sonderposten: Pfad nach Kostenarten gegen Trend, nicht belegt"
+     },
+     {
+      "art": "plan_niveau",
+      "real_mio": 0.0039,
+      "best_mio": 0.0039,
+      "beleg": "HH2027_T1 S. 375–492",
+      "text": "Abschreibung minus Sonderposten: Plan 2027 gegen Ist-Trend 2027, zählt nicht"
      },
      {
       "art": "fortschreibung",
-      "real_mio": 0.0078,
-      "best_mio": 0.0078,
+      "real_mio": -0.0021,
+      "best_mio": -0.0021,
       "beleg": "",
-      "text": "Abschreibung minus Sonderposten: Zuwachs wie Finanzplanung 2027–2030, kein eigener Beleg"
+      "text": "Übrige Kosten mit Schul-IT: Pfad nach Kostenarten gegen Trend, nicht belegt"
      },
      {
-      "art": "fortschreibung",
-      "real_mio": 0.0084,
-      "best_mio": 0.0084,
-      "beleg": "",
-      "text": "Übrige Kosten mit Schul-IT: Preise mit 3,5 % im Jahr ab Plan 2027, kein eigener Beleg"
+      "art": "plan_niveau",
+      "real_mio": 0.0105,
+      "best_mio": 0.0105,
+      "beleg": "HH2027_T1 S. 375–492",
+      "text": "Übrige Kosten mit Schul-IT: Plan 2027 gegen Ist-Trend 2027, zählt nicht"
      },
      {
       "art": "massnahme",
@@ -2612,14 +2942,14 @@
     }
    },
    "abweichung_trend": {
-    "trend_2032": 1.251,
-    "trend_rechnung": "Linear aus Ist 2020 und 2025 der Schulgruppe ab Ist 2025, Sprünge abgezogen, je Kostengruppe nach dem Anteil am Pfad verteilt; Summe aus trend_teile. Nur als Gruppensumme bewerten, weil Unterhaltung 2027 von den Schulen zu 24321 wechselt",
+    "trend_2032": 1.3707,
+    "trend_rechnung": "Plan 2027 der Schulgruppe, danach fünf Jahre linear mit der Ist-Steigung 2020–2025 ohne Sprünge, je Kostengruppe nach dem Anteil am Pfad verteilt; Summe aus trend_teile. Nur als Gruppensumme bewerten, weil Unterhaltung 2027 von den Schulen zu 24321 wechselt",
     "trend_teile": {
      "bau": 0.0,
      "unterhalt": 0.0,
-     "energie": 0.095,
-     "abschreibung": 0.3218,
-     "uebrige_mit_schul_it": 0.8342
+     "energie": 0.1026,
+     "abschreibung": 0.334,
+     "uebrige_mit_schul_it": 0.9341
     },
     "ist_ohne_personal": {
      "2020": 0.0,
@@ -2628,32 +2958,46 @@
     "einmaleffekte": [],
     "posten": [
      {
-      "art": "entwicklung",
-      "real_mio": 0.0014,
-      "best_mio": 0.0014,
+      "art": "fortschreibung",
+      "real_mio": 0.0118,
+      "best_mio": 0.0118,
+      "beleg": "",
+      "text": "Heizung und Strom: Pfad nach Kostenarten gegen Trend, nicht belegt"
+     },
+     {
+      "art": "plan_niveau",
+      "real_mio": 0.0077,
+      "best_mio": 0.0077,
       "beleg": "HH2027_T1 S. 375–492, Heizung und Strom",
-      "text": "Heizung und Strom: Plan 2027 liegt über dem Trend"
+      "text": "Heizung und Strom: Plan 2027 gegen Ist-Trend 2027, zählt nicht"
      },
      {
       "art": "fortschreibung",
-      "real_mio": 0.0181,
-      "best_mio": 0.0181,
+      "real_mio": 0.0119,
+      "best_mio": 0.0119,
       "beleg": "",
-      "text": "Heizung und Strom: Preise mit 3,5 % im Jahr ab Plan 2027, kein eigener Beleg"
+      "text": "Abschreibung minus Sonderposten: Pfad nach Kostenarten gegen Trend, nicht belegt"
+     },
+     {
+      "art": "plan_niveau",
+      "real_mio": 0.0122,
+      "best_mio": 0.0122,
+      "beleg": "HH2027_T1 S. 375–492",
+      "text": "Abschreibung minus Sonderposten: Plan 2027 gegen Ist-Trend 2027, zählt nicht"
      },
      {
       "art": "fortschreibung",
-      "real_mio": 0.0241,
-      "best_mio": 0.0241,
+      "real_mio": -0.0196,
+      "best_mio": -0.0196,
       "beleg": "",
-      "text": "Abschreibung minus Sonderposten: Zuwachs wie Finanzplanung 2027–2030, kein eigener Beleg"
+      "text": "Übrige Kosten mit Schul-IT: Pfad nach Kostenarten gegen Trend, nicht belegt"
      },
      {
-      "art": "fortschreibung",
-      "real_mio": 0.0803,
-      "best_mio": 0.0803,
-      "beleg": "",
-      "text": "Übrige Kosten mit Schul-IT: Preise mit 3,5 % im Jahr ab Plan 2027, kein eigener Beleg"
+      "art": "plan_niveau",
+      "real_mio": 0.0999,
+      "best_mio": 0.0999,
+      "beleg": "HH2027_T1 S. 375–492",
+      "text": "Übrige Kosten mit Schul-IT: Plan 2027 gegen Ist-Trend 2027, zählt nicht"
      },
      {
       "art": "massnahme",
@@ -2687,14 +3031,14 @@
     }
    },
    "abweichung_trend": {
-    "trend_2032": 1.189,
-    "trend_rechnung": "Linear aus Ist 2020 und 2025 der Schulgruppe ab Ist 2025, Sprünge abgezogen, je Kostengruppe nach dem Anteil am Pfad verteilt; Summe aus trend_teile. Nur als Gruppensumme bewerten, weil Unterhaltung 2027 von den Schulen zu 24321 wechselt",
+    "trend_2032": 1.3014,
+    "trend_rechnung": "Plan 2027 der Schulgruppe, danach fünf Jahre linear mit der Ist-Steigung 2020–2025 ohne Sprünge, je Kostengruppe nach dem Anteil am Pfad verteilt; Summe aus trend_teile. Nur als Gruppensumme bewerten, weil Unterhaltung 2027 von den Schulen zu 24321 wechselt",
     "trend_teile": {
      "bau": 0.0,
      "unterhalt": 0.0,
-     "energie": 0.2082,
-     "abschreibung": 0.2667,
-     "uebrige_mit_schul_it": 0.7141
+     "energie": 0.225,
+     "abschreibung": 0.2768,
+     "uebrige_mit_schul_it": 0.7996
     },
     "ist_ohne_personal": {
      "2020": 0.8978,
@@ -2703,32 +3047,46 @@
     "einmaleffekte": [],
     "posten": [
      {
-      "art": "entwicklung",
-      "real_mio": 0.0031,
-      "best_mio": 0.0031,
+      "art": "fortschreibung",
+      "real_mio": 0.026,
+      "best_mio": 0.026,
+      "beleg": "",
+      "text": "Heizung und Strom: Pfad nach Kostenarten gegen Trend, nicht belegt"
+     },
+     {
+      "art": "plan_niveau",
+      "real_mio": 0.0168,
+      "best_mio": 0.0168,
       "beleg": "HH2027_T1 S. 375–492, Heizung und Strom",
-      "text": "Heizung und Strom: Plan 2027 liegt über dem Trend"
+      "text": "Heizung und Strom: Plan 2027 gegen Ist-Trend 2027, zählt nicht"
      },
      {
       "art": "fortschreibung",
-      "real_mio": 0.0397,
-      "best_mio": 0.0397,
+      "real_mio": 0.0099,
+      "best_mio": 0.0099,
       "beleg": "",
-      "text": "Heizung und Strom: Preise mit 3,5 % im Jahr ab Plan 2027, kein eigener Beleg"
+      "text": "Abschreibung minus Sonderposten: Pfad nach Kostenarten gegen Trend, nicht belegt"
+     },
+     {
+      "art": "plan_niveau",
+      "real_mio": 0.0101,
+      "best_mio": 0.0101,
+      "beleg": "HH2027_T1 S. 375–492",
+      "text": "Abschreibung minus Sonderposten: Plan 2027 gegen Ist-Trend 2027, zählt nicht"
      },
      {
       "art": "fortschreibung",
-      "real_mio": 0.02,
-      "best_mio": 0.02,
+      "real_mio": -0.0168,
+      "best_mio": -0.0168,
       "beleg": "",
-      "text": "Abschreibung minus Sonderposten: Zuwachs wie Finanzplanung 2027–2030, kein eigener Beleg"
+      "text": "Übrige Kosten mit Schul-IT: Pfad nach Kostenarten gegen Trend, nicht belegt"
      },
      {
-      "art": "fortschreibung",
-      "real_mio": 0.0687,
-      "best_mio": 0.0687,
-      "beleg": "",
-      "text": "Übrige Kosten mit Schul-IT: Preise mit 3,5 % im Jahr ab Plan 2027, kein eigener Beleg"
+      "art": "plan_niveau",
+      "real_mio": 0.0855,
+      "best_mio": 0.0855,
+      "beleg": "HH2027_T1 S. 375–492",
+      "text": "Übrige Kosten mit Schul-IT: Plan 2027 gegen Ist-Trend 2027, zählt nicht"
      },
      {
       "art": "massnahme",
@@ -2762,15 +3120,15 @@
     }
    },
    "abweichung_trend": {
-    "trend_2032": 13.0585,
-    "trend_rechnung": "Linear aus Ist 2020 und 2025 der Schulgruppe ab Ist 2025, Sprünge abgezogen, je Kostengruppe nach dem Anteil am Pfad verteilt; Summe aus trend_teile. Nur als Gruppensumme bewerten, weil Unterhaltung 2027 von den Schulen zu 24321 wechselt",
+    "trend_2032": 15.732,
+    "trend_rechnung": "Plan 2027 der Schulgruppe, danach fünf Jahre linear mit der Ist-Steigung 2020–2025 ohne Sprünge, je Kostengruppe nach dem Anteil am Pfad verteilt; Summe aus trend_teile. Nur als Gruppensumme bewerten, weil Unterhaltung 2027 von den Schulen zu 24321 wechselt",
     "trend_teile": {
-     "bau": 5.7806,
-     "unterhalt": 3.5049,
+     "bau": 7.6422,
+     "unterhalt": 3.9436,
      "energie": 0.0,
-     "abschreibung": 0.96,
-     "uebrige_mit_schul_it": 2.3517,
-     "gast": 0.4613
+     "abschreibung": 0.9965,
+     "uebrige_mit_schul_it": 2.6334,
+     "gast": 0.5163
     },
     "ist_ohne_personal": {
      "2020": 1.5966,
@@ -2809,43 +3167,64 @@
     "posten": [
      {
       "art": "fortschreibung",
-      "real_mio": 0.5409,
-      "best_mio": 0.5409,
+      "real_mio": -1.3207,
+      "best_mio": -1.3207,
       "beleg": "",
-      "text": "Einzelmaßnahmen am Bau: Preise mit 3,5 % im Jahr ab Plan 2027, kein eigener Beleg"
+      "text": "Einzelmaßnahmen am Bau: Niveau 2024–2027 statt Spitzenwert Plan 2027, nicht belegt"
      },
      {
-      "art": "entwicklung",
-      "real_mio": 0.0099,
-      "best_mio": 0.0099,
+      "art": "plan_niveau",
+      "real_mio": 1.8615,
+      "best_mio": 1.8615,
+      "beleg": "HH2027_T1 S. 55, 98–102, 375–492",
+      "text": "Einzelmaßnahmen am Bau: Plan 2027 gegen Ist-Trend 2027, zählt nicht"
+     },
+     {
+      "art": "fortschreibung",
+      "real_mio": 0.2309,
+      "best_mio": 0.2309,
+      "beleg": "",
+      "text": "Laufende Unterhaltung und Wartung: Pfad nach Kostenarten gegen Trend, nicht belegt"
+     },
+     {
+      "art": "plan_niveau",
+      "real_mio": 0.4388,
+      "best_mio": 0.4388,
       "beleg": "HH2027_T1 S. 375–492, Konten 521100 und 522102",
-      "text": "Laufende Unterhaltung und Wartung: Plan 2027 liegt über dem Trend"
+      "text": "Laufende Unterhaltung und Wartung: Plan 2027 gegen Ist-Trend 2027, zählt nicht"
      },
      {
       "art": "fortschreibung",
-      "real_mio": 0.6597,
-      "best_mio": 0.6597,
+      "real_mio": 0.0355,
+      "best_mio": 0.0355,
       "beleg": "",
-      "text": "Laufende Unterhaltung und Wartung: Preise mit 3,5 % im Jahr ab Plan 2027, kein eigener Beleg"
+      "text": "Abschreibung minus Sonderposten: Pfad nach Kostenarten gegen Trend, nicht belegt"
+     },
+     {
+      "art": "plan_niveau",
+      "real_mio": 0.0365,
+      "best_mio": 0.0365,
+      "beleg": "HH2027_T1 S. 375–492",
+      "text": "Abschreibung minus Sonderposten: Plan 2027 gegen Ist-Trend 2027, zählt nicht"
      },
      {
       "art": "fortschreibung",
-      "real_mio": 0.0719,
-      "best_mio": 0.0719,
+      "real_mio": -0.0554,
+      "best_mio": -0.0554,
       "beleg": "",
-      "text": "Abschreibung minus Sonderposten: Zuwachs wie Finanzplanung 2027–2030, kein eigener Beleg"
+      "text": "Übrige Kosten mit Schul-IT: Pfad nach Kostenarten gegen Trend, nicht belegt"
      },
      {
-      "art": "fortschreibung",
-      "real_mio": 0.2263,
-      "best_mio": 0.2263,
-      "beleg": "",
-      "text": "Übrige Kosten mit Schul-IT: Preise mit 3,5 % im Jahr ab Plan 2027, kein eigener Beleg"
+      "art": "plan_niveau",
+      "real_mio": 0.2817,
+      "best_mio": 0.2817,
+      "beleg": "HH2027_T1 S. 375–492",
+      "text": "Übrige Kosten mit Schul-IT: Plan 2027 gegen Ist-Trend 2027, zählt nicht"
      },
      {
       "art": "entwicklung",
-      "real_mio": -0.4613,
-      "best_mio": -0.4613,
+      "real_mio": -0.5163,
+      "best_mio": -0.5163,
       "beleg": "SchulG LSA §§ 70, 86a (Änderung in Kraft seit 15.07.2025)",
       "text": "Gastschulbeiträge zwischen Kreisen entfallen"
      }
@@ -2874,14 +3253,14 @@
     }
    },
    "abweichung_trend": {
-    "trend_2032": 0.0123,
-    "trend_rechnung": "Linear aus Ist 2020 und 2025 der Schulgruppe ab Ist 2025, Sprünge abgezogen, je Kostengruppe nach dem Anteil am Pfad verteilt; Summe aus trend_teile. Nur als Gruppensumme bewerten, weil Unterhaltung 2027 von den Schulen zu 24321 wechselt",
+    "trend_2032": 0.0129,
+    "trend_rechnung": "Plan 2027 der Schulgruppe, danach fünf Jahre linear mit der Ist-Steigung 2020–2025 ohne Sprünge, je Kostengruppe nach dem Anteil am Pfad verteilt; Summe aus trend_teile. Nur als Gruppensumme bewerten, weil Unterhaltung 2027 von den Schulen zu 24321 wechselt",
     "trend_teile": {
      "bau": 0.0,
      "unterhalt": 0.0,
      "energie": 0.0,
-     "abschreibung": 0.0107,
-     "uebrige_mit_schul_it": 0.0016
+     "abschreibung": 0.0111,
+     "uebrige_mit_schul_it": 0.0018
     },
     "ist_ohne_personal": {
      "2020": -0.0025,
@@ -2891,17 +3270,24 @@
     "posten": [
      {
       "art": "fortschreibung",
-      "real_mio": 0.0008,
-      "best_mio": 0.0008,
+      "real_mio": 0.0004,
+      "best_mio": 0.0004,
       "beleg": "",
-      "text": "Abschreibung minus Sonderposten: Zuwachs wie Finanzplanung 2027–2030, kein eigener Beleg"
+      "text": "Abschreibung minus Sonderposten: Pfad nach Kostenarten gegen Trend, nicht belegt"
      },
      {
-      "art": "fortschreibung",
+      "art": "plan_niveau",
+      "real_mio": 0.0004,
+      "best_mio": 0.0004,
+      "beleg": "HH2027_T1 S. 375–492",
+      "text": "Abschreibung minus Sonderposten: Plan 2027 gegen Ist-Trend 2027, zählt nicht"
+     },
+     {
+      "art": "plan_niveau",
       "real_mio": 0.0002,
       "best_mio": 0.0002,
-      "beleg": "",
-      "text": "Übrige Kosten mit Schul-IT: Preise mit 3,5 % im Jahr ab Plan 2027, kein eigener Beleg"
+      "beleg": "HH2027_T1 S. 375–492",
+      "text": "Übrige Kosten mit Schul-IT: Plan 2027 gegen Ist-Trend 2027, zählt nicht"
      }
     ]
    }
@@ -2928,14 +3314,14 @@
     }
    },
    "abweichung_trend": {
-    "trend_2032": 0.2628,
-    "trend_rechnung": "Linear aus Ist 2020 und 2025 der Schulgruppe ab Ist 2025, Sprünge abgezogen, je Kostengruppe nach dem Anteil am Pfad verteilt; Summe aus trend_teile. Nur als Gruppensumme bewerten, weil Unterhaltung 2027 von den Schulen zu 24321 wechselt",
+    "trend_2032": 0.2786,
+    "trend_rechnung": "Plan 2027 der Schulgruppe, danach fünf Jahre linear mit der Ist-Steigung 2020–2025 ohne Sprünge, je Kostengruppe nach dem Anteil am Pfad verteilt; Summe aus trend_teile. Nur als Gruppensumme bewerten, weil Unterhaltung 2027 von den Schulen zu 24321 wechselt",
     "trend_teile": {
      "bau": 0.0,
      "unterhalt": 0.0,
-     "energie": 0.0918,
-     "abschreibung": 0.1478,
-     "uebrige_mit_schul_it": 0.0232
+     "energie": 0.0992,
+     "abschreibung": 0.1535,
+     "uebrige_mit_schul_it": 0.0259
     },
     "ist_ohne_personal": {
      "2020": 0.0948,
@@ -2944,32 +3330,46 @@
     "einmaleffekte": [],
     "posten": [
      {
-      "art": "entwicklung",
-      "real_mio": 0.0014,
-      "best_mio": 0.0014,
+      "art": "fortschreibung",
+      "real_mio": 0.0115,
+      "best_mio": 0.0115,
+      "beleg": "",
+      "text": "Heizung und Strom: Pfad nach Kostenarten gegen Trend, nicht belegt"
+     },
+     {
+      "art": "plan_niveau",
+      "real_mio": 0.0074,
+      "best_mio": 0.0074,
       "beleg": "HH2027_T1 S. 375–492, Heizung und Strom",
-      "text": "Heizung und Strom: Plan 2027 liegt über dem Trend"
+      "text": "Heizung und Strom: Plan 2027 gegen Ist-Trend 2027, zählt nicht"
      },
      {
       "art": "fortschreibung",
-      "real_mio": 0.0175,
-      "best_mio": 0.0175,
+      "real_mio": 0.0055,
+      "best_mio": 0.0055,
       "beleg": "",
-      "text": "Heizung und Strom: Preise mit 3,5 % im Jahr ab Plan 2027, kein eigener Beleg"
+      "text": "Abschreibung minus Sonderposten: Pfad nach Kostenarten gegen Trend, nicht belegt"
+     },
+     {
+      "art": "plan_niveau",
+      "real_mio": 0.0056,
+      "best_mio": 0.0056,
+      "beleg": "HH2027_T1 S. 375–492",
+      "text": "Abschreibung minus Sonderposten: Plan 2027 gegen Ist-Trend 2027, zählt nicht"
      },
      {
       "art": "fortschreibung",
-      "real_mio": 0.0111,
-      "best_mio": 0.0111,
+      "real_mio": -0.0005,
+      "best_mio": -0.0005,
       "beleg": "",
-      "text": "Abschreibung minus Sonderposten: Zuwachs wie Finanzplanung 2027–2030, kein eigener Beleg"
+      "text": "Übrige Kosten mit Schul-IT: Pfad nach Kostenarten gegen Trend, nicht belegt"
      },
      {
-      "art": "fortschreibung",
-      "real_mio": 0.0022,
-      "best_mio": 0.0022,
-      "beleg": "",
-      "text": "Übrige Kosten mit Schul-IT: Preise mit 3,5 % im Jahr ab Plan 2027, kein eigener Beleg"
+      "art": "plan_niveau",
+      "real_mio": 0.0028,
+      "best_mio": 0.0028,
+      "beleg": "HH2027_T1 S. 375–492",
+      "text": "Übrige Kosten mit Schul-IT: Plan 2027 gegen Ist-Trend 2027, zählt nicht"
      },
      {
       "art": "massnahme",
@@ -3003,14 +3403,14 @@
     }
    },
    "abweichung_trend": {
-    "trend_2032": 0.1468,
-    "trend_rechnung": "Linear aus Ist 2020 und 2025 der Schulgruppe ab Ist 2025, Sprünge abgezogen, je Kostengruppe nach dem Anteil am Pfad verteilt; Summe aus trend_teile. Nur als Gruppensumme bewerten, weil Unterhaltung 2027 von den Schulen zu 24321 wechselt",
+    "trend_2032": 0.159,
+    "trend_rechnung": "Plan 2027 der Schulgruppe, danach fünf Jahre linear mit der Ist-Steigung 2020–2025 ohne Sprünge, je Kostengruppe nach dem Anteil am Pfad verteilt; Summe aus trend_teile. Nur als Gruppensumme bewerten, weil Unterhaltung 2027 von den Schulen zu 24321 wechselt",
     "trend_teile": {
      "bau": 0.0,
      "unterhalt": 0.0,
-     "energie": 0.0641,
-     "abschreibung": 0.0355,
-     "uebrige_mit_schul_it": 0.0472
+     "energie": 0.0693,
+     "abschreibung": 0.0368,
+     "uebrige_mit_schul_it": 0.0529
     },
     "ist_ohne_personal": {
      "2020": 0.1143,
@@ -3019,32 +3419,46 @@
     "einmaleffekte": [],
     "posten": [
      {
-      "art": "entwicklung",
-      "real_mio": 0.001,
-      "best_mio": 0.001,
+      "art": "fortschreibung",
+      "real_mio": 0.008,
+      "best_mio": 0.008,
+      "beleg": "",
+      "text": "Heizung und Strom: Pfad nach Kostenarten gegen Trend, nicht belegt"
+     },
+     {
+      "art": "plan_niveau",
+      "real_mio": 0.0052,
+      "best_mio": 0.0052,
       "beleg": "HH2027_T1 S. 375–492, Heizung und Strom",
-      "text": "Heizung und Strom: Plan 2027 liegt über dem Trend"
+      "text": "Heizung und Strom: Plan 2027 gegen Ist-Trend 2027, zählt nicht"
      },
      {
       "art": "fortschreibung",
-      "real_mio": 0.0122,
-      "best_mio": 0.0122,
+      "real_mio": 0.0013,
+      "best_mio": 0.0013,
       "beleg": "",
-      "text": "Heizung und Strom: Preise mit 3,5 % im Jahr ab Plan 2027, kein eigener Beleg"
+      "text": "Abschreibung minus Sonderposten: Pfad nach Kostenarten gegen Trend, nicht belegt"
+     },
+     {
+      "art": "plan_niveau",
+      "real_mio": 0.0013,
+      "best_mio": 0.0013,
+      "beleg": "HH2027_T1 S. 375–492",
+      "text": "Abschreibung minus Sonderposten: Plan 2027 gegen Ist-Trend 2027, zählt nicht"
      },
      {
       "art": "fortschreibung",
-      "real_mio": 0.0027,
-      "best_mio": 0.0027,
+      "real_mio": -0.0011,
+      "best_mio": -0.0011,
       "beleg": "",
-      "text": "Abschreibung minus Sonderposten: Zuwachs wie Finanzplanung 2027–2030, kein eigener Beleg"
+      "text": "Übrige Kosten mit Schul-IT: Pfad nach Kostenarten gegen Trend, nicht belegt"
      },
      {
-      "art": "fortschreibung",
-      "real_mio": 0.0045,
-      "best_mio": 0.0045,
-      "beleg": "",
-      "text": "Übrige Kosten mit Schul-IT: Preise mit 3,5 % im Jahr ab Plan 2027, kein eigener Beleg"
+      "art": "plan_niveau",
+      "real_mio": 0.0057,
+      "best_mio": 0.0057,
+      "beleg": "HH2027_T1 S. 375–492",
+      "text": "Übrige Kosten mit Schul-IT: Plan 2027 gegen Ist-Trend 2027, zählt nicht"
      },
      {
       "art": "massnahme",
@@ -3078,14 +3492,14 @@
     }
    },
    "abweichung_trend": {
-    "trend_2032": 0.1005,
-    "trend_rechnung": "Linear aus Ist 2020 und 2025 der Schulgruppe ab Ist 2025, Sprünge abgezogen, je Kostengruppe nach dem Anteil am Pfad verteilt; Summe aus trend_teile. Nur als Gruppensumme bewerten, weil Unterhaltung 2027 von den Schulen zu 24321 wechselt",
+    "trend_2032": 0.1089,
+    "trend_rechnung": "Plan 2027 der Schulgruppe, danach fünf Jahre linear mit der Ist-Steigung 2020–2025 ohne Sprünge, je Kostengruppe nach dem Anteil am Pfad verteilt; Summe aus trend_teile. Nur als Gruppensumme bewerten, weil Unterhaltung 2027 von den Schulen zu 24321 wechselt",
     "trend_teile": {
      "bau": 0.0,
      "unterhalt": 0.0,
-     "energie": 0.0475,
-     "abschreibung": 0.0205,
-     "uebrige_mit_schul_it": 0.0325
+     "energie": 0.0513,
+     "abschreibung": 0.0213,
+     "uebrige_mit_schul_it": 0.0363
     },
     "ist_ohne_personal": {
      "2020": 0.0774,
@@ -3094,32 +3508,46 @@
     "einmaleffekte": [],
     "posten": [
      {
-      "art": "entwicklung",
-      "real_mio": 0.0007,
-      "best_mio": 0.0007,
+      "art": "fortschreibung",
+      "real_mio": 0.0059,
+      "best_mio": 0.0059,
+      "beleg": "",
+      "text": "Heizung und Strom: Pfad nach Kostenarten gegen Trend, nicht belegt"
+     },
+     {
+      "art": "plan_niveau",
+      "real_mio": 0.0038,
+      "best_mio": 0.0038,
       "beleg": "HH2027_T1 S. 375–492, Heizung und Strom",
-      "text": "Heizung und Strom: Plan 2027 liegt über dem Trend"
+      "text": "Heizung und Strom: Plan 2027 gegen Ist-Trend 2027, zählt nicht"
      },
      {
       "art": "fortschreibung",
-      "real_mio": 0.009,
-      "best_mio": 0.009,
+      "real_mio": 0.0008,
+      "best_mio": 0.0008,
       "beleg": "",
-      "text": "Heizung und Strom: Preise mit 3,5 % im Jahr ab Plan 2027, kein eigener Beleg"
+      "text": "Abschreibung minus Sonderposten: Pfad nach Kostenarten gegen Trend, nicht belegt"
+     },
+     {
+      "art": "plan_niveau",
+      "real_mio": 0.0008,
+      "best_mio": 0.0008,
+      "beleg": "HH2027_T1 S. 375–492",
+      "text": "Abschreibung minus Sonderposten: Plan 2027 gegen Ist-Trend 2027, zählt nicht"
      },
      {
       "art": "fortschreibung",
-      "real_mio": 0.0015,
-      "best_mio": 0.0015,
+      "real_mio": -0.0008,
+      "best_mio": -0.0008,
       "beleg": "",
-      "text": "Abschreibung minus Sonderposten: Zuwachs wie Finanzplanung 2027–2030, kein eigener Beleg"
+      "text": "Übrige Kosten mit Schul-IT: Pfad nach Kostenarten gegen Trend, nicht belegt"
      },
      {
-      "art": "fortschreibung",
-      "real_mio": 0.0031,
-      "best_mio": 0.0031,
-      "beleg": "",
-      "text": "Übrige Kosten mit Schul-IT: Preise mit 3,5 % im Jahr ab Plan 2027, kein eigener Beleg"
+      "art": "plan_niveau",
+      "real_mio": 0.0039,
+      "best_mio": 0.0039,
+      "beleg": "HH2027_T1 S. 375–492",
+      "text": "Übrige Kosten mit Schul-IT: Plan 2027 gegen Ist-Trend 2027, zählt nicht"
      },
      {
       "art": "massnahme",
@@ -3153,14 +3581,14 @@
     }
    },
    "abweichung_trend": {
-    "trend_2032": 0.1919,
-    "trend_rechnung": "Linear aus Ist 2020 und 2025 der Schulgruppe ab Ist 2025, Sprünge abgezogen, je Kostengruppe nach dem Anteil am Pfad verteilt; Summe aus trend_teile. Nur als Gruppensumme bewerten, weil Unterhaltung 2027 von den Schulen zu 24321 wechselt",
+    "trend_2032": 0.2045,
+    "trend_rechnung": "Plan 2027 der Schulgruppe, danach fünf Jahre linear mit der Ist-Steigung 2020–2025 ohne Sprünge, je Kostengruppe nach dem Anteil am Pfad verteilt; Summe aus trend_teile. Nur als Gruppensumme bewerten, weil Unterhaltung 2027 von den Schulen zu 24321 wechselt",
     "trend_teile": {
      "bau": 0.0,
      "unterhalt": 0.0,
-     "energie": 0.0645,
-     "abschreibung": 0.0948,
-     "uebrige_mit_schul_it": 0.0326
+     "energie": 0.0697,
+     "abschreibung": 0.0984,
+     "uebrige_mit_schul_it": 0.0364
     },
     "ist_ohne_personal": {
      "2020": 0.1241,
@@ -3169,32 +3597,46 @@
     "einmaleffekte": [],
     "posten": [
      {
-      "art": "entwicklung",
-      "real_mio": 0.001,
-      "best_mio": 0.001,
+      "art": "fortschreibung",
+      "real_mio": 0.0081,
+      "best_mio": 0.0081,
+      "beleg": "",
+      "text": "Heizung und Strom: Pfad nach Kostenarten gegen Trend, nicht belegt"
+     },
+     {
+      "art": "plan_niveau",
+      "real_mio": 0.0052,
+      "best_mio": 0.0052,
       "beleg": "HH2027_T1 S. 375–492, Heizung und Strom",
-      "text": "Heizung und Strom: Plan 2027 liegt über dem Trend"
+      "text": "Heizung und Strom: Plan 2027 gegen Ist-Trend 2027, zählt nicht"
      },
      {
       "art": "fortschreibung",
-      "real_mio": 0.0123,
-      "best_mio": 0.0123,
+      "real_mio": 0.0035,
+      "best_mio": 0.0035,
       "beleg": "",
-      "text": "Heizung und Strom: Preise mit 3,5 % im Jahr ab Plan 2027, kein eigener Beleg"
+      "text": "Abschreibung minus Sonderposten: Pfad nach Kostenarten gegen Trend, nicht belegt"
+     },
+     {
+      "art": "plan_niveau",
+      "real_mio": 0.0036,
+      "best_mio": 0.0036,
+      "beleg": "HH2027_T1 S. 375–492",
+      "text": "Abschreibung minus Sonderposten: Plan 2027 gegen Ist-Trend 2027, zählt nicht"
      },
      {
       "art": "fortschreibung",
-      "real_mio": 0.0071,
-      "best_mio": 0.0071,
+      "real_mio": -0.0008,
+      "best_mio": -0.0008,
       "beleg": "",
-      "text": "Abschreibung minus Sonderposten: Zuwachs wie Finanzplanung 2027–2030, kein eigener Beleg"
+      "text": "Übrige Kosten mit Schul-IT: Pfad nach Kostenarten gegen Trend, nicht belegt"
      },
      {
-      "art": "fortschreibung",
-      "real_mio": 0.0031,
-      "best_mio": 0.0031,
-      "beleg": "",
-      "text": "Übrige Kosten mit Schul-IT: Preise mit 3,5 % im Jahr ab Plan 2027, kein eigener Beleg"
+      "art": "plan_niveau",
+      "real_mio": 0.0039,
+      "best_mio": 0.0039,
+      "beleg": "HH2027_T1 S. 375–492",
+      "text": "Übrige Kosten mit Schul-IT: Plan 2027 gegen Ist-Trend 2027, zählt nicht"
      },
      {
       "art": "massnahme",
@@ -3228,14 +3670,14 @@
     }
    },
    "abweichung_trend": {
-    "trend_2032": 0.2127,
-    "trend_rechnung": "Linear aus Ist 2020 und 2025 der Schulgruppe ab Ist 2025, Sprünge abgezogen, je Kostengruppe nach dem Anteil am Pfad verteilt; Summe aus trend_teile. Nur als Gruppensumme bewerten, weil Unterhaltung 2027 von den Schulen zu 24321 wechselt",
+    "trend_2032": 0.2291,
+    "trend_rechnung": "Plan 2027 der Schulgruppe, danach fünf Jahre linear mit der Ist-Steigung 2020–2025 ohne Sprünge, je Kostengruppe nach dem Anteil am Pfad verteilt; Summe aus trend_teile. Nur als Gruppensumme bewerten, weil Unterhaltung 2027 von den Schulen zu 24321 wechselt",
     "trend_teile": {
      "bau": 0.0,
      "unterhalt": 0.0,
-     "energie": 0.0582,
-     "abschreibung": 0.0835,
-     "uebrige_mit_schul_it": 0.071
+     "energie": 0.0629,
+     "abschreibung": 0.0867,
+     "uebrige_mit_schul_it": 0.0795
     },
     "ist_ohne_personal": {
      "2020": 0.1399,
@@ -3244,32 +3686,46 @@
     "einmaleffekte": [],
     "posten": [
      {
-      "art": "entwicklung",
-      "real_mio": 0.0009,
-      "best_mio": 0.0009,
+      "art": "fortschreibung",
+      "real_mio": 0.0073,
+      "best_mio": 0.0073,
+      "beleg": "",
+      "text": "Heizung und Strom: Pfad nach Kostenarten gegen Trend, nicht belegt"
+     },
+     {
+      "art": "plan_niveau",
+      "real_mio": 0.0047,
+      "best_mio": 0.0047,
       "beleg": "HH2027_T1 S. 375–492, Heizung und Strom",
-      "text": "Heizung und Strom: Plan 2027 liegt über dem Trend"
+      "text": "Heizung und Strom: Plan 2027 gegen Ist-Trend 2027, zählt nicht"
      },
      {
       "art": "fortschreibung",
-      "real_mio": 0.0111,
-      "best_mio": 0.0111,
+      "real_mio": 0.0031,
+      "best_mio": 0.0031,
       "beleg": "",
-      "text": "Heizung und Strom: Preise mit 3,5 % im Jahr ab Plan 2027, kein eigener Beleg"
+      "text": "Abschreibung minus Sonderposten: Pfad nach Kostenarten gegen Trend, nicht belegt"
+     },
+     {
+      "art": "plan_niveau",
+      "real_mio": 0.0032,
+      "best_mio": 0.0032,
+      "beleg": "HH2027_T1 S. 375–492",
+      "text": "Abschreibung minus Sonderposten: Plan 2027 gegen Ist-Trend 2027, zählt nicht"
      },
      {
       "art": "fortschreibung",
-      "real_mio": 0.0063,
-      "best_mio": 0.0063,
+      "real_mio": -0.0017,
+      "best_mio": -0.0017,
       "beleg": "",
-      "text": "Abschreibung minus Sonderposten: Zuwachs wie Finanzplanung 2027–2030, kein eigener Beleg"
+      "text": "Übrige Kosten mit Schul-IT: Pfad nach Kostenarten gegen Trend, nicht belegt"
      },
      {
-      "art": "fortschreibung",
-      "real_mio": 0.0068,
-      "best_mio": 0.0068,
-      "beleg": "",
-      "text": "Übrige Kosten mit Schul-IT: Preise mit 3,5 % im Jahr ab Plan 2027, kein eigener Beleg"
+      "art": "plan_niveau",
+      "real_mio": 0.0085,
+      "best_mio": 0.0085,
+      "beleg": "HH2027_T1 S. 375–492",
+      "text": "Übrige Kosten mit Schul-IT: Plan 2027 gegen Ist-Trend 2027, zählt nicht"
      },
      {
       "art": "massnahme",
@@ -3303,14 +3759,14 @@
     }
    },
    "abweichung_trend": {
-    "trend_2032": 0.1202,
-    "trend_rechnung": "Linear aus Ist 2020 und 2025 der Schulgruppe ab Ist 2025, Sprünge abgezogen, je Kostengruppe nach dem Anteil am Pfad verteilt; Summe aus trend_teile. Nur als Gruppensumme bewerten, weil Unterhaltung 2027 von den Schulen zu 24321 wechselt",
+    "trend_2032": 0.129,
+    "trend_rechnung": "Plan 2027 der Schulgruppe, danach fünf Jahre linear mit der Ist-Steigung 2020–2025 ohne Sprünge, je Kostengruppe nach dem Anteil am Pfad verteilt; Summe aus trend_teile. Nur als Gruppensumme bewerten, weil Unterhaltung 2027 von den Schulen zu 24321 wechselt",
     "trend_teile": {
      "bau": 0.0,
      "unterhalt": 0.0,
-     "energie": 0.0346,
-     "abschreibung": 0.0519,
-     "uebrige_mit_schul_it": 0.0337
+     "energie": 0.0374,
+     "abschreibung": 0.0538,
+     "uebrige_mit_schul_it": 0.0378
     },
     "ist_ohne_personal": {
      "2020": 0.106,
@@ -3319,32 +3775,46 @@
     "einmaleffekte": [],
     "posten": [
      {
-      "art": "entwicklung",
-      "real_mio": 0.0005,
-      "best_mio": 0.0005,
+      "art": "fortschreibung",
+      "real_mio": 0.0043,
+      "best_mio": 0.0043,
+      "beleg": "",
+      "text": "Heizung und Strom: Pfad nach Kostenarten gegen Trend, nicht belegt"
+     },
+     {
+      "art": "plan_niveau",
+      "real_mio": 0.0028,
+      "best_mio": 0.0028,
       "beleg": "HH2027_T1 S. 375–492, Heizung und Strom",
-      "text": "Heizung und Strom: Plan 2027 liegt über dem Trend"
+      "text": "Heizung und Strom: Plan 2027 gegen Ist-Trend 2027, zählt nicht"
      },
      {
       "art": "fortschreibung",
-      "real_mio": 0.0066,
-      "best_mio": 0.0066,
+      "real_mio": 0.0019,
+      "best_mio": 0.0019,
       "beleg": "",
-      "text": "Heizung und Strom: Preise mit 3,5 % im Jahr ab Plan 2027, kein eigener Beleg"
+      "text": "Abschreibung minus Sonderposten: Pfad nach Kostenarten gegen Trend, nicht belegt"
+     },
+     {
+      "art": "plan_niveau",
+      "real_mio": 0.002,
+      "best_mio": 0.002,
+      "beleg": "HH2027_T1 S. 375–492",
+      "text": "Abschreibung minus Sonderposten: Plan 2027 gegen Ist-Trend 2027, zählt nicht"
      },
      {
       "art": "fortschreibung",
-      "real_mio": 0.0039,
-      "best_mio": 0.0039,
+      "real_mio": -0.0008,
+      "best_mio": -0.0008,
       "beleg": "",
-      "text": "Abschreibung minus Sonderposten: Zuwachs wie Finanzplanung 2027–2030, kein eigener Beleg"
+      "text": "Übrige Kosten mit Schul-IT: Pfad nach Kostenarten gegen Trend, nicht belegt"
      },
      {
-      "art": "fortschreibung",
-      "real_mio": 0.0032,
-      "best_mio": 0.0032,
-      "beleg": "",
-      "text": "Übrige Kosten mit Schul-IT: Preise mit 3,5 % im Jahr ab Plan 2027, kein eigener Beleg"
+      "art": "plan_niveau",
+      "real_mio": 0.004,
+      "best_mio": 0.004,
+      "beleg": "HH2027_T1 S. 375–492",
+      "text": "Übrige Kosten mit Schul-IT: Plan 2027 gegen Ist-Trend 2027, zählt nicht"
      },
      {
       "art": "massnahme",
@@ -3406,23 +3876,23 @@
     }
    },
    "abweichung_trend": {
-    "trend_2032": -0.5682,
-    "trend_rechnung": "Zuschuss ohne Personal linear aus Ist 2020 und 2025, ab Ist 2025",
+    "trend_2032": -0.4905,
+    "trend_rechnung": "Plan 2027 ohne Personal, danach linear mit der bereinigten Ist-Steigung 2020–2025",
     "einmaleffekte": [],
     "posten": [
      {
-      "art": "entwicklung",
-      "real_mio": 0.1473,
-      "best_mio": 0.1473,
-      "beleg": "HH2027_T1 S. 467–468",
-      "text": "Höhere Kosten laut Plan 2027"
-     },
-     {
       "art": "fortschreibung",
-      "real_mio": 0.086,
-      "best_mio": 0.086,
+      "real_mio": 0.1556,
+      "best_mio": 0.1556,
       "beleg": "",
       "text": "Preise mit 3,5 % im Jahr ab Plan 2027"
+     },
+     {
+      "art": "plan_niveau",
+      "real_mio": 0.0777,
+      "best_mio": 0.0777,
+      "beleg": "HH2027_T1 S. 467–468",
+      "text": "Plan 2027 gegen Ist-Trend 2027, zählt nicht"
      }
     ]
    },
@@ -3434,24 +3904,24 @@
    "ohne_personal": {
     "real": {
      "2027": 0.193,
-     "2028": 0.2429,
-     "2029": 0.1516,
-     "2030": 0.1614,
-     "2031": 0.1721,
-     "2032": 0.1831
+     "2028": 0.2527,
+     "2029": 0.1714,
+     "2030": 0.1911,
+     "2031": 0.2117,
+     "2032": 0.2325
     },
     "best": {
      "2027": 0.193,
-     "2028": 0.2429,
-     "2029": 0.1516,
-     "2030": 0.1614,
-     "2031": 0.1721,
-     "2032": 0.1831
+     "2028": 0.2527,
+     "2029": 0.1714,
+     "2030": 0.1911,
+     "2031": 0.2117,
+     "2032": 0.2325
     }
    },
    "abweichung_trend": {
-    "trend_2032": 0.1831,
-    "trend_rechnung": "Zuschuss ohne Personal linear aus Ist 2020 und 2025, ab Ist 2025",
+    "trend_2032": 0.2325,
+    "trend_rechnung": "Plan 2027 ohne Personal, danach linear mit der bereinigten Ist-Steigung 2020–2025",
     "einmaleffekte": [
      {
       "jahr": 2025,
@@ -3461,7 +3931,15 @@
       "text": "Neue Dienstleistung seit 2023"
      }
     ],
-    "posten": []
+    "posten": [
+     {
+      "art": "plan_niveau",
+      "real_mio": 0.0494,
+      "best_mio": 0.0494,
+      "beleg": "HH2027_T1 S. 471",
+      "text": "Plan 2027 gegen Ist-Trend 2027, zählt nicht"
+     }
+    ]
    }
   },
   "36712": {
@@ -3486,23 +3964,23 @@
     }
    },
    "abweichung_trend": {
-    "trend_2032": 0.0707,
-    "trend_rechnung": "Zuschuss ohne Personal linear aus Ist 2020 und 2025, ab Ist 2025",
+    "trend_2032": 0.0957,
+    "trend_rechnung": "Plan 2027 ohne Personal, danach linear mit der bereinigten Ist-Steigung 2020–2025",
     "einmaleffekte": [],
     "posten": [
      {
-      "art": "entwicklung",
-      "real_mio": 0.0214,
-      "best_mio": 0.0214,
-      "beleg": "HH2027_T1 S. 474",
-      "text": "Höhere Kosten laut Plan 2027"
-     },
-     {
       "art": "fortschreibung",
-      "real_mio": 0.0247,
-      "best_mio": 0.0247,
+      "real_mio": 0.0211,
+      "best_mio": 0.0211,
       "beleg": "",
       "text": "Preise mit 3,5 % im Jahr ab Plan 2027"
+     },
+     {
+      "art": "plan_niveau",
+      "real_mio": 0.025,
+      "best_mio": 0.025,
+      "beleg": "HH2027_T1 S. 474",
+      "text": "Plan 2027 gegen Ist-Trend 2027, zählt nicht"
      }
     ]
    }
@@ -3511,19 +3989,19 @@
  "pfad_summe_mit_weiteren": {
   "real": {
    "2027": 25.558,
-   "2028": 24.447,
-   "2029": 25.295,
-   "2030": 26.294,
-   "2031": 27.304,
-   "2032": 28.34
+   "2028": 24.457,
+   "2029": 25.315,
+   "2030": 26.324,
+   "2031": 27.344,
+   "2032": 28.39
   },
   "best": {
    "2027": 25.558,
-   "2028": 24.369,
-   "2029": 25.106,
-   "2030": 26.015,
-   "2031": 27.015,
-   "2032": 28.041
+   "2028": 24.378,
+   "2029": 25.126,
+   "2030": 26.045,
+   "2031": 27.054,
+   "2032": 28.091
   }
  },
  "pfad_summe": {
@@ -3816,16 +4294,16 @@
   "kosten_ohne_personal_2027": 29.1066
  },
  "trend_gruppe": {
-  "trend_2032": 25.9156,
-  "unbereinigt_2032": 33.5847,
+  "trend_2032": 29.6652,
+  "unbereinigt_2032": 35.1431,
   "methode": "linear",
   "teile": {
-   "bau": 5.7806,
-   "unterhalt": 3.5049,
-   "energie": 2.481,
-   "abschreibung": 5.441,
-   "gast": 0.4613,
-   "uebrige_mit_schul_it": 8.2469
+   "bau": 7.6422,
+   "unterhalt": 3.9436,
+   "energie": 2.6809,
+   "abschreibung": 5.6477,
+   "gast": 0.5163,
+   "uebrige_mit_schul_it": 9.2346
   },
   "sprung": {
    "bau": 3.0673,
@@ -3836,95 +4314,106 @@
   "abstand_pfad": {
    "bau": {
     "pfad": 6.3215,
-    "trend": 5.7806,
-    "plan": 5.3225,
-    "entwicklung": 0.0,
-    "fortschreibung": 0.5409
+    "trend": 7.6422,
+    "plan_2027": 6.889,
+    "plan_niveau": 1.8615,
+    "fortschreibung": -1.3207
    },
    "unterhalt": {
     "pfad": 4.1745,
-    "trend": 3.5049,
-    "plan": 3.5148,
-    "entwicklung": 0.0099,
-    "fortschreibung": 0.6597
+    "trend": 3.9436,
+    "plan_2027": 3.5148,
+    "plan_niveau": 0.4388,
+    "fortschreibung": 0.2309
    },
    "energie": {
     "pfad": 2.9904,
-    "trend": 2.481,
-    "plan": 2.5178,
-    "entwicklung": 0.0368,
-    "fortschreibung": 0.4726
+    "trend": 2.6809,
+    "plan_2027": 2.5178,
+    "plan_niveau": 0.1999,
+    "fortschreibung": 0.3095
    },
    "abschreibung": {
     "pfad": 5.8487,
-    "trend": 5.441,
-    "plan": 5.3888,
-    "entwicklung": 0.0,
-    "fortschreibung": 0.4078
+    "trend": 5.6477,
+    "plan_2027": 4.6989,
+    "plan_niveau": 0.2067,
+    "fortschreibung": 0.201
    },
    "uebrige_mit_schul_it": {
     "pfad": 9.0404,
-    "trend": 8.2469,
-    "plan": 7.5333,
-    "entwicklung": 0.0,
-    "fortschreibung": 0.7935
+    "trend": 9.2346,
+    "plan_2027": 7.5333,
+    "plan_niveau": 0.9877,
+    "fortschreibung": -0.1942
    }
   },
   "ueberleitung_2032": [
    [
-    "unbereinigter Trend",
-    33.5847
+    "Plan 2027",
+    25.6938
+   ],
+   [
+    "Ist-Steigung 2020–2025, fünf Jahre",
+    9.4493
    ],
    [
     "bau",
-    -4.2943
+    -3.0673
    ],
    [
     "unterhalt",
-    -1.5548
+    -1.1105
    ],
    [
     "energie",
-    -1.0461
+    -0.7472
    ],
    [
     "schul_it",
-    -0.7739
+    -0.5528
    ],
    [
     "bereinigter Trend",
-    25.9156
-   ],
-   [
-    "bau",
-    0.5409
-   ],
-   [
-    "unterhalt",
-    0.6696
-   ],
-   [
-    "energie",
-    0.5094
-   ],
-   [
-    "abschreibung",
-    0.4078
-   ],
-   [
-    "uebrige_mit_schul_it",
-    0.7935
+    29.6652
    ],
    [
     "Gastschulbeiträge entfallen",
-    -0.4613
+    -0.5163
+   ],
+   [
+    "Trend mit belegter Entwicklung",
+    29.1489
+   ],
+   [
+    "bau",
+    -1.3207
+   ],
+   [
+    "unterhalt",
+    0.2309
+   ],
+   [
+    "energie",
+    0.3095
+   ],
+   [
+    "abschreibung",
+    0.201
+   ],
+   [
+    "uebrige_mit_schul_it",
+    -0.1942
    ],
    [
     "Pfad",
     28.3755
    ]
   ],
-  "untergrenze_2032": 25.5011,
+  "trend_mit_belegten_posten_2032": {
+   "real": 29.1489,
+   "best": 28.8499
+  },
   "uebrige_kosten_ist": {
    "2020": 6.7774,
    "2021": 6.9124,

@@ -54,10 +54,12 @@ Abstand = Zielpfad 3,5 % je Jahr ab Plan 2027 − Wert 2032 (+ frei / − verbra
 
 Prüfstein (B0): Blockrest gegen den eigenen Ist-Trend der übrigen Produkte des Blocks, 2032 realistisch:
 
-- TH 01–05, 08, 09: Rest −4,9, eigener Trend der übrigen Produkte −0,2, Unterschied −4,7.
+- TH 01–05, 08, 09: Rest −4,9, eigener Trend der übrigen Produkte −0,2, Unterschied −4,7: −4,6 aus der Gruppe 24111/54711 (Gegenbuchung zu TH 06), −0,2 Ist-Abweichung Block gegen Produkte.
 - TH 06: Rest 3,9, eigener Trend der übrigen Produkte 1,3, Unterschied 2,6 (Blocksumme bleibt, Festlegung Koordinator 23.12.).
 - TH 07: Rest 0,2, eigener Trend der übrigen Produkte 0,0, Unterschied 0,2.
 - Zusammen −1,9: so viel ungünstiger (+) bzw. günstiger (−) ist die Blocksumme als die Summe der eigenen Trends.
+
+Spanne, Vergleich „aus Teilen“ (TH 06 aus eigenen Gruppentrends, 24111 mit Anteil an der Gruppenrate; Festlegung 14:03: Hauptrechnung bleibt Blocksumme): Ergebnis 2032 −25,3 / −12,0, EK −88,5 / −46,6 (realistisch / Best Case, mit KU).
 
 Ungünstige Seite der Spanne (offengelegt, nicht in der Hauptrechnung): steigende Gebühren im Zuschusstrend, 2032 zusammen rund 0,6 Mio. EUR: Ordnung, Zulassungsgebühren (Gegenrechnung je Konto, #453) 0,35; Bau und Umwelt, Bauaufsicht (aus 0,22 über Finanzplanung 2030, #456) 0,25 (Schätzung).
 

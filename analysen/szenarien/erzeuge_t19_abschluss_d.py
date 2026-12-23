@@ -173,7 +173,7 @@ def _produkt_pfad(p, fall, stufe=2):
     return trend, 'Trend (Platzhalter)', trend
 
 
-def szenario(fall, mit_ku, stufe=2):
+def szenario(fall, mit_ku, stufe=2, delta=None):
     """Zuschussbedarf je Bereich, Ergebnis, EK, KK."""
     ber = defaultdict(lambda: {'plan_2027': 0.0, 'pfad': {j: 0.0 for j in J}, 'trend': {j: 0.0 for j in J}, 'quellen': set()})
     for p, d in prod.items():
@@ -190,7 +190,7 @@ def szenario(fall, mit_ku, stufe=2):
     try:
         erg, kk, mehr = {}, {}, 0.0
         for j in J:
-            zus = sum(b['pfad'][j] for b in ber.values()) + pers[j]
+            zus = sum(b['pfad'][j] for b in ber.values()) + pers[j] + (delta or {}).get(j, 0.0)
             inv = M['inv'](j, 0) - M['inv'](j, 0, 'Realszenario (Bundesmittel)')
             dck = M['SZ'][S][j]['Z10X'] - M['SZ'][S][j]['P10'] + (PARAMETER['ku_gestuft'][j] if mit_ku else 0) * M['punkt'](S, j)
             o = dck - zus + inv
@@ -290,6 +290,18 @@ def bereichstabelle(fall):
     return dict(zeilen), info, pruef
 
 
+
+def _pruef_hinweis():
+    """Zerlegung des Prüfsteins im linearen Block (P 16:32): Gruppe 24111/54711 und Ist-Abweichung Block gegen Produkte."""
+    oe = [p for p in GRUPPEN['ÖPNV und Schülerbeförderung'] if BLOCK.get(prod[p]['th'], 'NSR') == 'NSR']
+    alle = GRUPPEN['ÖPNV und Schülerbeförderung']
+    anteil = eigener_trend(alle, 2032)[0] * sum(prod[p]['ohne'] for p in oe) / sum(prod[p]['ohne'] for p in alle)
+    lin = sum(prod[p]['ohne'] for p in oe) + sum(ist_ohne(p, 2025) - ist_ohne(p, 2020) for p in oe)
+    nsr = [p for p in prod if BLOCK.get(prod[p]['th'], 'NSR') == 'NSR']
+    ist = -(M['B'][2025]['NSR'] - M['B'][2020]['NSR']) - sum(ist_ohne(p, 2025) - ist_ohne(p, 2020) for p in nsr)
+    return f'{f(lin - anteil)} aus der Gruppe 24111/54711 (Gegenbuchung zu TH 06), {f(ist)} Ist-Abweichung Block gegen Produkte'
+
+
 TABELLE = {fl: bereichstabelle(fl) for fl in ('realistisch', 'best')}
 
 
@@ -365,10 +377,34 @@ def realszenario_b0():
 RS_B0 = realszenario_b0()
 
 
+def delta_aus_teilen(fall):
+    """Spanne (Festlegung 14:03, P 16:32): TH 06 aus Teilen (eigene Gruppentrends, Rest mit eigener Rate) und 24111 mit seinem Anteil
+    an der Gruppenrate ÖPNV/Schülerbeförderung, statt Blocksumme; Unterschied zur Hauptrechnung je Jahr."""
+    k = 'real' if fall == 'realistisch' else 'best'
+    oe = GRUPPEN['ÖPNV und Schülerbeförderung']
+    th06 = [p for p in prod if prod[p]['th'] == '06']
+    ps = th06 + [p for p in oe if p not in th06]
+    gr = [g for g in GRUPPEN.values() if any(p in th06 for p in g)]
+    rest = [p for p in th06 if not any(p in g for g in gr)]
+    out = {}
+    for j in J:
+        n = (j - 2027) / 5
+        teile = sum(eigener_trend(g, j)[0] - sum(BELEGT[p][0][k] for p in g) * n for g in gr)
+        teile += eigener_trend(rest, j)[0] if rest else 0.0
+        out[j] = teile - sum(produkt_pfad(p, fall)[0][j] for p in ps)
+    return out
+
+
+AUS_TEILEN = {fl: szenario(fl, True, delta=delta_aus_teilen(fl)) for fl in ('realistisch', 'best')}
+
+
 def f(x, nd=1):
     if round(x, nd) == 0:
         x = 0.0
     return f'{x:,.{nd}f}'.replace(',', 'X').replace('.', ',').replace('X', '.').replace('-', '−')
+
+
+PRUEF_HINWEIS = _pruef_hinweis()
 
 
 L = []
@@ -421,12 +457,16 @@ w(f'| Personal (Querschnitt) | B1-a − Netto-Stopp T25 | {f(p27)} | {f(pr)} | {
 w('\nPrüfstein (B0): Blockrest gegen den eigenen Ist-Trend der übrigen Produkte des Blocks, 2032 realistisch:\n')
 for bl, (rest, eig) in sorted(pr_r.items()):
     w(f'- {bl}: Rest {f(rest)}, eigener Trend der übrigen Produkte {f(eig)}, Unterschied {f(rest - eig)}'
-      + (' (Blocksumme bleibt, Festlegung Koordinator 23.12.)' if bl == 'TH 06' else '') + '.')
+      + (' (Blocksumme bleibt, Festlegung Koordinator 23.12.)' if bl == 'TH 06' else '')
+      + (': ' + PRUEF_HINWEIS if bl == 'TH 01–05, 08, 09' else '') + '.')
 _d = sum(r - e for r, e in pr_r.values())
 w(f'- Zusammen {f(_d)}: so viel ungünstiger (+) bzw. günstiger (−) ist die Blocksumme als die Summe der eigenen Trends.')
 _oe = json.load(open(os.path.join(TEIL_D, 'TH06', 'daten', 'D06-OEPNV.json'), encoding='utf-8')).get('risiko_einzelraten', {})
 if _oe:
     w(f"- Risiko ÖPNV (nur Risikoband, B0): Einzelrate 54711 {f(_oe['rate_prozent']['54711'])} %/J statt gemeinsamer Rate.")
+w(f"\nSpanne, Vergleich „aus Teilen“ (TH 06 aus eigenen Gruppentrends, 24111 mit Anteil an der Gruppenrate; Festlegung 14:03: Hauptrechnung "
+  f"bleibt Blocksumme): Ergebnis 2032 {f(AUS_TEILEN['realistisch']['ergebnis'][2032])} / {f(AUS_TEILEN['best']['ergebnis'][2032])}, "
+  f"EK {f(AUS_TEILEN['realistisch']['ek'][2032])} / {f(AUS_TEILEN['best']['ek'][2032])} (realistisch / Best Case, mit KU).")
 _gs = PARAMETER['gebuehren_spanne']
 w(f'\nUngünstige Seite der Spanne (offengelegt, nicht in der Hauptrechnung): steigende Gebühren im Zuschusstrend, 2032 zusammen rund '
   f'{f(sum(x[1] for x in _gs))} Mio. EUR: ' + '; '.join(f'{n} {f(v, 2)}' + (f' ({k})' if k else '') for n, v, k in _gs) + '.')

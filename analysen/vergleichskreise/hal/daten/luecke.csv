@@ -1,0 +1,15 @@
+haushaltsjahr;bereich;bezug;art;text;dokument_id;pdf_seite
+2026;wert;Produkte im Finanzplan;nicht im Dokument;Teilfinanzpläne druckt Halle nur je Geschäftsbereich und Fachbereich, nicht je Produkt.;HAL_HH2026_BAND1;130
+2026;wert;Investitionsmaßnahmen (Teilfinanzplan B);noch nicht erfasst;"Einzelmaßnahmen des Hauptplans stehen in Band I bei den Fachbereichen; erfasst sind die Investitionen je Geschäftsbereich.";HAL_HH2026_BAND1;268
+2026;wert;Sachkonten;nicht im Dokument;Der Plan druckt keine Sachkonten je Produkt, nur Musterzeilen.;HAL_HH2026_BAND1;125
+2026;wert;Betriebskosten, Ergebnis 2024;nicht im Dokument;Die Ist-Werte 2024 eines Betriebskosten-Objekts (Produktgruppe 1117) stehen im Gesamtplan, aber in keinem gedruckten Produkt des Bands I.;HAL_HH2026_BAND1;685
+2026;textabschnitt;Haushaltskonsolidierungskonzept S. 6–47;nicht lesbar;Ohne Textebene. Nur der Umfang (40 Maßnahmen, 17,1 Mio. EUR in 2026) steht im Vorbericht S. 34.;HAL_HH2026_HKK;6
+2026;aufsicht;Verfügung vom 04.05.2026, S. 2–13;nicht lesbar;Scan ohne Textebene. Die Regelungen sind der Beitrittsvorlage entnommen, die Begründung der Verfügung fehlt.;HAL_HH2026_LVWA;2
+2026;aufsicht;Nachtrag 2026;Dokument fehlt;Entscheidung der Kommunalaufsicht zur Nachtragshaushaltssatzung.;;
+2026;wert;Wirtschaftspläne (Band II S. 168–289);nicht lesbar;Wirtschaftspläne der Eigenbetriebe und Beteiligungen ohne lesbare Textebene, darunter Eigenbetrieb Kindertagesstätten.;HAL_HH2026_BAND2;168
+2026;wert;Leistungen;nicht im Dokument;Nur ein Teil der Produktblätter druckt den Zuschuss je Leistung. Die Summe der Leistungen weicht bei einzelnen Produkten von Zeile 25 des Teilergebnisplans ab (z. B. 1.31321, 1.36701, 1.12208), bei 1.51108 (S. 340) sind Ansatz 2025 und 2026 ohne Minuszeichen gedruckt. Maßgeblich ist der Teilergebnisplan.;HAL_HH2026_BAND1;340
+2026;stelle;FB 53 Gesundheit, Muster 8;nicht im Dokument;Teilergebnis Beamte 2026 ist mit 5,000 gedruckt, Einzelstellen und Stellenplanvergleich (S. 73) ergeben 6,000. Erfasst sind die Einzelstellen.;HAL_HH2026_BAND2;164
+2026;stelle;Band II S. 54, 107, 113;nicht lesbar;Seiten ohne lesbare Textebene.;HAL_HH2026_BAND2;107
+2026;kennzahl;Soziales (SGB II, SGB XII, SGB IX, AsylbLG, Wohngeld);nicht im Dokument;Halle druckt für diese Produkte keine Fallzahlen oder Kennzahlen.;HAL_HH2026_BAND1;850
+2026;kennzahl;Hilfen zur Erziehung;nicht im Dokument;"Keine Fallzahlen, nur Kostensätze und das Verhältnis ambulanter, teilstationärer und stationärer Leistungen; Fälle nur bei der Inobhutnahme.";HAL_HH2026_BAND1;1084
+2026;kennzahl;1.33101 Soziale Aufwendungen pro EW;nicht im Dokument;Der Plan 2026 druckt hier die Jahre 2023 bis 2025, einen Wert 2026 gibt es nicht.;HAL_HH2026_BAND1;883

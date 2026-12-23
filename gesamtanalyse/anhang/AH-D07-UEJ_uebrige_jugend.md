@@ -295,7 +295,7 @@ Dieser Abschnitt ordnet den Rückgriff ein. Kein Wert daraus geht in die Rechnun
 [^q4]: Stellenpläne HH 2021 S. 207–225 bis HH 2027 S. 222–248
 [^q5]: HH 2022 S. 66; HH 2024 Kurzfassung S. 71; HH 2025 Teil I S. 72; HH 2026 Teil I S. 78; HH 2026 Teil I S. 663; HH 2027 Teil I S. 655
 [^q6]: HH 2022 Entwurf S. 606; HH 2023 S. 618; HH 2024 S. 653; HH 2025 S. 654; HH 2026 S. 649; HH 2027 S. 641
-[^q7]: Mindestunterhaltsverordnung und Achte Änderungsverordnung für 2027 und 2028 (Suchauszug); § 2 UhVorschG; Kinderprognose: StaLA Sachsen-Anhalt, 6A111, PDF-Seiten 118–119
+[^q7]: Mindestunterhaltsverordnung und Achte Änderungsverordnung für 2027 und 2028, BGBl. 2026 I Nr. 376 vom 14.12.2026; § 2 UhVorschG; Kinderprognose: StaLA Sachsen-Anhalt, 6A111, PDF-Seiten 118–119
 [^q8]: HH-Pläne 2022–2027, Teilergebnisplan Unterhaltsvorschuss (HH 2027 S. 626–627); HH 2025 Nachtrag S. 13; HH 2026 Teil I S. 70–71
 [^q9]: HH-Pläne 2022–2027, Teilergebnisplan unbegleitete minderjährige Flüchtlinge (HH 2027 S. 650–651); HH 2020 S. 61
 [^q10]: jugendaemter.org, Auswertung der Zahlen des Bundesfamilienministeriums 2025 (Suchauszug)

@@ -49,7 +49,7 @@ KREISANTEIL = 0.30                            # § 23 Abs. 2, § 24 Abs. 1 FamBe
 # Zahlfälle (Monatszahlungen) je Altersstufe 0–5, 6–11, 12–17: HH2027_T1 S. 74
 ZAHLFAELLE = {2023: (5049, 11348, 13452), 2024: (4885, 11399, 13439), 2025: (4490, 10978, 12912)}
 # Mindestunterhalt je Altersstufe und Kindergeld für ein erstes Kind (EUR im Monat); Vorschuss = Differenz (§ 2 UhVorschG).
-# 2025–2026: Mindestunterhaltsverordnung; 2027/2028: Achte Änderungsverordnung. Kindergeld 259 EUR = geltendes Recht 23.12.2026.
+# 2025–2026: Mindestunterhaltsverordnung; 2027/2028: Achte Änderungsverordnung, BGBl. 2026 I Nr. 376. Kindergeld 259 EUR = geltendes Recht 23.12.2026.
 MINDESTUNTERHALT = {2025: (482, 554, 649), 2026: (486, 558, 653), 2027: (497, 571, 669), 2028: (507, 582, 681)}
 KINDERGELD = {2025: 255, 2026: 259, 2027: 259, 2028: 259}
 KINDERGELD_ENTWURF = {**KINDERGELD, 2027: 267, 2028: 272}      # Entwurf Einkommensteuerreformgesetz 2027, noch nicht beschlossen

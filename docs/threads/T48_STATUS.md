@@ -1,6 +1,6 @@
 # T48 – Übrige Jugendleistungen (Teil D): Status
 
-**Stand 23.12.2026: Kapitel D07-UEJ „vorläufig“ fertig, PR `[B]` zur Prüfung an P.**
+**Stand 23.12.2026: Kapitel D07-UEJ „vorläufig“ fertig, PR #420 gemergt, Prüfung P2 ohne offenen Befund.**
 
 ## Geliefert
 - Kapitel `gesamtanalyse/D_einzelanalysen/TH07/D07-UEJ_1` bis `_4` (4 Seiten), Anhang `gesamtanalyse/anhang/AH-D07-UEJ_uebrige_jugend.md`.
@@ -29,6 +29,6 @@
 - Von Hand gesetzte Zahlen im Anhang: Inobhutnahme (Tage, 89 und 15 Unterbringungen), Zuschuss je Einwohner beim Vergleich.
 
 ## Offen
-- Nur aus Suchauszügen: Quoten 2025, Achte Änderungsverordnung zum Mindestunterhalt, finanzielle Folgen des Gesetzentwurfs, Stuttgart.
+- Nur aus Suchauszügen: Quoten 2025, finanzielle Folgen des Gesetzentwurfs, Stuttgart.
 - Vergleich Unterhaltsvorschuss je Einwohner nach dem geprüften Kreisvergleich (fünf Landkreise, Ansatz 2026). Warum der Saalekreis über dem Median liegt, ist offen.
 - Ändern sich die Kita-Werte (D07-KITA), Generator neu laufen lassen.

@@ -82,7 +82,7 @@ Der Pfad beginnt beim Plan 2027. Danach steigt der Zuschuss jedes Jahr um den Be
 | **Bereinigter Trend** (0,8 im Jahr) | **29,7** | |
 | Gastschulbeiträge entfallen ab 2028 | −0,5 | gesetzlich belegt, im Plan 2027 noch enthalten |
 | **Erwarteter Wert, realistisch** | **29,1** | |
-| Weniger Energiekosten | −0,3 | Einzelannahme[^q14] |
+| Weniger Energiekosten | −0,3 | dokumentierte Wirkung aus anderen Kommunen[^q14] |
 | **Best Case** | **28,8** | |
 
 **Jahrespfad, Zuschussbedarf ohne Personal (Mio. EUR)**
@@ -111,7 +111,9 @@ Bezogen auf das Ist 2025 (20,4) wächst der Zuschuss bis 2032 realistisch um 5,3
 
 **Wie sicher ist das?** Beim Bau ist der Plan 2027 der höchste Wert der ganzen Reihe. Dass er so bleibt und weiter steigt, ist nicht belegt; dass er sinkt, auch nicht. Der Durchschnitt der Jahre 2024 bis 2027 beträgt 5,3. Für 2029 und 2030 plant der Kreis nur je 1,1, aber seine Finanzplanung lag bisher regelmäßig zu niedrig. Auch die Containeranlage in Mücheln (1,85 im Plan 2027) ist nicht herausgerechnet, denn für den Brandschutz dort erwartet die Verwaltung weitere Container.[^q12] Höher werden kann es auch: Die Kosten ohne Bau, Unterhaltung, Energie und Schul-IT stiegen zuletzt schneller: ab 2020 gerechnet um 6,8 % im Jahr, ab 2023 um 8,9 %. Stiege die Unterhaltung ab 2027 weiter um 8,6 % im Jahr, wären es 2032 weitere 1,4 Mio. EUR mehr; das ist in keinem Fall eingerechnet.
 
-**Maßnahmen:** realistisch 0. Im Best Case 10 % weniger Energiekosten bis 2030, das sind 0,08 (2028), 0,19, 0,28, 0,29 und 0,30 Mio. EUR (2032). Das ist eine Einzelannahme ohne Abzug der Kosten des Energiemanagements. Der Landesrechnungshof Schleswig-Holstein nennt 10 bis 16 %; angesetzt ist der untere Wert. Nur 4 von 33 Kommunen betrieben es dort dauerhaft, und der Saalekreis hat bereits eine Stelle dafür.[^q14] Gerechnet ist sie auf die Energiekosten des Plans 2027 mit 3,5 % Preissteigerung im Jahr.
+**Maßnahmen:** realistisch 0. Im Best Case 10 % weniger Energiekosten bis 2030, das sind 0,08 (2028), 0,19, 0,28, 0,29 und 0,30 Mio. EUR (2032). Das ist eine dokumentierte Wirkung aus anderen Kommunen, ohne Abzug der Kosten des Energiemanagements. Die Ausgangslage im Saalekreis ist nicht bekannt, deshalb zählt sie nur im Best Case. Der Landesrechnungshof Schleswig-Holstein nennt 10 bis 16 %; angesetzt ist der untere Wert. Nur 4 von 33 Kommunen betrieben es dort dauerhaft, und der Saalekreis hat bereits eine Stelle dafür.[^q14] Gerechnet ist sie auf die Energiekosten des Plans 2027 mit 3,5 % Preissteigerung im Jahr.
+
+**Was der Kreis selbst tut:** Der HH 2026 plant für 2026 bis 2028 je 0,17 Mio. EUR für LED-Beleuchtung in den Schulen und kleinere Beträge für die Steuerung der Gebäudetechnik. Der HH 2027 nennt diese Maßnahmen nicht mehr einzeln. Verbrauch und Ersparnis sind nicht veröffentlicht.[^q16]
 
 **Zuordnung zu den Produkten:** Jede Kostengruppe ist nach den Anteilen im Plan 2027 verteilt, die Abschreibung nach der Finanzplanung. Künftige Einzelmaßnahmen und laufende Unterhaltung stehen im Pfad bei 24321, weil sie noch keiner Schule zugeordnet sind.
 
@@ -256,3 +258,4 @@ Ein Vergleich ist nicht enthalten. Reinigung, Heizung und Strom stehen je Kreis 
 [^q13]: HH 2023 S. 43 (Mehrbedarf Energie); HH 2025 Teil I S. 44 (geringere Kosten für Heizung und Strom erwartet)
 [^q14]: Landesrechnungshof Schleswig-Holstein, Kommunalbericht Gebäude- und Energiemanagement, 30.09.2022, S. 5, 13 und 36
 [^q15]: Rechnungshof Rheinland-Pfalz, Kommunalbericht 2026, S. 98
+[^q16]: HH 2026 Teil I S. 107, Konto 24321-521100; HH 2027 Teil I S. 98

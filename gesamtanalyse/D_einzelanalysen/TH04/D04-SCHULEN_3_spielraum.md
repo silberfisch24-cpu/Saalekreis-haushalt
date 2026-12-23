@@ -23,7 +23,7 @@ Besucht ein Kind die Schule eines anderen Kreises, zahlte der Heimatkreis bisher
 ## Was offene Punkte wert wären
 
 - **Einzelmaßnahmen am Bau:** Der Plan 2027 ist besonders hoch. Lägen sie im Durchschnitt der Jahre 2024 bis 2027, wären es 2032 1,3 Mio. EUR weniger im Jahr, im Durchschnitt 2020 bis 2027 sogar 4,0 Mio. EUR weniger.
-- **Energie:** 10 % weniger Kosten bis 2030 sind 2032 0,3 Mio. EUR im Jahr. Nur dieser Betrag zählt im Best Case. Er ist eine Annahme ohne Abzug eigener Kosten. Ein Teil kann schon erreicht sein, und nur wenige Kommunen hielten das Energiemanagement durch.[^1]
+- **Energie:** 10 % weniger Kosten bis 2030 sind 2032 0,3 Mio. EUR im Jahr. Nur dieser Betrag zählt im Best Case. Es ist eine dokumentierte Wirkung aus anderen Kommunen, kein Wert des Kreises, und ohne Abzug eigener Kosten. Der Kreis stellt die Beleuchtung schon auf LED um, die Ersparnis nennt er nicht.[^q3] Ein Teil kann schon erreicht sein, und nur wenige Kommunen hielten das Energiemanagement durch.[^1]
 - **Reinigung:** 10 % weniger Kosten wären 2032 0,4 Mio. EUR im Jahr.
 - **Container oder Dauerbau:** Weil die Schülerzahl nach 2030 sinkt, passt befristeter Raum besser als ein neues Gebäude. Er muss dann auch wieder abgebaut werden, sonst laufen Mieten von 1,0 Mio. EUR im Jahr weiter.
 
@@ -32,3 +32,4 @@ Besucht ein Kind die Schule eines anderen Kreises, zahlte der Heimatkreis bisher
 [^1]: Landesrechnungshof Schleswig-Holstein, Kommunalbericht Gebäude- und Energiemanagement, 30.09.2022, S. 13 und 36
 [^q1]: SchulG LSA § 64 Abs. 1 und 4
 [^q2]: SchulG LSA §§ 66 Abs. 2, 70, 86a (Änderung in Kraft seit 15.07.2025); HH 2027 Teil I S. 458–461
+[^q3]: HH 2026 Teil I S. 107

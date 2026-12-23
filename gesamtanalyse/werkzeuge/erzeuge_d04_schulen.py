@@ -21,7 +21,7 @@ Rechenregeln
   - Gastschulbeiträge (24321, Konten 545200 und 448200): entfallen ab 2028 (§ 70, § 86a SchulG LSA in der Fassung ab 15.07.2025), „entwicklung“.
   - Kostenarten (BLOCK) verteilen den Betrag jeder Gruppe nur innerhalb der Gruppe und auf die Produkte: Preise 3,5 % im Jahr (DOKUPRAXIS B5),
     Abschreibung und Sonderposten nach der Finanzplanung bis 2030, danach mit dem mittleren Zuwachs 2027–2030. Die Gruppensumme ändert das nicht.
-  - Best Case: Energie bis 2030 um 10 % niedriger (Einzelannahme, brutto; Landesrechnungshof Schleswig-Holstein 2022: 10 bis 16 %), gerechnet auf
+  - Best Case: Energie bis 2030 um 10 % niedriger (dokumentierte Wirkung, brutto; Landesrechnungshof Schleswig-Holstein 2022: 10 bis 16 %), gerechnet auf
     die Energiekosten des Plans 2027 mit 3,5 % im Jahr („massnahme“).
   - „plan_niveau“ zeigt nur, wie weit der Plan 2027 über dem Ist-Trend 2027 liegt, und zählt nicht.
   - Offen und in keinem Pfad: Einzelmaßnahmen am Bau (521102) auf niedrigerem Niveau, 10 % weniger Reinigung ab 2029. Gerechnet wird, was eine
@@ -393,7 +393,7 @@ def main():
         energie = r(pb[p][ZIEL] - pr[p][ZIEL])
         if energie:
             posten.append(dict(art="massnahme", real_mio=0.0, best_mio=energie, beleg=ENERGIE_BELEG,
-                               text="Energiemanagement, 10 % weniger Energiekosten bis 2030; Einzelannahme, brutto"))
+                               text="Energiemanagement, 10 % weniger Energiekosten bis 2030; dokumentierte Wirkung aus anderen Kommunen, nur Best Case, brutto"))
         x["abweichung_trend"] = dict(
             trend_2032=r(sum(tt.values())),
             trend_rechnung="Plan 2027 der Schulgruppe, danach fünf Jahre linear mit der Ist-Steigung 2020–2025 ohne Sprünge, je Kostengruppe nach dem Anteil am "

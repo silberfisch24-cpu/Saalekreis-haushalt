@@ -10,6 +10,8 @@ Liest
   - TH07/eingabe/kita_prognose_kreis.csv: Bevölkerung nach Alter laut Kita-Bedarfsplan 2027+ des Kreises, Tabelle 7 (Grundlage der Erwartung).
   - TH07/eingabe/kita_gemeinden.csv: Plätze, Belegung und Bedarf je Gemeinde (Kita-Bedarfsplan 2027+).
   - TH07/eingabe/kita_vergleich.csv: Elternbeiträge und Kreisanteil im Burgenlandkreis und in Mansfeld-Südharz (Planwerte 2026).
+  - TH07/eingabe/kita_vergleich_kinder.csv und analysen/vergleichskreise/auswertung/ergebnis.csv: Zuschuss (Ansatz 2026) je Einwohner und je Kind
+    in sechs Landkreisen. Nur Vergleich, geht nicht in die Rechnung ein.
   - analysen/szenarien/out/t19_bloecke.csv: Realszenario Jugend ohne Personal (Abgleich, keine Doppelzählung).
 Schreibt
   - TH07/daten/D07-KITA.json und TH07/grafiken/D07-KITA_1.svg (Zuschuss bis 2032), D07-KITA_2.svg (Kinder und Pauschale)
@@ -230,6 +232,19 @@ def main():
     belegung = dict(statistik_2026=sum(K[2026]), bedarfsplan_2026=summe["belegung"], kindergarten_bedarfsplan=summe["kindergarten"],
                     kindergarten_gerechnet=round(K[2026][1] * (1 + noch_kita)))
 
+    # Kreisvergleich, Ansatz 2026: Zuschuss vor Verrechnung je Einwohner und je betreutem Kind (nur Befund)
+    with (REPO / "analysen/vergleichskreise/auswertung/ergebnis.csv").open(encoding="utf-8") as f:
+        ansatz = {x["kreis"]: x for x in csv.DictReader(f, delimiter=";") if x["code"] == "KITA"}
+    je_kreis = []
+    for v in lies("kita_vergleich_kinder.csv"):
+        a, n = ansatz[v["kreis"]], int(v["kinder_1_maerz_2026"])
+        betrag, einw = float(a["betrag_eur"]), int(a["einwohner"])
+        je_kreis.append(dict(kreis=v["name"], zuschuss_eur=betrag, einwohner=einw, kinder=n, je_einwohner=r(betrag / einw, 2), je_kind=r(betrag / n, 0),
+                             kinder_je_1000_einwohner=r(n / einw * 1000, 1), beleg_haushalt=a["quelle"], beleg_kinder=v["beleg"]))
+    andere = {n: sorted(x[n] for x in je_kreis if x["kreis"] != "Saalekreis") for n in ("je_einwohner", "je_kind", "kinder_je_1000_einwohner")}
+    vergleich_zuschuss = dict(hinweis="Planwerte (Ansatz 2026), Zuschuss vor Verrechnung; nur Vergleich, nicht im Modell", kreise=je_kreis,
+                              median_andere={n: w[len(w) // 2] for n, w in andere.items()})
+
     # Regel B0: Abstand des Pfads 2032 zum bereinigten Ist-Trend (ohne Personal), zerlegt in belegte Entwicklung und Rest
     # Zuweisung § 13a: 2020 flossen die Beträge für 2019 und 2020 (HH 2021 Teil I S. 62); üblich ist der Betrag des Jahres 2021
     doppelt_13a = k(2020, "414115") - k(2021, "414115")
@@ -303,7 +318,7 @@ def main():
         gegenprobe_unguenstig={n: einordnung(z(p)) for n, p in ungunst.items()},
         hebel=dict(satzung_nicht_angesetzt=wirk(best), elternbeitraege_je_punkt=wirk(ein_punkt),
                    zahlungswirksam=True),
-        realszenario=szenario, vergleich=vergleich,
+        realszenario=szenario, vergleich=vergleich, vergleich_zuschuss=vergleich_zuschuss,
         gegenprobe_plan={j: dict(plan=r(zuschuss[j], 4), erwartet=r(ohne[j]["zuschuss"], 4), differenz=r(zuschuss[j] - ohne[j]["zuschuss"], 4),
                                  pauschale_plan=r(eigen(j), 4), pauschale_erwartet=r(ohne[j]["pauschale"], 4)) for j in range(2026, 2031)},
     )

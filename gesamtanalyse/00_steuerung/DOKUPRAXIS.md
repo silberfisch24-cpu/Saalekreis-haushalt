@@ -4,7 +4,7 @@
 
 Die Arbeitsweise (Prüfung, Merge, Sparregeln, Regelvorschläge, Rückwirkung neuer Regeln) steht in `ARBEITSWEISE.md`.
 
-**Maßstab jeder Regel:** (Z1) Sie zeigt, wie die drei Ziele erreichbar sind: Haushalt 2032 ausgeglichen, Eigenkapital nie negativ, Kreisumlage höchstens +10 Punkte. (Z2) Sie macht den Text kürzer und klarer für Leser ohne Datenkenntnis. (Z3) Sie sorgt dafür, dass jedes Kapitel gleich aufgebaut ist und gleich aussieht.
+**Maßstab jeder Regel:** (Z1) Sie zeigt, wie die drei Ziele erreichbar sind: Haushalt 2032 ausgeglichen, Eigenkapital nie negativ, Kreisumlage höchstens +10 Punkte, dazu das Nebenziel, Kassenkredite zu vermeiden, mindestens aber so niedrig wie möglich zu halten (nachrangig zu den drei Zielen). (Z2) Sie macht den Text kürzer und klarer für Leser ohne Datenkenntnis. (Z3) Sie sorgt dafür, dass jedes Kapitel gleich aufgebaut ist und gleich aussieht.
 
 ## A Was der Leser sieht
 
@@ -38,6 +38,9 @@ Die Arbeitsweise (Prüfung, Merge, Sparregeln, Regelvorschläge, Rückwirkung ne
   - Echte Pflicht: 0.
   - Pflicht mit Spielraum und Rechtsanspruch: Wirkung gegenüber dem Trendpfad über Preis, Menge, Form und Dauer. Ein Plan über dem erwartbaren Ist ist nur ein Befund ohne Betrag.
   - Freiwillig: Entgelt-Zieldeckung, im Best Case zusätzlich 25 % des Rests.
+  - **Maßstab je Bereich ist der Zielpfad** (seit 23.12.2026): das höchste jährliche Wachstum des Zuschussbedarfs, mit dem die Ziele erreichbar sind (Wert aus der Datendatei der Szenarien, derzeit rund 3,2 bis 4,2 % bei Start 2027). Er ersetzt die vorläufigen 5 und 10 % für Pflicht mit Spielraum ohne Rechtsanspruch.
+  - Jedes Kapitel in Teil D nennt das erreichbare Wachstum seines Bereichs und den Abstand zum Zielpfad als Betrag 2032. Liegt ein Bereich darüber, verbraucht er Reserve der übrigen Bereiche; liegt er darunter, gibt er Reserve ab. Die Budgettabelle je Bereich führt beides zusammen.
+  - Bestehende Kapitel (Kultur, Hilfen zur Erziehung) bekommen nur die Kennzeile zum Zielpfad; ihre Texte werden nicht neu geschrieben.
   - Sachkosten sind ab 2028 kürzbar. Personal sinkt nur über Abgänge: Altersabgänge laut Plan plus sonstige Abgänge als gekennzeichnete Annahme (2 %), höchstens bis zum Stand 2022, ohne Fallsteuerung/ASD.
 - **B5 Wirkung 2032 und Zeitverlauf.**
   - Jede Maßnahme hat eine Zahl, die Wirkung 2032 in Euro von 2032. Mengenhebel werden mit 1,27 gerechnet (Tarif 3,5 % pro Jahr), Trendhebel als Differenz der Pfade, Prozenthebel als Prozent des Blockwerts 2032.
@@ -45,6 +48,7 @@ Die Arbeitsweise (Prüfung, Merge, Sparregeln, Regelvorschläge, Rückwirkung ne
   - Das Modell rechnet daraus für jedes Jahr Ergebnis, Eigenkapital, Kassenkredit und Zinsen.
 - **B6 Eigene Einsparung und Kreisumlage nie in einer Zahl.** Zuerst wird der Aufwand gesenkt, dann der Ertrag erhöht, zuletzt die Kreisumlage.
 - **B7 Zahlen nur einmal erzeugen.** Jede Zahl kommt aus einer Datendatei und hat eine Herkunft.
+- **B8 Früh wirken.** Bei gleicher Wirkung 2032 hat die Maßnahme Vorrang, die früher wirkt. Der Jahrespfad weist dafür zusätzlich die kumulierte Wirkung 2028–2032 aus; zahlungswirksame Maßnahmen senken den Kassenkredit (Nebenziel).
 
 ## C Wie das Werkzeug setzt
 
@@ -57,7 +61,7 @@ Die Arbeitsweise (Prüfung, Merge, Sparregeln, Regelvorschläge, Rückwirkung ne
 - **C2 Abschlussrechnung:**
   - Wasserfall 2032
   - Eigenkapital 2025–2032 mit und ohne Maßnahmen
-  - Zieltabelle mit 3 Zielen × 5 Jahren
+  - Zieltabelle mit 3 Zielen × 5 Jahren, darunter schwächer gesetzt die Zeile Kassenkredit (Höchststand und Ende 2032) für das Nebenziel
 
 ## D Technische Konventionen
 

@@ -19,7 +19,7 @@ titel: Was die Zahlen zeigen
 
 ## Befund Schülerbeförderung
 
-- **Bis 2025 ruhig, dann ein Sprung.** Der Zuschuss stieg seit 2020 um 3,5 % im Jahr, von 2025 bis 2027 um 15,5 % im Jahr. Etwa 70 % des Sprungs bei den Fahrkosten entfallen auf den freigestellten Verkehr, der Rest auf den Ticketpreis.[^2] Je Einwohner setzt der Kreis 2026 70 EUR an, Mansfeld-Südharz 52 EUR.[^q5]
+- **Bis 2025 ruhig, dann ein Sprung.** Der Zuschuss stieg seit 2020 um 3,5 % im Jahr, von 2025 bis 2027 um 15,5 % im Jahr. Etwa 70 % des Sprungs bei den Fahrkosten entfallen auf den freigestellten Verkehr, der Rest auf den Ticketpreis.[^2] Je Einwohner plant der Kreis für 2026 70 EUR, Mansfeld-Südharz 52 EUR (Planwerte).[^q5]
 - **Gesparte Tickets kommen im ÖPNV zurück.** 2024 sparte der Kreis durch das Deutschlandticket 1,8 Mio. EUR gegenüber dem Plan; zugleich zahlte er der OBS 1,2 Mio. EUR mehr, unter anderem wegen desselben Tickets.[^q4]
 
 [^1]: Eigenanteil des Kreises an den Zahlungen an OBS, PNVG und HAVAG. Weitergereicht ist, was nach Abzug der eigenen Entscheidungen bleibt; bei der OBS lässt es sich nicht weiter prüfen.

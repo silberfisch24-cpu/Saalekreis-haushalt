@@ -178,7 +178,7 @@ Eine Verschärfung der Satzung ist nicht angesetzt. Offen ist, ob der günstiger
 
 - **ÖPNV:** Der Saalekreis zahlt weder je Einwohner noch je Kilometer mehr als die beiden Vergleichskreise, obwohl er zusätzlich eine Straßenbahn bezahlt.
 - **Schülerbeförderung:** Je Einwohner ein Drittel mehr als Mansfeld-Südharz. Ob mehr Kinder, längere Wege oder höhere Preise der Grund sind, zeigen die Haushalte nicht (Frage 5).
-- **Grenzen:** Verglichen sind die beschlossenen Haushalte 2026 ohne Nachtrag. Die Kreise zählen Kilometer und Landesmittel verschieden. Weitere Kreise folgen, sobald ihre Vergleichsdaten geprüft sind.[^q14]
+- **Grenzen:** Verglichen sind Planwerte: die beschlossenen Haushalte 2026 ohne Nachtrag. Nur die Zahlung je Kilometer ist ein Ist-Wert. Die Kreise zählen Kilometer und Landesmittel verschieden. Weitere Kreise folgen, sobald ihre Vergleichsdaten geprüft sind.[^q14]
 
 **Vergleich der Satzungen und Nahverkehrspläne aller Landkreise:** Eine eigene Auswertung läuft. Sie zeigt, welche Festlegungen jeder Kreistag selbst trifft (Mindestentfernung, Fahrzeit, freigestellter Verkehr, Takt), und wird hier ergänzt.
 

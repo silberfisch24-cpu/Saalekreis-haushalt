@@ -22,7 +22,7 @@ titel: Kritische Punkte und Fragen an die Verwaltung
 5. **Mietflächen:** Welche Büros sind angemietet, bis wann laufen die Verträge, und wie viele Arbeitsplätze sind belegt?
 6. **Energie:** Eine Stelle für Hochbau und Energiemanagement gibt es. Wie hoch ist der Verbrauch je Gebäude, und was wurde bisher erreicht?
 7. **Reinigung:** Warum kostete sie 2025 0,16 Mio. EUR weniger als 2024, und warum steigt der Plan 2027 wieder auf 0,61 Mio. EUR?
-8. **Gebäudeerhalt:** Warum enden die zusätzlichen Mittel 2029, und welche Arbeiten stehen dann noch aus?
+8. **Gebäudeerhalt:** In welchem Zustand sind Fenster, Heizung und Schlosshof, und lassen sich die Fenster am Schloss auf mehrere Jahre verteilen? Welche Arbeiten stehen noch aus?
 9. **Gebühren:** Welche Gebühren in Bau, Wasser, Naturschutz und Immissionsschutz legt der Kreis selbst fest, und welchen Teil der Kosten decken sie?
 
 ## Was daraus folgt

@@ -23,7 +23,7 @@
    }
   }
  },
- "wirkung_bezug": "Eigene Maßnahmen gegenüber dem erwarteten Zuschuss (mit Personal), nicht gegenüber Trend oder Zielpfad; erreichbares_wachstum: Zuschuss mit Personal",
+ "wirkung_bezug": "Eigene Maßnahmen gegenüber dem erwarteten Zuschuss, nicht gegenüber Trend oder Zielpfad; Reserven und Abstände ohne Personal",
  "pfad_zuschussbedarf": {
   "36111": {
    "personal_2027": 1.3937,
@@ -754,101 +754,103 @@
    "finanzplan_2027_2030": 2.9,
    "personal_2027": 1.394,
    "erreichbar_ab_2027": {
-    "real": -0.1,
-    "best": -0.1
+    "real": -0.2,
+    "best": -0.2
    },
+   "bezug": "zuschuss_2032, zielpfad_2032 und Reserve ohne Personal",
    "zuschuss_2032": {
-    "real": 17.743,
-    "best": 17.743
+    "real": 16.285,
+    "best": 16.285
    },
-   "zielpfad_2032": 21.184,
+   "zielpfad_2032": 19.529,
    "reserve_jahr": {
     "real": {
-     "2028": 1.52,
-     "2029": 2.13,
-     "2030": 2.71,
-     "2031": 3.18,
-     "2032": 3.44
+     "2028": 1.35,
+     "2029": 1.95,
+     "2030": 2.52,
+     "2031": 2.98,
+     "2032": 3.24
     },
     "best": {
-     "2028": 1.52,
-     "2029": 2.13,
-     "2030": 2.71,
-     "2031": 3.18,
-     "2032": 3.44
+     "2028": 1.35,
+     "2029": 1.95,
+     "2030": 2.52,
+     "2031": 2.98,
+     "2032": 3.24
     }
    },
    "reserve_2032": {
-    "real": 3.4416,
-    "best": 3.4416
+    "real": 3.2439,
+    "best": 3.2439
    }
   }
  },
  "zielpfad": {
+  "bezug": "Zuschuss ohne Personal, Start Plan 2027; Trend bereinigt um den Einmaleffekt 2020",
   "vorgabe_prozent": 3.5,
   "pfad": {
-   "2027": 17.8365,
-   "2028": 18.4608,
-   "2029": 19.1069,
-   "2030": 19.7756,
-   "2031": 20.4678,
-   "2032": 21.1842
+   "2027": 16.4428,
+   "2028": 17.0183,
+   "2029": 17.6139,
+   "2030": 18.2304,
+   "2031": 18.8685,
+   "2032": 19.5289
   },
   "trend": {
-   "zuschuss_2032": 21.5268,
-   "wachstum_ab_ist_2025": 3.9,
-   "wachstum_ab_plan_2027": 3.8,
-   "reserve_2032": -0.3426
+   "zuschuss_2032": 19.5651,
+   "wachstum_ab_ist_2025": 3.6,
+   "wachstum_ab_plan_2027": 3.5,
+   "reserve_2032": -0.0362
   },
   "realistisch": {
-   "zuschuss_2032": 17.7426,
-   "wachstum_ab_ist_2025": 1.1,
-   "wachstum_ab_plan_2027": -0.1,
-   "reserve_2032": 3.4416
+   "zuschuss_2032": 16.285,
+   "wachstum_ab_ist_2025": 0.9,
+   "wachstum_ab_plan_2027": -0.2,
+   "reserve_2032": 3.2439
   },
   "best": {
-   "zuschuss_2032": 17.531,
-   "wachstum_ab_ist_2025": 0.9,
-   "wachstum_ab_plan_2027": -0.3,
-   "reserve_2032": 3.6531
+   "zuschuss_2032": 16.0735,
+   "wachstum_ab_ist_2025": 0.7,
+   "wachstum_ab_plan_2027": -0.5,
+   "reserve_2032": 3.4554
   }
  },
  "gegenprobe_unguenstig": {
   "prognose_des_landes": {
-   "zuschuss_2032": 17.3016,
-   "wachstum_ab_ist_2025": 0.7,
-   "wachstum_ab_plan_2027": -0.6,
-   "reserve_2032": 3.8825
+   "zuschuss_2032": 15.8441,
+   "wachstum_ab_ist_2025": 0.5,
+   "wachstum_ab_plan_2027": -0.7,
+   "reserve_2032": 3.6848
   },
   "satz_4_prozent": {
-   "zuschuss_2032": 18.1474,
-   "wachstum_ab_ist_2025": 1.4,
+   "zuschuss_2032": 16.6898,
+   "wachstum_ab_ist_2025": 1.3,
    "wachstum_ab_plan_2027": 0.3,
-   "reserve_2032": 3.0368
+   "reserve_2032": 2.8391
   },
   "hortanteil_laut_bedarfsplan": {
-   "zuschuss_2032": 18.2119,
-   "wachstum_ab_ist_2025": 1.5,
+   "zuschuss_2032": 16.7543,
+   "wachstum_ab_ist_2025": 1.3,
    "wachstum_ab_plan_2027": 0.4,
-   "reserve_2032": 2.9723
+   "reserve_2032": 2.7746
   },
   "elternbeitraege_sprung_10_prozent": {
-   "zuschuss_2032": 17.9728,
-   "wachstum_ab_ist_2025": 1.3,
-   "wachstum_ab_plan_2027": 0.2,
-   "reserve_2032": 3.2114
+   "zuschuss_2032": 16.5152,
+   "wachstum_ab_ist_2025": 1.1,
+   "wachstum_ab_plan_2027": 0.1,
+   "reserve_2032": 3.0137
   },
   "alle_drei": {
-   "zuschuss_2032": 18.8684,
-   "wachstum_ab_ist_2025": 2.0,
-   "wachstum_ab_plan_2027": 1.1,
-   "reserve_2032": 2.3158
+   "zuschuss_2032": 17.4108,
+   "wachstum_ab_ist_2025": 1.9,
+   "wachstum_ab_plan_2027": 1.2,
+   "reserve_2032": 2.1181
   },
   "kinderzahl_bleibt": {
-   "zuschuss_2032": 20.4279,
-   "wachstum_ab_ist_2025": 3.2,
-   "wachstum_ab_plan_2027": 2.8,
-   "reserve_2032": 0.7563
+   "zuschuss_2032": 18.9703,
+   "wachstum_ab_ist_2025": 3.1,
+   "wachstum_ab_plan_2027": 2.9,
+   "reserve_2032": 0.5586
   }
  },
  "hebel": {
@@ -988,39 +990,40 @@
  },
  "gegenprobe_plan": {
   "2026": {
-   "plan": 17.5052,
-   "erwartet": 16.6018,
-   "differenz": 0.9034,
+   "plan": 16.2826,
+   "erwartet": 15.416,
+   "differenz": 0.8666,
    "pauschale_plan": 14.449,
    "pauschale_erwartet": 13.6573
   },
   "2027": {
-   "plan": 17.8365,
-   "erwartet": 16.8371,
-   "differenz": 0.9994,
+   "plan": 16.4428,
+   "erwartet": 15.6099,
+   "differenz": 0.8329,
    "pauschale_plan": 14.103,
    "pauschale_erwartet": 13.4711
   },
   "2028": {
-   "plan": 18.3522,
-   "erwartet": 16.9408,
-   "differenz": 1.4114,
+   "plan": 16.9347,
+   "erwartet": 15.6706,
+   "differenz": 1.2641,
    "pauschale_plan": 14.6,
    "pauschale_erwartet": 13.4742
   },
   "2029": {
-   "plan": 18.8945,
-   "erwartet": 16.9749,
-   "differenz": 1.9196,
+   "plan": 17.4449,
+   "erwartet": 15.6603,
+   "differenz": 1.7846,
    "pauschale_plan": 15.111,
    "pauschale_erwartet": 13.4079
   },
   "2030": {
-   "plan": 19.4483,
-   "erwartet": 17.0662,
-   "differenz": 2.3821,
+   "plan": 17.9738,
+   "erwartet": 15.7055,
+   "differenz": 2.2683,
    "pauschale_plan": 15.64,
    "pauschale_erwartet": 13.3828
   }
- }
+ },
+ "gegenprobe_plan_bezug": "plan, erwartet und differenz ohne Personal"
 }

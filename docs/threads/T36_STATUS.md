@@ -4,8 +4,8 @@
 
 ## Ergebnis (vorläufig)
 - Zuschuss Ist 2025 16,4 Mio. EUR, +21 % seit 2020. 83 % sind die gesetzliche Pauschale je Kind (§ 12a KiFöG); der Anstieg kommt aus höheren Sätzen, nicht aus mehr Kindern.
-- Erwarteter Zuschuss 2032: 17,7 Mio. EUR, −0,1 % im Jahr ab Plan 2027. Grundlage ist die Kinderprognose aus dem Kita-Bedarfsplan 2027+ des Kreises. Reserve gegenüber dem Zielpfad (3,5 %, 21,2): 3,4 Mio. EUR.
-- Spanne: ungünstig 18,9 (Reserve 2,3), Prognose des Landes 17,3 (Reserve 3,9).
+- Erwarteter Zuschuss 2032: 17,7 Mio. EUR, ohne Personal 16,3 (−0,2 % im Jahr ab Plan 2027). Grundlage ist die Kinderprognose aus dem Kita-Bedarfsplan 2027+ des Kreises. Reserve gegenüber dem Zielpfad (3,5 %, 19,5), ohne Personal: 3,2 Mio. EUR.
+- Spanne ohne Personal: ungünstig 17,4 (Reserve 2,1), Prognose des Landes 15,8 (Reserve 3,7).
 - Bedarfsplan: 13.003 Kinder auf 15.800 Plätzen; Entgeltverträge in 9 von 15 Kommunen veraltet, fehlend oder strittig. Auslastung und Schließungen treffen die Gemeinden, nicht den Zuschuss des Kreises.
 - Angesetzte Maßnahmen: 0. Satzung nach § 12a Abs. 4 KiFöG nur als Möglichkeit gezeigt (2032 0,2 Mio. EUR), weil sie Kosten auf die Gemeinden verlagert.
 - Abgleich Realszenario: Kita aus dem Block „Jugend ohne Personal“ herausgelöst verbessert 2032 um 2,2 Mio. EUR. Nicht mit der Reserve addieren.

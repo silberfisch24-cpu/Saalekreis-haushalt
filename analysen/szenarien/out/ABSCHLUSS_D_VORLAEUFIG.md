@@ -6,8 +6,8 @@ Erzeugt von `analysen/szenarien/erzeuge_t19_abschluss_d.py`. Mio. EUR des jeweil
 
 | Stufe | realistisch ohne KU | realistisch KU gestuft | Best Case ohne KU | Best Case KU gestuft |
 |---|---:|---:|---:|---:|
-| 1 nur belegte Posten | −81,2 / −250,4 / 282,9 | −46,0 / −148,1 / 180,5 | −67,5 / −207,6 / 239,2 | −32,4 / −105,3 / 136,9 |
-| 2 Hauptrechnung: zusätzlich belegte Einmaleffekte | −59,2 / −188,0 / 220,5 | −24,1 / −85,6 / 118,1 | −45,6 / −145,2 / 176,8 | −10,5 / −42,9 / 74,4 |
+| 1 nur belegte Posten | −80,9 / −249,6 / 282,0 | −45,7 / −147,2 / 179,7 | −67,3 / −206,8 / 238,4 | −32,1 / −104,4 / 136,0 |
+| 2 Hauptrechnung: zusätzlich belegte Einmaleffekte | −58,9 / −187,1 / 219,6 | −23,8 / −84,8 / 117,2 | −45,3 / −144,4 / 175,9 | −10,2 / −42,0 / 73,6 |
 
 Einmaleffekte senken (oder erhöhen) den Trend des Teilhaushalts genau um ihren Betrag (Vorgabe 23.12.); Beleg je Effekt, P bestätigt.
 
@@ -15,18 +15,18 @@ Einmaleffekte senken (oder erhöhen) den Trend des Teilhaushalts genau um ihren 
 
 | Fall | Größe | 2028 | 2029 | 2030 | 2031 | 2032 |
 |---|---|---:|---:|---:|---:|---:|
-| realistisch, ohne KU | Ergebnis | −54,1 | −57,2 | −51,9 | −55,2 | −59,2 |
-| realistisch, ohne KU | Eigenkapital 31.12. | 35,6 | −21,6 | −73,5 | −128,8 | −188,0 |
-| realistisch, ohne KU | Kassenkredit 31.12. | 20,6 | 66,0 | 114,0 | 165,2 | 220,5 |
-| realistisch, KU gestuft | Ergebnis | −43,7 | −46,1 | −29,8 | −31,6 | −24,1 |
-| realistisch, KU gestuft | Eigenkapital 31.12. | 46,0 | −0,1 | −29,9 | −61,5 | −85,6 |
-| realistisch, KU gestuft | Kassenkredit 31.12. | 10,3 | 44,5 | 70,4 | 98,0 | 118,1 |
-| Best Case, ohne KU | Ergebnis | −50,9 | −50,9 | −43,3 | −44,2 | −45,6 |
-| Best Case, ohne KU | Eigenkapital 31.12. | 38,8 | −12,1 | −55,4 | −99,6 | −145,2 |
-| Best Case, ohne KU | Kassenkredit 31.12. | 17,4 | 56,3 | 95,4 | 135,4 | 176,8 |
-| Best Case, KU gestuft | Ergebnis | −40,6 | −39,8 | −21,1 | −20,6 | −10,5 |
-| Best Case, KU gestuft | Eigenkapital 31.12. | 49,1 | 9,3 | −11,8 | −32,4 | −42,9 |
-| Best Case, KU gestuft | Kassenkredit 31.12. | 7,0 | 34,8 | 51,7 | 68,1 | 74,4 |
+| realistisch, ohne KU | Ergebnis | −54,1 | −57,1 | −51,8 | −55,0 | −58,9 |
+| realistisch, ohne KU | Eigenkapital 31.12. | 35,6 | −21,4 | −73,2 | −128,2 | −187,1 |
+| realistisch, ohne KU | Kassenkredit 31.12. | 20,6 | 65,8 | 113,6 | 164,6 | 219,6 |
+| realistisch, KU gestuft | Ergebnis | −43,7 | −46,0 | −29,6 | −31,4 | −23,8 |
+| realistisch, KU gestuft | Eigenkapital 31.12. | 46,0 | 0,0 | −29,6 | −61,0 | −84,8 |
+| realistisch, KU gestuft | Kassenkredit 31.12. | 10,2 | 44,4 | 70,0 | 97,4 | 117,2 |
+| Best Case, ohne KU | Ergebnis | −50,9 | −50,8 | −43,1 | −44,0 | −45,3 |
+| Best Case, ohne KU | Eigenkapital 31.12. | 38,8 | −12,0 | −55,1 | −99,0 | −144,4 |
+| Best Case, ohne KU | Kassenkredit 31.12. | 17,3 | 56,1 | 95,0 | 134,8 | 175,9 |
+| Best Case, KU gestuft | Ergebnis | −40,5 | −39,7 | −21,0 | −20,3 | −10,2 |
+| Best Case, KU gestuft | Eigenkapital 31.12. | 49,2 | 9,5 | −11,4 | −31,8 | −42,0 |
+| Best Case, KU gestuft | Kassenkredit 31.12. | 6,9 | 34,6 | 51,4 | 67,6 | 73,6 |
 
 ## 2 Bereiche 2032 (ohne Personal, mit KU-Fall gleich): eigener Gruppentrend und Blockrest
 
@@ -38,7 +38,7 @@ Abstand = Zielpfad 3,5 % je Jahr ab Plan 2027 − Wert 2032 (+ frei / − verbra
 |---|---|---:|---:|---:|---:|---:|
 | Hilfen zur Erziehung | 8,70 %/J | 41,5 | 61,6 | 60,1 | −12,3 / −10,9 | 57,5 |
 | ÖPNV und Schülerbeförderung | 7,57 %/J | 28,5 | 40,1 | 37,6 | −6,3 / −3,8 | 40,1 |
-| Schulen | 0,82 Mio./J | 25,6 | 29,4 | 29,1 | 0,9 / 1,2 | 25,4 |
+| Schulen | 0,82 Mio./J | 25,6 | 29,2 | 28,9 | 1,2 / 1,5 | 29,0 |
 | Soziales | 4,06 %/J | 19,0 | 23,4 | 23,1 | −0,9 / −0,6 | 22,7 |
 | Kita | 3,59 %/J | 16,4 | 16,1 | 16,1 | 3,5 / 3,5 | 16,1 |
 | Verwaltung | 0,11 Mio./J | 13,3 | 15,4 | 15,2 | 0,4 / 0,6 | 14,5 |

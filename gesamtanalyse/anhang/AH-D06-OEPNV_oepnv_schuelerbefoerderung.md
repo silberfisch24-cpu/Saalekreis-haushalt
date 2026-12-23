@@ -185,7 +185,7 @@ Eine Verschärfung der Satzung ist nicht angesetzt. Offen ist, ob der günstiger
 
 | Wer | Was | Für den Saalekreis |
 |---|---|---|
-| Burgenlandkreis 2026 | On-Demand-Verkehr ersetzt nicht ausgelastete Parallellinien; geplant 1,0 Mio. EUR (2027) und 2,0 Mio. EUR (2028), rund 10 % des Zuschusses an die PVG | gleiches Landesrecht, direkt übertragbar; bisher nur Planwert |
+| Burgenlandkreis (Beispiel aus dem Konsolidierungskonzept 2026 des Burgenlandkreises) | On-Demand-Verkehr ersetzt nicht ausgelastete Parallellinien; geplant 1,0 Mio. EUR (2027) und 2,0 Mio. EUR (2028), rund 10 % des Zuschusses an die PVG | gleiches Landesrecht, direkt übertragbar; bisher nur Planwert |
 | Ostalbkreis 2025 | Ziel 2 % der Fahrplankilometer auf schwach genutzten Linien, bis zu 1,15 Mio. EUR | andere Finanzierung in Baden-Württemberg; Vorbild für die Höhe „realistisch“ |
 | Landkreis Friesland 2023 | freigestellt rund 5.000 EUR je Kind und Jahr, im Linienbus 500 EUR; Prüfung des Linienbusses vor jeder Vergabe, Verträge über drei Jahre, Ausschreibung schon im März | niedersächsisches Recht; das Verfahren ist übertragbar |
 | Landkreis Bautzen 2026 | 178 Fahrten gestrichen, 0,36 statt 0,5 Mio. EUR | Wirkung kommt später und kleiner (Presse) |

@@ -1,7 +1,7 @@
 # Vergleichskreise: Regeln für externe Haushalte
 
 > **Verbindlich für alle, die Haushaltsdaten anderer Kreise erfassen oder verwenden.** Gepflegt von T38; T39–T44 lesen sie nur.
-> Änderungswünsche an T38. Das Schema ist die technische Fassung dieser Regeln: `gemeinsam/schema.sql`.
+> **Schema eingefroren am 23.12.2026** nach dem Probelauf der Kreise. Änderungen nur durch T38 und mit Bescheid an alle; Wünsche an T38. Das Schema ist die technische Fassung dieser Regeln: `gemeinsam/schema.sql`.
 
 | Kürzel | Kreis | Thread | Datenbank |
 |---|---|---|---|

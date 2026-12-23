@@ -1,4 +1,4 @@
--- Vergleichskreise – gemeinsames Schema, Version 1 (T38, 23.12.2026)
+-- Vergleichskreise – gemeinsames Schema, Version 1 (T38, 23.12.2026), eingefroren
 -- Eine SQLite-Datei je Kreis (<kuerzel>/vergleich_<kuerzel>.sqlite), überall gleiches Schema, unabhängig von db/haushalt*.sqlite.
 -- Gefüllt wird nur über CSV: <kuerzel>/daten/<tabelle>.csv, Spaltennamen wie hier. Gebaut mit baue_db.py.
 -- kreis: baue_db.py setzt für {KREIS} das Kürzel ein; die Datenbank nimmt keinen anderen Kreis an. In den CSV fehlt die Spalte.

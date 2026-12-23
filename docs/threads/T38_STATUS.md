@@ -13,4 +13,4 @@
 - Investitionsmaßnahmen (S. 59–72) nicht einzeln erfasst, nur je Produkt.
 - Verfügung der Kommunalaufsicht fehlt, nur Pressemitteilung. Nachtrag 2026 nicht gefunden, aber nicht sicher ausgeschlossen.
 - Asyl: nur als Summe aller Asylprodukte vergleichbar, deshalb je Produkt gesperrt.
-- Schema einfrieren, sobald T39–T44 den ersten Probelauf hatten.
+- Schema ist eingefroren. Änderungen nur durch T38.

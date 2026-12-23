@@ -31,7 +31,7 @@ Werte realistisch / Best Case gegen den Pfad ohne Maßnahmen.[^1]
 - **Der Startwert 2027 ist bei den Straßen niedrig.** Der Pfad rechnet ab dort mit dem Anstieg 2020–2025 ohne die Spitze 2025, dazu kommen Abschreibungen aus geplanten Straßen und Brücken. 2032 liegt er mit 8,6 Mio. EUR über der fortgeschriebenen Finanzplanung (8,3), 2028 bis 2030 darunter. Das ist eine Rechenregel für alle Bereiche, kein Vorschlag, den Erhalt zu kürzen.[^1]
 - **Der Plan lässt den Gebäudeerhalt auslaufen.** Die zusätzlichen Mittel fallen von 0,8 Mio. EUR (2028) auf null (2029). Der Pfad übernimmt diese Kürzung nicht, sondern behält das Niveau von 2027.[^2]
 
-[^w]: Die Wirkungen sind im genannten Wachstum bereits enthalten.
+[^w]: Die Wirkungen sind im Wachstum des Zuschussbedarfs mit allen Maßnahmen bereits enthalten und zählen nicht zusätzlich.
 [^1]: Energie: Landesrechnungshof Schleswig-Holstein, unterer Wert, nicht im Kreis gemessen. Zeitpunkte sind Einzelannahmen. Jahrespfade und Abstand zum Trend im Anhang D09-BAU, Abschnitte 3 und 4.
 [^2]: 2027 sind es 0,77 Mio. EUR. Den Bedarf aller Kreisgebäude behandelt Teil V; die Beträge dürfen nicht doppelt gezählt werden.
 [^q1]: Straßengesetz Sachsen-Anhalt §§ 9, 10, 42, Fassung vom 25.02.2026

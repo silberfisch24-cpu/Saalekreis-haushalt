@@ -10,7 +10,7 @@ quellenstand: original
 
 ## Kernaussage
 
-Der Finanzmittelbestand fällt von 109,2 Mio. EUR Ende 2025 auf −85,1 Mio. EUR Ende 2030[^q1]; 92 % des Rückgangs kommen aus der laufenden Verwaltung, nicht aus Investitionen [R][^q2]. Ab 2028 bezahlt der Kreis laufende Ausgaben mit Kassenkrediten, und 2030 liegt der Bedarf nur noch 9,6 Mio. EUR unter der Genehmigungsgrenze des § 110 Abs. 3 KVG LSA [R]. Wachsen die Kosten weiter wie bisher, steigt der Kassenkredit bis Ende 2032 auf 344,9 Mio. EUR und kostet dann rund 10,3 Mio. EUR Zinsen im Jahr [M].
+Der Finanzmittelbestand fällt von 109,2 Mio. EUR Ende 2025 auf −85,1 Mio. EUR Ende 2030[^q1]; 92 % des Rückgangs kommen aus der laufenden Verwaltung, nicht aus Investitionen [R][^q2]. Ab 2028 bezahlt der Kreis laufende Ausgaben mit Kassenkrediten, und 2030 liegt der Bedarf nur noch 9,6 Mio. EUR unter der Genehmigungsgrenze des § 110 Abs. 3 KVG LSA [R]. Wächst der Zuschussbedarf weiter wie bisher (Realszenario, ohne Maßnahmen), steigt der Kassenkredit bis Ende 2032 auf 344,9 Mio. EUR und kostet dann rund 10,3 Mio. EUR Zinsen im Jahr [M].
 
 ![Ab 2028 bezahlt der Kreis laufende Ausgaben mit Kassenkrediten](grafiken/B-04_1.svg)[^q3]
 
@@ -26,10 +26,10 @@ Der Finanzmittelbestand fällt von 109,2 Mio. EUR Ende 2025 auf −85,1 Mio. EUR
 | Zinsen 3 % | 0,0 | 0,2 | 1,2 | 2,6 | 4,0 | 5,5 | 13,5 |
 | Korrigierte Planung: Kassenkredit | 0,0 | 26,8 | 86,4 | 158,7 | 244,4 | 344,9 | |
 | Zinsen 3 % | 0,0 | 0,8 | 2,6 | 4,8 | 7,3 | 10,3 | 25,8 |
-| Ab 2028 höchstens 3,5 % (mit allen Maßnahmen und Kreisumlage): Kassenkredit | 0,0 | 6,4 | 35,1 | 54,3 | 73,5 | 82,8 | |
-| Zinsen 3 % | 0,0 | 0,1 | 0,6 | 1,3 | 1,9 | 2,3 | 6,2 |
+| Zuschussbedarf wächst ab 2028 höchstens 3,5 % im Jahr (mit allen Maßnahmen und Kreisumlage): Kassenkredit | 0,0 | 6,4 | 35,1 | 54,3 | 73,5 | 82,8 | |
+| Zinsen 3 % | 0,0 | 0,2 | 1,1 | 1,6 | 2,2 | 2,5 | 7,6 |
 
-- **Folgen [E]:** Der Höchstbetrag für Kassenkredite in der Satzung 2027 liegt bei 20,0 Mio. EUR;[^q8] nach Plan wird er ab 2029 überschritten, nach der korrigierten Planung schon 2028. Nach der korrigierten Planung übersteigt der Kassenkredit 2030 auch die Grenze des § 110 Abs. 3 KVG LSA, ab der die Aufsicht zustimmen muss; 2029 liegt er mit 86,4 Mio. EUR knapp darunter (Grenze 92,8 Mio. EUR) [R]. Jeder Prozentpunkt mehr Zins kostet 2032 nach korrigierter Planung weitere 3,5 Mio. EUR [M]. Die Zinsen schmälern das Ergebnis und erhöhen den Kassenkredit weiter. Wächst der Zuschussbedarf ab 2028 mit allen Maßnahmen um höchstens 3,5 %, sind es Ende 2032 rund 83 Mio. EUR [M]. Daran misst das Nebenziel Kassenkredite in Teil 2.
+- **Folgen [E]:** Der Höchstbetrag für Kassenkredite in der Satzung 2027 liegt bei 20,0 Mio. EUR;[^q8] nach Plan wird er ab 2029 überschritten, nach der korrigierten Planung schon 2028. Nach der korrigierten Planung übersteigt der Kassenkredit 2030 auch die Grenze des § 110 Abs. 3 KVG LSA, ab der die Aufsicht zustimmen muss; 2029 liegt er mit 86,4 Mio. EUR knapp darunter (Grenze 92,8 Mio. EUR) [R]. Jeder Prozentpunkt mehr Zins kostet 2032 nach korrigierter Planung weitere 3,5 Mio. EUR [M]. Die Zinsen schmälern das Ergebnis und erhöhen den Kassenkredit weiter. Wächst der Zuschussbedarf ab 2028 mit allen Maßnahmen um höchstens 3,5 % im Jahr, mit gestufter Kreisumlage, sind es Ende 2032 rund 83 Mio. EUR [M]. Daran misst das Nebenziel Kassenkredite in Teil 2.
 - Die Prognosen lagen bisher zu tief: Für Ende 2025 erwarteten die Pläne 30,2 und 38,4 Mio. EUR[^q6], tatsächlich waren es 109,2 Mio. EUR, vor allem wegen nicht abgeflossener Investitionsmittel (Übertrag 51,3 Mio. EUR)[^q7].
 
 ## Fragen an die Verwaltung

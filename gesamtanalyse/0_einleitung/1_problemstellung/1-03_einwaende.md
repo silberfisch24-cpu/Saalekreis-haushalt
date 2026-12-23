@@ -7,7 +7,7 @@ status: Entwurf
 
 ## Kernaussage
 
-Jeder der üblichen Einwände hat einen wahren Kern, aber keiner erklärt mehr als einen kleinen Teil der Lücke von 76,0 Mio. EUR im Jahr 2030 [M]. Auch pauschale Kürzungen und Nullrunden tragen nicht. Der Weg ist eine dauerhaft gedämpfte Kostensteigerung, angesetzt bei den eigenen Ausgaben [E].
+Jeder der üblichen Einwände hat einen wahren Kern, aber keiner erklärt mehr als einen kleinen Teil der Lücke von 76,0 Mio. EUR im Jahr 2030 [M]. Auch pauschale Kürzungen und Nullrunden tragen nicht. Der Weg ist ein dauerhaft gebremstes Wachstum des Zuschussbedarfs, angesetzt bei den eigenen Ausgaben [E].
 
 ## Befund
 
@@ -16,7 +16,7 @@ Jeder der üblichen Einwände hat einen wahren Kern, aber keiner erklärt mehr a
 3. **„Die Gewerbesteuer aus Leuna kommt zurück.“** Das unterstellt die korrigierte Planung bereits: ab 2030 wieder 23,3 Mio. EUR Kreisumlage aus Leuna [M]. Die Lücke besteht trotzdem.
 4. **„Dann erhöhen wir die Kreisumlage.“** Die Lücke 2032 allein über die Umlage zu schließen, verlangte rund 32 Hebesatzpunkte [M]. Die Umlage kann einen Teil tragen, nicht das Ganze (Teil 3).
 5. **„Das sind alles Pflichtaufgaben.“** Ein Rechtsanspruch legt fest, dass geleistet wird, nicht zu welchem Preis und in welcher Form (Teil 5) [E].
-6. **„Dann sparen wir überall 10 % oder frieren die Ausgaben ein.“** Ein Schnitt von 10 % brächte einmalig rund 24 Mio. EUR; bei der bisherigen Dynamik wächst der Bedarf um rund 20 Mio. EUR im Jahr, der Schnitt wäre nach gut einem Jahr aufgezehrt [R]. Freiwillige Leistungen machen nur rund 4 % des Bedarfs aus, und eine Nullrunde über Jahre ist nicht durchzuhalten: Allein die Personalkosten stiegen zuletzt um 5,9 % im Jahr [R]. Wächst der Zuschussbedarf dagegen ab 2028 mit allen Maßnahmen um 3,5 % statt ohne Maßnahmen um 8 %, liegt er 2032 um rund 50 Mio. EUR niedriger, und der Abstand wächst jedes Jahr; für den Ausgleich allein reicht das noch nicht [M].
+6. **„Dann sparen wir überall 10 % oder frieren die Ausgaben ein.“** Ein Schnitt von 10 % brächte einmalig rund 24 Mio. EUR; bei der bisherigen Dynamik wächst der Bedarf um rund 20 Mio. EUR im Jahr, der Schnitt wäre nach gut einem Jahr aufgezehrt [R]. Freiwillige Leistungen machen nur rund 4 % des Bedarfs aus, und eine Nullrunde über Jahre ist nicht durchzuhalten: Allein die Personalkosten stiegen zuletzt um 5,9 % im Jahr [R]. Wächst der Zuschussbedarf dagegen ab 2028 mit allen Maßnahmen um 3,5 % im Jahr statt ohne Maßnahmen um rund 7 % wie im Realszenario, liegt er 2032 um rund 50 Mio. EUR niedriger, und der Abstand wächst jedes Jahr; für den Ausgleich allein reicht das noch nicht [M].
 
 Wohin das Konzept führen soll, legt Teil 2 fest.
 

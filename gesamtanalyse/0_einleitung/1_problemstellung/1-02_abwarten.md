@@ -7,14 +7,14 @@ status: Entwurf
 
 ## Kernaussage
 
-Bisher wächst der Zuschussbedarf der Teilhaushalte 01–09 um 8 % im Jahr (Ist 2020–2025, ohne Maßnahmen). Ziel des Konzepts ist ein Wachstum von höchstens 3,5 % im Jahr ab Plan 2027, mit allen Maßnahmen; das ist eine Zwischenstufe und reicht allein nicht für den Ausgleich 2032 [M]. Nötig für den Ausgleich wären bei einem Beginn 2028 höchstens 2,6 % im Jahr, mit allen Maßnahmen und gestufter Kreisumlage; jedes Wartejahr senkt diesen Wert, ab einem Beginn 2029 ist das Eigenkapital schon Ende 2029 aufgebraucht [M].
+Bisher wächst der Zuschussbedarf der Teilhaushalte 01–09 um 8 % im Jahr (Ist 2020–2025, ohne Maßnahmen). Ziel des Konzepts ist ein Wachstum von höchstens 3,5 % im Jahr ab Plan 2027, mit allen Maßnahmen; das ist eine Zwischenstufe und reicht allein nicht für den Ausgleich 2032 [M]. Nötig für den Ausgleich wären bei einem Beginn 2028 höchstens 2,6 % im Jahr, mit allen Maßnahmen und gestufter Kreisumlage; jedes Wartejahr senkt diesen Wert [M]. Damit das Eigenkapital nie negativ wird, sind bei Beginn 2028 höchstens 2,1 % nötig; bei 3,5 % wird es auch dann negativ, bei einem Beginn 2029 schon Ende 2029 [M].
 
 ![Je später der Kreis beginnt, desto weniger darf der Zuschussbedarf danach noch wachsen](grafiken/1-02_1.svg)[^q1]
 
 ## Befund
 
 - **Pflicht zum Handeln:** Das Defizit 2027 (35,0 Mio. EUR) übersteigt die Rücklage (19,7 Mio. EUR), ab 2028 zehren Fehlbeträge am Eigenkapital. Das Gesetz verlangt deshalb ein Konsolidierungskonzept, die Aufsicht schon mit dem Haushalt 2027 [R].[^1]
-- **Kassenkredite und Zinsen [M]:** Ab 2028 bezahlt der Kreis Fehlbeträge und Tilgung mit Kassenkrediten: Ende 2032 nach Plan 184, nach der korrigierten Planung 345 Mio. EUR, mehr als das Siebzehnfache des Höchstbetrags von 20 Mio. EUR. Die Zinsen (2032 rund 10 Mio. EUR) fehlen für Aufgaben. Wächst der Zuschussbedarf ab 2028 mit allen Maßnahmen um höchstens 3,5 %, sind es Ende 2032 rund 83; beginnt er 2029, rund 171, beginnt er 2030, rund 233 Mio. EUR. Jedes Jahr Warten kostet vor allem Liquidität (Jahreswerte: Teil B).[^q2]
+- **Kassenkredite und Zinsen [M]:** Ab 2028 bezahlt der Kreis Fehlbeträge und Tilgung mit Kassenkrediten: Ende 2032 nach Plan 184, nach der korrigierten Planung 345 Mio. EUR, mehr als das Siebzehnfache des Höchstbetrags von 20 Mio. EUR. Die Zinsen (2032 rund 10 Mio. EUR) fehlen für Aufgaben. Wächst der Zuschussbedarf ab 2028 mit allen Maßnahmen um höchstens 3,5 % im Jahr, mit gestufter Kreisumlage, sind es Ende 2032 rund 83; beginnt er 2029, rund 171, beginnt er 2030, rund 233 Mio. EUR. Jedes Jahr Warten kostet vor allem Liquidität (Jahreswerte: Teil B).[^q2]
 - **Was eingerechnet ist:** Alle Maßnahmen stecken im Wachstum des Zuschussbedarfs und zählen nicht zusätzlich. Dazu kommt die Kreisumlage, höchstens 10 Hebesatzpunkte, mit Rücksicht auf die Gemeinden nur in Stufen (Teil 3) [M].[^2]
 
 **Rechenbeispiel, keine Prognose [M]:** Die Tabelle zeigt, was Wartejahre kosten. Die 3,5 % enthalten alle Maßnahmen und sind eine Zwischenstufe; allein reichen sie nicht für den Ausgleich 2032. Wie weit die Maßnahmen tragen, zeigt Teil D.

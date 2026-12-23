@@ -16,7 +16,7 @@ titel: Kritische Punkte und Maßnahmen
 
 ## Maßnahmen
 
-| Maßnahme | kurzfristig | mittelfristig | Dämpfung | Wirkung 2032 (Mio. EUR)[^w] |
+| Maßnahme | kurzfristig | mittelfristig | Dämpfung | Wirkung 2032 (Mio. EUR) |
 |---|---|---|---|---|
 | **Externe Untersuchung 2027:** Fallrevision, mehr Eigenleistung des Kreises, Jahresabfrage der Daten | 2027 | – | Grundlage | – |
 | **Zielkorridor:** Kosten je Fall höchstens Tarif plus 1 bis 2,6 Punkte, jährlich gemessen | gut | gut | hoch | 6,7 / 11,3 |
@@ -29,6 +29,5 @@ Werte realistisch / Best Case. Die Beträge in Klammern sind Werkzeuge, mit dene
 
 Nicht angesetzt ist, Hilfen zu verweigern, Fälle zu begrenzen oder beim Allgemeinen Sozialen Dienst zu sparen: Er kostet nur einen kleinen Teil der Hilfen und ist die Voraussetzung für jede Steuerung.
 
-[^w]: Die Wirkungen sind im genannten Wachstum bereits enthalten.
 [^1]: Plan HH 2027 Zeile 17: 48,7 Mio. EUR 2027, 57,4 Mio. EUR 2030. Gegenprobe im Anhang D07, Abschnitt 4.
 [^2]: Entgelte als Trendhebel (stationär 1 bzw. 2 Punkte langsamer); Pflege als Mengenhebel (19 bzw. 38 Fälle × Unterschied Heim/Pflege 2025 × 1,27); Revision 3/6 % des stationären, Richtwerte 5/15 % des ambulanten, Schulbegleitung 10/25 % ihres Aufwands 2032 im Trend. Rechenweg im Anhang D07, Abschnitt 3.

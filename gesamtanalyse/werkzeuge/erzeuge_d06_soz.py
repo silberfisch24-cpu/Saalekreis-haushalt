@@ -84,6 +84,8 @@ KDU_JOBCENTER = {  # BT-Drs. 21/8477 (Datenstand August 2026), Jahresdurchschnit
 AUSSCHUSS = dict(  # Sozial- und Gesundheitsausschuss, Angaben der Verwaltung (Datum der Sitzung, Seite)
     krankenhilfe_ukraine={"2023-08": dict(faelle=180, davon_ukraine=154, beleg="Niederschrift 25.09.2023 S. 4"),
                           "2024-09": dict(personen_rund=200, anteil_ukraine_prozent_rund=90, beleg="Niederschrift 23.09.2024 S. 3")},
+    krankenhilfe_meldung=dict(personen={"2022-06 bis 12": 130, "2023": 184, "2024-01 bis 06": 195}, beleg="Schreiben an den Landkreistag 12.08.2024 S. 2"),
+    krankenhilfe_abrechnung_2024=dict(januar=210513.57, maerz=474881.65, jahr=1170086.17, beleg="Jahresübersicht 2024, 10.02.2025 S. 2"),
     wohngeld=dict(arbeitsmenge={"2022-07": 1544, "2023-07": 2904, "2024-07": 3002, "beleg": "Wohngeldbearbeitung 23.09.2024 S. 1"},
                   zahlfaelle_gerundet={"2022-12": 1100, "2023-08": 1965, "beleg": "Fallzahlen 25.09.2023 S. 1"},
                   offene_erstantraege={"2022-12": 400, "2023-08": 680, "beleg": "Fallzahlen 25.09.2023 S. 1"},
@@ -218,6 +220,11 @@ def main():
                                  kosten_je_fall=r(faelle[2023] * (je_fall[2023] - je_fall[2021]) / 1e6)),
         zerlegung_2023_2025=dict(gesamt=r(leist[2025] - leist[2023]), faelle=r((faelle[2025] - faelle[2023]) * je_fall[2023] / 1e6),
                                  kosten_je_fall=r(preis_seit_23), anteil_kosten_je_fall=r(preis_seit_23 / (leist[2025] - leist[2023]) * 100, 0)),
+        faelle_ohne_ukraine_geschaetzt={2020: r(faelle[2020], 0), 2021: r(faelle[2021], 0), 2023: r(faelle[2023] * (1 - 154 / 180), 0),
+                                        2024: r(faelle[2024] * (1 - 0.9), 0)},  # Anteile aus AUSSCHUSS["krankenhilfe_ukraine"]
+        je_fall_mittel_2023_2025=r(sum(leist[j] for j in (2023, 2024, 2025)) * 1e6 / sum(faelle[j] for j in (2023, 2024, 2025)), 0),
+        zerlegung_je_jahr={j: dict(gesamt=r(leist[j] - leist[j - 1]), faelle=r((faelle[j] - faelle[j - 1]) * je_fall[j - 1] / 1e6),
+                                   kosten_je_fall=r(faelle[j] * (je_fall[j] - je_fall[j - 1]) / 1e6)) for j in (2024, 2025)},
         zuwachs_faelle_zu_kosten_2025=r(mehr * je_fall[2025] / 1e6, 2), kosten_je_10_faelle=r(10 * je_fall[2025] / 1e6),
         kreisvergleich_status="ungeprüft: Bezugsgröße ist eine eigene Rechnung (Empfänger am 31.12. plus Grundsicherung im 4. Quartal)",
         kreisvergleich=kreise, andere_kreise=dict(eur_2025=sum(andere), eur_je_empfaenger=r(sum(andere) / sum(v["empfaenger"] for n, v in kreise.items() if n != "Saalekreis"), 0)))
@@ -413,17 +420,36 @@ def zwei_felder(svg, links_, rechts_):
 
 
 def grafik_2(kh):
-    svg = g.Svg("Die Fälle sprangen 2022/2023, seither verdoppelten sich die Kosten je Fall",
-                "Links: Fälle der Krankenhilfe und ausländische Empfänger von Sozialhilfe und Grundsicherung, rechts: Kosten je Fall und Jahr, "
-                "Ist 2020–2025", b=760, h=192)
-    js = list(range(2020, 2026))
-    zwei_felder(svg, ("Fälle und Empfänger", "Personen", [
-        dict(name="", werte={j: kh["empfaenger_nichtdeutsch"][j] for j in js}, farbe=g.IST),
-        dict(name="", werte={j: kh["faelle"][j] for j in js}, farbe=g.SCHLECHT)], js),
-        ("Kosten je Fall und Jahr", "EUR", [dict(name="", werte={j: kh["je_fall_jahr"][j] for j in js if j > 2020}, farbe=g.SCHLECHT)], js[1:]))
-    svg.text(338, 70, str(kh["empfaenger_nichtdeutsch"][2025]), 11.5, g.IST, w=600)
-    g.legende(svg, 20, 184, [("Fälle Krankenhilfe", g.SCHLECHT, "linie"),
-                             ("ausländische Empfänger von Sozialhilfe und Grundsicherung", g.IST, "linie")])
+    """Fälle × Kosten je Fall = Ausgaben: drei Felder mit denselben Jahren und Werten an jeder Säule."""
+    svg = g.Svg("2024 stiegen die Kosten je Fall, 2025 die Zahl der Fälle",
+                "Drei Felder, Ist 2020–2025: Fälle im Jahr (2023 und 2024 mit Anteil Ukraine nach Angabe der Verwaltung), Ausgaben in Mio. EUR, "
+                "Ausgaben je Fall in EUR; helle Säulen 2022–2024: durch verspätete Abrechnung verzerrt", b=760, h=196)
+    js, unten, hoch = list(range(2020, 2026)), 128, 78
+    for nr, (titel, werte, nk) in enumerate((("Fälle", kh["faelle"], 0), ("Ausgaben, Mio. EUR", kh["leistung"], 2),
+                                             ("Ausgaben je Fall, EUR", kh["je_fall_jahr"], 0))):
+        links, breite = 10 + nr * 254, 38
+        svg.text(links, 16, titel, 13, g.TEXT, w=600)
+        for i, j in enumerate(js):
+            h = werte[j] / max(werte[x] for x in js) * hoch
+            hell = nr > 0 and j in (2022, 2023, 2024)
+            x0, b = links + i * breite, breite - 8
+            if nr == 0 and j in kh["faelle_ohne_ukraine_geschaetzt"]:  # 2020/2021 vor dem Krieg: alle Fälle ohne Ukraine
+                ohne_ukr = kh["faelle_ohne_ukraine_geschaetzt"][j] / werte[j] * h
+                svg.rect(x0, unten - h, b, h - ohne_ukr, g.SCHLECHT)
+                svg.rect(x0, unten - ohne_ukr, b, ohne_ukr, g.IST)
+            elif nr == 0:
+                svg.rect(x0, unten - h, b, h, g.WEISS, g.SCHLECHT)
+            else:
+                svg.rect(x0, unten - h, b, h, g.SCHLECHT_HELL if hell else g.SCHLECHT)
+            svg.text(links + i * breite + 15, unten - h - 5, g.de(werte[j], nk), 10.5, g.TEXT, "middle")
+            svg.text(links + i * breite + 15, unten + 15, str(j), 11, g.GEDAEMPFT, "middle")
+        svg.linie(links, unten, links + 6 * breite - 8, unten, g.GEDAEMPFT)
+    for x0, text, fuell, rand in ((10, "Fälle ohne Ukraine", g.IST, None), (150, "Fälle Ukraine (geschätzt)", g.SCHLECHT, None),
+                                  (322, "Fälle, Anteil Ukraine nicht bekannt", g.WEISS, g.SCHLECHT)):
+        svg.rect(x0, 156, 11, 11, fuell, rand)
+        svg.text(x0 + 17, 166, text, 11.5)
+    svg.rect(10, 176, 11, 11, g.SCHLECHT_HELL)
+    svg.text(27, 186, "Ausgaben vermutlich durch verspätete Rechnungen verzerrt: 2022 und 2023 zu niedrig, 2024 zu hoch", 11.5)
     svg.schreibe(AUS / "grafiken" / "D06-SOZ_2.svg")
 
 

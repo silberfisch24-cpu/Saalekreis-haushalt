@@ -1647,6 +1647,25 @@
    "kosten_je_fall": 0.686,
    "anteil_kosten_je_fall": 88.0
   },
+  "faelle_ohne_ukraine_geschaetzt": {
+   "2020": 29.0,
+   "2021": 25.0,
+   "2023": 29.0,
+   "2024": 20.0
+  },
+  "je_fall_mittel_2023_2025": 4858.0,
+  "zerlegung_je_jahr": {
+   "2024": {
+    "gesamt": 0.54,
+    "faelle": -0.012,
+    "kosten_je_fall": 0.551
+   },
+   "2025": {
+    "gesamt": 0.24,
+    "faelle": 0.205,
+    "kosten_je_fall": 0.036
+   }
+  },
   "zuwachs_faelle_zu_kosten_2025": 1.23,
   "kosten_je_10_faelle": 0.058,
   "kreisvergleich_status": "ungeprüft: Bezugsgröße ist eine eigene Rechnung (Empfänger am 31.12. plus Grundsicherung im 4. Quartal)",
@@ -1952,6 +1971,20 @@
     "anteil_ukraine_prozent_rund": 90,
     "beleg": "Niederschrift 23.09.2024 S. 3"
    }
+  },
+  "krankenhilfe_meldung": {
+   "personen": {
+    "2022-06 bis 12": 130,
+    "2023": 184,
+    "2024-01 bis 06": 195
+   },
+   "beleg": "Schreiben an den Landkreistag 12.08.2024 S. 2"
+  },
+  "krankenhilfe_abrechnung_2024": {
+   "januar": 210513.57,
+   "maerz": 474881.65,
+   "jahr": 1170086.17,
+   "beleg": "Jahresübersicht 2024, 10.02.2025 S. 2"
   },
   "wohngeld": {
    "arbeitsmenge": {

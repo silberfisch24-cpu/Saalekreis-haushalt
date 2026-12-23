@@ -59,9 +59,20 @@ Kosten je Haushalt und Monat: 2020 296, 2021 308, 2022 322, 2023 343, 2024 357, 
 
 Ab 2022 weist der Plan die Fälle als Jahresdurchschnitt aus, davor ohne diesen Zusatz. Empfänger: Hilfe zum Lebensunterhalt am 31.12. und Grundsicherung im 4. Quartal, amtlich auf fünf gerundet.[^q3]
 
-**Wie weit trägt der Bezug zur Zuwanderung?** 2021 kamen auf 1.470 Empfänger 25 Fälle. Hätte sich nur die Zahl der deutschen Empfänger verändert, wären bei gleichem Anteil rund 5 der 211 zusätzlichen Fälle erklärbar. Der Zuwachs hängt also fast ganz mit ausländischen Empfängern zusammen. Die Verwaltung nannte im August 2023 154 von 180 Fällen und im September 2024 rund 90 % von etwa 200 Personen aus der Ukraine.[^q8] Für 2025 liegt keine Angabe vor.
+**Wie weit trägt der Bezug zur Zuwanderung?** 2021 kamen auf 1.470 Empfänger 25 Fälle. Hätte sich nur die Zahl der deutschen Empfänger verändert, wären bei gleichem Anteil rund 5 der 211 zusätzlichen Fälle erklärbar. Der Zuwachs hängt also fast ganz mit ausländischen Empfängern zusammen. Die Verwaltung nannte im August 2023 154 von 180 Fällen und im September 2024 rund 90 % von etwa 200 Personen aus der Ukraine.[^q8] Übertragen auf den Jahresdurchschnitt bleiben ohne Ukraine rund 29 Fälle (2023) und 20 Fälle (2024), nach 25 im Jahr 2021. Diese Fälle, zu denen auch Personen anderer Staaten zählen, sind also nicht stark gestiegen. Für 2022 und 2025 liegt keine Angabe vor.
 
-**Zerlegung 2023–2025:** Anstieg 0,78 Mio. EUR, davon 0,09 durch mehr Fälle und 0,69 durch höhere Kosten je Fall. Weil 2023 im September 2024 noch nicht vollständig abgerechnet war, überzeichnet das den Preisanstieg.[^q8] Wie stark, ist nicht bekannt.
+**Woher der Anstieg kommt (rechnerisch, Mio. EUR)**
+
+| | Anstieg | durch die Zahl der Fälle | durch Ausgaben je Fall |
+|---|---|---|---|
+| 2024 gegen 2023 | +0,54 | −0,01 | +0,55 |
+| 2025 gegen 2024 | +0,24 | +0,20 | +0,04 |
+
+**Der Sprung 2024 ist nicht verlässlich.** Die Ausgaben werden bei Abrechnung gebucht. 2024 entfielen 0,69 von 1,17 Mio. EUR (vorläufig) auf Januar und März. Weil vierteljährlich und stark verspätet abgerechnet wird, dürfte ein großer Teil davon Behandlungen aus 2023 betreffen.[^q16] Wie viel, ist nicht bekannt. Das Mittel 2023–2025 beträgt 4.858 EUR je Fall und hängt von dieser Verschiebung kaum ab.
+
+**Warum die Ausgaben je Fall springen.** 2020 (11.575 EUR) beruht auf nur 29 Fällen; wenige teure Behandlungen prägen dann den Wert. 2022 (990 EUR) meldete die Verwaltung für Juni bis Dezember 130 Personen, gebucht waren bis Jahresende nur 0,08 Mio. EUR.[^q16] Das passt zur späten Abrechnung, belegt ist sie ausdrücklich nur für 2023.
+
+**Zwei Zählungen für 2023.** Der Haushaltsplan nennt 204 Fälle im Jahresdurchschnitt, das Schreiben an den Landkreistag 184 Personen. Mit 184 wären es 3.243 EUR je Fall. Für das erste Halbjahr 2024 meldete die Verwaltung 195 Personen.[^q16] Der leichte Rückgang der Fälle von 2023 auf 2024 kann deshalb an der Zählung liegen. Das Kapitel verwendet durchgehend den Haushaltsplan.
 
 | Wohngeld | 2019 | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 | 2026 |
 |---|---|---|---|---|---|---|---|---|
@@ -113,7 +124,7 @@ Am 30.06.2026 waren 33,4 Stellen besetzt, der Stellenplan 2027 sieht 37,4 vor.
 | Wohngeld | 0,00 | 0,06 | – | 0,13 | 0,13 / 0,13 |
 | Asyl (nur als Gruppe) | 0,58 | 0,19 | – | −0,36 | 0,10 / 0,10 |
 
-- **Stufe Krankenhilfe 2023:** 154 Fälle aus der Ukraine mal 2.925 EUR je Fall.[^q8] Die später höheren Kosten je Fall sind nicht herausgerechnet.
+- **Stufe Krankenhilfe 2023:** 154 Fälle aus der Ukraine mal 2.925 EUR je Fall.[^q8] Weil 2023 noch nicht voll abgerechnet war, ist die Stufe eher zu klein und der Trend eher zu hoch angesetzt; das ist die vorsichtige Seite.
 - **Stufe Lebensunterhalt 2022:** 65 ausländische Empfänger mehr als 2021 mal rund 3.500 EUR Zuschuss je Empfänger. Der Haushaltsplan nennt Geflüchtete aus der Ukraine als Grund; der weitere Anstieg nach 2022 ist nicht als einmalig belegt und bleibt im Trend.[^q15]
 - **Unsicher bleibt beides.** Ohne die Stufen läge der Trend 2032 beim Lebensunterhalt bei 3,51, bei der Krankenhilfe bei 2,89 Mio. EUR, zusammen 0,95 Mio. EUR höher. Dann wäre die Reserve aufgebraucht.
 - **Unterkunft:** Der Plan 2027 liegt 0,52 Mio. EUR über dem Trend.
@@ -223,6 +234,20 @@ Die Werte werden alle vier Jahre neu erhoben und nach zwei Jahren fortgeschriebe
 
 Ausgaben sind Nettoausgaben für Hilfen zur Gesundheit einschließlich der Erstattungen an Krankenkassen. Verglichen wird nur das Jahr 2025 aus einer amtlichen Statistik mit gleicher Zählweise; Entwicklungen anderer Kreise werden nicht bewertet.
 
+## Vergleich der Haushaltsansätze 2026 je Einwohner
+
+*Planwerte, Ansatz 2026 ohne Nachtrag, nur Landkreise.* Eine knappe oder großzügige Planung ist daraus nicht erkennbar.[^q17]
+
+| EUR je Einwohner | Saalekreis | Andere Landkreise | Median | Zahl der Kreise |
+|---|---|---|---|---|
+| Krankenhilfe, Aufwand ohne Personal | 13,24 | 4,09 bis 10,36 | 7,19 | 5 |
+| Unterkunft und Heizung, Leistungen | 175,53 | 180,66 bis 252,27 | 207,30 | 4 |
+
+- **Krankenhilfe:** höchster Wert. Der Kreis erwartet aber selbst, dass er den Ansatz 2026 nicht ausschöpft.[^q2] Frage: Welche Personengruppen und welche Erstattungen an die Krankenkassen stehen dahinter?
+- **Unterkunft:** niedrigster Wert, obwohl die anerkannten Kosten je Mieterhaushalt am höchsten sind. Das spricht für weniger Haushalte im Leistungsbezug. Frage: Bestätigt die Verwaltung das?
+
+Beides ist ein Befund, kein Sparbetrag, und fließt nicht in die Rechnung ein.
+
 ## Rechtsrahmen und Spielraum
 
 | Leistung | Wer trägt sie | Spielraum |
@@ -251,3 +276,5 @@ Für die Stellschrauben wurde kein übertragbares Beispiel mit geprüfter Einspa
 [^q13]: Hessischer Landtag, Drs. 18/7663, S. 142
 [^q14]: BT-Drs. 21/3541, S. 44
 [^q15]: HH 2023 S. 46; StaLa Sachsen-Anhalt, Bericht 6K101, 2021 S. 10 und 2022 S. 11; eigene Rechnung
+[^q16]: Sozial- und Gesundheitsausschuss 23.09.2024, Schreiben an den Landkreistag vom 12.08.2024, S. 2, und Niederschrift S. 4; 10.02.2025, Jahresübersicht 2024, S. 2; § 264 Abs. 7 SGB V
+[^q17]: Vergleich der Landkreise, Haushaltspläne 2026 (Saalekreis: HH 2026 S. 555–556); Einwohner am 31.12.2024; Fundstellen je Kreis in der Auswertung der Vergleichskreise

@@ -9,7 +9,7 @@ titel: Kritische Punkte und Fragen an die Verwaltung
 ## Kritische Punkte
 
 1. **Der Sprung liegt vor 2028.** Von 2025 bis zum Plan 2027 wächst der Zuschuss um 5,8 % im Jahr, danach nach Plan nur noch um 1,1 %. Auf diesem höheren Niveau setzt der Zielpfad auf.
-2. **Die Finanzplanung ab 2028 ist knapp.** Bei der Krankenhilfe bleibt der Ansatz drei Jahre lang fast gleich, obwohl sich die Kosten je Fall seit 2023 verdoppelt haben.
+2. **Die Finanzplanung ab 2028 ist knapp.** Bei der Krankenhilfe bleibt der Ansatz drei Jahre lang fast gleich, obwohl die Zahl der Fälle 2025 um 18 % stieg.
 3. **Die Unterkunft entscheidet.** Sie macht im Plan 2027 60 % des Zuschusses aus. Ihre Reserve entsteht durch sinkende Haushaltszahlen, nicht durch eine Maßnahme.
 4. **Die Hilfe zum Lebensunterhalt wächst fast unbemerkt mit.** Ihr Zuschuss hat sich seit 2020 verdoppelt. Die Pläne nennen auch hier Geflüchtete aus der Ukraine, das erklärt aber nur einen Teil. Ohne Gegenbeleg wächst sie weiter um 4,7 % im Jahr; die Höhe der Leistung legt der Bund fest.[^q1]
 

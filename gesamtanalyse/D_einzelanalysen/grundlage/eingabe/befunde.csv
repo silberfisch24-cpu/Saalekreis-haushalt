@@ -8,7 +8,7 @@ produkt;art;befund;dokument;seite
 31141;F;Seit der Aufnahme ukrainischer Flüchtlinge konstant annähernd 200 Personen.;HH2025_T1;51
 31141;F;Nachtrag 2025: Ansatz von 1,7 auf 2,7 Mio. EUR erhöht, darin rund 20 % Puffer. Ist 2025 deutlich darunter.;HH2025_NT1;11
 31141;F;Begründung ab 2026: kostenintensive Einzelfälle, Krankenhaus, Medikamente.;HH2026_T1, HH2027_T1;54, 60
-31141;E;Der Sprung der Fallzahl bis 2023 hängt nach den Plänen mit der Ukraine zusammen. Der Anstieg danach kommt fast ganz aus den Kosten je Fall: 2.925 → 5.832 EUR (2023 bis 2025). Wie viele der heutigen Fälle Ukrainer sind, steht nicht im Plan.;daten/menge_preis.csv;31141
+31141;E;Der Sprung der Fallzahl bis 2023 hängt nach den Plänen mit der Ukraine zusammen. Die Ausgaben je Fall stiegen 2023 bis 2025 von 2.925 auf 5.832 EUR; der Sprung 2024 ist durch verspätete Abrechnung verzerrt, 2025 kam der Anstieg fast ganz aus mehr Fällen. Wie viele der heutigen Fälle Ukrainer sind, steht nicht im Plan.;daten/menge_preis.csv;31141
 31111;F;2023: Zahl der Haushalte steigt wegen ukrainischer Flüchtlinge von 230 auf 320.;HH2023_HP;46
 31211;F;Höhere Angemessenheitswerte ab 01.01.2027. Bund trägt 62,8 % der Unterkunftskosten.;HH2027_T1;72–73
 31211;E;2023 bis 2025: weniger Haushalte (−0,61 Mio. EUR), aber höhere Kosten je Haushalt (+2,87 Mio. EUR).;daten/menge_preis.csv;31211

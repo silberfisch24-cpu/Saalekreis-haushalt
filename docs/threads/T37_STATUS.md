@@ -20,6 +20,11 @@
 - Keine Maßnahme beziffert: Für keine Stellschraube sind Spielraum **und** erreichbare Höhe belegt.
 - Risiko: Bleibt die Zahl der Haushalte gleich, liegt die Unterkunft 2032 um 1,05 Mio. EUR über dem Pfad.
 
+## Korrektur Krankenhilfe (23.12., Hinweis zu den Abbildungen)
+- Fallzahlen und Ausgaben 2020 bis 2025 stimmen mit den Haushaltsplänen überein. Falsch war die Deutung „seither verdoppelten sich die Kosten je Fall“: Der Sprung 2024 ist durch späte Abrechnung verzerrt, 2025 kam der Anstieg aus mehr Fällen.
+- Neue Abbildung: Fälle (mit Anteil Ukraine), Ausgaben und Ausgaben je Fall mit gleichen Jahren. Pfad und Reserve unverändert.
+- Für 2023 gibt es zwei Zählungen: 204 (Haushaltsplan) und 184 (Schreiben an den Landkreistag).
+
 ## Für P besonders zu prüfen
 - Stufen im Ist-Trend (Ukraine): Lebensunterhalt 0,23 (2022), Krankenhilfe 0,45 Mio. EUR (2023), beide aus Personenzahl mal Betrag je Person gerechnet. Ohne sie läge der Trend 2032 um 0,95 Mio. EUR höher.
 - Der Asyl-Trend gilt nur für die Gruppe; der Abstand steht bei 31331.

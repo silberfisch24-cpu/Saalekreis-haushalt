@@ -235,11 +235,13 @@ def main():
         hoechstens_25_prozent=r(havag[2030] * k ** 2 * e["linie5_aenderung_max"] / 100 * v),
         zehn_prozent_2032=r(z_real["HAVAG"][2032] * e["offen_linie5"] / 100 * v))
 
-    ew_s, ew_m = e["ew_saalekreis"], e["msh_ew"]
+    # Zuschuss ohne Personal je Einwohner, Ansatz 2026 gegen Ansatz 2026 (Beschluss ohne Nachtrag); nur Vergleich, geht nicht in die Pfade ein
+    ohne_pers = {(kreis, n): (e[f"{kreis}_{n}_2026"] - e[f"{kreis}_{n}_personal_2026"]) * 1e3 / ew
+                 for kreis, ew in (("sk", e["ew_saalekreis"]), ("msh", e["msh_ew"])) for n in ("oepnv", "schueler")}
     kreisvergleich = dict(
-        zuschuss_je_einwohner_ansatz_2026={n: dict(saalekreis=r(e[f"sk_{n}_2026"] * 1e3 / ew_s, 0), mansfeld_suedharz=r(e[f"msh_{n}_2026"] * 1e3 / ew_m, 0))
-                                           for n in ("oepnv", "schueler")},
-        blk_ondemand_anteil_prozent=r(e["blk_ondemand_2028"] / e["blk_pvg_2028"] * 100, 0))
+        zuschuss_ohne_personal_je_einwohner_ansatz_2026={n: dict(saalekreis=r(ohne_pers["sk", n], 1), mansfeld_suedharz=r(ohne_pers["msh", n], 1)) for n in ("oepnv", "schueler")}
+        | {"zusammen": {name: r(ohne_pers[kr, "oepnv"] + ohne_pers[kr, "schueler"], 1) for kr, name in (("sk", "saalekreis"), ("msh", "mansfeld_suedharz"))}},
+        saalekreis_oepnv_mit_nachtrag=r((e["sk_oepnv_2026_nachtrag"] - e["sk_oepnv_personal_2026"]) * 1e3 / e["ew_saalekreis"], 1))
     # ---- 7 Übergabe an die Abschlussrechnung (Format wie D06-SOZ): Wirkung der Maßnahmen getrennt von der Reserve zum Zielpfad
     bedarf = {nm: {j: sum(z_ohne[u, j] - z[u][j] for u in ("OBS", "PNVG")) for j in WIRK} for nm, z in (("real", z_real), ("best", z_best))}
     produkte = {

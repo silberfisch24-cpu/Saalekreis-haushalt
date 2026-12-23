@@ -12,14 +12,14 @@ Der Anhang belegt die Zahlen des Sonderkapitels. Abschnitte 1 bis 6 folgen der f
 
 ## 1 Zeitreihe mit Ansatz 2026 und Plan 2027
 
-| Mio. EUR | 2018 | 2020 (v) | 2021 | 2023 | 2024 | 2025 | Ansatz 2026 | Plan 2027 |
+| Mio. EUR | 2018 | 2020 (v) | 2021 | 2023 | 2024 | 2025 | Ansatz 2026 mit Nachtrag | Plan 2027 |
 |---|---|---|---|---|---|---|---|---|
 | ÖPNV, Aufwand (Zeile 17) | 12,5 | 15,2 | 18,6 | 22,2 | 25,3 | 26,4 | 26,8 | 28,9 |
 | ÖPNV, Zuschussbedarf (Zeile 25) | 4,8 | 5,5 | 5,4 | 8,5 | 9,2 | 12,3 | 13,9 | 14,8 |
 | Schülerbeförderung, Aufwand | 8,4 | 9,0 | 9,4 | 10,2 | 9,7 | 10,6 | 13,2 | 14,2 |
 | Schülerbeförderung, Zuschussbedarf | 8,4 | 9,0 | 9,4 | 10,2 | 9,7 | 10,6 | 13,2 | 14,2 |
 
-(v) vorläufiges Ist laut Entwurf HH 2022.[^q1] Finanzplanung Zuschuss 2028 bis 2030: ÖPNV 15,5 / 15,8 / 15,8 Mio. EUR, Schülerbeförderung 14,2 Mio. EUR in jedem Jahr. Für die Schülerbeförderung erhält der Kreis eine Ergänzungszuweisung des Landes nach § 10 FAG (2025 2,1 Mio. EUR, bis 2030 gleich); sie steht in einem anderen Produkt. Die eigene Last steigt damit von 8,5 (2025) auf 12,1 Mio. EUR (2027).[^q2]
+(v) vorläufiges Ist laut Entwurf HH 2022. 2018 standen beide Produkte noch im Teilhaushalt 04. Der Ansatz 2026 enthält den 1. Nachtrag; der beschlossene Haushalt 2026 sah für den ÖPNV noch 22,9 Mio. EUR Aufwand und 12,6 Mio. EUR Zuschuss vor, bei der Schülerbeförderung sind beide Stände gleich.[^q1] Finanzplanung Zuschuss 2028 bis 2030: ÖPNV 15,5 / 15,8 / 15,8 Mio. EUR, Schülerbeförderung 14,2 Mio. EUR in jedem Jahr. Für die Schülerbeförderung erhält der Kreis eine Ergänzungszuweisung des Landes nach § 10 FAG (2025 2,1 Mio. EUR, bis 2030 gleich); sie steht in einem anderen Produkt. Die eigene Last steigt damit von 8,5 (2025) auf 12,1 Mio. EUR (2027).[^q2]
 
 ## 2 Kennzahlen und Mengen
 
@@ -45,7 +45,7 @@ Der Anhang belegt die Zahlen des Sonderkapitels. Abschnitte 1 bis 6 folgen der f
 | Höhere Landesmittel | | | | −1,02 |
 | **Eigenanteil des Kreises** | | | | **+6,70** |
 
-Eigene Entscheidungen: StadtLand+ 0,8 (OBS) und 0,5 (PNVG), Zubringer S 11 0,1, Linie 5 mit 11,6 % mehr vereinbarten Kilometern zum Preis von 2024.[^q4] Weitergereicht ist der Rest. Darin stecken auch Folgen des Deutschlandtickets und der Kraftstoffpreise, die die Unternehmen selbst nicht steuern; getrennte Beträge liegen nur zum Teil vor.
+Eigene Entscheidungen: StadtLand+ 0,8 (OBS) und 0,5 (PNVG), Zubringer S 11 0,1, Linie 5 mit 11,6 % mehr vereinbarten Kilometern zum Preis von 2024.[^q4] Dieser Betrag (0,26) zählt hier mit, weil der Kreistag den Vertrag mit dieser Kilometerzahl beschlossen hat. Wahrscheinlich ist er nur neu abgegrenzt und kein Mehrangebot; ohne ihn wären es 1,40 Mio. EUR eigene Entscheidungen. Weitergereicht ist der Rest. Darin stecken auch Folgen des Deutschlandtickets und der Kraftstoffpreise, die die Unternehmen selbst nicht steuern; getrennte Beträge liegen nur zum Teil vor.
 
 **PNVG:** Personalkosten je Beschäftigten 43,9 TEUR (2021) und 61,9 TEUR (2025). Vom Anstieg des Personalaufwands kommen 2,5 Mio. EUR aus höheren Kosten je Kopf und 0,3 Mio. EUR aus sechs Beschäftigten mehr. Überschüsse: 1,01 (2023), 1,43 (2024), 0,87 Mio. EUR (2025). Der Vertrag sieht einen Gewinnaufschlag von 5 % der Kosten vor. Je Fahrplankilometer zahlte der Kreis der PNVG 2025 1,59 EUR (Ist, 5,0 Mio. Kilometer).[^q5]
 
@@ -84,7 +84,7 @@ Ausgangspunkt ist der Plan 2027, alle Schritte beginnen mit dem Haushalt 2028. D
 
 - **Ohne Maßnahmen:** Zahlungen an die Unternehmen +3,5 % im Jahr. Die Landesmittel steigen nur um 0,16 Mio. EUR im Jahr (Finanzplanung ohne durchgeleitete Mittel). Deshalb wächst der Zuschuss um 4,2 % im Jahr.[^q7]
 - **Zahlungen an geprüften Bedarf binden:** Die Allgemeine Vorschrift 2026 begrenzt den Anspruch der OBS auf Landesmittel und den Betrag im Haushaltsplan (§ 5 Abs. 4). Realistisch steigt dieser Betrag um 3,5 %, im Best Case um 3,0 % wie in der Finanzplanung. Die PNVG erhält 2028 9,5 Mio. EUR laut eigenem Wirtschaftsplan, danach realistisch +3,5 % im Jahr, im Best Case bis 2031 gleich bleibend. Der Wirtschaftsplan erwartet dabei noch kleine Überschüsse (131 bis 80 TEUR).[^q8]
-- **Schwach genutzte Fahrten ersetzen (Einzelannahme):** 2 % (Ziel im Ostalbkreis) bzw. 10 % der Buskilometer (Best Case; in der Höhe angelehnt an das Beispiel aus dem Konsolidierungskonzept 2026 des Burgenlandkreises, das rund 10 % des Zuschusses an sein Verkehrsunternehmen einplant), davon die Hälfte der Kosten vermeidbar, weil Fahrzeuge und Personal für die Schülerspitze bleiben. Ab Mai 2029, also 2029 zu acht Zwölfteln.
+- **Schwach genutzte Fahrten ersetzen (Einzelannahme):** 2 % bzw. im Best Case 10 % der Buskilometer. Beide Sätze sind gesetzt und für den Saalekreis nicht belegt; Werte anderer Kreise gehen nicht in die Rechnung ein. Prüfen lassen sie sich erst mit Fahrgastzahlen je Linie. Davon ist die Hälfte der Kosten vermeidbar, weil Fahrzeuge und Personal für die Schülerspitze bleiben. Ab Mai 2029, also 2029 zu acht Zwölfteln.
 - **Freigestellten Schülerverkehr neu planen (Einzelannahme):** 5 % bzw. 10 % von geschätzt 5,8 Mio. EUR (2027), je ein Drittel ab 2028, 2029 und 2030, weil die Laufzeit der Verträge nicht bekannt ist.
 - **Nicht angesetzt:** Eine Kürzung der StadtLand+-Linien und Zubringer um 25 % brächte 2032 rund 0,45 Mio. EUR, eine Kürzung der Linie 5 um 10 % der Kilometer rund 0,2 Mio. EUR. Für beides fehlen Fahrgastzahlen je Fahrt; der Nahverkehrsplan sieht die Fortführung vor.
 - **Einmalige Beträge:** Die Überschüsse der PNVG 2023 bis 2025 (3,3 Mio. EUR) und ihr Finanzmittelbestand von 4,3 Mio. EUR (Ende 2025) könnten einmalig Zahlungen senken. Sie ändern das Wachstum nicht und sind nicht eingerechnet.
@@ -103,7 +103,7 @@ Ausgangspunkt ist der Plan 2027, alle Schritte beginnen mit dem Haushalt 2028. D
 
 ## 5 Fragen an die Verwaltung
 
-Die sieben wichtigsten Fragen stehen im Hauptteil. Ergänzend:
+Die acht wichtigsten Fragen stehen im Hauptteil. Ergänzend:
 
 - Welche Kosten der OBS entfallen auf das Deutschlandticket, und welche Ausgleichsbeträge des Landes erhält sie dafür direkt?
 - Warum plant der Kreis für die PNVG 2030 rund 0,5 Mio. EUR mehr ein als ihr Wirtschaftsplan?
@@ -124,7 +124,7 @@ Siehe Fußnoten. Daten und Rechenweg: Datendatei D06-OEPNV, erzeugt aus der Haus
 | Strecke | Bad Dürrenberg – Ammendorf, Teil im Saalekreis; betrieben von der HAVAG |
 | Bis 2024 | Finanzierungsvereinbarung mit der HAVAG, Rahmenvertrag seit 2003 |
 | Vertrag | Öffentlicher Dienstleistungsauftrag 01.01.2025 bis 31.12.2039; HAVAG einziger Bewerber |
-| Beschlüsse | Kreistag 06.09.2023 (Verfahren, 42 Ja, keine Gegenstimme), 15.05.2024 (Vergabe) |
+| Beschlüsse | Kreistag 06.09.2023 (Verfahren, 42 Ja, keine Gegenstimme), 15.05.2024 (Vergabe)[^q18] |
 | Leistung | 349.000 km (bis 2024), 389.439 km im Jahr (ab 2025) |
 | Fahrgäste | rund 1,4 Mio. im Jahr 2024, 18 % mehr als 2019 |
 | Zahlung je Kilometer | 6,49 EUR (2024), 7,24 EUR (2025) |
@@ -170,14 +170,15 @@ Eine Verschärfung der Satzung ist nicht angesetzt. Offen ist, ob der günstiger
 
 **Kreise in Sachsen-Anhalt**
 
-| Kennzahl | Saalekreis | Vergleich |
+| Zuschuss ohne Personal je Einwohner, Ansatz 2026 | Saalekreis | Mansfeld-Südharz |
 |---|---|---|
-| Zuschuss ÖPNV je Einwohner, Ansatz 2026 | 67 EUR | Mansfeld-Südharz 74 EUR |
-| Zuschuss Schülerbeförderung je Einwohner, Ansatz 2026 | 70 EUR | Mansfeld-Südharz 52 EUR |
+| ÖPNV | 68 EUR (mit 1. Nachtrag 75 EUR) | 73 EUR |
+| Schülerbeförderung | 71 EUR | 50 EUR |
+| zusammen | 139 EUR | 123 EUR |
 
-- **ÖPNV:** Der Saalekreis plant je Einwohner weniger als Mansfeld-Südharz, obwohl er zusätzlich eine Straßenbahn bezahlt.
-- **Schülerbeförderung:** Je Einwohner ein Drittel mehr als Mansfeld-Südharz. Ob mehr Kinder, längere Wege oder höhere Preise der Grund sind, zeigen die Haushalte nicht (Frage 5).
-- **Grenzen:** Verglichen sind Planwerte: die beschlossenen Haushalte 2026 ohne Nachtrag. Die Kreise verbuchen Landesmittel zum Teil verschieden. Weitere Kreise folgen, sobald ihre Vergleichsdaten geprüft sind.[^q14]
+- **ÖPNV:** Beide Kreise liegen nah beieinander, obwohl der Saalekreis zusätzlich eine Straßenbahn bezahlt. Wer mehr ausgibt, hängt davon ab, ob der Nachtrag zählt.
+- **Schülerbeförderung:** Je Einwohner gut 40 % mehr als Mansfeld-Südharz. Weil Schülerverkehr auch im ÖPNV stecken kann, zählt vor allem die Summe: 13 % mehr. Ob mehr Kinder, längere Wege oder höhere Preise der Grund sind, zeigen die Haushalte nicht (Frage 5).
+- **Grenzen:** Verglichen werden Planwerte, eine knappe oder großzügige Planung ist daraus nicht erkennbar. Grundlage sind die beschlossenen Haushalte 2026 ohne Nachtrag und die Einwohner am 31.12.2024. Das Personal beider Kreise ist abgezogen. Weitere Kreise folgen, sobald ihre Vergleichsdaten geprüft sind.[^q14]
 
 **Satzungen und Nahverkehrspläne der elf Landkreise**
 
@@ -196,14 +197,14 @@ Bei den meisten Festlegungen liegt der Saalekreis im üblichen Bereich, auch bei
 
 | Wer | Was | Für den Saalekreis |
 |---|---|---|
-| Burgenlandkreis (Beispiel aus dem Konsolidierungskonzept 2026 des Burgenlandkreises) | On-Demand-Verkehr ersetzt nicht ausgelastete Parallellinien; geplant 1,0 Mio. EUR (2027) und 2,0 Mio. EUR (2028), rund 10 % des Zuschusses an die PVG | gleiches Landesrecht, direkt übertragbar; bisher nur Planwert |
-| Ostalbkreis 2025 | Ziel 2 % der Fahrplankilometer auf schwach genutzten Linien, bis zu 1,15 Mio. EUR | andere Finanzierung in Baden-Württemberg; Vorbild für die Höhe „realistisch“ |
+| Burgenlandkreis (Beispiel aus dem Konsolidierungskonzept 2026 des Burgenlandkreises) | On-Demand-Verkehr ersetzt nicht ausgelastete Parallellinien; geplant 1,0 Mio. EUR (2027) und 2,0 Mio. EUR (2028) | gleiches Landesrecht, das Vorgehen ist übertragbar; bisher nur Planwert, nicht umgerechnet |
+| Ostalbkreis 2025 | Ziel 2 % der Fahrplankilometer auf schwach genutzten Linien, bis zu 1,15 Mio. EUR | andere Finanzierung in Baden-Württemberg; Ziel, kein Ergebnis |
 | Landkreis Friesland 2023 | freigestellt rund 5.000 EUR je Kind und Jahr, im Linienbus 500 EUR; Prüfung des Linienbusses vor jeder Vergabe, Verträge über drei Jahre, Ausschreibung schon im März | niedersächsisches Recht; das Verfahren ist übertragbar |
 | Landkreis Bautzen 2026 | 178 Fahrten gestrichen, 0,36 statt 0,5 Mio. EUR | Wirkung kommt später und kleiner (Presse) |
 
 Eine belegte Einsparung durch digitale Tourenplanung war nicht zu finden; deshalb ist sie nur Teil der Einzelannahme.[^q16]
 
-[^q1]: HH 2020 S. 429, 479; HH 2022 Entwurf S. 441, 490; HH 2023 S. 438, 597; HH 2025 Teil I S. 459, 631; HH 2026 Teil I S. 463, 627; HH 2027 Teil I S. 455, 619
+[^q1]: HH 2020 S. 429, 479; HH 2022 Entwurf S. 441, 490; HH 2023 S. 438, 597; HH 2025 Teil I S. 459, 631; HH 2026 Teil I S. 463, 627 (Beschluss); HH 2027 Teil I S. 455, 619 (auch Ansatz 2026 mit Nachtrag)
 [^q2]: HH 2027 Teil I, Produkt 61111, Konto 411105
 [^q3]: Vorberichte Budget 06 der HH 2023–2027; 1. Nachtrag 2026 S. 11; HH 2027 Teil I S. 69–71, 618
 [^q4]: HH 2025 Teil I S. 61–62; Nachtrag 2025 S. 12
@@ -216,7 +217,8 @@ Eine belegte Einsparung durch digitale Tourenplanung war nicht zu finden; deshal
 [^q11]: HH 2025 Teil I S. 62; HH 2026 Teil I S. 64; HH 2027 Teil I S. 618
 [^q12]: Nahverkehrsplan 2026 S. 52, 53, 57 (Beschlussvorlage 957/2026); Beschlussvorlage 234/2021; HH 2023 S. 55
 [^q13]: Jahresabschlüsse 2022 S. 60, 2023 S. 69, 2024 S. 65, 73, 74; HH 2027 Teil II S. 155
-[^q14]: HH 2026 Teil I S. 463, 627; Nahverkehrsplan 2026 (Einwohner 2024); Mansfeld-Südharz, HH 2026 Teil I, PDF-S. 30, 535, 722
+[^q14]: HH 2026 Teil I S. 462–463, 626–627; HH 2027 Teil I S. 619 (mit Nachtrag); Mansfeld-Südharz, HH 2026 Teil I, PDF-S. 534–535, 721–722; Einwohner: Statistisches Landesamt, Bevölkerung der Gemeinden, 2. Halbjahr 2024, PDF-S. 9 (Saalekreis 182.451, Mansfeld-Südharz 129.029)
 [^q15]: Schülerbeförderungssatzung 2024 §§ 2–5 (S. 3–5); Vorlage zur 1. Änderung 2025 S. 2
-[^q16]: Burgenlandkreis, Konsolidierungskonzept 2026 S. 11 und Planentwurf S. 240; Ostalbkreis, Vorlage 042/2025; Friesland, Vorlage 0431/2023; Berliner Zeitung (Bautzen). Abruf 23.12.2026
+[^q16]: Burgenlandkreis, Konsolidierungskonzept 2026 S. 11; Ostalbkreis, Vorlage 042/2025, Abschnitt „Sachverhalt“; Friesland, Vorlage 0431/2023, Abschnitte „Begründung“ und „Finanzielle Auswirkungen“ (beide nur als Webseite ohne Seitenzahlen); Berliner Zeitung (Bautzen). Abruf 23.12.2026
 [^q17]: Saalekreis: Schülerbeförderungssatzung § 3 Abs. 4, Nahverkehrsplan 2026 S. 10, 11, 14, 19 (Beschlussvorlage 957/2026). Satzungen: Burgenlandkreis § 3 Ziff. 4, Stendal § 1 Abs. 3, Salzwedel § 4 Abs. 3, Mansfeld-Südharz § 6 Ziff. 2, Wittenberg (2017, geändert 2018) § 6 Abs. 1, Salzlandkreis § 5 Abs. 2. Nahverkehrspläne: Jerichower Land S. 48, Salzlandkreis S. 60, Mansfeld-Südharz S. 95, Burgenlandkreis S. 55
+[^q18]: Niederschrift Kreistag 06.09.2023 S. 13; Niederschrift Kreistag 15.05.2024 S. 15

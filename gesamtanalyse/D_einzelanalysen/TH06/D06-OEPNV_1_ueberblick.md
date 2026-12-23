@@ -14,7 +14,7 @@ produkte: [54711, 24111]
 
 ## Kernaussage
 
-**Der Zuschuss für Bus, Straßenbahn und Schülerbeförderung ist seit 2020 von 14,4 auf 22,9 Mio. EUR gestiegen, bis 2027 plant der Kreis 28,9 Mio. EUR. Der größte Teil sind weitergereichte Kosten der Verkehrsbetriebe, gut ein Fünftel des Anstiegs im ÖPNV hat der Kreis selbst entschieden. Ab 2028 ist ein Wachstum von 3,3 % im ÖPNV und 3,1 % in der Schülerbeförderung erreichbar, knapp unter dem Zielpfad von 3,5 %; den Sprung bis 2027 holt das nicht zurück.**
+**Der Zuschuss für Bus, Straßenbahn und Schülerbeförderung ist seit 2020 von 14,4 auf 22,9 Mio. EUR gestiegen, bis 2027 plant der Kreis 28,9 Mio. EUR. Der größte Teil sind weitergereichte Kosten der Verkehrsbetriebe, gut ein Fünftel des Anstiegs im ÖPNV hat der Kreis selbst entschieden. Ab 2028 ist ein Wachstum von 3,3 % im ÖPNV und 3,1 % in der Schülerbeförderung erreichbar. Damit liegen beide 2032 knapp unter dem Zielpfad von 3,5 %; den Sprung bis 2027 holt das nicht zurück.**
 
 ::: grundrechnung ÖPNV und Schülerbeförderung [^q1]
 kosten: 24,1752 (v) | 37,0338

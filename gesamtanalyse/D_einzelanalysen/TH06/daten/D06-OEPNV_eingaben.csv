@@ -27,19 +27,21 @@ pnvg_gewinnaufschlag;817.2;TEUR;F;HH2027_T2WP;148;5 % der Kosten nach öDA, real
 schuelerkarten_pnvg_2025;2913.1;TEUR;F;HH2027_T2WP;159;Erlös der PNVG aus Schülerzeitkarten
 landesnetz_2027;2991;TEUR;F;HH2027_T1;71;durchgeleitete Landesmittel für Linien des Landesnetzes
 vermeidbar;50;% der Zahlung je km;A;Einzelannahme;;Fahrzeuge und Personal für die Schülerspitze bleiben (HH2027_T2WP S. 152)
-netz_real;2;% der Buskilometer ab Mai 2029;A;Einzelannahme;;Höhe wie Ziel Ostalbkreis 2025: zunächst 2 % der Fahrplankilometer schwach nachgefragter Linien
-netz_best;10;% der Buskilometer ab Mai 2029;A;Einzelannahme;;Burgenlandkreis plant 2,0 Mio. EUR im Jahr durch On-Demand statt paralleler Linien, rund 10 % seines Zuschusses an die PVG
-frei_real;5;% des freigestellten Schülerverkehrs, voll ab 2030;A;Einzelannahme;;Beispiel Ostalbkreis 2025: rund 0,5 Mio. EUR geplant
+netz_real;2;% der Buskilometer ab Mai 2029;A;Einzelannahme;;eigene Annahme, vorsichtig angesetzt, Fahrgastzahlen je Linie fehlen
+netz_best;10;% der Buskilometer ab Mai 2029;A;Einzelannahme;;eigene Annahme für den Best Case, Fahrgastzahlen je Linie fehlen
+frei_real;5;% des freigestellten Schülerverkehrs, voll ab 2030;A;Einzelannahme;;eigene Annahme, Zahl der Kinder und Touren fehlt
 frei_best;10;% des freigestellten Schülerverkehrs, voll ab 2030;A;Einzelannahme;;
 offen_linien;25;% des Betrags StadtLand+ und S 11, nur Größenordnung;A;Rechenbeispiel;;nicht angesetzt, Fahrgastzahlen fehlen
 offen_linie5;10;% der Kilometer Linie 5, nur Größenordnung;A;Rechenbeispiel;;nicht angesetzt, Mindestangebot steht im Nahverkehrsplan
 pnvg_km_2025;5044;Tausend Fahrplankilometer;F;HH2027_T2WP;147;
-ew_saalekreis;188414;Einwohner 2024;F;Nahverkehrsplan 2026 (BV 957/2026), Tabelle Strukturdaten;;
-blk_pvg_2026;19318.1;TEUR;F;Burgenlandkreis, Planentwurf HH 2026;240;Zuschuss an die PVG
-blk_pvg_2028;20252.6;TEUR;F;Burgenlandkreis, Planentwurf HH 2026;240;
-blk_ondemand_2028;1971.2;TEUR;F;Burgenlandkreis, Konsolidierungskonzept 2026, Maßnahme 02/2026;11;Planwert, noch kein Ergebnis
-msh_ew;129029;Einwohner 31.12.2024;F;Mansfeld-Südharz, Haushaltsplan 2026 Teil I (Beschluss);30;PDF-Seite, Angabe nach StaLA
+ew_saalekreis;182451;Einwohner 31.12.2024;F;Statistisches Landesamt Sachsen-Anhalt, Bevölkerung der Gemeinden, 2. Halbjahr 2024 (6A102);9;PDF-Seite, Basis Zensus 2022, der Nahverkehrsplan 2026 S. 36 nennt 188.414
+msh_ew;129029;Einwohner 31.12.2024;F;Statistisches Landesamt Sachsen-Anhalt, Bevölkerung der Gemeinden, 2. Halbjahr 2024 (6A102);9;PDF-Seite, ebenso Haushaltsplan 2026 Mansfeld-Südharz Teil I PDF-S. 30
 msh_oepnv_2026;9593.1;TEUR Zuschuss Ansatz;F;Mansfeld-Südharz, Haushaltsplan 2026 Teil I (Beschluss);722;PDF-Seite, Produkt 54.7
 msh_schueler_2026;6702.4;TEUR Zuschuss Ansatz;F;Mansfeld-Südharz, Haushaltsplan 2026 Teil I (Beschluss);535;PDF-Seite, Produkt 24.1.1.01
 sk_oepnv_2026;12574.8;TEUR Zuschuss Ansatz;F;HH2026_T1;627;Beschluss ohne Nachtrag
 sk_schueler_2026;13227.3;TEUR Zuschuss Ansatz;F;HH2026_T1;463;Beschluss ohne Nachtrag
+msh_oepnv_personal_2026;188.8;TEUR Personalaufwand Ansatz;F;Mansfeld-Südharz, Haushaltsplan 2026 Teil I (Beschluss);721;PDF-Seite
+msh_schueler_personal_2026;289.8;TEUR Personalaufwand Ansatz;F;Mansfeld-Südharz, Haushaltsplan 2026 Teil I (Beschluss);534;PDF-Seite
+sk_oepnv_personal_2026;202.3;TEUR Personalaufwand Ansatz;F;HH2026_T1;626;Beschluss ohne Nachtrag
+sk_schueler_personal_2026;295;TEUR Personalaufwand Ansatz;F;HH2026_T1;462;Beschluss ohne Nachtrag
+sk_oepnv_2026_nachtrag;13926.8;TEUR Zuschuss Ansatz;F;HH2027_T1;619;Ansatz 2026 einschließlich 1. Nachtrag

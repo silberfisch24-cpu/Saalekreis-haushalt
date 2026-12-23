@@ -28,7 +28,7 @@ Werte realistisch / Best Case gegen den Pfad ohne Maßnahmen.[^1]
 
 ## Warum das Wachstum über dem Zielpfad bleibt
 
-- **Der Startwert 2027 ist bei den Straßen niedrig.** Der Pfad rechnet ab dort mit dem Anstieg 2020–2025 ohne die Spitze 2025. 2032 erreicht er mit 8,3 Mio. EUR den Betrag der fortgeschriebenen Finanzplanung, 2028 bis 2030 liegt er darunter. Das ist eine Rechenregel für alle Bereiche, kein Vorschlag, den Erhalt zu kürzen.[^1]
+- **Der Startwert 2027 ist bei den Straßen niedrig.** Der Pfad rechnet ab dort mit dem Anstieg 2020–2025 ohne die Spitze 2025, dazu kommen Abschreibungen aus geplanten Straßen und Brücken. 2032 liegt er mit 8,6 Mio. EUR über der fortgeschriebenen Finanzplanung (8,3), 2028 bis 2030 darunter. Das ist eine Rechenregel für alle Bereiche, kein Vorschlag, den Erhalt zu kürzen.[^1]
 - **Der Plan lässt den Gebäudeerhalt auslaufen.** Die zusätzlichen Mittel fallen von 0,8 Mio. EUR (2028) auf null (2029). Der Pfad übernimmt diese Kürzung nicht, sondern behält das Niveau von 2027.[^2]
 
 [^1]: Prozentsätze und Zeitpunkte sind Einzelannahmen. Jahrespfade und Abstand zum Trend im Anhang D09-BAU, Abschnitte 3 und 4.

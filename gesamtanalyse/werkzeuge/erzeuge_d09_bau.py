@@ -12,7 +12,8 @@ Schreibt
 Rechenweg (Mio. EUR des jeweiligen Jahres, ohne Personal, Start Plan 2027)
   Regel B0: Niveau Plan 2027, danach je Jahr der bereinigte lineare Anstieg 2020–2025 (beide Eckjahre um die belegten Einmaleffekte aus
   D09-BAU_einmaleffekte.csv bereinigt), für jedes Produkt gleich. Dazu kommen nur belegte Posten, soweit sie nach 2027 wirken:
-  bei den Immobilien die Abschreibungen aus dem Investitionsprogramm (über den eigenen Trend der Abschreibungen hinaus).
+  bei Kreisstraßen und Immobilien die Abschreibungen aus dem Investitionsprogramm, soweit sie nach 2027 über ihren eigenen Trend
+  2020–2025 hinaus steigen, höchstens mit dem Betrag von 2030 (letztes Planjahr). Kreisstraßen nach Abzug der Sonderposten.
   Maßnahmen, nur Best Case: Energiemanagement 10 % von Strom und Wärme, je ein Drittel ab 2028; Mieten für Gebäude
   zurück auf den Stand 2020 ab 2030, Kosten der Umstufungsverfahren enden 2030.
   Zum Vergleich steht für die Kreisstraßen die Finanzplanung: 2031 und 2032 Straßenunterhalt = Mittel 2028–2030 (Preisstand 2029),
@@ -102,6 +103,13 @@ def ist_trend(ohne, einmal):
     return aus
 
 
+def abschreibung_mehr(afa):
+    """Anstieg der Abschreibungen nach 2027 über ihren linearen Trend 2020–2025 hinaus, höchstens wie im letzten Planjahr 2030 (Regel B0)."""
+    schritt = (afa[2025] - afa[2020]) / 5
+    mehr = {j: afa[j] - afa[2027] - schritt * (j - 2027) for j in (2028, 2029, 2030)}
+    return mehr | {j: min(mehr[2030], afa[2030] - afa[2027] - schritt * (j - 2027)) for j in (2031, 2032)}
+
+
 def abweichung_trend(t, pfad, posten):
     """Posten, die den Abstand des Pfads 2032 zum bereinigten Trend ab Plan 2027 erklären (Mio. EUR, minus = Pfad liegt darunter)."""
     trend = t["werte"][2032]
@@ -141,7 +149,7 @@ def main():
     bereinigt = anstieg - gruppen["strassen_einmalig"] - gruppen["umbuchung_land"]
 
     # ---- 2 Pfad ohne Personal
-    afa_netto = {j: zr["54211"][16, j][0] - kw("54211", SONDERPOSTEN, j) for j in range(2027, 2031)}
+    afa_netto = {j: zr["54211"][16, j][0] - kw("54211", SONDERPOSTEN, j) for j in (2020, *range(2025, 2031))}
     str_rest = {j: ohne["54211"][j] - str_ist[j] - afa_netto[j] for j in range(2027, 2031)}
     mittel_plan = sum(str_ist[j] for j in (2028, 2029, 2030)) / 3
     str_unterhalt = {j: str_ist[j] if j <= 2030 else mittel_plan * k ** (j - 2029) for j in range(2027, 2033)}
@@ -150,13 +158,13 @@ def main():
     einmal = lies(AUS / "daten" / f"{PID}_einmaleffekte.csv")
     trend = {p: ist_trend(ohne[p], [x for x in einmal if x["produkt"] == p]) for p in PRODUKTE}
     pf = {p: dict(trend[p]["werte"]) for p in PRODUKTE}
-    # Abschreibungen 11171: eigener Trend 2020–2025; was der Plan 2027 schon darüber liegt, ist Niveau, nur der weitere Anstieg zählt
+    # Abschreibungen: eigener Trend 2020–2025; was der Plan 2027 schon darüber liegt, ist Niveau, nur der weitere Anstieg zählt
     afa_g = {j: zr["11171"][16, j][0] for j in (2020, *range(2025, 2031))}
-    afa_schritt = (afa_g[2025] - afa_g[2020]) / 5
-    afa_plan = afa_g[2027] - afa_g[2025] - 2 * afa_schritt
-    afa_mehr = {j: afa_g[min(j, 2030)] - afa_g[2027] - afa_schritt * (j - 2027) for j in WIRK}
-    for j in WIRK:
-        pf["11171"][j] += afa_mehr[j]
+    afa_plan = afa_g[2027] - afa_g[2025] - 2 * (afa_g[2025] - afa_g[2020]) / 5
+    afa_mehr = {"54211": abschreibung_mehr(afa_netto), "11171": abschreibung_mehr(afa_g)}
+    for p, w in afa_mehr.items():
+        for j in WIRK:
+            pf[p][j] += w[j]
 
     energie = {j: kw("11171", (BETRIEB["strom"], BETRIEB["waerme"]), min(j, 2030)) * k ** max(0, j - 2030) for j in range(2025, 2033)}
     stufe = {2028: 1 / 3, 2029: 2 / 3}
@@ -180,10 +188,13 @@ def main():
     massnahme = lambda s, beleg, text: dict(art="massnahme", real_mio=-schritte["real"][s][2032], best_mio=-schritte["best"][s][2032], beleg=beleg, text=text)
     entw = lambda w, beleg, text: dict(art="entwicklung", real_mio=w[2032], best_mio=w[2032], beleg=beleg, text=text)
     posten = {
-        "54211": [massnahme("umstufung", "HH2027_T1 S. 103", "Umstufungen abschließen, Kosten der Vorbereitung enden")],
+        "54211": [massnahme("umstufung", "HH2027_T1 S. 103", "Umstufungen abschließen, Kosten der Vorbereitung enden"),
+                  entw(afa_mehr["54211"], "HH2027_T1 S. 110–112, 744",
+                       "Abschreibungen nach Abzug der Sonderposten steigen nach 2027 stärker als im Trend: Investitionsprogramm Tiefbau mit benannten Straßen und Brücken "
+                       "(u. a. K 2139, K 2128, K 2135). Höchstens der Betrag von 2030")],
         "11171": [massnahme("energie", "Landesrechnungshof Schleswig-Holstein, Gebäude- und Energiemanagement in den Kommunen, 30.09.2022 S. 5, 13", "Energie steuern"),
                   massnahme("miete", "Landkreis Harz, Konsolidierungskonzept 2026–2034 S. 16–18", "Gemietete Büros zurückgeben"),
-                  entw(afa_mehr, "HH2027_T1 S. 106, 113, 717",
+                  entw(afa_mehr["11171"], "HH2027_T1 S. 106, 113, 717",
                        "Abschreibungen steigen nach 2027 stärker als im Trend: Investitionsprogramm der Verwaltungsgebäude (Amtsvorschloss, Domstraße 4, Domplatz 2, "
                        "Blösien). Brutto: höhere Auflösung von Sonderposten ist nicht gegengerechnet"),
                   dict(art="plan_niveau", real_mio=afa_plan, best_mio=afa_plan, beleg="HH2027_T1 S. 717",

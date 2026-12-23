@@ -69,14 +69,14 @@ Ausgangspunkt ist der Plan 2027 ohne Personal, alle Schritte beginnen mit dem Ha
 | Zuschuss ohne Personal, Mio. EUR | 2027 | 2028 | 2029 | 2030 | 2031 | 2032 |
 |---|---|---|---|---|---|---|
 | Kreisstraßen Zielpfad | 6,49 | 6,72 | 6,95 | 7,20 | 7,45 | 7,71 |
-| **Kreisstraßen realistisch** | 6,49 | 6,85 | 7,21 | 7,56 | 7,92 | **8,28** |
-| **Kreisstraßen Best Case** | 6,49 | 6,85 | 7,21 | 7,56 | 7,65 | **8,00** |
+| **Kreisstraßen realistisch** | 6,49 | 7,04 | 7,46 | 7,91 | 8,27 | **8,63** |
+| **Kreisstraßen Best Case** | 6,49 | 7,04 | 7,46 | 7,91 | 8,00 | **8,35** |
 | Kreisstraßen laut Finanzplanung, ab 2031 fortgeschrieben | 6,49 | 7,24 | 7,48 | 8,28 | 8,07 | 8,29 |
 | Immobilien laut Finanzplanung | 5,70 | 5,95 | 4,89 | 5,32 | – | – |
 | **Immobilien realistisch** | 5,70 | 5,94 | 6,25 | 6,64 | 6,83 | **7,02** |
 | **Immobilien Best Case** | 5,70 | 5,91 | 6,19 | 6,41 | 6,59 | **6,77** |
 
-Hochbau bleibt ohne Personal bei null (−0,02). Straßen, Immobilien und Hochbau zusammen: Zielpfad 14,47, realistisch 15,28, Best Case 14,76 Mio. EUR im Jahr 2032. Die zehn Produkte Bau und Umwelt bringen ohne Personal einen Überschuss aus Gebühren: 3,16 Mio. EUR (2027), 3,54 Mio. EUR (2032).
+Hochbau bleibt ohne Personal bei null (−0,02). Straßen, Immobilien und Hochbau zusammen: Zielpfad 14,47, realistisch 15,63, Best Case 15,11 Mio. EUR im Jahr 2032. Die zehn Produkte Bau und Umwelt bringen ohne Personal einen Überschuss aus Gebühren: 3,16 Mio. EUR (2027), 3,54 Mio. EUR (2032).
 
 **Wirkung je Maßnahme**, Mio. EUR, realistisch / Best Case; alle zahlungswirksam:
 
@@ -86,9 +86,9 @@ Hochbau bleibt ohne Personal bei null (−0,02). Straßen, Immobilien und Hochba
 | Gemietete Büros zurückgeben | – | – | – / 0,15 | – / 0,16 | – / 0,16 |
 | Umstufungen abschließen | – | – | – | – / 0,27 | – / 0,28 |
 
-- **Rechenregel für alle Produkte:** Plan 2027, danach jedes Jahr der bereinigte Anstieg 2020–2025 (ein Fünftel der Differenz beider Eckjahre). Kreisstraßen 0,36, Immobilien 0,20 Mio. EUR im Jahr. Abweichungen zählen nur mit Beleg (Abschnitt 4).
-- **Kreisstraßen laut Finanzplanung (nur zum Vergleich):** bis 2030 ohne Änderung. Der Pfad liegt 2028 bis 2030 zusammen 1,4 Mio. EUR darunter und 2032 gleichauf. Das folgt aus der geraden Linie und ist kein Vorschlag, den Erhalt zu kürzen. 2031 und 2032: Unterhalt auf dem Mittel 2028–2030 (5,75 Mio. EUR, Preisstand 2029) mit 3,5 % Preisanstieg im Jahr; Abschreibungen nach Abzug der Sonderposten wie 2030; Übriges +3,5 %. Der Wert 2031 liegt unter 2030, weil 2030 ein Jahr mit vielen Fahrbahnerneuerungen ist.
-- **Immobilien:** Der Plan senkt den Zuschuss 2029, weil der zusätzliche Erhalt (Konto 521102, 2027 0,77 Mio. EUR) endet. Der Pfad folgt dem nicht, weil sonst die Substanz leidet. Hinzu kommt der belegte Anstieg der Abschreibungen nach 2027: 2028 0,04, 2029 0,15, 2030 0,35, 2032 0,34 Mio. EUR.
+- **Rechenregel für alle Produkte:** Plan 2027, danach jedes Jahr der bereinigte Anstieg 2020–2025 (ein Fünftel der Differenz beider Eckjahre). Kreisstraßen 0,36, Immobilien 0,20 Mio. EUR im Jahr. Hinzu kommt der belegte Anstieg der Abschreibungen nach 2027, soweit er über ihren eigenen Trend hinausgeht, höchstens der Betrag des letzten Planjahrs 2030: Kreisstraßen 2028 0,19, 2029 0,26, ab 2030 0,35 Mio. EUR; Immobilien 2028 0,04, 2029 0,15, 2030 0,35, 2032 0,34 Mio. EUR. Weitere Abweichungen zählen nur mit Beleg (Abschnitt 4).
+- **Kreisstraßen laut Finanzplanung (nur zum Vergleich):** bis 2030 ohne Änderung. Der Pfad liegt 2028 bis 2030 zusammen 0,6 Mio. EUR darunter und 2032 0,3 Mio. EUR darüber. Das folgt aus der geraden Linie und ist kein Vorschlag, den Erhalt zu kürzen. 2031 und 2032: Unterhalt auf dem Mittel 2028–2030 (5,75 Mio. EUR, Preisstand 2029) mit 3,5 % Preisanstieg im Jahr; Abschreibungen nach Abzug der Sonderposten wie 2030; Übriges +3,5 %. Der Wert 2031 liegt unter 2030, weil 2030 ein Jahr mit vielen Fahrbahnerneuerungen ist.
+- **Immobilien:** Der Plan senkt den Zuschuss 2029, weil der zusätzliche Erhalt (Konto 521102, 2027 0,77 Mio. EUR) endet. Der Pfad folgt dem nicht, weil sonst die Substanz leidet.
 - **Bau und Umwelt:** gleiche Rechenregel. Der Überschuss wächst, weil die Gebühren seit 2020 stärker stiegen als die Kosten ohne Personal, vor allem bei der Bauaufsicht. Die Finanzplanung hält ihn bis 2030 bei 3,17 Mio. EUR; der Pfad liegt 2030 um 0,22 Mio. EUR höher.
 - **Nicht enthalten:** der Mehrbedarf nach Straßenzustand von bis zu 5 Mio. EUR im Jahr, siehe Teil V (V-02).
 - **Energie steuern (Einzelannahme, nur Best Case):** Der Landesrechnungshof Schleswig-Holstein nennt 10 bis 16 % der Energiekosten und bestätigt das aus eigenen Prüfungen. Angesetzt ist das untere Ende, 10 %, ohne die Kosten der Umsetzung, auf Strom und Wärme (0,80 Mio. EUR 2028), je ein Drittel ab 2028, 2029 und 2030. Eine Stelle für Hochbau und Energiemanagement gibt es schon; Verbrauch und bisherige Ergebnisse sind nicht bekannt. Realistisch bleibt die Wirkung deshalb offen.[^q4]
@@ -118,14 +118,14 @@ Hochbau bleibt ohne Personal bei null (−0,02). Straßen, Immobilien und Hochba
 | Plan 2027 | 6,49 | 5,70 |
 | **Trend 2032** | **8,28** | **6,69** |
 | Maßnahmen | 0 / −0,28 | 0 / −0,25 |
-| höhere Abschreibungen, Anstieg nach 2027 aus geplanten Bauten | – | +0,34 |
-| **Pfad 2032** | **8,28 / 8,00** | **7,02 / 6,77** |
+| höhere Abschreibungen, Anstieg nach 2027 aus geplanten Bauten | +0,35 | +0,34 |
+| **Pfad 2032** | **8,63 / 8,35** | **7,02 / 6,77** |
 
 - **Herausgerechnet, Kreisstraßen:** die Spitze 2025 (5,10 Mio. EUR, Unterhaltung auf den Stand 2024 gesetzt), aufgelöste Rückstellungen (0,43 Mio. EUR 2020, 0,05 Mio. EUR 2025) und Zuweisungen für Radwege (0,24 Mio. EUR 2020).
 - **Herausgerechnet, Immobilien:** aufgelöste Rückstellungen (0,33 Mio. EUR 2020, 0,49 Mio. EUR 2025). Der zusätzliche Erhalt der Gebäude (2025 0,85 Mio. EUR nach Abzug der Landesmittel) besteht aus einzeln benannten Bauvorhaben. Er sprang 2024 einmal nach oben und blieb seither etwa gleich. Deshalb zählt er nicht zum jährlichen Anstieg; im Plan 2027 ist er mit 0,77 Mio. EUR enthalten.
 - **Abschreibungen, Immobilien:** Der Plan 2027 liegt schon 0,13 Mio. EUR über dem Trend der Abschreibungen. Das steckt im Startwert und zählt nicht noch einmal. Geplant sind bis 2029 unter anderem Amtsvorschloss, Domstraße 4, Domplatz 2 und die Feuerwehrtechnische Zentrale Blösien. Höhere Auflösungen von Fördermitteln sind nicht gegengerechnet.
-- **Abschreibungen, Kreisstraßen:** Nach Abzug der Sonderposten steigen sie laut Plan von 1,57 (2027) auf 1,79 Mio. EUR (2030), 2032 rund 0,4 Mio. EUR mehr als im eigenen Trend. Das ist nicht angesetzt: Seit 2026 laufen Erneuerungen teils als Investition, was den Unterhalt entlastet. Wie viel sich ausgleicht, ist nicht belegt.
-- **Wie sicher der Trend ist:** Die Ausgleichsgerade über alle sechs Jahre führt bei den Kreisstraßen ebenfalls auf 8,3 Mio. EUR. Von 2018 bis 2023 stieg der Zuschuss ohne Personal aber nicht (5,6 auf 4,6 Mio. EUR), der Anstieg kam 2024. Bleibt er aus, ist der Pfad zu hoch.
+- **Abschreibungen, Kreisstraßen:** Nach Abzug der Sonderposten steigen sie laut Plan von 1,57 (2027) auf 1,79 Mio. EUR (2030), während sie von 2020 bis 2025 leicht sanken. Ursache sind benannte Straßen und Brücken im Investitionsprogramm, zum Beispiel K 2139, K 2128 und K 2135. Eine weitere Entlastung des Unterhalts ist nicht gegengerechnet: Der Wechsel von Erneuerungen in die Investition steckt schon im Plan 2027, danach steigt der Unterhalt laut Plan wieder.[^q15]
+- **Wie sicher der Trend ist:** Die Ausgleichsgerade über alle sechs Jahre führt bei den Kreisstraßen auf denselben Trend 2032 von 8,3 Mio. EUR. Von 2018 bis 2023 stieg der Zuschuss ohne Personal aber nicht (5,6 auf 4,6 Mio. EUR), der Anstieg kam 2024. Bleibt er aus, ist der Pfad zu hoch.
 - **Bau und Umwelt:** Die zehn Produkte folgen ihrem bereinigten Trend ohne Abweichung. Herausgerechnet sind die Umbuchungen der Landesmittel, Zwangsgelder 2020 und eine aufgelöste Rückstellung.[^q14]
 
 | Immobilien, Zuschuss in Mio. EUR | 2022 | 2023 | 2024 | 2025 |
@@ -244,3 +244,4 @@ Ein Vergleich der Zuschüsse je Einwohner oder Kilometer folgt, sobald die Vergl
 [^q12]: Leistungsvertrag Straßenbetriebsdienst, Entwurf 27.01.2017 (Beschlussvorlage 418/2017) S. 2–4; Niederschrift Kreistag 12.04.2017 S. 16–17
 [^q13]: Leistungsbeschreibung, Anlage 1 zum Leistungsvertrag, S. 8, 22, 29
 [^q14]: HH 2022 Entwurf S. 664, 685, 686, 691, 697, 700; HH 2025 Teil I S. 105–107; HH 2026 Teil I S. 93–95, 722, 748; HH 2027 Teil I S. 97–98, 106, 113, 715–717, 743, 749
+[^q15]: HH 2027 Teil I S. 110–112 (Investitionsprogramm Tiefbau), S. 744

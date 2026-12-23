@@ -58,8 +58,33 @@ Prüfstein (B0): Blockrest gegen den eigenen Ist-Trend der übrigen Produkte des
 - TH 06: Rest 3,9, eigener Trend der übrigen Produkte 1,3, Unterschied 2,6 (Blocksumme bleibt, Festlegung Koordinator 23.12.).
 - TH 07: Rest 0,2, eigener Trend der übrigen Produkte 0,0, Unterschied 0,2.
 - Zusammen −1,9: so viel ungünstiger (+) bzw. günstiger (−) ist die Blocksumme als die Summe der eigenen Trends.
+- Risiko ÖPNV (nur Risikoband, B0): Einzelrate 54711 13,4 %/J statt gemeinsamer Rate.
 
-Spanne, Vergleich „aus Teilen“ (TH 06 aus eigenen Gruppentrends, 24111 mit Anteil an der Gruppenrate; Festlegung 14:03: Hauptrechnung bleibt Blocksumme): Ergebnis 2032 −25,3 / −12,0, EK −88,5 / −46,6 (realistisch / Best Case, mit KU).
+## Spanne und Empfindlichkeit (2032 mit KU, realistisch / Best Case)
+
+| Lesart | Ergebnis | EK |
+|---|---:|---:|
+| günstige Grenze, nicht B0: ÖPNV und Schülerbeförderung linear (D06-OEPNV ist_trend) | −22,3 / −9,0 | −81,0 / −39,1 |
+| **Hauptrechnung (Blocksummen)** | −24,0 / −10,7 | −85,3 / −43,4 |
+| Vergleich „aus Teilen“: TH 06 aus eigenen Gruppentrends, 24111 mit Anteil an der Gruppenrate | −25,3 / −12,0 | −88,5 / −46,6 |
+| Risiko: ÖPNV allein 13,4 %/J (Einzelraten je Produkt) | −31,9 / −18,6 | −105,8 / −63,9 |
+| Kreisumlage ein Jahr später (0/4/4/7/7) | −34,6 / −21,2 | −116,7 / −74,8 |
+| Kreisumlage ein Jahr früher (4/7/7/10/10) | −23,5 / −10,1 | −66,6 / −24,7 |
+| Kreisumlage sofort +10 ab 2028 | −22,4 / −9,1 | −30,6 / 11,2 |
+| Einmaleffekte ohne die drei größten (24321, 54211, 54711) | −39,6 / −26,3 | −130,1 / −88,2 |
+
+Weitere Spanne aus der tiefen QA (Wirkung auf das Ergebnis 2032, von … bis; + besser, − schlechter; nicht in der Hauptrechnung):
+
+| Punkt | Wirkung 2032 |
+|---|---:|
+| Rückfluss der Kreisumlage über das FAG (N1) | −2,8 bis −2,1 |
+| Substanzerhalt nach V-02: Gebäude 3–6, Straßen bis 5, Schul-IT rund 1 (B3; nicht im Plan) | −10,7 bis −4,0 |
+| Klinikum: Abschnitt K nicht enthalten, belegt ist der Rest Investitionszuschuss (N1) | −2,5 |
+| OBS-Endabrechnung 0,231 über die Rate (N6) | −0,4 |
+| Stufen im Trend der Landeszuweisungen herausgerechnet (G1; Grundsatzfrage, entscheidet Christian) | −17,0 bis 0,0 |
+| Planvorsicht: Ist besser als Plan (N1) | 5,7 bis 11,0 |
+
+Festlegung 14:03: Hauptrechnung bleibt Blocksumme; „aus Teilen“ weicht netto um −1,3 / −1,3 ab.
 
 Ungünstige Seite der Spanne (offengelegt, nicht in der Hauptrechnung): steigende Gebühren im Zuschusstrend, 2032 zusammen rund 0,6 Mio. EUR: Ordnung, Zulassungsgebühren (Gegenrechnung je Konto, #453) 0,35; Bau und Umwelt, Bauaufsicht (aus 0,22 über Finanzplanung 2030, #456) 0,25 (Schätzung).
 
@@ -87,7 +112,7 @@ Ungünstige Seite der Spanne (offengelegt, nicht in der Hauptrechnung): steigend
 - Differenz 21,9: Einmaleffekte 20,4 (TH 01–05, 08, 09 13,1, TH 06 5,0, TH 07 2,3), Zinsen 1,5; Startpunkt und Methode 0, weil B1-a schon Plan 2027 + Blocktrend rechnet.
 
 - Abgleich: Blocktrend ohne Posten + Personal ohne Netto-Stopp = Realszenario 2032 (Rest 0,00).
-- Substanzerhalt (Bau, Schulen) steckt nur im Blocktrend und zählt einmal. Den Mehrbedarf nach Straßenzustand (V-02) enthält kein Pfad.
+- Substanzerhalt: Die Stufen Bau, Schulen und IT sind als Einmaleffekte aus dem Trend bereinigt; der Anstieg steckt also nicht mehr im Trend. Den Bedarf nach V-02 (nicht im Plan, daher kein Posten) zeigt die Spanne als ungünstige Seite.
 - Kreisumlage gestuft +4/+7/+10 ab 2028; Zins 3 % auf den ganzen Kassenkredit; Investitionsvariante wie Abschlussrechnung.
 
 ## Bekannte Basisabweichungen (Korrektur mit dem gesammelten Basisstand)

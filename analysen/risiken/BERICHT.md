@@ -59,7 +59,7 @@ Vom Anstieg im Ist-Trend bis 2032 nimmt der Plan nur einen Teil auf: Personal 32
 | A5 | Deckungsmittel: Kreisumlage und Landeszuweisungen | ja | hoch | 2028: 1,8; 2032: −24,0 | Leuna zahlt 2028 rund 18 Mio. EUR weniger (Verwaltung); ab 2030 rechnet das Modell mit einer Erholung [A][^6]. Auftragskostenpauschale und Ergänzungszuweisungen steigen wie 2020–2025 um rund 4 Mio. EUR im Jahr, gleichmäßig verteilt, weil offen ist, wann das Land erhöht. Die Schlüsselzuweisung folgt der Steuerkraft der Gemeinden und wird nicht fortgeschrieben [R][^25]. |
 | A6 | Zinsen für Kassenkredite (3 %) | ja | hoch | 6,7–8,7 | Schon nach Plan braucht der Kreis ab 2028 Kassenkredit (Ende 2032 184,4 Mio. EUR, im Realszenario 344,9). Zinsen dafür sind nicht veranschlagt. Die Untergrenze ist der Zins auf den Kassenkredit des Plans [R][^21]. |
 | **E** | **erhöhte Risiken** | | | | |
-| E1 | Zins 1 Prozentpunkt über 3 % | nein | niedrig | 0–2,9 | Die Zinsen für Kassenkredite steigen dauerhaft über 4 %. Wirkt auf den ganzen Kassenkredit des Realszenarios [R][^21]. |
+| E1 | Zins 1 Prozentpunkt über 3 % | nein | niedrig | 0–2,9 | Die Zinsen für Kassenkredite steigen dauerhaft über 4 %. Wirkt auf den ganzen Kassenkredit des Realszenarios; +2 Punkte kosten 2032 rund 5,9 Mio. EUR. Höherer Zins trifft nur, wer Kassenkredit hat [R][^21][^28]. |
 | E2 | Tarif 1 Prozentpunkt über dem Trend | nein | niedrig | 0–5,6 | Der Personaltrend enthält die Tarife 2020–2025 schon (Preis und Struktur +4,9 % im Jahr). Zusätzlich zählt nur ein Abschluss, der dauerhaft darüber liegt; die TVöD-Runde beginnt im April 2027 [R][^17]. |
 | E3 | Leuna bleibt ab 2030 schwach | nein | mittel | 1,7–8,7 | Leuna zahlt dauerhaft rund 20 Mio. EUR weniger Gewerbesteuer. Unten gleicht der Finanzausgleich 80 % aus, oben nichts [R][^9]. |
 | E4 | Umlagegrundlagen der übrigen Gemeinden −5 % | nein | niedrig | 0–6,6 | Nur bei breiter Rezession: Die Grundlagen wuchsen 2019–2026 um 4,7 % im Jahr [F]. |
@@ -108,6 +108,17 @@ So sind die Fälle gebildet [R][A]:
 - **Ungünstig:** zusätzlich alle erhöhten Risiken E1–E9 voll.
 
 Zusätzliche Fehlbeträge werden mit 3 % Kassenkreditzins aufgezinst. Einzeln je Risiko: `out/TABELLEN.md` R7.
+
+Kassenkredit je Fall (Nebenziel „Kassenkredite vermeiden“) [R][^28]:
+
+| Fall | Kassenkredit 2030 | Ende 2032 = Höchststand | Mehrzins 2032 bei +1 / +2 Punkten |
+|---|---:|---:|---:|
+| Finanzplanung | 85,1 | 184,4 | 1,6 / 3,2 |
+| Realszenario | 158,7 | 344,9 | 2,9 / 5,9 |
+| Realszenario + Fortführung | 176,0 | 377,1 | 3,2 / 6,5 |
+| ungünstig | 270,0 | 570,4 | 4,9 / 9,8 |
+
+In keinem Fall wird der Kassenkredit bis 2032 abgebaut. Höherer Zins trifft nur, wer Kassenkredit hat: Jeder Euro weniger Kassenkredit senkt auch das Zinsrisiko [E].
 
 Bewertung [E]: Schon das Realszenario liegt 2032 rund 50 Mio. EUR über dem Plan. Die Fortführung politischer Leistungen und die erhöhten Risiken kommen mit bis zu rund 62 Mio. EUR im Jahr hinzu, davon rund 21 Mio. EUR allein, wenn das Land nicht weiter erhöht. Eine Planung ohne Risikovariante kann den Konsolidierungsbedarf deshalb nicht zeigen.
 
@@ -197,3 +208,4 @@ Für die Haushaltsplanung 2028 [E]:
 [^25]: T19 `out/TABELLEN.md` S4c; HH2027_T1 S. 765 (Konten 411101, 411104–411106, 413101); Ist 2018–2024: HH2020_HP S. 690, HH2021_E S. 709, HH2022_E S. 707, HH2023_HP S. 727, HH2024_HP S. 767, HH2025_T1 S. 773, HH2026_T1 S. 769; Leuna-Modell T19 (PR #377).
 [^26]: T19 `out/TABELLEN.md` S4d; HH2027_T1 S. 121–124 (Finanzplan Z. 23, 25, Investitionskredite); Teil V V-06 (T31).
 [^27]: Teil V V-06, Abschnitt 4 (T31); HH2027_T1 S. 447; Standortentscheidung: Auskunft aus dem Kreistag im Dezember 2026, eine Niederschrift lag noch nicht vor.
+[^28]: T30 `out/TABELLEN.md` R8; Plan und Realszenario aus T19 `out/KASSENKREDIT_VORAB.md` (B-04); Fortführung und ungünstig: Realszenario plus die zusätzlichen Fehlbeträge samt Zins.

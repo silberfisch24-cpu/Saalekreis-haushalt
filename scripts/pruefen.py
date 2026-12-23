@@ -96,6 +96,7 @@ gesamtanalyse/werkzeuge/erzeuge_einleitung_raster.py
 gesamtanalyse/werkzeuge/erzeuge_einleitung_12.py
 gesamtanalyse/werkzeuge/erzeuge_steckbrief_daten.py
 gesamtanalyse/werkzeuge/erzeuge_d07_hze.py
+gesamtanalyse/werkzeuge/erzeuge_d02_ordg.py
 gesamtanalyse/werkzeuge/erzeuge_c_ris.py
 gesamtanalyse/werkzeuge/erzeuge_d_grundlage.py
 """.split()

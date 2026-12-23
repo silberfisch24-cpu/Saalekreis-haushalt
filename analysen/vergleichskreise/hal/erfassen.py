@@ -320,7 +320,8 @@ NORM = [("36303", r"Kostensatz je Tag stationär", "HZE_KOSTEN_STAT_TAG"), ("363
         ("36304", r"je Tag", "HZE_KOSTEN_STAT_TAG"), ("36304", r"Fachleistungsstunde", "HZE_KOSTEN_FLS"), ("36308", r"je Tag", "HZE_KOSTEN_STAT_TAG"),
         ("36343", r"je Tag", "HZE_KOSTEN_STAT_TAG"), ("36343", r"Fachleistungsstunde", "HZE_KOSTEN_FLS"), ("36307", r"^Fälle", "HZE_ION"),
         ("34101", r"Zahlfälle", "UVG_FAELLE"), ("24101", r"anspruchsberechtigten", "SBEF_SCHUELER"),
-        ("24101", r"besonderen Beförderungsdienst", "SBEF_FREIGESTELLT"), ("36501", r"betreute Kinder|^Kinder$", "KITA_KINDER")]
+        ("24101", r"besonderen Beförderungsdienst", "SBEF_FREIGESTELLT"), ("36501", r"betreute Kinder|^Kinder$", "KITA_KINDER"),
+        *((p, r"^Schülerinnen und Schüler \(an", "SCHULE_SCHUELER") for p in ("21101", "21601", "21701", "21801", "21901", "22101", "23101"))]
 # Zum Vergleich freigegebene Kennzahlen des Planjahrs: (Produkt, Muster) → (Bezugsgröße, Begründung). Alles andere bleibt gesperrt.
 PREIS = "Preis je Leistungseinheit, unabhängig von der Einwohnerzahl; Halle ist örtlicher Träger der Jugendhilfe wie der Saalekreis (§ 69 SGB VIII). "
 NETTO = "Laut Plan Nettobetrag ohne Sonderleistungen und Beihilfen, nur Leistungen in Halle. Vor dem Vergleich prüfen, ob der andere Wert ebenso abgegrenzt ist."
@@ -522,7 +523,7 @@ def vorbericht():
         for name, einheit, d, a in (("Schulden insgesamt, Soll", "Mio. EUR", soll, "Plan"), ("Schulden insgesamt, Ist", "Mio. EUR", ist, "Ist"),
                                     ("Schulden pro Kopf der Bevölkerung, Soll", "EUR", ksoll, "Plan"), ("Schulden pro Kopf der Bevölkerung, Ist", "EUR", kist, "Ist")):
             kz(name, einheit, j, "Prognose" if a == "Ist" and j >= 2025 else a, d, 37, "Geldschulden aus Investitionskrediten; Werte 2025 und 2026 laut Text voraussichtlich",
-               "Einwohner gesamt" if "Kopf" in name else "keine")
+               "Einwohner gesamt" if "Kopf" in name else "keine", "SCHULDEN_EW" if "Kopf" in name else "")
     for steuer, w in re.findall(r"^\s*(Grundsteuer B|Gewerbesteuer)\s+2024 \(RE\).*\n\s*Hebesatz in %\s+([\d ]+)$", T[B1][48], re.M):
         for j, d in zip(ART, w.split()):
             kz(f"Hebesatz {steuer}", "%", j, "Ist" if j == 2024 else "Plan", d, 49)

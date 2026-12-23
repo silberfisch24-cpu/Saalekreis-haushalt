@@ -32,3 +32,5 @@ STELLEN_ASD;Stellen Allgemeiner Sozialer Dienst;VZÄ
 FAELLE_JE_VZAE;Fälle je Vollzeitstelle;Fälle/VZÄ
 KU_SATZ;Hebesatz Kreisumlage;%
 EINWOHNER;Einwohner;Personen
+SCHULE_SCHUELER;Schülerinnen und Schüler;Personen
+SCHULDEN_EW;Verschuldung je Einwohner;EUR/Einwohner

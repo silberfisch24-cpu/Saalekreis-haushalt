@@ -10,13 +10,15 @@
 ## Ergebnis (ab Plan 2027 ohne Personal: 18,96 von 25,04 Mio. EUR, Start Haushalt 2028)
 | Leistung | erreichbares Wachstum real / Best (% im Jahr) | Reserve 2032 real / Best (Mio. EUR) |
 |---|---|---|
-| Unterkunft 31211 | 2,6 / 2,3 | +0,71 / +1,00 |
-| Krankenhilfe 31141 | 5,0 / 4,4 (Best = Ist-Trend) | −0,17 / −0,10 |
-| Lebensunterhalt 31111 | 4,7 / 4,7 (Ist-Trend) | −0,18 / −0,18 |
-| Eingliederungshilfe 31411, Wohngeld 34611, Asyl | fast nur Personal | −0,16 / −0,16 |
-| **Zusammen** | **3,3 / 3,0** | **+0,20 / +0,56** |
+| Unterkunft 31211 | 2,6 / 2,3 | +0,71 / +0,99 |
+| Lebensunterhalt 31111 | 6,7 / 6,7 | −0,49 / −0,49 |
+| Krankenhilfe 31141 | 6,7 / 6,7 | −0,35 / −0,35 |
+| Eingliederungshilfe, Wohngeld, Asyl | nur Personal | 0,00 / 0,00 |
+| **Zusammen** | **3,6 / 3,4** | **−0,13 / +0,14** |
 
-- T19 führt „Soziales“ mit 20,25 Mio. EUR ohne Personal; die Differenz von 1,29 sind die übrigen Produkte des Teilhaushalts 06 (z. B. 31231, 31151, 31261).
+- Trend nach B0 als Jahresrate für die Summe der sechs Leistungen: 4,06 % im Jahr, 22,38 Mio. EUR 2032 (vorher linear: +0,20 / +0,56). Zustimmung P2; Festlegung in B0 durch T20 steht aus.
+- Spanne offen genannt: Rate je Leistung ergibt 27,55 Mio. EUR, Reserve −5,0 (kleine Startwerte 2020).
+- T19 führt „Soziales“ mit 20,25 Mio. EUR ohne Personal; die Differenz von 1,29 sind die übrigen Produkte des Teilhaushalts 06.
 - Keine Maßnahme beziffert: Für keine Stellschraube sind Spielraum **und** erreichbare Höhe belegt.
 - Risiko: Bleibt die Zahl der Haushalte gleich, liegt die Unterkunft 2032 um 1,05 Mio. EUR über dem Pfad.
 
@@ -35,17 +37,18 @@
 - Dauerbedarf Wohngeld (eigene Rechnung): 10,7 Stellen nach der Berechnung des Kreises einschließlich gemeinsamer Arbeiten, 9,4 nach der Leistung 2025, 17 bis 18 nur bei vier Vorgängen je Fall. Rückstand höchstens rund 1.600 Vorgänge über dem Normalmaß, rechnerisch in gut einem Jahr abzubauen.
 - Aufteilung Erst-/Folgeantrag/Änderung ist Annahme (Bundeswert 20 % Erstanträge); Ist-Zahlen je Art fehlen.
 - Zuständigkeit: Das Land legt sie fest (§ 3 Abs. 3 AllgZustVO-Kom); im Kreis bearbeitet nur Merseburg selbst. Kreiszahlen ohne, StaLa-Zahlen mit Merseburg; der „Zahlfall“ im Haushaltsplan ist nicht erklärt.
-- Offen: Unterlagen des Sozialausschusses November 2026 (T34).
+- Menge unklar (Prüfbefund P2): Die Folie nennt 5.522 und 7.352 Vorgänge. Mit 7.352 wären es 15,9 statt 13,1 Stellen, beim Wohngeld 13,6 statt 10,7.
+- Vorgemerkt: Niederschrift des Sozialausschusses vom 09.11.2026 nachtragen, sobald sie online ist. Veröffentlichte Unterlagen enthalten keine Personaldarstellung (Abruf 23.12.2026).
 - Nicht verwenden: Entlastung der Länder 11,84 Mio. EUR (BT-Drs. 21/9694), sie beruht auf gestrichenen Kürzungen.
 - Nicht gefunden: Landeserlasse 21.12.2022 und 17.07.2023, Verkündung des neuen Gesetzes.
 
 ## Für P besonders zu prüfen
-- Stufen im Ist-Trend (Ukraine): Lebensunterhalt 0,23 (2022), Krankenhilfe 0,45 Mio. EUR (2023), beide aus Personenzahl mal Betrag je Person gerechnet. Ohne sie läge der Trend 2032 um 0,95 Mio. EUR höher.
-- Der Asyl-Trend gilt nur für die Gruppe; der Abstand steht bei 31331.
+- Stufen im Ist-Trend (Ukraine): Lebensunterhalt 0,23 (2022), Krankenhilfe 0,45 Mio. EUR (2023), beide aus Personenzahl mal Betrag je Person gerechnet. Ohne sie läge der Trend der Summe 2032 bei 23,69 statt 22,38 Mio. EUR.
+- Der Trend gilt nur für die Summe der sechs Leistungen; der Abstand steht bei 31211.
 - Abgetippte Konstanten im Generator: StaLa 6K101 und 6K701, BT-Drs. 21/8477 (elf Landkreise), Angaben aus dem Sozialausschuss.
 - Vergleich der Unterkunftskosten: nur Landkreise, kreisfreie Städte ausgelassen; 43 EUR Abstand = 1,1 Mio. EUR Kreisanteil ist als Größenordnung, nicht als Einsparung gekennzeichnet.
 - Bearbeitungsdauer Wohngeld 2025 ist aus einer Grafik abgelesen.
-- GKV-Kostenanstieg 2025 (+7,9 %) stammt aus einem Suchauszug, nicht aus dem Original; er stützt nur die Annahme von 5 %.
+- GKV-Kostenanstieg 2025 (+7,9 %) stammt aus einem Suchauszug, nicht aus dem Original; er dient nur als Vergleich.
 
 ## Prüfung durch P (23.12.)
 - Eingearbeitet: Kernzahl ohne Personal, bei anderen Kreisen nur Ist 2025, Vergleich Krankenhilfe aus dem Kapitel gestrichen und im Anhang als „ungeprüft“ geführt, Fundstellen vereinheitlicht. Berichte 6K101 und 6K701 liegen im Projektordner unter teil_d/th06/quellen/stala/.

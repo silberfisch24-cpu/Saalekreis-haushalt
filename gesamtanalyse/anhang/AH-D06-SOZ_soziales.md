@@ -143,10 +143,15 @@ VwV ist die Verwaltungsvorschrift des Bundes von 2017.[^q19] Sie nennt noch höc
 |---|---|---|---|---|
 | Aussage der Verwaltung, 22.09.2025 | – | – | – | 19 |
 | Berechnung der Verwaltung, 10.11.2025 | 9,1 | 2,0 | 1,9 | **13,1** |
+| dieselbe Berechnung mit 7.352 Vorgängen (eigene Rechnung) | 12,0 | 2,0 | 1,9 | 15,9 |
 | Stellenplan 2027, nur Sachbearbeitung | 14,45 | 4,55 | – | 19,0 |
 | davon besetzt am 30.06.2026 | 13,1 | 4,1 | – | 17,2 |
 
 Die 19 Stellen stimmen genau mit der Sachbearbeitung im Stellenplan überein; gemeint ist also vermutlich der heutige Plan und keine weitere Aufstockung. Die Berechnung enthält keinen Posten für Rückstände und keinen für Leitung.[^q22] Im Vorbericht 2026 hält die Verwaltung selbst „mittelfristig ein Abschmelzen“ des Bedarfs für möglich, wenn Abläufe digitaler werden (HH 2026 S. 36, für alle befristet verstärkten Bereiche).
+
+**Übliche Fehlzeiten sind schon eingerechnet.** Der Kreis teilt die Stunden durch 1.590 Stunden je Kraft und Jahr und schlägt vorher 10 % Rüstzeit auf. Die 1.590 Stunden sind die Normalarbeitszeit der KGSt; Urlaub, Feiertage und durchschnittliche Krankheit sind darin abgezogen.[^q26] Ob auch Fortbildung abgezogen ist und welche Wochenarbeitszeit zugrunde liegt, ist nicht belegt. Ein weiterer Zuschlag für gewöhnliche Ausfälle wäre also doppelt gerechnet.
+
+**Zwei Mengen auf derselben Folie.** Die Berechnung rechnet mit 5.522 Vorgängen. Bei der Gegenprüfung steht als Erläuterung aber „7352 + 10% = 8087“, gerechnet wird dort mit 6.074 (5.522 plus 10 %). Ob 7.352 ein älterer oder ein richtigerer Wert ist, sagt die Folie nicht (10.11.2025, S. 9). Das Ergebnis von 13,1 hängt also an der Menge.
 
 **Was in der Berechnung steckt**
 
@@ -175,8 +180,9 @@ Für Änderungen bleibt damit rund **ein Vorgang je Fall und Jahr**, nicht vier 
 
 | Weg | Stellen Wohngeld | Einordnung |
 |---|---|---|
-| Berechnung des Kreises mit Anteil an gemeinsamen Arbeiten | 10,7 | Hauptwert |
-| Tatsächliche Leistung 2025: rund 600 Vorgänge je anwesender Kraft, 5.700 Vorgänge | 9,4 | stützt den Hauptwert; Grafik abgelesen, ab September Prognose |
+| Berechnung des Kreises mit Anteil an gemeinsamen Arbeiten | 10,7 | Hauptwert, mit 5.522 Vorgängen |
+| Dieselbe Berechnung mit 7.352 Vorgängen | 13,6 | entspräche etwa der heutigen Besetzung |
+| Tatsächliche Leistung 2025: rund 600 Vorgänge je anwesender Kraft, 5.700 Vorgänge | 9,4 | nicht direkt vergleichbar: zählt nur Anwesende, längere Krankheit und Einarbeitung sind schon abgezogen; in Stellen gerechnet etwas höher. Grafik abgelesen, ab September Prognose |
 | Vier Vorgänge je Fall, wie im Ausschuss genannt | 17 bis 18 | nur wenn die Menge belegt wird |
 | **Sachbearbeitung im Plan 2027 / besetzt am 30.06.2026** | **14,45 / 13,1** | |
 
@@ -188,7 +194,7 @@ Einschließlich Bildung und Teilhabe stehen 13,1 berechnete Stellen 19,0 geplant
 
 - **Rückstand.** Die letzte veröffentlichte Zahl offener Anträge ist 680 (August 2023). Ende 2025 rechnete die Verwaltung mit vier Monaten Bearbeitungsdauer. Bei rund 575 Vorgängen im Monat wären das höchstens 2.300 offene Vorgänge; rund 700 wären beim Richtwert des Landes normal. Abzubauen wären also höchstens rund 1.600.
 - **Abbau.** Beim Wohngeld sind 2,4 Stellen mehr besetzt als dauerhaft berechnet. Sie schaffen rechnerisch rund 1.300 bis 1.500 Vorgänge im Jahr. Der Rückstand wäre damit nach gut einem Jahr abgebaut, spätestens im Lauf des Jahres 2027.
-- **Folge für die Frage.** Stimmen die Mengen des Kreises, war das zusätzliche Personal für den Rückstand nötig, aber nicht auf Dauer. Dann passen unbefristete Stellen nicht zum vorübergehenden Zweck. Stimmen vier Vorgänge je Fall, ist der Plan nicht zu hoch.
+- **Folge für die Frage.** Gilt die Menge von 5.522, war das zusätzliche Personal für den Rückstand nötig, aber nicht auf Dauer. Dann passen unbefristete Stellen nicht zum vorübergehenden Zweck. Gilt 7.352, passt die heutige Besetzung etwa zum Dauerbedarf, der Plan liegt noch leicht darüber. Bei vier Vorgängen je Fall ist auch der Plan nicht zu hoch.
 
 **Wie aus befristeten Stellen dauerhafte wurden**
 
@@ -205,7 +211,8 @@ Quellen: Folie des Sozialamts vom 10.11.2025, S. 8; Arbeitsmenge aus der Anlage 
 
 **Was gegen „zu viele Stellen“ spricht**
 
-- Rückstände, Leitung und Einarbeitung sind in der Berechnung nicht enthalten. Von rund 12,9 geführten Stellen arbeiteten 2025 im Schnitt nur 8,2 wirklich mit (Grafik abgelesen); Krankheit und Einarbeitung zählt die Verwaltung dabei ab.
+- Auf der Folie steht auch die höhere Menge von 7.352 Vorgängen.
+- Rückstände, Leitung und Einarbeitung sind in der Berechnung nicht enthalten. Von rund 12,9 geführten Stellen arbeiteten 2025 im Schnitt nur 8,2 wirklich mit (Grafik abgelesen); längere Krankheit und Einarbeitung zählt die Verwaltung dabei ab. Übliche Krankheit deckt die Berechnung ab, eine so große Lücke nicht.
 - Einarbeitung dauert rund sechs Monate, eine Neubesetzung insgesamt elf (Kreisausschuss 19.02.2025, S. 4). Befristet Beschäftigte wechselten häufig auf Dauerstellen.
 - Das Ministerium hat 2025 die lange Bearbeitungsdauer angesprochen. Lange Wartezeiten treffen Haushalte mit wenig Geld.
 - Nach der Reform sind Fälle aufwendiger, nach Angabe der Verwaltung um den Faktor 1,5.
@@ -222,34 +229,34 @@ Quellen: Folie des Sozialamts vom 10.11.2025, S. 8; Arbeitsmenge aus der Anlage 
 
 Die Folien wurden nach der Sitzung bereitgestellt. Die Niederschrift erwähnt weder die Stellenberechnung noch eine Frage dazu (10.11.2025, S. 2–3).
 
-Die Unterlagen der Haushaltsberatung im November 2026 werden noch geprüft.
+**November 2026.** Der Ausschuss beriet am 9. November 2026 unter TOP 6 über die Haushaltsplanung 2027. Die veröffentlichten Unterlagen enthalten dazu keine Personaldarstellung; zu diesem Punkt ist nichts eingestellt. Die Niederschrift steht noch aus, deshalb ist offen, was gezeigt oder gesagt wurde. Auch im Finanz- und im Kreisausschuss liegt außer dem Haushaltsplan selbst keine eigene Darstellung zum Personal vor (Ratsinformationssystem, Abruf 23.12.2026).
 
 **Angaben, die zur Klärung nötig sind**
 
-1. Vorgänge 2024, 2025 und 2026 je Monat, getrennt nach Erstantrag, Folgeantrag, Erhöhungsantrag, Änderung von Amts wegen, Ablehnung und Rückforderung.
+1. Welche Menge gilt, 5.522 oder 7.352? Dazu die Vorgänge 2024, 2025 und 2026 je Monat, getrennt nach Erstantrag, Folgeantrag, Erhöhungsantrag, Änderung von Amts wegen, Ablehnung und Rückforderung.
 2. Offene Anträge am 31.12.2025 und 31.12.2026, dazu das Alter der ältesten Anträge.
 3. Anlass der Zwischenprüfungen, und wie oft sich dadurch der Bescheid änderte.
 4. Herleitung der Zeiten (105, 120 und 180 Minuten): gemessen, geschätzt oder übernommen?
-5. Rechenweg von 13,1 zu 19 Stellen, mit Zuschlägen für Rückstand, Ausfall und Einarbeitung.
+5. Rechenweg von 13,1 zu 19 Stellen, mit Zuschlägen für Rückstand, Einarbeitung und außergewöhnliche Ausfälle über den eingerechneten Normalwert hinaus.
 6. Tatsächlich anwesende Kräfte je Monat seit Januar 2025.
 7. Anteil der Bewilligungen über mehr als zwölf Monate.
 8. Zeitpunkt, zu dem der Rückstand abgebaut sein soll, und Verwendung der Stellen danach.
 
-**Mögliche Folgen, falls sich der niedrigere Dauerbedarf bestätigt:** Abgänge nicht nachbesetzen, die befristete Stelle Ende Oktober 2027 auslaufen lassen oder Beschäftigte in Bereiche mit offenem Bedarf umsetzen. Beträge stehen allein im Querschnitt Personal.
+**Mögliche Folgen, falls sich der niedrigere Dauerbedarf bestätigt und der Rückstand abgebaut ist:** Abgänge nicht nachbesetzen, die befristete Stelle Ende Oktober 2027 auslaufen lassen oder Beschäftigte in Bereiche mit offenem Bedarf umsetzen. Beträge stehen allein im Querschnitt Personal.
 
 **Möglichkeiten und Aussagen der Verwaltung**
 
 | Möglichkeit | Was die Verwaltung sagt | Was Recht und Zahlen zeigen | Ergebnis |
 |---|---|---|---|
-| Stellen an der Bemessung ausrichten | Die Organisation habe den Bedarf „sehr sorgfältig“ geprüft; eine externe Betrachtung „werde ausdrücklich begrüßt“ (22.09.2025, S. 2–3) | 13,1 berechnet, 19 geplant; Rückstände nicht beziffert | zuerst klären |
+| Stellen an der Bemessung ausrichten | Die Organisation habe den Bedarf „sehr sorgfältig“ geprüft; eine externe Betrachtung „werde ausdrücklich begrüßt“ (22.09.2025, S. 2–3) | 13,1 berechnet (15,9 mit der höheren Menge), 19 geplant; Rückstände nicht beziffert | zuerst klären |
 | Übliche Rentenerhöhung nicht neu bescheiden | Prüfung „aufgrund von Renten-, Miet- und Betriebskostenanpassungen“ (22.09.2025, S. 2) | keine Pflicht unter 15 % Änderung. Meldet der Haushalt etwas, ist aber ein Bescheid nötig | offen |
 | Rentnern 24 Monate bewilligen | keine Aussage gefunden; Fälle seien schwieriger, „oftmals Mehrpersonenhaushalte“ (23.09.2024, S. 4) | Bund nennt Rentner ausdrücklich. 66 % der Haushalte im Kreisgebiet mit Merseburg leben 2025 vor allem von Rente (2022: 68 %); Mehrpersonenhaushalte stiegen von 405 auf 920[^q21] | möglich |
 | Gegenprüfung begrenzen | alle Fälle, davon 30 % vollständig (10.11.2025, S. 9) | nur bei Überlastung und mit Zustimmung der Fachaufsicht | möglich, höchstens 0,9 Stellen |
-| Befristete Stelle auslaufen lassen, freie Stellen nicht besetzen | Erst unbefristete Einstellungen brachten „eine spürbare Entlastung“ (22.09.2025, S. 3) | Rückstände bestehen; Richtwert verfehlt | verworfen |
+| Befristete Stelle auslaufen lassen, freie Stellen nicht besetzen | Erst unbefristete Einstellungen brachten „eine spürbare Entlastung“ (22.09.2025, S. 3) | Rückstände bestehen; Richtwert verfehlt | derzeit verworfen, solange Rückstände bestehen |
 | Neues Recht nutzen | 2023: „Es fehlt an (wirksamen) Verfahrenserleichterungen“ (Präsentation, S. 9) | gilt ohnehin ab 2027, Wirkung klein | kein eigener Vorschlag |
 
 - **Wirkung der 24 Monate.** Je 1.000 geeignete Haushalte entfallen rund 500 Folgeanträge im Jahr. Bei 105 Minuten für einen einfachen Fall sind das rund 0,6 Stellen. Zwischenprüfungen fallen dadurch nicht weg. Wie oft der Kreis schon länger als zwölf Monate bewilligt, steht in keiner Unterlage.
-- **Erleichterungen des Bundes.** Seit Dezember 2022 dürfen Behörden bei Überlastung einfacher prüfen: Angaben zu Unterhalt und Vermögen gelten als glaubhaft, Folgeanträge sind ausnahmsweise formlos möglich, und beim Einkommen genügen drei Monate als Nachweis. Rückläufe aus dem Datenabgleich dürfen liegen bleiben, sind aber nachzuholen; das ist Aufschub, keine Ersparnis. Das Land hat den Kreis 2025 ausdrücklich darauf hingewiesen.[^q22] Ob der Kreis sie nutzt, ist offen.
+- **Erleichterungen des Bundes.** Seit Dezember 2022 dürfen Behörden bei Überlastung einfacher prüfen: Angaben zu Unterhalt und Vermögen gelten als glaubhaft, Folgeanträge sind ausnahmsweise formlos möglich, und beim Einkommen genügen drei Monate als Nachweis. Rückläufe aus dem Datenabgleich dürfen liegen bleiben, sind aber nachzuholen; das ist Aufschub, keine Ersparnis. Das Ministerium schrieb dem Kreis 2025, der vorübergehende Verzicht auf diese Rückläufe und auf Bußgelder könne „hilfreich sein“, weil sie „einen erheblichen Zeitanteil in Anspruch nehmen“ dürften. Der Kreis selbst rechnet dafür 563 Stunden, also 0,4 Stellen. Das Land hat den Kreis 2025 ausdrücklich darauf hingewiesen.[^q22] Ob der Kreis sie nutzt, ist offen.
 - **Neues Gesetz ab 2027.** Eine Änderung zählt erst, wenn sie mindestens drei Monate dauert. Die Hinweise des Bundes nannten bisher schon mehr als vier Monate, hier bringt das Gesetz also keine Entlastung. Bei Bewilligung bis sechs Monate entfällt die Prüfung von Amts wegen, und beim Einkommen genügen häufiger Pauschalen. § 25 bleibt unverändert; der geplante Verzicht auf Erstattungsansprüche wurde gestrichen. Die Fortschreibung zum 1. Januar 2027 entfällt, laufende Bescheide müssen also nicht deswegen neu berechnet werden. Die im Gesetz genannte Entlastung der Länder stammt aus gestrichenen Kürzungen und gilt deshalb nicht.[^q19]
 - **Online-Antrag.** Erst- und Folgeantrag auf Mietzuschuss laufen nach Angaben des Landes in allen Wohngeldbehörden online und direkt ins Fachverfahren, für die Kommunen kostenfrei bis mindestens Ende 2027. Für Mai 2027 ist ein Dienst zum Nachreichen von Unterlagen angekündigt.[^q20] Das passt zum Problem, das die Verwaltung nennt: unvollständige Anträge und mehrfaches Nachfordern (24.03.2025, S. 4). Wie viele Anträge im Saalekreis online eingehen, ist offen.
 - **Organisationsuntersuchung.** Eine frühere Untersuchung im Sozial- und im Jugendamt gab es; ihr Ergebnis wurde nicht gefunden (Finanzausschuss 19.08.2025, S. 10). Eine neue für die ganze Verwaltung war 2025 mit 800.000 EUR geplant, hat sich verzögert und ist für 2027 neu eingeplant (HH 2027 S. 47). Einen eigenen Vorschlag braucht es dafür nicht.
@@ -272,49 +279,47 @@ Am 30.06.2026 waren 33,4 Stellen besetzt, der Stellenplan 2027 sieht 37,4 vor.
 
 | Leistung | realistisch | Best Case |
 |---|---|---|
-| Unterkunft | Trend des Zuschusses 2020–2025: 2,7 % im Jahr (ohne Personal 2,6 %) | Kosten je Haushalt +3,5 %, Haushalte −1,5 % im Jahr (Plan 2025–2027: −1,5 %) |
-| Krankenhilfe | 250 Fälle, Kosten je Fall +5 % im Jahr; die Krankenkassen meldeten für 2025 +7,9 %[^q5] | auf den Ist-Trend 2032 zulaufend, das sind 4,4 % im Jahr ab Plan 2027 |
-| Lebensunterhalt | auf den Ist-Trend 2032 zulaufend, das sind 4,7 % im Jahr ab Plan 2027 | wie realistisch |
-| Eingliederungshilfe, Wohngeld | Ist-Trend (sehr kleine Beträge) | wie realistisch |
-| Asyl | gleiche Menge, +3,5 % im Jahr | wie realistisch |
+| Unterkunft | Trend des Zuschusses 2020–2025: 2,7 % im Jahr (ohne Personal 2,6 %) | Kosten je Haushalt +3,5 %, Haushalte −1,5 % im Jahr (Plan 2025–2027: −1,5 %), mindestens der Ist-Trend |
+| Lebensunterhalt und Krankenhilfe | je 6,7 % im Jahr, damit die Summe den Ist-Trend erreicht; zum Vergleich: die Krankenkassen meldeten für 2025 +7,9 %[^q5] | wie realistisch |
+| Eingliederungshilfe, Wohngeld, Asyl | +3,5 % im Jahr (Beträge nahe null) | wie realistisch |
 
-**Untergrenze Ist-Trend.** Ein Pfad liegt 2032 nur dann unter dem bisherigen Anstieg, wenn ein Beleg das trägt. Trend 2032 = Ist 2025 plus siebenmal der mittlere Anstieg 2020–2025, jeweils ohne Personal. Belegte Stufen bleiben im Niveau, werden aber nicht als Anstieg fortgeschrieben.
+**Untergrenze Ist-Trend.** Ein Pfad liegt 2032 nur dann unter dem bisherigen Anstieg, wenn ein Beleg das trägt. Der Trend ist die Jahresrate aus Ist 2020 und Ist 2025 ohne Personal, fortgeschrieben ab dem Ist 2025, wie im Realszenario für diesen Teilhaushalt. Belegte Stufen bleiben im Niveau, werden aber nicht als Anstieg fortgeschrieben. Gerechnet wird die Rate **für die Summe der sechs Leistungen**: (16,94 − 0,68) gegen 13,33 Mio. EUR ergibt 4,1 % im Jahr und 22,38 Mio. EUR im Jahr 2032.
 
-| Mio. EUR ohne Personal | Ist 2020 (v) | Ist 2025 | davon Stufe Ukraine | Trend 2032 | Pfad 2032 realistisch / Best Case |
+**Spanne: Rate je Leistung.** Rechnet man jede Leistung einzeln, ergeben sich 2032 zusammen 27,6 Mio. EUR, also 5,0 Mio. EUR über dem Zielpfad. Der Unterschied kommt aus den sehr kleinen Werten 2020: Bei der Krankenhilfe hieße das 23,8 % mehr in jedem Jahr. Diese Rechnung ist nicht wahrscheinlich, zeigt aber das Risiko, falls beide Leistungen weiter so schnell wachsen.
+
+| Mio. EUR ohne Personal | Ist 2020 (v) | Ist 2025 | davon Stufe Ukraine | Trend 2032, einzeln gerechnet | Pfad 2032 realistisch / Best Case |
 |---|---|---|---|---|---|
-| Unterkunft und Heizung | 11,56 | 13,36 | – | 15,87 | 16,62 / 16,33 |
-| Hilfe zum Lebensunterhalt | 0,93 | 2,00 | 0,23 | 3,19 | 3,19 / 3,19 |
-| Krankenhilfe | 0,32 | 1,39 | 0,45 | 2,26 | 2,32 / 2,26 |
-| Eingliederungshilfe | −0,07 | −0,06 | – | −0,05 | −0,05 / −0,05 |
-| Wohngeld | 0,00 | 0,06 | – | 0,13 | 0,13 / 0,13 |
-| Asyl (nur als Gruppe) | 0,58 | 0,19 | – | −0,36 | 0,10 / 0,10 |
+| Unterkunft und Heizung | 11,56 | 13,36 | – | 16,34 | 16,62 / 16,34 |
+| Hilfe zum Lebensunterhalt | 0,93 | 2,00 | 0,23 | 4,97 | 3,50 / 3,50 |
+| Krankenhilfe | 0,32 | 1,39 | 0,45 | 6,21 | 2,51 / 2,51 |
+| Eingliederungshilfe, Wohngeld, Asyl | 0,51 | 0,18 | – | – | 0,02 / 0,02 |
+| **Summe (maßgeblich)** | 13,33 | 16,94 | 0,68 | **22,38** | **22,66 / 22,38** |
 
 - **Stufe Krankenhilfe 2023:** 154 Fälle aus der Ukraine (Stand August) mal 2.925 EUR Ausgaben je Fall im Jahresdurchschnitt.[^q8] Der Stichtag und die Bruttoausgaben machen den Wert ungenau. Weil 2023 noch nicht voll abgerechnet war, ist die Stufe eher zu klein und der Trend eher zu hoch angesetzt; das ist die vorsichtige Seite.
 - **Stufe Lebensunterhalt 2022:** 65 ausländische Empfänger mehr als 2021 mal rund 3.500 EUR Zuschuss je Empfänger. Der Haushaltsplan nennt Geflüchtete aus der Ukraine als Grund; der weitere Anstieg nach 2022 ist nicht als einmalig belegt und bleibt im Trend.[^q15]
-- **Unsicher bleibt beides.** Ohne die Stufen läge der Trend 2032 beim Lebensunterhalt bei 3,51, bei der Krankenhilfe bei 2,89 Mio. EUR, zusammen 0,95 Mio. EUR höher. Dann wäre die Reserve aufgebraucht.
-- **Unterkunft:** Der Plan 2027 liegt 0,52 Mio. EUR über dem Trend.
-- **Wohngeld:** Der kleine Betrag 2025 ist eine Personalerstattung an das Jobcenter, die der Plan 2027 nicht mehr enthält. Bis das Ist es bestätigt, bleibt der Trend stehen.
+- **Unsicher bleibt beides.** Ohne die Stufen läge der Trend der Summe 2032 bei 23,69 Mio. EUR, also 1,3 Mio. EUR höher.
+- **Unterkunft:** Der Plan 2027 liegt 0,44 Mio. EUR über dem Trend. Der Kreis begründet das mit höheren Angemessenheitswerten und Heizkosten. Realistisch bleiben davon 2032 0,28 Mio. EUR.
 
 **Ergebnis ohne Personal (Mio. EUR, laufende Preise)**
 
 | | Plan 2027 | davon ohne Personal | Zielpfad 2032 | realistisch 2032 | Best Case 2032 | Wachstum im Jahr | Reserve |
 |---|---|---|---|---|---|---|---|
-| Unterkunft und Heizung | 15,06 | 14,59 | 17,33 | 16,62 | 16,33 | 2,6 / 2,3 % | 0,71 / 1,00 |
-| Hilfe zum Lebensunterhalt | 3,06 | 2,54 | 3,01 | 3,19 | 3,19 | 4,7 / 4,7 % | −0,18 / −0,18 |
-| Krankenhilfe | 1,87 | 1,82 | 2,16 | 2,32 | 2,26 | 5,0 / 4,4 % | −0,17 / −0,10 |
-| Eingliederungshilfe | 2,89 | −0,07 | −0,08 | −0,05 | −0,05 | nur Personal | −0,04 / −0,04 |
-| Wohngeld | 1,06 | 0,00 | 0,00 | 0,13 | 0,13 | nur Personal | −0,12 / −0,12 |
+| Unterkunft und Heizung | 15,06 | 14,59 | 17,33 | 16,62 | 16,34 | 2,6 / 2,3 % | 0,71 / 0,99 |
+| Hilfe zum Lebensunterhalt | 3,06 | 2,54 | 3,01 | 3,50 | 3,50 | 6,7 / 6,7 % | −0,49 / −0,49 |
+| Krankenhilfe | 1,87 | 1,82 | 2,16 | 2,51 | 2,51 | 6,7 / 6,7 % | −0,35 / −0,35 |
+| Eingliederungshilfe | 2,89 | −0,07 | −0,08 | −0,08 | −0,08 | nur Personal | 0,00 / 0,00 |
+| Wohngeld | 1,06 | 0,00 | 0,00 | 0,00 | 0,00 | nur Personal | 0,00 / 0,00 |
 | Asyl | 1,10 | 0,08 | 0,10 | 0,10 | 0,10 | nur Personal | 0,00 / 0,00 |
-| **Zusammen** | 25,04 | 18,96 | 22,52 | 22,32 | 21,96 | **3,3 / 3,0 %** | 0,20 / 0,56 |
+| **Zusammen** | 25,04 | 18,96 | 22,52 | 22,66 | 22,38 | **3,6 / 3,4 %** | −0,13 / 0,14 |
 
 | Reserve zusammen (Mio. EUR) | 2028 | 2029 | 2030 | 2031 | 2032 |
 |---|---|---|---|---|---|
-| realistisch | 0,06 | 0,11 | 0,16 | 0,20 | 0,20 |
-| Best Case | 0,12 | 0,25 | 0,37 | 0,48 | 0,56 |
+| realistisch | −0,01 | −0,03 | −0,06 | −0,09 | −0,13 |
+| Best Case | 0,04 | 0,07 | 0,10 | 0,13 | 0,14 |
 
-Die Reserve ist **keine Einsparung**, sondern der Abstand der erwarteten Entwicklung zum Zielpfad. Sie ist zahlungswirksam. Eingliederungshilfe, Wohngeld und Asyl tragen kaum etwas bei: Ihr Zuschuss ist fast nur Personal, und eine Dämpfung zählt allein im Querschnitt Personal.
+Die Reserve ist **keine Einsparung**, sondern der Abstand der erwarteten Entwicklung zum Zielpfad. Sie ist zahlungswirksam. Ein negativer Wert verbraucht Reserve anderer Bereiche. Eingliederungshilfe, Wohngeld und Asyl tragen nichts bei: Ihr Zuschuss ist fast nur Personal, und eine Dämpfung zählt allein im Querschnitt Personal.
 
-**Risiko Unterkunft.** Bleibt die Zahl der Haushalte gleich und steigen die Kosten je Haushalt weiter um 5,0 % im Jahr, wächst der Zuschuss um 4,7 % im Jahr und liegt 2032 1,05 Mio. EUR über dem Pfad. Das ist mehr als die gesamte Reserve der sechs Leistungen.
+**Risiko Unterkunft.** Bleibt die Zahl der Haushalte gleich und steigen die Kosten je Haushalt weiter um 5,0 % im Jahr, wächst der Zuschuss um 4,7 % im Jahr und liegt 2032 1,05 Mio. EUR über dem Pfad.
 
 **Stückwerte der Stellschrauben (Preise 2025).** 100 Haushalte weniger: 0,17 Mio. EUR beim Kreis. Ein Prozent geringere Unterkunftskosten: 0,11 Mio. EUR. Zehn Fälle Krankenhilfe: 0,06 Mio. EUR im Jahr. Sie zeigen die Größenordnung, nicht eine erreichbare Wirkung.
 
@@ -451,3 +456,4 @@ Für die Stellschrauben wurde kein übertragbares Beispiel mit geprüfter Einspa
 [^q23]: BT-Drs. 21/8284, S. 74–75 (Gesetzentwurf); zur Verwaltungsvorschrift S. 98–99
 [^q24]: AllgZustVO-Kom LSA, Fassung vom 23.12.2026; Webseite der Stadt Merseburg „Wohngeld“, Abruf 23.12.2026; Einwohner: Sozial- und Gesundheitsausschuss 10.11.2025, Haushaltsplanung 2026, S. 5
 [^q25]: gpaNRW, Fälle je Vollzeit-Stelle Wohngeld, 29.11.2022; Wohngeldfälle der amtlichen Statistik 2021
+[^q26]: KGSt, Bericht 15/2015 „KGSt-Normalarbeitszeit“, nach Beschreibung der KGSt (Suchauszug, Bericht selbst nicht eingesehen)

@@ -10,8 +10,8 @@ titel: Kritische Punkte und Fragen an die Verwaltung
 
 1. **Der Sprung liegt vor 2028.** Von 2025 bis zum Plan 2027 wächst der Zuschuss um 5,8 % im Jahr, danach nach Plan nur noch um 1,1 %. Auf diesem höheren Niveau setzt der Zielpfad auf.
 2. **Die Finanzplanung ab 2028 ist knapp.** Bei der Krankenhilfe bleibt der Ansatz drei Jahre lang fast gleich, obwohl die Zahl der Fälle 2025 um 18 % stieg.
-3. **Die Unterkunft entscheidet.** Sie macht im Plan 2027 60 % des Zuschusses aus. Ihre Reserve entsteht durch sinkende Haushaltszahlen, nicht durch eine Maßnahme.
-4. **Die Hilfe zum Lebensunterhalt wächst fast unbemerkt mit.** Ihr Zuschuss hat sich seit 2020 verdoppelt. Die Pläne nennen auch hier Geflüchtete aus der Ukraine, das erklärt aber nur einen Teil. Ohne Gegenbeleg wächst sie weiter um 4,7 % im Jahr; die Höhe der Leistung legt der Bund fest.[^q1]
+3. **Die Unterkunft entscheidet.** Sie macht im Plan 2027 60 % des Zuschusses aus. Ihr Abstand zum Zielpfad entsteht durch sinkende Haushaltszahlen, nicht durch eine Maßnahme.
+4. **Die Hilfe zum Lebensunterhalt wächst fast unbemerkt mit.** Ihr Zuschuss hat sich seit 2020 verdoppelt. Die Pläne nennen auch hier Geflüchtete aus der Ukraine, das erklärt aber nur einen Teil. Gerechnet wird mit 6,7 % im Jahr; die Höhe der Leistung legt der Bund fest.[^q1]
 
 ## Die wichtigsten Fragen
 
@@ -19,7 +19,7 @@ Gefragt wird nur, was Haushalt, Ausschussunterlagen und amtliche Statistik nicht
 
 1. **Unterkunft:** Warum erkennt das Jobcenter je Mieterhaushalt 10 % mehr an als die anderen Landkreise: Mietniveau, Heizkosten oder Grenzwerte? Und um wie viel steigen die Grenzwerte 2027?
 2. **Krankenhilfe:** Wie verteilen sich die Kosten nach Behandlungsjahr auf ambulant, stationär und Medikamente, und wie viel hat die Rechnungsprüfung des Dienstleisters 2023 bis 2025 gekürzt?
-3. **Wohngeld:** Warum sind 19 Dauerstellen nötig, wenn die eigene Berechnung 13,1 ergibt? Wie viele Erstanträge, Folgeanträge und Änderungen gab es 2025, und wie viele Anträge sind Ende 2026 offen?
+3. **Wohngeld:** Warum sind 19 Dauerstellen nötig, wenn die eigene Berechnung 13,1 ergibt? Welche Menge gilt, 5.522 oder 7.352 Vorgänge, wie teilt sie sich auf Erstanträge, Folgeanträge und Änderungen auf, und wie viele Anträge sind Ende 2026 offen?
 4. **Eingliederungshilfe:** Was ergab die Organisationsuntersuchung im Sozialamt als Fallzahl je Stelle, und erstattet das Land die Verwaltungskosten über den Finanzausgleich?
 5. **Asyl:** Deckt die Landespauschale je Person 2025 die tatsächlichen Kosten ohne Personal, und mit welcher Zahl von Leistungsberechtigten rechnet der Plan 2027 (1.300 oder 1.500)?
 6. **Hilfe zum Lebensunterhalt:** Wie viele Haushalte könnten wegen Erwerbsfähigkeit, Rente oder Wohngeld eine andere, vorrangige Leistung erhalten, und wird das regelmäßig geprüft?

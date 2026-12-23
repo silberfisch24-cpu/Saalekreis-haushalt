@@ -9,7 +9,6 @@ Stand 23.12.2026. Auftrag: genehmigten Haushalt 2026 beschaffen und als eigene D
 ## Offen
 | Punkt | Wer |
 |---|---|
-| Ausnahmen prüfen: 312101 (nur Konto 546100), 363401 gegen Summe 36341–36343, Asylprodukte als Summe | P |
 | Wohngeld: ob kreisangehörige Städte eigene Wohngeldstellen haben | offen |
 | Teilfinanzplan B, Anlage zum Stellenplan (S. 61–64), Wirtschaftspläne nicht erfasst | T39 bei Bedarf |
 

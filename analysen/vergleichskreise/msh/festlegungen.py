@@ -124,7 +124,7 @@ def _reihe(name, defi, einh, bez, status, grund, seite, *werte):
 
 
 VB_KENNZAHLEN = [
-    ("Umlagesatz Kreisumlage", "", "%", 2026, "Plan", 40, "40,00", "KU_SATZ", "Vorbericht", "keine", "", "verwendbar", "Einheitlicher Satz auf alle Umlagegrundlagen, genehmigt", 19),
+    ("Umlagesatz Kreisumlage", "", "%", 2026, "Plan", 40, "40,00", "KU_SATZ", "Vorbericht", "keine", "", "verwendbar", "Einheitlicher Satz, genehmigt. Nur je Umlagegrundlage vergleichen: Saalekreis staffelt 2026 (39 % Schlüsselzuweisungen, 41 % Grundsteuern und Gemeindeanteile, 45 % Gewerbesteuer; HH2026_T1 S. 9)", 19),
     ("Einwohner am 31.12.2024 lt. StaLA", "", "Personen", 2024, "Ist", 129029, "129.029", "EINWOHNER", "Vorbericht", "keine", "", "gesperrt", "Bezugsgröße, keine Vergleichskennzahl", 36),
     ("Umlagegrundlagen Kreisumlage", "Steuerkraftmesszahl und Schlüsselzuweisungen des Vorjahres", "EUR", 2026, "Plan", 157110021, "157.110.021", "", "Vorbericht", "keine", "", "verwendbar", "Gesetzliche Berechnung nach § 19 FAG", 24),
     ("Stellen laut Stellenplan insgesamt", "davon 1,0 im Sondervermögen Eigenbetrieb Abfallwirtschaft", "Stellen", 2026, "Plan", 730.5, "730,5", "STELLEN_GESAMT", "Vorbericht", "keine", "", "gesperrt", _nein, 36),
@@ -156,27 +156,27 @@ THEMEN = [("36.3.3", "HZE"), ("36.3.4", "HZE"), ("36.3.0.02", "HZE"), ("54.7", "
           ("34.6", "WOGG"), ("31.1.4", "KRH"), ("31", "SOZ"), ("33", "SOZ"), ("34.1", "UVG"), ("34", "SOZ"), ("35", "SOZ"), ("21", "SCHULE"), ("22", "SCHULE"), ("23", "SCHULE"), ("24", "SCHULE"),
           ("25", "KULTUR"), ("26", "KULTUR"), ("27", "KULTUR"), ("28", "KULTUR"), ("42", "KULTUR"), ("57.5", "KULTUR"), ("61.1", "KU"), ("61.2", "INV")]
 
-# Produkt → [(Saalekreis-Produkt, Abgrenzung, Status, Begründung)]. Grundlage: Produktblätter und Konten beider Haushaltspläne 2026.
+# Produkt → [(Saalekreis-Produkt, Abgrenzung, Status, Begründung, bei Ausnahmen Prüfvermerk von P)]. Grundlage: Produktblätter und Konten beider Haushaltspläne 2026.
 _g3, _u3, _t3 = "gleich", "überwiegend gleich", "teilweise"
-_pers = "Saalekreis bucht das Personal in diesem Produkt, Mansfeld-Südharz zentral in 363002: nur ohne Zeile 10 vergleichen"
-_uml = "Unterkünfte und Personal sind im Saalekreis in den Leistungsprodukten, hier teils in 315501 gebucht. Vergleichbar nur als Summe aller Asylprodukte; Ausnahme durch P zu prüfen"
+_pers = "Saalekreis bucht das Personal in diesem Produkt, Mansfeld-Südharz zentral in 363002: nur Zeile 22 ohne Zeile 10 vergleichen"
+_uml = "Unterkünfte und Personal sind im Saalekreis in den Leistungsprodukten, hier teils in 315501 gebucht. Auch der Vergleich als Summe aller Asylprodukte ist nicht genehmigt (P, PR #414)"
 ZUORDNUNG = {
     "363301": [("36331", _u3, "verwendbar", "Hilfen nach §§ 27 ff. SGB VIII. " + _pers)],
     "363302": [("36332", _u3, "verwendbar", "Unbegleitete minderjährige Ausländer. " + _pers)],
-    "363401": [(sk, _t3, "gesperrt", f"Ein Produkt für {was}: nur der Summe aus 36341, 36342 und 36343 gegenüberstellen; Ausnahme durch P zu prüfen. " + _pers)
+    "363401": [(sk, _t3, "Ausnahme geprüft", f"Ein Produkt für {was}: nur gegen die Summe aus 36341, 36342 und 36343 vergleichen. " + _pers, "P2, PR #414, 23.12.2026")
                for sk, was in (("36341", "§ 41"), ("36342", "§ 42"), ("36343", "§ 35a SGB VIII"))],
     "363002": [("", "kein Gegenstück", "gesperrt", "Jugendamt allgemein mit dem Personal des Sozialen Dienstes; im Saalekreis auf die Hilfeprodukte verteilt")],
     "547101": [("54711", _u3, "verwendbar", "Aufgabenträger des Straßenpersonennahverkehrs. Unterschied: Saalekreis mit Straßenbahnlinie 5; Schülerverkehr im Linienverkehr mitbetrachten (241101)")],
     "241101": [("24111", _u3, "verwendbar", "Träger der Schülerbeförderung nach § 71 SchulG LSA. Der Anteil des Linienverkehrs kann in 547101 liegen, daher zusammen mit ÖPNV betrachten")],
-    "361001": [("36111", _u3, "verwendbar", "Finanzierung nach KiFöG LSA auf Kreisebene, einschließlich übernommener Elternbeiträge und durchgereichter Landesmittel")],
-    "312101": [("31211", _t3, "gesperrt", "Mansfeld-Südharz: gemeinsame Einrichtung mit eigenem Personal (3,12 Mio. EUR kommunaler Finanzierungsanteil). Saalekreis: Optionskommune mit Eigenbetrieb. Vergleichbar ist nur Konto 546100; Ausnahme durch P zu prüfen")],
+    "361001": [("36111", _u3, "verwendbar", "Finanzierung nach KiFöG LSA auf Kreisebene, einschließlich übernommener Elternbeiträge und durchgereichter Landesmittel. Nur den Zuschuss vergleichen: Saalekreis bucht in 36111 auch investive Weiterleitungen (2.417.000 EUR, HH2026_T1 S. 637)")],
+    "312101": [("31211", _t3, "gesperrt", "Mansfeld-Südharz: gemeinsame Einrichtung mit eigenem Personal (3,12 Mio. EUR kommunaler Finanzierungsanteil). Saalekreis: Optionskommune mit Eigenbetrieb. Eine Ausnahme für Konto 546100 (Unterkunft) hat P nicht genehmigt (PR #414)")],
     "312201": [("31221", "ungeprüft", "gesperrt", "Eingliederungsleistungen bei gemeinsamer Einrichtung und Optionskommune verschieden organisiert")],
     "312301": [("31231", _g3, "verwendbar", "Einmalige Leistungen nach § 24 Abs. 3 SGB II, nur Leistungsaufwand")],
     "312601": [("31261", _g3, "verwendbar", "Bildung und Teilhabe nach § 28 SGB II, nur Leistungsaufwand und Bundeserstattung")],
     "314101": [("31411", _g3, "verwendbar", "Leistung zahlt das Land; in beiden Plänen nur Verwaltungsaufwand")],
     "313101": [("31311", _t3, "gesperrt", _uml)], "313201": [("31321", _t3, "gesperrt", _uml)], "313501": [("31351", _t3, "gesperrt", _uml)],
     "313401": [("31341", "ungeprüft", "gesperrt", "Arbeitsgelegenheiten nach § 5 AsylbLG, Kleinstbetrag, nicht geprüft")],
-    "313301": [("31331", _u3, "verwendbar", "Krankenleistungen nach § 4 AsylbLG. Saalekreis mit Personal, hier ohne: ohne Zeile 10 vergleichen. Landeserstattung unterschiedlich zugeordnet, daher Aufwand vergleichen, nicht Zuschuss")],
+    "313301": [("31331", _t3, "gesperrt", "Krankenleistungen nach § 4 AsylbLG. Asyl ist nur als Summe aller Asylprodukte vergleichbar, und das Personal ist verschieden verteilt")],
     "315501": [("", "kein Gegenstück", "gesperrt", "Gemeinkosten der Unterkünfte nach Aufnahmegesetz; im Saalekreis in 31311 und 31321 enthalten")],
     "346101": [("34611", _g3, "gesperrt", "In beiden Plänen nur Verwaltungsaufwand, das Wohngeld zahlt das Land. Offen: ob kreisangehörige Städte eigene Wohngeldstellen haben")],
     "311402": [("31141", _g3, "verwendbar", "Hilfen zur Gesundheit nach 5. Kapitel SGB XII samt Erstattungen an Krankenkassen. Saalekreis mit Personal: ohne Zeile 10 vergleichen")],
@@ -184,12 +184,12 @@ ZUORDNUNG = {
     "311202": [("31121", _g3, "verwendbar", "Leistung zahlt das Land; in beiden Plänen nur Verwaltungsaufwand")],
     "311502": [("31151", _u3, "verwendbar", "Hilfen nach 8. und 9. Kapitel SGB XII")],
     "311602": [("31161", _g3, "verwendbar", "Grundsicherung nach 4. Kapitel SGB XII mit Bundeserstattung")],
-    "341101": [("34111", _g3, "verwendbar", "Unterhaltsvorschussgesetz mit Landeserstattung und Rückgriff")],
+    "341101": [("34111", _g3, "verwendbar", "Unterhaltsvorschussgesetz mit Landeserstattung und Rückgriff. Nur den Zuschuss vergleichen: Saalekreis bucht Wertberichtigungen brutto (HH2026_T1 S. 635)")],
     "343101": [("34311", _u3, "verwendbar", "Betreuungsbehörde, in beiden Plänen Personal und Sachaufwand")],
     "345101": [("34511", _g3, "verwendbar", "Bildung und Teilhabe nach § 6b BKGG")],
     "344101": [("34411", "ungeprüft", "gesperrt", "Nicht geprüft")], "331101": [("33111", "ungeprüft", "gesperrt", "Förderrichtlinien nicht verglichen")],
     "611101": [("61111", _u3, "verwendbar", "Schlüsselzuweisungen, Auftragskostenpauschale, Kreisumlage und Landesmittel SGB II in beiden Plänen in diesem Produkt")],
-    "612101": [("61211", _u3, "verwendbar", "Zinsen für Investitions- und Liquiditätskredite")],
+    "612101": [("61211", _t3, "gesperrt", "Zinsen für Investitions- und Liquiditätskredite. Saalekreis bucht in 61211 auch 962.200 EUR Finanzerträge (HH2026_T1 S. 771), Mansfeld-Südharz die Zinserträge in 614001 (S. 760)")],
 }
 
 LUECKEN = [

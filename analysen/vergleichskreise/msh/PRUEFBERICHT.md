@@ -39,8 +39,9 @@ Automatisch erzeugt von `baue_db.py`, nicht von Hand ändern.
 
 | Status | Zuordnungen |
 |---|---:|
-| gesperrt | 116 |
-| verwendbar | 19 |
+| Ausnahme geprüft | 3 |
+| gesperrt | 115 |
+| verwendbar | 17 |
 
 ## Erklärte Abweichungen
 

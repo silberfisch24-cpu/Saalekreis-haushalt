@@ -315,7 +315,7 @@ def lies_stellen(seiten):
                                stellenart=art, stichtag=tag, anzahl=round(a, 4), zeilentyp=typ, hinweis=hinweis, dokument_id=STELLEN, pdf_seite=seite))
 
     # Stellenübersicht je Produkt: Einzelstellen zusammengezählt nach Funktion und Bewertung, dazu die gedruckte Produktsumme
-    akt, offen, vorher, gesamt = None, defaultdict(lambda: [0.0, 0.0, 0.0, 0]), "", [0.0] * 3
+    akt, offen, vorher, gesamt = None, defaultdict(lambda: [0.0, 0.0, 0.0, 0, 0]), "", [0.0] * 3
     for s in range(19, 61):
         for l in seiten[s - 1].split("\n"):
             m = re.match(r"^\s{0,4}(\d\d\.\d\.\d\.\d\d)(?:\.\d\d)?\s+\S", l)
@@ -333,7 +333,8 @@ def lies_stellen(seiten):
                 v = [f(x) for x in mz.groups()]
                 teile = [sum(o[i] for o in offen.values()) for i in range(3)]
                 for (fu, be), o in offen.items():
-                    dazu("produkt", akt, "Beamte" if be[:1] in "AB" and be else "Arbeitnehmer" if be else "Sonstige", fu, be, o[:3], "Detail", o[3])
+                    dazu("produkt", akt, "Beamte" if be[:1] in "AB" and be else "Arbeitnehmer" if be else "Sonstige", fu, be, o[:3], "Detail", o[3],
+                         f"Summe aus {o[4]} Einzelzeilen im Druck (gleiche Funktion und Bewertung)" if o[4] > 1 else "")
                 dazu("produkt", akt, "zusammen", "", "", v, "Summe gedruckt", s)
                 for i, was in enumerate(("Soll 2026", "Soll 2025", "besetzt 30.06.2025")):
                     pruef.append(("Stellen: Einzelstellen → Produkt", f"{akt} {was}", v[i], round(teile[i], 4), s))
@@ -352,6 +353,7 @@ def lies_stellen(seiten):
             for i in range(3):
                 o[i] += f(v[i])
             o[3] = o[3] or s
+            o[4] += 1
     # Teil B Arbeitnehmer nach Funktion und Teil A Beamte nach Amt
     summen = {"Beamte": [0.0] * 3, "Arbeitnehmer": [0.0] * 3}
     for s in range(10, 19):
@@ -526,9 +528,9 @@ def main():
     zu = []
     for p in produkte:
         eintrag = ZUORDNUNG.get(p["produkt_nr"])
-        for sk, abgr, status, grund in eintrag or [("", "ungeprüft", "gesperrt", "Abgrenzung zum Saalekreis noch nicht geprüft (kein Vorrangthema)")]:
+        for sk, abgr, status, grund, *vermerk in eintrag or [("", "ungeprüft", "gesperrt", "Abgrenzung zum Saalekreis noch nicht geprüft (kein Vorrangthema)")]:
             zu.append(dict(haushaltsjahr=HJ, produkt_nr=p["produkt_nr"], sk_produkt_nr=sk, abgrenzung=abgr, kommunale_ebene="Kreis", bezugsgroesse="Einwohner gesamt",
-                           bezug_stichtag="2024-12-31", vergleichsstatus=status, begruendung=grund))
+                           bezug_stichtag="2024-12-31", vergleichsstatus=status, begruendung=grund, ausnahme_pruefung=vermerk[0] if vermerk else ""))
     schreibe("zuordnung", zu)
     schreibe("luecke", luecken + [dict(zip(("haushaltsjahr", "bereich", "bezug", "art", "text", "dokument_id", "pdf_seite"), (HJ, *z))) for z in LUECKEN])
     pr, n = eigene_pruefungen(werte, vb), Counter()

@@ -32,9 +32,9 @@ haushaltsjahr;fassung;ebene;schluessel;gruppe;funktion;bewertung;jahr;stellenart
 2026;Planband;produkt;111101;zusammen;;;2026;Soll;;7.5;Summe gedruckt;;MSH_HH2026_T2;19
 2026;Planband;produkt;111101;zusammen;;;2025;Soll;;7.5;Summe gedruckt;;MSH_HH2026_T2;19
 2026;Planband;produkt;111101;zusammen;;;2025;Ist besetzt;2025-06-30;7.5;Summe gedruckt;;MSH_HH2026_T2;19
-2026;Planband;produkt;111111;Arbeitnehmer;SB Kreistagsangelegenheiten;8;2026;Soll;;2.0;Detail;;MSH_HH2026_T2;19
-2026;Planband;produkt;111111;Arbeitnehmer;SB Kreistagsangelegenheiten;8;2025;Soll;;2.0;Detail;;MSH_HH2026_T2;19
-2026;Planband;produkt;111111;Arbeitnehmer;SB Kreistagsangelegenheiten;8;2025;Ist besetzt;2025-06-30;2.0;Detail;;MSH_HH2026_T2;19
+2026;Planband;produkt;111111;Arbeitnehmer;SB Kreistagsangelegenheiten;8;2026;Soll;;2.0;Detail;Summe aus 2 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;19
+2026;Planband;produkt;111111;Arbeitnehmer;SB Kreistagsangelegenheiten;8;2025;Soll;;2.0;Detail;Summe aus 2 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;19
+2026;Planband;produkt;111111;Arbeitnehmer;SB Kreistagsangelegenheiten;8;2025;Ist besetzt;2025-06-30;2.0;Detail;Summe aus 2 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;19
 2026;Planband;produkt;111111;zusammen;;;2026;Soll;;2.0;Summe gedruckt;;MSH_HH2026_T2;19
 2026;Planband;produkt;111111;zusammen;;;2025;Soll;;2.0;Summe gedruckt;;MSH_HH2026_T2;19
 2026;Planband;produkt;111111;zusammen;;;2025;Ist besetzt;2025-06-30;2.0;Summe gedruckt;;MSH_HH2026_T2;19
@@ -71,9 +71,9 @@ haushaltsjahr;fassung;ebene;schluessel;gruppe;funktion;bewertung;jahr;stellenart
 2026;Planband;produkt;111251;Arbeitnehmer;SB Steuern;9a;2026;Soll;;1.0;Detail;;MSH_HH2026_T2;20
 2026;Planband;produkt;111251;Arbeitnehmer;SB Steuern;9a;2025;Soll;;1.0;Detail;;MSH_HH2026_T2;20
 2026;Planband;produkt;111251;Arbeitnehmer;SB Steuern;9a;2025;Ist besetzt;2025-06-30;1.0;Detail;;MSH_HH2026_T2;20
-2026;Planband;produkt;111251;Arbeitnehmer;SB Anlagenbuchhaltung;9a;2026;Soll;;2.0;Detail;;MSH_HH2026_T2;20
-2026;Planband;produkt;111251;Arbeitnehmer;SB Anlagenbuchhaltung;9a;2025;Soll;;2.0;Detail;;MSH_HH2026_T2;20
-2026;Planband;produkt;111251;Arbeitnehmer;SB Anlagenbuchhaltung;9a;2025;Ist besetzt;2025-06-30;1.825;Detail;;MSH_HH2026_T2;20
+2026;Planband;produkt;111251;Arbeitnehmer;SB Anlagenbuchhaltung;9a;2026;Soll;;2.0;Detail;Summe aus 2 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;20
+2026;Planband;produkt;111251;Arbeitnehmer;SB Anlagenbuchhaltung;9a;2025;Soll;;2.0;Detail;Summe aus 2 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;20
+2026;Planband;produkt;111251;Arbeitnehmer;SB Anlagenbuchhaltung;9a;2025;Ist besetzt;2025-06-30;1.825;Detail;Summe aus 2 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;20
 2026;Planband;produkt;111251;Arbeitnehmer;SB Haushalt und Finanzen;11;2026;Soll;;1.0;Detail;;MSH_HH2026_T2;20
 2026;Planband;produkt;111251;Arbeitnehmer;SB Haushalt und Finanzen;11;2025;Soll;;1.0;Detail;;MSH_HH2026_T2;20
 2026;Planband;produkt;111251;Arbeitnehmer;SB Haushalt und Finanzen;11;2025;Ist besetzt;2025-06-30;1.0;Detail;;MSH_HH2026_T2;20
@@ -83,9 +83,9 @@ haushaltsjahr;fassung;ebene;schluessel;gruppe;funktion;bewertung;jahr;stellenart
 2026;Planband;produkt;111251;Beamte;SB Haushalt;A11;2026;Soll;;1.0;Detail;;MSH_HH2026_T2;20
 2026;Planband;produkt;111251;Beamte;SB Haushalt;A11;2025;Soll;;1.0;Detail;;MSH_HH2026_T2;20
 2026;Planband;produkt;111251;Beamte;SB Haushalt;A11;2025;Ist besetzt;2025-06-30;1.0;Detail;;MSH_HH2026_T2;20
-2026;Planband;produkt;111251;Arbeitnehmer;SB Zentrale Buchhaltung;6;2026;Soll;;3.0;Detail;;MSH_HH2026_T2;20
-2026;Planband;produkt;111251;Arbeitnehmer;SB Zentrale Buchhaltung;6;2025;Soll;;3.0;Detail;;MSH_HH2026_T2;20
-2026;Planband;produkt;111251;Arbeitnehmer;SB Zentrale Buchhaltung;6;2025;Ist besetzt;2025-06-30;3.0;Detail;;MSH_HH2026_T2;20
+2026;Planband;produkt;111251;Arbeitnehmer;SB Zentrale Buchhaltung;6;2026;Soll;;3.0;Detail;Summe aus 3 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;20
+2026;Planband;produkt;111251;Arbeitnehmer;SB Zentrale Buchhaltung;6;2025;Soll;;3.0;Detail;Summe aus 3 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;20
+2026;Planband;produkt;111251;Arbeitnehmer;SB Zentrale Buchhaltung;6;2025;Ist besetzt;2025-06-30;3.0;Detail;Summe aus 3 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;20
 2026;Planband;produkt;111251;Arbeitnehmer;SB Kreditoren- und;6;2026;Soll;;1.0;Detail;;MSH_HH2026_T2;20
 2026;Planband;produkt;111251;Arbeitnehmer;SB Kreditoren- und;6;2025;Soll;;1.0;Detail;;MSH_HH2026_T2;20
 2026;Planband;produkt;111251;Arbeitnehmer;SB Kreditoren- und;6;2025;Ist besetzt;2025-06-30;1.0;Detail;;MSH_HH2026_T2;20
@@ -116,12 +116,12 @@ haushaltsjahr;fassung;ebene;schluessel;gruppe;funktion;bewertung;jahr;stellenart
 2026;Planband;produkt;111252;Beamte;Barkasse/Zahlstelle;A7;2026;Soll;;1.0;Detail;;MSH_HH2026_T2;21
 2026;Planband;produkt;111252;Beamte;Barkasse/Zahlstelle;A7;2025;Soll;;1.0;Detail;;MSH_HH2026_T2;21
 2026;Planband;produkt;111252;Beamte;Barkasse/Zahlstelle;A7;2025;Ist besetzt;2025-06-30;1.0;Detail;;MSH_HH2026_T2;21
-2026;Planband;produkt;111252;Beamte;Vollstrecker Innendienst;A7;2026;Soll;;2.0;Detail;;MSH_HH2026_T2;21
-2026;Planband;produkt;111252;Beamte;Vollstrecker Innendienst;A7;2025;Soll;;2.0;Detail;;MSH_HH2026_T2;21
-2026;Planband;produkt;111252;Beamte;Vollstrecker Innendienst;A7;2025;Ist besetzt;2025-06-30;2.0;Detail;;MSH_HH2026_T2;21
-2026;Planband;produkt;111252;Arbeitnehmer;Vollstrecker Außendienst;8;2026;Soll;;3.0;Detail;;MSH_HH2026_T2;21
-2026;Planband;produkt;111252;Arbeitnehmer;Vollstrecker Außendienst;8;2025;Soll;;3.0;Detail;;MSH_HH2026_T2;21
-2026;Planband;produkt;111252;Arbeitnehmer;Vollstrecker Außendienst;8;2025;Ist besetzt;2025-06-30;3.0;Detail;;MSH_HH2026_T2;21
+2026;Planband;produkt;111252;Beamte;Vollstrecker Innendienst;A7;2026;Soll;;2.0;Detail;Summe aus 2 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;21
+2026;Planband;produkt;111252;Beamte;Vollstrecker Innendienst;A7;2025;Soll;;2.0;Detail;Summe aus 2 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;21
+2026;Planband;produkt;111252;Beamte;Vollstrecker Innendienst;A7;2025;Ist besetzt;2025-06-30;2.0;Detail;Summe aus 2 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;21
+2026;Planband;produkt;111252;Arbeitnehmer;Vollstrecker Außendienst;8;2026;Soll;;3.0;Detail;Summe aus 3 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;21
+2026;Planband;produkt;111252;Arbeitnehmer;Vollstrecker Außendienst;8;2025;Soll;;3.0;Detail;Summe aus 3 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;21
+2026;Planband;produkt;111252;Arbeitnehmer;Vollstrecker Außendienst;8;2025;Ist besetzt;2025-06-30;3.0;Detail;Summe aus 3 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;21
 2026;Planband;produkt;111252;zusammen;;;2026;Soll;;10.875;Summe gedruckt;;MSH_HH2026_T2;21
 2026;Planband;produkt;111252;zusammen;;;2025;Soll;;11.0;Summe gedruckt;;MSH_HH2026_T2;21
 2026;Planband;produkt;111252;zusammen;;;2025;Ist besetzt;2025-06-30;10.6666;Summe gedruckt;;MSH_HH2026_T2;21
@@ -155,12 +155,12 @@ haushaltsjahr;fassung;ebene;schluessel;gruppe;funktion;bewertung;jahr;stellenart
 2026;Planband;produkt;111271;Beamte;Prüfer Vergabe;A11;2026;Soll;;1.0;Detail;;MSH_HH2026_T2;22
 2026;Planband;produkt;111271;Beamte;Prüfer Vergabe;A11;2025;Soll;;0.0;Detail;;MSH_HH2026_T2;22
 2026;Planband;produkt;111271;Beamte;Prüfer Vergabe;A11;2025;Ist besetzt;2025-06-30;0.0;Detail;;MSH_HH2026_T2;22
-2026;Planband;produkt;111271;Beamte;Prüfer der Verwaltung und;A11;2026;Soll;;4.0;Detail;;MSH_HH2026_T2;22
-2026;Planband;produkt;111271;Beamte;Prüfer der Verwaltung und;A11;2025;Soll;;4.0;Detail;;MSH_HH2026_T2;22
-2026;Planband;produkt;111271;Beamte;Prüfer der Verwaltung und;A11;2025;Ist besetzt;2025-06-30;2.875;Detail;;MSH_HH2026_T2;22
-2026;Planband;produkt;111271;Arbeitnehmer;Verwaltungs- und;11;2026;Soll;;2.0;Detail;;MSH_HH2026_T2;22
-2026;Planband;produkt;111271;Arbeitnehmer;Verwaltungs- und;11;2025;Soll;;2.0;Detail;;MSH_HH2026_T2;22
-2026;Planband;produkt;111271;Arbeitnehmer;Verwaltungs- und;11;2025;Ist besetzt;2025-06-30;1.8974;Detail;;MSH_HH2026_T2;22
+2026;Planband;produkt;111271;Beamte;Prüfer der Verwaltung und;A11;2026;Soll;;4.0;Detail;Summe aus 4 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;22
+2026;Planband;produkt;111271;Beamte;Prüfer der Verwaltung und;A11;2025;Soll;;4.0;Detail;Summe aus 4 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;22
+2026;Planband;produkt;111271;Beamte;Prüfer der Verwaltung und;A11;2025;Ist besetzt;2025-06-30;2.875;Detail;Summe aus 4 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;22
+2026;Planband;produkt;111271;Arbeitnehmer;Verwaltungs- und;11;2026;Soll;;2.0;Detail;Summe aus 2 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;22
+2026;Planband;produkt;111271;Arbeitnehmer;Verwaltungs- und;11;2025;Soll;;2.0;Detail;Summe aus 2 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;22
+2026;Planband;produkt;111271;Arbeitnehmer;Verwaltungs- und;11;2025;Ist besetzt;2025-06-30;1.8974;Detail;Summe aus 2 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;22
 2026;Planband;produkt;111271;zusammen;;;2026;Soll;;12.0;Summe gedruckt;;MSH_HH2026_T2;22
 2026;Planband;produkt;111271;zusammen;;;2025;Soll;;12.0;Summe gedruckt;;MSH_HH2026_T2;22
 2026;Planband;produkt;111271;zusammen;;;2025;Ist besetzt;2025-06-30;9.4205;Summe gedruckt;;MSH_HH2026_T2;22
@@ -182,9 +182,9 @@ haushaltsjahr;fassung;ebene;schluessel;gruppe;funktion;bewertung;jahr;stellenart
 2026;Planband;produkt;111301;Arbeitnehmer;SGL Kaufmännischer Service;9b;2026;Soll;;1.0;Detail;;MSH_HH2026_T2;22
 2026;Planband;produkt;111301;Arbeitnehmer;SGL Kaufmännischer Service;9b;2025;Soll;;1.0;Detail;;MSH_HH2026_T2;22
 2026;Planband;produkt;111301;Arbeitnehmer;SGL Kaufmännischer Service;9b;2025;Ist besetzt;2025-06-30;1.0;Detail;;MSH_HH2026_T2;22
-2026;Planband;produkt;111301;Arbeitnehmer;SB Poststelle/Vervielfältigung;5;2026;Soll;;3.0;Detail;;MSH_HH2026_T2;22
-2026;Planband;produkt;111301;Arbeitnehmer;SB Poststelle/Vervielfältigung;5;2025;Soll;;3.0;Detail;;MSH_HH2026_T2;22
-2026;Planband;produkt;111301;Arbeitnehmer;SB Poststelle/Vervielfältigung;5;2025;Ist besetzt;2025-06-30;2.8974;Detail;;MSH_HH2026_T2;22
+2026;Planband;produkt;111301;Arbeitnehmer;SB Poststelle/Vervielfältigung;5;2026;Soll;;3.0;Detail;Summe aus 3 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;22
+2026;Planband;produkt;111301;Arbeitnehmer;SB Poststelle/Vervielfältigung;5;2025;Soll;;3.0;Detail;Summe aus 3 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;22
+2026;Planband;produkt;111301;Arbeitnehmer;SB Poststelle/Vervielfältigung;5;2025;Ist besetzt;2025-06-30;2.8974;Detail;Summe aus 3 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;22
 2026;Planband;produkt;111301;Arbeitnehmer;SB Haushalt;7;2026;Soll;;1.0;Detail;;MSH_HH2026_T2;22
 2026;Planband;produkt;111301;Arbeitnehmer;SB Haushalt;7;2025;Soll;;1.0;Detail;;MSH_HH2026_T2;22
 2026;Planband;produkt;111301;Arbeitnehmer;SB Haushalt;7;2025;Ist besetzt;2025-06-30;1.0;Detail;;MSH_HH2026_T2;22
@@ -194,9 +194,9 @@ haushaltsjahr;fassung;ebene;schluessel;gruppe;funktion;bewertung;jahr;stellenart
 2026;Planband;produkt;111301;zusammen;;;2026;Soll;;11.0;Summe gedruckt;;MSH_HH2026_T2;22
 2026;Planband;produkt;111301;zusammen;;;2025;Soll;;11.0;Summe gedruckt;;MSH_HH2026_T2;22
 2026;Planband;produkt;111301;zusammen;;;2025;Ist besetzt;2025-06-30;10.8461;Summe gedruckt;;MSH_HH2026_T2;22
-2026;Planband;produkt;111302;Arbeitnehmer;SB Archiv;5;2026;Soll;;2.8;Detail;;MSH_HH2026_T2;22
-2026;Planband;produkt;111302;Arbeitnehmer;SB Archiv;5;2025;Soll;;2.8;Detail;;MSH_HH2026_T2;22
-2026;Planband;produkt;111302;Arbeitnehmer;SB Archiv;5;2025;Ist besetzt;2025-06-30;2.8;Detail;;MSH_HH2026_T2;22
+2026;Planband;produkt;111302;Arbeitnehmer;SB Archiv;5;2026;Soll;;2.8;Detail;Summe aus 3 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;22
+2026;Planband;produkt;111302;Arbeitnehmer;SB Archiv;5;2025;Soll;;2.8;Detail;Summe aus 3 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;22
+2026;Planband;produkt;111302;Arbeitnehmer;SB Archiv;5;2025;Ist besetzt;2025-06-30;2.8;Detail;Summe aus 3 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;22
 2026;Planband;produkt;111302;Arbeitnehmer;SB Archiv;7;2026;Soll;;1.0;Detail;;MSH_HH2026_T2;23
 2026;Planband;produkt;111302;Arbeitnehmer;SB Archiv;7;2025;Soll;;1.0;Detail;;MSH_HH2026_T2;23
 2026;Planband;produkt;111302;Arbeitnehmer;SB Archiv;7;2025;Ist besetzt;2025-06-30;1.0;Detail;;MSH_HH2026_T2;23
@@ -215,9 +215,9 @@ haushaltsjahr;fassung;ebene;schluessel;gruppe;funktion;bewertung;jahr;stellenart
 2026;Planband;produkt;111304;Arbeitnehmer;SB Zentrale;10;2026;Soll;;1.0;Detail;;MSH_HH2026_T2;23
 2026;Planband;produkt;111304;Arbeitnehmer;SB Zentrale;10;2025;Soll;;1.0;Detail;;MSH_HH2026_T2;23
 2026;Planband;produkt;111304;Arbeitnehmer;SB Zentrale;10;2025;Ist besetzt;2025-06-30;0.8974;Detail;;MSH_HH2026_T2;23
-2026;Planband;produkt;111304;Beamte;SB Zentrale;A11;2026;Soll;;2.0;Detail;;MSH_HH2026_T2;23
-2026;Planband;produkt;111304;Beamte;SB Zentrale;A11;2025;Soll;;2.0;Detail;;MSH_HH2026_T2;23
-2026;Planband;produkt;111304;Beamte;SB Zentrale;A11;2025;Ist besetzt;2025-06-30;2.0;Detail;;MSH_HH2026_T2;23
+2026;Planband;produkt;111304;Beamte;SB Zentrale;A11;2026;Soll;;2.0;Detail;Summe aus 2 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;23
+2026;Planband;produkt;111304;Beamte;SB Zentrale;A11;2025;Soll;;2.0;Detail;Summe aus 2 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;23
+2026;Planband;produkt;111304;Beamte;SB Zentrale;A11;2025;Ist besetzt;2025-06-30;2.0;Detail;Summe aus 2 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;23
 2026;Planband;produkt;111304;zusammen;;;2026;Soll;;4.0;Summe gedruckt;;MSH_HH2026_T2;23
 2026;Planband;produkt;111304;zusammen;;;2025;Soll;;4.0;Summe gedruckt;;MSH_HH2026_T2;23
 2026;Planband;produkt;111304;zusammen;;;2025;Ist besetzt;2025-06-30;3.8974;Summe gedruckt;;MSH_HH2026_T2;23
@@ -272,12 +272,12 @@ haushaltsjahr;fassung;ebene;schluessel;gruppe;funktion;bewertung;jahr;stellenart
 2026;Planband;produkt;111411;Beamte;SB Personalangelegenheiten;A9m.D.;2026;Soll;;1.0;Detail;;MSH_HH2026_T2;24
 2026;Planband;produkt;111411;Beamte;SB Personalangelegenheiten;A9m.D.;2025;Soll;;1.0;Detail;;MSH_HH2026_T2;24
 2026;Planband;produkt;111411;Beamte;SB Personalangelegenheiten;A9m.D.;2025;Ist besetzt;2025-06-30;1.0;Detail;;MSH_HH2026_T2;24
-2026;Planband;produkt;111411;Arbeitnehmer;VWA mit Springerfunktion;6;2026;Soll;;2.0;Detail;;MSH_HH2026_T2;24
-2026;Planband;produkt;111411;Arbeitnehmer;VWA mit Springerfunktion;6;2025;Soll;;2.0;Detail;;MSH_HH2026_T2;24
-2026;Planband;produkt;111411;Arbeitnehmer;VWA mit Springerfunktion;6;2025;Ist besetzt;2025-06-30;0.0;Detail;;MSH_HH2026_T2;24
-2026;Planband;produkt;111411;Beamte;Bezügerechner;A9m.D.;2026;Soll;;2.0;Detail;;MSH_HH2026_T2;24
-2026;Planband;produkt;111411;Beamte;Bezügerechner;A9m.D.;2025;Soll;;2.0;Detail;;MSH_HH2026_T2;24
-2026;Planband;produkt;111411;Beamte;Bezügerechner;A9m.D.;2025;Ist besetzt;2025-06-30;2.0;Detail;;MSH_HH2026_T2;24
+2026;Planband;produkt;111411;Arbeitnehmer;VWA mit Springerfunktion;6;2026;Soll;;2.0;Detail;Summe aus 2 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;24
+2026;Planband;produkt;111411;Arbeitnehmer;VWA mit Springerfunktion;6;2025;Soll;;2.0;Detail;Summe aus 2 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;24
+2026;Planband;produkt;111411;Arbeitnehmer;VWA mit Springerfunktion;6;2025;Ist besetzt;2025-06-30;0.0;Detail;Summe aus 2 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;24
+2026;Planband;produkt;111411;Beamte;Bezügerechner;A9m.D.;2026;Soll;;2.0;Detail;Summe aus 2 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;24
+2026;Planband;produkt;111411;Beamte;Bezügerechner;A9m.D.;2025;Soll;;2.0;Detail;Summe aus 2 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;24
+2026;Planband;produkt;111411;Beamte;Bezügerechner;A9m.D.;2025;Ist besetzt;2025-06-30;2.0;Detail;Summe aus 2 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;24
 2026;Planband;produkt;111411;Arbeitnehmer;Bezügerechner;9a;2026;Soll;;1.0;Detail;;MSH_HH2026_T2;24
 2026;Planband;produkt;111411;Arbeitnehmer;Bezügerechner;9a;2025;Soll;;1.0;Detail;;MSH_HH2026_T2;24
 2026;Planband;produkt;111411;Arbeitnehmer;Bezügerechner;9a;2025;Ist besetzt;2025-06-30;1.0;Detail;;MSH_HH2026_T2;24
@@ -290,9 +290,9 @@ haushaltsjahr;fassung;ebene;schluessel;gruppe;funktion;bewertung;jahr;stellenart
 2026;Planband;produkt;111411;Beamte;SB Haushalt /Personalkosten;A11;2026;Soll;;1.0;Detail;;MSH_HH2026_T2;24
 2026;Planband;produkt;111411;Beamte;SB Haushalt /Personalkosten;A11;2025;Soll;;1.0;Detail;;MSH_HH2026_T2;24
 2026;Planband;produkt;111411;Beamte;SB Haushalt /Personalkosten;A11;2025;Ist besetzt;2025-06-30;1.0;Detail;;MSH_HH2026_T2;24
-2026;Planband;produkt;111411;Arbeitnehmer;SB Organisation;10;2026;Soll;;4.0;Detail;;MSH_HH2026_T2;24
-2026;Planband;produkt;111411;Arbeitnehmer;SB Organisation;10;2025;Soll;;4.0;Detail;;MSH_HH2026_T2;24
-2026;Planband;produkt;111411;Arbeitnehmer;SB Organisation;10;2025;Ist besetzt;2025-06-30;4.0;Detail;;MSH_HH2026_T2;24
+2026;Planband;produkt;111411;Arbeitnehmer;SB Organisation;10;2026;Soll;;4.0;Detail;Summe aus 4 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;24
+2026;Planband;produkt;111411;Arbeitnehmer;SB Organisation;10;2025;Soll;;4.0;Detail;Summe aus 4 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;24
+2026;Planband;produkt;111411;Arbeitnehmer;SB Organisation;10;2025;Ist besetzt;2025-06-30;4.0;Detail;Summe aus 4 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;24
 2026;Planband;produkt;111411;Arbeitnehmer;SB Organisation;9c;2026;Soll;;1.0;Detail;;MSH_HH2026_T2;24
 2026;Planband;produkt;111411;Arbeitnehmer;SB Organisation;9c;2025;Soll;;1.0;Detail;;MSH_HH2026_T2;24
 2026;Planband;produkt;111411;Arbeitnehmer;SB Organisation;9c;2025;Ist besetzt;2025-06-30;0.0;Detail;;MSH_HH2026_T2;24
@@ -353,15 +353,15 @@ haushaltsjahr;fassung;ebene;schluessel;gruppe;funktion;bewertung;jahr;stellenart
 2026;Planband;produkt;111611;Arbeitnehmer;SB;10;2026;Soll;;1.0;Detail;;MSH_HH2026_T2;25
 2026;Planband;produkt;111611;Arbeitnehmer;SB;10;2025;Soll;;1.0;Detail;;MSH_HH2026_T2;25
 2026;Planband;produkt;111611;Arbeitnehmer;SB;10;2025;Ist besetzt;2025-06-30;1.0;Detail;;MSH_HH2026_T2;25
-2026;Planband;produkt;111611;Arbeitnehmer;SB EDV;10;2026;Soll;;2.0;Detail;;MSH_HH2026_T2;25
-2026;Planband;produkt;111611;Arbeitnehmer;SB EDV;10;2025;Soll;;2.0;Detail;;MSH_HH2026_T2;25
-2026;Planband;produkt;111611;Arbeitnehmer;SB EDV;10;2025;Ist besetzt;2025-06-30;2.0;Detail;;MSH_HH2026_T2;25
+2026;Planband;produkt;111611;Arbeitnehmer;SB EDV;10;2026;Soll;;2.0;Detail;Summe aus 2 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;25
+2026;Planband;produkt;111611;Arbeitnehmer;SB EDV;10;2025;Soll;;2.0;Detail;Summe aus 2 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;25
+2026;Planband;produkt;111611;Arbeitnehmer;SB EDV;10;2025;Ist besetzt;2025-06-30;2.0;Detail;Summe aus 2 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;25
 2026;Planband;produkt;111611;Arbeitnehmer;SB EDV;11;2026;Soll;;0.8;Detail;;MSH_HH2026_T2;25
 2026;Planband;produkt;111611;Arbeitnehmer;SB EDV;11;2025;Soll;;0.8;Detail;;MSH_HH2026_T2;25
 2026;Planband;produkt;111611;Arbeitnehmer;SB EDV;11;2025;Ist besetzt;2025-06-30;0.8;Detail;;MSH_HH2026_T2;25
-2026;Planband;produkt;111611;Arbeitnehmer;SB EDV;9b;2026;Soll;;2.0;Detail;;MSH_HH2026_T2;25
-2026;Planband;produkt;111611;Arbeitnehmer;SB EDV;9b;2025;Soll;;2.0;Detail;;MSH_HH2026_T2;25
-2026;Planband;produkt;111611;Arbeitnehmer;SB EDV;9b;2025;Ist besetzt;2025-06-30;1.8974;Detail;;MSH_HH2026_T2;25
+2026;Planband;produkt;111611;Arbeitnehmer;SB EDV;9b;2026;Soll;;2.0;Detail;Summe aus 2 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;25
+2026;Planband;produkt;111611;Arbeitnehmer;SB EDV;9b;2025;Soll;;2.0;Detail;Summe aus 2 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;25
+2026;Planband;produkt;111611;Arbeitnehmer;SB EDV;9b;2025;Ist besetzt;2025-06-30;1.8974;Detail;Summe aus 2 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;25
 2026;Planband;produkt;111611;Arbeitnehmer;Projekt- und Digitalisierungs-;11;2026;Soll;;1.0;Detail;;MSH_HH2026_T2;26
 2026;Planband;produkt;111611;Arbeitnehmer;Projekt- und Digitalisierungs-;11;2025;Soll;;1.0;Detail;;MSH_HH2026_T2;26
 2026;Planband;produkt;111611;Arbeitnehmer;Projekt- und Digitalisierungs-;11;2025;Ist besetzt;2025-06-30;1.0;Detail;;MSH_HH2026_T2;26
@@ -377,18 +377,18 @@ haushaltsjahr;fassung;ebene;schluessel;gruppe;funktion;bewertung;jahr;stellenart
 2026;Planband;produkt;111731;Arbeitnehmer;Fachassistentin/SB;5;2026;Soll;;1.0;Detail;;MSH_HH2026_T2;26
 2026;Planband;produkt;111731;Arbeitnehmer;Fachassistentin/SB;5;2025;Soll;;1.0;Detail;;MSH_HH2026_T2;26
 2026;Planband;produkt;111731;Arbeitnehmer;Fachassistentin/SB;5;2025;Ist besetzt;2025-06-30;1.0;Detail;;MSH_HH2026_T2;26
-2026;Planband;produkt;111731;Arbeitnehmer;SB Hochbau;10;2026;Soll;;3.0;Detail;;MSH_HH2026_T2;26
-2026;Planband;produkt;111731;Arbeitnehmer;SB Hochbau;10;2025;Soll;;3.0;Detail;;MSH_HH2026_T2;26
-2026;Planband;produkt;111731;Arbeitnehmer;SB Hochbau;10;2025;Ist besetzt;2025-06-30;3.0;Detail;;MSH_HH2026_T2;26
+2026;Planband;produkt;111731;Arbeitnehmer;SB Hochbau;10;2026;Soll;;3.0;Detail;Summe aus 3 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;26
+2026;Planband;produkt;111731;Arbeitnehmer;SB Hochbau;10;2025;Soll;;3.0;Detail;Summe aus 3 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;26
+2026;Planband;produkt;111731;Arbeitnehmer;SB Hochbau;10;2025;Ist besetzt;2025-06-30;3.0;Detail;Summe aus 3 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;26
 2026;Planband;produkt;111731;Arbeitnehmer;SB Hoch-/Tiefbau;10;2026;Soll;;1.0;Detail;;MSH_HH2026_T2;26
 2026;Planband;produkt;111731;Arbeitnehmer;SB Hoch-/Tiefbau;10;2025;Soll;;1.0;Detail;;MSH_HH2026_T2;26
 2026;Planband;produkt;111731;Arbeitnehmer;SB Hoch-/Tiefbau;10;2025;Ist besetzt;2025-06-30;1.0;Detail;;MSH_HH2026_T2;26
 2026;Planband;produkt;111731;Arbeitnehmer;SB Kreisstraßen;10;2026;Soll;;1.0;Detail;;MSH_HH2026_T2;26
 2026;Planband;produkt;111731;Arbeitnehmer;SB Kreisstraßen;10;2025;Soll;;1.0;Detail;;MSH_HH2026_T2;26
 2026;Planband;produkt;111731;Arbeitnehmer;SB Kreisstraßen;10;2025;Ist besetzt;2025-06-30;1.0;Detail;;MSH_HH2026_T2;26
-2026;Planband;produkt;111731;Arbeitnehmer;SB Bauunterhaltung;9b;2026;Soll;;2.0;Detail;;MSH_HH2026_T2;26
-2026;Planband;produkt;111731;Arbeitnehmer;SB Bauunterhaltung;9b;2025;Soll;;2.0;Detail;;MSH_HH2026_T2;26
-2026;Planband;produkt;111731;Arbeitnehmer;SB Bauunterhaltung;9b;2025;Ist besetzt;2025-06-30;2.0;Detail;;MSH_HH2026_T2;26
+2026;Planband;produkt;111731;Arbeitnehmer;SB Bauunterhaltung;9b;2026;Soll;;2.0;Detail;Summe aus 2 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;26
+2026;Planband;produkt;111731;Arbeitnehmer;SB Bauunterhaltung;9b;2025;Soll;;2.0;Detail;Summe aus 2 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;26
+2026;Planband;produkt;111731;Arbeitnehmer;SB Bauunterhaltung;9b;2025;Ist besetzt;2025-06-30;2.0;Detail;Summe aus 2 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;26
 2026;Planband;produkt;111731;zusammen;;;2026;Soll;;9.0;Summe gedruckt;;MSH_HH2026_T2;26
 2026;Planband;produkt;111731;zusammen;;;2025;Soll;;9.0;Summe gedruckt;;MSH_HH2026_T2;26
 2026;Planband;produkt;111731;zusammen;;;2025;Ist besetzt;2025-06-30;9.0;Summe gedruckt;;MSH_HH2026_T2;26
@@ -401,9 +401,9 @@ haushaltsjahr;fassung;ebene;schluessel;gruppe;funktion;bewertung;jahr;stellenart
 2026;Planband;produkt;111732;Arbeitnehmer;SB Liegenschaften;9b;2026;Soll;;1.0;Detail;;MSH_HH2026_T2;26
 2026;Planband;produkt;111732;Arbeitnehmer;SB Liegenschaften;9b;2025;Soll;;1.0;Detail;;MSH_HH2026_T2;26
 2026;Planband;produkt;111732;Arbeitnehmer;SB Liegenschaften;9b;2025;Ist besetzt;2025-06-30;1.0;Detail;;MSH_HH2026_T2;26
-2026;Planband;produkt;111732;Arbeitnehmer;SB Anlagenbuchhaltung;9a;2026;Soll;;2.0;Detail;;MSH_HH2026_T2;26
-2026;Planband;produkt;111732;Arbeitnehmer;SB Anlagenbuchhaltung;9a;2025;Soll;;2.0;Detail;;MSH_HH2026_T2;26
-2026;Planband;produkt;111732;Arbeitnehmer;SB Anlagenbuchhaltung;9a;2025;Ist besetzt;2025-06-30;2.0;Detail;;MSH_HH2026_T2;26
+2026;Planband;produkt;111732;Arbeitnehmer;SB Anlagenbuchhaltung;9a;2026;Soll;;2.0;Detail;Summe aus 2 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;26
+2026;Planband;produkt;111732;Arbeitnehmer;SB Anlagenbuchhaltung;9a;2025;Soll;;2.0;Detail;Summe aus 2 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;26
+2026;Planband;produkt;111732;Arbeitnehmer;SB Anlagenbuchhaltung;9a;2025;Ist besetzt;2025-06-30;2.0;Detail;Summe aus 2 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;26
 2026;Planband;produkt;111732;Arbeitnehmer;SB wirtschaftliche;9b;2026;Soll;;1.0;Detail;;MSH_HH2026_T2;26
 2026;Planband;produkt;111732;Arbeitnehmer;SB wirtschaftliche;9b;2025;Soll;;1.0;Detail;;MSH_HH2026_T2;26
 2026;Planband;produkt;111732;Arbeitnehmer;SB wirtschaftliche;9b;2025;Ist besetzt;2025-06-30;1.0;Detail;;MSH_HH2026_T2;26
@@ -428,27 +428,27 @@ haushaltsjahr;fassung;ebene;schluessel;gruppe;funktion;bewertung;jahr;stellenart
 2026;Planband;produkt;111741;Arbeitnehmer;Funktion im Druck versetzt;7;2026;Soll;;1.0;Detail;;MSH_HH2026_T2;27
 2026;Planband;produkt;111741;Arbeitnehmer;Funktion im Druck versetzt;7;2025;Soll;;1.0;Detail;;MSH_HH2026_T2;27
 2026;Planband;produkt;111741;Arbeitnehmer;Funktion im Druck versetzt;7;2025;Ist besetzt;2025-06-30;1.0;Detail;;MSH_HH2026_T2;27
-2026;Planband;produkt;111741;Arbeitnehmer;Hausmeister (VW);4;2026;Soll;;7.0;Detail;;MSH_HH2026_T2;27
-2026;Planband;produkt;111741;Arbeitnehmer;Hausmeister (VW);4;2025;Soll;;7.0;Detail;;MSH_HH2026_T2;27
-2026;Planband;produkt;111741;Arbeitnehmer;Hausmeister (VW);4;2025;Ist besetzt;2025-06-30;7.0;Detail;;MSH_HH2026_T2;27
+2026;Planband;produkt;111741;Arbeitnehmer;Hausmeister (VW);4;2026;Soll;;7.0;Detail;Summe aus 7 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;27
+2026;Planband;produkt;111741;Arbeitnehmer;Hausmeister (VW);4;2025;Soll;;7.0;Detail;Summe aus 7 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;27
+2026;Planband;produkt;111741;Arbeitnehmer;Hausmeister (VW);4;2025;Ist besetzt;2025-06-30;7.0;Detail;Summe aus 7 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;27
 2026;Planband;produkt;111741;Arbeitnehmer;Hausarbeiter (VW);4;2026;Soll;;1.0;Detail;;MSH_HH2026_T2;27
 2026;Planband;produkt;111741;Arbeitnehmer;Hausarbeiter (VW);4;2025;Soll;;1.0;Detail;;MSH_HH2026_T2;27
 2026;Planband;produkt;111741;Arbeitnehmer;Hausarbeiter (VW);4;2025;Ist besetzt;2025-06-30;1.0;Detail;;MSH_HH2026_T2;27
 2026;Planband;produkt;111741;Arbeitnehmer;Hausmeister-Musikschule;4;2026;Soll;;1.0;Detail;;MSH_HH2026_T2;27
 2026;Planband;produkt;111741;Arbeitnehmer;Hausmeister-Musikschule;4;2025;Soll;;1.0;Detail;;MSH_HH2026_T2;27
 2026;Planband;produkt;111741;Arbeitnehmer;Hausmeister-Musikschule;4;2025;Ist besetzt;2025-06-30;1.0;Detail;;MSH_HH2026_T2;27
-2026;Planband;produkt;111741;Arbeitnehmer;Hausmeister;5;2026;Soll;;15.875;Detail;;MSH_HH2026_T2;27
-2026;Planband;produkt;111741;Arbeitnehmer;Hausmeister;5;2025;Soll;;15.875;Detail;;MSH_HH2026_T2;27
-2026;Planband;produkt;111741;Arbeitnehmer;Hausmeister;5;2025;Ist besetzt;2025-06-30;15.875;Detail;;MSH_HH2026_T2;27
-2026;Planband;produkt;111741;Arbeitnehmer;Hausmeister (BBS);5;2026;Soll;;6.0;Detail;;MSH_HH2026_T2;27
-2026;Planband;produkt;111741;Arbeitnehmer;Hausmeister (BBS);5;2025;Soll;;6.0;Detail;;MSH_HH2026_T2;27
-2026;Planband;produkt;111741;Arbeitnehmer;Hausmeister (BBS);5;2025;Ist besetzt;2025-06-30;6.0;Detail;;MSH_HH2026_T2;27
+2026;Planband;produkt;111741;Arbeitnehmer;Hausmeister;5;2026;Soll;;15.875;Detail;Summe aus 16 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;27
+2026;Planband;produkt;111741;Arbeitnehmer;Hausmeister;5;2025;Soll;;15.875;Detail;Summe aus 16 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;27
+2026;Planband;produkt;111741;Arbeitnehmer;Hausmeister;5;2025;Ist besetzt;2025-06-30;15.875;Detail;Summe aus 16 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;27
+2026;Planband;produkt;111741;Arbeitnehmer;Hausmeister (BBS);5;2026;Soll;;6.0;Detail;Summe aus 6 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;27
+2026;Planband;produkt;111741;Arbeitnehmer;Hausmeister (BBS);5;2025;Soll;;6.0;Detail;Summe aus 6 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;27
+2026;Planband;produkt;111741;Arbeitnehmer;Hausmeister (BBS);5;2025;Ist besetzt;2025-06-30;6.0;Detail;Summe aus 6 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;27
 2026;Planband;produkt;111741;Arbeitnehmer;Hallenwart (BBS);4;2026;Soll;;0.75;Detail;;MSH_HH2026_T2;27
 2026;Planband;produkt;111741;Arbeitnehmer;Hallenwart (BBS);4;2025;Soll;;0.75;Detail;;MSH_HH2026_T2;27
 2026;Planband;produkt;111741;Arbeitnehmer;Hallenwart (BBS);4;2025;Ist besetzt;2025-06-30;0.75;Detail;;MSH_HH2026_T2;27
-2026;Planband;produkt;111741;Arbeitnehmer;Hausmeister;6;2026;Soll;;3.0;Detail;;MSH_HH2026_T2;28
-2026;Planband;produkt;111741;Arbeitnehmer;Hausmeister;6;2025;Soll;;3.0;Detail;;MSH_HH2026_T2;28
-2026;Planband;produkt;111741;Arbeitnehmer;Hausmeister;6;2025;Ist besetzt;2025-06-30;3.0;Detail;;MSH_HH2026_T2;28
+2026;Planband;produkt;111741;Arbeitnehmer;Hausmeister;6;2026;Soll;;3.0;Detail;Summe aus 3 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;28
+2026;Planband;produkt;111741;Arbeitnehmer;Hausmeister;6;2025;Soll;;3.0;Detail;Summe aus 3 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;28
+2026;Planband;produkt;111741;Arbeitnehmer;Hausmeister;6;2025;Ist besetzt;2025-06-30;3.0;Detail;Summe aus 3 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;28
 2026;Planband;produkt;111741;Arbeitnehmer;Hausarbeiter;2;2026;Soll;;0.15;Detail;;MSH_HH2026_T2;28
 2026;Planband;produkt;111741;Arbeitnehmer;Hausarbeiter;2;2025;Soll;;0.15;Detail;;MSH_HH2026_T2;28
 2026;Planband;produkt;111741;Arbeitnehmer;Hausarbeiter;2;2025;Ist besetzt;2025-06-30;0.15;Detail;;MSH_HH2026_T2;28
@@ -497,15 +497,15 @@ haushaltsjahr;fassung;ebene;schluessel;gruppe;funktion;bewertung;jahr;stellenart
 2026;Planband;produkt;122111;Beamte;SGL Erlaubniswesen;A10;2026;Soll;;0.0;Detail;;MSH_HH2026_T2;29
 2026;Planband;produkt;122111;Beamte;SGL Erlaubniswesen;A10;2025;Soll;;1.0;Detail;;MSH_HH2026_T2;29
 2026;Planband;produkt;122111;Beamte;SGL Erlaubniswesen;A10;2025;Ist besetzt;2025-06-30;1.0;Detail;;MSH_HH2026_T2;29
-2026;Planband;produkt;122111;Arbeitnehmer;SB Verwaltungsvollzug;7;2026;Soll;;3.0;Detail;;MSH_HH2026_T2;29
-2026;Planband;produkt;122111;Arbeitnehmer;SB Verwaltungsvollzug;7;2025;Soll;;3.0;Detail;;MSH_HH2026_T2;29
-2026;Planband;produkt;122111;Arbeitnehmer;SB Verwaltungsvollzug;7;2025;Ist besetzt;2025-06-30;3.0;Detail;;MSH_HH2026_T2;29
+2026;Planband;produkt;122111;Arbeitnehmer;SB Verwaltungsvollzug;7;2026;Soll;;3.0;Detail;Summe aus 3 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;29
+2026;Planband;produkt;122111;Arbeitnehmer;SB Verwaltungsvollzug;7;2025;Soll;;3.0;Detail;Summe aus 3 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;29
+2026;Planband;produkt;122111;Arbeitnehmer;SB Verwaltungsvollzug;7;2025;Ist besetzt;2025-06-30;3.0;Detail;Summe aus 3 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;29
 2026;Planband;produkt;122111;Beamte;SB Verwaltungsvollzug;A7;2026;Soll;;0.0;Detail;;MSH_HH2026_T2;29
 2026;Planband;produkt;122111;Beamte;SB Verwaltungsvollzug;A7;2025;Soll;;1.0;Detail;;MSH_HH2026_T2;29
 2026;Planband;produkt;122111;Beamte;SB Verwaltungsvollzug;A7;2025;Ist besetzt;2025-06-30;1.0;Detail;;MSH_HH2026_T2;29
-2026;Planband;produkt;122111;Arbeitnehmer;SB öffentliche Sicherheit und;9b;2026;Soll;;2.0;Detail;;MSH_HH2026_T2;29
-2026;Planband;produkt;122111;Arbeitnehmer;SB öffentliche Sicherheit und;9b;2025;Soll;;2.0;Detail;;MSH_HH2026_T2;29
-2026;Planband;produkt;122111;Arbeitnehmer;SB öffentliche Sicherheit und;9b;2025;Ist besetzt;2025-06-30;2.0;Detail;;MSH_HH2026_T2;29
+2026;Planband;produkt;122111;Arbeitnehmer;SB öffentliche Sicherheit und;9b;2026;Soll;;2.0;Detail;Summe aus 2 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;29
+2026;Planband;produkt;122111;Arbeitnehmer;SB öffentliche Sicherheit und;9b;2025;Soll;;2.0;Detail;Summe aus 2 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;29
+2026;Planband;produkt;122111;Arbeitnehmer;SB öffentliche Sicherheit und;9b;2025;Ist besetzt;2025-06-30;2.0;Detail;Summe aus 2 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;29
 2026;Planband;produkt;122111;zusammen;;;2026;Soll;;8.5;Summe gedruckt;;MSH_HH2026_T2;29
 2026;Planband;produkt;122111;zusammen;;;2025;Soll;;9.5;Summe gedruckt;;MSH_HH2026_T2;29
 2026;Planband;produkt;122111;zusammen;;;2025;Ist besetzt;2025-06-30;9.5;Summe gedruckt;;MSH_HH2026_T2;29
@@ -527,9 +527,9 @@ haushaltsjahr;fassung;ebene;schluessel;gruppe;funktion;bewertung;jahr;stellenart
 2026;Planband;produkt;122113;zusammen;;;2026;Soll;;2.0;Summe gedruckt;;MSH_HH2026_T2;29
 2026;Planband;produkt;122113;zusammen;;;2025;Soll;;2.0;Summe gedruckt;;MSH_HH2026_T2;29
 2026;Planband;produkt;122113;zusammen;;;2025;Ist besetzt;2025-06-30;2.0;Summe gedruckt;;MSH_HH2026_T2;29
-2026;Planband;produkt;122115;Beamte;SB Jagdwesen/Fischerei;A9m.D;2026;Soll;;2.0;Detail;;MSH_HH2026_T2;30
-2026;Planband;produkt;122115;Beamte;SB Jagdwesen/Fischerei;A9m.D;2025;Soll;;1.0;Detail;;MSH_HH2026_T2;30
-2026;Planband;produkt;122115;Beamte;SB Jagdwesen/Fischerei;A9m.D;2025;Ist besetzt;2025-06-30;1.0;Detail;;MSH_HH2026_T2;30
+2026;Planband;produkt;122115;Beamte;SB Jagdwesen/Fischerei;A9m.D;2026;Soll;;2.0;Detail;Summe aus 2 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;30
+2026;Planband;produkt;122115;Beamte;SB Jagdwesen/Fischerei;A9m.D;2025;Soll;;1.0;Detail;Summe aus 2 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;30
+2026;Planband;produkt;122115;Beamte;SB Jagdwesen/Fischerei;A9m.D;2025;Ist besetzt;2025-06-30;1.0;Detail;Summe aus 2 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;30
 2026;Planband;produkt;122115;Beamte;SB Jagdwesen/Fischerei;A9m.D.;2026;Soll;;1.0;Detail;;MSH_HH2026_T2;30
 2026;Planband;produkt;122115;Beamte;SB Jagdwesen/Fischerei;A9m.D.;2025;Soll;;1.0;Detail;;MSH_HH2026_T2;30
 2026;Planband;produkt;122115;Beamte;SB Jagdwesen/Fischerei;A9m.D.;2025;Ist besetzt;2025-06-30;1.0;Detail;;MSH_HH2026_T2;30
@@ -560,12 +560,12 @@ haushaltsjahr;fassung;ebene;schluessel;gruppe;funktion;bewertung;jahr;stellenart
 2026;Planband;produkt;122301;Arbeitnehmer;SB Trichinenuntersuchung;4;2026;Soll;;0.5;Detail;;MSH_HH2026_T2;30
 2026;Planband;produkt;122301;Arbeitnehmer;SB Trichinenuntersuchung;4;2025;Soll;;0.5;Detail;;MSH_HH2026_T2;30
 2026;Planband;produkt;122301;Arbeitnehmer;SB Trichinenuntersuchung;4;2025;Ist besetzt;2025-06-30;0.5;Detail;;MSH_HH2026_T2;30
-2026;Planband;produkt;122301;Arbeitnehmer;Lebensmittelkontrolleur;9a;2026;Soll;;1.0;Detail;;MSH_HH2026_T2;30
-2026;Planband;produkt;122301;Arbeitnehmer;Lebensmittelkontrolleur;9a;2025;Soll;;2.0;Detail;;MSH_HH2026_T2;30
-2026;Planband;produkt;122301;Arbeitnehmer;Lebensmittelkontrolleur;9a;2025;Ist besetzt;2025-06-30;1.0;Detail;;MSH_HH2026_T2;30
-2026;Planband;produkt;122301;Beamte;Lebensmittelkontrolleur;A9m.D.;2026;Soll;;4.0;Detail;;MSH_HH2026_T2;30
-2026;Planband;produkt;122301;Beamte;Lebensmittelkontrolleur;A9m.D.;2025;Soll;;4.0;Detail;;MSH_HH2026_T2;30
-2026;Planband;produkt;122301;Beamte;Lebensmittelkontrolleur;A9m.D.;2025;Ist besetzt;2025-06-30;3.925;Detail;;MSH_HH2026_T2;30
+2026;Planband;produkt;122301;Arbeitnehmer;Lebensmittelkontrolleur;9a;2026;Soll;;1.0;Detail;Summe aus 2 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;30
+2026;Planband;produkt;122301;Arbeitnehmer;Lebensmittelkontrolleur;9a;2025;Soll;;2.0;Detail;Summe aus 2 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;30
+2026;Planband;produkt;122301;Arbeitnehmer;Lebensmittelkontrolleur;9a;2025;Ist besetzt;2025-06-30;1.0;Detail;Summe aus 2 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;30
+2026;Planband;produkt;122301;Beamte;Lebensmittelkontrolleur;A9m.D.;2026;Soll;;4.0;Detail;Summe aus 4 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;30
+2026;Planband;produkt;122301;Beamte;Lebensmittelkontrolleur;A9m.D.;2025;Soll;;4.0;Detail;Summe aus 4 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;30
+2026;Planband;produkt;122301;Beamte;Lebensmittelkontrolleur;A9m.D.;2025;Ist besetzt;2025-06-30;3.925;Detail;Summe aus 4 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;30
 2026;Planband;produkt;122301;zusammen;;;2026;Soll;;8.5;Summe gedruckt;;MSH_HH2026_T2;31
 2026;Planband;produkt;122301;zusammen;;;2025;Soll;;9.5;Summe gedruckt;;MSH_HH2026_T2;31
 2026;Planband;produkt;122301;zusammen;;;2025;Ist besetzt;2025-06-30;8.425;Summe gedruckt;;MSH_HH2026_T2;31
@@ -581,18 +581,18 @@ haushaltsjahr;fassung;ebene;schluessel;gruppe;funktion;bewertung;jahr;stellenart
 2026;Planband;produkt;122401;Arbeitnehmer;amtliche Tierarzt;14;2026;Soll;;1.0;Detail;;MSH_HH2026_T2;31
 2026;Planband;produkt;122401;Arbeitnehmer;amtliche Tierarzt;14;2025;Soll;;1.0;Detail;;MSH_HH2026_T2;31
 2026;Planband;produkt;122401;Arbeitnehmer;amtliche Tierarzt;14;2025;Ist besetzt;2025-06-30;1.0;Detail;;MSH_HH2026_T2;31
-2026;Planband;produkt;122401;Arbeitnehmer;amtliche Tierärztin;14;2026;Soll;;2.0;Detail;;MSH_HH2026_T2;31
-2026;Planband;produkt;122401;Arbeitnehmer;amtliche Tierärztin;14;2025;Soll;;1.0;Detail;;MSH_HH2026_T2;31
-2026;Planband;produkt;122401;Arbeitnehmer;amtliche Tierärztin;14;2025;Ist besetzt;2025-06-30;1.0;Detail;;MSH_HH2026_T2;31
+2026;Planband;produkt;122401;Arbeitnehmer;amtliche Tierärztin;14;2026;Soll;;2.0;Detail;Summe aus 2 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;31
+2026;Planband;produkt;122401;Arbeitnehmer;amtliche Tierärztin;14;2025;Soll;;1.0;Detail;Summe aus 2 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;31
+2026;Planband;produkt;122401;Arbeitnehmer;amtliche Tierärztin;14;2025;Ist besetzt;2025-06-30;1.0;Detail;Summe aus 2 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;31
 2026;Planband;produkt;122401;Beamte;Fachkraft für;A10;2026;Soll;;1.0;Detail;;MSH_HH2026_T2;31
 2026;Planband;produkt;122401;Beamte;Fachkraft für;A10;2025;Soll;;1.0;Detail;;MSH_HH2026_T2;31
 2026;Planband;produkt;122401;Beamte;Fachkraft für;A10;2025;Ist besetzt;2025-06-30;1.0;Detail;;MSH_HH2026_T2;31
-2026;Planband;produkt;122401;Arbeitnehmer;Tiergesundheitskontrolleurin;9a;2026;Soll;;2.0;Detail;;MSH_HH2026_T2;31
-2026;Planband;produkt;122401;Arbeitnehmer;Tiergesundheitskontrolleurin;9a;2025;Soll;;1.0;Detail;;MSH_HH2026_T2;31
-2026;Planband;produkt;122401;Arbeitnehmer;Tiergesundheitskontrolleurin;9a;2025;Ist besetzt;2025-06-30;1.0;Detail;;MSH_HH2026_T2;31
-2026;Planband;produkt;122401;Arbeitnehmer;SB Tierschutz/;9b;2026;Soll;;2.0;Detail;;MSH_HH2026_T2;31
-2026;Planband;produkt;122401;Arbeitnehmer;SB Tierschutz/;9b;2025;Soll;;2.0;Detail;;MSH_HH2026_T2;31
-2026;Planband;produkt;122401;Arbeitnehmer;SB Tierschutz/;9b;2025;Ist besetzt;2025-06-30;2.0;Detail;;MSH_HH2026_T2;31
+2026;Planband;produkt;122401;Arbeitnehmer;Tiergesundheitskontrolleurin;9a;2026;Soll;;2.0;Detail;Summe aus 2 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;31
+2026;Planband;produkt;122401;Arbeitnehmer;Tiergesundheitskontrolleurin;9a;2025;Soll;;1.0;Detail;Summe aus 2 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;31
+2026;Planband;produkt;122401;Arbeitnehmer;Tiergesundheitskontrolleurin;9a;2025;Ist besetzt;2025-06-30;1.0;Detail;Summe aus 2 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;31
+2026;Planband;produkt;122401;Arbeitnehmer;SB Tierschutz/;9b;2026;Soll;;2.0;Detail;Summe aus 2 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;31
+2026;Planband;produkt;122401;Arbeitnehmer;SB Tierschutz/;9b;2025;Soll;;2.0;Detail;Summe aus 2 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;31
+2026;Planband;produkt;122401;Arbeitnehmer;SB Tierschutz/;9b;2025;Ist besetzt;2025-06-30;2.0;Detail;Summe aus 2 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;31
 2026;Planband;produkt;122401;Arbeitnehmer;SB Datenerfassung;7;2026;Soll;;1.0;Detail;;MSH_HH2026_T2;31
 2026;Planband;produkt;122401;Arbeitnehmer;SB Datenerfassung;7;2025;Soll;;1.0;Detail;;MSH_HH2026_T2;31
 2026;Planband;produkt;122401;Arbeitnehmer;SB Datenerfassung;7;2025;Ist besetzt;2025-06-30;1.0;Detail;;MSH_HH2026_T2;31
@@ -608,9 +608,9 @@ haushaltsjahr;fassung;ebene;schluessel;gruppe;funktion;bewertung;jahr;stellenart
 2026;Planband;produkt;122501;Arbeitnehmer;Systemadministrator;9a;2026;Soll;;1.0;Detail;;MSH_HH2026_T2;32
 2026;Planband;produkt;122501;Arbeitnehmer;Systemadministrator;9a;2025;Soll;;1.0;Detail;;MSH_HH2026_T2;32
 2026;Planband;produkt;122501;Arbeitnehmer;Systemadministrator;9a;2025;Ist besetzt;2025-06-30;1.0;Detail;;MSH_HH2026_T2;32
-2026;Planband;produkt;122501;Arbeitnehmer;SB allg.;9c;2026;Soll;;2.0;Detail;;MSH_HH2026_T2;32
-2026;Planband;produkt;122501;Arbeitnehmer;SB allg.;9c;2025;Soll;;2.0;Detail;;MSH_HH2026_T2;32
-2026;Planband;produkt;122501;Arbeitnehmer;SB allg.;9c;2025;Ist besetzt;2025-06-30;2.0;Detail;;MSH_HH2026_T2;32
+2026;Planband;produkt;122501;Arbeitnehmer;SB allg.;9c;2026;Soll;;2.0;Detail;Summe aus 2 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;32
+2026;Planband;produkt;122501;Arbeitnehmer;SB allg.;9c;2025;Soll;;2.0;Detail;Summe aus 2 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;32
+2026;Planband;produkt;122501;Arbeitnehmer;SB allg.;9c;2025;Ist besetzt;2025-06-30;2.0;Detail;Summe aus 2 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;32
 2026;Planband;produkt;122501;Beamte;SB;A8;2026;Soll;;1.0;Detail;;MSH_HH2026_T2;32
 2026;Planband;produkt;122501;Beamte;SB;A8;2025;Soll;;1.0;Detail;;MSH_HH2026_T2;32
 2026;Planband;produkt;122501;Beamte;SB;A8;2025;Ist besetzt;2025-06-30;1.0;Detail;;MSH_HH2026_T2;32
@@ -629,12 +629,12 @@ haushaltsjahr;fassung;ebene;schluessel;gruppe;funktion;bewertung;jahr;stellenart
 2026;Planband;produkt;122601;Beamte;SGL;A11;2026;Soll;;1.0;Detail;;MSH_HH2026_T2;32
 2026;Planband;produkt;122601;Beamte;SGL;A11;2025;Soll;;1.0;Detail;;MSH_HH2026_T2;32
 2026;Planband;produkt;122601;Beamte;SGL;A11;2025;Ist besetzt;2025-06-30;1.0;Detail;;MSH_HH2026_T2;32
-2026;Planband;produkt;122601;Beamte;SB;A9m.D.;2026;Soll;;3.0;Detail;;MSH_HH2026_T2;32
-2026;Planband;produkt;122601;Beamte;SB;A9m.D.;2025;Soll;;3.0;Detail;;MSH_HH2026_T2;32
-2026;Planband;produkt;122601;Beamte;SB;A9m.D.;2025;Ist besetzt;2025-06-30;2.925;Detail;;MSH_HH2026_T2;32
-2026;Planband;produkt;122601;Beamte;SB Führerscheinstelle;A7;2026;Soll;;2.0;Detail;;MSH_HH2026_T2;32
-2026;Planband;produkt;122601;Beamte;SB Führerscheinstelle;A7;2025;Soll;;2.0;Detail;;MSH_HH2026_T2;32
-2026;Planband;produkt;122601;Beamte;SB Führerscheinstelle;A7;2025;Ist besetzt;2025-06-30;2.0;Detail;;MSH_HH2026_T2;32
+2026;Planband;produkt;122601;Beamte;SB;A9m.D.;2026;Soll;;3.0;Detail;Summe aus 3 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;32
+2026;Planband;produkt;122601;Beamte;SB;A9m.D.;2025;Soll;;3.0;Detail;Summe aus 3 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;32
+2026;Planband;produkt;122601;Beamte;SB;A9m.D.;2025;Ist besetzt;2025-06-30;2.925;Detail;Summe aus 3 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;32
+2026;Planband;produkt;122601;Beamte;SB Führerscheinstelle;A7;2026;Soll;;2.0;Detail;Summe aus 2 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;32
+2026;Planband;produkt;122601;Beamte;SB Führerscheinstelle;A7;2025;Soll;;2.0;Detail;Summe aus 2 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;32
+2026;Planband;produkt;122601;Beamte;SB Führerscheinstelle;A7;2025;Ist besetzt;2025-06-30;2.0;Detail;Summe aus 2 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;32
 2026;Planband;produkt;122601;Arbeitnehmer;SB Führerscheinstelle;7;2026;Soll;;1.0;Detail;;MSH_HH2026_T2;32
 2026;Planband;produkt;122601;Arbeitnehmer;SB Führerscheinstelle;7;2025;Soll;;1.0;Detail;;MSH_HH2026_T2;32
 2026;Planband;produkt;122601;Arbeitnehmer;SB Führerscheinstelle;7;2025;Ist besetzt;2025-06-30;0.8974;Detail;;MSH_HH2026_T2;32
@@ -644,12 +644,12 @@ haushaltsjahr;fassung;ebene;schluessel;gruppe;funktion;bewertung;jahr;stellenart
 2026;Planband;produkt;122601;zusammen;;;2026;Soll;;8.0;Summe gedruckt;;MSH_HH2026_T2;32
 2026;Planband;produkt;122601;zusammen;;;2025;Soll;;8.0;Summe gedruckt;;MSH_HH2026_T2;32
 2026;Planband;produkt;122601;zusammen;;;2025;Ist besetzt;2025-06-30;7.8224;Summe gedruckt;;MSH_HH2026_T2;32
-2026;Planband;produkt;122602;Beamte;SB Zulassung;A7;2026;Soll;;3.0;Detail;;MSH_HH2026_T2;33
-2026;Planband;produkt;122602;Beamte;SB Zulassung;A7;2025;Soll;;3.0;Detail;;MSH_HH2026_T2;33
-2026;Planband;produkt;122602;Beamte;SB Zulassung;A7;2025;Ist besetzt;2025-06-30;2.75;Detail;;MSH_HH2026_T2;33
-2026;Planband;produkt;122602;Arbeitnehmer;SB Zulassung;6;2026;Soll;;8.0;Detail;;MSH_HH2026_T2;33
-2026;Planband;produkt;122602;Arbeitnehmer;SB Zulassung;6;2025;Soll;;8.0;Detail;;MSH_HH2026_T2;33
-2026;Planband;produkt;122602;Arbeitnehmer;SB Zulassung;6;2025;Ist besetzt;2025-06-30;7.8589;Detail;;MSH_HH2026_T2;33
+2026;Planband;produkt;122602;Beamte;SB Zulassung;A7;2026;Soll;;3.0;Detail;Summe aus 3 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;33
+2026;Planband;produkt;122602;Beamte;SB Zulassung;A7;2025;Soll;;3.0;Detail;Summe aus 3 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;33
+2026;Planband;produkt;122602;Beamte;SB Zulassung;A7;2025;Ist besetzt;2025-06-30;2.75;Detail;Summe aus 3 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;33
+2026;Planband;produkt;122602;Arbeitnehmer;SB Zulassung;6;2026;Soll;;8.0;Detail;Summe aus 8 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;33
+2026;Planband;produkt;122602;Arbeitnehmer;SB Zulassung;6;2025;Soll;;8.0;Detail;Summe aus 8 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;33
+2026;Planband;produkt;122602;Arbeitnehmer;SB Zulassung;6;2025;Ist besetzt;2025-06-30;7.8589;Detail;Summe aus 8 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;33
 2026;Planband;produkt;122602;Arbeitnehmer;SB KfZ-Zulassungsbehörde/;8;2026;Soll;;1.0;Detail;;MSH_HH2026_T2;33
 2026;Planband;produkt;122602;Arbeitnehmer;SB KfZ-Zulassungsbehörde/;8;2025;Soll;;1.0;Detail;;MSH_HH2026_T2;33
 2026;Planband;produkt;122602;Arbeitnehmer;SB KfZ-Zulassungsbehörde/;8;2025;Ist besetzt;2025-06-30;1.0;Detail;;MSH_HH2026_T2;33
@@ -665,9 +665,9 @@ haushaltsjahr;fassung;ebene;schluessel;gruppe;funktion;bewertung;jahr;stellenart
 2026;Planband;produkt;122701;Beamte;SB Standesamtsaufsicht;A10;2026;Soll;;1.0;Detail;;MSH_HH2026_T2;33
 2026;Planband;produkt;122701;Beamte;SB Standesamtsaufsicht;A10;2025;Soll;;1.0;Detail;;MSH_HH2026_T2;33
 2026;Planband;produkt;122701;Beamte;SB Standesamtsaufsicht;A10;2025;Ist besetzt;2025-06-30;1.0;Detail;;MSH_HH2026_T2;33
-2026;Planband;produkt;122701;Arbeitnehmer;SB;9b;2026;Soll;;2.0;Detail;;MSH_HH2026_T2;33
-2026;Planband;produkt;122701;Arbeitnehmer;SB;9b;2025;Soll;;2.0;Detail;;MSH_HH2026_T2;33
-2026;Planband;produkt;122701;Arbeitnehmer;SB;9b;2025;Ist besetzt;2025-06-30;2.0;Detail;;MSH_HH2026_T2;33
+2026;Planband;produkt;122701;Arbeitnehmer;SB;9b;2026;Soll;;2.0;Detail;Summe aus 2 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;33
+2026;Planband;produkt;122701;Arbeitnehmer;SB;9b;2025;Soll;;2.0;Detail;Summe aus 2 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;33
+2026;Planband;produkt;122701;Arbeitnehmer;SB;9b;2025;Ist besetzt;2025-06-30;2.0;Detail;Summe aus 2 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;33
 2026;Planband;produkt;122701;zusammen;;;2026;Soll;;3.0;Summe gedruckt;;MSH_HH2026_T2;34
 2026;Planband;produkt;122701;zusammen;;;2025;Soll;;3.0;Summe gedruckt;;MSH_HH2026_T2;34
 2026;Planband;produkt;122701;zusammen;;;2025;Ist besetzt;2025-06-30;3.0;Summe gedruckt;;MSH_HH2026_T2;34
@@ -683,15 +683,15 @@ haushaltsjahr;fassung;ebene;schluessel;gruppe;funktion;bewertung;jahr;stellenart
 2026;Planband;produkt;122801;Arbeitnehmer;SB Fachkräftegewinnung;9b;2026;Soll;;1.0;Detail;;MSH_HH2026_T2;34
 2026;Planband;produkt;122801;Arbeitnehmer;SB Fachkräftegewinnung;9b;2025;Soll;;0.0;Detail;;MSH_HH2026_T2;34
 2026;Planband;produkt;122801;Arbeitnehmer;SB Fachkräftegewinnung;9b;2025;Ist besetzt;2025-06-30;0.0;Detail;;MSH_HH2026_T2;34
-2026;Planband;produkt;122801;Beamte;SB asylrechtliche;A9;2026;Soll;;2.0;Detail;;MSH_HH2026_T2;34
-2026;Planband;produkt;122801;Beamte;SB asylrechtliche;A9;2025;Soll;;2.0;Detail;;MSH_HH2026_T2;34
-2026;Planband;produkt;122801;Beamte;SB asylrechtliche;A9;2025;Ist besetzt;2025-06-30;2.0;Detail;;MSH_HH2026_T2;34
+2026;Planband;produkt;122801;Beamte;SB asylrechtliche;A9;2026;Soll;;2.0;Detail;Summe aus 2 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;34
+2026;Planband;produkt;122801;Beamte;SB asylrechtliche;A9;2025;Soll;;2.0;Detail;Summe aus 2 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;34
+2026;Planband;produkt;122801;Beamte;SB asylrechtliche;A9;2025;Ist besetzt;2025-06-30;2.0;Detail;Summe aus 2 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;34
 2026;Planband;produkt;122801;Beamte;SB asylrechtliche;A8;2026;Soll;;1.0;Detail;;MSH_HH2026_T2;34
 2026;Planband;produkt;122801;Beamte;SB asylrechtliche;A8;2025;Soll;;1.0;Detail;;MSH_HH2026_T2;34
 2026;Planband;produkt;122801;Beamte;SB asylrechtliche;A8;2025;Ist besetzt;2025-06-30;1.0;Detail;;MSH_HH2026_T2;34
-2026;Planband;produkt;122801;Arbeitnehmer;SB Ausländerangelegenheiten;9b;2026;Soll;;2.0;Detail;;MSH_HH2026_T2;34
-2026;Planband;produkt;122801;Arbeitnehmer;SB Ausländerangelegenheiten;9b;2025;Soll;;2.0;Detail;;MSH_HH2026_T2;34
-2026;Planband;produkt;122801;Arbeitnehmer;SB Ausländerangelegenheiten;9b;2025;Ist besetzt;2025-06-30;2.0;Detail;;MSH_HH2026_T2;34
+2026;Planband;produkt;122801;Arbeitnehmer;SB Ausländerangelegenheiten;9b;2026;Soll;;2.0;Detail;Summe aus 2 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;34
+2026;Planband;produkt;122801;Arbeitnehmer;SB Ausländerangelegenheiten;9b;2025;Soll;;2.0;Detail;Summe aus 2 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;34
+2026;Planband;produkt;122801;Arbeitnehmer;SB Ausländerangelegenheiten;9b;2025;Ist besetzt;2025-06-30;2.0;Detail;Summe aus 2 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;34
 2026;Planband;produkt;122801;Arbeitnehmer;SB asylrechtliche;9b;2026;Soll;;1.0;Detail;;MSH_HH2026_T2;34
 2026;Planband;produkt;122801;Arbeitnehmer;SB asylrechtliche;9b;2025;Soll;;1.0;Detail;;MSH_HH2026_T2;34
 2026;Planband;produkt;122801;Arbeitnehmer;SB asylrechtliche;9b;2025;Ist besetzt;2025-06-30;1.0;Detail;;MSH_HH2026_T2;34
@@ -713,12 +713,12 @@ haushaltsjahr;fassung;ebene;schluessel;gruppe;funktion;bewertung;jahr;stellenart
 2026;Planband;produkt;126201;Arbeitnehmer;SB abwehrender;9c;2026;Soll;;1.0;Detail;;MSH_HH2026_T2;34
 2026;Planband;produkt;126201;Arbeitnehmer;SB abwehrender;9c;2025;Soll;;0.0;Detail;;MSH_HH2026_T2;34
 2026;Planband;produkt;126201;Arbeitnehmer;SB abwehrender;9c;2025;Ist besetzt;2025-06-30;0.0;Detail;;MSH_HH2026_T2;34
-2026;Planband;produkt;126201;Arbeitnehmer;Disponent Einsatzleitstelle;9a;2026;Soll;;12.0;Detail;;MSH_HH2026_T2;35
-2026;Planband;produkt;126201;Arbeitnehmer;Disponent Einsatzleitstelle;9a;2025;Soll;;12.0;Detail;;MSH_HH2026_T2;35
-2026;Planband;produkt;126201;Arbeitnehmer;Disponent Einsatzleitstelle;9a;2025;Ist besetzt;2025-06-30;12.0;Detail;;MSH_HH2026_T2;35
-2026;Planband;produkt;126201;Arbeitnehmer;Dienstgruppenleiter;9b;2026;Soll;;7.0;Detail;;MSH_HH2026_T2;35
-2026;Planband;produkt;126201;Arbeitnehmer;Dienstgruppenleiter;9b;2025;Soll;;7.0;Detail;;MSH_HH2026_T2;35
-2026;Planband;produkt;126201;Arbeitnehmer;Dienstgruppenleiter;9b;2025;Ist besetzt;2025-06-30;7.0;Detail;;MSH_HH2026_T2;35
+2026;Planband;produkt;126201;Arbeitnehmer;Disponent Einsatzleitstelle;9a;2026;Soll;;12.0;Detail;Summe aus 12 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;35
+2026;Planband;produkt;126201;Arbeitnehmer;Disponent Einsatzleitstelle;9a;2025;Soll;;12.0;Detail;Summe aus 12 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;35
+2026;Planband;produkt;126201;Arbeitnehmer;Disponent Einsatzleitstelle;9a;2025;Ist besetzt;2025-06-30;12.0;Detail;Summe aus 12 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;35
+2026;Planband;produkt;126201;Arbeitnehmer;Dienstgruppenleiter;9b;2026;Soll;;7.0;Detail;Summe aus 7 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;35
+2026;Planband;produkt;126201;Arbeitnehmer;Dienstgruppenleiter;9b;2025;Soll;;7.0;Detail;Summe aus 7 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;35
+2026;Planband;produkt;126201;Arbeitnehmer;Dienstgruppenleiter;9b;2025;Ist besetzt;2025-06-30;7.0;Detail;Summe aus 7 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;35
 2026;Planband;produkt;126201;Beamte;Brandschutzprüfer;A11;2026;Soll;;1.0;Detail;;MSH_HH2026_T2;35
 2026;Planband;produkt;126201;Beamte;Brandschutzprüfer;A11;2025;Soll;;1.0;Detail;;MSH_HH2026_T2;35
 2026;Planband;produkt;126201;Beamte;Brandschutzprüfer;A11;2025;Ist besetzt;2025-06-30;1.0;Detail;;MSH_HH2026_T2;35
@@ -737,9 +737,9 @@ haushaltsjahr;fassung;ebene;schluessel;gruppe;funktion;bewertung;jahr;stellenart
 2026;Planband;produkt;126201;Arbeitnehmer;SB FTZ;9a;2026;Soll;;1.0;Detail;;MSH_HH2026_T2;35
 2026;Planband;produkt;126201;Arbeitnehmer;SB FTZ;9a;2025;Soll;;1.0;Detail;;MSH_HH2026_T2;35
 2026;Planband;produkt;126201;Arbeitnehmer;SB FTZ;9a;2025;Ist besetzt;2025-06-30;1.0;Detail;;MSH_HH2026_T2;35
-2026;Planband;produkt;126201;Arbeitnehmer;SB FTZ;6;2026;Soll;;4.0;Detail;;MSH_HH2026_T2;35
-2026;Planband;produkt;126201;Arbeitnehmer;SB FTZ;6;2025;Soll;;4.0;Detail;;MSH_HH2026_T2;35
-2026;Planband;produkt;126201;Arbeitnehmer;SB FTZ;6;2025;Ist besetzt;2025-06-30;4.0;Detail;;MSH_HH2026_T2;35
+2026;Planband;produkt;126201;Arbeitnehmer;SB FTZ;6;2026;Soll;;4.0;Detail;Summe aus 4 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;35
+2026;Planband;produkt;126201;Arbeitnehmer;SB FTZ;6;2025;Soll;;4.0;Detail;Summe aus 4 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;35
+2026;Planband;produkt;126201;Arbeitnehmer;SB FTZ;6;2025;Ist besetzt;2025-06-30;4.0;Detail;Summe aus 4 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;35
 2026;Planband;produkt;126201;Arbeitnehmer;MA Digitalfunk;9a;2026;Soll;;1.0;Detail;;MSH_HH2026_T2;36
 2026;Planband;produkt;126201;Arbeitnehmer;MA Digitalfunk;9a;2025;Soll;;1.0;Detail;;MSH_HH2026_T2;36
 2026;Planband;produkt;126201;Arbeitnehmer;MA Digitalfunk;9a;2025;Ist besetzt;2025-06-30;1.0;Detail;;MSH_HH2026_T2;36
@@ -755,39 +755,39 @@ haushaltsjahr;fassung;ebene;schluessel;gruppe;funktion;bewertung;jahr;stellenart
 2026;Planband;produkt;128101;Beamte;SGL Katastrophenschutz;A11;2026;Soll;;1.0;Detail;;MSH_HH2026_T2;36
 2026;Planband;produkt;128101;Beamte;SGL Katastrophenschutz;A11;2025;Soll;;0.0;Detail;;MSH_HH2026_T2;36
 2026;Planband;produkt;128101;Beamte;SGL Katastrophenschutz;A11;2025;Ist besetzt;2025-06-30;0.0;Detail;;MSH_HH2026_T2;36
-2026;Planband;produkt;128101;Arbeitnehmer;SB Katastrophenschutz;9a;2026;Soll;;2.0;Detail;;MSH_HH2026_T2;36
-2026;Planband;produkt;128101;Arbeitnehmer;SB Katastrophenschutz;9a;2025;Soll;;2.0;Detail;;MSH_HH2026_T2;36
-2026;Planband;produkt;128101;Arbeitnehmer;SB Katastrophenschutz;9a;2025;Ist besetzt;2025-06-30;2.0;Detail;;MSH_HH2026_T2;36
+2026;Planband;produkt;128101;Arbeitnehmer;SB Katastrophenschutz;9a;2026;Soll;;2.0;Detail;Summe aus 2 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;36
+2026;Planband;produkt;128101;Arbeitnehmer;SB Katastrophenschutz;9a;2025;Soll;;2.0;Detail;Summe aus 2 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;36
+2026;Planband;produkt;128101;Arbeitnehmer;SB Katastrophenschutz;9a;2025;Ist besetzt;2025-06-30;2.0;Detail;Summe aus 2 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;36
 2026;Planband;produkt;128101;Beamte;SB Katastrophenschutz;A10;2026;Soll;;1.0;Detail;;MSH_HH2026_T2;36
 2026;Planband;produkt;128101;Beamte;SB Katastrophenschutz;A10;2025;Soll;;1.0;Detail;;MSH_HH2026_T2;36
 2026;Planband;produkt;128101;Beamte;SB Katastrophenschutz;A10;2025;Ist besetzt;2025-06-30;1.0;Detail;;MSH_HH2026_T2;36
 2026;Planband;produkt;128101;zusammen;;;2026;Soll;;6.0;Summe gedruckt;;MSH_HH2026_T2;36
 2026;Planband;produkt;128101;zusammen;;;2025;Soll;;4.0;Summe gedruckt;;MSH_HH2026_T2;36
 2026;Planband;produkt;128101;zusammen;;;2025;Ist besetzt;2025-06-30;4.0;Summe gedruckt;;MSH_HH2026_T2;36
-2026;Planband;produkt;216101;Arbeitnehmer;Schulsachbearbeiterin;5;2026;Soll;;2.35;Detail;;MSH_HH2026_T2;36
-2026;Planband;produkt;216101;Arbeitnehmer;Schulsachbearbeiterin;5;2025;Soll;;2.45;Detail;;MSH_HH2026_T2;36
-2026;Planband;produkt;216101;Arbeitnehmer;Schulsachbearbeiterin;5;2025;Ist besetzt;2025-06-30;2.45;Detail;;MSH_HH2026_T2;36
-2026;Planband;produkt;216101;Arbeitnehmer;Schulsekretärin;5;2026;Soll;;4.425;Detail;;MSH_HH2026_T2;36
-2026;Planband;produkt;216101;Arbeitnehmer;Schulsekretärin;5;2025;Soll;;4.425;Detail;;MSH_HH2026_T2;36
-2026;Planband;produkt;216101;Arbeitnehmer;Schulsekretärin;5;2025;Ist besetzt;2025-06-30;4.425;Detail;;MSH_HH2026_T2;36
-2026;Planband;produkt;216101;Arbeitnehmer;Schulsachbearbeiterin;6;2026;Soll;;1.625;Detail;;MSH_HH2026_T2;36
-2026;Planband;produkt;216101;Arbeitnehmer;Schulsachbearbeiterin;6;2025;Soll;;1.625;Detail;;MSH_HH2026_T2;36
-2026;Planband;produkt;216101;Arbeitnehmer;Schulsachbearbeiterin;6;2025;Ist besetzt;2025-06-30;1.625;Detail;;MSH_HH2026_T2;36
+2026;Planband;produkt;216101;Arbeitnehmer;Schulsachbearbeiterin;5;2026;Soll;;2.35;Detail;Summe aus 4 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;36
+2026;Planband;produkt;216101;Arbeitnehmer;Schulsachbearbeiterin;5;2025;Soll;;2.45;Detail;Summe aus 4 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;36
+2026;Planband;produkt;216101;Arbeitnehmer;Schulsachbearbeiterin;5;2025;Ist besetzt;2025-06-30;2.45;Detail;Summe aus 4 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;36
+2026;Planband;produkt;216101;Arbeitnehmer;Schulsekretärin;5;2026;Soll;;4.425;Detail;Summe aus 5 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;36
+2026;Planband;produkt;216101;Arbeitnehmer;Schulsekretärin;5;2025;Soll;;4.425;Detail;Summe aus 5 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;36
+2026;Planband;produkt;216101;Arbeitnehmer;Schulsekretärin;5;2025;Ist besetzt;2025-06-30;4.425;Detail;Summe aus 5 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;36
+2026;Planband;produkt;216101;Arbeitnehmer;Schulsachbearbeiterin;6;2026;Soll;;1.625;Detail;Summe aus 2 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;36
+2026;Planband;produkt;216101;Arbeitnehmer;Schulsachbearbeiterin;6;2025;Soll;;1.625;Detail;Summe aus 2 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;36
+2026;Planband;produkt;216101;Arbeitnehmer;Schulsachbearbeiterin;6;2025;Ist besetzt;2025-06-30;1.625;Detail;Summe aus 2 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;36
 2026;Planband;produkt;216101;zusammen;;;2026;Soll;;8.4;Summe gedruckt;;MSH_HH2026_T2;37
 2026;Planband;produkt;216101;zusammen;;;2025;Soll;;8.5;Summe gedruckt;;MSH_HH2026_T2;37
 2026;Planband;produkt;216101;zusammen;;;2025;Ist besetzt;2025-06-30;8.5;Summe gedruckt;;MSH_HH2026_T2;37
-2026;Planband;produkt;217101;Arbeitnehmer;Schulsachbearbeiterin;5;2026;Soll;;3.725;Detail;;MSH_HH2026_T2;37
-2026;Planband;produkt;217101;Arbeitnehmer;Schulsachbearbeiterin;5;2025;Soll;;3.725;Detail;;MSH_HH2026_T2;37
-2026;Planband;produkt;217101;Arbeitnehmer;Schulsachbearbeiterin;5;2025;Ist besetzt;2025-06-30;3.675;Detail;;MSH_HH2026_T2;37
-2026;Planband;produkt;217101;Arbeitnehmer;Schulsekretärin;5;2026;Soll;;2.25;Detail;;MSH_HH2026_T2;37
-2026;Planband;produkt;217101;Arbeitnehmer;Schulsekretärin;5;2025;Soll;;2.25;Detail;;MSH_HH2026_T2;37
-2026;Planband;produkt;217101;Arbeitnehmer;Schulsekretärin;5;2025;Ist besetzt;2025-06-30;2.25;Detail;;MSH_HH2026_T2;37
+2026;Planband;produkt;217101;Arbeitnehmer;Schulsachbearbeiterin;5;2026;Soll;;3.725;Detail;Summe aus 4 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;37
+2026;Planband;produkt;217101;Arbeitnehmer;Schulsachbearbeiterin;5;2025;Soll;;3.725;Detail;Summe aus 4 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;37
+2026;Planband;produkt;217101;Arbeitnehmer;Schulsachbearbeiterin;5;2025;Ist besetzt;2025-06-30;3.675;Detail;Summe aus 4 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;37
+2026;Planband;produkt;217101;Arbeitnehmer;Schulsekretärin;5;2026;Soll;;2.25;Detail;Summe aus 3 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;37
+2026;Planband;produkt;217101;Arbeitnehmer;Schulsekretärin;5;2025;Soll;;2.25;Detail;Summe aus 3 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;37
+2026;Planband;produkt;217101;Arbeitnehmer;Schulsekretärin;5;2025;Ist besetzt;2025-06-30;2.25;Detail;Summe aus 3 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;37
 2026;Planband;produkt;217101;zusammen;;;2026;Soll;;5.975;Summe gedruckt;;MSH_HH2026_T2;37
 2026;Planband;produkt;217101;zusammen;;;2025;Soll;;5.975;Summe gedruckt;;MSH_HH2026_T2;37
 2026;Planband;produkt;217101;zusammen;;;2025;Ist besetzt;2025-06-30;5.925;Summe gedruckt;;MSH_HH2026_T2;37
-2026;Planband;produkt;221101;Arbeitnehmer;Schulsachbearbeiterin;5;2026;Soll;;2.275;Detail;;MSH_HH2026_T2;37
-2026;Planband;produkt;221101;Arbeitnehmer;Schulsachbearbeiterin;5;2025;Soll;;2.275;Detail;;MSH_HH2026_T2;37
-2026;Planband;produkt;221101;Arbeitnehmer;Schulsachbearbeiterin;5;2025;Ist besetzt;2025-06-30;2.275;Detail;;MSH_HH2026_T2;37
+2026;Planband;produkt;221101;Arbeitnehmer;Schulsachbearbeiterin;5;2026;Soll;;2.275;Detail;Summe aus 4 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;37
+2026;Planband;produkt;221101;Arbeitnehmer;Schulsachbearbeiterin;5;2025;Soll;;2.275;Detail;Summe aus 4 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;37
+2026;Planband;produkt;221101;Arbeitnehmer;Schulsachbearbeiterin;5;2025;Ist besetzt;2025-06-30;2.275;Detail;Summe aus 4 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;37
 2026;Planband;produkt;221101;Arbeitnehmer;Funktion im Druck versetzt;5;2026;Soll;;0.775;Detail;;MSH_HH2026_T2;37
 2026;Planband;produkt;221101;Arbeitnehmer;Funktion im Druck versetzt;5;2025;Soll;;0.775;Detail;;MSH_HH2026_T2;37
 2026;Planband;produkt;221101;Arbeitnehmer;Funktion im Druck versetzt;5;2025;Ist besetzt;2025-06-30;0.775;Detail;;MSH_HH2026_T2;37
@@ -797,9 +797,9 @@ haushaltsjahr;fassung;ebene;schluessel;gruppe;funktion;bewertung;jahr;stellenart
 2026;Planband;produkt;221101;zusammen;;;2026;Soll;;3.675;Summe gedruckt;;MSH_HH2026_T2;38
 2026;Planband;produkt;221101;zusammen;;;2025;Soll;;3.675;Summe gedruckt;;MSH_HH2026_T2;38
 2026;Planband;produkt;221101;zusammen;;;2025;Ist besetzt;2025-06-30;3.675;Summe gedruckt;;MSH_HH2026_T2;38
-2026;Planband;produkt;231101;Arbeitnehmer;Schulsekretärin;5;2026;Soll;;4.025;Detail;;MSH_HH2026_T2;38
-2026;Planband;produkt;231101;Arbeitnehmer;Schulsekretärin;5;2025;Soll;;4.025;Detail;;MSH_HH2026_T2;38
-2026;Planband;produkt;231101;Arbeitnehmer;Schulsekretärin;5;2025;Ist besetzt;2025-06-30;4.15;Detail;;MSH_HH2026_T2;38
+2026;Planband;produkt;231101;Arbeitnehmer;Schulsekretärin;5;2026;Soll;;4.025;Detail;Summe aus 5 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;38
+2026;Planband;produkt;231101;Arbeitnehmer;Schulsekretärin;5;2025;Soll;;4.025;Detail;Summe aus 5 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;38
+2026;Planband;produkt;231101;Arbeitnehmer;Schulsekretärin;5;2025;Ist besetzt;2025-06-30;4.15;Detail;Summe aus 5 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;38
 2026;Planband;produkt;231101;Arbeitnehmer;SB Haushalt;5;2026;Soll;;1.0;Detail;;MSH_HH2026_T2;38
 2026;Planband;produkt;231101;Arbeitnehmer;SB Haushalt;5;2025;Soll;;1.0;Detail;;MSH_HH2026_T2;38
 2026;Planband;produkt;231101;Arbeitnehmer;SB Haushalt;5;2025;Ist besetzt;2025-06-30;1.0;Detail;;MSH_HH2026_T2;38
@@ -809,18 +809,18 @@ haushaltsjahr;fassung;ebene;schluessel;gruppe;funktion;bewertung;jahr;stellenart
 2026;Planband;produkt;231101;zusammen;;;2026;Soll;;6.025;Summe gedruckt;;MSH_HH2026_T2;38
 2026;Planband;produkt;231101;zusammen;;;2025;Soll;;6.025;Summe gedruckt;;MSH_HH2026_T2;38
 2026;Planband;produkt;231101;zusammen;;;2025;Ist besetzt;2025-06-30;6.15;Summe gedruckt;;MSH_HH2026_T2;38
-2026;Planband;produkt;241101;Arbeitnehmer;SB;9a;2026;Soll;;2.875;Detail;;MSH_HH2026_T2;38
-2026;Planband;produkt;241101;Arbeitnehmer;SB;9a;2025;Soll;;2.875;Detail;;MSH_HH2026_T2;38
-2026;Planband;produkt;241101;Arbeitnehmer;SB;9a;2025;Ist besetzt;2025-06-30;2.875;Detail;;MSH_HH2026_T2;38
+2026;Planband;produkt;241101;Arbeitnehmer;SB;9a;2026;Soll;;2.875;Detail;Summe aus 3 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;38
+2026;Planband;produkt;241101;Arbeitnehmer;SB;9a;2025;Soll;;2.875;Detail;Summe aus 3 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;38
+2026;Planband;produkt;241101;Arbeitnehmer;SB;9a;2025;Ist besetzt;2025-06-30;2.875;Detail;Summe aus 3 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;38
 2026;Planband;produkt;241101;Arbeitnehmer;SB Schülerbeförderung;6;2026;Soll;;1.0;Detail;;MSH_HH2026_T2;38
 2026;Planband;produkt;241101;Arbeitnehmer;SB Schülerbeförderung;6;2025;Soll;;1.0;Detail;;MSH_HH2026_T2;38
 2026;Planband;produkt;241101;Arbeitnehmer;SB Schülerbeförderung;6;2025;Ist besetzt;2025-06-30;1.0;Detail;;MSH_HH2026_T2;38
 2026;Planband;produkt;241101;zusammen;;;2026;Soll;;3.875;Summe gedruckt;;MSH_HH2026_T2;38
 2026;Planband;produkt;241101;zusammen;;;2025;Soll;;3.875;Summe gedruckt;;MSH_HH2026_T2;38
 2026;Planband;produkt;241101;zusammen;;;2025;Ist besetzt;2025-06-30;3.875;Summe gedruckt;;MSH_HH2026_T2;38
-2026;Planband;produkt;242101;Arbeitnehmer;SB BAföG;9a;2026;Soll;;3.0;Detail;;MSH_HH2026_T2;39
-2026;Planband;produkt;242101;Arbeitnehmer;SB BAföG;9a;2025;Soll;;3.0;Detail;;MSH_HH2026_T2;39
-2026;Planband;produkt;242101;Arbeitnehmer;SB BAföG;9a;2025;Ist besetzt;2025-06-30;3.0;Detail;;MSH_HH2026_T2;39
+2026;Planband;produkt;242101;Arbeitnehmer;SB BAföG;9a;2026;Soll;;3.0;Detail;Summe aus 3 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;39
+2026;Planband;produkt;242101;Arbeitnehmer;SB BAföG;9a;2025;Soll;;3.0;Detail;Summe aus 3 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;39
+2026;Planband;produkt;242101;Arbeitnehmer;SB BAföG;9a;2025;Ist besetzt;2025-06-30;3.0;Detail;Summe aus 3 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;39
 2026;Planband;produkt;242101;zusammen;;;2026;Soll;;3.0;Summe gedruckt;;MSH_HH2026_T2;39
 2026;Planband;produkt;242101;zusammen;;;2025;Soll;;3.0;Summe gedruckt;;MSH_HH2026_T2;39
 2026;Planband;produkt;242101;zusammen;;;2025;Ist besetzt;2025-06-30;3.0;Summe gedruckt;;MSH_HH2026_T2;39
@@ -860,15 +860,15 @@ haushaltsjahr;fassung;ebene;schluessel;gruppe;funktion;bewertung;jahr;stellenart
 2026;Planband;produkt;243101;Arbeitnehmer;Leiter Archiv/-in RMZ;9c;2026;Soll;;0.0;Detail;;MSH_HH2026_T2;39
 2026;Planband;produkt;243101;Arbeitnehmer;Leiter Archiv/-in RMZ;9c;2025;Soll;;1.0;Detail;;MSH_HH2026_T2;39
 2026;Planband;produkt;243101;Arbeitnehmer;Leiter Archiv/-in RMZ;9c;2025;Ist besetzt;2025-06-30;0.0;Detail;;MSH_HH2026_T2;39
-2026;Planband;produkt;243101;Arbeitnehmer;MA RMZ;3;2026;Soll;;1.575;Detail;;MSH_HH2026_T2;39
-2026;Planband;produkt;243101;Arbeitnehmer;MA RMZ;3;2025;Soll;;1.575;Detail;;MSH_HH2026_T2;39
-2026;Planband;produkt;243101;Arbeitnehmer;MA RMZ;3;2025;Ist besetzt;2025-06-30;1.575;Detail;;MSH_HH2026_T2;39
+2026;Planband;produkt;243101;Arbeitnehmer;MA RMZ;3;2026;Soll;;1.575;Detail;Summe aus 2 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;39
+2026;Planband;produkt;243101;Arbeitnehmer;MA RMZ;3;2025;Soll;;1.575;Detail;Summe aus 2 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;39
+2026;Planband;produkt;243101;Arbeitnehmer;MA RMZ;3;2025;Ist besetzt;2025-06-30;1.575;Detail;Summe aus 2 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;39
 2026;Planband;produkt;243101;Arbeitnehmer;SB Anwenderbetreuung Schulen;9b;2026;Soll;;1.0;Detail;;MSH_HH2026_T2;39
 2026;Planband;produkt;243101;Arbeitnehmer;SB Anwenderbetreuung Schulen;9b;2025;Soll;;1.0;Detail;;MSH_HH2026_T2;39
 2026;Planband;produkt;243101;Arbeitnehmer;SB Anwenderbetreuung Schulen;9b;2025;Ist besetzt;2025-06-30;1.0;Detail;;MSH_HH2026_T2;39
-2026;Planband;produkt;243101;Arbeitnehmer;Netzwerkadministrator Schulen;9a;2026;Soll;;3.0;Detail;;MSH_HH2026_T2;39
-2026;Planband;produkt;243101;Arbeitnehmer;Netzwerkadministrator Schulen;9a;2025;Soll;;4.0;Detail;;MSH_HH2026_T2;39
-2026;Planband;produkt;243101;Arbeitnehmer;Netzwerkadministrator Schulen;9a;2025;Ist besetzt;2025-06-30;4.0;Detail;;MSH_HH2026_T2;39
+2026;Planband;produkt;243101;Arbeitnehmer;Netzwerkadministrator Schulen;9a;2026;Soll;;3.0;Detail;Summe aus 4 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;39
+2026;Planband;produkt;243101;Arbeitnehmer;Netzwerkadministrator Schulen;9a;2025;Soll;;4.0;Detail;Summe aus 4 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;39
+2026;Planband;produkt;243101;Arbeitnehmer;Netzwerkadministrator Schulen;9a;2025;Ist besetzt;2025-06-30;4.0;Detail;Summe aus 4 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;39
 2026;Planband;produkt;243101;Arbeitnehmer;SB RMZ;7;2026;Soll;;1.0;Detail;;MSH_HH2026_T2;40
 2026;Planband;produkt;243101;Arbeitnehmer;SB RMZ;7;2025;Soll;;1.0;Detail;;MSH_HH2026_T2;40
 2026;Planband;produkt;243101;Arbeitnehmer;SB RMZ;7;2025;Ist besetzt;2025-06-30;1.0;Detail;;MSH_HH2026_T2;40
@@ -890,21 +890,21 @@ haushaltsjahr;fassung;ebene;schluessel;gruppe;funktion;bewertung;jahr;stellenart
 2026;Planband;produkt;263101;Arbeitnehmer;stellvertr. Leiter;10;2026;Soll;;1.0;Detail;;MSH_HH2026_T2;40
 2026;Planband;produkt;263101;Arbeitnehmer;stellvertr. Leiter;10;2025;Soll;;1.0;Detail;;MSH_HH2026_T2;40
 2026;Planband;produkt;263101;Arbeitnehmer;stellvertr. Leiter;10;2025;Ist besetzt;2025-06-30;1.0;Detail;;MSH_HH2026_T2;40
-2026;Planband;produkt;263101;Arbeitnehmer;SB Haushalt;6;2026;Soll;;2.0;Detail;;MSH_HH2026_T2;40
-2026;Planband;produkt;263101;Arbeitnehmer;SB Haushalt;6;2025;Soll;;2.0;Detail;;MSH_HH2026_T2;40
-2026;Planband;produkt;263101;Arbeitnehmer;SB Haushalt;6;2025;Ist besetzt;2025-06-30;2.0;Detail;;MSH_HH2026_T2;40
-2026;Planband;produkt;263101;Arbeitnehmer;Musikpädagoge;9b;2026;Soll;;4.0;Detail;;MSH_HH2026_T2;40
-2026;Planband;produkt;263101;Arbeitnehmer;Musikpädagoge;9b;2025;Soll;;4.0;Detail;;MSH_HH2026_T2;40
-2026;Planband;produkt;263101;Arbeitnehmer;Musikpädagoge;9b;2025;Ist besetzt;2025-06-30;4.0;Detail;;MSH_HH2026_T2;40
-2026;Planband;produkt;263101;Arbeitnehmer;Musikpädagogin;9b;2026;Soll;;2.9;Detail;;MSH_HH2026_T2;40
-2026;Planband;produkt;263101;Arbeitnehmer;Musikpädagogin;9b;2025;Soll;;3.4;Detail;;MSH_HH2026_T2;40
-2026;Planband;produkt;263101;Arbeitnehmer;Musikpädagogin;9b;2025;Ist besetzt;2025-06-30;2.9;Detail;;MSH_HH2026_T2;40
+2026;Planband;produkt;263101;Arbeitnehmer;SB Haushalt;6;2026;Soll;;2.0;Detail;Summe aus 2 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;40
+2026;Planband;produkt;263101;Arbeitnehmer;SB Haushalt;6;2025;Soll;;2.0;Detail;Summe aus 2 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;40
+2026;Planband;produkt;263101;Arbeitnehmer;SB Haushalt;6;2025;Ist besetzt;2025-06-30;2.0;Detail;Summe aus 2 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;40
+2026;Planband;produkt;263101;Arbeitnehmer;Musikpädagoge;9b;2026;Soll;;4.0;Detail;Summe aus 4 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;40
+2026;Planband;produkt;263101;Arbeitnehmer;Musikpädagoge;9b;2025;Soll;;4.0;Detail;Summe aus 4 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;40
+2026;Planband;produkt;263101;Arbeitnehmer;Musikpädagoge;9b;2025;Ist besetzt;2025-06-30;4.0;Detail;Summe aus 4 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;40
+2026;Planband;produkt;263101;Arbeitnehmer;Musikpädagogin;9b;2026;Soll;;2.9;Detail;Summe aus 4 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;40
+2026;Planband;produkt;263101;Arbeitnehmer;Musikpädagogin;9b;2025;Soll;;3.4;Detail;Summe aus 4 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;40
+2026;Planband;produkt;263101;Arbeitnehmer;Musikpädagogin;9b;2025;Ist besetzt;2025-06-30;2.9;Detail;Summe aus 4 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;40
 2026;Planband;produkt;263101;Arbeitnehmer;Musikschullehrerin;9b;2026;Soll;;0.633;Detail;;MSH_HH2026_T2;40
 2026;Planband;produkt;263101;Arbeitnehmer;Musikschullehrerin;9b;2025;Soll;;0.633;Detail;;MSH_HH2026_T2;40
 2026;Planband;produkt;263101;Arbeitnehmer;Musikschullehrerin;9b;2025;Ist besetzt;2025-06-30;0.633;Detail;;MSH_HH2026_T2;40
-2026;Planband;produkt;263101;Arbeitnehmer;Musikschullehrer;9b;2026;Soll;;3.567;Detail;;MSH_HH2026_T2;40
-2026;Planband;produkt;263101;Arbeitnehmer;Musikschullehrer;9b;2025;Soll;;3.317;Detail;;MSH_HH2026_T2;40
-2026;Planband;produkt;263101;Arbeitnehmer;Musikschullehrer;9b;2025;Ist besetzt;2025-06-30;3.788;Detail;;MSH_HH2026_T2;40
+2026;Planband;produkt;263101;Arbeitnehmer;Musikschullehrer;9b;2026;Soll;;3.567;Detail;Summe aus 5 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;40
+2026;Planband;produkt;263101;Arbeitnehmer;Musikschullehrer;9b;2025;Soll;;3.317;Detail;Summe aus 5 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;40
+2026;Planband;produkt;263101;Arbeitnehmer;Musikschullehrer;9b;2025;Ist besetzt;2025-06-30;3.788;Detail;Summe aus 5 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;40
 2026;Planband;produkt;263101;Arbeitnehmer;Musikschulpädagoge/-in;9b;2026;Soll;;0.5;Detail;;MSH_HH2026_T2;40
 2026;Planband;produkt;263101;Arbeitnehmer;Musikschulpädagoge/-in;9b;2025;Soll;;0.0;Detail;;MSH_HH2026_T2;40
 2026;Planband;produkt;263101;Arbeitnehmer;Musikschulpädagoge/-in;9b;2025;Ist besetzt;2025-06-30;0.0;Detail;;MSH_HH2026_T2;40
@@ -935,12 +935,12 @@ haushaltsjahr;fassung;ebene;schluessel;gruppe;funktion;bewertung;jahr;stellenart
 2026;Planband;produkt;311202;Arbeitnehmer;Teamleiterin Hilfe zur Pflege;9c;2026;Soll;;1.0;Detail;;MSH_HH2026_T2;41
 2026;Planband;produkt;311202;Arbeitnehmer;Teamleiterin Hilfe zur Pflege;9c;2025;Soll;;1.0;Detail;;MSH_HH2026_T2;41
 2026;Planband;produkt;311202;Arbeitnehmer;Teamleiterin Hilfe zur Pflege;9c;2025;Ist besetzt;2025-06-30;1.0;Detail;;MSH_HH2026_T2;41
-2026;Planband;produkt;311202;Arbeitnehmer;SB Hilfe zur Pflege;9a;2026;Soll;;6.0;Detail;;MSH_HH2026_T2;41
-2026;Planband;produkt;311202;Arbeitnehmer;SB Hilfe zur Pflege;9a;2025;Soll;;6.0;Detail;;MSH_HH2026_T2;41
-2026;Planband;produkt;311202;Arbeitnehmer;SB Hilfe zur Pflege;9a;2025;Ist besetzt;2025-06-30;6.0;Detail;;MSH_HH2026_T2;41
-2026;Planband;produkt;311202;Beamte;SB Hilfe zur Pflege;A8;2026;Soll;;2.0;Detail;;MSH_HH2026_T2;41
-2026;Planband;produkt;311202;Beamte;SB Hilfe zur Pflege;A8;2025;Soll;;2.0;Detail;;MSH_HH2026_T2;41
-2026;Planband;produkt;311202;Beamte;SB Hilfe zur Pflege;A8;2025;Ist besetzt;2025-06-30;2.0;Detail;;MSH_HH2026_T2;41
+2026;Planband;produkt;311202;Arbeitnehmer;SB Hilfe zur Pflege;9a;2026;Soll;;6.0;Detail;Summe aus 6 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;41
+2026;Planband;produkt;311202;Arbeitnehmer;SB Hilfe zur Pflege;9a;2025;Soll;;6.0;Detail;Summe aus 6 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;41
+2026;Planband;produkt;311202;Arbeitnehmer;SB Hilfe zur Pflege;9a;2025;Ist besetzt;2025-06-30;6.0;Detail;Summe aus 6 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;41
+2026;Planband;produkt;311202;Beamte;SB Hilfe zur Pflege;A8;2026;Soll;;2.0;Detail;Summe aus 2 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;41
+2026;Planband;produkt;311202;Beamte;SB Hilfe zur Pflege;A8;2025;Soll;;2.0;Detail;Summe aus 2 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;41
+2026;Planband;produkt;311202;Beamte;SB Hilfe zur Pflege;A8;2025;Ist besetzt;2025-06-30;2.0;Detail;Summe aus 2 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;41
 2026;Planband;produkt;311202;zusammen;;;2026;Soll;;9.0;Summe gedruckt;;MSH_HH2026_T2;41
 2026;Planband;produkt;311202;zusammen;;;2025;Soll;;9.0;Summe gedruckt;;MSH_HH2026_T2;41
 2026;Planband;produkt;311202;zusammen;;;2025;Ist besetzt;2025-06-30;9.0;Summe gedruckt;;MSH_HH2026_T2;41
@@ -956,12 +956,12 @@ haushaltsjahr;fassung;ebene;schluessel;gruppe;funktion;bewertung;jahr;stellenart
 2026;Planband;produkt;311602;Beamte;SGL Sozialleistungen;A11;2026;Soll;;1.0;Detail;;MSH_HH2026_T2;42
 2026;Planband;produkt;311602;Beamte;SGL Sozialleistungen;A11;2025;Soll;;1.0;Detail;;MSH_HH2026_T2;42
 2026;Planband;produkt;311602;Beamte;SGL Sozialleistungen;A11;2025;Ist besetzt;2025-06-30;1.0;Detail;;MSH_HH2026_T2;42
-2026;Planband;produkt;311602;Beamte;SB HLU;A8;2026;Soll;;2.0;Detail;;MSH_HH2026_T2;42
-2026;Planband;produkt;311602;Beamte;SB HLU;A8;2025;Soll;;2.0;Detail;;MSH_HH2026_T2;42
-2026;Planband;produkt;311602;Beamte;SB HLU;A8;2025;Ist besetzt;2025-06-30;2.0;Detail;;MSH_HH2026_T2;42
-2026;Planband;produkt;311602;Arbeitnehmer;SB HLU;9a;2026;Soll;;6.0;Detail;;MSH_HH2026_T2;42
-2026;Planband;produkt;311602;Arbeitnehmer;SB HLU;9a;2025;Soll;;6.0;Detail;;MSH_HH2026_T2;42
-2026;Planband;produkt;311602;Arbeitnehmer;SB HLU;9a;2025;Ist besetzt;2025-06-30;5.9231;Detail;;MSH_HH2026_T2;42
+2026;Planband;produkt;311602;Beamte;SB HLU;A8;2026;Soll;;2.0;Detail;Summe aus 2 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;42
+2026;Planband;produkt;311602;Beamte;SB HLU;A8;2025;Soll;;2.0;Detail;Summe aus 2 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;42
+2026;Planband;produkt;311602;Beamte;SB HLU;A8;2025;Ist besetzt;2025-06-30;2.0;Detail;Summe aus 2 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;42
+2026;Planband;produkt;311602;Arbeitnehmer;SB HLU;9a;2026;Soll;;6.0;Detail;Summe aus 6 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;42
+2026;Planband;produkt;311602;Arbeitnehmer;SB HLU;9a;2025;Soll;;6.0;Detail;Summe aus 6 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;42
+2026;Planband;produkt;311602;Arbeitnehmer;SB HLU;9a;2025;Ist besetzt;2025-06-30;5.9231;Detail;Summe aus 6 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;42
 2026;Planband;produkt;311602;Beamte;SB;A9m.D.;2026;Soll;;1.0;Detail;;MSH_HH2026_T2;42
 2026;Planband;produkt;311602;Beamte;SB;A9m.D.;2025;Soll;;1.0;Detail;;MSH_HH2026_T2;42
 2026;Planband;produkt;311602;Beamte;SB;A9m.D.;2025;Ist besetzt;2025-06-30;1.0;Detail;;MSH_HH2026_T2;42
@@ -977,24 +977,24 @@ haushaltsjahr;fassung;ebene;schluessel;gruppe;funktion;bewertung;jahr;stellenart
 2026;Planband;produkt;312101;Arbeitnehmer;SB Controlling/Verwaltung;9b;2026;Soll;;1.0;Detail;;MSH_HH2026_T2;42
 2026;Planband;produkt;312101;Arbeitnehmer;SB Controlling/Verwaltung;9b;2025;Soll;;1.0;Detail;;MSH_HH2026_T2;42
 2026;Planband;produkt;312101;Arbeitnehmer;SB Controlling/Verwaltung;9b;2025;Ist besetzt;2025-06-30;1.0;Detail;;MSH_HH2026_T2;42
-2026;Planband;produkt;312101;Arbeitnehmer;Fallmanager;9c;2026;Soll;;2.0;Detail;;MSH_HH2026_T2;42
-2026;Planband;produkt;312101;Arbeitnehmer;Fallmanager;9c;2025;Soll;;2.0;Detail;;MSH_HH2026_T2;42
-2026;Planband;produkt;312101;Arbeitnehmer;Fallmanager;9c;2025;Ist besetzt;2025-06-30;2.0;Detail;;MSH_HH2026_T2;42
-2026;Planband;produkt;312101;Arbeitnehmer;Fallmanger;9c;2026;Soll;;4.0;Detail;;MSH_HH2026_T2;42
-2026;Planband;produkt;312101;Arbeitnehmer;Fallmanger;9c;2025;Soll;;4.0;Detail;;MSH_HH2026_T2;42
-2026;Planband;produkt;312101;Arbeitnehmer;Fallmanger;9c;2025;Ist besetzt;2025-06-30;4.0;Detail;;MSH_HH2026_T2;42
+2026;Planband;produkt;312101;Arbeitnehmer;Fallmanager;9c;2026;Soll;;2.0;Detail;Summe aus 2 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;42
+2026;Planband;produkt;312101;Arbeitnehmer;Fallmanager;9c;2025;Soll;;2.0;Detail;Summe aus 2 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;42
+2026;Planband;produkt;312101;Arbeitnehmer;Fallmanager;9c;2025;Ist besetzt;2025-06-30;2.0;Detail;Summe aus 2 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;42
+2026;Planband;produkt;312101;Arbeitnehmer;Fallmanger;9c;2026;Soll;;4.0;Detail;Summe aus 4 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;42
+2026;Planband;produkt;312101;Arbeitnehmer;Fallmanger;9c;2025;Soll;;4.0;Detail;Summe aus 4 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;42
+2026;Planband;produkt;312101;Arbeitnehmer;Fallmanger;9c;2025;Ist besetzt;2025-06-30;4.0;Detail;Summe aus 4 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;42
 2026;Planband;produkt;312101;Beamte;Arbeitsvermittler;A9mD;2026;Soll;;1.0;Detail;;MSH_HH2026_T2;43
 2026;Planband;produkt;312101;Beamte;Arbeitsvermittler;A9mD;2025;Soll;;1.0;Detail;;MSH_HH2026_T2;43
 2026;Planband;produkt;312101;Beamte;Arbeitsvermittler;A9mD;2025;Ist besetzt;2025-06-30;1.0;Detail;;MSH_HH2026_T2;43
-2026;Planband;produkt;312101;Arbeitnehmer;SB Leistungsgewährung;9b;2026;Soll;;10.0;Detail;;MSH_HH2026_T2;43
-2026;Planband;produkt;312101;Arbeitnehmer;SB Leistungsgewährung;9b;2025;Soll;;10.0;Detail;;MSH_HH2026_T2;43
-2026;Planband;produkt;312101;Arbeitnehmer;SB Leistungsgewährung;9b;2025;Ist besetzt;2025-06-30;9.641;Detail;;MSH_HH2026_T2;43
-2026;Planband;produkt;312101;Arbeitnehmer;FA Leistungsgewährung;9a;2026;Soll;;25.0;Detail;;MSH_HH2026_T2;43
-2026;Planband;produkt;312101;Arbeitnehmer;FA Leistungsgewährung;9a;2025;Soll;;27.0;Detail;;MSH_HH2026_T2;43
-2026;Planband;produkt;312101;Arbeitnehmer;FA Leistungsgewährung;9a;2025;Ist besetzt;2025-06-30;25.1852;Detail;;MSH_HH2026_T2;43
-2026;Planband;produkt;312101;Beamte;FA Leistungsgewährung;A8;2026;Soll;;2.0;Detail;;MSH_HH2026_T2;43
-2026;Planband;produkt;312101;Beamte;FA Leistungsgewährung;A8;2025;Soll;;2.0;Detail;;MSH_HH2026_T2;43
-2026;Planband;produkt;312101;Beamte;FA Leistungsgewährung;A8;2025;Ist besetzt;2025-06-30;1.95;Detail;;MSH_HH2026_T2;43
+2026;Planband;produkt;312101;Arbeitnehmer;SB Leistungsgewährung;9b;2026;Soll;;10.0;Detail;Summe aus 10 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;43
+2026;Planband;produkt;312101;Arbeitnehmer;SB Leistungsgewährung;9b;2025;Soll;;10.0;Detail;Summe aus 10 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;43
+2026;Planband;produkt;312101;Arbeitnehmer;SB Leistungsgewährung;9b;2025;Ist besetzt;2025-06-30;9.641;Detail;Summe aus 10 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;43
+2026;Planband;produkt;312101;Arbeitnehmer;FA Leistungsgewährung;9a;2026;Soll;;25.0;Detail;Summe aus 27 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;43
+2026;Planband;produkt;312101;Arbeitnehmer;FA Leistungsgewährung;9a;2025;Soll;;27.0;Detail;Summe aus 27 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;43
+2026;Planband;produkt;312101;Arbeitnehmer;FA Leistungsgewährung;9a;2025;Ist besetzt;2025-06-30;25.1852;Detail;Summe aus 27 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;43
+2026;Planband;produkt;312101;Beamte;FA Leistungsgewährung;A8;2026;Soll;;2.0;Detail;Summe aus 2 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;43
+2026;Planband;produkt;312101;Beamte;FA Leistungsgewährung;A8;2025;Soll;;2.0;Detail;Summe aus 2 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;43
+2026;Planband;produkt;312101;Beamte;FA Leistungsgewährung;A8;2025;Ist besetzt;2025-06-30;1.95;Detail;Summe aus 2 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;43
 2026;Planband;produkt;312101;Arbeitnehmer;FA Integrationsmaßnahmen;9a;2026;Soll;;1.0;Detail;;MSH_HH2026_T2;44
 2026;Planband;produkt;312101;Arbeitnehmer;FA Integrationsmaßnahmen;9a;2025;Soll;;1.0;Detail;;MSH_HH2026_T2;44
 2026;Planband;produkt;312101;Arbeitnehmer;FA Integrationsmaßnahmen;9a;2025;Ist besetzt;2025-06-30;1.0;Detail;;MSH_HH2026_T2;44
@@ -1004,36 +1004,36 @@ haushaltsjahr;fassung;ebene;schluessel;gruppe;funktion;bewertung;jahr;stellenart
 2026;Planband;produkt;312101;Arbeitnehmer;FA im Außendienst /OWIG;9a;2026;Soll;;1.0;Detail;;MSH_HH2026_T2;44
 2026;Planband;produkt;312101;Arbeitnehmer;FA im Außendienst /OWIG;9a;2025;Soll;;1.0;Detail;;MSH_HH2026_T2;44
 2026;Planband;produkt;312101;Arbeitnehmer;FA im Außendienst /OWIG;9a;2025;Ist besetzt;2025-06-30;1.0;Detail;;MSH_HH2026_T2;44
-2026;Planband;produkt;312101;Arbeitnehmer;FA Leistungsgewährung BuT;9a;2026;Soll;;5.0;Detail;;MSH_HH2026_T2;44
-2026;Planband;produkt;312101;Arbeitnehmer;FA Leistungsgewährung BuT;9a;2025;Soll;;5.0;Detail;;MSH_HH2026_T2;44
-2026;Planband;produkt;312101;Arbeitnehmer;FA Leistungsgewährung BuT;9a;2025;Ist besetzt;2025-06-30;4.641;Detail;;MSH_HH2026_T2;44
+2026;Planband;produkt;312101;Arbeitnehmer;FA Leistungsgewährung BuT;9a;2026;Soll;;5.0;Detail;Summe aus 5 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;44
+2026;Planband;produkt;312101;Arbeitnehmer;FA Leistungsgewährung BuT;9a;2025;Soll;;5.0;Detail;Summe aus 5 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;44
+2026;Planband;produkt;312101;Arbeitnehmer;FA Leistungsgewährung BuT;9a;2025;Ist besetzt;2025-06-30;4.641;Detail;Summe aus 5 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;44
 2026;Planband;produkt;312101;Arbeitnehmer;FA Eingangszone BuT;6;2026;Soll;;1.0;Detail;;MSH_HH2026_T2;45
 2026;Planband;produkt;312101;Arbeitnehmer;FA Eingangszone BuT;6;2025;Soll;;1.0;Detail;;MSH_HH2026_T2;45
 2026;Planband;produkt;312101;Arbeitnehmer;FA Eingangszone BuT;6;2025;Ist besetzt;2025-06-30;1.0;Detail;;MSH_HH2026_T2;45
-2026;Planband;produkt;312101;Arbeitnehmer;FA Eingangszone;6;2026;Soll;;4.0;Detail;;MSH_HH2026_T2;45
-2026;Planband;produkt;312101;Arbeitnehmer;FA Eingangszone;6;2025;Soll;;4.0;Detail;;MSH_HH2026_T2;45
-2026;Planband;produkt;312101;Arbeitnehmer;FA Eingangszone;6;2025;Ist besetzt;2025-06-30;3.7436;Detail;;MSH_HH2026_T2;45
+2026;Planband;produkt;312101;Arbeitnehmer;FA Eingangszone;6;2026;Soll;;4.0;Detail;Summe aus 4 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;45
+2026;Planband;produkt;312101;Arbeitnehmer;FA Eingangszone;6;2025;Soll;;4.0;Detail;Summe aus 4 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;45
+2026;Planband;produkt;312101;Arbeitnehmer;FA Eingangszone;6;2025;Ist besetzt;2025-06-30;3.7436;Detail;Summe aus 4 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;45
 2026;Planband;produkt;312101;Arbeitnehmer;Jobvermittler;9a;2026;Soll;;0.0;Detail;;MSH_HH2026_T2;45
 2026;Planband;produkt;312101;Arbeitnehmer;Jobvermittler;9a;2025;Soll;;1.0;Detail;;MSH_HH2026_T2;45
 2026;Planband;produkt;312101;Arbeitnehmer;Jobvermittler;9a;2025;Ist besetzt;2025-06-30;0.9744;Detail;;MSH_HH2026_T2;45
 2026;Planband;produkt;312101;Arbeitnehmer;Assistentin für;5;2026;Soll;;1.0;Detail;;MSH_HH2026_T2;45
 2026;Planband;produkt;312101;Arbeitnehmer;Assistentin für;5;2025;Soll;;1.0;Detail;;MSH_HH2026_T2;45
 2026;Planband;produkt;312101;Arbeitnehmer;Assistentin für;5;2025;Ist besetzt;2025-06-30;0.75;Detail;;MSH_HH2026_T2;45
-2026;Planband;produkt;312101;Arbeitnehmer;FA Büro der Geschäftsführung;9a;2026;Soll;;2.0;Detail;;MSH_HH2026_T2;45
-2026;Planband;produkt;312101;Arbeitnehmer;FA Büro der Geschäftsführung;9a;2025;Soll;;1.0;Detail;;MSH_HH2026_T2;45
-2026;Planband;produkt;312101;Arbeitnehmer;FA Büro der Geschäftsführung;9a;2025;Ist besetzt;2025-06-30;1.0;Detail;;MSH_HH2026_T2;45
+2026;Planband;produkt;312101;Arbeitnehmer;FA Büro der Geschäftsführung;9a;2026;Soll;;2.0;Detail;Summe aus 2 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;45
+2026;Planband;produkt;312101;Arbeitnehmer;FA Büro der Geschäftsführung;9a;2025;Soll;;1.0;Detail;Summe aus 2 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;45
+2026;Planband;produkt;312101;Arbeitnehmer;FA Büro der Geschäftsführung;9a;2025;Ist besetzt;2025-06-30;1.0;Detail;Summe aus 2 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;45
 2026;Planband;produkt;312101;zusammen;;;2026;Soll;;63.0;Summe gedruckt;;MSH_HH2026_T2;45
 2026;Planband;produkt;312101;zusammen;;;2025;Soll;;65.0;Summe gedruckt;;MSH_HH2026_T2;45
 2026;Planband;produkt;312101;zusammen;;;2025;Ist besetzt;2025-06-30;61.757;Summe gedruckt;;MSH_HH2026_T2;45
 2026;Planband;produkt;313201;Arbeitnehmer;SGL regionaler Arbeitsmarkt;11;2026;Soll;;1.0;Detail;;MSH_HH2026_T2;45
 2026;Planband;produkt;313201;Arbeitnehmer;SGL regionaler Arbeitsmarkt;11;2025;Soll;;1.0;Detail;;MSH_HH2026_T2;45
 2026;Planband;produkt;313201;Arbeitnehmer;SGL regionaler Arbeitsmarkt;11;2025;Ist besetzt;2025-06-30;1.0;Detail;;MSH_HH2026_T2;45
-2026;Planband;produkt;313201;Beamte;SB Aufnahmegesetz /Asyl;A9m.D;2026;Soll;;2.0;Detail;;MSH_HH2026_T2;45
-2026;Planband;produkt;313201;Beamte;SB Aufnahmegesetz /Asyl;A9m.D;2025;Soll;;2.0;Detail;;MSH_HH2026_T2;45
-2026;Planband;produkt;313201;Beamte;SB Aufnahmegesetz /Asyl;A9m.D;2025;Ist besetzt;2025-06-30;2.0;Detail;;MSH_HH2026_T2;45
-2026;Planband;produkt;313201;Arbeitnehmer;SB Aufnahmegesetz /Asyl;9a;2026;Soll;;2.0;Detail;;MSH_HH2026_T2;45
-2026;Planband;produkt;313201;Arbeitnehmer;SB Aufnahmegesetz /Asyl;9a;2025;Soll;;2.0;Detail;;MSH_HH2026_T2;45
-2026;Planband;produkt;313201;Arbeitnehmer;SB Aufnahmegesetz /Asyl;9a;2025;Ist besetzt;2025-06-30;2.0;Detail;;MSH_HH2026_T2;45
+2026;Planband;produkt;313201;Beamte;SB Aufnahmegesetz /Asyl;A9m.D;2026;Soll;;2.0;Detail;Summe aus 2 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;45
+2026;Planband;produkt;313201;Beamte;SB Aufnahmegesetz /Asyl;A9m.D;2025;Soll;;2.0;Detail;Summe aus 2 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;45
+2026;Planband;produkt;313201;Beamte;SB Aufnahmegesetz /Asyl;A9m.D;2025;Ist besetzt;2025-06-30;2.0;Detail;Summe aus 2 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;45
+2026;Planband;produkt;313201;Arbeitnehmer;SB Aufnahmegesetz /Asyl;9a;2026;Soll;;2.0;Detail;Summe aus 2 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;45
+2026;Planband;produkt;313201;Arbeitnehmer;SB Aufnahmegesetz /Asyl;9a;2025;Soll;;2.0;Detail;Summe aus 2 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;45
+2026;Planband;produkt;313201;Arbeitnehmer;SB Aufnahmegesetz /Asyl;9a;2025;Ist besetzt;2025-06-30;2.0;Detail;Summe aus 2 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;45
 2026;Planband;produkt;313201;Arbeitnehmer;SB Verwaltung/Unterbringung;9b;2026;Soll;;1.0;Detail;;MSH_HH2026_T2;45
 2026;Planband;produkt;313201;Arbeitnehmer;SB Verwaltung/Unterbringung;9b;2025;Soll;;1.0;Detail;;MSH_HH2026_T2;45
 2026;Planband;produkt;313201;Arbeitnehmer;SB Verwaltung/Unterbringung;9b;2025;Ist besetzt;2025-06-30;1.0;Detail;;MSH_HH2026_T2;45
@@ -1052,36 +1052,36 @@ haushaltsjahr;fassung;ebene;schluessel;gruppe;funktion;bewertung;jahr;stellenart
 2026;Planband;produkt;314101;Arbeitnehmer;Teamleiterin Gesamtplanung;S15;2026;Soll;;1.0;Detail;;MSH_HH2026_T2;46
 2026;Planband;produkt;314101;Arbeitnehmer;Teamleiterin Gesamtplanung;S15;2025;Soll;;1.0;Detail;;MSH_HH2026_T2;46
 2026;Planband;produkt;314101;Arbeitnehmer;Teamleiterin Gesamtplanung;S15;2025;Ist besetzt;2025-06-30;1.0;Detail;;MSH_HH2026_T2;46
-2026;Planband;produkt;314101;Arbeitnehmer;Gesamtplaner;S12;2026;Soll;;8.0;Detail;;MSH_HH2026_T2;46
-2026;Planband;produkt;314101;Arbeitnehmer;Gesamtplaner;S12;2025;Soll;;8.0;Detail;;MSH_HH2026_T2;46
-2026;Planband;produkt;314101;Arbeitnehmer;Gesamtplaner;S12;2025;Ist besetzt;2025-06-30;8.0;Detail;;MSH_HH2026_T2;46
+2026;Planband;produkt;314101;Arbeitnehmer;Gesamtplaner;S12;2026;Soll;;8.0;Detail;Summe aus 8 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;46
+2026;Planband;produkt;314101;Arbeitnehmer;Gesamtplaner;S12;2025;Soll;;8.0;Detail;Summe aus 8 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;46
+2026;Planband;produkt;314101;Arbeitnehmer;Gesamtplaner;S12;2025;Ist besetzt;2025-06-30;8.0;Detail;Summe aus 8 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;46
 2026;Planband;produkt;314101;Beamte;SB Eingliederungshilfe für;A8;2026;Soll;;1.0;Detail;;MSH_HH2026_T2;46
 2026;Planband;produkt;314101;Beamte;SB Eingliederungshilfe für;A8;2025;Soll;;1.0;Detail;;MSH_HH2026_T2;46
 2026;Planband;produkt;314101;Beamte;SB Eingliederungshilfe für;A8;2025;Ist besetzt;2025-06-30;1.0;Detail;;MSH_HH2026_T2;46
-2026;Planband;produkt;314101;Arbeitnehmer;SB Eingliederungshilfe für;9a;2026;Soll;;10.0;Detail;;MSH_HH2026_T2;46
-2026;Planband;produkt;314101;Arbeitnehmer;SB Eingliederungshilfe für;9a;2025;Soll;;10.0;Detail;;MSH_HH2026_T2;46
-2026;Planband;produkt;314101;Arbeitnehmer;SB Eingliederungshilfe für;9a;2025;Ist besetzt;2025-06-30;10.0;Detail;;MSH_HH2026_T2;46
+2026;Planband;produkt;314101;Arbeitnehmer;SB Eingliederungshilfe für;9a;2026;Soll;;10.0;Detail;Summe aus 10 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;46
+2026;Planband;produkt;314101;Arbeitnehmer;SB Eingliederungshilfe für;9a;2025;Soll;;10.0;Detail;Summe aus 10 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;46
+2026;Planband;produkt;314101;Arbeitnehmer;SB Eingliederungshilfe für;9a;2025;Ist besetzt;2025-06-30;10.0;Detail;Summe aus 10 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;46
 2026;Planband;produkt;314101;zusammen;;;2026;Soll;;22.0;Summe gedruckt;;MSH_HH2026_T2;46
 2026;Planband;produkt;314101;zusammen;;;2025;Soll;;22.0;Summe gedruckt;;MSH_HH2026_T2;46
 2026;Planband;produkt;314101;zusammen;;;2025;Ist besetzt;2025-06-30;22.0;Summe gedruckt;;MSH_HH2026_T2;46
 2026;Planband;produkt;341101;Beamte;SGL Unterhaltsvorschuss;A10;2026;Soll;;1.0;Detail;;MSH_HH2026_T2;47
 2026;Planband;produkt;341101;Beamte;SGL Unterhaltsvorschuss;A10;2025;Soll;;1.0;Detail;;MSH_HH2026_T2;47
 2026;Planband;produkt;341101;Beamte;SGL Unterhaltsvorschuss;A10;2025;Ist besetzt;2025-06-30;1.0;Detail;;MSH_HH2026_T2;47
-2026;Planband;produkt;341101;Arbeitnehmer;SB Unterhaltsvorschuss;9a;2026;Soll;;7.0;Detail;;MSH_HH2026_T2;47
-2026;Planband;produkt;341101;Arbeitnehmer;SB Unterhaltsvorschuss;9a;2025;Soll;;7.0;Detail;;MSH_HH2026_T2;47
-2026;Planband;produkt;341101;Arbeitnehmer;SB Unterhaltsvorschuss;9a;2025;Ist besetzt;2025-06-30;6.75;Detail;;MSH_HH2026_T2;47
-2026;Planband;produkt;341101;Beamte;SB Unterhaltsvorschuss;A9m.D;2026;Soll;;7.0;Detail;;MSH_HH2026_T2;47
-2026;Planband;produkt;341101;Beamte;SB Unterhaltsvorschuss;A9m.D;2025;Soll;;7.0;Detail;;MSH_HH2026_T2;47
-2026;Planband;produkt;341101;Beamte;SB Unterhaltsvorschuss;A9m.D;2025;Ist besetzt;2025-06-30;7.0;Detail;;MSH_HH2026_T2;47
+2026;Planband;produkt;341101;Arbeitnehmer;SB Unterhaltsvorschuss;9a;2026;Soll;;7.0;Detail;Summe aus 7 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;47
+2026;Planband;produkt;341101;Arbeitnehmer;SB Unterhaltsvorschuss;9a;2025;Soll;;7.0;Detail;Summe aus 7 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;47
+2026;Planband;produkt;341101;Arbeitnehmer;SB Unterhaltsvorschuss;9a;2025;Ist besetzt;2025-06-30;6.75;Detail;Summe aus 7 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;47
+2026;Planband;produkt;341101;Beamte;SB Unterhaltsvorschuss;A9m.D;2026;Soll;;7.0;Detail;Summe aus 7 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;47
+2026;Planband;produkt;341101;Beamte;SB Unterhaltsvorschuss;A9m.D;2025;Soll;;7.0;Detail;Summe aus 7 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;47
+2026;Planband;produkt;341101;Beamte;SB Unterhaltsvorschuss;A9m.D;2025;Ist besetzt;2025-06-30;7.0;Detail;Summe aus 7 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;47
 2026;Planband;produkt;341101;Arbeitnehmer;SB Unterhaltsvorschuss;5;2026;Soll;;1.0;Detail;;MSH_HH2026_T2;47
 2026;Planband;produkt;341101;Arbeitnehmer;SB Unterhaltsvorschuss;5;2025;Soll;;1.0;Detail;;MSH_HH2026_T2;47
 2026;Planband;produkt;341101;Arbeitnehmer;SB Unterhaltsvorschuss;5;2025;Ist besetzt;2025-06-30;0.875;Detail;;MSH_HH2026_T2;47
 2026;Planband;produkt;341101;zusammen;;;2026;Soll;;16.0;Summe gedruckt;;MSH_HH2026_T2;47
 2026;Planband;produkt;341101;zusammen;;;2025;Soll;;16.0;Summe gedruckt;;MSH_HH2026_T2;47
 2026;Planband;produkt;341101;zusammen;;;2025;Ist besetzt;2025-06-30;15.625;Summe gedruckt;;MSH_HH2026_T2;47
-2026;Planband;produkt;343101;Arbeitnehmer;SB Betreuungsbehörde;S12;2026;Soll;;6.95;Detail;;MSH_HH2026_T2;47
-2026;Planband;produkt;343101;Arbeitnehmer;SB Betreuungsbehörde;S12;2025;Soll;;6.95;Detail;;MSH_HH2026_T2;47
-2026;Planband;produkt;343101;Arbeitnehmer;SB Betreuungsbehörde;S12;2025;Ist besetzt;2025-06-30;6.3347;Detail;;MSH_HH2026_T2;47
+2026;Planband;produkt;343101;Arbeitnehmer;SB Betreuungsbehörde;S12;2026;Soll;;6.95;Detail;Summe aus 7 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;47
+2026;Planband;produkt;343101;Arbeitnehmer;SB Betreuungsbehörde;S12;2025;Soll;;6.95;Detail;Summe aus 7 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;47
+2026;Planband;produkt;343101;Arbeitnehmer;SB Betreuungsbehörde;S12;2025;Ist besetzt;2025-06-30;6.3347;Detail;Summe aus 7 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;47
 2026;Planband;produkt;343101;Arbeitnehmer;SB Betreuungsbehörde/;9a;2026;Soll;;1.0;Detail;;MSH_HH2026_T2;47
 2026;Planband;produkt;343101;Arbeitnehmer;SB Betreuungsbehörde/;9a;2025;Soll;;1.0;Detail;;MSH_HH2026_T2;47
 2026;Planband;produkt;343101;Arbeitnehmer;SB Betreuungsbehörde/;9a;2025;Ist besetzt;2025-06-30;1.0;Detail;;MSH_HH2026_T2;47
@@ -1097,9 +1097,9 @@ haushaltsjahr;fassung;ebene;schluessel;gruppe;funktion;bewertung;jahr;stellenart
 2026;Planband;produkt;345101;zusammen;;;2026;Soll;;1.0;Summe gedruckt;;MSH_HH2026_T2;48
 2026;Planband;produkt;345101;zusammen;;;2025;Soll;;1.0;Summe gedruckt;;MSH_HH2026_T2;48
 2026;Planband;produkt;345101;zusammen;;;2025;Ist besetzt;2025-06-30;0.875;Summe gedruckt;;MSH_HH2026_T2;48
-2026;Planband;produkt;346101;Arbeitnehmer;SB Wohngeld;9a;2026;Soll;;6.0;Detail;;MSH_HH2026_T2;48
-2026;Planband;produkt;346101;Arbeitnehmer;SB Wohngeld;9a;2025;Soll;;6.0;Detail;;MSH_HH2026_T2;48
-2026;Planband;produkt;346101;Arbeitnehmer;SB Wohngeld;9a;2025;Ist besetzt;2025-06-30;6.0;Detail;;MSH_HH2026_T2;48
+2026;Planband;produkt;346101;Arbeitnehmer;SB Wohngeld;9a;2026;Soll;;6.0;Detail;Summe aus 6 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;48
+2026;Planband;produkt;346101;Arbeitnehmer;SB Wohngeld;9a;2025;Soll;;6.0;Detail;Summe aus 6 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;48
+2026;Planband;produkt;346101;Arbeitnehmer;SB Wohngeld;9a;2025;Ist besetzt;2025-06-30;6.0;Detail;Summe aus 6 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;48
 2026;Planband;produkt;346101;zusammen;;;2026;Soll;;6.0;Summe gedruckt;;MSH_HH2026_T2;48
 2026;Planband;produkt;346101;zusammen;;;2025;Soll;;6.0;Summe gedruckt;;MSH_HH2026_T2;48
 2026;Planband;produkt;346101;zusammen;;;2025;Ist besetzt;2025-06-30;6.0;Summe gedruckt;;MSH_HH2026_T2;48
@@ -1118,9 +1118,9 @@ haushaltsjahr;fassung;ebene;schluessel;gruppe;funktion;bewertung;jahr;stellenart
 2026;Planband;produkt;361001;Arbeitnehmer;SB Fachberatung KiFög;S12;2026;Soll;;1.0;Detail;;MSH_HH2026_T2;49
 2026;Planband;produkt;361001;Arbeitnehmer;SB Fachberatung KiFög;S12;2025;Soll;;1.0;Detail;;MSH_HH2026_T2;49
 2026;Planband;produkt;361001;Arbeitnehmer;SB Fachberatung KiFög;S12;2025;Ist besetzt;2025-06-30;1.0;Detail;;MSH_HH2026_T2;49
-2026;Planband;produkt;361001;Arbeitnehmer;SB Kita-Gebührenübernahme;9a;2026;Soll;;2.0;Detail;;MSH_HH2026_T2;49
-2026;Planband;produkt;361001;Arbeitnehmer;SB Kita-Gebührenübernahme;9a;2025;Soll;;2.0;Detail;;MSH_HH2026_T2;49
-2026;Planband;produkt;361001;Arbeitnehmer;SB Kita-Gebührenübernahme;9a;2025;Ist besetzt;2025-06-30;2.0;Detail;;MSH_HH2026_T2;49
+2026;Planband;produkt;361001;Arbeitnehmer;SB Kita-Gebührenübernahme;9a;2026;Soll;;2.0;Detail;Summe aus 2 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;49
+2026;Planband;produkt;361001;Arbeitnehmer;SB Kita-Gebührenübernahme;9a;2025;Soll;;2.0;Detail;Summe aus 2 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;49
+2026;Planband;produkt;361001;Arbeitnehmer;SB Kita-Gebührenübernahme;9a;2025;Ist besetzt;2025-06-30;2.0;Detail;Summe aus 2 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;49
 2026;Planband;produkt;361001;Beamte;SB Kita-Gebührenübernahme;A8;2026;Soll;;1.0;Detail;;MSH_HH2026_T2;49
 2026;Planband;produkt;361001;Beamte;SB Kita-Gebührenübernahme;A8;2025;Soll;;1.0;Detail;;MSH_HH2026_T2;49
 2026;Planband;produkt;361001;Beamte;SB Kita-Gebührenübernahme;A8;2025;Ist besetzt;2025-06-30;1.0;Detail;;MSH_HH2026_T2;49
@@ -1154,51 +1154,51 @@ haushaltsjahr;fassung;ebene;schluessel;gruppe;funktion;bewertung;jahr;stellenart
 2026;Planband;produkt;363002;Beamte;SGL Elterngeld/wirtschaftliche;A11;2026;Soll;;1.0;Detail;;MSH_HH2026_T2;49
 2026;Planband;produkt;363002;Beamte;SGL Elterngeld/wirtschaftliche;A11;2025;Soll;;1.0;Detail;;MSH_HH2026_T2;49
 2026;Planband;produkt;363002;Beamte;SGL Elterngeld/wirtschaftliche;A11;2025;Ist besetzt;2025-06-30;0.85;Detail;;MSH_HH2026_T2;49
-2026;Planband;produkt;363002;Arbeitnehmer;SB wirtschaftliche Jugendhilfe;9a;2026;Soll;;4.0;Detail;;MSH_HH2026_T2;49
-2026;Planband;produkt;363002;Arbeitnehmer;SB wirtschaftliche Jugendhilfe;9a;2025;Soll;;4.0;Detail;;MSH_HH2026_T2;49
-2026;Planband;produkt;363002;Arbeitnehmer;SB wirtschaftliche Jugendhilfe;9a;2025;Ist besetzt;2025-06-30;4.0;Detail;;MSH_HH2026_T2;49
+2026;Planband;produkt;363002;Arbeitnehmer;SB wirtschaftliche Jugendhilfe;9a;2026;Soll;;4.0;Detail;Summe aus 4 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;49
+2026;Planband;produkt;363002;Arbeitnehmer;SB wirtschaftliche Jugendhilfe;9a;2025;Soll;;4.0;Detail;Summe aus 4 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;49
+2026;Planband;produkt;363002;Arbeitnehmer;SB wirtschaftliche Jugendhilfe;9a;2025;Ist besetzt;2025-06-30;4.0;Detail;Summe aus 4 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;49
 2026;Planband;produkt;363002;Beamte;SB Haushalt/wirtschaftliche;A8;2026;Soll;;1.0;Detail;;MSH_HH2026_T2;49
 2026;Planband;produkt;363002;Beamte;SB Haushalt/wirtschaftliche;A8;2025;Soll;;1.0;Detail;;MSH_HH2026_T2;49
 2026;Planband;produkt;363002;Beamte;SB Haushalt/wirtschaftliche;A8;2025;Ist besetzt;2025-06-30;1.0;Detail;;MSH_HH2026_T2;49
-2026;Planband;produkt;363002;Beamte;SB wirtschaftliche Jugendhilfe;A8;2026;Soll;;3.0;Detail;;MSH_HH2026_T2;50
-2026;Planband;produkt;363002;Beamte;SB wirtschaftliche Jugendhilfe;A8;2025;Soll;;3.0;Detail;;MSH_HH2026_T2;50
-2026;Planband;produkt;363002;Beamte;SB wirtschaftliche Jugendhilfe;A8;2025;Ist besetzt;2025-06-30;1.775;Detail;;MSH_HH2026_T2;50
+2026;Planband;produkt;363002;Beamte;SB wirtschaftliche Jugendhilfe;A8;2026;Soll;;3.0;Detail;Summe aus 3 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;50
+2026;Planband;produkt;363002;Beamte;SB wirtschaftliche Jugendhilfe;A8;2025;Soll;;3.0;Detail;Summe aus 3 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;50
+2026;Planband;produkt;363002;Beamte;SB wirtschaftliche Jugendhilfe;A8;2025;Ist besetzt;2025-06-30;1.775;Detail;Summe aus 3 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;50
 2026;Planband;produkt;363002;Arbeitnehmer;SB wirtschaftliche;8;2026;Soll;;1.0;Detail;;MSH_HH2026_T2;50
 2026;Planband;produkt;363002;Arbeitnehmer;SB wirtschaftliche;8;2025;Soll;;1.0;Detail;;MSH_HH2026_T2;50
 2026;Planband;produkt;363002;Arbeitnehmer;SB wirtschaftliche;8;2025;Ist besetzt;2025-06-30;1.0;Detail;;MSH_HH2026_T2;50
 2026;Planband;produkt;363002;Arbeitnehmer;0 stellvertr. AL/SGL ASD;S17;2026;Soll;;1.0;Detail;;MSH_HH2026_T2;50
 2026;Planband;produkt;363002;Arbeitnehmer;0 stellvertr. AL/SGL ASD;S17;2025;Soll;;1.0;Detail;;MSH_HH2026_T2;50
 2026;Planband;produkt;363002;Arbeitnehmer;0 stellvertr. AL/SGL ASD;S17;2025;Ist besetzt;2025-06-30;1.0;Detail;;MSH_HH2026_T2;50
-2026;Planband;produkt;363002;Arbeitnehmer;SB ASD;S14;2026;Soll;;29.0;Detail;;MSH_HH2026_T2;50
-2026;Planband;produkt;363002;Arbeitnehmer;SB ASD;S14;2025;Soll;;29.0;Detail;;MSH_HH2026_T2;50
-2026;Planband;produkt;363002;Arbeitnehmer;SB ASD;S14;2025;Ist besetzt;2025-06-30;25.0;Detail;;MSH_HH2026_T2;50
-2026;Planband;produkt;363002;Beamte;SB ASD;A10;2026;Soll;;2.0;Detail;;MSH_HH2026_T2;50
-2026;Planband;produkt;363002;Beamte;SB ASD;A10;2025;Soll;;2.0;Detail;;MSH_HH2026_T2;50
-2026;Planband;produkt;363002;Beamte;SB ASD;A10;2025;Ist besetzt;2025-06-30;2.0;Detail;;MSH_HH2026_T2;50
-2026;Planband;produkt;363002;Arbeitnehmer;Teamleiter ASD;S15;2026;Soll;;2.0;Detail;;MSH_HH2026_T2;50
-2026;Planband;produkt;363002;Arbeitnehmer;Teamleiter ASD;S15;2025;Soll;;2.0;Detail;;MSH_HH2026_T2;50
-2026;Planband;produkt;363002;Arbeitnehmer;Teamleiter ASD;S15;2025;Ist besetzt;2025-06-30;2.0;Detail;;MSH_HH2026_T2;50
+2026;Planband;produkt;363002;Arbeitnehmer;SB ASD;S14;2026;Soll;;29.0;Detail;Summe aus 29 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;50
+2026;Planband;produkt;363002;Arbeitnehmer;SB ASD;S14;2025;Soll;;29.0;Detail;Summe aus 29 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;50
+2026;Planband;produkt;363002;Arbeitnehmer;SB ASD;S14;2025;Ist besetzt;2025-06-30;25.0;Detail;Summe aus 29 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;50
+2026;Planband;produkt;363002;Beamte;SB ASD;A10;2026;Soll;;2.0;Detail;Summe aus 2 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;50
+2026;Planband;produkt;363002;Beamte;SB ASD;A10;2025;Soll;;2.0;Detail;Summe aus 2 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;50
+2026;Planband;produkt;363002;Beamte;SB ASD;A10;2025;Ist besetzt;2025-06-30;2.0;Detail;Summe aus 2 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;50
+2026;Planband;produkt;363002;Arbeitnehmer;Teamleiter ASD;S15;2026;Soll;;2.0;Detail;Summe aus 2 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;50
+2026;Planband;produkt;363002;Arbeitnehmer;Teamleiter ASD;S15;2025;Soll;;2.0;Detail;Summe aus 2 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;50
+2026;Planband;produkt;363002;Arbeitnehmer;Teamleiter ASD;S15;2025;Ist besetzt;2025-06-30;2.0;Detail;Summe aus 2 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;50
 2026;Planband;produkt;363002;zusammen;;;2026;Soll;;50.0;Summe gedruckt;;MSH_HH2026_T2;51
 2026;Planband;produkt;363002;zusammen;;;2025;Soll;;50.0;Summe gedruckt;;MSH_HH2026_T2;51
 2026;Planband;produkt;363002;zusammen;;;2025;Ist besetzt;2025-06-30;43.85;Summe gedruckt;;MSH_HH2026_T2;51
-2026;Planband;produkt;363501;Arbeitnehmer;SB Pflegekinderdienst;S14;2026;Soll;;4.0;Detail;;MSH_HH2026_T2;51
-2026;Planband;produkt;363501;Arbeitnehmer;SB Pflegekinderdienst;S14;2025;Soll;;4.0;Detail;;MSH_HH2026_T2;51
-2026;Planband;produkt;363501;Arbeitnehmer;SB Pflegekinderdienst;S14;2025;Ist besetzt;2025-06-30;4.0;Detail;;MSH_HH2026_T2;51
-2026;Planband;produkt;363501;Arbeitnehmer;Vormund/Pfleger;9c;2026;Soll;;8.0;Detail;;MSH_HH2026_T2;51
-2026;Planband;produkt;363501;Arbeitnehmer;Vormund/Pfleger;9c;2025;Soll;;8.0;Detail;;MSH_HH2026_T2;51
-2026;Planband;produkt;363501;Arbeitnehmer;Vormund/Pfleger;9c;2025;Ist besetzt;2025-06-30;7.7724;Detail;;MSH_HH2026_T2;51
+2026;Planband;produkt;363501;Arbeitnehmer;SB Pflegekinderdienst;S14;2026;Soll;;4.0;Detail;Summe aus 4 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;51
+2026;Planband;produkt;363501;Arbeitnehmer;SB Pflegekinderdienst;S14;2025;Soll;;4.0;Detail;Summe aus 4 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;51
+2026;Planband;produkt;363501;Arbeitnehmer;SB Pflegekinderdienst;S14;2025;Ist besetzt;2025-06-30;4.0;Detail;Summe aus 4 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;51
+2026;Planband;produkt;363501;Arbeitnehmer;Vormund/Pfleger;9c;2026;Soll;;8.0;Detail;Summe aus 8 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;51
+2026;Planband;produkt;363501;Arbeitnehmer;Vormund/Pfleger;9c;2025;Soll;;8.0;Detail;Summe aus 8 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;51
+2026;Planband;produkt;363501;Arbeitnehmer;Vormund/Pfleger;9c;2025;Ist besetzt;2025-06-30;7.7724;Detail;Summe aus 8 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;51
 2026;Planband;produkt;363501;Beamte;Vormund/Pfleger;A10;2026;Soll;;1.0;Detail;;MSH_HH2026_T2;52
 2026;Planband;produkt;363501;Beamte;Vormund/Pfleger;A10;2025;Soll;;1.0;Detail;;MSH_HH2026_T2;52
 2026;Planband;produkt;363501;Beamte;Vormund/Pfleger;A10;2025;Ist besetzt;2025-06-30;1.0;Detail;;MSH_HH2026_T2;52
-2026;Planband;produkt;363501;Beamte;Beistandschaften/Urkundsperso;A10;2026;Soll;;2.0;Detail;;MSH_HH2026_T2;52
-2026;Planband;produkt;363501;Beamte;Beistandschaften/Urkundsperso;A10;2025;Soll;;2.0;Detail;;MSH_HH2026_T2;52
-2026;Planband;produkt;363501;Beamte;Beistandschaften/Urkundsperso;A10;2025;Ist besetzt;2025-06-30;2.0;Detail;;MSH_HH2026_T2;52
-2026;Planband;produkt;363501;Arbeitnehmer;Beistandschaften/Urkundsperso;9c;2026;Soll;;4.0;Detail;;MSH_HH2026_T2;52
-2026;Planband;produkt;363501;Arbeitnehmer;Beistandschaften/Urkundsperso;9c;2025;Soll;;4.0;Detail;;MSH_HH2026_T2;52
-2026;Planband;produkt;363501;Arbeitnehmer;Beistandschaften/Urkundsperso;9c;2025;Ist besetzt;2025-06-30;3.925;Detail;;MSH_HH2026_T2;52
-2026;Planband;produkt;363501;Arbeitnehmer;SB Beratung/Beurkundungen;9b;2026;Soll;;2.0;Detail;;MSH_HH2026_T2;52
-2026;Planband;produkt;363501;Arbeitnehmer;SB Beratung/Beurkundungen;9b;2025;Soll;;2.0;Detail;;MSH_HH2026_T2;52
-2026;Planband;produkt;363501;Arbeitnehmer;SB Beratung/Beurkundungen;9b;2025;Ist besetzt;2025-06-30;1.8718;Detail;;MSH_HH2026_T2;52
+2026;Planband;produkt;363501;Beamte;Beistandschaften/Urkundsperso;A10;2026;Soll;;2.0;Detail;Summe aus 2 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;52
+2026;Planband;produkt;363501;Beamte;Beistandschaften/Urkundsperso;A10;2025;Soll;;2.0;Detail;Summe aus 2 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;52
+2026;Planband;produkt;363501;Beamte;Beistandschaften/Urkundsperso;A10;2025;Ist besetzt;2025-06-30;2.0;Detail;Summe aus 2 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;52
+2026;Planband;produkt;363501;Arbeitnehmer;Beistandschaften/Urkundsperso;9c;2026;Soll;;4.0;Detail;Summe aus 4 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;52
+2026;Planband;produkt;363501;Arbeitnehmer;Beistandschaften/Urkundsperso;9c;2025;Soll;;4.0;Detail;Summe aus 4 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;52
+2026;Planband;produkt;363501;Arbeitnehmer;Beistandschaften/Urkundsperso;9c;2025;Ist besetzt;2025-06-30;3.925;Detail;Summe aus 4 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;52
+2026;Planband;produkt;363501;Arbeitnehmer;SB Beratung/Beurkundungen;9b;2026;Soll;;2.0;Detail;Summe aus 2 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;52
+2026;Planband;produkt;363501;Arbeitnehmer;SB Beratung/Beurkundungen;9b;2025;Soll;;2.0;Detail;Summe aus 2 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;52
+2026;Planband;produkt;363501;Arbeitnehmer;SB Beratung/Beurkundungen;9b;2025;Ist besetzt;2025-06-30;1.8718;Detail;Summe aus 2 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;52
 2026;Planband;produkt;363501;Beamte;SGL;A11;2026;Soll;;1.0;Detail;;MSH_HH2026_T2;52
 2026;Planband;produkt;363501;Beamte;SGL;A11;2025;Soll;;1.0;Detail;;MSH_HH2026_T2;52
 2026;Planband;produkt;363501;Beamte;SGL;A11;2025;Ist besetzt;2025-06-30;1.0;Detail;;MSH_HH2026_T2;52
@@ -1208,15 +1208,15 @@ haushaltsjahr;fassung;ebene;schluessel;gruppe;funktion;bewertung;jahr;stellenart
 2026;Planband;produkt;363501;Arbeitnehmer;MA Amtsvormundschaften/-;5;2026;Soll;;1.0;Detail;;MSH_HH2026_T2;52
 2026;Planband;produkt;363501;Arbeitnehmer;MA Amtsvormundschaften/-;5;2025;Soll;;1.0;Detail;;MSH_HH2026_T2;52
 2026;Planband;produkt;363501;Arbeitnehmer;MA Amtsvormundschaften/-;5;2025;Ist besetzt;2025-06-30;1.0;Detail;;MSH_HH2026_T2;52
-2026;Planband;produkt;363501;Arbeitnehmer;SB Familiengerichtsdienst;S12;2026;Soll;;4.0;Detail;;MSH_HH2026_T2;52
-2026;Planband;produkt;363501;Arbeitnehmer;SB Familiengerichtsdienst;S12;2025;Soll;;4.0;Detail;;MSH_HH2026_T2;52
-2026;Planband;produkt;363501;Arbeitnehmer;SB Familiengerichtsdienst;S12;2025;Ist besetzt;2025-06-30;4.0;Detail;;MSH_HH2026_T2;52
+2026;Planband;produkt;363501;Arbeitnehmer;SB Familiengerichtsdienst;S12;2026;Soll;;4.0;Detail;Summe aus 4 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;52
+2026;Planband;produkt;363501;Arbeitnehmer;SB Familiengerichtsdienst;S12;2025;Soll;;4.0;Detail;Summe aus 4 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;52
+2026;Planband;produkt;363501;Arbeitnehmer;SB Familiengerichtsdienst;S12;2025;Ist besetzt;2025-06-30;4.0;Detail;Summe aus 4 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;52
 2026;Planband;produkt;363501;zusammen;;;2026;Soll;;28.0;Summe gedruckt;;MSH_HH2026_T2;52
 2026;Planband;produkt;363501;zusammen;;;2025;Soll;;28.0;Summe gedruckt;;MSH_HH2026_T2;52
 2026;Planband;produkt;363501;zusammen;;;2025;Ist besetzt;2025-06-30;27.5692;Summe gedruckt;;MSH_HH2026_T2;52
-2026;Planband;produkt;363701;Arbeitnehmer;SB Elterngeld;9a;2026;Soll;;3.0;Detail;;MSH_HH2026_T2;52
-2026;Planband;produkt;363701;Arbeitnehmer;SB Elterngeld;9a;2025;Soll;;3.0;Detail;;MSH_HH2026_T2;52
-2026;Planband;produkt;363701;Arbeitnehmer;SB Elterngeld;9a;2025;Ist besetzt;2025-06-30;3.0;Detail;;MSH_HH2026_T2;52
+2026;Planband;produkt;363701;Arbeitnehmer;SB Elterngeld;9a;2026;Soll;;3.0;Detail;Summe aus 3 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;52
+2026;Planband;produkt;363701;Arbeitnehmer;SB Elterngeld;9a;2025;Soll;;3.0;Detail;Summe aus 3 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;52
+2026;Planband;produkt;363701;Arbeitnehmer;SB Elterngeld;9a;2025;Ist besetzt;2025-06-30;3.0;Detail;Summe aus 3 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;52
 2026;Planband;produkt;363701;zusammen;;;2026;Soll;;3.0;Summe gedruckt;;MSH_HH2026_T2;52
 2026;Planband;produkt;363701;zusammen;;;2025;Soll;;3.0;Summe gedruckt;;MSH_HH2026_T2;52
 2026;Planband;produkt;363701;zusammen;;;2025;Ist besetzt;2025-06-30;3.0;Summe gedruckt;;MSH_HH2026_T2;52
@@ -1241,30 +1241,30 @@ haushaltsjahr;fassung;ebene;schluessel;gruppe;funktion;bewertung;jahr;stellenart
 2026;Planband;produkt;412102;Arbeitnehmer;Psychiatriekoordinator;11;2026;Soll;;1.0;Detail;;MSH_HH2026_T2;53
 2026;Planband;produkt;412102;Arbeitnehmer;Psychiatriekoordinator;11;2025;Soll;;1.0;Detail;;MSH_HH2026_T2;53
 2026;Planband;produkt;412102;Arbeitnehmer;Psychiatriekoordinator;11;2025;Ist besetzt;2025-06-30;1.0;Detail;;MSH_HH2026_T2;53
-2026;Planband;produkt;412102;Arbeitnehmer;SB im sozialpsychiatrischen;S14;2026;Soll;;4.625;Detail;;MSH_HH2026_T2;53
-2026;Planband;produkt;412102;Arbeitnehmer;SB im sozialpsychiatrischen;S14;2025;Soll;;4.625;Detail;;MSH_HH2026_T2;53
-2026;Planband;produkt;412102;Arbeitnehmer;SB im sozialpsychiatrischen;S14;2025;Ist besetzt;2025-06-30;4.625;Detail;;MSH_HH2026_T2;53
+2026;Planband;produkt;412102;Arbeitnehmer;SB im sozialpsychiatrischen;S14;2026;Soll;;4.625;Detail;Summe aus 5 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;53
+2026;Planband;produkt;412102;Arbeitnehmer;SB im sozialpsychiatrischen;S14;2025;Soll;;4.625;Detail;Summe aus 5 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;53
+2026;Planband;produkt;412102;Arbeitnehmer;SB im sozialpsychiatrischen;S14;2025;Ist besetzt;2025-06-30;4.625;Detail;Summe aus 5 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;53
 2026;Planband;produkt;412102;zusammen;;;2026;Soll;;6.625;Summe gedruckt;;MSH_HH2026_T2;53
 2026;Planband;produkt;412102;zusammen;;;2025;Soll;;6.625;Summe gedruckt;;MSH_HH2026_T2;53
 2026;Planband;produkt;412102;zusammen;;;2025;Ist besetzt;2025-06-30;5.625;Summe gedruckt;;MSH_HH2026_T2;53
-2026;Planband;produkt;414101;Arbeitnehmer;Kinder- und Jugendzahnärztin;14;2026;Soll;;1.0;Detail;;MSH_HH2026_T2;53
-2026;Planband;produkt;414101;Arbeitnehmer;Kinder- und Jugendzahnärztin;14;2025;Soll;;1.0;Detail;;MSH_HH2026_T2;53
-2026;Planband;produkt;414101;Arbeitnehmer;Kinder- und Jugendzahnärztin;14;2025;Ist besetzt;2025-06-30;0.5;Detail;;MSH_HH2026_T2;53
+2026;Planband;produkt;414101;Arbeitnehmer;Kinder- und Jugendzahnärztin;14;2026;Soll;;1.0;Detail;Summe aus 2 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;53
+2026;Planband;produkt;414101;Arbeitnehmer;Kinder- und Jugendzahnärztin;14;2025;Soll;;1.0;Detail;Summe aus 2 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;53
+2026;Planband;produkt;414101;Arbeitnehmer;Kinder- und Jugendzahnärztin;14;2025;Ist besetzt;2025-06-30;0.5;Detail;Summe aus 2 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;53
 2026;Planband;produkt;414101;Arbeitnehmer;SGLKJZÄD/Kinder- und;14;2026;Soll;;0.75;Detail;;MSH_HH2026_T2;53
 2026;Planband;produkt;414101;Arbeitnehmer;SGLKJZÄD/Kinder- und;14;2025;Soll;;0.75;Detail;;MSH_HH2026_T2;53
 2026;Planband;produkt;414101;Arbeitnehmer;SGLKJZÄD/Kinder- und;14;2025;Ist besetzt;2025-06-30;0.75;Detail;;MSH_HH2026_T2;53
-2026;Planband;produkt;414101;Arbeitnehmer;Schwester im kinder- u.;5;2026;Soll;;2.3;Detail;;MSH_HH2026_T2;54
-2026;Planband;produkt;414101;Arbeitnehmer;Schwester im kinder- u.;5;2025;Soll;;2.3;Detail;;MSH_HH2026_T2;54
-2026;Planband;produkt;414101;Arbeitnehmer;Schwester im kinder- u.;5;2025;Ist besetzt;2025-06-30;3.0;Detail;;MSH_HH2026_T2;54
+2026;Planband;produkt;414101;Arbeitnehmer;Schwester im kinder- u.;5;2026;Soll;;2.3;Detail;Summe aus 4 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;54
+2026;Planband;produkt;414101;Arbeitnehmer;Schwester im kinder- u.;5;2025;Soll;;2.3;Detail;Summe aus 4 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;54
+2026;Planband;produkt;414101;Arbeitnehmer;Schwester im kinder- u.;5;2025;Ist besetzt;2025-06-30;3.0;Detail;Summe aus 4 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;54
 2026;Planband;produkt;414101;Beamte;Kinder- und Jugendärztin;A14;2026;Soll;;1.0;Detail;;MSH_HH2026_T2;54
 2026;Planband;produkt;414101;Beamte;Kinder- und Jugendärztin;A14;2025;Soll;;1.0;Detail;;MSH_HH2026_T2;54
 2026;Planband;produkt;414101;Beamte;Kinder- und Jugendärztin;A14;2025;Ist besetzt;2025-06-30;0.0;Detail;;MSH_HH2026_T2;54
-2026;Planband;produkt;414101;Arbeitnehmer;Kinder- und Jugendärztin;15;2026;Soll;;1.75;Detail;;MSH_HH2026_T2;54
-2026;Planband;produkt;414101;Arbeitnehmer;Kinder- und Jugendärztin;15;2025;Soll;;1.75;Detail;;MSH_HH2026_T2;54
-2026;Planband;produkt;414101;Arbeitnehmer;Kinder- und Jugendärztin;15;2025;Ist besetzt;2025-06-30;0.8974;Detail;;MSH_HH2026_T2;54
-2026;Planband;produkt;414101;Arbeitnehmer;Schwester KJÄD;5;2026;Soll;;2.75;Detail;;MSH_HH2026_T2;54
-2026;Planband;produkt;414101;Arbeitnehmer;Schwester KJÄD;5;2025;Soll;;2.75;Detail;;MSH_HH2026_T2;54
-2026;Planband;produkt;414101;Arbeitnehmer;Schwester KJÄD;5;2025;Ist besetzt;2025-06-30;2.6442;Detail;;MSH_HH2026_T2;54
+2026;Planband;produkt;414101;Arbeitnehmer;Kinder- und Jugendärztin;15;2026;Soll;;1.75;Detail;Summe aus 2 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;54
+2026;Planband;produkt;414101;Arbeitnehmer;Kinder- und Jugendärztin;15;2025;Soll;;1.75;Detail;Summe aus 2 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;54
+2026;Planband;produkt;414101;Arbeitnehmer;Kinder- und Jugendärztin;15;2025;Ist besetzt;2025-06-30;0.8974;Detail;Summe aus 2 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;54
+2026;Planband;produkt;414101;Arbeitnehmer;Schwester KJÄD;5;2026;Soll;;2.75;Detail;Summe aus 3 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;54
+2026;Planband;produkt;414101;Arbeitnehmer;Schwester KJÄD;5;2025;Soll;;2.75;Detail;Summe aus 3 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;54
+2026;Planband;produkt;414101;Arbeitnehmer;Schwester KJÄD;5;2025;Ist besetzt;2025-06-30;2.6442;Detail;Summe aus 3 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;54
 2026;Planband;produkt;414101;zusammen;;;2026;Soll;;9.55;Summe gedruckt;;MSH_HH2026_T2;54
 2026;Planband;produkt;414101;zusammen;;;2025;Soll;;9.55;Summe gedruckt;;MSH_HH2026_T2;54
 2026;Planband;produkt;414101;zusammen;;;2025;Ist besetzt;2025-06-30;7.7916;Summe gedruckt;;MSH_HH2026_T2;54
@@ -1289,9 +1289,9 @@ haushaltsjahr;fassung;ebene;schluessel;gruppe;funktion;bewertung;jahr;stellenart
 2026;Planband;produkt;414201;Arbeitnehmer;Gesundheitskoordinator;9c;2026;Soll;;1.0;Detail;;MSH_HH2026_T2;54
 2026;Planband;produkt;414201;Arbeitnehmer;Gesundheitskoordinator;9c;2025;Soll;;1.0;Detail;;MSH_HH2026_T2;54
 2026;Planband;produkt;414201;Arbeitnehmer;Gesundheitskoordinator;9c;2025;Ist besetzt;2025-06-30;1.0;Detail;;MSH_HH2026_T2;54
-2026;Planband;produkt;414201;Arbeitnehmer;Schwester im amtsärztlichen;5;2026;Soll;;1.875;Detail;;MSH_HH2026_T2;54
-2026;Planband;produkt;414201;Arbeitnehmer;Schwester im amtsärztlichen;5;2025;Soll;;1.875;Detail;;MSH_HH2026_T2;54
-2026;Planband;produkt;414201;Arbeitnehmer;Schwester im amtsärztlichen;5;2025;Ist besetzt;2025-06-30;1.875;Detail;;MSH_HH2026_T2;54
+2026;Planband;produkt;414201;Arbeitnehmer;Schwester im amtsärztlichen;5;2026;Soll;;1.875;Detail;Summe aus 2 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;54
+2026;Planband;produkt;414201;Arbeitnehmer;Schwester im amtsärztlichen;5;2025;Soll;;1.875;Detail;Summe aus 2 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;54
+2026;Planband;produkt;414201;Arbeitnehmer;Schwester im amtsärztlichen;5;2025;Ist besetzt;2025-06-30;1.875;Detail;Summe aus 2 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;54
 2026;Planband;produkt;414201;Arbeitnehmer;SB Gesundheitsverwaltung;5;2026;Soll;;1.0;Detail;;MSH_HH2026_T2;55
 2026;Planband;produkt;414201;Arbeitnehmer;SB Gesundheitsverwaltung;5;2025;Soll;;1.0;Detail;;MSH_HH2026_T2;55
 2026;Planband;produkt;414201;Arbeitnehmer;SB Gesundheitsverwaltung;5;2025;Ist besetzt;2025-06-30;0.8974;Detail;;MSH_HH2026_T2;55
@@ -1304,12 +1304,12 @@ haushaltsjahr;fassung;ebene;schluessel;gruppe;funktion;bewertung;jahr;stellenart
 2026;Planband;produkt;414401;Arbeitnehmer;SGL Gesundheitsaufsicht;9c;2026;Soll;;1.0;Detail;;MSH_HH2026_T2;55
 2026;Planband;produkt;414401;Arbeitnehmer;SGL Gesundheitsaufsicht;9c;2025;Soll;;1.0;Detail;;MSH_HH2026_T2;55
 2026;Planband;produkt;414401;Arbeitnehmer;SGL Gesundheitsaufsicht;9c;2025;Ist besetzt;2025-06-30;1.0;Detail;;MSH_HH2026_T2;55
-2026;Planband;produkt;414401;Arbeitnehmer;SB Tuberkulose und HIV;9a;2026;Soll;;2.0;Detail;;MSH_HH2026_T2;55
-2026;Planband;produkt;414401;Arbeitnehmer;SB Tuberkulose und HIV;9a;2025;Soll;;2.0;Detail;;MSH_HH2026_T2;55
-2026;Planband;produkt;414401;Arbeitnehmer;SB Tuberkulose und HIV;9a;2025;Ist besetzt;2025-06-30;2.0;Detail;;MSH_HH2026_T2;55
-2026;Planband;produkt;414401;Arbeitnehmer;SB Gesundheitsaufsicht;9a;2026;Soll;;7.0;Detail;;MSH_HH2026_T2;55
-2026;Planband;produkt;414401;Arbeitnehmer;SB Gesundheitsaufsicht;9a;2025;Soll;;7.0;Detail;;MSH_HH2026_T2;55
-2026;Planband;produkt;414401;Arbeitnehmer;SB Gesundheitsaufsicht;9a;2025;Ist besetzt;2025-06-30;7.0;Detail;;MSH_HH2026_T2;55
+2026;Planband;produkt;414401;Arbeitnehmer;SB Tuberkulose und HIV;9a;2026;Soll;;2.0;Detail;Summe aus 2 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;55
+2026;Planband;produkt;414401;Arbeitnehmer;SB Tuberkulose und HIV;9a;2025;Soll;;2.0;Detail;Summe aus 2 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;55
+2026;Planband;produkt;414401;Arbeitnehmer;SB Tuberkulose und HIV;9a;2025;Ist besetzt;2025-06-30;2.0;Detail;Summe aus 2 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;55
+2026;Planband;produkt;414401;Arbeitnehmer;SB Gesundheitsaufsicht;9a;2026;Soll;;7.0;Detail;Summe aus 7 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;55
+2026;Planband;produkt;414401;Arbeitnehmer;SB Gesundheitsaufsicht;9a;2025;Soll;;7.0;Detail;Summe aus 7 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;55
+2026;Planband;produkt;414401;Arbeitnehmer;SB Gesundheitsaufsicht;9a;2025;Ist besetzt;2025-06-30;7.0;Detail;Summe aus 7 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;55
 2026;Planband;produkt;414401;Arbeitnehmer;SB Gesundheitsaufsicht;9b;2026;Soll;;1.0;Detail;;MSH_HH2026_T2;55
 2026;Planband;produkt;414401;Arbeitnehmer;SB Gesundheitsaufsicht;9b;2025;Soll;;1.0;Detail;;MSH_HH2026_T2;55
 2026;Planband;produkt;414401;Arbeitnehmer;SB Gesundheitsaufsicht;9b;2025;Ist besetzt;2025-06-30;1.0;Detail;;MSH_HH2026_T2;55
@@ -1328,15 +1328,15 @@ haushaltsjahr;fassung;ebene;schluessel;gruppe;funktion;bewertung;jahr;stellenart
 2026;Planband;produkt;511101;Beamte;SB Regionalplanung;A11;2026;Soll;;1.0;Detail;;MSH_HH2026_T2;55
 2026;Planband;produkt;511101;Beamte;SB Regionalplanung;A11;2025;Soll;;1.0;Detail;;MSH_HH2026_T2;55
 2026;Planband;produkt;511101;Beamte;SB Regionalplanung;A11;2025;Ist besetzt;2025-06-30;1.0;Detail;;MSH_HH2026_T2;55
-2026;Planband;produkt;511101;Arbeitnehmer;SB Regionalplanung;10;2026;Soll;;2.0;Detail;;MSH_HH2026_T2;55
-2026;Planband;produkt;511101;Arbeitnehmer;SB Regionalplanung;10;2025;Soll;;2.0;Detail;;MSH_HH2026_T2;55
-2026;Planband;produkt;511101;Arbeitnehmer;SB Regionalplanung;10;2025;Ist besetzt;2025-06-30;1.7692;Detail;;MSH_HH2026_T2;55
+2026;Planband;produkt;511101;Arbeitnehmer;SB Regionalplanung;10;2026;Soll;;2.0;Detail;Summe aus 2 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;55
+2026;Planband;produkt;511101;Arbeitnehmer;SB Regionalplanung;10;2025;Soll;;2.0;Detail;Summe aus 2 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;55
+2026;Planband;produkt;511101;Arbeitnehmer;SB Regionalplanung;10;2025;Ist besetzt;2025-06-30;1.7692;Detail;Summe aus 2 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;55
 2026;Planband;produkt;511101;Arbeitnehmer;SB Bauleitplanung;10;2026;Soll;;1.0;Detail;;MSH_HH2026_T2;55
 2026;Planband;produkt;511101;Arbeitnehmer;SB Bauleitplanung;10;2025;Soll;;1.0;Detail;;MSH_HH2026_T2;55
 2026;Planband;produkt;511101;Arbeitnehmer;SB Bauleitplanung;10;2025;Ist besetzt;2025-06-30;0.9872;Detail;;MSH_HH2026_T2;55
-2026;Planband;produkt;511101;Arbeitnehmer;SB Bauleitplanung;9c;2026;Soll;;2.0;Detail;;MSH_HH2026_T2;56
-2026;Planband;produkt;511101;Arbeitnehmer;SB Bauleitplanung;9c;2025;Soll;;2.0;Detail;;MSH_HH2026_T2;56
-2026;Planband;produkt;511101;Arbeitnehmer;SB Bauleitplanung;9c;2025;Ist besetzt;2025-06-30;2.0;Detail;;MSH_HH2026_T2;56
+2026;Planband;produkt;511101;Arbeitnehmer;SB Bauleitplanung;9c;2026;Soll;;2.0;Detail;Summe aus 2 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;56
+2026;Planband;produkt;511101;Arbeitnehmer;SB Bauleitplanung;9c;2025;Soll;;2.0;Detail;Summe aus 2 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;56
+2026;Planband;produkt;511101;Arbeitnehmer;SB Bauleitplanung;9c;2025;Ist besetzt;2025-06-30;2.0;Detail;Summe aus 2 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;56
 2026;Planband;produkt;511101;zusammen;;;2026;Soll;;8.5;Summe gedruckt;;MSH_HH2026_T2;56
 2026;Planband;produkt;511101;zusammen;;;2025;Soll;;8.5;Summe gedruckt;;MSH_HH2026_T2;56
 2026;Planband;produkt;511101;zusammen;;;2025;Ist besetzt;2025-06-30;8.2564;Summe gedruckt;;MSH_HH2026_T2;56
@@ -1352,15 +1352,15 @@ haushaltsjahr;fassung;ebene;schluessel;gruppe;funktion;bewertung;jahr;stellenart
 2026;Planband;produkt;521101;Arbeitnehmer;SB Digitailsierung;9b;2026;Soll;;1.0;Detail;;MSH_HH2026_T2;56
 2026;Planband;produkt;521101;Arbeitnehmer;SB Digitailsierung;9b;2025;Soll;;1.0;Detail;;MSH_HH2026_T2;56
 2026;Planband;produkt;521101;Arbeitnehmer;SB Digitailsierung;9b;2025;Ist besetzt;2025-06-30;1.0;Detail;;MSH_HH2026_T2;56
-2026;Planband;produkt;521101;Arbeitnehmer;SB Baugenehmigung u.;10;2026;Soll;;7.875;Detail;;MSH_HH2026_T2;56
-2026;Planband;produkt;521101;Arbeitnehmer;SB Baugenehmigung u.;10;2025;Soll;;7.875;Detail;;MSH_HH2026_T2;56
-2026;Planband;produkt;521101;Arbeitnehmer;SB Baugenehmigung u.;10;2025;Ist besetzt;2025-06-30;7.875;Detail;;MSH_HH2026_T2;56
+2026;Planband;produkt;521101;Arbeitnehmer;SB Baugenehmigung u.;10;2026;Soll;;7.875;Detail;Summe aus 8 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;56
+2026;Planband;produkt;521101;Arbeitnehmer;SB Baugenehmigung u.;10;2025;Soll;;7.875;Detail;Summe aus 8 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;56
+2026;Planband;produkt;521101;Arbeitnehmer;SB Baugenehmigung u.;10;2025;Ist besetzt;2025-06-30;7.875;Detail;Summe aus 8 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;56
 2026;Planband;produkt;521101;Beamte;SB Baugenehmigung u.;A10;2026;Soll;;1.0;Detail;;MSH_HH2026_T2;56
 2026;Planband;produkt;521101;Beamte;SB Baugenehmigung u.;A10;2025;Soll;;1.0;Detail;;MSH_HH2026_T2;56
 2026;Planband;produkt;521101;Beamte;SB Baugenehmigung u.;A10;2025;Ist besetzt;2025-06-30;0.85;Detail;;MSH_HH2026_T2;56
-2026;Planband;produkt;521101;Arbeitnehmer;Baustellenaufseher;9c;2026;Soll;;3.0;Detail;;MSH_HH2026_T2;56
-2026;Planband;produkt;521101;Arbeitnehmer;Baustellenaufseher;9c;2025;Soll;;3.0;Detail;;MSH_HH2026_T2;56
-2026;Planband;produkt;521101;Arbeitnehmer;Baustellenaufseher;9c;2025;Ist besetzt;2025-06-30;3.0;Detail;;MSH_HH2026_T2;56
+2026;Planband;produkt;521101;Arbeitnehmer;Baustellenaufseher;9c;2026;Soll;;3.0;Detail;Summe aus 3 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;56
+2026;Planband;produkt;521101;Arbeitnehmer;Baustellenaufseher;9c;2025;Soll;;3.0;Detail;Summe aus 3 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;56
+2026;Planband;produkt;521101;Arbeitnehmer;Baustellenaufseher;9c;2025;Ist besetzt;2025-06-30;3.0;Detail;Summe aus 3 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;56
 2026;Planband;produkt;521101;Arbeitnehmer;SB Werbeangelegenheiten;9a;2026;Soll;;1.0;Detail;;MSH_HH2026_T2;56
 2026;Planband;produkt;521101;Arbeitnehmer;SB Werbeangelegenheiten;9a;2025;Soll;;1.0;Detail;;MSH_HH2026_T2;56
 2026;Planband;produkt;521101;Arbeitnehmer;SB Werbeangelegenheiten;9a;2025;Ist besetzt;2025-06-30;1.0;Detail;;MSH_HH2026_T2;56
@@ -1379,12 +1379,12 @@ haushaltsjahr;fassung;ebene;schluessel;gruppe;funktion;bewertung;jahr;stellenart
 2026;Planband;produkt;522301;zusammen;;;2026;Soll;;1.0;Summe gedruckt;;MSH_HH2026_T2;57
 2026;Planband;produkt;522301;zusammen;;;2025;Soll;;1.0;Summe gedruckt;;MSH_HH2026_T2;57
 2026;Planband;produkt;522301;zusammen;;;2025;Ist besetzt;2025-06-30;0.875;Summe gedruckt;;MSH_HH2026_T2;57
-2026;Planband;produkt;523101;Arbeitnehmer;SB für Denkmalschutz;9c;2026;Soll;;0.0;Detail;;MSH_HH2026_T2;57
-2026;Planband;produkt;523101;Arbeitnehmer;SB für Denkmalschutz;9c;2025;Soll;;3.0;Detail;;MSH_HH2026_T2;57
-2026;Planband;produkt;523101;Arbeitnehmer;SB für Denkmalschutz;9c;2025;Ist besetzt;2025-06-30;3.0;Detail;;MSH_HH2026_T2;57
-2026;Planband;produkt;523101;Arbeitnehmer;SB für Denkmalschutz;10;2026;Soll;;3.0;Detail;;MSH_HH2026_T2;57
-2026;Planband;produkt;523101;Arbeitnehmer;SB für Denkmalschutz;10;2025;Soll;;0.0;Detail;;MSH_HH2026_T2;57
-2026;Planband;produkt;523101;Arbeitnehmer;SB für Denkmalschutz;10;2025;Ist besetzt;2025-06-30;0.0;Detail;;MSH_HH2026_T2;57
+2026;Planband;produkt;523101;Arbeitnehmer;SB für Denkmalschutz;9c;2026;Soll;;0.0;Detail;Summe aus 3 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;57
+2026;Planband;produkt;523101;Arbeitnehmer;SB für Denkmalschutz;9c;2025;Soll;;3.0;Detail;Summe aus 3 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;57
+2026;Planband;produkt;523101;Arbeitnehmer;SB für Denkmalschutz;9c;2025;Ist besetzt;2025-06-30;3.0;Detail;Summe aus 3 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;57
+2026;Planband;produkt;523101;Arbeitnehmer;SB für Denkmalschutz;10;2026;Soll;;3.0;Detail;Summe aus 3 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;57
+2026;Planband;produkt;523101;Arbeitnehmer;SB für Denkmalschutz;10;2025;Soll;;0.0;Detail;Summe aus 3 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;57
+2026;Planband;produkt;523101;Arbeitnehmer;SB für Denkmalschutz;10;2025;Ist besetzt;2025-06-30;0.0;Detail;Summe aus 3 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;57
 2026;Planband;produkt;523101;zusammen;;;2026;Soll;;3.0;Summe gedruckt;;MSH_HH2026_T2;57
 2026;Planband;produkt;523101;zusammen;;;2025;Soll;;3.0;Summe gedruckt;;MSH_HH2026_T2;57
 2026;Planband;produkt;523101;zusammen;;;2025;Ist besetzt;2025-06-30;3.0;Summe gedruckt;;MSH_HH2026_T2;57
@@ -1400,9 +1400,9 @@ haushaltsjahr;fassung;ebene;schluessel;gruppe;funktion;bewertung;jahr;stellenart
 2026;Planband;produkt;552101;Arbeitnehmer;SGL Untere Wasserbehörde;10;2026;Soll;;1.0;Detail;;MSH_HH2026_T2;57
 2026;Planband;produkt;552101;Arbeitnehmer;SGL Untere Wasserbehörde;10;2025;Soll;;1.0;Detail;;MSH_HH2026_T2;57
 2026;Planband;produkt;552101;Arbeitnehmer;SGL Untere Wasserbehörde;10;2025;Ist besetzt;2025-06-30;1.0;Detail;;MSH_HH2026_T2;57
-2026;Planband;produkt;552101;Beamte;SB Untere Wasserbehörde;A8;2026;Soll;;2.0;Detail;;MSH_HH2026_T2;57
-2026;Planband;produkt;552101;Beamte;SB Untere Wasserbehörde;A8;2025;Soll;;2.0;Detail;;MSH_HH2026_T2;57
-2026;Planband;produkt;552101;Beamte;SB Untere Wasserbehörde;A8;2025;Ist besetzt;2025-06-30;2.0;Detail;;MSH_HH2026_T2;57
+2026;Planband;produkt;552101;Beamte;SB Untere Wasserbehörde;A8;2026;Soll;;2.0;Detail;Summe aus 2 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;57
+2026;Planband;produkt;552101;Beamte;SB Untere Wasserbehörde;A8;2025;Soll;;2.0;Detail;Summe aus 2 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;57
+2026;Planband;produkt;552101;Beamte;SB Untere Wasserbehörde;A8;2025;Ist besetzt;2025-06-30;2.0;Detail;Summe aus 2 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;57
 2026;Planband;produkt;552101;Arbeitnehmer;SB;9c;2026;Soll;;1.0;Detail;;MSH_HH2026_T2;57
 2026;Planband;produkt;552101;Arbeitnehmer;SB;9c;2025;Soll;;1.0;Detail;;MSH_HH2026_T2;57
 2026;Planband;produkt;552101;Arbeitnehmer;SB;9c;2025;Ist besetzt;2025-06-30;1.0;Detail;;MSH_HH2026_T2;57
@@ -1415,15 +1415,15 @@ haushaltsjahr;fassung;ebene;schluessel;gruppe;funktion;bewertung;jahr;stellenart
 2026;Planband;produkt;552101;Arbeitnehmer;SB Untere;9c;2026;Soll;;1.0;Detail;;MSH_HH2026_T2;58
 2026;Planband;produkt;552101;Arbeitnehmer;SB Untere;9c;2025;Soll;;1.0;Detail;;MSH_HH2026_T2;58
 2026;Planband;produkt;552101;Arbeitnehmer;SB Untere;9c;2025;Ist besetzt;2025-06-30;1.0;Detail;;MSH_HH2026_T2;58
-2026;Planband;produkt;552101;Arbeitnehmer;SB Untere;10;2026;Soll;;2.0;Detail;;MSH_HH2026_T2;58
-2026;Planband;produkt;552101;Arbeitnehmer;SB Untere;10;2025;Soll;;2.0;Detail;;MSH_HH2026_T2;58
-2026;Planband;produkt;552101;Arbeitnehmer;SB Untere;10;2025;Ist besetzt;2025-06-30;2.0;Detail;;MSH_HH2026_T2;58
+2026;Planband;produkt;552101;Arbeitnehmer;SB Untere;10;2026;Soll;;2.0;Detail;Summe aus 2 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;58
+2026;Planband;produkt;552101;Arbeitnehmer;SB Untere;10;2025;Soll;;2.0;Detail;Summe aus 2 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;58
+2026;Planband;produkt;552101;Arbeitnehmer;SB Untere;10;2025;Ist besetzt;2025-06-30;2.0;Detail;Summe aus 2 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;58
 2026;Planband;produkt;552101;Beamte;SB Untere;A10;2026;Soll;;1.0;Detail;;MSH_HH2026_T2;58
 2026;Planband;produkt;552101;Beamte;SB Untere;A10;2025;Soll;;1.0;Detail;;MSH_HH2026_T2;58
 2026;Planband;produkt;552101;Beamte;SB Untere;A10;2025;Ist besetzt;2025-06-30;0.8;Detail;;MSH_HH2026_T2;58
-2026;Planband;produkt;552101;Arbeitnehmer;SB Untere;9b;2026;Soll;;3.0;Detail;;MSH_HH2026_T2;58
-2026;Planband;produkt;552101;Arbeitnehmer;SB Untere;9b;2025;Soll;;3.0;Detail;;MSH_HH2026_T2;58
-2026;Planband;produkt;552101;Arbeitnehmer;SB Untere;9b;2025;Ist besetzt;2025-06-30;3.0;Detail;;MSH_HH2026_T2;58
+2026;Planband;produkt;552101;Arbeitnehmer;SB Untere;9b;2026;Soll;;3.0;Detail;Summe aus 3 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;58
+2026;Planband;produkt;552101;Arbeitnehmer;SB Untere;9b;2025;Soll;;3.0;Detail;Summe aus 3 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;58
+2026;Planband;produkt;552101;Arbeitnehmer;SB Untere;9b;2025;Ist besetzt;2025-06-30;3.0;Detail;Summe aus 3 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;58
 2026;Planband;produkt;552101;zusammen;;;2026;Soll;;13.0;Summe gedruckt;;MSH_HH2026_T2;58
 2026;Planband;produkt;552101;zusammen;;;2025;Soll;;13.0;Summe gedruckt;;MSH_HH2026_T2;58
 2026;Planband;produkt;552101;zusammen;;;2025;Ist besetzt;2025-06-30;12.8;Summe gedruckt;;MSH_HH2026_T2;58
@@ -1433,15 +1433,15 @@ haushaltsjahr;fassung;ebene;schluessel;gruppe;funktion;bewertung;jahr;stellenart
 2026;Planband;produkt;554101;Arbeitnehmer;stellv. Alìn und SGL;11;2026;Soll;;1.0;Detail;;MSH_HH2026_T2;58
 2026;Planband;produkt;554101;Arbeitnehmer;stellv. Alìn und SGL;11;2025;Soll;;0.0;Detail;;MSH_HH2026_T2;58
 2026;Planband;produkt;554101;Arbeitnehmer;stellv. Alìn und SGL;11;2025;Ist besetzt;2025-06-30;0.0;Detail;;MSH_HH2026_T2;58
-2026;Planband;produkt;554101;Arbeitnehmer;SB;10;2026;Soll;;4.0;Detail;;MSH_HH2026_T2;58
-2026;Planband;produkt;554101;Arbeitnehmer;SB;10;2025;Soll;;4.0;Detail;;MSH_HH2026_T2;58
-2026;Planband;produkt;554101;Arbeitnehmer;SB;10;2025;Ist besetzt;2025-06-30;3.4615;Detail;;MSH_HH2026_T2;58
+2026;Planband;produkt;554101;Arbeitnehmer;SB;10;2026;Soll;;4.0;Detail;Summe aus 4 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;58
+2026;Planband;produkt;554101;Arbeitnehmer;SB;10;2025;Soll;;4.0;Detail;Summe aus 4 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;58
+2026;Planband;produkt;554101;Arbeitnehmer;SB;10;2025;Ist besetzt;2025-06-30;3.4615;Detail;Summe aus 4 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;58
 2026;Planband;produkt;554101;Arbeitnehmer;SB Naturschutz/Artenschutz;9c;2026;Soll;;1.0;Detail;;MSH_HH2026_T2;58
 2026;Planband;produkt;554101;Arbeitnehmer;SB Naturschutz/Artenschutz;9c;2025;Soll;;1.0;Detail;;MSH_HH2026_T2;58
 2026;Planband;produkt;554101;Arbeitnehmer;SB Naturschutz/Artenschutz;9c;2025;Ist besetzt;2025-06-30;1.0;Detail;;MSH_HH2026_T2;58
-2026;Planband;produkt;554101;Arbeitnehmer;SB Naturschutz/Artenschutz;10;2026;Soll;;3.0;Detail;;MSH_HH2026_T2;58
-2026;Planband;produkt;554101;Arbeitnehmer;SB Naturschutz/Artenschutz;10;2025;Soll;;3.0;Detail;;MSH_HH2026_T2;58
-2026;Planband;produkt;554101;Arbeitnehmer;SB Naturschutz/Artenschutz;10;2025;Ist besetzt;2025-06-30;2.8205;Detail;;MSH_HH2026_T2;58
+2026;Planband;produkt;554101;Arbeitnehmer;SB Naturschutz/Artenschutz;10;2026;Soll;;3.0;Detail;Summe aus 3 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;58
+2026;Planband;produkt;554101;Arbeitnehmer;SB Naturschutz/Artenschutz;10;2025;Soll;;3.0;Detail;Summe aus 3 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;58
+2026;Planband;produkt;554101;Arbeitnehmer;SB Naturschutz/Artenschutz;10;2025;Ist besetzt;2025-06-30;2.8205;Detail;Summe aus 3 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;58
 2026;Planband;produkt;554101;Beamte;SB Naturschutz/Artenschutz;A10;2026;Soll;;1.0;Detail;;MSH_HH2026_T2;58
 2026;Planband;produkt;554101;Beamte;SB Naturschutz/Artenschutz;A10;2025;Soll;;1.0;Detail;;MSH_HH2026_T2;58
 2026;Planband;produkt;554101;Beamte;SB Naturschutz/Artenschutz;A10;2025;Ist besetzt;2025-06-30;1.0;Detail;;MSH_HH2026_T2;58
@@ -1451,15 +1451,15 @@ haushaltsjahr;fassung;ebene;schluessel;gruppe;funktion;bewertung;jahr;stellenart
 2026;Planband;produkt;554101;zusammen;;;2026;Soll;;11.0;Summe gedruckt;;MSH_HH2026_T2;58
 2026;Planband;produkt;554101;zusammen;;;2025;Soll;;11.0;Summe gedruckt;;MSH_HH2026_T2;58
 2026;Planband;produkt;554101;zusammen;;;2025;Ist besetzt;2025-06-30;10.282;Summe gedruckt;;MSH_HH2026_T2;58
-2026;Planband;produkt;555101;Beamte;SB Landwirtschaft;A8;2026;Soll;;3.0;Detail;;MSH_HH2026_T2;59
-2026;Planband;produkt;555101;Beamte;SB Landwirtschaft;A8;2025;Soll;;3.0;Detail;;MSH_HH2026_T2;59
-2026;Planband;produkt;555101;Beamte;SB Landwirtschaft;A8;2025;Ist besetzt;2025-06-30;3.0;Detail;;MSH_HH2026_T2;59
+2026;Planband;produkt;555101;Beamte;SB Landwirtschaft;A8;2026;Soll;;3.0;Detail;Summe aus 3 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;59
+2026;Planband;produkt;555101;Beamte;SB Landwirtschaft;A8;2025;Soll;;3.0;Detail;Summe aus 3 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;59
+2026;Planband;produkt;555101;Beamte;SB Landwirtschaft;A8;2025;Ist besetzt;2025-06-30;3.0;Detail;Summe aus 3 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;59
 2026;Planband;produkt;555101;Arbeitnehmer;SB Landwirtschaft;9a;2026;Soll;;1.0;Detail;;MSH_HH2026_T2;59
 2026;Planband;produkt;555101;Arbeitnehmer;SB Landwirtschaft;9a;2025;Soll;;1.0;Detail;;MSH_HH2026_T2;59
 2026;Planband;produkt;555101;Arbeitnehmer;SB Landwirtschaft;9a;2025;Ist besetzt;2025-06-30;1.0;Detail;;MSH_HH2026_T2;59
-2026;Planband;produkt;555101;Arbeitnehmer;SB Waldschutz und;10;2026;Soll;;2.0;Detail;;MSH_HH2026_T2;59
-2026;Planband;produkt;555101;Arbeitnehmer;SB Waldschutz und;10;2025;Soll;;2.0;Detail;;MSH_HH2026_T2;59
-2026;Planband;produkt;555101;Arbeitnehmer;SB Waldschutz und;10;2025;Ist besetzt;2025-06-30;1.7692;Detail;;MSH_HH2026_T2;59
+2026;Planband;produkt;555101;Arbeitnehmer;SB Waldschutz und;10;2026;Soll;;2.0;Detail;Summe aus 2 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;59
+2026;Planband;produkt;555101;Arbeitnehmer;SB Waldschutz und;10;2025;Soll;;2.0;Detail;Summe aus 2 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;59
+2026;Planband;produkt;555101;Arbeitnehmer;SB Waldschutz und;10;2025;Ist besetzt;2025-06-30;1.7692;Detail;Summe aus 2 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;59
 2026;Planband;produkt;555101;zusammen;;;2026;Soll;;6.0;Summe gedruckt;;MSH_HH2026_T2;59
 2026;Planband;produkt;555101;zusammen;;;2025;Soll;;6.0;Summe gedruckt;;MSH_HH2026_T2;59
 2026;Planband;produkt;555101;zusammen;;;2025;Ist besetzt;2025-06-30;5.7692;Summe gedruckt;;MSH_HH2026_T2;59
@@ -1478,9 +1478,9 @@ haushaltsjahr;fassung;ebene;schluessel;gruppe;funktion;bewertung;jahr;stellenart
 2026;Planband;produkt;561301;Beamte;2. stellvertr. Amtsleiter/SGL;A10;2026;Soll;;1.0;Detail;;MSH_HH2026_T2;59
 2026;Planband;produkt;561301;Beamte;2. stellvertr. Amtsleiter/SGL;A10;2025;Soll;;1.0;Detail;;MSH_HH2026_T2;59
 2026;Planband;produkt;561301;Beamte;2. stellvertr. Amtsleiter/SGL;A10;2025;Ist besetzt;2025-06-30;1.0;Detail;;MSH_HH2026_T2;59
-2026;Planband;produkt;561301;Arbeitnehmer;SB Immissionsschutz;10;2026;Soll;;5.0;Detail;;MSH_HH2026_T2;59
-2026;Planband;produkt;561301;Arbeitnehmer;SB Immissionsschutz;10;2025;Soll;;5.0;Detail;;MSH_HH2026_T2;59
-2026;Planband;produkt;561301;Arbeitnehmer;SB Immissionsschutz;10;2025;Ist besetzt;2025-06-30;4.9487;Detail;;MSH_HH2026_T2;59
+2026;Planband;produkt;561301;Arbeitnehmer;SB Immissionsschutz;10;2026;Soll;;5.0;Detail;Summe aus 5 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;59
+2026;Planband;produkt;561301;Arbeitnehmer;SB Immissionsschutz;10;2025;Soll;;5.0;Detail;Summe aus 5 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;59
+2026;Planband;produkt;561301;Arbeitnehmer;SB Immissionsschutz;10;2025;Ist besetzt;2025-06-30;4.9487;Detail;Summe aus 5 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;59
 2026;Planband;produkt;561301;Beamte;SB Klärschlamm-,;A10;2026;Soll;;1.0;Detail;;MSH_HH2026_T2;59
 2026;Planband;produkt;561301;Beamte;SB Klärschlamm-,;A10;2025;Soll;;1.0;Detail;;MSH_HH2026_T2;59
 2026;Planband;produkt;561301;Beamte;SB Klärschlamm-,;A10;2025;Ist besetzt;2025-06-30;0.75;Detail;;MSH_HH2026_T2;59
@@ -1499,9 +1499,9 @@ haushaltsjahr;fassung;ebene;schluessel;gruppe;funktion;bewertung;jahr;stellenart
 2026;Planband;produkt;561501;zusammen;;;2026;Soll;;1.5;Summe gedruckt;;MSH_HH2026_T2;60
 2026;Planband;produkt;561501;zusammen;;;2025;Soll;;1.5;Summe gedruckt;;MSH_HH2026_T2;60
 2026;Planband;produkt;561501;zusammen;;;2025;Ist besetzt;2025-06-30;1.37;Summe gedruckt;;MSH_HH2026_T2;60
-2026;Planband;produkt;561601;Arbeitnehmer;SB Untere Abfallbehörde;9a;2026;Soll;;5.0;Detail;;MSH_HH2026_T2;60
-2026;Planband;produkt;561601;Arbeitnehmer;SB Untere Abfallbehörde;9a;2025;Soll;;5.0;Detail;;MSH_HH2026_T2;60
-2026;Planband;produkt;561601;Arbeitnehmer;SB Untere Abfallbehörde;9a;2025;Ist besetzt;2025-06-30;5.0;Detail;;MSH_HH2026_T2;60
+2026;Planband;produkt;561601;Arbeitnehmer;SB Untere Abfallbehörde;9a;2026;Soll;;5.0;Detail;Summe aus 5 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;60
+2026;Planband;produkt;561601;Arbeitnehmer;SB Untere Abfallbehörde;9a;2025;Soll;;5.0;Detail;Summe aus 5 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;60
+2026;Planband;produkt;561601;Arbeitnehmer;SB Untere Abfallbehörde;9a;2025;Ist besetzt;2025-06-30;5.0;Detail;Summe aus 5 Einzelzeilen im Druck (gleiche Funktion und Bewertung);MSH_HH2026_T2;60
 2026;Planband;produkt;561601;Beamte;SB Untere Abfallbehörde;A8;2026;Soll;;1.0;Detail;;MSH_HH2026_T2;60
 2026;Planband;produkt;561601;Beamte;SB Untere Abfallbehörde;A8;2025;Soll;;1.0;Detail;;MSH_HH2026_T2;60
 2026;Planband;produkt;561601;Beamte;SB Untere Abfallbehörde;A8;2025;Ist besetzt;2025-06-30;1.0;Detail;;MSH_HH2026_T2;60

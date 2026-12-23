@@ -1,9 +1,9 @@
 # Welche Größen sind vergleichbar?
 
 > Stand 23.12.2026, Ansatz 2026. Dieser Überblick nennt nur, **was** verglichen werden darf. Er enthält keine Vergleichsaussagen.
-> Grundlage sind die Zuordnungen der sieben Kreisdatenbanken, zum Teil noch in offenen PRs. Die Freigaben stammen von den Kreis-Threads, die Prüfung durch P steht aus. Maßgeblich bleibt die Tabelle `zuordnung`.
+> Grundlage sind die Zuordnungen der sieben Kreisdatenbanken, zum Teil noch in offenen PRs. Die Freigaben stammen von den Kreis-Threads, die Prüfung durch P2 steht aus, ausgenommen Burgenlandkreis (PR #405). Maßgeblich bleibt die Tabelle `zuordnung`.
 
-**Ergebnis:** Bei mindestens drei Landkreisen und im Saalekreis passen heute ÖPNV, Schülerbeförderung und acht Sozialleistungen. Hilfen zur Erziehung, Kita, Unterkunft und Wohngeld werden vergleichbar, sobald je ein benannter Punkt geklärt ist. Asyl passt nicht. Fallzahlen fehlen fast überall, deshalb sind Kosten je Fall nicht vergleichbar.
+**Ergebnis:** Bei mindestens drei Landkreisen und im Saalekreis passen heute ÖPNV mit Schülerbeförderung (nur als Summe) und acht Sozialleistungen. Hilfen zur Erziehung, Kita, Unterkunft und Wohngeld werden vergleichbar, sobald je ein benannter Punkt geklärt ist. Asyl passt nicht. Fallzahlen fehlen fast überall, deshalb sind Kosten je Fall nicht vergleichbar.
 
 ## 1 Zuschuss vor oder nach Verrechnung
 
@@ -26,8 +26,7 @@ Kürzel: `README.md`. Halle steht in Klammern, weil es kein Landkreis ist.
 
 | Thema (Produkt Saalekreis) | Kreise | Größe | Beachten |
 |---|---|---|---|
-| ÖPNV (54711) | blk, msh, hrz | Zuschuss je Einwohner | Linie 5 im Saalekreis, Schmalspurbahn im Harz; mit Schülerbeförderung zusammen lesen |
-| Schülerbeförderung (24111) | blk, msh, hrz | Zuschuss je Einwohner | Schülerverkehr kann im ÖPNV stehen |
+| ÖPNV und Schülerbeförderung, Summe (54711, 24111) | blk, msh, hrz | Zuschuss je Einwohner | nur zusammen vergleichbar; Linie 5 im Saalekreis, Schmalspurbahn im Harz |
 | Hilfe zum Lebensunterhalt (31111) | blk, msh, hrz (hal) | Zuschuss je Einwohner | Harz mit Minderjährigen in Pflegefamilien |
 | Hilfe zur Pflege (31121) | blk, msh, hrz (hal) | Verwaltungsaufwand | Leistung zahlt das Land |
 | Krankenhilfe (31141) | blk, msh, hrz (hal) | Leistungsaufwand | ohne Personal |
@@ -36,6 +35,8 @@ Kürzel: `README.md`. Halle steht in Klammern, weil es kein Landkreis ist.
 | Unterhaltsvorschuss (34111) | blk, msh, hrz (hal) | Zuschuss je Einwohner | Rückgriff und Wertberichtigungen verschieden gebucht |
 | Betreuungsbehörde (34311) | blk, msh, hrz | Zuschuss je Einwohner | fast nur Personal |
 | Bildung und Teilhabe BKGG (34511) | blk, msh, hrz (hal) | Leistungsaufwand | ohne Personal |
+
+Wittenberg kommt voraussichtlich bei mehreren dieser Themen hinzu, der Vorschlag von T44 liegt bei P2.
 
 Knapp darunter liegt Bildung und Teilhabe SGB II (31261) mit blk, msh, slk (hal): Beim Salzlandkreis ist das Produkt nicht von der Verteilung betroffen, die Zeile 22 fehlt dort aber noch in der Datenbank. Dasselbe gilt für einmalige Leistungen SGB II (31231) mit msh, slk, hrz (hal).
 

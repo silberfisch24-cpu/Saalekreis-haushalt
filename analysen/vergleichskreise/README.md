@@ -61,6 +61,8 @@
 - **Leistungsaufwand als Ersatz:** Fehlt der Zuschuss vor Verrechnung, gilt der Leistungsaufwand: Aufwand ohne Personal (Zeile 17 − Zeile 10), beim Salzlandkreis der im Vorbericht gedruckte Leistungsaufwand. Er wird nur mit derselben Größe des Saalekreises verglichen, nie mit einem Zuschuss.
 - **Personal:** Steht es bei einem Kreis zentral statt im Produkt, bei beiden ohne Zeile 10 vergleichen.
 - **Gebäudekosten:** Auch vor Verrechnung kann ein Kostenblock fehlen, wenn ein Kreis Gebäude zentral bucht (Anhalt-Bitterfeld). Dann bleibt der Wert gesperrt.
+- **ÖPNV und Schülerbeförderung:** nur als Summe vergleichen (24111 und 54711). Schülererlöse stützen den ÖPNV, und jeder Kreis trennt beides anders.
+- **Nicht einfach summieren:** Hat ein Produkt mehrere Gegenstücke, liefert `v_vergleich` es je Gegenstück einmal. Vor jeder Summe jedes Produkt nur einmal zählen.
 - **Unterkunft und Heizung:** Zuschüsse nur zwischen Optionskommunen vergleichen, sonst nur den Leistungsaufwand.
 - **Wohngeld:** Städte ab 20.000 Einwohnern bearbeiten es selbst (§ 3 Abs. 3 AllgZustVO-Kom). Bezugsgröße sind deshalb die Einwohner außerhalb dieser Städte, `gemeinsam/wohngeld_zustaendigkeit.csv`. Bis zur Freigabe durch P gesperrt.
 - **Überblick:** Welche Größen bei mindestens drei Kreisen passen, steht in `VERGLEICHBARKEIT.md`.

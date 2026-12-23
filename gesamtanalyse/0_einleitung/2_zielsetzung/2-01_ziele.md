@@ -15,12 +15,15 @@ Jedes der drei Ziele hat eine Prüfgröße, die in jedem Haushaltsplan und Jahre
 2. **Eigenkapital Ende 2032 nicht negativ.** Prüfgröße: Eigenkapital zum 31.12. in Plan und Jahresabschluss; da Überschuldung in keinem Jahr zulässig ist, gilt sie jährlich als „Eigenkapital ≥ 0“ (Begründung in Teil 3).[^3] Abstand heute: 162,8 Mio. EUR Ende 2025 nach Haushaltsresten [R]; wann es ohne Gegensteuern aufgezehrt ist, zeigt Teil 1.
 3. **Kreisumlage so gering und so spät wie möglich, höchstens 10 Punkte über 2027.** Prüfgröße: Hebesätze in Punkten über den Sätzen 2027 von 39 % (Schlüsselzuweisungen), 41 % (Grundsteuern, Einkommen- und Umsatzsteueranteil) und 45 % (Gewerbesteuer)[^q2]. Abstand heute: 0 Punkte; die Lücke 2032 allein über die Umlage zu schließen, verlangte rund 32 Punkte [M].[^4] Die rechtliche Abwägung steht in Abschnitt 3.2.
 
+**Nebenziel Kassenkredite.** Der Kreis soll Kassenkredite vermeiden, mindestens aber so niedrig wie möglich halten. Ab 2028 bezahlt er Fehlbeträge und Tilgung mit Kassenkredit; jeder Euro kostet Zins und verschiebt die Last nach hinten. Prüfgröße: Kassenkredit zum 31.12., sein Höchststand und der Stand Ende 2032. Abstand heute: Ende 2027 kein Kassenkredit, Ende 2032 nach Plan 184, nach korrigierter Planung 345 Mio. EUR [M].[^5] Das Nebenziel tritt hinter die drei Ziele zurück: Es rechtfertigt keine frühere oder höhere Kreisumlage.
+
 Was der Kreis auf diesem Weg muss und was er darf, zeigt Teil 3.
 
 [^1]: Werte 2031/2032 nur als Fortschreibung des Plans bzw. korrigierte Planung (Annahmen in Teil 6) [M].
 [^2]: Orientierungspfad (Modellwahl): Fehlbetrag 2027 in fünf gleichen Schritten auf 0 bis 2032 [M]; Werte unten.
 [^3]: § 98 Abs. 5 KVG LSA; HH2027_T1 S. 22, 92 [R].
 [^4]: 1 Hebesatzpunkt 2032 rund 3,26 Mio. EUR [M]; Rechenweg unten.
+[^5]: Kassenkredit = negativer Finanzmittelbestand zum Jahresende; Plan HH2027_T1 S. 122, korrigiert Modellrechnung (Teil 6). Jahreswerte und Grenzen: Teil B, Liquidität und Kassenkredite.
 
 [^q1]: HH2027_T1 S. 120.
 [^q2]: HH2027_VORLAGE S. 2.

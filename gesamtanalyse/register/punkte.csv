@@ -60,48 +60,50 @@ D02-11151,D,02,11151,Kommunalaufsicht,kurz,D01-03,"DB (Zeile 25 ≥ 0,25 Mio.)",
 D02-11161,D,02,11161,Informationsverarbeitung,voll,D01-03,G1 T13 2 (Reserve IT); G1 T4 2 (IT an Schulen); G6 2.8,,,,,,,,geplant,,0,
 D02-11162,D,02,11162,Stabsstelle Organisation,voll,D01-03,G3 5.2 (Organisationsuntersuchung),,,,,,,,geplant,,0,
 D02-11164,D,02,11164,Informationssicherheit und Informationsfreiheit,kurz,D01-03,"DB (Zeile 25 ≥ 0,25 Mio.)",,,,,,,,geplant,,0,
-D02-12211,D,02,12211,Ordnungsangelegenheiten und Gewerbewesen,kurz,D01-03,"DB (Zeile 25 ≥ 0,25 Mio.)",,,,,,,,geplant,,0,
-D02-12212,D,02,12212,"Jagd- und Fischereiwesen, Waffen",kurz,D01-03,"DB (Zeile 25 ≥ 0,25 Mio.)",,,,,,,,geplant,,0,
+D02-ORDG,D,02,12121; 12211; 12212; 12231; 12232; 12241; 12251; 12261; 12271; 12621; 12622; 12711; 12811; 41411; 41431; 41441; 41442,Ordnung und Gesundheit,Sonderkapitel,,,Pflicht mit Spielraum,,,,,,,Entwurf,,0,D_einzelanalysen/TH02/D02-ORDG_1_ueberblick.md
+D02-12211,D,02,12211,Ordnungsangelegenheiten und Gewerbewesen,kurz,D01-03,"DB (Zeile 25 ≥ 0,25 Mio.)",,,,,,,,im Sonderkapitel D02-ORDG,,0,D_einzelanalysen/TH02/D02-ORDG_1_ueberblick.md
+D02-12212,D,02,12212,"Jagd- und Fischereiwesen, Waffen",kurz,D01-03,"DB (Zeile 25 ≥ 0,25 Mio.)",,,,,,,,im Sonderkapitel D02-ORDG,,0,D_einzelanalysen/TH02/D02-ORDG_1_ueberblick.md
 D03-REST,D,03,,Kleinere Produkte TH 03,Sammelzeile,D01-03,"DB (Zeile 25 < 0,25 Mio.)",,,,,,,,geplant,,0,
 D03-12251,D,03,12251,Angelegenheiten des Straßenverkehrs,kurz,D01-03,"DB (Zeile 25 ≥ 0,25 Mio.)",,,,,,,,geplant,,0,
 D03-12261,D,03,12261,Fahrerlaubnisse und Kfz-Zulassung,kurz,D01-03,"DB (Zeile 25 ≥ 0,25 Mio.)",,,,,,,,geplant,,0,
 D03-12621,D,03,12621,Brandschutz,voll,D01-03,"DB (Zeile 25 ≥ 0,25 Mio.)",,,,,,,,geplant,,0,
 D03-12811,D,03,12811,Katastrophenschutz,kurz,D01-03,"DB (Zeile 25 ≥ 0,25 Mio.)",,,,,,,,geplant,,0,
 D04-REST,D,04,,Kleinere Produkte TH 04,Sammelzeile,D04,G1 T4 2 (24322 Medienzentrum); G2 1.2 (42413 42416 Hallen),,,,,,,,geplant,,0,
-D04-21611,D,04,21611,Sekundarschule „Quer-Bunt“,kurz,D04,"DB (Zeile 25 ≥ 0,25 Mio.)",,,,,,,,geplant,,0,
-D04-21612,D,04,21612,Sekundarschule „Adolf Holst“,voll,D04,G3 1.2 (Zuschuss je Schüler),,,,,,,,geplant,,0,
-D04-21613,D,04,21613,Sekundarschule „Saale-Elster-Auen“ Schkopau,kurz,D04,"DB (Zeile 25 ≥ 0,25 Mio.)",,,,,,,,geplant,,0,
-D04-21615,D,04,21615,Sekundarschule „August Bebel“,kurz,D04,"DB (Zeile 25 ≥ 0,25 Mio.)",,,,,,,,geplant,,0,
-D04-21616,D,04,21616,Sekundarschule Unteres Geiseltal,kurz,D04,"DB (Zeile 25 ≥ 0,25 Mio.)",,,,,,,,geplant,,0,
-D04-21619,D,04,21619,Sekundarschule „J. W. von Goethe“,kurz,D04,"DB (Zeile 25 ≥ 0,25 Mio.)",,,,,,,,geplant,,0,
-D04-21620,D,04,21620,Sekundarschule „Albrecht Dürer“,kurz,D04,"DB (Zeile 25 ≥ 0,25 Mio.)",,,,,,,,geplant,,0,
-D04-21621,D,04,21621,Sekundarschule „Prof. Otto Schmeil“,kurz,D04,"DB (Zeile 25 ≥ 0,25 Mio.)",,,,,,,,geplant,,0,
-D04-21622,D,04,21622,Sekundarschule „An der Doppelkapelle“,kurz,D04,"DB (Zeile 25 ≥ 0,25 Mio.)",,,,,,,,geplant,,0,
-D04-21624,D,04,21624,Sekundarschule „An der Weinstraße“,kurz,D04,"DB (Zeile 25 ≥ 0,25 Mio.)",,,,,,,,geplant,,0,
-D04-21625,D,04,21625,Sekundarschule „Am Petersberg“,kurz,D04,"DB (Zeile 25 ≥ 0,25 Mio.)",,,,,,,,geplant,,0,
-D04-21711,D,04,21711,Gymnasium „J. G. Herder“,kurz,D04,"DB (Zeile 25 ≥ 0,25 Mio.)",,,,,,,,geplant,,0,
-D04-21712,D,04,21712,Domgymnasium Merseburg,voll,D04,G3 1.2 (Zuschuss je Schüler),,,,,,,,geplant,,0,
-D04-21713,D,04,21713,Burgstadt Gymnasium Querfurt,kurz,D04,"DB (Zeile 25 ≥ 0,25 Mio.)",,,,,,,,geplant,,0,
-D04-21714,D,04,21714,Burg-Gymnasium Wettin,voll,D04,G3 1.2 (Zuschuss je Schüler),,,,,,,,geplant,,0,
-D04-21715,D,04,21715,Gymnasium Landsberg,kurz,D04,"DB (Zeile 25 ≥ 0,25 Mio.)",,,,,,,,geplant,,0,
-D04-21911,D,04,21911,Gemeinschaftsschule J. G. Borlach,kurz,D04,"DB (Zeile 25 ≥ 0,25 Mio.)",,,,,,,,geplant,,0,
-D04-21912,D,04,21912,Gemeinschaftsschule „Goethe-Schule“ Bad Lauchstädt,kurz,D04,"DB (Zeile 25 ≥ 0,25 Mio.)",,,,,,,,geplant,,0,
-D04-21913,D,04,21913,Gemeinschaftsschule „Bertolt Brecht“,kurz,D04,"DB (Zeile 25 ≥ 0,25 Mio.)",,,,,,,,geplant,,0,
-D04-21914,D,04,21914,Gemeinschaftsschule „Würdetal“ Teutschenthal,kurz,D04,"DB (Zeile 25 ≥ 0,25 Mio.)",,,,,,,,geplant,,0,
-D04-22111,D,04,22111,Förderschule am Südpark,kurz,D04,"DB (Zeile 25 ≥ 0,25 Mio.)",,,,,,,,geplant,,0,
-D04-22116,D,04,22116,Förderschule „Heinrich Kielhorn“ Großkayna,kurz,D04,"DB (Zeile 25 ≥ 0,25 Mio.)",,,,,,,,geplant,,0,
-D04-22117,D,04,22117,Regenbogenschule Landsberg,kurz,D04,"DB (Zeile 25 ≥ 0,25 Mio.)",,,,,,,,geplant,,0,
-D04-22118,D,04,22118,GB-Schule Merseburg/Mücheln,voll,D04,G3 1.2 (Zuschuss je Schüler; Unterhaltung); G1 T13 2 (einmalig Schulen),,,,,,,,geplant,,0,
-D04-23111,D,04,23111,Berufsbildende Schulen,voll,D04,G3 1.2 (Zuschuss je Schüler),,,,,,,,geplant,,0,
+D04-21611,D,04,21611,Sekundarschule „Quer-Bunt“,kurz,D04,"DB (Zeile 25 ≥ 0,25 Mio.)",,,,,,,,im Sonderkapitel D04-SCHULEN,,0,D_einzelanalysen/TH04/D04-SCHULEN_1_ueberblick.md
+D04-SCHULEN,D,04,21611; 21612; 21613; 21615; 21616; 21619; 21620; 21621; 21622; 21624; 21625; 21711; 21712; 21713; 21714; 21715; 21911; 21912; 21913; 21914; 22111; 22116; 22117; 22118; 23111; 24321; 24322; 42411; 42412; 42413; 42414; 42415; 42416; 24211; 27111; 36711; 36712,Schulen,Sonderkapitel,,,Pflicht mit Spielraum,,,,,,,Entwurf,,0,D_einzelanalysen/TH04/D04-SCHULEN_1_ueberblick.md
+D04-21612,D,04,21612,Sekundarschule „Adolf Holst“,voll,D04,G3 1.2 (Zuschuss je Schüler),,,,,,,,im Sonderkapitel D04-SCHULEN,,0,D_einzelanalysen/TH04/D04-SCHULEN_1_ueberblick.md
+D04-21613,D,04,21613,Sekundarschule „Saale-Elster-Auen“ Schkopau,kurz,D04,"DB (Zeile 25 ≥ 0,25 Mio.)",,,,,,,,im Sonderkapitel D04-SCHULEN,,0,D_einzelanalysen/TH04/D04-SCHULEN_1_ueberblick.md
+D04-21615,D,04,21615,Sekundarschule „August Bebel“,kurz,D04,"DB (Zeile 25 ≥ 0,25 Mio.)",,,,,,,,im Sonderkapitel D04-SCHULEN,,0,D_einzelanalysen/TH04/D04-SCHULEN_1_ueberblick.md
+D04-21616,D,04,21616,Sekundarschule Unteres Geiseltal,kurz,D04,"DB (Zeile 25 ≥ 0,25 Mio.)",,,,,,,,im Sonderkapitel D04-SCHULEN,,0,D_einzelanalysen/TH04/D04-SCHULEN_1_ueberblick.md
+D04-21619,D,04,21619,Sekundarschule „J. W. von Goethe“,kurz,D04,"DB (Zeile 25 ≥ 0,25 Mio.)",,,,,,,,im Sonderkapitel D04-SCHULEN,,0,D_einzelanalysen/TH04/D04-SCHULEN_1_ueberblick.md
+D04-21620,D,04,21620,Sekundarschule „Albrecht Dürer“,kurz,D04,"DB (Zeile 25 ≥ 0,25 Mio.)",,,,,,,,im Sonderkapitel D04-SCHULEN,,0,D_einzelanalysen/TH04/D04-SCHULEN_1_ueberblick.md
+D04-21621,D,04,21621,Sekundarschule „Prof. Otto Schmeil“,kurz,D04,"DB (Zeile 25 ≥ 0,25 Mio.)",,,,,,,,im Sonderkapitel D04-SCHULEN,,0,D_einzelanalysen/TH04/D04-SCHULEN_1_ueberblick.md
+D04-21622,D,04,21622,Sekundarschule „An der Doppelkapelle“,kurz,D04,"DB (Zeile 25 ≥ 0,25 Mio.)",,,,,,,,im Sonderkapitel D04-SCHULEN,,0,D_einzelanalysen/TH04/D04-SCHULEN_1_ueberblick.md
+D04-21624,D,04,21624,Sekundarschule „An der Weinstraße“,kurz,D04,"DB (Zeile 25 ≥ 0,25 Mio.)",,,,,,,,im Sonderkapitel D04-SCHULEN,,0,D_einzelanalysen/TH04/D04-SCHULEN_1_ueberblick.md
+D04-21625,D,04,21625,Sekundarschule „Am Petersberg“,kurz,D04,"DB (Zeile 25 ≥ 0,25 Mio.)",,,,,,,,im Sonderkapitel D04-SCHULEN,,0,D_einzelanalysen/TH04/D04-SCHULEN_1_ueberblick.md
+D04-21711,D,04,21711,Gymnasium „J. G. Herder“,kurz,D04,"DB (Zeile 25 ≥ 0,25 Mio.)",,,,,,,,im Sonderkapitel D04-SCHULEN,,0,D_einzelanalysen/TH04/D04-SCHULEN_1_ueberblick.md
+D04-21712,D,04,21712,Domgymnasium Merseburg,voll,D04,G3 1.2 (Zuschuss je Schüler),,,,,,,,im Sonderkapitel D04-SCHULEN,,0,D_einzelanalysen/TH04/D04-SCHULEN_1_ueberblick.md
+D04-21713,D,04,21713,Burgstadt Gymnasium Querfurt,kurz,D04,"DB (Zeile 25 ≥ 0,25 Mio.)",,,,,,,,im Sonderkapitel D04-SCHULEN,,0,D_einzelanalysen/TH04/D04-SCHULEN_1_ueberblick.md
+D04-21714,D,04,21714,Burg-Gymnasium Wettin,voll,D04,G3 1.2 (Zuschuss je Schüler),,,,,,,,im Sonderkapitel D04-SCHULEN,,0,D_einzelanalysen/TH04/D04-SCHULEN_1_ueberblick.md
+D04-21715,D,04,21715,Gymnasium Landsberg,kurz,D04,"DB (Zeile 25 ≥ 0,25 Mio.)",,,,,,,,im Sonderkapitel D04-SCHULEN,,0,D_einzelanalysen/TH04/D04-SCHULEN_1_ueberblick.md
+D04-21911,D,04,21911,Gemeinschaftsschule J. G. Borlach,kurz,D04,"DB (Zeile 25 ≥ 0,25 Mio.)",,,,,,,,im Sonderkapitel D04-SCHULEN,,0,D_einzelanalysen/TH04/D04-SCHULEN_1_ueberblick.md
+D04-21912,D,04,21912,Gemeinschaftsschule „Goethe-Schule“ Bad Lauchstädt,kurz,D04,"DB (Zeile 25 ≥ 0,25 Mio.)",,,,,,,,im Sonderkapitel D04-SCHULEN,,0,D_einzelanalysen/TH04/D04-SCHULEN_1_ueberblick.md
+D04-21913,D,04,21913,Gemeinschaftsschule „Bertolt Brecht“,kurz,D04,"DB (Zeile 25 ≥ 0,25 Mio.)",,,,,,,,im Sonderkapitel D04-SCHULEN,,0,D_einzelanalysen/TH04/D04-SCHULEN_1_ueberblick.md
+D04-21914,D,04,21914,Gemeinschaftsschule „Würdetal“ Teutschenthal,kurz,D04,"DB (Zeile 25 ≥ 0,25 Mio.)",,,,,,,,im Sonderkapitel D04-SCHULEN,,0,D_einzelanalysen/TH04/D04-SCHULEN_1_ueberblick.md
+D04-22111,D,04,22111,Förderschule am Südpark,kurz,D04,"DB (Zeile 25 ≥ 0,25 Mio.)",,,,,,,,im Sonderkapitel D04-SCHULEN,,0,D_einzelanalysen/TH04/D04-SCHULEN_1_ueberblick.md
+D04-22116,D,04,22116,Förderschule „Heinrich Kielhorn“ Großkayna,kurz,D04,"DB (Zeile 25 ≥ 0,25 Mio.)",,,,,,,,im Sonderkapitel D04-SCHULEN,,0,D_einzelanalysen/TH04/D04-SCHULEN_1_ueberblick.md
+D04-22117,D,04,22117,Regenbogenschule Landsberg,kurz,D04,"DB (Zeile 25 ≥ 0,25 Mio.)",,,,,,,,im Sonderkapitel D04-SCHULEN,,0,D_einzelanalysen/TH04/D04-SCHULEN_1_ueberblick.md
+D04-22118,D,04,22118,GB-Schule Merseburg/Mücheln,voll,D04,G3 1.2 (Zuschuss je Schüler; Unterhaltung); G1 T13 2 (einmalig Schulen),,,,,,,,im Sonderkapitel D04-SCHULEN,,0,D_einzelanalysen/TH04/D04-SCHULEN_1_ueberblick.md
+D04-23111,D,04,23111,Berufsbildende Schulen,voll,D04,G3 1.2 (Zuschuss je Schüler),,,,,,,,im Sonderkapitel D04-SCHULEN,,0,D_einzelanalysen/TH04/D04-SCHULEN_1_ueberblick.md
 D04-24111,D,04,24111,Schülerbeförderung,voll,D04,G1 T13 2 (Reserve Schülerbeförderung); G6 2.8,,,,,,,,geplant,,0,
-D04-24321,D,04,24321,Zentrale schulbezogene Leistungen,voll,D04,G1 T13 2 (einmalig Schulen); G3 1.2 (Kennzahlen Schulen),,,,,,,,geplant,,0,
-D04-27111,D,04,27111,Kreisvolkshochschule Saalekreis,kurz,D04,G2 1.2 (VHS je Teilnehmer); G2 1.3; G2 6 Nr. 4; G2 5.2 (A-16),,,,,,,,geplant,,0,
-D04-36711,D,04,36711,Schülerwohnheim Leuna,kurz,D04,G2 1.2 (Hallen und Wohnheime); G6 2.7 (Mischnutzung),,,,,,,,geplant,,0,
-D04-36712,D,04,36712,Schülerwohnheim Burg Wettin,kurz,D04,G2 1.2 (Hallen und Wohnheime); G6 2.7 (Mischnutzung),,,,,,,,geplant,,0,
-D04-42411,D,04,42411,Merseburger Rischmühlen-Halle,kurz,D04,G2 1.2 (Hallen und Wohnheime); G6 2.7 (Mischnutzung),,,,,,,,geplant,,0,
-D04-42412,D,04,42412,Mehrzweckhalle Querfurt,kurz,D04,G2 1.2 (Hallen und Wohnheime); G6 2.7 (Mischnutzung),,,,,,,,geplant,,0,
-D04-42414,D,04,42414,Sporthalle Wettin,kurz,D04,G2 1.2 (Hallen; Rettungsweg Wettin); G6 2.7 (Mischnutzung),,,,,,,,geplant,,0,
-D04-42415,D,04,42415,Sporthalle Landsberg,kurz,D04,G2 1.2 (Hallen und Wohnheime); G6 2.7 (Mischnutzung),,,,,,,,geplant,,0,
+D04-24321,D,04,24321,Zentrale schulbezogene Leistungen,voll,D04,G1 T13 2 (einmalig Schulen); G3 1.2 (Kennzahlen Schulen),,,,,,,,im Sonderkapitel D04-SCHULEN,,0,D_einzelanalysen/TH04/D04-SCHULEN_1_ueberblick.md
+D04-27111,D,04,27111,Kreisvolkshochschule Saalekreis,kurz,D04,G2 1.2 (VHS je Teilnehmer); G2 1.3; G2 6 Nr. 4; G2 5.2 (A-16),,,,,,,,im Sonderkapitel D04-SCHULEN,,0,D_einzelanalysen/TH04/D04-SCHULEN_1_ueberblick.md
+D04-36711,D,04,36711,Schülerwohnheim Leuna,kurz,D04,G2 1.2 (Hallen und Wohnheime); G6 2.7 (Mischnutzung),,,,,,,,im Sonderkapitel D04-SCHULEN,,0,D_einzelanalysen/TH04/D04-SCHULEN_1_ueberblick.md
+D04-36712,D,04,36712,Schülerwohnheim Burg Wettin,kurz,D04,G2 1.2 (Hallen und Wohnheime); G6 2.7 (Mischnutzung),,,,,,,,im Sonderkapitel D04-SCHULEN,,0,D_einzelanalysen/TH04/D04-SCHULEN_1_ueberblick.md
+D04-42411,D,04,42411,Merseburger Rischmühlen-Halle,kurz,D04,G2 1.2 (Hallen und Wohnheime); G6 2.7 (Mischnutzung),,,,,,,,im Sonderkapitel D04-SCHULEN,,0,D_einzelanalysen/TH04/D04-SCHULEN_1_ueberblick.md
+D04-42412,D,04,42412,Mehrzweckhalle Querfurt,kurz,D04,G2 1.2 (Hallen und Wohnheime); G6 2.7 (Mischnutzung),,,,,,,,im Sonderkapitel D04-SCHULEN,,0,D_einzelanalysen/TH04/D04-SCHULEN_1_ueberblick.md
+D04-42414,D,04,42414,Sporthalle Wettin,kurz,D04,G2 1.2 (Hallen; Rettungsweg Wettin); G6 2.7 (Mischnutzung),,,,,,,,im Sonderkapitel D04-SCHULEN,,0,D_einzelanalysen/TH04/D04-SCHULEN_1_ueberblick.md
+D04-42415,D,04,42415,Sporthalle Landsberg,kurz,D04,G2 1.2 (Hallen und Wohnheime); G6 2.7 (Mischnutzung),,,,,,,,im Sonderkapitel D04-SCHULEN,,0,D_einzelanalysen/TH04/D04-SCHULEN_1_ueberblick.md
 D05-REST,D,05,,Kleinere Produkte TH 05,Sammelzeile,D05,G3 1.2 (42111 Sportförderung),,,,,,,,vorläufig abgeschlossen,,0,D_einzelanalysen/TH05/00_kapitelanfang.md#weitere-details
 D05-25211,D,05,25211,Museum Schloss Merseburg,voll,D05,G2 1.2 (je Besucher Gegencheck); G3 1.2 (Normierung),freiwillig,1,0.13,0.4,2028,2030,GG1; GG6; GG8,vorläufig abgeschlossen,,1,D_einzelanalysen/TH05/25211_museum_merseburg.md
 D05-25212,D,05,25212,Burg Querfurt,voll,D05,G2 1.2 (Burg Investitionen Besucher Gegencheck); G2 1.3; G2 6 Nr. 3; G3 1.2; G4 T2 3; G6 2.6,freiwillig,1.72,0.15,0.61,2028,2030,GG1; GG8; GG9,vorläufig abgeschlossen,,2,D_einzelanalysen/TH05/25212_burg_querfurt.md
@@ -132,10 +134,12 @@ D06-34511,D,06,34511,Bildung und Teilhabe (BKGG),kurz,D06,G1 T12 2 (Wirkungskrei
 D06-34611,D,06,34611,Wohngeld,voll,D06,G4 T2 3 (Stellen Wohngeld); G5 1.2 (Beschriftung),,,,,,,,im Sonderkapitel D06-SOZ,,0,D_einzelanalysen/TH06/D06-SOZ_1_ueberblick.md
 D06-35171,D,06,35171,Schuldnerberatung,kurz,D06,"DB (Zeile 25 ≥ 0,25 Mio.)",,,,,,,,geplant,,0,
 D06-35172,D,06,35172,Stabsstelle Soziale Steuerung,kurz,D06,"DB (Zeile 25 ≥ 0,25 Mio.)",,,,,,,,geplant,,0,
-D06-54711,D,06,54711,ÖPNV (mit Linie 5),voll,D06,G2 3 (Linie 5); G2 1.2; G2 6 Nr. 2; G3 1.2 (ÖPNVG § 9); G4 T0 3 (P-08); G6 2.7; ROH 17,,,,,,,,geplant,,0,
+D06-54711,D,06,54711,ÖPNV (mit Linie 5),voll,D06,G2 3 (Linie 5); G2 1.2; G2 6 Nr. 2; G3 1.2 (ÖPNVG § 9); G4 T0 3 (P-08); G6 2.7; ROH 17,,,,,,,,im Sonderkapitel D06-OEPNV,,0,D_einzelanalysen/TH06/D06-OEPNV_1_ueberblick.md
+D06-OEPNV,D,06,54711; 24111,ÖPNV und Schülerbeförderung,Sonderkapitel,,,Pflicht mit Spielraum,,,,,,,Entwurf,,0,D_einzelanalysen/TH06/D06-OEPNV_1_ueberblick.md
 D07-REST,D,07,,Kleinere Produkte TH 07,Sammelzeile,D07,G1 T3 2 (36332 UMA Kennzahl); G1 T12 2 (36332 Wirkungskreis); G1 T3 2 (36363 Personal),,,,,,,,geplant,,0,
 D07-34111,D,07,34111,Unterhaltsvorschuss,voll,D07,G1 T3 2 (UVG 30/70); G1 T3 3; G1 T3 5; G6 2.4; ROH Zusatz 6,,,,,,,,geplant,,0,
-D07-36111,D,07,36111,Kindertagesbetreuung (Kita),voll,D07,G1 T3 2 (KiFöG); G2 3.2 (Kita-Transfers offen); G2 1.2; G1 T13 2; G5 1.2 (Kita S. 628/76),,,,,,,,geplant,,0,
+D07-36111,D,07,36111,Kindertagesbetreuung (Kita),voll,D07,G1 T3 2 (KiFöG); G2 3.2 (Kita-Transfers offen); G2 1.2; G1 T13 2; G5 1.2 (Kita S. 628/76),,,,,,,,im Sonderkapitel D07-KITA,,0,D_einzelanalysen/TH07/D07-KITA_1_ueberblick.md
+D07-KITA,D,07,36111,Kindertagesbetreuung,Sonderkapitel,,,echte Pflicht,,,,,,,Entwurf,,0,D_einzelanalysen/TH07/D07-KITA_1_ueberblick.md
 D07-36251,D,07,36251,Sonstige Jugendarbeit,kurz,D07,G1 T3 2 (§ 31 KJHG-LSA Eigenanteil); G2 5.2,,,,,,,,geplant,,0,
 D07-36311,D,07,36311,Jugendsozialarbeit und Jugendschutz,voll,D07,G2 5.2 (A-2 § 13a SGB VIII); G2 3.2 (Schulsozialarbeit offen),,,,,,,,geplant,,0,
 D07-36321,D,07,36321,Weitere Hilfen (u. a. § 19),voll,D07,G1 T3 3 (§ 19 fehlt im Atlas); G1 T13 2 (Reserve-Gruppe),,,,,,,,geplant,,0,
@@ -181,3 +185,5 @@ E-11,E,,,Einstufungen im Plan berichtigen,kurz,E,G1 T12 2 (Benennungshinweise); 
 E-12,E,,,Interkommunale Zusammenarbeit,kurz,E,ROH 28; G2 2.5 (Halle Musikschule); G3 6.5,,,,,,,,geplant,,0,
 E-13,E,,,Beteiligungen und Klinikum,voll,E,G3 4.2 (Klinikum-Darlehen); G3 5.3 (Klinikum 2025); G3 9 Nr. 5; G2 1.2 (Klinikum); G2 6 Nr. 7; G4 T1 2 (Beteiligungsbericht); ROH 21; ROH 30; ROH Zusatz 5,,,,,,,,geplant,,0,
 E-14,E,,,Abfallwirtschaft haushaltsneutral,Sammelzeile,E,ROH 31; G6 2.8,,,,,,,,geplant,,0,
+E-BET,E,,,Übrige Beteiligungen,,,,,,,,,,,vorläufig abgeschlossen,,0,E_querschnitt/E-BET_beteiligungen.md
+E-ERTR,E,,,Eigene Gebühren,,,,,,,,,,,vorläufig abgeschlossen,,0,E_querschnitt/E-ERTR_eigene_gebuehren.md

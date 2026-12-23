@@ -20,3 +20,6 @@ Stand 20.12.2026. Pfad `analysen/personalkosten/` (Freigabe Koordinator 20.12.).
   (Grundrechnung, 2 Grafiken, Befund, Maßnahmen mit Wirkung 2032 · ab–voll · zahlungswirksam, 3 Fragen), ein Anhang 1–6 + Vertiefungen A–E,
   Fußnoten getrennt in Erklärungen [^N] und Quellen [^qN], keine Dateipfade im Text. Gegenprobe Plan 2027 (90,7 vs. 88,8; über Plan 1,9 Mio. EUR)
   im Hauptteil nur ein Satz mit Verweis auf die Einleitung, Tabelle im Anhang 4.
+- 23.12.2026 VORGEMERKT (nach Abschluss Teil D): Personalkapitel verbessern, mit Potenzialen aus Kennzahlen (Fälle je Stelle) und nicht erklärbaren Personalsteigerungen je Bereich aus Teil D.
+  Bis dahin bleiben die Beträge der Personalstrategie unverändert (realistisch rund 14 Mio. EUR, Best Case rund 20 Mio. EUR 2032, Jahrespfad bei T19).
+  Potenziale je Bereich zählen später NICHT zusätzlich, sondern nur innerhalb dieser Beträge.

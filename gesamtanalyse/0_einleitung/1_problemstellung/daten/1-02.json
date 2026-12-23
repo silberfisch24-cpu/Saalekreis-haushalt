@@ -3,32 +3,32 @@
  "erzeugt_von": "gesamtanalyse/werkzeuge/erzeuge_einleitung_12.py",
  "kosten_des_abwartens": {
   "2028": {
-   "hoechste_steigerung_prozent": 4.8,
+   "hoechste_steigerung_prozent": 5.2,
    "fehlbetraege_bis_start": 0,
-   "ergebnis_2032_bei_3_5": 17.6,
-   "eigenkapital_2032_bei_3_5": 69.5
+   "ergebnis_2032_bei_3_5": 22.4,
+   "eigenkapital_2032_bei_3_5": 78.0
   },
   "2029": {
-   "hoechste_steigerung_prozent": 2.9,
+   "hoechste_steigerung_prozent": 3.1,
    "fehlbetraege_bis_start": -60.2,
-   "ergebnis_2032_bei_3_5": -6.9,
-   "eigenkapital_2032_bei_3_5": -41.6
+   "ergebnis_2032_bei_3_5": -3.9,
+   "eigenkapital_2032_bei_3_5": -38.5
   },
   "2030": {
-   "hoechste_steigerung_prozent": 1.0,
+   "hoechste_steigerung_prozent": 1.1,
    "fehlbetraege_bis_start": -131.6,
-   "ergebnis_2032_bei_3_5": -20.9,
-   "eigenkapital_2032_bei_3_5": -129.3
+   "ergebnis_2032_bei_3_5": -19.9,
+   "eigenkapital_2032_bei_3_5": -129.6
   },
   "2031": {
-   "hoechste_steigerung_prozent": -4.4,
+   "hoechste_steigerung_prozent": -4.5,
    "fehlbetraege_bis_start": -207.6,
-   "ergebnis_2032_bei_3_5": -44.4,
-   "eigenkapital_2032_bei_3_5": -207.5
+   "ergebnis_2032_bei_3_5": -44.9,
+   "eigenkapital_2032_bei_3_5": -209.0
   }
  },
  "ziel_steigerung_prozent": 3.5,
  "ist_steigerung_prozent": 8.2,
- "herkunft": "Szenarienrechnung T19 (B1-a, Best Case B, Kreisumlage gestuft +4/+7/+10 relativ zum Start, Zins 3 % auf Fehlbetrag über Plan; Hebelbasis Ist 2025, Regel B4), Stand 21.12.2026 [M]",
+ "herkunft": "Szenarienrechnung T19 (B1-a, Best Case B, Kreisumlage gestuft +4/+7/+10 relativ zum Start, Zins 3 % auf Fehlbetrag über Plan; Hebelbasis Ist 2025, Regel B4; Personal nach T25 wie #399), Stand 23.12.2026 [M]",
  "kennzeichnung": "[M]"
 }

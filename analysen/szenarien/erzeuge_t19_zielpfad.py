@@ -36,12 +36,12 @@ PARAMETER = {
         'Hilfen zur Erziehung': (6.1, 'D07-HZE, korridor real_prozent'),        # Best Case: ERREICHBAR_BEST
         'ÖPNV und Schülerbeförderung': (3.2, 'T35 vorläufig: 54711 + 24111 realistisch 28,94 → 33,86'),
         'Kita': (-0.6, 'T36 vorläufig, PR 400: 17,84 → 17,30, reine Entwicklung'),
-        'Soziales': (None, 'T37'),
+        'Soziales': (3.1, 'T37 vorläufig, PR 402: Plan 2027 25,04 → 2032 nach erreichbarem Wachstum'),
         'Kultur und freiwillige Leistungen': ('trend', 'Maßnahmen im Bündel, Abschnitt 2'),
     },
 }
 # Best Case der Bereiche mit Analyse (%/J ab Plan 2027): HzE D07 best_prozent; ÖPNV T35 vorläufig 28,94 → 15,32 + 16,15
-ERREICHBAR_BEST = {'Hilfen zur Erziehung': 4.5, 'ÖPNV und Schülerbeförderung': 1.7, 'Kita': -0.6}   # Kita: T36 ohne eigene Maßnahmen
+ERREICHBAR_BEST = {'Hilfen zur Erziehung': 4.5, 'ÖPNV und Schülerbeförderung': 1.7, 'Kita': -0.6, 'Soziales': 2.8}   # Kita: T36 ohne eigene Maßnahmen
 PERSONAL = {f: {int(j): v for j, v in d.items()} for f, d in json.load(open(os.path.join(
     ROOT, 'analysen', 'szenarien', 'personal_t25.json'), encoding='utf-8')).items() if f != 'quelle'}
 STARTS = (2028, 2029, 2030)

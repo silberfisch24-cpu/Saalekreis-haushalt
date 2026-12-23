@@ -188,21 +188,21 @@ Die Werte werden alle vier Jahre neu erhoben und nach zwei Jahren fortgeschriebe
 
 Diese Tabelle belegt, dass der Saalekreis kein Ausreißer ist.[^q6]
 
-| Landkreis | Ausgaben 2021 (Tsd. EUR) | 2025 (Tsd. EUR) | Empfänger 2025 | davon ausländisch | EUR je Empfänger 2025 |
-|---|---|---|---|---|---|
-| Burgenlandkreis | 182 | 2.432 | 2.190 | 26 % | 1.110 |
-| Jerichower Land | 211 | 1.031 | 980 | 17 % | 1.052 |
-| Stendal | 154 | 989 | 1.280 | 18 % | 773 |
-| Börde | 325 | 1.299 | 1.755 | 16 % | 740 |
-| **Saalekreis** | 82 | 1.376 | 2.095 | 21 % | **657** |
-| Altmarkkreis Salzwedel | 123 | 647 | 1.000 | 16 % | 647 |
-| Anhalt-Bitterfeld | 166 | 889 | 1.625 | 17 % | 547 |
-| Wittenberg | 426 | 793 | 1.470 | 14 % | 540 |
-| Salzlandkreis | 74 | 1.392 | 2.615 | 15 % | 532 |
-| Mansfeld-Südharz | 253 | 933 | 1.840 | 11 % | 507 |
-| Harz | 254 | 840 | 2.560 | 12 % | 328 |
+| Landkreis | Ausgaben 2025 (Tsd. EUR) | Empfänger 2025 | davon ausländisch | EUR je Empfänger 2025 |
+|---|---|---|---|---|
+| Burgenlandkreis | 2.432 | 2.190 | 26 % | 1.110 |
+| Jerichower Land | 1.031 | 980 | 17 % | 1.052 |
+| Stendal | 989 | 1.280 | 18 % | 773 |
+| Börde | 1.299 | 1.755 | 16 % | 740 |
+| **Saalekreis** | 1.376 | 2.095 | 21 % | **657** |
+| Altmarkkreis Salzwedel | 647 | 1.000 | 16 % | 647 |
+| Anhalt-Bitterfeld | 889 | 1.625 | 17 % | 547 |
+| Wittenberg | 793 | 1.470 | 14 % | 540 |
+| Salzlandkreis | 1.392 | 2.615 | 15 % | 532 |
+| Mansfeld-Südharz | 933 | 1.840 | 11 % | 507 |
+| Harz | 840 | 2.560 | 12 % | 328 |
 
-Ausgaben sind Nettoausgaben für Hilfen zur Gesundheit einschließlich der Erstattungen an Krankenkassen. In den anderen zehn Landkreisen stiegen sie seit 2021 zusammen auf das 5,2-Fache, im Saalekreis von einem sehr niedrigen Stand auf das 16,9-Fache.
+Ausgaben sind Nettoausgaben für Hilfen zur Gesundheit einschließlich der Erstattungen an Krankenkassen. Verglichen wird nur das Jahr 2025 aus einer amtlichen Statistik mit gleicher Zählweise; Entwicklungen anderer Kreise werden nicht bewertet.
 
 ## Rechtsrahmen und Spielraum
 
@@ -222,7 +222,7 @@ Für die Stellschrauben wurde kein übertragbares Beispiel mit geprüfter Einspa
 [^q3]: HH-Pläne 2022–2027, Kennzahlen Produkte 31211 und 31141; StaLa Sachsen-Anhalt, Bericht 6K101, 2020–2025, S. 6–7, 10–11, 22
 [^q4]: StaLa Sachsen-Anhalt, Bericht 6K701 Wohngeld, 2020–2025; Stellenpläne HH 2020 S. 205 bis HH 2027 S. 226
 [^q5]: Bundesgesundheitsministerium, Finanzentwicklung der gesetzlichen Krankenversicherung 2025 (Suchauszug)
-[^q6]: StaLa Sachsen-Anhalt, Bericht 6K101, 2021 S. 6, 2025 S. 7, 11, 22; eigene Rechnung
+[^q6]: StaLa Sachsen-Anhalt, Bericht 6K101, 2025 S. 7, 11, 22; eigene Rechnung
 [^q7]: Jobcenter Saalekreis, Wirtschaftsplan 2027, Vorbericht S. 4 und 7 (Betriebsausschuss 17.11.2026)
 [^q8]: Sozial- und Gesundheitsausschuss, Niederschriften 25.09.2023, S. 4, und 23.09.2024, S. 3–4
 [^q9]: Sozial- und Gesundheitsausschuss: Fallzahlen Wohngeld 25.09.2023, S. 1; Wohngeldbearbeitung 23.09.2024, S. 1, und Niederschrift S. 4; Wohngeldstatistik 22.09.2025, S. 1, und Niederschrift S. 2

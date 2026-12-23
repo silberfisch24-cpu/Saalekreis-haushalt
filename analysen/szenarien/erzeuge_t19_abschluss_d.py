@@ -33,12 +33,30 @@ PARAMETER = {
     'gebuehren_spanne': [('Ordnung, Zulassungsgebühren (Gegenrechnung je Konto, #453)', 0.35, ''),
                          ('Bau und Umwelt, Bauaufsicht (aus 0,22 über Finanzplanung 2030, #456)', 0.25, 'Schätzung')],
     # Spanne aus der tiefen QA (P 23.12., /mnt/project-files/p/QA_BEFUNDE_P_2026-12-23.md): Wirkung Ergebnis 2032 von … bis (+ besser)
-    'spanne_qa': [('Rückfluss der Kreisumlage über das FAG (N1)', -2.8, -2.1),
-                  ('Substanzerhalt nach V-02: Gebäude 3–6, Straßen bis 5, Schul-IT rund 1 (B3; nicht im Plan)', -10.7, -4.0),
-                  ('Klinikum: Abschnitt K nicht enthalten, belegt ist der Rest Investitionszuschuss (N1)', -2.5, -2.5),
-                  ('OBS-Endabrechnung 0,231 über die Rate (N6)', -0.4, -0.4),
-                  ('Stufen im Trend der Landeszuweisungen herausgerechnet (G1; Grundsatzfrage, entscheidet Christian)', -17.0, 0.0),
-                  ('Planvorsicht: Ist besser als Plan (N1)', 5.7, 11.0)],
+    'spanne_qa': [('Substanzerhalt nach V-02 nicht im Trend: Gebäude 3–6, Straßen bis 5, Schul-IT rund 1 (P B3; nicht im Plan) [a]', -10.7, -4.0),
+                  ('Rückfluss der Kreisumlage über das FAG bei KU über Plan (P)', -2.8, -2.1),
+                  ('Klinikum: Abschnitt K nicht enthalten, belegt ist der Rest Investitionszuschuss 2,5 (P)', -1.5, 0.0),
+                  ('ÖPNV-Einmaleffekte auf beide Teilhaushalte verteilt (Q B5) [c]', -0.8, -0.8),
+                  ('Stufen im Trend der Landeszuweisungen gleich behandelt (G1; entscheidet Christian)', -17.5, 0.0),
+                  ('Planvorsicht: Ist 2020–2025 besser als Plan (P, A3/A5) [b]', 5.7, 11.0),
+                  ('Hoher Startpunkt Schulen: 6,9 Einzelmaßnahmen im Plan 2027, Mittel 2024–2027 (P2) [b]', 1.3, 1.3)],
+    # Korrekturen aus der tiefen QA (gemeinsame Liste P/P2/Q, /mnt/project-files/p/QA_GESAMTLISTE_2026-12-23.md; Koordinator 17:06/17:10):
+    # nur in dieser Abschlussrechnung, erzeuge_t19.py und Teil 1–6 bleiben unverändert (Vorschlag an Christian)
+    'qa_korrektur': {
+        'K1_uvg': True,              # Modellersetzung Rückgriff UVG 34111 entfällt, es zählt nur der Kapitelposten (D07-UEJ +0,5432)
+        'K2_umbuchung_ist2020': 0.828,   # Ist 2020 Landeszuweisungen + (12241 0,1097, 36371 0,2342, 56141 0,0594, 56151 0,3389,
+                                          # 55411 0,086; Konto 448103 „2. FRG“, HH2022 S. 28, HH2023 S. 24), seit 2022 in der AKP
+        'K4_haushaltsreste_kk': True,    # Haushaltsreste 2025 (5,6574, HH2027_T1 S. 92) auch in Kassenkredit und Zins
+    },
+    # K3: Einmaleffekte, die kein Kapitel führt (gleicher Belegmaßstab für günstige und ungünstige Effekte)
+    'einmal_zusatz': {'31161': [{'jahr': 2020, 'mio': 0.484, 'typ': 'einmalig', 'belegstaerke': 'Kontozeile',
+                                 'beleg': 'HH2022_HP S. 48–49 (Grundsicherung, 100 % Bundeserstattung; 2019, 2021–2025 je < 0,1)',
+                                 'text': 'Grundsicherung im Alter: ungedeckter Betrag nur im Ist 2020'}]},
+    # K9 Belegstärke (Ist, Kontozeile, Planwert, Schätzung); Kapitel können sie mit „belegstaerke“ setzen.
+    # Ohne Angabe: schwache Belege nach QA (P2 5–7), sonst Kontozeile, wenn ein Konto genannt ist, sonst Ist.
+    'belegstaerke_schwach': {'54711': 'Planwert', '31111': 'Schätzung', '31141': 'Schätzung', ('24321', 2025, 0.7472): 'Schätzung'},
+    # Spanne „Stufen streng“ (Q B4): Preis- und Unterhaltsschritte, die nur in der ungünstigen Lesart im Trend bleiben
+    'stufen_preis': [('24321', 3.0673), ('24321', 1.1105), ('24321', 0.7472), ('11171', 0.8536)],
     'investitionen': {'realistisch': 'realistisch', 'best': 'Best Case'},
     # Bekannte Abweichungen des Realszenarios, die erst mit dem gesammelten Basisstand korrigiert werden
     'basis_korrekturen_offen': [
@@ -111,6 +129,25 @@ def belegte_posten(p):
 
 EINMAL, TREND_KAP, POSTEN_JAHR = {}, {}, {}
 BELEGT = {p: belegte_posten(p) for p in KP}
+for _p, _es in PARAMETER['einmal_zusatz'].items():
+    EINMAL.setdefault(_p, []).extend(dict(e, _korrektur=False) for e in _es)
+
+
+def belegstaerke(p, e):
+    """Belegstärke eines Einmaleffekts (K9): Ist · Kontozeile · Planwert · Schätzung."""
+    if e.get('belegstaerke'):
+        return e['belegstaerke']
+    sw = PARAMETER['belegstaerke_schwach']
+    if (p, int(e['jahr']), float(e['mio'])) in sw:
+        return sw[(p, int(e['jahr']), float(e['mio']))]
+    if p in sw:
+        return sw[p]
+    if 'Planwert' in str(e.get('text', '')):
+        return 'Planwert'
+    return 'Kontozeile' if 'Konto' in str(e.get('beleg', '')) + str(e.get('text', '')) else 'Ist'
+
+
+SCHWACH = ('Planwert', 'Schätzung')
 assert W.get('ohne_personal') is True, 'wirkung.json muss ohne Personal sein (Personal zählt nur über T25)'
 
 
@@ -131,7 +168,7 @@ def posten(p, fall, j):
     return -sum(_anteil(x, fall, j) for x in POSTEN_JAHR.get(p, []))
 
 
-def einmal_roh(p, j):
+def einmal_roh(p, j, nur=None):
     """Senkung (+) oder Erhöhung (−) des Blocktrends im Jahr j durch belegte Einmaleffekte des Produkts (Vorgabe 23.12.):
     der Trend des Teilhaushalts wird um genau diesen Effekt bereinigt. Wirkung über die Trendrate (Effekt 2020 oder 2025)
     oder über die Basis (Effekt 2027); Effekte 2021–2024 ändern die Endpunkte nicht. Vorzeichen: mit Schlüssel „vorzeichen“
@@ -142,6 +179,8 @@ def einmal_roh(p, j):
     n = j - 2027
     w_ = 0.0
     for e in EINMAL.get(p, []):
+        if nur and not nur(e):
+            continue
         k = float(e['mio']) * (1 if e['_korrektur'] else -1)          # Korrektur des Zuschusses (+ erhöht)
         y = int(e['jahr'])
         if y == 2027:
@@ -166,7 +205,7 @@ def einmal_wirkung(p, j):
     b = BLOCK.get(prod[p]['th'], 'NSR')
     if b not in _EWB:
         ps = [q for q in prod if BLOCK.get(prod[q]['th'], 'NSR') == b]
-        _EWB[b] = ({jj: sum(einmal_roh(q, jj) for q in ps if q in KP) for jj in J}, sum(prod[q]['ohne'] for q in ps))
+        _EWB[b] = ({jj: sum(einmal_roh(q, jj) for q in ps if EINMAL.get(q)) for jj in J}, sum(prod[q]['ohne'] for q in ps))
     w_, tot = _EWB[b]
     return w_[j] * prod[p]['ohne'] / tot if tot else 0.0
 
@@ -197,6 +236,16 @@ def _produkt_pfad(p, fall, stufe=2):
     return trend, 'Trend (Platzhalter)', trend
 
 
+def qa_delta(j):
+    """Korrekturen K1/K2 der tiefen QA je Jahr als Änderung des Zuschussbedarfs TH 01–09 (+ belastet); fallunabhängig."""
+    q, n = PARAMETER['qa_korrektur'], j - 2027
+    k1 = sum(prod[p]['ohne'] * ((1 + M['RATE']['NS07']) ** n - blockfaktor(prod[p]['th'], j))
+             for p in prod if BLOCK.get(prod[p]['th']) == 'NS07') if q['K1_uvg'] else 0.0
+    k2 = q['K2_umbuchung_ist2020'] * n / 5          # Trend Landeszuweisungen linear 2020–2025: Steigung − Betrag/5
+    return {'K1 UVG nur Kapitelposten (Modellersetzung Rückgriff entfällt)': k1,
+            'K2 Umbuchung Landeserstattung → AKP auch im Ist 2020 der Landeszuweisungen': k2}
+
+
 def szenario(fall, mit_ku, stufe=2, delta=None):
     """Zuschussbedarf je Bereich, Ergebnis, EK, KK."""
     ber = defaultdict(lambda: {'plan_2027': 0.0, 'pfad': {j: 0.0 for j in J}, 'trend': {j: 0.0 for j in J}, 'quellen': set()})
@@ -212,9 +261,10 @@ def szenario(fall, mit_ku, stufe=2, delta=None):
     alt = M['A']['investitionen']
     M['A']['investitionen'] = PARAMETER['investitionen'][fall]
     try:
-        erg, kk, mehr = {}, {}, 0.0
+        # K4: Haushaltsreste 2025 auch in Kassenkredit und Zins (wie im Eigenkapital, ek_pfad)
+        erg, kk, mehr = {}, {}, (M['HH_RESTE_2025'] if PARAMETER['qa_korrektur']['K4_haushaltsreste_kk'] else 0.0)
         for j in J:
-            zus = sum(b['pfad'][j] for b in ber.values()) + pers[j] + (delta or {}).get(j, 0.0)
+            zus = sum(b['pfad'][j] for b in ber.values()) + pers[j] + (delta or {}).get(j, 0.0) + sum(qa_delta(j).values())
             inv = M['inv'](j, 0) - M['inv'](j, 0, 'Realszenario (Bundesmittel)')
             dck = M['SZ'][S][j]['Z10X'] - M['SZ'][S][j]['P10'] + (PARAMETER['ku_gestuft'][j] if mit_ku else 0) * M['punkt'](S, j)
             o = dck - zus + inv
@@ -378,7 +428,8 @@ def ueberleitung(fall):
     ende = FAELLE[(fall, True)]['ergebnis'][j]
     zeilen = [('Personal-Stopp (T25)', pers), ('belegte Posten der Kapitel', posten), ('belegte Einmaleffekte (Trend bereinigt)', einmal),
               ('Kultur und freiwillige Leistungen (Übernahme)', kultur), ('Investitionsvariante', inv), ('Kreisumlage gestuft (+10 Punkte 2032)', ku)]
-    zeilen.append(('Zinsen auf den Kassenkredit (Rest)', ende - start - sum(v for _, v in zeilen)))
+    zeilen += [(n_, -v) for n_, v in qa_delta(j).items()]
+    zeilen.append(('Zinsen auf den Kassenkredit (Rest; enthält K4 Haushaltsreste im Kassenkredit)', ende - start - sum(v for _, v in zeilen)))
     return start, zeilen, ende
 
 
@@ -447,6 +498,23 @@ OEPNV_RISIKO = {fl: szenario(fl, True, delta=delta_oepnv(fl, 'risiko')) for fl i
 OEPNV_LINEAR = {fl: szenario(fl, True, delta=delta_oepnv(fl, 'linear')) for fl in ('realistisch', 'best')}
 TOP3 = [p for _, p in sorted(((einmal_roh(p, 2032), p) for p in EINMAL if EINMAL[p]), reverse=True)[:3]]
 OHNE_TOP3 = {fl: szenario(fl, True, delta={j: sum(einmal_roh(p, j) for p in TOP3) for j in J}) for fl in ('realistisch', 'best')}
+STUFEN_ALLE = {fl: szenario(fl, True, delta={j: sum(einmal_roh(p, j, lambda e: e.get('typ') == 'stufe') for p in EINMAL) for j in J})
+               for fl in ('realistisch', 'best')}
+_sp = PARAMETER['stufen_preis']
+STUFEN_PREIS = {fl: szenario(fl, True, delta={j: sum(einmal_roh(p, j, lambda e, p=p: (p, float(e['mio'])) in _sp) for p in EINMAL) for j in J})
+                for fl in ('realistisch', 'best')}
+
+
+def _ohne_schwach(vz):
+    """Zuschuss-Änderung je Jahr, wenn die schwach belegten Effekte (Planwert, Schätzung) einer Richtung entfallen
+    (vz = +1 günstige, −1 ungünstige; K9)."""
+    def nur(p):
+        return lambda e: belegstaerke(p, e) in SCHWACH and vz * einmal_roh(p, 2032, lambda x: x is e) > 0
+    return {j: sum(einmal_roh(p, j, nur(p)) for p in EINMAL) for j in J}
+
+
+OHNE_SCHWACH_GUENSTIG = {fl: szenario(fl, True, delta=_ohne_schwach(1)) for fl in ('realistisch', 'best')}
+OHNE_SCHWACH_UNGUENSTIG = {fl: szenario(fl, True, delta=_ohne_schwach(-1)) for fl in ('realistisch', 'best')}
 KU_VARIANTEN = {'ein Jahr später (0/4/4/7/7)': {2028: 0, 2029: 4, 2030: 4, 2031: 7, 2032: 7},
                 'ein Jahr früher (4/7/7/10/10)': {2028: 4, 2029: 7, 2030: 7, 2031: 10, 2032: 10},
                 'sofort +10 ab 2028': {j: 10 for j in J}}
@@ -531,14 +599,20 @@ _z = lambda d: f"{f(d['realistisch']['ergebnis'][2032])} / {f(d['best']['ergebni
 _hr = {fl: FAELLE[(fl, True)] for fl in ('realistisch', 'best')}
 SPANNE = [('günstige Grenze, nicht B0: ÖPNV und Schülerbeförderung linear (D06-OEPNV ist_trend)', OEPNV_LINEAR),
           ('**Hauptrechnung (Blocksummen)**', _hr),
-          ('Vergleich „aus Teilen“: TH 06 aus eigenen Gruppentrends, 24111 mit Anteil an der Gruppenrate', AUS_TEILEN),
+          ('Vergleich „aus Teilen“: TH 06 aus eigenen Gruppentrends, 24111 mit Anteil an der Gruppenrate [c]', AUS_TEILEN),
           (f"Risiko: ÖPNV allein {f(OEPNV_IST['risiko_einzelraten']['rate_prozent']['54711'])} %/J (Einzelraten je Produkt)", OEPNV_RISIKO)]
 for _n, _d in SPANNE:
     w(f'| {_n} | {_z(_d)} |')
 for _n, _d in KU_EMPF.items():
     w(f'| Kreisumlage {_n} | {_z(_d)} |')
 w(f"| Einmaleffekte ohne die drei größten ({', '.join(TOP3)}) | {_z(OHNE_TOP3)} |")
-w('\nWeitere Spanne aus der tiefen QA (Wirkung auf das Ergebnis 2032, von … bis; + besser, − schlechter; nicht in der Hauptrechnung):\n')
+w(f'| Stufen streng: Preis- und Unterhaltsschritte im Trend (24321 Bau, Unterhaltung, Energie; 11171) [a] | {_z(STUFEN_PREIS)} |')
+w(f'| Stufen streng: alle Stufen im Trend, nur „einmalig“ bereinigt [a] | {_z(STUFEN_ALLE)} |')
+w(f'| ohne schwach belegte günstige Effekte (Planwert, Schätzung) [a] | {_z(OHNE_SCHWACH_GUENSTIG)} |')
+w(f'| ohne schwach belegte ungünstige Effekte (Planwert, Schätzung) | {_z(OHNE_SCHWACH_UNGUENSTIG)} |')
+w('\nWeitere Spanne aus der tiefen QA (Wirkung auf das Ergebnis 2032, von … bis; + besser, − schlechter; nicht in der Hauptrechnung). '
+  'Jede Zeile einzeln gegen die Hauptrechnung: [a] überschneiden sich (gleiche Effekte), nicht addieren, die größte gilt; '
+  '[b] können sich überschneiden; [c] nicht mit „aus Teilen“ addieren.\n')
 w('| Punkt | Wirkung 2032 |')
 w('|---|---:|')
 for _n, _lo, _hi in PARAMETER['spanne_qa']:
@@ -572,6 +646,14 @@ w(f'\n- Abgleich: Blocktrend ohne Posten + Personal ohne Netto-Stopp = Realszena
 w('- Substanzerhalt: Die Stufen Bau, Schulen und IT sind als Einmaleffekte aus dem Trend bereinigt; der Anstieg steckt also nicht mehr im Trend. '
   'Den Bedarf nach V-02 (nicht im Plan, daher kein Posten) zeigt die Spanne als ungünstige Seite.')
 w('- Kreisumlage gestuft +4/+7/+10 ab 2028; Zins 3 % auf den ganzen Kassenkredit; Investitionsvariante wie Abschlussrechnung.')
+w('\n## Belegte Einmaleffekte mit Belegstärke (K9)\n')
+w('| Produkt | Jahr | Sprung im Ist | Typ | Belegstärke | Wirkung 2032 auf den Trend | Beleg |')
+w('|---|---:|---:|---|---|---:|---|')
+for _p in sorted(EINMAL):
+    for _e in EINMAL[_p]:
+        w(f"| {_p} | {_e['jahr']} | {f(float(_e['mio']), 3)} | {_e.get('typ', '')} | {belegstaerke(_p, _e)} | "
+          f"{f(einmal_roh(_p, 2032, lambda x, e=_e: x is e), 2)} | {str(_e.get('beleg', '')).replace('|', '/')} |")
+w('\nBelegstärke ohne Angabe im Kapitel: schwache Belege nach QA (P2 5–7) fest, sonst „Kontozeile“, wenn ein Konto genannt ist, sonst „Ist“.')
 w('\n## Bekannte Basisabweichungen (Korrektur mit dem gesammelten Basisstand)\n')
 for t in PARAMETER['basis_korrekturen_offen']:
     w(f'- {t}')
@@ -590,7 +672,10 @@ GS = ['# Abschlussrechnung Teil D – Kurzfassung für das Gespräch (vorläufig
       f"{f(max(_a0['kk'].values()))} / {f(max(_b0['kk'].values()))} | {_neg(_a0)} / {_neg(_b0)} |",
       '\n## Spanne und Empfindlichkeit (2032 mit KU, realistisch / Best Case)\n', '| Lesart | Ergebnis | EK |', '|---|---:|---:|']
 GS += [f'| {_n} | {_z(_d)} |' for _n, _d in SPANNE] + [f'| Kreisumlage {_n} | {_z(_d)} |' for _n, _d in KU_EMPF.items()]
-GS += [f"| Einmaleffekte ohne die drei größten ({', '.join(TOP3)}) | {_z(OHNE_TOP3)} |", '\nWeitere Punkte (Wirkung Ergebnis 2032, + besser):\n']
+GS += [f"| Einmaleffekte ohne die drei größten ({', '.join(TOP3)}) | {_z(OHNE_TOP3)} |",
+       f'| Stufen streng: Preis- und Unterhaltsschritte im Trend [a] | {_z(STUFEN_PREIS)} |', f'| Stufen streng: alle Stufen im Trend [a] | {_z(STUFEN_ALLE)} |',
+       f'| ohne schwach belegte günstige Effekte [a] | {_z(OHNE_SCHWACH_GUENSTIG)} |', f'| ohne schwach belegte ungünstige Effekte | {_z(OHNE_SCHWACH_UNGUENSTIG)} |',
+       '\nWeitere Punkte (Wirkung Ergebnis 2032, + besser; [a] nicht addieren, [b] können sich überschneiden, [c] nicht mit „aus Teilen“ addieren):\n']
 GS += [f'- {_n}: ' + (f(_lo) if _lo == _hi else f'{f(_lo)} bis {f(_hi)}') for _n, _lo, _hi in PARAMETER['spanne_qa']]
 GS += ['\n## Wachstum des Zuschussbedarfs TH 01–09 je Jahr ab Plan 2027 (eine Zählweise: alles in einer Zahl, mit KU)\n',
        f"- Hauptrechnung: {f(100 * WACHSTUM['realistisch'])} % realistisch, {f(100 * WACHSTUM['best'])} % Best Case.",

@@ -15,7 +15,7 @@ Rechenweg (Mio. EUR des jeweiligen Jahres, ohne Personal, Start Plan 2027)
   (521102) läuft im Plan aus; er wird ab 2029 auf dem Mittel 2024–2028 (Preisstand 2026) fortgeführt.
   2031 und 2032: Straßenunterhalt = Mittel der Finanzplanung 2028–2030 (Preisstand 2029), Abschreibungen netto wie 2030,
   Übriges +3,5 % im Jahr.
-  Maßnahmen: Energiemanagement 10 / 20 % von Strom und Wärme, je ein Drittel ab 2028; nur Best Case: Mieten für Gebäude
+  Maßnahmen: Energiemanagement 10 / 16 % von Strom und Wärme, je ein Drittel ab 2028; nur Best Case: Mieten für Gebäude
   zurück auf den Stand 2020 ab 2030, Kosten der Umstufungsverfahren enden 2030.
   Hochbau und kleinere Produkte (KLEIN): Finanzplanung; 2031 und 2032 Kosten ohne Personal und Abschreibungen +3,5 % im Jahr,
   Erträge und Abschreibungen wie 2030. Abfallwirtschaft und duale Systeme (53710, 53711) gelten als haushaltsneutral.
@@ -203,7 +203,7 @@ def main():
     entw = lambda w, beleg, text: dict(art="entwicklung", real_mio=w[2032], best_mio=w[2032], beleg=beleg, text=text)
     posten = {
         "54211": [massnahme("umstufung", "HH2027_T1 S. 103", "Umstufungen abschließen, Kosten der Vorbereitung enden")],
-        "11171": [massnahme("energie", "Landesenergieagentur Sachsen-Anhalt, Pressemitteilung 14.09.2018 S. 1", "Energie steuern"),
+        "11171": [massnahme("energie", "Landesrechnungshof Schleswig-Holstein, Gebäude- und Energiemanagement in den Kommunen, 30.09.2022 S. 5, 13", "Energie steuern"),
                   massnahme("miete", "Landkreis Harz, Konsolidierungskonzept 2026–2034 S. 16–18", "Gemietete Büros zurückgeben"),
                   entw(afa_mehr, "HH2027_T1 S. 106, 113, 717",
                        "Höhere Abschreibungen aus dem Investitionsprogramm der Verwaltungsgebäude (Amtsvorschloss, Domstraße 4, Domplatz 2, Blösien); erhöht den Pfad. "

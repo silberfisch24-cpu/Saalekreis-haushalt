@@ -72,6 +72,17 @@ TEIL_D = os.path.join(ROOT, 'gesamtanalyse', 'D_einzelanalysen')
 BELEGT_ARTEN = ('massnahme', 'entwicklung')     # DOKUPRAXIS B0: nur diese zählen; fortschreibung ist unbelegt
 
 
+def planniveau(p, x):
+    """Posten erklärt nur „Plan 2027 über Ist-Trend 2027“ und steckt damit schon im Niveau Plan 2027 (Empfehlung P Punkt 2).
+    Schlüssel „planniveau“, sonst vorläufig nach Text bzw. von P benannten Posten."""
+    if 'planniveau' in x:
+        return bool(x['planniveau'])
+    t = x.get('text', '')
+    return (('Plan 2027' in t and 'Trend' in t) or t.startswith('Höhere Kosten laut Plan 2027')
+            or (p == '24321' and (t.startswith('Einzelmaßnahmen am Bau: Niveau') or t.startswith('Gastschulbeiträge')))
+            or (p == '36111' and '§ 13a' in t))
+
+
 def belegte_posten(p):
     """Belegte Abweichung 2032 vom bereinigten Kapiteltrend (positiv = Entlastung), aus der Kapiteldatei laut wirkung.json.
     Fehlt abweichung_trend, gilt alles als Fortschreibung (0)."""
@@ -92,7 +103,7 @@ def belegte_posten(p):
             KP[p][k] = {str(j): float(reihe[str(j)]) - unb[k] * (j - 2027) / 5 for j in range(2027, 2033) if str(j) in reihe}
     po = at.get('posten', [])
     EINMAL[p] = [dict(x, _korrektur='Korrektur' in str(at.get('vorzeichen', ''))) for x in at.get('einmaleffekte', []) if x.get('beleg')]
-    bel = [x for x in po if x.get('art') in BELEGT_ARTEN]
+    bel = [x for x in po if x.get('art') in BELEGT_ARTEN and not planniveau(p, x)]
     return {'real': -sum(float(x.get('real_mio') or 0) for x in bel), 'best': -sum(float(x.get('best_mio') or 0) for x in bel)}, po
 
 
@@ -101,7 +112,7 @@ BELEGT = {p: belegte_posten(p) for p in KP}
 assert W.get('ohne_personal') is True, 'wirkung.json muss ohne Personal sein (Personal zählt nur über T25)'
 
 
-def einmal_wirkung(p, j):
+def einmal_roh(p, j):
     """Senkung (+) oder Erhöhung (−) des Blocktrends im Jahr j durch belegte Einmaleffekte des Produkts (Vorgabe 23.12.):
     der Trend des Teilhaushalts wird um genau diesen Effekt bereinigt. Wirkung über die Trendrate (Effekt 2020 oder 2025)
     oder über die Basis (Effekt 2027); Effekte 2021–2024 ändern die Endpunkte nicht. Vorzeichen: mit Schlüssel „vorzeichen“
@@ -130,13 +141,34 @@ def einmal_wirkung(p, j):
     return w_
 
 
+def einmal_wirkung(p, j):
+    """Anteil des Produkts an der Bereinigung seines Blocktrends (Empfehlung P 23.12., vorläufig festgelegt):
+    Summe der Einmaleffekte des Blocks, verteilt nach Plan-2027-Anteil (ohne Personal) auf alle Produkte des Blocks."""
+    b = BLOCK.get(prod[p]['th'], 'NSR')
+    if b not in _EWB:
+        ps = [q for q in prod if BLOCK.get(prod[q]['th'], 'NSR') == b]
+        _EWB[b] = ({jj: sum(einmal_roh(q, jj) for q in ps if q in KP) for jj in J}, sum(prod[q]['ohne'] for q in ps))
+    w_, tot = _EWB[b]
+    return w_[j] * prod[p]['ohne'] / tot if tot else 0.0
+
+
+_EWB = {}
+
+
 def produkt_pfad(p, fall, stufe=2):
+    pf, q, tr = _produkt_pfad(p, fall, stufe)
+    if stufe >= 2:
+        pf = {j: pf[j] - einmal_wirkung(p, j) for j in J}
+    return pf, q, tr
+
+
+def _produkt_pfad(p, fall, stufe=2):
     """Zuschuss ohne Personal je Jahr und Quelle."""
     d = prod[p]
     trend = {j: d['ohne'] * blockfaktor(d['th'], j) for j in J}
     if p in KP:   # Regel B0: Trend des Realszenarios minus belegte Posten (linear ab 2028 bis 2032 [A]); Unbelegtes bleibt im Block
         b = BELEGT[p][0]['real' if fall == 'realistisch' else 'best']
-        return ({j: trend[j] - b * (j - 2027) / 5 - (einmal_wirkung(p, j) if stufe >= 2 else 0.0) for j in J},
+        return ({j: trend[j] - b * (j - 2027) / 5 for j in J},
                 'Kapitel (belegte Posten' + (' + Einmaleffekte)' if stufe >= 2 else ')'), trend)
     if p in uebernahme:
         h = uebernahme[p]
@@ -168,8 +200,7 @@ def szenario(fall, mit_ku, stufe=2):
     for b in ber.values():   # Untergrenze (Koordinator 23.12.): kein Bereich günstiger als sein Kapitelpfad
         if 'kp_b0' in b:
             b['grenze'] = {j: max(0.0, b['kp_kap'][j] - b['kp_b0'][j]) for j in J}
-            for j in J:
-                b['pfad'][j] += b['grenze'][j]
+            # Untergrenze entfällt (Empfehlung P 23.12., vorläufig festgelegt); Abstand wird nur ausgewiesen
     pers = {j: M['SZ'][S][j]['PERS'] - M['SZ'][S][j]['P10'] - PERSONAL[fall][j] for j in J}
     alt = M['A']['investitionen']
     M['A']['investitionen'] = PARAMETER['investitionen'][fall]
@@ -211,10 +242,10 @@ w('Erzeugt von `analysen/szenarien/erzeuge_t19_abschluss_d.py`. Mio. EUR des jew
 w('## 0 Stufen 2032 (Ergebnis / EK / KK höchstens)\n')
 w('| Stufe | realistisch ohne KU | realistisch KU gestuft | Best Case ohne KU | Best Case KU gestuft |')
 w('|---|---:|---:|---:|---:|')
-for nst, F in (('1 nur belegte Posten', STUFE1), ('2 zusätzlich belegte Einmaleffekte, Untergrenze Kapitelpfad', FAELLE)):
+for nst, F in (('1 nur belegte Posten', STUFE1), ('2 zusätzlich belegte Einmaleffekte (nach Plan-2027-Anteil im Block verteilt)', FAELLE)):
     w(f'| {nst} | ' + ' | '.join(f'{f(F[k]["ergebnis"][2032])} / {f(F[k]["ek"][2032])} / {f(max(F[k]["kk"].values()))}'
                               for k in (('realistisch', False), ('realistisch', True), ('best', False), ('best', True))) + ' |')
-w('\nUntergrenze (Kapiteltrend + belegte Posten) greift 2032 (realistisch / Best Case): ' + (', '.join(
+w('\nAbstand unter Kapiteltrend + belegte Posten (nur ausgewiesen, keine Untergrenze) 2032 (realistisch / Best Case): ' + (', '.join(
     f"{n} {f(FAELLE[('realistisch', True)]['bereiche'][n]['grenze'][2032])} / {f(FAELLE[('best', True)]['bereiche'][n].get('grenze', {2032: 0})[2032])}"
     for n, b in sorted(FAELLE[('realistisch', True)]['bereiche'].items()) if 'grenze' in b and (b['grenze'][2032] > 0.005 or FAELLE[('best', True)]['bereiche'][n].get('grenze', {2032: 0})[2032] > 0.005)) or 'nirgends') + '\n')
 _st3 = {n: any(prod[p]['bereich'] == n and (abs(BELEGT[p][0]['real']) > 1e-9 or EINMAL.get(p)) for p in KP) for n in ('Kita', 'Soziales')}

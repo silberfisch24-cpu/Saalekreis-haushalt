@@ -82,21 +82,50 @@ def belegte_posten(p):
     if not os.path.exists(f):
         return {'real': 0.0, 'best': 0.0}, []
     v = (json.load(open(f, encoding='utf-8')).get('pfad_zuschussbedarf') or {}).get(p, {})
-    po = (v.get('abweichung_trend') or {}).get('posten', []) if isinstance(v, dict) else []
+    at = (v.get('abweichung_trend') or {}) if isinstance(v, dict) else {}
+    po = at.get('posten', [])
+    EINMAL[p] = [dict(x, _korrektur='vorzeichen' in at) for x in at.get('einmaleffekte', []) if x.get('beleg')]
     bel = [x for x in po if x.get('art') in BELEGT_ARTEN]
     return {'real': -sum(float(x.get('real_mio') or 0) for x in bel), 'best': -sum(float(x.get('best_mio') or 0) for x in bel)}, po
 
 
+EINMAL = {}
 BELEGT = {p: belegte_posten(p) for p in KP}
 
 
-def produkt_pfad(p, fall):
+def einmal_wirkung(p, j):
+    """Senkung (+) oder Erhöhung (−) des Blocktrends im Jahr j durch belegte Einmaleffekte des Produkts (Vorgabe 23.12.):
+    der Trend des Teilhaushalts wird um genau diesen Effekt bereinigt. Wirkung über die Trendrate (Effekt 2020 oder 2025)
+    oder über die Basis (Effekt 2027); Effekte 2021–2024 ändern die Endpunkte nicht. Vorzeichen: mit Schlüssel „vorzeichen“
+    ist mio die Korrektur (bereinigt = Ist + mio), sonst der Betrag im Ist (bereinigt = Ist − mio)."""
+    b = BLOCK.get(prod[p]['th'], 'NSR')
+    z20, z25 = -M['B'][2020][b], -M['B'][2025][b]
+    z27 = -M['SZ'][S][2027][b]
+    n = j - 2027
+    w_ = 0.0
+    for e in EINMAL.get(p, []):
+        k = float(e['mio']) * (1 if e['_korrektur'] else -1)          # Korrektur des Zuschusses (+ erhöht)
+        y = int(e['jahr'])
+        if y == 2027:
+            fak = 1.0 if b == 'NSR' else (1 + M['RATE'][b]) ** n
+            w_ -= k * fak
+        elif y in (2020, 2025):
+            a20, a25 = z20 + (k if y == 2020 else 0), z25 + (k if y == 2025 else 0)
+            if b == 'NSR':
+                w_ -= ((a25 - a20) - (z25 - z20)) / 5 * n
+            else:
+                w_ -= z27 * ((a25 / a20) ** (n / 5) - (z25 / z20) ** (n / 5))
+    return w_
+
+
+def produkt_pfad(p, fall, stufe=2):
     """Zuschuss ohne Personal je Jahr und Quelle."""
     d = prod[p]
     trend = {j: d['ohne'] * blockfaktor(d['th'], j) for j in J}
     if p in KP:   # Regel B0: Trend des Realszenarios minus belegte Posten (linear ab 2028 bis 2032 [A]); Unbelegtes bleibt im Block
         b = BELEGT[p][0]['real' if fall == 'realistisch' else 'best']
-        return {j: trend[j] - b * (j - 2027) / 5 for j in J}, 'Kapitel (nur belegte Posten)', trend
+        return ({j: trend[j] - b * (j - 2027) / 5 - (einmal_wirkung(p, j) if stufe >= 2 else 0.0) for j in J},
+                'Kapitel (belegte Posten' + (' + Einmaleffekte)' if stufe >= 2 else ')'), trend)
     if p in uebernahme:
         h = uebernahme[p]
         w_ = {j: float(h['real_mio' if fall == 'realistisch' else 'best_mio'].get(str(j), 0.0)) for j in J}
@@ -106,11 +135,11 @@ def produkt_pfad(p, fall):
     return trend, 'Trend (Platzhalter)', trend
 
 
-def szenario(fall, mit_ku):
+def szenario(fall, mit_ku, stufe=2):
     """Zuschussbedarf je Bereich, Ergebnis, EK, KK."""
     ber = defaultdict(lambda: {'plan_2027': 0.0, 'pfad': {j: 0.0 for j in J}, 'trend': {j: 0.0 for j in J}, 'quellen': set()})
     for p, d in prod.items():
-        pf, q, tr = produkt_pfad(p, fall)
+        pf, q, tr = produkt_pfad(p, fall, stufe)
         b = ber[d['bereich']]
         b['plan_2027'] += d['ohne']
         b['quellen'].add(q)
@@ -137,6 +166,7 @@ def szenario(fall, mit_ku):
 
 
 FAELLE = {(f, k): szenario(f, k) for f in ('realistisch', 'best') for k in (False, True)}
+STUFE1 = {(f, k): szenario(f, k, 1) for f in ('realistisch', 'best') for k in (False, True)}
 # Abgleich: nur Platzhalter + Personal ohne Netto-Stopp = Realszenario
 _t = sum(sum(b['trend'][2032] for b in FAELLE[('realistisch', False)]['bereiche'].values()) for _ in [0])
 ABGLEICH_2032 = M['zuschuss_fach'](S, 2032) - (_t + M['SZ'][S][2032]['PERS'] - M['SZ'][S][2032]['P10'])
@@ -154,7 +184,15 @@ w('# Abschlussrechnung Teil D mit Kapitelpfaden – RAHMEN, VORLÄUFIG\n')
 w('Erzeugt von `analysen/szenarien/erzeuge_t19_abschluss_d.py`. Mio. EUR des jeweiligen Jahres. [M] Modell T19, Realszenario B1-a. '
   f'Kapitelpfade in wirkung.json: {len(KP)} Produkte. Alles ohne Kapitel rechnet sichtbar mit dem Platzhalter „Trend“. '
   'Die Lücke bleibt offen; keine unbelegten Maßnahmen.\n')
-w('## 1 Ergebnis, Eigenkapital und Kassenkredit\n')
+w('## 0 Stufen 2032 (Ergebnis / EK / KK höchstens)\n')
+w('| Stufe | realistisch ohne KU | realistisch KU gestuft | Best Case ohne KU | Best Case KU gestuft |')
+w('|---|---:|---:|---:|---:|')
+for nst, F in (('1 nur belegte Posten', STUFE1), ('2 zusätzlich belegte Einmaleffekte', FAELLE)):
+    w(f'| {nst} | ' + ' | '.join(f'{f(F[k]["ergebnis"][2032])} / {f(F[k]["ek"][2032])} / {f(max(F[k]["kk"].values()))}'
+                              for k in (('realistisch', False), ('realistisch', True), ('best', False), ('best', True))) + ' |')
+w('| 3 mit Kita und Soziales | offen: Posten von T36 und T37 fehlen noch | | | |')
+w('\nEinmaleffekte senken (oder erhöhen) den Trend des Teilhaushalts genau um ihren Betrag (Vorgabe 23.12.); Beleg je Effekt, P bestätigt.\n')
+w('## 1 Ergebnis, Eigenkapital und Kassenkredit (Stufe 2)\n')
 w('| Fall | Größe | ' + ' | '.join(str(j) for j in J) + ' |')
 w('|---|---|' + '---:|' * len(J))
 for (fl, k), z in FAELLE.items():

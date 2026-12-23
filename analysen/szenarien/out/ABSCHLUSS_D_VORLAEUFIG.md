@@ -2,7 +2,17 @@
 
 Erzeugt von `analysen/szenarien/erzeuge_t19_abschluss_d.py`. Mio. EUR des jeweiligen Jahres. [M] Modell T19, Realszenario B1-a. Kapitelpfade in wirkung.json: 0 Produkte. Alles ohne Kapitel rechnet sichtbar mit dem Platzhalter „Trend“. Die Lücke bleibt offen; keine unbelegten Maßnahmen.
 
-## 1 Ergebnis, Eigenkapital und Kassenkredit
+## 0 Stufen 2032 (Ergebnis / EK / KK höchstens)
+
+| Stufe | realistisch ohne KU | realistisch KU gestuft | Best Case ohne KU | Best Case KU gestuft |
+|---|---:|---:|---:|---:|
+| 1 nur belegte Posten | −79,6 / −247,6 / 280,1 | −44,5 / −145,2 / 177,7 | −66,5 / −207,0 / 238,6 | −31,3 / −104,7 / 136,3 |
+| 2 zusätzlich belegte Einmaleffekte | −79,6 / −247,6 / 280,1 | −44,5 / −145,2 / 177,7 | −66,5 / −207,0 / 238,6 | −31,3 / −104,7 / 136,3 |
+| 3 mit Kita und Soziales | offen: Posten von T36 und T37 fehlen noch | | | |
+
+Einmaleffekte senken (oder erhöhen) den Trend des Teilhaushalts genau um ihren Betrag (Vorgabe 23.12.); Beleg je Effekt, P bestätigt.
+
+## 1 Ergebnis, Eigenkapital und Kassenkredit (Stufe 2)
 
 | Fall | Größe | 2028 | 2029 | 2030 | 2031 | 2032 |
 |---|---|---:|---:|---:|---:|---:|

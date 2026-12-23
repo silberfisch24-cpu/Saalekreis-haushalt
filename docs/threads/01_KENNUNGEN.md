@@ -22,7 +22,8 @@
 | T34 | Kreistagsvorlagen ÖPNV und Linie 5 (Quellenbeschaffung) | `raw/`, Projektordner |
 | T35 / T36 / T37 | Teil D: ÖPNV und Schülerbeförderung / Kita / Soziales | `gesamtanalyse/D_einzelanalysen/TH06/` (D06-OEPNV, D06-SOZ), `…/TH07/` (D07-KITA), eigene Zeilen in `…/grundlage/eingabe/` |
 | T28 / T30 / T31 | Kennzahlen der Produkte / Risiken bis 2032 / Tragbarkeit Investitionen | `analysen/kennzahlen/`, `risiken/`, `investitionen_tragbarkeit/` |
-| T38–T41 (T42–T44 folgen) | Vergleichsdaten HH 2026: Burgenlandkreis (T38, Schema und Regeln), Mansfeld-Südharz, Anhalt-Bitterfeld, Halle; später Salzlandkreis, Harz, Wittenberg | `analysen/vergleichskreise/` (je Kreis eigener Unterordner, getrennt von der eigenen DB) |
+| T38–T44 | Vergleichsdaten HH 2026: Burgenlandkreis (T38, Schema und Regeln), Mansfeld-Südharz (T39), Anhalt-Bitterfeld (T40), Halle (T41), Salzlandkreis (T42), Harz (T43), Wittenberg (T44) | `analysen/vergleichskreise/` (je Kreis eigener Unterordner, getrennt von der eigenen DB) |
+| T45 | Nahverkehrspläne und Schülerbeförderungssatzungen der elf Landkreise (nur Ist-Stand, Ergebnis für T35) | `analysen/vergleichskreise/` (Unterordner oepnv), Projektordner |
 | P | Unabhängige Prüfung (prüft und merged PRs) | `docs/pruefung/` |
 | R | Rechtsgrundlagen LSA | `docs/06_RECHTSGRUNDLAGEN.md`, `docs/recht/` |
 | A | Aufräumlauf alle 2 Nächte (Struktur, keine Inhalte) | `docs/` (Struktur), `docs/archiv/` |

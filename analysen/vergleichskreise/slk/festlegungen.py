@@ -201,7 +201,7 @@ KENNZAHLEN = [
     ("", "Kalkulierte Tarifsteigerung ab 01.04.2025", "Annahme für die Personalaufwendungen", "%", 2025, "Plan", "3", "", V, PLAN, 43),
     ("", "Kalkulierte Tarifsteigerung ab 01.05.2026", "Annahme für die Personalaufwendungen", "%", 2026, "Plan", "2,8", "", V, PLAN, 43),
     ("54710", "Zuschuss an die Kreisverkehrsgesellschaft netto", "Ohne den weitergereichten Ausgleich für das Deutschlandticket", "EUR", 2026, "Plan", "8.085.000", "", V, PLAN, 47, _ew),
-    *[(p, "Kostendeckungsgrad", "Erträge zu Aufwendungen des Produkts nach Verteilung", "%", j, "Plan", d, "", V, PLAN, 62) for p, d25, d26 in
+    *[(p, "Kostendeckungsgrad", "Erträge zu Aufwendungen des Produkts nach Verteilung", "%", j, "Plan", d, "KOSTENDECKUNG", V, PLAN, 62) for p, d25, d26 in
       (("26310", "37,24", "32,66"), ("27110", "73,50", "57,82"), ("25110", "8,24", "13,60"), ("25111", "19,33", "25,89")) for j, d in ((2025, d25), (2026, d26))],
     *[k for name, werte in (
         ("Leistungsbeteiligung Bund für KdU", ("22.499.058", "24.653.727", "24.538.343", "24.303.600", "24.492.000")), ("Erträge aus Rückzahlungen", ("1.650.467", "2.057.166", "2.031.408", "2.250.000", "2.170.000")),
@@ -211,7 +211,7 @@ KENNZAHLEN = [
         ("Verwaltungszuschuss SGB II", ("3.818.574", "3.829.463", "3.962.928", "4.130.800", "4.249.300")), ("Zuschuss des Landkreises SGB II einschließlich Verwaltung", ("1.938.333", "3.249.557", "12.221.492", "12.227.200", "13.045.700")))
       for k in _reihe("31210", name, "Tabelle zur Grundsicherung SGB II", "EUR", _IST22(*werte), "", V, PLAN, 68, **_ew)],
     *_reihe("", "Investitionskredite zu Beginn des Haushaltsjahres", "Gesamt", "EUR", _IST22("35.257.079", "28.828.996", "22.856.378", "18.468.706", "14.966.633"), "", V, PLAN, 73, **_ew),
-    *_reihe("", "Investitionskredite je Einwohner", "Zu Beginn des Haushaltsjahres", "EUR/Einwohner", _IST22("191,90", "158,14", "126,44", "102,17", "82,79"), "", V, PLAN, 73, **_ew),
+    *_reihe("", "Investitionskredite je Einwohner", "Zu Beginn des Haushaltsjahres", "EUR/Einwohner", _IST22("191,90", "158,14", "126,44", "102,17", "82,79"), "SCHULDEN_EW", V, PLAN, 73, **_ew),
     *_reihe("", "Liquiditätskredite zu Beginn des Haushaltsjahres", "Gesamt", "EUR", _IST22("48.153.822", "52.503.185", "70.855.029", "90.463.977", "106.535.376"), "", V, PLAN, 73, **_ew),
     *_reihe("", "Liquiditätskredite je Einwohner", "Zu Beginn des Haushaltsjahres", "EUR/Einwohner", _IST22("262,09", "288,01", "391,96", "500,43", "589,34"), "", V, PLAN, 73, **_ew),
     *_reihe("", "Eigenkapital zum Jahresende", "Negativ = nicht durch Eigenkapital gedeckter Fehlbetrag", "EUR", [(j, "Ist" if j < 2025 else "Plan", d) for j, d in zip(range(2012, 2027), (
@@ -224,19 +224,19 @@ KENNZAHLEN = [
     ("36330", "Kosten für einen Heimplatz je Jahr", "Vergleichsrechnung, ca.", "EUR/Jahr", 2025, "Ist", "83.731", "", K, HKK, 44),
     ("36330", "Aufwand für eine Pflegefamilie je Tag und Pflegekind", "ca.", "EUR/Tag", 2025, "Ist", "44", "", K, HKK, 44),
     ("36330", "Aufwand für eine Pflegefamilie je Monat und Pflegekind", "ca.", "EUR/Monat", 2025, "Ist", "1.324", "", K, HKK, 44),
-    ("36330", "Aufwand für eine Pflegefamilie je Jahr und Pflegekind", "ca.", "EUR/Jahr", 2025, "Ist", "15.888", "", K, HKK, 44),
+    ("36330", "Aufwand für eine Pflegefamilie je Jahr und Pflegekind", "ca.", "EUR/Jahr", 2025, "Ist", "15.888", "HZE_KOSTEN_PFLEGEFAMILIE", K, HKK, 44),
     ("36330", "Ambulante Familienhilfen in Bördeland, Barby und Calbe (Saale)", "Aufwendungen, ca.", "EUR", 2024, "Ist", "330.000", "", K, HKK, 45),
     ("36311", "Betreuungszeit je Familie in den Frühen Hilfen", "Durchschnitt", "Stunden", 2023, "Ist", "13,34", "", K, HKK, 46), ("36311", "Betreuungszeit je Familie in den Frühen Hilfen", "Durchschnitt", "Stunden", 2024, "Ist", "15,97", "", K, HKK, 46),
     ("36330", "Aufwand für Dolmetscher", "Etwa", "EUR", 2024, "Ist", "8.784", "", K, HKK, 47),
-    *_reihe("34110", "Rückgriffsquote Unterhaltsvorschuss", "Einnahmen aus dem Unterhaltsrückgriff zu Leistungsausgaben, Salzlandkreis", "%", [(2021, "Ist", "21,32"), (2022, "Ist", "27,88"), (2023, "Ist", "26,09"), (2024, "Ist", "26,09")], "", K, HKK, 49),
+    *_reihe("34110", "Rückgriffsquote Unterhaltsvorschuss", "Einnahmen aus dem Unterhaltsrückgriff zu Leistungsausgaben, Salzlandkreis", "%", [(2021, "Ist", "21,32"), (2022, "Ist", "27,88"), (2023, "Ist", "26,09"), (2024, "Ist", "26,09")], "UVG_RUECKGRIFF", K, HKK, 49),
     *_reihe("34110", "Rückgriffsquote Unterhaltsvorschuss, Land Sachsen-Anhalt", "Landesquote", "%", [(2021, "Ist", "15,00"), (2022, "Ist", "16,23"), (2023, "Ist", "17,81"), (2024, "Ist", "15,25")], "", K, HKK, 49),
     ("31110", "Hausbesuche und Vor-Ort-Kontrollen in der Sozialhilfe", "Anlassbezogen", "Kontrollen", 2023, "Ist", "54", "", K, HKK, 42), ("31110", "Hausbesuche und Vor-Ort-Kontrollen in der Sozialhilfe", "Anlassbezogen", "Kontrollen", 2024, "Ist", "62", "", K, HKK, 42),
     ("31410", "Erstattung des Landes für Teilhabe- und Gesamtplanverfahren", "§ 2 Abs. 6 Satz 2 AG SGB IX, jährlich", "EUR", 2026, "Plan", "138.576", "", K, HKK, 42, _ew),
     ("54710", "Zuschuss an die Kreisverkehrsgesellschaft", "Zuschuss an die KVG laut Beteiligungsübersicht", "EUR", 2026, "Plan", "7.990.000", "", K, HKK, 23, _ew), ("54710", "Zuschuss an die Kreisverkehrsgesellschaft, Landesmittel", "Anteil am Zuschuss", "EUR", 2026, "Plan", "2.200.000", "", K, HKK, 23, _ew),
     ("54710", "Zuschuss an die Kreisverkehrsgesellschaft, Landkreismittel", "Anteil am Zuschuss", "EUR", 2026, "Plan", "5.790.000", "", K, HKK, 23, _ew),
     ("31210", "Anteil des Landkreises an den Verwaltungsaufwendungen SGB II", "v. H. der Verwaltungsaufwendungen von 27.955.000 EUR", "%", 2026, "Plan", "15,2", "", K, HKK, 24),
-    ("54210", "Länge der Kreisstraßen", "rund", "km", 2026, "Ist", "366,340", "", K, HKK, 25), ("54210", "Pauschale für die Unterhaltung je Kilometer Kreisstraße", "An den Kreiswirtschaftsbetrieb", "EUR/km", 2026, "Plan", "8.500", "", K, HKK, 25),
-    ("", "Zuschuss für freiwillige Leistungen", "Auszahlungen abzüglich Einzahlungen", "EUR", 2026, "Plan", "7.265.074", "", K, HKK, 50, _ew), ("", "Anteil der freiwilligen Leistungen", "Zuschuss zu Auszahlungen aus laufender Verwaltungstätigkeit", "%", 2026, "Plan", "1,49", "", K, HKK, 50),
+    ("54210", "Länge der Kreisstraßen", "rund", "km", 2026, "Ist", "366,340", "KREISSTRASSEN_KM", K, HKK, 25), ("54210", "Pauschale für die Unterhaltung je Kilometer Kreisstraße", "An den Kreiswirtschaftsbetrieb", "EUR/km", 2026, "Plan", "8.500", "KREISSTRASSEN_EUR_KM", K, HKK, 25),
+    ("", "Zuschuss für freiwillige Leistungen", "Auszahlungen abzüglich Einzahlungen", "EUR", 2026, "Plan", "7.265.074", "", K, HKK, 50, _ew), ("", "Anteil der freiwilligen Leistungen", "Zuschuss zu Auszahlungen aus laufender Verwaltungstätigkeit", "%", 2026, "Plan", "1,49", "FREIWILLIG_ANTEIL", K, HKK, 50),
     *[(p, f"Freiwilliger Zuschuss: {n}", f"Freiwilliger Anteil {q} v. H. des Produkts, Aufwendungen abzüglich Erträge nach Verteilung", "EUR", 2026, "Plan", d, "", K, HKK, 50, _ew) for p, n, q, d in (
         ("25110", "Wissenschaftliche Museen", "100,00", "1.112.250"), ("26310", "Kreismusikschulen", "75,00", "1.185.282"), ("27110", "Kreisvolkshochschulen", "75,00", "725.097"), ("27210", "Bibliothek", "100,00", "451.607"),
         ("28100", "Kultur", "100,00", "1.869.460"), ("31560", "Frauenhaus", "100,00", "38.900"), ("31561", "Mehrgenerationenhaus", "100,00", "20.000"), ("36201", "Projekte Jugendarbeit", "100,00", "90.374"),

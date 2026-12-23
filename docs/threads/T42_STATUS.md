@@ -12,7 +12,7 @@
 - Mögliche Ausnahmen: Hilfe zur Erziehung (54.560.000 EUR, nur gegen Summe 36331 und 36332), vorläufige Maßnahmen (3.650.000 EUR).
 
 ## Für T0 / T38
-- Kein eigener Code in `kennzahl_norm.csv` für: Rückgriffsquote Unterhaltsvorschuss, Länge der Kreisstraßen und Pauschale je Kilometer, Kostendeckungsgrad, Kredite je Einwohner, Anteil freiwilliger Leistungen, Kosten je Pflegefamilie. Die Werte sind ohne Code erfasst.
+- Sechs neue Codes in `kennzahl_norm.csv` ergänzt (Wortlaut von T38). Ohne Code bleiben: Landesquote Unterhaltsvorschuss, Liquiditätskredite je Einwohner, Aufwand je Pflegefamilie je Tag und Monat (Code nur am Jahreswert).
 
 ## Offen
 - Genehmigungsbescheid und Bekanntmachung der Satzung fehlen (bei T34 nicht auffindbar).

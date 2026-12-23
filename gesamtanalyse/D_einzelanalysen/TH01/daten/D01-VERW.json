@@ -1759,12 +1759,22 @@
   "wachstum_real_ab_ist_2025_vergleichbar": 10.7,
   "wachstum_ist_2020_2025_vergleichbar": 5.0
  },
+ "zielpfad": {
+  "wert_2032": 9.0351,
+  "reserve_2032_real": 0.1672,
+  "reserve_2032_best": 0.1672
+ },
  "abstand_ist_trend": {
   "it": {
    "trend_2032": 4.9967,
    "pfad_2032": 7.1082,
    "sprung_plan_2027": 1.8336,
-   "wachstum_prozent": 4.8
+   "wachstum_prozent": 4.8,
+   "ausgleichsgerade": {
+    "wachstum_prozent": 6.8,
+    "wert_2025": 4.0138,
+    "trend_2032": 6.3576
+   }
   },
   "uebrige": {
    "trend_2032": 1.1007,

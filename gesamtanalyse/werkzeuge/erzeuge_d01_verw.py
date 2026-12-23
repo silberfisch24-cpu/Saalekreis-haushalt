@@ -24,7 +24,7 @@ Rechenregeln
     neu zugeschnitten sind. Einmaleffekte im Ist sind nicht belegt.
   - Personal steht nur im Querschnitt Personal, der Pfad enthält es nicht.
 """
-import csv, sqlite3, sys
+import csv, math, sqlite3, sys
 from collections import defaultdict
 from pathlib import Path
 
@@ -35,6 +35,7 @@ import grafik as g  # noqa: E402
 AUS = REPO / "gesamtanalyse" / "D_einzelanalysen" / "TH01"
 ZEIT = REPO / "gesamtanalyse" / "D_einzelanalysen" / "grundlage" / "daten"
 PREIS, START, ZIEL, MIO = 0.035, 2028, 2032, 1e6
+ZIELPFAD = 0.035                                                # höchstens 3,5 % im Jahr ab Plan 2027 (DOKUPRAXIS B0)
 JAHRE, IST = range(2020, 2031), range(2020, 2026)
 PRODUKTE = ("11111", "11112", "11114", "11115", "11121", "11122", "11131", "11132", "11141", "11142", "11151", "11161", "11162", "11163",
             "11164", "11182", "11183")
@@ -197,6 +198,12 @@ def main():
     abstand = {n: dict(trend_2032=r(sum(trend[p][ZIEL] for p in ps)), pfad_2032=r(sum(je_produkt[p][ZIEL] for p in ps)),
                        sprung_plan_2027=r(sum(op_p[p][2027] - trend[p][2027] for p in ps)),
                        wachstum_prozent=r((faktor(ps[0]) - 1) * 100, 1)) for n, ps in (("it", [IT]), ("uebrige", [p for p in PRODUKTE if p != IT]))}
+    # Gegenprobe zum IT-Trend: Das Ist 2025 fällt gegen 2024. Ausgleichsgerade der Logarithmen über alle sechs Jahre statt nur Anfang und Ende.
+    log = {j: math.log(it[j]) for j in IST}
+    steigung = sum((j - 2022.5) * v for j, v in log.items()) / sum((j - 2022.5) ** 2 for j in IST)
+    gerade = lambda j: math.exp(sum(log.values()) / len(log) + steigung * (j - 2022.5))
+    abstand["it"]["ausgleichsgerade"] = dict(wachstum_prozent=r((math.exp(steigung) - 1) * 100, 1), wert_2025=r(gerade(2025)), trend_2032=r(gerade(ZIEL)))
+    ziel_2032 = real[2027] * (1 + ZIELPFAD) ** (ZIEL - 2027)
     ohne_wahl = lambda konto_liste: summe_konten(lambda p, z, k: k in konto_liste and p != WAHLEN)
     porto, papier = ohne_wahl(PORTO), ohne_wahl(PAPIER)
     pk = lambda p, k: {j: r(sum(d[j] for (q, z, kk), d in konten.items() if q == p and kk == k)) for j in JAHRE}
@@ -234,6 +241,7 @@ def main():
                         wachstum_real_ab_plan_2027=rate(real[2027], real[ZIEL], 5), wachstum_real_2028_2032=rate(real[2028], real[ZIEL], 4),
                         wachstum_real_ab_ist_2025_vergleichbar=rate(vergleichbar[2025], real[ZIEL], 7),
                         wachstum_ist_2020_2025_vergleichbar=rate(vergleichbar[2020], vergleichbar[2025], 5)),
+        zielpfad=dict(wert_2032=r(ziel_2032), reserve_2032_real=r(ziel_2032 - real[ZIEL]), reserve_2032_best=r(ziel_2032 - real[ZIEL])),
         abstand_ist_trend=abstand,
         gegenprobe={n: dict(pfad=rund(v), wachstum_ab_plan_2027=rate(v[2027], v[ZIEL], 5), abstand_2032=r(v[ZIEL] - real[ZIEL])) for n, v in gegen.items()},
         nachrichtlich_freiwillig_25_prozent_2032=r(0.25 * sum(je_produkt[p][ZIEL] for p in FREIWILLIG)))

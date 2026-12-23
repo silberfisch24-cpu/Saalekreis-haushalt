@@ -32,7 +32,7 @@ Der Zuschuss steigt von 17,3 Mio. EUR (Ist 2025) auf 26,5 Mio. EUR (Plan 2027). 
 Im Schnitt flossen 81 % des Ansatzes ab. Die Verwaltung nennt als Grund fehlendes Personal: Vorhaben verzögern sich und werden 2027 nachgeholt.[^q4] Ob das gelingt, ist offen. Dass der Plan über dem Ist liegt, ist ein Befund und noch keine Einsparung.
 
 [^1]: Gezählt ist der Zuwachs innerhalb der Verwaltung von 2026 auf 2027. Beim Personalmanagement allein sind es 2,7 Mio. EUR, die übrigen Produkte der Verwaltung sinken um 0,5.
-[^2]: Einmalig oder 2027 erhöht: Organisationsuntersuchung 0,30, Fortbildung 0,15, Klagekosten 0,06, Übriges 0,08 Mio. EUR.
+[^2]: Rückgang 2028 laut Finanzplanung: Organisationsuntersuchung 0,30 (im Haushalt erläutert), Fortbildung 0,15, Klagekosten 0,06, Übriges 0,08 Mio. EUR.
 [^3]: Außerdem zahlt seit 2025 die Schul-IT die Telefonverträge der Schulen selbst (HH 2025 Teil I S. 41–42).
 [^q1]: HH 2027 Teil I S. 314–316, Konto 502100
 [^q2]: HH 2022 Entwurf und HH 2027 Teil I, Konten für Miete und Unterhaltung der IT; Querbudget IT Miete und Wartung S. 43; Wirtschaftsausschuss 08.04.2026, Präsentation Digitalisierung S. 3 und 10

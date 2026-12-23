@@ -61,7 +61,7 @@ Der Anhang belegt die Zahlen des Sonderkapitels. Abschnitte 1 bis 6 folgen der f
 
 - **Start:** Plan 2027 ohne Personal.
 - **Laufende Kosten:** 3,5 % im Jahr.
-- **Einmalige Ausgaben 2027:** Was die Finanzplanung 2028 gegenüber 2027 zurücknimmt, fällt weg: Organisationsuntersuchung 0,300; Aus- und Fortbildung 0,151; Gerichts- und Sachverständigenkosten 0,055; Dienstleistungen IT 0,035; Öffentlichkeitsarbeit 0,048 Mio. EUR.
+- **Einmalige Ausgaben 2027:** Was die Finanzplanung 2028 gegenüber 2027 zurücknimmt, fällt weg: Organisationsuntersuchung 0,300; Aus- und Fortbildung 0,151; Gerichts- und Sachverständigenkosten 0,055; Dienstleistungen IT 0,035; Öffentlichkeitsarbeit 0,048 Mio. EUR. Im Haushalt eigens erläutert ist nur die Organisationsuntersuchung.[^q15] Die übrigen Beträge stützen sich allein auf die Finanzplanung. Bleiben sie dauerhaft, liegt der Pfad 2032 um 0,34 Mio. EUR höher und damit 0,18 Mio. EUR über dem Zielpfad.
 - **Abschreibung und Sonderposten:** Finanzplanung bis 2030, danach mit dem mittleren Zuwachs 2027 bis 2030.
 - **Erträge und interne Verrechnung:** bleiben auf dem Stand 2027. Der Plan schreibt sie ebenfalls gleich fort.
 - **Personal** steht nur im Querschnitt Personal (2027: 18,87 Mio. EUR).
@@ -79,7 +79,7 @@ Der Anhang belegt die Zahlen des Sonderkapitels. Abschnitte 1 bis 6 folgen der f
 |---|---|---|---|---|---|---|---|
 | **Realistisch und Best Case** | 7,61 | 7,41 | 7,70 | 8,10 | 8,48 | 8,87 | 3,1 % |
 
-Von 2028 bis 2032 sind es 4,6 % im Jahr, weil die Erträge nicht mitwachsen. Gegen das vergleichbare Ist 2025 (4,34 Mio. EUR) wächst der Zuschuss bis 2032 um 10,7 % im Jahr; fast der ganze Zuwachs liegt zwischen Ist 2025 und Plan 2027. Den Abstand zum Zielpfad rechnen die Szenarien für alle Kapitel gemeinsam.
+Von 2028 bis 2032 sind es 4,6 % im Jahr, weil die Erträge nicht mitwachsen. Gegen das vergleichbare Ist 2025 (4,34 Mio. EUR) wächst der Zuschuss bis 2032 um 10,7 % im Jahr; fast der ganze Zuwachs liegt zwischen Ist 2025 und Plan 2027. **Abstand zum Zielpfad 2032:** 7,61 × 1,035^5 = 9,04 Mio. EUR wären erlaubt, der Pfad liegt bei 8,87. Es bleiben 0,17 Mio. EUR Reserve, realistisch und im Best Case. Die Reserve hängt an den Rückgängen 2028 laut Finanzplanung (siehe Einmalige Ausgaben 2027).
 
 **Maßnahmen:** angesetzt 0. Realistisch und Best Case sind gleich, weil für keine Dämpfung eine Höhe belegt ist.
 
@@ -143,6 +143,8 @@ Die erste Zeile zeigt, was der Befund „Plan über Ist“ wert wäre. Sie ist k
 
 Der Abstand ist also der Sprung im Plan 2027. Die Verwaltung nennt dafür Gründe, aber keine Beträge. Er gilt deshalb als unbelegte Fortschreibung des Plans. Die 16 übrigen Produkte haben eine gemeinsame Wachstumsrate, weil sie einzeln klein sind und teils neu zugeschnitten wurden.
 
+**Der Rückgang der IT-Kosten 2025** (4,21 auf 3,59 Mio. EUR) drückt den Trend. Einen belegten einmaligen Betrag dafür gibt es nicht, deshalb ist nichts bereinigt. Gegenprobe mit einer Ausgleichsgerade über alle sechs Jahre: Die IT wüchse dann um 6,8 % im Jahr und läge 2032 bei 6,36 Mio. EUR. Auch das bleibt unter dem Pfad (7,11).
+
 **Gegen die Finanzplanung.** Sie nennt für 2030 7,42 Mio. EUR, der Pfad 8,10. Die Finanzplanung schreibt viele Sachkosten ohne Preissteigerung fort.
 
 ## 5 Fragen an die Verwaltung
@@ -175,6 +177,8 @@ Siehe Fußnoten. Daten und Rechenweg: Datendatei D01-VERW, erzeugt aus der Haush
 | Telefon und Datenleitungen | 0,21 | 0,22 | 0,30 | 0,30 | 0,32 | 0,23 | 0,27 | 0,30 |
 | Dienstleistungen | 0,04 | 0,06 | 0,15 | 0,25 | 0,12 | 0,08 | 0,29 | 0,16 |
 | Abschreibung | 0,77 | 0,73 | 0,85 | 0,80 | 0,73 | 0,69 | 0,74 | 0,71 |
+
+Die Summe 2025 (1.082.917 EUR) liegt 1.368,50 EUR unter dem Querbudget IT Miete und Wartung (1.084.285,71 EUR).[^q16] Das ist genau der Betrag für Kleinsoftware bei den Hilfen zur Erziehung (Konto 543118); vermutlich zählt der Plan es zum Querbudget mit. Hier ist es nicht enthalten.
 
 Die übrigen Konten der zentralen IT sind klein oder haben wechselnde Zuordnungen. Ab 2026 stehen im Plan zusätzlich 1,2 bis 1,4 Mio. EUR für die Fachverfahren der Ämter.
 
@@ -286,3 +290,5 @@ Ein Vergleich ist nicht enthalten. Die IT ist in anderen Kreisen anders zugeordn
 [^q12]: Ausschuss für Wirtschaftsförderung, Bau und Regionalentwicklung 08.04.2026, Präsentation Digitalisierung S. 3–17 und Übersicht der Onlineservices S. 1–3
 [^q13]: EGovG LSA (Stand Gesetz vom 13.05.2026), EGovG Bund und OZG (Stand Gesetz vom 08.12.2026), gelesen 23.12.2026
 [^q14]: Landesrechnungshof Schleswig-Holstein, Kommunalbericht 2013, S. 99 und 105
+[^q15]: HH 2027 Teil I S. 47
+[^q16]: HH 2027 Teil I S. 43

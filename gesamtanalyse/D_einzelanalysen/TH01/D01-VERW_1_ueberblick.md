@@ -26,8 +26,11 @@ notiz: (v) vorläufiges Ist laut Entwurf HH 2022. Enthalten sind 17 Produkte: Kr
 
 **Erreichbares Wachstum ohne Personal ab Plan 2027:** 3,1 % im Jahr, realistisch und im Best Case gleich. Der Zuschuss ohne Personal steigt von 7,6 auf 8,9 Mio. EUR (2032).[^2] Eine Maßnahme ist nicht angesetzt, weil für keine eine Höhe belegt ist.
 
+**Abstand zum Zielpfad 2032:** 0,2 Mio. EUR weniger als erlaubt, realistisch und im Best Case.[^3]
+
 **Der wichtigste Hebel liegt im Plan selbst.** Die IT gab 2023 bis 2025 im Schnitt 0,9 Mio. EUR im Jahr weniger aus als geplant. Trotzdem setzt der Plan 2027 noch einmal 1,1 Mio. EUR mehr an als der Plan 2025. Vor 2028 sollte der Kreis prüfen, welche IT-Vorhaben er tatsächlich schafft und welche Pflicht sind.
 
 [^1]: Zuschuss ohne Personal. Im Ist enthalten sind auch die IT-Kosten, die bei Fachämtern außerhalb dieses Kapitels gebucht wurden (2025: 0,7 Mio. EUR), denn im Plan stehen sie gesammelt bei der IT. Ohne sie beträgt das Ist 2025 3,7 Mio. EUR.
 [^2]: Laufende Kosten steigen mit 3,5 % im Jahr, einmalige Ausgaben des Jahres 2027 (0,6 Mio. EUR) fallen weg. Rechenweg und ungünstige Fälle: Anhang D01-VERW, Abschnitte 3 und 4.
+[^3]: Zielpfad: höchstens 3,5 % im Jahr ab Plan 2027, ohne Personal. Das wären 2032 9,0 Mio. EUR. Die Reserve gilt nur, wenn kleinere Ausgaben 2028 wie in der Finanzplanung sinken; sonst läge der Bereich 0,2 Mio. EUR über dem Zielpfad.
 [^q1]: HH 2022 Entwurf und HH 2027 Teil I S. 284–332 und 712–721 (Fundstellen je Produkt im Anhang D01-VERW, Abschnitt 1)

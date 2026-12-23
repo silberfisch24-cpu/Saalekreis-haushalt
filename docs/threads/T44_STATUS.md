@@ -1,6 +1,6 @@
 # T44 – Vergleichsdaten Wittenberg 2026
 
-**Stand 23.12.2026:** Datensatz Landkreis Wittenberg aufgebaut, Zahlen von P ohne Befund geprüft (PR #409). Vergleichsstatus je Produkt vorgeschlagen, liegt bei P2.
+**Stand 23.12.2026:** Datensatz Landkreis Wittenberg aufgebaut, Zahlen von P ohne Befund geprüft (PR #409). Vergleichsstatus je Produkt von P2 geprüft (PR #418).
 
 ## Ergebnis
 - Datenbank `analysen/vergleichskreise/wb/vergleich_wb.sqlite`: 123 Produkte, 12.264 Planwerte, 559 Kennzahlen, 1.577 Stellenwerte, 110 Textabschnitte aus Vorbericht, Stellenplan, Konsolidierungs- und Liquiditätskonzept. Prüfbericht: `wb/PRUEFBERICHT.md`.
@@ -14,14 +14,13 @@
 - Die Kennzahl „Kosten der Unterkunft je Fall“ rechnet offenbar mit den gesamten Produktkosten. Sie ist deshalb keiner Normkennzahl zugeordnet (Einstufung, im Plan nicht erläutert).
 - Vorbericht und Ergebnisplan weichen 2026 um je 420.000 EUR bei Erträgen und Aufwendungen ab. Erfasst ist der Ergebnisplan.
 
-## Vergleichsstatus (Vorschlag)
-- Verwendbar, nur Zuschuss Zeile 22: Hilfe zum Lebensunterhalt, Hilfe zur Pflege, Hilfe zur Gesundheit (auch Aufwand), besondere soziale Schwierigkeiten, Grundsicherung, einmalige Leistungen SGB II, Eingliederungshilfe, Unterhaltsvorschuss, Betreuungsbehörde, Kita, unbegleitete minderjährige Ausländer. Hilfe zur Erziehung nur gegen die Summe aus 36331, 36341 und 36343.
-- Ausnahme vorgeschlagen, bis zur Prüfung gesperrt: Schülerbeförderung und ÖPNV nur zusammen, Bildung und Teilhabe (312600 und 345100) nur zusammen.
+## Vergleichsstatus (geprüft von P2, PR #418)
+- Verwendbar, nur Zuschuss Zeile 22: Hilfe zum Lebensunterhalt, Hilfe zur Pflege, Hilfe zur Gesundheit (auch Aufwand), Grundsicherung, einmalige Leistungen SGB II, Eingliederungshilfe, Unterhaltsvorschuss, Betreuungsbehörde, Kita.
+- Ausnahme geprüft, nur als Summe und nur Zeile 22: Hilfe zur Erziehung gegen 36331, 36341 und 36343; Schülerbeförderung mit ÖPNV; Bildung und Teilhabe (312600 mit 345100).
 - Gesperrt: alles Übrige. Gründe je Produkt in `wb/daten/zuordnung.csv`.
-- Nach der Prüfung einer Ausnahme den Vermerk in `wb/eingabe/produkte.csv`, Spalte `pruefvermerk`, eintragen und neu erzeugen.
 
 ## Offen
-- Prüfung des Vergleichsstatus durch P2. Alle Kennzahlen bleiben gesperrt.
+- Alle Kennzahlen sind noch gesperrt.
 - Fehlt: Genehmigungsbescheid (nur Pressemitteilung), bekannt gemachte Satzung.
 - Der Plan nennt keine Fallzahlen zu Hilfen zur Erziehung, Asyl und Wohngeld.
 - Vollständige Liste: Tabelle `luecke`.

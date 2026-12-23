@@ -333,6 +333,8 @@ TEXTBEZUG = [
 _VERT = "Die Werte stehen nur nach Verteilung der Kostenstellen für Gebäude, IT und zentrale Dienste zur Verfügung. Der Saalekreis verteilt sie nicht auf diese Weise; der Anteil ist je Produkt nicht gedruckt. Gesperrt, bis die Verteilung herausgerechnet werden kann. "
 _UNGEPRUEFT = [("", "ungeprüft", "gesperrt", _VERT + "Abgrenzung zum Saalekreis nicht geprüft (kein Vorrangthema)")]
 _g, _u, _t = "gleich", "überwiegend gleich", "teilweise"
+# Freigegebene Produkte im Teilhaushalt 5: Ergebnis vor Verteilung (Zeile 22) = gedrucktes Ergebnis (Zeile 25), im Teilergebnisplan für alle Jahre gleich
+OHNE_VERTEILUNG = ("31230", "31240", "31250", "31260")
 _TH5 = "Ohne Personal und ohne Verteilung (Teilhaushalt 5 ist vor und nach Verteilung gleich). "
 
 
@@ -343,8 +345,8 @@ def _v(zusatz, *sk, abgrenzung=_u):
 ZUORDNUNG = {
     "36330": _v("Enthält Personal. Reiner Leistungsaufwand steht in kennzahl (Vorbericht S. 47). Hilfen für unbegleitete Minderjährige nicht getrennt", "36331", "36332", abgrenzung=_t),
     "36340": _v("Ein Produkt für §§ 41, 42 und 35a SGB VIII, getrennt nur je Leistung (36340.01 bis .03)", "36341", "36342", "36343", abgrenzung=_t),
-    "36110": _v("Leistungen 36110.01 Pauschalen und 36110.02 Elternermäßigung; Landesmittel sind durchgereicht", "36111"), "54710": _v("Aufgabenträger des Straßenpersonennahverkehrs; 2026 mit 2.163.000 EUR durchgereichtem Ausgleich für das Deutschlandticket", "54711"),
-    "24110": _v("Besondere Ergänzungszuweisung nach FAG (2.171.300 EUR) ist zentral in 61100 gebucht", "24111"), "31110": _v("Leistung 31110.05 (Bildung und Teilhabe) liegt in Teilhaushalt 5", "31111"), "31120": _v("Leistung zahlt das Land", "31121"),
+    "36110": _v("Leistungen 36110.01 Pauschalen und 36110.02 Elternermäßigung; Landesmittel sind durchgereicht", "36111"), "54710": _v("Aufgabenträger des Straßenpersonennahverkehrs; 2026 mit 2.163.000 EUR durchgereichtem Ausgleich für das Deutschlandticket. Nur als Summe mit 24110 vergleichen", "54711"),
+    "24110": _v("Besondere Ergänzungszuweisung nach FAG (2.171.300 EUR) ist zentral in 61100 gebucht. Nur als Summe mit 54710 vergleichen", "24111"), "31110": _v("Leistung 31110.05 (Bildung und Teilhabe) liegt in Teilhaushalt 5", "31111"), "31120": _v("Leistung zahlt das Land", "31121"),
     "31140": _v("Reiner Leistungsaufwand steht in kennzahl (Vorbericht S. 49)", "31141"), "31150": _v("Hilfen nach dem 8. und 9. Kapitel SGB XII", "31151"), "31160": _v("Reiner Leistungsaufwand steht in kennzahl (Vorbericht S. 47)", "31161"),
     "31210": [("31211", _t, "gesperrt", _TH5 + "Das Produkt enthält auch die Verwaltung SGB II (31210.02). Nur die Leistung 31210.01.02 ist gleich; ihr Aufwand steht in kennzahl")],
     "31230": [("31231", _g, "verwendbar", _TH5 + "Einmalige Leistungen nach § 24 Abs. 3 SGB II, reiner Leistungsaufwand")],
@@ -353,7 +355,7 @@ ZUORDNUNG = {
     "34510": [("34511", _t, "gesperrt", _TH5 + "Enthält Verwaltungskosten des Jobcenters (Konsolidierungskonzept S. 24). Reiner Leistungsaufwand steht in kennzahl")],
     "31310": _v("Leistung zum Lebensunterhalt, Beratung und Betreuung in einem Produkt; Unterkünfte gesondert in 31550", "31311", abgrenzung=_t), "31320": _v("Grundleistungen; Unterkünfte gesondert in 31550", "31321", abgrenzung=_t), "31330": _v("Krankenleistungen nach § 4 AsylbLG", "31331"),
     "31340": _v("Kleinstbetrag", "31341"), "31350": _v("Sonstige Leistungen nach § 6 AsylbLG", "31351"), "31550": [("", "kein Gegenstück", "gesperrt", _VERT + "Unterkünfte als eigenes Produkt; im Saalekreis in den Asylprodukten enthalten")],
-    "31410": _v("Leistung zahlt das Land, nur Verwaltungsaufwand", "31411"), "34610": _v("Nur Verwaltungsaufwand, das Wohngeld zahlt das Land. Offen, ob kreisangehörige Städte eigene Wohngeldstellen haben", "34611"),
+    "31410": _v("Leistung zahlt das Land, nur Verwaltungsaufwand", "31411"), "34610": _v("Nur Verwaltungsaufwand, das Wohngeld zahlt das Land. Bezugsgröße wären 70.532 Einwohner ohne Aschersleben, Bernburg, Schönebeck und Staßfurt (31.12.2024, STALA_6A102_2024_12), weil Städte ab 20.000 Einwohnern Wohngeld selbst bearbeiten; Zuständigkeit der vier Städte noch nicht amtlich belegt", "34611"),
     "34110": _v("Reiner Leistungsaufwand steht in kennzahl (Vorbericht S. 47)", "34111"), "34310": _v("Betreuungsbehörde", "34311"),
     "61100": [("61111", _u, "gesperrt", _TH5 + "Besondere Ergänzungszuweisungen für Jugendhilfe, Schülerbeförderung und Kreisstraßen (14.733.400 EUR, Vorbericht S. 33) sind hier zentral gebucht. Vor einem Vergleich prüfen, wo der Saalekreis sie bucht")],
     "61200": [("61211", _u, "gesperrt", _TH5 + "Zinsen für Investitions- und Liquiditätskredite; Inhalt des Saalekreis-Produkts noch nicht geprüft")],

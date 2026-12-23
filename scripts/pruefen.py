@@ -109,6 +109,7 @@ gesamtanalyse/werkzeuge/erzeuge_d07_hze.py
 gesamtanalyse/werkzeuge/erzeuge_d07_kita.py
 gesamtanalyse/werkzeuge/erzeuge_c_ris.py
 gesamtanalyse/werkzeuge/erzeuge_d_grundlage.py
+gesamtanalyse/werkzeuge/erzeuge_d04_schulen.py
 gesamtanalyse/werkzeuge/erzeuge_d06_soz.py
 """.split()
 # Gesamtanalyse: Generatoren nur in werkzeuge/ (DOKUPRAXIS §5).

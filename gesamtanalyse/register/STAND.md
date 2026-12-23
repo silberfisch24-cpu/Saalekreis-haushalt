@@ -2,21 +2,21 @@
 
 > Automatisch erzeugt mit `python3 -I gesamtanalyse/werkzeuge/register.py`. Nicht von Hand ändern.
 
-**Kernaussage:** 183 Punkte im Register, davon 72 mit Dokument und 111 noch ohne Dokument. 55 Fragen an die Verwaltung gesammelt. Keine Form- oder Ablagefehler.
+**Kernaussage:** 187 Punkte im Register, davon 110 mit Dokument und 77 noch ohne Dokument. 55 Fragen an die Verwaltung gesammelt. Keine Form- oder Ablagefehler.
 
 | Zählung | Verteilung |
 |---|---|
-| Teil | 1: 3 · 2: 1 · 3: 2 · 4: 1 · 5: 1 · 6: 1 · 0: 3 · A: 5 · B: 11 · C: 13 · V: 5 · K: 1 · D: 122 · E: 14 |
-| Teilhaushalt (Teil D) | 01: 5 · 02: 11 · 03: 5 · 04: 35 · 05: 11 · 06: 20 · 07: 16 · 08: 6 · 09: 13 |
-| Status | geplant: 111 · Entwurf: 40 · vorläufig abgeschlossen: 21 · im Sonderkapitel D06-SOZ: 7 · im Sonderkapitel D07-HZE: 3 · im Sonderkapitel D07-KITA: 1 |
-| Rechtsbindung (Steckbriefe: 25) | echte Pflicht: 1 · Pflicht mit Spielraum: 2 · freiwillig: 10 · –: 12 |
-| Stufe | voll: 76 · kurz: 80 · Sammelzeile: 10 · Sonderkapitel: 3 · –: 14 |
+| Teil | 1: 3 · 2: 1 · 3: 2 · 4: 1 · 5: 1 · 6: 1 · 0: 3 · A: 5 · B: 11 · C: 13 · V: 5 · K: 1 · D: 124 · E: 16 |
+| Teilhaushalt (Teil D) | 01: 5 · 02: 11 · 03: 5 · 04: 36 · 05: 11 · 06: 21 · 07: 16 · 08: 6 · 09: 13 |
+| Status | geplant: 77 · Entwurf: 42 · vorläufig abgeschlossen: 23 · im Sonderkapitel D04-SCHULEN: 33 · im Sonderkapitel D06-OEPNV: 1 · im Sonderkapitel D06-SOZ: 7 · im Sonderkapitel D07-HZE: 3 · im Sonderkapitel D07-KITA: 1 |
+| Rechtsbindung (Steckbriefe: 61) | echte Pflicht: 1 · Pflicht mit Spielraum: 4 · freiwillig: 10 · –: 46 |
+| Stufe | voll: 76 · kurz: 80 · Sammelzeile: 10 · Sonderkapitel: 5 · –: 16 |
 
 Dateien: `punkte.csv` (alle Punkte) · `fragen.csv` (alle Fragen an die Verwaltung).
 
 **Kapitelanfänge** (keine Diskussionspunkte): 0-00 Entwurf · 1-00 Entwurf · 2-00 Entwurf · 3-00 Entwurf · 4-00 Entwurf · 5-00 Entwurf · 6-00 Entwurf · A-00 Entwurf · B-00 Entwurf · C-00 Entwurf · V-00 vorläufig abgeschlossen · K-00 vorläufig abgeschlossen · D05-00 vorläufig abgeschlossen
 
-**Anhänge** (keine Diskussionspunkte): AH-01 Entwurf (dient 4) · AH-02 Entwurf (dient 3-02) · AH-03 Entwurf (dient 6) · AH-04 Entwurf (dient 1-6) · AH-C vorläufig abgeschlossen (dient C-RIS) · AH-D05 vorläufig abgeschlossen (dient D05-00) · AH-D06-SOZ Entwurf (dient D06-SOZ) · AH-D07 Entwurf (dient D07-HZE) · AH-D07-KITA Entwurf (dient D07-KITA) · AH-K vorläufig abgeschlossen (dient K) · AH-V vorläufig abgeschlossen (dient V)
+**Anhänge** (keine Diskussionspunkte): AH-01 Entwurf (dient 4) · AH-02 Entwurf (dient 3-02) · AH-03 Entwurf (dient 6) · AH-04 Entwurf (dient 1-6) · AH-C vorläufig abgeschlossen (dient C-RIS) · AH-D04-SCHULEN Entwurf (dient D04-SCHULEN) · AH-D05 vorläufig abgeschlossen (dient D05-00) · AH-D06-OEPNV Entwurf (dient D06-OEPNV) · AH-D06-SOZ Entwurf (dient D06-SOZ) · AH-D07 Entwurf (dient D07-HZE) · AH-D07-KITA Entwurf (dient D07-KITA) · AH-E-BET vorläufig abgeschlossen (dient E-BET) · AH-E-ERTR vorläufig abgeschlossen (dient E-ERTR) · AH-K vorläufig abgeschlossen (dient K) · AH-V vorläufig abgeschlossen (dient V)
 
 ## Hinweise
 

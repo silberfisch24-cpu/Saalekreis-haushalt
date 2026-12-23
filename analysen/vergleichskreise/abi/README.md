@@ -15,9 +15,20 @@
 - Die Teilung der Jugendpauschale (102.000 EUR) auf zwei Konten steht nicht im Antrag, sondern im 1. Nachtrag (S. 217, Spalte „bisher“).
 
 ## Was beim Lesen zu beachten ist
-- **Zuschuss gesperrt:** Hilfen zur Erziehung (3.6.3.3.01), Schülerbeförderung (2.4.1.1.01) und Kreisstraßen (5.4.2.1.01) enthalten Zuweisungen nach §§ 9 bis 11 FAG, die der Saalekreis zentral bucht.
-- **Zuschuss gesperrt, Unterkunft (3.1.2.1.01):** Das Produkt enthält die Landesmittel zum SGB II, Konten 405200 (3.641.000 EUR) und 405300 (362.400 EUR; Gesamtplan S. 7024). Der Saalekreis bucht sie zentral in 61111 (HH2026_T1, S. 769).
-- **Alle Produkte sind gesperrt**, bis die Abgrenzung zum Saalekreis geprüft ist.
+- **Verwendbar sind zwölf Produkte**, Begründung mit Seiten je Produkt in der Tabelle `zuordnung`:
+  - Zuschuss: Kita (361001), Hilfe zum Lebensunterhalt (311101), Hilfe zur Pflege (311201), Hilfe in besonderen Lebenslagen (311501), Grundsicherung (311601), Eingliederungshilfe SGB IX (314101), Unterhaltsvorschuss (341101), Betreuungsbehörde (343101).
+  - Nur Leistungsaufwand (Zeile 17 ohne Zeile 10): Hilfe zur Gesundheit (311401), einmalige Leistungen SGB II (312301), Bildung und Teilhabe (312601, 345101). In den letzten drei steht Personal des Jobcenters.
+- **Ausnahmen, genehmigt von P2 (PR #428), nur als Summe und nur ohne die FAG-Zuweisung.** Der Wert ohne Abzug darf nie verwendet werden, `v_vergleich` zeigt den Abzug nicht:
+
+  | Größe, Ansatz 2026 | Rechenweg | Wert |
+  |---|---|---:|
+  | Hilfen zur Erziehung 363301 + 363302 + 363401, Zeile 22 ohne Zeile 10 | 22.599.800 − 2.559.100 Personal + 8.230.600 nach § 9 FAG (Konto 411100, S. 6947) | 28.271.300 EUR |
+  | Schülerbeförderung und ÖPNV 241101 + 547001, Zeile 22 | 5.927.100 + 1.540.600 + 1.915.200 nach § 10 FAG (Konto 411100, S. 6591) | 9.382.900 EUR |
+
+- **Unterkunft:** Freigegeben ist nur der Leistungsaufwand, Konto 533300 mit 28.596.000 EUR (S. 7025), gegen 546100 + 546110 des Saalekreises. Das Produkt 312101 bleibt gesperrt, es enthält die Landesmittel zum SGB II, Konten 405200 (3.641.000 EUR) und 405300 (362.400 EUR; S. 7024).
+- **Wohngeld (346101) gesperrt:** Der Landkreis bearbeitet es auch für die Stadt Zerbst, gegen Erstattung von 153.000 EUR (S. 6913). Bezugsgröße: Aufwand mit Zerbst (92.333 Einwohner), Zuschuss ohne Zerbst (71.209 Einwohner).
+- Der Saalekreis bucht FAG-Zuweisungen und Landesmittel zum SGB II zentral in 61111 (HH2026_T1, S. 769).
+- **Gesperrt:** Asyl (Unterkunft steht in 315501), Kreisstraßen (3.141.300 EUR nach § 11 FAG), Schulen und Kultur (Gebäudekosten stehen zentral in 111701). Alle übrigen Produkte sind noch nicht geprüft.
 - **Geteilte Produkte:** Einige Produktblätter stehen vollständig in mehreren Budgets. Sie sind einmal erfasst, im Hauptbudget. Daraus folgen Abweichungen zwischen Budget und Produktsumme, jede ist im Prüfbericht genannt.
 - **Musterzeilen je Produkt** sind aus den Konten berechnet (`herkunft = 'berechnet'`), der Plan druckt sie nicht. Summe der Erträge und der Aufwendungen je Produktblatt ist gedruckt und stimmt.
 - **Unterkonten** geänderter Konten zeigen den Entwurf. Maßgeblich ist die Zeile ohne Unterkonto.

@@ -1,0 +1,18 @@
+code;gruppe;bezeichnung;sk_produkte;groesse;ausser;frage;hinweis
+OEPNV_SBEF;landkreise;ÖPNV und Schülerbeförderung;24111,54711;zuschuss;;Welcher Teil geht auf die Straßenbahnlinie 5, auf Schülerfahrten und auf den bestellten Umfang zurück?;Straßenbahnlinie 5 im Saalekreis, Schmalspurbahn im Harz
+HZE;landkreise;Hilfen zur Erziehung;36331,36332,36341,36342,36343;zuschuss_ohne_personal;;Liegt der Unterschied an der Zahl der Fälle, an der Art der Hilfen oder an den Kosten je Fall?;alle fünf Produkte zusammen
+KITA;landkreise;Kindertagesbetreuung;36111;zuschuss;;Liegt es an der Zahl der betreuten Kinder, an den Betreuungsstunden oder an den Entgelten der Einrichtungen?;je Einwohner, nicht je Kind
+KDU;landkreise;Unterkunft und Heizung;31211;kdu;;Liegt der Unterschied an der Zahl der Haushalte im Leistungsbezug oder an den Wohnkosten je Haushalt?;nach § 22 SGB II, vor Bundesbeteiligung
+UVG;landkreise;Unterhaltsvorschuss;34111;zuschuss;;Welche Rolle spielen Fallzahl und Rückgriff auf die Unterhaltspflichtigen?;Rückgriff und Wertberichtigungen verschieden gebucht
+HLU;landkreise;Hilfe zum Lebensunterhalt;31111;zuschuss;;Liegt es an der Zahl der Leistungsberechtigten?;Harz mit Minderjährigen in Pflegefamilien
+EGH;landkreise;Eingliederungshilfe SGB IX;31411;zuschuss;;Wie viele Fälle bearbeitet eine Stelle?;nur Verwaltung, die Leistung zahlt das Land
+KRH;landkreise;Krankenhilfe SGB XII;31141;aufwand_ohne_personal;;Welche Personengruppen und welche Erstattungen an die Krankenkassen stehen dahinter?;Erstattungen an Krankenkassen, der Saalekreis erwartet 2026 weniger Kosten als geplant laut HH2027_T1 S. 60
+GRUSI;landkreise;Grundsicherung im Alter;31161;zuschuss;;Wie viele Fälle bearbeitet eine Stelle?;vor allem Verwaltung
+BUT_SGB2;landkreise;Bildung und Teilhabe SGB II;31261;aufwand_ohne_personal;wb;Wie viele Kinder nutzen die Leistung?;nach § 28 SGB II
+BUT_BKGG;landkreise;Bildung und Teilhabe BKGG;34511;aufwand_ohne_personal;wb;Wie viele Kinder nutzen die Leistung?;nach § 6b BKGG
+BETREUUNG;landkreise;Betreuungsbehörde;34311;zuschuss;;Wie viele Fälle bearbeitet eine Stelle?;fast nur Personal
+KDU_EINMALIG;landkreise;Einmalige Leistungen SGB II;31231;aufwand_ohne_personal;;Wie viele Erstausstattungen werden bewilligt?;nur Leistung
+HZP;landkreise;Hilfe zur Pflege;31121;zuschuss;;Wie viele Fälle bearbeitet eine Stelle?;nur Verwaltung, die Leistung zahlt das Land
+HZE_WB;wb;Hilfen zur Erziehung ohne Inobhutnahme und unbegleitete Minderjährige;36331,36341,36343;zuschuss;;;mit Personal
+HZE_HAL;hal;Hilfen zur Erziehung mit Förderung der Familie, ohne Inobhutnahme und unbegleitete Minderjährige;36321,36331,36341,36343;zuschuss;;;mit Personal
+INOBHUT_HAL;hal;Inobhutnahme;36342;zuschuss;;;mit Personal

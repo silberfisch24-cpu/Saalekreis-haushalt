@@ -19,7 +19,7 @@ Rechenregeln (Steuerungsseite 23.12.2026)
     Inobhutnahme auch 2020 (damals bei 36341, im Kapitel Hilfen zur Erziehung herausgerechnet). Niveau ist der Plan 2027, danach
     fünf Jahre mit dieser Rate; bewertet wird nur die Gruppensumme. Raten einzelner Produkte stehen nur als Spanne für das Risikoband.
   - Alle Produkte ohne eigenen Beleg folgen diesem Trend.
-  - Jugendsozialarbeit nach Finanzplanung bis 2030 (Schulsozialarbeit endet im Plan 2028; politisches Risiko, Teil C).
+  - Jugendsozialarbeit nach Finanzplanung bis 2030, danach Trend mit dem Abstand von 2030 (Schulsozialarbeit endet im Plan 2028; politisches Risiko, Teil C).
 """
 import csv, json, math, sys
 from pathlib import Path
@@ -257,12 +257,14 @@ def main():
     einmal = {
         "36311": [dict(jahr=j, mio=r(-v, 4), typ="einmalig", beleg="HH2027_T1 S. 639, HH2026_T1 S. 647, Konto 458202: Auflösung einer Rückstellung, läuft 2027 aus") for j, v in rueckst.items()],
         "36332": [dict(jahr=2020, mio=r(-uma_einmal, 4), typ="einmalig", beleg="HH2022_E S. 614, Konto 458300: Auflösung zweifelhafter Forderungen (vorläufiges Ist)")],
+        "36342": [dict(jahr=2020, mio=-INOBHUTNAHME_KOSTEN[2020], typ="einmalig", beleg="HH2025_T1 S. 72: Aufwand für Inobhutnahmen in Einrichtungen 2020",
+                       text="Umbuchung: bis 2022 bei 36341 gebucht, fehlt hier im Ist 2020; gegengleich bei 36341, im Teilhaushalt neutral")],
         "36371": [dict(jahr=2022, mio=r(elg, 4), typ="stufe", beleg="HH2023_HP S. 24, 643: Erstattung seit 2022 in der allgemeinen Zuweisung")]}
 
     effekt = lambda nr, jahr, typ: sum(e["mio"] for e in einmal.get(nr, []) if e["jahr"] in jahr and e["typ"] == typ)
     spaeter = range(2021, 2026)
     start = {nr: netto((nr,), 2025) - effekt(nr, (2025,), "einmalig") for nr in PRODUKTE}      # Ist 2025 ohne einmalige Beträge
-    basis_2020 = netto(PRODUKTE, 2020) + INOBHUTNAHME_KOSTEN[2020] - sum(effekt(nr, (2020,), "einmalig") for nr in PRODUKTE)
+    basis_2020 = netto(PRODUKTE, 2020) - sum(effekt(nr, (2020,), "einmalig") for nr in PRODUKTE)
     basis_2025 = sum(start.values()) - sum(effekt(nr, spaeter, "stufe") for nr in PRODUKTE)
     gruppenrate = rate(basis_2020, basis_2025, 5)
     trend = lambda nr, j: netto((nr,), 2027) * (1 + gruppenrate) ** (j - 2027)
@@ -274,7 +276,7 @@ def main():
         if nr == "34111":
             return uvg(j)
         if nr == "36311":
-            return netto((nr,), j) if j <= 2030 else netto((nr,), 2030) * (1 + PREIS) ** (j - 2030)
+            return netto((nr,), j) if j <= 2030 else trend(nr, j) + netto((nr,), 2030) - trend(nr, 2030)      # Abstand des letzten Planjahrs (B0)
         return trend(nr, j)
 
     # ---- Raten einzelner Produkte: nur Spanne für das Risikoband
@@ -314,7 +316,7 @@ def main():
         rate_prozent=r(gruppenrate * 100, 2), trend_2032=r(sum(trend(x, ZIELJAHR) for x in PRODUKTE), 4), niveau_plan_2027=r(netto(PRODUKTE, 2027), 4), ist_2025_ohne_einmaliges=r(sum(start.values()), 4),
         basis_2020=r(basis_2020, 4), basis_2025=r(basis_2025, 4), ist_2020=r(netto(PRODUKTE, 2020), 4), ist_2025=r(netto(PRODUKTE, 2025), 4),
         inobhutnahme_2020_bei_36341=INOBHUTNAHME_KOSTEN[2020],
-        abgrenzung="Inobhutnahme 2020 zugerechnet, weil sie bis 2022 bei 36341 stand; das Kapitel Hilfen zur Erziehung rechnet sie dort heraus. Kein Einmaleffekt des Teilhaushalts",
+        abgrenzung="Inobhutnahme 2020 zugerechnet, weil sie bis 2022 bei 36341 stand; das Kapitel Hilfen zur Erziehung rechnet sie dort heraus. In einmaleffekte bei 36342 geführt, im Teilhaushalt neutral",
         unbereinigt=dict(rate_prozent=r(rate(netto(PRODUKTE, 2020) + INOBHUTNAHME_KOSTEN[2020], netto(PRODUKTE, 2025), 5) * 100, 2),
                          trend_2032=r(netto(PRODUKTE, 2027) * (netto(PRODUKTE, 2025) / (netto(PRODUKTE, 2020) + INOBHUTNAHME_KOSTEN[2020])))),
         risiko_inobhutnahme={j: r(sum(pfad(x, "real", j) for x in PRODUKTE) - trend("36342", j)

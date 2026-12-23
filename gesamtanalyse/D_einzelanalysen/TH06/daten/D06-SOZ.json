@@ -8,10 +8,9 @@
  "zielpfad_prozent": 3.5,
  "preis_prozent": 3.5,
  "einzelannahmen": {
-  "E1_unterkunft_real": "ab Plan 2027 Trend des Zuschusses 2020–2025",
-  "E2_unterkunft_best": "Kosten je Haushalt +3,5 %, Zahl der Haushalte −1,5 % im Jahr (Plan 2025–2027: −1,5 %), mindestens aber der Ist-Trend",
-  "E3_lebensunterhalt_krankenhilfe": "beide wachsen ab Plan 2027 mit derselben Rate, sodass die Summe der sechs Leistungen 2032 den Ist-Trend erreicht",
-  "E4_uebrige": "Eingliederungshilfe, Wohngeld und Asyl ohne Personal: +3,5 % im Jahr (Beträge nahe null)"
+  "E1_rate": "alle sechs Leistungen ohne Personal wachsen ab Plan 2027 mit der bereinigten Ist-Rate 2020–2025 der Summe",
+  "E2_best": "Best Case gleich realistisch: keine Maßnahme und keine nach 2027 wirkende Entwicklung belegt",
+  "E3_stufen": "Wechsel Geflüchteter aus der Ukraine in die Sozialhilfe gilt als einmaliger Sprung und wird nicht fortgeschrieben"
  },
  "massnahmen_beziffert": 0,
  "grundrechnung": {
@@ -21,14 +20,14 @@
   "zuschuss_2025": 22.3555
  },
  "ist_trend": {
-  "methode": "Jahresrate Ist 2020–2025 ohne Personal für die Summe der sechs Leistungen, Stufen abgezogen, ab vollem Ist 2025 (Regel B0)",
+  "methode": "Jahresrate Ist 2020–2025 ohne Personal für die Summe der sechs Leistungen, Stufen abgezogen, ab Plan 2027 (Regel B0)",
   "ist_2020": 13.329,
   "ist_2025": 16.939,
   "stufen": 0.677,
   "rate_prozent": 4.06,
-  "trend_2032": 22.378,
-  "rate_lebensunterhalt_krankenhilfe_ab_2027": 6.7,
-  "ohne_stufen_2032": 23.693,
+  "trend_2032": 23.137,
+  "plan_2027": 18.964,
+  "ohne_stufen_2032": 24.1,
   "spanne_rate_je_leistung": {
    "rate_prozent": {
     "KdU": 2.9,
@@ -36,13 +35,13 @@
     "KH": 23.8
    },
    "trend_2032": {
-    "KdU": 16.345,
-    "HLU": 4.973,
-    "KH": 6.213
+    "KdU": 16.855,
+    "HLU": 4.855,
+    "KH": 5.29
    },
    "uebrige_2032": 0.02,
-   "summe_2032": 27.551,
-   "reserve_2032": -5.03
+   "summe_2032": 27.02,
+   "reserve_2032": -4.5
   }
  },
  "pfad_zuschussbedarf": {
@@ -51,57 +50,50 @@
    "ohne_personal": {
     "real": {
      "2027": 14.5922,
-     "2028": 14.9776,
-     "2029": 15.3732,
-     "2030": 15.7791,
-     "2031": 16.1958,
-     "2032": 16.6234
+     "2028": 15.1844,
+     "2029": 15.8006,
+     "2030": 16.4418,
+     "2031": 17.1091,
+     "2032": 17.8034
     },
     "best": {
      "2027": 14.5922,
-     "2028": 14.9271,
-     "2029": 15.2696,
-     "2030": 15.62,
-     "2031": 15.9784,
-     "2032": 16.3451
+     "2028": 15.1844,
+     "2029": 15.8006,
+     "2030": 16.4418,
+     "2031": 17.1091,
+     "2032": 17.8034
     }
    },
    "mit_personal": {
     "real": {
      "2027": 15.0633,
-     "2028": 15.4652,
-     "2029": 15.8778,
-     "2030": 16.3015,
-     "2031": 16.7364,
-     "2032": 17.1829
+     "2028": 15.672,
+     "2029": 16.3053,
+     "2030": 16.9641,
+     "2031": 17.6497,
+     "2032": 18.3629
     },
     "best": {
      "2027": 15.0633,
-     "2028": 15.4146,
-     "2029": 15.7743,
-     "2030": 16.1423,
-     "2031": 16.519,
-     "2032": 16.9046
+     "2028": 15.672,
+     "2029": 16.3053,
+     "2030": 16.9641,
+     "2031": 17.6497,
+     "2032": 18.3629
     }
    },
    "abweichung_trend": {
-    "trend_2032": 16.345,
-    "trend_rechnung": "Trend nur für die Summe der sechs Leistungen: 22,378 = Ist 2025 16,939 × (1 + 4,06 %)^7; Rate aus Ist 2020 (vorläufig) 13,329 und Ist 2025 − Stufen 0,677, Mio. EUR ohne Personal. Je Produkt nur der Anteil; bewertet wird die Summe, der Abstand steht bei 31211",
+    "trend_2032": 17.803,
+    "trend_rechnung": "Trend nur für die Summe der sechs Leistungen: 23,137 = Plan 2027 18,964 × (1 + 4,06 %)^5; Rate aus Ist 2020 (vorläufig) 13,329 und Ist 2025 16,939 − Stufen 0,677, Mio. EUR ohne Personal. Je Produkt nur der Anteil; bewertet wird die Summe",
     "einmaleffekte": [],
     "posten": [
      {
-      "art": "entwicklung",
-      "real_mio": 0.278,
-      "best_mio": 0.0,
+      "art": "plan_niveau",
+      "real_mio": 0.442,
+      "best_mio": 0.442,
       "beleg": "HH2027_T1 S. 72–73",
-      "text": "Plan 2027 über dem Trend: höhere Angemessenheitswerte ab 01.01.2027 und steigende Heizkosten"
-     },
-     {
-      "art": "fortschreibung",
-      "real_mio": 0.0,
-      "best_mio": 0.0,
-      "beleg": "",
-      "text": "Pfad entspricht sonst dem Trend"
+      "text": "Plan 2027 über dem Ist-Trend 2027: höhere Angemessenheitswerte ab 01.01.2027 und steigende Heizkosten; zählt nicht"
      }
     ]
    }
@@ -111,42 +103,42 @@
    "ohne_personal": {
     "real": {
      "2027": 2.5378,
-     "2028": 2.707,
-     "2029": 2.8875,
-     "2030": 3.08,
-     "2031": 3.2853,
-     "2032": 3.5044
+     "2028": 2.6408,
+     "2029": 2.748,
+     "2030": 2.8595,
+     "2031": 2.9755,
+     "2032": 3.0963
     },
     "best": {
      "2027": 2.5378,
-     "2028": 2.707,
-     "2029": 2.8875,
-     "2030": 3.08,
-     "2031": 3.2853,
-     "2032": 3.5044
+     "2028": 2.6408,
+     "2029": 2.748,
+     "2030": 2.8595,
+     "2031": 2.9755,
+     "2032": 3.0963
     }
    },
    "mit_personal": {
     "real": {
      "2027": 3.0651,
-     "2028": 3.2528,
-     "2029": 3.4523,
-     "2030": 3.6646,
-     "2031": 3.8904,
-     "2032": 4.1306
+     "2028": 3.1865,
+     "2029": 3.3128,
+     "2030": 3.4441,
+     "2031": 3.5806,
+     "2032": 3.7225
     },
     "best": {
      "2027": 3.0651,
-     "2028": 3.2528,
-     "2029": 3.4523,
-     "2030": 3.6646,
-     "2031": 3.8904,
-     "2032": 4.1306
+     "2028": 3.1865,
+     "2029": 3.3128,
+     "2030": 3.4441,
+     "2031": 3.5806,
+     "2032": 3.7225
     }
    },
    "abweichung_trend": {
-    "trend_2032": 3.504,
-    "trend_rechnung": "Trend nur für die Summe der sechs Leistungen: 22,378 = Ist 2025 16,939 × (1 + 4,06 %)^7; Rate aus Ist 2020 (vorläufig) 13,329 und Ist 2025 − Stufen 0,677, Mio. EUR ohne Personal. Je Produkt nur der Anteil; bewertet wird die Summe, der Abstand steht bei 31211",
+    "trend_2032": 3.096,
+    "trend_rechnung": "Trend nur für die Summe der sechs Leistungen: 23,137 = Plan 2027 18,964 × (1 + 4,06 %)^5; Rate aus Ist 2020 (vorläufig) 13,329 und Ist 2025 16,939 − Stufen 0,677, Mio. EUR ohne Personal. Je Produkt nur der Anteil; bewertet wird die Summe",
     "einmaleffekte": [
      {
       "jahr": 2022,
@@ -164,42 +156,42 @@
    "ohne_personal": {
     "real": {
      "2027": 1.8167,
-     "2028": 1.9378,
-     "2029": 2.067,
-     "2030": 2.2048,
-     "2031": 2.3518,
-     "2032": 2.5086
+     "2028": 1.8904,
+     "2029": 1.9671,
+     "2030": 2.047,
+     "2031": 2.13,
+     "2032": 2.2165
     },
     "best": {
      "2027": 1.8167,
-     "2028": 1.9378,
-     "2029": 2.067,
-     "2030": 2.2048,
-     "2031": 2.3518,
-     "2032": 2.5086
+     "2028": 1.8904,
+     "2029": 1.9671,
+     "2030": 2.047,
+     "2031": 2.13,
+     "2032": 2.2165
     }
    },
    "mit_personal": {
     "real": {
      "2027": 1.8659,
-     "2028": 1.9887,
-     "2029": 2.1197,
-     "2030": 2.2594,
-     "2031": 2.4083,
-     "2032": 2.5671
+     "2028": 1.9413,
+     "2029": 2.0198,
+     "2030": 2.1015,
+     "2031": 2.1865,
+     "2032": 2.2749
     },
     "best": {
      "2027": 1.8659,
-     "2028": 1.9887,
-     "2029": 2.1197,
-     "2030": 2.2594,
-     "2031": 2.4083,
-     "2032": 2.5671
+     "2028": 1.9413,
+     "2029": 2.0198,
+     "2030": 2.1015,
+     "2031": 2.1865,
+     "2032": 2.2749
     }
    },
    "abweichung_trend": {
-    "trend_2032": 2.509,
-    "trend_rechnung": "Trend nur für die Summe der sechs Leistungen: 22,378 = Ist 2025 16,939 × (1 + 4,06 %)^7; Rate aus Ist 2020 (vorläufig) 13,329 und Ist 2025 − Stufen 0,677, Mio. EUR ohne Personal. Je Produkt nur der Anteil; bewertet wird die Summe, der Abstand steht bei 31211",
+    "trend_2032": 2.216,
+    "trend_rechnung": "Trend nur für die Summe der sechs Leistungen: 23,137 = Plan 2027 18,964 × (1 + 4,06 %)^5; Rate aus Ist 2020 (vorläufig) 13,329 und Ist 2025 16,939 − Stufen 0,677, Mio. EUR ohne Personal. Je Produkt nur der Anteil; bewertet wird die Summe",
     "einmaleffekte": [
      {
       "jahr": 2023,
@@ -217,42 +209,42 @@
    "ohne_personal": {
     "real": {
      "2027": -0.0688,
-     "2028": -0.0712,
-     "2029": -0.0737,
-     "2030": -0.0763,
-     "2031": -0.0789,
-     "2032": -0.0817
+     "2028": -0.0716,
+     "2029": -0.0745,
+     "2030": -0.0775,
+     "2031": -0.0807,
+     "2032": -0.0839
     },
     "best": {
      "2027": -0.0688,
-     "2028": -0.0712,
-     "2029": -0.0737,
-     "2030": -0.0763,
-     "2031": -0.0789,
-     "2032": -0.0817
+     "2028": -0.0716,
+     "2029": -0.0745,
+     "2030": -0.0775,
+     "2031": -0.0807,
+     "2032": -0.0839
     }
    },
    "mit_personal": {
     "real": {
      "2027": 2.8894,
-     "2028": 2.9905,
-     "2029": 3.0952,
-     "2030": 3.2035,
-     "2031": 3.3157,
-     "2032": 3.4317
+     "2028": 2.9901,
+     "2029": 3.0944,
+     "2030": 3.2023,
+     "2031": 3.3139,
+     "2032": 3.4295
     },
     "best": {
      "2027": 2.8894,
-     "2028": 2.9905,
-     "2029": 3.0952,
-     "2030": 3.2035,
-     "2031": 3.3157,
-     "2032": 3.4317
+     "2028": 2.9901,
+     "2029": 3.0944,
+     "2030": 3.2023,
+     "2031": 3.3139,
+     "2032": 3.4295
     }
    },
    "abweichung_trend": {
-    "trend_2032": -0.082,
-    "trend_rechnung": "Trend nur für die Summe der sechs Leistungen: 22,378 = Ist 2025 16,939 × (1 + 4,06 %)^7; Rate aus Ist 2020 (vorläufig) 13,329 und Ist 2025 − Stufen 0,677, Mio. EUR ohne Personal. Je Produkt nur der Anteil; bewertet wird die Summe, der Abstand steht bei 31211",
+    "trend_2032": -0.084,
+    "trend_rechnung": "Trend nur für die Summe der sechs Leistungen: 23,137 = Plan 2027 18,964 × (1 + 4,06 %)^5; Rate aus Ist 2020 (vorläufig) 13,329 und Ist 2025 16,939 − Stufen 0,677, Mio. EUR ohne Personal. Je Produkt nur der Anteil; bewertet wird die Summe",
     "einmaleffekte": [],
     "posten": []
    }
@@ -264,40 +256,40 @@
      "2027": 0.0022,
      "2028": 0.0023,
      "2029": 0.0024,
-     "2030": 0.0024,
-     "2031": 0.0025,
-     "2032": 0.0026
+     "2030": 0.0025,
+     "2031": 0.0026,
+     "2032": 0.0027
     },
     "best": {
      "2027": 0.0022,
      "2028": 0.0023,
      "2029": 0.0024,
-     "2030": 0.0024,
-     "2031": 0.0025,
-     "2032": 0.0026
+     "2030": 0.0025,
+     "2031": 0.0026,
+     "2032": 0.0027
     }
    },
    "mit_personal": {
     "real": {
      "2027": 1.0577,
      "2028": 1.0947,
-     "2029": 1.133,
+     "2029": 1.1331,
      "2030": 1.1727,
-     "2031": 1.2137,
-     "2032": 1.2562
+     "2031": 1.2138,
+     "2032": 1.2563
     },
     "best": {
      "2027": 1.0577,
      "2028": 1.0947,
-     "2029": 1.133,
+     "2029": 1.1331,
      "2030": 1.1727,
-     "2031": 1.2137,
-     "2032": 1.2562
+     "2031": 1.2138,
+     "2032": 1.2563
     }
    },
    "abweichung_trend": {
     "trend_2032": 0.003,
-    "trend_rechnung": "Trend nur für die Summe der sechs Leistungen: 22,378 = Ist 2025 16,939 × (1 + 4,06 %)^7; Rate aus Ist 2020 (vorläufig) 13,329 und Ist 2025 − Stufen 0,677, Mio. EUR ohne Personal. Je Produkt nur der Anteil; bewertet wird die Summe, der Abstand steht bei 31211",
+    "trend_rechnung": "Trend nur für die Summe der sechs Leistungen: 23,137 = Plan 2027 18,964 × (1 + 4,06 %)^5; Rate aus Ist 2020 (vorläufig) 13,329 und Ist 2025 16,939 − Stufen 0,677, Mio. EUR ohne Personal. Je Produkt nur der Anteil; bewertet wird die Summe",
     "einmaleffekte": [],
     "posten": []
    }
@@ -307,42 +299,42 @@
    "ohne_personal": {
     "real": {
      "2027": -1.7104,
-     "2028": -1.7703,
-     "2029": -1.8322,
-     "2030": -1.8964,
-     "2031": -1.9627,
-     "2032": -2.0314
+     "2028": -1.7709,
+     "2029": -1.8335,
+     "2030": -1.8984,
+     "2031": -1.9655,
+     "2032": -2.035
     },
     "best": {
      "2027": -1.7104,
-     "2028": -1.7703,
-     "2029": -1.8322,
-     "2030": -1.8964,
-     "2031": -1.9627,
-     "2032": -2.0314
+     "2028": -1.7709,
+     "2029": -1.8335,
+     "2030": -1.8984,
+     "2031": -1.9655,
+     "2032": -2.035
     }
    },
    "mit_personal": {
     "real": {
      "2027": -1.4603,
-     "2028": -1.5114,
-     "2029": -1.5643,
-     "2030": -1.6191,
-     "2031": -1.6757,
-     "2032": -1.7344
+     "2028": -1.512,
+     "2029": -1.5656,
+     "2030": -1.6211,
+     "2031": -1.6785,
+     "2032": -1.738
     },
     "best": {
      "2027": -1.4603,
-     "2028": -1.5114,
-     "2029": -1.5643,
-     "2030": -1.6191,
-     "2031": -1.6757,
-     "2032": -1.7344
+     "2028": -1.512,
+     "2029": -1.5656,
+     "2030": -1.6211,
+     "2031": -1.6785,
+     "2032": -1.738
     }
    },
    "abweichung_trend": {
-    "trend_2032": -2.031,
-    "trend_rechnung": "Trend nur für die Summe der sechs Leistungen: 22,378 = Ist 2025 16,939 × (1 + 4,06 %)^7; Rate aus Ist 2020 (vorläufig) 13,329 und Ist 2025 − Stufen 0,677, Mio. EUR ohne Personal. Je Produkt nur der Anteil; bewertet wird die Summe, der Abstand steht bei 31211",
+    "trend_2032": -2.035,
+    "trend_rechnung": "Trend nur für die Summe der sechs Leistungen: 23,137 = Plan 2027 18,964 × (1 + 4,06 %)^5; Rate aus Ist 2020 (vorläufig) 13,329 und Ist 2025 16,939 − Stufen 0,677, Mio. EUR ohne Personal. Je Produkt nur der Anteil; bewertet wird die Summe",
     "einmaleffekte": [],
     "posten": []
    }
@@ -352,42 +344,42 @@
    "ohne_personal": {
     "real": {
      "2027": -1.2299,
-     "2028": -1.2729,
-     "2029": -1.3175,
-     "2030": -1.3636,
-     "2031": -1.4113,
-     "2032": -1.4607
+     "2028": -1.2733,
+     "2029": -1.3182,
+     "2030": -1.3647,
+     "2031": -1.4129,
+     "2032": -1.4628
     },
     "best": {
      "2027": -1.2299,
-     "2028": -1.2729,
-     "2029": -1.3175,
-     "2030": -1.3636,
-     "2031": -1.4113,
-     "2032": -1.4607
+     "2028": -1.2733,
+     "2029": -1.3182,
+     "2030": -1.3647,
+     "2031": -1.4129,
+     "2032": -1.4628
     }
    },
    "mit_personal": {
     "real": {
      "2027": -0.8293,
-     "2028": -0.8583,
-     "2029": -0.8884,
-     "2030": -0.9195,
-     "2031": -0.9516,
-     "2032": -0.9849
+     "2028": -0.8587,
+     "2029": -0.8891,
+     "2030": -0.9206,
+     "2031": -0.9532,
+     "2032": -0.987
     },
     "best": {
      "2027": -0.8293,
-     "2028": -0.8583,
-     "2029": -0.8884,
-     "2030": -0.9195,
-     "2031": -0.9516,
-     "2032": -0.9849
+     "2028": -0.8587,
+     "2029": -0.8891,
+     "2030": -0.9206,
+     "2031": -0.9532,
+     "2032": -0.987
     }
    },
    "abweichung_trend": {
-    "trend_2032": -1.461,
-    "trend_rechnung": "Trend nur für die Summe der sechs Leistungen: 22,378 = Ist 2025 16,939 × (1 + 4,06 %)^7; Rate aus Ist 2020 (vorläufig) 13,329 und Ist 2025 − Stufen 0,677, Mio. EUR ohne Personal. Je Produkt nur der Anteil; bewertet wird die Summe, der Abstand steht bei 31211",
+    "trend_2032": -1.463,
+    "trend_rechnung": "Trend nur für die Summe der sechs Leistungen: 23,137 = Plan 2027 18,964 × (1 + 4,06 %)^5; Rate aus Ist 2020 (vorläufig) 13,329 und Ist 2025 16,939 − Stufen 0,677, Mio. EUR ohne Personal. Je Produkt nur der Anteil; bewertet wird die Summe",
     "einmaleffekte": [],
     "posten": []
    }
@@ -432,7 +424,7 @@
    },
    "abweichung_trend": {
     "trend_2032": 0.0,
-    "trend_rechnung": "Trend nur für die Summe der sechs Leistungen: 22,378 = Ist 2025 16,939 × (1 + 4,06 %)^7; Rate aus Ist 2020 (vorläufig) 13,329 und Ist 2025 − Stufen 0,677, Mio. EUR ohne Personal. Je Produkt nur der Anteil; bewertet wird die Summe, der Abstand steht bei 31211",
+    "trend_rechnung": "Trend nur für die Summe der sechs Leistungen: 23,137 = Plan 2027 18,964 × (1 + 4,06 %)^5; Rate aus Ist 2020 (vorläufig) 13,329 und Ist 2025 16,939 − Stufen 0,677, Mio. EUR ohne Personal. Je Produkt nur der Anteil; bewertet wird die Summe",
     "einmaleffekte": [],
     "posten": []
    }
@@ -442,42 +434,42 @@
    "ohne_personal": {
     "real": {
      "2027": 2.68,
-     "2028": 2.7738,
-     "2029": 2.8709,
-     "2030": 2.9714,
-     "2031": 3.0754,
-     "2032": 3.183
+     "2028": 2.775,
+     "2029": 2.8734,
+     "2030": 2.9753,
+     "2031": 3.0808,
+     "2032": 3.19
     },
     "best": {
      "2027": 2.68,
-     "2028": 2.7738,
-     "2029": 2.8709,
-     "2030": 2.9714,
-     "2031": 3.0754,
-     "2032": 3.183
+     "2028": 2.775,
+     "2029": 2.8734,
+     "2030": 2.9753,
+     "2031": 3.0808,
+     "2032": 3.19
     }
    },
    "mit_personal": {
     "real": {
      "2027": 2.863,
-     "2028": 2.9632,
-     "2029": 3.0669,
-     "2030": 3.1743,
-     "2031": 3.2854,
-     "2032": 3.4003
+     "2028": 2.9644,
+     "2029": 3.0694,
+     "2030": 3.1782,
+     "2031": 3.2908,
+     "2032": 3.4074
     },
     "best": {
      "2027": 2.863,
-     "2028": 2.9632,
-     "2029": 3.0669,
-     "2030": 3.1743,
-     "2031": 3.2854,
-     "2032": 3.4003
+     "2028": 2.9644,
+     "2029": 3.0694,
+     "2030": 3.1782,
+     "2031": 3.2908,
+     "2032": 3.4074
     }
    },
    "abweichung_trend": {
-    "trend_2032": 3.183,
-    "trend_rechnung": "Trend nur für die Summe der sechs Leistungen: 22,378 = Ist 2025 16,939 × (1 + 4,06 %)^7; Rate aus Ist 2020 (vorläufig) 13,329 und Ist 2025 − Stufen 0,677, Mio. EUR ohne Personal. Je Produkt nur der Anteil; bewertet wird die Summe, der Abstand steht bei 31211",
+    "trend_2032": 3.19,
+    "trend_rechnung": "Trend nur für die Summe der sechs Leistungen: 23,137 = Plan 2027 18,964 × (1 + 4,06 %)^5; Rate aus Ist 2020 (vorläufig) 13,329 und Ist 2025 16,939 − Stufen 0,677, Mio. EUR ohne Personal. Je Produkt nur der Anteil; bewertet wird die Summe",
     "einmaleffekte": [],
     "posten": []
    }
@@ -487,42 +479,42 @@
    "ohne_personal": {
     "real": {
      "2027": 0.106,
-     "2028": 0.1097,
-     "2029": 0.1135,
-     "2030": 0.1175,
-     "2031": 0.1216,
-     "2032": 0.1259
+     "2028": 0.1098,
+     "2029": 0.1136,
+     "2030": 0.1177,
+     "2031": 0.1218,
+     "2032": 0.1262
     },
     "best": {
      "2027": 0.106,
-     "2028": 0.1097,
-     "2029": 0.1135,
-     "2030": 0.1175,
-     "2031": 0.1216,
-     "2032": 0.1259
+     "2028": 0.1098,
+     "2029": 0.1136,
+     "2030": 0.1177,
+     "2031": 0.1218,
+     "2032": 0.1262
     }
    },
    "mit_personal": {
     "real": {
      "2027": 0.106,
-     "2028": 0.1097,
-     "2029": 0.1135,
-     "2030": 0.1175,
-     "2031": 0.1216,
-     "2032": 0.1259
+     "2028": 0.1098,
+     "2029": 0.1136,
+     "2030": 0.1177,
+     "2031": 0.1218,
+     "2032": 0.1262
     },
     "best": {
      "2027": 0.106,
-     "2028": 0.1097,
-     "2029": 0.1135,
-     "2030": 0.1175,
-     "2031": 0.1216,
-     "2032": 0.1259
+     "2028": 0.1098,
+     "2029": 0.1136,
+     "2030": 0.1177,
+     "2031": 0.1218,
+     "2032": 0.1262
     }
    },
    "abweichung_trend": {
     "trend_2032": 0.126,
-    "trend_rechnung": "Trend nur für die Summe der sechs Leistungen: 22,378 = Ist 2025 16,939 × (1 + 4,06 %)^7; Rate aus Ist 2020 (vorläufig) 13,329 und Ist 2025 − Stufen 0,677, Mio. EUR ohne Personal. Je Produkt nur der Anteil; bewertet wird die Summe, der Abstand steht bei 31211",
+    "trend_rechnung": "Trend nur für die Summe der sechs Leistungen: 23,137 = Plan 2027 18,964 × (1 + 4,06 %)^5; Rate aus Ist 2020 (vorläufig) 13,329 und Ist 2025 16,939 − Stufen 0,677, Mio. EUR ohne Personal. Je Produkt nur der Anteil; bewertet wird die Summe",
     "einmaleffekte": [],
     "posten": []
    }
@@ -567,7 +559,7 @@
    },
    "abweichung_trend": {
     "trend_2032": 0.0,
-    "trend_rechnung": "Trend nur für die Summe der sechs Leistungen: 22,378 = Ist 2025 16,939 × (1 + 4,06 %)^7; Rate aus Ist 2020 (vorläufig) 13,329 und Ist 2025 − Stufen 0,677, Mio. EUR ohne Personal. Je Produkt nur der Anteil; bewertet wird die Summe, der Abstand steht bei 31211",
+    "trend_rechnung": "Trend nur für die Summe der sechs Leistungen: 23,137 = Plan 2027 18,964 × (1 + 4,06 %)^5; Rate aus Ist 2020 (vorläufig) 13,329 und Ist 2025 16,939 − Stufen 0,677, Mio. EUR ohne Personal. Je Produkt nur der Anteil; bewertet wird die Summe",
     "einmaleffekte": [],
     "posten": []
    }
@@ -577,42 +569,42 @@
    "ohne_personal": {
     "real": {
      "2027": 0.238,
-     "2028": 0.2463,
-     "2029": 0.255,
-     "2030": 0.2639,
-     "2031": 0.2731,
-     "2032": 0.2827
+     "2028": 0.2465,
+     "2029": 0.2553,
+     "2030": 0.2645,
+     "2031": 0.2739,
+     "2032": 0.2837
     },
     "best": {
      "2027": 0.238,
-     "2028": 0.2463,
-     "2029": 0.255,
-     "2030": 0.2639,
-     "2031": 0.2731,
-     "2032": 0.2827
+     "2028": 0.2465,
+     "2029": 0.2553,
+     "2030": 0.2645,
+     "2031": 0.2739,
+     "2032": 0.2837
     }
    },
    "mit_personal": {
     "real": {
      "2027": 0.421,
-     "2028": 0.4357,
-     "2029": 0.451,
-     "2030": 0.4668,
-     "2031": 0.4831,
-     "2032": 0.5
+     "2028": 0.4359,
+     "2029": 0.4514,
+     "2030": 0.4673,
+     "2031": 0.4839,
+     "2032": 0.5011
     },
     "best": {
      "2027": 0.421,
-     "2028": 0.4357,
-     "2029": 0.451,
-     "2030": 0.4668,
-     "2031": 0.4831,
-     "2032": 0.5
+     "2028": 0.4359,
+     "2029": 0.4514,
+     "2030": 0.4673,
+     "2031": 0.4839,
+     "2032": 0.5011
     }
    },
    "abweichung_trend": {
-    "trend_2032": 0.283,
-    "trend_rechnung": "Trend nur für die Summe der sechs Leistungen: 22,378 = Ist 2025 16,939 × (1 + 4,06 %)^7; Rate aus Ist 2020 (vorläufig) 13,329 und Ist 2025 − Stufen 0,677, Mio. EUR ohne Personal. Je Produkt nur der Anteil; bewertet wird die Summe, der Abstand steht bei 31211",
+    "trend_2032": 0.284,
+    "trend_rechnung": "Trend nur für die Summe der sechs Leistungen: 23,137 = Plan 2027 18,964 × (1 + 4,06 %)^5; Rate aus Ist 2020 (vorläufig) 13,329 und Ist 2025 16,939 − Stufen 0,677, Mio. EUR ohne Personal. Je Produkt nur der Anteil; bewertet wird die Summe",
     "einmaleffekte": [],
     "posten": []
    }
@@ -831,33 +823,33 @@
    "personal_2027": 0.471,
    "plan_2027_ohne_personal": 14.592,
    "erreichbar_ab_2027": {
-    "real": 2.6,
-    "best": 2.3
+    "real": 4.1,
+    "best": 4.1
    },
    "ohne_personal_2032": {
-    "real": 16.623,
-    "best": 16.345
+    "real": 17.803,
+    "best": 17.803
    },
    "zielpfad_2032": 17.331,
    "reserve_jahr": {
     "real": {
-     "2028": 0.13,
-     "2029": 0.26,
-     "2030": 0.4,
-     "2031": 0.55,
-     "2032": 0.71
+     "2028": -0.08,
+     "2029": -0.17,
+     "2030": -0.26,
+     "2031": -0.36,
+     "2032": -0.47
     },
     "best": {
-     "2028": 0.18,
-     "2029": 0.36,
-     "2030": 0.56,
-     "2031": 0.77,
-     "2032": 0.99
+     "2028": -0.08,
+     "2029": -0.17,
+     "2030": -0.26,
+     "2031": -0.36,
+     "2032": -0.47
     }
    },
    "reserve_2032": {
-    "real": 0.71,
-    "best": 0.99
+    "real": -0.47,
+    "best": -0.47
    }
   },
   "HLU": {
@@ -877,33 +869,33 @@
    "personal_2027": 0.527,
    "plan_2027_ohne_personal": 2.538,
    "erreichbar_ab_2027": {
-    "real": 6.7,
-    "best": 6.7
+    "real": 4.1,
+    "best": 4.1
    },
    "ohne_personal_2032": {
-    "real": 3.504,
-    "best": 3.504
+    "real": 3.096,
+    "best": 3.096
    },
    "zielpfad_2032": 3.014,
    "reserve_jahr": {
     "real": {
-     "2028": -0.08,
-     "2029": -0.17,
-     "2030": -0.27,
-     "2031": -0.37,
-     "2032": -0.49
+     "2028": -0.01,
+     "2029": -0.03,
+     "2030": -0.05,
+     "2031": -0.06,
+     "2032": -0.08
     },
     "best": {
-     "2028": -0.08,
-     "2029": -0.17,
-     "2030": -0.27,
-     "2031": -0.37,
-     "2032": -0.49
+     "2028": -0.01,
+     "2029": -0.03,
+     "2030": -0.05,
+     "2031": -0.06,
+     "2032": -0.08
     }
    },
    "reserve_2032": {
-    "real": -0.49,
-    "best": -0.49
+    "real": -0.08,
+    "best": -0.08
    }
   },
   "KH": {
@@ -923,33 +915,33 @@
    "personal_2027": 0.049,
    "plan_2027_ohne_personal": 1.817,
    "erreichbar_ab_2027": {
-    "real": 6.7,
-    "best": 6.7
+    "real": 4.1,
+    "best": 4.1
    },
    "ohne_personal_2032": {
-    "real": 2.509,
-    "best": 2.509
+    "real": 2.216,
+    "best": 2.216
    },
    "zielpfad_2032": 2.158,
    "reserve_jahr": {
     "real": {
-     "2028": -0.06,
-     "2029": -0.12,
-     "2030": -0.19,
-     "2031": -0.27,
-     "2032": -0.35
+     "2028": -0.01,
+     "2029": -0.02,
+     "2030": -0.03,
+     "2031": -0.05,
+     "2032": -0.06
     },
     "best": {
-     "2028": -0.06,
-     "2029": -0.12,
-     "2030": -0.19,
-     "2031": -0.27,
-     "2032": -0.35
+     "2028": -0.01,
+     "2029": -0.02,
+     "2030": -0.03,
+     "2031": -0.05,
+     "2032": -0.06
     }
    },
    "reserve_2032": {
-    "real": -0.35,
-    "best": -0.35
+    "real": -0.06,
+    "best": -0.06
    }
   },
   "EGH": {
@@ -973,8 +965,8 @@
     "best": null
    },
    "ohne_personal_2032": {
-    "real": -0.082,
-    "best": -0.082
+    "real": -0.084,
+    "best": -0.084
    },
    "zielpfad_2032": -0.082,
    "reserve_jahr": {
@@ -1067,12 +1059,12 @@
    "personal_2027": 1.017,
    "plan_2027_ohne_personal": 0.084,
    "erreichbar_ab_2027": {
-    "real": 3.5,
-    "best": 3.5
+    "real": 4.1,
+    "best": 4.1
    },
    "ohne_personal_2032": {
-    "real": 0.099,
-    "best": 0.099
+    "real": 0.102,
+    "best": 0.102
    },
    "zielpfad_2032": 0.099,
    "reserve_jahr": {
@@ -1109,33 +1101,33 @@
   "personal_2027": 6.078,
   "plan_2027_ohne_personal": 18.964,
   "erreichbar_ab_2027": {
-   "real": 3.6,
-   "best": 3.4
+   "real": 4.1,
+   "best": 4.1
   },
   "ohne_personal_2032": {
-   "real": 22.657,
-   "best": 22.378
+   "real": 23.137,
+   "best": 23.137
   },
   "zielpfad_2032": 22.523,
   "reserve_jahr": {
    "real": {
-    "2028": -0.01,
-    "2029": -0.03,
-    "2030": -0.06,
-    "2031": -0.09,
-    "2032": -0.13
+    "2028": -0.11,
+    "2029": -0.22,
+    "2030": -0.34,
+    "2031": -0.47,
+    "2032": -0.61
    },
    "best": {
-    "2028": 0.04,
-    "2029": 0.07,
-    "2030": 0.1,
-    "2031": 0.13,
-    "2032": 0.14
+    "2028": -0.11,
+    "2029": -0.22,
+    "2030": -0.34,
+    "2031": -0.47,
+    "2032": -0.61
    }
   },
   "reserve_2032": {
-   "real": -0.13,
-   "best": 0.14
+   "real": -0.61,
+   "best": -0.61
   }
  },
  "summe_ohne_personalprodukte": {
@@ -1150,33 +1142,33 @@
   "personal_2027": 1.048,
   "plan_2027_ohne_personal": 18.947,
   "erreichbar_ab_2027": {
-   "real": 3.6,
-   "best": 3.4
+   "real": 4.1,
+   "best": 4.1
   },
   "ohne_personal_2032": {
-   "real": 22.636,
-   "best": 22.358
+   "real": 23.116,
+   "best": 23.116
   },
   "zielpfad_2032": 22.503,
   "reserve_jahr": {
    "real": {
-    "2028": -0.01,
-    "2029": -0.03,
-    "2030": -0.06,
-    "2031": -0.09,
-    "2032": -0.13
+    "2028": -0.11,
+    "2029": -0.22,
+    "2030": -0.34,
+    "2031": -0.47,
+    "2032": -0.61
    },
    "best": {
-    "2028": 0.04,
-    "2029": 0.07,
-    "2030": 0.1,
-    "2031": 0.13,
-    "2032": 0.14
+    "2028": -0.11,
+    "2029": -0.22,
+    "2030": -0.34,
+    "2031": -0.47,
+    "2032": -0.61
    }
   },
   "reserve_2032": {
-   "real": -0.13,
-   "best": 0.14
+   "real": -0.61,
+   "best": -0.61
   }
  },
  "zeitreihe": {

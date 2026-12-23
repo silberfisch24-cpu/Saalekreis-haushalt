@@ -70,36 +70,30 @@ Die Zahlfälle des Haushaltsplans passen nicht zu den rund 2.500 Fällen, die di
 **So wird gerechnet**
 
 1. **Ohne Personal.** Personal zählt allein im Querschnitt Personal, damit keine Ersparnis doppelt vorkommt.
-2. **Bisheriger Anstieg.** Von 2020 bis 2025 wuchs der Zuschuss ohne Personal von 13,33 auf 16,94 Mio. EUR. Der einmalige Sprung durch Geflüchtete aus der Ukraine (0,68 Mio. EUR) wird nicht als Anstieg fortgeschrieben. Das ergibt 4,1 % im Jahr und 22,38 Mio. EUR im Jahr 2032.
-3. **Nicht günstiger als bisher.** Da keine Dämpfung belegt ist, liegt auch der günstige Fall nicht unter diesem Wert.
+2. **Bisheriger Anstieg.** Von 2020 bis 2025 wuchs der Zuschuss ohne Personal von 13,33 auf 16,94 Mio. EUR. Der einmalige Sprung durch Geflüchtete aus der Ukraine (0,68 Mio. EUR) wird abgezogen. Das ergibt 4,1 % im Jahr.
+3. **Fortschreibung.** Der Plan 2027 wächst fünf Jahre lang mit dieser Rate. Sie gilt für alle sechs Leistungen zusammen.
 4. **Vergleich mit dem Zielpfad.** Der Zuschuss darf ab 2028 höchstens 3,5 % im Jahr wachsen, gemessen ab Plan 2027. Für 2027 ist keine Wirkung angesetzt.
 
-| Mio. EUR ohne Personal | Plan 2027 | Zielpfad 2032 | realistisch 2032 | Best Case 2032 | Wachstum im Jahr |
-|---|---|---|---|---|---|
-| Unterkunft und Heizung | 14,59 | 17,33 | 16,62 | 16,34 | 2,6 / 2,3 % |
-| Hilfe zum Lebensunterhalt | 2,54 | 3,01 | 3,50 | 3,50 | 6,7 % |
-| Krankenhilfe | 1,82 | 2,16 | 2,51 | 2,51 | 6,7 % |
-| Eingliederungshilfe, Wohngeld, Asyl | 0,02 | 0,02 | 0,02 | 0,02 | nur Personal |
-| **Zusammen** | 18,96 | 22,52 | 22,66 | 22,38 | **3,6 / 3,4 %** |
+| Mio. EUR ohne Personal | 2027 (Plan) | 2028 | 2029 | 2030 | 2031 | 2032 |
+|---|---|---|---|---|---|---|
+| Erwartet, 4,1 % im Jahr | 18,96 | 19,73 | 20,53 | 21,37 | 22,23 | 23,14 |
+| Zielpfad, 3,5 % im Jahr | 18,96 | 19,63 | 20,31 | 21,03 | 21,76 | 22,52 |
+| **Über dem Zielpfad**[^1] | – | 0,11 | 0,22 | 0,34 | 0,47 | 0,61 |
 
-| Abstand zum Zielpfad (Mio. EUR)[^1] | 2028 | 2029 | 2030 | 2031 | 2032 |
-|---|---|---|---|---|---|
-| realistisch | −0,01 | −0,03 | −0,06 | −0,09 | −0,13 |
-| Best Case | 0,04 | 0,07 | 0,10 | 0,13 | 0,14 |
+Der Plan 2027 ohne Personal verteilt sich auf Unterkunft (14,59), Lebensunterhalt (2,54), Krankenhilfe (1,82) und die drei übrigen Leistungen (zusammen 0,02).
 
 **Annahmen**
 
-- **Unterkunft:** realistisch wie 2020 bis 2025. Im Best Case steigen die Kosten je Haushalt um 3,5 % und die Zahl der Haushalte sinkt um 1,5 % im Jahr, wie der Kreis es bis 2027 plant.
-- **Lebensunterhalt und Krankenhilfe:** beide mit 6,7 % im Jahr, damit die Summe den bisherigen Anstieg erreicht.
-- **Sprung Ukraine:** Krankenhilfe 0,45 Mio. EUR (154 Fälle mal 2.925 EUR), Lebensunterhalt 0,23 Mio. EUR (65 zusätzliche ausländische Empfänger mal rund 3.500 EUR).[^q7]
+- **Kein günstigerer Fall.** Der Best Case ist gleich der erwarteten Entwicklung. Der Kreis plant bis 2027 mit weniger Haushalten beim Jobcenter; warum die Zahl danach weiter sinken sollte, ist nicht belegt.
+- **Sprung Ukraine.** Krankenhilfe 0,45 Mio. EUR (154 Fälle mal 2.925 EUR), Lebensunterhalt 0,23 Mio. EUR (65 zusätzliche ausländische Empfänger mal rund 3.500 EUR).[^q7]
 
 **Was die Rechnung kippen könnte**
 
-- **Jede Leistung wächst weiter wie seit 2020:** 5,0 Mio. EUR über dem Zielpfad. Das ist wenig wahrscheinlich, weil Krankenhilfe und Lebensunterhalt 2020 sehr klein waren.
-- **Die Zahl der Haushalte sinkt nicht mehr:** Allein die Unterkunft läge 1,1 Mio. EUR über ihrem Zielpfad.
-- **Der Sprung war nicht einmalig:** Der bisherige Anstieg führte 2032 zu einem um 1,3 Mio. EUR höheren Wert.
+- **Jede Leistung wächst weiter wie seit 2020:** 4,5 Mio. EUR über dem Zielpfad. Das ist wenig wahrscheinlich, weil Krankenhilfe und Lebensunterhalt 2020 sehr klein waren.
+- **Die Zahl der Haushalte sinkt nicht mehr:** Allein die Unterkunft läge 1,1 statt 0,5 Mio. EUR über ihrem Zielpfad.
+- **Der Sprung war nicht einmalig:** Der Wert für 2032 wäre um weitere 1,0 Mio. EUR höher.
 
-## 4 Gegenprobe 2026/2027
+## 4 Gegenprobe 2026/2027 {.neue-seite}
 
 | Wachstum des Zuschusses im Jahr, mit Personal | 2020–2025 | 2025–2027 (Plan) | 2027–2030 (Plan) |
 |---|---|---|---|
@@ -195,7 +189,7 @@ Mit Neben- und Heizkosten. Einen Teil selbst zahlen Haushalte, bei denen das Job
 - **Zwei Erklärungen sind möglich.** Dass nur wenige Haushalte zuzahlen, kann für passende Wohnungen oder für großzügige Mietgrenzen sprechen. Beides ist nicht belegt.
 - **Mietgrenzen.** Für eine Person gelten seit 2025 rund 341 EUR Kaltmiete mit Nebenkosten, für vier Personen 616 EUR im Norden und 534 EUR im Süden des Kreises.[^q14] Die Werte ab 2027 sind nicht veröffentlicht.
 
-[^1]: Positiv = unter dem Zielpfad, negativ = darüber. Der Abstand ist keine Einsparung, sondern zeigt nur, wie weit die erwartete Entwicklung vom Zielpfad entfernt ist.
+[^1]: Der Betrag fehlt anderen Bereichen als Reserve. Er ist zahlungswirksam. Abweichungen durch Rundung.
 [^2]: Die Textzeile zur doppelten Prüfung nennt 7.352, gerechnet ist mit 6.074. Dort eingesetzt, ergäben sich 9,4 statt 9,1 Stellen.
 [^q1]: HH 2022 Entwurf S. 522–580; HH 2023 S. 528–588; HH 2024 S. 544–622; HH 2025 S. 551–622; HH 2026 S. 550–618; HH 2027 S. 546–610
 [^q2]: HH 2027 Teil I S. 60

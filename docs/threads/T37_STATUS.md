@@ -1,6 +1,6 @@
 # T37 – Soziales (Teil D): Status
 
-**Stand 23.12.2026: Kapitel D06-SOZ „vorläufig“ fertig (PR #402). Pfade nach Regel B0 (PR #432, gemergt). Danach Haupttext und Anhang vereinfacht (KISS), Zahlen unverändert, eigener PR `[C]`.**
+**Stand 23.12.2026: Kapitel D06-SOZ „vorläufig“ fertig (PR #402). Pfade nach Regel B0 (PR #432, gemergt). Haupttext und Anhang vereinfacht (PR #442, gemergt). Umstellung auf B0 in der Fassung #407: eigener PR `[B]`, Prüfung P2.**
 
 ## Geliefert
 - Kapitel `gesamtanalyse/D_einzelanalysen/TH06/D06-SOZ_1` bis `_4` (4 Seiten), Anhang `gesamtanalyse/anhang/AH-D06-SOZ_soziales.md`.
@@ -9,16 +9,10 @@
 - Datengrundlage Teil D: eigene Zeilen in `befunde.csv`, drei Fragen in `hebel.csv` (31211, 34611, 31141) durch genauere ersetzt.
 
 ## Ergebnis (ab Plan 2027 ohne Personal: 18,96 von 25,04 Mio. EUR, Start Haushalt 2028)
-| Leistung | erreichbares Wachstum real / Best (% im Jahr) | Reserve 2032 real / Best (Mio. EUR) |
-|---|---|---|
-| Unterkunft 31211 | 2,6 / 2,3 | +0,71 / +0,99 |
-| Lebensunterhalt 31111 | 6,7 / 6,7 | −0,49 / −0,49 |
-| Krankenhilfe 31141 | 6,7 / 6,7 | −0,35 / −0,35 |
-| Eingliederungshilfe, Wohngeld, Asyl | nur Personal | 0,00 / 0,00 |
-| **Zusammen** | **3,6 / 3,4** | **−0,13 / +0,14** |
-
-- Trend nach B0 als Jahresrate für die Summe der sechs Leistungen: 4,06 % im Jahr, 22,38 Mio. EUR 2032 (vorher linear: +0,20 / +0,56). Festlegung steht in B0 (T20).
-- Spanne offen genannt: Rate je Leistung ergibt 27,55 Mio. EUR, Reserve −5,0 (kleine Startwerte 2020).
+- Regel B0 (#407): Niveau Plan 2027, fünf Jahre mit der bereinigten Ist-Rate der sechs Leistungen (4,06 %). 2032: 23,14 Mio. EUR, Zielpfad 22,52, also **0,61 Mio. EUR darüber**. Vorher ab Ist 2025 gerechnet: 0,13 darüber / 0,14 darunter.
+- Best Case = realistisch: Sinkende Haushaltszahlen nach 2027 sind nicht belegt (Festlegung T20).
+- Posten 31211 „Plan 2027 über dem Trend“ steht als `plan_niveau` (0,442 Mio. EUR im Jahr 2027) und zählt nicht.
+- Spanne: Rate je Leistung ergibt 27,02 Mio. EUR, 4,5 über dem Zielpfad (kleine Startwerte 2020). Ohne Abzug der Stufen 24,10.
 - T19 führt „Soziales“ mit 20,25 Mio. EUR ohne Personal; die Differenz von 1,29 sind die übrigen Produkte des Teilhaushalts 06.
 - Keine Maßnahme beziffert: Für keine Stellschraube sind Spielraum **und** erreichbare Höhe belegt.
 - Risiko: Bleibt die Zahl der Haushalte gleich, liegt die Unterkunft 2032 um 1,05 Mio. EUR über dem Pfad.
@@ -44,8 +38,8 @@
 - Nicht gefunden: Landeserlasse 21.12.2022 und 17.07.2023, Verkündung des neuen Gesetzes.
 
 ## Für P besonders zu prüfen
-- Stufen im Ist-Trend (Ukraine): Lebensunterhalt 0,23 (2022), Krankenhilfe 0,45 Mio. EUR (2023), beide aus Personenzahl mal Betrag je Person gerechnet. Ohne sie läge der Trend der Summe 2032 bei 23,69 statt 22,38 Mio. EUR.
-- Der Trend gilt nur für die Summe der sechs Leistungen; der Abstand steht bei 31211.
+- Stufen im Ist-Trend (Ukraine): Lebensunterhalt 0,23 (2022), Krankenhilfe 0,45 Mio. EUR (2023), beide aus Personenzahl mal Betrag je Person gerechnet. Ohne sie läge der Trend der Summe 2032 bei 24,10 statt 23,14 Mio. EUR.
+- Der Trend gilt nur für die Summe der sechs Leistungen.
 - Abgetippte Konstanten im Generator: StaLa 6K101 und 6K701, BT-Drs. 21/8477 (elf Landkreise), Angaben aus dem Sozialausschuss.
 - Vergleich der Unterkunftskosten: nur Landkreise, kreisfreie Städte ausgelassen; 43 EUR Abstand = 1,1 Mio. EUR Kreisanteil ist als Größenordnung, nicht als Einsparung gekennzeichnet.
 - Bearbeitungsdauer Wohngeld 2025 ist aus einer Grafik abgelesen.

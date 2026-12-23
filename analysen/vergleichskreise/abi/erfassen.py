@@ -6,7 +6,7 @@ Fehlt ein PDF oder pdftotext, endet das Skript ohne Änderung mit Exit 0. Regeln
 Fassungen: Entwurf = Gesamtplan im Ratsinfo (Kreisumlage 43,83 %), Beschluss = Entwurf + drei beschlossene Änderungsanträge
 (Kreisumlage 42 %, genehmigt, geltend), Nachtrag1 = Änderungen des 1. Nachtrags auf den Beschluss.
 Seitenangaben des Gesamtplans sind PDF-Seiten des Originals mit 7.409 Seiten, auch wenn hier zwei Teildateien gelesen werden.
-Der Haushaltsplan 2027 ist keine Quelle; er dient nur als Gegenprobe (abi/README.md).
+Der Haushaltsplan 2027 ist keine Quelle.
 """
 import csv, hashlib, io, pathlib, re, shutil, subprocess, sys
 from collections import defaultdict
@@ -55,7 +55,8 @@ GEGENSTUECK = {"3.6.3.3.01": ["36331"], "3.6.3.3.02": ["36332"], "3.6.3.4.01": [
                "3.1.1.1.01": ["31111"], "3.1.1.2.01": ["31121"], "3.1.1.4.01": ["31141"], "3.1.1.5.01": ["31151"], "3.1.1.6.01": ["31161"], "3.1.2.1.01": ["31211"], "3.1.2.2.01": ["31221"],
                "3.1.2.3.01": ["31231"], "3.1.2.4.01": ["31241"], "3.1.2.5.01": ["31251"], "3.1.2.6.01": ["31261"], "3.1.3.1.01": ["31311"], "3.1.3.2.01": ["31321"], "3.1.3.3.01": ["31331"],
                "3.1.3.4.01": ["31341"], "3.1.3.5.01": ["31351"], "3.1.4.1.01": ["31411"], "3.4.1.1.01": ["34111"], "3.4.6.1.01": ["34611"], "3.4.5.1.01": ["34511"]}
-FAG = {"3.6.3.3.01": "8.230.600 EUR nach § 9 FAG", "2.4.1.1.01": "1.915.200 EUR nach § 10 FAG", "5.4.2.1.01": "3.141.300 EUR nach § 11 FAG"}
+FAG = {"3.6.3.3.01": "8.230.600 EUR nach § 9 FAG", "2.4.1.1.01": "1.915.200 EUR nach § 10 FAG", "5.4.2.1.01": "3.141.300 EUR nach § 11 FAG",
+       "3.1.2.1.01": "Landesmittel zum SGB II (Konten 405200 mit 3.641.000 EUR und 405300 mit 362.400 EUR)"}
 
 
 def zahl(t):
@@ -278,7 +279,7 @@ def produkte(T, konten, summen, texte, budgets, uebersicht, freiwillig):
             gedruckt = [uebersicht[(b, p)][0][i] for b in budgets if (b, p) in uebersicht]
             if gedruckt and abs(sum(gedruckt) - m[22]) > 0.01:
                 ergebnis[(p, jahr)] = (sum(gedruckt), m[22], [uebersicht[(b, p)][2] for b in budgets if (b, p) in uebersicht][0])
-        abgr = "Ansatz enthält " + FAG[p] + "; der Saalekreis bucht diese Zuweisungen zentral in 61111. Zuschuss nicht vergleichbar. " if p in FAG else ""
+        abgr = "Ansatz enthält " + FAG[p] + "; der Saalekreis bucht diese Mittel zentral in 61111 (HH2026_T1 S. 769). Zuschuss nicht vergleichbar. " if p in FAG else ""
         for sk in GEGENSTUECK.get(p, [""]):
             T.neu("zuordnung", haushaltsjahr=JAHR, produkt_nr=nr(p), sk_produkt_nr=sk, abgrenzung="ungeprüft", kommunale_ebene="Kreis", bezugsgroesse="Einwohner gesamt", bezug_stichtag="2024-12-31",
                   vergleichsstatus="gesperrt", begruendung=abgr + ("Mögliches Gegenstück nach Bezeichnung, Abgrenzung noch nicht geprüft." if sk else "Gegenstück im Saalekreis noch nicht geprüft."))
@@ -388,8 +389,8 @@ def beschluss(T, konten):
     regel = [
         ("6.1.1.1.01", "418200", -3577700, NT, 347, "Kreisumlage 42,00 % statt 43,83 % (gemeinsamer Änderungsantrag, Niederschrift S. 10). Neuer Betrag laut Nachtrag, Spalte „bisher“."),
         ("2.4.3.2.02", "527166", 15000, AE_SPORT, 1, "Schulsportbudget 1,50 EUR je Schüler (Niederschrift S. 10). Konto laut Nachtrag S. 169."),
-        ("3.6.2.0.01", "531212", 51000, AE_JUGEND, 1, "Jugendpauschale, kommunale Träger. Der Antrag nennt nur die Summe 102.000 EUR für beide Konten; die hälftige Teilung ist aus dem Plan 2027 (S. 2285, Ansatz 2026) übernommen."),
-        ("3.6.2.0.01", "531845", 51000, AE_JUGEND, 1, "Jugendpauschale, freie Träger. Teilung wie bei Konto 531212."),
+        ("3.6.2.0.01", "531212", 51000, NT, 217, "Jugendpauschale, kommunale Träger. Der Änderungsantrag nennt nur die Summe 102.000 EUR für beide Konten; der neue Betrag je Konto steht im Nachtrag, Spalte „bisher“."),
+        ("3.6.2.0.01", "531845", 51000, NT, 217, "Jugendpauschale, freie Träger. Beleg wie bei Konto 531212."),
         ("3.6.3.1.01", "501200", -102000, AE_JUGEND, 1, "Deckung der Jugendpauschale nach Vorschlag 2 des Antrags. Bestätigt durch den Rückgang der Personalaufwendungen im Nachtrag S. 60, Spalte „bisher“."),
     ]
     for p, konto, diff, dok, s, text in regel:

@@ -130,6 +130,8 @@ Bezogen auf das Ist 2025 (20,4) wächst der Zuschuss bis 2032 realistisch um 5,3
 | Übrige Kosten wachsen wie 2023 bis 2025, 8,9 % im Jahr | 26,5 | 29,3 | 32,1 | +4,6 % |
 | alle drei zugleich („ungünstig“) | 27,2 | 30,2 | 33,2 | +5,2 % |
 
+Der Fall „Übrige Kosten“ rechnet die 8,9 % ab dem Ist 2025, der erwartete Pfad beginnt beim Plan 2027.
+
 **Gegen die Finanzplanung.** Der realistische Wert liegt 2030 um 8,5 Mio. EUR über der Finanzplanung (19,0). Davon entfallen 6,2 auf Einzelmaßnahmen und 1,8 auf laufende Bauunterhaltung. Der Rest ist der weitere Anstieg der übrigen Kosten, abzüglich der entfallenden Gastschulbeiträge. Die Finanzplanung schreibt Energie, Reinigung und Mieten bis 2030 ohne Preissteigerung fort.
 
 **Offene Punkte, nicht eingerechnet (Mio. EUR):**

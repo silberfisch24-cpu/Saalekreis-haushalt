@@ -1,0 +1,9 @@
+kreis;zuschuss_vor;zuschuss_nach;verrechnet_eur;personal_je_produkt;vergleichswert;besonderheit;dokument_id;pdf_seite
+sk;ja;ja;1498900;ja;Zuschuss vor Verrechnung;Bezugswert Saalekreis. Kleine Beträge, vor allem Kultur, Volkshochschule und Abfall;HH2026_T1;290 ff.
+blk;ja;ja;4510000;ja;Zuschuss vor Verrechnung;Vor allem Brandschutz, Rettungsdienst und Musikschule;BLK_HH2026_ENTWURF;124–560
+msh;ja;ja;861600;ja;Zuschuss vor Verrechnung;Personal der Jugendhilfe steht zentral in 363002: Hilfen zur Erziehung nur ohne Personal vergleichen;MSH_HH2026_T1;344–744
+abi;ja;ja;24905700;ja;Zuschuss vor Verrechnung;Gebäudekosten stehen zentral in 111701 und kommen erst durch die Verrechnung (19.938.700 EUR) zu Schulen und Einrichtungen. Dort fehlt vor Verrechnung ein Kostenblock, der im Saalekreis im Produkt steht: Schulen, Kultur und Volkshochschule gesperrt lassen. Zuweisungen nach §§ 9–11 FAG herausrechnen;ABI_HH2026_GESAMTPLAN;6331–7119
+hal;ja;ja;1491755;ja;Zuschuss vor Verrechnung;Nur Produkte, die der Kreisebene entsprechen (README A4);HAL_HH2026_BAND1;129–825
+slk;nein;ja;18555700;ja;Leistungsaufwand;Gebäude, IT und zentrale Dienste sind schon in Aufwand und Ertrag je Produkt verteilt. Der Betrag je Produkt fehlt. Ausnahme: Produkte im Teilhaushalt 5 ohne Verteilung (vor = nach). Leistungsaufwand steht als Kennzahl im Vorbericht S. 47 und 49;SLK_HH2026_PLAN;24
+hrz;ja;ja;0;ja;Zuschuss vor Verrechnung;Keine interne Verrechnung, vor = nach;HRZ_HH2026_06_TEILPLAN1 bis _10_TEILPLAN5;je 1
+wb;teilweise;ja;2004700;nein;Zuschuss vor Verrechnung;Vor Verrechnung nur in Teilplänen ohne interne Leistungen (65 von 123 Produkten, alle Themen mit Vorrang 1). Personal steht nur je Teilplan;WB_HH2026_TEILPLAENE;1–159

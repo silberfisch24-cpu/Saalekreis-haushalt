@@ -67,6 +67,7 @@ analysen/szenarien/erzeuge_t19_saldo.py
 analysen/szenarien/erzeuge_t19_leuna_t7.py
 analysen/szenarien/erzeuge_t19_kassenkredit.py
 analysen/szenarien/erzeuge_t19_abschluss.py
+analysen/szenarien/erzeuge_t19_zielpfad.py
 analysen/risiken/erzeuge_t30.py
 analysen/investitionen_tragbarkeit/erzeuge_t31.py
 analysen/investitionen_tragbarkeit/erzeuge_t31b.py
@@ -81,6 +82,8 @@ analysen/vergleichskreise/msh/erfassen.py
 analysen/vergleichskreise/abi/erfassen.py
 analysen/vergleichskreise/hal/erfassen.py
 analysen/vergleichskreise/blk/erfassen.py
+analysen/vergleichskreise/hrz/erfassen.py
+analysen/vergleichskreise/slk/erfassen.py
 analysen/vergleichskreise/wb/erfassen.py
 analysen/vergleichskreise/baue_db.py
 gesamtanalyse/werkzeuge/erzeuge_punkteliste.py

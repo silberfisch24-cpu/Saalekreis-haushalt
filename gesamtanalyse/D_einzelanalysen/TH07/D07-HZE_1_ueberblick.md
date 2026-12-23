@@ -26,9 +26,9 @@ notiz: (v) vorläufiges Ist laut Entwurf HH 2022 (Anmerkung 1).
 
 ![Ohne Steuerung steigen die Kosten bis 2032 auf rund 70 Mio. EUR; der Zielkorridor hält sie bei 59 bis 63 Mio. EUR](grafiken/D07-HZE_1.svg)[^1][^q2]
 
-**Zielkorridor ab 2028:** Kosten je Fall höchstens Tarif plus 2,6 Punkte (realistisch) bzw. plus 1 Punkt (Best Case); die Fallzahl bleibt außen vor. **Wirkung 2032:** 6,7 / 11,3 Mio. EUR · ab 2028, voll 2032 · zahlungswirksam[^2]
+**Zielkorridor ab 2028** (Steuerungsziel): Kosten je Fall höchstens Tarif plus 2,6 (Best Case 1) Punkte, unabhängig von der Fallzahl. **Wirkung 2032:** 6,7 / 11,3 Mio. EUR, zahlungswirksam.[^2] Belegt und in der Gesamtrechnung gezählt sind bisher nur 1,4 Mio. EUR (Best Case 2,8 Mio. EUR) aus Pflegefamilie statt Heim.
 
 [^1]: Ist 2019/2020 vorläufig (Entwürfe HH 2021/2022), 2016/2017 übertragen (Anhang D07, Abschnitt 1).
-[^2]: Trend 8,3 % im Jahr (Hilfen 2020–2025) ab Ist 2025; Korridor ab 2028 mit Tarif 3,5 % plus 2,6 bzw. 1 Punkt; Wirkung = Abstand der Pfade 2032 (Anhang D07, Abschnitt 3).
+[^2]: Trend 8,3 % im Jahr (Hilfen 2020–2025); Korridor Tarif 3,5 % plus 2,6 bzw. 1 Punkt; Wirkung = Abstand der Pfade 2032 (Anhang D07, 3).
 [^q1]: HH 2027 Teil I S. 647–660; HH 2022 Entwurf S. 611–629; HH 2020 S. 599–617; HH 2023 S. 624–636
 [^q2]: Vorberichte HH 2020–2027 (Fälle und Aufwand je Hilfeart); Tarifindex Destatis

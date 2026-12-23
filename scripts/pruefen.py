@@ -78,6 +78,7 @@ analysen/kennzahlen/erzeuge_inventar.py
 analysen/kennzahlen/erzeuge_produktrecherche.py
 analysen/kennzahlen/erzeuge_bewertung.py
 analysen/vergleichskreise/blk/erfassen.py
+analysen/vergleichskreise/hrz/erfassen.py
 analysen/vergleichskreise/baue_db.py
 gesamtanalyse/werkzeuge/erzeuge_punkteliste.py
 gesamtanalyse/werkzeuge/erzeuge_0-01_1.py

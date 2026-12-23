@@ -5,7 +5,7 @@
 ## Geliefert
 - `gesamtanalyse/D_einzelanalysen/TH06/D06-OEPNV_1`–`_4`, Anhang, Daten, vier Grafiken; Generator `erzeuge_d06_oepnv.py` (in `GENERATOREN`).
 - Eigene Zeilen (54711, 24111) in der Datengrundlage Teil D, `daten/` neu erzeugt.
-- Erreichbares Wachstum 2028–2032 ab Plan 2027 an T19 gemeldet: beide zusammen ohne Personal 7,0 / 5,5 % im Jahr (Zielpfad 3,5 %). Buskilometer und freigestellter Verkehr sind offen, weil ihre Höhe nicht belegt ist (Klärung mit P und T20).
+- Erreichbares Wachstum 2028–2032 ab Plan 2027 an T19 gemeldet: beide zusammen ohne Personal 6,2 / 4,8 % im Jahr (Zielpfad 3,5 %). Buskilometer und freigestellter Verkehr sind offen, weil ihre Höhe nicht belegt ist (Klärung mit P und T20).
 - Werkzeuge: Anhang-ID mit zwei Gliedern (AH-D06-OEPNV) in `register.py` und `qa/pruefe_form.py` zugelassen.
 
 ## Offen
@@ -32,3 +32,8 @@
 - Ersetzt die lineare Rechnung je Produkt. Rate aus Ist 2020 und Ist 2025 minus Stufen, beide Produkte zusammen ohne Personal: 8,11 %, Trend 2032 38,91 Mio. EUR. Auslegung mit T20 abgestimmt (Gruppe, Aufteilung nach Plan 2027 nur zur Darstellung).
 - Pfad 2032: 39,87 / 37,16 Mio. EUR, Zielpfad 33,81. Posten: Neuvergabe Schülerbeförderung +1,80 (Plan 2027 gegen den Wert, den der Gruppentrend enthält, ohne weiteres Wachstum), Zahlung an die PNVG −0,83 / −3,54 (gegen die Gruppenrate).
 - Die Einzelraten, die lineare Rechnung und die Ausgleichsgerade stehen als Unsicherheit in `ist_trend.unsicherheit`.
+
+## Nachtrag 23.12.2026: Belegte Sprünge ergänzt, gemeinsame Rechnung als Ausnahme
+- Ersetzt die Werte des vorigen Nachtrags. Der Koordinator hat entschieden: 24111 (TH 04) und 54711 (TH 06) gemeinsam rechnen, Rückverteilung nach Anteil am Plan 2027 (54711 51,07 %, 24111 48,93 %). Grund: Das Deutschlandticket verschiebt Kosten, Richtung belegt (JA 2023 S. 61, JA 2024 S. 65, 74), Höhe nicht.
+- Stufen jetzt 1,952 (neu: Landesmittel Linie 5 0,2; Linie 708 0,09), einmalig 0,231 (Endabrechnung OBS, Planwert). Die Rückzahlung der HAVAG für 2025 (0,1225, Nachtrag 2026 S. 11) ist nicht abgezogen.
+- Rate 7,57 %, Trend 2032 37,17; Pfad 38,48 / 35,98 Mio. EUR, 6,2 / 4,8 % im Jahr. ÖPNV allein 13,4 %, 28,72 Mio. EUR, nur als Risiko (`ist_trend.risiko_oepnv_allein`).

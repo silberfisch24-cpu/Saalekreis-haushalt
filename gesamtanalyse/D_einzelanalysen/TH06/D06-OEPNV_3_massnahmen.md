@@ -19,7 +19,7 @@ titel: Spielraum und Maßnahmen
 
 | Maßnahme | wann | Wirkung 2032 (Mio. EUR) | Beleg |
 |---|---|---|---|
-| **Zahlungen an geprüften Bedarf binden:** PNVG nach Wirtschaftsplan (OBS: Höhe offen) | ab 2028 | 0,8 / 3,5 | Wirtschaftsplan PNVG |
+| **Zahlungen an geprüften Bedarf binden:** PNVG nach Wirtschaftsplan (OBS: Höhe offen) | ab 2028 | 0,6 / 3,1 | Wirtschaftsplan PNVG |
 | **Schwach genutzte Fahrten ersetzen** beim neuen Zuschnitt ab Mai 2029 | ab 2029 | offen | Vorbilder: Burgenlandkreis, Ostalbkreis |
 | **Freigestellten Schülerverkehr neu planen:** Touren bündeln, Linienbus prüfen | ab 2028 | offen | Vorbild: Friesland |
 | StadtLand+ und S 11: über Fortführung entscheiden | ab 2028 | offen | Fahrgastzahlen fehlen |
@@ -28,6 +28,6 @@ titel: Spielraum und Maßnahmen
 
 Werte realistisch / Best Case gegen den Ist-Trend.[^1] „Offen“ heißt: Der Spielraum oder ein Vorbild ist belegt, die Höhe im Saalekreis nicht. Dazu fragt das Kapitel die Verwaltung.
 
-[^1]: Die niedrigere Finanzplanung zählt nicht als Beleg. Ohne Maßnahmen: 40,7 Mio. EUR für beide Bereiche im Jahr 2032, ohne Personal. Jahrespfade im Anhang D06-OEPNV, Abschnitt 3.
+[^1]: Die niedrigere Finanzplanung zählt nicht als Beleg. Ohne Maßnahmen: 39,1 Mio. EUR für beide Bereiche im Jahr 2032, ohne Personal. Jahrespfade im Anhang D06-OEPNV, Abschnitt 3.
 [^q1]: HH 2023 S. 54; HH 2025 Teil I S. 61–62; Beschlussvorlage 505/2023, Vertragsentwurf § 6 S. 8; Finanzausschuss 21.04.2026
 [^q2]: Schülerbeförderungssatzung 2024 §§ 2, 5 (S. 3, 5); Vorlage zur 1. Änderung 2025 S. 2

@@ -61,25 +61,37 @@ Grundlage: rund 9.560 Berechtigte mit Ticket (54 % der Schülerinnen und Schüle
 
 ## 3 Rechenweg jeder Maßnahme mit Jahrespfad
 
-Alle Schritte beginnen mit dem Haushalt 2028. ÖPNV und Schülerbeförderung werden zusammen gerechnet, weil Geld zwischen beiden wandert und jede Ersparnis erst in der Summe zählt. Ohne belegte Maßnahme oder Entwicklung folgt der Pfad dem Ist-Trend; die Finanzplanung des Kreises allein gilt nicht als Beleg. Der Zielpfad ist der Plan 2027 mit 3,5 % Wachstum im Jahr. Alle Werte sind ohne Personal (2027 zusammen rund 0,5 Mio. EUR), das im Querschnitt Personal zählt.
+Alle Schritte beginnen mit dem Haushalt 2028. ÖPNV und Schülerbeförderung werden zusammen gerechnet, obwohl sie in zwei Teilhaushalten stehen (06 und 04). Grund für diese Ausnahme ist das Deutschlandticket: Es verschiebt Kosten von der Schülerbeförderung zum ÖPNV. Die Richtung belegen die Jahresabschlüsse 2023 und 2024, die Höhe nicht. Das Ergebnis wird nach dem Anteil am Plan 2027 auf die Teilhaushalte verteilt: 51 % ÖPNV, 49 % Schülerbeförderung.[^q13] Ohne belegte Maßnahme oder Entwicklung folgt der Pfad dem Ist-Trend; die Finanzplanung des Kreises allein gilt nicht als Beleg. Der Zielpfad ist der Plan 2027 mit 3,5 % Wachstum im Jahr. Alle Werte sind ohne Personal (2027 zusammen rund 0,5 Mio. EUR), das im Querschnitt Personal zählt.
 
 | Zuschuss beider Bereiche ohne Personal, Mio. EUR | 2027 | 2028 | 2029 | 2030 | 2031 | 2032 |
 |---|---|---|---|---|---|---|
-| Ist-Trend, bereinigt (8,1 % im Jahr) | 26,3 | 28,5 | 30,8 | 33,3 | 36,0 | 38,9 |
-| Neuvergabe der Schülerbeförderung | | +1,8 | +1,8 | +1,8 | +1,8 | +1,8 |
-| Maßnahme PNVG, realistisch | | −0,6 | −0,7 | −0,7 | −0,8 | −0,8 |
-| Maßnahme PNVG, Best Case | | −0,6 | −1,4 | −2,3 | −3,3 | −3,5 |
-| **Pfad realistisch** | 28,5 | 29,7 | 31,9 | 34,4 | 37,0 | **39,9** |
-| **Pfad Best Case** | 28,5 | 29,7 | 31,2 | 32,8 | 34,5 | **37,2** |
+| Ist-Trend, bereinigt (7,6 % im Jahr) | 25,8 | 27,8 | 29,9 | 32,1 | 34,6 | 37,2 |
+| Neuvergabe der Schülerbeförderung | | +1,9 | +1,9 | +1,9 | +1,9 | +1,9 |
+| Maßnahme PNVG, realistisch | | −0,5 | −0,5 | −0,5 | −0,6 | −0,6 |
+| Maßnahme PNVG, Best Case | | −0,5 | −1,2 | −2,0 | −2,9 | −3,1 |
+| **Pfad realistisch** | 28,5 | 29,2 | 31,3 | 33,5 | 35,9 | **38,5** |
+| **Pfad Best Case** | 28,5 | 29,2 | 30,6 | 32,0 | 33,6 | **36,0** |
 | Zielpfad | 28,5 | 29,5 | 30,5 | 31,6 | 32,7 | 33,8 |
 
 In der Spalte 2027 steht bei den Pfaden und beim Zielpfad der Plan 2027. Alle Wirkungen sind zahlungswirksam.
 
-- **Ist-Trend:** Ohne Personal stieg der Zuschuss von 14,14 (2020, vorläufig) auf 22,54 Mio. EUR (2025). Darin stecken zwei einmalige Stufen im Jahr 2025: die Übernahme der StadtLand+-Linien und der Zubringer zur S 11 (1,40) und mehr Vertragskilometer der Linie 5 (0,26). Sie bleiben im Niveau, zählen aber nicht zum jährlichen Wachstum. So ergeben sich 8,1 % statt 9,8 % im Jahr, fortgeschrieben ab dem vollen Ist 2025.[^q4]
-- **Neuvergabe der Schülerbeförderung:** Der Plan 2027 liegt mit 13,9 Mio. EUR um 1,8 Mio. EUR über dem Wert, den der gemeinsame Trend für die Schülerbeförderung enthält. Grund sind die Neuvergabe ab dem Schuljahr 2026/27 und der höhere Ticketpreis. Angesetzt ist dieser Betrag ohne weiteres Wachstum.[^q6]
-- **Zahlung an die PNVG:** Mit der Rate des Trends stiege sie von 8,0 (2025) auf 10,1 (2028) und 13,8 Mio. EUR (2032). Der eigene Wirtschaftsplan der PNVG kommt von 2028 bis 2031 mit 9,5 Mio. EUR im Jahr aus und erwartet dabei noch kleine Überschüsse (131 bis 80 TEUR). Realistisch zahlt der Kreis 2028 diese 9,5 Mio. EUR, danach steigt die Zahlung wieder mit dem Trend. Im Best Case bleibt sie bis 2031 gleich.[^q8]
+- **Ist-Trend:** Ohne Personal stieg der Zuschuss von 14,14 (2020, vorläufig) auf 22,54 Mio. EUR (2025). Darin stecken belegte Sprünge. Die dauerhaften bleiben im Niveau, zählen aber nicht zum jährlichen Wachstum. Der einmalige Betrag fällt ganz heraus. So ergeben sich 7,6 % statt 9,8 % im Jahr, fortgeschrieben ab dem Ist 2025 ohne den einmaligen Betrag.
+
+| Sprung | ab | Mio. EUR | Art | Beleg |
+|---|---|---|---|---|
+| StadtLand+-Linien und Zubringer zur S 11 | 2025 | 1,40 | dauerhaft | Planwerte: HH 2025 Teil I S. 61; Nachtrag 2025 S. 12 |
+| Linie 5: mehr Vertragskilometer | 2025 | 0,26 | dauerhaft | gerechnet: HH 2025 Teil I S. 62 |
+| Linie 5: Landesmittel weggefallen | 2022 | 0,20 | dauerhaft | HH 2022 S. 55; HH 2023 S. 54 |
+| Linie 708: Anschubförderung beendet | 2024 | 0,09 | dauerhaft | gerechnet: HH 2023 S. 55 |
+| Endabrechnung der OBS für 2024 | 2025 | 0,23 | einmalig | Nachtrag 2025 S. 12; Planwert, Ist-Buchung nicht einzeln belegt |
+
+- **Was nicht abgezogen ist:** Für das Deutschlandticket gibt es keinen eigenen Betrag. Höhere Löhne und Kraftstoffpreise kehren wieder und sind deshalb kein Sprung. Das Jahr 2020 ist keine auffällig niedrige Ausgangszahl: Der ÖPNV lag 2019 bei 4,7 und 2020 bei 5,3 Mio. EUR (ohne Personal), der starke Anstieg begann 2022.
+- **Verträge:** In den vorliegenden Unterlagen steht keine feste Steigerungsrate für die Zahlungen des Kreises. Der Vertrag mit der PNVG liegt nicht vor.
+- **Neuvergabe der Schülerbeförderung:** Der Plan 2027 liegt mit 13,9 Mio. EUR um 1,9 Mio. EUR über dem Wert, den der gemeinsame Trend für die Schülerbeförderung enthält. Grund sind die Neuvergabe ab dem Schuljahr 2026/27 und der höhere Ticketpreis. Angesetzt ist dieser Betrag ohne weiteres Wachstum.[^q6]
+- **Zahlung an die PNVG:** Mit der Rate des Trends stiege sie von 8,0 (2025) auf 10,0 (2028) und 13,3 Mio. EUR (2032). Der eigene Wirtschaftsplan der PNVG kommt von 2028 bis 2031 mit 9,5 Mio. EUR im Jahr aus und erwartet dabei noch kleine Überschüsse (131 bis 80 TEUR). Realistisch zahlt der Kreis 2028 diese 9,5 Mio. EUR, danach steigt die Zahlung wieder mit dem Trend. Im Best Case bleibt sie bis 2031 gleich.[^q8]
 - **OBS:** Die Allgemeine Vorschrift 2026 begrenzt den Anspruch der OBS auf Landesmittel und den Betrag im Haushaltsplan (§ 5 Abs. 4). Welcher Betrag reicht, ist ohne die Kosten der OBS nicht belegt (Frage 1). Deshalb ist keine Wirkung angesetzt.[^q8]
-- **Wie sicher der Trend ist:** Er hängt stark von der Rechenweise ab. Stiege der Zuschuss jedes Jahr um den gleichen Betrag statt um die gleiche Rate, wären es 2032 32,0 statt 38,9 Mio. EUR. Eine Ausgleichsgerade durch alle Jahre 2020 bis 2025 ergibt 39,2 Mio. EUR. Getrennt gerechnet wüchse der ÖPNV um 14,5 % und die Schülerbeförderung um 3,3 % im Jahr, zusammen 44,5 Mio. EUR. Diese Werte zeigen nur die Unsicherheit.
+- **Wie sicher der Trend ist:** Er hängt stark von der Rechenweise ab. Stiege der Zuschuss jedes Jahr um den gleichen Betrag statt um die gleiche Rate, wären es 2032 31,0 statt 37,2 Mio. EUR. Eine Ausgleichsgerade durch alle Jahre 2020 bis 2025 ergibt 37,5 Mio. EUR.
+- **Risiko ÖPNV allein:** Getrennt gerechnet wüchse der ÖPNV um 13,4 % im Jahr auf 28,7 Mio. EUR (2032), die Schülerbeförderung um 3,3 %. Zusammen wären das 41,8 Mio. EUR, 4,6 mehr als im gemeinsamen Trend. Ein Teil dieses Wachstums ist die Verschiebung durch das Deutschlandticket; wie viel, ist nicht belegt. Der Wert zählt deshalb nur als Risiko.
 - **Landesmittel:** Sie steigen in der Finanzplanung ohne durchgeleitete Mittel nur um 0,16 Mio. EUR im Jahr. Wüchsen allein die Zahlungen an die Unternehmen um 3,5 % im Jahr, stiege der Zuschuss deshalb um 4,2 %.[^q7]
 - **Offen, nicht angesetzt:** Für die folgenden Schritte ist das Vorgehen anderer Kreise belegt, nicht die Höhe im Saalekreis. Die Beträge zeigen nur die Größenordnung im Jahr 2032 und sind keine Erwartung.
   - Schwach genutzte Fahrten ab Mai 2029 ersetzen: Fielen 2 bis 10 % der Buskilometer weg, wären es 0,2 bis 1,0 Mio. EUR. Gerechnet ist mit der Hälfte der Kosten, weil Fahrzeuge und Personal für die Schülerspitze bleiben (Frage 4).
@@ -94,9 +106,9 @@ In der Spalte 2027 steht bei den Pfaden und beim Zielpfad der Plan 2027. Alle Wi
 | ÖPNV Plan HH 2027 | 13,9 | 14,8 | 15,5 | 15,8 | 15,8 |
 | Schülerbeförderung Plan HH 2027 | 13,2 | 14,2 | 14,2 | 14,2 | 14,2 |
 | Beide zusammen, Plan HH 2027 ohne Personal | 26,7 | 28,5 | 29,2 | 29,5 | 29,5 |
-| Beide zusammen, Ist-Trend ohne Personal | 24,4 | 26,3 | 28,5 | 30,8 | 33,3 |
+| Beide zusammen, Ist-Trend ohne Personal | 24,0 | 25,8 | 27,8 | 29,9 | 32,1 |
 
-- **2026 und 2027: Plan über Trend.** Der Plan liegt um 2,3 und 2,1 Mio. EUR höher, vor allem wegen der Neuvergabe der Schülerbeförderung. Das ist ein Befund ohne Betrag. Bei ihr lag das Ist 2022, 2024 und 2025 unter dem Plan, 2023 darüber.
+- **2026 und 2027: Plan über Trend.** Der Plan liegt jeweils um 2,7 Mio. EUR höher, vor allem wegen der Neuvergabe der Schülerbeförderung. Das ist ein Befund ohne Betrag. Bei ihr lag das Ist 2022, 2024 und 2025 unter dem Plan, 2023 darüber.
 - **Ab 2028: Plan flacher als Trend.** Bis 2030 plant der Kreis nur noch 1 Mio. EUR mehr als 2027. Bei der Schülerbeförderung setzt er ab 2028 keinen Anstieg an; eine Maßnahme dafür ist nicht genannt.
 
 ## 5 Fragen an die Verwaltung
@@ -217,7 +229,7 @@ Eine belegte Einsparung durch digitale Tourenplanung war nicht zu finden.[^q16]
 [^q10]: Vertragsentwurf Linie 5 §§ 6, 9 (Beschlussvorlage 505/2023); 1. Nachtrag 2026 S. 11
 [^q11]: HH 2025 Teil I S. 62; HH 2026 Teil I S. 64; HH 2027 Teil I S. 618
 [^q12]: Nahverkehrsplan 2026 S. 52, 53, 57 (Beschlussvorlage 957/2026); Beschlussvorlage 234/2021; HH 2023 S. 55
-[^q13]: Jahresabschlüsse 2022 S. 60, 2023 S. 69, 2024 S. 65, 73, 74; HH 2027 Teil II S. 155
+[^q13]: Jahresabschlüsse 2022 S. 60, 2023 S. 61, 69, 2024 S. 65, 73, 74; HH 2027 Teil II S. 155
 [^q15]: Schülerbeförderungssatzung 2024 §§ 2–5 (S. 3–5); Vorlage zur 1. Änderung 2025 S. 2
 [^q16]: Burgenlandkreis, Konsolidierungskonzept 2026 S. 11; Ostalbkreis, Vorlage 042/2025, Abschnitt „Sachverhalt“; Friesland, Vorlage 0431/2023, Abschnitte „Begründung“ und „Finanzielle Auswirkungen“ (beide nur als Webseite ohne Seitenzahlen); Berliner Zeitung (Bautzen). Abruf 23.12.2026
 [^q17]: Saalekreis: Schülerbeförderungssatzung § 3 Abs. 4, Nahverkehrsplan 2026 S. 10, 11, 14, 19 (Beschlussvorlage 957/2026). Satzungen: Burgenlandkreis § 3 Ziff. 4, Stendal § 1 Abs. 3, Salzwedel § 4 Abs. 3, Mansfeld-Südharz § 6 Ziff. 2, Wittenberg (2017, geändert 2018) § 6 Abs. 1, Salzlandkreis § 5 Abs. 2. Nahverkehrspläne: Jerichower Land S. 48, Salzlandkreis S. 60, Mansfeld-Südharz S. 95, Burgenlandkreis S. 55

@@ -143,7 +143,7 @@ Vorbilder: Landkreis Karlsruhe (Jugendeinrichtung Schloss Stutensee, seit 2009 h
 |---|---|---|
 | Berlin Steglitz-Zehlendorf | 11 Maßnahmen, 3,6 Mio. EUR im Jahr; alle 197 jungen Volljährigen im Heim geprüft, 49 Hilfen beendet, 31 in Wohnprojekte (1,15 Mio. EUR) | Dauer und Aufgabenkritik |
 | Berlin Reinickendorf, Mitte, Lichtenberg | Tiefenprüfung: 10 von 14 Hilfen nicht verlängert; Stundenrichtwerte 120/100 statt 130 je Halbjahr; Vorrang von Krankenkasse und Schule vor § 35a | Umfang und Dauer, Abweichung im Einzelfall bleibt |
-| Halle (Saale), externe Analyse 2026 | Dauer der Inobhutnahme seit 2018 verdoppelt; Stundenbudgets, Clearingstelle, angestellte Pflegeeltern, eigene Plätze | gleiches Landesrecht, direkt übertragbar |
+| Halle (Saale), externe Analyse 2026 | Stundenbudgets, Clearingstelle, angestellte Pflegeeltern, eigene Plätze | gleiches Landesrecht; Werkzeug als Anregung, kreisfreie Stadt, kein Zahlenvergleich |
 | Sächsischer Rechnungshof 2024 | Heimkosten je Fall in drei Jahren +26 %; Entgelte schlecht belegt, Testate durch Trägerverbände, Prüfrechte fehlen | Preis |
 | Rechnungshof Mecklenburg-Vorpommern 2023 | Personal ≈ 80 % des Entgelts; Neuverhandlung nur auf Antrag der Träger | Preis |
 | Kommunalprüfung NRW, Bayern | Laufzeitgrenzen, Stundenobergrenzen, Fallrevision, Anbieterliste; Heimfälle auf Zuständigkeit und Kostenerstattung prüfen | Werkzeugkasten ohne neue Gesetze |

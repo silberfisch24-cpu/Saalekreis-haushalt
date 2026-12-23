@@ -1,0 +1,30 @@
+haushaltsjahr;fassung;produkt_nr;bezeichnung;jahr;wertart;alt_eur;differenz_eur;neu_eur;begruendung;dokument_id;pdf_seite;plan;zeile_nr;sachkonto
+2026;Beschluss;611101;Allgemeine Umlagen von Gemeinden;2026;Ansatz;85715100.00;-3577700;82137400.00;Kreisumlage 42,00 % statt 43,83 % (gemeinsamer Änderungsantrag, Niederschrift S. 10). Neuer Betrag laut Nachtrag, Spalte „bisher“.;ABI_HH2026_NT1;347;Ergebnisplan;2;418200
+2026;Beschluss;611101;Allgemeine Umlagen von Gemeinden;2026;Ansatz;;-3577700;;"Zahlungsgleich zum Ergebnisplan; Summen bestätigt durch die Haushaltssatzung S. 1.";ABI_HH2026_NT1;347;Finanzplan;2;618200
+2026;Beschluss;243202;Sonstige Schulaufwendungen - Schulsport;2026;Ansatz;0;15000;15000;Schulsportbudget 1,50 EUR je Schüler (Niederschrift S. 10). Konto laut Nachtrag S. 169.;ABI_HH2026_AEA1;1;Ergebnisplan;12;527166
+2026;Beschluss;243202;Sonstige Schulaufwendungen - Schulsport;2026;Ansatz;;15000;;"Zahlungsgleich zum Ergebnisplan; Summen bestätigt durch die Haushaltssatzung S. 1.";ABI_HH2026_AEA1;1;Finanzplan;11;727166
+2026;Beschluss;362001;Förderung über die Jugendpauschale für kommunale Träger;2026;Ansatz;349700;51000;400700;"Jugendpauschale, kommunale Träger. Der Antrag nennt nur die Summe 102.000 EUR für beide Konten; die hälftige Teilung ist aus dem Plan 2027 (S. 2285, Ansatz 2026) übernommen.";ABI_HH2026_AEA2;1;Ergebnisplan;13;531212
+2026;Beschluss;362001;Förderung über die Jugendpauschale für kommunale Träger;2026;Ansatz;;51000;;"Zahlungsgleich zum Ergebnisplan; Summen bestätigt durch die Haushaltssatzung S. 1.";ABI_HH2026_AEA2;1;Finanzplan;12;731212
+2026;Beschluss;362001;Förderung über die Jugendpauschale für freie Träger;2026;Ansatz;600400;51000;651400;Jugendpauschale, freie Träger. Teilung wie bei Konto 531212.;ABI_HH2026_AEA2;1;Ergebnisplan;13;531845
+2026;Beschluss;362001;Förderung über die Jugendpauschale für freie Träger;2026;Ansatz;;51000;;"Zahlungsgleich zum Ergebnisplan; Summen bestätigt durch die Haushaltssatzung S. 1.";ABI_HH2026_AEA2;1;Finanzplan;12;731845
+2026;Beschluss;363101;Dienstaufwendungen für Arbeitnehmer;2026;Ansatz;942600;-102000;840600;Deckung der Jugendpauschale nach Vorschlag 2 des Antrags. Bestätigt durch den Rückgang der Personalaufwendungen im Nachtrag S. 60, Spalte „bisher“.;ABI_HH2026_AEA2;1;Ergebnisplan;10;501200
+2026;Beschluss;363101;Dienstaufwendungen für Arbeitnehmer;2026;Ansatz;;-102000;;"Zahlungsgleich zum Ergebnisplan; Summen bestätigt durch die Haushaltssatzung S. 1.";ABI_HH2026_AEA2;1;Finanzplan;9;701200
+2026;Nachtrag1;127101;Benutzungsgebühren und ähnliche Entgelte;2026;Ansatz;2140500;140000;2280500;;ABI_HH2026_NT1;98;Ergebnisplan;4;432100
+2026;Nachtrag1;127101;Aufwendungen für Mieten und Pachten;2026;Ansatz;397500;-100000;297500;;ABI_HH2026_NT1;98;Ergebnisplan;12;523100
+2026;Nachtrag1;128101;Besondere Verwaltungs- und Betriebsaufwendungen;2026;Ansatz;181800;-100000;81800;;ABI_HH2026_NT1;105;Ergebnisplan;12;527100
+2026;Nachtrag1;243202;Sonstige Schulaufwendungen - Schulschwimmen;2026;Ansatz;103900;26700;130600;;ABI_HH2026_NT1;169;Ergebnisplan;12;527164
+2026;Nachtrag1;252101;Sonstige Geschäftsaufwendungen;2026;Ansatz;50100;31000;81100;;ABI_HH2026_NT1;187;Ergebnisplan;14;543106
+2026;Nachtrag1;281202;Zuschüsse an verbundenen Unternehmen, Sondervermögen und Beteiligungen;2026;Ansatz;763200;50000;813200;;ABI_HH2026_NT1;208;Ergebnisplan;13;531500
+2026;Nachtrag1;363301;Unterbringungs- und Betreuungsaufwendungen in Einrichtungen gemäß § 34 SGB VIII;2026;Ansatz;17850000.00;1500000;19350000.00;;ABI_HH2026_NT1;238;Ergebnisplan;13;533217
+2026;Nachtrag1;312101;Leistungen des Landes aus der Umsetzung des SGB II;2026;Ansatz;3641000;59000;3700000;;ABI_HH2026_NT1;263;Ergebnisplan;1;405200
+2026;Nachtrag1;312101;Leistungen des Landes aus dem Ausgleich von Sonderlasten bei der Zusammenführung von Arbeitslosenhilfe und Sozialhilfe;2026;Ansatz;362400;27600;390000;;ABI_HH2026_NT1;263;Ergebnisplan;1;405300
+2026;Nachtrag1;312101;Leistungsbeteiligung bei Leistungen für Unterkunft und Heizung an Arbeitsuchende;2026;Ansatz;17178900.00;191400;17370300.00;;ABI_HH2026_NT1;263;Ergebnisplan;2;419100
+2026;Nachtrag1;312101;Leistungen für Unterkunft und Heizung an Arbeitsuchende;2026;Ansatz;28596000.00;360300;28956300.00;;ABI_HH2026_NT1;263;Ergebnisplan;13;533300
+2026;Nachtrag1;521101;Verwaltungsgebühren - Ersatzvornahmen;2026;Ansatz;800000;-400000;400000;;ABI_HH2026_NT1;283;Ergebnisplan;4;431115
+2026;Nachtrag1;521101;Verwaltungsgebühren Bauordnung;2026;Ansatz;800000;50000;850000;;ABI_HH2026_NT1;283;Ergebnisplan;4;431123
+2026;Nachtrag1;521101;Besondere Verwaltungs- und Betriebsaufwendungen;2026;Ansatz;9200;-8200;1000;;ABI_HH2026_NT1;283;Ergebnisplan;12;527100
+2026;Nachtrag1;561401;Verwaltungsgebühren;2026;Ansatz;300000;450000;750000;;ABI_HH2026_NT1;308;Ergebnisplan;4;431100
+2026;Nachtrag1;111701;Unterhaltung der Grundstücke und baulichen Anlagen;2026;Ansatz;2700000;200000;2900000;;ABI_HH2026_NT1;323;Ergebnisplan;12;521100
+2026;Nachtrag1;111701;Bewirtschaftungskosten - Reinigung;2026;Ansatz;3337600;179700;3517300;;ABI_HH2026_NT1;323;Ergebnisplan;12;524103
+2026;Nachtrag1;111205;Zuschüsse an verbundenen Unternehmen, Sondervermögen und Beteiligungen;2026;Ansatz;4121000;1500000;5621000;"Hinweis T40: nur im Budget 30 gedruckt; dem Produkt Beteiligungsmanagement zugeordnet, weil nur dort beide Konten geändert sind und die Summe der Produkte sonst nicht den Gesamtplan ergibt. Alter Ansatz: Nachtrag S. 81.";ABI_HH2026_NT1;73;Ergebnisplan;13;531500
+2026;Nachtrag1;111205;Sonstige Sachverständigenkosten;2026;Ansatz;120000;900000;1020000;"Hinweis T40: nur im Budget 30 gedruckt; dem Produkt Beteiligungsmanagement zugeordnet, weil nur dort beide Konten geändert sind und die Summe der Produkte sonst nicht den Gesamtplan ergibt. Alter Ansatz: Nachtrag S. 81.";ABI_HH2026_NT1;73;Ergebnisplan;14;543108

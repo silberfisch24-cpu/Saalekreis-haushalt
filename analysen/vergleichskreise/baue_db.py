@@ -188,7 +188,10 @@ def summenpruefung(con, hj, kette, pruef):
             n[s] += 1
         plaene = {s[0] for s in summe}
         unten_gedruckt = {(s[0], s[4]) for s in summe}
+        spalten_unten = {(s[0], s[7], s[8]) for s in summe}
         for k, r in zeile.items():
+            if (k[0], k[7], k[8]) not in spalten_unten:
+                continue                             # Spalte ist auf der unteren Ebene nicht gedruckt (oft die Finanzplanung je Produkt)
             if k[0] == "Finanzplan" and (k[0], k[4]) not in unten_gedruckt:
                 continue                             # Teilfinanzpläne drucken oft nur die laufende Verwaltungstätigkeit (Zeilen 1–16)
             if k[1] == oben and k[0] in plaene and k[8] != "VE":

@@ -32,3 +32,11 @@ STELLEN_ASD;Stellen Allgemeiner Sozialer Dienst;VZÄ
 FAELLE_JE_VZAE;Fälle je Vollzeitstelle;Fälle/VZÄ
 KU_SATZ;Hebesatz Kreisumlage;%
 EINWOHNER;Einwohner;Personen
+SCHULE_SCHUELER;Schülerinnen und Schüler;Personen
+SCHULDEN_EW;Verschuldung je Einwohner;EUR/Einwohner
+UVG_RUECKGRIFF;Rückgriffsquote Unterhaltsvorschuss;%
+KREISSTRASSEN_KM;Länge der Kreisstraßen;km
+KREISSTRASSEN_EUR_KM;Pauschale je Kilometer Kreisstraße;EUR/km
+KOSTENDECKUNG;Kostendeckungsgrad;%
+FREIWILLIG_ANTEIL;Anteil freiwilliger Leistungen;%
+HZE_KOSTEN_PFLEGEFAMILIE;Kosten je Pflegefamilie;EUR

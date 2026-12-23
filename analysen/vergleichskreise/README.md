@@ -1,7 +1,7 @@
 # Vergleichskreise: Regeln für externe Haushalte
 
-> **Verbindlich für alle, die Haushaltsdaten anderer Kreise erfassen oder verwenden.** Gepflegt von T38; T39–T41 lesen sie nur.
-> Änderungswünsche an T38. Das Schema ist die technische Fassung dieser Regeln: `gemeinsam/schema.sql`.
+> **Verbindlich für alle, die Haushaltsdaten anderer Kreise erfassen oder verwenden.** Gepflegt von T38; T39–T44 lesen sie nur.
+> **Schema eingefroren am 23.12.2026** nach dem Probelauf der Kreise. Änderungen nur durch T38 und mit Bescheid an alle; Wünsche an T38. Das Schema ist die technische Fassung dieser Regeln: `gemeinsam/schema.sql`.
 
 | Kürzel | Kreis | Thread | Datenbank |
 |---|---|---|---|
@@ -9,6 +9,9 @@
 | `msh` | Mansfeld-Südharz | T39 | `msh/vergleich_msh.sqlite` |
 | `abi` | Anhalt-Bitterfeld | T40 | `abi/vergleich_abi.sqlite` |
 | `hal` | Halle (Saale), kreisfreie Stadt | T41 | `hal/vergleich_hal.sqlite` |
+| `slk` | Salzlandkreis | T42 | `slk/vergleich_slk.sqlite` |
+| `hrz` | Harz | T43 | `hrz/vergleich_hrz.sqlite` |
+| `wb` | Wittenberg | T44 | `wb/vergleich_wb.sqlite` |
 
 ## A Regeln
 
@@ -51,10 +54,20 @@
 - Die Datenbank enthält Fakten und Zuordnungen, keine Bewertung. Aussagen zum Vergleich machen die Analysen.
 
 ### 6 Was die Daten hergeben
-- **Landeszuweisungen prüfen:** Besondere Ergänzungszuweisungen nach §§ 9–11 FAG (Jugendhilfe, Schülerbeförderung, Kreisstraßen) buchen Saalekreis und Burgenlandkreis zentral bei den allgemeinen Zuweisungen (Produktgruppe 611), Anhalt-Bitterfeld im jeweiligen Produkt. Steht Konto 411* außerhalb von 611, bleibt der Zuschuss gesperrt.
+- **Landeszuweisungen prüfen:** Besondere Ergänzungszuweisungen nach §§ 9–11 FAG (Jugendhilfe, Schülerbeförderung, Kreisstraßen) buchen Saalekreis und Burgenlandkreis zentral bei den allgemeinen Zuweisungen (Produktgruppe 611), Anhalt-Bitterfeld im jeweiligen Produkt. Steht Konto 411* außerhalb von 611, bleibt der Zuschuss gesperrt. Dasselbe gilt für die Landesmittel zum SGB II (Konten 405200 und 405300): Anhalt-Bitterfeld bucht sie im Produkt 312101, Saalekreis und Burgenlandkreis in 611.
 - **Geeignet:** Zuschuss, Aufwand und Ertrag je Aufgabe, je Einwohner oder je Fall, soweit freigegeben; Begründungen der Kreise aus dem Vorbericht.
 - **Nicht geeignet:** Aussagen, dass ein Kreis eine Pflicht über- oder untererfüllt. Dafür fehlen Fallstruktur und Qualität.
-- **Vorsicht:** Die Kreise verrechnen interne Leistungen und Personal unterschiedlich. Vor einem Vergleich nach interner Leistungsverrechnung (Zeile 25) prüfen, ob beide sie buchen; sonst Zeile 22 ohne Personalaufwand (Zeile 10) verwenden.
+- **Zuschuss nur vor gegen vor Verrechnung:** Verglichen wird Zeile 22 (`ergebnis_vor_ilv`) mit Zeile 22 des Saalekreises, nie Zeile 25. Ob ein Kreis sie hat und wie viel er verrechnet, steht in `gemeinsam/verrechnung.csv`.
+- **Leistungsaufwand als Ersatz:** Fehlt der Zuschuss vor Verrechnung, gilt der Leistungsaufwand: Aufwand ohne Personal (Zeile 17 − Zeile 10), beim Salzlandkreis der im Vorbericht gedruckte Leistungsaufwand. Er wird nur mit derselben Größe des Saalekreises verglichen, nie mit einem Zuschuss.
+- **Personal:** Steht es bei einem Kreis zentral statt im Produkt, bei beiden ohne Zeile 10 vergleichen.
+- **Gebäudekosten:** Auch vor Verrechnung kann ein Kostenblock fehlen, wenn ein Kreis Gebäude zentral bucht (Anhalt-Bitterfeld). Dann bleibt der Wert gesperrt.
+- **ÖPNV und Schülerbeförderung:** nur als Summe vergleichen (24111 und 54711). Schülererlöse stützen den ÖPNV, und jeder Kreis trennt beides anders.
+- **Nicht einfach summieren:** Hat ein Produkt mehrere Gegenstücke, liefert `v_vergleich` es je Gegenstück einmal. Vor jeder Summe jedes Produkt nur einmal zählen.
+- **Unterkunft und Heizung:** Der Leistungsaufwand nach § 22 SGB II hängt nicht von der Organisation des Jobcenters ab und darf verglichen werden, Konten gegen Konten: Saalekreis 546100 + 546110, Burgenlandkreis 546100 + 546110 + 546120, Mansfeld-Südharz 546100, Salzlandkreis Vorbericht S. 49. Der Produktwert bleibt gesperrt, den Zuschuss nur zwischen Optionskommunen vergleichen. Anhalt-Bitterfeld bleibt gesperrt.
+- **Hilfen zur Erziehung:** nur als Gesamtsumme gegen 36331 + 36332 + 36341 + 36342 + 36343, Zeile 22 ohne Zeile 10. Die Kreise teilen die Hilfen verschieden auf. Genehmigte Ausnahmen sind Teilsummen: Wittenberg 363300 gegen 36331 + 36341 + 36343 (Zeile 22 mit Personal, weil es dort nicht getrennt gedruckt ist), Halle nach seiner Tabelle `zuordnung`. Sie nur einzeln gegen dieselbe Teilsumme des Saalekreises stellen, nie neben die Gesamtsummen der anderen Kreise.
+- **Schulen:** gesperrt, solange offen ist, welche Schulkosten im Gebäudemanagement stehen.
+- **Wohngeld:** Städte ab 20.000 Einwohnern bearbeiten es selbst (§ 3 Abs. 3 AllgZustVO-Kom). Bezugsgröße sind deshalb die Einwohner außerhalb dieser Städte, `gemeinsam/wohngeld_zustaendigkeit.csv`. Gesperrt, bis die Zuständigkeit der Städte amtlich belegt ist.
+- **Überblick:** Welche Größen bei mindestens drei Kreisen passen, steht in `VERGLEICHBARKEIT.md`.
 
 | | Beispiel (Zahlen durch Platzhalter ersetzt) |
 |---|---|
@@ -89,6 +102,7 @@ Original-PDFs liegen in `/mnt/project-files/vergleichskreise/<kürzel>/`, bereit
 - **Zeilen:** nach dem landeseinheitlichen Muster, `gemeinsam/positionen.csv`. Zeile 25 ist das Ergebnis nach interner Leistungsverrechnung. Weicht ein Plan ab, auf diese Nummern übertragen.
 - **Konten:** `sachkonto` leer = Musterzeile. Druckt der Plan Konto und Unterkonten, beide erfassen: `unterkonto` leer = Konto, gefüllt = Unterkonto; gerechnet wird mit dem Konto. Ist dasselbe Konto mehrfach gedruckt, alle Zeilen mit `1`, `2` … nummerieren. Druckt der Plan keine Konten, entfallen sie.
 - **Budgets:** `teilhaushalt` nimmt die oberste Gliederung auf, auch Budgets und Fachbereiche. `wert.th_nr` nur füllen, wenn ein Produkt in mehreren Budgets steht.
+- **Nur Eckwerte je Produkt:** Druckt der Plan je Produkt nur Ertrag, Aufwand, Personal und Ergebnis, die Zeilen 9, 17, 10 und 25 füllen. Enthalten Ertrag und Aufwand schon interne Leistungen, bleiben 9 und 17 leer. Zeile 22 bleibt leer, die fehlenden Zeilen kommen in `luecke`. Gegen den Teilhaushalt geprüft werden die Zeilen, die alle seine Produkte haben.
 - **Leistungen** unter dem Produkt: `ebene = 'leistung'`, Zuschuss in Zeile 25.
 - **Änderungslisten und Nachträge:** in `aenderung` eintragen und bei der Fassung `basis_fassung` setzen. `baue_db.py` rechnet neue Ansätze und Summen selbst. Gedruckte neue Werte zusätzlich in `wert` erfassen, sie gehen vor und dienen der Gegenprobe.
 - **Einwohner:** für alle Kreise Stand 31.12.2024 aus dem Statistischen Bericht A I, A II, A III „Bevölkerung der Gemeinden“, 2. Halbjahr 2024 (Fortschreibung auf Basis Zensus 2022), PDF-S. 9. Datei: `/mnt/project-files/vergleichskreise/gemeinsam/6A102_06_2024_A.pdf`. Der Stichtag ist der letzte Jahresstand vor dem Haushaltsjahr, der bei der Planung vorliegen konnte.

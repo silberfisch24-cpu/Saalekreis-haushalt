@@ -1,0 +1,20 @@
+bereich;bezug;art;text;dokument;pdf_seite
+aufsicht;Genehmigungsbescheid;Dokument fehlt;Bescheid des Landesverwaltungsamtes nicht gefunden. Erfasst ist nur die Pressemitteilung 16/2026.;PM;1
+satzung;Bekanntmachung;Dokument fehlt;Unterzeichnete oder bekannt gemachte Satzung nicht gefunden. Das vorliegende Exemplar ist ohne Tagesdatum („xx. Januar 2026“).;SATZ;
+fassung;Nachtrag 2026;Dokument fehlt;Im Ratsinfo ist kein Nachtrag 2026 gefunden worden. Überplanmäßige Bewilligungen 2026, unter anderem für Hilfen zur Erziehung, sind hier nicht enthalten.;;
+wert;Produkte: Zeilen 1 bis 8 und 10 bis 16;nicht im Dokument;Je Produkt druckt der Plan nur Erträge, Aufwendungen und Ergebnis. Aufwandsarten, auch der Personalaufwand, stehen nur je Teilplan.;PUE;1
+wert;Produkte: Finanzplan;noch nicht erfasst;Je Produkt gedruckt sind nur Summen über laufende Verwaltung, Investitionen und Finanzierung zusammen. Sie lassen sich keiner Zeile des Musters zuordnen.;PUE;1
+wert;Produkte: Finanzplanung 2027 bis 2029;nicht im Dokument;Die Produktübersicht druckt 2024 bis 2026, die Jahre 2027 bis 2029 gibt es nur je Teilplan.;PUE;1
+erlaeuterung;Investive Einzelmaßnahmen;noch nicht erfasst;Die Begründungen je Produktkonto (Anlage 1 zum Vorbericht) sind als Seitentext erfasst, nicht je Maßnahme zerlegt.;ANL1;1
+kennzahl;Fallzahlen Hilfen zur Erziehung;nicht im Dokument;Der Plan nennt weder Fälle noch Kostensätze je Hilfeart. Es gibt nur die Kosten je Einwohner von 0 bis 21 Jahren.;TP;122
+kennzahl;Fallzahlen Asyl;nicht im Dokument;Der Plan nennt Kosten je Flüchtling und Monat, aber keine Personenzahl.;TP;136
+kennzahl;Fallzahlen Wohngeld;nicht im Dokument;Der Plan nennt Verwaltungskosten je Fall und die Empfängerdichte, aber keine Fallzahl.;TP;110
+kennzahl;Bedarfsgemeinschaften SGB II;nicht im Dokument;Der Plan nennt Kosten je Fall und die Empfängerdichte, aber keine Zahl der Bedarfsgemeinschaften.;TP;105
+kennzahl;Fahrplankilometer und Fahrgäste ÖPNV;nicht im Dokument;Im Haushaltsplan nicht enthalten.;TP;148
+kennzahl;Beförderte Schüler;nicht im Dokument;Der Plan nennt Kosten je Fahrschüler und Monat, aber keine Schülerzahl.;TP;148
+kennzahl;Wirtschaftspläne und Beteiligungsbericht;noch nicht erfasst;Kennzahlen der Beteiligungen sind nicht aufgenommen.;;
+stelle;Vorübergehende und projektbezogene Stellen;noch nicht erfasst;Die Anlage S. 45 und 46 liegt nur nachrichtlich außerhalb des Stellenplans (Text im Dokument).;ST;45
+stelle;Dienstaufwandsentschädigungen;noch nicht erfasst;Seite enthält Personennamen und wird deshalb nicht erfasst.;ST;47
+textabschnitt;Vorbericht: Gesamtsummen der Erträge und Aufwendungen 2026;nicht im Dokument;Vorbericht und Ergebnisplan drucken verschiedene Summen: Erträge 277.852.700 (Vorbericht S. 18) und 278.272.700 EUR, Aufwendungen 289.075.800 (S. 38) und 289.495.800 EUR. Auch der Zuwachs der Zuwendungen auf S. 20 (16.902.500 EUR) liegt um 420.000 EUR unter der Differenz der gedruckten Summen. Eine Erklärung druckt der Plan nicht. Als Werte sind nur die Zahlen des Ergebnisplans erfasst.;VB;18
+textabschnitt;Vorbericht: Tabelle Abfallentsorgung;nicht im Dokument;Die Zeile „Ordentliches Ergebnis“ (2026: -8.675.600 EUR) passt nicht zu Erträgen und Aufwendungen derselben Tabelle (Differenz 526.500 EUR, gedruckt als Jahresergebnis). Der Text ist unverändert übernommen, die Zeile nicht verwenden.;VB;56
+textabschnitt;Budget präventive Jugendhilfe, Plan 2025;nicht im Dokument;Der Vorbericht druckt 2.334.000 EUR, die Anlage Budgets 2.384.000 EUR. Welche Zahl gilt, ist nicht belegt.;VB;58

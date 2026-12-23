@@ -4,7 +4,7 @@
 
 ## Kernaussage
 
-Die mittelfristige Finanzplanung (HH 2027, Planjahre 2028–2030) bildet die großen Risiken nicht ab. Sie rechnet ab 2028 mit einer Kostenbremse, die es im Ist nie gab, ohne Zinsen für Kassenkredite und ohne Puffer [E][^1]. Das Realszenario schreibt die Trends der Kosten und der Landeszuweisungen fort und rechnet die automatischen Folgen mit. Danach fehlen 2032 statt der geplanten 55 rund 104 Mio. EUR, und das Eigenkapital ist Ende 2029 aufgebraucht, nach Plan Ende 2030 [R][^2]. Führt der Kreistag Schulsozialarbeit, Förderprojekte und die Stützung des Klinikums fort, was heute wahrscheinlicher ist als ihr Ende, sind es rund 112 Mio. EUR. Treten zusätzlich alle erhöhten Risiken ein, rund 166 Mio. EUR [R]. Das größte erhöhte Risiko ist, dass das Land seine Zuweisungen nicht weiter erhöht (rund 21 Mio. EUR 2032).
+Die mittelfristige Finanzplanung (HH 2027, Planjahre 2028–2030) bildet die großen Risiken nicht ab. Sie rechnet ab 2028 mit einer Kostenbremse, die es im Ist nie gab, ohne Zinsen für Kassenkredite und ohne Puffer [E][^1]. Das Realszenario schreibt die Trends der Kosten und der Landeszuweisungen fort und rechnet die automatischen Folgen mit. Danach fehlen 2032 statt der geplanten 55 rund 104 Mio. EUR, und das Eigenkapital ist Ende 2029 aufgebraucht, nach Plan Ende 2030 [R][^2]. Führt der Kreistag Schulsozialarbeit, Förderprojekte und die Stützung des Klinikums fort, was heute wahrscheinlicher ist als ihr Ende, sind es rund 116 Mio. EUR. Treten zusätzlich alle erhöhten Risiken ein, rund 169 Mio. EUR [R]. Das größte erhöhte Risiko ist, dass das Land seine Zuweisungen nicht weiter erhöht (rund 21 Mio. EUR 2032).
 
 ![Im Realszenario fehlen 2032 rund 104 statt 55 Mio. EUR](out/t30_faelle_2032.svg)
 
@@ -71,7 +71,7 @@ Vom Anstieg im Ist-Trend bis 2032 nimmt der Plan nur einen Teil auf: Personal 32
 | **P** | **politische Risiken** | | | | |
 | P1 | Schulsozialarbeit nach Ende ESF+ weiterführen | nein | hoch | 0–3,3 | siehe unten |
 | P2 | Übrige Förderprojekte weiterführen | nein | mittel | 0–1,5 | siehe unten |
-| P3 | Klinikum stützen: Verlustausgleich | nein | hoch | 0–2,1 | siehe unten |
+| P3 | Klinikum stützen: Verlustausgleich | nein | hoch | 0–5,7 | siehe unten |
 | P4 | Neue freiwillige Leistungen | nein | offen | ohne Betrag | siehe unten |
 
 ## Politische Risiken
@@ -82,15 +82,15 @@ Diese Risiken entstehen nur durch einen Beschluss. Das Realszenario unterstellt 
 |---|---|---:|---:|---|
 | P1 | Schulsozialarbeit nach Ende ESF+ weiterführen | 3,6 | −14,6 | Kreistag mit dem Haushalt 2028, spätestens vor dem Schuljahr 2028/29 |
 | P2 | Übrige Förderprojekte weiterführen | 1,7 | −6,6 | Kreistag mit den Haushalten 2028 und 2029, je Projekt vor Förderende |
-| P3 | Klinikum stützen: Verlustausgleich | 2,3 | −11,1 | Kreistag als Gesellschafter, jährlich mit dem Wirtschaftsplan |
+| P3 | Klinikum stützen: Verlustausgleich | 6,3 | −26,3 | Kreistag als Gesellschafter, jährlich mit dem Wirtschaftsplan |
 | P4 | Neue freiwillige Leistungen | ohne Betrag | ohne Betrag | Kreistag mit jedem Haushalt |
-| | **zusammen (P1–P3)** | **7,6** | **−32,2** | |
+| | **zusammen (P1–P3)** | **11,6** | **−47,5** | |
 
 Der Landrat bereitet die Beschlüsse vor und legt sie mit dem Haushaltsentwurf vor; entscheiden muss jeweils der Kreistag [E].
 
 - **P1 Schulsozialarbeit (Wahrscheinlichkeit hoch):** Die ESF+-Förderung von 2,78 Mio. EUR im Jahr endet am 31.07.2028, Schulsozialarbeit I schon am 31.12.2027. Der Plan setzt danach nichts mehr an. Der Kreistag hat Schulsozialarbeit 2022 und 2024 nach Wegfall der Förderung aus eigenen Mitteln weitergeführt; seit 2021 ist sie Aufgabe nach § 13a SGB VIII [F][^12]. Eine Beendigung müsste mit Schulen und Trägern ein Schuljahr vorher geklärt sein [E].
 - **P2 Übrige Förderprojekte (mittel):** Zehn Projekte in Soziales, Jugend und Gesundheit mit 1,27 Mio. EUR Förderanteil, Förderende 2027/2028 oder offen. Ein Teil wird schon verstetigt: Die Psychiatriekoordination erhält 2027 eine Dauerstelle [F][^12].
-- **P3 Klinikum (hoch):** Der Wirtschaftsplan sieht Fehlbeträge von 1,5, 3,2 und 2,1 Mio. EUR für 2026–2028 vor. Der Kreis hat 2025 schon 2,5 Mio. EUR im Nachtrag zugeschossen [F][^11]. Oben ist der Fehlbetrag 2028 jährlich ausgeglichen. Nicht beziffert ist ein Anteil an 31,75 Mio. EUR Investitionen ohne gesicherte Finanzierung; er kann den Betrag deutlich erhöhen [E]. Der mögliche Ausfall des Darlehens steht als E7 bei den erhöhten Risiken.
+- **P3 Klinikum (hoch):** Der Erfolgsplan des Wirtschaftsplans sieht Fehlbeträge von 4,3 Mio. EUR 2027 bis 5,3 Mio. EUR 2031 vor; 2032 sind 5,7 fortgeschrieben [A]. Die frühere Reihe 1,5 / 3,2 / 2,1 (S. 87) ist aus dem Vorjahresplan übernommen und nicht mehr gültig [F][^11]. Der Kreis hat 2025 schon 2,5 Mio. EUR im Nachtrag zugeschossen [F][^11]. Oben ist der Fehlbetrag jedes Jahres voll ausgeglichen; E7 zählt im Fall ungünstig dann nicht zusätzlich. Einzelheiten: Abschnitt K. Nicht beziffert ist ein Anteil an 31,75 Mio. EUR Investitionen ohne gesicherte Finanzierung; er kann den Betrag deutlich erhöhen [E]. Der mögliche Ausfall des Darlehens steht als E7 bei den erhöhten Risiken.
 - **P4 Neue freiwillige Leistungen (offen):** Ohne Betrag. Jede neue oder erweiterte freiwillige Leistung erhöht die Lücke um ihren vollen Betrag, solange keine Deckung beschlossen wird [E].
 
 ## Was das bis 2032 bedeutet
@@ -99,13 +99,13 @@ Der Landrat bereitet die Beschlüsse vor und legt sie mit dem Haushaltsentwurf v
 |---|---:|---:|---:|---:|---:|---|
 | Finanzplanung | 40,5 | 48,0 | 54,6 | 239,0 | −149,3 | 2030 |
 | Realszenario | 60,2 | 76,0 | 104,3 | 401,4 | −311,7 | 2029 |
-| Realszenario + Fortführung | 64,1 | 82,9 | 111,9 | 433,6 | −343,9 | 2029 |
-| ungünstig | 84,2 | 120,4 | 165,8 | 626,9 | −537,2 | 2029 |
+| Realszenario + Fortführung | 66,3 | 85,9 | 115,9 | 448,8 | −359,1 | 2029 |
+| ungünstig | 86,4 | 123,2 | 169,4 | 631,2 | −541,5 | 2029 |
 
 So sind die Fälle gebildet [R][A]:
 - **Realszenario:** Trends der Kosten und Landeszuweisungen fortgeschrieben, Kassenkreditzins 3 %, Unterhaltsvorschuss nach Ist, Bundesmittel statt Kredit (T19 B1-a).
 - **Realszenario + Fortführung:** zusätzlich die politischen Risiken P1–P3.
-- **Ungünstig:** zusätzlich alle erhöhten Risiken E1–E9 voll.
+- **Ungünstig:** zusätzlich alle erhöhten Risiken E1–E9 voll; E7 nicht neben dem vollen Verlustausgleich P3.
 
 Zusätzliche Fehlbeträge werden mit 3 % Kassenkreditzins aufgezinst. Einzeln je Risiko: `out/TABELLEN.md` R7.
 
@@ -115,12 +115,12 @@ Kassenkredit je Fall (Nebenziel „Kassenkredite vermeiden“) [R][^28]:
 |---|---:|---:|---:|
 | Finanzplanung | 85,1 | 184,4 | 1,6 / 3,2 |
 | Realszenario | 158,7 | 344,9 | 2,9 / 5,9 |
-| Realszenario + Fortführung | 176,0 | 377,1 | 3,2 / 6,5 |
-| ungünstig | 270,0 | 570,4 | 4,9 / 9,8 |
+| Realszenario + Fortführung | 183,8 | 392,4 | 3,4 / 6,7 |
+| ungünstig | 267,5 | 574,7 | 4,9 / 9,8 |
 
 In keinem Fall wird der Kassenkredit bis 2032 abgebaut. Höherer Zins trifft nur, wer Kassenkredit hat: Jeder Euro weniger Kassenkredit senkt auch das Zinsrisiko [E].
 
-Bewertung [E]: Schon das Realszenario liegt 2032 rund 50 Mio. EUR über dem Plan. Die Fortführung politischer Leistungen und die erhöhten Risiken kommen mit bis zu rund 62 Mio. EUR im Jahr hinzu, davon rund 21 Mio. EUR allein, wenn das Land nicht weiter erhöht. Eine Planung ohne Risikovariante kann den Konsolidierungsbedarf deshalb nicht zeigen.
+Bewertung [E]: Schon das Realszenario liegt 2032 rund 50 Mio. EUR über dem Plan. Die Fortführung politischer Leistungen und die erhöhten Risiken kommen mit bis zu rund 65 Mio. EUR im Jahr hinzu, davon rund 21 Mio. EUR allein, wenn das Land nicht weiter erhöht. Eine Planung ohne Risikovariante kann den Konsolidierungsbedarf deshalb nicht zeigen.
 
 ## Risiken ohne eigenen Betrag
 
@@ -162,8 +162,8 @@ Die Förderprojekte stecken nicht im Trend und zählen als politische Risiken P1
 
 Für die Gesamtanalyse [E]:
 1. Die Werterhaltung aus Teil V ist ab 2029 kein Zuschlag auf die Lücke, sondern ein benannter Teil der übrigen Bereiche (Gegenprobe oben). Nur 2028 bleiben bis 4,4 Mio. EUR zusätzlich. In der Abschlussrechnung gehört sie deshalb als benannter Teil in den Balken der übrigen Bereiche, nicht als eigener Balken obendrauf.
-2. Über die Lücke des Realszenarios gehört ein Risikoband: Fortführung politischer Leistungen rund 8 Mio. EUR, dazu erhöhte Risiken bis rund 54 Mio. EUR im Jahr, davon rund 21 Mio. EUR für Landeszuweisungen, die nicht weiter steigen. Für das Eigenkapital bedeutet das ein Band statt einer Linie.
-3. Neu und bisher nirgends behandelt ist das Klinikum (Beteiligungen, E-13). Mit Stützung und Darlehen ist es zusammen mit der Schulsozialarbeit das größte politische Risiko. Das größte erhöhte Risiko sind die Landeszuweisungen (E9).
+2. Über die Lücke des Realszenarios gehört ein Risikoband: Fortführung politischer Leistungen rund 12 Mio. EUR, dazu erhöhte Risiken bis rund 54 Mio. EUR im Jahr, davon rund 21 Mio. EUR für Landeszuweisungen, die nicht weiter steigen. Für das Eigenkapital bedeutet das ein Band statt einer Linie.
+3. Neu und bisher nirgends behandelt ist das Klinikum (Beteiligungen, E-13). Mit dem Verlustausgleich ist es das größte politische Risiko, vor der Schulsozialarbeit. Das größte erhöhte Risiko sind die Landeszuweisungen (E9).
 
 Für die Haushaltsplanung 2028 [E]:
 - eine Risikovariante nach Ist-Trend
@@ -191,7 +191,7 @@ Für die Haushaltsplanung 2028 [E]:
 [^8]: HH2027_T1 S. 64; Zuschussbedarf Produkte 313xx S. 577–593; C-05.
 [^9]: T19 S2/S3 Szenario b; T7 Abschnitt 5; C-02, C-03.
 [^10]: HH2027_T1 S. 27, 765 (Konto 411101); C-03.
-[^11]: HH2027_T2WP S. 79, 80, 87; HH2027_T1 S. 19, 301.
+[^11]: HH2027_T2WP S. 79, 80, 82–83 (Erfolgsplan; S. 87 veraltet); HH2027_T1 S. 19, 121, 301, 766; Abschnitt K (K-00, AH-K).
 [^12]: Projektliste geförderter Projekte (HH2027_T1 S. 65–68, 79–86, 95–96, 278–279), Anhang AH-V mit Kreistagsbeschlüssen 07/2022 und 05/2024; Förderende ab Monat danach, „offen“ ab 2029 [A].
 [^13]: § 99 Abs. 3 KVG LSA; T24 (Kreisumlage, Neunjahrestest), Einleitung 3-02 mit Anhang AH-02.
 [^14]: HH2027_T1 S. 122; Antwort des Amts für Finanzwesen vom 07.12.2026; C-09.
@@ -207,5 +207,5 @@ Für die Haushaltsplanung 2028 [E]:
 [^24]: T30 `out/TABELLEN.md` R7 (je Risiko oben, mit 3 % aufgezinst); Entscheidungstermine nach Förderende laut Projektliste T26 und Wirtschaftsplan Klinikum (HH2027_T2WP S. 79–80).
 [^25]: T19 `out/TABELLEN.md` S4c; HH2027_T1 S. 765 (Konten 411101, 411104–411106, 413101); Ist 2018–2024: HH2020_HP S. 690, HH2021_E S. 709, HH2022_E S. 707, HH2023_HP S. 727, HH2024_HP S. 767, HH2025_T1 S. 773, HH2026_T1 S. 769; Leuna-Modell T19 (PR #377).
 [^26]: T19 `out/TABELLEN.md` S4d; HH2027_T1 S. 121–124 (Finanzplan Z. 23, 25, Investitionskredite); Teil V V-06 (T31).
-[^27]: Teil V V-06, Abschnitt 4 (T31); HH2027_T1 S. 447; Standortentscheidung: Auskunft aus dem Kreistag im Dezember 2026, eine Niederschrift lag noch nicht vor.
+[^27]: Anhang V, Abschnitt V-06 (T31); HH2027_T1 S. 447; Standortentscheidung: Auskunft aus dem Kreistag im Dezember 2026, eine Niederschrift lag noch nicht vor.
 [^28]: T30 `out/TABELLEN.md` R8; Plan und Realszenario aus T19 `out/KASSENKREDIT_VORAB.md` (B-04); Fortführung und ungünstig: Realszenario plus die zusätzlichen Fehlbeträge samt Zins.

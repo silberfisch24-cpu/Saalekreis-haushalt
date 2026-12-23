@@ -35,12 +35,17 @@ C-05,C,,,Asyl Erstattung über Pauschale,kurz,C,G3 1.2; G3 1.3; G1 T12 2 (Fakten
 C-06,C,,,Kostenrisiko Jugendhilfe in der Finanzplanung,voll,C,G3 4.2 (Jugendhilfe); G3 4.3; G1 T3 2 (FP 2028–2030); G3 9 Nr. 3; G6 2.4,,,,,,,GG1; L1; L3,Entwurf,original,2,C_risiken_szenarien/C-06_jugendhilfe_kostenrisiko.md
 C-10,C,,,Korrigierte Planung und Lücke bis 2032,voll,C,G6 2.9 (T19); T19-Bericht; ROH 1,,,,,,,GG1; K1,Entwurf,original,2,C_risiken_szenarien/C-10_korrigierte_planung.md
 C-11,C,,,Ausgleichspfad und Best Case,voll,C,G6 2.9 (T19); G6 4 Nr. 2; ROH 29,,,,,,,GG3; GG4; K1; K5,Entwurf,original,2,C_risiken_szenarien/C-11_ausgleichspfad_best_case.md
+C-RIS,C,,,Risiken der Finanzplanung bis 2032,,,,,,,,,,,vorläufig abgeschlossen,,0,C_risiken_szenarien/C-RIS_1_ueberblick.md
+C-RIS-2,C,,,Reicht die Finanzplanung?,,,,,,,,,,,vorläufig abgeschlossen,,0,C_risiken_szenarien/C-RIS_2_realszenario.md
+C-RIS-3,C,,,Risiken im Überblick,,,,,,,,,,,vorläufig abgeschlossen,,0,C_risiken_szenarien/C-RIS_3_risiken.md
+C-RIS-4,C,,,Was das bis 2032 bedeutet,,,,,,,,,,,vorläufig abgeschlossen,,0,C_risiken_szenarien/C-RIS_4_bedeutung.md
 C-09,C,10,,Kredite Zinsen Verpflichtungsermächtigungen,voll,C,G1 T10 V1 V3; G3 4.2 (Mittelfristige Themen); G6 2.2; G1 T10 3; ROH 12,,,,,,,GG2; GG3,Entwurf,original,2,C_risiken_szenarien/C-09_kredite_zinsen_ve.md
 V-01,V,,,Feste Folgelast aus Investitionen,voll,V,T26 (Netto-Abschreibung HH2027_T1 S. 37; Zinsen S. 121),,,,,,,,vorläufig abgeschlossen,original,0,V_vermoegen/V-01_feste_folgelast.md
 V-02,V,,,Was der Plan nicht enthält,voll,V,T26 (Anlage 2 Werterhaltung; Förderenden),,,,,,,,vorläufig abgeschlossen,original,2,V_vermoegen/V-02_nicht_im_plan.md
 V-03,V,,,Mittelabfluss und gebundenes Geld,voll,V,G3 2.2 (A4); G3 4.2 (KV-Antwort 4); G3 9 Nr. 6; G4 T2 3; G6 2.2; ROH 12; ROH Zusatz 3,,,,,,,GG1; K5,vorläufig abgeschlossen,original,2,V_vermoegen/V-03_mittelabfluss_gebundenes_geld.md
 V-04,V,,,Sondervermögen Infrastruktur,kurz,V,G1 T10 V2; G2 5.2 (LuKIFG); G3 4.2 (Luppe-Brücke); G6 2.2; ROH 12,,,,,,,GG3,vorläufig abgeschlossen,original,1,V_vermoegen/V-04_sondervermoegen.md
 V-05,V,,,Förderquote und Pflichtangaben für Investitionen,voll,V,T26 (HH2027_T1 S. 35; § 11 Abs. 2 KomHVO LSA),,,,,,,,vorläufig abgeschlossen,original,1,V_vermoegen/V-05_foerderquote_pflichtangaben.md
+K-01,K,,,Was auf den Kreis zukommen kann,,,,,,,,,,,vorläufig abgeschlossen,,0,K_klinikum/K-01_spanne_und_entscheidungen.md
 D01-REST,D,01,,Kleinere Produkte TH 01,Sammelzeile,D01-03,G2 1.2 (11114 freiwillig),,,,,,,,geplant,,0,
 D01-11111,D,01,11111,Verwaltungssteuerung und Kreistag,voll,D01-03,G2 1.1 (E-012 Querschnitt),,,,,,,,geplant,,0,
 D01-11112,D,01,11112,Beschäftigtenvertretung,kurz,D01-03,"DB (Zeile 25 ≥ 0,25 Mio.)",,,,,,,,geplant,,0,
@@ -110,26 +115,28 @@ D05-57111,D,05,57111,Wirtschaftsförderung,kurz,D05,G1 T4 2 (Besetzung); G2 1.3 
 D05-57511,D,05,57511,Tourismus,kurz,D05,G2 1.2 (Anstieg); G1 T13 2 (Reserve-Gruppe),freiwillig,0.59,0,0.08,2028,2032,GG3,vorläufig abgeschlossen,,0,D_einzelanalysen/TH05/57511_tourismus.md
 D06-REST,D,06,,Kleinere Produkte TH 06,Sammelzeile,D06,G1 T12 2 (31341 AGH AsylbLG); G2 5.2 (A-1); G3 1.2 (Asyl 31311 31321),,,,,,,,geplant,,0,
 D06-12281,D,06,12281,Aufenthalt von Ausländern,voll,D06,"DB (Zeile 25 ≥ 0,25 Mio.)",,,,,,,,geplant,,0,
-D06-31111,D,06,31111,Hilfe zum Lebensunterhalt,voll,D06,G1 T13 2 (Reserve Hilfe zum Lebensunterhalt),,,,,,,,geplant,,0,
+D06-31111,D,06,31111,Hilfe zum Lebensunterhalt,voll,D06,G1 T13 2 (Reserve Hilfe zum Lebensunterhalt),,,,,,,,im Sonderkapitel D06-SOZ,,0,D_einzelanalysen/TH06/D06-SOZ_1_ueberblick.md
 D06-31121,D,06,31121,Hilfe zur Pflege,kurz,D06,G2 5.2 (A-4 Heranziehung); G2 1.3,,,,,,,,geplant,,0,
-D06-31141,D,06,31141,Hilfe zur Gesundheit,voll,D06,G3 5.2 (Krankenhilfe Nachtrag; Zuordnung prüfen),,,,,,,,geplant,,0,
+D06-31141,D,06,31141,Hilfe zur Gesundheit,voll,D06,G3 5.2 (Krankenhilfe Nachtrag; Zuordnung prüfen),,,,,,,,im Sonderkapitel D06-SOZ,,0,D_einzelanalysen/TH06/D06-SOZ_1_ueberblick.md
 D06-31151,D,06,31151,Hilfe in besonderen sozialen Schwierigkeiten,kurz,D06,"DB (Zeile 25 ≥ 0,25 Mio.)",,,,,,,,geplant,,0,
 D06-31161,D,06,31161,Grundsicherung im Alter,voll,D06,G1 T12 2 (Konto 448100),,,,,,,,geplant,,0,
-D06-31211,D,06,31211,Kosten der Unterkunft (KdU),voll,D06,G1 T13 2 (KdU); G2 1.2 (verbundene Unternehmen); G2 6 Nr. 7; G2 1.2 (Wer zahlt mit),,,,,,,,geplant,,0,
+D06-31211,D,06,31211,Kosten der Unterkunft (KdU),voll,D06,G1 T13 2 (KdU); G2 1.2 (verbundene Unternehmen); G2 6 Nr. 7; G2 1.2 (Wer zahlt mit),,,,,,,,im Sonderkapitel D06-SOZ,,0,D_einzelanalysen/TH06/D06-SOZ_1_ueberblick.md
+D06-SOZ,D,06,31211; 31111; 31141; 31411; 34611; 31311; 31321; 31322; 31331; 31341; 31342; 31351,Soziales – von der Unterkunft bis zur Krankenhilfe,Sonderkapitel,,,Pflicht mit Spielraum,,,,,,,Entwurf,,0,D_einzelanalysen/TH06/D06-SOZ_1_ueberblick.md
 D06-31231,D,06,31231,Einmalige Leistungen SGB II,kurz,D06,"DB (Zeile 25 ≥ 0,25 Mio.)",,,,,,,,geplant,,0,
-D06-31331,D,06,31331,"AsylbLG Krankheit, Schwangerschaft, Geburt",voll,D06,G1 T13 2 (Unterdeckung AsylbLG Krankheit),,,,,,,,geplant,,0,
-D06-31351,D,06,31351,Sonstige Leistungen AsylbLG,kurz,D06,"DB (Zeile 25 ≥ 0,25 Mio.)",,,,,,,,geplant,,0,
-D06-31411,D,06,31411,Eingliederungshilfe SGB IX,voll,D06,G2 5.2 (A-5 Heranziehung); G2 1.3,,,,,,,,geplant,,0,
+D06-31331,D,06,31331,"AsylbLG Krankheit, Schwangerschaft, Geburt",voll,D06,G1 T13 2 (Unterdeckung AsylbLG Krankheit),,,,,,,,im Sonderkapitel D06-SOZ,,0,D_einzelanalysen/TH06/D06-SOZ_1_ueberblick.md
+D06-31351,D,06,31351,Sonstige Leistungen AsylbLG,kurz,D06,"DB (Zeile 25 ≥ 0,25 Mio.)",,,,,,,,im Sonderkapitel D06-SOZ,,0,D_einzelanalysen/TH06/D06-SOZ_1_ueberblick.md
+D06-31411,D,06,31411,Eingliederungshilfe SGB IX,voll,D06,G2 5.2 (A-5 Heranziehung); G2 1.3,,,,,,,,im Sonderkapitel D06-SOZ,,0,D_einzelanalysen/TH06/D06-SOZ_1_ueberblick.md
 D06-33111,D,06,33111,Förderung der Wohlfahrtspflege,kurz,D06,"DB (Zeile 25 ≥ 0,25 Mio.)",,,,,,,,geplant,,0,
 D06-34311,D,06,34311,Betreuungsleistungen,kurz,D06,"DB (Zeile 25 ≥ 0,25 Mio.)",,,,,,,,geplant,,0,
 D06-34511,D,06,34511,Bildung und Teilhabe (BKGG),kurz,D06,G1 T12 2 (Wirkungskreis BuT),,,,,,,,geplant,,0,
-D06-34611,D,06,34611,Wohngeld,voll,D06,G4 T2 3 (Stellen Wohngeld); G5 1.2 (Beschriftung),,,,,,,,geplant,,0,
+D06-34611,D,06,34611,Wohngeld,voll,D06,G4 T2 3 (Stellen Wohngeld); G5 1.2 (Beschriftung),,,,,,,,im Sonderkapitel D06-SOZ,,0,D_einzelanalysen/TH06/D06-SOZ_1_ueberblick.md
 D06-35171,D,06,35171,Schuldnerberatung,kurz,D06,"DB (Zeile 25 ≥ 0,25 Mio.)",,,,,,,,geplant,,0,
 D06-35172,D,06,35172,Stabsstelle Soziale Steuerung,kurz,D06,"DB (Zeile 25 ≥ 0,25 Mio.)",,,,,,,,geplant,,0,
 D06-54711,D,06,54711,ÖPNV (mit Linie 5),voll,D06,G2 3 (Linie 5); G2 1.2; G2 6 Nr. 2; G3 1.2 (ÖPNVG § 9); G4 T0 3 (P-08); G6 2.7; ROH 17,,,,,,,,geplant,,0,
 D07-REST,D,07,,Kleinere Produkte TH 07,Sammelzeile,D07,G1 T3 2 (36332 UMA Kennzahl); G1 T12 2 (36332 Wirkungskreis); G1 T3 2 (36363 Personal),,,,,,,,geplant,,0,
 D07-34111,D,07,34111,Unterhaltsvorschuss,voll,D07,G1 T3 2 (UVG 30/70); G1 T3 3; G1 T3 5; G6 2.4; ROH Zusatz 6,,,,,,,,geplant,,0,
-D07-36111,D,07,36111,Kindertagesbetreuung (Kita),voll,D07,G1 T3 2 (KiFöG); G2 3.2 (Kita-Transfers offen); G2 1.2; G1 T13 2; G5 1.2 (Kita S. 628/76),,,,,,,,geplant,,0,
+D07-36111,D,07,36111,Kindertagesbetreuung (Kita),voll,D07,G1 T3 2 (KiFöG); G2 3.2 (Kita-Transfers offen); G2 1.2; G1 T13 2; G5 1.2 (Kita S. 628/76),,,,,,,,im Sonderkapitel D07-KITA,,0,D_einzelanalysen/TH07/D07-KITA_1_ueberblick.md
+D07-KITA,D,07,36111,Kindertagesbetreuung,Sonderkapitel,,,echte Pflicht,,,,,,,Entwurf,,0,D_einzelanalysen/TH07/D07-KITA_1_ueberblick.md
 D07-36251,D,07,36251,Sonstige Jugendarbeit,kurz,D07,G1 T3 2 (§ 31 KJHG-LSA Eigenanteil); G2 5.2,,,,,,,,geplant,,0,
 D07-36311,D,07,36311,Jugendsozialarbeit und Jugendschutz,voll,D07,G2 5.2 (A-2 § 13a SGB VIII); G2 3.2 (Schulsozialarbeit offen),,,,,,,,geplant,,0,
 D07-36321,D,07,36321,Weitere Hilfen (u. a. § 19),voll,D07,G1 T3 3 (§ 19 fehlt im Atlas); G1 T13 2 (Reserve-Gruppe),,,,,,,,geplant,,0,

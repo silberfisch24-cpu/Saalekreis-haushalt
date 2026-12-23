@@ -16,6 +16,7 @@ Die Finanzplanung enthält den Substanzerhalt für Gebäude, Kreisstraßen und E
 
 - Für Gebäude gab der Kreis bis 2023 jährlich 2,4 bis 3,4 Mio. EUR aus, 2024 8,6 und 2025 10,4 Mio. EUR. Geplant sind 12,3 Mio. EUR für 2027, danach 6,6, 3,9 und 5,3 Mio. EUR; die Zahl der Einzelmaßnahmen sinkt von 35 auf 10 [R][^q1]. Die Kreisstraßen erhielten 2025 10,2 Mio. EUR Unterhalt, geplant sind 4,2 bis 5,8 Mio. EUR [R][^q2].
 - Bewertung: Ab 2028 laufen Maßnahmen aus, ohne dass neue nachrücken. Das spricht für noch nicht geplanten Bedarf, nicht für eine bewusste Kürzung [E].
+- Einschränkung: Teil D setzt für einzeln benannte Bauvorhaben an Schulen und Verwaltungsgebäuden ab 2028 einen festen Rahmen nach dem Durchschnitt 2020 bis 2024 statt des Trends an (Schulen: D04-SCHULEN). Mit dieser Maßnahme ist ein höherer Bedarf an diesen Gebäuden nicht mehr über den Trend abgedeckt [A].
 
 | Was im Plan fehlt | Produkte | Größe ab 2028 [E] (die ersten drei Zeilen ab 2029 im Trend des Realszenarios enthalten) |
 |---|---|---|

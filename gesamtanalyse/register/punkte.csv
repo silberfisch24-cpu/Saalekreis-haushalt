@@ -138,21 +138,22 @@ D06-35172,D,06,35172,Stabsstelle Soziale Steuerung,kurz,D06,"DB (Zeile 25 ≥ 0,
 D06-54711,D,06,54711,ÖPNV (mit Linie 5),voll,D06,G2 3 (Linie 5); G2 1.2; G2 6 Nr. 2; G3 1.2 (ÖPNVG § 9); G4 T0 3 (P-08); G6 2.7; ROH 17,,,,,,,,im Sonderkapitel D06-OEPNV,,0,D_einzelanalysen/TH06/D06-OEPNV_1_ueberblick.md
 D06-OEPNV,D,06,54711; 24111,ÖPNV und Schülerbeförderung,Sonderkapitel,,,Pflicht mit Spielraum,,,,,,,Entwurf,,0,D_einzelanalysen/TH06/D06-OEPNV_1_ueberblick.md
 D07-REST,D,07,,Kleinere Produkte TH 07,Sammelzeile,D07,G1 T3 2 (36332 UMA Kennzahl); G1 T12 2 (36332 Wirkungskreis); G1 T3 2 (36363 Personal),,,,,,,,geplant,,0,
-D07-34111,D,07,34111,Unterhaltsvorschuss,voll,D07,G1 T3 2 (UVG 30/70); G1 T3 3; G1 T3 5; G6 2.4; ROH Zusatz 6,,,,,,,,geplant,,0,
+D07-34111,D,07,34111,Unterhaltsvorschuss,voll,D07,G1 T3 2 (UVG 30/70); G1 T3 3; G1 T3 5; G6 2.4; ROH Zusatz 6,,,,,,,,im Sonderkapitel D07-UEJ,,0,D_einzelanalysen/TH07/D07-UEJ_1_ueberblick.md
+D07-UEJ,D,07,34111; 36231; 36251; 36311; 36321; 36332; 36342; 36351; 36352; 36353; 36354; 36363; 36371,Übrige Jugendleistungen,Sonderkapitel,,,Pflicht mit Spielraum,,,,,,,Entwurf,,0,D_einzelanalysen/TH07/D07-UEJ_1_ueberblick.md
 D07-36111,D,07,36111,Kindertagesbetreuung (Kita),voll,D07,G1 T3 2 (KiFöG); G2 3.2 (Kita-Transfers offen); G2 1.2; G1 T13 2; G5 1.2 (Kita S. 628/76),,,,,,,,im Sonderkapitel D07-KITA,,0,D_einzelanalysen/TH07/D07-KITA_1_ueberblick.md
 D07-KITA,D,07,36111,Kindertagesbetreuung,Sonderkapitel,,,echte Pflicht,,,,,,,Entwurf,,0,D_einzelanalysen/TH07/D07-KITA_1_ueberblick.md
-D07-36251,D,07,36251,Sonstige Jugendarbeit,kurz,D07,G1 T3 2 (§ 31 KJHG-LSA Eigenanteil); G2 5.2,,,,,,,,geplant,,0,
-D07-36311,D,07,36311,Jugendsozialarbeit und Jugendschutz,voll,D07,G2 5.2 (A-2 § 13a SGB VIII); G2 3.2 (Schulsozialarbeit offen),,,,,,,,geplant,,0,
-D07-36321,D,07,36321,Weitere Hilfen (u. a. § 19),voll,D07,G1 T3 3 (§ 19 fehlt im Atlas); G1 T13 2 (Reserve-Gruppe),,,,,,,,geplant,,0,
+D07-36251,D,07,36251,Sonstige Jugendarbeit,kurz,D07,G1 T3 2 (§ 31 KJHG-LSA Eigenanteil); G2 5.2,,,,,,,,im Sonderkapitel D07-UEJ,,0,D_einzelanalysen/TH07/D07-UEJ_1_ueberblick.md
+D07-36311,D,07,36311,Jugendsozialarbeit und Jugendschutz,voll,D07,G2 5.2 (A-2 § 13a SGB VIII); G2 3.2 (Schulsozialarbeit offen),,,,,,,,im Sonderkapitel D07-UEJ,,0,D_einzelanalysen/TH07/D07-UEJ_1_ueberblick.md
+D07-36321,D,07,36321,Weitere Hilfen (u. a. § 19),voll,D07,G1 T3 3 (§ 19 fehlt im Atlas); G1 T13 2 (Reserve-Gruppe),,,,,,,,im Sonderkapitel D07-UEJ,,0,D_einzelanalysen/TH07/D07-UEJ_1_ueberblick.md
 D07-36331,D,07,36331,Hilfen zur Erziehung,voll,D07,G1 T3 2; G1 T3 3; G1 T13 2; G3 4.2 (Jugendhilfe); G6 2.4; G4 T1 3 (Halle ORBIT); ROH 13,,,,,,,,im Sonderkapitel D07-HZE,,0,D_einzelanalysen/TH07/D07-HZE_1_ueberblick.md
 D07-HZE,D,07,36331; 36343; 36341,"Hilfen zur Erziehung, Eingliederungshilfe und junge Volljährige",Sonderkapitel,,,Pflicht mit Spielraum,,,,,,,Entwurf,,0,D_einzelanalysen/TH07/D07-HZE_1_ueberblick.md
 D07-36341,D,07,36341,Junge Volljährige,voll,D07,G1 T3 2 (Inobhutnahme Dauer); G1 T3 3,,,,,,,,im Sonderkapitel D07-HZE,,0,D_einzelanalysen/TH07/D07-HZE_1_ueberblick.md
-D07-36342,D,07,36342,Inobhutnahme,voll,D07,G3 1.2 (Inobhutnahmen Ist gegen Plan); G1 T3 3,,,,,,,,geplant,,0,
+D07-36342,D,07,36342,Inobhutnahme,voll,D07,G3 1.2 (Inobhutnahmen Ist gegen Plan); G1 T3 3,,,,,,,,im Sonderkapitel D07-UEJ,,0,D_einzelanalysen/TH07/D07-UEJ_1_ueberblick.md
 D07-36343,D,07,36343,Eingliederungshilfe seelisch behinderte Kinder,voll,D07,G1 T3 2 (EGH ambulant); G1 T13 2; G3 4.2,,,,,,,,im Sonderkapitel D07-HZE,,0,D_einzelanalysen/TH07/D07-HZE_1_ueberblick.md
-D07-36351,D,07,36351,Beistandschaft,kurz,D07,"DB (Zeile 25 ≥ 0,25 Mio.)",,,,,,,,geplant,,0,
-D07-36353,D,07,36353,Jugendgerichtshilfen,kurz,D07,"DB (Zeile 25 ≥ 0,25 Mio.)",,,,,,,,geplant,,0,
-D07-36354,D,07,36354,"Amtspflegschaft, Amtsvormundschaft",kurz,D07,"DB (Zeile 25 ≥ 0,25 Mio.)",,,,,,,,geplant,,0,
-D07-36371,D,07,36371,Bundeselterngeld,kurz,D07,"DB (Zeile 25 ≥ 0,25 Mio.)",,,,,,,,geplant,,0,
+D07-36351,D,07,36351,Beistandschaft,kurz,D07,"DB (Zeile 25 ≥ 0,25 Mio.)",,,,,,,,im Sonderkapitel D07-UEJ,,0,D_einzelanalysen/TH07/D07-UEJ_1_ueberblick.md
+D07-36353,D,07,36353,Jugendgerichtshilfen,kurz,D07,"DB (Zeile 25 ≥ 0,25 Mio.)",,,,,,,,im Sonderkapitel D07-UEJ,,0,D_einzelanalysen/TH07/D07-UEJ_1_ueberblick.md
+D07-36354,D,07,36354,"Amtspflegschaft, Amtsvormundschaft",kurz,D07,"DB (Zeile 25 ≥ 0,25 Mio.)",,,,,,,,im Sonderkapitel D07-UEJ,,0,D_einzelanalysen/TH07/D07-UEJ_1_ueberblick.md
+D07-36371,D,07,36371,Bundeselterngeld,kurz,D07,"DB (Zeile 25 ≥ 0,25 Mio.)",,,,,,,,im Sonderkapitel D07-UEJ,,0,D_einzelanalysen/TH07/D07-UEJ_1_ueberblick.md
 D08-REST,D,08,,Kleinere Produkte TH 08,Sammelzeile,D08-09,"DB (Zeile 25 < 0,25 Mio.)",,,,,,,,geplant,,0,
 D08-12231,D,08,12231,Lebensmittelüberwachung,voll,D08-09,ROH 19,,,,,,,,geplant,,0,
 D08-12241,D,08,12241,Tierseuchenbekämpfung und Tierschutz,voll,D08-09,ROH 19,,,,,,,,geplant,,0,

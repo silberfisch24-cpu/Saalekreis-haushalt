@@ -57,7 +57,13 @@
 - **Landeszuweisungen prüfen:** Besondere Ergänzungszuweisungen nach §§ 9–11 FAG (Jugendhilfe, Schülerbeförderung, Kreisstraßen) buchen Saalekreis und Burgenlandkreis zentral bei den allgemeinen Zuweisungen (Produktgruppe 611), Anhalt-Bitterfeld im jeweiligen Produkt. Steht Konto 411* außerhalb von 611, bleibt der Zuschuss gesperrt.
 - **Geeignet:** Zuschuss, Aufwand und Ertrag je Aufgabe, je Einwohner oder je Fall, soweit freigegeben; Begründungen der Kreise aus dem Vorbericht.
 - **Nicht geeignet:** Aussagen, dass ein Kreis eine Pflicht über- oder untererfüllt. Dafür fehlen Fallstruktur und Qualität.
-- **Vorsicht:** Die Kreise verrechnen interne Leistungen und Personal unterschiedlich. Vor einem Vergleich nach interner Leistungsverrechnung (Zeile 25) prüfen, ob beide sie buchen; sonst Zeile 22 ohne Personalaufwand (Zeile 10) verwenden.
+- **Zuschuss nur vor gegen vor Verrechnung:** Verglichen wird Zeile 22 (`ergebnis_vor_ilv`) mit Zeile 22 des Saalekreises, nie Zeile 25. Ob ein Kreis sie hat und wie viel er verrechnet, steht in `gemeinsam/verrechnung.csv`.
+- **Leistungsaufwand als Ersatz:** Fehlt der Zuschuss vor Verrechnung, gilt der Leistungsaufwand: Aufwand ohne Personal (Zeile 17 − Zeile 10), beim Salzlandkreis der im Vorbericht gedruckte Leistungsaufwand. Er wird nur mit derselben Größe des Saalekreises verglichen, nie mit einem Zuschuss.
+- **Personal:** Steht es bei einem Kreis zentral statt im Produkt, bei beiden ohne Zeile 10 vergleichen.
+- **Gebäudekosten:** Auch vor Verrechnung kann ein Kostenblock fehlen, wenn ein Kreis Gebäude zentral bucht (Anhalt-Bitterfeld). Dann bleibt der Wert gesperrt.
+- **Unterkunft und Heizung:** Zuschüsse nur zwischen Optionskommunen vergleichen, sonst nur den Leistungsaufwand.
+- **Wohngeld:** Städte ab 20.000 Einwohnern bearbeiten es selbst (§ 3 Abs. 3 AllgZustVO-Kom). Bezugsgröße sind deshalb die Einwohner außerhalb dieser Städte, `gemeinsam/wohngeld_zustaendigkeit.csv`. Bis zur Freigabe durch P gesperrt.
+- **Überblick:** Welche Größen bei mindestens drei Kreisen passen, steht in `VERGLEICHBARKEIT.md`.
 
 | | Beispiel (Zahlen durch Platzhalter ersetzt) |
 |---|---|

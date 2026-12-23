@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 208" width="760" height="208" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12" role="img" aria-labelledby="t d">
+<title id="t">Der Rückgriff ist nicht eingebrochen, nur seine Buchung</title>
+<desc id="d">Links: gebuchte Erträge aus dem Rückgriff und tatsächlicher Eingang (aus der Abführung an das Land abgeleitet), Mio. EUR; rechts: Rückholquote laut Haushaltsplan, Prozent, Plan 2026–2027</desc>
+<rect width="760" height="208" fill="#ffffff"/>
+<text x="20.0" y="18.0" font-size="13" fill="#17211f" text-anchor="start" font-weight="600">Rückgriff im Jahr</text>
+<line x1="60.0" y1="150.0" x2="320.0" y2="150.0" stroke="#5b6b67" stroke-width="1"/>
+<text x="52.0" y="154.0" font-size="11" fill="#5b6b67" text-anchor="end">0</text>
+<line x1="60.0" y1="125.0" x2="320.0" y2="125.0" stroke="#d5dedb" stroke-width="1"/>
+<text x="52.0" y="129.0" font-size="11" fill="#5b6b67" text-anchor="end">1</text>
+<line x1="60.0" y1="100.0" x2="320.0" y2="100.0" stroke="#d5dedb" stroke-width="1"/>
+<text x="52.0" y="104.0" font-size="11" fill="#5b6b67" text-anchor="end">2</text>
+<line x1="60.0" y1="75.0" x2="320.0" y2="75.0" stroke="#d5dedb" stroke-width="1"/>
+<text x="52.0" y="79.0" font-size="11" fill="#5b6b67" text-anchor="end">3</text>
+<line x1="60.0" y1="50.0" x2="320.0" y2="50.0" stroke="#d5dedb" stroke-width="1"/>
+<text x="52.0" y="54.0" font-size="11" fill="#5b6b67" text-anchor="end">4</text>
+<text x="52.0" y="38.0" font-size="11" fill="#5b6b67" text-anchor="end">Mio. EUR</text>
+<text x="60.0" y="168.0" font-size="11.5" fill="#17211f" text-anchor="middle">2020</text>
+<text x="112.0" y="168.0" font-size="11.5" fill="#17211f" text-anchor="middle">2021</text>
+<text x="164.0" y="168.0" font-size="11.5" fill="#17211f" text-anchor="middle">2022</text>
+<text x="216.0" y="168.0" font-size="11.5" fill="#17211f" text-anchor="middle">2023</text>
+<text x="268.0" y="168.0" font-size="11.5" fill="#17211f" text-anchor="middle">2024</text>
+<text x="320.0" y="168.0" font-size="11.5" fill="#17211f" text-anchor="middle">2025</text>
+<polyline points="60.0,95.5 112.0,101.0 164.0,52.2 216.0,66.8 268.0,113.9 320.0,127.0" fill="none" stroke="#6e7b77" stroke-width="2.5"/>
+<circle cx="60.0" cy="95.5" r="3" fill="#6e7b77"/>
+<circle cx="112.0" cy="101.0" r="3" fill="#6e7b77"/>
+<circle cx="164.0" cy="52.2" r="3" fill="#6e7b77"/>
+<circle cx="216.0" cy="66.8" r="3" fill="#6e7b77"/>
+<circle cx="268.0" cy="113.9" r="3" fill="#6e7b77"/>
+<circle cx="320.0" cy="127.0" r="3" fill="#6e7b77"/>
+<polyline points="60.0,131.9 112.0,128.9 164.0,129.2 216.0,125.9 268.0,124.6 320.0,123.9" fill="none" stroke="#0072b2" stroke-width="2.5"/>
+<circle cx="60.0" cy="131.9" r="3" fill="#0072b2"/>
+<circle cx="112.0" cy="128.9" r="3" fill="#0072b2"/>
+<circle cx="164.0" cy="129.2" r="3" fill="#0072b2"/>
+<circle cx="216.0" cy="125.9" r="3" fill="#0072b2"/>
+<circle cx="268.0" cy="124.6" r="3" fill="#0072b2"/>
+<circle cx="320.0" cy="123.9" r="3" fill="#0072b2"/>
+<text x="400.0" y="18.0" font-size="13" fill="#17211f" text-anchor="start" font-weight="600">Rückholquote</text>
+<line x1="440.0" y1="150.0" x2="720.0" y2="150.0" stroke="#5b6b67" stroke-width="1"/>
+<text x="432.0" y="154.0" font-size="11" fill="#5b6b67" text-anchor="end">0</text>
+<line x1="440.0" y1="125.0" x2="720.0" y2="125.0" stroke="#d5dedb" stroke-width="1"/>
+<text x="432.0" y="129.0" font-size="11" fill="#5b6b67" text-anchor="end">5</text>
+<line x1="440.0" y1="100.0" x2="720.0" y2="100.0" stroke="#d5dedb" stroke-width="1"/>
+<text x="432.0" y="104.0" font-size="11" fill="#5b6b67" text-anchor="end">10</text>
+<line x1="440.0" y1="75.0" x2="720.0" y2="75.0" stroke="#d5dedb" stroke-width="1"/>
+<text x="432.0" y="79.0" font-size="11" fill="#5b6b67" text-anchor="end">15</text>
+<line x1="440.0" y1="50.0" x2="720.0" y2="50.0" stroke="#d5dedb" stroke-width="1"/>
+<text x="432.0" y="54.0" font-size="11" fill="#5b6b67" text-anchor="end">20</text>
+<text x="432.0" y="38.0" font-size="11" fill="#5b6b67" text-anchor="end">%</text>
+<text x="440.0" y="168.0" font-size="11.5" fill="#17211f" text-anchor="middle">2018</text>
+<text x="471.1" y="168.0" font-size="11.5" fill="#17211f" text-anchor="middle">2019</text>
+<text x="502.2" y="168.0" font-size="11.5" fill="#17211f" text-anchor="middle">2020</text>
+<text x="533.3" y="168.0" font-size="11.5" fill="#17211f" text-anchor="middle">2021</text>
+<text x="564.4" y="168.0" font-size="11.5" fill="#17211f" text-anchor="middle">2022</text>
+<text x="595.6" y="168.0" font-size="11.5" fill="#17211f" text-anchor="middle">2023</text>
+<text x="626.7" y="168.0" font-size="11.5" fill="#17211f" text-anchor="middle">2024</text>
+<text x="657.8" y="168.0" font-size="11.5" fill="#17211f" text-anchor="middle">2025</text>
+<text x="688.9" y="168.0" font-size="11.5" fill="#17211f" text-anchor="middle">2026</text>
+<text x="720.0" y="168.0" font-size="11.5" fill="#17211f" text-anchor="middle">2027</text>
+<polyline points="440.0,101.6 471.1,101.6 502.2,98.2 533.3,91.2 564.4,94.5 595.6,89.0 626.7,96.0 657.8,93.6" fill="none" stroke="#0072b2" stroke-width="2.5"/>
+<circle cx="440.0" cy="101.6" r="3" fill="#0072b2"/>
+<circle cx="471.1" cy="101.6" r="3" fill="#0072b2"/>
+<circle cx="502.2" cy="98.2" r="3" fill="#0072b2"/>
+<circle cx="533.3" cy="91.2" r="3" fill="#0072b2"/>
+<circle cx="564.4" cy="94.5" r="3" fill="#0072b2"/>
+<circle cx="595.6" cy="89.0" r="3" fill="#0072b2"/>
+<circle cx="626.7" cy="96.0" r="3" fill="#0072b2"/>
+<circle cx="657.8" cy="93.6" r="3" fill="#0072b2"/>
+<polyline points="657.8,93.6 688.9,87.5 720.0,87.5" fill="none" stroke="#0072b2" stroke-width="2.5" stroke-dasharray="6 4"/>
+<circle cx="657.8" cy="93.6" r="3" fill="#ffffff" stroke="#0072b2" stroke-width="2"/>
+<circle cx="688.9" cy="87.5" r="3" fill="#ffffff" stroke="#0072b2" stroke-width="2"/>
+<circle cx="720.0" cy="87.5" r="3" fill="#ffffff" stroke="#0072b2" stroke-width="2"/>
+<line x1="440.0" y1="74.0" x2="720.0" y2="74.0" stroke="#17211f" stroke-width="1.5"/>
+<text x="440.0" y="68.0" font-size="11.5" fill="#17211f" text-anchor="start" font-weight="600">Landesdurchschnitt 2025: 15,2 %</text>
+<line x1="20.0" y1="196.0" x2="42.0" y2="196.0" stroke="#6e7b77" stroke-width="3"/>
+<text x="48.0" y="200.0" font-size="11.5" fill="#17211f" text-anchor="start">gebuchter Ertrag</text>
+<line x1="164.8" y1="196.0" x2="186.8" y2="196.0" stroke="#0072b2" stroke-width="3"/>
+<text x="192.8" y="200.0" font-size="11.5" fill="#17211f" text-anchor="start">tatsächlicher Eingang / Quote</text>
+<line x1="391.5" y1="196.0" x2="413.5" y2="196.0" stroke="#0072b2" stroke-width="3" stroke-dasharray="6 4"/>
+<text x="419.5" y="200.0" font-size="11.5" fill="#17211f" text-anchor="start">Plan</text>
+</svg>

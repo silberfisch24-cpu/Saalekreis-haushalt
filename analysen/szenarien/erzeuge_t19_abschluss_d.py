@@ -68,15 +68,35 @@ for h in W['hebel']:
     if h['hebelart'] == 'Übernahme':
         uebernahme[h['produkt'].split('-')[0]] = h
 KP = W.get('kapitelpfade', {})
+TEIL_D = os.path.join(ROOT, 'gesamtanalyse', 'D_einzelanalysen')
+BELEGT_ARTEN = ('massnahme', 'entwicklung')     # DOKUPRAXIS B0: nur diese zählen; fortschreibung ist unbelegt
+
+
+def belegte_posten(p):
+    """Belegte Abweichung 2032 vom bereinigten Kapiteltrend (positiv = Entlastung), aus der Kapiteldatei laut wirkung.json.
+    Fehlt abweichung_trend, gilt alles als Fortschreibung (0)."""
+    k = KP[p]
+    f = os.path.join(TEIL_D, k['datei']) if not os.path.isabs(k['datei']) else k['datei']
+    if not os.path.exists(f):
+        f = os.path.join(ROOT, 'gesamtanalyse', k['datei'])
+    if not os.path.exists(f):
+        return {'real': 0.0, 'best': 0.0}, []
+    v = (json.load(open(f, encoding='utf-8')).get('pfad_zuschussbedarf') or {}).get(p, {})
+    po = (v.get('abweichung_trend') or {}).get('posten', []) if isinstance(v, dict) else []
+    bel = [x for x in po if x.get('art') in BELEGT_ARTEN]
+    return {'real': -sum(float(x.get('real_mio') or 0) for x in bel), 'best': -sum(float(x.get('best_mio') or 0) for x in bel)}, po
+
+
+BELEGT = {p: belegte_posten(p) for p in KP}
 
 
 def produkt_pfad(p, fall):
     """Zuschuss ohne Personal je Jahr und Quelle."""
     d = prod[p]
     trend = {j: d['ohne'] * blockfaktor(d['th'], j) for j in J}
-    if p in KP:
-        k = KP[p]['real_mio' if fall == 'realistisch' else 'best_mio']
-        return {j: float(k[str(j)]) for j in J}, 'Kapitelpfad', trend
+    if p in KP:   # Regel B0: Trend des Realszenarios minus belegte Posten (linear ab 2028 bis 2032 [A]); Unbelegtes bleibt im Block
+        b = BELEGT[p][0]['real' if fall == 'realistisch' else 'best']
+        return {j: trend[j] - b * (j - 2027) / 5 for j in J}, 'Kapitel (nur belegte Posten)', trend
     if p in uebernahme:
         h = uebernahme[p]
         w_ = {j: float(h['real_mio' if fall == 'realistisch' else 'best_mio'].get(str(j), 0.0)) for j in J}
@@ -142,6 +162,8 @@ for (fl, k), z in FAELLE.items():
     for g, lab in (('ergebnis', 'Ergebnis'), ('ek', 'Eigenkapital 31.12.'), ('kk', 'Kassenkredit 31.12.')):
         w(f'| {n} | {lab} | ' + ' | '.join(f(z[g][j]) for j in J) + ' |')
 w('\n## 2 Bereiche 2032 (ohne Personal): Quelle und Abstände\n')
+w('Regel B0 (DOKUPRAXIS): Ein Teilhaushalt folgt dem Trend des Realszenarios; davon ab gehen nur belegte Posten der Kapitel '
+  '(Maßnahme, Entwicklung). Unbelegte Teile eines Kapitelpfads (Fortschreibung) bleiben im Block (Mischeffekt ausgeschlossen).\n')
 r1, r2 = PARAMETER['raten']
 w(f'Abstand = Vergleichswert − Szenario (+ frei / − verbraucht). Vergleich: Pfad {f(100 * r1)} % bzw. {f(100 * r2)} % je Jahr ab Plan 2027; '
   'Realszenario = Trend des Blocks.\n')
@@ -164,6 +186,18 @@ p27 = M['SZ'][S][2027]['PERS'] - M['SZ'][S][2027]['P10']
 q26, q35 = p27 * (1 + r1) ** 5, p27 * (1 + r2) ** 5
 w(f'| Personal (Querschnitt) | B1-a − Netto-Stopp T25 | {f(p27)} | {f(pr)} | {f(pb)} | {f(q26 - pr)} / {f(q26 - pb)} | {f(q35 - pr)} / {f(q35 - pb)} | '
   f'{f(PERSONAL["realistisch"][2032])} / {f(PERSONAL["best"][2032])} |')
+bz = defaultdict(lambda: [0.0, 0.0, 0.0, 0.0])
+for p, k in KP.items():
+    if p in prod:
+        q = bz[prod[p]['bereich']]
+        q[0] += float(k['real_mio']['2032']); q[1] += float(k['best_mio']['2032'])
+        q[2] += BELEGT[p][0]['real']; q[3] += BELEGT[p][0]['best']
+if bz:
+    w('\nKapitelpfade 2032 zum Vergleich (roh, mit Fortschreibung) und belegte Posten:\n')
+    w('| Bereich | Kapitelpfad 2032 real / best | davon belegt (Entlastung) real / best |')
+    w('|---|---:|---:|')
+    for n_, q in sorted(bz.items()):
+        w(f'| {n_} | {f(q[0])} / {f(q[1])} | {f(q[2])} / {f(q[3])} |')
 w(f'\n- Abgleich: Platzhalter + Personal ohne Netto-Stopp = Realszenario 2032 (Rest {f(ABGLEICH_2032, 2)}).')
 w('- Ein Kapitelpfad ersetzt den Trend seines Produkts; Substanzerhalt (Bau, Schulen) zählt deshalb nur einmal. Den Mehrbedarf nach '
   'Straßenzustand (V-02) enthält kein Pfad.')

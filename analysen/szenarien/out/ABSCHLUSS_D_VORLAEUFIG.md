@@ -21,6 +21,8 @@ Erzeugt von `analysen/szenarien/erzeuge_t19_abschluss_d.py`. Mio. EUR des jeweil
 
 ## 2 Bereiche 2032 (ohne Personal): Quelle und Abstände
 
+Regel B0 (DOKUPRAXIS): Ein Teilhaushalt folgt dem Trend des Realszenarios; davon ab gehen nur belegte Posten der Kapitel (Maßnahme, Entwicklung). Unbelegte Teile eines Kapitelpfads (Fortschreibung) bleiben im Block (Mischeffekt ausgeschlossen).
+
 Abstand = Vergleichswert − Szenario (+ frei / − verbraucht). Vergleich: Pfad 2,6 % bzw. 3,5 % je Jahr ab Plan 2027; Realszenario = Trend des Blocks.
 
 | Bereich | Quelle | Plan 2027 | 2032 realistisch | 2032 Best Case | zu 2,6 % real / best | zu 3,5 % real / best | zum Realszenario real / best |

@@ -1,7 +1,7 @@
 # 06 – Rechtsgrundlagen: Haushaltsrecht und Aufgaben des Landkreises (Sachsen-Anhalt)
 
 > **Nachschlagewerk, keine Auswertung (E-014).** Rechtlicher Hintergrund für Einstufungen (T5) und Analysen (T3, T4).
-> In Berichte gehört davon nur, was zwingend nötig ist. Stand: 03.12.2026 · erstellt von Thread R.
+> In Berichte gehört davon nur, was zwingend nötig ist. Stand: 03.12.2026, Nachtrag 23.12.2026 · erstellt von Thread R.
 >
 > **Belegpflicht auch hier.** Jede Norm trägt eine Quellen-ID (`R-Qxx`, Verzeichnis in Abschnitt 0.2) und einen Prüfstatus:
 >
@@ -35,6 +35,10 @@
 - **Nachtrag 3, 03.12.2026 spätabends:** R-Q33 bis R-Q42 geprüft (PsychKG, DenkmSchG, SOG, FamBeFöG, AllgZustVO-Kom,
   Schulentwicklungsplanung, Gastschulbeitrags-VO, BauO, NatSchG, WG). Nachtrag 4: R-Q43 bis R-Q46 (Musikschulen,
   Erwachsenenbildung, Wald, Jagd). Weiter offen (○): Zuständigkeiten für BEEG und BAföG, InsO-Ausführungsgesetz.
+- **Nachtrag 5, 23.12.2026:** Abgleich SchulG LSA, ÖPNVG LSA und KHG LSA an den Gesamtausgaben, die T34 am 23.12.2026 aus
+  der Landesrechtsdatenbank geladen hat (`/mnt/project-files/t34/schulen/`, `…/t34/klinikum/`,
+  `/mnt/project-files/satzungsvergleich_oepnv/recht/`). Ergebnis: Gastschulbeiträge (R-Q39) nach altem Recht entfallen,
+  Übergang bis längstens Schuljahr 2026/27; ÖPNVG unverändert; KHG LSA neu aufgenommen (R-Q57). Keine Vollprüfung.
 - **Folge:** Landesfachgesetze ohne R-Q-Nummer stehen unten weiter mit ◐ oder ○. Nachprüfung über einen Rechner mit
   normalem Internetzugang (Christians PC) ist vorgesehen, siehe Abschnitt 4 (Prüfliste).
 
@@ -59,10 +63,10 @@
 | R-Q16 | Infrastruktur-Sondervermögensgesetz LSA (Infra-SVG) v. 17.12.2025 | gültig ab 01.01.2026 | `landesrecht.sachsen-anhalt.de`, Dokument `jlr-NNLST0000416F` (Auszüge dto.) | 03.12.2026 |
 | R-Q17 | Länder-und-Kommunal-Infrastrukturfinanzierungsgesetz (LuKIFG) v. 20.10.2025 (BGBl. 2025 I Nr. 246) | geändert durch Art. 19 G v. 22.07.2026 (BGBl. 2026 I Nr. 224) | `gesetze-im-internet.de/lukifg/` | 03.12.2026 |
 | R-Q18 | Grundgesetz Art. 143h | aktuelle Fassung | `gesetze-im-internet.de/gg/art_143h.html` | 03.12.2026 |
-| R-Q19 | Schulgesetz LSA (SchulG LSA) i. d. F. d. Bek. v. 09.08.2018 | zuletzt geändert durch G v. 02.12.2025 (GVBl. LSA S. 819) | landesrecht, `jlr-NNLST0000418A` | 03.12.2026 |
+| R-Q19 | Schulgesetz LSA (SchulG LSA) i. d. F. d. Bek. v. 09.08.2018 | zuletzt geändert durch G v. 02.12.2025 (GVBl. LSA S. 819); Gesamtausgabe gültig 09.12.2025 bis 31.07.2027 (eine Fassung ab 01.08.2027 ist nicht gelesen, ○) | landesrecht, `jlr-NNLST0000418A`; Abgleich an der Gesamtausgabe von T34 | 03.12.2026, Abgleich 23.12.2026 |
 | R-Q20 | Kinderförderungsgesetz (KiFöG) v. 05.03.2003 | §§ 12d, 12e eingefügt durch G v. 16.02.2026 (GVBl. LSA S. 46) | landesrecht, `jlr-NNLST00004156` | 03.12.2026 |
 | R-Q21 | Kinder- und Jugendhilfegesetz LSA (KJHG-LSA) v. 05.05.2000 | zuletzt geändert durch Art. 2 G v. 12.03.2026 (GVBl. LSA S. 72, 76) | landesrecht, `jlr-NNLST0000414F` | 03.12.2026 |
-| R-Q22 | ÖPNVG LSA v. 31.07.2012 | zuletzt geändert durch G v. 04.08.2026 (GVBl. LSA S. 382) | landesrecht, `jlr-NNLST000046C1` | 03.12.2026 |
+| R-Q22 | ÖPNVG LSA v. 31.07.2012 | zuletzt geändert durch G v. 04.08.2026 (GVBl. LSA S. 382); Stand am 23.12.2026 unverändert | landesrecht, `jlr-NNLST000046C1`; Abgleich §§ 6, 8, 9 am Abruf von T34 | 03.12.2026, Abgleich 23.12.2026 |
 | R-Q23 | AG SGB XII v. 11.01.2005 | zuletzt geändert durch Art. 3 Abs. 3 G v. 12.03.2026 (GVBl. LSA S. 72) | landesrecht, `jlr-NNLST0000414D` | 03.12.2026 |
 | R-Q24 | AG SGB IX v. 05.12.2019 | geändert durch Art. 3 Abs. 2 G v. 12.03.2026 (GVBl. LSA S. 72, 76) | landesrecht, `jlr-NNLST0000414E` | 03.12.2026 |
 | R-Q25 | Grundsicherungsgesetz LSA (Ausführung SGB II und BKGG) v. 20.01.2012 | zuletzt geändert durch Art. 3 G v. 23.05.2022 (GVBl. LSA S. 127) | landesrecht, `jlr-NNLST000045AF` | 03.12.2026 |
@@ -79,7 +83,7 @@
 | R-Q36 | Familien- und Beratungsstellenfördergesetz (FamBeFöG LSA) v. 19.12.2005 | zuletzt geändert durch Art. 1 G v. 18.01.2019 (GVBl. LSA S. 17) | landesrecht, `jlr-NNLST0000470C` | 03.12.2026 |
 | R-Q37 | AllgZustVO-Kom v. 07.05.1994 | zuletzt geändert durch § 8 G v. 12.05.2021 (GVBl. LSA S. 284, 285) | landesrecht, `jlr-NNLST00004667` | 03.12.2026 |
 | R-Q38 | § 22 SchulG LSA und SEPl-VO 2022 v. 15.10.2020 | § 22 gültig ab 15.07.2025; SEPl-VO gültig bis 31.07.2027 | landesrecht, `jlr-NNLST0000418ANN00000000085`, `jlr-NNLST000044A6` | 03.12.2026 |
-| R-Q39 | Gastschulbeitragsverordnung v. 08.03.1994 | geändert durch Art. 50 G v. 07.12.2001 (GVBl. LSA S. 540) | landesrecht, `jlr-NNLST000042A6` | 03.12.2026 |
+| R-Q39 | Gastschulbeitragsverordnung v. 08.03.1994 | geändert durch Art. 50 G v. 07.12.2001 (GVBl. LSA S. 540). Ihre gesetzliche Grundlage (§ 70 Abs. 2 SchulG a. F.) gilt seit 15.07.2025 nicht mehr; Übergang nach § 86a SchulG (R-Q19) | landesrecht, `jlr-NNLST000042A6`; Wortlaut zusätzlich in der Vorlage Bildungsausschuss August 2026 (Ratsinfo id 78403, Ausdruck Stand 12.06.2023) | 03.12.2026, Abgleich 23.12.2026 |
 | R-Q40 | Bauordnung LSA (BauO LSA) i. d. F. d. Bek. v. 10.09.2013 | zuletzt geändert durch G v. 17.06.2026 (GVBl. LSA S. 316) | landesrecht, `jlr-NNLST000040E3` | 03.12.2026 |
 | R-Q41 | Naturschutzgesetz LSA (NatSchG LSA) v. 10.12.2010 | zuletzt geändert durch Art. 2 G v. 01.10.2025 (GVBl. LSA S. 748, 762) | landesrecht, `jlr-NNLST00004197` | 03.12.2026 |
 | R-Q42 | Wassergesetz LSA (WG LSA) v. 16.03.2011 | Änderungsstand auf der Seite nicht eindeutig | landesrecht, `jlr-NNLST00004192` | 03.12.2026 |
@@ -97,6 +101,7 @@
 | R-Q54 | Richtlinie Zusammenhangstätigkeiten Musikschulen, Erl. StK v. 26.09.2022 – StK-62-57300, MBl. LSA 2022, 525 | gültig 15.10.2022 bis 31.05.2027 | landesrecht, `VVST-VVST000012554` | 04.12.2026 |
 | R-Q55 | Kulturfördergesetz LSA (KulturFöG LSA) v. 17.06.2026 (GVBl. LSA 2026, 304) | gültig ab 01.07.2026 | landesrecht, `jlr-NNLST000040E5` | 04.12.2026 |
 | R-Q56 | TzBfG § 14 | aktuelle Fassung | `gesetze-im-internet.de/tzbfg/__14.html` | 04.12.2026 |
+| R-Q57 | Krankenhausgesetz Sachsen-Anhalt (KHG LSA) i. d. F. d. Bek. v. 14.04.2005 (GVBl. LSA 2005, 203) | zuletzt geändert durch G v. 22.07.2026 (GVBl. LSA S. 352) | landesrecht, `jlr-NNLST00004146` (Gesamtausgabe von T34, `/mnt/project-files/t34/klinikum/`) | 23.12.2026 |
 | R-Q13 | LVerfG LSA, Beschluss v. 24.08.2021 – LVG 21/14 (zitiert § 71 SchulG LSA auszugsweise) | – | `verfassungsgericht.sachsen-anhalt.de/…/LVerfG-LSA_20210824_21-14_Beschluss.pdf` (nur über Suchindex gelesen) | 03.12.2026 |
 
 Hinweis zu R-Q01: Die Lesefassung hat den Stand 16.05.2024. Das KVG LSA wurde danach geändert (zuletzt 17.12.2025, R-Q14).
@@ -271,16 +276,29 @@ gestaltbar im Umfang, E = Ermessen, F = frei), **Produkte** = Produktnummern HH 
     Schülerbeförderung“ (eigener WK nach § 3 Nr. 2 FAG).
   - Schnittstelle Sozialleistung: § 28 Abs. 4 SGB II ✔ (Schülerbeförderung als Bedarf für Bildung und Teilhabe, „soweit sie
     nicht von Dritten übernommen werden“).
-- **Gastschulbeiträge ✔ (R-Q39):** Die VO setzt Pauschalen je Schüler und Schuljahr fest, z. B. 460,16 € (Sekundarschule,
-  Gymnasium, Gesamtschule), 766,94 € (BbS Vollzeit), 357,90 € (BbS Teilzeit), Wohnheimplatz 2.556,46 € bzw. 1.380,49 € (§ 1).
-  Die Beträge sind seit der Euro-Umstellung 2001 unverändert.
+- **Gastschulbeiträge ✔ (R-Q19, R-Q39), Stand 23.12.2026:**
+  - Fakt: Die VO setzt Pauschalen „für gemäß § 70 Abs. 2 Satz 1“ SchulG zu leistende Gastschulbeiträge fest, z. B. 460,16 €
+    (Sekundarschule, Gymnasium, Gesamtschule), 766,94 € (BbS Vollzeit), 357,90 € (BbS Teilzeit), Wohnheimplatz 2.556,46 € bzw.
+    1.380,49 € (§ 1). Die Beträge sind seit der Euro-Umstellung 2001 unverändert.
+  - Fakt: § 70 Abs. 2 SchulG in der seit 15.07.2025 gültigen Fassung regelt keine Gastschulbeiträge zwischen Schulträgern mehr.
+    Er bestimmt nur noch, dass das Land den Trägern von Berufsschulen die Kosten für Schüler aus einem anderen Land pauschal
+    erstattet. Das Gültig-ab-Datum steht im Inhaltsverzeichnis der Gesamtausgabe; die GVBl.-Fundstelle des ändernden
+    18. Änderungsgesetzes ist nicht geprüft (◐).
+  - Fakt: § 86a SchulG (Übergang zu § 70): Für Schüler, für die beim Inkrafttreten des 18. Änderungsgesetzes Gastschulbeiträge
+    geleistet wurden, sind diese „noch für bis zu zwei weitere Schuljahre“ zu leisten, „wenn und solange das
+    Gastschulverhältnis fortbesteht“. Das Schuljahr läuft vom 1. August bis 31. Juli (§ 23 Abs. 1).
+  - Einstufung R: Die zwei weiteren Schuljahre sind 2025/26 und 2026/27. Gastschulbeiträge nach altem Recht fallen damit
+    längstens bis 31.07.2027 an, nur für Altfälle und nur solange das Gastschulverhältnis besteht. Neue Fälle seit 15.07.2025
+    begründen keinen Anspruch. Die VO ist nicht ausdrücklich aufgehoben, läuft aber nach Ende des Übergangs ins Leere. Für den
+    HH 2027 sind Erträge und Aufwendungen aus Gastschulbeiträgen also nur noch anteilig (Januar bis Juli) plausibel, ab 2028 nicht
+    mehr. Ob Schulträger untereinander Kostenausgleich vertraglich vereinbaren können, ist nicht geprüft (○).
 - **Schulsport/Sporthallen (42411–42416):** SchulG LSA ○; Mischnutzung Vereinssport freiwillig (Angabe Verwaltung, Produktblätter).
 
 | Aufgabe | Norm (Status) | WK | Ob | Umfang | Produkte |
 |---|---|---|---|---|---|
 | Schulträgerschaft allgemeinbildende Schulen, Förderschulen, BbS | §§ 64, 65, 70 SchulG ✔ | e | G | F (kein beziffertes Minimum, E-012) | 21611–21914, 22111–22118, 23111 |
 | Schülerbeförderung | § 71 Abs. 1, 2, 4a, 6 SchulG ✔; § 10 FAG ✔ | e | G | teils gestaltbar (Satzung, Mindestentfernung); Zuschüsse nach Abs. 5 frei | 24111 |
-| Zentrale schulbezogene Leistungen, Gastschulbeiträge | SchulG LSA; GastschulbeitragsVO ✔ (R-Q39) | e | G | teils G (Gastschulbeiträge), sonst F | 24321 |
+| Zentrale schulbezogene Leistungen, Gastschulbeiträge | SchulG LSA; GastschulbeitragsVO ✔ (R-Q39); § 86a SchulG ✔ | e | G für Gastschulbeiträge nur noch Altfälle bis 31.07.2027 | teils G (Gastschulbeiträge im Übergang), sonst F | 24321 |
 | Medienzentrum | keine Norm gefunden ○ | e | ○ | ○ | 24322 |
 | Schülerwohnheime | § 64 Abs. 1 Satz 2, § 70 Abs. 1 SchulG ✔ (nur wenn Bedarf festgestellt) | e | G bei festgestelltem Bedarf | F | 36711, 36712 |
 
@@ -295,7 +313,9 @@ gestaltbar im Umfang, E = Ermessen, F = frei), **Produkte** = Produktnummern HH 
   eigenen Wirkungskreis**“ (§ 1 Abs. 2). Sie sind Aufgabenträger nach § 8 Abs. 3 PBefG (§ 4 Abs. 1). „Die Finanzverantwortung
   obliegt dem jeweiligen Aufgabenträger“; der ÖPNV ist „grundsätzlich durch Fahrgelderlöse zu finanzieren“ (§ 8 Abs. 1, 2).
   Landeszuweisungen: zweckgebunden aus Regionalisierungsmitteln (§ 8 Abs. 3) und jährlich 31 Mio. € für Rabatte im
-  Ausbildungsverkehr, davon Saalekreis 11,10 % (§ 9 Abs. 1).
+  Ausbildungsverkehr, davon Saalekreis 11,10 % (§ 9 Abs. 1). Die Mittel nach § 9 setzen Rechtsgrundlagen des Aufgabenträgers
+  voraus (§ 9 Abs. 3) und sind auf 25 % Rabatt begrenzt (§ 9 Abs. 4). Den Verwendungsnachweis prüft bis 31.12.2027 das
+  Landesverwaltungsamt, ab 01.01.2028 die Investitionsbank (§ 9 Abs. 8, Fassung 04.08.2026). Abgleich 23.12.2026: unverändert.
 
 | Aufgabe | Norm (Status) | WK | Ob | Umfang | Produkt |
 |---|---|---|---|---|---|
@@ -399,6 +419,7 @@ ausdrücklichen Satz zum Wirkungskreis; wo er fehlt, steht ◐. Seit Nachtrag 4 
 | Rettungsdienst | § 4 Abs. 1 RettDG LSA ✔ | Landkreise als Träger des Rettungsdienstes „als Aufgabe des eigenen Wirkungskreises“ | e | G | G (Bedarfsplan, Entgelte) | 12711 |
 | Katastrophenschutz | §§ 2, 2a KatSG-LSA ✔ | Landkreise sind untere Katastrophenschutzbehörden; Katastrophenschutz „als Aufgabe des übertragenen Wirkungskreises“ | ü | G | G; Zuschüsse an Hilfsorganisationen freiwillig (Anl. 1) | 12811 |
 | Gesundheitsamt | § 19 Abs. 2 GDG LSA ✔; IfSG ○ | eigener WK „nach ihrem finanziellen Leistungsvermögen“ für §§ 2, 3, 7, 8, 9 Abs. 2 Satz 2, § 10 Abs. 1 und 3, § 12 Abs. 1 GDG (u. a. Gesundheitsförderung, Schwangeren- und Sexualberatung, Gesundheitsplanung); alle übrigen Aufgaben übertragen (untere Gesundheitsbehörde) | e/ü gemischt | G | ü: G; e: gestaltbar („nach ihrem finanziellen Leistungsvermögen“) | 41411–41442 |
+| Sicherstellung der Krankenhausversorgung | § 3 Abs. 1, § 10 Abs. 2 KHG LSA ✔ (R-Q57) | „Die Landkreise und kreisfreien Städte haben die Krankenhausversorgung der Bevölkerung als Aufgabe des eigenen Wirkungskreises nach Maßgabe des Krankenhausplanes sicherzustellen“; Trägervielfalt ist zu beachten, „öffentlichen, freigemeinnützigen und privaten Krankenhausträgern ausreichend Raum zu geben“ (§ 3 Abs. 1). Der Träger muss dem Landkreis Betriebseinstellung oder Standortwechsel anzeigen (§ 10 Abs. 2). Planung, Zuweisung der Leistungsgruppen und Investitionsförderung liegen beim Land (§ 3 Abs. 2, §§ 12–20) | e | G | Einstufung R: Pflicht zur Sicherstellung, keine Pflicht zum eigenen Betrieb oder zu Zuschüssen; Umfang nach Krankenhausplan des Landes | ○ (Beteiligung Klinikum, Produkt nicht zugeordnet) |
 | Hilfen und Schutzmaßnahmen für psychisch Kranke | §§ 4–8, 11, 41 PsychKG LSA ✔ (R-Q33) | „Die Leistung der Hilfen obliegt den Landkreisen … als Aufgabe des übertragenen Wirkungskreises“ (§ 4 Abs. 1); ebenso Schutzmaßnahmen und Unterbringungsvollzug (§ 11 Abs. 1). Der Kreis **muss** einrichten: sozialpsychiatrischen Dienst (§ 5), ehrenamtliche Patientenfürsprecher-Stelle (§ 6), gemeindepsychiatrischen Verbund (§ 7), Psychiatriekoordination (§ 8; Teil der Aufgabe nach § 4). Verwaltungskosten über den Finanzausgleich (§ 41 Abs. 1); Mehrkosten der Strukturen nach §§ 6 und 8 trägt das Land (§ 41 Abs. 2) | ü | G | G | 41431 (Teil) |
 | Allgemeine Gefahrenabwehr | § 84 Abs. 3 SOG LSA ✔ (R-Q35) | „Den Gemeinden und Landkreisen obliegen die Aufgaben nach § 1 im übertragenen Wirkungskreis.“ | ü | G | G | ○ (Produkt nicht zugeordnet) |
 | Ausländerbehörde, Einbürgerung | § 1 Abs. 1 Nr. 1, 13 AllgZustVO-Kom ✔ (R-Q37) | Zuständigkeit der Landkreise; kein Wirkungskreis-Satz in der VO | ü (◐) | G | G | 12272, 12281 |
@@ -647,7 +668,7 @@ Kreisstraßen als eigener WK (§§ 10, 11 FAG).
 |---|---|---|
 | P-R01 | ~~KVG LSA: Änderungen nach 16.05.2024?~~ **Erledigt 03.12.2026** (R-Q14): § 98, § 99 Abs. 3, § 120 geändert | – |
 | P-R02 | KomHVO: §§ 1, 6, 21–24 erledigt (R-Q15); offen: § 5 Stellenplan, § 19 Übertragbarkeit, Deckungsfähigkeit | landesrecht vom PC aus |
-| P-R03 | SchulG, SEPl-VO, Gastschulbeitrags-VO ✔ erledigt (R-Q19, R-Q38, R-Q39). Offen: Nachfolge der SEPl-VO ab 01.08.2027 | landesrecht / MB LSA |
+| P-R03 | SchulG, SEPl-VO, Gastschulbeitrags-VO ✔ erledigt (R-Q19, R-Q38, R-Q39; Gastschulbeiträge Abgleich 23.12.2026). Offen: Nachfolge der SEPl-VO ab 01.08.2027; SchulG-Fassung ab 01.08.2027; Fundstelle des 18. Änderungsgesetzes | landesrecht / MB LSA |
 | P-R04 | FAG 2027 / Übergangs-FAG 2027/2028: beschlossen? Beträge für Landkreise | mf.sachsen-anhalt.de, GVBl. LSA |
 | P-R05 | KJHG-LSA, KiFöG, FamBeFöG ✔ erledigt (R-Q20, R-Q21, R-Q36) | – |
 | P-R06 | ÖPNVG LSA ✔ erledigt (R-Q22) | – |

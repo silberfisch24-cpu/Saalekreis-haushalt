@@ -256,22 +256,34 @@ def main():
     trend_op = kita_op[2025] * (1 + rate_op) ** (ZIEL - 2025)
     gleich_viele = pfad({**K, **{j: K[2025] for j in range(2026, ZIEL + 1)}})
     weniger_kinder = ohne[ZIEL]["zuschuss"] - gleich_viele[ZIEL]["zuschuss"]
+    # Aufteilung: Kinder, nach denen 2027 gezahlt wird (Pauschale: 1. März 2026, Elternbeiträge: 2027), als Zwischenstand
+    stand_2027 = (pfad({**K, **{j: K[2026] for j in range(2027, ZIEL + 1)}})[ZIEL]["pauschale"]
+                  + pfad({**ki, **{j: ki[2027] for j in range(2028, ZIEL + 1)}})[ZIEL]["elternbeitraege"])
+    kinder_ab_2027 = ohne[ZIEL]["pauschale"] + ohne[ZIEL]["elternbeitraege"] - stand_2027
+    kinder_bis_2027 = weniger_kinder - kinder_ab_2027
+    # Probe, mit welcher Kinderzahl der Plan 2027 rechnet
+    probe_plan = dict(pauschale_plan_2027=r(eigen(2027), 3), mit_kindern_1_maerz_2025=r(gleich_viele[2027]["pauschale"], 3),
+                      mit_kindern_1_maerz_2026=r(ohne[2027]["pauschale"], 3), beleg="HH2027_T1 S. 76 (2026 gezahlte Beträge plus 3,5 %), S. 629–630",
+                      text="Der Plan 2027 entspricht der Kinderzahl vom 1. März 2025. Der Rückgang danach steckt nicht im Planniveau.")
     ende_13a = k(2025, "414115")
     rest_trend = ohne_personal[ZIEL] - trend_op - weniger_kinder - ende_13a
     komma = lambda v, n=4: f"{v:.{n}f}".replace(".", ",")
     posten = [
-        ("entwicklung", weniger_kinder, "StaLA_6K504_2026-A S. 24–25; KT_2026-10-28_BV015-2026_Anl_Kita-Bedarfsplan-2027plus S. 25–26",
-         "Weniger betreute Kinder als am 1. März 2025: Stand 2026 amtlich gezählt, danach eigene Rechnung mit der Bevölkerungsprognose des Kreises bei "
-         f"gleichem Anteil betreuter Kinder. Steigt der Hortanteil wie im Bedarfsplan geplant, liegt der Pfad 2032 um {komma(pfad(mehr_hort(ki))[ZIEL]['zuschuss'] - ohne[ZIEL]['zuschuss'], 2)} Mio. EUR höher."),
-        ("entwicklung", ende_13a, "HH2027_T1 S. 629; KiFöG LSA § 13a", "Die Zuweisung des Landes nach § 13a endet 2026, Betrag des Jahres 2025."),
-        ("fortschreibung", rest_trend, "", "Rest: Sätze und Übriges mit 3,5 % im Jahr, Elternbeiträge je Kind wie 2022 bis 2025, statt des Trends aller Teile zusammen."),
+        ("entwicklung", kinder_bis_2027, False, "StaLA_6K504_2026-A S. 24–25; HH2027_T1 S. 76, 629–630; KT_2026-10-28_BV015-2026_Anl_Kita-Bedarfsplan-2027plus S. 25–26",
+         "Weniger betreute Kinder bis 2027 gegenüber dem 1. März 2025, überwiegend amtlich gezählt (1. März 2026). Nicht im Plan 2027 enthalten, siehe planprobe_kinder."),
+        ("entwicklung", kinder_ab_2027, False, "KT_2026-10-28_BV015-2026_Anl_Kita-Bedarfsplan-2027plus S. 25–26",
+         "Weniger betreute Kinder 2027 bis 2032: eigene Rechnung mit der Bevölkerungsprognose des Kreises bei gleichem Anteil betreuter Kinder. "
+         f"Steigt der Hortanteil wie im Bedarfsplan geplant, liegt der Pfad 2032 um {komma(pfad(mehr_hort(ki))[ZIEL]['zuschuss'] - ohne[ZIEL]['zuschuss'], 2)} Mio. EUR höher."),
+        ("entwicklung", ende_13a, True, "HH2027_T1 S. 629; KiFöG LSA § 13a", "Die Zuweisung des Landes nach § 13a endet 2026, Betrag des Jahres 2025. Im Plan 2027 schon mit null angesetzt."),
+        ("fortschreibung", rest_trend, False, "", "Rest: Sätze und Übriges mit 3,5 % im Jahr, Elternbeiträge je Kind wie 2022 bis 2025, statt des Trends aller Teile zusammen."),
     ]
     abweichung = dict(
         trend_2032=r(trend_op, 4),
         trend_rechnung=f"Ist 2025 ohne Personal {komma(kita_op[2025])} × (1 + {komma(rate_op * 100, 2)} %)^7; Rate aus Ist 2020 {komma(kita_op[2020])} + doppelt gezahlte Zuweisung {komma(doppelt_13a)} bis Ist 2025",
         einmaleffekte=[dict(jahr=2020, mio=r(-doppelt_13a, 4), typ="einmalig", beleg="HH2021_T1 S. 62; HH2022_E S. 595; HH2023_HP S. 607",
                             text="Zuweisung § 13a für zwei Jahre (2019 und 2020) in einem Jahr; minderte den Zuschuss 2020")],
-        posten=[dict(art=a, real_mio=r(v, 4), best_mio=r(v, 4), beleg=b, text=t) for a, v, b, t in posten])
+        posten=[dict(art=a, real_mio=r(v, 4), best_mio=r(v, 4), planniveau=n, beleg=b, text=t) for a, v, n, b, t in posten],
+        planprobe_kinder=probe_plan)
 
     wirk = lambda p: {j: r(ohne[j]["zuschuss"] - p[j]["zuschuss"]) for j in range(START, ZIEL + 1)}
     rund = lambda p, n=4: {j: r(v, n) for j, v in p.items()}

@@ -79,26 +79,44 @@
     "posten": [
      {
       "art": "entwicklung",
-      "real_mio": -3.5442,
-      "best_mio": -3.5442,
-      "beleg": "StaLA_6K504_2026-A S. 24–25; KT_2026-10-28_BV015-2026_Anl_Kita-Bedarfsplan-2027plus S. 25–26",
-      "text": "Weniger betreute Kinder als am 1. März 2025: Stand 2026 amtlich gezählt, danach eigene Rechnung mit der Bevölkerungsprognose des Kreises bei gleichem Anteil betreuter Kinder. Steigt der Hortanteil wie im Bedarfsplan geplant, liegt der Pfad 2032 um 0,47 Mio. EUR höher."
+      "real_mio": -0.9267,
+      "best_mio": -0.9267,
+      "planniveau": false,
+      "beleg": "StaLA_6K504_2026-A S. 24–25; HH2027_T1 S. 76, 629–630; KT_2026-10-28_BV015-2026_Anl_Kita-Bedarfsplan-2027plus S. 25–26",
+      "text": "Weniger betreute Kinder bis 2027 gegenüber dem 1. März 2025, überwiegend amtlich gezählt (1. März 2026). Nicht im Plan 2027 enthalten, siehe planprobe_kinder."
+     },
+     {
+      "art": "entwicklung",
+      "real_mio": -2.6175,
+      "best_mio": -2.6175,
+      "planniveau": false,
+      "beleg": "KT_2026-10-28_BV015-2026_Anl_Kita-Bedarfsplan-2027plus S. 25–26",
+      "text": "Weniger betreute Kinder 2027 bis 2032: eigene Rechnung mit der Bevölkerungsprognose des Kreises bei gleichem Anteil betreuter Kinder. Steigt der Hortanteil wie im Bedarfsplan geplant, liegt der Pfad 2032 um 0,47 Mio. EUR höher."
      },
      {
       "art": "entwicklung",
       "real_mio": 0.3265,
       "best_mio": 0.3265,
+      "planniveau": true,
       "beleg": "HH2027_T1 S. 629; KiFöG LSA § 13a",
-      "text": "Die Zuweisung des Landes nach § 13a endet 2026, Betrag des Jahres 2025."
+      "text": "Die Zuweisung des Landes nach § 13a endet 2026, Betrag des Jahres 2025. Im Plan 2027 schon mit null angesetzt."
      },
      {
       "art": "fortschreibung",
       "real_mio": -0.0624,
       "best_mio": -0.0624,
+      "planniveau": false,
       "beleg": "",
       "text": "Rest: Sätze und Übriges mit 3,5 % im Jahr, Elternbeiträge je Kind wie 2022 bis 2025, statt des Trends aller Teile zusammen."
      }
-    ]
+    ],
+    "planprobe_kinder": {
+     "pauschale_plan_2027": 14.103,
+     "mit_kindern_1_maerz_2025": 14.135,
+     "mit_kindern_1_maerz_2026": 13.471,
+     "beleg": "HH2027_T1 S. 76 (2026 gezahlte Beträge plus 3,5 %), S. 629–630",
+     "text": "Der Plan 2027 entspricht der Kinderzahl vom 1. März 2025. Der Rückgang danach steckt nicht im Planniveau."
+    }
    }
   }
  },

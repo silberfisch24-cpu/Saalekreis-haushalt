@@ -33,12 +33,13 @@ CREATE TABLE fassung (
     fassung         TEXT NOT NULL,              -- 'Entwurf','Beschluss','Neufassung','Nachtrag1' …
     rang            INTEGER NOT NULL,           -- zeitliche Reihenfolge
     geltend         INTEGER NOT NULL CHECK (geltend IN (0,1)),
+    textstand       TEXT NOT NULL CHECK (textstand IN ('Entwurf','Entwurf mit eingearbeiteten Änderungen','beschlossen','Nachtrag')),  -- woraus die Werte stammen
     basis_fassung   TEXT,                       -- gesetzt, wenn die Fassung nur als Änderung zu einer anderen vorliegt
     beschluss_datum TEXT,
     aufsicht_status TEXT NOT NULL CHECK (aufsicht_status IN ('genehmigt','genehmigt mit Auflagen','beanstandet','offen','nicht erforderlich','nicht vorgelegt')),
     hinweis         TEXT,
     PRIMARY KEY (haushaltsjahr, fassung),
-    CHECK (geltend = 0 OR fassung NOT LIKE 'Nachtrag%')
+    CHECK (geltend = 0 OR (fassung NOT LIKE 'Nachtrag%' AND textstand <> 'Nachtrag'))
 );
 
 -- Festsetzungen der Haushaltssatzung (Kreisumlagesatz, Kreditermächtigung, VE, Höchstbetrag Liquiditätskredite …)
@@ -46,7 +47,7 @@ CREATE TABLE satzung (
     kreis           TEXT NOT NULL DEFAULT '{KREIS}' CHECK (kreis = '{KREIS}'),
     haushaltsjahr   INTEGER NOT NULL CHECK (haushaltsjahr = 2026),
     fassung         TEXT NOT NULL,
-    merkmal         TEXT NOT NULL,
+    merkmal         TEXT NOT NULL,              -- die acht Gesamtbeträge aus § 1 genau wie in SATZUNG (baue_db.py), sonst frei
     wert            REAL,
     einheit         TEXT,                       -- 'EUR','%'
     wert_text       TEXT,                       -- Wortlaut, wenn kein Einzelwert

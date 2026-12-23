@@ -19,6 +19,13 @@ ELTERN = {
                    25: {27: 1, 28: 1, 30: 1}, 26: {27: -1, 28: -1, 30: -1}, 29: {30: 1}},
     "Investition": {**{z: {8: 1, 16: 1} for z in range(1, 8)}, **{z: {15: 1, 16: -1} for z in range(9, 15)}},
 }
+# Gesamtbeträge aus § 1 der Haushaltssatzung → Plan und Zeilen im Gesamtplan
+SATZUNG = {
+    "Gesamtbetrag der Erträge": ("Ergebnisplan", (9, 19)), "Gesamtbetrag der Aufwendungen": ("Ergebnisplan", (17, 20)),
+    "Einzahlungen aus laufender Verwaltungstätigkeit": ("Finanzplan", (8,)), "Auszahlungen aus laufender Verwaltungstätigkeit": ("Finanzplan", (15,)),
+    "Einzahlungen aus Investitionstätigkeit": ("Finanzplan", (19,)), "Auszahlungen aus Investitionstätigkeit": ("Finanzplan", (22,)),
+    "Einzahlungen aus Finanzierungstätigkeit": ("Finanzplan", (25,)), "Auszahlungen aus Finanzierungstätigkeit": ("Finanzplan", (26,)),
+}
 SCHLUESSEL = ("plan", "ebene", "schluessel", "th_nr", "zeile_nr", "sachkonto", "unterkonto", "jahr", "wertart")
 
 
@@ -95,7 +102,8 @@ def rechne_aenderungen(con, hj, kette, fehler, pruef):
     th = defaultdict(set)
     for r in con.execute("SELECT produkt_nr, th_nr FROM produkt WHERE haushaltsjahr=?", (hj,)):
         th[r[0]].add(r[1])
-    delta, beleg, bez = defaultdict(float), {}, {}
+    delta, beleg, bez, unbekannt = defaultdict(float), {}, {}, set()
+    je_produkt = {k[0] for k in basis if k[1] == "produkt"}      # Pläne, die die Basisfassung je Produkt druckt
     for a in aend:
         if a["plan"] not in ELTERN or a["zeile_nr"] not in ELTERN[a["plan"]]:
             fehler.append(f"aenderung {a['produkt_nr']}/{a['sachkonto']}: Zeile {a['zeile_nr']} unbekannt")
@@ -109,7 +117,7 @@ def rechne_aenderungen(con, hj, kette, fehler, pruef):
         k0 = (a["plan"], *orte[0], a["zeile_nr"], a["sachkonto"], a["unterkonto"], a["jahr"], a["wertart"])
         if a["sachkonto"]:
             alt = basis[k0]["betrag_eur"] if k0 in basis else 0.0
-            if a["alt_eur"] is not None:
+            if a["alt_eur"] is not None and a["plan"] in je_produkt:
                 pruef("Änderung: alter Ansatz", f"{name} {a['produkt_nr']}-{a['sachkonto']} {a['jahr']}", a["alt_eur"], alt, a["dokument_id"], a["pdf_seite"], 1)
             delta[k0] += a["differenz_eur"]
             beleg.setdefault(k0, a)
@@ -119,6 +127,8 @@ def rechne_aenderungen(con, hj, kette, fehler, pruef):
                 k = (a["plan"], *ort, z, "", "", a["jahr"], a["wertart"])
                 delta[k] += v * a["differenz_eur"]
                 beleg.setdefault(k, a)
+                if a["alt_eur"] != 0:
+                    unbekannt |= {k, k0}
     for k, d in delta.items():
         alt = basis.get(k)
         neu = round((alt["betrag_eur"] if alt else 0.0) + d, 2)
@@ -126,8 +136,8 @@ def rechne_aenderungen(con, hj, kette, fehler, pruef):
             g = gedruckt[k]
             pruef("Änderung: gedruckter neuer Wert", f"{name} {k[0]} {k[2]} Z. {k[4]} {k[5]} {k[7]}", g["betrag_eur"], neu, g["dokument_id"], g["pdf_seite"], 1)
             continue
-        if not alt and k[1] != "produkt":
-            continue                                 # Ebene ist im Plan nicht gedruckt: nichts erfinden
+        if not alt and (k[1] != "produkt" or k in unbekannt):
+            continue                                 # Ausgangswert ist im Plan nicht gedruckt: nichts erfinden
         con.execute("INSERT INTO wert (haushaltsjahr, fassung, " + ",".join(SCHLUESSEL) + ", bezeichnung, betrag_eur, betrag_druck, herkunft, "
                     "dokument_id, pdf_seite) VALUES (" + ",".join("?" * 17) + ")",
                     (hj, name, *k, alt["bezeichnung"] if alt else bez.get(k) or pos[(k[0], k[4])], neu, "", "berechnet",
@@ -135,14 +145,20 @@ def rechne_aenderungen(con, hj, kette, fehler, pruef):
 
 
 def summenpruefung(con, hj, kette, pruef):
-    """Konten → Zeile, Zeilen → Summen/Salden, Produkte → Teilhaushalt, Teilhaushalte → Gesamtplan."""
+    """Unterkonten → Konto, Konten → Zeile, Zeilen → Summen/Salden, Produkte → Teilhaushalt, Teilhaushalte → Gesamtplan."""
     name, w = kette[0], wirksam(con, hj, kette)
-    zeile, konten = {}, defaultdict(list)
+    zeile, konten, unterkonten = {}, defaultdict(list), defaultdict(list)
     for k, r in w.items():
-        if k[5]:
+        konto = k[:6] + ("",) + k[7:]
+        if k[6] and konto in w:                      # Konto und Unterkonten gedruckt: nur das Konto zählt zur Musterzeile
+            unterkonten[konto].append(r["betrag_eur"])
+        elif k[5]:
             konten[k[:5] + ("", "", k[7], k[8])].append(r["betrag_eur"])
         else:
             zeile[k] = r
+    for k, betraege in unterkonten.items():
+        r = w[k]
+        pruef("Unterkonten → Konto", f"{name} {k[0]} {k[2]} Z. {k[4]} {k[5]} {k[7]}", r["betrag_eur"], sum(betraege), r["dokument_id"], r["pdf_seite"], len(betraege))
     for k, betraege in konten.items():
         if k in zeile:
             r = zeile[k]
@@ -183,6 +199,28 @@ def summenpruefung(con, hj, kette, pruef):
                 s = ("Investition", oben, "gesamt", "", inv, "", "", k[7], k[8])
                 if k[0] == "Finanzplan" and k[1] == oben and inv and s in summe:
                     pruef("Investitionen der Teilhaushalte → Finanzplan", f"{name} Finanzplan gesamt Z. {k[4]} {k[7]}", r["betrag_eur"], summe[s], r["dokument_id"], r["pdf_seite"], n[s])
+
+
+def satzungspruefung(con, hj, kette, pruef):
+    """Gesamtplan der Fassung gegen § 1 der Haushaltssatzung derselben Fassung."""
+    w = wirksam(con, hj, kette)
+    for r in con.execute("SELECT * FROM satzung WHERE haushaltsjahr=? AND fassung=? AND wert IS NOT NULL", (hj, kette[0])):
+        if r["merkmal"] in SATZUNG:
+            plan, zeilen = SATZUNG[r["merkmal"]]
+            teile = [w[k]["betrag_eur"] for z in zeilen if (k := (plan, "gesamt", "gesamt", "", z, "", "", 2026, "Ansatz")) in w]
+            pruef("Gesamtplan → Satzung", f"{kette[0]} {r['merkmal']}", r["wert"], sum(teile), r["dokument_id"], r["pdf_seite"], 1)
+
+
+def freigabepruefung(con, ergebnisse, fehler):
+    """README Regel 2: Werte sind erst verwendbar, wenn die geltende Fassung mit der beschlossenen Satzung übereinstimmt."""
+    frei = sum(con.execute(f"SELECT COUNT(*) FROM {t} WHERE vergleichsstatus <> 'gesperrt'").fetchone()[0] for t in ("zuordnung", "kennzahl"))
+    f = con.execute("SELECT fassung, textstand FROM fassung WHERE geltend = 1").fetchone()
+    if not frei or not f:
+        return
+    belege = {e[1]: e[5] for e in ergebnisse if e[0] == "Gesamtplan → Satzung"}
+    fehlt = [m for m in list(SATZUNG)[:2] if belege.get(f"{f['fassung']} {m}") not in ("ok", "Rundung")]
+    if f["textstand"] == "Entwurf" or fehlt or any(v == "abweichung" for v in belege.values()):
+        fehler.append(f"{frei} Werte sind freigegeben, aber die geltende Fassung ({f['textstand']}) stimmt nicht belegt mit der Satzung überein: {', '.join(fehlt) or 'Abweichung oder Entwurf'}")
 
 
 def formpruefung(con, fehler):
@@ -236,9 +274,11 @@ def baue(kreis):
             rechne_aenderungen(con, hj, kette, fehler, pruef)
         for (hj, _), (kette, gilt) in ketten.items():
             summenpruefung(con, hj, kette, pruef)
+            satzungspruefung(con, hj, kette, pruef)
             if gilt:
                 con.executemany("INSERT INTO geltend VALUES (?)", sorted((r["rid"],) for r in wirksam(con, hj, kette).values()))
         formpruefung(con, fehler)
+        freigabepruefung(con, ergebnisse, fehler)
     con.executemany("INSERT INTO pruefung (pruef_art, bezug, gedruckt, berechnet, differenz, ergebnis, erklaerung, dokument_id, pdf_seite) VALUES (?,?,?,?,?,?,?,?,?)", [e for e in ergebnisse if e[5] != "ok"])
     zahl = Counter((e[0], e[5]) for e in ergebnisse)
     for art in sorted({e[0] for e in ergebnisse}):

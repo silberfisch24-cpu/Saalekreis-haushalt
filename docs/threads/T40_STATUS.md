@@ -12,5 +12,5 @@
 - Fallzahlen und Mengen zu den Vorrangthemen stehen nicht im Haushalt 2026.
 - Gebäudekostenstellen (S. 7219 bis 7281) liegen nur als Bild vor und sind nicht erfasst.
 - Genehmigungsbescheid vom 06.03.2026 ist nicht veröffentlicht.
-- PR hängt am Schema-PR #398 (T38) und enthält eine Änderung an `baue_db.py`, die T38 übernehmen soll.
+- PR 403 setzt PR 405 (T38, Burgenlandkreis) voraus.
 - Kennung T40 fehlt noch in `docs/threads/01_KENNUNGEN.md` (Koordinator/T20).

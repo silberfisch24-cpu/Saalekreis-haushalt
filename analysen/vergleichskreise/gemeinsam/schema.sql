@@ -1,4 +1,4 @@
--- Vergleichskreise – gemeinsames Schema, Version 1 (T38, 23.12.2026)
+-- Vergleichskreise – gemeinsames Schema, Version 1 (T38, 23.12.2026), eingefroren
 -- Eine SQLite-Datei je Kreis (<kuerzel>/vergleich_<kuerzel>.sqlite), überall gleiches Schema, unabhängig von db/haushalt*.sqlite.
 -- Gefüllt wird nur über CSV: <kuerzel>/daten/<tabelle>.csv, Spaltennamen wie hier. Gebaut mit baue_db.py.
 -- kreis: baue_db.py setzt für {KREIS} das Kürzel ein; die Datenbank nimmt keinen anderen Kreis an. In den CSV fehlt die Spalte.
@@ -304,14 +304,15 @@ CREATE TABLE geltend (wert_rowid INTEGER PRIMARY KEY);
 CREATE VIEW v_wert AS SELECT w.* FROM geltend g JOIN wert w ON w.rowid = g.wert_rowid;
 
 -- Produktergebnis der geltenden Fassung in Kernzeilen, mit Vergleichsstatus (über alle Budgets eines Produkts)
+-- Nicht gedruckte Zeilen sind 0, wenn der Plan je Produkt Einzelzeilen druckt, sonst NULL (Plan mit Eckwerten)
 CREATE VIEW v_produkt AS
 SELECT w.kreis, w.haushaltsjahr, w.schluessel AS produkt_nr,
        (SELECT MIN(p.bezeichnung) FROM produkt p WHERE p.haushaltsjahr = w.haushaltsjahr AND p.produkt_nr = w.schluessel) AS bezeichnung,
        (SELECT MIN(p.thema) FROM produkt p WHERE p.haushaltsjahr = w.haushaltsjahr AND p.produkt_nr = w.schluessel) AS thema,
        w.jahr, w.wertart, MAX(w.vorlaeufig) AS vorlaeufig,
-       COALESCE(SUM(CASE WHEN w.zeile_nr = 9  THEN w.betrag_eur END), 0) AS ertraege,
-       COALESCE(SUM(CASE WHEN w.zeile_nr = 17 THEN w.betrag_eur END), 0) AS aufwendungen,
-       COALESCE(SUM(CASE WHEN w.zeile_nr = 10 THEN w.betrag_eur END), 0) AS personalaufwand,
+       COALESCE(SUM(CASE WHEN w.zeile_nr = 9 THEN w.betrag_eur END), (SELECT 0 FROM wert e WHERE e.plan = 'Ergebnisplan' AND e.ebene = 'produkt' AND e.zeile_nr IN (1,2,3,4,5,6,7,8,11,12,13,14,15,16) LIMIT 1)) AS ertraege,
+       COALESCE(SUM(CASE WHEN w.zeile_nr = 17 THEN w.betrag_eur END), (SELECT 0 FROM wert e WHERE e.plan = 'Ergebnisplan' AND e.ebene = 'produkt' AND e.zeile_nr IN (1,2,3,4,5,6,7,8,11,12,13,14,15,16) LIMIT 1)) AS aufwendungen,
+       COALESCE(SUM(CASE WHEN w.zeile_nr = 10 THEN w.betrag_eur END), (SELECT 0 FROM wert e WHERE e.plan = 'Ergebnisplan' AND e.ebene = 'produkt' AND e.zeile_nr IN (1,2,3,4,5,6,7,8,11,12,13,14,15,16) LIMIT 1)) AS personalaufwand,
        SUM(CASE WHEN w.zeile_nr = 22 THEN w.betrag_eur END) AS ergebnis_vor_ilv,
        SUM(CASE WHEN w.zeile_nr = 25 THEN w.betrag_eur END) AS ergebnis_nach_ilv,
        CASE WHEN EXISTS (SELECT 1 FROM zuordnung z WHERE z.haushaltsjahr = w.haushaltsjahr AND z.produkt_nr = w.schluessel

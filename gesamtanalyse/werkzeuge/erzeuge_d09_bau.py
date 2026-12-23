@@ -14,6 +14,9 @@ Rechenweg (Mio. EUR des jeweiligen Jahres, ohne Personal, Start Plan 2027)
   D09-BAU_einmaleffekte.csv bereinigt), für jedes Produkt gleich. Dazu kommen nur belegte Posten, soweit sie nach 2027 wirken:
   bei Kreisstraßen und Immobilien die Abschreibungen aus dem Investitionsprogramm, soweit sie nach 2027 über ihren eigenen Trend
   2020–2025 hinaus steigen, höchstens mit dem Betrag von 2030 (letztes Planjahr). Kreisstraßen nach Abzug der Sonderposten.
+  Einzelmaßnahmen an Verwaltungsgebäuden (521102 bei 11171) folgen nicht dem Trend, sondern einem festen Rahmen: Durchschnitt Ist 2020–2024,
+  ab der Mitte des Zeitraums 2022 mit 3 % im Jahr, wie bei den Schulen und getrennt von ihnen. Der Rahmen gilt als Summe 2028–2032; gezahlt
+  wird, wenn die Maßnahme anfällt (D09-BAU_prioritaet.csv). Der Unterschied zum Trend zählt als Maßnahme, realistisch und Best Case gleich.
   Maßnahmen, nur Best Case: Energiemanagement 10 % von Strom und Wärme (unterer Wert einer dokumentierten Wirkung), je ein Drittel ab 2028;
   Kosten der Umstufungsverfahren enden 2030. Gemietete Büros zurückgeben steht ohne Betrag, bis Mietverträge mit Laufzeit vorliegen.
   Zum Vergleich steht für die Kreisstraßen die Finanzplanung: 2031 und 2032 Straßenunterhalt = Mittel 2028–2030 (Preisstand 2029),
@@ -31,6 +34,7 @@ TEIL_D = REPO / "gesamtanalyse" / "D_einzelanalysen"
 AUS = TEIL_D / "TH09"
 PID = "D09-BAU"
 WIRK = range(2028, 2033)
+RAHMEN_JAHRE, RAHMEN_MITTE, RAHMEN_RATE = range(2020, 2025), 2022, 0.03   # Einzelmaßnahmen: Durchschnitt der Jahre, höchstens 3 % im Jahr
 KLEIN = {"55211": "Gewässer", "55411": "Naturschutz", "56151": "Altlasten, Bodenschutz", "56141": "Immissionsschutz", "51111": "Räumliche Planung",
          "52311": "Denkmalschutz", "51151": "Grundstücksneuordnung", "55511": "Land- und Forstwirtschaft", "52211": "Wohnungsbauförderung", "52111": "Bauaufsicht"}
 PRODUKTE = {"54211": "Kreisstraßen", "11171": "Immobilienmanagement", "11172": "Hochbaumanagement"} | KLEIN
@@ -123,6 +127,29 @@ def abweichung_trend(t, pfad, posten):
         posten=[x | {k: r(x[k], 3) for k in ("real_mio", "best_mio")} for x in posten])
 
 
+def rahmen_gebaeude(e102):
+    """Rahmen, Zahlungen und Wirkung gegen den Trend je Jahr für die Einzelmaßnahmen an Verwaltungsgebäuden (Konto 521102, Produkt 11171)."""
+    prio = lies(AUS / "daten" / f"{PID}_prioritaet.csv")
+    mittel = sum(e102[j] for j in RAHMEN_JAHRE) / len(RAHMEN_JAHRE)
+    rahmen = {j: mittel * (1 + RAHMEN_RATE) ** (j - RAHMEN_MITTE) for j in WIRK}
+    summe = lambda feld, stufen="123": {j: sum(float(x[f"{feld}_{j}"]) for x in prio if x["stufe"] in stufen) / 1000 for j in (WIRK if feld == "vorschlag" else (2028, 2029, 2030))}
+    plan, benannt = summe("plan"), summe("vorschlag")
+    assert all(abs(plan[j] - e102[j]) < 0.0006 for j in plan)                       # benannte Maßnahmen ergeben das Konto
+    zahlung, stand = {}, 0.0
+    for j in WIRK:                                                                   # frei ist nur, was die Summe des Rahmens bis zum Jahr j noch hergibt
+        frei = sum(rahmen[i] for i in WIRK if i <= j) - stand - benannt[j]
+        zahlung[j] = benannt[j] + max(0.0, frei)
+        stand += zahlung[j]
+    assert abs(stand - sum(rahmen.values())) < 1e-6                                  # bis 2032 geht die Summe auf
+    # Trend des Kontos nach B0: Plan 2027; der Sprung 2024 ist als Stufe ganz herausgerechnet, bleibt der Rückgang vom kleinen Ist 2020 auf null
+    trend = {j: e102[2027] - e102[2020] / 5 * (j - 2027) for j in WIRK}
+    kumuliert = lambda w: {j: sum(w[i] for i in WIRK if i <= j) for j in WIRK}
+    ueber = kumuliert({j: zahlung[j] - rahmen[j] for j in WIRK})
+    return dict(mittel=mittel, rahmen=rahmen, zahlung=zahlung, benannt=benannt, plan=plan, dringend=summe("vorschlag", "12"), trend=trend,
+                wirkung={j: zahlung[j] - trend[j] for j in WIRK}, rahmen_kumuliert=kumuliert(rahmen), zahlung_kumuliert=kumuliert(zahlung),
+                ueber_rahmen_kumuliert=ueber, frei_bis_2032=sum(rahmen.values()) - sum(benannt.values()))
+
+
 def main():
     e = {}
     for x in lies(AUS / "daten" / f"{PID}_eingaben.csv"):
@@ -154,7 +181,7 @@ def main():
     mittel_plan = sum(str_ist[j] for j in (2028, 2029, 2030)) / 3
     str_unterhalt = {j: str_ist[j] if j <= 2030 else mittel_plan * k ** (j - 2029) for j in range(2027, 2033)}
     str_finanzplan = {j: str_unterhalt[j] + afa_netto[min(j, 2030)] + str_rest[min(j, 2030)] * k ** max(0, j - 2030) for j in range(2027, 2033)}
-    e102 = {j: kw("11171", ("521102",), j) for j in range(2024, 2031)}
+    e102 = {j: kw("11171", ("521102",), j) for j in range(2020, 2031)}
     einmal = lies(AUS / "daten" / f"{PID}_einmaleffekte.csv")
     trend = {p: ist_trend(ohne[p], [x for x in einmal if x["produkt"] == p]) for p in PRODUKTE}
     pf = {p: dict(trend[p]["werte"]) for p in PRODUKTE}
@@ -165,6 +192,11 @@ def main():
     for p, w in afa_mehr.items():
         for j in WIRK:
             pf[p][j] += w[j]
+
+    # Einzelmaßnahmen 521102: fester Rahmen als Summe 2028–2032 statt Fortschreibung; Zahlung im Jahr der Maßnahme
+    bau = rahmen_gebaeude(e102)
+    for j in WIRK:
+        pf["11171"][j] += bau["wirkung"][j]
 
     energie = {j: kw("11171", (BETRIEB["strom"], BETRIEB["waerme"]), min(j, 2030)) * k ** max(0, j - 2030) for j in range(2025, 2033)}
     stufe = {2028: 1 / 3, 2029: 2 / 3}
@@ -190,7 +222,10 @@ def main():
                   entw(afa_mehr["54211"], "HH2027_T1 S. 110–112, 744",
                        "Abschreibungen nach Abzug der Sonderposten steigen nach 2027 stärker als im Trend: Investitionsprogramm Tiefbau mit benannten Straßen und Brücken "
                        "(u. a. K 2139, K 2128, K 2135). Höchstens der Betrag von 2030")],
-        "11171": [massnahme("energie", "Landesrechnungshof Schleswig-Holstein, Gebäude- und Energiemanagement in den Kommunen, 30.09.2022 S. 5, 13",
+        "11171": [dict(art="massnahme", real_mio=bau["wirkung"][2032], best_mio=bau["wirkung"][2032], beleg="Ist 521102 2020–2024: HH2022_E S. 665, HH2023_HP S. 683, HH2024_HP S. 721, HH2025_T1 S. 724, HH2026_T1 S. 722; Einzelmaßnahmen: HH2027_T1 S. 97–98",
+                       text="Fester Rahmen für Einzelmaßnahmen an Verwaltungsgebäuden: Durchschnitt 2020–2024 mit 3 % im Jahr als Summe 2028–2032 statt Trend, Selbstbindung des Kreises",
+                       pfad_real={j: r(x, 4) for j, x in bau["wirkung"].items()}, pfad_best={j: r(x, 4) for j, x in bau["wirkung"].items()}),
+                  massnahme("energie", "Landesrechnungshof Schleswig-Holstein, Gebäude- und Energiemanagement in den Kommunen, 30.09.2022 S. 5, 13",
                             "Energie steuern (dokumentierte Wirkung, Beleggrad 2, unterer Wert)"),
                   entw(afa_mehr["11171"], "HH2027_T1 S. 106, 113, 717",
                        "Abschreibungen steigen nach 2027 stärker als im Trend: Investitionsprogramm der Verwaltungsgebäude (Amtsvorschloss, Domstraße 4, Domplatz 2, "
@@ -245,6 +280,7 @@ def main():
                                vertrag_wachstum_2027_2030=r(rate(e["vertrag_2027"], e["vertrag_2030"], 3), 1),
                                zehn_km_vertrag_2032=r(e["vertrag_2030"] / 1e3 * k ** 2 / e["netz_km"] * 10, 3)),
         gebaeudeerhalt=dict(ist_plan_521102={j: r(x, 3) for j, x in e102.items()}),
+        rahmen_gebaeude={n: r(x, 3) if not isinstance(x, dict) else {j: r(y, 3) for j, y in x.items()} for n, x in bau.items()},
         energie={j: r(x, 3) for j, x in energie.items()}, miete_mehr_2020_2025=r(miete_mehr, 3), miete={j: r(miete(j), 3) for j in range(2025, 2033)},
         landesmittel_kreisstrassen_2020_2025=[r(e["landesmittel_2020"] / 1e3, 3), r(e["landesmittel_2025"] / 1e3, 3)],
         ohne_massnahmen={p: {j: r(x, 4) for j, x in w.items()} for p, w in pf.items()},
@@ -263,7 +299,7 @@ def main():
 
 # ------------------------------------------------------------------ Grafiken
 def grafik_pfade(er, ohne):
-    svg = g.Svg("Beide Bereiche starten 2027 niedrig; danach wachsen sie schneller als der Zielpfad",
+    svg = g.Svg("Beide Bereiche starten 2027 niedrig; danach wachsen nur die Straßen schneller als der Zielpfad",
                 "Zuschuss ohne Personal, Ist 2018–2025, Plan 2026–2030, erreichbarer Pfad 2028–2032 und Zielpfad 3,5 % ab Plan 2027", b=760, h=350)
     for i, (s, name) in enumerate((("STRASSEN", "Kreisstraßen"), ("IMMOBILIEN", "Immobilien und Hochbau"))):
         v, x = er[s], ohne[s]

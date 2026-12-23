@@ -172,15 +172,15 @@ Eine Verschärfung der Satzung ist nicht angesetzt. Offen ist, ob der günstiger
 
 | Kennzahl | Saalekreis | Vergleich |
 |---|---|---|
-| Zahlung je Kilometer 2025 | PNVG 1,59 EUR | Jerichower Land 1,64 EUR; Mansfeld-Südharz 2,72 EUR (Nutzwagenkilometer) |
-| Zuschuss ÖPNV je Einwohner 2025 / 2027 | 65 / 78 EUR | Mansfeld-Südharz 51 / 80 EUR |
-| Zuschuss Schülerbeförderung je Einwohner 2025 / 2027 | 56 / 75 EUR | Mansfeld-Südharz 50 / 59 EUR |
-| Anstieg Schülerbeförderung 2025–2027 | +33 % | Mansfeld-Südharz +17 % |
-| Anstieg Schülerbeförderung 2024–2026 | +37 % | Burgenlandkreis +31 % |
+| Zuschuss ÖPNV je Einwohner, Ansatz 2026 | 67 EUR | Mansfeld-Südharz 74 EUR |
+| Zuschuss Schülerbeförderung je Einwohner, Ansatz 2026 | 70 EUR | Mansfeld-Südharz 52 EUR |
+| Zahlung je Kilometer, Ist 2025 laut Gesamtberichten | PNVG 1,59 EUR | Jerichower Land 1,64 EUR; Mansfeld-Südharz 2,72 EUR (Nutzwagenkilometer) |
 
-- **ÖPNV:** Der Saalekreis zahlt je Kilometer nicht mehr als das Jerichower Land. Er bezahlt zusätzlich eine Straßenbahn.
-- **Schülerbeförderung:** Der Saalekreis liegt 2025 leicht, 2027 deutlich über Mansfeld-Südharz. Ob mehr Kinder, längere Wege oder höhere Preise der Grund sind, zeigen die Haushalte nicht (Frage 5).
-- **Grenzen:** 2027 sind Planwerte, 2026 im Burgenlandkreis ein Entwurf. Die Kreise zählen Kilometer und Landesmittel verschieden.[^q14]
+- **ÖPNV:** Der Saalekreis zahlt weder je Einwohner noch je Kilometer mehr als die beiden Vergleichskreise, obwohl er zusätzlich eine Straßenbahn bezahlt.
+- **Schülerbeförderung:** Je Einwohner ein Drittel mehr als Mansfeld-Südharz. Ob mehr Kinder, längere Wege oder höhere Preise der Grund sind, zeigen die Haushalte nicht (Frage 5).
+- **Grenzen:** Verglichen sind die beschlossenen Haushalte 2026 ohne Nachtrag. Die Kreise zählen Kilometer und Landesmittel verschieden. Weitere Kreise folgen, sobald ihre Vergleichsdaten geprüft sind.[^q14]
+
+**Vergleich der Satzungen und Nahverkehrspläne aller Landkreise:** Eine eigene Auswertung läuft. Sie zeigt, welche Festlegungen jeder Kreistag selbst trifft (Mindestentfernung, Fahrzeit, freigestellter Verkehr, Takt), und wird hier ergänzt.
 
 **Beispiele für Maßnahmen**
 
@@ -206,6 +206,6 @@ Eine belegte Einsparung durch digitale Tourenplanung war nicht zu finden; deshal
 [^q11]: HH 2025 Teil I S. 62; HH 2026 Teil I S. 64; HH 2027 Teil I S. 618
 [^q12]: Nahverkehrsplan 2026 S. 52, 53, 57 (Beschlussvorlage 957/2026); Beschlussvorlage 234/2021; HH 2023 S. 55
 [^q13]: Jahresabschlüsse 2022 S. 60, 2023 S. 69, 2024 S. 65, 73, 74; HH 2027 Teil II S. 155
-[^q14]: HH 2027 Teil II S. 147; Nahverkehrsplan 2026 (Einwohner); Jerichower Land, Gesamtbericht ÖPNV 2025; Mansfeld-Südharz, Gesamtbericht Art. 7 für 2025 S. 1 und Entwurf HH 2027 Teil I, PDF-S. 536, 721; Burgenlandkreis, Planentwurf HH 2026 S. 389
+[^q14]: HH 2026 Teil I S. 463, 627; HH 2027 Teil II S. 147; Nahverkehrsplan 2026 (Einwohner 2024); Mansfeld-Südharz, HH 2026 Teil I, PDF-S. 30, 535, 722, und Gesamtbericht Art. 7 für 2025 S. 1; Jerichower Land, Gesamtbericht ÖPNV 2025, PDF-S. 4–5
 [^q15]: Schülerbeförderungssatzung 2024 §§ 2–5 (S. 3–5); Vorlage zur 1. Änderung 2025 S. 2
 [^q16]: Burgenlandkreis, Konsolidierungskonzept 2026 S. 11 und Planentwurf S. 240; Ostalbkreis, Vorlage 042/2025; Friesland, Vorlage 0431/2023; Berliner Zeitung (Bautzen). Abruf 23.12.2026

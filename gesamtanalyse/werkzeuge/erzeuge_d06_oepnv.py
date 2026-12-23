@@ -230,11 +230,8 @@ def main():
     kreisvergleich = dict(
         je_km_2025=dict(pnvg=r(zahl["PNVG", 2025][0] * 1e3 / e["pnvg_km_2025"]), jerichower_land=r(e["jl_ausgleich_2025"] / e["jl_km_2025"]),
                         mansfeld_suedharz=r(e["msh_ausgleich_2025"] / e["msh_km_2025"])),
-        zuschuss_je_einwohner={f"{n}_{j}": dict(saalekreis=r(x[25, j][0] * 1e6 / ew_s, 0), mansfeld_suedharz=r(e[f"msh_{n}_{j}"] * 1e3 / ew_m, 0))
-                               for n, x in (("oepnv", oe), ("schueler", sb)) for j in (2025, 2027)},
-        schueler_anstieg_prozent=dict(saalekreis_2025_2027=r((sb[25, 2027][0] / sb[25, 2025][0] - 1) * 100, 0), saalekreis_2024_2026=r((sb[25, 2026][0] / sb[25, 2024][0] - 1) * 100, 0),
-                                      mansfeld_suedharz_2025_2027=r((e["msh_schueler_2027"] / e["msh_schueler_2025"] - 1) * 100, 0),
-                                      burgenlandkreis_2024_2026=r((e["blk_schueler_2026"] / e["blk_schueler_2024"] - 1) * 100, 0)),
+        zuschuss_je_einwohner_ansatz_2026={n: dict(saalekreis=r(e[f"sk_{n}_2026"] * 1e3 / ew_s, 0), mansfeld_suedharz=r(e[f"msh_{n}_2026"] * 1e3 / ew_m, 0))
+                                           for n in ("oepnv", "schueler")},
         blk_ondemand_anteil_prozent=r(e["blk_ondemand_2028"] / e["blk_pvg_2028"] * 100, 0))
     bez = bez_fag()
     aus_s = lambda s: {n: {j: r(x) for j, x in w.items()} for n, w in s.items()}

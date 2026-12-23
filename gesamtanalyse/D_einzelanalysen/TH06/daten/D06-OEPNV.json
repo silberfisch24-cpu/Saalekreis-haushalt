@@ -40,20 +40,18 @@
   "offen_linie5": 10.0,
   "pnvg_km_2025": 5044.0,
   "ew_saalekreis": 188414.0,
-  "msh_ew": 127668.0,
   "msh_ausgleich_2025": 12802.3,
   "msh_km_2025": 4700.0,
-  "msh_oepnv_2025": 6566.1,
-  "msh_oepnv_2027": 10184.7,
-  "msh_schueler_2025": 6406.7,
-  "msh_schueler_2027": 7480.2,
   "jl_ausgleich_2025": 6755.7,
   "jl_km_2025": 4124.716,
-  "blk_schueler_2024": 8840.4,
-  "blk_schueler_2026": 11563.9,
   "blk_pvg_2026": 19318.1,
   "blk_pvg_2028": 20252.6,
-  "blk_ondemand_2028": 1971.2
+  "blk_ondemand_2028": 1971.2,
+  "msh_ew": 129029.0,
+  "msh_oepnv_2026": 9593.1,
+  "msh_schueler_2026": 6702.4,
+  "sk_oepnv_2026": 12574.8,
+  "sk_schueler_2026": 13227.3
  },
  "grundrechnung": {
   "54711": {
@@ -748,29 +746,15 @@
    "jerichower_land": 1.64,
    "mansfeld_suedharz": 2.72
   },
-  "zuschuss_je_einwohner": {
-   "oepnv_2025": {
-    "saalekreis": 65.0,
-    "mansfeld_suedharz": 51.0
+  "zuschuss_je_einwohner_ansatz_2026": {
+   "oepnv": {
+    "saalekreis": 67.0,
+    "mansfeld_suedharz": 74.0
    },
-   "oepnv_2027": {
-    "saalekreis": 78.0,
-    "mansfeld_suedharz": 80.0
-   },
-   "schueler_2025": {
-    "saalekreis": 56.0,
-    "mansfeld_suedharz": 50.0
-   },
-   "schueler_2027": {
-    "saalekreis": 75.0,
-    "mansfeld_suedharz": 59.0
+   "schueler": {
+    "saalekreis": 70.0,
+    "mansfeld_suedharz": 52.0
    }
-  },
-  "schueler_anstieg_prozent": {
-   "saalekreis_2025_2027": 33.0,
-   "saalekreis_2024_2026": 37.0,
-   "mansfeld_suedharz_2025_2027": 17.0,
-   "burgenlandkreis_2024_2026": 31.0
   },
   "blk_ondemand_anteil_prozent": 10.0
  },

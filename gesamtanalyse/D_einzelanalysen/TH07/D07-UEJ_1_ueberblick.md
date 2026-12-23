@@ -37,6 +37,6 @@ notiz: (v) vorläufiges Ist laut Entwurf HH 2022.
 - **Über den Zielpfad entscheiden die Hilfen zur Erziehung.** Die Kita gibt durch sinkende Kinderzahlen Reserve ab.[^2] Beide haben eigene Kapitel.
 
 [^1]: Die Inobhutnahme steht bis 2022 bei den Hilfen zur Erziehung, ab 2023 bei den übrigen Leistungen. Ohne Einrichtungen der Jugendarbeit und Beratungsstellen (unter 0,6 Mio. EUR).
-[^2]: Erwartet: Hilfen zur Erziehung 6,1 % mehr Kosten im Jahr (Best Case 4,5 %), Kita 17,7 Mio. EUR Zuschuss 2032.
+[^2]: Erwartet: Hilfen zur Erziehung Zuschussbedarf ohne Personal 8,6 % im Jahr ab Plan 2027 (Best Case 8,1 %), Kita 17,7 Mio. EUR Zuschuss 2032.
 [^3]: Zielpfad: höchstens 3,5 % im Jahr ab Plan 2027, ohne Personal. Rechenweg im Anhang.
 [^q1]: HH 2022 Entwurf S. 591–625; HH 2027 Teil I S. 625–676; Hilfen zur Erziehung und Kita: Sonderkapitel D07-HZE und D07-KITA

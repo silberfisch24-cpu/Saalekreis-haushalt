@@ -155,11 +155,11 @@ def g1(bedarf, deckung, plan_z, korr_z, korr_d):
     return svg
 
 
-# Kosten des Abwartens (Abschnitt 1.2): Gegenrechnung der Szenarienrechnung (T19, 22.12.2026) mit B1-a, Best Case B,
+# Kosten des Abwartens (Abschnitt 1.2): Gegenrechnung der Szenarienrechnung (T19, 23.12.2026, Personal nach T25 wie #399) mit B1-a, Best Case B,
 # Kreisumlage gestuft relativ zum Start (+4 im Startjahr, +7 ab Start+2, +10 ab Start+4), Zins 3 % auf Fehlbetrag über Plan.
 # Je Start: höchste Steigerung des Zuschussbedarfs TH 01–09 für Ergebnis 2032 ≥ 0 (%), Ergebnis 2032 und Eigenkapital Ende 2032
 # bei 3,5 % Steigerung (Mio. EUR) [M]. Fehlbeträge bis zum Start rechnet dieses Skript aus B1-a nach.
-ABWARTEN = {2028: (4.8, 17.6, 69.5), 2029: (2.9, -6.9, -41.6), 2030: (1.0, -20.9, -129.3), 2031: (-4.4, -44.4, -207.5)}
+ABWARTEN = {2028: (5.2, 22.4, 78.0), 2029: (3.1, -3.9, -38.5), 2030: (1.1, -19.9, -129.6), 2031: (-4.5, -44.9, -209.0)}
 ZIEL_STEIGERUNG = 3.5
 
 

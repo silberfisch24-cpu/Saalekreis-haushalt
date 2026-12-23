@@ -15,19 +15,19 @@ Bisher steigt der Zuschussbedarf der Teilhaushalte 01–09 um 8 % im Jahr; Ziel 
 
 - **Pflicht zum Handeln:** Das Defizit 2027 (35,0 Mio. EUR) übersteigt die Rücklage (19,7 Mio. EUR), ab 2028 zehren Fehlbeträge am Eigenkapital. Das Gesetz verlangt deshalb ein Konsolidierungskonzept, die Aufsicht schon mit dem Haushalt 2027 [R].[^1]
 - **Kassenkredite und Zinsen [M]:** Ab 2028 bezahlt der Kreis Fehlbeträge und Tilgung mit Kassenkrediten: Ende 2032 nach Plan 184, nach der korrigierten Planung 345 Mio. EUR, mehr als das Siebzehnfache des Höchstbetrags von 20 Mio. EUR. Die Zinsen (2032 rund 10 Mio. EUR) fehlen für Aufgaben. Mit Dämpfung ab 2028 braucht der Kreis bis 2032 keinen Kassenkredit; beginnt er 2029, sind es Ende 2032 rund 69, beginnt er 2030, rund 160 Mio. EUR. Jedes Jahr Warten kostet vor allem Liquidität (Jahreswerte: Teil B).[^q2]
-- **Das Bündel:** Einsparungen, die bis 2032 auf rund 27 Mio. EUR im Jahr anwachsen, und höchstens 10 Hebesatzpunkte Kreisumlage, die mit Rücksicht auf die Gemeinden nur in Stufen kommen dürfen (Teil 3). [M].[^2]
+- **Das Bündel:** Einsparungen, die bis 2032 auf rund 33 Mio. EUR im Jahr anwachsen, und höchstens 10 Hebesatzpunkte Kreisumlage, die mit Rücksicht auf die Gemeinden nur in Stufen kommen dürfen (Teil 3). [M].[^2]
 
 | Beginn der Konsolidierung | höchste Steigerung des Zuschussbedarfs für Ausgleich 2032 | Summe der Fehlbeträge bis zum Beginn | Ergebnis 2032 bei 3,5 % | Eigenkapital Ende 2032 bei 3,5 % |
 |---|---:|---:|---:|---:|
-| 2028 | 4,8 % | – | +17,6 | +69,5 |
-| 2029 | 2,9 % | −60,2 | −6,9 | −41,6 |
-| 2030 | 1,0 % | −131,6 | −20,9 | −129,3 |
-| 2031 | −4,4 % | −207,6 | −44,4 | −207,5 |
+| 2028 | 5,2 % | – | +22,4 | +78,0 |
+| 2029 | 3,1 % | −60,2 | −3,9 | −38,5 |
+| 2030 | 1,1 % | −131,6 | −19,9 | −129,6 |
+| 2031 | −4,5 % | −207,6 | −44,9 | −209,0 |
 
 - **Bewertung [E]:** Nur ein Beginn 2028 lässt mit realistischer Dämpfung eine Chance auf den Ausgleich 2032. Jedes Wartejahr hinterlässt einen Fehlbetrag und hebt den Sockel.
 
 [^1]: § 100 Abs. 3–5 KVG LSA; Genehmigungsverfügung des Landesverwaltungsamts zum Haushalt 2026, S. 3–4.
-[^2]: Ab Beginn Einsparungen 17 → 27 Mio. EUR (nominal), Kreisumlage +4/+7/+10 Punkte im 1./3./5. Jahr; Zins 3 %; Mio. EUR.
+[^2]: Ab Beginn Einsparungen 16 → 33 Mio. EUR (nominal, Personal nach Personalkostenanalyse), Kreisumlage +4/+7/+10 Punkte im 1./3./5. Jahr; Zins 3 %; Mio. EUR.
 
 [^q1]: HH2027_T1 S. 92, 94, 122; eigene Modellrechnung (Teil 6).
 [^q2]: HH2027_T1 S. 9 und 122; eigene Modellrechnung.

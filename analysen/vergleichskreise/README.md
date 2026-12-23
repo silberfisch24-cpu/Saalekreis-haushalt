@@ -54,7 +54,7 @@
 - Die Datenbank enthält Fakten und Zuordnungen, keine Bewertung. Aussagen zum Vergleich machen die Analysen.
 
 ### 6 Was die Daten hergeben
-- **Landeszuweisungen prüfen:** Besondere Ergänzungszuweisungen nach §§ 9–11 FAG (Jugendhilfe, Schülerbeförderung, Kreisstraßen) buchen Saalekreis und Burgenlandkreis zentral bei den allgemeinen Zuweisungen (Produktgruppe 611), Anhalt-Bitterfeld im jeweiligen Produkt. Steht Konto 411* außerhalb von 611, bleibt der Zuschuss gesperrt.
+- **Landeszuweisungen prüfen:** Besondere Ergänzungszuweisungen nach §§ 9–11 FAG (Jugendhilfe, Schülerbeförderung, Kreisstraßen) buchen Saalekreis und Burgenlandkreis zentral bei den allgemeinen Zuweisungen (Produktgruppe 611), Anhalt-Bitterfeld im jeweiligen Produkt. Steht Konto 411* außerhalb von 611, bleibt der Zuschuss gesperrt. Dasselbe gilt für die Landesmittel zum SGB II (Konten 405200 und 405300): Anhalt-Bitterfeld bucht sie im Produkt 312101, Saalekreis und Burgenlandkreis in 611.
 - **Geeignet:** Zuschuss, Aufwand und Ertrag je Aufgabe, je Einwohner oder je Fall, soweit freigegeben; Begründungen der Kreise aus dem Vorbericht.
 - **Nicht geeignet:** Aussagen, dass ein Kreis eine Pflicht über- oder untererfüllt. Dafür fehlen Fallstruktur und Qualität.
 - **Zuschuss nur vor gegen vor Verrechnung:** Verglichen wird Zeile 22 (`ergebnis_vor_ilv`) mit Zeile 22 des Saalekreises, nie Zeile 25. Ob ein Kreis sie hat und wie viel er verrechnet, steht in `gemeinsam/verrechnung.csv`.

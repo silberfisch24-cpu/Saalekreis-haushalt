@@ -60,8 +60,9 @@ D02-11151,D,02,11151,Kommunalaufsicht,kurz,D01-03,"DB (Zeile 25 ≥ 0,25 Mio.)",
 D02-11161,D,02,11161,Informationsverarbeitung,voll,D01-03,G1 T13 2 (Reserve IT); G1 T4 2 (IT an Schulen); G6 2.8,,,,,,,,geplant,,0,
 D02-11162,D,02,11162,Stabsstelle Organisation,voll,D01-03,G3 5.2 (Organisationsuntersuchung),,,,,,,,geplant,,0,
 D02-11164,D,02,11164,Informationssicherheit und Informationsfreiheit,kurz,D01-03,"DB (Zeile 25 ≥ 0,25 Mio.)",,,,,,,,geplant,,0,
-D02-12211,D,02,12211,Ordnungsangelegenheiten und Gewerbewesen,kurz,D01-03,"DB (Zeile 25 ≥ 0,25 Mio.)",,,,,,,,geplant,,0,
-D02-12212,D,02,12212,"Jagd- und Fischereiwesen, Waffen",kurz,D01-03,"DB (Zeile 25 ≥ 0,25 Mio.)",,,,,,,,geplant,,0,
+D02-ORDG,D,02,12121; 12211; 12212; 12231; 12232; 12241; 12251; 12261; 12271; 12621; 12622; 12711; 12811; 41411; 41431; 41441; 41442,Ordnung und Gesundheit,Sonderkapitel,,,Pflicht mit Spielraum,,,,,,,Entwurf,,0,D_einzelanalysen/TH02/D02-ORDG_1_ueberblick.md
+D02-12211,D,02,12211,Ordnungsangelegenheiten und Gewerbewesen,kurz,D01-03,"DB (Zeile 25 ≥ 0,25 Mio.)",,,,,,,,im Sonderkapitel D02-ORDG,,0,D_einzelanalysen/TH02/D02-ORDG_1_ueberblick.md
+D02-12212,D,02,12212,"Jagd- und Fischereiwesen, Waffen",kurz,D01-03,"DB (Zeile 25 ≥ 0,25 Mio.)",,,,,,,,im Sonderkapitel D02-ORDG,,0,D_einzelanalysen/TH02/D02-ORDG_1_ueberblick.md
 D03-REST,D,03,,Kleinere Produkte TH 03,Sammelzeile,D01-03,"DB (Zeile 25 < 0,25 Mio.)",,,,,,,,geplant,,0,
 D03-12251,D,03,12251,Angelegenheiten des Straßenverkehrs,kurz,D01-03,"DB (Zeile 25 ≥ 0,25 Mio.)",,,,,,,,geplant,,0,
 D03-12261,D,03,12261,Fahrerlaubnisse und Kfz-Zulassung,kurz,D01-03,"DB (Zeile 25 ≥ 0,25 Mio.)",,,,,,,,geplant,,0,

@@ -720,12 +720,14 @@
     "trend_rechnung": "Ist 2025 12,16 + 7 × 1,034; Anstieg je Jahr = (Ist 2025 12,16 − Stufen 2025 1,66 − Ist 2020 (vorläufig) 5,32) / 5, ohne Personal",
     "einmaleffekte": [
      {
+      "typ": "stufe",
       "jahr": 2025,
       "mio": 1.4,
       "beleg": "HH2025_T1 S. 61; HH2025_NT1 S. 12",
       "text": "Übernahme der StadtLand+-Linien und der Zubringer S 11: Stufe, bleibt im Niveau, wiederholt sich nicht"
      },
      {
+      "typ": "stufe",
       "jahr": 2025,
       "mio": 0.262,
       "beleg": "HH2025_T1 S. 62",

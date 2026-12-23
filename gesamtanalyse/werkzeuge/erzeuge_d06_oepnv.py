@@ -259,8 +259,8 @@ def main():
     pfade["54711"]["abweichung_trend"] = dict(
         trend_2032=r(trend_oe[2032], 3),
         trend_rechnung=f"Ist 2025 {g.de(b_oe, 2)} + 7 × {g.de(plus_oe, 3)}; Anstieg je Jahr = (Ist 2025 {g.de(b_oe, 2)} − Stufen 2025 {g.de(linien_2025 + km_effekt, 2)} − Ist 2020 (vorläufig) {g.de(a_oe, 2)}) / 5, ohne Personal",
-        einmaleffekte=[dict(jahr=2025, mio=r(linien_2025, 3), beleg="HH2025_T1 S. 61; HH2025_NT1 S. 12", text="Übernahme der StadtLand+-Linien und der Zubringer S 11: Stufe, bleibt im Niveau, wiederholt sich nicht"),
-                       dict(jahr=2025, mio=r(km_effekt, 3), beleg="HH2025_T1 S. 62", text="Linie 5: mehr Vertragskilometer seit 2025: Stufe, bleibt im Niveau, wiederholt sich nicht")],
+        einmaleffekte=[dict(typ="stufe", jahr=2025, mio=r(linien_2025, 3), beleg="HH2025_T1 S. 61; HH2025_NT1 S. 12", text="Übernahme der StadtLand+-Linien und der Zubringer S 11: Stufe, bleibt im Niveau, wiederholt sich nicht"),
+                       dict(typ="stufe", jahr=2025, mio=r(km_effekt, 3), beleg="HH2025_T1 S. 62", text="Linie 5: mehr Vertragskilometer seit 2025: Stufe, bleibt im Niveau, wiederholt sich nicht")],
         posten=[dict(art="massnahme", real_mio=r(-bedarf["real"][2032], 3), best_mio=r(-bedarf["best"][2032], 3), beleg="HH2027_T2WP S. 164",
                      text="Zahlung an die PNVG nach dem Bedarf laut ihrem Wirtschaftsplan (9,5 Mio. EUR; real nur 2028, Best Case bis 2031)")])
     pfade["24111"]["abweichung_trend"] = dict(

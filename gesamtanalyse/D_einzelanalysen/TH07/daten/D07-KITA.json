@@ -1,0 +1,1043 @@
+{
+ "id": "D07-KITA",
+ "erzeugt_von": "gesamtanalyse/werkzeuge/erzeuge_d07_kita.py",
+ "titel": "Kindertagesbetreuung",
+ "status": "vorläufig",
+ "basis": "Plan 2027",
+ "start": "Haushalt 2028",
+ "produkte": {
+  "36111": {
+   "wirkung_real": {
+    "2028": 0.0,
+    "2029": 0.0,
+    "2030": 0.0,
+    "2031": 0.0,
+    "2032": 0.0
+   },
+   "wirkung_best": {
+    "2028": 0.0,
+    "2029": 0.0,
+    "2030": 0.0,
+    "2031": 0.0,
+    "2032": 0.0
+   }
+  }
+ },
+ "wirkung_bezug": "Eigene Maßnahmen gegenüber dem erwarteten Zuschuss, nicht gegenüber Trend oder Zielpfad; Reserven und Abstände ohne Personal",
+ "pfad_zuschussbedarf": {
+  "36111": {
+   "personal_2027": 1.3937,
+   "personal_beleg": "HH2027_T1 S. 631",
+   "ohne_personal": {
+    "real": {
+     "2027": 16.4428,
+     "2028": 15.6706,
+     "2029": 15.6603,
+     "2030": 15.7055,
+     "2031": 15.884,
+     "2032": 16.285
+    },
+    "best": {
+     "2027": 16.4428,
+     "2028": 15.6706,
+     "2029": 15.6603,
+     "2030": 15.7055,
+     "2031": 15.884,
+     "2032": 16.285
+    }
+   },
+   "mit_personal": {
+    "real": {
+     "2027": 17.8365,
+     "2028": 16.9408,
+     "2029": 16.9749,
+     "2030": 17.0662,
+     "2031": 17.2923,
+     "2032": 17.7426
+    },
+    "best": {
+     "2027": 17.8365,
+     "2028": 16.9408,
+     "2029": 16.9749,
+     "2030": 17.0662,
+     "2031": 17.2923,
+     "2032": 17.7426
+    }
+   },
+   "abweichung_trend": {
+    "trend_2032": 19.6105,
+    "trend_rechnung": "Plan 2027 ohne Personal 16,4428 × (1 + 3,59 %)^5; Rate aus Ist 2020 12,4954 + doppelt gezahlte Zuweisung 0,3235 bis Ist 2025 15,2885",
+    "einmaleffekte": [
+     {
+      "jahr": 2020,
+      "mio": -0.3235,
+      "typ": "einmalig",
+      "beleg": "HH2021_T1 S. 62; HH2022_E S. 595; HH2023_HP S. 607",
+      "text": "Zuweisung § 13a für zwei Jahre (2019 und 2020) in einem Jahr; minderte den Zuschuss 2020"
+     }
+    ],
+    "posten": [
+     {
+      "art": "entwicklung",
+      "real_mio": -0.9267,
+      "best_mio": -0.9267,
+      "beleg": "StaLA_6K504_2026-A S. 24–25; HH2027_T1 S. 76, 629–630; KT_2026-10-28_BV015-2026_Anl_Kita-Bedarfsplan-2027plus S. 25–26",
+      "text": "Weniger betreute Kinder bis 2027 gegenüber dem 1. März 2025, überwiegend amtlich gezählt (1. März 2026). Im Plan 2027 nicht enthalten (planprobe_kinder), wirkt deshalb erst nach 2027."
+     },
+     {
+      "art": "entwicklung",
+      "real_mio": -2.6175,
+      "best_mio": -2.6175,
+      "beleg": "KT_2026-10-28_BV015-2026_Anl_Kita-Bedarfsplan-2027plus S. 25–26",
+      "text": "Weniger betreute Kinder 2027 bis 2032: eigene Rechnung mit der Bevölkerungsprognose des Kreises bei gleichem Anteil betreuter Kinder. Steigt der Hortanteil wie im Bedarfsplan geplant, liegt der Pfad 2032 um 0,47 Mio. EUR höher."
+     },
+     {
+      "art": "plan_niveau",
+      "real_mio": 0.3265,
+      "best_mio": 0.3265,
+      "beleg": "HH2027_T1 S. 629; KiFöG LSA § 13a",
+      "text": "Die Zuweisung des Landes nach § 13a endet 2026, Betrag des Jahres 2025. Im Plan 2027 schon mit null angesetzt, zählt deshalb nicht."
+     },
+     {
+      "art": "fortschreibung",
+      "real_mio": 0.2187,
+      "best_mio": 0.2187,
+      "beleg": "",
+      "text": "Rest: Sätze und Übriges mit 3,5 % im Jahr, Elternbeiträge je Kind wie 2022 bis 2025, statt des Trends aller Teile zusammen."
+     }
+    ],
+    "planprobe_kinder": {
+     "pauschale_plan_2027": 14.103,
+     "mit_kindern_1_maerz_2025": 14.135,
+     "mit_kindern_1_maerz_2026": 13.471,
+     "beleg": "HH2027_T1 S. 76 (2026 gezahlte Beträge plus 3,5 %), S. 629–630",
+     "text": "Der Plan 2027 entspricht der Kinderzahl vom 1. März 2025. Der Rückgang danach steckt nicht im Planniveau."
+    }
+   }
+  }
+ },
+ "grundrechnung": {
+  "kosten_2020": 54.0285,
+  "kosten_2025": 66.0378,
+  "zuschuss_2020": 13.5522,
+  "zuschuss_2025": 16.4341,
+  "art_2020": "vorläufiges Ist",
+  "kosten_prozent_je_jahr": 4.1,
+  "zuschuss_steigerung_prozent": 21.3,
+  "zuschuss_prozent_je_jahr": 3.9
+ },
+ "zuschuss": {
+  "2020": 13.5522,
+  "2021": 13.9296,
+  "2022": 14.1769,
+  "2023": 15.1339,
+  "2024": 15.8892,
+  "2025": 16.4341,
+  "2026": 17.5052,
+  "2027": 17.8365,
+  "2028": 18.3522,
+  "2029": 18.8945,
+  "2030": 19.4483
+ },
+ "kosten": {
+  "2020": 54.0285,
+  "2021": 58.9895,
+  "2022": 56.4737,
+  "2023": 61.0928,
+  "2024": 62.0658,
+  "2025": 66.0378,
+  "2026": 69.4367,
+  "2027": 67.8882,
+  "2028": 68.6209,
+  "2029": 69.2092,
+  "2030": 71.06
+ },
+ "belege_zuschuss": {
+  "2025": "HH2027_T1 S. 631",
+  "2026": "HH2027_T1 S. 631",
+  "2027": "HH2027_T1 S. 631",
+  "2028": "HH2027_T1 S. 631",
+  "2029": "HH2027_T1 S. 631",
+  "2030": "HH2027_T1 S. 631",
+  "2018": "HH2020_HP S. 584",
+  "2019": "HH2021_E S. 603",
+  "2020": "HH2022_E S. 597",
+  "2021": "HH2023_HP S. 609",
+  "2022": "HH2024_HP S. 643",
+  "2023": "HH2025_T1 S. 643",
+  "2024": "HH2026_T1 S. 639"
+ },
+ "zusammensetzung_2025": {
+  "pauschale": 13.633,
+  "elternbeitraege": 1.836,
+  "personal_netto": 1.02,
+  "gastkinder_netto": 0.264,
+  "landeszuweisung_13a": -0.326,
+  "uebriges": 0.007,
+  "anteil_pauschale_prozent": 83.0,
+  "anteil_elternbeitraege_prozent": 11.0,
+  "rueckzahlung_land_2025": 0.768
+ },
+ "ursachen_2020_2025": {
+  "pauschale_satz": 2.1306,
+  "pauschale_kinder": -0.1686,
+  "elternbeitraege": 0.5628,
+  "landeszuweisung_13a": 0.3239,
+  "personal_netto": -0.0364,
+  "gastkinder_netto": 0.0792,
+  "uebriges": -0.0096
+ },
+ "pauschale_zahlung": {
+  "2020": 11.6708,
+  "2021": 12.001,
+  "2022": 11.9969,
+  "2023": 12.8552,
+  "2024": 13.422,
+  "2025": 13.6328
+ },
+ "elternbeitraege": {
+  "2020": 1.2735,
+  "2021": 1.142,
+  "2022": 1.4067,
+  "2023": 1.451,
+  "2024": 1.6742,
+  "2025": 1.8363
+ },
+ "elternbeitrag_je_kind": {
+  "2020": 915.0,
+  "2022": 1109.0,
+  "2023": 1134.0,
+  "2024": 1278.0,
+  "2025": 1339.0
+ },
+ "elternbeitrag_kinder": {
+  "2020": 1392,
+  "2022": 1269,
+  "2023": 1280,
+  "2024": 1310,
+  "2025": 1371
+ },
+ "pauschalsaetze": {
+  "2020": [
+   129.17,
+   76.4,
+   35.1
+  ],
+  "2021": [
+   137.28,
+   81.19,
+   37.31
+  ],
+  "2022": [
+   138.42,
+   81.86,
+   37.62
+  ],
+  "2023": [
+   145.94,
+   86.31,
+   39.66
+  ],
+  "2024": [
+   152.58,
+   90.24,
+   41.46
+  ],
+  "2025": [
+   156.99,
+   92.85,
+   42.66
+  ],
+  "2026": [
+   163.4,
+   96.64,
+   44.4
+  ]
+ },
+ "satz_wachstum_2020_2025_prozent": 3.4,
+ "satz_wachstum_2022_2026_prozent": 4.2,
+ "modell": {
+  "anteil_noch_nicht_schule": {
+   "2021": 0.222,
+   "2022": 0.23,
+   "2023": 0.236,
+   "2024": 0.256,
+   "2025": 0.258
+  },
+  "angesetzt": 0.25,
+  "gegenprobe": {
+   "2021": 12.0681,
+   "2022": 12.0475,
+   "2023": 12.8909,
+   "2024": 13.4057,
+   "2025": 13.6124
+  },
+  "abweichung_prozent": {
+   "2021": 0.6,
+   "2022": 0.4,
+   "2023": 0.3,
+   "2024": -0.1,
+   "2025": -0.1
+  },
+  "anteil_mit_zahlen_des_laufenden_jahres": {
+   "2021": 0.272,
+   "2022": 0.156,
+   "2023": 0.263,
+   "2024": 0.325,
+   "2025": 0.444
+  },
+  "abstand_geburten": 0.919,
+  "elternbeitrag_wachstum_2022_2025": 6.5
+ },
+ "kinder": {
+  "2018": [
+   2695,
+   4285,
+   5874,
+   12854
+  ],
+  "2019": [
+   2763,
+   4384,
+   5947,
+   13094
+  ],
+  "2020": [
+   2650,
+   4554,
+   5954,
+   13158
+  ],
+  "2021": [
+   2501,
+   4633,
+   6040,
+   13174
+  ],
+  "2022": [
+   2563,
+   4603,
+   6283,
+   13449
+  ],
+  "2023": [
+   2532,
+   4497,
+   6515,
+   13544
+  ],
+  "2024": [
+   2434,
+   4410,
+   6737,
+   13581
+  ],
+  "2025": [
+   2174,
+   4383,
+   6802,
+   13359
+  ],
+  "2026": [
+   1931,
+   4230,
+   6870,
+   13031
+  ],
+  "2027": [
+   1895,
+   3953,
+   6865,
+   12714
+  ],
+  "2028": [
+   1915,
+   3612,
+   6723,
+   12251
+  ],
+  "2029": [
+   1939,
+   3334,
+   6513,
+   11787
+  ],
+  "2030": [
+   1908,
+   3242,
+   6259,
+   11408
+  ],
+  "2031": [
+   1898,
+   3301,
+   5925,
+   11124
+  ],
+  "2032": [
+   1893,
+   3330,
+   5546,
+   10770
+  ]
+ },
+ "kinder_prognose_land": {
+  "2026": [
+   1931,
+   4230,
+   6870,
+   13031
+  ],
+  "2027": [
+   1895,
+   3950,
+   6717,
+   12563
+  ],
+  "2028": [
+   1888,
+   3643,
+   6475,
+   12005
+  ],
+  "2029": [
+   1870,
+   3416,
+   6292,
+   11578
+  ],
+  "2030": [
+   1840,
+   3359,
+   5946,
+   11145
+  ],
+  "2031": [
+   1814,
+   3352,
+   5565,
+   10732
+  ],
+  "2032": [
+   1793,
+   3327,
+   5243,
+   10362
+  ]
+ },
+ "pfad_prognose_land": {
+  "2026": 16.6018,
+  "2027": 16.8136,
+  "2028": 16.8111,
+  "2029": 16.7761,
+  "2030": 16.8491,
+  "2031": 17.0408,
+  "2032": 17.3016
+ },
+ "gemeinden": [
+  {
+   "gemeinde": "Bad Dürrenberg",
+   "plaetze": 774,
+   "belegung": 685,
+   "krippe": 94,
+   "kindergarten": 299,
+   "hort": 292,
+   "bedarf_2027": 725,
+   "bedarf_2031": 687,
+   "auslastung_prozent": 89.0,
+   "freie_plaetze_2031": 87
+  },
+  {
+   "gemeinde": "Bad Lauchstädt",
+   "plaetze": 755,
+   "belegung": 686,
+   "krippe": 118,
+   "kindergarten": 274,
+   "hort": 294,
+   "bedarf_2027": 644,
+   "bedarf_2031": 605,
+   "auslastung_prozent": 91.0,
+   "freie_plaetze_2031": 150
+  },
+  {
+   "gemeinde": "Braunsbedra",
+   "plaetze": 859,
+   "belegung": 724,
+   "krippe": 121,
+   "kindergarten": 316,
+   "hort": 287,
+   "bedarf_2027": 635,
+   "bedarf_2031": 577,
+   "auslastung_prozent": 84.0,
+   "freie_plaetze_2031": 282
+  },
+  {
+   "gemeinde": "Kabelsketal",
+   "plaetze": 913,
+   "belegung": 659,
+   "krippe": 96,
+   "kindergarten": 299,
+   "hort": 264,
+   "bedarf_2027": 659,
+   "bedarf_2031": 608,
+   "auslastung_prozent": 72.0,
+   "freie_plaetze_2031": 305
+  },
+  {
+   "gemeinde": "Landsberg",
+   "plaetze": 1389,
+   "belegung": 1216,
+   "krippe": 178,
+   "kindergarten": 432,
+   "hort": 606,
+   "bedarf_2027": 1056,
+   "bedarf_2031": 980,
+   "auslastung_prozent": 88.0,
+   "freie_plaetze_2031": 409
+  },
+  {
+   "gemeinde": "Leuna",
+   "plaetze": 1294,
+   "belegung": 1107,
+   "krippe": 159,
+   "kindergarten": 459,
+   "hort": 489,
+   "bedarf_2027": 1033,
+   "bedarf_2031": 936,
+   "auslastung_prozent": 86.0,
+   "freie_plaetze_2031": 358
+  },
+  {
+   "gemeinde": "Merseburg",
+   "plaetze": 2661,
+   "belegung": 2469,
+   "krippe": 358,
+   "kindergarten": 1073,
+   "hort": 1038,
+   "bedarf_2027": 2780,
+   "bedarf_2031": 2825,
+   "auslastung_prozent": 93.0,
+   "freie_plaetze_2031": -164
+  },
+  {
+   "gemeinde": "Mücheln (Geiseltal)",
+   "plaetze": 754,
+   "belegung": 556,
+   "krippe": 83,
+   "kindergarten": 241,
+   "hort": 232,
+   "bedarf_2027": 525,
+   "bedarf_2031": 474,
+   "auslastung_prozent": 74.0,
+   "freie_plaetze_2031": 280
+  },
+  {
+   "gemeinde": "Petersberg",
+   "plaetze": 893,
+   "belegung": 594,
+   "krippe": 96,
+   "kindergarten": 227,
+   "hort": 271,
+   "bedarf_2027": 546,
+   "bedarf_2031": 489,
+   "auslastung_prozent": 67.0,
+   "freie_plaetze_2031": 404
+  },
+  {
+   "gemeinde": "Querfurt",
+   "plaetze": 889,
+   "belegung": 604,
+   "krippe": 95,
+   "kindergarten": 261,
+   "hort": 248,
+   "bedarf_2027": 586,
+   "bedarf_2031": 534,
+   "auslastung_prozent": 68.0,
+   "freie_plaetze_2031": 355
+  },
+  {
+   "gemeinde": "Salzatal",
+   "plaetze": 1035,
+   "belegung": 795,
+   "krippe": 102,
+   "kindergarten": 341,
+   "hort": 352,
+   "bedarf_2027": 679,
+   "bedarf_2031": 594,
+   "auslastung_prozent": 77.0,
+   "freie_plaetze_2031": 441
+  },
+  {
+   "gemeinde": "Schkopau",
+   "plaetze": 1247,
+   "belegung": 998,
+   "krippe": 116,
+   "kindergarten": 352,
+   "hort": 530,
+   "bedarf_2027": 723,
+   "bedarf_2031": 608,
+   "auslastung_prozent": 80.0,
+   "freie_plaetze_2031": 639
+  },
+  {
+   "gemeinde": "Teutschenthal",
+   "plaetze": 873,
+   "belegung": 752,
+   "krippe": 118,
+   "kindergarten": 306,
+   "hort": 328,
+   "bedarf_2027": 774,
+   "bedarf_2031": 716,
+   "auslastung_prozent": 86.0,
+   "freie_plaetze_2031": 157
+  },
+  {
+   "gemeinde": "Wettin-Löbejün",
+   "plaetze": 883,
+   "belegung": 662,
+   "krippe": 95,
+   "kindergarten": 257,
+   "hort": 310,
+   "bedarf_2027": 617,
+   "bedarf_2031": 564,
+   "auslastung_prozent": 75.0,
+   "freie_plaetze_2031": 319
+  },
+  {
+   "gemeinde": "Verbandsgemeinde Weida-Land",
+   "plaetze": 581,
+   "belegung": 496,
+   "krippe": 84,
+   "kindergarten": 206,
+   "hort": 206,
+   "bedarf_2027": 462,
+   "bedarf_2031": 438,
+   "auslastung_prozent": 85.0,
+   "freie_plaetze_2031": 143
+  }
+ ],
+ "gemeinden_summe": {
+  "plaetze": 15800,
+  "belegung": 13003,
+  "krippe": 1913,
+  "kindergarten": 5343,
+  "hort": 5747,
+  "bedarf_2027": 12444,
+  "bedarf_2031": 11635,
+  "freie_plaetze_2031": 4165
+ },
+ "gegenprobe_belegung": {
+  "statistik_2026": 13031,
+  "bedarfsplan_2026": 13003,
+  "kindergarten_bedarfsplan": 5343,
+  "kindergarten_gerechnet": 5288
+ },
+ "kinder_rueckgang_2026_2031_prozent": -15.0,
+ "pfade": {
+  "trend": {
+   "2025": 16.4341,
+   "2026": 17.0802,
+   "2027": 17.7518,
+   "2028": 18.4497,
+   "2029": 19.1751,
+   "2030": 19.9289,
+   "2031": 20.7125,
+   "2032": 21.5268
+  },
+  "realistisch": {
+   "2026": 16.6018,
+   "2027": 16.8371,
+   "2028": 16.9408,
+   "2029": 16.9749,
+   "2030": 17.0662,
+   "2031": 17.2923,
+   "2032": 17.7426
+  },
+  "best": {
+   "2026": 16.6018,
+   "2027": 16.8371,
+   "2028": 16.421,
+   "2029": 16.4973,
+   "2030": 16.7003,
+   "2031": 17.1507,
+   "2032": 17.531
+  },
+  "teile_realistisch": {
+   "2026": {
+    "pauschale": 13.6573,
+    "elternbeitraege": 1.9078,
+    "uebriges": 1.0367,
+    "zuschuss": 16.6018
+   },
+   "2027": {
+    "pauschale": 13.4711,
+    "elternbeitraege": 1.9825,
+    "uebriges": 1.3835,
+    "zuschuss": 16.8371
+   },
+   "2028": {
+    "pauschale": 13.4742,
+    "elternbeitraege": 2.0347,
+    "uebriges": 1.4319,
+    "zuschuss": 16.9408
+   },
+   "2029": {
+    "pauschale": 13.4079,
+    "elternbeitraege": 2.0851,
+    "uebriges": 1.482,
+    "zuschuss": 16.9749
+   },
+   "2030": {
+    "pauschale": 13.3828,
+    "elternbeitraege": 2.1495,
+    "uebriges": 1.5339,
+    "zuschuss": 17.0662
+   },
+   "2031": {
+    "pauschale": 13.4725,
+    "elternbeitraege": 2.2323,
+    "uebriges": 1.5876,
+    "zuschuss": 17.2923
+   },
+   "2032": {
+    "pauschale": 13.7974,
+    "elternbeitraege": 2.302,
+    "uebriges": 1.6431,
+    "zuschuss": 17.7426
+   }
+  },
+  "teile_best": {
+   "2026": {
+    "pauschale": 13.6573,
+    "elternbeitraege": 1.9078,
+    "uebriges": 1.0367,
+    "zuschuss": 16.6018
+   },
+   "2027": {
+    "pauschale": 13.4711,
+    "elternbeitraege": 1.9825,
+    "uebriges": 1.3835,
+    "zuschuss": 16.8371
+   },
+   "2028": {
+    "pauschale": 12.9545,
+    "elternbeitraege": 2.0347,
+    "uebriges": 1.4319,
+    "zuschuss": 16.421
+   },
+   "2029": {
+    "pauschale": 12.9303,
+    "elternbeitraege": 2.0851,
+    "uebriges": 1.482,
+    "zuschuss": 16.4973
+   },
+   "2030": {
+    "pauschale": 13.0169,
+    "elternbeitraege": 2.1495,
+    "uebriges": 1.5339,
+    "zuschuss": 16.7003
+   },
+   "2031": {
+    "pauschale": 13.3309,
+    "elternbeitraege": 2.2323,
+    "uebriges": 1.5876,
+    "zuschuss": 17.1507
+   },
+   "2032": {
+    "pauschale": 13.5859,
+    "elternbeitraege": 2.302,
+    "uebriges": 1.6431,
+    "zuschuss": 17.531
+   }
+  }
+ },
+ "erreichbares_wachstum": {
+  "KITA": {
+   "name": "Kindertagesbetreuung",
+   "produkte": [
+    "36111"
+   ],
+   "zaehlt_im_querschnitt_personal": false,
+   "zuschuss_2020": 13.552,
+   "zuschuss_2025": 16.434,
+   "plan_2027": 17.837,
+   "plan_2030": 19.448,
+   "anstieg_2020_2025": 2.882,
+   "wachstum_2020_2025": 3.9,
+   "wachstum_2025_2027": 4.2,
+   "finanzplan_2027_2030": 2.9,
+   "personal_2027": 1.394,
+   "erreichbar_ab_2027": {
+    "real": -0.2,
+    "best": -0.2
+   },
+   "bezug": "zuschuss_2032, zielpfad_2032 und Reserve ohne Personal",
+   "zuschuss_2032": {
+    "real": 16.285,
+    "best": 16.285
+   },
+   "zielpfad_2032": 19.529,
+   "reserve_jahr": {
+    "real": {
+     "2028": 1.35,
+     "2029": 1.95,
+     "2030": 2.52,
+     "2031": 2.98,
+     "2032": 3.24
+    },
+    "best": {
+     "2028": 1.35,
+     "2029": 1.95,
+     "2030": 2.52,
+     "2031": 2.98,
+     "2032": 3.24
+    }
+   },
+   "reserve_2032": {
+    "real": 3.2439,
+    "best": 3.2439
+   }
+  }
+ },
+ "zielpfad": {
+  "bezug": "Zuschuss ohne Personal, Start Plan 2027; Trend ab Plan 2027 mit der um den Einmaleffekt 2020 bereinigten Ist-Rate",
+  "vorgabe_prozent": 3.5,
+  "pfad": {
+   "2027": 16.4428,
+   "2028": 17.0183,
+   "2029": 17.6139,
+   "2030": 18.2304,
+   "2031": 18.8685,
+   "2032": 19.5289
+  },
+  "trend": {
+   "zuschuss_2032": 19.6105,
+   "wachstum_ab_ist_2025": 3.6,
+   "wachstum_ab_plan_2027": 3.6,
+   "reserve_2032": -0.0816
+  },
+  "realistisch": {
+   "zuschuss_2032": 16.285,
+   "wachstum_ab_ist_2025": 0.9,
+   "wachstum_ab_plan_2027": -0.2,
+   "reserve_2032": 3.2439
+  },
+  "best": {
+   "zuschuss_2032": 16.0735,
+   "wachstum_ab_ist_2025": 0.7,
+   "wachstum_ab_plan_2027": -0.5,
+   "reserve_2032": 3.4554
+  }
+ },
+ "gegenprobe_unguenstig": {
+  "prognose_des_landes": {
+   "zuschuss_2032": 15.8441,
+   "wachstum_ab_ist_2025": 0.5,
+   "wachstum_ab_plan_2027": -0.7,
+   "reserve_2032": 3.6848
+  },
+  "satz_4_prozent": {
+   "zuschuss_2032": 16.6898,
+   "wachstum_ab_ist_2025": 1.3,
+   "wachstum_ab_plan_2027": 0.3,
+   "reserve_2032": 2.8391
+  },
+  "hortanteil_laut_bedarfsplan": {
+   "zuschuss_2032": 16.7543,
+   "wachstum_ab_ist_2025": 1.3,
+   "wachstum_ab_plan_2027": 0.4,
+   "reserve_2032": 2.7746
+  },
+  "elternbeitraege_sprung_10_prozent": {
+   "zuschuss_2032": 16.5152,
+   "wachstum_ab_ist_2025": 1.1,
+   "wachstum_ab_plan_2027": 0.1,
+   "reserve_2032": 3.0137
+  },
+  "alle_drei": {
+   "zuschuss_2032": 17.4108,
+   "wachstum_ab_ist_2025": 1.9,
+   "wachstum_ab_plan_2027": 1.2,
+   "reserve_2032": 2.1181
+  },
+  "kinderzahl_bleibt": {
+   "zuschuss_2032": 18.9703,
+   "wachstum_ab_ist_2025": 3.1,
+   "wachstum_ab_plan_2027": 2.9,
+   "reserve_2032": 0.5586
+  }
+ },
+ "hebel": {
+  "satzung_nicht_angesetzt": {
+   "2028": 0.52,
+   "2029": 0.478,
+   "2030": 0.366,
+   "2031": 0.142,
+   "2032": 0.212
+  },
+  "elternbeitraege_je_punkt": {
+   "2028": 0.019,
+   "2029": 0.039,
+   "2030": 0.06,
+   "2031": 0.083,
+   "2032": 0.106
+  },
+  "zahlungswirksam": true
+ },
+ "realszenario": {
+  "jugend_ohne_personal": {
+   "2020": 36.4267,
+   "2025": 52.0426,
+   "2027": 62.7979
+  },
+  "kita_ohne_personal": {
+   "2020": 12.4954,
+   "2025": 15.2885,
+   "2027": 16.4428
+  },
+  "rate_jugend_prozent": 7.4,
+  "rate_jugend_ohne_kita_prozent": 9.0,
+  "kita_2032_mit_rate_jugend": 23.49,
+  "kita_2032_erwartet": 16.29,
+  "jugend_2032_gemeinsam": 89.72,
+  "jugend_2032_getrennt": 87.48,
+  "entlastung_2032": 2.24
+ },
+ "vergleich": [
+  {
+   "kreis": "Burgenlandkreis",
+   "jahr": 2026,
+   "art": "Plan",
+   "elternbeitrag_je_kind": 176.0,
+   "kreisanteil_je_kind": 1093.0
+  },
+  {
+   "kreis": "Mansfeld-Südharz",
+   "jahr": 2026,
+   "art": "Plan",
+   "elternbeitrag_je_kind": 339.0,
+   "kreisanteil_je_kind": 1014.0
+  },
+  {
+   "kreis": "Saalekreis",
+   "jahr": 2026,
+   "art": "Plan",
+   "elternbeitrag_je_kind": 159.0,
+   "kreisanteil_je_kind": 1109.0
+  }
+ ],
+ "vergleich_zuschuss": {
+  "hinweis": "Planwerte (Ansatz 2026), Zuschuss vor Verrechnung; nur Vergleich, nicht im Modell",
+  "kreise": [
+   {
+    "kreis": "Saalekreis",
+    "zuschuss_eur": 17505200.0,
+    "einwohner": 182451,
+    "kinder": 13031,
+    "je_einwohner": 95.94,
+    "je_kind": 1343.0,
+    "kinder_je_1000_einwohner": 71.4,
+    "beleg_haushalt": "HH2026_T1 S. 637/639",
+    "beleg_kinder": "StaLA_6K504_2026-A S. 24"
+   },
+   {
+    "kreis": "Burgenlandkreis",
+    "zuschuss_eur": 14939300.0,
+    "einwohner": 173684,
+    "kinder": 11622,
+    "je_einwohner": 86.01,
+    "je_kind": 1285.0,
+    "kinder_je_1000_einwohner": 66.9,
+    "beleg_haushalt": "BLK_HH2026_ENTWURF S. 505/506",
+    "beleg_kinder": "StaLA_6K504_2026-A S. 24"
+   },
+   {
+    "kreis": "Mansfeld-Südharz",
+    "zuschuss_eur": 11370000.0,
+    "einwohner": 129029,
+    "kinder": 7659,
+    "je_einwohner": 88.12,
+    "je_kind": 1485.0,
+    "kinder_je_1000_einwohner": 59.4,
+    "beleg_haushalt": "MSH_HH2026_T1 S. 641/642",
+    "beleg_kinder": "StaLA_6K504_2026-A S. 24"
+   },
+   {
+    "kreis": "Anhalt-Bitterfeld",
+    "zuschuss_eur": 13292300.0,
+    "einwohner": 153035,
+    "kinder": 9758,
+    "je_einwohner": 86.86,
+    "je_kind": 1362.0,
+    "kinder_je_1000_einwohner": 63.8,
+    "beleg_haushalt": "ABI_HH2026_GESAMTPLAN S. 6931",
+    "beleg_kinder": "StaLA_6K504_2026-A S. 24"
+   },
+   {
+    "kreis": "Harz",
+    "zuschuss_eur": 15844300.0,
+    "einwohner": 205484,
+    "kinder": 12136,
+    "je_einwohner": 77.11,
+    "je_kind": 1306.0,
+    "kinder_je_1000_einwohner": 59.1,
+    "beleg_haushalt": "HRZ_HH2026_09_TEILPLAN4 S. 194/198/246/281",
+    "beleg_kinder": "StaLA_6K504_2026-A S. 24"
+   },
+   {
+    "kreis": "Wittenberg",
+    "zuschuss_eur": 10213600.0,
+    "einwohner": 121694,
+    "kinder": 7913,
+    "je_einwohner": 83.93,
+    "je_kind": 1291.0,
+    "kinder_je_1000_einwohner": 65.0,
+    "beleg_haushalt": "WB_HH2026_PRODUKTUEBERSICHT S. 4",
+    "beleg_kinder": "StaLA_6K504_2026-A S. 24"
+   }
+  ],
+  "median_andere": {
+   "je_einwohner": 86.01,
+   "je_kind": 1306.0,
+   "kinder_je_1000_einwohner": 63.8
+  }
+ },
+ "gegenprobe_plan": {
+  "2026": {
+   "plan": 16.2826,
+   "erwartet": 15.416,
+   "differenz": 0.8666,
+   "pauschale_plan": 14.449,
+   "pauschale_erwartet": 13.6573
+  },
+  "2027": {
+   "plan": 16.4428,
+   "erwartet": 15.6099,
+   "differenz": 0.8329,
+   "pauschale_plan": 14.103,
+   "pauschale_erwartet": 13.4711
+  },
+  "2028": {
+   "plan": 16.9347,
+   "erwartet": 15.6706,
+   "differenz": 1.2641,
+   "pauschale_plan": 14.6,
+   "pauschale_erwartet": 13.4742
+  },
+  "2029": {
+   "plan": 17.4449,
+   "erwartet": 15.6603,
+   "differenz": 1.7846,
+   "pauschale_plan": 15.111,
+   "pauschale_erwartet": 13.4079
+  },
+  "2030": {
+   "plan": 17.9738,
+   "erwartet": 15.7055,
+   "differenz": 2.2683,
+   "pauschale_plan": 15.64,
+   "pauschale_erwartet": 13.3828
+  }
+ },
+ "gegenprobe_plan_bezug": "plan, erwartet und differenz ohne Personal"
+}

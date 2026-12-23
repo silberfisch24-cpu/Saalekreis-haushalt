@@ -1,0 +1,905 @@
+{
+ "id": "D06-OEPNV",
+ "erzeugt_von": "gesamtanalyse/werkzeuge/erzeuge_d06_oepnv.py",
+ "titel": "ÖPNV und Schülerbeförderung",
+ "status": "vorläufig",
+ "eingaben": {
+  "zielpfad": 3.5,
+  "kosten_steigerung": 3.5,
+  "stadtland_obs": 800.0,
+  "stadtland_pnvg": 500.0,
+  "s11": 100.0,
+  "linie5_land_weg": 200.0,
+  "linie708_rest": 27.0,
+  "linie708_anteil": 30.0,
+  "obs_endabrechnung_2024": 230.6,
+  "linie5_km_alt": 349000.0,
+  "linie5_km_neu": 389439.0,
+  "linie5_fahrgaeste": 1400000.0,
+  "bus_regional_fahrgaeste": 5570000.0,
+  "bus_stadt_fahrgaeste": 796800.0,
+  "linie5_aenderung_max": 25.0,
+  "pnvg_wp_2028": 9500.0,
+  "schueler_ticket": 9560.0,
+  "schueler_gesamt": 17800.0,
+  "ticket_2025": 58.0,
+  "ticket_2027": 66.8,
+  "mitarbeiter_2021": 132.0,
+  "mitarbeiter_2025": 138.0,
+  "par8_mehr_2022": 526.4,
+  "par8_mehr_2023": 628.7,
+  "par8_mehr_2024": 1230.7,
+  "schueler_minder_2024": 1826.8,
+  "obs_mehr_2024": 1190.2,
+  "pnvg_guthaben_2025": 4265.9,
+  "pnvg_gewinnaufschlag": 817.2,
+  "schuelerkarten_pnvg_2025": 2913.1,
+  "landesnetz_2027": 2991.0,
+  "vermeidbar": 50.0,
+  "netz_offen_klein": 2.0,
+  "netz_offen_gross": 10.0,
+  "frei_offen_klein": 5.0,
+  "frei_offen_gross": 10.0,
+  "offen_linien": 25.0,
+  "offen_linie5": 10.0,
+  "pnvg_km_2025": 5044.0,
+  "ew_saalekreis": 182451.0,
+  "sk_linie5_kreis_2026": 2592.8
+ },
+ "grundrechnung": {
+  "54711": {
+   "kosten_2020_v": 15.22028385,
+   "kosten_2025": 26.40026395,
+   "zuschuss_2020_v": 5.46548593,
+   "zuschuss_2025": 12.30903576
+  },
+  "24111": {
+   "kosten_2020_v": 8.95494188,
+   "kosten_2025": 10.63351253,
+   "zuschuss_2020_v": 8.95366618,
+   "zuschuss_2025": 10.62750633
+  },
+  "zusammen": {
+   "kosten_2020_v": 24.17522573,
+   "kosten_2025": 37.03377648,
+   "zuschuss_2020_v": 14.41915211,
+   "zuschuss_2025": 22.93654209
+  }
+ },
+ "zeitreihe": {
+  "54711": {
+   "zeile_17": {
+    "2018": 12.52,
+    "2019": 13.32,
+    "2020": 15.22,
+    "2021": 18.57,
+    "2022": 20.55,
+    "2023": 22.19,
+    "2024": 25.26,
+    "2025": 26.4,
+    "2026": 26.79,
+    "2027": 28.86,
+    "2028": 27.83,
+    "2029": 28.16,
+    "2030": 28.23
+   },
+   "zeile_25": {
+    "2018": 4.81,
+    "2019": 4.91,
+    "2020": 5.47,
+    "2021": 5.44,
+    "2022": 7.18,
+    "2023": 8.45,
+    "2024": 9.17,
+    "2025": 12.31,
+    "2026": 13.93,
+    "2027": 14.76,
+    "2028": 15.45,
+    "2029": 15.78,
+    "2030": 15.84
+   },
+   "belege": {
+    "2018": "HH2020_HP S. 479",
+    "2019": "HH2021_E S. 497",
+    "2020": "HH2022_E S. 490",
+    "2021": "HH2023_HP S. 597",
+    "2022": "HH2024_HP S. 631",
+    "2023": "HH2025_T1 S. 631",
+    "2024": "HH2026_T1 S. 627",
+    "2025": "HH2027_T1 S. 619",
+    "2026": "HH2027_T1 S. 619",
+    "2027": "HH2027_T1 S. 619",
+    "2028": "HH2027_T1 S. 619",
+    "2029": "HH2027_T1 S. 619",
+    "2030": "HH2027_T1 S. 619"
+   }
+  },
+  "24111": {
+   "zeile_17": {
+    "2018": 8.41,
+    "2019": 8.95,
+    "2020": 8.95,
+    "2021": 9.43,
+    "2022": 9.17,
+    "2023": 10.2,
+    "2024": 9.68,
+    "2025": 10.63,
+    "2026": 13.23,
+    "2027": 14.18,
+    "2028": 14.21,
+    "2029": 14.22,
+    "2030": 14.23
+   },
+   "zeile_25": {
+    "2018": 8.41,
+    "2019": 8.95,
+    "2020": 8.95,
+    "2021": 9.42,
+    "2022": 9.16,
+    "2023": 10.2,
+    "2024": 9.67,
+    "2025": 10.63,
+    "2026": 13.23,
+    "2027": 14.18,
+    "2028": 14.21,
+    "2029": 14.22,
+    "2030": 14.23
+   },
+   "belege": {
+    "2018": "HH2020_HP S. 429",
+    "2019": "HH2021_E S. 446",
+    "2020": "HH2022_E S. 441",
+    "2021": "HH2023_HP S. 438",
+    "2022": "HH2024_HP S. 453",
+    "2023": "HH2025_T1 S. 459",
+    "2024": "HH2026_T1 S. 463",
+    "2025": "HH2027_T1 S. 455",
+    "2026": "HH2027_T1 S. 455",
+    "2027": "HH2027_T1 S. 455",
+    "2028": "HH2027_T1 S. 455",
+    "2029": "HH2027_T1 S. 455",
+    "2030": "HH2027_T1 S. 455"
+   }
+  }
+ },
+ "zahlungen": {
+  "OBS": {
+   "2021": {
+    "zahlung": 5.229,
+    "kreis": 2.083
+   },
+   "2022": {
+    "zahlung": 5.99,
+    "kreis": 2.698
+   },
+   "2023": {
+    "zahlung": 6.349,
+    "kreis": 2.78
+   },
+   "2024": {
+    "zahlung": 7.221,
+    "kreis": 2.791
+   },
+   "2025": {
+    "zahlung": 9.093,
+    "kreis": 4.516
+   },
+   "2026": {
+    "zahlung": 9.0,
+    "kreis": 4.993
+   },
+   "2027": {
+    "zahlung": 9.1,
+    "kreis": 5.28
+   }
+  },
+  "PNVG": {
+   "2021": {
+    "zahlung": 5.1,
+    "kreis": 2.026
+   },
+   "2022": {
+    "zahlung": 5.617,
+    "kreis": 2.542
+   },
+   "2023": {
+    "zahlung": 6.54,
+    "kreis": 3.46
+   },
+   "2024": {
+    "zahlung": 7.053,
+    "kreis": 4.081
+   },
+   "2025": {
+    "zahlung": 8.0,
+    "kreis": 5.028
+   },
+   "2026": {
+    "zahlung": 9.164,
+    "kreis": 5.731
+   },
+   "2027": {
+    "zahlung": 9.455,
+    "kreis": 6.209
+   }
+  },
+  "HAVAG": {
+   "2021": {
+    "zahlung": 1.863,
+    "kreis": 1.115
+   },
+   "2022": {
+    "zahlung": 1.945,
+    "kreis": 1.524
+   },
+   "2023": {
+    "zahlung": 2.047,
+    "kreis": 1.626
+   },
+   "2024": {
+    "zahlung": 2.264,
+    "kreis": 1.793
+   },
+   "2025": {
+    "zahlung": 2.821,
+    "kreis": 2.383
+   },
+   "2026": {
+    "zahlung": 3.344,
+    "kreis": 2.844
+   },
+   "2027": {
+    "zahlung": 3.391,
+    "kreis": 2.891
+   }
+  }
+ },
+ "landesmittel": {
+  "2021": 6.969,
+  "2022": 6.788,
+  "2023": 7.07,
+  "2024": 7.872,
+  "2025": 7.986,
+  "2026": 7.94,
+  "2027": 7.566
+ },
+ "landesmittel_plus_je_jahr": 0.156,
+ "zerlegung": {
+  "kreisanteil_2021": 5.223,
+  "kreisanteil_2025": 11.928,
+  "kreisanteil_2027": 14.38,
+  "anstieg": 6.704,
+  "zahlung_anstieg": 7.721,
+  "eigene_entscheidungen": {
+   "OBS": 0.8,
+   "PNVG": 0.6,
+   "HAVAG": 0.262
+  },
+  "eigene_summe": 1.662,
+  "eigene_stadtland_s11": 1.4,
+  "weitergereicht": {
+   "OBS": 3.064,
+   "PNVG": 2.3,
+   "HAVAG": 0.695
+  },
+  "weitergereicht_summe": 6.059,
+  "weitergereicht_prozent": {
+   "OBS": 59.0,
+   "PNVG": 45.0,
+   "HAVAG": 37.0
+  },
+  "zahlung_prozent": {
+   "OBS": 74.0,
+   "PNVG": 57.0,
+   "HAVAG": 51.0
+  },
+  "land_mehr": 1.017,
+  "eigene_anteil_prozent": 22.0,
+  "landesanteil_prozent": {
+   "2021": 57.0,
+   "2022": 50.0,
+   "2023": 47.0,
+   "2024": 48.0,
+   "2025": 40.0,
+   "2026": 37.0,
+   "2027": 34.0
+  },
+  "kreis_wenn_landesanteil_gleich": 8.53,
+  "pnvg": {
+   "personal_je_kopf_2021_teur": 43.9,
+   "personal_je_kopf_2025_teur": 61.9,
+   "personal_je_kopf_prozent": 41.0,
+   "personal_preis": 2.49,
+   "personal_menge": 0.26,
+   "ueberschuesse_2023_2025": 3.31,
+   "ergebnis_verbesserung": 0.74
+  },
+  "land_ueberplan_teur": {
+   "2022": 526.4,
+   "2023": 628.7,
+   "2024": 1230.7
+  }
+ },
+ "oepnv": {
+  "ist_2020": 5.47,
+  "ist_2025": 12.31,
+  "ansatz_2026": 13.93,
+  "plan_2027": 14.76,
+  "trend_2020_2025_prozent": 17.6,
+  "plan_2025_2027_prozent": 9.5,
+  "finanzplan": {
+   "2028": 15.45,
+   "2029": 15.78,
+   "2030": 15.84
+  }
+ },
+ "schuelerbefoerderung": {
+  "ist_2020": 8.95,
+  "ist_2025": 10.63,
+  "ansatz_2026": 13.23,
+  "plan_2027": 14.18,
+  "trend_2020_2025_prozent": 3.5,
+  "plan_2025_2027_prozent": 15.5,
+  "finanzplan": {
+   "2028": 14.21,
+   "2029": 14.22,
+   "2030": 14.23
+  }
+ },
+ "zusammen": {
+  "ist_2020": 14.42,
+  "ist_2025": 22.94,
+  "ansatz_2026": 27.15,
+  "plan_2027": 28.94,
+  "trend_2020_2025_prozent": 9.7,
+  "plan_2025_2027_prozent": 12.3,
+  "finanzplan": {
+   "2028": 29.67,
+   "2029": 30.0,
+   "2030": 30.06
+  }
+ },
+ "nur_kosten_3_5": {
+  "pfad": {
+   "2028": 15.38,
+   "2029": 16.04,
+   "2030": 16.72,
+   "2031": 17.43,
+   "2032": 18.17
+  },
+  "wachstum_ab_plan_2027": 4.2
+ },
+ "pnvg_zahlung": {
+  "trend": {
+   "2028": 10.17,
+   "2029": 10.94,
+   "2030": 11.77,
+   "2031": 12.66,
+   "2032": 13.62
+  },
+  "real": {
+   "2028": 9.5,
+   "2029": 10.22,
+   "2030": 10.99,
+   "2031": 11.82,
+   "2032": 12.72
+  },
+  "best": {
+   "2028": 9.5,
+   "2029": 9.5,
+   "2030": 9.5,
+   "2031": 9.5,
+   "2032": 10.22
+  }
+ },
+ "zahlung_nach_bedarf": {
+  "real": {
+   "2028": 0.67,
+   "2029": 0.72,
+   "2030": 0.78,
+   "2031": 0.83,
+   "2032": 0.9
+  },
+  "best": {
+   "2028": 0.67,
+   "2029": 1.44,
+   "2030": 2.27,
+   "2031": 3.16,
+   "2032": 3.4
+  }
+ },
+ "schueler": {
+  "schaetzung": {
+   "10": {
+    "ticket_2025": 5.54,
+    "ticket_2027": 6.39,
+    "frei_2025": 4.16,
+    "frei_2027": 6.44,
+    "frei_anstieg": 2.29,
+    "frei_anteil_am_anstieg_prozent": 73.0,
+    "frei_anstieg_prozent": 55.0
+   },
+   "12": {
+    "ticket_2025": 6.65,
+    "ticket_2027": 7.66,
+    "frei_2025": 3.05,
+    "frei_2027": 5.17,
+    "frei_anstieg": 2.12,
+    "frei_anteil_am_anstieg_prozent": 68.0,
+    "frei_anstieg_prozent": 69.0
+   }
+  },
+  "frei_2027_mitte": 5.81,
+  "konten": {
+   "542901": {
+    "2025": 9.7,
+    "2026": 12.13,
+    "2027": 12.83,
+    "2028": 12.83,
+    "2029": 12.83,
+    "2030": 12.83
+   },
+   "542902": {
+    "2025": 0.68,
+    "2026": 0.8,
+    "2027": 1.1,
+    "2028": 1.1,
+    "2029": 1.1,
+    "2030": 1.1
+   }
+  },
+  "bez_fag": {
+   "2025": 2.12,
+   "2026": 2.11,
+   "2027": 2.12,
+   "2028": 2.12,
+   "2029": 2.12,
+   "2030": 2.12
+  },
+  "eigenlast_2025": 8.5,
+  "eigenlast_2027": 12.06,
+  "anteil_ticket_prozent": 54.0
+ },
+ "wirkung_bezug": "Mio. EUR des jeweiligen Jahres gegen den Trend beider Produkte zusammen: Plan 2027, danach bereinigte Jahresrate 2020–2025 (Regel B0)",
+ "ist_trend": {
+  "ist_2020": 14.136,
+  "ist_2025": 22.539,
+  "stufen": 1.952,
+  "einmalig": 0.231,
+  "rate_prozent": 7.57,
+  "trend_aus_ist": {
+   "2025": 22.309,
+   "2026": 23.997,
+   "2027": 25.812
+  },
+  "trend": {
+   "2027": 28.471,
+   "2028": 30.625,
+   "2029": 32.942,
+   "2030": 35.435,
+   "2031": 38.116,
+   "2032": 41.0
+  },
+  "trend_2032": 41.0,
+  "posten": [
+   {
+    "art": "plan_niveau",
+    "real_mio": 1.917,
+    "best_mio": 1.917,
+    "beleg": "HH2027_T1 S. 51–52",
+    "text": "Schülerbeförderung: Neuvergabe ab Schuljahr 2026/27 und höherer Ticketpreis, erklärt nur den Plan 2027 über dem Trend, zählt nicht"
+   },
+   {
+    "art": "massnahme",
+    "real_mio": -0.897,
+    "best_mio": -3.397,
+    "beleg": "HH2027_T2WP S. 164",
+    "text": "Zahlung an die PNVG nach dem Bedarf laut ihrem Wirtschaftsplan (9,5 Mio. EUR; realistisch 2028, Best Case bis 2031)"
+   }
+  ],
+  "unsicherheit": {
+   "rate_je_produkt_prozent": {
+    "54711": 13.4,
+    "24111": 3.3
+   },
+   "trend_2032": {
+    "je_produkt": 43.66,
+    "linear": 34.69,
+    "ausgleichsgerade": 41.23
+   }
+  },
+  "risiko_einzelraten": {
+   "rate_prozent": {
+    "54711": 13.4,
+    "24111": 3.3
+   },
+   "trend": {
+    "54711": {
+     "2027": 14.539,
+     "2028": 16.484,
+     "2029": 18.689,
+     "2030": 21.19,
+     "2031": 24.025,
+     "2032": 27.239
+    },
+    "24111": {
+     "2027": 13.932,
+     "2028": 14.397,
+     "2029": 14.877,
+     "2030": 15.373,
+     "2031": 15.886,
+     "2032": 16.416
+    }
+   },
+   "summe_2032": 43.655,
+   "mehr_als_gruppentrend_2032": 2.655,
+   "hinweis": "nur Risikoband; die Höhe der Verschiebung durch das Deutschlandticket ist nicht belegt"
+  }
+ },
+ "pfad_zuschussbedarf": {
+  "54711": {
+   "personal_2027": 0.2186,
+   "personal_beleg": "HH2027_T1 S. 618",
+   "anteil_plan_2027": 0.5107,
+   "ohne_personal": {
+    "real": {
+     "2027": 14.5388,
+     "2028": 15.2965,
+     "2029": 16.4539,
+     "2030": 17.6988,
+     "2031": 19.0379,
+     "2032": 20.4784
+    },
+    "best": {
+     "2027": 14.5388,
+     "2028": 15.2965,
+     "2029": 16.0868,
+     "2030": 16.9369,
+     "2031": 17.8513,
+     "2032": 19.202
+    }
+   },
+   "mit_personal": {
+    "real": {
+     "2027": 14.7574,
+     "2028": 15.5228,
+     "2029": 16.688,
+     "2030": 17.9412,
+     "2031": 19.2888,
+     "2032": 20.738
+    },
+    "best": {
+     "2027": 14.7574,
+     "2028": 15.5228,
+     "2029": 16.321,
+     "2030": 17.1793,
+     "2031": 18.1022,
+     "2032": 19.4616
+    }
+   },
+   "abweichung_trend": {
+    "trend_2032": 20.937,
+    "trend_rechnung": "Trend nur für ÖPNV und Schülerbeförderung zusammen: 41,00 = Plan 2027 28,47 × (1 + 7,57 %)^5; Rate aus Ist 2020 (vorläufig) 14,14 und Ist 2025 22,54 − einmalig 0,23 − Stufen 1,95, Mio. EUR ohne Personal. Ausnahme Gruppe über zwei Teilhaushalte wegen der Kostenverschiebung durch das Deutschlandticket; je Produkt der Anteil am Plan 2027",
+    "einmaleffekte": [
+     {
+      "typ": "stufe",
+      "jahr": 2025,
+      "mio": 1.4,
+      "beleg": "HH2025_T1 S. 61; HH2025_NT1 S. 12",
+      "text": "Übernahme der StadtLand+-Linien und der Zubringer S 11"
+     },
+     {
+      "typ": "stufe",
+      "jahr": 2025,
+      "mio": 0.262,
+      "beleg": "HH2025_T1 S. 62",
+      "text": "Linie 5: mehr Vertragskilometer seit 2025"
+     },
+     {
+      "typ": "stufe",
+      "jahr": 2022,
+      "mio": 0.2,
+      "beleg": "HH2022_HP S. 55; HH2023_HP S. 54",
+      "text": "Linie 5: Landesmittel weggefallen"
+     },
+     {
+      "typ": "stufe",
+      "jahr": 2024,
+      "mio": 0.09,
+      "beleg": "HH2023_HP S. 55",
+      "text": "Linie 708: Anschubförderung beendet, gerechnet aus dem Restanteil 2023"
+     },
+     {
+      "typ": "einmalig",
+      "jahr": 2025,
+      "mio": 0.231,
+      "beleg": "HH2025_NT1 S. 12",
+      "text": "Endabrechnung der OBS für 2024; Planwert, Ist-Buchung nicht einzeln belegt"
+     }
+    ],
+    "posten": [
+     {
+      "art": "plan_niveau",
+      "real_mio": 0.979,
+      "best_mio": 0.979,
+      "beleg": "HH2027_T1 S. 51–52",
+      "text": "Schülerbeförderung: Neuvergabe ab Schuljahr 2026/27 und höherer Ticketpreis, erklärt nur den Plan 2027 über dem Trend, zählt nicht"
+     },
+     {
+      "art": "massnahme",
+      "real_mio": -0.458,
+      "best_mio": -1.735,
+      "beleg": "HH2027_T2WP S. 164",
+      "text": "Zahlung an die PNVG nach dem Bedarf laut ihrem Wirtschaftsplan (9,5 Mio. EUR; realistisch 2028, Best Case bis 2031)"
+     }
+    ]
+   }
+  },
+  "24111": {
+   "personal_2027": 0.2486,
+   "personal_beleg": "HH2027_T1 S. 454",
+   "anteil_plan_2027": 0.4893,
+   "ohne_personal": {
+    "real": {
+     "2027": 13.9323,
+     "2028": 14.6584,
+     "2029": 15.7675,
+     "2030": 16.9605,
+     "2031": 18.2437,
+     "2032": 19.6241
+    },
+    "best": {
+     "2027": 13.9323,
+     "2028": 14.6584,
+     "2029": 15.4157,
+     "2030": 16.2304,
+     "2031": 17.1067,
+     "2032": 18.401
+    }
+   },
+   "mit_personal": {
+    "real": {
+     "2027": 14.1809,
+     "2028": 14.9157,
+     "2029": 16.0338,
+     "2030": 17.2361,
+     "2031": 18.529,
+     "2032": 19.9193
+    },
+    "best": {
+     "2027": 14.1809,
+     "2028": 14.9157,
+     "2029": 15.682,
+     "2030": 16.506,
+     "2031": 17.3919,
+     "2032": 18.6962
+    }
+   },
+   "abweichung_trend": {
+    "trend_2032": 20.063,
+    "trend_rechnung": "Trend nur für ÖPNV und Schülerbeförderung zusammen: 41,00 = Plan 2027 28,47 × (1 + 7,57 %)^5; Rate aus Ist 2020 (vorläufig) 14,14 und Ist 2025 22,54 − einmalig 0,23 − Stufen 1,95, Mio. EUR ohne Personal. Ausnahme Gruppe über zwei Teilhaushalte wegen der Kostenverschiebung durch das Deutschlandticket; je Produkt der Anteil am Plan 2027",
+    "einmaleffekte": [],
+    "posten": [
+     {
+      "art": "plan_niveau",
+      "real_mio": 0.938,
+      "best_mio": 0.938,
+      "beleg": "HH2027_T1 S. 51–52",
+      "text": "Schülerbeförderung: Neuvergabe ab Schuljahr 2026/27 und höherer Ticketpreis, erklärt nur den Plan 2027 über dem Trend, zählt nicht"
+     },
+     {
+      "art": "massnahme",
+      "real_mio": -0.439,
+      "best_mio": -1.662,
+      "beleg": "HH2027_T2WP S. 164",
+      "text": "Zahlung an die PNVG nach dem Bedarf laut ihrem Wirtschaftsplan (9,5 Mio. EUR; realistisch 2028, Best Case bis 2031)"
+     }
+    ]
+   }
+  }
+ },
+ "produkte": {
+  "54711": {
+   "wirkung_real": {
+    "2028": 0.67,
+    "2029": 0.721,
+    "2030": 0.776,
+    "2031": 0.834,
+    "2032": 0.897
+   },
+   "wirkung_best": {
+    "2028": 0.67,
+    "2029": 1.44,
+    "2030": 2.268,
+    "2031": 3.158,
+    "2032": 3.397
+   }
+  },
+  "24111": {
+   "wirkung_real": {
+    "2028": 0.0,
+    "2029": 0.0,
+    "2030": 0.0,
+    "2031": 0.0,
+    "2032": 0.0
+   },
+   "wirkung_best": {
+    "2028": 0.0,
+    "2029": 0.0,
+    "2030": 0.0,
+    "2031": 0.0,
+    "2032": 0.0
+   }
+  }
+ },
+ "erreichbares_wachstum": {
+  "OEPNV_SCHUELER": {
+   "name": "ÖPNV und Schülerbeförderung",
+   "produkte": [
+    "54711",
+    "24111"
+   ],
+   "zaehlt_im_querschnitt_personal": false,
+   "basis": "ohne Personal",
+   "zuschuss_2020": 14.136,
+   "zuschuss_2025": 22.539,
+   "plan_2027": 28.471,
+   "wachstum_2020_2025": 9.8,
+   "wachstum_2025_2027": 12.4,
+   "erreichbar_ab_2027": {
+    "real": 7.1,
+    "best": 5.7
+   },
+   "zuschuss_jahr": {
+    "real": {
+     "2027": 28.471,
+     "2028": 29.955,
+     "2029": 32.221,
+     "2030": 34.659,
+     "2031": 37.282,
+     "2032": 40.102
+    },
+    "best": {
+     "2027": 28.471,
+     "2028": 29.955,
+     "2029": 31.503,
+     "2030": 33.167,
+     "2031": 34.958,
+     "2032": 37.603
+    }
+   },
+   "zielpfad": {
+    "2027": 28.471,
+    "2028": 29.468,
+    "2029": 30.499,
+    "2030": 31.566,
+    "2031": 32.671,
+    "2032": 33.815
+   },
+   "zielpfad_2032": 33.815,
+   "reserve_jahr": {
+    "real": {
+     "2028": -0.49,
+     "2029": -1.72,
+     "2030": -3.09,
+     "2031": -4.61,
+     "2032": -6.29
+    },
+    "best": {
+     "2028": -0.49,
+     "2029": -1.0,
+     "2030": -1.6,
+     "2031": -2.29,
+     "2032": -3.79
+    }
+   },
+   "reserve_2032": {
+    "real": -6.29,
+    "best": -3.79
+   }
+  }
+ },
+ "pnvg_je_km_ist_2025": 1.59,
+ "kreisvergleich": {
+  "zuschuss_je_einwohner_ansatz_2026": {
+   "sk": 141.42,
+   "blk": 136.66,
+   "msh": 126.29,
+   "abi": 61.31,
+   "hrz": 102.55,
+   "wb": 67.27
+  },
+  "saalekreis_linie5_je_einwohner": 14.2,
+  "saalekreis_ohne_linie5": 127.2
+ },
+ "offen_2032": {
+  "schwach_genutzte_fahrten": [
+   0.2,
+   1.01
+  ],
+  "freigestellter_verkehr": [
+   0.34,
+   0.69
+  ],
+  "linien_25_prozent": 0.45,
+  "linien_gesamt": 1.78
+ },
+ "bindung": {
+  "2027": {
+   "linie5": 3.39,
+   "bus_sued_vertrag": 8.81,
+   "bus_nord_haushaltsplan": 8.24,
+   "linien_entscheidbar": 1.5,
+   "bus_neu_ab_mai_2029": 0.0
+  },
+  "2028": {
+   "linie5": 3.39,
+   "bus_sued_vertrag": 8.81,
+   "bus_nord_haushaltsplan": 8.24,
+   "linien_entscheidbar": 1.5,
+   "bus_neu_ab_mai_2029": 0.0
+  },
+  "2029": {
+   "linie5": 3.39,
+   "bus_sued_vertrag": 2.94,
+   "bus_nord_haushaltsplan": 2.75,
+   "linien_entscheidbar": 1.5,
+   "bus_neu_ab_mai_2029": 11.37
+  },
+  "2030": {
+   "linie5": 3.39,
+   "bus_sued_vertrag": 0.0,
+   "bus_nord_haushaltsplan": 0.0,
+   "linien_entscheidbar": 1.5,
+   "bus_neu_ab_mai_2029": 17.06
+  },
+  "2031": {
+   "linie5": 3.39,
+   "bus_sued_vertrag": 0.0,
+   "bus_nord_haushaltsplan": 0.0,
+   "linien_entscheidbar": 1.5,
+   "bus_neu_ab_mai_2029": 17.06
+  },
+  "2032": {
+   "linie5": 3.39,
+   "bus_sued_vertrag": 0.0,
+   "bus_nord_haushaltsplan": 0.0,
+   "linien_entscheidbar": 1.5,
+   "bus_neu_ab_mai_2029": 17.06
+  }
+ },
+ "linie5": {
+  "zahlung": {
+   "2021": 1.863,
+   "2022": 1.945,
+   "2023": 2.047,
+   "2024": 2.264,
+   "2025": 2.821,
+   "2026": 3.344,
+   "2027": 3.391,
+   "2028": 3.704,
+   "2029": 3.835,
+   "2030": 3.499
+  },
+  "kreisanteil": {
+   "2021": 1.115,
+   "2022": 1.524,
+   "2023": 1.626,
+   "2024": 1.793,
+   "2025": 2.383,
+   "2026": 2.844,
+   "2027": 2.891
+  },
+  "je_km_2024": 6.49,
+  "je_km_2025": 7.24,
+  "km_mehr_prozent": 11.6,
+  "anstieg_2025": 0.557,
+  "davon_km": 0.262,
+  "davon_preis": 0.295,
+  "zahlung_2024_je_fahrgast": 1.62,
+  "bus_2024_je_fahrgast": 2.24,
+  "fahrgaeste_je_km": 4.0,
+  "hoechstens_25_prozent": 0.5,
+  "zehn_prozent_2032": 0.2
+ }
+}

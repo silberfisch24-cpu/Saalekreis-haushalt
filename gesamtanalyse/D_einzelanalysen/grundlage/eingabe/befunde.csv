@@ -1,4 +1,9 @@
 produkt;art;befund;dokument;seite
+12621;F;Gemeinsame Leitstelle mit Halle: Kosten für den Kreis heute 1.553.100 EUR, ab 2029 voraussichtlich 1.290.000 EUR im Jahr (Schätzung der Verwaltung).;FinA_2026-03-03_Niederschrift;6, 8
+12621;E;Mit den Personalkosten der Kreistagsvorlage BV 897/2026 (Anteil des Kreises 1.281.786 EUR) wären es rund 1.771.600 EUR. Der Widerspruch ist offen.;BV897_Vorlage;3-4
+12621;E;Die Finanzplanung 2029 und 2030 führt beide Leitstellen fort, die Fusion ist nicht enthalten.;HH2027_T1;359-363
+12711;F;Der Rettungsdienst ist in Erträgen und Aufwendungen vollständig ausgeglichen, die Kostenträger zahlen.;HH2027_T1;49
+41442;E;Impfzentrum ausgelaufen: keine Kosten seit 2024.;daten/produkte_zeitreihe.csv;41442
 34611;F;Das Wohngeld selbst zahlt das Land direkt aus. Im Kreishaushalt stehen nur Personal und Verwaltung.;HH2027_T1;608
 34611;F;Personaleinsatz 7,07 Stellen (2024) → 13,02 (2025) → 15,17 (2026 und 2027).;HH2024_HP, HH2025_T1, HH2026_T1, HH2027_T1;620, 620, 616, 608
 34611;F;Besetzt jeweils am 30.06.: 5,76 (2023), 7,46 (2024), 8,62 (2025), 13,83 (2026).;HH2024_HP, HH2025_T1, HH2026_T1, HH2027_T1;222, 230, 234, 226
@@ -8,7 +13,7 @@ produkt;art;befund;dokument;seite
 31141;F;Seit der Aufnahme ukrainischer Flüchtlinge konstant annähernd 200 Personen.;HH2025_T1;51
 31141;F;Nachtrag 2025: Ansatz von 1,7 auf 2,7 Mio. EUR erhöht, darin rund 20 % Puffer. Ist 2025 deutlich darunter.;HH2025_NT1;11
 31141;F;Begründung ab 2026: kostenintensive Einzelfälle, Krankenhaus, Medikamente.;HH2026_T1, HH2027_T1;54, 60
-31141;E;Der Sprung der Fallzahl bis 2023 hängt nach den Plänen mit der Ukraine zusammen. Der Anstieg danach kommt fast ganz aus den Kosten je Fall: 2.925 → 5.832 EUR (2023 bis 2025). Wie viele der heutigen Fälle Ukrainer sind, steht nicht im Plan.;daten/menge_preis.csv;31141
+31141;E;Der Sprung der Fallzahl bis 2023 hängt nach den Plänen mit der Ukraine zusammen. Die Ausgaben je Fall stiegen 2023 bis 2025 von 2.925 auf 5.832 EUR; der Sprung 2024 ist durch verspätete Abrechnung verzerrt, 2025 kam der Anstieg fast ganz aus mehr Fällen. Wie viele der heutigen Fälle Ukrainer sind, steht nicht im Plan.;daten/menge_preis.csv;31141
 31111;F;2023: Zahl der Haushalte steigt wegen ukrainischer Flüchtlinge von 230 auf 320.;HH2023_HP;46
 31211;F;Höhere Angemessenheitswerte ab 01.01.2027. Bund trägt 62,8 % der Unterkunftskosten.;HH2027_T1;72–73
 31211;E;2023 bis 2025: weniger Haushalte (−0,61 Mio. EUR), aber höhere Kosten je Haushalt (+2,87 Mio. EUR).;daten/menge_preis.csv;31211
@@ -24,22 +29,23 @@ produkt;art;befund;dokument;seite
 24111;F;Schüler nutzen seit August 2023 das Deutschlandticket, begründet durch die Satzung des Kreises.;HH2027_T2WP;155
 24111;E;2025 bis 2027: rund 3,5 Mio. EUR Mehrkosten durch höhere Kosten je Schüler, kaum durch mehr Schüler.;daten/menge_preis.csv;24111
 24321;F;Budget Schulgebäude: Mehrbedarf für Werterhalt 3.200,1 TEUR gegenüber 2026;HH2027_T1;55
-24321;E;Der Sprung im Plan 2027 ist überwiegend eine Verlagerung: Gebäudeunterhaltung steht jetzt hier statt beim Immobilienmanagement oder den einzelnen Schulen.;HH2027_T1;55
-24322;E;Schul-IT ist 2027 zur zentralen IT (11161) verlagert. Kein echter Rückgang.;daten/produkte_zeitreihe.csv;24322
+24321;E;Der Sprung im Plan 2027 ist überwiegend eine Verlagerung: Laufende Unterhaltung und Wartung stehen jetzt hier statt bei den einzelnen Schulen.;HH2027_T1;55
+24322;E;Schul-IT ist 2027 verlagert: Personal zur zentralen IT (11161), Sachkosten überwiegend zu 24321. Kein echter Rückgang.;daten/produkte_zeitreihe.csv;24322
 23111;F;Zuschuss für die Berufsbildenden Schulen laut Übersicht 2.652,9 TEUR;HH2027_T1;52
 27111;F;Zuschuss für die Kreisvolkshochschule laut Übersicht 438,4 TEUR;HH2027_T1;52
 27111;E;Entgelte und Erstattungen decken bereits rund 55 % der Kosten. Das Ziel von 50 % bringt deshalb keine Wirkung.;daten/konten_zeitreihe.csv;27111
 36711;F;Zuschuss beider Wohnheime zusammen laut Übersicht 926,9 TEUR;HH2027_T1;52
 36111;F;Elternbeiträge übernommen für 1.371 Kinder (Ist 2025), 1,84 Mio. EUR. Plan 2027: 2,32 Mio. EUR.;HH2027_T1;75–76
 36111;F;Das Land zahlt eine Pauschale, im Mittel 51 % der Personalkosten.;HH2027_T1;75–76
-36111;E;Der Kreis reicht den größten Teil nur weiter. Eigener Spielraum ist im Haushalt nicht erkennbar.;HH2027_T1;75–76
-34111;E;Rückgriff auf Unterhaltspflichtige (Einzahlungen § 7 UVG) sank von 3,33 (2023) auf 0,92 Mio. EUR (2025). Der Plan 2027 rechnet mit 2,3 Mio. EUR.;daten/mengen.csv;34111
+36111;E;83 % des Zuschusses 2025 sind die gesetzliche Pauschale je Kind (§ 12a KiFöG). Eigener Spielraum: nur Satzung zu aktuelleren Kinderzahlen und mittelbar die Elternbeiträge. Einzelheiten in D07-KITA.;HH2027_T1;629–630
+34111;E;Rückgriff auf Unterhaltspflichtige: Der gebuchte Ertrag sank von 3,33 (2023) auf 0,92 Mio. EUR (2025), weil Forderungen berichtigt wurden. Der tatsächliche Eingang (abgeleitet aus der Abführung an das Land) stieg von 0,72 (2020) auf 1,04 Mio. EUR (2025), Rückholquote 11,3 %. Der Plan 2027 bucht 2,3 Mio. EUR.;daten/mengen.csv;34111
 36311;F;Schulsozialarbeit: Eigenanteil 438,0 TEUR im Plan 2027, Förderung bis Juli 2028;HH2027_T1;78–79
 36251;F;Eigenanteil an der Jugendförderung 38 %, verlangt sind mindestens 30 %;HH2027_T1;77
 36342;E;Inobhutnahmen in Einrichtungen stiegen von 49 (2024) auf 89 Fälle (2025).;daten/mengen.csv;36342
 11161;F;Mehrkosten für IT-Sicherheit und Verträge;HH2027_T1;46–47
+11161;E;Miete und Wartung der Fachverfahren sind hier geplant, aber in den Ämtern gebucht (Ist 2025: 1,08 Mio. EUR). Plan und Ist sind nur mit diesen Beträgen vergleichbar.;HH2027_T1;43, 324
 11162;F;Organisationsuntersuchung: 2025 im Nachtrag von 100 auf 900 TEUR erhöht, einmalig;HH2025_NT1;18
-11141;E;Hier ist 2027 Personalaufwand zentral veranschlagt (Konto 502100: 0,19 → 2,94 Mio. EUR). Kein echter Anstieg des Produkts.;daten/konten_zeitreihe.csv;11141
+11141;E;Hier ist 2027 Personalaufwand zentral veranschlagt (Konto 502100: 0,19 → 2,94 Mio. EUR). Kein echter Anstieg des Produkts.;HH2027_T1;315
 57311;E;Siehe Faktenliste Klinikum. Ist 2025 enthält 2,0 Mio. EUR Zuschuss, der sich nicht jedes Jahr wiederholt.;eingabe/klinikum_fakten.csv;alle
 12621;F;Leitstelle: Mehrbedarf 30 TEUR;HH2027_T1;48
 41431;F;Die Förderung aus dem Pakt für den öffentlichen Gesundheitsdienst ist ausgelaufen.;HH2027_T1;86
@@ -47,3 +53,19 @@ produkt;art;befund;dokument;seite
 54211;E;Ist 2025 enthält einmalig hohe Straßenunterhaltung (10,17 Mio. EUR). Üblich sind 4 bis 5 Mio. EUR, deshalb bereinigt.;daten/konten_zeitreihe.csv;54211
 12241;F;Abschussprämie 35 TEUR;HH2027_T1;86
 31331;E;Der Anstieg von 0 (2020) auf 1,50 Mio. EUR (2025) ist vor allem eine Umbuchung. Für alle Asylprodukte zusammen blieb der Zuschuss bei rund 1,1 Mio. EUR, weil das Land die Mehrkosten von 8,8 Mio. EUR trägt.;daten/rangliste.csv;G-ASYL
+54211;E;Erreichbares Wachstum 2028 bis 2032 ab Plan 2027, ohne Personal: realistisch 8,1 %, Best Case 7,4 % im Jahr (bereinigter Trend 2020–2025). Zielpfad 3,5 %. Der Plan 2027 liegt beim Unterhalt am unteren Rand.;TH09/daten/D09-BAU.json;erreichbares_wachstum
+11171;E;Erreichbares Wachstum 2028 bis 2032 ab Plan 2027 zusammen mit dem Hochbau, ohne Personal: realistisch 2,6 %, Best Case 1,8 % im Jahr.;TH09/daten/D09-BAU.json;erreichbares_wachstum
+56151;F;0,34 Mio. EUR des Anstiegs seit 2020 sind eine Umbuchung. Das Land zahlt seit 2022 über die Auftragskostenpauschale statt im Produkt.;HH2022_HP;27, 70, 71, 73
+54711;E;Anstieg des Eigenanteils 2021 bis 2025 (+6,70 Mio. EUR): weitergereichte Kosten der Betriebe +6,06, eigene Entscheidungen +1,66, höhere Landesmittel −1,02 Mio. EUR.;TH06/daten/D06-OEPNV.json;zerlegung
+54711;E;Erreichbares Wachstum 2028 bis 2032 ab Plan 2027 für ÖPNV und Schülerbeförderung zusammen, ohne Personal: realistisch 7,1 %, Best Case 5,7 % im Jahr (Trend 7,6 % ab Plan 2027, abzüglich belegter Maßnahme). Zielpfad 3,5 %.;TH06/daten/D06-OEPNV.json;ist_trend
+24111;E;Etwa 70 % des Anstiegs der Beförderungskosten 2025 bis 2027 entfallen geschätzt auf den freigestellten Verkehr.;TH06/daten/D06-OEPNV.json;schueler
+36111;R;Zuschuss 2020 bis 2025 +2,9 Mio. EUR: höhere Sätze der Pauschale +2,1, Elternbeiträge +0,6, geringere Landeszuweisung § 13a +0,3, Kinderzahl −0,2.;HH2022_E, HH2027_T1;595–597, 628–631
+36111;R;Betreute Kinder 13.031 (März 2026), bis 2031 −15 % (eigene Rechnung mit der Bevölkerungsprognose des Kreises). Erwarteter Zuschuss 2032 17,7 Mio. EUR, ohne Personal 16,3 und 0,2 % weniger im Jahr ab Plan 2027. Keine Maßnahme, sondern Entwicklung.;StaLA_6K504_2026-A, KT_2026-10-28_BV015-2026_Anl_Kita-Bedarfsplan-2027plus;24–25, 25–26
+36111;R;Finanzplanung 2030 liegt ohne Personal 2,3 Mio. EUR über dem erwarteten Wert, weil sie mit gleich vielen Kindern rechnet. Befund ohne Betrag.;HH2027_T1;629–631
+36111;F;Entgeltverträge mit den Trägern sind nach dem Bedarfsplan in 9 von 15 Kommunen veraltet, fehlend oder strittig.;KT_2026-10-28_BV015-2026_Anl_Kita-Bedarfsplan-2027plus;47, 83, 127, 167, 197, 201, 259, 296, 389
+31141;F;Ausländische Empfänger von Hilfe zum Lebensunterhalt und Grundsicherung im Saalekreis: 75 (2021), 255 (2022), 285 (2023), 350 (2024), 430 (2025). Nach Angabe der Verwaltung stammten im September 2024 rund 90 % der etwa 200 Krankenhilfe-Fälle aus der Ukraine (Sozialausschuss 23.09.2024 S. 3).;StaLa 6K101 2021–2025;10 (2021), 11 (ab 2022), 22
+31211;E;2020 bis 2025 stiegen die Unterkunftskosten je Haushalt um 5,0 % im Jahr, die Zahl der Haushalte sank um 2,7 % im Jahr.;HH2022_E, HH2027_T1;537, 561
+31411;E;Personen je besetzter Stelle 99 (2020) und 95 (2025): Das Personal wuchs mit den Fällen.;HH2021_T1, HH2026_T1;204–205, 228
+34611;F;Haushalte mit Wohngeld im Kreisgebiet laut Statistik (31.12.): 1.450 (2022), 2.270 (2023), 2.430 (2024), 2.790 (2025), einschließlich Gemeinden mit eigener Wohngeldbehörde.;StaLa 6K701 2022–2025;12 (Tab. 7)
+34611;E;Besetzte Stellen 2025 → 2026 8,62 → 13,83 bei 8 % mehr geplanten Zahlfällen. Die Verwaltung begründet das mit Rückständen (Bearbeitungsdauer Anfang 2025 neun Monate, Sozialausschuss 22.09.2025). Der Bedarf nach dem Abbau ist offen.;HH2026_T1, HH2027_T1;234, 226
+31211;E;Anerkannte Unterkunftskosten je Mieterhaushalt 2025: Saalekreis 485 EUR im Monat, übrige zehn Landkreise 442 EUR (+10 %), höchster Wert der elf Landkreise. Ursache (Mietniveau oder Grenzwerte) offen.;BT-Drs. 21/8477;9–10

@@ -39,14 +39,14 @@ PFLICHT_STECKBRIEF = ["id", "teil", "titel", "rechtsbindung", "status"]
 PFLICHT_SONDERKAPITEL = PFLICHT_STECKBRIEF + ["produkte"]
 PFLICHT_TEILSEITE = ["id", "teil", "titel"]                   # Status und Rechtsbindung führt das Sonderkapitel   # DOKUPRAXIS A5: Bereich über mehrere Produkte
 SONDERKAPITEL_ID = re.compile(r"D(\d\d)-([A-Z][A-Z0-9]*)")     # z. B. D07-HZE
-ANHANG_ID = re.compile(r"AH-(?:\d\d|[A-Z][A-Z0-9]*)")             # DOKUPRAXIS D: AH-<Kapitel-ID>, alt AH-01…03
+ANHANG_ID = re.compile(r"AH-(?:\d\d|[A-Z][A-Z0-9]*(?:-[A-Z][A-Z0-9]*)?)")   # auch AH-D07-KITA; DOKUPRAXIS D: AH-<Kapitel-ID>, alt AH-01…03
 TEILSEITE_ID = re.compile(r"(D\d\d-[A-Z][A-Z0-9]*)-(\d+)")     # weitere Seite eines Sonderkapitels, z. B. D07-HZE-2
 PFLICHT_KAPITEL = ["id", "teil", "titel", "status"]
 PFLICHT_ANHANG = PFLICHT_KAPITEL + ["dient"]        # DOKUPRAXIS §8
 BILDER = {".svg", ".png", ".jpg", ".jpeg", ".webp"}
 
 ERLAUBT = {
-    "teil": ["1", "2", "3", "4", "5", "6", "0", "A", "B", "C", "V", "D", "E", "F", "AH"],
+    "teil": ["1", "2", "3", "4", "5", "6", "0", "A", "B", "C", "V", "K", "D", "E", "F", "AH"],
     "rechtsbindung": ["echte Pflicht", "Pflicht mit Spielraum", "freiwillig"],
     "status": ["Entwurf", "QA", "P", "vorläufig abgeschlossen", "gemergt", "abgenommen"],
     "stufe": ["voll", "kurz", "Sammelzeile", "Sonderkapitel"],
@@ -54,13 +54,14 @@ ERLAUBT = {
 }
 STATUS_OFFEN = "geplant"                   # nur im Register: Punkt geplant, Dokument fehlt noch
 NICHT_DURCHSUCHEN = {"00_steuerung", "01_inventar", "register", "qa", "werkzeuge"}
+ARCHIV = "archiv"                          # Ordner archiv/ in jedem Teil: Altstand, wird nirgends geprüft oder gezählt (T20 23.12.2026)
 KAPITELANFANG = "00_kapitelanfang.md"
 UEBERSICHT = ("0_einleitung/00_uebersicht.md", "0-00")   # Wegweiser vor Teil 1 (T20, 18.12.): wie ein Kapitelanfang, kein Punkt
 HORIZONT = 2032                            # Zielhorizont der Konsolidierung
 EINLEITUNG = {"1": "1_problemstellung", "2": "2_zielsetzung", "3": "3_handlungsrahmen", "4": "4_leitlinien",
               "5": "5_grundprinzipien", "6": "6_grundannahmen"}         # Einleitungsteil 1–6 (Christian 17.12.; 3/4 getauscht 18.12.)
-REIHENFOLGE = "1234560ABCVDEF"                       # V = Vermögen, Investitionen, Förderung (Christian 20.12.2026)
-TEILE_ORDNER = {**{n: f"0_einleitung/{o}" for n, o in EINLEITUNG.items()}, "0": "0_massstab", "AH": "anhang", "A": "A_datenlage", "B": "B_gesamtlage", "C": "C_risiken_szenarien", "V": "V_vermoegen",
+REIHENFOLGE = "1234560ABCVKDEF"                      # V = Vermögen, Investitionen, Förderung (Christian 20.12.2026); K = Klinikum (Christian 22.12.2026)
+TEILE_ORDNER = {**{n: f"0_einleitung/{o}" for n, o in EINLEITUNG.items()}, "0": "0_massstab", "AH": "anhang", "A": "A_datenlage", "B": "B_gesamtlage", "C": "C_risiken_szenarien", "V": "V_vermoegen", "K": "K_klinikum",
                 "D": "D_einzelanalysen", "E": "E_querschnitt", "F": "F_gesamtdokument"}
 
 
@@ -118,7 +119,7 @@ def lies_fragen(text):
 def finde_steckbriefe(ga):
     for p in sorted(ga.rglob("*.md")):
         rel = p.relative_to(ga)
-        if rel.parts[0] in NICHT_DURCHSUCHEN or len(rel.parts) < 2:
+        if rel.parts[0] in NICHT_DURCHSUCHEN or len(rel.parts) < 2 or ARCHIV in rel.parts:
             continue
         yield p, rel
 
@@ -127,7 +128,7 @@ def tote_verweise(ga):
     """Relative Links/Bilder in allen .md unter gesamtanalyse/, deren Ziel fehlt."""
     out = []
     for p in sorted(ga.rglob("*.md")):
-        if "01_inventar" in p.relative_to(ga).parts:   # Inventar zitiert Pfade anderer Ordner nur als Text
+        if "01_inventar" in p.relative_to(ga).parts or ARCHIV in p.relative_to(ga).parts:   # Inventar zitiert Pfade nur als Text; Archiv ungeprüft
             continue
         text = p.read_text(encoding="utf-8")
         ziele = re.findall(r"\]\(([^)\s]+)(?:\s+\"[^\"]*\")?\)", text) + re.findall(r"src=\"([^\"]+)\"", text)
@@ -234,7 +235,7 @@ def pruefe_th_ordner(ga):
 def fremde_in_grafiken(ga):
     """Nur Bilddateien in grafiken/; Hilfsskripte gehören nach werkzeuge/ (DOKUPRAXIS §5)."""
     return [f"{p.relative_to(ga)}: keine Bilddatei – Hilfsskripte gehören nach `werkzeuge/`"
-            for p in sorted(ga.rglob("*")) if p.is_file() and p.parent.name == "grafiken"
+            for p in sorted(ga.rglob("*")) if p.is_file() and p.parent.name == "grafiken" and ARCHIV not in p.relative_to(ga).parts
             and p.suffix.lower() not in BILDER and p.name != ".gitkeep"]
 
 

@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 250" width="760" height="250" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12" role="img" aria-labelledby="t d">
+<title id="t">Die Schülerzahl bleibt bis 2030 hoch und sinkt danach deutlich</title>
+<desc id="d">Schüler an weiterführenden öffentlichen Schulen ohne Berufsschulen, amtlich 2019–2025, danach nach der Bevölkerungsprognose</desc>
+<rect width="760" height="250" fill="#ffffff"/>
+<line x1="60.0" y1="200.0" x2="700.0" y2="200.0" stroke="#5b6b67" stroke-width="1"/>
+<text x="52.0" y="204.0" font-size="11" fill="#5b6b67" text-anchor="end">0</text>
+<line x1="60.0" y1="166.0" x2="700.0" y2="166.0" stroke="#d5dedb" stroke-width="1"/>
+<text x="52.0" y="170.0" font-size="11" fill="#5b6b67" text-anchor="end">2.500</text>
+<line x1="60.0" y1="132.0" x2="700.0" y2="132.0" stroke="#d5dedb" stroke-width="1"/>
+<text x="52.0" y="136.0" font-size="11" fill="#5b6b67" text-anchor="end">5.000</text>
+<line x1="60.0" y1="98.0" x2="700.0" y2="98.0" stroke="#d5dedb" stroke-width="1"/>
+<text x="52.0" y="102.0" font-size="11" fill="#5b6b67" text-anchor="end">7.500</text>
+<line x1="60.0" y1="64.0" x2="700.0" y2="64.0" stroke="#d5dedb" stroke-width="1"/>
+<text x="52.0" y="68.0" font-size="11" fill="#5b6b67" text-anchor="end">10.000</text>
+<line x1="60.0" y1="30.0" x2="700.0" y2="30.0" stroke="#d5dedb" stroke-width="1"/>
+<text x="52.0" y="34.0" font-size="11" fill="#5b6b67" text-anchor="end">12.500</text>
+<text x="52.0" y="18.0" font-size="11" fill="#5b6b67" text-anchor="end">Schüler</text>
+<text x="60.0" y="218.0" font-size="11.5" fill="#17211f" text-anchor="middle">2019</text>
+<text x="90.5" y="218.0" font-size="11.5" fill="#17211f" text-anchor="middle">2020</text>
+<text x="121.0" y="218.0" font-size="11.5" fill="#17211f" text-anchor="middle">2021</text>
+<text x="151.4" y="218.0" font-size="11.5" fill="#17211f" text-anchor="middle">2022</text>
+<text x="181.9" y="218.0" font-size="11.5" fill="#17211f" text-anchor="middle">2023</text>
+<text x="212.4" y="218.0" font-size="11.5" fill="#17211f" text-anchor="middle">2024</text>
+<text x="242.9" y="218.0" font-size="11.5" fill="#17211f" text-anchor="middle">2025</text>
+<text x="273.3" y="218.0" font-size="11.5" fill="#17211f" text-anchor="middle">2026</text>
+<text x="303.8" y="218.0" font-size="11.5" fill="#17211f" text-anchor="middle">2027</text>
+<text x="334.3" y="218.0" font-size="11.5" fill="#17211f" text-anchor="middle">2028</text>
+<text x="364.8" y="218.0" font-size="11.5" fill="#17211f" text-anchor="middle">2029</text>
+<text x="395.2" y="218.0" font-size="11.5" fill="#17211f" text-anchor="middle">2030</text>
+<text x="425.7" y="218.0" font-size="11.5" fill="#17211f" text-anchor="middle">2031</text>
+<text x="456.2" y="218.0" font-size="11.5" fill="#17211f" text-anchor="middle">2032</text>
+<text x="486.7" y="218.0" font-size="11.5" fill="#17211f" text-anchor="middle">2033</text>
+<text x="517.1" y="218.0" font-size="11.5" fill="#17211f" text-anchor="middle">2034</text>
+<text x="547.6" y="218.0" font-size="11.5" fill="#17211f" text-anchor="middle">2035</text>
+<text x="578.1" y="218.0" font-size="11.5" fill="#17211f" text-anchor="middle">2036</text>
+<text x="608.6" y="218.0" font-size="11.5" fill="#17211f" text-anchor="middle">2037</text>
+<text x="639.0" y="218.0" font-size="11.5" fill="#17211f" text-anchor="middle">2038</text>
+<text x="669.5" y="218.0" font-size="11.5" fill="#17211f" text-anchor="middle">2039</text>
+<text x="700.0" y="218.0" font-size="11.5" fill="#17211f" text-anchor="middle">2040</text>
+<polyline points="60.0,71.6 90.5,69.2 121.0,66.9 151.4,63.4 181.9,61.5 212.4,60.5 242.9,58.8" fill="none" stroke="#17211f" stroke-width="2.5"/>
+<circle cx="60.0" cy="71.6" r="3" fill="#17211f"/>
+<circle cx="90.5" cy="69.2" r="3" fill="#17211f"/>
+<circle cx="121.0" cy="66.9" r="3" fill="#17211f"/>
+<circle cx="151.4" cy="63.4" r="3" fill="#17211f"/>
+<circle cx="181.9" cy="61.5" r="3" fill="#17211f"/>
+<circle cx="212.4" cy="60.5" r="3" fill="#17211f"/>
+<circle cx="242.9" cy="58.8" r="3" fill="#17211f"/>
+<polyline points="242.9,58.8 273.3,57.2 303.8,55.4 334.3,55.6 364.8,55.6 395.2,57.4 425.7,59.5 456.2,63.2 547.6,76.9 700.0,88.8" fill="none" stroke="#6e7b77" stroke-width="2.2" stroke-dasharray="6 4"/>
+<circle cx="60.0" cy="71.6" r="3.5" fill="#17211f"/>
+<text x="66.0" y="49.6" font-size="11.5" fill="#17211f" text-anchor="start" font-weight="600">9.438</text>
+<circle cx="242.9" cy="58.8" r="3.5" fill="#17211f"/>
+<text x="242.9" y="48.8" font-size="11.5" fill="#17211f" text-anchor="middle" font-weight="600">10.383</text>
+<circle cx="456.2" cy="63.2" r="3.5" fill="#6e7b77"/>
+<text x="456.2" y="53.2" font-size="11.5" fill="#17211f" text-anchor="middle" font-weight="600">10.059</text>
+<circle cx="547.6" cy="76.9" r="3.5" fill="#6e7b77"/>
+<text x="547.6" y="66.9" font-size="11.5" fill="#17211f" text-anchor="middle" font-weight="600">9.049</text>
+<circle cx="700.0" cy="88.8" r="3.5" fill="#6e7b77"/>
+<text x="700.0" y="78.8" font-size="11.5" fill="#17211f" text-anchor="middle" font-weight="600">8.177</text>
+<line x1="60.0" y1="239.0" x2="82.0" y2="239.0" stroke="#17211f" stroke-width="3"/>
+<text x="88.0" y="243.0" font-size="11.5" fill="#17211f" text-anchor="start">amtliche Schulstatistik</text>
+<line x1="248.9" y1="239.0" x2="270.9" y2="239.0" stroke="#6e7b77" stroke-width="3" stroke-dasharray="6 4"/>
+<text x="276.9" y="243.0" font-size="11.5" fill="#17211f" text-anchor="start">Rechnung nach der Prognose des Landes</text>
+</svg>

@@ -26,7 +26,7 @@
 | **P** | **P – politische Risiken (Mehrbelastung nur durch Beschluss; Fortführung wahrscheinlicher als Beendigung)** | | | | | | |
 | P1 | Schulsozialarbeit nach Ende ESF+ weiterführen | nein | nein (Plan unterstellt Ende mit dem Programm) | hoch | 0,0 bis 3,3 | 0,0 bis 13,9 | Kreistag mit dem Haushalt 2028, spätestens vor dem Schuljahr 2028/29 |
 | P2 | Übrige Förderprojekte nach Förderende weiterführen | nein | nein (Plan unterstellt Ende mit dem Programm) | mittel | 0,0 bis 1,5 | 0,0 bis 6,3 | Kreistag mit den Haushalten 2028 und 2029, je Projekt vor Förderende |
-| P3 | Klinikum stützen: Verlustausgleich | nein | nein (kein Zuschuss ab 2026 geplant) | hoch | 0,0 bis 2,1 | 0,0 bis 10,4 | Kreistag als Gesellschafter, jährlich mit dem Wirtschaftsplan; Investitionen bei Antrag des Klinikums |
+| P3 | Klinikum stützen: Verlustausgleich | nein | nein (kein Zuschuss ab 2026 geplant) | hoch | 0,0 bis 5,7 | 0,0 bis 24,9 | Kreistag als Gesellschafter, jährlich mit dem Wirtschaftsplan; Investitionen bei Antrag des Klinikums |
 | P4 | Neue freiwillige Leistungen | nein | nein (nicht geplant) | offen | ohne Betrag | 0,0 | Kreistag mit jedem Haushalt |
 
 Gruppe A oben = Realszenario T19 B1-a minus Plan B0; Summe 2032 = 49,7 = 104,3 − 54,6 [R]. A5 ist bis 2029 eine Belastung, ab 2030 eine Entlastung (Leuna im Mittel, Grundlagen +4,7 %).
@@ -52,7 +52,7 @@ Gruppe A oben = Realszenario T19 B1-a minus Plan B0; Summe 2032 = 49,7 = 104,3 �
 | E9 | 3,9 | 7,7 | 11,5 | 15,5 | 19,5 |
 | P1 | 1,3 | 3,0 | 3,1 | 3,2 | 3,3 |
 | P2 | 0,5 | 1,4 | 1,4 | 1,5 | 1,5 |
-| P3 | 2,1 | 2,1 | 2,1 | 2,1 | 2,1 |
+| P3 | 4,2 | 4,6 | 5,0 | 5,3 | 5,7 |
 | P4 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |
 
 ## R3 Fehlbetrag je Fall [R]
@@ -61,10 +61,10 @@ Gruppe A oben = Realszenario T19 B1-a minus Plan B0; Summe 2032 = 49,7 = 104,3 �
 |---|---:|---:|---:|---:|---:|---:|
 | Plan (Finanzplanung) | 40,5 | 44,7 | 48,0 | 51,2 | 54,6 | 239,0 |
 | Realszenario | 60,2 | 71,4 | 76,0 | 89,5 | 104,3 | 401,4 |
-| Realszenario + Fortführung | 64,1 | 77,9 | 82,9 | 96,7 | 111,9 | 433,6 |
-| ungünstig | 84,2 | 114,3 | 120,4 | 142,2 | 165,8 | 626,9 |
+| Realszenario + Fortführung | 66,3 | 80,5 | 85,9 | 100,2 | 115,9 | 448,8 |
+| ungünstig | 86,4 | 106,9 | 123,2 | 145,3 | 169,4 | 631,2 |
 
-Plan = Finanzplanung HH 2027, 2031/32 fortgeschrieben (T19 B0). Realszenario = T19 B1-a (Trends fortgeschrieben, Kassenkreditzins 3 %, Unterhaltsvorschuss nach Ist). Realszenario + Fortführung = zusätzlich die politischen Risiken „hoch“ und „mittel“ (P1–P3) oben. Ungünstig = zusätzlich alle erhöhten Risiken (E1–E9) oben. Zusätze mit 3 % Kassenkreditzins aufgezinst.
+Plan = Finanzplanung HH 2027, 2031/32 fortgeschrieben (T19 B0). Realszenario = T19 B1-a (Trends fortgeschrieben, Kassenkreditzins 3 %, Unterhaltsvorschuss nach Ist). Realszenario + Fortführung = zusätzlich die politischen Risiken „hoch“ und „mittel“ (P1–P3) oben. Ungünstig = zusätzlich alle erhöhten Risiken (E1–E9) oben, E7 nicht neben P3. Zusätze mit 3 % Kassenkreditzins aufgezinst.
 
 ## R4 Eigenkapital 31.12. [R]
 
@@ -72,10 +72,23 @@ Plan = Finanzplanung HH 2027, 2031/32 fortgeschrieben (T19 B0). Realszenario = T
 |---|---:|---:|---:|---:|---:|---|
 | Plan (Finanzplanung) | 49,2 | 4,5 | −43,5 | −94,7 | −149,3 | 2030 |
 | Realszenario | 29,5 | −41,9 | −117,9 | −207,4 | −311,7 | 2029 |
-| Realszenario + Fortführung | 25,6 | −52,3 | −135,2 | −232,0 | −343,9 | 2029 |
-| ungünstig | 5,5 | −108,8 | −229,2 | −371,4 | −537,2 | 2029 |
+| Realszenario + Fortführung | 23,4 | −57,1 | −143,0 | −243,2 | −359,1 | 2029 |
+| ungünstig | 3,3 | −103,5 | −226,7 | −372,0 | −541,5 | 2029 |
 
 Start: Eigenkapital Ende 2027 89,7 (T19 S4).
+
+## R8 Kassenkredit je Fall und Zinsrisiko [R]
+
+Höherer Zins trifft nur, wer Kassenkredit hat. Plan und Realszenario aus T19 (B-04, `analysen/szenarien/out/KASSENKREDIT_VORAB.md`); bei Fortführung und ungünstig erhöhen die zusätzlichen Fehlbeträge samt Zins den Kassenkredit des Realszenarios [A]. Mehrzins auf den mittleren Kassenkredit des Jahres.
+
+| Fall | Kassenkredit 2028 | 2030 | Ende 2032 | Höchststand (Jahr) | Mehrzins 2032 bei +1 Punkt | bei +2 Punkten |
+|---|---:|---:|---:|---|---:|---:|
+| Plan (Finanzplanung) | 7,2 | 85,1 | 184,4 | 184,4 (2032) | 1,6 | 3,2 |
+| Realszenario | 26,8 | 158,7 | 344,9 | 344,9 (2032) | 2,9 | 5,9 |
+| Realszenario + Fortführung | 32,9 | 183,8 | 392,4 | 392,4 (2032) | 3,4 | 6,7 |
+| ungünstig | 52,9 | 267,5 | 574,7 | 574,7 (2032) | 4,9 | 9,8 |
+
+Ohne Kassenkredit kein Zinsrisiko: Jeder Euro weniger Kassenkredit senkt das Zinsrisiko mit. Im Register zählt E1 (+1 Punkt) auf den Kassenkredit des Realszenarios; +2 Punkte verdoppeln die Wirkung. Im Fall ungünstig ist +1 Punkt auf den Kassenkredit des Realszenarios schon enthalten.
 
 ## R7 Politische und erhöhte Risiken einzeln: Wirkung auf Lücke 2032 und Eigenkapital Ende 2032 [R]
 
@@ -85,7 +98,7 @@ Je Risiko oben, mit 3 % Kassenkreditzins aufgezinst; Eigenkapital = Minderung ge
 |---|---|---:|---:|---|
 | P1 | Schulsozialarbeit nach Ende ESF+ weiterführen | 3,6 | −14,6 | Kreistag mit dem Haushalt 2028, spätestens vor dem Schuljahr 2028/29 |
 | P2 | Übrige Förderprojekte nach Förderende weiterführen | 1,7 | −6,6 | Kreistag mit den Haushalten 2028 und 2029, je Projekt vor Förderende |
-| P3 | Klinikum stützen: Verlustausgleich | 2,3 | −11,1 | Kreistag als Gesellschafter, jährlich mit dem Wirtschaftsplan; Investitionen bei Antrag des Klinikums |
+| P3 | Klinikum stützen: Verlustausgleich | 6,3 | −26,3 | Kreistag als Gesellschafter, jährlich mit dem Wirtschaftsplan; Investitionen bei Antrag des Klinikums |
 | P4 | Neue freiwillige Leistungen | ohne Betrag | ohne Betrag | Kreistag mit jedem Haushalt |
 | E1 | Zins 1 Prozentpunkt über 3 % | 3,0 | −7,0 | – |
 | E2 | Tarif 1 Prozentpunkt über dem Trend | 5,9 | −16,0 | – |

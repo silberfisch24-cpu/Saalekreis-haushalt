@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 178" width="760" height="178" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12" role="img" aria-labelledby="t d">
+<title id="t">Weniger Kinder, aber deutlich höhere Beträge je Kind</title>
+<desc id="d">Links: Kinder mit Unterhaltsvorschuss im Monatsdurchschnitt, rechts: Ausgaben je Kind und Jahr, Ist 2020–2025</desc>
+<rect width="760" height="178" fill="#ffffff"/>
+<text x="20.0" y="18.0" font-size="13" fill="#17211f" text-anchor="start" font-weight="600">Kinder je Monat</text>
+<line x1="60.0" y1="150.0" x2="320.0" y2="150.0" stroke="#5b6b67" stroke-width="1"/>
+<text x="52.0" y="154.0" font-size="11" fill="#5b6b67" text-anchor="end">0</text>
+<line x1="60.0" y1="116.7" x2="320.0" y2="116.7" stroke="#d5dedb" stroke-width="1"/>
+<text x="52.0" y="120.7" font-size="11" fill="#5b6b67" text-anchor="end">1.000</text>
+<line x1="60.0" y1="83.3" x2="320.0" y2="83.3" stroke="#d5dedb" stroke-width="1"/>
+<text x="52.0" y="87.3" font-size="11" fill="#5b6b67" text-anchor="end">2.000</text>
+<line x1="60.0" y1="50.0" x2="320.0" y2="50.0" stroke="#d5dedb" stroke-width="1"/>
+<text x="52.0" y="54.0" font-size="11" fill="#5b6b67" text-anchor="end">3.000</text>
+<text x="52.0" y="38.0" font-size="11" fill="#5b6b67" text-anchor="end">Anzahl</text>
+<text x="60.0" y="168.0" font-size="11.5" fill="#17211f" text-anchor="middle">2020</text>
+<text x="112.0" y="168.0" font-size="11.5" fill="#17211f" text-anchor="middle">2021</text>
+<text x="164.0" y="168.0" font-size="11.5" fill="#17211f" text-anchor="middle">2022</text>
+<text x="216.0" y="168.0" font-size="11.5" fill="#17211f" text-anchor="middle">2023</text>
+<text x="268.0" y="168.0" font-size="11.5" fill="#17211f" text-anchor="middle">2024</text>
+<text x="320.0" y="168.0" font-size="11.5" fill="#17211f" text-anchor="middle">2025</text>
+<polyline points="60.0,61.6 112.0,60.8 164.0,60.5 216.0,67.1 268.0,67.4 320.0,71.2" fill="none" stroke="#17211f" stroke-width="2.5"/>
+<circle cx="60.0" cy="61.6" r="3" fill="#17211f"/>
+<circle cx="112.0" cy="60.8" r="3" fill="#17211f"/>
+<circle cx="164.0" cy="60.5" r="3" fill="#17211f"/>
+<circle cx="216.0" cy="67.1" r="3" fill="#17211f"/>
+<circle cx="268.0" cy="67.4" r="3" fill="#17211f"/>
+<circle cx="320.0" cy="71.2" r="3" fill="#17211f"/>
+<text x="66.0" y="79.6" font-size="11.5" fill="#17211f" text-anchor="start" font-weight="600">2.653</text>
+<text x="320.0" y="89.2" font-size="11.5" fill="#17211f" text-anchor="middle" font-weight="600">2.365</text>
+<text x="400.0" y="18.0" font-size="13" fill="#17211f" text-anchor="start" font-weight="600">Ausgaben je Kind und Jahr</text>
+<line x1="440.0" y1="150.0" x2="700.0" y2="150.0" stroke="#5b6b67" stroke-width="1"/>
+<text x="432.0" y="154.0" font-size="11" fill="#5b6b67" text-anchor="end">0</text>
+<line x1="440.0" y1="130.0" x2="700.0" y2="130.0" stroke="#d5dedb" stroke-width="1"/>
+<text x="432.0" y="134.0" font-size="11" fill="#5b6b67" text-anchor="end">1.000</text>
+<line x1="440.0" y1="110.0" x2="700.0" y2="110.0" stroke="#d5dedb" stroke-width="1"/>
+<text x="432.0" y="114.0" font-size="11" fill="#5b6b67" text-anchor="end">2.000</text>
+<line x1="440.0" y1="90.0" x2="700.0" y2="90.0" stroke="#d5dedb" stroke-width="1"/>
+<text x="432.0" y="94.0" font-size="11" fill="#5b6b67" text-anchor="end">3.000</text>
+<line x1="440.0" y1="70.0" x2="700.0" y2="70.0" stroke="#d5dedb" stroke-width="1"/>
+<text x="432.0" y="74.0" font-size="11" fill="#5b6b67" text-anchor="end">4.000</text>
+<line x1="440.0" y1="50.0" x2="700.0" y2="50.0" stroke="#d5dedb" stroke-width="1"/>
+<text x="432.0" y="54.0" font-size="11" fill="#5b6b67" text-anchor="end">5.000</text>
+<text x="432.0" y="38.0" font-size="11" fill="#5b6b67" text-anchor="end">EUR</text>
+<text x="440.0" y="168.0" font-size="11.5" fill="#17211f" text-anchor="middle">2020</text>
+<text x="492.0" y="168.0" font-size="11.5" fill="#17211f" text-anchor="middle">2021</text>
+<text x="544.0" y="168.0" font-size="11.5" fill="#17211f" text-anchor="middle">2022</text>
+<text x="596.0" y="168.0" font-size="11.5" fill="#17211f" text-anchor="middle">2023</text>
+<text x="648.0" y="168.0" font-size="11.5" fill="#17211f" text-anchor="middle">2024</text>
+<text x="700.0" y="168.0" font-size="11.5" fill="#17211f" text-anchor="middle">2025</text>
+<polyline points="440.0,98.0 492.0,95.3 544.0,93.7 596.0,85.2 648.0,72.5 700.0,70.9" fill="none" stroke="#c84f00" stroke-width="2.5"/>
+<circle cx="440.0" cy="98.0" r="3" fill="#c84f00"/>
+<circle cx="492.0" cy="95.3" r="3" fill="#c84f00"/>
+<circle cx="544.0" cy="93.7" r="3" fill="#c84f00"/>
+<circle cx="596.0" cy="85.2" r="3" fill="#c84f00"/>
+<circle cx="648.0" cy="72.5" r="3" fill="#c84f00"/>
+<circle cx="700.0" cy="70.9" r="3" fill="#c84f00"/>
+<text x="446.0" y="116.0" font-size="11.5" fill="#c84f00" text-anchor="start" font-weight="600">2.601</text>
+<text x="700.0" y="88.9" font-size="11.5" fill="#c84f00" text-anchor="middle" font-weight="600">3.955</text>
+</svg>

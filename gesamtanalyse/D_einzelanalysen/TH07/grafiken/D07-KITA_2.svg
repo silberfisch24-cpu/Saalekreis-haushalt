@@ -1,0 +1,95 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 250" width="760" height="250" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12" role="img" aria-labelledby="t d">
+<title id="t">Bei den Jüngsten ist der Rückgang schon da, Kindergarten und Hort folgen</title>
+<desc id="d">Betreute Kinder am 1. März nach Alter, 2018–2026 gezählt, danach nach der Bevölkerungsprognose des Kreises</desc>
+<rect width="760" height="250" fill="#ffffff"/>
+<line x1="60.0" y1="205.0" x2="610.0" y2="205.0" stroke="#5b6b67" stroke-width="1"/>
+<text x="52.0" y="209.0" font-size="11" fill="#5b6b67" text-anchor="end">0</text>
+<line x1="60.0" y1="161.2" x2="610.0" y2="161.2" stroke="#d5dedb" stroke-width="1"/>
+<text x="52.0" y="165.2" font-size="11" fill="#5b6b67" text-anchor="end">2.000</text>
+<line x1="60.0" y1="117.5" x2="610.0" y2="117.5" stroke="#d5dedb" stroke-width="1"/>
+<text x="52.0" y="121.5" font-size="11" fill="#5b6b67" text-anchor="end">4.000</text>
+<line x1="60.0" y1="73.8" x2="610.0" y2="73.8" stroke="#d5dedb" stroke-width="1"/>
+<text x="52.0" y="77.8" font-size="11" fill="#5b6b67" text-anchor="end">6.000</text>
+<line x1="60.0" y1="30.0" x2="610.0" y2="30.0" stroke="#d5dedb" stroke-width="1"/>
+<text x="52.0" y="34.0" font-size="11" fill="#5b6b67" text-anchor="end">8.000</text>
+<text x="52.0" y="18.0" font-size="11" fill="#5b6b67" text-anchor="end">Kinder</text>
+<text x="60.0" y="223.0" font-size="11.5" fill="#17211f" text-anchor="middle">2018</text>
+<text x="99.3" y="223.0" font-size="11.5" fill="#17211f" text-anchor="middle">2019</text>
+<text x="138.6" y="223.0" font-size="11.5" fill="#17211f" text-anchor="middle">2020</text>
+<text x="177.9" y="223.0" font-size="11.5" fill="#17211f" text-anchor="middle">2021</text>
+<text x="217.1" y="223.0" font-size="11.5" fill="#17211f" text-anchor="middle">2022</text>
+<text x="256.4" y="223.0" font-size="11.5" fill="#17211f" text-anchor="middle">2023</text>
+<text x="295.7" y="223.0" font-size="11.5" fill="#17211f" text-anchor="middle">2024</text>
+<text x="335.0" y="223.0" font-size="11.5" fill="#17211f" text-anchor="middle">2025</text>
+<text x="374.3" y="223.0" font-size="11.5" fill="#17211f" text-anchor="middle">2026</text>
+<text x="413.6" y="223.0" font-size="11.5" fill="#17211f" text-anchor="middle">2027</text>
+<text x="452.9" y="223.0" font-size="11.5" fill="#17211f" text-anchor="middle">2028</text>
+<text x="492.1" y="223.0" font-size="11.5" fill="#17211f" text-anchor="middle">2029</text>
+<text x="531.4" y="223.0" font-size="11.5" fill="#17211f" text-anchor="middle">2030</text>
+<text x="570.7" y="223.0" font-size="11.5" fill="#17211f" text-anchor="middle">2031</text>
+<text x="610.0" y="223.0" font-size="11.5" fill="#17211f" text-anchor="middle">2032</text>
+<polyline points="60.0,146.0 99.3,144.6 138.6,147.0 177.9,150.3 217.1,148.9 256.4,149.6 295.7,151.8 335.0,157.4 374.3,162.8" fill="none" stroke="#0072b2" stroke-width="2.5"/>
+<circle cx="60.0" cy="146.0" r="3" fill="#0072b2"/>
+<circle cx="99.3" cy="144.6" r="3" fill="#0072b2"/>
+<circle cx="138.6" cy="147.0" r="3" fill="#0072b2"/>
+<circle cx="177.9" cy="150.3" r="3" fill="#0072b2"/>
+<circle cx="217.1" cy="148.9" r="3" fill="#0072b2"/>
+<circle cx="256.4" cy="149.6" r="3" fill="#0072b2"/>
+<circle cx="295.7" cy="151.8" r="3" fill="#0072b2"/>
+<circle cx="335.0" cy="157.4" r="3" fill="#0072b2"/>
+<circle cx="374.3" cy="162.8" r="3" fill="#0072b2"/>
+<polyline points="374.3,162.8 413.6,163.5 452.9,163.1 492.1,162.6 531.4,163.3 570.7,163.5 610.0,163.6" fill="none" stroke="#0072b2" stroke-width="2.5" stroke-dasharray="6 4"/>
+<circle cx="374.3" cy="162.8" r="3" fill="#ffffff" stroke="#0072b2" stroke-width="2"/>
+<circle cx="413.6" cy="163.5" r="3" fill="#ffffff" stroke="#0072b2" stroke-width="2"/>
+<circle cx="452.9" cy="163.1" r="3" fill="#ffffff" stroke="#0072b2" stroke-width="2"/>
+<circle cx="492.1" cy="162.6" r="3" fill="#ffffff" stroke="#0072b2" stroke-width="2"/>
+<circle cx="531.4" cy="163.3" r="3" fill="#ffffff" stroke="#0072b2" stroke-width="2"/>
+<circle cx="570.7" cy="163.5" r="3" fill="#ffffff" stroke="#0072b2" stroke-width="2"/>
+<circle cx="610.0" cy="163.6" r="3" fill="#ffffff" stroke="#0072b2" stroke-width="2"/>
+<polyline points="60.0,111.3 99.3,109.1 138.6,105.4 177.9,103.7 217.1,104.3 256.4,106.6 295.7,108.5 335.0,109.1 374.3,112.5" fill="none" stroke="#0c6466" stroke-width="2.5"/>
+<circle cx="60.0" cy="111.3" r="3" fill="#0c6466"/>
+<circle cx="99.3" cy="109.1" r="3" fill="#0c6466"/>
+<circle cx="138.6" cy="105.4" r="3" fill="#0c6466"/>
+<circle cx="177.9" cy="103.7" r="3" fill="#0c6466"/>
+<circle cx="217.1" cy="104.3" r="3" fill="#0c6466"/>
+<circle cx="256.4" cy="106.6" r="3" fill="#0c6466"/>
+<circle cx="295.7" cy="108.5" r="3" fill="#0c6466"/>
+<circle cx="335.0" cy="109.1" r="3" fill="#0c6466"/>
+<circle cx="374.3" cy="112.5" r="3" fill="#0c6466"/>
+<polyline points="374.3,112.5 413.6,118.5 452.9,126.0 492.1,132.1 531.4,134.1 570.7,132.8 610.0,132.2" fill="none" stroke="#0c6466" stroke-width="2.5" stroke-dasharray="6 4"/>
+<circle cx="374.3" cy="112.5" r="3" fill="#ffffff" stroke="#0c6466" stroke-width="2"/>
+<circle cx="413.6" cy="118.5" r="3" fill="#ffffff" stroke="#0c6466" stroke-width="2"/>
+<circle cx="452.9" cy="126.0" r="3" fill="#ffffff" stroke="#0c6466" stroke-width="2"/>
+<circle cx="492.1" cy="132.1" r="3" fill="#ffffff" stroke="#0c6466" stroke-width="2"/>
+<circle cx="531.4" cy="134.1" r="3" fill="#ffffff" stroke="#0c6466" stroke-width="2"/>
+<circle cx="570.7" cy="132.8" r="3" fill="#ffffff" stroke="#0c6466" stroke-width="2"/>
+<circle cx="610.0" cy="132.2" r="3" fill="#ffffff" stroke="#0c6466" stroke-width="2"/>
+<polyline points="60.0,76.5 99.3,74.9 138.6,74.8 177.9,72.9 217.1,67.6 256.4,62.5 295.7,57.6 335.0,56.2 374.3,54.7" fill="none" stroke="#6e7b77" stroke-width="2.5"/>
+<circle cx="60.0" cy="76.5" r="3" fill="#6e7b77"/>
+<circle cx="99.3" cy="74.9" r="3" fill="#6e7b77"/>
+<circle cx="138.6" cy="74.8" r="3" fill="#6e7b77"/>
+<circle cx="177.9" cy="72.9" r="3" fill="#6e7b77"/>
+<circle cx="217.1" cy="67.6" r="3" fill="#6e7b77"/>
+<circle cx="256.4" cy="62.5" r="3" fill="#6e7b77"/>
+<circle cx="295.7" cy="57.6" r="3" fill="#6e7b77"/>
+<circle cx="335.0" cy="56.2" r="3" fill="#6e7b77"/>
+<circle cx="374.3" cy="54.7" r="3" fill="#6e7b77"/>
+<polyline points="374.3,54.7 413.6,54.8 452.9,57.9 492.1,62.5 531.4,68.1 570.7,75.4 610.0,83.7" fill="none" stroke="#6e7b77" stroke-width="2.5" stroke-dasharray="6 4"/>
+<circle cx="374.3" cy="54.7" r="3" fill="#ffffff" stroke="#6e7b77" stroke-width="2"/>
+<circle cx="413.6" cy="54.8" r="3" fill="#ffffff" stroke="#6e7b77" stroke-width="2"/>
+<circle cx="452.9" cy="57.9" r="3" fill="#ffffff" stroke="#6e7b77" stroke-width="2"/>
+<circle cx="492.1" cy="62.5" r="3" fill="#ffffff" stroke="#6e7b77" stroke-width="2"/>
+<circle cx="531.4" cy="68.1" r="3" fill="#ffffff" stroke="#6e7b77" stroke-width="2"/>
+<circle cx="570.7" cy="75.4" r="3" fill="#ffffff" stroke="#6e7b77" stroke-width="2"/>
+<circle cx="610.0" cy="83.7" r="3" fill="#ffffff" stroke="#6e7b77" stroke-width="2"/>
+<text x="618.0" y="167.6" font-size="11.5" fill="#0072b2" text-anchor="start" font-weight="600">unter 3 Jahre: 1.893</text>
+<text x="374.3" y="152.8" font-size="11.5" fill="#0072b2" text-anchor="middle">1.931</text>
+<text x="618.0" y="136.2" font-size="11.5" fill="#0c6466" text-anchor="start" font-weight="600">3 bis 6 Jahre: 3.330</text>
+<text x="374.3" y="102.5" font-size="11.5" fill="#0c6466" text-anchor="middle">4.230</text>
+<text x="618.0" y="87.7" font-size="11.5" fill="#6e7b77" text-anchor="start" font-weight="600">Schulkinder (Hort): 5.546</text>
+<text x="374.3" y="44.7" font-size="11.5" fill="#6e7b77" text-anchor="middle">6.870</text>
+<line x1="60.0" y1="239.0" x2="82.0" y2="239.0" stroke="#17211f" stroke-width="3"/>
+<text x="88.0" y="243.0" font-size="11.5" fill="#17211f" text-anchor="start">gezählt am 1. März</text>
+<line x1="217.4" y1="239.0" x2="239.4" y2="239.0" stroke="#17211f" stroke-width="3" stroke-dasharray="6 4"/>
+<text x="245.4" y="243.0" font-size="11.5" fill="#17211f" text-anchor="start">Berechnung nach der Prognose</text>
+</svg>

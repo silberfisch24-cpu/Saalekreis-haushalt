@@ -134,7 +134,14 @@ pruefe('Gesamt: 22.250 9.500' in t79 and 'nicht gesichert' in t79, 'Klinikum-Inv
 kl_inv = 22.25 + 9.5
 kl_zuschuss = {j: wert('57311.531506', j)[0] for j in (2025, 2027, 2028, 2030)}
 pruefe('2,5 Mio. EUR' in text('HH2027_T1', 19), 'Nachtrag Klinikum S. 19 geändert')
-F['klinikum'] = {'jahresergebnis_wp': kl_erg, 'darlehen': 10.0, 'investitionen_ungedeckt_2026_2031': kl_inv,
+# Gültig ist der Erfolgsplan S. 82–83 (Plan 2027–2031); der Block S. 87 ist aus dem Vorjahresplan übernommen (T49, 23.12.)
+t83 = text('HH2027_T2WP', 83)
+m83 = re.search(r'Jahresüberschuss/Fehlbetrag\s+' + r'\s+'.join([r'([-\d.]+)'] * 10), t83)
+kl_ep = dict(zip((2031, 2030, 2029, 2028, 2027), (float(x.replace('.', '')) / 1e6 for x in m83.groups()[:5])))
+kl_ep[2026] = float(m83.group(6).replace('.', '')) / 1e6          # Ist 2026 voraussichtlich
+kl_ep[2032] = kl_ep[2031] + (kl_ep[2031] - kl_ep[2030])           # [A] fortgeschrieben mit dem Zuwachs 2030→2031
+pruefe(abs(kl_ep[2028] + 4.237174) < 1e-6 and abs(kl_ep[2031] + 5.347404) < 1e-6, 'Klinikum Erfolgsplan S. 83 geändert')
+F['klinikum'] = {'jahresergebnis_wp': kl_erg, 'erfolgsplan_s83': kl_ep, 'darlehen': 10.0, 'investitionen_ungedeckt_2026_2031': kl_inv,
                  'zuschuss_kreis_57311': kl_zuschuss}
 
 # Förderende Schulsozialarbeit ESF+ (Produkt 36311): Sachaufwand und Zuweisung
@@ -262,9 +269,11 @@ risiko('E6', 'E', 'Schlüsselzuweisung und Übergangs-FAG', 'teilweise', 'mittel
        'HH2027_T1 S. 765 (Konto 411101), S. 27; C-03', 'Anstieg ohne Herleitung')
 kl_darl = {j: 10.0 if j == 2029 else 0.0 for j in JAHRE}
 risiko('E7', 'E', 'Klinikum zahlt das Liquiditätsdarlehen nicht zurück', 'nein', 'mittel', null, kl_darl,
-       f'Das Darlehen des Kreises über 10 Mio. EUR läuft Ende 2029 aus. Der Wirtschaftsplan zeigt Fehlbeträge 2026–2028 '
+       f'Das Darlehen des Kreises über 10 Mio. EUR läuft Ende 2029 aus. Der Wirtschaftsplan zeigt Fehlbeträge ab 2027 '
        f'und {de(kl_inv, 2)} Mio. EUR Investitionen ohne gesicherte Finanzierung; ohne Rückzahlung ist das Darlehen 2029 '
-       'abzuschreiben (einmalig).', 'HH2027_T2WP S. 79, 80, 87', 'Rückzahlung unterstellt')
+       'abzuschreiben (einmalig). Der Finanzplan rechnet 2029 mit der Rückzahlung: Zeile 25 liegt 2029 genau 10,0 Mio. EUR '
+       'über der Kreditaufnahme. Im Fall ungünstig nicht neben P3 (voller Verlustausgleich).',
+       'HH2027_T2WP S. 79, 80, 82–83; HH2027_T1 S. 121, 766', 'Rückzahlung unterstellt')
 
 # Finanzausgleich des Landes: Leistungen nach FAG im Plan (TH 10, S. 765), ab 2030 konstant fortgeschrieben
 FAG_KONTEN = {'411101': 'Schlüsselzuweisung', '411104': 'Ergänzungszuweisung Hilfe zur Erziehung',
@@ -346,12 +355,14 @@ risiko('P2', 'P', 'Übrige Förderprojekte nach Förderende weiterführen', 'nei
        'erhält 2027 schon eine Dauerstelle.',
        'Projektliste T26 (HH2027_T1 S. 65–68, 84–86, 95–96, 278); AH-V', 'Plan unterstellt Ende mit dem Programm',
        'Kreistag mit den Haushalten 2028 und 2029, je Projekt vor Förderende')
-kl_stuetz = {j: -kl_erg[2028] for j in JAHRE}
+kl_stuetz = {j: -kl_ep[j] for j in JAHRE}
 risiko('P3', 'P', 'Klinikum stützen: Verlustausgleich', 'nein', 'hoch', null, kl_stuetz,
-       f'Wirtschaftsplan: Fehlbeträge {de(-kl_erg[2026])}, {de(-kl_erg[2027])}, {de(-kl_erg[2028])} Mio. EUR (2026–2028); '
-       'der Kreis zahlte 2025 zusätzlich 2,5 Mio. EUR (Nachtrag). Oben: Fehlbetrag 2028 jährlich ausgeglichen. '
-       f'Nicht beziffert: Anteil an {de(kl_inv, 2)} Mio. EUR ungedeckten Investitionen 2026–2031.',
-       'HH2027_T2WP S. 79, 87; HH2027_T1 S. 19, 301', 'kein Zuschuss ab 2026 geplant',
+       f'Erfolgsplan des Wirtschaftsplans: Fehlbeträge {de(-kl_ep[2027])} (2027) bis {de(-kl_ep[2031])} Mio. EUR (2031), '
+       f'2032 fortgeschrieben {de(-kl_ep[2032])} [A]; der Kreis zahlte 2025 zusätzlich 2,5 Mio. EUR (Nachtrag). Oben: '
+       'Fehlbetrag jedes Jahres voll ausgeglichen. Nicht addiert mit E7: Wer die Verluste ausgleicht, rechnet nicht zugleich '
+       f'mit dem Ausfall des Darlehens. Nicht beziffert: Anteil an {de(kl_inv, 2)} Mio. EUR ungedeckten Investitionen '
+       '2026–2031. Einzelheiten: Abschnitt K (K-00, AH-K).',
+       'HH2027_T2WP S. 79, 82–83; HH2027_T1 S. 19, 301; K-00', 'kein Zuschuss ab 2026 geplant',
        'Kreistag als Gesellschafter, jährlich mit dem Wirtschaftsplan; Investitionen bei Antrag des Klinikums')
 risiko('P4', 'P', 'Neue freiwillige Leistungen', 'nein', 'offen', null, null,
        'Kein Betrag: Jede neue oder erweiterte freiwillige Leistung erhöht die Lücke um ihren vollen Betrag, solange keine '
@@ -369,6 +380,10 @@ A_hi, A_lo = summe('A', 'hi'), summe('A', 'lo')
 pruefe(abs(A_hi[2032] - (LUECKE['B1-a'][2032] - LUECKE['B0'][2032])) < 0.01, 'Gruppe A ≠ Lücke B1-a minus Plan')
 P_fort = summe('P', 'hi', ('hoch', 'mittel'))
 E_hi = summe('E', 'hi')
+# E7 (Darlehensausfall) nicht zusätzlich zu P3 (voller Verlustausgleich), siehe P3; P3 ist über 2028–2032 das Höhere
+E7_hi = next(r['hi'] for r in R if r['id'] == 'E7')
+pruefe(sum(kl_stuetz.values()) > sum(E7_hi.values()), 'P3 nicht mehr höher als E7')
+E_ung = {j: E_hi[j] - E7_hi[j] for j in JAHRE}
 
 
 def mit_zins(zusatz):
@@ -387,7 +402,7 @@ FAELLE['Plan (Finanzplanung)'] = plan
 FAELLE['Realszenario'] = {j: LUECKE['B1-a'][j] for j in JAHRE}
 z_pol = mit_zins(P_fort)
 FAELLE['Realszenario + Fortführung'] = {j: LUECKE['B1-a'][j] + z_pol[j] for j in JAHRE}
-z_ung = mit_zins({j: P_fort[j] + E_hi[j] for j in JAHRE})
+z_ung = mit_zins({j: P_fort[j] + E_ung[j] for j in JAHRE})
 FAELLE['ungünstig'] = {j: LUECKE['B1-a'][j] + z_ung[j] for j in JAHRE}
 EK0 = 89.7  # Eigenkapital Ende 2027 (T19 S4)
 EK = {}
@@ -399,6 +414,30 @@ for k, v in FAELLE.items():
 pruefe(abs(EK['Plan (Finanzplanung)'][2032] + 149.3) < 0.2, 'EK Plan 2032 weicht von T19 S4 ab')
 pruefe(abs(EK['Realszenario'][2032] + 311.7) < 0.2, 'EK Realszenario 2032 weicht von T19 ab')
 EK_NULL = {k: next((j for j in [2027] + JAHRE if (EK0 if j == 2027 else EK[k][j]) < 0), '> 2032') for k in EK}
+
+# Nebenziel Kassenkredite (Christian 22.12.): Kassenkredit je Fall und Zinsrisiko über seine Höhe
+# Zusätzliche Fehlbeträge der Fälle (inkl. Zins) sind kassenwirksam und erhöhen den Kassenkredit des Realszenarios [R][A].
+KK_FALL = {'Plan (Finanzplanung)': dict(kk_plan), 'Realszenario': dict(kk_korr)}
+for k, z in (('Realszenario + Fortführung', z_pol), ('ungünstig', z_ung)):
+    kum, KK_FALL[k] = 0.0, {}
+    for j in JAHRE:
+        kum += z[j]
+        KK_FALL[k][j] = kk_korr[j] + kum
+KK_HOCH = {k: max(((v[j], j) for j in JAHRE)) for k, v in KK_FALL.items()}
+
+
+def zins_plus(kk, pp):
+    """Mehrzins je Jahr bei +pp Prozentpunkten auf den mittleren Kassenkredit des Jahres."""
+    out, vor = {}, 0.0
+    for j in JAHRE:
+        out[j] = (vor + kk[j]) / 2 * pp / 100
+        vor = kk[j]
+    return out
+
+
+ZINS_PLUS = {k: {pp: zins_plus(v, pp) for pp in (1, 2)} for k, v in KK_FALL.items()}
+pruefe(abs(ZINS_PLUS['Realszenario'][1][2032] - zplus[2032]) < 0.1, 'Zins +1 Realszenario weicht von E1 ab')
+pruefe(abs(KK_FALL['Realszenario'][2032] - 344.9) < 0.05, 'Kassenkredit Realszenario 2032 weicht von T19 KASSENKREDIT_VORAB ab')
 
 # ---------------------------------------------------------------------------
 # 4a Gegenprobe T20: Werterhaltung (Teil V) und Förderende – im Trend oder zusätzlich?
@@ -443,6 +482,7 @@ with open(os.path.join(OUT, 'risikoregister.csv'), 'w', encoding='utf-8', newlin
 json.dump({'erzeugt_von': 'analysen/risiken/erzeuge_t30.py', 'fakten': F, 'gegenprobe_werterhaltung': GEGENPROBE,
            'werterhaltung_anteil_trend': we_anteil,
            'faelle_luecke': FAELLE, 'eigenkapital': EK, 'ek_negativ_ab': EK_NULL,
+           'kassenkredit_je_fall': KK_FALL, 'zins_plus_je_fall': ZINS_PLUS,
            'werterhaltung_sprung_2023_2025': we_spr, 'uebrige_sprung_2023_2025': ueb_spr},
           open(os.path.join(OUT, 't30_daten.json'), 'w', encoding='utf-8'), ensure_ascii=False, indent=1,
           default=lambda o: o)
@@ -482,13 +522,26 @@ for k, v in FAELLE.items():
     L.append(f'| {k} | ' + ' | '.join(de(v[j]) for j in JAHRE) + f' | {de(sum(v.values()))} |')
 L += ['', 'Plan = Finanzplanung HH 2027, 2031/32 fortgeschrieben (T19 B0). Realszenario = T19 B1-a (Trends fortgeschrieben, '
       'Kassenkreditzins 3 %, Unterhaltsvorschuss nach Ist). Realszenario + Fortführung = zusätzlich die politischen Risiken '
-      '„hoch“ und „mittel“ (P1–P3) oben. Ungünstig = zusätzlich alle erhöhten Risiken (E1–E9) oben. '
+      '„hoch“ und „mittel“ (P1–P3) oben. Ungünstig = zusätzlich alle erhöhten Risiken (E1–E9) oben, E7 nicht neben P3. '
       'Zusätze mit 3 % Kassenkreditzins aufgezinst.', '',
       '## R4 Eigenkapital 31.12. [R]', '', '| Fall | ' + ' | '.join(map(str, JAHRE)) + ' | negativ ab |',
       '|---|' + '---:|' * len(JAHRE) + '---|']
 for k, v in EK.items():
     L.append(f'| {k} | ' + ' | '.join(de(v[j]) for j in JAHRE) + f' | {EK_NULL[k]} |')
 L += ['', f'Start: Eigenkapital Ende 2027 {de(EK0)} (T19 S4).', '',
+      '## R8 Kassenkredit je Fall und Zinsrisiko [R]', '',
+      'Höherer Zins trifft nur, wer Kassenkredit hat. Plan und Realszenario aus T19 (B-04, `analysen/szenarien/out/'
+      'KASSENKREDIT_VORAB.md`); bei Fortführung und ungünstig erhöhen die zusätzlichen Fehlbeträge samt Zins den '
+      'Kassenkredit des Realszenarios [A]. Mehrzins auf den mittleren Kassenkredit des Jahres.', '',
+      '| Fall | Kassenkredit 2028 | 2030 | Ende 2032 | Höchststand (Jahr) | Mehrzins 2032 bei +1 Punkt | bei +2 Punkten |',
+      '|---|---:|---:|---:|---|---:|---:|']
+for k, v in KK_FALL.items():
+    L.append(f'| {k} | {de(v[2028])} | {de(v[2030])} | {de(v[2032])} | {de(KK_HOCH[k][0])} ({KK_HOCH[k][1]}) '
+             f'| {de(ZINS_PLUS[k][1][2032])} | {de(ZINS_PLUS[k][2][2032])} |')
+L += ['', 'Ohne Kassenkredit kein Zinsrisiko: Jeder Euro weniger Kassenkredit senkt das Zinsrisiko mit. Im Register zählt E1 '
+      '(+1 Punkt) auf den Kassenkredit des Realszenarios; +2 Punkte verdoppeln die Wirkung. Im Fall ungünstig ist +1 Punkt '
+      'auf den Kassenkredit des Realszenarios schon enthalten.', '',
+
       '## R7 Politische und erhöhte Risiken einzeln: Wirkung auf Lücke 2032 und Eigenkapital Ende 2032 [R]', '',
       'Je Risiko oben, mit 3 % Kassenkreditzins aufgezinst; Eigenkapital = Minderung gegenüber dem Realszenario.', '',
       '| Nr. | Risiko | Lücke 2032 | Eigenkapital Ende 2032 | Entscheidung (wann, wer) |', '|---|---|---:|---:|---|']

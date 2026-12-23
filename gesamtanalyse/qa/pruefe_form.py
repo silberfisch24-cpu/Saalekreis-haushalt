@@ -51,7 +51,7 @@ EINLEITUNG = {"1", "2", "3", "4", "5", "6"}  # Einleitungsteil 1–6 unter 0_ein
 TEILE = EINLEITUNG | {"0", "A", "B", "C", "V", "D", "E", "AH"}  # V = Vermögen, Investitionen, Förderung (20.12.2026)  # AH = Anhang (DOKUPRAXIS §8, #308)
 RECHTSBINDUNG = {"echte Pflicht", "Pflicht mit Spielraum", "freiwillig"}
 STATUS = {"Entwurf", "QA", "P", "vorläufig abgeschlossen", "gemergt", "abgenommen"}
-ANHANG_ID = re.compile(r"AH-(\d{2}|[A-Z][A-Z0-9]*)")  # DOKUPRAXIS D: AH-<Kapitel-ID> (AH-D05, AH-V, AH-G), alt AH-01…03
+ANHANG_ID = re.compile(r"AH-(\d{2}|[A-Z][A-Z0-9]*(?:-[A-Z][A-Z0-9]*)?)")  # DOKUPRAXIS D: AH-<Kapitel-ID> (AH-D05, AH-V, AH-G), alt AH-01…03
 KENNZEICHEN = {"R", "E", "M", "KI"}  # dazu ◇ = nur Suchauszug (DOKUPRAXIS Abschnitt 3)
 # data/aufgabenart.csv (T5, E-010) -> erwartete Rechtsbindung
 T5_ZUORDNUNG = {"Pflicht_uebertragen": "echte Pflicht", "Pflicht_eigen_gebunden": "echte Pflicht",
@@ -455,7 +455,7 @@ def verweise_anhang(befunde, korpus):
     """§8: Der Hauptteil verweist an einer Stelle auf jeden Anhang (id AH-nn im Text eines anderen Dokuments).
     A6: Ein Kopfverweis `anhang: AH-nn` zeigt auf einen vorhandenen Anhang."""
     vorhanden = {m.group(0)[:-1] for p in korpus if p.parent.name == "anhang"
-                 for m in [re.match(r"AH-(?:\d{2}|[A-Z][A-Z0-9]*)_", p.name)] if m}
+                 for m in [re.match(r"AH-(?:\d{2}|[A-Z][A-Z0-9]*(?:-[A-Z][A-Z0-9]*)?)_", p.name)] if m}
     dient = {str(b.info.get("dient_ziel")) for b in befunde if b.info.get("dient_ziel")}
     for b in befunde:
         ziel = b.info.get("anhang_ziel")
@@ -854,7 +854,7 @@ def inhaltsdateien(wurzel):
     for teil in INHALT:
         d = wurzel / teil
         if d.exists():
-            aus += sorted(p for p in d.rglob("*.md") if "qa" not in p.relative_to(wurzel).parts
+            aus += sorted(p for p in d.rglob("*.md") if "qa" not in p.relative_to(wurzel).parts and "archiv" not in p.relative_to(wurzel).parts
                           and not (teil == "0_einleitung" and p.name == "README.md"))  # Platzhalter/Wegweiser
     return aus
 

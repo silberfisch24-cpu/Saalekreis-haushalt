@@ -1,0 +1,42 @@
+schluessel;wert;einheit;art;dokument;seite;hinweis
+zielpfad;3.5;% pro Jahr;A;Steuerungsseite Gesamtanalyse;2;Höchstwert für alle Teilhaushalte zusammen ab Plan 2027
+kosten_steigerung;3.5;% pro Jahr;A;DOKUPRAXIS B5;;Tarif- und Kostenanstieg nach 2027
+stadtland_obs;800;TEUR 2025;F;HH2025_T1;61;Weiterführung von 3 Linien nach Förderende
+stadtland_pnvg;500;TEUR 2025;F;HH2025_T1;61;Weiterführung von 2 Linien nach Förderende
+s11;100;TEUR 2025;F;HH2025_NT1;12;neue Zubringerlinien Braunsbedra und Merseburg
+linie5_land_weg;200;TEUR;F;HH2023_HP;54;Fördermittel Linie 5 im Ist 2021, ab 2022 null (Wegfall auch HH2022_HP S. 55)
+linie708_rest;27;TEUR 2023;F;HH2023_HP;55;letzte Rate der Anschubförderung für zusätzliche Fahrten
+linie708_anteil;30;% der zusätzlichen Kosten;F;HH2023_HP;55;ergibt 90 TEUR Kosten, ab 2024 beim Kreis
+obs_endabrechnung_2024;230.6;TEUR;F;HH2025_NT1;12;Planwert, Ist-Buchung 2025 nicht einzeln belegt; nur einmalig
+linie5_km_alt;349000;km pro Jahr;F;HH2025_T1;62;
+linie5_km_neu;389439;km pro Jahr;F;HH2025_T1;62;
+linie5_fahrgaeste;1400000;Fahrgäste 2024;F;Nahverkehrsplan 2026 (BV 957/2026);53;ca., +18 % gegenüber 2019
+bus_regional_fahrgaeste;5570000;Fahrgäste 2024;F;Nahverkehrsplan 2026 (BV 957/2026);52;ohne Stadtverkehre
+bus_stadt_fahrgaeste;796800;Fahrgäste 2024;F;Nahverkehrsplan 2026 (BV 957/2026);53;Merseburg 687.300, Mücheln 39.400, Querfurt 70.100
+linie5_aenderung_max;25;% der Kilometer;F;Vertragsentwurf Linie 5 § 6 Abs. 2 (Anlage zu BV 505/2023);8;Umsetzung innerhalb von 3 Monaten
+pnvg_wp_2028;9500;TEUR;F;HH2027_T2WP;164;Zahlung des Kreises laut Wirtschaftsplan der PNVG, gleich bis 2031, Ergebnis 80 bis 131 TEUR
+schueler_ticket;9560;Schülerinnen und Schüler mit Fahrberechtigung 2025/26;F;Nahverkehrsplan 2026 (BV 957/2026);54;ca., ohne Berufsbildende Schulen
+schueler_gesamt;17800;Schülerinnen und Schüler 2025/26;F;Nahverkehrsplan 2026 (BV 957/2026);54;ca.
+ticket_2025;58;EUR je Monat;F;HH2025_T1;45;
+ticket_2027;66.8;EUR je Monat;F;HH2027_T1;51;mindestens
+mitarbeiter_2021;132;Beschäftigte PNVG;F;2024_Beschluss_HH-Plan_Teil-II-WP_Teil-2.pdf;17;
+mitarbeiter_2025;138;Beschäftigte PNVG;F;HH2027_T2WP;150;
+par8_mehr_2022;526.4;TEUR;F;JA 2022;60;Mehreinnahme § 8 ÖPNVG gegenüber Plan, für Mehrausgaben der Unternehmen eingesetzt
+par8_mehr_2023;628.7;TEUR;F;JA 2023;69;wie 2022, OBS und PNVG
+par8_mehr_2024;1230.7;TEUR;F;JA 2024;73;davon Sonderzahlung 805,7
+schueler_minder_2024;1826.8;TEUR;F;JA 2024;65;weniger Aufwand als geplant durch das Deutschlandticket
+obs_mehr_2024;1190.2;TEUR;F;JA 2024;74;mehr als geplant: Deutschlandticket als Schülerticket und Preissteigerung
+pnvg_guthaben_2025;4265.9;TEUR;F;HH2027_T2WP;152;Finanzmittelbestand 31.12.2025
+pnvg_gewinnaufschlag;817.2;TEUR;F;HH2027_T2WP;148;5 % der Kosten nach öDA, realisiert im Linienverkehr 422,1
+schuelerkarten_pnvg_2025;2913.1;TEUR;F;HH2027_T2WP;159;Erlös der PNVG aus Schülerzeitkarten
+landesnetz_2027;2991;TEUR;F;HH2027_T1;71;durchgeleitete Landesmittel für Linien des Landesnetzes
+vermeidbar;50;% der Zahlung je km, nur für Größenordnungen;A;Rechenbeispiel;;Fahrzeuge und Personal für die Schülerspitze bleiben (HH2027_T2WP S. 152)
+netz_offen_klein;2;% der Buskilometer ab Mai 2029, nur Größenordnung;A;Rechenbeispiel;;nicht angesetzt, so hoch wie das Ziel des Ostalbkreises 2025, ein Ergebnis liegt nicht vor
+netz_offen_gross;10;% der Buskilometer ab Mai 2029, nur Größenordnung;A;Rechenbeispiel;;nicht angesetzt, Höhe nicht belegt, Fahrgastzahlen je Linie fehlen
+frei_offen_klein;5;% des freigestellten Schülerverkehrs, nur Größenordnung;A;Rechenbeispiel;;nicht angesetzt, Zahl der Kinder und Touren fehlt
+frei_offen_gross;10;% des freigestellten Schülerverkehrs, nur Größenordnung;A;Rechenbeispiel;;nicht angesetzt, Zahl der Kinder und Touren fehlt
+offen_linien;25;% des Betrags StadtLand+ und S 11, nur Größenordnung;A;Rechenbeispiel;;nicht angesetzt, Fahrgastzahlen fehlen
+offen_linie5;10;% der Kilometer Linie 5, nur Größenordnung;A;Rechenbeispiel;;nicht angesetzt, Mindestangebot steht im Nahverkehrsplan
+pnvg_km_2025;5044;Tausend Fahrplankilometer;F;HH2027_T2WP;147;
+ew_saalekreis;182451;Einwohner 31.12.2024;F;Statistisches Landesamt Sachsen-Anhalt, Bevölkerung der Gemeinden, 2. Halbjahr 2024 (6A102);9;PDF-Seite, Basis Zensus 2022, der Nahverkehrsplan 2026 S. 36 nennt 188.414
+sk_linie5_kreis_2026;2592.8;TEUR Eigenanteil des Kreises an der Zahlung für die Linie 5;F;HH2026_T1;66;Beschluss ohne Nachtrag, nur für den Kreisvergleich

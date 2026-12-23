@@ -197,6 +197,25 @@ def uebernahme(p):
     return name, *({int(j): v * 1e6 for j, v in h[k].items()} for k in ("wirkung_real", "wirkung_best"))
 
 
+def kapitelpfade(annahmen):
+    """Absolute Jahrespfade der Kapitel (Zuschussbedarf ohne Personal ab Plan 2027, Mio. EUR des Jahres).
+    Regel B0: Kapitel liefern nur den Pfad; die Abstände zu Zielpfad und Trend rechnen die Szenarien zentral.
+    Fehlt eine Datei oder der Schlüssel, wird sie übersprungen (Kapitel noch nicht auf main)."""
+    out = {}
+    for name in annahmen.get("kapitelpfade", []):
+        f = TEIL_D / name if name.startswith("TH") else REPO / "gesamtanalyse" / name   # Teil D relativ, sonst ab gesamtanalyse/
+        if not f.exists():
+            continue
+        d = json.loads(f.read_text(encoding="utf-8")).get("pfad_zuschussbedarf") or {}
+        for prod, v in d.items():
+            op = v.get("ohne_personal") if isinstance(v, dict) else None
+            if op and "real" in op and "best" in op:
+                out[str(prod)] = {"datei": name, "bezug": "Zuschussbedarf ohne Personal, Start Plan 2027",
+                                  "real_mio": {str(j): round(float(w), 3) for j, w in op["real"].items()},
+                                  "best_mio": {str(j): round(float(w), 3) for j, w in op["best"].items()}}
+    return out
+
+
 def treiber(p, konten, namen):
     """Konten mit dem größten Beitrag zur Änderung Ist 2020 → Ist 2025 (ohne Personal und Abschreibungen)."""
     ks = {(z, k) for (q, z, k, _) in konten if q == p and z in (2, 3, 4, 5, 6, 12, 13, 14)}
@@ -462,10 +481,13 @@ def main():
     for b in befunde:
         bef[b["produkt"]].append(f"[{b['art']}] {b['befund']} ({b['dokument']} S. {b['seite']})")
     zeilen_h, wirkung = [], []
+    pfade = kapitelpfade(annahmen)
     for p in folge:
         i, eintraege = info[p], je_produkt.get(p, [])
         block = modell.block(p)
-        if p in KULTUR or p == "36331":
+        if p in pfade:
+            regel = "Kapitelpfad"
+        elif p in KULTUR or p == "36331":
             regel = "Übernahme"
         elif p in HZE:
             regel = "in 36331 enthalten"
@@ -480,7 +502,8 @@ def main():
         haupt = next((e for e in eintraege if e["hebelart"] in ("Trend", "Regel")), None)
         real = best = {}
         rechnung = {"Querschnitt Personal": "kein nennenswerter eigenfinanzierter Block außerhalb des Personals",
-                    "kein Hebel": "echte Pflicht, Wirkung 0", "in 36331 enthalten": "gemeinsamer Trendpfad der drei Produkte"}.get(regel, "")
+                    "kein Hebel": "echte Pflicht, Wirkung 0", "in 36331 enthalten": "gemeinsamer Trendpfad der drei Produkte",
+                    "Kapitelpfad": f"absoluter Pfad aus {pfade[p]['datei']} (Kapitelpfade); Abstand zu Zielpfad und Trend rechnen die Szenarien" if p in pfade else ""}.get(regel, "")
         annahme, basiswert = "", None
         if regel == "Übernahme":
             quelle, real, best = uebernahme(p)
@@ -558,6 +581,7 @@ def main():
         "euro_von": "laufendes Jahr", "ohne_personal": True, "annahmen": {k: v for k, v in annahmen.items() if not k.startswith("_")},
         "gesamt": gesamt, "bereiche": summen, "hebel": [w for w in wirkung if any(w["best_mio"].values())],
         "gegenprobe_zuschuss_th01_09": probe,
+        "kapitelpfade": pfade,
         "ohne_nachfolger_2027": [{"produkt": p, "jahr": j, "zuschuss_eur": round(-v, 2)} for (p, j), v in sorted(ohne.items()) if abs(v) > 0.5]})
     schreibe("obergrenze.csv", ["bereich", "produkte", "zuschuss_ist_2025_mio", "davon_personal_mio", "zuschuss_plan_2027_mio", "wirkung_2032_realistisch_mio",
                                 "wirkung_2032_best_case_mio", "status"],

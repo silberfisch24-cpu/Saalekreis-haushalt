@@ -1,0 +1,15 @@
+haushaltsjahr;bereich;bezug;art;text;dokument_id;pdf_seite
+2026;kennzahl;Vorrangthemen;nicht im Dokument;Der Haushalt 2026 enthält keine Fallzahlen, Mengen oder Kostensätze zu Hilfen zur Erziehung, Kita, ÖPNV, Schülerbeförderung, Unterkunft, Eingliederungshilfe, Asyl, Wohngeld und Krankenhilfe. Die Produktblätter nennen Ziele, aber keine Messwerte.;;
+2026;kennzahl;Jugendhilfebericht;nicht im Dokument;Fallzahlen der Jugendhilfe für 2024 und 2025 stehen im Jugendhilfebericht (raw/pdf/vergleich/ABI_2026_Jugendhilfebericht-2024-2025.pdf). Er gehört nicht zum Haushalt 2026 und ist deshalb nicht übernommen.;;
+2026;dokument;Genehmigung;Dokument fehlt;Der Genehmigungsbescheid vom 06.03.2026 ist nicht veröffentlicht. Inhalt nur aus Satzung, Pressemitteilung und Vollzugsbericht.;;
+2026;dokument;Beschluss;Dokument fehlt;Ein Gesamtplan in beschlossener Fassung ist nicht veröffentlicht. Für 2027 bis 2029 zeigt die geltende Fassung deshalb noch die Finanzplanung des Entwurfs.;;
+2026;wert;Finanzplanung je Produkt;noch nicht erfasst;Finanzplanung 2027 bis 2029 je Produkt ist nur als ein Saldo in der Produktübersicht der Budgets gedruckt und nicht übernommen.;ABI_HH2026_GESAMTPLAN;6332
+2026;aenderung;Nachtrag1;noch nicht erfasst;"Änderungen des 1. Nachtrags im Finanzplan je Produkt und bei Einzelinvestitionen; erfasst sind die neuen Summen je Budget und gesamt.";ABI_HH2026_NT1;60
+2026;textabschnitt;Kreisumlage;noch nicht erfasst;Abwägung zur Kreisumlage mit Unterlagen der Gemeinden, S. 46 bis 6290.;ABI_HH2026_GESAMTPLAN;46
+2026;wert;Unterkonten;nicht im Dokument;"Änderungen (Beschluss und Nachtrag) sind nur je Sachkonto gedruckt. Unterkonten der geänderten Konten zeigen den Entwurf; maßgeblich ist die Zeile ohne Unterkonto.";;
+2026;wert;Gebäudekostenstellen;noch nicht erfasst;Teilpläne der Gebäudekostenstellen (S. 7219 bis 7281) liegen nur als Bild ohne Text vor. Die Beträge sind im Produkt 1.1.1.7.01 enthalten.;ABI_HH2026_GESAMTPLAN;7219
+2026;stelle;127102 Beamte;nicht lesbar;"Einzelzeilen ergeben nicht die gedruckte Produktsumme; nur die Summe ist erfasst.";ABI_HH2026_GESAMTPLAN;7383
+2026;stelle;111701 Beamte;nicht lesbar;"Einzelzeilen ergeben nicht die gedruckte Produktsumme; nur die Summe ist erfasst.";ABI_HH2026_GESAMTPLAN;7408
+2026;stelle;424101 Beamte;nicht lesbar;"Einzelzeilen ergeben nicht die gedruckte Produktsumme; nur die Summe ist erfasst.";ABI_HH2026_GESAMTPLAN;7408
+2026;stelle;542101 Beamte;nicht lesbar;"Einzelzeilen ergeben nicht die gedruckte Produktsumme; nur die Summe ist erfasst.";ABI_HH2026_GESAMTPLAN;7408
+2026;stelle;545101 Beamte;nicht lesbar;"Einzelzeilen ergeben nicht die gedruckte Produktsumme; nur die Summe ist erfasst.";ABI_HH2026_GESAMTPLAN;7408

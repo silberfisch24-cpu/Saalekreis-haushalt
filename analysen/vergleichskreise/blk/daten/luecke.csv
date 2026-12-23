@@ -1,0 +1,11 @@
+haushaltsjahr;bereich;bezug;art;text;dokument_id;pdf_seite
+2026;kennzahl;;nicht im Dokument;Der Kreis verzichtet im Haushaltsplan ausdrücklich auf Kennzahlen. Fallzahlen zu Jugendhilfe, Sozialem, Kita und ÖPNV fehlen deshalb. Vorhanden sind nur Schülerzahlen, Verschuldung und Stellen.;BLK_HH2026_ENTWURF;25
+2026;produkt;rechtsbindung_druck;nicht im Dokument;Die Produktblätter sagen nicht, ob eine Aufgabe Pflicht oder freiwillig ist.;;
+2026;dokument;Endplan;Dokument fehlt;Ein Haushaltsplan mit eingearbeiteten Änderungen ist nicht veröffentlicht. Geänderte Produktwerte sind aus Entwurf und Änderungsliste errechnet (herkunft = berechnet). Der Vorbericht hat den Stand vor den Änderungen.;;
+2026;dokument;Genehmigungsverfügung;Dokument fehlt;Die Verfügung des Landesverwaltungsamts liegt nicht vor, nur die Pressemitteilung. Beträge dort sind gerundet.;BLK_HH2026_LVWA_PM;1
+2026;fassung;Nachtrag;Dokument fehlt;Kein Nachtrag 2026 gefunden. Die Kreistagssitzungen nach März 2026 sind darauf nicht durchgesehen.;;
+2026;wert;Finanzplan;nicht im Dokument;Den Finanzplan der laufenden Verwaltungstätigkeit druckt der Kreis nur für den Gesamthaushalt, nicht je Teilhaushalt oder Produkt.;;
+2026;wert;Investitionsmaßnahmen;noch nicht erfasst;Die Investitionsprogramme mit Einzelmaßnahmen (S. 59–72) sind nicht als eigene Werte erfasst. Die Investitionssummen je Produkt sind vollständig.;BLK_HH2026_ENTWURF;59
+2026;stelle;ohne Produkt;nicht im Dokument;Eine Stelle (1,000 VZÄ, E 9c) ist in der Stellenübersicht ohne Produkt gedruckt. Die Summe des Plans enthält sie.;BLK_HH2026_ENTWURF;114
+2026;stelle;Beschluss;nicht im Dokument;Ob der Stellenplan nach dem Entwurf geändert wurde, sagen die Änderungsunterlagen nicht.;;
+2026;produkt;Anzahl;nicht im Dokument;"Der Vorbericht nennt 115 Produkte, gedruckt sind 121 Produktblätter. Den Unterschied erklärt der Plan nicht; mehrere Blätter enthalten für 2026 keine Ansätze mehr.";BLK_HH2026_ENTWURF;25

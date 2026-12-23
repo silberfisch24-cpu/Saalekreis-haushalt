@@ -1,0 +1,1846 @@
+{
+ "id": "D01-VERW",
+ "erzeugt_von": "gesamtanalyse/werkzeuge/erzeuge_d01_verw.py",
+ "titel": "Verwaltung und Digitalisierung",
+ "status": "vorläufig",
+ "basis": "Plan 2027",
+ "start": "Haushalt 2028",
+ "produkte_gruppe": [
+  "11111",
+  "11112",
+  "11114",
+  "11115",
+  "11121",
+  "11122",
+  "11131",
+  "11132",
+  "11141",
+  "11142",
+  "11151",
+  "11161",
+  "11162",
+  "11163",
+  "11164",
+  "11182",
+  "11183"
+ ],
+ "nicht_enthalten": {
+  "11171": "Immobilien, Kapitel Straßen und Immobilien",
+  "11172": "Hochbau, ebenso",
+  "57311": "Beteiligungen, eigenes Kapitel"
+ },
+ "grundrechnung": {
+  "kosten_2020": 15.0151,
+  "kosten_2025": 19.2202,
+  "zuschuss_2020": 13.3256,
+  "zuschuss_2025": 17.3293,
+  "art_2020": "vorläufiges Ist",
+  "zuschuss_steigerung_prozent": 30.0,
+  "zuschuss_prozent_je_jahr": 5.4
+ },
+ "kosten": {
+  "2020": 15.0151,
+  "2021": 14.617,
+  "2022": 15.6772,
+  "2023": 16.5157,
+  "2024": 18.3908,
+  "2025": 19.2202,
+  "2026": 24.1838,
+  "2027": 28.4526,
+  "2028": 28.408,
+  "2029": 29.0924,
+  "2030": 29.5821
+ },
+ "zuschuss": {
+  "2020": 13.3256,
+  "2021": 12.9192,
+  "2022": 13.9052,
+  "2023": 14.8595,
+  "2024": 16.8466,
+  "2025": 17.3293,
+  "2026": 22.1073,
+  "2027": 26.4745,
+  "2028": 26.4298,
+  "2029": 27.1141,
+  "2030": 27.6036
+ },
+ "personal": {
+  "2020": 10.4556,
+  "2021": 10.3077,
+  "2022": 10.6955,
+  "2023": 10.9846,
+  "2024": 12.4204,
+  "2025": 13.6485,
+  "2026": 15.4335,
+  "2027": 18.8672,
+  "2028": 19.2791,
+  "2029": 19.7886,
+  "2030": 20.1844
+ },
+ "zuschuss_ohne_personal": {
+  "2020": 2.87,
+  "2021": 2.6115,
+  "2022": 3.2097,
+  "2023": 3.8748,
+  "2024": 4.4262,
+  "2025": 3.6809,
+  "2026": 6.6738,
+  "2027": 7.6073,
+  "2028": 7.1507,
+  "2029": 7.3255,
+  "2030": 7.4192
+ },
+ "vergleichbar_ohne_personal": {
+  "2020": 3.4099,
+  "2021": 3.2891,
+  "2022": 3.8008,
+  "2023": 4.4844,
+  "2024": 5.0923,
+  "2025": 4.3438,
+  "2026": 6.6738,
+  "2027": 7.6223,
+  "2028": 7.1657,
+  "2029": 7.3255,
+  "2030": 7.4192
+ },
+ "uebrige_ohne_it": {
+  "2020": 0.5776,
+  "2021": 0.3637,
+  "2022": 0.3152,
+  "2023": 0.9047,
+  "2024": 0.8849,
+  "2025": 0.7556,
+  "2026": 1.0586,
+  "2027": 1.8295,
+  "2028": 1.2581,
+  "2029": 1.2513,
+  "2030": 1.2574
+ },
+ "produkte": {
+  "11111": {
+   "name": "Verwaltungssteuerung, Kreistag",
+   "zuschuss": {
+    "2020": 1.2544,
+    "2021": 1.4147,
+    "2022": 1.5405,
+    "2023": 1.5901,
+    "2024": 1.6847,
+    "2025": 1.896,
+    "2026": 1.9625,
+    "2027": 1.815,
+    "2028": 1.8431,
+    "2029": 1.8737,
+    "2030": 1.9026
+   },
+   "ohne_personal": {
+    "2020": 0.4299,
+    "2021": 0.404,
+    "2022": 0.4378,
+    "2023": 0.4163,
+    "2024": 0.4181,
+    "2025": 0.4871,
+    "2026": 0.4629,
+    "2027": 0.4962,
+    "2028": 0.4979,
+    "2029": 0.493,
+    "2030": 0.4943
+   }
+  },
+  "11112": {
+   "name": "Beschäftigtenvertretung",
+   "zuschuss": {
+    "2020": 0.278,
+    "2021": 0.2482,
+    "2022": 0.2677,
+    "2023": 0.3104,
+    "2024": 0.3263,
+    "2025": 0.3401,
+    "2026": 0.3237,
+    "2027": 0.3604,
+    "2028": 0.367,
+    "2029": 0.3763,
+    "2030": 0.3836
+   },
+   "ohne_personal": {
+    "2020": 0.0023,
+    "2021": -0.001,
+    "2022": -0.0021,
+    "2023": 0.0031,
+    "2024": 0.0056,
+    "2025": 0.018,
+    "2026": 0.0072,
+    "2027": 0.0126,
+    "2028": 0.0122,
+    "2029": 0.0122,
+    "2030": 0.0122
+   }
+  },
+  "11114": {
+   "name": "Demografiebeauftragter",
+   "zuschuss": {
+    "2020": 0.0906,
+    "2021": 0.0898,
+    "2022": 0.0865,
+    "2023": 0.1169,
+    "2024": 0.1062,
+    "2025": 0.1175,
+    "2026": 0.1438,
+    "2027": 0.1463,
+    "2028": 0.1482,
+    "2029": 0.1506,
+    "2030": 0.1526
+   },
+   "ohne_personal": {
+    "2020": 0.0234,
+    "2021": 0.0272,
+    "2022": 0.0186,
+    "2023": 0.0386,
+    "2024": 0.0238,
+    "2025": 0.0319,
+    "2026": 0.0516,
+    "2027": 0.0521,
+    "2028": 0.0521,
+    "2029": 0.052,
+    "2030": 0.052
+   }
+  },
+  "11115": {
+   "name": "Controlling",
+   "zuschuss": {
+    "2024": 0.0,
+    "2025": 0.1894,
+    "2026": 0.2006,
+    "2027": 0.1321,
+    "2028": 0.1345,
+    "2029": 0.138,
+    "2030": 0.1405,
+    "2020": 0.0,
+    "2021": 0.0,
+    "2022": 0.0,
+    "2023": 0.0
+   },
+   "ohne_personal": {
+    "2020": 0.0,
+    "2021": 0.0,
+    "2022": 0.0,
+    "2023": 0.0,
+    "2024": 0.0,
+    "2025": 0.0,
+    "2026": 0.0113,
+    "2027": 0.0083,
+    "2028": 0.0083,
+    "2029": 0.0083,
+    "2030": 0.0083
+   }
+  },
+  "11121": {
+   "name": "Finanzmanagement",
+   "zuschuss": {
+    "2020": 1.5518,
+    "2021": 1.6178,
+    "2022": 1.6701,
+    "2023": 1.6809,
+    "2024": 1.8563,
+    "2025": 1.8195,
+    "2026": 1.8549,
+    "2027": 1.4307,
+    "2028": 1.4685,
+    "2029": 1.5194,
+    "2030": 1.5584
+   },
+   "ohne_personal": {
+    "2020": -0.3224,
+    "2021": -0.3377,
+    "2022": -0.3313,
+    "2023": -0.3632,
+    "2024": -0.3724,
+    "2025": -0.4045,
+    "2026": -0.4985,
+    "2027": -0.4675,
+    "2028": -0.4676,
+    "2029": -0.4679,
+    "2030": -0.4687
+   }
+  },
+  "11122": {
+   "name": "Rechnungsprüfung",
+   "zuschuss": {
+    "2020": 0.8757,
+    "2021": 0.9747,
+    "2022": 0.9522,
+    "2023": 0.9114,
+    "2024": 1.0891,
+    "2025": 1.0874,
+    "2026": 1.0269,
+    "2027": 0.9357,
+    "2028": 0.9577,
+    "2029": 0.9873,
+    "2030": 1.0103
+   },
+   "ohne_personal": {
+    "2020": -0.1579,
+    "2021": -0.1434,
+    "2022": -0.1941,
+    "2023": -0.1534,
+    "2024": -0.1053,
+    "2025": -0.1201,
+    "2026": -0.167,
+    "2027": -0.163,
+    "2028": -0.163,
+    "2029": -0.163,
+    "2030": -0.163
+   }
+  },
+  "11131": {
+   "name": "Zentrale Dienste",
+   "zuschuss": {
+    "2020": 0.8129,
+    "2021": 0.8139,
+    "2022": 0.7774,
+    "2023": 0.8564,
+    "2024": 0.8524,
+    "2025": 0.9705,
+    "2026": 0.9109,
+    "2027": 1.023,
+    "2028": 1.0357,
+    "2029": 1.0536,
+    "2030": 1.0675
+   },
+   "ohne_personal": {
+    "2020": 0.3086,
+    "2021": 0.3773,
+    "2022": 0.3407,
+    "2023": 0.3478,
+    "2024": 0.3752,
+    "2025": 0.3868,
+    "2026": 0.3582,
+    "2027": 0.356,
+    "2028": 0.3554,
+    "2029": 0.3553,
+    "2030": 0.3552
+   }
+  },
+  "11132": {
+   "name": "Vergabestelle",
+   "zuschuss": {
+    "2020": 0.1697,
+    "2021": 0.1767,
+    "2022": 0.1431,
+    "2023": 0.1487,
+    "2024": 0.2492,
+    "2025": 0.1905,
+    "2026": 0.2758,
+    "2027": 0.2727,
+    "2028": 0.2789,
+    "2029": 0.2867,
+    "2030": 0.2932
+   },
+   "ohne_personal": {
+    "2020": -0.0286,
+    "2021": -0.0353,
+    "2022": -0.0271,
+    "2023": -0.0278,
+    "2024": -0.0334,
+    "2025": -0.0367,
+    "2026": -0.0362,
+    "2027": -0.0359,
+    "2028": -0.0359,
+    "2029": -0.0364,
+    "2030": -0.0364
+   }
+  },
+  "11141": {
+   "name": "Personalmanagement",
+   "zuschuss": {
+    "2020": 2.2498,
+    "2021": 1.939,
+    "2022": 2.1093,
+    "2023": 2.4104,
+    "2024": 2.8779,
+    "2025": 3.1761,
+    "2026": 4.0226,
+    "2027": 7.0205,
+    "2028": 6.9903,
+    "2029": 7.1527,
+    "2030": 7.2845
+   },
+   "ohne_personal": {
+    "2020": 0.4022,
+    "2021": 0.1776,
+    "2022": 0.2457,
+    "2023": 0.564,
+    "2024": 0.672,
+    "2025": 0.6938,
+    "2026": 0.8583,
+    "2027": 1.0798,
+    "2028": 0.8962,
+    "2029": 0.8975,
+    "2030": 0.9042
+   }
+  },
+  "11142": {
+   "name": "Rechtsangelegenheiten",
+   "zuschuss": {
+    "2020": 0.4523,
+    "2021": 0.3716,
+    "2022": 0.4331,
+    "2023": 0.6856,
+    "2024": 0.5566,
+    "2025": 0.5477,
+    "2026": 0.6507,
+    "2027": 0.703,
+    "2028": 0.66,
+    "2029": 0.6769,
+    "2030": 0.6898
+   },
+   "ohne_personal": {
+    "2020": 0.0281,
+    "2021": 0.0061,
+    "2022": 0.0829,
+    "2023": 0.2791,
+    "2024": 0.0859,
+    "2025": -0.0012,
+    "2026": 0.0112,
+    "2027": 0.0769,
+    "2028": 0.0214,
+    "2029": 0.0214,
+    "2030": 0.0212
+   }
+  },
+  "11151": {
+   "name": "Kommunalaufsicht",
+   "zuschuss": {
+    "2020": 0.5813,
+    "2021": 0.606,
+    "2022": 0.649,
+    "2023": 0.6334,
+    "2024": 0.6561,
+    "2025": 0.704,
+    "2026": 0.8179,
+    "2027": 0.7765,
+    "2028": 0.7918,
+    "2029": 0.8126,
+    "2030": 0.8288
+   },
+   "ohne_personal": {
+    "2020": 0.0147,
+    "2021": -0.0017,
+    "2022": 0.0016,
+    "2023": -0.0032,
+    "2024": 0.0027,
+    "2025": 0.0261,
+    "2026": 0.003,
+    "2027": 0.0014,
+    "2028": 0.0012,
+    "2029": 0.0011,
+    "2030": 0.0011
+   }
+  },
+  "11161": {
+   "name": "Informationsverarbeitung",
+   "zuschuss": {
+    "2020": 3.9093,
+    "2021": 3.5713,
+    "2022": 4.184,
+    "2023": 4.2519,
+    "2024": 4.9839,
+    "2025": 4.5806,
+    "2026": 7.8232,
+    "2027": 9.3541,
+    "2028": 9.5405,
+    "2029": 9.8185,
+    "2030": 9.981
+   },
+   "ohne_personal": {
+    "2020": 2.1397,
+    "2021": 2.0656,
+    "2022": 2.6398,
+    "2023": 2.7387,
+    "2024": 3.1913,
+    "2025": 2.5052,
+    "2026": 5.6152,
+    "2027": 5.7778,
+    "2028": 5.8926,
+    "2029": 6.0742,
+    "2030": 6.1618
+   }
+  },
+  "11162": {
+   "name": "Stabsstelle Organisation",
+   "zuschuss": {
+    "2020": 0.5821,
+    "2021": 0.5226,
+    "2022": 0.5353,
+    "2023": 0.6392,
+    "2024": 0.7329,
+    "2025": 0.7158,
+    "2026": 0.8826,
+    "2027": 1.1507,
+    "2028": 0.8639,
+    "2029": 0.8846,
+    "2030": 0.9015
+   },
+   "ohne_personal": {
+    "2020": 0.0312,
+    "2021": 0.06,
+    "2022": -0.0281,
+    "2023": -0.0232,
+    "2024": -0.0069,
+    "2025": 0.0158,
+    "2026": 0.0022,
+    "2027": 0.3128,
+    "2028": 0.0093,
+    "2029": 0.0074,
+    "2030": 0.0067
+   }
+  },
+  "11163": {
+   "name": "Datenschutz",
+   "zuschuss": {
+    "2023": 0.0,
+    "2024": 0.0743,
+    "2025": 0.121,
+    "2026": 0.1221,
+    "2027": 0.1358,
+    "2028": 0.1386,
+    "2029": 0.1424,
+    "2030": 0.1453,
+    "2020": 0.0,
+    "2021": 0.0,
+    "2022": 0.0
+   },
+   "ohne_personal": {
+    "2020": 0.0,
+    "2021": 0.0,
+    "2022": 0.0,
+    "2023": 0.0,
+    "2024": 0.0071,
+    "2025": 0.0036,
+    "2026": -0.0097,
+    "2027": -0.0049,
+    "2028": -0.0049,
+    "2029": -0.0049,
+    "2030": -0.0049
+   }
+  },
+  "11164": {
+   "name": "Stabsstelle für Informationssicherheit und Informationsfreiheit",
+   "zuschuss": {
+    "2023": 0.0,
+    "2024": 0.121,
+    "2025": 0.1882,
+    "2026": 0.1434,
+    "2027": 0.2911,
+    "2028": 0.2972,
+    "2029": 0.3054,
+    "2030": 0.3117,
+    "2020": 0.0,
+    "2021": 0.0,
+    "2022": 0.0
+   },
+   "ohne_personal": {
+    "2020": 0.0,
+    "2021": 0.0,
+    "2022": 0.0,
+    "2023": 0.0,
+    "2024": 0.0087,
+    "2025": 0.0015,
+    "2026": -0.1185,
+    "2027": -0.0119,
+    "2028": -0.0119,
+    "2029": -0.0119,
+    "2030": -0.0119
+   }
+  },
+  "11182": {
+   "name": "Bürgerinformationsdienste",
+   "zuschuss": {
+    "2020": 0.243,
+    "2021": 0.2449,
+    "2022": 0.2274,
+    "2023": 0.2803,
+    "2024": 0.258,
+    "2025": 0.3608,
+    "2026": 0.432,
+    "2027": 0.4143,
+    "2028": 0.4207,
+    "2029": 0.4323,
+    "2030": 0.4413
+   },
+   "ohne_personal": {
+    "2020": -0.0106,
+    "2021": -0.0128,
+    "2022": -0.0103,
+    "2023": 0.0449,
+    "2024": 0.05,
+    "2025": 0.0039,
+    "2026": -0.0141,
+    "2027": -0.0167,
+    "2028": -0.0189,
+    "2029": -0.0189,
+    "2030": -0.019
+   }
+  },
+  "11183": {
+   "name": "Kommunikation/Öffentlichkeitsarbeit",
+   "zuschuss": {
+    "2020": 0.2747,
+    "2021": 0.3277,
+    "2022": 0.3296,
+    "2023": 0.3439,
+    "2024": 0.4216,
+    "2025": 0.3241,
+    "2026": 0.5137,
+    "2027": 0.5126,
+    "2028": 0.4932,
+    "2029": 0.5031,
+    "2030": 0.511
+   },
+   "ohne_personal": {
+    "2020": 0.0094,
+    "2021": 0.0256,
+    "2022": 0.0356,
+    "2023": 0.0132,
+    "2024": 0.1039,
+    "2025": 0.0697,
+    "2026": 0.1367,
+    "2027": 0.1333,
+    "2028": 0.1063,
+    "2029": 0.1061,
+    "2030": 0.1061
+   }
+  }
+ },
+ "versorgung_beamte": {
+  "11141": {
+   "2020": 0.1331,
+   "2021": 0.1518,
+   "2022": 0.1323,
+   "2023": 0.156,
+   "2024": 0.1672,
+   "2025": 0.1902,
+   "2026": 0.2059,
+   "2027": 2.9392,
+   "2028": 2.9979,
+   "2029": 3.0773,
+   "2030": 3.1388
+  },
+  "uebrige_produkte": {
+   "2020": 3.6592,
+   "2021": 3.7427,
+   "2022": 3.9428,
+   "2023": 4.1631,
+   "2024": 4.3816,
+   "2025": 4.8307,
+   "2026": 4.923,
+   "2027": 2.5057,
+   "2028": 2.5553,
+   "2029": 2.6217,
+   "2030": 2.6743
+  },
+  "summe": {
+   "2020": 3.7924,
+   "2021": 3.8945,
+   "2022": 4.0751,
+   "2023": 4.3191,
+   "2024": 4.5488,
+   "2025": 5.0209,
+   "2026": 5.1289,
+   "2027": 5.4449,
+   "2028": 5.5532,
+   "2029": 5.699,
+   "2030": 5.8131
+  }
+ },
+ "sprung_2025_2027": {
+  "verlagerung_versorgung_beamte": 2.2401,
+  "verlagerung_personal_schul_it": 1.1859,
+  "verlagerung_fachverfahren": 0.6479,
+  "it_ohne_personal": 2.2047,
+  "uebrige_sachkosten_netto": 1.0739,
+  "uebriges_personal": 1.7927,
+  "summe": 9.1452
+ },
+ "it": {
+  "insgesamt": {
+   "2020": 2.8323,
+   "2021": 2.9254,
+   "2022": 3.4856,
+   "2023": 3.5797,
+   "2024": 4.2074,
+   "2025": 3.5881,
+   "2026": 5.6152,
+   "2027": 5.7928,
+   "2028": 5.9076,
+   "2029": 6.0742,
+   "2030": 6.1618
+  },
+  "grundbetrieb_11161": {
+   "2020": 2.1397,
+   "2021": 2.0656,
+   "2022": 2.6398,
+   "2023": 2.7387,
+   "2024": 3.1913,
+   "2025": 2.5052,
+   "2026": 5.6152,
+   "2027": 5.7778,
+   "2028": 5.8926,
+   "2029": 6.0742,
+   "2030": 6.1618
+  },
+  "fachverfahren_in_aemtern": {
+   "2020": 0.6926,
+   "2021": 0.8598,
+   "2022": 0.8457,
+   "2023": 0.841,
+   "2024": 1.0161,
+   "2025": 1.0829,
+   "2026": 0.0,
+   "2027": 0.015,
+   "2028": 0.015,
+   "2029": 0.0,
+   "2030": 0.0
+  },
+  "davon_im_bereich": {
+   "2020": 0.1527,
+   "2021": 0.1821,
+   "2022": 0.2546,
+   "2023": 0.2314,
+   "2024": 0.35,
+   "2025": 0.42,
+   "2026": 0.0,
+   "2027": 0.0,
+   "2028": 0.0,
+   "2029": 0.0,
+   "2030": 0.0
+  },
+  "ansatz": {
+   "2023": 4.2417,
+   "2024": 5.0985,
+   "2025": 4.7095,
+   "2026": 5.6152,
+   "2027": 5.7778
+  },
+  "unter_ansatz": {
+   "2023": 0.662,
+   "2024": 0.8911,
+   "2025": 1.1214
+  },
+  "unter_ansatz_mittel": 0.8915,
+  "ist_anteil": {
+   "2023": 84.0,
+   "2024": 83.0,
+   "2025": 76.0
+  },
+  "ist_anteil_mittel": 81.0,
+  "wachstum_insgesamt": 4.8,
+  "wachstum_grundbetrieb": 3.2,
+  "wachstum_fachverfahren": 9.4,
+  "zuwachs_prozent": {
+   "insgesamt": 27.0,
+   "grundbetrieb": 17.0,
+   "fachverfahren": 56.0
+  },
+  "groesste_aemter": {
+   "11141": {
+    "name": "Personalmanagement",
+    "werte": {
+     "2020": 0.073,
+     "2021": 0.083,
+     "2022": 0.1258,
+     "2023": 0.1284,
+     "2024": 0.2373,
+     "2025": 0.2567
+    }
+   },
+   "12621": {
+    "name": "Brandschutz",
+    "werte": {
+     "2020": 0.1881,
+     "2021": 0.199,
+     "2022": 0.2028,
+     "2023": 0.2114,
+     "2024": 0.2276,
+     "2025": 0.1853
+    }
+   },
+   "12261": {
+    "name": "Fahrerlaubnisse, Kfz-Angelegenheiten",
+    "werte": {
+     "2020": 0.0838,
+     "2021": 0.0926,
+     "2022": 0.078,
+     "2023": 0.0809,
+     "2024": 0.0973,
+     "2025": 0.0859
+    }
+   },
+   "11121": {
+    "name": "Finanzmanagement",
+    "werte": {
+     "2020": 0.0355,
+     "2021": 0.0415,
+     "2022": 0.0515,
+     "2023": 0.0639,
+     "2024": 0.0663,
+     "2025": 0.077
+    }
+   },
+   "36331": {
+    "name": "Hilfen zur Erziehung",
+    "werte": {
+     "2020": 0.0474,
+     "2021": 0.0551,
+     "2022": 0.0564,
+     "2023": 0.0602,
+     "2024": 0.0632,
+     "2025": 0.0747
+    }
+   },
+   "11162": {
+    "name": "Stabsstelle Organisation",
+    "werte": {
+     "2020": 0.0227,
+     "2021": 0.0228,
+     "2022": 0.0253,
+     "2023": 0.0222,
+     "2024": 0.0216,
+     "2025": 0.0422
+    }
+   }
+  },
+  "je_dauerstelle_eur": {
+   "2025": 3579.0,
+   "2026": 5496.0,
+   "2027": 5670.0
+  },
+  "konten_11161": {
+   "523101": {
+    "2020": 0.4073,
+    "2021": 0.3932,
+    "2022": 0.5818,
+    "2023": 0.8196,
+    "2024": 1.3307,
+    "2025": 1.1109,
+    "2026": 2.1315,
+    "2027": 2.479,
+    "2028": 2.512,
+    "2029": 2.6662,
+    "2030": 2.6662
+   },
+   "525500": {
+    "2020": 0.5027,
+    "2021": 0.5011,
+    "2022": 0.5696,
+    "2023": 0.6227,
+    "2024": 0.6522,
+    "2025": 0.6287,
+    "2026": 1.0446,
+    "2027": 0.9023,
+    "2028": 0.9033,
+    "2029": 0.9258,
+    "2030": 0.9258
+   },
+   "543104": {
+    "2020": 0.2062,
+    "2021": 0.2162,
+    "2022": 0.3038,
+    "2023": 0.3025,
+    "2024": 0.3222,
+    "2025": 0.2264,
+    "2026": 0.2666,
+    "2027": 0.3045,
+    "2028": 0.3096,
+    "2029": 0.3096,
+    "2030": 0.3096
+   },
+   "529100": {
+    "2020": 0.0447,
+    "2021": 0.0616,
+    "2022": 0.1467,
+    "2023": 0.2526,
+    "2024": 0.119,
+    "2025": 0.0817,
+    "2026": 0.2868,
+    "2027": 0.1595,
+    "2028": 0.1245,
+    "2029": 0.1245,
+    "2030": 0.1245
+   },
+   "571100": {
+    "2020": 0.766,
+    "2021": 0.7308,
+    "2022": 0.8466,
+    "2023": 0.8027,
+    "2024": 0.7308,
+    "2025": 0.6897,
+    "2026": 0.7405,
+    "2027": 0.7115,
+    "2028": 0.8228,
+    "2029": 0.8322,
+    "2030": 0.9199
+   }
+  }
+ },
+ "it_vertraege_laut_verwaltung": {
+  "plan": {
+   "2020": 0.8787,
+   "2021": 1.0059,
+   "2022": 0.9014,
+   "2023": 0.8765,
+   "2024": 1.2218,
+   "2025": 1.2005
+  },
+  "ergebnis": {
+   "2020": 0.6619,
+   "2021": 0.8249,
+   "2022": 0.8659,
+   "2023": 0.8445,
+   "2024": 1.0063,
+   "2025": 0.9806
+  },
+  "summe_plan_minus_ergebnis": 0.9008,
+  "zuwachs_ergebnis_prozent": 48.0
+ },
+ "onlinedienste": {
+  "leistungen": 177,
+  "online_antraege": 27,
+  "pdf_antraege": 147,
+  "fachanwendungen_rund": 200,
+  "telearbeiter_2019": 24,
+  "telearbeiter_2025": 191,
+  "anteil_online_prozent": 15.0
+ },
+ "porto_ohne_wahlen": {
+  "2020": 0.2815,
+  "2021": 0.3347,
+  "2022": 0.3678,
+  "2023": 0.3747,
+  "2024": 0.3044,
+  "2025": 0.3546,
+  "2026": 0.349,
+  "2027": 0.3219,
+  "2028": 0.3219,
+  "2029": 0.3219,
+  "2030": 0.3211
+ },
+ "papier_ohne_wahlen": {
+  "2020": 0.2658,
+  "2021": 0.2828,
+  "2022": 0.2934,
+  "2023": 0.3172,
+  "2024": 0.3577,
+  "2025": 0.3631,
+  "2026": 0.5109,
+  "2027": 0.3983,
+  "2028": 0.4045,
+  "2029": 0.4478,
+  "2030": 0.4008
+ },
+ "porto_papier_zuwachs_prozent": {
+  "porto": 26.0,
+  "papier": 37.0
+ },
+ "einmalig_2027": {
+  "11162.529100": 0.3,
+  "11141.526101": 0.1505,
+  "11141.527123": 0.0213,
+  "11142.543105": 0.055,
+  "11183.527100": 0.027,
+  "11161.529100": 0.035
+ },
+ "fortbildung": {
+  "2020": 0.0882,
+  "2021": 0.0781,
+  "2022": 0.0713,
+  "2023": 0.1062,
+  "2024": 0.1384,
+  "2025": 0.1541,
+  "2026": 0.4265,
+  "2027": 0.6179,
+  "2028": 0.4674,
+  "2029": 0.4746,
+  "2030": 0.4819
+ },
+ "pfad_zuschussbedarf": {
+  "11111": {
+   "personal_2027": 1.3188,
+   "personal_beleg": "HH2027_T1, Teilergebnisplan des Produkts, Zeilen 10 und 11",
+   "ohne_personal": {
+    "real": {
+     "2027": 0.4962,
+     "2028": 0.5153,
+     "2029": 0.5284,
+     "2030": 0.5484,
+     "2031": 0.5673,
+     "2032": 0.5868
+    },
+    "best": {
+     "2027": 0.4962,
+     "2028": 0.5153,
+     "2029": 0.5284,
+     "2030": 0.5484,
+     "2031": 0.5673,
+     "2032": 0.5868
+    }
+   },
+   "abweichung_trend": {
+    "trend_2032": 0.5295,
+    "trend_rechnung": "Plan 2027 0,496 + 5 × 0,0067 Mio. EUR ohne Personal, Steigung aus Ist 2020 und Ist 2025; ohne Fachverfahren, die ab Plan 2026 bei 11161 stehen; bewertet wird nur die Summe der 16 übrigen Produkte",
+    "einmaleffekte": [],
+    "posten": [
+     {
+      "art": "plan_niveau",
+      "real_mio": 0.0258,
+      "best_mio": 0.0258,
+      "beleg": "HH2027_T1 S. 286",
+      "text": "Plan 2027 gegen Ist-Trend 2027, nur Hinweis, zählt nicht und geht nicht in die Summe ein"
+     },
+     {
+      "art": "fortschreibung",
+      "real_mio": 0.0573,
+      "best_mio": 0.0573,
+      "beleg": "Rechenregeln des Kapitels (3,5 % im Jahr, Finanzplanung für Abschreibung)",
+      "text": "Verlauf 2027 bis 2032 gegenüber dem Trend, einschließlich der Ausgaben 2027, die ab 2028 wegfallen"
+     }
+    ]
+   }
+  },
+  "11112": {
+   "personal_2027": 0.3478,
+   "personal_beleg": "HH2027_T1, Teilergebnisplan des Produkts, Zeilen 10 und 11",
+   "ohne_personal": {
+    "real": {
+     "2027": 0.0126,
+     "2028": 0.0132,
+     "2029": 0.0143,
+     "2030": 0.0155,
+     "2031": 0.0165,
+     "2032": 0.0176
+    },
+    "best": {
+     "2027": 0.0126,
+     "2028": 0.0132,
+     "2029": 0.0143,
+     "2030": 0.0155,
+     "2031": 0.0165,
+     "2032": 0.0176
+    }
+   },
+   "abweichung_trend": {
+    "trend_2032": 0.0283,
+    "trend_rechnung": "Plan 2027 0,013 + 5 × 0,0031 Mio. EUR ohne Personal, Steigung aus Ist 2020 und Ist 2025; ohne Fachverfahren, die ab Plan 2026 bei 11161 stehen; bewertet wird nur die Summe der 16 übrigen Produkte",
+    "einmaleffekte": [],
+    "posten": [
+     {
+      "art": "plan_niveau",
+      "real_mio": -0.0117,
+      "best_mio": -0.0117,
+      "beleg": "HH2027_T1 S. 289",
+      "text": "Plan 2027 gegen Ist-Trend 2027, nur Hinweis, zählt nicht und geht nicht in die Summe ein"
+     },
+     {
+      "art": "fortschreibung",
+      "real_mio": -0.0107,
+      "best_mio": -0.0107,
+      "beleg": "Rechenregeln des Kapitels (3,5 % im Jahr, Finanzplanung für Abschreibung)",
+      "text": "Verlauf 2027 bis 2032 gegenüber dem Trend, einschließlich der Ausgaben 2027, die ab 2028 wegfallen"
+     }
+    ]
+   }
+  },
+  "11114": {
+   "personal_2027": 0.0942,
+   "personal_beleg": "HH2027_T1, Teilergebnisplan des Produkts, Zeilen 10 und 11",
+   "ohne_personal": {
+    "real": {
+     "2027": 0.0521,
+     "2028": 0.0567,
+     "2029": 0.0614,
+     "2030": 0.0663,
+     "2031": 0.0714,
+     "2032": 0.0767
+    },
+    "best": {
+     "2027": 0.0521,
+     "2028": 0.0567,
+     "2029": 0.0614,
+     "2030": 0.0663,
+     "2031": 0.0714,
+     "2032": 0.0767
+    }
+   },
+   "wirkung_bezug": "25 % weniger freiwillige Leistungen im Sparbündel der Szenarien, hier nicht enthalten",
+   "abweichung_trend": {
+    "trend_2032": 0.0606,
+    "trend_rechnung": "Plan 2027 0,052 + 5 × 0,0017 Mio. EUR ohne Personal, Steigung aus Ist 2020 und Ist 2025; ohne Fachverfahren, die ab Plan 2026 bei 11161 stehen; bewertet wird nur die Summe der 16 übrigen Produkte",
+    "einmaleffekte": [],
+    "posten": [
+     {
+      "art": "plan_niveau",
+      "real_mio": 0.0168,
+      "best_mio": 0.0168,
+      "beleg": "HH2027_T1 S. 292",
+      "text": "Plan 2027 gegen Ist-Trend 2027, nur Hinweis, zählt nicht und geht nicht in die Summe ein"
+     },
+     {
+      "art": "fortschreibung",
+      "real_mio": 0.0161,
+      "best_mio": 0.0161,
+      "beleg": "Rechenregeln des Kapitels (3,5 % im Jahr, Finanzplanung für Abschreibung)",
+      "text": "Verlauf 2027 bis 2032 gegenüber dem Trend, einschließlich der Ausgaben 2027, die ab 2028 wegfallen"
+     }
+    ]
+   }
+  },
+  "11115": {
+   "personal_2027": 0.1238,
+   "personal_beleg": "HH2027_T1, Teilergebnisplan des Produkts, Zeilen 10 und 11",
+   "ohne_personal": {
+    "real": {
+     "2027": 0.0083,
+     "2028": 0.0085,
+     "2029": 0.0088,
+     "2030": 0.0091,
+     "2031": 0.0093,
+     "2032": 0.0096
+    },
+    "best": {
+     "2027": 0.0083,
+     "2028": 0.0085,
+     "2029": 0.0088,
+     "2030": 0.0091,
+     "2031": 0.0093,
+     "2032": 0.0096
+    }
+   },
+   "abweichung_trend": {
+    "trend_2032": 0.0083,
+    "trend_rechnung": "Plan 2027 0,008 + 5 × 0,0000 Mio. EUR ohne Personal, Steigung aus Ist 2020 und Ist 2025; ohne Fachverfahren, die ab Plan 2026 bei 11161 stehen; bewertet wird nur die Summe der 16 übrigen Produkte",
+    "einmaleffekte": [],
+    "posten": [
+     {
+      "art": "plan_niveau",
+      "real_mio": 0.0083,
+      "best_mio": 0.0083,
+      "beleg": "HH2027_T1 S. 307",
+      "text": "Plan 2027 gegen Ist-Trend 2027, nur Hinweis, zählt nicht und geht nicht in die Summe ein"
+     },
+     {
+      "art": "fortschreibung",
+      "real_mio": 0.0013,
+      "best_mio": 0.0013,
+      "beleg": "Rechenregeln des Kapitels (3,5 % im Jahr, Finanzplanung für Abschreibung)",
+      "text": "Verlauf 2027 bis 2032 gegenüber dem Trend, einschließlich der Ausgaben 2027, die ab 2028 wegfallen"
+     }
+    ]
+   }
+  },
+  "11121": {
+   "personal_2027": 1.8982,
+   "personal_beleg": "HH2027_T1, Teilergebnisplan des Produkts, Zeilen 10 und 11",
+   "ohne_personal": {
+    "real": {
+     "2027": -0.4675,
+     "2028": -0.4637,
+     "2029": -0.4599,
+     "2030": -0.4565,
+     "2031": -0.4525,
+     "2032": -0.4484
+    },
+    "best": {
+     "2027": -0.4675,
+     "2028": -0.4637,
+     "2029": -0.4599,
+     "2030": -0.4565,
+     "2031": -0.4525,
+     "2032": -0.4484
+    }
+   },
+   "abweichung_trend": {
+    "trend_2032": -0.5912,
+    "trend_rechnung": "Plan 2027 −0,468 + 5 × −0,0247 Mio. EUR ohne Personal, Steigung aus Ist 2020 und Ist 2025; ohne Fachverfahren, die ab Plan 2026 bei 11161 stehen; bewertet wird nur die Summe der 16 übrigen Produkte",
+    "einmaleffekte": [],
+    "posten": [
+     {
+      "art": "plan_niveau",
+      "real_mio": 0.0635,
+      "best_mio": 0.0635,
+      "beleg": "HH2027_T1 S. 310",
+      "text": "Plan 2027 gegen Ist-Trend 2027, nur Hinweis, zählt nicht und geht nicht in die Summe ein"
+     },
+     {
+      "art": "fortschreibung",
+      "real_mio": 0.1428,
+      "best_mio": 0.1428,
+      "beleg": "Rechenregeln des Kapitels (3,5 % im Jahr, Finanzplanung für Abschreibung)",
+      "text": "Verlauf 2027 bis 2032 gegenüber dem Trend, einschließlich der Ausgaben 2027, die ab 2028 wegfallen"
+     }
+    ]
+   }
+  },
+  "11122": {
+   "personal_2027": 1.0987,
+   "personal_beleg": "HH2027_T1, Teilergebnisplan des Produkts, Zeilen 10 und 11",
+   "ohne_personal": {
+    "real": {
+     "2027": -0.163,
+     "2028": -0.1585,
+     "2029": -0.1539,
+     "2030": -0.1491,
+     "2031": -0.1442,
+     "2032": -0.1391
+    },
+    "best": {
+     "2027": -0.163,
+     "2028": -0.1585,
+     "2029": -0.1539,
+     "2030": -0.1491,
+     "2031": -0.1442,
+     "2032": -0.1391
+    }
+   },
+   "abweichung_trend": {
+    "trend_2032": -0.125,
+    "trend_rechnung": "Plan 2027 −0,163 + 5 × 0,0076 Mio. EUR ohne Personal, Steigung aus Ist 2020 und Ist 2025; ohne Fachverfahren, die ab Plan 2026 bei 11161 stehen; bewertet wird nur die Summe der 16 übrigen Produkte",
+    "einmaleffekte": [],
+    "posten": [
+     {
+      "art": "plan_niveau",
+      "real_mio": -0.0581,
+      "best_mio": -0.0581,
+      "beleg": "HH2027_T1 S. 296",
+      "text": "Plan 2027 gegen Ist-Trend 2027, nur Hinweis, zählt nicht und geht nicht in die Summe ein"
+     },
+     {
+      "art": "fortschreibung",
+      "real_mio": -0.0141,
+      "best_mio": -0.0141,
+      "beleg": "Rechenregeln des Kapitels (3,5 % im Jahr, Finanzplanung für Abschreibung)",
+      "text": "Verlauf 2027 bis 2032 gegenüber dem Trend, einschließlich der Ausgaben 2027, die ab 2028 wegfallen"
+     }
+    ]
+   }
+  },
+  "11131": {
+   "personal_2027": 0.667,
+   "personal_beleg": "HH2027_T1, Teilergebnisplan des Produkts, Zeilen 10 und 11",
+   "ohne_personal": {
+    "real": {
+     "2027": 0.356,
+     "2028": 0.3696,
+     "2029": 0.3837,
+     "2030": 0.3982,
+     "2031": 0.4133,
+     "2032": 0.4288
+    },
+    "best": {
+     "2027": 0.356,
+     "2028": 0.3696,
+     "2029": 0.3837,
+     "2030": 0.3982,
+     "2031": 0.4133,
+     "2032": 0.4288
+    }
+   },
+   "abweichung_trend": {
+    "trend_2032": 0.4336,
+    "trend_rechnung": "Plan 2027 0,356 + 5 × 0,0155 Mio. EUR ohne Personal, Steigung aus Ist 2020 und Ist 2025; ohne Fachverfahren, die ab Plan 2026 bei 11161 stehen; bewertet wird nur die Summe der 16 übrigen Produkte",
+    "einmaleffekte": [],
+    "posten": [
+     {
+      "art": "plan_niveau",
+      "real_mio": -0.0497,
+      "best_mio": -0.0497,
+      "beleg": "HH2027_T1 S. 713",
+      "text": "Plan 2027 gegen Ist-Trend 2027, nur Hinweis, zählt nicht und geht nicht in die Summe ein"
+     },
+     {
+      "art": "fortschreibung",
+      "real_mio": -0.0048,
+      "best_mio": -0.0048,
+      "beleg": "Rechenregeln des Kapitels (3,5 % im Jahr, Finanzplanung für Abschreibung)",
+      "text": "Verlauf 2027 bis 2032 gegenüber dem Trend, einschließlich der Ausgaben 2027, die ab 2028 wegfallen"
+     }
+    ]
+   }
+  },
+  "11132": {
+   "personal_2027": 0.3086,
+   "personal_beleg": "HH2027_T1, Teilergebnisplan des Produkts, Zeilen 10 und 11",
+   "ohne_personal": {
+    "real": {
+     "2027": -0.0359,
+     "2028": -0.0359,
+     "2029": -0.0364,
+     "2030": -0.0364,
+     "2031": -0.0365,
+     "2032": -0.0367
+    },
+    "best": {
+     "2027": -0.0359,
+     "2028": -0.0359,
+     "2029": -0.0364,
+     "2030": -0.0364,
+     "2031": -0.0365,
+     "2032": -0.0367
+    }
+   },
+   "abweichung_trend": {
+    "trend_2032": -0.0438,
+    "trend_rechnung": "Plan 2027 −0,036 + 5 × −0,0016 Mio. EUR ohne Personal, Steigung aus Ist 2020 und Ist 2025; ohne Fachverfahren, die ab Plan 2026 bei 11161 stehen; bewertet wird nur die Summe der 16 übrigen Produkte",
+    "einmaleffekte": [],
+    "posten": [
+     {
+      "art": "plan_niveau",
+      "real_mio": 0.0049,
+      "best_mio": 0.0049,
+      "beleg": "HH2027_T1 S. 313",
+      "text": "Plan 2027 gegen Ist-Trend 2027, nur Hinweis, zählt nicht und geht nicht in die Summe ein"
+     },
+     {
+      "art": "fortschreibung",
+      "real_mio": 0.0071,
+      "best_mio": 0.0071,
+      "beleg": "Rechenregeln des Kapitels (3,5 % im Jahr, Finanzplanung für Abschreibung)",
+      "text": "Verlauf 2027 bis 2032 gegenüber dem Trend, einschließlich der Ausgaben 2027, die ab 2028 wegfallen"
+     }
+    ]
+   }
+  },
+  "11141": {
+   "personal_2027": 5.9407,
+   "personal_beleg": "HH2027_T1, Teilergebnisplan des Produkts, Zeilen 10 und 11",
+   "ohne_personal": {
+    "real": {
+     "2027": 1.0798,
+     "2028": 0.9458,
+     "2029": 0.9844,
+     "2030": 1.0288,
+     "2031": 1.0722,
+     "2032": 1.1172
+    },
+    "best": {
+     "2027": 1.0798,
+     "2028": 0.9458,
+     "2029": 0.9844,
+     "2030": 1.0288,
+     "2031": 1.0722,
+     "2032": 1.1172
+    }
+   },
+   "abweichung_trend": {
+    "trend_2032": 1.1876,
+    "trend_rechnung": "Plan 2027 1,080 + 5 × 0,0216 Mio. EUR ohne Personal, Steigung aus Ist 2020 und Ist 2025; ohne Fachverfahren, die ab Plan 2026 bei 11161 stehen; bewertet wird nur die Summe der 16 übrigen Produkte",
+    "einmaleffekte": [],
+    "posten": [
+     {
+      "art": "plan_niveau",
+      "real_mio": 0.5996,
+      "best_mio": 0.5996,
+      "beleg": "HH2027_T1 S. 316",
+      "text": "Plan 2027 gegen Ist-Trend 2027, nur Hinweis, zählt nicht und geht nicht in die Summe ein"
+     },
+     {
+      "art": "fortschreibung",
+      "real_mio": -0.0704,
+      "best_mio": -0.0704,
+      "beleg": "Rechenregeln des Kapitels (3,5 % im Jahr, Finanzplanung für Abschreibung)",
+      "text": "Verlauf 2027 bis 2032 gegenüber dem Trend, einschließlich der Ausgaben 2027, die ab 2028 wegfallen"
+     }
+    ]
+   }
+  },
+  "11142": {
+   "personal_2027": 0.6261,
+   "personal_beleg": "HH2027_T1, Teilergebnisplan des Produkts, Zeilen 10 und 11",
+   "ohne_personal": {
+    "real": {
+     "2027": 0.0769,
+     "2028": 0.0237,
+     "2029": 0.0257,
+     "2030": 0.0276,
+     "2031": 0.0297,
+     "2032": 0.0318
+    },
+    "best": {
+     "2027": 0.0769,
+     "2028": 0.0237,
+     "2029": 0.0257,
+     "2030": 0.0276,
+     "2031": 0.0297,
+     "2032": 0.0318
+    }
+   },
+   "abweichung_trend": {
+    "trend_2032": 0.0476,
+    "trend_rechnung": "Plan 2027 0,077 + 5 × −0,0059 Mio. EUR ohne Personal, Steigung aus Ist 2020 und Ist 2025; ohne Fachverfahren, die ab Plan 2026 bei 11161 stehen; bewertet wird nur die Summe der 16 übrigen Produkte",
+    "einmaleffekte": [],
+    "posten": [
+     {
+      "art": "plan_niveau",
+      "real_mio": 0.0898,
+      "best_mio": 0.0898,
+      "beleg": "HH2027_T1 S. 319",
+      "text": "Plan 2027 gegen Ist-Trend 2027, nur Hinweis, zählt nicht und geht nicht in die Summe ein"
+     },
+     {
+      "art": "fortschreibung",
+      "real_mio": -0.0158,
+      "best_mio": -0.0158,
+      "beleg": "Rechenregeln des Kapitels (3,5 % im Jahr, Finanzplanung für Abschreibung)",
+      "text": "Verlauf 2027 bis 2032 gegenüber dem Trend, einschließlich der Ausgaben 2027, die ab 2028 wegfallen"
+     }
+    ]
+   }
+  },
+  "11151": {
+   "personal_2027": 0.7751,
+   "personal_beleg": "HH2027_T1, Teilergebnisplan des Produkts, Zeilen 10 und 11",
+   "ohne_personal": {
+    "real": {
+     "2027": 0.0014,
+     "2028": 0.0012,
+     "2029": 0.0012,
+     "2030": 0.0012,
+     "2031": 0.0011,
+     "2032": 0.0011
+    },
+    "best": {
+     "2027": 0.0014,
+     "2028": 0.0012,
+     "2029": 0.0012,
+     "2030": 0.0012,
+     "2031": 0.0011,
+     "2032": 0.0011
+    }
+   },
+   "abweichung_trend": {
+    "trend_2032": 0.0128,
+    "trend_rechnung": "Plan 2027 0,001 + 5 × 0,0023 Mio. EUR ohne Personal, Steigung aus Ist 2020 und Ist 2025; ohne Fachverfahren, die ab Plan 2026 bei 11161 stehen; bewertet wird nur die Summe der 16 übrigen Produkte",
+    "einmaleffekte": [],
+    "posten": [
+     {
+      "art": "plan_niveau",
+      "real_mio": -0.0292,
+      "best_mio": -0.0292,
+      "beleg": "HH2027_T1 S. 322",
+      "text": "Plan 2027 gegen Ist-Trend 2027, nur Hinweis, zählt nicht und geht nicht in die Summe ein"
+     },
+     {
+      "art": "fortschreibung",
+      "real_mio": -0.0117,
+      "best_mio": -0.0117,
+      "beleg": "Rechenregeln des Kapitels (3,5 % im Jahr, Finanzplanung für Abschreibung)",
+      "text": "Verlauf 2027 bis 2032 gegenüber dem Trend, einschließlich der Ausgaben 2027, die ab 2028 wegfallen"
+     }
+    ]
+   }
+  },
+  "11161": {
+   "personal_2027": 3.5763,
+   "personal_beleg": "HH2027_T1, Teilergebnisplan des Produkts, Zeilen 10 und 11",
+   "ohne_personal": {
+    "real": {
+     "2027": 5.7778,
+     "2028": 6.044,
+     "2029": 6.2499,
+     "2030": 6.5409,
+     "2031": 6.8209,
+     "2032": 7.1082
+    },
+    "best": {
+     "2027": 5.7778,
+     "2028": 6.044,
+     "2029": 6.2499,
+     "2030": 6.5409,
+     "2031": 6.8209,
+     "2032": 7.1082
+    }
+   },
+   "abweichung_trend": {
+    "trend_2032": 6.5336,
+    "trend_rechnung": "Plan 2027 5,778 + 5 × 0,1512 Mio. EUR ohne Personal, Steigung aus Ist 2020 und Ist 2025; einschließlich Miete und Wartung der Fachverfahren, die im Ist bei den Fachämtern gebucht sind",
+    "einmaleffekte": [],
+    "posten": [
+     {
+      "art": "plan_niveau",
+      "real_mio": 1.8874,
+      "best_mio": 1.8874,
+      "beleg": "HH2027_T1 S. 325",
+      "text": "Plan 2027 gegen Ist-Trend 2027, nur Hinweis, zählt nicht und geht nicht in die Summe ein"
+     },
+     {
+      "art": "fortschreibung",
+      "real_mio": 0.5746,
+      "best_mio": 0.5746,
+      "beleg": "Rechenregeln des Kapitels (3,5 % im Jahr, Finanzplanung für Abschreibung)",
+      "text": "Verlauf 2027 bis 2032 gegenüber dem Trend, einschließlich der Ausgaben 2027, die ab 2028 wegfallen"
+     }
+    ]
+   }
+  },
+  "11162": {
+   "personal_2027": 0.8379,
+   "personal_beleg": "HH2027_T1, Teilergebnisplan des Produkts, Zeilen 10 und 11",
+   "ohne_personal": {
+    "real": {
+     "2027": 0.3128,
+     "2028": 0.0114,
+     "2029": 0.0116,
+     "2030": 0.0131,
+     "2031": 0.0134,
+     "2032": 0.0137
+    },
+    "best": {
+     "2027": 0.3128,
+     "2028": 0.0114,
+     "2029": 0.0116,
+     "2030": 0.0131,
+     "2031": 0.0134,
+     "2032": 0.0137
+    }
+   },
+   "abweichung_trend": {
+    "trend_2032": 0.2779,
+    "trend_rechnung": "Plan 2027 0,313 + 5 × −0,0070 Mio. EUR ohne Personal, Steigung aus Ist 2020 und Ist 2025; ohne Fachverfahren, die ab Plan 2026 bei 11161 stehen; bewertet wird nur die Summe der 16 übrigen Produkte",
+    "einmaleffekte": [],
+    "posten": [
+     {
+      "art": "plan_niveau",
+      "real_mio": 0.3532,
+      "best_mio": 0.3532,
+      "beleg": "HH2027_T1 S. 328",
+      "text": "Plan 2027 gegen Ist-Trend 2027, nur Hinweis, zählt nicht und geht nicht in die Summe ein"
+     },
+     {
+      "art": "fortschreibung",
+      "real_mio": -0.2642,
+      "best_mio": -0.2642,
+      "beleg": "Rechenregeln des Kapitels (3,5 % im Jahr, Finanzplanung für Abschreibung)",
+      "text": "Verlauf 2027 bis 2032 gegenüber dem Trend, einschließlich der Ausgaben 2027, die ab 2028 wegfallen"
+     }
+    ]
+   }
+  },
+  "11163": {
+   "personal_2027": 0.1407,
+   "personal_beleg": "HH2027_T1, Teilergebnisplan des Produkts, Zeilen 10 und 11",
+   "ohne_personal": {
+    "real": {
+     "2027": -0.0049,
+     "2028": -0.0045,
+     "2029": -0.0042,
+     "2030": -0.0038,
+     "2031": -0.0034,
+     "2032": -0.003
+    },
+    "best": {
+     "2027": -0.0049,
+     "2028": -0.0045,
+     "2029": -0.0042,
+     "2030": -0.0038,
+     "2031": -0.0034,
+     "2032": -0.003
+    }
+   },
+   "abweichung_trend": {
+    "trend_2032": -0.0013,
+    "trend_rechnung": "Plan 2027 −0,005 + 5 × 0,0007 Mio. EUR ohne Personal, Steigung aus Ist 2020 und Ist 2025; ohne Fachverfahren, die ab Plan 2026 bei 11161 stehen; bewertet wird nur die Summe der 16 übrigen Produkte",
+    "einmaleffekte": [],
+    "posten": [
+     {
+      "art": "plan_niveau",
+      "real_mio": -0.01,
+      "best_mio": -0.01,
+      "beleg": "HH2027_T1 S. 330",
+      "text": "Plan 2027 gegen Ist-Trend 2027, nur Hinweis, zählt nicht und geht nicht in die Summe ein"
+     },
+     {
+      "art": "fortschreibung",
+      "real_mio": -0.0017,
+      "best_mio": -0.0017,
+      "beleg": "Rechenregeln des Kapitels (3,5 % im Jahr, Finanzplanung für Abschreibung)",
+      "text": "Verlauf 2027 bis 2032 gegenüber dem Trend, einschließlich der Ausgaben 2027, die ab 2028 wegfallen"
+     }
+    ]
+   }
+  },
+  "11164": {
+   "personal_2027": 0.303,
+   "personal_beleg": "HH2027_T1, Teilergebnisplan des Produkts, Zeilen 10 und 11",
+   "ohne_personal": {
+    "real": {
+     "2027": -0.0119,
+     "2028": -0.0115,
+     "2029": -0.0112,
+     "2030": -0.0108,
+     "2031": -0.0104,
+     "2032": -0.0099
+    },
+    "best": {
+     "2027": -0.0119,
+     "2028": -0.0115,
+     "2029": -0.0112,
+     "2030": -0.0108,
+     "2031": -0.0104,
+     "2032": -0.0099
+    }
+   },
+   "abweichung_trend": {
+    "trend_2032": -0.0104,
+    "trend_rechnung": "Plan 2027 −0,012 + 5 × 0,0003 Mio. EUR ohne Personal, Steigung aus Ist 2020 und Ist 2025; ohne Fachverfahren, die ab Plan 2026 bei 11161 stehen; bewertet wird nur die Summe der 16 übrigen Produkte",
+    "einmaleffekte": [],
+    "posten": [
+     {
+      "art": "plan_niveau",
+      "real_mio": -0.0139,
+      "best_mio": -0.0139,
+      "beleg": "HH2027_T1 S. 332",
+      "text": "Plan 2027 gegen Ist-Trend 2027, nur Hinweis, zählt nicht und geht nicht in die Summe ein"
+     },
+     {
+      "art": "fortschreibung",
+      "real_mio": 0.0005,
+      "best_mio": 0.0005,
+      "beleg": "Rechenregeln des Kapitels (3,5 % im Jahr, Finanzplanung für Abschreibung)",
+      "text": "Verlauf 2027 bis 2032 gegenüber dem Trend, einschließlich der Ausgaben 2027, die ab 2028 wegfallen"
+     }
+    ]
+   }
+  },
+  "11182": {
+   "personal_2027": 0.431,
+   "personal_beleg": "HH2027_T1, Teilergebnisplan des Produkts, Zeilen 10 und 11",
+   "ohne_personal": {
+    "real": {
+     "2027": -0.0167,
+     "2028": -0.0165,
+     "2029": -0.0163,
+     "2030": -0.0163,
+     "2031": -0.0161,
+     "2032": -0.0159
+    },
+    "best": {
+     "2027": -0.0167,
+     "2028": -0.0165,
+     "2029": -0.0163,
+     "2030": -0.0163,
+     "2031": -0.0161,
+     "2032": -0.0159
+    }
+   },
+   "abweichung_trend": {
+    "trend_2032": -0.0023,
+    "trend_rechnung": "Plan 2027 −0,017 + 5 × 0,0029 Mio. EUR ohne Personal, Steigung aus Ist 2020 und Ist 2025; ohne Fachverfahren, die ab Plan 2026 bei 11161 stehen; bewertet wird nur die Summe der 16 übrigen Produkte",
+    "einmaleffekte": [],
+    "posten": [
+     {
+      "art": "plan_niveau",
+      "real_mio": -0.0263,
+      "best_mio": -0.0263,
+      "beleg": "HH2027_T1 S. 721",
+      "text": "Plan 2027 gegen Ist-Trend 2027, nur Hinweis, zählt nicht und geht nicht in die Summe ein"
+     },
+     {
+      "art": "fortschreibung",
+      "real_mio": -0.0136,
+      "best_mio": -0.0136,
+      "beleg": "Rechenregeln des Kapitels (3,5 % im Jahr, Finanzplanung für Abschreibung)",
+      "text": "Verlauf 2027 bis 2032 gegenüber dem Trend, einschließlich der Ausgaben 2027, die ab 2028 wegfallen"
+     }
+    ]
+   }
+  },
+  "11183": {
+   "personal_2027": 0.3793,
+   "personal_beleg": "HH2027_T1, Teilergebnisplan des Produkts, Zeilen 10 und 11",
+   "ohne_personal": {
+    "real": {
+     "2027": 0.1333,
+     "2028": 0.1107,
+     "2029": 0.115,
+     "2030": 0.1197,
+     "2031": 0.1245,
+     "2032": 0.1294
+    },
+    "best": {
+     "2027": 0.1333,
+     "2028": 0.1107,
+     "2029": 0.115,
+     "2030": 0.1197,
+     "2031": 0.1245,
+     "2032": 0.1294
+    }
+   },
+   "wirkung_bezug": "25 % weniger freiwillige Leistungen im Sparbündel der Szenarien, hier nicht enthalten",
+   "abweichung_trend": {
+    "trend_2032": 0.1952,
+    "trend_rechnung": "Plan 2027 0,133 + 5 × 0,0124 Mio. EUR ohne Personal, Steigung aus Ist 2020 und Ist 2025; ohne Fachverfahren, die ab Plan 2026 bei 11161 stehen; bewertet wird nur die Summe der 16 übrigen Produkte",
+    "einmaleffekte": [],
+    "posten": [
+     {
+      "art": "plan_niveau",
+      "real_mio": 0.0397,
+      "best_mio": 0.0397,
+      "beleg": "HH2027_T1 S. 299",
+      "text": "Plan 2027 gegen Ist-Trend 2027, nur Hinweis, zählt nicht und geht nicht in die Summe ein"
+     },
+     {
+      "art": "fortschreibung",
+      "real_mio": -0.0658,
+      "best_mio": -0.0658,
+      "beleg": "Rechenregeln des Kapitels (3,5 % im Jahr, Finanzplanung für Abschreibung)",
+      "text": "Verlauf 2027 bis 2032 gegenüber dem Trend, einschließlich der Ausgaben 2027, die ab 2028 wegfallen"
+     }
+    ]
+   }
+  }
+ },
+ "pfad_summe": {
+  "personal_2027": 18.8672,
+  "real": {
+   "2027": 7.6073,
+   "2028": 7.4095,
+   "2029": 7.7025,
+   "2030": 8.0961,
+   "2031": 8.4764,
+   "2032": 8.8679
+  },
+  "best": {
+   "2027": 7.6073,
+   "2028": 7.4095,
+   "2029": 7.7025,
+   "2030": 8.0961,
+   "2031": 8.4764,
+   "2032": 8.8679
+  },
+  "finanzplanung": {
+   "2027": 7.6073,
+   "2028": 7.1507,
+   "2029": 7.3255,
+   "2030": 7.4192
+  },
+  "teile_real": {
+   "uebrige_laufend": {
+    "2028": 2.9153,
+    "2029": 3.0173,
+    "2030": 3.1229,
+    "2031": 3.2322,
+    "2032": 3.3454
+   },
+   "abschreibung_minus_sonderposten": {
+    "2028": 0.8588,
+    "2029": 0.8533,
+    "2030": 0.9379,
+    "2031": 0.9985,
+    "2032": 1.059
+   },
+   "ertraege_und_verrechnung": {
+    "2028": -1.9779,
+    "2029": -1.9779,
+    "2030": -1.9779,
+    "2031": -1.9779,
+    "2032": -1.9779
+   },
+   "einmalig_2027": {
+    "2027": 0.5888
+   },
+   "it_laufend": {
+    "2028": 5.6133,
+    "2029": 5.8098,
+    "2030": 6.0131,
+    "2031": 6.2236,
+    "2032": 6.4414
+   }
+  },
+  "wachstum_real_ab_plan_2027": 3.1,
+  "wachstum_real_2028_2032": 4.6,
+  "wachstum_real_ab_ist_2025_vergleichbar": 10.7,
+  "wachstum_ist_2020_2025_vergleichbar": 5.0
+ },
+ "zielpfad": {
+  "wert_2032": 9.0351,
+  "reserve_2032_real": 0.1672,
+  "reserve_2032_best": 0.1672
+ },
+ "abstand_ist_trend": {
+  "it": {
+   "trend_2032": 6.5336,
+   "pfad_2032": 7.1082,
+   "steigung_je_jahr": 0.1512,
+   "plan_niveau": 1.8874,
+   "fortschreibung": 0.5746,
+   "ausgleichsgerade": {
+    "wachstum_prozent": 6.8,
+    "wert_2025": 4.0138,
+    "trend_2032": 8.0248
+   }
+  },
+  "uebrige": {
+   "trend_2032": 2.0075,
+   "pfad_2032": 1.7597,
+   "steigung_je_jahr": 0.0356,
+   "plan_niveau": 1.0027,
+   "fortschreibung": -0.2478
+  },
+  "zusammen": {
+   "trend_2032": 8.5411,
+   "pfad_2032": 8.8679,
+   "steigung_je_jahr": 0.1868,
+   "plan_niveau": 2.89,
+   "fortschreibung": 0.3268
+  }
+ },
+ "gegenprobe": {
+  "it_im_ueblichen_ist_anteil": {
+   "pfad": {
+    "2027": 7.6073,
+    "2028": 6.341,
+    "2029": 6.5966,
+    "2030": 6.9514,
+    "2031": 7.2917,
+    "2032": 7.6417
+   },
+   "wachstum_ab_plan_2027": 0.1,
+   "abstand_2032": -1.2262
+  },
+  "preise_steigen_5_prozent": {
+   "pfad": {
+    "2027": 7.6073,
+    "2028": 7.5331,
+    "2029": 7.9602,
+    "2030": 8.4991,
+    "2031": 9.0366,
+    "2032": 9.5979
+   },
+   "wachstum_ab_plan_2027": 4.8,
+   "abstand_2032": 0.73
+  },
+  "it_steigt_8_prozent": {
+   "pfad": {
+    "2027": 7.6073,
+    "2028": 7.6536,
+    "2029": 8.2187,
+    "2030": 8.915,
+    "2031": 9.6314,
+    "2032": 10.3954
+   },
+   "wachstum_ab_plan_2027": 6.4,
+   "abstand_2032": 1.5275
+  },
+  "preise_5_und_it_8_prozent": {
+   "pfad": {
+    "2027": 7.6073,
+    "2028": 7.6958,
+    "2029": 8.3068,
+    "2030": 9.0527,
+    "2031": 9.8229,
+    "2032": 10.6449
+   },
+   "wachstum_ab_plan_2027": 7.0,
+   "abstand_2032": 1.777
+  }
+ },
+ "nachrichtlich_freiwillig_25_prozent_2032": 0.0515
+}

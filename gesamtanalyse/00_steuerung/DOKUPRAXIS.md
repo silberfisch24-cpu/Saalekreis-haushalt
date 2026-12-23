@@ -4,7 +4,7 @@
 
 Die Arbeitsweise (Prüfung, Merge, Sparregeln, Regelvorschläge, Rückwirkung neuer Regeln) steht in `ARBEITSWEISE.md`.
 
-**Maßstab jeder Regel:** (Z1) Sie zeigt, wie die drei Ziele erreichbar sind: Haushalt 2032 ausgeglichen, Eigenkapital nie negativ, Kreisumlage höchstens +10 Punkte. (Z2) Sie macht den Text kürzer und klarer für Leser ohne Datenkenntnis. (Z3) Sie sorgt dafür, dass jedes Kapitel gleich aufgebaut ist und gleich aussieht.
+**Maßstab jeder Regel:** (Z1) Sie zeigt, wie die drei Ziele erreichbar sind (Startjahr 2028, Zielpfad nach B0): Haushalt 2032 ausgeglichen, Eigenkapital nie negativ, Kreisumlage höchstens +10 Punkte, dazu das Nebenziel, Kassenkredite zu vermeiden, mindestens aber so niedrig wie möglich zu halten (nachrangig zu den drei Zielen). (Z2) Sie macht den Text kürzer und klarer für Leser ohne Datenkenntnis. (Z3) Sie sorgt dafür, dass jedes Kapitel gleich aufgebaut ist und gleich aussieht.
 
 ## A Was der Leser sieht
 
@@ -28,6 +28,23 @@ Die Arbeitsweise (Prüfung, Merge, Sparregeln, Regelvorschläge, Rückwirkung ne
 
 ## B Wie wir rechnen
 
+- **GRUNDSATZ Personal nie doppelt zählen** (bestätigt 23.12.2026): Personalersparnis zählt ausschließlich einmal, im Querschnitt Personal (Jahrespfad realistisch 14 / Best Case 20 Mio. € 2032). Teil-D-Kapitel, Hilfen zur Erziehung, belegte Kostendämpfung (Beleggrade) und das Sparbündel enthalten keine Personalersparnis. Leistungen, die nur aus Personal bestehen, haben in Teil D die Wirkung 0. Auslaufende Befristungen, Stellen der Fallsteuerung und Digitalisierung zählen nicht ein zweites Mal. Jeder Kapitelpfad rechnet ohne Personal.
+- **B0 Startjahr und Zielpfad** (Christian 23.12.2026).
+  - Basis-Startjahr ist der Haushalt 2028. Maßnahmen wirken über das Konsolidierungskonzept und die Haushalte ab 2028. 2027 sind nur eng begrenzte Ausnahmen durch den Landrat möglich (Besetzung von Stellen, direkte Auszahlungen bei freiwilligen Leistungen); im Jahrespfad steht für 2027 die Wirkung 0.
+  - Zielpfad: Der Zuschussbedarf der Teilhaushalte 01–09 zusammen (Zeile 25) wächst ab dem Plan 2027 höchstens um 3,5 % im Jahr. Maßnahmen werden vom Ist 2025 aus gerechnet (B1).
+  - Jedes Kapitel in Teil D nennt das erreichbare Wachstum seines Bereichs ab 2028 und den Abstand zum Zielpfad als Betrag 2032. Ein Bereich über dem Pfad verbraucht Reserve der übrigen, einer darunter gibt Reserve ab. Kultur und Hilfen zur Erziehung bekommen nur diese Kennzeile, ihre Texte werden nicht neu geschrieben.
+  - Jedes Kapitel liefert nur seinen absoluten Jahrespfad (Zuschussbedarf ohne Personal, Start Plan 2027, real und Best Case); die Abstände zum Zielpfad und zum Trend rechnen die Szenarien zentral. Bezüge werden nicht gemischt, und jede Differenz nennt ihren Bezug.
+  - **Trend und Beleg** (Festlegungen 23.12.2026, „nicht schönrechnen“, gilt ab sofort vorläufig für alle Kapitel; offen ist nur, ob Teil 1–6 später angepasst wird, das hält kein Kapitel auf):
+    - Eine Konvention für alle wie im Realszenario: Niveau Plan 2027, dann fünf Jahre Wachstum mit der bereinigten Ist-Entwicklung 2020–2025. TH 06 und TH 07 mit der Jahresrate, übrige Teilhaushalte linear. Niemand wählt die Methode nach dem Ergebnis.
+    - Hauptrechnung ist die Summe je Block wie im Realszenario. Bereiche mit Kapitel zeigen den eigenen Gruppentrend des Kapitels (Rate oder Steigung der Produktgruppe des Kapitels); der Rest des Blocks steht als eigene Zeile „übrige Produkte des Blocks“. Prüfstein: Der Rest muss zum eigenen Ist-Trend der übrigen Produkte passen. Ist er unmöglich (z. B. negativ), steht das als Hinweis in der Rechnung; über die Blocksumme entscheidet der Koordinator (TH 06: Blocksumme bleibt, Festlegung 23.12.2026).
+    - Stufen und Einmaleffekte werden nur in Höhe des Sprungs aus der Ist-Entwicklung herausgerechnet, nie mit dem ganzen Niveau (Sprung aus 2021–2025 vom Ist 2025 abziehen, Effekt 2020 korrigiert das Ist 2020). Jeder Effekt braucht einen Beleg und die Bestätigung durch P. Belegte Einmaleffekte bereinigen den Trend, zu dem sie gehören (Kapitelgruppe, sonst Blockrest), und nur dort.
+    - Abweichungen vom so gerechneten Trend zählen nur mit Beleg: Maßnahme nach B4 oder belegte Entwicklung (Fallzahlen, Kinderzahlen, Verträge, mit Quelle). Belegte Posten zählen in beide Richtungen. Plan, Finanzplanung oder Investitionsprogramm genügen als Beleg, wenn dort eine konkrete Ursache steht (z. B. Abschreibungen aus einem benannten Bau, Vertrag, Ende einer Förderung), und nur bis zum Abstand im letzten Planjahr; das gilt in beide Richtungen. Eine bloß höhere oder niedrigere Zahl ohne Ursache ist kein Beleg und zählt als `fortschreibung`. Posten zählen nur, soweit sie nach 2027 wirken; Posten, die nur erklären, warum der Plan 2027 über dem Ist-Trend 2027 liegt, zählen nicht, denn der Plan 2027 ist schon das Niveau. Widerspricht eine Messung mit konkreter Ursache dem Plan 2027 (z. B. amtliche Kinderzahl am Stichtag, tatsächlicher Rückgriff beim Unterhaltsvorschuss), zählt die Korrektur des Niveaus als `entwicklung`, in beide Richtungen. Ein gesetzlicher Wegfall, der im Plan 2027 noch steht und erst ab 2028 wirkt, ist ebenfalls `entwicklung`.
+    - Keine einseitige Untergrenze je Bereich.
+    - Gruppen (eine Rate oder Steigung für mehrere Produkte) nur innerhalb eines Teilhaushalts, mit dessen Blockmethode. Ausnahme: Kosten wandern nachweislich zwischen Produkten verschiedener Teilhaushalte (Richtung in den Jahresabschlüssen belegt). Dann gilt eine gemeinsame Rate, der Trend wird nach Anteil am Plan 2027 auf die Teilhaushalte zurückverteilt, und die Einzelraten stehen im Risikoband (Anwendungsfall 24111 und 54711, Deutschlandticket). Bewertet wird nur die Gruppensumme; Raten je Produkt stehen höchstens als Spanne im Risikoband.
+    - Schwankende Reihen: gleiche Methode auf der bereinigten Reihe; die logarithmische Ausgleichsgerade nur als Spanne.
+    - Die Szenarien rechnen das zentral. Die Kapitel liefern dafür je Produkt den Schlüssel `abweichung_trend` mit `einmaleffekte` (Liste: `jahr`, `mio` = Sprung im Ist dieses Jahres, `typ` = `einmalig` | `stufe`, `beleg`) und `posten` (Liste: `art` = `massnahme` | `entwicklung` | `plan_niveau` | `fortschreibung`, `real_mio`, `best_mio`, `beleg`, `text`). Nur `massnahme` und `entwicklung` zählen; `plan_niveau` (nur Plan 2027 über Trend 2027) und `fortschreibung` (unbelegter Rest) zählen nicht. `trend_2032` ist ein Kontrollwert des Kapitels.
+    - Reserven und Abstände nennen die Kapitel einheitlich ohne Personal.
+  - Keine Doppelzählung mit dem Sparbündel der Szenarien (Stellen, freiwillige Leistungen, Entgelte, Dämpfung): Jede Wirkung geht nur einmal in die Abschlussrechnung.
 - **B1 Basis Ist 2025 mit Gegenprobe.** Ist 2025 aus dem HH 2027 ist der Ausgangspunkt für Niveau und Trend. Auffälligkeiten kommen in die Mastertabelle. Jeder Vorschlag wird gegen den Plan 2027, den Ansatz 2026 und den Vorbericht 2027 geprüft:
   - bestätigt
   - schon im Plan enthalten (dann zählt nur der Teil darüber)
@@ -36,15 +53,17 @@ Die Arbeitsweise (Prüfung, Merge, Sparregeln, Regelvorschläge, Rückwirkung ne
 - **B3 Grundrechnung** am Anfang jeder Analyse: Gesamtkosten und Zuschuss, Ist 2020 und 2025, Steigerung gesamt und pro Jahr. Der **Zuschuss** gilt überall nach interner Leistungsverrechnung (Zeile 25). Lücken werden geschlossen über (ü) oder „–“. Vorläufige Werte (Ist vor Jahresabschluss, etwa Ist 2019/2020 aus den Planentwürfen) tragen (v) hinter dem Wert und in der Notiz, z. B. „zuschuss: 23,8099 (v) | 35,5854“. Es gibt keine Doppelrechnung.
 - **B4 Hebel je Rechtsbindung und Kostenart.**
   - Echte Pflicht: 0.
-  - Pflicht mit Spielraum und Rechtsanspruch: Wirkung gegenüber dem Trendpfad über Preis, Menge, Form und Dauer. Ein Plan über dem erwartbaren Ist ist nur ein Befund ohne Betrag.
+  - Pflicht mit Spielraum (mit oder ohne Rechtsanspruch): Die Pflicht wird gesetzeskonform und kostensparend erfüllt – Kostendämpfung, nicht Kürzung; keine pauschalen Sätze. Geprüft werden: gesetzlicher Spielraum mit Fundstelle, Vergleichskennzahlen anderer Kreise, Fallbearbeitung, Digitalisierung, günstigere Leistungsform, kürzere Dauer. Eine Dämpfung gegenüber dem Trendpfad wird nur angesetzt, wo Spielraum und Kennzahl oder Beispiel belegt sind; sonst „offen“ mit einer klärenden Frage. Vorhandene Kennzahlen und Belege (Kennzahlen, Konsolidierungsvergleich, Jugendhilfe-Konzepte, Controlling, Rahmenverträge) zuerst nutzen. Ein Plan über dem erwartbaren Ist ist nur ein Befund ohne Betrag.
   - Freiwillig: Entgelt-Zieldeckung, im Best Case zusätzlich 25 % des Rests.
-  - Sachkosten sind ab 2028 kürzbar. Personal sinkt nur über Abgänge: Altersabgänge laut Plan plus sonstige Abgänge als gekennzeichnete Annahme (2 %), höchstens bis zum Stand 2022, ohne Fallsteuerung/ASD.
+  - Sachkosten sind ab 2028 kürzbar. Personal zählt nur im Querschnitt und sinkt nur über Abgänge (Netto-Stopp ab April 2027 als zulässige Ausnahme, Wirkung 2027 = 0): Altersabgänge laut Plan plus sonstige Abgänge als gekennzeichnete Annahme (2 %), höchstens bis zum Stand 2022, ohne Fallsteuerung/ASD. Spart Fallbearbeitung oder Digitalisierung Personal, gehört das in den Querschnitt; in Teil D zählt nur die Wirkung auf die Leistungskosten.
 - **B5 Wirkung 2032 und Zeitverlauf.**
   - Jede Maßnahme hat eine Zahl, die Wirkung 2032 in Euro von 2032. Mengenhebel werden mit 1,27 gerechnet (Tarif 3,5 % pro Jahr), Trendhebel als Differenz der Pfade, Prozenthebel als Prozent des Blockwerts 2032.
   - Dazu kommt der Jahrespfad 2028–2032 mit erstem und vollem Wirkungsjahr sowie der Angabe, ob die Maßnahme zahlungswirksam ist.
   - Das Modell rechnet daraus für jedes Jahr Ergebnis, Eigenkapital, Kassenkredit und Zinsen.
 - **B6 Eigene Einsparung und Kreisumlage nie in einer Zahl.** Zuerst wird der Aufwand gesenkt, dann der Ertrag erhöht, zuletzt die Kreisumlage.
 - **B7 Zahlen nur einmal erzeugen.** Jede Zahl kommt aus einer Datendatei und hat eine Herkunft.
+- **B8 Früh wirken.** Bei gleicher Wirkung 2032 hat die Maßnahme Vorrang, die früher wirkt. Der Jahrespfad weist dafür zusätzlich die kumulierte Wirkung 2028–2032 aus; zahlungswirksame Maßnahmen senken den Kassenkredit (Nebenziel).
+- **B9 Vergleiche mit anderen Kommunen.** Verglichen wird nur die gleiche kommunale Ebene mit gleicher Bezugsgröße. Werte anderer Kreise stammen nur aus deren Haushalt 2026 (Ansatz 2026 gegen Ansatz 2026 des Saalekreises), ohne Trendaussagen und ohne HH 2027. Ist eine Ebene nicht sauber trennbar (etwa kreisfreie Stadt Halle), wird der Wert gekennzeichnet und in der Regel nicht verwendet; Ausnahmen nur nach gesonderter Prüfung durch P. Externe Werte liegen getrennt von der eigenen Datenbank, erscheinen nur als gekennzeichneter Vergleich und fließen nie in Modell oder Szenarien. Einzelheiten: `analysen/vergleichskreise/README.md`.
 
 ## C Wie das Werkzeug setzt
 
@@ -57,12 +76,13 @@ Die Arbeitsweise (Prüfung, Merge, Sparregeln, Regelvorschläge, Rückwirkung ne
 - **C2 Abschlussrechnung:**
   - Wasserfall 2032
   - Eigenkapital 2025–2032 mit und ohne Maßnahmen
-  - Zieltabelle mit 3 Zielen × 5 Jahren
+  - Zieltabelle mit 3 Zielen × 5 Jahren, darunter schwächer gesetzt die Zeile Kassenkredit (Höchststand und Ende 2032) für das Nebenziel
 
 ## D Technische Konventionen
 
 - **Anhang-ID = AH-<Kapitel-ID>** (A6), z. B. `AH-D05` Kultur, `AH-D07` Hilfen zur Erziehung, `AH-V` Teil V, `AH-G` Glossar. AH-01 bis AH-03 behalten ihre Nummer bis zur Schlussredaktion.
 - **Köpfe:** Steckbrief voller Kopf laut `VORLAGE_Steckbrief.md`; Kapiteldokumente und Kapitelanfänge (`00_kapitelanfang.md`, id `X-00` bzw. `Dxx-00`) mindestens `id`, `teil`, `titel`, `status`; Anhänge zusätzlich `dient`, Ordner `anhang/`. Sonderkapitel zusätzlich `seitentyp: sonderkapitel` und `produkte: [..]`, id `Dxx-<KÜRZEL>`. Kapitel nennen ihren Anhang im Kopf `anhang:`, sofern er nicht `AH-<Kapitel-ID>` heißt. Optional `quellenstand` (`original` | `teilweise` | `suchauszug`, betroffene Aussagen mit ◇).
+- **Archiv:** Ein Ordner `archiv/` in einem Teil enthält Altstände mit einer README „Zahlen nicht mehr verwenden“; Register und Formprüfung überspringen ihn, verwiesen wird nicht darauf.
 - **Ablage:** Hilfsskripte nach `werkzeuge/`, Daten nach `daten/<id>.json`, Grafiken nach `grafiken/`. Im sichtbaren Text keine Dateipfade, keine Chat-Zitate, keine Personennamen (Vorname des Auftraggebers nur in `00_steuerung/`).
 - **Grundrechnung im Markdown:**
   ```

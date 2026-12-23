@@ -18,7 +18,7 @@ Nachträge gab es 2020, 2022, 2025 und 2026; nach den Nachträgen 2020 und 2025 
 
 - Jeder Nachtrag mit Ergebnisänderung stockte die Jugend auf, um 2,7 (2020), 1,5 (2025) und 3,2 Mio. EUR (2026)[^q5]; 2025 lag sie trotzdem 0,7 Mio. EUR über dem Nachtrag[^q6].
 - Der Nachtrag 2025 erhöhte den Zuschuss in acht von zehn Teilhaushalten; in fünf davon lag das Ist am Ende sogar besser als der ursprüngliche Ansatz[^q7].
-- Klinikum: Der Nachtrag 2025 erhöhte den Zuschuss von 2,0 auf 4,5 Mio. EUR, auf dem Ist-Konto 2025 stehen 2,0 Mio. EUR[^q8]. Der Verbleib der übrigen 2,5 Mio. EUR ist offen.
+- Klinikum: Der Nachtrag 2025 erhöhte den Zuschuss von 2,0 auf 4,5 Mio. EUR, auf dem Ist-Konto 2025 stehen 2,0 Mio. EUR[^q8]. Der Verbleib der übrigen 2,5 Mio. EUR ist offen. Zum Klinikum insgesamt: Abschnitt K.
 
 ## Fragen an die Verwaltung
 

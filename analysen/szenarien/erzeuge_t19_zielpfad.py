@@ -80,6 +80,12 @@ def lauf(g, start, mit_ku, buendel=False, extra=None):
     return erg, ek
 
 
+def buendel_umfang(j, d=0.035, start=2028):
+    """Entlastung durch das Sparbündel im Jahr j (Start 2028, Deckel d): Regenschirm, freiwillige Leistungen, Entgelte, Personal T25."""
+    z = M['zuschuss_fach'](S, 2027) * (1 + d) ** (j - 2027)
+    return z - M['best_case_zus'](dict(G['BEST_B'], stellen2022=False), d, S, j, start=start) + PERSONAL['realistisch'].get(j, 0.0)
+
+
 def suche(test):
     lo, hi = -0.2, 0.2
     for _ in range(60):
@@ -216,7 +222,7 @@ w('| Start (Basis: Zuschussbedarf Vorjahr) | A wie Teil 1.2: Sparbündel + KU ge
 w('|---|---:|---:|---:|')
 for st, z in TAB1.items():
     w(f'| {st} ({f(M["zuschuss_fach"](S, st - 1))}) | ' + ' | '.join(f'{pz(z[k]["ausgleich"])} / {pz(z[k]["mit_ek"])}' for k in 'ABC') + ' |')
-w('\n- A: Wachstum NACH dem Sparbündel (Personal nach T25 statt „Stellen wie 2022“, daher höher als Teil 1.2 vom 22.12.; Regenschirm −10 %, freiwillige Leistungen −25 %, Entgelte; rund 17 → 27 Mio. EUR). '
+w('\n- A: Wachstum NACH dem Sparbündel (Personal nach T25 statt „Stellen wie 2022“, daher höher als Teil 1.2 vom 22.12.; Regenschirm −10 %, freiwillige Leistungen −25 %, Entgelte; rund ' + f'{buendel_umfang(2028):.0f} → {buendel_umfang(2032):.0f}' + ' Mio. EUR 2028 → 2032). '
   'Wer A nutzt, zählt Personal, freiwillige Leistungen und Entgelte nicht noch einmal als Dämpfung.')
 w('- B: Grenze, wenn alle Maßnahmen als Dämpfung im Wachstum stecken. Kreisumlage +4/+7/+10 Punkte im 1./3./5. Jahr ab Start.\n')
 w('## 2 Fall 3,5 % ab 2028\n')

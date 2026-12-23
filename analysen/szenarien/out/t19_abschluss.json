@@ -62,229 +62,229 @@
   "realistisch": {
    "2028": {
     "luecke": 60.215,
-    "teil_d": 3.836,
+    "teil_d": 0.335,
     "personal": 0.9,
     "investitionen": 0.03,
     "kreisumlage": 10.229,
-    "zinseffekt": 0.225,
-    "ergebnis": -44.995,
-    "kassenkredit": 11.513,
-    "eigenkapital": 44.712
+    "zinseffekt": 0.173,
+    "ergebnis": -48.548,
+    "kassenkredit": 15.067,
+    "eigenkapital": 41.159
    },
    "2029": {
     "luecke": 71.377,
-    "teil_d": 5.832,
+    "teil_d": 0.671,
     "personal": 3.31,
     "investitionen": 0.18,
     "kreisumlage": 10.63,
-    "zinseffekt": 0.758,
-    "ergebnis": -50.667,
-    "kassenkredit": 50.363,
-    "eigenkapital": -5.955
+    "zinseffekt": 0.574,
+    "ergebnis": -56.012,
+    "kassenkredit": 59.262,
+    "eigenkapital": -14.854
    },
    "2030": {
     "luecke": 76.003,
-    "teil_d": 8.007,
+    "teil_d": 1.006,
     "personal": 6.78,
     "investitionen": 0.58,
     "kreisumlage": 21.166,
-    "zinseffekt": 1.632,
-    "ergebnis": -37.838,
-    "kassenkredit": 84.227,
-    "eigenkapital": -43.793
+    "zinseffekt": 1.261,
+    "ergebnis": -45.211,
+    "kassenkredit": 100.498,
+    "eigenkapital": -60.064
    },
    "2031": {
     "luecke": 89.483,
-    "teil_d": 10.244,
+    "teil_d": 1.237,
     "personal": 10.55,
     "investitionen": 0.58,
     "kreisumlage": 21.98,
-    "zinseffekt": 2.887,
-    "ergebnis": -43.241,
-    "kassenkredit": 123.478,
-    "eigenkapital": -87.034
+    "zinseffekt": 2.264,
+    "ergebnis": -52.872,
+    "kassenkredit": 149.379,
+    "eigenkapital": -112.936
    },
    "2032": {
     "luecke": 104.287,
-    "teil_d": 12.664,
+    "teil_d": 1.466,
     "personal": 14.39,
     "investitionen": 0.57,
     "kreisumlage": 32.619,
-    "zinseffekt": 4.535,
-    "ergebnis": -39.509,
-    "kassenkredit": 159.005,
-    "eigenkapital": -126.543
+    "zinseffekt": 3.59,
+    "ergebnis": -51.652,
+    "kassenkredit": 197.05,
+    "eigenkapital": -164.588
    }
   },
   "realistisch ohne Kreisumlage": {
    "2028": {
     "luecke": 60.215,
-    "teil_d": 3.836,
+    "teil_d": 0.335,
     "personal": 0.9,
     "investitionen": 0.03,
     "kreisumlage": 0.0,
-    "zinseffekt": 0.072,
-    "ergebnis": -55.377,
-    "kassenkredit": 21.896,
-    "eigenkapital": 34.33
+    "zinseffekt": 0.019,
+    "ergebnis": -58.93,
+    "kassenkredit": 25.449,
+    "eigenkapital": 30.776
    },
    "2029": {
     "luecke": 71.377,
-    "teil_d": 5.832,
+    "teil_d": 0.671,
     "personal": 3.31,
     "investitionen": 0.18,
     "kreisumlage": 0.0,
-    "zinseffekt": 0.287,
-    "ergebnis": -61.768,
-    "kassenkredit": 71.846,
-    "eigenkapital": -27.438
+    "zinseffekt": 0.103,
+    "ergebnis": -67.113,
+    "kassenkredit": 80.745,
+    "eigenkapital": -36.336
    },
    "2030": {
     "luecke": 76.003,
-    "teil_d": 8.007,
+    "teil_d": 1.006,
     "personal": 6.78,
     "investitionen": 0.58,
     "kreisumlage": 0.0,
-    "zinseffekt": 0.671,
-    "ergebnis": -59.965,
-    "kassenkredit": 127.837,
-    "eigenkapital": -87.403
+    "zinseffekt": 0.299,
+    "ergebnis": -67.338,
+    "kassenkredit": 144.109,
+    "eigenkapital": -103.675
    },
    "2031": {
     "luecke": 89.483,
-    "teil_d": 10.244,
+    "teil_d": 1.237,
     "personal": 10.55,
     "investitionen": 0.58,
     "kreisumlage": 0.0,
-    "zinseffekt": 1.249,
-    "ergebnis": -66.86,
-    "kassenkredit": 190.707,
-    "eigenkapital": -154.263
+    "zinseffekt": 0.626,
+    "ergebnis": -76.49,
+    "kassenkredit": 216.609,
+    "eigenkapital": -180.165
    },
    "2032": {
     "luecke": 104.287,
-    "teil_d": 12.664,
+    "teil_d": 1.466,
     "personal": 14.39,
     "investitionen": 0.57,
     "kreisumlage": 0.0,
-    "zinseffekt": 2.029,
-    "ergebnis": -74.634,
-    "kassenkredit": 261.359,
-    "eigenkapital": -228.897
+    "zinseffekt": 1.084,
+    "ergebnis": -86.777,
+    "kassenkredit": 299.404,
+    "eigenkapital": -266.942
    }
   },
   "best": {
    "2028": {
     "luecke": 60.215,
-    "teil_d": 7.338,
+    "teil_d": 0.698,
     "personal": 2.52,
     "investitionen": 0.28,
     "kreisumlage": 0.0,
-    "zinseffekt": 0.154,
-    "ergebnis": -49.923,
-    "kassenkredit": 16.352,
-    "eigenkapital": 39.784
+    "zinseffekt": 0.054,
+    "ergebnis": -56.663,
+    "kassenkredit": 23.092,
+    "eigenkapital": 33.044
    },
    "2029": {
     "luecke": 71.377,
-    "teil_d": 10.751,
+    "teil_d": 1.29,
     "personal": 6.39,
     "investitionen": 0.68,
     "kreisumlage": 0.0,
-    "zinseffekt": 0.583,
-    "ergebnis": -52.972,
-    "kassenkredit": 57.317,
-    "eigenkapital": -13.188
+    "zinseffekt": 0.239,
+    "ergebnis": -62.777,
+    "kassenkredit": 73.861,
+    "eigenkapital": -29.733
    },
    "2030": {
     "luecke": 76.003,
-    "teil_d": 14.391,
+    "teil_d": 1.883,
     "personal": 10.77,
     "investitionen": 1.07,
     "kreisumlage": 0.0,
-    "zinseffekt": 1.272,
-    "ergebnis": -48.5,
-    "kassenkredit": 101.652,
-    "eigenkapital": -61.688
+    "zinseffekt": 0.588,
+    "ergebnis": -61.692,
+    "kassenkredit": 131.389,
+    "eigenkapital": -91.425
    },
    "2031": {
     "luecke": 89.483,
-    "teil_d": 18.168,
+    "teil_d": 2.37,
     "personal": 15.36,
     "investitionen": 1.05,
     "kreisumlage": 0.0,
-    "zinseffekt": 2.236,
-    "ergebnis": -52.669,
-    "kassenkredit": 150.13,
-    "eigenkapital": -114.357
+    "zinseffekt": 1.107,
+    "ergebnis": -69.596,
+    "kassenkredit": 196.794,
+    "eigenkapital": -161.021
    },
    "2032": {
     "luecke": 104.287,
-    "teil_d": 22.226,
+    "teil_d": 2.858,
     "personal": 20.17,
     "investitionen": 1.03,
     "kreisumlage": 0.0,
-    "zinseffekt": 3.486,
-    "ergebnis": -57.375,
-    "kassenkredit": 203.324,
-    "eigenkapital": -171.732
+    "zinseffekt": 1.796,
+    "ergebnis": -78.433,
+    "kassenkredit": 271.046,
+    "eigenkapital": -239.454
    }
   },
   "best mit Kreisumlage": {
    "2028": {
     "luecke": 60.215,
-    "teil_d": 7.338,
+    "teil_d": 0.698,
     "personal": 2.52,
     "investitionen": 0.28,
     "kreisumlage": 10.229,
-    "zinseffekt": 0.307,
-    "ergebnis": -39.541,
-    "kassenkredit": 5.97,
-    "eigenkapital": 50.166
+    "zinseffekt": 0.208,
+    "ergebnis": -46.28,
+    "kassenkredit": 12.709,
+    "eigenkapital": 43.427
    },
    "2029": {
     "luecke": 71.377,
-    "teil_d": 10.751,
+    "teil_d": 1.29,
     "personal": 6.39,
     "investitionen": 0.68,
     "kreisumlage": 10.63,
-    "zinseffekt": 1.054,
-    "ergebnis": -41.872,
-    "kassenkredit": 35.834,
-    "eigenkapital": 8.295
+    "zinseffekt": 0.71,
+    "ergebnis": -51.677,
+    "kassenkredit": 52.378,
+    "eigenkapital": -8.25
    },
    "2030": {
     "luecke": 76.003,
-    "teil_d": 14.391,
+    "teil_d": 1.883,
     "personal": 10.77,
     "investitionen": 1.07,
     "kreisumlage": 21.166,
-    "zinseffekt": 2.234,
-    "ergebnis": -26.372,
-    "kassenkredit": 58.041,
-    "eigenkapital": -18.077
+    "zinseffekt": 1.55,
+    "ergebnis": -39.564,
+    "kassenkredit": 87.778,
+    "eigenkapital": -47.814
    },
    "2031": {
     "luecke": 89.483,
-    "teil_d": 18.168,
+    "teil_d": 2.37,
     "personal": 15.36,
     "investitionen": 1.05,
     "kreisumlage": 21.98,
-    "zinseffekt": 3.874,
-    "ergebnis": -29.05,
-    "kassenkredit": 82.901,
-    "eigenkapital": -47.128
+    "zinseffekt": 2.745,
+    "ergebnis": -45.977,
+    "kassenkredit": 129.565,
+    "eigenkapital": -93.791
    },
    "2032": {
     "luecke": 104.287,
-    "teil_d": 22.226,
+    "teil_d": 2.858,
     "personal": 20.17,
     "investitionen": 1.03,
     "kreisumlage": 32.619,
-    "zinseffekt": 5.992,
-    "ergebnis": -22.25,
-    "kassenkredit": 100.97,
-    "eigenkapital": -69.378
+    "zinseffekt": 4.302,
+    "ergebnis": -43.308,
+    "kassenkredit": 168.692,
+    "eigenkapital": -137.1
    }
   }
  },

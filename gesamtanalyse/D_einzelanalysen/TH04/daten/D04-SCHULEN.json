@@ -1,0 +1,4023 @@
+{
+ "id": "D04-SCHULEN",
+ "erzeugt_von": "gesamtanalyse/werkzeuge/erzeuge_d04_schulen.py",
+ "titel": "Schulen",
+ "status": "vorläufig",
+ "basis": "Plan 2027",
+ "start": "Haushalt 2028",
+ "produkte_gruppe": [
+  "21611",
+  "21612",
+  "21613",
+  "21615",
+  "21616",
+  "21619",
+  "21620",
+  "21621",
+  "21622",
+  "21624",
+  "21625",
+  "21711",
+  "21712",
+  "21713",
+  "21714",
+  "21715",
+  "21911",
+  "21912",
+  "21913",
+  "21914",
+  "22111",
+  "22116",
+  "22117",
+  "22118",
+  "23111",
+  "24321",
+  "24322",
+  "42411",
+  "42412",
+  "42413",
+  "42414",
+  "42415",
+  "42416"
+ ],
+ "nicht_enthalten": {
+  "24111": "Schülerbeförderung, eigenes Kapitel"
+ },
+ "weitere_produkte": {
+  "24211": {
+   "name": "Ausbildungsförderung",
+   "abweichung_trend": {
+    "trend_2032": 0.0,
+    "trend_rechnung": "nur Personal, Zuschuss ohne Personal null",
+    "einmaleffekte": [],
+    "posten": []
+   },
+   "kosten": {
+    "2020": 0.1178,
+    "2021": 0.1463,
+    "2022": 0.1219,
+    "2023": 0.1264,
+    "2024": 0.1342,
+    "2025": 0.1347,
+    "2026": 0.1359,
+    "2027": 0.1384,
+    "2028": 0.1412,
+    "2029": 0.1449,
+    "2030": 0.1478
+   },
+   "zuschuss": {
+    "2020": 0.1177,
+    "2021": 0.1446,
+    "2022": 0.12,
+    "2023": 0.1269,
+    "2024": 0.1334,
+    "2025": 0.134,
+    "2026": 0.1359,
+    "2027": 0.1384,
+    "2028": 0.1412,
+    "2029": 0.1449,
+    "2030": 0.1478
+   },
+   "personal": {
+    "2020": 0.1161,
+    "2021": 0.1458,
+    "2022": 0.1206,
+    "2023": 0.1255,
+    "2024": 0.1329,
+    "2025": 0.1331,
+    "2026": 0.1357,
+    "2027": 0.1384,
+    "2028": 0.1412,
+    "2029": 0.1449,
+    "2030": 0.1478
+   },
+   "ohne_personal": {
+    "2027": 0.0,
+    "2028": 0.0,
+    "2029": 0.0,
+    "2030": 0.0,
+    "2031": 0.0,
+    "2032": 0.0
+   }
+  },
+  "27111": {
+   "name": "Kreisvolkshochschule Saalekreis",
+   "abweichung_trend": {
+    "trend_2032": -0.5682,
+    "trend_rechnung": "Zuschuss ohne Personal linear aus Ist 2020 und 2025, ab Ist 2025",
+    "einmaleffekte": [],
+    "posten": [
+     {
+      "art": "entwicklung",
+      "real_mio": 0.1473,
+      "best_mio": 0.1473,
+      "beleg": "HH2027_T1 S. 467–468",
+      "text": "Höhere Kosten laut Plan 2027"
+     },
+     {
+      "art": "fortschreibung",
+      "real_mio": 0.086,
+      "best_mio": 0.086,
+      "beleg": "",
+      "text": "Preise mit 3,5 % im Jahr ab Plan 2027"
+     }
+    ]
+   },
+   "kosten": {
+    "2020": 1.0231,
+    "2021": 0.7892,
+    "2022": 0.9683,
+    "2023": 0.9095,
+    "2024": 0.9305,
+    "2025": 1.0157,
+    "2026": 1.32,
+    "2027": 1.207,
+    "2028": 1.1521,
+    "2029": 1.1173,
+    "2030": 1.1275
+   },
+   "zuschuss": {
+    "2020": 0.4794,
+    "2021": 0.4777,
+    "2022": 0.3186,
+    "2023": 0.3365,
+    "2024": 0.2866,
+    "2025": 0.356,
+    "2026": 0.584,
+    "2027": 0.5393,
+    "2028": 0.5252,
+    "2029": 0.5242,
+    "2030": 0.5244
+   },
+   "personal": {
+    "2020": 0.8806,
+    "2021": 0.6299,
+    "2022": 0.8076,
+    "2023": 0.7859,
+    "2024": 0.7897,
+    "2025": 0.8268,
+    "2026": 1.1414,
+    "2027": 0.9602,
+    "2028": 0.9299,
+    "2029": 0.9211,
+    "2030": 0.9307
+   },
+   "ohne_personal": {
+    "2027": -0.4209,
+    "2028": -0.3845,
+    "2029": -0.3588,
+    "2030": -0.3575,
+    "2031": -0.3464,
+    "2032": -0.3349
+   }
+  },
+  "36711": {
+   "name": "Schülerwohnheim Leuna",
+   "abweichung_trend": {
+    "trend_2032": 0.1831,
+    "trend_rechnung": "Zuschuss ohne Personal linear aus Ist 2020 und 2025, ab Ist 2025",
+    "einmaleffekte": [
+     {
+      "jahr": 2025,
+      "mio": 0.0585,
+      "typ": "stufe",
+      "beleg": "HH2027_T1 S. 470, Konto 529100",
+      "text": "Neue Dienstleistung seit 2023"
+     }
+    ],
+    "posten": []
+   },
+   "kosten": {
+    "2020": 0.3915,
+    "2021": 0.4165,
+    "2022": 0.4103,
+    "2023": 0.443,
+    "2024": 0.4446,
+    "2025": 0.5642,
+    "2026": 0.6061,
+    "2027": 0.6037,
+    "2028": 0.6504,
+    "2029": 0.5581,
+    "2030": 0.5645
+   },
+   "zuschuss": {
+    "2020": 0.3298,
+    "2021": 0.3734,
+    "2022": 0.362,
+    "2023": 0.3719,
+    "2024": 0.368,
+    "2025": 0.4859,
+    "2026": 0.5457,
+    "2027": 0.5348,
+    "2028": 0.5815,
+    "2029": 0.4892,
+    "2030": 0.4956
+   },
+   "personal": {
+    "2020": 0.3001,
+    "2021": 0.3071,
+    "2022": 0.2824,
+    "2023": 0.2646,
+    "2024": 0.2695,
+    "2025": 0.3581,
+    "2026": 0.3617,
+    "2027": 0.3418,
+    "2028": 0.3487,
+    "2029": 0.3579,
+    "2030": 0.365
+   },
+   "ohne_personal": {
+    "2027": 0.193,
+    "2028": 0.2429,
+    "2029": 0.1516,
+    "2030": 0.1614,
+    "2031": 0.1721,
+    "2032": 0.1831
+   }
+  },
+  "36712": {
+   "name": "Schülerwohnheim Burg Wettin",
+   "abweichung_trend": {
+    "trend_2032": 0.0707,
+    "trend_rechnung": "Zuschuss ohne Personal linear aus Ist 2020 und 2025, ab Ist 2025",
+    "einmaleffekte": [],
+    "posten": [
+     {
+      "art": "entwicklung",
+      "real_mio": 0.0214,
+      "best_mio": 0.0214,
+      "beleg": "HH2027_T1 S. 474",
+      "text": "Höhere Kosten laut Plan 2027"
+     },
+     {
+      "art": "fortschreibung",
+      "real_mio": 0.0247,
+      "best_mio": 0.0247,
+      "beleg": "",
+      "text": "Preise mit 3,5 % im Jahr ab Plan 2027"
+     }
+    ]
+   },
+   "kosten": {
+    "2020": 0.2914,
+    "2021": 0.284,
+    "2022": 0.2733,
+    "2023": 0.3439,
+    "2024": 0.3832,
+    "2025": 0.3911,
+    "2026": 0.429,
+    "2027": 0.4815,
+    "2028": 0.4885,
+    "2029": 0.4984,
+    "2030": 0.5037
+   },
+   "zuschuss": {
+    "2020": 0.2893,
+    "2021": 0.2909,
+    "2022": 0.272,
+    "2023": 0.3192,
+    "2024": 0.3619,
+    "2025": 0.3551,
+    "2026": 0.411,
+    "2027": 0.4585,
+    "2028": 0.4655,
+    "2029": 0.4754,
+    "2030": 0.4807
+   },
+   "personal": {
+    "2020": 0.2273,
+    "2021": 0.21,
+    "2022": 0.1974,
+    "2023": 0.2447,
+    "2024": 0.2937,
+    "2025": 0.2895,
+    "2026": 0.3206,
+    "2027": 0.3664,
+    "2028": 0.3737,
+    "2029": 0.3836,
+    "2030": 0.3913
+   },
+   "ohne_personal": {
+    "2027": 0.0921,
+    "2028": 0.0967,
+    "2029": 0.1018,
+    "2030": 0.1057,
+    "2031": 0.1111,
+    "2032": 0.1168
+   }
+  }
+ },
+ "grundrechnung": {
+  "kosten_2020": 17.4383,
+  "kosten_2025": 30.2914,
+  "zuschuss_2020": 15.1867,
+  "zuschuss_2025": 26.6241,
+  "art_2020": "vorläufiges Ist",
+  "zuschuss_steigerung_prozent": 75.0,
+  "zuschuss_prozent_je_jahr": 11.9
+ },
+ "kosten": {
+  "2020": 17.4383,
+  "2021": 17.9895,
+  "2022": 20.2902,
+  "2023": 20.2468,
+  "2024": 25.9282,
+  "2025": 30.2914,
+  "2026": 32.626,
+  "2027": 34.3988,
+  "2028": 29.2177,
+  "2029": 28.0179,
+  "2030": 28.3726
+ },
+ "zuschuss": {
+  "2020": 15.1867,
+  "2021": 15.5641,
+  "2022": 17.502,
+  "2023": 17.7401,
+  "2024": 23.0036,
+  "2025": 26.6241,
+  "2026": 27.9951,
+  "2027": 30.986,
+  "2028": 25.7318,
+  "2029": 24.3152,
+  "2030": 24.6972
+ },
+ "zuschuss_ohne_personal": {
+  "2020": 10.9064,
+  "2021": 11.0355,
+  "2022": 12.4993,
+  "2023": 12.1189,
+  "2024": 17.0239,
+  "2025": 20.3557,
+  "2026": 21.4098,
+  "2027": 25.6938,
+  "2028": 20.328,
+  "2029": 18.7707,
+  "2030": 19.0436
+ },
+ "bloecke": {
+  "bau_einzeln": {
+   "2020": 1.2035,
+   "2021": 0.6071,
+   "2022": 1.2411,
+   "2023": 0.199,
+   "2024": 3.3213,
+   "2025": 5.3778,
+   "2026": 5.702,
+   "2027": 6.889,
+   "2028": 2.0393,
+   "2029": 1.1168,
+   "2030": 1.136
+  },
+  "bau_laufend": {
+   "2020": 1.0636,
+   "2021": 1.1768,
+   "2022": 1.4,
+   "2023": 1.1914,
+   "2024": 2.2475,
+   "2025": 2.4118,
+   "2026": 2.3594,
+   "2027": 2.8623,
+   "2028": 1.8722,
+   "2029": 1.5046,
+   "2030": 1.3271
+  },
+  "wartung": {
+   "2020": 0.3015,
+   "2021": 0.316,
+   "2022": 0.3503,
+   "2023": 0.3718,
+   "2024": 0.4262,
+   "2025": 0.4927,
+   "2026": 0.5946,
+   "2027": 0.6525,
+   "2028": 0.6525,
+   "2029": 0.6525,
+   "2030": 0.6525
+  },
+  "miete": {
+   "2020": 0.1628,
+   "2021": 0.1729,
+   "2022": 0.2302,
+   "2023": 0.3321,
+   "2024": 0.4406,
+   "2025": 0.6055,
+   "2026": 0.6728,
+   "2027": 1.0117,
+   "2028": 0.9987,
+   "2029": 0.8247,
+   "2030": 0.9987
+  },
+  "heizung": {
+   "2020": 0.8628,
+   "2021": 1.0711,
+   "2022": 1.4167,
+   "2023": 1.3519,
+   "2024": 1.5383,
+   "2025": 1.5546,
+   "2026": 1.7729,
+   "2027": 1.8416,
+   "2028": 1.8416,
+   "2029": 1.8416,
+   "2030": 1.8416
+  },
+  "strom": {
+   "2020": 0.4796,
+   "2021": 0.5024,
+   "2022": 0.496,
+   "2023": 0.4415,
+   "2024": 0.6632,
+   "2025": 0.6981,
+   "2026": 0.7412,
+   "2027": 0.6762,
+   "2028": 0.6762,
+   "2029": 0.6762,
+   "2030": 0.6762
+  },
+  "reinigung": {
+   "2020": 1.8503,
+   "2021": 2.0528,
+   "2022": 2.1454,
+   "2023": 2.2024,
+   "2024": 2.5464,
+   "2025": 2.6938,
+   "2026": 3.0428,
+   "2027": 3.2384,
+   "2028": 3.2384,
+   "2029": 3.2384,
+   "2030": 3.2384
+  },
+  "wasser_abfall_wache": {
+   "2020": 0.2814,
+   "2021": 0.264,
+   "2022": 0.341,
+   "2023": 0.3297,
+   "2024": 0.371,
+   "2025": 0.3807,
+   "2026": 0.4324,
+   "2027": 0.4448,
+   "2028": 0.4448,
+   "2029": 0.4448,
+   "2030": 0.4448
+  },
+  "it": {
+   "2020": 0.1466,
+   "2021": 0.1629,
+   "2022": 0.1583,
+   "2023": 0.2272,
+   "2024": 0.2341,
+   "2025": 0.4422,
+   "2026": 0.5306,
+   "2027": 0.5277,
+   "2028": 0.5277,
+   "2029": 0.5277,
+   "2030": 0.5285
+  },
+  "unfallkasse": {
+   "2020": 0.9077,
+   "2021": 0.8663,
+   "2022": 0.9815,
+   "2023": 1.1444,
+   "2024": 0.9898,
+   "2025": 1.124,
+   "2026": 1.15,
+   "2027": 1.3,
+   "2028": 1.3,
+   "2029": 1.3,
+   "2030": 1.3
+  },
+  "erstattung_gemeinden": {
+   "2020": 1.0187,
+   "2021": 0.9906,
+   "2022": 1.0054,
+   "2023": 1.0798,
+   "2024": 0.9863,
+   "2025": 1.0257,
+   "2026": 1.0785,
+   "2027": 1.1224,
+   "2028": 1.1224,
+   "2029": 1.1224,
+   "2030": 1.1224
+  },
+  "abschreibung": {
+   "2020": 4.2185,
+   "2021": 4.4284,
+   "2022": 4.6647,
+   "2023": 4.8841,
+   "2024": 5.3379,
+   "2025": 6.2061,
+   "2026": 6.9058,
+   "2027": 7.3551,
+   "2028": 7.6541,
+   "2029": 8.0777,
+   "2030": 8.3076
+  },
+  "sonderposten": {
+   "2020": -1.0546,
+   "2021": -1.1717,
+   "2022": -1.2553,
+   "2023": -1.3461,
+   "2024": -1.5126,
+   "2025": -2.0934,
+   "2026": -2.5253,
+   "2027": -2.6562,
+   "2028": -2.7293,
+   "2029": -2.9461,
+   "2030": -2.9188
+  },
+  "rueckstellung": {
+   "2020": -0.2978,
+   "2021": -0.0576,
+   "2022": -0.2334,
+   "2023": -0.0986,
+   "2024": -0.1535,
+   "2025": -0.6516,
+   "2026": -1.4257,
+   "2027": 0.0,
+   "2028": 0.0,
+   "2029": 0.0,
+   "2030": 0.0
+  },
+  "personal": {
+   "2020": 4.2803,
+   "2021": 4.5286,
+   "2022": 5.0028,
+   "2023": 5.6213,
+   "2024": 5.9797,
+   "2025": 6.2684,
+   "2026": 6.5853,
+   "2027": 5.2922,
+   "2028": 5.4038,
+   "2029": 5.5445,
+   "2030": 5.6536
+  },
+  "sach_uebrig": {
+   "2020": 0.6611,
+   "2021": 0.8495,
+   "2022": 0.8568,
+   "2023": 0.8702,
+   "2024": 0.8459,
+   "2025": 1.0101,
+   "2026": 1.0577,
+   "2027": 1.1849,
+   "2028": 1.446,
+   "2029": 1.146,
+   "2030": 1.1452
+  },
+  "ertrag_uebrig": {
+   "2020": -0.881,
+   "2021": -1.0075,
+   "2022": -1.2832,
+   "2023": -1.0415,
+   "2024": -1.2097,
+   "2025": -0.9,
+   "2026": -0.6426,
+   "2027": -0.6847,
+   "2028": -0.6847,
+   "2029": -0.6847,
+   "2030": -0.6847
+  },
+  "verrechnung": {
+   "2020": -0.0181,
+   "2021": -0.1886,
+   "2022": -0.0162,
+   "2023": -0.0205,
+   "2024": -0.0488,
+   "2025": -0.0223,
+   "2026": -0.0373,
+   "2027": -0.0719,
+   "2028": -0.0719,
+   "2029": -0.0719,
+   "2030": -0.0719
+  }
+ },
+ "namen": {
+  "bau_einzeln": "Einzelmaßnahmen am Bau",
+  "bau_laufend": "Laufende Bauunterhaltung",
+  "wartung": "Wartung",
+  "miete": "Mieten (Container)",
+  "heizung": "Heizung",
+  "strom": "Strom",
+  "reinigung": "Reinigung",
+  "wasser_abfall_wache": "Wasser, Abfall, Bewachung",
+  "it": "IT und Telefon",
+  "unfallkasse": "Unfallkasse",
+  "erstattung_gemeinden": "Erstattungen an Gemeinden",
+  "abschreibung": "Abschreibung",
+  "sonderposten": "Auflösung Sonderposten",
+  "rueckstellung": "Auflösung Rückstellungen Bau",
+  "personal": "Personal",
+  "sach_uebrig": "Übrige Sachkosten",
+  "ertrag_uebrig": "Übrige Erträge",
+  "verrechnung": "Interne Verrechnung"
+ },
+ "ursachen_2020_2025": {
+  "einzelmassnahmen": 3.82,
+  "personal_ohne_schul_it": 0.76,
+  "schul_it_personal_und_sachkosten": 1.78,
+  "laufende_unterhaltung_wartung": 1.54,
+  "energie": 0.91,
+  "reinigung": 0.84,
+  "abschreibung_netto": 0.95,
+  "container_mieten": 0.44,
+  "uebriges": 0.39
+ },
+ "schul_it": {
+  "medienzentrum": {
+   "2020": {
+    "personal": 0.0723,
+    "sach": -0.0025
+   },
+   "2021": {
+    "personal": 0.0501,
+    "sach": -0.0018
+   },
+   "2022": {
+    "personal": 0.7726,
+    "sach": 0.0244
+   },
+   "2023": {
+    "personal": 0.9504,
+    "sach": 0.0907
+   },
+   "2024": {
+    "personal": 1.1213,
+    "sach": -0.0172
+   },
+   "2025": {
+    "personal": 1.3036,
+    "sach": 0.5504
+   },
+   "2026": {
+    "personal": 1.3084,
+    "sach": 0.765
+   },
+   "2027": {
+    "personal": 0.1225,
+    "sach": 0.0487
+   },
+   "2028": {
+    "personal": 0.125,
+    "sach": 0.042
+   },
+   "2029": {
+    "personal": 0.1283,
+    "sach": 0.024
+   },
+   "2030": {
+    "personal": 0.1308,
+    "sach": 0.0107
+   }
+  },
+  "zentrale_it_personal": {
+   "2020": 1.7696,
+   "2021": 1.5057,
+   "2022": 1.5442,
+   "2023": 1.5132,
+   "2024": 1.7926,
+   "2025": 2.0754,
+   "2026": 2.208,
+   "2027": 3.5763,
+   "2028": 3.6479,
+   "2029": 3.7443,
+   "2030": 3.8192
+  },
+  "personal_medienzentrum_minus_2026_2027": 1.1859,
+  "sach_medienzentrum_minus_2026_2027": 0.7163,
+  "it_konten_24321": {
+   "2020": 0.1388,
+   "2021": 0.1623,
+   "2022": 0.0017,
+   "2023": 0.0014,
+   "2024": 0.0014,
+   "2025": 0.0014,
+   "2026": 0.0,
+   "2027": 0.5232,
+   "2028": 0.5232,
+   "2029": 0.5247,
+   "2030": 0.5247
+  },
+  "personal_zentrale_it_plus_2026_2027": 1.3683
+ },
+ "einzelmassnahmen": {
+  "niveau_2024_2027": 5.3225,
+  "mittel_2020_2027": 3.0676,
+  "fruehere_planung": {
+   "2023": {
+    "2023": 1.15,
+    "2024": 1.018,
+    "2025": 2.863,
+    "2026": 1.879
+   },
+   "2024": {
+    "2024": 2.108,
+    "2025": 3.297,
+    "2026": 1.879,
+    "2027": 1.646
+   },
+   "2025": {
+    "2025": 4.71,
+    "2026": 4.309,
+    "2027": 1.786,
+    "2028": 1.445
+   },
+   "2026": {
+    "2026": 4.478,
+    "2027": 2.721,
+    "2028": 1.546,
+    "2029": 1.0
+   },
+   "2027": {
+    "2027": 6.889,
+    "2028": 2.039,
+    "2029": 1.117,
+    "2030": 1.136
+   }
+  }
+ },
+ "schueler": {
+  "amtlich": {
+   "2019": 9438,
+   "2020": 9618,
+   "2021": 9786,
+   "2022": 10041,
+   "2023": 10182,
+   "2024": 10254,
+   "2025": 10383
+  },
+  "erwartet": {
+   "2026": 10497,
+   "2027": 10631,
+   "2028": 10619,
+   "2029": 10620,
+   "2030": 10483,
+   "2031": 10332,
+   "2032": 10059,
+   "2035": 9049,
+   "2040": 8177
+  },
+  "kohorte_10_bis_15": {
+   "2025": 10679,
+   "2026": 10710,
+   "2027": 10785,
+   "2028": 10744,
+   "2029": 10672,
+   "2030": 10546,
+   "2031": 10341,
+   "2032": 9963,
+   "2033": 9432,
+   "2034": 8749,
+   "2035": 8082
+  },
+  "zuwachs_2019_2025_prozent": 10.0,
+  "veraenderung_2025_2032_prozent": -3.1,
+  "veraenderung_2025_2035_prozent": -13.0,
+  "kohorte_2025_2032_prozent": -6.7,
+  "kohorte_2025_2035_prozent": -24.0
+ },
+ "kennzahlen": {
+  "2020": {
+   "schueler": 9438,
+   "bewirtschaftung_je_schueler": 328.0,
+   "energie_je_schueler": 131.0,
+   "reinigung_je_schueler": 171.0,
+   "zuschuss_ohne_personal_und_einzelmassnahmen_je_schueler": 964.0
+  },
+  "2021": {
+   "schueler": 9618,
+   "bewirtschaftung_je_schueler": 357.0,
+   "energie_je_schueler": 148.0,
+   "reinigung_je_schueler": 186.0,
+   "zuschuss_ohne_personal_und_einzelmassnahmen_je_schueler": 994.0
+  },
+  "2022": {
+   "schueler": 9786,
+   "bewirtschaftung_je_schueler": 387.0,
+   "energie_je_schueler": 166.0,
+   "reinigung_je_schueler": 191.0,
+   "zuschuss_ohne_personal_und_einzelmassnahmen_je_schueler": 1060.0
+  },
+  "2023": {
+   "schueler": 10041,
+   "bewirtschaftung_je_schueler": 384.0,
+   "energie_je_schueler": 162.0,
+   "reinigung_je_schueler": 194.0,
+   "zuschuss_ohne_personal_und_einzelmassnahmen_je_schueler": 1100.0
+  },
+  "2024": {
+   "schueler": 10182,
+   "bewirtschaftung_je_schueler": 449.0,
+   "energie_je_schueler": 198.0,
+   "reinigung_je_schueler": 220.0,
+   "zuschuss_ohne_personal_und_einzelmassnahmen_je_schueler": 1240.0
+  },
+  "2025": {
+   "schueler": 10254,
+   "bewirtschaftung_je_schueler": 466.0,
+   "energie_je_schueler": 202.0,
+   "reinigung_je_schueler": 232.0,
+   "zuschuss_ohne_personal_und_einzelmassnahmen_je_schueler": 1405.0
+  }
+ },
+ "flaeche_qm": {
+  "2023": 164836.0,
+  "2025": 163131.0
+ },
+ "kosten_je_qm": {
+  "2023": {
+   "reinigung": 13.24,
+   "energie": 10.67,
+   "bauunterhaltung_laufend": 9.17
+  },
+  "2025": {
+   "reinigung": 16.39,
+   "energie": 13.56,
+   "bauunterhaltung_laufend": 17.37
+  }
+ },
+ "schueler_zuwachs_2019_2024_prozent": 9.0,
+ "gastschulbeitraege": {
+  "ausgaben": {
+   "2020": 0.807,
+   "2021": 0.7594,
+   "2022": 0.7624,
+   "2023": 0.87,
+   "2024": 0.7161,
+   "2025": 0.739,
+   "2026": 0.8,
+   "2027": 0.8,
+   "2028": 0.8,
+   "2029": 0.8,
+   "2030": 0.8
+  },
+  "einnahmen": {
+   "2020": 0.2887,
+   "2021": 0.2503,
+   "2022": 0.2983,
+   "2023": 0.2444,
+   "2024": 0.2372,
+   "2025": 0.2445,
+   "2026": 0.26,
+   "2027": 0.26,
+   "2028": 0.26,
+   "2029": 0.26,
+   "2030": 0.26
+  }
+ },
+ "pfad_zuschussbedarf": {
+  "21611": {
+   "personal_2027": 0.1432,
+   "personal_beleg": "HH2027_T1, Teilergebnisplan des Produkts, Zeilen 10 und 11",
+   "ohne_personal": {
+    "real": {
+     "2027": 0.3536,
+     "2028": 0.36,
+     "2029": 0.3654,
+     "2030": 0.3552,
+     "2031": 0.3687,
+     "2032": 0.3826
+    },
+    "best": {
+     "2027": 0.3536,
+     "2028": 0.3576,
+     "2029": 0.3594,
+     "2030": 0.3463,
+     "2031": 0.3596,
+     "2032": 0.3731
+    }
+   },
+   "abweichung_trend": {
+    "trend_2032": 0.3431,
+    "trend_rechnung": "Linear aus Ist 2020 und 2025 der Schulgruppe ab Ist 2025, Sprünge abgezogen, je Kostengruppe nach dem Anteil am Pfad verteilt; Summe aus trend_teile. Nur als Gruppensumme bewerten, weil Unterhaltung 2027 von den Schulen zu 24321 wechselt",
+    "trend_teile": {
+     "bau": 0.0,
+     "unterhalt": 0.0,
+     "energie": 0.0787,
+     "abschreibung": 0.1026,
+     "uebrige_mit_schul_it": 0.1618
+    },
+    "ist_ohne_personal": {
+     "2020": 0.2831,
+     "2025": 0.4946
+    },
+    "einmaleffekte": [],
+    "posten": [
+     {
+      "art": "entwicklung",
+      "real_mio": 0.0012,
+      "best_mio": 0.0012,
+      "beleg": "HH2027_T1 S. 375–492, Heizung und Strom",
+      "text": "Heizung und Strom: Plan 2027 liegt über dem Trend"
+     },
+     {
+      "art": "fortschreibung",
+      "real_mio": 0.015,
+      "best_mio": 0.015,
+      "beleg": "",
+      "text": "Heizung und Strom: Preise mit 3,5 % im Jahr ab Plan 2027, kein eigener Beleg"
+     },
+     {
+      "art": "fortschreibung",
+      "real_mio": 0.0077,
+      "best_mio": 0.0077,
+      "beleg": "",
+      "text": "Abschreibung minus Sonderposten: Zuwachs wie Finanzplanung 2027–2030, kein eigener Beleg"
+     },
+     {
+      "art": "fortschreibung",
+      "real_mio": 0.0156,
+      "best_mio": 0.0156,
+      "beleg": "",
+      "text": "Übrige Kosten mit Schul-IT: Preise mit 3,5 % im Jahr ab Plan 2027, kein eigener Beleg"
+     },
+     {
+      "art": "massnahme",
+      "real_mio": 0.0,
+      "best_mio": -0.0095,
+      "beleg": "Landesrechnungshof Schleswig-Holstein, Kommunalbericht Gebäude- und Energiemanagement, 30.09.2022, S. 13",
+      "text": "Energiemanagement, 10 % weniger Energiekosten bis 2030; Einzelannahme, brutto"
+     }
+    ]
+   }
+  },
+  "21612": {
+   "personal_2027": 0.1048,
+   "personal_beleg": "HH2027_T1, Teilergebnisplan des Produkts, Zeilen 10 und 11",
+   "ohne_personal": {
+    "real": {
+     "2027": 1.586,
+     "2028": 0.5567,
+     "2029": 0.564,
+     "2030": 0.5771,
+     "2031": 0.5983,
+     "2032": 0.62
+    },
+    "best": {
+     "2027": 1.586,
+     "2028": 0.5549,
+     "2029": 0.5595,
+     "2030": 0.5706,
+     "2031": 0.5915,
+     "2032": 0.613
+    }
+   },
+   "abweichung_trend": {
+    "trend_2032": 0.563,
+    "trend_rechnung": "Linear aus Ist 2020 und 2025 der Schulgruppe ab Ist 2025, Sprünge abgezogen, je Kostengruppe nach dem Anteil am Pfad verteilt; Summe aus trend_teile. Nur als Gruppensumme bewerten, weil Unterhaltung 2027 von den Schulen zu 24321 wechselt",
+    "trend_teile": {
+     "bau": 0.0,
+     "unterhalt": 0.0,
+     "energie": 0.0582,
+     "abschreibung": 0.1669,
+     "uebrige_mit_schul_it": 0.3379
+    },
+    "ist_ohne_personal": {
+     "2020": 0.3095,
+     "2025": 0.6294
+    },
+    "einmaleffekte": [],
+    "posten": [
+     {
+      "art": "entwicklung",
+      "real_mio": 0.0009,
+      "best_mio": 0.0009,
+      "beleg": "HH2027_T1 S. 375–492, Heizung und Strom",
+      "text": "Heizung und Strom: Plan 2027 liegt über dem Trend"
+     },
+     {
+      "art": "fortschreibung",
+      "real_mio": 0.0111,
+      "best_mio": 0.0111,
+      "beleg": "",
+      "text": "Heizung und Strom: Preise mit 3,5 % im Jahr ab Plan 2027, kein eigener Beleg"
+     },
+     {
+      "art": "fortschreibung",
+      "real_mio": 0.0125,
+      "best_mio": 0.0125,
+      "beleg": "",
+      "text": "Abschreibung minus Sonderposten: Zuwachs wie Finanzplanung 2027–2030, kein eigener Beleg"
+     },
+     {
+      "art": "fortschreibung",
+      "real_mio": 0.0325,
+      "best_mio": 0.0325,
+      "beleg": "",
+      "text": "Übrige Kosten mit Schul-IT: Preise mit 3,5 % im Jahr ab Plan 2027, kein eigener Beleg"
+     },
+     {
+      "art": "massnahme",
+      "real_mio": 0.0,
+      "best_mio": -0.007,
+      "beleg": "Landesrechnungshof Schleswig-Holstein, Kommunalbericht Gebäude- und Energiemanagement, 30.09.2022, S. 13",
+      "text": "Energiemanagement, 10 % weniger Energiekosten bis 2030; Einzelannahme, brutto"
+     }
+    ]
+   }
+  },
+  "21613": {
+   "personal_2027": 0.1183,
+   "personal_beleg": "HH2027_T1, Teilergebnisplan des Produkts, Zeilen 10 und 11",
+   "ohne_personal": {
+    "real": {
+     "2027": 0.1862,
+     "2028": 0.19,
+     "2029": 0.1918,
+     "2030": 0.1962,
+     "2031": 0.2033,
+     "2032": 0.2107
+    },
+    "best": {
+     "2027": 0.1862,
+     "2028": 0.1889,
+     "2029": 0.1892,
+     "2030": 0.1923,
+     "2031": 0.1993,
+     "2032": 0.2066
+    }
+   },
+   "abweichung_trend": {
+    "trend_2032": 0.189,
+    "trend_rechnung": "Linear aus Ist 2020 und 2025 der Schulgruppe ab Ist 2025, Sprünge abgezogen, je Kostengruppe nach dem Anteil am Pfad verteilt; Summe aus trend_teile. Nur als Gruppensumme bewerten, weil Unterhaltung 2027 von den Schulen zu 24321 wechselt",
+    "trend_teile": {
+     "bau": 0.0,
+     "unterhalt": 0.0,
+     "energie": 0.0342,
+     "abschreibung": 0.014,
+     "uebrige_mit_schul_it": 0.1408
+    },
+    "ist_ohne_personal": {
+     "2020": 0.1161,
+     "2025": 0.1452
+    },
+    "einmaleffekte": [],
+    "posten": [
+     {
+      "art": "entwicklung",
+      "real_mio": 0.0005,
+      "best_mio": 0.0005,
+      "beleg": "HH2027_T1 S. 375–492, Heizung und Strom",
+      "text": "Heizung und Strom: Plan 2027 liegt über dem Trend"
+     },
+     {
+      "art": "fortschreibung",
+      "real_mio": 0.0065,
+      "best_mio": 0.0065,
+      "beleg": "",
+      "text": "Heizung und Strom: Preise mit 3,5 % im Jahr ab Plan 2027, kein eigener Beleg"
+     },
+     {
+      "art": "fortschreibung",
+      "real_mio": 0.0011,
+      "best_mio": 0.0011,
+      "beleg": "",
+      "text": "Abschreibung minus Sonderposten: Zuwachs wie Finanzplanung 2027–2030, kein eigener Beleg"
+     },
+     {
+      "art": "fortschreibung",
+      "real_mio": 0.0136,
+      "best_mio": 0.0136,
+      "beleg": "",
+      "text": "Übrige Kosten mit Schul-IT: Preise mit 3,5 % im Jahr ab Plan 2027, kein eigener Beleg"
+     },
+     {
+      "art": "massnahme",
+      "real_mio": 0.0,
+      "best_mio": -0.0041,
+      "beleg": "Landesrechnungshof Schleswig-Holstein, Kommunalbericht Gebäude- und Energiemanagement, 30.09.2022, S. 13",
+      "text": "Energiemanagement, 10 % weniger Energiekosten bis 2030; Einzelannahme, brutto"
+     }
+    ]
+   }
+  },
+  "21615": {
+   "personal_2027": 0.0563,
+   "personal_beleg": "HH2027_T1, Teilergebnisplan des Produkts, Zeilen 10 und 11",
+   "ohne_personal": {
+    "real": {
+     "2027": 0.3209,
+     "2028": 0.3642,
+     "2029": 0.4031,
+     "2030": 0.4104,
+     "2031": 0.4273,
+     "2032": 0.4446
+    },
+    "best": {
+     "2027": 0.3209,
+     "2028": 0.3614,
+     "2029": 0.3964,
+     "2030": 0.4004,
+     "2031": 0.4169,
+     "2032": 0.4339
+    }
+   },
+   "abweichung_trend": {
+    "trend_2032": 0.3988,
+    "trend_rechnung": "Linear aus Ist 2020 und 2025 der Schulgruppe ab Ist 2025, Sprünge abgezogen, je Kostengruppe nach dem Anteil am Pfad verteilt; Summe aus trend_teile. Nur als Gruppensumme bewerten, weil Unterhaltung 2027 von den Schulen zu 24321 wechselt",
+    "trend_teile": {
+     "bau": 0.0,
+     "unterhalt": 0.0,
+     "energie": 0.0888,
+     "abschreibung": 0.1086,
+     "uebrige_mit_schul_it": 0.2014
+    },
+    "ist_ohne_personal": {
+     "2020": 0.1332,
+     "2025": 0.2537
+    },
+    "einmaleffekte": [],
+    "posten": [
+     {
+      "art": "entwicklung",
+      "real_mio": 0.0013,
+      "best_mio": 0.0013,
+      "beleg": "HH2027_T1 S. 375–492, Heizung und Strom",
+      "text": "Heizung und Strom: Plan 2027 liegt über dem Trend"
+     },
+     {
+      "art": "fortschreibung",
+      "real_mio": 0.0169,
+      "best_mio": 0.0169,
+      "beleg": "",
+      "text": "Heizung und Strom: Preise mit 3,5 % im Jahr ab Plan 2027, kein eigener Beleg"
+     },
+     {
+      "art": "fortschreibung",
+      "real_mio": 0.0081,
+      "best_mio": 0.0081,
+      "beleg": "",
+      "text": "Abschreibung minus Sonderposten: Zuwachs wie Finanzplanung 2027–2030, kein eigener Beleg"
+     },
+     {
+      "art": "fortschreibung",
+      "real_mio": 0.0194,
+      "best_mio": 0.0194,
+      "beleg": "",
+      "text": "Übrige Kosten mit Schul-IT: Preise mit 3,5 % im Jahr ab Plan 2027, kein eigener Beleg"
+     },
+     {
+      "art": "massnahme",
+      "real_mio": 0.0,
+      "best_mio": -0.0107,
+      "beleg": "Landesrechnungshof Schleswig-Holstein, Kommunalbericht Gebäude- und Energiemanagement, 30.09.2022, S. 13",
+      "text": "Energiemanagement, 10 % weniger Energiekosten bis 2030; Einzelannahme, brutto"
+     }
+    ]
+   }
+  },
+  "21616": {
+   "personal_2027": 0.11,
+   "personal_beleg": "HH2027_T1, Teilergebnisplan des Produkts, Zeilen 10 und 11",
+   "ohne_personal": {
+    "real": {
+     "2027": 0.2276,
+     "2028": 0.2359,
+     "2029": 0.2411,
+     "2030": 0.246,
+     "2031": 0.2557,
+     "2032": 0.2656
+    },
+    "best": {
+     "2027": 0.2276,
+     "2028": 0.2341,
+     "2029": 0.2367,
+     "2030": 0.2395,
+     "2031": 0.2489,
+     "2032": 0.2586
+    }
+   },
+   "abweichung_trend": {
+    "trend_2032": 0.2378,
+    "trend_rechnung": "Linear aus Ist 2020 und 2025 der Schulgruppe ab Ist 2025, Sprünge abgezogen, je Kostengruppe nach dem Anteil am Pfad verteilt; Summe aus trend_teile. Nur als Gruppensumme bewerten, weil Unterhaltung 2027 von den Schulen zu 24321 wechselt",
+    "trend_teile": {
+     "bau": 0.0,
+     "unterhalt": 0.0,
+     "energie": 0.0577,
+     "abschreibung": 0.0685,
+     "uebrige_mit_schul_it": 0.1116
+    },
+    "ist_ohne_personal": {
+     "2020": 0.1891,
+     "2025": 0.5017
+    },
+    "einmaleffekte": [],
+    "posten": [
+     {
+      "art": "entwicklung",
+      "real_mio": 0.0009,
+      "best_mio": 0.0009,
+      "beleg": "HH2027_T1 S. 375–492, Heizung und Strom",
+      "text": "Heizung und Strom: Plan 2027 liegt über dem Trend"
+     },
+     {
+      "art": "fortschreibung",
+      "real_mio": 0.011,
+      "best_mio": 0.011,
+      "beleg": "",
+      "text": "Heizung und Strom: Preise mit 3,5 % im Jahr ab Plan 2027, kein eigener Beleg"
+     },
+     {
+      "art": "fortschreibung",
+      "real_mio": 0.0051,
+      "best_mio": 0.0051,
+      "beleg": "",
+      "text": "Abschreibung minus Sonderposten: Zuwachs wie Finanzplanung 2027–2030, kein eigener Beleg"
+     },
+     {
+      "art": "fortschreibung",
+      "real_mio": 0.0107,
+      "best_mio": 0.0107,
+      "beleg": "",
+      "text": "Übrige Kosten mit Schul-IT: Preise mit 3,5 % im Jahr ab Plan 2027, kein eigener Beleg"
+     },
+     {
+      "art": "massnahme",
+      "real_mio": 0.0,
+      "best_mio": -0.007,
+      "beleg": "Landesrechnungshof Schleswig-Holstein, Kommunalbericht Gebäude- und Energiemanagement, 30.09.2022, S. 13",
+      "text": "Energiemanagement, 10 % weniger Energiekosten bis 2030; Einzelannahme, brutto"
+     }
+    ]
+   }
+  },
+  "21619": {
+   "personal_2027": 0.2661,
+   "personal_beleg": "HH2027_T1, Teilergebnisplan des Produkts, Zeilen 10 und 11",
+   "ohne_personal": {
+    "real": {
+     "2027": 0.4843,
+     "2028": 0.4829,
+     "2029": 0.4736,
+     "2030": 0.4233,
+     "2031": 0.4397,
+     "2032": 0.4564
+    },
+    "best": {
+     "2027": 0.4843,
+     "2028": 0.4797,
+     "2029": 0.4658,
+     "2030": 0.4118,
+     "2031": 0.4277,
+     "2032": 0.4441
+    }
+   },
+   "abweichung_trend": {
+    "trend_2032": 0.4088,
+    "trend_rechnung": "Linear aus Ist 2020 und 2025 der Schulgruppe ab Ist 2025, Sprünge abgezogen, je Kostengruppe nach dem Anteil am Pfad verteilt; Summe aus trend_teile. Nur als Gruppensumme bewerten, weil Unterhaltung 2027 von den Schulen zu 24321 wechselt",
+    "trend_teile": {
+     "bau": 0.0,
+     "unterhalt": 0.0,
+     "energie": 0.1025,
+     "abschreibung": 0.1348,
+     "uebrige_mit_schul_it": 0.1715
+    },
+    "ist_ohne_personal": {
+     "2020": 0.3771,
+     "2025": 1.0487
+    },
+    "einmaleffekte": [],
+    "posten": [
+     {
+      "art": "entwicklung",
+      "real_mio": 0.0015,
+      "best_mio": 0.0015,
+      "beleg": "HH2027_T1 S. 375–492, Heizung und Strom",
+      "text": "Heizung und Strom: Plan 2027 liegt über dem Trend"
+     },
+     {
+      "art": "fortschreibung",
+      "real_mio": 0.0195,
+      "best_mio": 0.0195,
+      "beleg": "",
+      "text": "Heizung und Strom: Preise mit 3,5 % im Jahr ab Plan 2027, kein eigener Beleg"
+     },
+     {
+      "art": "fortschreibung",
+      "real_mio": 0.0101,
+      "best_mio": 0.0101,
+      "beleg": "",
+      "text": "Abschreibung minus Sonderposten: Zuwachs wie Finanzplanung 2027–2030, kein eigener Beleg"
+     },
+     {
+      "art": "fortschreibung",
+      "real_mio": 0.0165,
+      "best_mio": 0.0165,
+      "beleg": "",
+      "text": "Übrige Kosten mit Schul-IT: Preise mit 3,5 % im Jahr ab Plan 2027, kein eigener Beleg"
+     },
+     {
+      "art": "massnahme",
+      "real_mio": 0.0,
+      "best_mio": -0.0124,
+      "beleg": "Landesrechnungshof Schleswig-Holstein, Kommunalbericht Gebäude- und Energiemanagement, 30.09.2022, S. 13",
+      "text": "Energiemanagement, 10 % weniger Energiekosten bis 2030; Einzelannahme, brutto"
+     }
+    ]
+   }
+  },
+  "21620": {
+   "personal_2027": 0.0585,
+   "personal_beleg": "HH2027_T1, Teilergebnisplan des Produkts, Zeilen 10 und 11",
+   "ohne_personal": {
+    "real": {
+     "2027": 0.5873,
+     "2028": 0.2425,
+     "2029": 0.2435,
+     "2030": 0.248,
+     "2031": 0.257,
+     "2032": 0.2663
+    },
+    "best": {
+     "2027": 0.5873,
+     "2028": 0.2422,
+     "2029": 0.2427,
+     "2030": 0.2469,
+     "2031": 0.2558,
+     "2032": 0.2651
+    }
+   },
+   "abweichung_trend": {
+    "trend_2032": 0.2423,
+    "trend_rechnung": "Linear aus Ist 2020 und 2025 der Schulgruppe ab Ist 2025, Sprünge abgezogen, je Kostengruppe nach dem Anteil am Pfad verteilt; Summe aus trend_teile. Nur als Gruppensumme bewerten, weil Unterhaltung 2027 von den Schulen zu 24321 wechselt",
+    "trend_teile": {
+     "bau": 0.0,
+     "unterhalt": 0.0,
+     "energie": 0.0098,
+     "abschreibung": 0.0199,
+     "uebrige_mit_schul_it": 0.2126
+    },
+    "ist_ohne_personal": {
+     "2020": 0.1583,
+     "2025": 0.2478
+    },
+    "einmaleffekte": [],
+    "posten": [
+     {
+      "art": "entwicklung",
+      "real_mio": 0.0001,
+      "best_mio": 0.0001,
+      "beleg": "HH2027_T1 S. 375–492, Heizung und Strom",
+      "text": "Heizung und Strom: Plan 2027 liegt über dem Trend"
+     },
+     {
+      "art": "fortschreibung",
+      "real_mio": 0.0019,
+      "best_mio": 0.0019,
+      "beleg": "",
+      "text": "Heizung und Strom: Preise mit 3,5 % im Jahr ab Plan 2027, kein eigener Beleg"
+     },
+     {
+      "art": "fortschreibung",
+      "real_mio": 0.0015,
+      "best_mio": 0.0015,
+      "beleg": "",
+      "text": "Abschreibung minus Sonderposten: Zuwachs wie Finanzplanung 2027–2030, kein eigener Beleg"
+     },
+     {
+      "art": "fortschreibung",
+      "real_mio": 0.0205,
+      "best_mio": 0.0205,
+      "beleg": "",
+      "text": "Übrige Kosten mit Schul-IT: Preise mit 3,5 % im Jahr ab Plan 2027, kein eigener Beleg"
+     },
+     {
+      "art": "massnahme",
+      "real_mio": 0.0,
+      "best_mio": -0.0012,
+      "beleg": "Landesrechnungshof Schleswig-Holstein, Kommunalbericht Gebäude- und Energiemanagement, 30.09.2022, S. 13",
+      "text": "Energiemanagement, 10 % weniger Energiekosten bis 2030; Einzelannahme, brutto"
+     }
+    ]
+   }
+  },
+  "21621": {
+   "personal_2027": 0.1104,
+   "personal_beleg": "HH2027_T1, Teilergebnisplan des Produkts, Zeilen 10 und 11",
+   "ohne_personal": {
+    "real": {
+     "2027": 0.2789,
+     "2028": 0.2835,
+     "2029": 0.2864,
+     "2030": 0.3316,
+     "2031": 0.344,
+     "2032": 0.3567
+    },
+    "best": {
+     "2027": 0.2789,
+     "2028": 0.2823,
+     "2029": 0.2836,
+     "2030": 0.3274,
+     "2031": 0.3396,
+     "2032": 0.3521
+    }
+   },
+   "abweichung_trend": {
+    "trend_2032": 0.3244,
+    "trend_rechnung": "Linear aus Ist 2020 und 2025 der Schulgruppe ab Ist 2025, Sprünge abgezogen, je Kostengruppe nach dem Anteil am Pfad verteilt; Summe aus trend_teile. Nur als Gruppensumme bewerten, weil Unterhaltung 2027 von den Schulen zu 24321 wechselt",
+    "trend_teile": {
+     "bau": 0.0,
+     "unterhalt": 0.0,
+     "energie": 0.0377,
+     "abschreibung": 0.1457,
+     "uebrige_mit_schul_it": 0.141
+    },
+    "ist_ohne_personal": {
+     "2020": 0.2605,
+     "2025": 0.3353
+    },
+    "einmaleffekte": [],
+    "posten": [
+     {
+      "art": "entwicklung",
+      "real_mio": 0.0006,
+      "best_mio": 0.0006,
+      "beleg": "HH2027_T1 S. 375–492, Heizung und Strom",
+      "text": "Heizung und Strom: Plan 2027 liegt über dem Trend"
+     },
+     {
+      "art": "fortschreibung",
+      "real_mio": 0.0072,
+      "best_mio": 0.0072,
+      "beleg": "",
+      "text": "Heizung und Strom: Preise mit 3,5 % im Jahr ab Plan 2027, kein eigener Beleg"
+     },
+     {
+      "art": "fortschreibung",
+      "real_mio": 0.0109,
+      "best_mio": 0.0109,
+      "beleg": "",
+      "text": "Abschreibung minus Sonderposten: Zuwachs wie Finanzplanung 2027–2030, kein eigener Beleg"
+     },
+     {
+      "art": "fortschreibung",
+      "real_mio": 0.0136,
+      "best_mio": 0.0136,
+      "beleg": "",
+      "text": "Übrige Kosten mit Schul-IT: Preise mit 3,5 % im Jahr ab Plan 2027, kein eigener Beleg"
+     },
+     {
+      "art": "massnahme",
+      "real_mio": 0.0,
+      "best_mio": -0.0045,
+      "beleg": "Landesrechnungshof Schleswig-Holstein, Kommunalbericht Gebäude- und Energiemanagement, 30.09.2022, S. 13",
+      "text": "Energiemanagement, 10 % weniger Energiekosten bis 2030; Einzelannahme, brutto"
+     }
+    ]
+   }
+  },
+  "21622": {
+   "personal_2027": 0.1332,
+   "personal_beleg": "HH2027_T1, Teilergebnisplan des Produkts, Zeilen 10 und 11",
+   "ohne_personal": {
+    "real": {
+     "2027": 0.3434,
+     "2028": 0.3057,
+     "2029": 0.2897,
+     "2030": 0.2931,
+     "2031": 0.3042,
+     "2032": 0.3156
+    },
+    "best": {
+     "2027": 0.3434,
+     "2028": 0.3041,
+     "2029": 0.2857,
+     "2030": 0.2873,
+     "2031": 0.2982,
+     "2032": 0.3093
+    }
+   },
+   "abweichung_trend": {
+    "trend_2032": 0.2848,
+    "trend_rechnung": "Linear aus Ist 2020 und 2025 der Schulgruppe ab Ist 2025, Sprünge abgezogen, je Kostengruppe nach dem Anteil am Pfad verteilt; Summe aus trend_teile. Nur als Gruppensumme bewerten, weil Unterhaltung 2027 von den Schulen zu 24321 wechselt",
+    "trend_teile": {
+     "bau": 0.0,
+     "unterhalt": 0.0,
+     "energie": 0.052,
+     "abschreibung": 0.1076,
+     "uebrige_mit_schul_it": 0.1252
+    },
+    "ist_ohne_personal": {
+     "2020": 0.3118,
+     "2025": 0.4698
+    },
+    "einmaleffekte": [],
+    "posten": [
+     {
+      "art": "entwicklung",
+      "real_mio": 0.0008,
+      "best_mio": 0.0008,
+      "beleg": "HH2027_T1 S. 375–492, Heizung und Strom",
+      "text": "Heizung und Strom: Plan 2027 liegt über dem Trend"
+     },
+     {
+      "art": "fortschreibung",
+      "real_mio": 0.0099,
+      "best_mio": 0.0099,
+      "beleg": "",
+      "text": "Heizung und Strom: Preise mit 3,5 % im Jahr ab Plan 2027, kein eigener Beleg"
+     },
+     {
+      "art": "fortschreibung",
+      "real_mio": 0.0081,
+      "best_mio": 0.0081,
+      "beleg": "",
+      "text": "Abschreibung minus Sonderposten: Zuwachs wie Finanzplanung 2027–2030, kein eigener Beleg"
+     },
+     {
+      "art": "fortschreibung",
+      "real_mio": 0.012,
+      "best_mio": 0.012,
+      "beleg": "",
+      "text": "Übrige Kosten mit Schul-IT: Preise mit 3,5 % im Jahr ab Plan 2027, kein eigener Beleg"
+     },
+     {
+      "art": "massnahme",
+      "real_mio": 0.0,
+      "best_mio": -0.0063,
+      "beleg": "Landesrechnungshof Schleswig-Holstein, Kommunalbericht Gebäude- und Energiemanagement, 30.09.2022, S. 13",
+      "text": "Energiemanagement, 10 % weniger Energiekosten bis 2030; Einzelannahme, brutto"
+     }
+    ]
+   }
+  },
+  "21624": {
+   "personal_2027": 0.11,
+   "personal_beleg": "HH2027_T1, Teilergebnisplan des Produkts, Zeilen 10 und 11",
+   "ohne_personal": {
+    "real": {
+     "2027": 0.2919,
+     "2028": 0.2932,
+     "2029": 0.2969,
+     "2030": 0.2962,
+     "2031": 0.3088,
+     "2032": 0.3215
+    },
+    "best": {
+     "2027": 0.2919,
+     "2028": 0.2915,
+     "2029": 0.2929,
+     "2030": 0.2902,
+     "2031": 0.3025,
+     "2032": 0.3151
+    }
+   },
+   "abweichung_trend": {
+    "trend_2032": 0.2901,
+    "trend_rechnung": "Linear aus Ist 2020 und 2025 der Schulgruppe ab Ist 2025, Sprünge abgezogen, je Kostengruppe nach dem Anteil am Pfad verteilt; Summe aus trend_teile. Nur als Gruppensumme bewerten, weil Unterhaltung 2027 von den Schulen zu 24321 wechselt",
+    "trend_teile": {
+     "bau": 0.0,
+     "unterhalt": 0.0,
+     "energie": 0.0534,
+     "abschreibung": 0.1061,
+     "uebrige_mit_schul_it": 0.1306
+    },
+    "ist_ohne_personal": {
+     "2020": 0.2883,
+     "2025": 0.381
+    },
+    "einmaleffekte": [],
+    "posten": [
+     {
+      "art": "entwicklung",
+      "real_mio": 0.0008,
+      "best_mio": 0.0008,
+      "beleg": "HH2027_T1 S. 375–492, Heizung und Strom",
+      "text": "Heizung und Strom: Plan 2027 liegt über dem Trend"
+     },
+     {
+      "art": "fortschreibung",
+      "real_mio": 0.0102,
+      "best_mio": 0.0102,
+      "beleg": "",
+      "text": "Heizung und Strom: Preise mit 3,5 % im Jahr ab Plan 2027, kein eigener Beleg"
+     },
+     {
+      "art": "fortschreibung",
+      "real_mio": 0.0079,
+      "best_mio": 0.0079,
+      "beleg": "",
+      "text": "Abschreibung minus Sonderposten: Zuwachs wie Finanzplanung 2027–2030, kein eigener Beleg"
+     },
+     {
+      "art": "fortschreibung",
+      "real_mio": 0.0126,
+      "best_mio": 0.0126,
+      "beleg": "",
+      "text": "Übrige Kosten mit Schul-IT: Preise mit 3,5 % im Jahr ab Plan 2027, kein eigener Beleg"
+     },
+     {
+      "art": "massnahme",
+      "real_mio": 0.0,
+      "best_mio": -0.0064,
+      "beleg": "Landesrechnungshof Schleswig-Holstein, Kommunalbericht Gebäude- und Energiemanagement, 30.09.2022, S. 13",
+      "text": "Energiemanagement, 10 % weniger Energiekosten bis 2030; Einzelannahme, brutto"
+     }
+    ]
+   }
+  },
+  "21625": {
+   "personal_2027": 0.1133,
+   "personal_beleg": "HH2027_T1, Teilergebnisplan des Produkts, Zeilen 10 und 11",
+   "ohne_personal": {
+    "real": {
+     "2027": 0.394,
+     "2028": 0.3883,
+     "2029": 0.3927,
+     "2030": 0.3971,
+     "2031": 0.4133,
+     "2032": 0.4298
+    },
+    "best": {
+     "2027": 0.394,
+     "2028": 0.385,
+     "2029": 0.3849,
+     "2030": 0.3856,
+     "2031": 0.4014,
+     "2032": 0.4175
+    }
+   },
+   "abweichung_trend": {
+    "trend_2032": 0.3849,
+    "trend_rechnung": "Linear aus Ist 2020 und 2025 der Schulgruppe ab Ist 2025, Sprünge abgezogen, je Kostengruppe nach dem Anteil am Pfad verteilt; Summe aus trend_teile. Nur als Gruppensumme bewerten, weil Unterhaltung 2027 von den Schulen zu 24321 wechselt",
+    "trend_teile": {
+     "bau": 0.0,
+     "unterhalt": 0.0,
+     "energie": 0.1025,
+     "abschreibung": 0.1546,
+     "uebrige_mit_schul_it": 0.1278
+    },
+    "ist_ohne_personal": {
+     "2020": 0.2914,
+     "2025": 0.3922
+    },
+    "einmaleffekte": [],
+    "posten": [
+     {
+      "art": "entwicklung",
+      "real_mio": 0.0015,
+      "best_mio": 0.0015,
+      "beleg": "HH2027_T1 S. 375–492, Heizung und Strom",
+      "text": "Heizung und Strom: Plan 2027 liegt über dem Trend"
+     },
+     {
+      "art": "fortschreibung",
+      "real_mio": 0.0195,
+      "best_mio": 0.0195,
+      "beleg": "",
+      "text": "Heizung und Strom: Preise mit 3,5 % im Jahr ab Plan 2027, kein eigener Beleg"
+     },
+     {
+      "art": "fortschreibung",
+      "real_mio": 0.0116,
+      "best_mio": 0.0116,
+      "beleg": "",
+      "text": "Abschreibung minus Sonderposten: Zuwachs wie Finanzplanung 2027–2030, kein eigener Beleg"
+     },
+     {
+      "art": "fortschreibung",
+      "real_mio": 0.0123,
+      "best_mio": 0.0123,
+      "beleg": "",
+      "text": "Übrige Kosten mit Schul-IT: Preise mit 3,5 % im Jahr ab Plan 2027, kein eigener Beleg"
+     },
+     {
+      "art": "massnahme",
+      "real_mio": 0.0,
+      "best_mio": -0.0124,
+      "beleg": "Landesrechnungshof Schleswig-Holstein, Kommunalbericht Gebäude- und Energiemanagement, 30.09.2022, S. 13",
+      "text": "Energiemanagement, 10 % weniger Energiekosten bis 2030; Einzelannahme, brutto"
+     }
+    ]
+   }
+  },
+  "21711": {
+   "personal_2027": 0.2219,
+   "personal_beleg": "HH2027_T1, Teilergebnisplan des Produkts, Zeilen 10 und 11",
+   "ohne_personal": {
+    "real": {
+     "2027": 0.6033,
+     "2028": 0.6052,
+     "2029": 0.6159,
+     "2030": 0.6132,
+     "2031": 0.636,
+     "2032": 0.6593
+    },
+    "best": {
+     "2027": 0.6033,
+     "2028": 0.6027,
+     "2029": 0.6097,
+     "2030": 0.6041,
+     "2031": 0.6267,
+     "2032": 0.6496
+    }
+   },
+   "abweichung_trend": {
+    "trend_2032": 0.5989,
+    "trend_rechnung": "Linear aus Ist 2020 und 2025 der Schulgruppe ab Ist 2025, Sprünge abgezogen, je Kostengruppe nach dem Anteil am Pfad verteilt; Summe aus trend_teile. Nur als Gruppensumme bewerten, weil Unterhaltung 2027 von den Schulen zu 24321 wechselt",
+    "trend_teile": {
+     "bau": 0.0,
+     "unterhalt": 0.0,
+     "energie": 0.0804,
+     "abschreibung": 0.2853,
+     "uebrige_mit_schul_it": 0.2332
+    },
+    "ist_ohne_personal": {
+     "2020": 0.5546,
+     "2025": 0.6482
+    },
+    "einmaleffekte": [],
+    "posten": [
+     {
+      "art": "entwicklung",
+      "real_mio": 0.0012,
+      "best_mio": 0.0012,
+      "beleg": "HH2027_T1 S. 375–492, Heizung und Strom",
+      "text": "Heizung und Strom: Plan 2027 liegt über dem Trend"
+     },
+     {
+      "art": "fortschreibung",
+      "real_mio": 0.0153,
+      "best_mio": 0.0153,
+      "beleg": "",
+      "text": "Heizung und Strom: Preise mit 3,5 % im Jahr ab Plan 2027, kein eigener Beleg"
+     },
+     {
+      "art": "fortschreibung",
+      "real_mio": 0.0214,
+      "best_mio": 0.0214,
+      "beleg": "",
+      "text": "Abschreibung minus Sonderposten: Zuwachs wie Finanzplanung 2027–2030, kein eigener Beleg"
+     },
+     {
+      "art": "fortschreibung",
+      "real_mio": 0.0224,
+      "best_mio": 0.0224,
+      "beleg": "",
+      "text": "Übrige Kosten mit Schul-IT: Preise mit 3,5 % im Jahr ab Plan 2027, kein eigener Beleg"
+     },
+     {
+      "art": "massnahme",
+      "real_mio": 0.0,
+      "best_mio": -0.0097,
+      "beleg": "Landesrechnungshof Schleswig-Holstein, Kommunalbericht Gebäude- und Energiemanagement, 30.09.2022, S. 13",
+      "text": "Energiemanagement, 10 % weniger Energiekosten bis 2030; Einzelannahme, brutto"
+     }
+    ]
+   }
+  },
+  "21712": {
+   "personal_2027": 0.2178,
+   "personal_beleg": "HH2027_T1, Teilergebnisplan des Produkts, Zeilen 10 und 11",
+   "ohne_personal": {
+    "real": {
+     "2027": 1.4607,
+     "2028": 0.6504,
+     "2029": 0.6608,
+     "2030": 0.6736,
+     "2031": 0.6992,
+     "2032": 0.7253
+    },
+    "best": {
+     "2027": 1.4607,
+     "2028": 0.6461,
+     "2029": 0.6505,
+     "2030": 0.6583,
+     "2031": 0.6834,
+     "2032": 0.7089
+    }
+   },
+   "abweichung_trend": {
+    "trend_2032": 0.6537,
+    "trend_rechnung": "Linear aus Ist 2020 und 2025 der Schulgruppe ab Ist 2025, Sprünge abgezogen, je Kostengruppe nach dem Anteil am Pfad verteilt; Summe aus trend_teile. Nur als Gruppensumme bewerten, weil Unterhaltung 2027 von den Schulen zu 24321 wechselt",
+    "trend_teile": {
+     "bau": 0.0,
+     "unterhalt": 0.0,
+     "energie": 0.1358,
+     "abschreibung": 0.2867,
+     "uebrige_mit_schul_it": 0.2312
+    },
+    "ist_ohne_personal": {
+     "2020": 0.6557,
+     "2025": 1.2083
+    },
+    "einmaleffekte": [],
+    "posten": [
+     {
+      "art": "entwicklung",
+      "real_mio": 0.002,
+      "best_mio": 0.002,
+      "beleg": "HH2027_T1 S. 375–492, Heizung und Strom",
+      "text": "Heizung und Strom: Plan 2027 liegt über dem Trend"
+     },
+     {
+      "art": "fortschreibung",
+      "real_mio": 0.0259,
+      "best_mio": 0.0259,
+      "beleg": "",
+      "text": "Heizung und Strom: Preise mit 3,5 % im Jahr ab Plan 2027, kein eigener Beleg"
+     },
+     {
+      "art": "fortschreibung",
+      "real_mio": 0.0215,
+      "best_mio": 0.0215,
+      "beleg": "",
+      "text": "Abschreibung minus Sonderposten: Zuwachs wie Finanzplanung 2027–2030, kein eigener Beleg"
+     },
+     {
+      "art": "fortschreibung",
+      "real_mio": 0.0222,
+      "best_mio": 0.0222,
+      "beleg": "",
+      "text": "Übrige Kosten mit Schul-IT: Preise mit 3,5 % im Jahr ab Plan 2027, kein eigener Beleg"
+     },
+     {
+      "art": "massnahme",
+      "real_mio": 0.0,
+      "best_mio": -0.0164,
+      "beleg": "Landesrechnungshof Schleswig-Holstein, Kommunalbericht Gebäude- und Energiemanagement, 30.09.2022, S. 13",
+      "text": "Energiemanagement, 10 % weniger Energiekosten bis 2030; Einzelannahme, brutto"
+     }
+    ]
+   }
+  },
+  "21713": {
+   "personal_2027": 0.2168,
+   "personal_beleg": "HH2027_T1, Teilergebnisplan des Produkts, Zeilen 10 und 11",
+   "ohne_personal": {
+    "real": {
+     "2027": 0.3749,
+     "2028": 0.3881,
+     "2029": 0.3967,
+     "2030": 0.4048,
+     "2031": 0.4201,
+     "2032": 0.4358
+    },
+    "best": {
+     "2027": 0.3749,
+     "2028": 0.3855,
+     "2029": 0.3906,
+     "2030": 0.3957,
+     "2031": 0.4107,
+     "2032": 0.426
+    }
+   },
+   "abweichung_trend": {
+    "trend_2032": 0.3913,
+    "trend_rechnung": "Linear aus Ist 2020 und 2025 der Schulgruppe ab Ist 2025, Sprünge abgezogen, je Kostengruppe nach dem Anteil am Pfad verteilt; Summe aus trend_teile. Nur als Gruppensumme bewerten, weil Unterhaltung 2027 von den Schulen zu 24321 wechselt",
+    "trend_teile": {
+     "bau": 0.0,
+     "unterhalt": 0.0,
+     "energie": 0.0807,
+     "abschreibung": 0.096,
+     "uebrige_mit_schul_it": 0.2146
+    },
+    "ist_ohne_personal": {
+     "2020": 0.3573,
+     "2025": 0.4511
+    },
+    "einmaleffekte": [],
+    "posten": [
+     {
+      "art": "entwicklung",
+      "real_mio": 0.0012,
+      "best_mio": 0.0012,
+      "beleg": "HH2027_T1 S. 375–492, Heizung und Strom",
+      "text": "Heizung und Strom: Plan 2027 liegt über dem Trend"
+     },
+     {
+      "art": "fortschreibung",
+      "real_mio": 0.0154,
+      "best_mio": 0.0154,
+      "beleg": "",
+      "text": "Heizung und Strom: Preise mit 3,5 % im Jahr ab Plan 2027, kein eigener Beleg"
+     },
+     {
+      "art": "fortschreibung",
+      "real_mio": 0.0072,
+      "best_mio": 0.0072,
+      "beleg": "",
+      "text": "Abschreibung minus Sonderposten: Zuwachs wie Finanzplanung 2027–2030, kein eigener Beleg"
+     },
+     {
+      "art": "fortschreibung",
+      "real_mio": 0.0207,
+      "best_mio": 0.0207,
+      "beleg": "",
+      "text": "Übrige Kosten mit Schul-IT: Preise mit 3,5 % im Jahr ab Plan 2027, kein eigener Beleg"
+     },
+     {
+      "art": "massnahme",
+      "real_mio": 0.0,
+      "best_mio": -0.0097,
+      "beleg": "Landesrechnungshof Schleswig-Holstein, Kommunalbericht Gebäude- und Energiemanagement, 30.09.2022, S. 13",
+      "text": "Energiemanagement, 10 % weniger Energiekosten bis 2030; Einzelannahme, brutto"
+     }
+    ]
+   }
+  },
+  "21714": {
+   "personal_2027": 0.2824,
+   "personal_beleg": "HH2027_T1, Teilergebnisplan des Produkts, Zeilen 10 und 11",
+   "ohne_personal": {
+    "real": {
+     "2027": 1.7405,
+     "2028": 1.1225,
+     "2029": 1.1941,
+     "2030": 1.2093,
+     "2031": 1.2554,
+     "2032": 1.3021
+    },
+    "best": {
+     "2027": 1.7405,
+     "2028": 1.1158,
+     "2029": 1.1778,
+     "2030": 1.1852,
+     "2031": 1.2304,
+     "2032": 1.2763
+    }
+   },
+   "abweichung_trend": {
+    "trend_2032": 1.1791,
+    "trend_rechnung": "Linear aus Ist 2020 und 2025 der Schulgruppe ab Ist 2025, Sprünge abgezogen, je Kostengruppe nach dem Anteil am Pfad verteilt; Summe aus trend_teile. Nur als Gruppensumme bewerten, weil Unterhaltung 2027 von den Schulen zu 24321 wechselt",
+    "trend_teile": {
+     "bau": 0.0,
+     "unterhalt": 0.0,
+     "energie": 0.2144,
+     "abschreibung": 0.6487,
+     "uebrige_mit_schul_it": 0.316
+    },
+    "ist_ohne_personal": {
+     "2020": 1.2622,
+     "2025": 1.9235
+    },
+    "einmaleffekte": [],
+    "posten": [
+     {
+      "art": "entwicklung",
+      "real_mio": 0.0032,
+      "best_mio": 0.0032,
+      "beleg": "HH2027_T1 S. 375–492, Heizung und Strom",
+      "text": "Heizung und Strom: Plan 2027 liegt über dem Trend"
+     },
+     {
+      "art": "fortschreibung",
+      "real_mio": 0.0408,
+      "best_mio": 0.0408,
+      "beleg": "",
+      "text": "Heizung und Strom: Preise mit 3,5 % im Jahr ab Plan 2027, kein eigener Beleg"
+     },
+     {
+      "art": "fortschreibung",
+      "real_mio": 0.0486,
+      "best_mio": 0.0486,
+      "beleg": "",
+      "text": "Abschreibung minus Sonderposten: Zuwachs wie Finanzplanung 2027–2030, kein eigener Beleg"
+     },
+     {
+      "art": "fortschreibung",
+      "real_mio": 0.0304,
+      "best_mio": 0.0304,
+      "beleg": "",
+      "text": "Übrige Kosten mit Schul-IT: Preise mit 3,5 % im Jahr ab Plan 2027, kein eigener Beleg"
+     },
+     {
+      "art": "massnahme",
+      "real_mio": 0.0,
+      "best_mio": -0.0258,
+      "beleg": "Landesrechnungshof Schleswig-Holstein, Kommunalbericht Gebäude- und Energiemanagement, 30.09.2022, S. 13",
+      "text": "Energiemanagement, 10 % weniger Energiekosten bis 2030; Einzelannahme, brutto"
+     }
+    ]
+   }
+  },
+  "21715": {
+   "personal_2027": 0.1307,
+   "personal_beleg": "HH2027_T1, Teilergebnisplan des Produkts, Zeilen 10 und 11",
+   "ohne_personal": {
+    "real": {
+     "2027": 0.7809,
+     "2028": 0.5219,
+     "2029": 0.5566,
+     "2030": 0.6175,
+     "2031": 0.6402,
+     "2032": 0.6634
+    },
+    "best": {
+     "2027": 0.7809,
+     "2028": 0.5185,
+     "2029": 0.5483,
+     "2030": 0.6053,
+     "2031": 0.6275,
+     "2032": 0.6503
+    }
+   },
+   "abweichung_trend": {
+    "trend_2032": 0.597,
+    "trend_rechnung": "Linear aus Ist 2020 und 2025 der Schulgruppe ab Ist 2025, Sprünge abgezogen, je Kostengruppe nach dem Anteil am Pfad verteilt; Summe aus trend_teile. Nur als Gruppensumme bewerten, weil Unterhaltung 2027 von den Schulen zu 24321 wechselt",
+    "trend_teile": {
+     "bau": 0.0,
+     "unterhalt": 0.0,
+     "energie": 0.1088,
+     "abschreibung": 0.1382,
+     "uebrige_mit_schul_it": 0.35
+    },
+    "ist_ohne_personal": {
+     "2020": 0.2822,
+     "2025": 1.066
+    },
+    "einmaleffekte": [],
+    "posten": [
+     {
+      "art": "entwicklung",
+      "real_mio": 0.0016,
+      "best_mio": 0.0016,
+      "beleg": "HH2027_T1 S. 375–492, Heizung und Strom",
+      "text": "Heizung und Strom: Plan 2027 liegt über dem Trend"
+     },
+     {
+      "art": "fortschreibung",
+      "real_mio": 0.0207,
+      "best_mio": 0.0207,
+      "beleg": "",
+      "text": "Heizung und Strom: Preise mit 3,5 % im Jahr ab Plan 2027, kein eigener Beleg"
+     },
+     {
+      "art": "fortschreibung",
+      "real_mio": 0.0104,
+      "best_mio": 0.0104,
+      "beleg": "",
+      "text": "Abschreibung minus Sonderposten: Zuwachs wie Finanzplanung 2027–2030, kein eigener Beleg"
+     },
+     {
+      "art": "fortschreibung",
+      "real_mio": 0.0337,
+      "best_mio": 0.0337,
+      "beleg": "",
+      "text": "Übrige Kosten mit Schul-IT: Preise mit 3,5 % im Jahr ab Plan 2027, kein eigener Beleg"
+     },
+     {
+      "art": "massnahme",
+      "real_mio": 0.0,
+      "best_mio": -0.0131,
+      "beleg": "Landesrechnungshof Schleswig-Holstein, Kommunalbericht Gebäude- und Energiemanagement, 30.09.2022, S. 13",
+      "text": "Energiemanagement, 10 % weniger Energiekosten bis 2030; Einzelannahme, brutto"
+     }
+    ]
+   }
+  },
+  "21911": {
+   "personal_2027": 0.1196,
+   "personal_beleg": "HH2027_T1, Teilergebnisplan des Produkts, Zeilen 10 und 11",
+   "ohne_personal": {
+    "real": {
+     "2027": 0.4305,
+     "2028": 0.4305,
+     "2029": 0.4389,
+     "2030": 0.4239,
+     "2031": 0.4403,
+     "2032": 0.4569
+    },
+    "best": {
+     "2027": 0.4305,
+     "2028": 0.4286,
+     "2029": 0.4341,
+     "2030": 0.4168,
+     "2031": 0.4329,
+     "2032": 0.4493
+    }
+   },
+   "abweichung_trend": {
+    "trend_2032": 0.4142,
+    "trend_rechnung": "Linear aus Ist 2020 und 2025 der Schulgruppe ab Ist 2025, Sprünge abgezogen, je Kostengruppe nach dem Anteil am Pfad verteilt; Summe aus trend_teile. Nur als Gruppensumme bewerten, weil Unterhaltung 2027 von den Schulen zu 24321 wechselt",
+    "trend_teile": {
+     "bau": 0.0,
+     "unterhalt": 0.0,
+     "energie": 0.063,
+     "abschreibung": 0.1844,
+     "uebrige_mit_schul_it": 0.1668
+    },
+    "ist_ohne_personal": {
+     "2020": 0.3097,
+     "2025": 0.4625
+    },
+    "einmaleffekte": [],
+    "posten": [
+     {
+      "art": "entwicklung",
+      "real_mio": 0.0009,
+      "best_mio": 0.0009,
+      "beleg": "HH2027_T1 S. 375–492, Heizung und Strom",
+      "text": "Heizung und Strom: Plan 2027 liegt über dem Trend"
+     },
+     {
+      "art": "fortschreibung",
+      "real_mio": 0.012,
+      "best_mio": 0.012,
+      "beleg": "",
+      "text": "Heizung und Strom: Preise mit 3,5 % im Jahr ab Plan 2027, kein eigener Beleg"
+     },
+     {
+      "art": "fortschreibung",
+      "real_mio": 0.0138,
+      "best_mio": 0.0138,
+      "beleg": "",
+      "text": "Abschreibung minus Sonderposten: Zuwachs wie Finanzplanung 2027–2030, kein eigener Beleg"
+     },
+     {
+      "art": "fortschreibung",
+      "real_mio": 0.0161,
+      "best_mio": 0.0161,
+      "beleg": "",
+      "text": "Übrige Kosten mit Schul-IT: Preise mit 3,5 % im Jahr ab Plan 2027, kein eigener Beleg"
+     },
+     {
+      "art": "massnahme",
+      "real_mio": 0.0,
+      "best_mio": -0.0076,
+      "beleg": "Landesrechnungshof Schleswig-Holstein, Kommunalbericht Gebäude- und Energiemanagement, 30.09.2022, S. 13",
+      "text": "Energiemanagement, 10 % weniger Energiekosten bis 2030; Einzelannahme, brutto"
+     }
+    ]
+   }
+  },
+  "21912": {
+   "personal_2027": 0.1776,
+   "personal_beleg": "HH2027_T1, Teilergebnisplan des Produkts, Zeilen 10 und 11",
+   "ohne_personal": {
+    "real": {
+     "2027": 0.3771,
+     "2028": 0.3231,
+     "2029": 0.3291,
+     "2030": 0.3364,
+     "2031": 0.3502,
+     "2032": 0.3643
+    },
+    "best": {
+     "2027": 0.3771,
+     "2028": 0.32,
+     "2029": 0.3217,
+     "2030": 0.3255,
+     "2031": 0.3389,
+     "2032": 0.3526
+    }
+   },
+   "abweichung_trend": {
+    "trend_2032": 0.3246,
+    "trend_rechnung": "Linear aus Ist 2020 und 2025 der Schulgruppe ab Ist 2025, Sprünge abgezogen, je Kostengruppe nach dem Anteil am Pfad verteilt; Summe aus trend_teile. Nur als Gruppensumme bewerten, weil Unterhaltung 2027 von den Schulen zu 24321 wechselt",
+    "trend_teile": {
+     "bau": 0.0,
+     "unterhalt": 0.0,
+     "energie": 0.0973,
+     "abschreibung": 0.0981,
+     "uebrige_mit_schul_it": 0.1292
+    },
+    "ist_ohne_personal": {
+     "2020": 0.2344,
+     "2025": 0.375
+    },
+    "einmaleffekte": [],
+    "posten": [
+     {
+      "art": "entwicklung",
+      "real_mio": 0.0014,
+      "best_mio": 0.0014,
+      "beleg": "HH2027_T1 S. 375–492, Heizung und Strom",
+      "text": "Heizung und Strom: Plan 2027 liegt über dem Trend"
+     },
+     {
+      "art": "fortschreibung",
+      "real_mio": 0.0185,
+      "best_mio": 0.0185,
+      "beleg": "",
+      "text": "Heizung und Strom: Preise mit 3,5 % im Jahr ab Plan 2027, kein eigener Beleg"
+     },
+     {
+      "art": "fortschreibung",
+      "real_mio": 0.0074,
+      "best_mio": 0.0074,
+      "beleg": "",
+      "text": "Abschreibung minus Sonderposten: Zuwachs wie Finanzplanung 2027–2030, kein eigener Beleg"
+     },
+     {
+      "art": "fortschreibung",
+      "real_mio": 0.0124,
+      "best_mio": 0.0124,
+      "beleg": "",
+      "text": "Übrige Kosten mit Schul-IT: Preise mit 3,5 % im Jahr ab Plan 2027, kein eigener Beleg"
+     },
+     {
+      "art": "massnahme",
+      "real_mio": 0.0,
+      "best_mio": -0.0117,
+      "beleg": "Landesrechnungshof Schleswig-Holstein, Kommunalbericht Gebäude- und Energiemanagement, 30.09.2022, S. 13",
+      "text": "Energiemanagement, 10 % weniger Energiekosten bis 2030; Einzelannahme, brutto"
+     }
+    ]
+   }
+  },
+  "21913": {
+   "personal_2027": 0.1396,
+   "personal_beleg": "HH2027_T1, Teilergebnisplan des Produkts, Zeilen 10 und 11",
+   "ohne_personal": {
+    "real": {
+     "2027": 0.3306,
+     "2028": 0.3281,
+     "2029": 0.343,
+     "2030": 0.3766,
+     "2031": 0.3914,
+     "2032": 0.4065
+    },
+    "best": {
+     "2027": 0.3306,
+     "2028": 0.3252,
+     "2029": 0.3359,
+     "2030": 0.3661,
+     "2031": 0.3805,
+     "2032": 0.3952
+    }
+   },
+   "abweichung_trend": {
+    "trend_2032": 0.3647,
+    "trend_rechnung": "Linear aus Ist 2020 und 2025 der Schulgruppe ab Ist 2025, Sprünge abgezogen, je Kostengruppe nach dem Anteil am Pfad verteilt; Summe aus trend_teile. Nur als Gruppensumme bewerten, weil Unterhaltung 2027 von den Schulen zu 24321 wechselt",
+    "trend_teile": {
+     "bau": 0.0,
+     "unterhalt": 0.0,
+     "energie": 0.0934,
+     "abschreibung": 0.1666,
+     "uebrige_mit_schul_it": 0.1047
+    },
+    "ist_ohne_personal": {
+     "2020": 0.157,
+     "2025": 1.0162
+    },
+    "einmaleffekte": [],
+    "posten": [
+     {
+      "art": "entwicklung",
+      "real_mio": 0.0014,
+      "best_mio": 0.0014,
+      "beleg": "HH2027_T1 S. 375–492, Heizung und Strom",
+      "text": "Heizung und Strom: Plan 2027 liegt über dem Trend"
+     },
+     {
+      "art": "fortschreibung",
+      "real_mio": 0.0178,
+      "best_mio": 0.0178,
+      "beleg": "",
+      "text": "Heizung und Strom: Preise mit 3,5 % im Jahr ab Plan 2027, kein eigener Beleg"
+     },
+     {
+      "art": "fortschreibung",
+      "real_mio": 0.0125,
+      "best_mio": 0.0125,
+      "beleg": "",
+      "text": "Abschreibung minus Sonderposten: Zuwachs wie Finanzplanung 2027–2030, kein eigener Beleg"
+     },
+     {
+      "art": "fortschreibung",
+      "real_mio": 0.0101,
+      "best_mio": 0.0101,
+      "beleg": "",
+      "text": "Übrige Kosten mit Schul-IT: Preise mit 3,5 % im Jahr ab Plan 2027, kein eigener Beleg"
+     },
+     {
+      "art": "massnahme",
+      "real_mio": 0.0,
+      "best_mio": -0.0113,
+      "beleg": "Landesrechnungshof Schleswig-Holstein, Kommunalbericht Gebäude- und Energiemanagement, 30.09.2022, S. 13",
+      "text": "Energiemanagement, 10 % weniger Energiekosten bis 2030; Einzelannahme, brutto"
+     }
+    ]
+   }
+  },
+  "21914": {
+   "personal_2027": 0.1039,
+   "personal_beleg": "HH2027_T1, Teilergebnisplan des Produkts, Zeilen 10 und 11",
+   "ohne_personal": {
+    "real": {
+     "2027": 0.2939,
+     "2028": 0.2192,
+     "2029": 0.2196,
+     "2030": 0.1764,
+     "2031": 0.1865,
+     "2032": 0.1968
+    },
+    "best": {
+     "2027": 0.2939,
+     "2028": 0.2179,
+     "2029": 0.2165,
+     "2030": 0.172,
+     "2031": 0.1819,
+     "2032": 0.192
+    }
+   },
+   "abweichung_trend": {
+    "trend_2032": 0.1776,
+    "trend_rechnung": "Linear aus Ist 2020 und 2025 der Schulgruppe ab Ist 2025, Sprünge abgezogen, je Kostengruppe nach dem Anteil am Pfad verteilt; Summe aus trend_teile. Nur als Gruppensumme bewerten, weil Unterhaltung 2027 von den Schulen zu 24321 wechselt",
+    "trend_teile": {
+     "bau": 0.0,
+     "unterhalt": 0.0,
+     "energie": 0.0397,
+     "abschreibung": 0.1063,
+     "uebrige_mit_schul_it": 0.0316
+    },
+    "ist_ohne_personal": {
+     "2020": 0.1254,
+     "2025": 0.3126
+    },
+    "einmaleffekte": [],
+    "posten": [
+     {
+      "art": "entwicklung",
+      "real_mio": 0.0006,
+      "best_mio": 0.0006,
+      "beleg": "HH2027_T1 S. 375–492, Heizung und Strom",
+      "text": "Heizung und Strom: Plan 2027 liegt über dem Trend"
+     },
+     {
+      "art": "fortschreibung",
+      "real_mio": 0.0076,
+      "best_mio": 0.0076,
+      "beleg": "",
+      "text": "Heizung und Strom: Preise mit 3,5 % im Jahr ab Plan 2027, kein eigener Beleg"
+     },
+     {
+      "art": "fortschreibung",
+      "real_mio": 0.008,
+      "best_mio": 0.008,
+      "beleg": "",
+      "text": "Abschreibung minus Sonderposten: Zuwachs wie Finanzplanung 2027–2030, kein eigener Beleg"
+     },
+     {
+      "art": "fortschreibung",
+      "real_mio": 0.003,
+      "best_mio": 0.003,
+      "beleg": "",
+      "text": "Übrige Kosten mit Schul-IT: Preise mit 3,5 % im Jahr ab Plan 2027, kein eigener Beleg"
+     },
+     {
+      "art": "massnahme",
+      "real_mio": 0.0,
+      "best_mio": -0.0048,
+      "beleg": "Landesrechnungshof Schleswig-Holstein, Kommunalbericht Gebäude- und Energiemanagement, 30.09.2022, S. 13",
+      "text": "Energiemanagement, 10 % weniger Energiekosten bis 2030; Einzelannahme, brutto"
+     }
+    ]
+   }
+  },
+  "22111": {
+   "personal_2027": 0.1103,
+   "personal_beleg": "HH2027_T1, Teilergebnisplan des Produkts, Zeilen 10 und 11",
+   "ohne_personal": {
+    "real": {
+     "2027": 0.4698,
+     "2028": 0.4811,
+     "2029": 0.4934,
+     "2030": 0.5063,
+     "2031": 0.5248,
+     "2032": 0.5437
+    },
+    "best": {
+     "2027": 0.4698,
+     "2028": 0.4773,
+     "2029": 0.4843,
+     "2030": 0.4928,
+     "2031": 0.5108,
+     "2032": 0.5293
+    }
+   },
+   "abweichung_trend": {
+    "trend_2032": 0.4862,
+    "trend_rechnung": "Linear aus Ist 2020 und 2025 der Schulgruppe ab Ist 2025, Sprünge abgezogen, je Kostengruppe nach dem Anteil am Pfad verteilt; Summe aus trend_teile. Nur als Gruppensumme bewerten, weil Unterhaltung 2027 von den Schulen zu 24321 wechselt",
+    "trend_teile": {
+     "bau": 0.0,
+     "unterhalt": 0.0,
+     "energie": 0.12,
+     "abschreibung": 0.1139,
+     "uebrige_mit_schul_it": 0.2523
+    },
+    "ist_ohne_personal": {
+     "2020": 0.3316,
+     "2025": 0.5115
+    },
+    "einmaleffekte": [],
+    "posten": [
+     {
+      "art": "entwicklung",
+      "real_mio": 0.0018,
+      "best_mio": 0.0018,
+      "beleg": "HH2027_T1 S. 375–492, Heizung und Strom",
+      "text": "Heizung und Strom: Plan 2027 liegt über dem Trend"
+     },
+     {
+      "art": "fortschreibung",
+      "real_mio": 0.0229,
+      "best_mio": 0.0229,
+      "beleg": "",
+      "text": "Heizung und Strom: Preise mit 3,5 % im Jahr ab Plan 2027, kein eigener Beleg"
+     },
+     {
+      "art": "fortschreibung",
+      "real_mio": 0.0085,
+      "best_mio": 0.0085,
+      "beleg": "",
+      "text": "Abschreibung minus Sonderposten: Zuwachs wie Finanzplanung 2027–2030, kein eigener Beleg"
+     },
+     {
+      "art": "fortschreibung",
+      "real_mio": 0.0243,
+      "best_mio": 0.0243,
+      "beleg": "",
+      "text": "Übrige Kosten mit Schul-IT: Preise mit 3,5 % im Jahr ab Plan 2027, kein eigener Beleg"
+     },
+     {
+      "art": "massnahme",
+      "real_mio": 0.0,
+      "best_mio": -0.0145,
+      "beleg": "Landesrechnungshof Schleswig-Holstein, Kommunalbericht Gebäude- und Energiemanagement, 30.09.2022, S. 13",
+      "text": "Energiemanagement, 10 % weniger Energiekosten bis 2030; Einzelannahme, brutto"
+     }
+    ]
+   }
+  },
+  "22116": {
+   "personal_2027": 0.108,
+   "personal_beleg": "HH2027_T1, Teilergebnisplan des Produkts, Zeilen 10 und 11",
+   "ohne_personal": {
+    "real": {
+     "2027": 0.3226,
+     "2028": 0.2383,
+     "2029": 0.2425,
+     "2030": 0.2455,
+     "2031": 0.2547,
+     "2032": 0.2641
+    },
+    "best": {
+     "2027": 0.3226,
+     "2028": 0.2375,
+     "2029": 0.2407,
+     "2030": 0.2427,
+     "2031": 0.2518,
+     "2032": 0.2611
+    }
+   },
+   "abweichung_trend": {
+    "trend_2032": 0.2402,
+    "trend_rechnung": "Linear aus Ist 2020 und 2025 der Schulgruppe ab Ist 2025, Sprünge abgezogen, je Kostengruppe nach dem Anteil am Pfad verteilt; Summe aus trend_teile. Nur als Gruppensumme bewerten, weil Unterhaltung 2027 von den Schulen zu 24321 wechselt",
+    "trend_teile": {
+     "bau": 0.0,
+     "unterhalt": 0.0,
+     "energie": 0.0244,
+     "abschreibung": 0.0905,
+     "uebrige_mit_schul_it": 0.1253
+    },
+    "ist_ohne_personal": {
+     "2020": 0.5699,
+     "2025": 0.2875
+    },
+    "einmaleffekte": [],
+    "posten": [
+     {
+      "art": "entwicklung",
+      "real_mio": 0.0004,
+      "best_mio": 0.0004,
+      "beleg": "HH2027_T1 S. 375–492, Heizung und Strom",
+      "text": "Heizung und Strom: Plan 2027 liegt über dem Trend"
+     },
+     {
+      "art": "fortschreibung",
+      "real_mio": 0.0047,
+      "best_mio": 0.0047,
+      "beleg": "",
+      "text": "Heizung und Strom: Preise mit 3,5 % im Jahr ab Plan 2027, kein eigener Beleg"
+     },
+     {
+      "art": "fortschreibung",
+      "real_mio": 0.0068,
+      "best_mio": 0.0068,
+      "beleg": "",
+      "text": "Abschreibung minus Sonderposten: Zuwachs wie Finanzplanung 2027–2030, kein eigener Beleg"
+     },
+     {
+      "art": "fortschreibung",
+      "real_mio": 0.0121,
+      "best_mio": 0.0121,
+      "beleg": "",
+      "text": "Übrige Kosten mit Schul-IT: Preise mit 3,5 % im Jahr ab Plan 2027, kein eigener Beleg"
+     },
+     {
+      "art": "massnahme",
+      "real_mio": 0.0,
+      "best_mio": -0.0029,
+      "beleg": "Landesrechnungshof Schleswig-Holstein, Kommunalbericht Gebäude- und Energiemanagement, 30.09.2022, S. 13",
+      "text": "Energiemanagement, 10 % weniger Energiekosten bis 2030; Einzelannahme, brutto"
+     }
+    ]
+   }
+  },
+  "22117": {
+   "personal_2027": 0.0646,
+   "personal_beleg": "HH2027_T1, Teilergebnisplan des Produkts, Zeilen 10 und 11",
+   "ohne_personal": {
+    "real": {
+     "2027": 0.3782,
+     "2028": 0.2137,
+     "2029": 0.2156,
+     "2030": 0.2869,
+     "2031": 0.2975,
+     "2032": 0.3083
+    },
+    "best": {
+     "2027": 0.3782,
+     "2028": 0.2111,
+     "2029": 0.2093,
+     "2030": 0.2775,
+     "2031": 0.2878,
+     "2032": 0.2983
+    }
+   },
+   "abweichung_trend": {
+    "trend_2032": 0.275,
+    "trend_rechnung": "Linear aus Ist 2020 und 2025 der Schulgruppe ab Ist 2025, Sprünge abgezogen, je Kostengruppe nach dem Anteil am Pfad verteilt; Summe aus trend_teile. Nur als Gruppensumme bewerten, weil Unterhaltung 2027 von den Schulen zu 24321 wechselt",
+    "trend_teile": {
+     "bau": 0.0,
+     "unterhalt": 0.0,
+     "energie": 0.0835,
+     "abschreibung": 0.1037,
+     "uebrige_mit_schul_it": 0.0878
+    },
+    "ist_ohne_personal": {
+     "2020": 0.029,
+     "2025": 0.7486
+    },
+    "einmaleffekte": [],
+    "posten": [
+     {
+      "art": "entwicklung",
+      "real_mio": 0.0012,
+      "best_mio": 0.0012,
+      "beleg": "HH2027_T1 S. 375–492, Heizung und Strom",
+      "text": "Heizung und Strom: Plan 2027 liegt über dem Trend"
+     },
+     {
+      "art": "fortschreibung",
+      "real_mio": 0.0159,
+      "best_mio": 0.0159,
+      "beleg": "",
+      "text": "Heizung und Strom: Preise mit 3,5 % im Jahr ab Plan 2027, kein eigener Beleg"
+     },
+     {
+      "art": "fortschreibung",
+      "real_mio": 0.0078,
+      "best_mio": 0.0078,
+      "beleg": "",
+      "text": "Abschreibung minus Sonderposten: Zuwachs wie Finanzplanung 2027–2030, kein eigener Beleg"
+     },
+     {
+      "art": "fortschreibung",
+      "real_mio": 0.0084,
+      "best_mio": 0.0084,
+      "beleg": "",
+      "text": "Übrige Kosten mit Schul-IT: Preise mit 3,5 % im Jahr ab Plan 2027, kein eigener Beleg"
+     },
+     {
+      "art": "massnahme",
+      "real_mio": 0.0,
+      "best_mio": -0.0101,
+      "beleg": "Landesrechnungshof Schleswig-Holstein, Kommunalbericht Gebäude- und Energiemanagement, 30.09.2022, S. 13",
+      "text": "Energiemanagement, 10 % weniger Energiekosten bis 2030; Einzelannahme, brutto"
+     }
+    ]
+   }
+  },
+  "22118": {
+   "personal_2027": 0.0432,
+   "personal_beleg": "HH2027_T1, Teilergebnisplan des Produkts, Zeilen 10 und 11",
+   "ohne_personal": {
+    "real": {
+     "2027": 2.8069,
+     "2028": 0.9706,
+     "2029": 1.0633,
+     "2030": 1.2817,
+     "2031": 1.3277,
+     "2032": 1.3749
+    },
+    "best": {
+     "2027": 2.8069,
+     "2028": 0.9676,
+     "2029": 1.056,
+     "2030": 1.271,
+     "2031": 1.3166,
+     "2032": 1.3635
+    }
+   },
+   "abweichung_trend": {
+    "trend_2032": 1.251,
+    "trend_rechnung": "Linear aus Ist 2020 und 2025 der Schulgruppe ab Ist 2025, Sprünge abgezogen, je Kostengruppe nach dem Anteil am Pfad verteilt; Summe aus trend_teile. Nur als Gruppensumme bewerten, weil Unterhaltung 2027 von den Schulen zu 24321 wechselt",
+    "trend_teile": {
+     "bau": 0.0,
+     "unterhalt": 0.0,
+     "energie": 0.095,
+     "abschreibung": 0.3218,
+     "uebrige_mit_schul_it": 0.8342
+    },
+    "ist_ohne_personal": {
+     "2020": 0.0,
+     "2025": 0.7124
+    },
+    "einmaleffekte": [],
+    "posten": [
+     {
+      "art": "entwicklung",
+      "real_mio": 0.0014,
+      "best_mio": 0.0014,
+      "beleg": "HH2027_T1 S. 375–492, Heizung und Strom",
+      "text": "Heizung und Strom: Plan 2027 liegt über dem Trend"
+     },
+     {
+      "art": "fortschreibung",
+      "real_mio": 0.0181,
+      "best_mio": 0.0181,
+      "beleg": "",
+      "text": "Heizung und Strom: Preise mit 3,5 % im Jahr ab Plan 2027, kein eigener Beleg"
+     },
+     {
+      "art": "fortschreibung",
+      "real_mio": 0.0241,
+      "best_mio": 0.0241,
+      "beleg": "",
+      "text": "Abschreibung minus Sonderposten: Zuwachs wie Finanzplanung 2027–2030, kein eigener Beleg"
+     },
+     {
+      "art": "fortschreibung",
+      "real_mio": 0.0803,
+      "best_mio": 0.0803,
+      "beleg": "",
+      "text": "Übrige Kosten mit Schul-IT: Preise mit 3,5 % im Jahr ab Plan 2027, kein eigener Beleg"
+     },
+     {
+      "art": "massnahme",
+      "real_mio": 0.0,
+      "best_mio": -0.0114,
+      "beleg": "Landesrechnungshof Schleswig-Holstein, Kommunalbericht Gebäude- und Energiemanagement, 30.09.2022, S. 13",
+      "text": "Energiemanagement, 10 % weniger Energiekosten bis 2030; Einzelannahme, brutto"
+     }
+    ]
+   }
+  },
+  "23111": {
+   "personal_2027": 0.4255,
+   "personal_beleg": "HH2027_T1, Teilergebnisplan des Produkts, Zeilen 10 und 11",
+   "ohne_personal": {
+    "real": {
+     "2027": 2.2274,
+     "2028": 1.1698,
+     "2029": 1.201,
+     "2030": 1.2267,
+     "2031": 1.273,
+     "2032": 1.3204
+    },
+    "best": {
+     "2027": 2.2274,
+     "2028": 1.1632,
+     "2029": 1.1852,
+     "2030": 1.2033,
+     "2031": 1.2487,
+     "2032": 1.2953
+    }
+   },
+   "abweichung_trend": {
+    "trend_2032": 1.189,
+    "trend_rechnung": "Linear aus Ist 2020 und 2025 der Schulgruppe ab Ist 2025, Sprünge abgezogen, je Kostengruppe nach dem Anteil am Pfad verteilt; Summe aus trend_teile. Nur als Gruppensumme bewerten, weil Unterhaltung 2027 von den Schulen zu 24321 wechselt",
+    "trend_teile": {
+     "bau": 0.0,
+     "unterhalt": 0.0,
+     "energie": 0.2082,
+     "abschreibung": 0.2667,
+     "uebrige_mit_schul_it": 0.7141
+    },
+    "ist_ohne_personal": {
+     "2020": 0.8978,
+     "2025": 1.6671
+    },
+    "einmaleffekte": [],
+    "posten": [
+     {
+      "art": "entwicklung",
+      "real_mio": 0.0031,
+      "best_mio": 0.0031,
+      "beleg": "HH2027_T1 S. 375–492, Heizung und Strom",
+      "text": "Heizung und Strom: Plan 2027 liegt über dem Trend"
+     },
+     {
+      "art": "fortschreibung",
+      "real_mio": 0.0397,
+      "best_mio": 0.0397,
+      "beleg": "",
+      "text": "Heizung und Strom: Preise mit 3,5 % im Jahr ab Plan 2027, kein eigener Beleg"
+     },
+     {
+      "art": "fortschreibung",
+      "real_mio": 0.02,
+      "best_mio": 0.02,
+      "beleg": "",
+      "text": "Abschreibung minus Sonderposten: Zuwachs wie Finanzplanung 2027–2030, kein eigener Beleg"
+     },
+     {
+      "art": "fortschreibung",
+      "real_mio": 0.0687,
+      "best_mio": 0.0687,
+      "beleg": "",
+      "text": "Übrige Kosten mit Schul-IT: Preise mit 3,5 % im Jahr ab Plan 2027, kein eigener Beleg"
+     },
+     {
+      "art": "massnahme",
+      "real_mio": 0.0,
+      "best_mio": -0.0251,
+      "beleg": "Landesrechnungshof Schleswig-Holstein, Kommunalbericht Gebäude- und Energiemanagement, 30.09.2022, S. 13",
+      "text": "Energiemanagement, 10 % weniger Energiekosten bis 2030; Einzelannahme, brutto"
+     }
+    ]
+   }
+  },
+  "24321": {
+   "personal_2027": 0.9345,
+   "personal_beleg": "HH2027_T1, Teilergebnisplan des Produkts, Zeilen 10 und 11",
+   "ohne_personal": {
+    "real": {
+     "2027": 6.6463,
+     "2028": 12.0756,
+     "2029": 12.6057,
+     "2030": 13.1445,
+     "2031": 13.6177,
+     "2032": 14.1059
+    },
+    "best": {
+     "2027": 6.6463,
+     "2028": 12.0756,
+     "2029": 12.6057,
+     "2030": 13.1445,
+     "2031": 13.6177,
+     "2032": 14.1059
+    }
+   },
+   "abweichung_trend": {
+    "trend_2032": 13.0585,
+    "trend_rechnung": "Linear aus Ist 2020 und 2025 der Schulgruppe ab Ist 2025, Sprünge abgezogen, je Kostengruppe nach dem Anteil am Pfad verteilt; Summe aus trend_teile. Nur als Gruppensumme bewerten, weil Unterhaltung 2027 von den Schulen zu 24321 wechselt",
+    "trend_teile": {
+     "bau": 5.7806,
+     "unterhalt": 3.5049,
+     "energie": 0.0,
+     "abschreibung": 0.96,
+     "uebrige_mit_schul_it": 2.3517,
+     "gast": 0.4613
+    },
+    "ist_ohne_personal": {
+     "2020": 1.5966,
+     "2025": 1.776
+    },
+    "einmaleffekte": [
+     {
+      "jahr": 2025,
+      "mio": 3.0673,
+      "typ": "stufe",
+      "beleg": "Ist 521102: HH2025_T1 S. 375–507, HH2026_T1 S. 383–510, HH2027_T1 S. 375–492; Einzelmaßnahmen 2027: HH2027_T1 S. 98–102",
+      "text": "Einzelmaßnahmen am Bau, netto nach Auflösung von Rückstellungen: Sprung 2024 von 0,10 auf 3,17 Mio. EUR; Stufe mit weiterem Anstieg (2025 4,73 = 5,38 − 0,65; Plan 2027 6,89)"
+     },
+     {
+      "jahr": 2025,
+      "mio": 1.1105,
+      "typ": "stufe",
+      "beleg": "Bildungsausschuss 23.02.2026, Unterlage Sanierungsmaßnahmen an Schulen, PDF S. 18; Niederschrift, PDF S. 2; HH2027_T1 S. 375–492",
+      "text": "Laufende Unterhaltung und Wartung: Sprung 2024 von 1,56 auf 2,67 Mio. EUR; Stufe mit weiterem Anstieg (2025 +8,6 %, Plan 2027 3,51)"
+     },
+     {
+      "jahr": 2025,
+      "mio": 0.7472,
+      "typ": "stufe",
+      "beleg": "HH2023_HP S. 43; HH2025_T1 S. 44",
+      "text": "Heizung und Strom: Stufen 2022 (1,57 auf 1,91) und 2024 (1,79 auf 2,20 Mio. EUR), 2025 nur 2 % mehr"
+     },
+     {
+      "jahr": 2025,
+      "mio": 0.5528,
+      "typ": "stufe",
+      "beleg": "Kreistag 2021, Folgekosten DigitalPakt; HH2027_T1 S. 463",
+      "text": "Schul-IT im Medienzentrum: neue Aufgabe, Sachkosten 2020 noch null"
+     }
+    ],
+    "posten": [
+     {
+      "art": "fortschreibung",
+      "real_mio": 0.5409,
+      "best_mio": 0.5409,
+      "beleg": "",
+      "text": "Einzelmaßnahmen am Bau: Preise mit 3,5 % im Jahr ab Plan 2027, kein eigener Beleg"
+     },
+     {
+      "art": "entwicklung",
+      "real_mio": 0.0099,
+      "best_mio": 0.0099,
+      "beleg": "HH2027_T1 S. 375–492, Konten 521100 und 522102",
+      "text": "Laufende Unterhaltung und Wartung: Plan 2027 liegt über dem Trend"
+     },
+     {
+      "art": "fortschreibung",
+      "real_mio": 0.6597,
+      "best_mio": 0.6597,
+      "beleg": "",
+      "text": "Laufende Unterhaltung und Wartung: Preise mit 3,5 % im Jahr ab Plan 2027, kein eigener Beleg"
+     },
+     {
+      "art": "fortschreibung",
+      "real_mio": 0.0719,
+      "best_mio": 0.0719,
+      "beleg": "",
+      "text": "Abschreibung minus Sonderposten: Zuwachs wie Finanzplanung 2027–2030, kein eigener Beleg"
+     },
+     {
+      "art": "fortschreibung",
+      "real_mio": 0.2263,
+      "best_mio": 0.2263,
+      "beleg": "",
+      "text": "Übrige Kosten mit Schul-IT: Preise mit 3,5 % im Jahr ab Plan 2027, kein eigener Beleg"
+     },
+     {
+      "art": "entwicklung",
+      "real_mio": -0.4613,
+      "best_mio": -0.4613,
+      "beleg": "SchulG LSA §§ 70, 86a (Änderung in Kraft seit 15.07.2025)",
+      "text": "Gastschulbeiträge zwischen Kreisen entfallen"
+     }
+    ]
+   }
+  },
+  "24322": {
+   "personal_2027": 0.1225,
+   "personal_beleg": "HH2027_T1, Teilergebnisplan des Produkts, Zeilen 10 und 11",
+   "ohne_personal": {
+    "real": {
+     "2027": 0.0487,
+     "2028": 0.0421,
+     "2029": 0.0256,
+     "2030": 0.0124,
+     "2031": 0.0128,
+     "2032": 0.0133
+    },
+    "best": {
+     "2027": 0.0487,
+     "2028": 0.0421,
+     "2029": 0.0256,
+     "2030": 0.0124,
+     "2031": 0.0128,
+     "2032": 0.0133
+    }
+   },
+   "abweichung_trend": {
+    "trend_2032": 0.0123,
+    "trend_rechnung": "Linear aus Ist 2020 und 2025 der Schulgruppe ab Ist 2025, Sprünge abgezogen, je Kostengruppe nach dem Anteil am Pfad verteilt; Summe aus trend_teile. Nur als Gruppensumme bewerten, weil Unterhaltung 2027 von den Schulen zu 24321 wechselt",
+    "trend_teile": {
+     "bau": 0.0,
+     "unterhalt": 0.0,
+     "energie": 0.0,
+     "abschreibung": 0.0107,
+     "uebrige_mit_schul_it": 0.0016
+    },
+    "ist_ohne_personal": {
+     "2020": -0.0025,
+     "2025": 0.5504
+    },
+    "einmaleffekte": [],
+    "posten": [
+     {
+      "art": "fortschreibung",
+      "real_mio": 0.0008,
+      "best_mio": 0.0008,
+      "beleg": "",
+      "text": "Abschreibung minus Sonderposten: Zuwachs wie Finanzplanung 2027–2030, kein eigener Beleg"
+     },
+     {
+      "art": "fortschreibung",
+      "real_mio": 0.0002,
+      "best_mio": 0.0002,
+      "beleg": "",
+      "text": "Übrige Kosten mit Schul-IT: Preise mit 3,5 % im Jahr ab Plan 2027, kein eigener Beleg"
+     }
+    ]
+   }
+  },
+  "42411": {
+   "personal_2027": 0.1244,
+   "personal_beleg": "HH2027_T1, Teilergebnisplan des Produkts, Zeilen 10 und 11",
+   "ohne_personal": {
+    "real": {
+     "2027": 0.2508,
+     "2028": 0.2568,
+     "2029": 0.2629,
+     "2030": 0.2694,
+     "2031": 0.2821,
+     "2032": 0.295
+    },
+    "best": {
+     "2027": 0.2508,
+     "2028": 0.2539,
+     "2029": 0.2559,
+     "2030": 0.259,
+     "2031": 0.2714,
+     "2032": 0.284
+    }
+   },
+   "abweichung_trend": {
+    "trend_2032": 0.2628,
+    "trend_rechnung": "Linear aus Ist 2020 und 2025 der Schulgruppe ab Ist 2025, Sprünge abgezogen, je Kostengruppe nach dem Anteil am Pfad verteilt; Summe aus trend_teile. Nur als Gruppensumme bewerten, weil Unterhaltung 2027 von den Schulen zu 24321 wechselt",
+    "trend_teile": {
+     "bau": 0.0,
+     "unterhalt": 0.0,
+     "energie": 0.0918,
+     "abschreibung": 0.1478,
+     "uebrige_mit_schul_it": 0.0232
+    },
+    "ist_ohne_personal": {
+     "2020": 0.0948,
+     "2025": 0.5464
+    },
+    "einmaleffekte": [],
+    "posten": [
+     {
+      "art": "entwicklung",
+      "real_mio": 0.0014,
+      "best_mio": 0.0014,
+      "beleg": "HH2027_T1 S. 375–492, Heizung und Strom",
+      "text": "Heizung und Strom: Plan 2027 liegt über dem Trend"
+     },
+     {
+      "art": "fortschreibung",
+      "real_mio": 0.0175,
+      "best_mio": 0.0175,
+      "beleg": "",
+      "text": "Heizung und Strom: Preise mit 3,5 % im Jahr ab Plan 2027, kein eigener Beleg"
+     },
+     {
+      "art": "fortschreibung",
+      "real_mio": 0.0111,
+      "best_mio": 0.0111,
+      "beleg": "",
+      "text": "Abschreibung minus Sonderposten: Zuwachs wie Finanzplanung 2027–2030, kein eigener Beleg"
+     },
+     {
+      "art": "fortschreibung",
+      "real_mio": 0.0022,
+      "best_mio": 0.0022,
+      "beleg": "",
+      "text": "Übrige Kosten mit Schul-IT: Preise mit 3,5 % im Jahr ab Plan 2027, kein eigener Beleg"
+     },
+     {
+      "art": "massnahme",
+      "real_mio": 0.0,
+      "best_mio": -0.0111,
+      "beleg": "Landesrechnungshof Schleswig-Holstein, Kommunalbericht Gebäude- und Energiemanagement, 30.09.2022, S. 13",
+      "text": "Energiemanagement, 10 % weniger Energiekosten bis 2030; Einzelannahme, brutto"
+     }
+    ]
+   }
+  },
+  "42412": {
+   "personal_2027": 0.1167,
+   "personal_beleg": "HH2027_T1, Teilergebnisplan des Produkts, Zeilen 10 und 11",
+   "ohne_personal": {
+    "real": {
+     "2027": 0.1456,
+     "2028": 0.1488,
+     "2029": 0.1527,
+     "2030": 0.1559,
+     "2031": 0.1615,
+     "2032": 0.1672
+    },
+    "best": {
+     "2027": 0.1456,
+     "2028": 0.1468,
+     "2029": 0.1478,
+     "2030": 0.1487,
+     "2031": 0.154,
+     "2032": 0.1595
+    }
+   },
+   "abweichung_trend": {
+    "trend_2032": 0.1468,
+    "trend_rechnung": "Linear aus Ist 2020 und 2025 der Schulgruppe ab Ist 2025, Sprünge abgezogen, je Kostengruppe nach dem Anteil am Pfad verteilt; Summe aus trend_teile. Nur als Gruppensumme bewerten, weil Unterhaltung 2027 von den Schulen zu 24321 wechselt",
+    "trend_teile": {
+     "bau": 0.0,
+     "unterhalt": 0.0,
+     "energie": 0.0641,
+     "abschreibung": 0.0355,
+     "uebrige_mit_schul_it": 0.0472
+    },
+    "ist_ohne_personal": {
+     "2020": 0.1143,
+     "2025": 0.6009
+    },
+    "einmaleffekte": [],
+    "posten": [
+     {
+      "art": "entwicklung",
+      "real_mio": 0.001,
+      "best_mio": 0.001,
+      "beleg": "HH2027_T1 S. 375–492, Heizung und Strom",
+      "text": "Heizung und Strom: Plan 2027 liegt über dem Trend"
+     },
+     {
+      "art": "fortschreibung",
+      "real_mio": 0.0122,
+      "best_mio": 0.0122,
+      "beleg": "",
+      "text": "Heizung und Strom: Preise mit 3,5 % im Jahr ab Plan 2027, kein eigener Beleg"
+     },
+     {
+      "art": "fortschreibung",
+      "real_mio": 0.0027,
+      "best_mio": 0.0027,
+      "beleg": "",
+      "text": "Abschreibung minus Sonderposten: Zuwachs wie Finanzplanung 2027–2030, kein eigener Beleg"
+     },
+     {
+      "art": "fortschreibung",
+      "real_mio": 0.0045,
+      "best_mio": 0.0045,
+      "beleg": "",
+      "text": "Übrige Kosten mit Schul-IT: Preise mit 3,5 % im Jahr ab Plan 2027, kein eigener Beleg"
+     },
+     {
+      "art": "massnahme",
+      "real_mio": 0.0,
+      "best_mio": -0.0077,
+      "beleg": "Landesrechnungshof Schleswig-Holstein, Kommunalbericht Gebäude- und Energiemanagement, 30.09.2022, S. 13",
+      "text": "Energiemanagement, 10 % weniger Energiekosten bis 2030; Einzelannahme, brutto"
+     }
+    ]
+   }
+  },
+  "42413": {
+   "personal_2027": 0.0597,
+   "personal_beleg": "HH2027_T1, Teilergebnisplan des Produkts, Zeilen 10 und 11",
+   "ohne_personal": {
+    "real": {
+     "2027": 0.0977,
+     "2028": 0.1004,
+     "2029": 0.1032,
+     "2030": 0.1062,
+     "2031": 0.1105,
+     "2032": 0.1148
+    },
+    "best": {
+     "2027": 0.0977,
+     "2028": 0.0989,
+     "2029": 0.0995,
+     "2030": 0.1009,
+     "2031": 0.1049,
+     "2032": 0.1091
+    }
+   },
+   "abweichung_trend": {
+    "trend_2032": 0.1005,
+    "trend_rechnung": "Linear aus Ist 2020 und 2025 der Schulgruppe ab Ist 2025, Sprünge abgezogen, je Kostengruppe nach dem Anteil am Pfad verteilt; Summe aus trend_teile. Nur als Gruppensumme bewerten, weil Unterhaltung 2027 von den Schulen zu 24321 wechselt",
+    "trend_teile": {
+     "bau": 0.0,
+     "unterhalt": 0.0,
+     "energie": 0.0475,
+     "abschreibung": 0.0205,
+     "uebrige_mit_schul_it": 0.0325
+    },
+    "ist_ohne_personal": {
+     "2020": 0.0774,
+     "2025": 0.111
+    },
+    "einmaleffekte": [],
+    "posten": [
+     {
+      "art": "entwicklung",
+      "real_mio": 0.0007,
+      "best_mio": 0.0007,
+      "beleg": "HH2027_T1 S. 375–492, Heizung und Strom",
+      "text": "Heizung und Strom: Plan 2027 liegt über dem Trend"
+     },
+     {
+      "art": "fortschreibung",
+      "real_mio": 0.009,
+      "best_mio": 0.009,
+      "beleg": "",
+      "text": "Heizung und Strom: Preise mit 3,5 % im Jahr ab Plan 2027, kein eigener Beleg"
+     },
+     {
+      "art": "fortschreibung",
+      "real_mio": 0.0015,
+      "best_mio": 0.0015,
+      "beleg": "",
+      "text": "Abschreibung minus Sonderposten: Zuwachs wie Finanzplanung 2027–2030, kein eigener Beleg"
+     },
+     {
+      "art": "fortschreibung",
+      "real_mio": 0.0031,
+      "best_mio": 0.0031,
+      "beleg": "",
+      "text": "Übrige Kosten mit Schul-IT: Preise mit 3,5 % im Jahr ab Plan 2027, kein eigener Beleg"
+     },
+     {
+      "art": "massnahme",
+      "real_mio": 0.0,
+      "best_mio": -0.0057,
+      "beleg": "Landesrechnungshof Schleswig-Holstein, Kommunalbericht Gebäude- und Energiemanagement, 30.09.2022, S. 13",
+      "text": "Energiemanagement, 10 % weniger Energiekosten bis 2030; Einzelannahme, brutto"
+     }
+    ]
+   }
+  },
+  "42414": {
+   "personal_2027": 0.1083,
+   "personal_beleg": "HH2027_T1, Teilergebnisplan des Produkts, Zeilen 10 und 11",
+   "ohne_personal": {
+    "real": {
+     "2027": 0.5143,
+     "2028": 0.1745,
+     "2029": 0.1947,
+     "2030": 0.1985,
+     "2031": 0.2069,
+     "2032": 0.2154
+    },
+    "best": {
+     "2027": 0.5143,
+     "2028": 0.1724,
+     "2029": 0.1898,
+     "2030": 0.1913,
+     "2031": 0.1994,
+     "2032": 0.2076
+    }
+   },
+   "abweichung_trend": {
+    "trend_2032": 0.1919,
+    "trend_rechnung": "Linear aus Ist 2020 und 2025 der Schulgruppe ab Ist 2025, Sprünge abgezogen, je Kostengruppe nach dem Anteil am Pfad verteilt; Summe aus trend_teile. Nur als Gruppensumme bewerten, weil Unterhaltung 2027 von den Schulen zu 24321 wechselt",
+    "trend_teile": {
+     "bau": 0.0,
+     "unterhalt": 0.0,
+     "energie": 0.0645,
+     "abschreibung": 0.0948,
+     "uebrige_mit_schul_it": 0.0326
+    },
+    "ist_ohne_personal": {
+     "2020": 0.1241,
+     "2025": 0.1445
+    },
+    "einmaleffekte": [],
+    "posten": [
+     {
+      "art": "entwicklung",
+      "real_mio": 0.001,
+      "best_mio": 0.001,
+      "beleg": "HH2027_T1 S. 375–492, Heizung und Strom",
+      "text": "Heizung und Strom: Plan 2027 liegt über dem Trend"
+     },
+     {
+      "art": "fortschreibung",
+      "real_mio": 0.0123,
+      "best_mio": 0.0123,
+      "beleg": "",
+      "text": "Heizung und Strom: Preise mit 3,5 % im Jahr ab Plan 2027, kein eigener Beleg"
+     },
+     {
+      "art": "fortschreibung",
+      "real_mio": 0.0071,
+      "best_mio": 0.0071,
+      "beleg": "",
+      "text": "Abschreibung minus Sonderposten: Zuwachs wie Finanzplanung 2027–2030, kein eigener Beleg"
+     },
+     {
+      "art": "fortschreibung",
+      "real_mio": 0.0031,
+      "best_mio": 0.0031,
+      "beleg": "",
+      "text": "Übrige Kosten mit Schul-IT: Preise mit 3,5 % im Jahr ab Plan 2027, kein eigener Beleg"
+     },
+     {
+      "art": "massnahme",
+      "real_mio": 0.0,
+      "best_mio": -0.0078,
+      "beleg": "Landesrechnungshof Schleswig-Holstein, Kommunalbericht Gebäude- und Energiemanagement, 30.09.2022, S. 13",
+      "text": "Energiemanagement, 10 % weniger Energiekosten bis 2030; Einzelannahme, brutto"
+     }
+    ]
+   }
+  },
+  "42415": {
+   "personal_2027": 0.084,
+   "personal_beleg": "HH2027_T1, Teilergebnisplan des Produkts, Zeilen 10 und 11",
+   "ohne_personal": {
+    "real": {
+     "2027": 0.2247,
+     "2028": 0.2109,
+     "2029": 0.2171,
+     "2030": 0.2215,
+     "2031": 0.2296,
+     "2032": 0.2378
+    },
+    "best": {
+     "2027": 0.2247,
+     "2028": 0.209,
+     "2029": 0.2126,
+     "2030": 0.215,
+     "2031": 0.2228,
+     "2032": 0.2307
+    }
+   },
+   "abweichung_trend": {
+    "trend_2032": 0.2127,
+    "trend_rechnung": "Linear aus Ist 2020 und 2025 der Schulgruppe ab Ist 2025, Sprünge abgezogen, je Kostengruppe nach dem Anteil am Pfad verteilt; Summe aus trend_teile. Nur als Gruppensumme bewerten, weil Unterhaltung 2027 von den Schulen zu 24321 wechselt",
+    "trend_teile": {
+     "bau": 0.0,
+     "unterhalt": 0.0,
+     "energie": 0.0582,
+     "abschreibung": 0.0835,
+     "uebrige_mit_schul_it": 0.071
+    },
+    "ist_ohne_personal": {
+     "2020": 0.1399,
+     "2025": 0.2051
+    },
+    "einmaleffekte": [],
+    "posten": [
+     {
+      "art": "entwicklung",
+      "real_mio": 0.0009,
+      "best_mio": 0.0009,
+      "beleg": "HH2027_T1 S. 375–492, Heizung und Strom",
+      "text": "Heizung und Strom: Plan 2027 liegt über dem Trend"
+     },
+     {
+      "art": "fortschreibung",
+      "real_mio": 0.0111,
+      "best_mio": 0.0111,
+      "beleg": "",
+      "text": "Heizung und Strom: Preise mit 3,5 % im Jahr ab Plan 2027, kein eigener Beleg"
+     },
+     {
+      "art": "fortschreibung",
+      "real_mio": 0.0063,
+      "best_mio": 0.0063,
+      "beleg": "",
+      "text": "Abschreibung minus Sonderposten: Zuwachs wie Finanzplanung 2027–2030, kein eigener Beleg"
+     },
+     {
+      "art": "fortschreibung",
+      "real_mio": 0.0068,
+      "best_mio": 0.0068,
+      "beleg": "",
+      "text": "Übrige Kosten mit Schul-IT: Preise mit 3,5 % im Jahr ab Plan 2027, kein eigener Beleg"
+     },
+     {
+      "art": "massnahme",
+      "real_mio": 0.0,
+      "best_mio": -0.007,
+      "beleg": "Landesrechnungshof Schleswig-Holstein, Kommunalbericht Gebäude- und Energiemanagement, 30.09.2022, S. 13",
+      "text": "Energiemanagement, 10 % weniger Energiekosten bis 2030; Einzelannahme, brutto"
+     }
+    ]
+   }
+  },
+  "42416": {
+   "personal_2027": 0.0561,
+   "personal_beleg": "HH2027_T1, Teilergebnisplan des Produkts, Zeilen 10 und 11",
+   "ohne_personal": {
+    "real": {
+     "2027": 0.1143,
+     "2028": 0.1173,
+     "2029": 0.1202,
+     "2030": 0.1234,
+     "2031": 0.1288,
+     "2032": 0.1344
+    },
+    "best": {
+     "2027": 0.1143,
+     "2028": 0.1162,
+     "2029": 0.1175,
+     "2030": 0.1195,
+     "2031": 0.1248,
+     "2032": 0.1302
+    }
+   },
+   "abweichung_trend": {
+    "trend_2032": 0.1202,
+    "trend_rechnung": "Linear aus Ist 2020 und 2025 der Schulgruppe ab Ist 2025, Sprünge abgezogen, je Kostengruppe nach dem Anteil am Pfad verteilt; Summe aus trend_teile. Nur als Gruppensumme bewerten, weil Unterhaltung 2027 von den Schulen zu 24321 wechselt",
+    "trend_teile": {
+     "bau": 0.0,
+     "unterhalt": 0.0,
+     "energie": 0.0346,
+     "abschreibung": 0.0519,
+     "uebrige_mit_schul_it": 0.0337
+    },
+    "ist_ohne_personal": {
+     "2020": 0.106,
+     "2025": 0.1315
+    },
+    "einmaleffekte": [],
+    "posten": [
+     {
+      "art": "entwicklung",
+      "real_mio": 0.0005,
+      "best_mio": 0.0005,
+      "beleg": "HH2027_T1 S. 375–492, Heizung und Strom",
+      "text": "Heizung und Strom: Plan 2027 liegt über dem Trend"
+     },
+     {
+      "art": "fortschreibung",
+      "real_mio": 0.0066,
+      "best_mio": 0.0066,
+      "beleg": "",
+      "text": "Heizung und Strom: Preise mit 3,5 % im Jahr ab Plan 2027, kein eigener Beleg"
+     },
+     {
+      "art": "fortschreibung",
+      "real_mio": 0.0039,
+      "best_mio": 0.0039,
+      "beleg": "",
+      "text": "Abschreibung minus Sonderposten: Zuwachs wie Finanzplanung 2027–2030, kein eigener Beleg"
+     },
+     {
+      "art": "fortschreibung",
+      "real_mio": 0.0032,
+      "best_mio": 0.0032,
+      "beleg": "",
+      "text": "Übrige Kosten mit Schul-IT: Preise mit 3,5 % im Jahr ab Plan 2027, kein eigener Beleg"
+     },
+     {
+      "art": "massnahme",
+      "real_mio": 0.0,
+      "best_mio": -0.0042,
+      "beleg": "Landesrechnungshof Schleswig-Holstein, Kommunalbericht Gebäude- und Energiemanagement, 30.09.2022, S. 13",
+      "text": "Energiemanagement, 10 % weniger Energiekosten bis 2030; Einzelannahme, brutto"
+     }
+    ]
+   }
+  },
+  "24211": {
+   "personal_2027": 0.1384,
+   "personal_beleg": "HH2027_T1, Teilergebnisplan des Produkts, Zeilen 10 und 11",
+   "ohne_personal": {
+    "real": {
+     "2027": 0.0,
+     "2028": 0.0,
+     "2029": 0.0,
+     "2030": 0.0,
+     "2031": 0.0,
+     "2032": 0.0
+    },
+    "best": {
+     "2027": 0.0,
+     "2028": 0.0,
+     "2029": 0.0,
+     "2030": 0.0,
+     "2031": 0.0,
+     "2032": 0.0
+    }
+   },
+   "abweichung_trend": {
+    "trend_2032": 0.0,
+    "trend_rechnung": "nur Personal, Zuschuss ohne Personal null",
+    "einmaleffekte": [],
+    "posten": []
+   }
+  },
+  "27111": {
+   "personal_2027": 0.9602,
+   "personal_beleg": "HH2027_T1, Teilergebnisplan des Produkts, Zeilen 10 und 11",
+   "ohne_personal": {
+    "real": {
+     "2027": -0.4209,
+     "2028": -0.3845,
+     "2029": -0.3588,
+     "2030": -0.3575,
+     "2031": -0.3464,
+     "2032": -0.3349
+    },
+    "best": {
+     "2027": -0.4209,
+     "2028": -0.3845,
+     "2029": -0.3588,
+     "2030": -0.3575,
+     "2031": -0.3464,
+     "2032": -0.3349
+    }
+   },
+   "abweichung_trend": {
+    "trend_2032": -0.5682,
+    "trend_rechnung": "Zuschuss ohne Personal linear aus Ist 2020 und 2025, ab Ist 2025",
+    "einmaleffekte": [],
+    "posten": [
+     {
+      "art": "entwicklung",
+      "real_mio": 0.1473,
+      "best_mio": 0.1473,
+      "beleg": "HH2027_T1 S. 467–468",
+      "text": "Höhere Kosten laut Plan 2027"
+     },
+     {
+      "art": "fortschreibung",
+      "real_mio": 0.086,
+      "best_mio": 0.086,
+      "beleg": "",
+      "text": "Preise mit 3,5 % im Jahr ab Plan 2027"
+     }
+    ]
+   },
+   "wirkung_bezug": "Entgelte KVHS im Sparbündel T19, hier nicht enthalten"
+  },
+  "36711": {
+   "personal_2027": 0.3418,
+   "personal_beleg": "HH2027_T1, Teilergebnisplan des Produkts, Zeilen 10 und 11",
+   "ohne_personal": {
+    "real": {
+     "2027": 0.193,
+     "2028": 0.2429,
+     "2029": 0.1516,
+     "2030": 0.1614,
+     "2031": 0.1721,
+     "2032": 0.1831
+    },
+    "best": {
+     "2027": 0.193,
+     "2028": 0.2429,
+     "2029": 0.1516,
+     "2030": 0.1614,
+     "2031": 0.1721,
+     "2032": 0.1831
+    }
+   },
+   "abweichung_trend": {
+    "trend_2032": 0.1831,
+    "trend_rechnung": "Zuschuss ohne Personal linear aus Ist 2020 und 2025, ab Ist 2025",
+    "einmaleffekte": [
+     {
+      "jahr": 2025,
+      "mio": 0.0585,
+      "typ": "stufe",
+      "beleg": "HH2027_T1 S. 470, Konto 529100",
+      "text": "Neue Dienstleistung seit 2023"
+     }
+    ],
+    "posten": []
+   }
+  },
+  "36712": {
+   "personal_2027": 0.3664,
+   "personal_beleg": "HH2027_T1, Teilergebnisplan des Produkts, Zeilen 10 und 11",
+   "ohne_personal": {
+    "real": {
+     "2027": 0.0921,
+     "2028": 0.0967,
+     "2029": 0.1018,
+     "2030": 0.1057,
+     "2031": 0.1111,
+     "2032": 0.1168
+    },
+    "best": {
+     "2027": 0.0921,
+     "2028": 0.0967,
+     "2029": 0.1018,
+     "2030": 0.1057,
+     "2031": 0.1111,
+     "2032": 0.1168
+    }
+   },
+   "abweichung_trend": {
+    "trend_2032": 0.0707,
+    "trend_rechnung": "Zuschuss ohne Personal linear aus Ist 2020 und 2025, ab Ist 2025",
+    "einmaleffekte": [],
+    "posten": [
+     {
+      "art": "entwicklung",
+      "real_mio": 0.0214,
+      "best_mio": 0.0214,
+      "beleg": "HH2027_T1 S. 474",
+      "text": "Höhere Kosten laut Plan 2027"
+     },
+     {
+      "art": "fortschreibung",
+      "real_mio": 0.0247,
+      "best_mio": 0.0247,
+      "beleg": "",
+      "text": "Preise mit 3,5 % im Jahr ab Plan 2027"
+     }
+    ]
+   }
+  }
+ },
+ "pfad_summe_mit_weiteren": {
+  "real": {
+   "2027": 25.558,
+   "2028": 24.447,
+   "2029": 25.295,
+   "2030": 26.294,
+   "2031": 27.304,
+   "2032": 28.34
+  },
+  "best": {
+   "2027": 25.558,
+   "2028": 24.369,
+   "2029": 25.106,
+   "2030": 26.015,
+   "2031": 27.015,
+   "2032": 28.041
+  }
+ },
+ "pfad_summe": {
+  "personal_2027": 5.2922,
+  "real": {
+   "2027": 25.6938,
+   "2028": 24.4917,
+   "2029": 25.4007,
+   "2030": 26.3847,
+   "2031": 27.3669,
+   "2032": 28.3755
+  },
+  "best": {
+   "2027": 25.6938,
+   "2028": 24.4135,
+   "2029": 25.2119,
+   "2030": 26.1056,
+   "2031": 27.078,
+   "2032": 28.0764
+  },
+  "finanzplanung": {
+   "2027": 25.6938,
+   "2028": 20.328,
+   "2029": 18.7707,
+   "2030": 19.0436
+  },
+  "teile_real": {
+   "wartung": {
+    "2028": 0.6753,
+    "2029": 0.699,
+    "2030": 0.7234,
+    "2031": 0.7488,
+    "2032": 0.775
+   },
+   "miete": {
+    "2028": 1.0471,
+    "2029": 1.0838,
+    "2030": 1.1217,
+    "2031": 1.1609,
+    "2032": 1.2016
+   },
+   "heizung": {
+    "2028": 1.9061,
+    "2029": 1.9728,
+    "2030": 2.0418,
+    "2031": 2.1133,
+    "2032": 2.1872
+   },
+   "strom": {
+    "2028": 0.6999,
+    "2029": 0.7244,
+    "2030": 0.7497,
+    "2031": 0.776,
+    "2032": 0.8031
+   },
+   "reinigung": {
+    "2028": 3.3517,
+    "2029": 3.4691,
+    "2030": 3.5905,
+    "2031": 3.7161,
+    "2032": 3.8462
+   },
+   "wasser_abfall_wache": {
+    "2028": 0.4604,
+    "2029": 0.4765,
+    "2030": 0.4932,
+    "2031": 0.5104,
+    "2032": 0.5283
+   },
+   "it": {
+    "2028": 0.5462,
+    "2029": 0.5653,
+    "2030": 0.5851,
+    "2031": 0.6055,
+    "2032": 0.6267
+   },
+   "unfallkasse": {
+    "2028": 1.3455,
+    "2029": 1.3926,
+    "2030": 1.4413,
+    "2031": 1.4918,
+    "2032": 1.544
+   },
+   "sach_uebrig": {
+    "2028": 1.2264,
+    "2029": 1.2693,
+    "2030": 1.3137,
+    "2031": 1.3597,
+    "2032": 1.4073
+   },
+   "bau_einzeln": {
+    "2028": 5.5088,
+    "2029": 5.7016,
+    "2030": 5.9012,
+    "2031": 6.1077,
+    "2032": 6.3215
+   },
+   "bau_laufend": {
+    "2028": 2.9625,
+    "2029": 3.0662,
+    "2030": 3.1735,
+    "2031": 3.2846,
+    "2032": 3.3995
+   },
+   "abschreibung": {
+    "2028": 7.6541,
+    "2029": 8.0777,
+    "2030": 8.3076,
+    "2031": 8.6251,
+    "2032": 8.9426
+   },
+   "sonderposten": {
+    "2028": -2.7293,
+    "2029": -2.9461,
+    "2030": -2.9188,
+    "2031": -3.0063,
+    "2032": -3.0939
+   },
+   "erstattung_gemeinden": {
+    "2028": 0.3337,
+    "2029": 0.3454,
+    "2030": 0.3575,
+    "2031": 0.37,
+    "2032": 0.3829
+   },
+   "ertrag_uebrig": {
+    "2028": -0.4247,
+    "2029": -0.4247,
+    "2030": -0.4247,
+    "2031": -0.4247,
+    "2032": -0.4247
+   },
+   "verrechnung": {
+    "2028": -0.0719,
+    "2029": -0.0719,
+    "2030": -0.0719,
+    "2031": -0.0719,
+    "2032": -0.0719
+   },
+   "rueckstellung": {
+    "2028": 0.0,
+    "2029": 0.0,
+    "2030": 0.0,
+    "2031": 0.0,
+    "2032": 0.0
+   },
+   "zuschlag": {
+    "2028": 0.0,
+    "2029": 0.0,
+    "2030": 0.0,
+    "2031": 0.0,
+    "2032": 0.0
+   }
+  },
+  "teile_best": {
+   "wartung": {
+    "2028": 0.6753,
+    "2029": 0.699,
+    "2030": 0.7234,
+    "2031": 0.7488,
+    "2032": 0.775
+   },
+   "miete": {
+    "2028": 1.0471,
+    "2029": 1.0838,
+    "2030": 1.1217,
+    "2031": 1.1609,
+    "2032": 1.2016
+   },
+   "heizung": {
+    "2028": 1.8489,
+    "2029": 1.8347,
+    "2030": 1.8376,
+    "2031": 1.902,
+    "2032": 1.9685
+   },
+   "strom": {
+    "2028": 0.6789,
+    "2029": 0.6737,
+    "2030": 0.6747,
+    "2031": 0.6984,
+    "2032": 0.7228
+   },
+   "reinigung": {
+    "2028": 3.3517,
+    "2029": 3.4691,
+    "2030": 3.5905,
+    "2031": 3.7161,
+    "2032": 3.8462
+   },
+   "wasser_abfall_wache": {
+    "2028": 0.4604,
+    "2029": 0.4765,
+    "2030": 0.4932,
+    "2031": 0.5104,
+    "2032": 0.5283
+   },
+   "it": {
+    "2028": 0.5462,
+    "2029": 0.5653,
+    "2030": 0.5851,
+    "2031": 0.6055,
+    "2032": 0.6267
+   },
+   "unfallkasse": {
+    "2028": 1.3455,
+    "2029": 1.3926,
+    "2030": 1.4413,
+    "2031": 1.4918,
+    "2032": 1.544
+   },
+   "sach_uebrig": {
+    "2028": 1.2264,
+    "2029": 1.2693,
+    "2030": 1.3137,
+    "2031": 1.3597,
+    "2032": 1.4073
+   },
+   "bau_einzeln": {
+    "2028": 5.5088,
+    "2029": 5.7016,
+    "2030": 5.9012,
+    "2031": 6.1077,
+    "2032": 6.3215
+   },
+   "bau_laufend": {
+    "2028": 2.9625,
+    "2029": 3.0662,
+    "2030": 3.1735,
+    "2031": 3.2846,
+    "2032": 3.3995
+   },
+   "abschreibung": {
+    "2028": 7.6541,
+    "2029": 8.0777,
+    "2030": 8.3076,
+    "2031": 8.6251,
+    "2032": 8.9426
+   },
+   "sonderposten": {
+    "2028": -2.7293,
+    "2029": -2.9461,
+    "2030": -2.9188,
+    "2031": -3.0063,
+    "2032": -3.0939
+   },
+   "erstattung_gemeinden": {
+    "2028": 0.3337,
+    "2029": 0.3454,
+    "2030": 0.3575,
+    "2031": 0.37,
+    "2032": 0.3829
+   },
+   "ertrag_uebrig": {
+    "2028": -0.4247,
+    "2029": -0.4247,
+    "2030": -0.4247,
+    "2031": -0.4247,
+    "2032": -0.4247
+   },
+   "verrechnung": {
+    "2028": -0.0719,
+    "2029": -0.0719,
+    "2030": -0.0719,
+    "2031": -0.0719,
+    "2032": -0.0719
+   },
+   "rueckstellung": {
+    "2028": 0.0,
+    "2029": 0.0,
+    "2030": 0.0,
+    "2031": 0.0,
+    "2032": 0.0
+   },
+   "zuschlag": {
+    "2028": 0.0,
+    "2029": 0.0,
+    "2030": 0.0,
+    "2031": 0.0,
+    "2032": 0.0
+   }
+  },
+  "wachstum_real_ab_plan_2027": 2.0,
+  "wachstum_best_ab_plan_2027": 1.8,
+  "wachstum_real_ab_ist_2025": 4.9,
+  "wachstum_best_ab_ist_2025": 4.7,
+  "wachstum_real_2028_2032": 3.7,
+  "wachstum_best_2028_2032": 3.6,
+  "wachstum_ist_2020_2025": 13.3,
+  "kosten_ohne_personal_2027": 29.1066
+ },
+ "trend_gruppe": {
+  "trend_2032": 25.9156,
+  "unbereinigt_2032": 33.5847,
+  "methode": "linear",
+  "teile": {
+   "bau": 5.7806,
+   "unterhalt": 3.5049,
+   "energie": 2.481,
+   "abschreibung": 5.441,
+   "gast": 0.4613,
+   "uebrige_mit_schul_it": 8.2469
+  },
+  "sprung": {
+   "bau": 3.0673,
+   "unterhalt": 1.1105,
+   "energie": 0.7472,
+   "schul_it": 0.5528
+  },
+  "abstand_pfad": {
+   "bau": {
+    "pfad": 6.3215,
+    "trend": 5.7806,
+    "plan": 5.3225,
+    "entwicklung": 0.0,
+    "fortschreibung": 0.5409
+   },
+   "unterhalt": {
+    "pfad": 4.1745,
+    "trend": 3.5049,
+    "plan": 3.5148,
+    "entwicklung": 0.0099,
+    "fortschreibung": 0.6597
+   },
+   "energie": {
+    "pfad": 2.9904,
+    "trend": 2.481,
+    "plan": 2.5178,
+    "entwicklung": 0.0368,
+    "fortschreibung": 0.4726
+   },
+   "abschreibung": {
+    "pfad": 5.8487,
+    "trend": 5.441,
+    "plan": 5.3888,
+    "entwicklung": 0.0,
+    "fortschreibung": 0.4078
+   },
+   "uebrige_mit_schul_it": {
+    "pfad": 9.0404,
+    "trend": 8.2469,
+    "plan": 7.5333,
+    "entwicklung": 0.0,
+    "fortschreibung": 0.7935
+   }
+  },
+  "ueberleitung_2032": [
+   [
+    "unbereinigter Trend",
+    33.5847
+   ],
+   [
+    "bau",
+    -4.2943
+   ],
+   [
+    "unterhalt",
+    -1.5548
+   ],
+   [
+    "energie",
+    -1.0461
+   ],
+   [
+    "schul_it",
+    -0.7739
+   ],
+   [
+    "bereinigter Trend",
+    25.9156
+   ],
+   [
+    "bau",
+    0.5409
+   ],
+   [
+    "unterhalt",
+    0.6696
+   ],
+   [
+    "energie",
+    0.5094
+   ],
+   [
+    "abschreibung",
+    0.4078
+   ],
+   [
+    "uebrige_mit_schul_it",
+    0.7935
+   ],
+   [
+    "Gastschulbeiträge entfallen",
+    -0.4613
+   ],
+   [
+    "Pfad",
+    28.3755
+   ]
+  ],
+  "untergrenze_2032": 25.5011,
+  "uebrige_kosten_ist": {
+   "2020": 6.7774,
+   "2021": 6.9124,
+   "2022": 7.3401,
+   "2023": 7.9457,
+   "2024": 8.5193,
+   "2025": 9.4274
+  },
+  "rate_uebrige_ab_startjahr": {
+   "2020": 6.8,
+   "2021": 8.1,
+   "2022": 8.7,
+   "2023": 8.9
+  },
+  "unterhalt_mit_rate_2024_2025": {
+   "rate": 8.6,
+   "mehr_2032": 1.143
+  }
+ },
+ "gegenprobe_unguenstig": {
+  "einzelmassnahmen_wie_plan_2027": {
+   "pfad": {
+    "2027": 25.6938,
+    "2028": 26.113,
+    "2029": 27.0788,
+    "2030": 28.1215,
+    "2031": 29.1645,
+    "2032": 30.2359
+   },
+   "wachstum_ab_plan_2027": 3.3
+  },
+  "gastschulbeitraege_bleiben": {
+   "pfad": {
+    "2027": 25.6938,
+    "2028": 25.0317,
+    "2029": 25.9407,
+    "2030": 26.9247,
+    "2031": 27.9069,
+    "2032": 28.9155
+   },
+   "wachstum_ab_plan_2027": 2.4
+  },
+  "uebrige_kosten_wachsen_wie_2023_bis_2025": {
+   "pfad": {
+    "2027": 25.6938,
+    "2028": 25.0843,
+    "2029": 26.586,
+    "2030": 28.1626,
+    "2031": 29.7374,
+    "2032": 31.3386
+   },
+   "wachstum_ab_plan_2027": 4.1
+  },
+  "alle_drei": {
+   "pfad": {
+    "2027": 25.6938,
+    "2028": 27.2456,
+    "2029": 28.804,
+    "2030": 30.4394,
+    "2031": 32.075,
+    "2032": 33.7391
+   },
+   "wachstum_ab_plan_2027": 5.6
+  }
+ },
+ "einzelwirkung": {
+  "offen_einzelmassnahmen_wie_2020_bis_2027": {
+   "2028": 2.3338,
+   "2029": 2.4155,
+   "2030": 2.5001,
+   "2031": 2.5876,
+   "2032": 2.6781
+  },
+  "best_energie_10_prozent": {
+   "2028": 0.0782,
+   "2029": 0.1888,
+   "2030": 0.2792,
+   "2031": 0.2889,
+   "2032": 0.299
+  },
+  "offen_reinigung_10_prozent": {
+   "2028": 0.0,
+   "2029": 0.3469,
+   "2030": 0.359,
+   "2031": 0.3716,
+   "2032": 0.3846
+  },
+  "real_gastschulbeitraege": {
+   "2028": 0.54,
+   "2029": 0.54,
+   "2030": 0.54,
+   "2031": 0.54,
+   "2032": 0.54
+  }
+ }
+}

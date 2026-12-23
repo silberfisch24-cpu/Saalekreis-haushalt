@@ -1,0 +1,2067 @@
+{
+ "id": "D06-SOZ",
+ "erzeugt_von": "gesamtanalyse/werkzeuge/erzeuge_d06_soz.py",
+ "status": "vorläufig",
+ "einheit": "Mio. EUR, falls nicht anders benannt",
+ "basis": "Plan 2027",
+ "start": "Haushalt 2028",
+ "zielpfad_prozent": 3.5,
+ "preis_prozent": 3.5,
+ "einzelannahmen": {
+  "E1_unterkunft_real": "ab Plan 2027 Trend des Zuschusses 2020–2025",
+  "E2_unterkunft_best": "Kosten je Haushalt +3,5 %, Zahl der Haushalte −1,5 % im Jahr (Plan 2025–2027: −1,5 %), mindestens aber der Ist-Trend",
+  "E3_lebensunterhalt_krankenhilfe": "beide wachsen ab Plan 2027 mit derselben Rate, sodass die Summe der sechs Leistungen 2032 den Ist-Trend erreicht",
+  "E4_uebrige": "Eingliederungshilfe, Wohngeld und Asyl ohne Personal: +3,5 % im Jahr (Beträge nahe null)"
+ },
+ "massnahmen_beziffert": 0,
+ "grundrechnung": {
+  "kosten_2020": 56.6565,
+  "kosten_2025": 73.0169,
+  "zuschuss_2020": 17.0647,
+  "zuschuss_2025": 22.3555
+ },
+ "ist_trend": {
+  "methode": "Jahresrate Ist 2020–2025 ohne Personal für die Summe der sechs Leistungen, Stufen abgezogen, ab vollem Ist 2025 (Regel B0)",
+  "ist_2020": 13.329,
+  "ist_2025": 16.939,
+  "stufen": 0.677,
+  "rate_prozent": 4.06,
+  "trend_2032": 22.378,
+  "rate_lebensunterhalt_krankenhilfe_ab_2027": 6.7,
+  "ohne_stufen_2032": 23.693,
+  "spanne_rate_je_leistung": {
+   "rate_prozent": {
+    "KdU": 2.9,
+    "HLU": 13.9,
+    "KH": 23.8
+   },
+   "trend_2032": {
+    "KdU": 16.345,
+    "HLU": 4.973,
+    "KH": 6.213
+   },
+   "uebrige_2032": 0.02,
+   "summe_2032": 27.551,
+   "reserve_2032": -5.03
+  }
+ },
+ "pfad_zuschussbedarf": {
+  "31211": {
+   "personal_2027": 0.4711,
+   "ohne_personal": {
+    "real": {
+     "2027": 14.5922,
+     "2028": 14.9776,
+     "2029": 15.3732,
+     "2030": 15.7791,
+     "2031": 16.1958,
+     "2032": 16.6234
+    },
+    "best": {
+     "2027": 14.5922,
+     "2028": 14.9271,
+     "2029": 15.2696,
+     "2030": 15.62,
+     "2031": 15.9784,
+     "2032": 16.3451
+    }
+   },
+   "mit_personal": {
+    "real": {
+     "2027": 15.0633,
+     "2028": 15.4652,
+     "2029": 15.8778,
+     "2030": 16.3015,
+     "2031": 16.7364,
+     "2032": 17.1829
+    },
+    "best": {
+     "2027": 15.0633,
+     "2028": 15.4146,
+     "2029": 15.7743,
+     "2030": 16.1423,
+     "2031": 16.519,
+     "2032": 16.9046
+    }
+   },
+   "abweichung_trend": {
+    "trend_2032": 16.345,
+    "trend_rechnung": "Trend nur für die Summe der sechs Leistungen: 22,378 = Ist 2025 16,939 × (1 + 4,06 %)^7; Rate aus Ist 2020 (vorläufig) 13,329 und Ist 2025 − Stufen 0,677, Mio. EUR ohne Personal. Je Produkt nur der Anteil; bewertet wird die Summe, der Abstand steht bei 31211",
+    "einmaleffekte": [],
+    "posten": [
+     {
+      "art": "entwicklung",
+      "real_mio": 0.278,
+      "best_mio": 0.0,
+      "beleg": "HH2027_T1 S. 72–73",
+      "text": "Plan 2027 über dem Trend: höhere Angemessenheitswerte ab 01.01.2027 und steigende Heizkosten"
+     },
+     {
+      "art": "fortschreibung",
+      "real_mio": 0.0,
+      "best_mio": 0.0,
+      "beleg": "",
+      "text": "Pfad entspricht sonst dem Trend"
+     }
+    ]
+   }
+  },
+  "31111": {
+   "personal_2027": 0.5273,
+   "ohne_personal": {
+    "real": {
+     "2027": 2.5378,
+     "2028": 2.707,
+     "2029": 2.8875,
+     "2030": 3.08,
+     "2031": 3.2853,
+     "2032": 3.5044
+    },
+    "best": {
+     "2027": 2.5378,
+     "2028": 2.707,
+     "2029": 2.8875,
+     "2030": 3.08,
+     "2031": 3.2853,
+     "2032": 3.5044
+    }
+   },
+   "mit_personal": {
+    "real": {
+     "2027": 3.0651,
+     "2028": 3.2528,
+     "2029": 3.4523,
+     "2030": 3.6646,
+     "2031": 3.8904,
+     "2032": 4.1306
+    },
+    "best": {
+     "2027": 3.0651,
+     "2028": 3.2528,
+     "2029": 3.4523,
+     "2030": 3.6646,
+     "2031": 3.8904,
+     "2032": 4.1306
+    }
+   },
+   "abweichung_trend": {
+    "trend_2032": 3.504,
+    "trend_rechnung": "Trend nur für die Summe der sechs Leistungen: 22,378 = Ist 2025 16,939 × (1 + 4,06 %)^7; Rate aus Ist 2020 (vorläufig) 13,329 und Ist 2025 − Stufen 0,677, Mio. EUR ohne Personal. Je Produkt nur der Anteil; bewertet wird die Summe, der Abstand steht bei 31211",
+    "einmaleffekte": [
+     {
+      "jahr": 2022,
+      "typ": "stufe",
+      "mio": 0.227,
+      "beleg": "HH2023_HP S. 46; StaLA 6K101 2021 S. 10, 2022 S. 11",
+      "text": "Wechsel Geflüchteter aus der Ukraine in die Sozialhilfe: 65 ausländische Empfänger mehr als 2021, mal Zuschuss je Empfänger 2022; Annahme: Zuwachs Nichtdeutsche = Ukraine"
+     }
+    ],
+    "posten": []
+   }
+  },
+  "31141": {
+   "personal_2027": 0.0492,
+   "ohne_personal": {
+    "real": {
+     "2027": 1.8167,
+     "2028": 1.9378,
+     "2029": 2.067,
+     "2030": 2.2048,
+     "2031": 2.3518,
+     "2032": 2.5086
+    },
+    "best": {
+     "2027": 1.8167,
+     "2028": 1.9378,
+     "2029": 2.067,
+     "2030": 2.2048,
+     "2031": 2.3518,
+     "2032": 2.5086
+    }
+   },
+   "mit_personal": {
+    "real": {
+     "2027": 1.8659,
+     "2028": 1.9887,
+     "2029": 2.1197,
+     "2030": 2.2594,
+     "2031": 2.4083,
+     "2032": 2.5671
+    },
+    "best": {
+     "2027": 1.8659,
+     "2028": 1.9887,
+     "2029": 2.1197,
+     "2030": 2.2594,
+     "2031": 2.4083,
+     "2032": 2.5671
+    }
+   },
+   "abweichung_trend": {
+    "trend_2032": 2.509,
+    "trend_rechnung": "Trend nur für die Summe der sechs Leistungen: 22,378 = Ist 2025 16,939 × (1 + 4,06 %)^7; Rate aus Ist 2020 (vorläufig) 13,329 und Ist 2025 − Stufen 0,677, Mio. EUR ohne Personal. Je Produkt nur der Anteil; bewertet wird die Summe, der Abstand steht bei 31211",
+    "einmaleffekte": [
+     {
+      "jahr": 2023,
+      "typ": "stufe",
+      "mio": 0.45,
+      "beleg": "Sozial- und Gesundheitsausschuss 25.09.2023, Niederschrift S. 4; HH2025_T1 S. 555",
+      "text": "154 Fälle aus der Ukraine (Stichtag August 2023) mal Ausgaben je Fall 2023 (brutto, Jahresdurchschnitt)"
+     }
+    ],
+    "posten": []
+   }
+  },
+  "31411": {
+   "personal_2027": 2.9582,
+   "ohne_personal": {
+    "real": {
+     "2027": -0.0688,
+     "2028": -0.0712,
+     "2029": -0.0737,
+     "2030": -0.0763,
+     "2031": -0.0789,
+     "2032": -0.0817
+    },
+    "best": {
+     "2027": -0.0688,
+     "2028": -0.0712,
+     "2029": -0.0737,
+     "2030": -0.0763,
+     "2031": -0.0789,
+     "2032": -0.0817
+    }
+   },
+   "mit_personal": {
+    "real": {
+     "2027": 2.8894,
+     "2028": 2.9905,
+     "2029": 3.0952,
+     "2030": 3.2035,
+     "2031": 3.3157,
+     "2032": 3.4317
+    },
+    "best": {
+     "2027": 2.8894,
+     "2028": 2.9905,
+     "2029": 3.0952,
+     "2030": 3.2035,
+     "2031": 3.3157,
+     "2032": 3.4317
+    }
+   },
+   "abweichung_trend": {
+    "trend_2032": -0.082,
+    "trend_rechnung": "Trend nur für die Summe der sechs Leistungen: 22,378 = Ist 2025 16,939 × (1 + 4,06 %)^7; Rate aus Ist 2020 (vorläufig) 13,329 und Ist 2025 − Stufen 0,677, Mio. EUR ohne Personal. Je Produkt nur der Anteil; bewertet wird die Summe, der Abstand steht bei 31211",
+    "einmaleffekte": [],
+    "posten": []
+   }
+  },
+  "34611": {
+   "personal_2027": 1.0555,
+   "ohne_personal": {
+    "real": {
+     "2027": 0.0022,
+     "2028": 0.0023,
+     "2029": 0.0024,
+     "2030": 0.0024,
+     "2031": 0.0025,
+     "2032": 0.0026
+    },
+    "best": {
+     "2027": 0.0022,
+     "2028": 0.0023,
+     "2029": 0.0024,
+     "2030": 0.0024,
+     "2031": 0.0025,
+     "2032": 0.0026
+    }
+   },
+   "mit_personal": {
+    "real": {
+     "2027": 1.0577,
+     "2028": 1.0947,
+     "2029": 1.133,
+     "2030": 1.1727,
+     "2031": 1.2137,
+     "2032": 1.2562
+    },
+    "best": {
+     "2027": 1.0577,
+     "2028": 1.0947,
+     "2029": 1.133,
+     "2030": 1.1727,
+     "2031": 1.2137,
+     "2032": 1.2562
+    }
+   },
+   "abweichung_trend": {
+    "trend_2032": 0.003,
+    "trend_rechnung": "Trend nur für die Summe der sechs Leistungen: 22,378 = Ist 2025 16,939 × (1 + 4,06 %)^7; Rate aus Ist 2020 (vorläufig) 13,329 und Ist 2025 − Stufen 0,677, Mio. EUR ohne Personal. Je Produkt nur der Anteil; bewertet wird die Summe, der Abstand steht bei 31211",
+    "einmaleffekte": [],
+    "posten": []
+   }
+  },
+  "31311": {
+   "personal_2027": 0.2501,
+   "ohne_personal": {
+    "real": {
+     "2027": -1.7104,
+     "2028": -1.7703,
+     "2029": -1.8322,
+     "2030": -1.8964,
+     "2031": -1.9627,
+     "2032": -2.0314
+    },
+    "best": {
+     "2027": -1.7104,
+     "2028": -1.7703,
+     "2029": -1.8322,
+     "2030": -1.8964,
+     "2031": -1.9627,
+     "2032": -2.0314
+    }
+   },
+   "mit_personal": {
+    "real": {
+     "2027": -1.4603,
+     "2028": -1.5114,
+     "2029": -1.5643,
+     "2030": -1.6191,
+     "2031": -1.6757,
+     "2032": -1.7344
+    },
+    "best": {
+     "2027": -1.4603,
+     "2028": -1.5114,
+     "2029": -1.5643,
+     "2030": -1.6191,
+     "2031": -1.6757,
+     "2032": -1.7344
+    }
+   },
+   "abweichung_trend": {
+    "trend_2032": -2.031,
+    "trend_rechnung": "Trend nur für die Summe der sechs Leistungen: 22,378 = Ist 2025 16,939 × (1 + 4,06 %)^7; Rate aus Ist 2020 (vorläufig) 13,329 und Ist 2025 − Stufen 0,677, Mio. EUR ohne Personal. Je Produkt nur der Anteil; bewertet wird die Summe, der Abstand steht bei 31211",
+    "einmaleffekte": [],
+    "posten": []
+   }
+  },
+  "31321": {
+   "personal_2027": 0.4006,
+   "ohne_personal": {
+    "real": {
+     "2027": -1.2299,
+     "2028": -1.2729,
+     "2029": -1.3175,
+     "2030": -1.3636,
+     "2031": -1.4113,
+     "2032": -1.4607
+    },
+    "best": {
+     "2027": -1.2299,
+     "2028": -1.2729,
+     "2029": -1.3175,
+     "2030": -1.3636,
+     "2031": -1.4113,
+     "2032": -1.4607
+    }
+   },
+   "mit_personal": {
+    "real": {
+     "2027": -0.8293,
+     "2028": -0.8583,
+     "2029": -0.8884,
+     "2030": -0.9195,
+     "2031": -0.9516,
+     "2032": -0.9849
+    },
+    "best": {
+     "2027": -0.8293,
+     "2028": -0.8583,
+     "2029": -0.8884,
+     "2030": -0.9195,
+     "2031": -0.9516,
+     "2032": -0.9849
+    }
+   },
+   "abweichung_trend": {
+    "trend_2032": -1.461,
+    "trend_rechnung": "Trend nur für die Summe der sechs Leistungen: 22,378 = Ist 2025 16,939 × (1 + 4,06 %)^7; Rate aus Ist 2020 (vorläufig) 13,329 und Ist 2025 − Stufen 0,677, Mio. EUR ohne Personal. Je Produkt nur der Anteil; bewertet wird die Summe, der Abstand steht bei 31211",
+    "einmaleffekte": [],
+    "posten": []
+   }
+  },
+  "31322": {
+   "personal_2027": 0.0,
+   "ohne_personal": {
+    "real": {
+     "2027": 0.0,
+     "2028": 0.0,
+     "2029": 0.0,
+     "2030": 0.0,
+     "2031": 0.0,
+     "2032": 0.0
+    },
+    "best": {
+     "2027": 0.0,
+     "2028": 0.0,
+     "2029": 0.0,
+     "2030": 0.0,
+     "2031": 0.0,
+     "2032": 0.0
+    }
+   },
+   "mit_personal": {
+    "real": {
+     "2027": 0.0,
+     "2028": 0.0,
+     "2029": 0.0,
+     "2030": 0.0,
+     "2031": 0.0,
+     "2032": 0.0
+    },
+    "best": {
+     "2027": 0.0,
+     "2028": 0.0,
+     "2029": 0.0,
+     "2030": 0.0,
+     "2031": 0.0,
+     "2032": 0.0
+    }
+   },
+   "abweichung_trend": {
+    "trend_2032": 0.0,
+    "trend_rechnung": "Trend nur für die Summe der sechs Leistungen: 22,378 = Ist 2025 16,939 × (1 + 4,06 %)^7; Rate aus Ist 2020 (vorläufig) 13,329 und Ist 2025 − Stufen 0,677, Mio. EUR ohne Personal. Je Produkt nur der Anteil; bewertet wird die Summe, der Abstand steht bei 31211",
+    "einmaleffekte": [],
+    "posten": []
+   }
+  },
+  "31331": {
+   "personal_2027": 0.183,
+   "ohne_personal": {
+    "real": {
+     "2027": 2.68,
+     "2028": 2.7738,
+     "2029": 2.8709,
+     "2030": 2.9714,
+     "2031": 3.0754,
+     "2032": 3.183
+    },
+    "best": {
+     "2027": 2.68,
+     "2028": 2.7738,
+     "2029": 2.8709,
+     "2030": 2.9714,
+     "2031": 3.0754,
+     "2032": 3.183
+    }
+   },
+   "mit_personal": {
+    "real": {
+     "2027": 2.863,
+     "2028": 2.9632,
+     "2029": 3.0669,
+     "2030": 3.1743,
+     "2031": 3.2854,
+     "2032": 3.4003
+    },
+    "best": {
+     "2027": 2.863,
+     "2028": 2.9632,
+     "2029": 3.0669,
+     "2030": 3.1743,
+     "2031": 3.2854,
+     "2032": 3.4003
+    }
+   },
+   "abweichung_trend": {
+    "trend_2032": 3.183,
+    "trend_rechnung": "Trend nur für die Summe der sechs Leistungen: 22,378 = Ist 2025 16,939 × (1 + 4,06 %)^7; Rate aus Ist 2020 (vorläufig) 13,329 und Ist 2025 − Stufen 0,677, Mio. EUR ohne Personal. Je Produkt nur der Anteil; bewertet wird die Summe, der Abstand steht bei 31211",
+    "einmaleffekte": [],
+    "posten": []
+   }
+  },
+  "31341": {
+   "personal_2027": 0.0,
+   "ohne_personal": {
+    "real": {
+     "2027": 0.106,
+     "2028": 0.1097,
+     "2029": 0.1135,
+     "2030": 0.1175,
+     "2031": 0.1216,
+     "2032": 0.1259
+    },
+    "best": {
+     "2027": 0.106,
+     "2028": 0.1097,
+     "2029": 0.1135,
+     "2030": 0.1175,
+     "2031": 0.1216,
+     "2032": 0.1259
+    }
+   },
+   "mit_personal": {
+    "real": {
+     "2027": 0.106,
+     "2028": 0.1097,
+     "2029": 0.1135,
+     "2030": 0.1175,
+     "2031": 0.1216,
+     "2032": 0.1259
+    },
+    "best": {
+     "2027": 0.106,
+     "2028": 0.1097,
+     "2029": 0.1135,
+     "2030": 0.1175,
+     "2031": 0.1216,
+     "2032": 0.1259
+    }
+   },
+   "abweichung_trend": {
+    "trend_2032": 0.126,
+    "trend_rechnung": "Trend nur für die Summe der sechs Leistungen: 22,378 = Ist 2025 16,939 × (1 + 4,06 %)^7; Rate aus Ist 2020 (vorläufig) 13,329 und Ist 2025 − Stufen 0,677, Mio. EUR ohne Personal. Je Produkt nur der Anteil; bewertet wird die Summe, der Abstand steht bei 31211",
+    "einmaleffekte": [],
+    "posten": []
+   }
+  },
+  "31342": {
+   "personal_2027": 0.0,
+   "ohne_personal": {
+    "real": {
+     "2027": 0.0,
+     "2028": 0.0,
+     "2029": 0.0,
+     "2030": 0.0,
+     "2031": 0.0,
+     "2032": 0.0
+    },
+    "best": {
+     "2027": 0.0,
+     "2028": 0.0,
+     "2029": 0.0,
+     "2030": 0.0,
+     "2031": 0.0,
+     "2032": 0.0
+    }
+   },
+   "mit_personal": {
+    "real": {
+     "2027": 0.0,
+     "2028": 0.0,
+     "2029": 0.0,
+     "2030": 0.0,
+     "2031": 0.0,
+     "2032": 0.0
+    },
+    "best": {
+     "2027": 0.0,
+     "2028": 0.0,
+     "2029": 0.0,
+     "2030": 0.0,
+     "2031": 0.0,
+     "2032": 0.0
+    }
+   },
+   "abweichung_trend": {
+    "trend_2032": 0.0,
+    "trend_rechnung": "Trend nur für die Summe der sechs Leistungen: 22,378 = Ist 2025 16,939 × (1 + 4,06 %)^7; Rate aus Ist 2020 (vorläufig) 13,329 und Ist 2025 − Stufen 0,677, Mio. EUR ohne Personal. Je Produkt nur der Anteil; bewertet wird die Summe, der Abstand steht bei 31211",
+    "einmaleffekte": [],
+    "posten": []
+   }
+  },
+  "31351": {
+   "personal_2027": 0.183,
+   "ohne_personal": {
+    "real": {
+     "2027": 0.238,
+     "2028": 0.2463,
+     "2029": 0.255,
+     "2030": 0.2639,
+     "2031": 0.2731,
+     "2032": 0.2827
+    },
+    "best": {
+     "2027": 0.238,
+     "2028": 0.2463,
+     "2029": 0.255,
+     "2030": 0.2639,
+     "2031": 0.2731,
+     "2032": 0.2827
+    }
+   },
+   "mit_personal": {
+    "real": {
+     "2027": 0.421,
+     "2028": 0.4357,
+     "2029": 0.451,
+     "2030": 0.4668,
+     "2031": 0.4831,
+     "2032": 0.5
+    },
+    "best": {
+     "2027": 0.421,
+     "2028": 0.4357,
+     "2029": 0.451,
+     "2030": 0.4668,
+     "2031": 0.4831,
+     "2032": 0.5
+    }
+   },
+   "abweichung_trend": {
+    "trend_2032": 0.283,
+    "trend_rechnung": "Trend nur für die Summe der sechs Leistungen: 22,378 = Ist 2025 16,939 × (1 + 4,06 %)^7; Rate aus Ist 2020 (vorläufig) 13,329 und Ist 2025 − Stufen 0,677, Mio. EUR ohne Personal. Je Produkt nur der Anteil; bewertet wird die Summe, der Abstand steht bei 31211",
+    "einmaleffekte": [],
+    "posten": []
+   }
+  }
+ },
+ "wirkung_bezug": "Wirkung bezifferter Maßnahmen (keine beziffert, deshalb 0); reserve_jahr und reserve_2032 dagegen: Abstand zum Zielpfad 3,5 % im Jahr ab Plan 2027, ohne Personal",
+ "produkte": {
+  "31211": {
+   "wirkung_real": {
+    "2028": 0.0,
+    "2029": 0.0,
+    "2030": 0.0,
+    "2031": 0.0,
+    "2032": 0.0
+   },
+   "wirkung_best": {
+    "2028": 0.0,
+    "2029": 0.0,
+    "2030": 0.0,
+    "2031": 0.0,
+    "2032": 0.0
+   }
+  },
+  "31111": {
+   "wirkung_real": {
+    "2028": 0.0,
+    "2029": 0.0,
+    "2030": 0.0,
+    "2031": 0.0,
+    "2032": 0.0
+   },
+   "wirkung_best": {
+    "2028": 0.0,
+    "2029": 0.0,
+    "2030": 0.0,
+    "2031": 0.0,
+    "2032": 0.0
+   }
+  },
+  "31141": {
+   "wirkung_real": {
+    "2028": 0.0,
+    "2029": 0.0,
+    "2030": 0.0,
+    "2031": 0.0,
+    "2032": 0.0
+   },
+   "wirkung_best": {
+    "2028": 0.0,
+    "2029": 0.0,
+    "2030": 0.0,
+    "2031": 0.0,
+    "2032": 0.0
+   }
+  },
+  "31411": {
+   "wirkung_real": {
+    "2028": 0.0,
+    "2029": 0.0,
+    "2030": 0.0,
+    "2031": 0.0,
+    "2032": 0.0
+   },
+   "wirkung_best": {
+    "2028": 0.0,
+    "2029": 0.0,
+    "2030": 0.0,
+    "2031": 0.0,
+    "2032": 0.0
+   }
+  },
+  "34611": {
+   "wirkung_real": {
+    "2028": 0.0,
+    "2029": 0.0,
+    "2030": 0.0,
+    "2031": 0.0,
+    "2032": 0.0
+   },
+   "wirkung_best": {
+    "2028": 0.0,
+    "2029": 0.0,
+    "2030": 0.0,
+    "2031": 0.0,
+    "2032": 0.0
+   }
+  },
+  "31311": {
+   "wirkung_real": {
+    "2028": 0.0,
+    "2029": 0.0,
+    "2030": 0.0,
+    "2031": 0.0,
+    "2032": 0.0
+   },
+   "wirkung_best": {
+    "2028": 0.0,
+    "2029": 0.0,
+    "2030": 0.0,
+    "2031": 0.0,
+    "2032": 0.0
+   }
+  },
+  "31321": {
+   "wirkung_real": {
+    "2028": 0.0,
+    "2029": 0.0,
+    "2030": 0.0,
+    "2031": 0.0,
+    "2032": 0.0
+   },
+   "wirkung_best": {
+    "2028": 0.0,
+    "2029": 0.0,
+    "2030": 0.0,
+    "2031": 0.0,
+    "2032": 0.0
+   }
+  },
+  "31322": {
+   "wirkung_real": {
+    "2028": 0.0,
+    "2029": 0.0,
+    "2030": 0.0,
+    "2031": 0.0,
+    "2032": 0.0
+   },
+   "wirkung_best": {
+    "2028": 0.0,
+    "2029": 0.0,
+    "2030": 0.0,
+    "2031": 0.0,
+    "2032": 0.0
+   }
+  },
+  "31331": {
+   "wirkung_real": {
+    "2028": 0.0,
+    "2029": 0.0,
+    "2030": 0.0,
+    "2031": 0.0,
+    "2032": 0.0
+   },
+   "wirkung_best": {
+    "2028": 0.0,
+    "2029": 0.0,
+    "2030": 0.0,
+    "2031": 0.0,
+    "2032": 0.0
+   }
+  },
+  "31341": {
+   "wirkung_real": {
+    "2028": 0.0,
+    "2029": 0.0,
+    "2030": 0.0,
+    "2031": 0.0,
+    "2032": 0.0
+   },
+   "wirkung_best": {
+    "2028": 0.0,
+    "2029": 0.0,
+    "2030": 0.0,
+    "2031": 0.0,
+    "2032": 0.0
+   }
+  },
+  "31342": {
+   "wirkung_real": {
+    "2028": 0.0,
+    "2029": 0.0,
+    "2030": 0.0,
+    "2031": 0.0,
+    "2032": 0.0
+   },
+   "wirkung_best": {
+    "2028": 0.0,
+    "2029": 0.0,
+    "2030": 0.0,
+    "2031": 0.0,
+    "2032": 0.0
+   }
+  },
+  "31351": {
+   "wirkung_real": {
+    "2028": 0.0,
+    "2029": 0.0,
+    "2030": 0.0,
+    "2031": 0.0,
+    "2032": 0.0
+   },
+   "wirkung_best": {
+    "2028": 0.0,
+    "2029": 0.0,
+    "2030": 0.0,
+    "2031": 0.0,
+    "2032": 0.0
+   }
+  }
+ },
+ "erreichbares_wachstum": {
+  "KdU": {
+   "name": "Unterkunft und Heizung",
+   "produkte": [
+    "31211"
+   ],
+   "zaehlt_im_querschnitt_personal": false,
+   "zuschuss_2020": 12.309,
+   "zuschuss_2025": 14.041,
+   "plan_2027": 15.063,
+   "plan_2030": 15.334,
+   "anstieg_2020_2025": 1.732,
+   "wachstum_2020_2025": 2.7,
+   "wachstum_2025_2027": 3.6,
+   "finanzplan_2027_2030": 0.6,
+   "personal_2027": 0.471,
+   "plan_2027_ohne_personal": 14.592,
+   "erreichbar_ab_2027": {
+    "real": 2.6,
+    "best": 2.3
+   },
+   "ohne_personal_2032": {
+    "real": 16.623,
+    "best": 16.345
+   },
+   "zielpfad_2032": 17.331,
+   "reserve_jahr": {
+    "real": {
+     "2028": 0.13,
+     "2029": 0.26,
+     "2030": 0.4,
+     "2031": 0.55,
+     "2032": 0.71
+    },
+    "best": {
+     "2028": 0.18,
+     "2029": 0.36,
+     "2030": 0.56,
+     "2031": 0.77,
+     "2032": 0.99
+    }
+   },
+   "reserve_2032": {
+    "real": 0.71,
+    "best": 0.99
+   }
+  },
+  "HLU": {
+   "name": "Hilfe zum Lebensunterhalt",
+   "produkte": [
+    "31111"
+   ],
+   "zaehlt_im_querschnitt_personal": false,
+   "zuschuss_2020": 1.157,
+   "zuschuss_2025": 2.488,
+   "plan_2027": 3.065,
+   "plan_2030": 3.301,
+   "anstieg_2020_2025": 1.331,
+   "wachstum_2020_2025": 16.5,
+   "wachstum_2025_2027": 11.0,
+   "finanzplan_2027_2030": 2.5,
+   "personal_2027": 0.527,
+   "plan_2027_ohne_personal": 2.538,
+   "erreichbar_ab_2027": {
+    "real": 6.7,
+    "best": 6.7
+   },
+   "ohne_personal_2032": {
+    "real": 3.504,
+    "best": 3.504
+   },
+   "zielpfad_2032": 3.014,
+   "reserve_jahr": {
+    "real": {
+     "2028": -0.08,
+     "2029": -0.17,
+     "2030": -0.27,
+     "2031": -0.37,
+     "2032": -0.49
+    },
+    "best": {
+     "2028": -0.08,
+     "2029": -0.17,
+     "2030": -0.27,
+     "2031": -0.37,
+     "2032": -0.49
+    }
+   },
+   "reserve_2032": {
+    "real": -0.49,
+    "best": -0.49
+   }
+  },
+  "KH": {
+   "name": "Krankenhilfe",
+   "produkte": [
+    "31141"
+   ],
+   "zaehlt_im_querschnitt_personal": false,
+   "zuschuss_2020": 0.367,
+   "zuschuss_2025": 1.445,
+   "plan_2027": 1.866,
+   "plan_2030": 1.869,
+   "anstieg_2020_2025": 1.078,
+   "wachstum_2020_2025": 31.5,
+   "wachstum_2025_2027": 13.7,
+   "finanzplan_2027_2030": 0.1,
+   "personal_2027": 0.049,
+   "plan_2027_ohne_personal": 1.817,
+   "erreichbar_ab_2027": {
+    "real": 6.7,
+    "best": 6.7
+   },
+   "ohne_personal_2032": {
+    "real": 2.509,
+    "best": 2.509
+   },
+   "zielpfad_2032": 2.158,
+   "reserve_jahr": {
+    "real": {
+     "2028": -0.06,
+     "2029": -0.12,
+     "2030": -0.19,
+     "2031": -0.27,
+     "2032": -0.35
+    },
+    "best": {
+     "2028": -0.06,
+     "2029": -0.12,
+     "2030": -0.19,
+     "2031": -0.27,
+     "2032": -0.35
+    }
+   },
+   "reserve_2032": {
+    "real": -0.35,
+    "best": -0.35
+   }
+  },
+  "EGH": {
+   "name": "Eingliederungshilfe",
+   "produkte": [
+    "31411"
+   ],
+   "zaehlt_im_querschnitt_personal": true,
+   "zuschuss_2020": 1.489,
+   "zuschuss_2025": 2.415,
+   "plan_2027": 2.889,
+   "plan_2030": 3.088,
+   "anstieg_2020_2025": 0.926,
+   "wachstum_2020_2025": 10.2,
+   "wachstum_2025_2027": 9.4,
+   "finanzplan_2027_2030": 2.2,
+   "personal_2027": 2.958,
+   "plan_2027_ohne_personal": -0.069,
+   "erreichbar_ab_2027": {
+    "real": null,
+    "best": null
+   },
+   "ohne_personal_2032": {
+    "real": -0.082,
+    "best": -0.082
+   },
+   "zielpfad_2032": -0.082,
+   "reserve_jahr": {
+    "real": {
+     "2028": 0.0,
+     "2029": 0.0,
+     "2030": 0.0,
+     "2031": 0.0,
+     "2032": 0.0
+    },
+    "best": {
+     "2028": 0.0,
+     "2029": 0.0,
+     "2030": 0.0,
+     "2031": 0.0,
+     "2032": 0.0
+    }
+   },
+   "reserve_2032": {
+    "real": 0.0,
+    "best": 0.0
+   }
+  },
+  "WG": {
+   "name": "Wohngeld",
+   "produkte": [
+    "34611"
+   ],
+   "zaehlt_im_querschnitt_personal": true,
+   "zuschuss_2020": 0.458,
+   "zuschuss_2025": 0.879,
+   "plan_2027": 1.058,
+   "plan_2030": 1.128,
+   "anstieg_2020_2025": 0.421,
+   "wachstum_2020_2025": 13.9,
+   "wachstum_2025_2027": 9.7,
+   "finanzplan_2027_2030": 2.2,
+   "personal_2027": 1.056,
+   "plan_2027_ohne_personal": 0.002,
+   "erreichbar_ab_2027": {
+    "real": null,
+    "best": null
+   },
+   "ohne_personal_2032": {
+    "real": 0.003,
+    "best": 0.003
+   },
+   "zielpfad_2032": 0.003,
+   "reserve_jahr": {
+    "real": {
+     "2028": 0.0,
+     "2029": 0.0,
+     "2030": 0.0,
+     "2031": 0.0,
+     "2032": 0.0
+    },
+    "best": {
+     "2028": 0.0,
+     "2029": 0.0,
+     "2030": 0.0,
+     "2031": 0.0,
+     "2032": 0.0
+    }
+   },
+   "reserve_2032": {
+    "real": 0.0,
+    "best": 0.0
+   }
+  },
+  "ASYL": {
+   "name": "Asyl",
+   "produkte": [
+    "31311",
+    "31321",
+    "31322",
+    "31331",
+    "31341",
+    "31342",
+    "31351"
+   ],
+   "zaehlt_im_querschnitt_personal": true,
+   "zuschuss_2020": 1.285,
+   "zuschuss_2025": 1.088,
+   "plan_2027": 1.1,
+   "plan_2030": 1.169,
+   "anstieg_2020_2025": -0.196,
+   "wachstum_2020_2025": -3.3,
+   "wachstum_2025_2027": 0.6,
+   "finanzplan_2027_2030": 2.1,
+   "personal_2027": 1.017,
+   "plan_2027_ohne_personal": 0.084,
+   "erreichbar_ab_2027": {
+    "real": 3.5,
+    "best": 3.5
+   },
+   "ohne_personal_2032": {
+    "real": 0.099,
+    "best": 0.099
+   },
+   "zielpfad_2032": 0.099,
+   "reserve_jahr": {
+    "real": {
+     "2028": 0.0,
+     "2029": 0.0,
+     "2030": 0.0,
+     "2031": 0.0,
+     "2032": 0.0
+    },
+    "best": {
+     "2028": 0.0,
+     "2029": 0.0,
+     "2030": 0.0,
+     "2031": 0.0,
+     "2032": 0.0
+    }
+   },
+   "reserve_2032": {
+    "real": 0.0,
+    "best": 0.0
+   }
+  }
+ },
+ "summe": {
+  "zuschuss_2020": 17.065,
+  "zuschuss_2025": 22.356,
+  "plan_2027": 25.042,
+  "plan_2030": 25.89,
+  "anstieg_2020_2025": 5.291,
+  "wachstum_2020_2025": 5.5,
+  "wachstum_2025_2027": 5.8,
+  "finanzplan_2027_2030": 1.1,
+  "personal_2027": 6.078,
+  "plan_2027_ohne_personal": 18.964,
+  "erreichbar_ab_2027": {
+   "real": 3.6,
+   "best": 3.4
+  },
+  "ohne_personal_2032": {
+   "real": 22.657,
+   "best": 22.378
+  },
+  "zielpfad_2032": 22.523,
+  "reserve_jahr": {
+   "real": {
+    "2028": -0.01,
+    "2029": -0.03,
+    "2030": -0.06,
+    "2031": -0.09,
+    "2032": -0.13
+   },
+   "best": {
+    "2028": 0.04,
+    "2029": 0.07,
+    "2030": 0.1,
+    "2031": 0.13,
+    "2032": 0.14
+   }
+  },
+  "reserve_2032": {
+   "real": -0.13,
+   "best": 0.14
+  }
+ },
+ "summe_ohne_personalprodukte": {
+  "zuschuss_2020": 13.833,
+  "zuschuss_2025": 17.973,
+  "plan_2027": 19.994,
+  "plan_2030": 20.504,
+  "anstieg_2020_2025": 4.14,
+  "wachstum_2020_2025": 5.4,
+  "wachstum_2025_2027": 5.5,
+  "finanzplan_2027_2030": 0.8,
+  "personal_2027": 1.048,
+  "plan_2027_ohne_personal": 18.947,
+  "erreichbar_ab_2027": {
+   "real": 3.6,
+   "best": 3.4
+  },
+  "ohne_personal_2032": {
+   "real": 22.636,
+   "best": 22.358
+  },
+  "zielpfad_2032": 22.503,
+  "reserve_jahr": {
+   "real": {
+    "2028": -0.01,
+    "2029": -0.03,
+    "2030": -0.06,
+    "2031": -0.09,
+    "2032": -0.13
+   },
+   "best": {
+    "2028": 0.04,
+    "2029": 0.07,
+    "2030": 0.1,
+    "2031": 0.13,
+    "2032": 0.14
+   }
+  },
+  "reserve_2032": {
+   "real": -0.13,
+   "best": 0.14
+  }
+ },
+ "zeitreihe": {
+  "KdU": {
+   "kosten": {
+    "2020": 44.589,
+    "2021": 43.571,
+    "2022": 42.61,
+    "2023": 45.274,
+    "2024": 46.708,
+    "2025": 48.41,
+    "2026": 47.325,
+    "2027": 47.755,
+    "2028": 47.819,
+    "2029": 48.054,
+    "2030": 48.296
+   },
+   "zuschuss": {
+    "2020": 12.309,
+    "2021": 12.258,
+    "2022": 11.446,
+    "2023": 12.102,
+    "2024": 13.569,
+    "2025": 14.041,
+    "2026": 14.976,
+    "2027": 15.063,
+    "2028": 15.057,
+    "2029": 15.189,
+    "2030": 15.334
+   },
+   "personal": {
+    "2020": 0.745,
+    "2021": 0.723,
+    "2022": 0.754,
+    "2023": 0.669,
+    "2024": 0.64,
+    "2025": 0.684,
+    "2026": 0.689,
+    "2027": 0.471,
+    "2028": 0.48,
+    "2029": 0.493,
+    "2030": 0.503
+   }
+  },
+  "HLU": {
+   "kosten": {
+    "2020": 1.337,
+    "2021": 1.484,
+    "2022": 1.754,
+    "2023": 2.338,
+    "2024": 2.323,
+    "2025": 2.635,
+    "2026": 3.182,
+    "2027": 3.181,
+    "2028": 3.292,
+    "2029": 3.406,
+    "2030": 3.417
+   },
+   "zuschuss": {
+    "2020": 1.157,
+    "2021": 1.351,
+    "2022": 1.663,
+    "2023": 2.209,
+    "2024": 2.16,
+    "2025": 2.488,
+    "2026": 3.071,
+    "2027": 3.065,
+    "2028": 3.176,
+    "2029": 3.29,
+    "2030": 3.301
+   },
+   "personal": {
+    "2020": 0.227,
+    "2021": 0.33,
+    "2022": 0.369,
+    "2023": 0.409,
+    "2024": 0.443,
+    "2025": 0.482,
+    "2026": 0.531,
+    "2027": 0.527,
+    "2028": 0.538,
+    "2029": 0.552,
+    "2030": 0.563
+   }
+  },
+  "KH": {
+   "kosten": {
+    "2020": 0.381,
+    "2021": 0.152,
+    "2022": 0.132,
+    "2023": 0.651,
+    "2024": 1.196,
+    "2025": 1.445,
+    "2026": 2.473,
+    "2027": 1.866,
+    "2028": 1.867,
+    "2029": 1.868,
+    "2030": 1.869
+   },
+   "zuschuss": {
+    "2020": 0.367,
+    "2021": 0.152,
+    "2022": 0.137,
+    "2023": 0.651,
+    "2024": 1.196,
+    "2025": 1.445,
+    "2026": 2.473,
+    "2027": 1.866,
+    "2028": 1.867,
+    "2029": 1.868,
+    "2030": 1.869
+   },
+   "personal": {
+    "2020": 0.044,
+    "2021": 0.041,
+    "2022": 0.041,
+    "2023": 0.046,
+    "2024": 0.047,
+    "2025": 0.053,
+    "2026": 0.057,
+    "2027": 0.049,
+    "2028": 0.05,
+    "2029": 0.051,
+    "2030": 0.052
+   }
+  },
+  "EGH": {
+   "kosten": {
+    "2020": 1.571,
+    "2021": 1.885,
+    "2022": 1.957,
+    "2023": 2.176,
+    "2024": 2.392,
+    "2025": 2.497,
+    "2026": 2.871,
+    "2027": 2.971,
+    "2028": 3.029,
+    "2029": 3.108,
+    "2030": 3.169
+   },
+   "zuschuss": {
+    "2020": 1.489,
+    "2021": 1.787,
+    "2022": 1.875,
+    "2023": 2.093,
+    "2024": 2.309,
+    "2025": 2.415,
+    "2026": 2.789,
+    "2027": 2.889,
+    "2028": 2.947,
+    "2029": 3.027,
+    "2030": 3.088
+   },
+   "personal": {
+    "2020": 1.563,
+    "2021": 1.873,
+    "2022": 1.946,
+    "2023": 2.165,
+    "2024": 2.378,
+    "2025": 2.477,
+    "2026": 2.861,
+    "2027": 2.958,
+    "2028": 3.017,
+    "2029": 3.097,
+    "2030": 3.159
+   }
+  },
+  "WG": {
+   "kosten": {
+    "2020": 0.458,
+    "2021": 0.425,
+    "2022": 0.414,
+    "2023": 0.588,
+    "2024": 0.791,
+    "2025": 0.884,
+    "2026": 1.176,
+    "2027": 1.058,
+    "2028": 1.079,
+    "2029": 1.107,
+    "2030": 1.128
+   },
+   "zuschuss": {
+    "2020": 0.458,
+    "2021": 0.425,
+    "2022": 0.411,
+    "2023": 0.584,
+    "2024": 0.785,
+    "2025": 0.879,
+    "2026": 1.176,
+    "2027": 1.058,
+    "2028": 1.079,
+    "2029": 1.107,
+    "2030": 1.128
+   },
+   "personal": {
+    "2020": 0.455,
+    "2021": 0.37,
+    "2022": 0.388,
+    "2023": 0.582,
+    "2024": 0.737,
+    "2025": 0.824,
+    "2026": 1.122,
+    "2027": 1.056,
+    "2028": 1.077,
+    "2029": 1.105,
+    "2030": 1.127
+   }
+  },
+  "ASYL": {
+   "kosten": {
+    "2020": 8.319,
+    "2021": 8.273,
+    "2022": 12.457,
+    "2023": 13.151,
+    "2024": 16.713,
+    "2025": 17.145,
+    "2026": 19.046,
+    "2027": 20.249,
+    "2028": 20.27,
+    "2029": 20.297,
+    "2030": 20.318
+   },
+   "zuschuss": {
+    "2020": 1.285,
+    "2021": 0.403,
+    "2022": 0.021,
+    "2023": 0.128,
+    "2024": 0.773,
+    "2025": 1.088,
+    "2026": 1.379,
+    "2027": 1.1,
+    "2028": 1.121,
+    "2029": 1.148,
+    "2030": 1.169
+   },
+   "personal": {
+    "2020": 0.702,
+    "2021": 0.611,
+    "2022": 0.674,
+    "2023": 0.684,
+    "2024": 0.714,
+    "2025": 0.896,
+    "2026": 0.949,
+    "2027": 1.017,
+    "2028": 1.037,
+    "2029": 1.064,
+    "2030": 1.086
+   }
+  }
+ },
+ "unterkunft": {
+  "kosten": {
+   "2020": 26.627,
+   "2021": 25.567,
+   "2022": 25.364,
+   "2023": 27.501,
+   "2024": 28.454,
+   "2025": 29.765,
+   "2026": 30.71,
+   "2027": 31.15,
+   "2028": 31.45,
+   "2029": 31.79,
+   "2030": 32.12
+  },
+  "bund": {
+   "2020": 17.121,
+   "2021": 16.128,
+   "2022": 16.659,
+   "2023": 18.281,
+   "2024": 17.869,
+   "2025": 18.693,
+   "2026": 19.286,
+   "2027": 19.562,
+   "2028": 19.751,
+   "2029": 19.964,
+   "2030": 20.171
+  },
+  "netto": {
+   "2020": 9.506,
+   "2021": 9.438,
+   "2022": 8.705,
+   "2023": 9.22,
+   "2024": 10.585,
+   "2025": 11.073,
+   "2026": 11.424,
+   "2027": 11.588,
+   "2028": 11.699,
+   "2029": 11.826,
+   "2030": 11.949
+  },
+  "bundesanteil": {
+   "2020": 64.3,
+   "2021": 63.1,
+   "2022": 65.7,
+   "2023": 66.5,
+   "2024": 62.8,
+   "2025": 62.8,
+   "2026": 62.8,
+   "2027": 62.8,
+   "2028": 62.8,
+   "2029": 62.8,
+   "2030": 62.8
+  },
+  "haushalte": {
+   "2018": 8985.0,
+   "2020": 7491.0,
+   "2021": 6925.0,
+   "2022": 6564.0,
+   "2023": 6690.0,
+   "2024": 6637.0,
+   "2025": 6549.0,
+   "2026": 6650.0,
+   "2027": 6360.0
+  },
+  "je_haushalt_monat": {
+   "2020": 296.0,
+   "2021": 308.0,
+   "2022": 322.0,
+   "2023": 343.0,
+   "2024": 357.0,
+   "2025": 379.0
+  },
+  "verwaltung_jobcenter": {
+   "2020": 2.589,
+   "2021": 2.601,
+   "2022": 2.477,
+   "2023": 2.574,
+   "2024": 2.648,
+   "2025": 2.718,
+   "2026": 2.961,
+   "2027": 3.066,
+   "2028": 3.066,
+   "2029": 3.095,
+   "2030": 3.117
+  },
+  "wachstum": {
+   "kosten": 2.3,
+   "netto": 3.1,
+   "haushalte": -2.7,
+   "je_haushalt": 5.0,
+   "zuschuss": 2.7
+  },
+  "zerlegung_2020_2025": {
+   "weniger_haushalte": -3.35,
+   "hoehere_kosten": 6.49
+  },
+  "kreisanteil_je_100_haushalte": 0.169,
+  "kreisanteil_je_prozent_kosten": 0.111,
+  "vergleich_landkreise_2025": {
+   "einheit": "anerkannte Kosten je Mieterhaushalt und Monat, EUR",
+   "saalekreis": 484.7,
+   "uebrige_zehn": 441.62,
+   "abstand": 43.08,
+   "abstand_prozent": 9.8,
+   "alleinstehende": {
+    "saalekreis": 395.38,
+    "uebrige_zehn": 368.3
+   },
+   "familien": {
+    "saalekreis": 635.99,
+    "uebrige_zehn": 584.9
+   },
+   "anteil_mit_ungedeckter_miete": {
+    "saalekreis": 6.6,
+    "uebrige_zehn": 16.8
+   },
+   "groessenordnung_mio": 2.99,
+   "davon_kreis_mio": 1.11,
+   "hinweis": "Größenordnung, kein Einsparbetrag: Mietniveau und Grenzwerte sind nicht getrennt",
+   "je_landkreis": {
+    "Altmarkkreis Salzwedel": 420.63,
+    "Anhalt-Bitterfeld": 458.13,
+    "Börde": 425.85,
+    "Burgenlandkreis": 445.73,
+    "Harz": 441.43,
+    "Jerichower Land": 437.54,
+    "Mansfeld-Südharz": 482.51,
+    "Saalekreis": 484.7,
+    "Salzlandkreis": 421.22,
+    "Stendal": 432.56,
+    "Wittenberg": 439.91
+   },
+   "beleg": "BT-Drs. 21/8477 Tab. 1, 7, 9, S. 9–10, 67–68, 85–86"
+  },
+  "risiko_2032": {
+   "annahme": "Haushalte gleich, Kosten je Haushalt weiter wie 2020–2025",
+   "zuschuss": 18.944,
+   "wachstum": 4.7,
+   "reserve": -1.05
+  }
+ },
+ "krankenhilfe": {
+  "faelle": {
+   "2018": 30.0,
+   "2019": 30.0,
+   "2020": 29.0,
+   "2021": 25.0,
+   "2022": 87.0,
+   "2023": 204.0,
+   "2024": 200.0,
+   "2025": 236.0,
+   "2026": 230.0,
+   "2027": 250.0
+  },
+  "leistung": {
+   "2020": 0.336,
+   "2021": 0.109,
+   "2022": 0.086,
+   "2023": 0.597,
+   "2024": 1.136,
+   "2025": 1.376,
+   "2026": 2.4,
+   "2027": 1.8,
+   "2028": 1.8,
+   "2029": 1.8,
+   "2030": 1.8
+  },
+  "je_fall_jahr": {
+   "2020": 11575.0,
+   "2021": 4342.0,
+   "2022": 990.0,
+   "2023": 2925.0,
+   "2024": 5681.0,
+   "2025": 5832.0
+  },
+  "empfaenger_nichtdeutsch": {
+   "2020": 75,
+   "2021": 75,
+   "2022": 255,
+   "2023": 285,
+   "2024": 350,
+   "2025": 430
+  },
+  "empfaenger_deutsch": {
+   "2020": 1345,
+   "2021": 1395,
+   "2022": 1500,
+   "2023": 1560,
+   "2024": 1650,
+   "2025": 1665
+  },
+  "zuwachs_faelle_2021_2025": 211.0,
+  "davon_ohne_auslaendische_empfaenger_erklaerbar": 5.0,
+  "anteil_auslaendisch_am_zuwachs": 98.0,
+  "zerlegung_2021_2023": {
+   "gesamt": 0.488,
+   "faelle": 0.777,
+   "kosten_je_fall": -0.289
+  },
+  "zerlegung_2023_2025": {
+   "gesamt": 0.78,
+   "faelle": 0.094,
+   "kosten_je_fall": 0.686,
+   "anteil_kosten_je_fall": 88.0
+  },
+  "faelle_ohne_ukraine_geschaetzt": {
+   "2020": 29.0,
+   "2021": 25.0,
+   "2023": 29.0,
+   "2024": 20.0
+  },
+  "je_fall_mittel_2023_2025": 4858.0,
+  "zerlegung_je_jahr": {
+   "2024": {
+    "gesamt": 0.54,
+    "faelle": -0.012,
+    "kosten_je_fall": 0.551
+   },
+   "2025": {
+    "gesamt": 0.24,
+    "faelle": 0.205,
+    "kosten_je_fall": 0.036
+   }
+  },
+  "zuwachs_faelle_zu_kosten_2025": 1.23,
+  "kosten_je_10_faelle": 0.058,
+  "kreisvergleich_status": "ungeprüft: Bezugsgröße ist eine eigene Rechnung (Empfänger am 31.12. plus Grundsicherung im 4. Quartal)",
+  "kreisvergleich": {
+   "Altmarkkreis Salzwedel": {
+    "eur_2025": 646851,
+    "empfaenger": 1000,
+    "auslaendisch": 160,
+    "auslaendisch_prozent": 16.0,
+    "eur_je_empfaenger": 647.0
+   },
+   "Anhalt-Bitterfeld": {
+    "eur_2025": 889106,
+    "empfaenger": 1625,
+    "auslaendisch": 275,
+    "auslaendisch_prozent": 17.0,
+    "eur_je_empfaenger": 547.0
+   },
+   "Börde": {
+    "eur_2025": 1299286,
+    "empfaenger": 1755,
+    "auslaendisch": 285,
+    "auslaendisch_prozent": 16.0,
+    "eur_je_empfaenger": 740.0
+   },
+   "Burgenlandkreis": {
+    "eur_2025": 2431677,
+    "empfaenger": 2190,
+    "auslaendisch": 560,
+    "auslaendisch_prozent": 26.0,
+    "eur_je_empfaenger": 1110.0
+   },
+   "Harz": {
+    "eur_2025": 839806,
+    "empfaenger": 2560,
+    "auslaendisch": 300,
+    "auslaendisch_prozent": 12.0,
+    "eur_je_empfaenger": 328.0
+   },
+   "Jerichower Land": {
+    "eur_2025": 1031032,
+    "empfaenger": 980,
+    "auslaendisch": 170,
+    "auslaendisch_prozent": 17.0,
+    "eur_je_empfaenger": 1052.0
+   },
+   "Mansfeld-Südharz": {
+    "eur_2025": 932969,
+    "empfaenger": 1840,
+    "auslaendisch": 205,
+    "auslaendisch_prozent": 11.0,
+    "eur_je_empfaenger": 507.0
+   },
+   "Saalekreis": {
+    "eur_2025": 1376321,
+    "empfaenger": 2095,
+    "auslaendisch": 430,
+    "auslaendisch_prozent": 21.0,
+    "eur_je_empfaenger": 657.0
+   },
+   "Salzlandkreis": {
+    "eur_2025": 1392084,
+    "empfaenger": 2615,
+    "auslaendisch": 395,
+    "auslaendisch_prozent": 15.0,
+    "eur_je_empfaenger": 532.0
+   },
+   "Stendal": {
+    "eur_2025": 989312,
+    "empfaenger": 1280,
+    "auslaendisch": 225,
+    "auslaendisch_prozent": 18.0,
+    "eur_je_empfaenger": 773.0
+   },
+   "Wittenberg": {
+    "eur_2025": 793325,
+    "empfaenger": 1470,
+    "auslaendisch": 200,
+    "auslaendisch_prozent": 14.0,
+    "eur_je_empfaenger": 540.0
+   }
+  },
+  "andere_kreise": {
+   "eur_2025": 11245448,
+   "eur_je_empfaenger": 649.0
+  }
+ },
+ "wohngeld": {
+  "zahlfaelle": {
+   "2018": 824.0,
+   "2019": 802.0,
+   "2020": 837.0,
+   "2021": 884.0,
+   "2022": 887.0,
+   "2023": 1059.0,
+   "2024": 1184.0,
+   "2025": 1157.0,
+   "2026": 1250.0,
+   "2027": 1250.0
+  },
+  "stellen": {
+   "2019": {
+    "besetzt": 6.25,
+    "soll_folgejahr": 7.31,
+    "beleg": "HH2020_HP S. 205"
+   },
+   "2020": {
+    "besetzt": 5.88,
+    "soll_folgejahr": 6.21,
+    "beleg": "HH2021_T1 S. 211"
+   },
+   "2021": {
+    "besetzt": 4.62,
+    "soll_folgejahr": 5.37,
+    "beleg": "HH2022_HP S. 215"
+   },
+   "2022": {
+    "besetzt": 4.5,
+    "soll_folgejahr": 6.21,
+    "beleg": "HH2023_HP S. 209"
+   },
+   "2023": {
+    "besetzt": 5.76,
+    "soll_folgejahr": 7.06,
+    "beleg": "HH2024_HP S. 222"
+   },
+   "2024": {
+    "besetzt": 7.46,
+    "soll_folgejahr": 13.01,
+    "beleg": "HH2025_T1 S. 230"
+   },
+   "2025": {
+    "besetzt": 8.62,
+    "soll_folgejahr": 15.17,
+    "beleg": "HH2026_T1 S. 234"
+   },
+   "2026": {
+    "besetzt": 13.83,
+    "soll_folgejahr": 15.17,
+    "beleg": "HH2027_T1 S. 226"
+   }
+  },
+  "faelle_je_stelle": {
+   "2019": 128.0,
+   "2020": 142.0,
+   "2021": 191.0,
+   "2022": 197.0,
+   "2023": 184.0,
+   "2024": 159.0,
+   "2025": 134.0,
+   "2026": 90.0
+  },
+  "personal": {
+   "2020": 0.455,
+   "2021": 0.37,
+   "2022": 0.388,
+   "2023": 0.582,
+   "2024": 0.737,
+   "2025": 0.824,
+   "2026": 1.122,
+   "2027": 1.056,
+   "2028": 1.077,
+   "2029": 1.105,
+   "2030": 1.127
+  },
+  "haushalte_amtlich": {
+   "2020": 1425,
+   "2021": 1385,
+   "2022": 1450,
+   "2023": 2270,
+   "2024": 2430,
+   "2025": 2790
+  },
+  "haushalte_land": {
+   "2020": 22880,
+   "2021": 22390,
+   "2022": 25175,
+   "2023": 46355,
+   "2024": 46550,
+   "2025": 50275
+  },
+  "personal_je_stelle_plan27": 0.0696,
+  "stellenvergleich": {
+   "berechnet": 9.1,
+   "berechnet_mit_gemeinsamen_arbeiten": 10.7,
+   "besetzt_30_06_2026": 13.1,
+   "plan_2027": 14.45,
+   "beleg": "Sozial- und Gesundheitsausschuss 10.11.2025, Stellenbemessung S. 9–11 (Stunden × 1,1 ÷ 1.590; gemeinsame Arbeiten nach Stunden aufgeteilt); HH2027_T1 S. 225–226"
+  },
+  "stellen_bei_quote_2025": 9.3
+ },
+ "eingliederungshilfe": {
+  "personen": {
+   "2018": 1667.0,
+   "2019": 2212.0,
+   "2020": 2225.0,
+   "2021": 2716.0,
+   "2022": 2704.0,
+   "2023": 2579.0,
+   "2024": 2907.0,
+   "2025": 2825.0,
+   "2026": 2950.0,
+   "2027": 2900.0
+  },
+  "stellen": {
+   "2020": {
+    "besetzt": 22.44,
+    "soll_folgejahr": 28.49,
+    "beleg": "HH2021_T1 S. 204"
+   },
+   "2021": {
+    "besetzt": 27.19,
+    "soll_folgejahr": 31.99,
+    "beleg": "HH2022_HP S. 209"
+   },
+   "2022": {
+    "besetzt": 29.08,
+    "soll_folgejahr": 31.99,
+    "beleg": "HH2023_HP S. 203"
+   },
+   "2023": {
+    "besetzt": 29.12,
+    "soll_folgejahr": 32.38,
+    "beleg": "HH2024_HP S. 216"
+   },
+   "2024": {
+    "besetzt": 29.97,
+    "soll_folgejahr": 35.92,
+    "beleg": "HH2025_T1 S. 224"
+   },
+   "2025": {
+    "besetzt": 29.68,
+    "soll_folgejahr": 37.39,
+    "beleg": "HH2026_T1 S. 228"
+   },
+   "2026": {
+    "besetzt": 33.38,
+    "soll_folgejahr": 37.39,
+    "beleg": "HH2027_T1 S. 220"
+   }
+  },
+  "personen_je_stelle": {
+   "2020": 99.0,
+   "2021": 100.0,
+   "2022": 93.0,
+   "2023": 89.0,
+   "2024": 97.0,
+   "2025": 95.0
+  },
+  "personalanteil_2025": 99.0
+ },
+ "belege_kennzahlen": {
+  "31211 Bedarfsgemeinschaft (BG)": {
+   "2018": "HH2020_HP S. 530",
+   "2020": "HH2022_E S. 537",
+   "2021": "HH2023_HP S. 544",
+   "2022": "HH2024_HP S. 559",
+   "2023": "HH2025_T1 S. 565",
+   "2024": "HH2026_T1 S. 565",
+   "2025": "HH2027_T1 S. 561",
+   "2026": "HH2027_T1 S. 561",
+   "2027": "HH2027_T1 S. 561"
+  },
+  "31141 Fälle": {
+   "2018": "HH2020_HP S. 519",
+   "2019": "HH2021_E S. 538",
+   "2020": "HH2022_E S. 526",
+   "2021": "HH2023_HP S. 533",
+   "2022": "HH2024_HP S. 549",
+   "2023": "HH2025_T1 S. 555",
+   "2024": "HH2026_T1 S. 554",
+   "2025": "HH2027_T1 S. 550",
+   "2026": "HH2027_T1 S. 550",
+   "2027": "HH2027_T1 S. 550"
+  },
+  "34611 Zahlfälle": {
+   "2018": "HH2020_HP S. 562",
+   "2019": "HH2021_E S. 582",
+   "2020": "HH2022_E S. 578",
+   "2021": "HH2023_HP S. 586",
+   "2022": "HH2024_HP S. 620",
+   "2023": "HH2025_T1 S. 620",
+   "2024": "HH2026_T1 S. 616",
+   "2025": "HH2027_T1 S. 608",
+   "2026": "HH2027_T1 S. 608",
+   "2027": "HH2027_T1 S. 608"
+  },
+  "31411 Personen": {
+   "2018": "HH2020_HP S. 547",
+   "2019": "HH2021_E S. 567",
+   "2020": "HH2022_E S. 563",
+   "2021": "HH2023_HP S. 570",
+   "2022": "HH2024_HP S. 592",
+   "2023": "HH2025_T1 S. 602",
+   "2024": "HH2026_T1 S. 602",
+   "2025": "HH2027_T1 S. 594",
+   "2026": "HH2027_T1 S. 594",
+   "2027": "HH2027_T1 S. 594"
+  }
+ },
+ "ausschuss": {
+  "krankenhilfe_ukraine": {
+   "2023-08": {
+    "faelle": 180,
+    "davon_ukraine": 154,
+    "beleg": "Niederschrift 25.09.2023 S. 4"
+   },
+   "2024-09": {
+    "personen_rund": 200,
+    "anteil_ukraine_prozent_rund": 90,
+    "beleg": "Niederschrift 23.09.2024 S. 3"
+   }
+  },
+  "krankenhilfe_meldung": {
+   "personen": {
+    "2022-06 bis 12": 130,
+    "2023": 184,
+    "2024-01 bis 06": 195
+   },
+   "beleg": "Schreiben an den Landkreistag 12.08.2024 S. 2"
+  },
+  "krankenhilfe_abrechnung_2024": {
+   "januar": 210513.57,
+   "maerz": 474881.65,
+   "jahr": 1170086.17,
+   "beleg": "Jahresübersicht 2024, 10.02.2025 S. 2"
+  },
+  "wohngeld": {
+   "arbeitsmenge": {
+    "2022-07": 1544,
+    "2023-07": 2904,
+    "2024-07": 3002,
+    "beleg": "Wohngeldbearbeitung 23.09.2024 S. 1"
+   },
+   "zahlfaelle_gerundet": {
+    "2022-12": 1100,
+    "2023-08": 1965,
+    "beleg": "Fallzahlen 25.09.2023 S. 1"
+   },
+   "offene_erstantraege": {
+    "2022-12": 400,
+    "2023-08": 680,
+    "beleg": "Fallzahlen 25.09.2023 S. 1"
+   },
+   "bearbeitungsdauer_monate": {
+    "2025-01": 9,
+    "2025-08": 5,
+    "beleg": "Wohngeldstatistik 22.09.2025 S. 1, aus Grafik abgelesen"
+   },
+   "bedarf_stellen_laut_verwaltung": {
+    "wert": 19,
+    "beleg": "Niederschrift 22.09.2025 S. 2"
+   }
+  }
+ },
+ "amtliche_statistik": {
+  "bericht_6k101": {
+   "2020": {
+    "seite_ausgaben": 6,
+    "hilfen_zur_gesundheit_eur": 335677,
+    "hlu_gesamt": 285,
+    "hlu_deutsch": 275,
+    "seite_grundsicherung": 22,
+    "grundsicherung_gesamt": 1135,
+    "grundsicherung_deutsch": 1070
+   },
+   "2021": {
+    "seite_ausgaben": 6,
+    "hilfen_zur_gesundheit_eur": 81504,
+    "hlu_gesamt": 310,
+    "hlu_deutsch": 295,
+    "seite_grundsicherung": 22,
+    "grundsicherung_gesamt": 1160,
+    "grundsicherung_deutsch": 1100
+   },
+   "2022": {
+    "seite_ausgaben": 7,
+    "hilfen_zur_gesundheit_eur": 86762,
+    "hlu_gesamt": 370,
+    "hlu_deutsch": 290,
+    "seite_grundsicherung": 22,
+    "grundsicherung_gesamt": 1385,
+    "grundsicherung_deutsch": 1210
+   },
+   "2023": {
+    "seite_ausgaben": 7,
+    "hilfen_zur_gesundheit_eur": 594982,
+    "hlu_gesamt": 400,
+    "hlu_deutsch": 325,
+    "seite_grundsicherung": 22,
+    "grundsicherung_gesamt": 1445,
+    "grundsicherung_deutsch": 1235
+   },
+   "2024": {
+    "seite_ausgaben": 7,
+    "hilfen_zur_gesundheit_eur": 1136278,
+    "hlu_gesamt": 430,
+    "hlu_deutsch": 345,
+    "seite_grundsicherung": 22,
+    "grundsicherung_gesamt": 1570,
+    "grundsicherung_deutsch": 1305
+   },
+   "2025": {
+    "seite_ausgaben": 7,
+    "hilfen_zur_gesundheit_eur": 1376321,
+    "hlu_gesamt": 455,
+    "hlu_deutsch": 350,
+    "seite_grundsicherung": 22,
+    "grundsicherung_gesamt": 1640,
+    "grundsicherung_deutsch": 1315
+   }
+  }
+ }
+}

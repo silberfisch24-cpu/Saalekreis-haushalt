@@ -38,6 +38,8 @@ PARAMETER = {
                   ('Klinikum: Abschnitt K nicht enthalten, belegt ist der Rest Investitionszuschuss 2,5 (P)', -1.5, 0.0),
                   ('ÖPNV-Einmaleffekte auf beide Teilhaushalte verteilt (Q B5) [c]', -0.8, -0.8),
                   ('Stufen im Trend der Landeszuweisungen gleich behandelt (G1; entscheidet Christian)', -17.5, 0.0),
+                  ('Personal-Stopp mit Stellenmenge 0,95 %/J (T25: Stand 30.06. des Vorjahres) 13,0 statt 14,4 (P) [d]', -1.4, -1.4),
+                  ('Personal-Stopp zusätzlich mit Preis 4,92 %/J: 10,3 statt 14,4 (P) [d]', -4.1, -4.1),
                   ('Planvorsicht: Ist 2020–2025 besser als Plan (P, A3/A5) [b]', 5.7, 11.0),
                   ('Hoher Startpunkt Schulen: 6,9 Einzelmaßnahmen im Plan 2027, Mittel 2024–2027 (P2) [b]', 1.3, 1.3)],
     # Korrekturen aus der tiefen QA (gemeinsame Liste P/P2/Q, /mnt/project-files/p/QA_GESAMTLISTE_2026-12-23.md; Koordinator 17:06/17:10):
@@ -612,7 +614,7 @@ w(f'| ohne schwach belegte günstige Effekte (Planwert, Schätzung) [a] | {_z(OH
 w(f'| ohne schwach belegte ungünstige Effekte (Planwert, Schätzung) | {_z(OHNE_SCHWACH_UNGUENSTIG)} |')
 w('\nWeitere Spanne aus der tiefen QA (Wirkung auf das Ergebnis 2032, von … bis; + besser, − schlechter; nicht in der Hauptrechnung). '
   'Jede Zeile einzeln gegen die Hauptrechnung: [a] überschneiden sich (gleiche Effekte), nicht addieren, die größte gilt; '
-  '[b] können sich überschneiden; [c] nicht mit „aus Teilen“ addieren.\n')
+  '[b] können sich überschneiden; [c] nicht mit „aus Teilen“ addieren; [d] Alternativen, nicht addieren.\n')
 w('| Punkt | Wirkung 2032 |')
 w('|---|---:|')
 for _n, _lo, _hi in PARAMETER['spanne_qa']:

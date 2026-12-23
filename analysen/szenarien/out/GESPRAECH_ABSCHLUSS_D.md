@@ -24,7 +24,7 @@ Erzeugt von `analysen/szenarien/erzeuge_t19_abschluss_d.py` (Stand main nach #45
 | Einmaleffekte ohne die drei größten (54211, 24321, 54711) | −39,4 / −26,1 | −126,8 / −84,9 |
 | Stufen streng: Preis- und Unterhaltsschritte im Trend [a] | −26,1 / −12,8 | −88,6 / −46,7 |
 | Stufen streng: alle Stufen im Trend [a] | −36,1 / −22,8 | −116,5 / −74,6 |
-| ohne schwach belegte günstige Effekte [a] | −30,5 / −17,2 | −100,1 / −58,2 |
+| ohne schwach belegte günstige Effekte [a] | −30,5 / −17,2 | −100,0 / −58,2 |
 | ohne schwach belegte ungünstige Effekte | −25,2 / −11,8 | −85,9 / −44,0 |
 
 Weitere Punkte (Wirkung Ergebnis 2032, + besser; [a] nicht addieren, [b] können sich überschneiden, [c] nicht mit „aus Teilen“ addieren):
@@ -34,6 +34,8 @@ Weitere Punkte (Wirkung Ergebnis 2032, + besser; [a] nicht addieren, [b] können
 - Klinikum: Abschnitt K nicht enthalten, belegt ist der Rest Investitionszuschuss 2,5 (P): −1,5 bis 0,0
 - ÖPNV-Einmaleffekte auf beide Teilhaushalte verteilt (Q B5) [c]: −0,8
 - Stufen im Trend der Landeszuweisungen gleich behandelt (G1; entscheidet Christian): −17,5 bis 0,0
+- Personal-Stopp mit Stellenmenge 0,95 %/J (T25: Stand 30.06. des Vorjahres) 13,0 statt 14,4 (P) [d]: −1,4
+- Personal-Stopp zusätzlich mit Preis 4,92 %/J: 10,3 statt 14,4 (P) [d]: −4,1
 - Planvorsicht: Ist 2020–2025 besser als Plan (P, A3/A5) [b]: 5,7 bis 11,0
 - Hoher Startpunkt Schulen: 6,9 Einzelmaßnahmen im Plan 2027, Mittel 2024–2027 (P2) [b]: 1,3
 

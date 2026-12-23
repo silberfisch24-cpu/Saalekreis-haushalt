@@ -285,10 +285,12 @@ def zuw_zusatz(j, var=None):
 # verteilt wie diese. Varianten für die Abschlussrechnung: realistisch (noch nicht begonnene Bauten nur mit Förderung) und
 # Best Case (keine neuen Investitionskredite) – jeweils zusätzlich. Entlastung je Jahr (Ergebnis: Zins + Abschreibung;
 # Kasse: Zins + Tilgung), 3 % Zins, 25 Jahre Tilgung, 50 Jahre Nutzung, ab Folgejahr [M].
-# Quelle: T31 V-06.json / V-06_szenarien.json (Projektordner gesamtanalyse/teil_v/lesefassung/), Stand 22.12.2026.
-INV = {'bundesmittel': {2028: (0.304, 0.426), 2029: (0.734, 1.030), 2030: (1.153, 1.624), 2031: (1.140, 1.617), 2032: (1.111, 1.589)},
-       'realistisch': {2028: (0.03, 0.05), 2029: (0.18, 0.26), 2030: (0.58, 0.82), 2031: (0.58, 0.83), 2032: (0.57, 0.81)},
-       'best': {2028: (0.28, 0.39), 2029: (0.68, 0.95), 2030: (1.07, 1.50), 2031: (1.05, 1.50), 2032: (1.03, 1.47)}}
+# Quelle: analysen/investitionen_tragbarkeit/out/t31c_kreditwirkung.json, Schlüssel wirkung_ergebnis_kasse (T31, #461; vorher fest
+# eingetragen nach V-06.json, Abweichung höchstens 0,005). „realistisch“ ist eine Obergrenze: Fließen die Bundesmittel in noch nicht
+# begonnene Bauten, schrumpft diese zusätzliche Entlastung (T31 23.12.).
+with open(os.path.join(ROOT, 'analysen', 'investitionen_tragbarkeit', 'out', 't31c_kreditwirkung.json'), encoding='utf-8') as _fh:
+    INV = {k: {int(j): tuple(v) for j, v in d.items()} for k, d in json.load(_fh)['wirkung_ergebnis_kasse'].items()
+           if k in ('bundesmittel', 'realistisch', 'best')}
 INV_STUFEN = {'Plan': (), 'Realszenario (Bundesmittel)': ('bundesmittel',), 'realistisch': ('bundesmittel', 'realistisch'),
               'Best Case': ('bundesmittel', 'best')}
 A['investitionen'] = 'Realszenario (Bundesmittel)'

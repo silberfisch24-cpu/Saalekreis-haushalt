@@ -7,14 +7,14 @@ Stand 22.12.2026, Auftrag Auftraggeber 22.12.2026. Mio. EUR, Kassenkredit zum Ja
 | Fall | 2028 | 2029 | 2030 | 2031 | 2032 | Höchststand (Jahr) | Zins 2028–2032 | Ergebnis 2032 | Abbau nach 2032 |
 |---|---:|---:|---:|---:|---:|---|---:|---:|---|
 | Plan HH 2027 | 7,2 | 40,4 | 85,1 | 133,1 | 184,4 | 184,4 (2032) | 0,0 | −54,6 | kein Abbau, wächst weiter |
-| Realszenario ohne Maßnahmen | 26,8 | 86,4 | 158,7 | 244,4 | 344,9 | 344,9 (2032) | 20,4 | −104,3 | kein Abbau, wächst weiter |
+| Realszenario ohne Maßnahmen | 26,8 | 86,4 | 158,7 | 244,4 | 345,0 | 345,0 (2032) | 20,4 | −104,3 | kein Abbau, wächst weiter |
 | Paket 1 „Dämpfen“ | 17,1 | 63,2 | 117,7 | 181,1 | 254,5 | 254,5 (2032) | 15,0 | −77,1 | kein Abbau, wächst weiter |
 | Paket 2 „Konsequent“ | 8,8 | 45,7 | 90,0 | 141,9 | 202,5 | 202,5 (2032) | 11,5 | −64,3 | kein Abbau, wächst weiter |
 | Paket 3 „Inflationsdeckel“ | 13,2 | 45,4 | 75,1 | 101,6 | 124,7 | 124,7 (2032) | 8,8 | −26,9 | kein Abbau, wächst weiter |
 | realistisch (Bündel 1.2, Personal T25), Start 2028 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 (2028) | 0,0 | 23,0 | kein Kassenkredit |
 | realistisch (Bündel 1.2, Personal T25), Start 2029 | 26,7 | 48,1 | 65,6 | 69,6 | 68,9 | 69,6 (2031) | 7,2 | −3,3 | kein Abbau, wächst weiter |
-| realistisch (Bündel 1.2, Personal T25), Start 2030 | 26,7 | 86,1 | 116,4 | 144,7 | 159,9 | 159,9 (2032) | 13,4 | −19,2 | kein Abbau, wächst weiter |
-| Best Case B mit Personal T25 (Deckel 2 %, ohne Kreisumlage) | 0,0 | 3,2 | 2,5 | 0,0 | 0,0 | 3,2 (2029) | 0,2 | 15,2 | kein Kassenkredit |
+| realistisch (Bündel 1.2, Personal T25), Start 2030 | 26,7 | 86,1 | 116,4 | 144,7 | 160,0 | 160,0 (2032) | 13,4 | −19,2 | kein Abbau, wächst weiter |
+| Best Case B mit Personal T25 (Deckel 2 %, ohne Kreisumlage) | 0,0 | 3,2 | 2,4 | 0,0 | 0,0 | 3,2 (2029) | 0,2 | 15,2 | kein Kassenkredit |
 
 ## 2 Was „vermeiden“ verlangt (Start 2028, Maßnahmen des Best Case B) [M]
 

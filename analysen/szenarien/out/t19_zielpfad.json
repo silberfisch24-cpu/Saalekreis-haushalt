@@ -54,22 +54,22 @@
      "schritt": "Zielpfad 3,5 % + Kreisumlage gestuft",
      "beitrag_2032": 0.0,
      "ergebnis_2032": -13.0378,
-     "ek_2032": -49.5356,
-     "ek_min": -49.5356
+     "ek_2032": -49.5376,
+     "ek_min": -49.5376
     },
     {
      "schritt": "+ Personal (T25)",
      "beitrag_2032": 14.39,
-     "ergebnis_2032": 2.2389,
-     "ek_2032": -11.9001,
-     "ek_min": -14.139
+     "ergebnis_2032": 2.2388,
+     "ek_2032": -11.9021,
+     "ek_min": -14.141
     },
     {
      "schritt": "+ freiwillige Leistungen und Entgelte (Teil D Kultur)",
      "beitrag_2032": 15.856,
      "ergebnis_2032": 3.8289,
-     "ek_2032": -6.9087,
-     "ek_min": -10.7376
+     "ek_2032": -6.9107,
+     "ek_min": -10.7396
     }
    ],
    "best": [
@@ -77,22 +77,22 @@
      "schritt": "Zielpfad 3,5 % + Kreisumlage gestuft",
      "beitrag_2032": 0.0,
      "ergebnis_2032": -13.0378,
-     "ek_2032": -49.5356,
-     "ek_min": -49.5356
+     "ek_2032": -49.5376,
+     "ek_min": -49.5376
     },
     {
      "schritt": "+ Personal (T25)",
      "beitrag_2032": 20.17,
-     "ergebnis_2032": 8.5306,
-     "ek_2032": 8.5584,
-     "ek_min": 0.0279
+     "ergebnis_2032": 8.5305,
+     "ek_2032": 8.5564,
+     "ek_min": 0.0259
     },
     {
      "schritt": "+ freiwillige Leistungen und Entgelte (Teil D Kultur)",
      "beitrag_2032": 22.934,
      "ergebnis_2032": 11.5212,
-     "ek_2032": 17.7228,
-     "ek_min": 6.2015
+     "ek_2032": 17.7208,
+     "ek_min": 6.1995
     }
    ]
   }
@@ -264,8 +264,8 @@
   "Ausgleich 2032 (B, Start 2028)": {
    "rate": 0.0259,
    "ergebnis_2032": 0.0,
-   "ek_2032": -12.5959,
-   "ek_min": -12.5959,
+   "ek_2032": -12.5978,
+   "ek_min": -12.5978,
    "realistisch": {
     "offen_2032": 43.7323,
     "offen_wachstum": -0.0132
@@ -277,23 +277,23 @@
   },
   "Ausgleich 2032 und EK ≥ 0 (B)": {
    "rate": 0.021,
-   "ergebnis_2032": 6.7828,
-   "ek_2032": 6.7828,
+   "ergebnis_2032": 6.7838,
+   "ek_2032": 6.7838,
    "ek_min": 0.0,
    "realistisch": {
-    "offen_2032": 37.422,
+    "offen_2032": 37.4211,
     "offen_wachstum": -0.0435
    },
    "best": {
-    "offen_2032": 50.2928,
+    "offen_2032": 50.2918,
     "offen_wachstum": 0.0148
    }
   },
   "Zielpfad 3,5 %": {
    "rate": 0.035,
    "ergebnis_2032": -13.0378,
-   "ek_2032": -49.5356,
-   "ek_min": -49.5356,
+   "ek_2032": -49.5376,
+   "ek_min": -49.5376,
    "realistisch": {
     "offen_2032": 55.8709,
     "offen_wachstum": 0.0364

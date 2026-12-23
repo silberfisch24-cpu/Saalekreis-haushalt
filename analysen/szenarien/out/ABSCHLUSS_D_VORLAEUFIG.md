@@ -6,7 +6,7 @@ Erzeugt von `analysen/szenarien/erzeuge_t19_abschluss_d.py`. Mio. EUR des jeweil
 
 | Stufe | realistisch ohne KU | realistisch KU gestuft | Best Case ohne KU | Best Case KU gestuft |
 |---|---:|---:|---:|---:|
-| 1 nur belegte Posten | −79,5 / −243,1 / 281,2 | −44,3 / −140,7 / 178,8 | −66,2 / −201,2 / 238,4 | −31,0 / −98,8 / 136,0 |
+| 1 nur belegte Posten | −79,5 / −243,0 / 281,2 | −44,4 / −140,7 / 178,8 | −66,2 / −201,2 / 238,4 | −31,0 / −98,8 / 136,0 |
 | 2 Hauptrechnung: zusätzlich belegte Einmaleffekte | −60,3 / −188,2 / 226,4 | −25,2 / −85,9 / 124,0 | −47,0 / −146,3 / 183,6 | −11,8 / −44,0 / 81,2 |
 
 Einmaleffekte bereinigen nur den Sprung: im linearen Block senken (oder erhöhen) sie den Trend 2032 genau um ihren Betrag, in TH 06/07 wirken sie über die Jahresrate (z. B. ÖPNV 2,18 Sprung → 3,8 im Jahr 2032). Beleg je Effekt, P bestätigt.
@@ -16,14 +16,14 @@ Einmaleffekte bereinigen nur den Sprung: im linearen Block senken (oder erhöhen
 | Fall | Größe | 2028 | 2029 | 2030 | 2031 | 2032 |
 |---|---|---:|---:|---:|---:|---:|
 | realistisch, ohne KU | Ergebnis | −53,2 | −56,8 | −52,0 | −55,7 | −60,3 |
-| realistisch, ohne KU | Eigenkapital 31.12. | 36,5 | −20,3 | −72,2 | −128,0 | −188,2 |
+| realistisch, ohne KU | Eigenkapital 31.12. | 36,5 | −20,3 | −72,2 | −127,9 | −188,2 |
 | realistisch, ohne KU | Kassenkredit 31.12. | 25,4 | 70,3 | 118,3 | 170,1 | 226,4 |
 | realistisch, KU gestuft | Ergebnis | −42,8 | −45,7 | −29,8 | −32,1 | −25,2 |
 | realistisch, KU gestuft | Eigenkapital 31.12. | 46,9 | 1,2 | −28,6 | −60,7 | −85,9 |
 | realistisch, KU gestuft | Kassenkredit 31.12. | 15,0 | 48,9 | 74,7 | 102,8 | 124,0 |
 | Best Case, ohne KU | Ergebnis | −50,1 | −50,6 | −43,5 | −44,9 | −47,0 |
 | Best Case, ohne KU | Eigenkapital 31.12. | 39,6 | −11,0 | −54,4 | −99,4 | −146,3 |
-| Best Case, ohne KU | Kassenkredit 31.12. | 22,2 | 60,8 | 100,1 | 140,8 | 183,6 |
+| Best Case, ohne KU | Kassenkredit 31.12. | 22,2 | 60,8 | 100,0 | 140,8 | 183,6 |
 | Best Case, KU gestuft | Ergebnis | −39,7 | −39,5 | −21,3 | −21,3 | −11,8 |
 | Best Case, KU gestuft | Eigenkapital 31.12. | 50,0 | 10,5 | −10,8 | −32,1 | −44,0 |
 | Best Case, KU gestuft | Kassenkredit 31.12. | 11,8 | 39,3 | 56,4 | 73,6 | 81,2 |
@@ -74,10 +74,10 @@ Prüfstein (B0): Blockrest gegen den eigenen Ist-Trend der übrigen Produkte des
 | Einmaleffekte ohne die drei größten (54211, 24321, 54711) | −39,4 / −26,1 | −126,8 / −84,9 |
 | Stufen streng: Preis- und Unterhaltsschritte im Trend (24321 Bau, Unterhaltung, Energie; 11171) [a] | −26,1 / −12,8 | −88,6 / −46,7 |
 | Stufen streng: alle Stufen im Trend, nur „einmalig“ bereinigt [a] | −36,1 / −22,8 | −116,5 / −74,6 |
-| ohne schwach belegte günstige Effekte (Planwert, Schätzung) [a] | −30,5 / −17,2 | −100,1 / −58,2 |
+| ohne schwach belegte günstige Effekte (Planwert, Schätzung) [a] | −30,5 / −17,2 | −100,0 / −58,2 |
 | ohne schwach belegte ungünstige Effekte (Planwert, Schätzung) | −25,2 / −11,8 | −85,9 / −44,0 |
 
-Weitere Spanne aus der tiefen QA (Wirkung auf das Ergebnis 2032, von … bis; + besser, − schlechter; nicht in der Hauptrechnung). Jede Zeile einzeln gegen die Hauptrechnung: [a] überschneiden sich (gleiche Effekte), nicht addieren, die größte gilt; [b] können sich überschneiden; [c] nicht mit „aus Teilen“ addieren.
+Weitere Spanne aus der tiefen QA (Wirkung auf das Ergebnis 2032, von … bis; + besser, − schlechter; nicht in der Hauptrechnung). Jede Zeile einzeln gegen die Hauptrechnung: [a] überschneiden sich (gleiche Effekte), nicht addieren, die größte gilt; [b] können sich überschneiden; [c] nicht mit „aus Teilen“ addieren; [d] Alternativen, nicht addieren.
 
 | Punkt | Wirkung 2032 |
 |---|---:|
@@ -86,6 +86,8 @@ Weitere Spanne aus der tiefen QA (Wirkung auf das Ergebnis 2032, von … bis; + 
 | Klinikum: Abschnitt K nicht enthalten, belegt ist der Rest Investitionszuschuss 2,5 (P) | −1,5 bis 0,0 |
 | ÖPNV-Einmaleffekte auf beide Teilhaushalte verteilt (Q B5) [c] | −0,8 |
 | Stufen im Trend der Landeszuweisungen gleich behandelt (G1; entscheidet Christian) | −17,5 bis 0,0 |
+| Personal-Stopp mit Stellenmenge 0,95 %/J (T25: Stand 30.06. des Vorjahres) 13,0 statt 14,4 (P) [d] | −1,4 |
+| Personal-Stopp zusätzlich mit Preis 4,92 %/J: 10,3 statt 14,4 (P) [d] | −4,1 |
 | Planvorsicht: Ist 2020–2025 besser als Plan (P, A3/A5) [b] | 5,7 bis 11,0 |
 | Hoher Startpunkt Schulen: 6,9 Einzelmaßnahmen im Plan 2027, Mittel 2024–2027 (P2) [b] | 1,3 |
 

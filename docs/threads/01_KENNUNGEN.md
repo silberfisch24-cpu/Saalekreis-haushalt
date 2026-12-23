@@ -11,13 +11,19 @@
 | T7 / T8 / T9 / T10 | Leuna-Kreisumlage / Textbericht / Hauptbefunde / Verbindlichkeiten | `analysen/leuna_kreisumlage/`, `gesamtbericht/`, `hauptbefunde/`, `verbindlichkeiten_ruecklagen/` |
 | T11 / T12 / T13 / T14 | Atlas-Struktur / Konnexität / Plananpassung / Musikschulen | `dashboard/`, `analysen/konnexitaet/` u. a. |
 | T15 / T16 / T17 | Langfristlinien / Konsolidierungs- / Jugendhilfe-Kostenkonzepte anderer Kommunen | `analysen/langfristlinien/`, `konsolidierung_vergleich/`, `jugendhilfe_konzepte/` |
-| T18 / T19 | Good Governance / Haushaltsszenarien 2027–2031 | `analysen/good_governance/`, `szenarien/` |
+| T18 / T19 | Good Governance / Haushaltsszenarien 2027–2032 | `analysen/good_governance/`, `szenarien/` |
 | T20 / T20.x | Gesamtanalyse Konsolidierung (Steuerung, V, Q, 0, I, Teile AB/C/Dxx/E) | `gesamtanalyse/` (je Kennung: `00_steuerung/AUFTRAEGE.md`) |
 | T21 / T22 | Controlling vier Ebenen / Rahmenverträge Pflichtleistungen | `analysen/controlling/`, `rahmenvertraege/` |
 | T23 / T24 | Leitlinien und Handlungsrahmen / Kreisumlage § 99 KVG LSA (Teile der Gesamtanalyse) | `gesamtanalyse/0_einleitung/`, `gesamtanalyse/anhang/` |
 | T25 / T25.x | Personalkosten-Stellschrauben (T25.1 Stellenplan je Entgeltgruppe, T25.R Recherche) | `analysen/personalkosten/` |
+| T26 | Geförderte Maßnahmen, Teil V Vermögen/Investitionen/Förderung | `gesamtanalyse/V_vermoegen/` |
 | T27 / T33 | Teil D: Hilfen zur Erziehung / Datengrundlage | `gesamtanalyse/D_einzelanalysen/`, `…/grundlage/` |
+| T32 | Billigkeitsleistung OBS zum Deutschlandticket | Projektordner |
+| T34 | Kreistagsvorlagen ÖPNV und Linie 5 (Quellenbeschaffung) | `raw/`, Projektordner |
+| T35 / T36 / T37 | Teil D: ÖPNV und Schülerbeförderung / Kita / Soziales | `gesamtanalyse/D_einzelanalysen/TH06/` (D06-OEPNV, D06-SOZ), `…/TH07/` (D07-KITA), eigene Zeilen in `…/grundlage/eingabe/` |
 | T28 / T30 / T31 | Kennzahlen der Produkte / Risiken bis 2032 / Tragbarkeit Investitionen | `analysen/kennzahlen/`, `risiken/`, `investitionen_tragbarkeit/` |
+| T38–T44 | Vergleichsdaten HH 2026: Burgenlandkreis (T38, Schema und Regeln), Mansfeld-Südharz (T39), Anhalt-Bitterfeld (T40), Halle (T41), Salzlandkreis (T42), Harz (T43), Wittenberg (T44) | `analysen/vergleichskreise/` (je Kreis eigener Unterordner, getrennt von der eigenen DB) |
+| T45 | Nahverkehrspläne und Schülerbeförderungssatzungen der elf Landkreise (nur Ist-Stand, Ergebnis für T35) | `analysen/satzungsvergleich_oepnv/` (getrennt von `vergleichskreise/`, eigene Fassungsdaten) |
 | P | Unabhängige Prüfung (prüft und merged PRs) | `docs/pruefung/` |
 | R | Rechtsgrundlagen LSA | `docs/06_RECHTSGRUNDLAGEN.md`, `docs/recht/` |
 | A | Aufräumlauf alle 2 Nächte (Struktur, keine Inhalte) | `docs/` (Struktur), `docs/archiv/` |

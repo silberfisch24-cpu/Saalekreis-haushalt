@@ -1,5 +1,7 @@
 # Aufträge der T20-Threads
 
+> **ARCHIV (Stand 18.12.2026).** Nicht mehr maßgeblich; Verweise auf „DOKUPRAXIS §…“ betreffen die alte Fassung. Es gelten `STEUERUNG.md`, `DOKUPRAXIS.md`, `ARBEITSWEISE.md`, die Pfade in `docs/threads/01_KENNUNGEN.md` und die Aufträge in den Threads.
+
 > Stand 17.12.2026, T20. Gestartet werden die Threads vom Koordinator. Für alle gilt:
 > Pflichtlektüre `CLAUDE.md`, `gesamtanalyse/README.md`, `00_steuerung/KONZEPT.md`, `00_steuerung/DOKUPRAXIS.md`.
 > Nur im eigenen Pfad schreiben, eigener Branch, PR an P. Vor P prüft T20.Q die Form. Grundsatzfragen an T20, nicht an Christian direkt.

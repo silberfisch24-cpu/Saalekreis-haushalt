@@ -16,9 +16,9 @@
   "_form": "wie T19: Jugend und Soziales wachsen prozentual, übrige Teilhaushalte linear. ÖPNV liegt zwar im TH 06, der Anstieg kommt aber aus einzelnen Verträgen; prozentual fortgeschrieben ergäbe sich ein überhöhter Trend"
  },
  "prozent": {
-  "real": 0.05,
-  "best": 0.10,
-  "_regel": "VORLÄUFIG: DOKUPRAXIS B4 nennt für Pflicht mit Spielraum ohne Rechtsanspruch keinen Satz. Angesetzt sind 5 % und 10 % (Pakete A und B der Szenarien T19) auf den eigenfinanzierten Block ohne Personal und Abschreibungen",
+  "real": 0.0,
+  "best": 0.0,
+  "_regel": "KEINE PAUSCHALE (Beschluss 23.12.2026, DOKUPRAXIS B4): Pflichtleistungen mit Spielraum werden gesetzeskonform und kostensparend erfüllt, Kostendämpfung statt Kürzung. Eine Wirkung wird nur mit belegtem Spielraum und Kennzahl oder Beispiel als eigener Hebel in eingabe/hebel.csv angesetzt; sonst Wirkung 0 und offene Frage. Die früheren 5 %/10 % sind gestrichen. Maßstab je Bereich: Zielpfad 3,5 % im Jahr (Zuschussbedarf TH 01–09 ab Plan 2027).",
   "volle_wirkung_ab": 2028
  },
  "freiwillig": {

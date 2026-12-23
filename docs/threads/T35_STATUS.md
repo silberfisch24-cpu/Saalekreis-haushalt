@@ -1,6 +1,6 @@
 # T35 – ÖPNV und Schülerbeförderung (Teil D) – Status
 
-**Stand 23.12.2026:** Sonderkapitel D06-OEPNV mit Anhang AH-D06-OEPNV im Stand Entwurf (vorläufig), PR der Klasse [B] an P.
+**Stand 23.12.2026:** Sonderkapitel D06-OEPNV mit Anhang AH-D06-OEPNV im Stand Entwurf (vorläufig), PR #401 gemergt.
 
 ## Geliefert
 - `gesamtanalyse/D_einzelanalysen/TH06/D06-OEPNV_1`–`_4`, Anhang, Daten, vier Grafiken; Generator `erzeuge_d06_oepnv.py` (in `GENERATOREN`).
@@ -9,7 +9,7 @@
 - Werkzeuge: Anhang-ID mit zwei Gliedern (AH-D06-OEPNV) in `register.py` und `qa/pruefe_form.py` zugelassen.
 
 ## Offen
-- Vergleichswerte der Nachbarkreise aus deren Haushalten und Berichten (T34); Bautzen nur aus der Presse.
+- Kreisvergleich: geprüfte Auswertung ist eingebaut (nur Summe 24111 + 54711); Ursachen des höheren Zuschusses je Einwohner offen. Bautzen nur aus der Presse.
 - `daten/wirkung.json` rechnet für 54711 noch mit den alten pauschalen Sätzen aus `annahmen.json` (Änderung nur durch T20).
 - Unterschriebener Vertrag Linie 5, Kosten der OBS, Kosten On-Demand-Verkehr, Tarif Schülerticket: Fragen an die Verwaltung.
 - T34–T37 in `01_KENNUNGEN.md` prüfen (Koordinator).
@@ -23,3 +23,7 @@
 ## Nachtrag 23.12.2026: Pfad nur mit Beleg unter dem Ist-Trend (Regel B0)
 - Schlüssel `abweichung_trend` je Produkt ergänzt. ÖPNV: bereinigter Ist-Trend 2032 ohne Personal 19,39 Mio. EUR; belegt darunter liegt nur die Zahlung an die PNVG laut Wirtschaftsplan (0,2 / 2,0 Mio. EUR).
 - Finanzplanung für OBS und Linie 5 zählt nicht mehr als Beleg. Schülerbeförderung liegt mit dem Plan 2027 über dem Trend, Pfad unverändert.
+
+## Nachtrag 23.12.2026: Geprüfter Kreisvergleich
+- Zuschuss je Einwohner, Ansatz 2026: Saalekreis 141, fünf Landkreise 61 bis 137 EUR; ohne Linie 5 127 EUR. Nur Befund mit Frage, kein Sparbetrag, nicht in den Pfaden.
+- Der frühere Einzelvergleich mit Mansfeld-Südharz je Produkt ist entfallen, weil beide Produkte nur als Summe vergleichbar sind.

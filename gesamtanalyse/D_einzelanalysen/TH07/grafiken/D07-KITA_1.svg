@@ -38,12 +38,10 @@
 <polyline points="380.8,101.6 426.7,95.4 472.5,88.9 518.3,82.2 564.2,75.3 610.0,68.2" fill="none" stroke="#0c6466" stroke-width="2.2"/>
 <polyline points="289.2,115.7 335.0,104.9 380.8,101.6 426.7,96.5 472.5,91.1 518.3,85.5" fill="none" stroke="#6e7b77" stroke-width="2.2" stroke-dasharray="6 4"/>
 <polyline points="289.2,115.7 335.0,114.0 380.8,111.6 426.7,110.6 472.5,110.3 518.3,109.3 564.2,107.1 610.0,102.6" fill="none" stroke="#0072b2" stroke-width="2.2"/>
-<polyline points="289.2,115.7 335.0,114.0 380.8,111.6 426.7,115.8 472.5,115.0 518.3,113.0 564.2,108.5 610.0,104.7" fill="none" stroke="#0072b2" stroke-width="2.2"/>
 <polyline points="289.2,115.7 335.0,114.0 380.8,110.7 426.7,105.9 472.5,103.9 518.3,101.3 564.2,97.3 610.0,91.3" fill="none" stroke="#c84f00" stroke-width="1.6" stroke-dasharray="3 3"/>
 <text x="616.0" y="88.3" font-size="11.5" fill="#c84f00" text-anchor="start" font-weight="600">ungünstig 18,9</text>
 <text x="616.0" y="72.2" font-size="11.5" fill="#0c6466" text-anchor="start" font-weight="600">Zielpfad 21,2</text>
 <text x="616.0" y="107.6" font-size="11.5" fill="#0072b2" text-anchor="start" font-weight="600">erwartet 17,7</text>
-<text x="616.0" y="121.7" font-size="11.5" fill="#0072b2" text-anchor="start" font-weight="600">mit Satzung 17,5</text>
 <text x="472.5" y="69.5" font-size="11.5" fill="#6e7b77" text-anchor="end">Plan 2030: 19,4</text>
 <text x="66.0" y="164.5" font-size="11.5" fill="#17211f" text-anchor="start">13,6</text>
 <text x="289.2" y="137.7" font-size="11.5" fill="#17211f" text-anchor="middle" font-weight="600">Ist 2025: 16,4</text>

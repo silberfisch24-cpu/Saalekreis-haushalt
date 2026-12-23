@@ -17,12 +17,12 @@ Gefragt wird nur, was Haushalt, Vorberichte und amtliche Statistik nicht beantwo
 ## Kritische Punkte
 
 1. **Die Reserve entsteht auch zulasten der Gemeinden.** Über Schließungen entscheiden sie selbst, der Kreis berät nur. Passen sie ihre Plätze nicht an, steigen ihre Kosten je Kind und mit ihnen die Elternbeiträge.
-2. **Das Landesrecht ist in Bewegung.** Der Landtag hat die Ermäßigung für Geschwister im Dezember 2026 bis Ende 2028 verlängert und strebt Beitragsfreiheit ab 2029 an. Käme sie und zahlte das Land, entfielen dem Kreis 2032 rund 2,3 Mio. EUR; sicher ist das nicht.[^q1]
+2. **Das Landesrecht ist in Bewegung.** Der Landtag hat die Ermäßigung für Geschwister im Dezember 2026 bis Ende 2028 verlängert. Die Begründung des Gesetzentwurfs sieht darin den Übergang zur Beitragsfreiheit ab 2029; beschlossen ist sie damit nicht. Käme sie und zahlte das Land, entfielen dem Kreis 2032 rund 2,3 Mio. EUR; sicher ist das nicht.[^q1]
 3. **Eine Landeszuweisung fehlt im Plan.** Der Saalekreis plant die Zuweisung nach § 13a KiFöG (2025 0,3 Mio. EUR) ab 2027 mit null. Das passt zum gelesenen Gesetzesstand, der sie nur bis 2026 vorsieht. Eine Verlängerung würde den Zuschuss senken (Frage 4).[^q2]
 
 ## Was daraus folgt
 
 Die Antwort auf Frage 1 entscheidet, wie viel Reserve der Bereich für andere Aufgaben freigibt. Bis dahin gilt der erwartete Wert als vorläufig. Die Fragen 2 und 3 klären, ob sich der Anstieg der übernommenen Elternbeiträge bremsen lässt: Jeder Prozentpunkt weniger im Jahr ab 2028 spart 2032 rund 0,1 Mio. EUR.
 
-[^q1]: Landtag von Sachsen-Anhalt, Bericht „Geschwisterbonus bis Ende 2028 verlängert“, Dezember 2026
+[^q1]: Landtag von Sachsen-Anhalt, Meldung „Geschwisterbonus bis Ende 2028 verlängert“ vom 16.12.2026, landtag.sachsen-anhalt.de/artikel/geschwisterbonus-bis-2028-verlaengert
 [^q2]: HH 2027 Teil I S. 629; KiFöG LSA § 13a

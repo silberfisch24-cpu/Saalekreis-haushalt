@@ -59,7 +59,7 @@ Anteil betreuter Kinder 2026: unter 3 Jahren 59,5 %, 3 bis 6 Jahre 96,2 %, 6 bis
 
 **Kreispauschale** = 12 × Satz × Kinder am 1. März des Vorjahres. Sechsjährige, die noch nicht zur Schule gehen, zählen zum höheren Satz; ihr Anteil (25 % der 3- bis 6-Jährigen) folgt aus den Zahlungen 2023 bis 2025. So gerechnet weichen die Jahre 2021 bis 2025 höchstens 0,6 % von den Zahlungen ab.
 
-**Kinder ab 2027:** Stand 2026 mal Entwicklung der Altersgruppe nach der Prognose des Kreises (Kita-Bedarfsplan, Stand April 2026), gleicher Anteil betreuter Kinder.[^q8] Der Bedarfsplan zählt am 1. März 2026 13.003 Kinder, die amtliche Statistik 13.031. Auch die Aufteilung passt: Der Plan nennt 5.343 Kinder im Kindergarten, die Rechnung ergibt 5.288.
+**Kinder ab 2027:** Stand 2026 mal Entwicklung der Altersgruppe nach der Prognose des Kreises (Kita-Bedarfsplan, Stand April 2026), gleicher Anteil betreuter Kinder. Das Ergebnis, 15 % weniger bis 2031, ist eine eigene Rechnung und keine Aussage des Plans.[^q8] Der Bedarfsplan zählt am 1. März 2026 13.003 Kinder, die amtliche Statistik 13.031. Auch die Aufteilung passt: Der Plan nennt 5.343 Kinder im Kindergarten, die Rechnung ergibt 5.288.
 
 **Preise:** Satz 3,5 % im Jahr; Elternbeiträge je Kind wie 2022 bis 2025; Personal und Übriges 3,5 %; die Zuweisung nach § 13a entfällt ab 2027 wie im Plan.
 
@@ -75,7 +75,7 @@ Anteil betreuter Kinder 2026: unter 3 Jahren 59,5 %, 3 bis 6 Jahre 96,2 %, 6 bis
 
 **Maßnahmen:** angesetzt 0, weil keine belegt ist, die den Kreis entlastet, ohne die Gemeinden zu belasten. Die Satzung ist als Möglichkeit gezeigt; zahlungswirksam ab dem ersten Jahr. Personal steht nur im Querschnitt.
 
-**Abgleich mit dem Realszenario.** Dort wächst die Jugend ohne Personal ab Plan 2027 als ein Block mit 7,4 % im Jahr. Darin steckt die Kita rechnerisch mit 23,5 Mio. EUR 2032, erwartet sind 16,3. Trennt man sie heraus, wächst der Rest der Jugend mit 9,0 % statt 7,4 %. Unter dem Strich wäre das Realszenario 2032 um **2,2 Mio. EUR** besser. Dieser Betrag und die Reserve gegenüber dem Zielpfad beschreiben dieselbe Entwicklung und dürfen nicht addiert werden.
+**Abgleich mit dem Realszenario.** Dort wächst die Jugend ohne Personal ab Plan 2027 als ein Block mit 7,4 % im Jahr. Darin steckt die Kita rechnerisch mit 23,5 Mio. EUR 2032, erwartet sind ohne Personal 16,3. Trennt man sie heraus, wächst der Rest der Jugend mit 9,0 % statt 7,4 %. Unter dem Strich wäre das Realszenario 2032 um **2,2 Mio. EUR** besser. Dieser Betrag und die Reserve gegenüber dem Zielpfad beschreiben dieselbe Entwicklung und dürfen nicht addiert werden.
 
 ## 4 Gegenprobe
 
@@ -158,8 +158,8 @@ Freie Plätze 2031: Plätze laut Betriebserlaubnis minus Platzbedarf des Bedarfs
 
 **Was davon für den Haushalt des Kreises zählt:**
 
-- **Kinderzahl und Hortanteil** bestimmen die Kreispauschale. Beides ist in der Rechnung enthalten.
-- **Entgeltverträge** verhandelt der Kreis mit den Trägern, die Gemeinde muss zustimmen. Neue Verträge können die Elternbeiträge und damit die Übernahmen des Kreises erhöhen; 10 % entsprechen 2032 rund 0,2 Mio. EUR. Vorausschauende Verträge mit einheitlicher Kalkulation sind zugleich die Stelle, an der der Kreis den Anstieg beeinflussen kann. Ein Betrag dafür ist nicht belegt.
+- **Kinderzahl und Hortanteil** bestimmen die Kreispauschale. Die Kinderzahl steckt in der Rechnung, der steigende Hortanteil im ungünstigen Fall.
+- **Entgeltverträge** verhandelt der Kreis mit den Trägern, die Gemeinde muss zustimmen. Neue Verträge können die Elternbeiträge und damit die Übernahmen des Kreises erhöhen. Angenommen, nicht belegt, sind im ungünstigen Fall 10 %; das entspricht 2032 rund 0,2 Mio. EUR. Vorausschauende Verträge mit einheitlicher Kalkulation sind zugleich die Stelle, an der der Kreis den Anstieg beeinflussen kann. Ein Betrag dafür ist nicht belegt.
 - **Auslastung, Schließungen und Neubauten** treffen den Haushalt der Gemeinden. Die Pauschale folgt dem Kind, nicht dem Platz.
 - **Kita-Index** (Bewertung jeder Einrichtung) ist eine Grundlage für Beratung und Förderung. Eine Wirkung auf den Zuschuss lässt sich daraus nicht ableiten.
 
@@ -171,17 +171,17 @@ Freie Plätze 2031: Plätze laut Betriebserlaubnis minus Platzbedarf des Bedarfs
 | Saalekreis | 2026 Plan | 159 | 1.109 |
 | Mansfeld-Südharz | 2026 Plan | 339 | 1.014 |
 
-Verglichen werden nur Planwerte 2026 von Landkreisen; Bezug sind die Kinder am 1. März 2026. Planwerte sind Erwartungen, keine Ergebnisse. Die Pauschale liegt überall fast gleich, weil sie gesetzlich feststeht; kleine Unterschiede kommen vom Alter der Kinder. Bei den Elternbeiträgen ist der Saalekreis der günstigste der drei Kreise. Zur Zahl der Anträge, zur Bearbeitungsdauer und zu digitalen Verfahren wurde kein veröffentlichter Vergleich gefunden. Der Landesrechnungshof empfahl 2020 eine landesweit einheitliche Software von der Anmeldung bis zur Abrechnung und bemängelte, dass die Pauschalen auf den Kinderzahlen des Vorjahres beruhen.[^q6]
+Verglichen werden nur Planwerte 2026 von Landkreisen; Bezug sind die Kinder am 1. März 2026. Planwerte sind Erwartungen, keine Ergebnisse. Die Pauschale liegt überall fast gleich, weil sie gesetzlich feststeht; kleine Unterschiede kommen vom Alter der Kinder und von der Ermittlung: Burgenlandkreis eigenes Konto „Kreisanteil“, Mansfeld-Südharz Beteiligung laut Erläuterung, Saalekreis weitergeleitete Pauschalen abzüglich Landeszuweisung. Bei den Elternbeiträgen ist der Saalekreis der günstigste der drei Kreise. Zur Zahl der Anträge, zur Bearbeitungsdauer und zu digitalen Verfahren wurde kein veröffentlichter Vergleich gefunden. Der Landesrechnungshof empfahl 2020 eine landesweit einheitliche Software von der Anmeldung bis zur Abrechnung und bemängelte, dass die Pauschalen auf den Kinderzahlen des Vorjahres beruhen.[^q6]
 
 **Beispiel Jerichower Land:** Seit dem 1. Januar 2024 zählen dort die Kinder am 1. Januar des laufenden Jahres. Die Träger melden sie bis zum 15. Januar über ein Fachverfahren. Beschlossen hat das der Kreistag am 14. Juni 2023.[^q7] Ob der Saalekreis eine solche Satzung hat, ist offen (Frage 1): Im Ratsinformationssystem und im veröffentlichten Kreisrecht wurde keine gefunden.
 
 [^1]: Konten 531207, 531700, 531809 und 531118 abzüglich 414107. Dieselbe Rechnung ergibt für 2024 13,46 statt der gedruckten 13,42 Mio. EUR.
 [^q1]: HH 2022 Entwurf S. 595–597; HH 2023 S. 609; HH 2024 S. 643; HH 2025 Teil I S. 643; HH 2026 Teil I S. 72, 639; HH 2027 Teil I S. 628–631
-[^q2]: Statistisches Landesamt Sachsen-Anhalt, 6K504, Ausgaben 2020 bis 2026, Tabelle 10; 6A111, 8. Regionalisierte Bevölkerungsprognose, S. 116–117
+[^q2]: Statistisches Landesamt Sachsen-Anhalt, 6K504, Ausgaben 2020 bis 2026, Tabelle 10; 6A111, 8. Regionalisierte Bevölkerungsprognose, S. 118–119
 [^q3]: HH 2024 S. 65; HH 2025 Teil I S. 68; HH 2027 Teil I S. 76
 [^q4]: HH 2023 S. 60; HH 2025 Teil I S. 68; HH 2027 Teil I S. 76
 [^q5]: KiFöG LSA, Landesrecht Sachsen-Anhalt (gelesen 23.12.2026); SGB VIII § 90
-[^q6]: Burgenlandkreis, Planentwurf 2026 S. 505–506; Mansfeld-Südharz, Haushalt 2026 Teil I S. 642–645; HH 2027 Teil I S. 629–630 (Ansatz 2026); 6K504 (2026) S. 24–25; Landesrechnungshof Sachsen-Anhalt, Sonderbericht 2020 zum KiFöG, S. 44–45
+[^q6]: Burgenlandkreis, Planentwurf 2026 S. 505–506; Mansfeld-Südharz, Haushalt 2026 Teil I S. 642–645; HH 2026 Teil I S. 637–638; 6K504 (2026) S. 24–25; Landesrechnungshof Sachsen-Anhalt, Sonderbericht 2020 zum KiFöG, S. 44–45
 [^q7]: Landkreis Jerichower Land, Satzung zur Ermittlung der Belegungszahlen für die Auszahlung der Zuweisungen nach §§ 12, 12a KiFöG, S. 1–2
 [^q8]: Kita-Bedarfsplan 2027+ (Anlage zu BV 015/2026) S. 25–32; Kabelsketal S. 109
 [^q9]: Kita-Bedarfsplan 2027+, Platzbilanz und Auslastung je Gemeinde S. 42–433; Stellen in der Tabelle; Entwürfe: Jugendhilfeausschuss 17.08.2026, Anlage 3, S. 8–20; Beschluss: Niederschrift Jugendhilfeausschuss 02.11.2026, TOP 10

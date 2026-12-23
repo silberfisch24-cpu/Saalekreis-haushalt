@@ -1,6 +1,6 @@
 # STATUS T36 – Kita-Kosten vertieft analysieren (Teil D, TH 07, Produkt 36111)
 
-**Stand 23.12.2026:** Sonderkapitel D07-KITA fertig, Status „vorläufig“. PR zur Zahlenprüfung (P).
+**Stand 23.12.2026:** Sonderkapitel D07-KITA fertig, Status „vorläufig“. Zahlenprüfung durch P ohne Befund, Hinweise eingearbeitet (PR #400).
 
 ## Ergebnis (vorläufig)
 - Zuschuss Ist 2025 16,4 Mio. EUR, +21 % seit 2020. 83 % sind die gesetzliche Pauschale je Kind (§ 12a KiFöG); der Anstieg kommt aus höheren Sätzen, nicht aus mehr Kindern.

@@ -283,14 +283,14 @@ def main():
                                  pauschale_plan=r(eigen(j), 4), pauschale_erwartet=r(ohne[j]["pauschale"], 4)) for j in range(2026, 2031)},
     )
     g.speichere(AUS, "D07-KITA", daten, erzeugt_von="gesamtanalyse/werkzeuge/erzeuge_d07_kita.py")
-    grafik_1(zuschuss, ziel, z(real), z(best), z(ungunst["alle_drei"]))
+    grafik_1(zuschuss, ziel, z(real), z(ungunst["alle_drei"]))
     grafik_2(ki, ohne, zahlung)
     print(json.dumps({n: daten[n] for n in ("zusammensetzung_2025", "ursachen_2020_2025", "modell", "kinder", "pfade", "zielpfad", "gegenprobe_unguenstig",
                                             "hebel", "realszenario", "vergleich", "gegenprobe_plan", "satz_wachstum_2020_2025_prozent", "elternbeitrag_je_kind")}, ensure_ascii=False))
 
 
 # ------------------------------------------------------------------ Grafiken
-def grafik_1(zuschuss, ziel, real, best, ungunst):
+def grafik_1(zuschuss, ziel, real, ungunst):
     svg = g.Svg("Der Kita-Zuschuss bleibt bis 2032 fast gleich, weil weniger Kinder kommen",
                 "Zuschussbedarf Ist 2020–2025, Plan 2026–2030, Zielpfad und erreichbarer Pfad bis 2032", b=760, h=330)
     jahre = list(range(2020, ZIEL + 1))
@@ -298,13 +298,11 @@ def grafik_1(zuschuss, ziel, real, best, ungunst):
     x, y = g.linien(svg, [dict(name="", werte=ist, farbe=g.TEXT)], jahre, vmin=0, vmax=ziel[ZIEL] * 1.08, oben=30, unten=280, links=60, rechts=610)
     svg.pfad([(x(j), y(v)) for j, v in ziel.items()], "#0c6466", 2.2)
     svg.pfad([(x(j), y(zuschuss[j])) for j in range(2025, 2031)], g.IST, 2.2, g.STRICH_PLAN)
-    for p in (real, best):
-        svg.pfad([(x(2025), y(zuschuss[2025]))] + [(x(j), y(p[j])) for j in range(2026, ZIEL + 1)], g.GUT, 2.2)
+    svg.pfad([(x(2025), y(zuschuss[2025]))] + [(x(j), y(real[j])) for j in range(2026, ZIEL + 1)], g.GUT, 2.2)
     svg.pfad([(x(2025), y(zuschuss[2025]))] + [(x(j), y(ungunst[j])) for j in range(2026, ZIEL + 1)], g.SCHLECHT, 1.6, "3 3")
     svg.text(x(ZIEL) + 6, y(ungunst[ZIEL]) - 3, f"ungünstig {g.de(ungunst[ZIEL])}", 11.5, g.SCHLECHT, w=600)
     svg.text(x(ZIEL) + 6, y(ziel[ZIEL]) + 4, f"Zielpfad {g.de(ziel[ZIEL])}", 11.5, "#0c6466", w=600)
     svg.text(x(ZIEL) + 6, y(real[ZIEL]) + 5, f"erwartet {g.de(real[ZIEL])}", 11.5, g.GUT, w=600)
-    svg.text(x(ZIEL) + 6, y(best[ZIEL]) + 17, f"mit Satzung {g.de(best[ZIEL])}", 11.5, g.GUT, w=600)
     svg.text(x(2029), y(zuschuss[2030]) - 16, f"Plan 2030: {g.de(zuschuss[2030])}", 11.5, g.IST, "end")
     svg.text(x(2020) + 6, y(ist[2020]) + 20, g.de(ist[2020]), 11.5, g.TEXT)
     svg.text(x(2025), y(ist[2025]) + 22, f"Ist 2025: {g.de(ist[2025])}", 11.5, g.TEXT, "middle", 600)

@@ -28,7 +28,7 @@ notiz: (v) vorläufiges Ist laut Entwurf HH 2022. Drei Viertel der Kosten sind d
 
 **Was der Kreis selbst entscheidet, ist wenig.** 83 % des Zuschusses sind eine Pauschale je Kind, deren Höhe das Land festlegt. Eine eigene Maßnahme wird deshalb nicht angesetzt. Möglich wäre eine Satzung, nach der aktuellere Kinderzahlen gelten; sie würde aber vor allem Kosten auf die Gemeinden verlagern.
 
-[^1]: Plan ab 2026 laut HH 2027. „Ungünstig“: Sätze steigen um 4 statt 3,5 % im Jahr, mehr Schulkinder besuchen den Hort, und neue Verträge heben die Elternbeiträge um 10 %, alles zugleich (Anhang D07-KITA, Abschnitt 4).
+[^1]: Plan ab 2026 laut HH 2027. „Ungünstig“: Sätze steigen um 4 statt 3,5 % im Jahr, mehr Schulkinder besuchen den Hort, und neue Verträge heben die Elternbeiträge um angenommene 10 %, alles zugleich (Anhang D07-KITA, Abschnitt 4).
 [^2]: Zielpfad: Plan 2027 (17,8 Mio. EUR) mit 3,5 % im Jahr, 2032 also 21,2 Mio. EUR. Die 3,5 % gelten für alle Teilhaushalte zusammen.
 [^q1]: HH 2022 Entwurf S. 597; HH 2027 Teil I S. 628–631
-[^q2]: Statistisches Landesamt, 6K504 (Kinder am 1. März) und 6A111 (Prognose des Landes); Kita-Bedarfsplan 2027+ des Kreises, S. 25–26 (Prognose des Kreises)
+[^q2]: Statistisches Landesamt, 6K504 (Kinder am 1. März) und 6A111 S. 118–119 (Prognose des Landes); Kita-Bedarfsplan 2027+ des Kreises, S. 25–26 (Prognose des Kreises)

@@ -20,7 +20,7 @@ Je betreutem Kind plant der Saalekreis 2026 für Elternbeiträge 159 EUR, der Bu
 
 | Entwicklung laut Bedarfsplan des Kreises[^q2] | Kreis | Gemeinden |
 |---|---|---|
-| 15 % weniger betreute Kinder bis 2031 | zahlt weniger Pauschale | erhalten weniger Pauschale, Gebäude und Personal bleiben zunächst |
+| 15 % weniger betreute Kinder bis 2031 (eigene Rechnung mit der Prognose des Kreises) | zahlt weniger Pauschale | erhalten weniger Pauschale, Gebäude und Personal bleiben zunächst |
 | 2031 rechnerisch 4.150 von 15.800 Plätzen frei | keine direkte Wirkung | tragen die Kosten; vier Standorte sollen schließen oder zusammengehen |
 | Entgeltverträge in 9 von 15 Kommunen veraltet, fehlend oder strittig | verhandelt sie; neue Verträge können die übernommenen Elternbeiträge erhöhen | tragen den größten Teil höherer Entgelte |
 
@@ -32,5 +32,5 @@ Die Pauschale folgt heute der Kinderzahl vom 1. März des Vorjahres. Sinken die 
 
 [^1]: Differenz zwischen Kinderzahl des laufenden und des vorigen Jahres mal Satz; Jahreswerte im Anhang D07-KITA, Abschnitt 3.
 [^2]: Landesrechnungshof Sachsen-Anhalt, Sonderbericht 2020 zum KiFöG, S. 44–45
-[^q1]: HH 2027 Teil I S. 629–630 (Ansatz 2026); Burgenlandkreis, Planentwurf 2026 S. 505–506; Mansfeld-Südharz, Haushalt 2026 Teil I S. 642–645; Statistisches Landesamt 6K504 (2026)
+[^q1]: HH 2026 Teil I S. 637–638; Burgenlandkreis, Planentwurf 2026 S. 505–506; Mansfeld-Südharz, Haushalt 2026 Teil I S. 642–645; Statistisches Landesamt 6K504 (2026)
 [^q2]: Kita-Bedarfsplan 2027+ (BV 015/2026) S. 25–33; Verträge und Schließungen je Gemeinde: Anhang D07-KITA

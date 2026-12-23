@@ -20,13 +20,13 @@ titel: Was die Zahlen zeigen
 | **Zuschuss** | **16,4** | **+2,9** | |
 
 - **Die Sätze steigen mit dem Tarif.** Die Pauschale wuchs seit 2020 um 3,4 % im Jahr, fast genau wie die Tariflöhne. Das Gesetz passt sie jedes Jahr an die Personalkosten einer Fachkraft an.[^1]
-- **Elternbeiträge werden je Kind teurer.** 2025 übernahm der Kreis sie für 1.371 Kinder, im Schnitt 1.339 EUR; seit 2022 sind das 6,5 % mehr im Jahr. Die Verwaltung nennt als Grund Tariferhöhungen und neu verhandelte Entgelte, die Gemeinden an die Eltern weitergeben.[^q2]
+- **Elternbeiträge werden je Kind teurer.** 2025 übernahm der Kreis sie für 1.371 Kinder, im Schnitt 1.339 EUR; seit 2022 sind das 6,5 % mehr im Jahr. Die Verwaltung nennt als Grund Tariferhöhungen und neu verhandelte Entgelte.[^q2]
 
 ## Weniger Kinder bis 2032
 
 ![Bei den Jüngsten ist der Rückgang schon da, Kindergarten und Hort folgen](grafiken/D07-KITA_2.svg)[^2][^q3]
 
-- **Der Rückgang hat schon begonnen.** Seit 2020 ist die Zahl der betreuten Kinder unter 3 Jahren um 27 % gefallen. Bisher glich der Hort das aus. Bis 2031 sinkt die Gesamtzahl nach der Prognose des Kreises um 15 %.
+- **Der Rückgang hat schon begonnen.** Seit 2020 ist die Zahl der betreuten Kinder unter 3 Jahren um 27 % gefallen. Bisher glich der Hort das aus. Bis 2031 sinkt die Gesamtzahl nach eigener Rechnung um 15 %; der Bedarfsplan nennt 6,4 % weniger Platzbedarf.
 - **Die Finanzplanung enthält das nicht.** Ab 2028 plant der Kreis die Pauschale mit 3,5 % mehr im Jahr, also mit gleich vielen Kindern. 2030 liegt der Plan 2,4 Mio. EUR über dem erwarteten Wert.[^3]
 
 [^1]: Rechnung aus den gezahlten Beträgen und den Kinderzahlen des Vorjahres (Anhang D07-KITA, Abschnitt 2).

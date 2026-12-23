@@ -86,6 +86,7 @@ analysen/vergleichskreise/hrz/erfassen.py
 analysen/vergleichskreise/slk/erfassen.py
 analysen/vergleichskreise/wb/erfassen.py
 analysen/vergleichskreise/baue_db.py
+analysen/vergleichskreise/auswertung/auswerten.py
 gesamtanalyse/werkzeuge/erzeuge_punkteliste.py
 gesamtanalyse/werkzeuge/erzeuge_0-01_1.py
 gesamtanalyse/werkzeuge/erzeuge_0-01_2.py

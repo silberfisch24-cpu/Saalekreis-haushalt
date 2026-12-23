@@ -1,7 +1,7 @@
 # Welche Größen sind vergleichbar?
 
-> Stand 23.12.2026, Ansatz 2026. Dieser Überblick nennt nur, **was** verglichen werden darf. Er enthält keine Vergleichsaussagen.
-> Grundlage sind die Zuordnungen der sieben Kreisdatenbanken und die Entscheidungen von P2 vom 23.12.2026. Teile stehen noch in offenen PRs, maßgeblich bleibt die Tabelle `zuordnung`.
+> Stand 23.12.2026, Ansatz 2026. Dieser Überblick nennt nur, **was** verglichen werden darf. Er enthält keine Vergleichsaussagen, diese stehen in `auswertung/`.
+> Grundlage sind die Zuordnungen der sieben Kreisdatenbanken und die Entscheidungen von P2 vom 23.12.2026. Maßgeblich bleibt die Tabelle `zuordnung`.
 
 **Ergebnis:** Bei mindestens drei Landkreisen und im Saalekreis vergleichbar sind ÖPNV mit Schülerbeförderung (nur als Summe), Hilfen zur Erziehung (nur als Gesamtsumme), Kita, Unterkunft (nur Leistungsaufwand) und acht Sozialleistungen. Wohngeld, Schulen und Asyl bleiben gesperrt. Fallzahlen fehlen fast überall, deshalb sind Kosten je Fall nicht vergleichbar.
 
@@ -39,7 +39,7 @@ Kürzel: `README.md`. Halle steht in Klammern, weil es kein Landkreis ist.
 | Betreuungsbehörde (34311) | blk, msh, hrz, wb | Zuschuss | fast nur Personal |
 | Bildung und Teilhabe BKGG (34511) | blk, msh, hrz (hal) | Leistungsaufwand | ohne Personal; Wittenberg nur als Summe mit 31261 |
 
-Alle Größen je Einwohner am 31.12.2024. Einmalige Leistungen SGB II (31231) sind bei msh, hrz, wb (hal) freigegeben, beim Salzlandkreis fehlt noch Zeile 22.
+Alle Größen je Einwohner am 31.12.2024. Einmalige Leistungen SGB II (31231) sind bei msh, slk, hrz, wb (hal) freigegeben.
 
 ## 3 Gesperrt, bis ein Punkt geklärt ist
 
@@ -65,9 +65,9 @@ Zuständig sind Landkreise, kreisfreie Städte und Gemeinden ab 20.000 Einwohner
 | Saalekreis | 182.451 | 34.392 | 148.059 |
 | Burgenlandkreis | 173.684 | 98.197 | 75.487 |
 | Mansfeld-Südharz | 129.029 | 47.897 | 81.132 |
-| Anhalt-Bitterfeld | 153.035 | 81.826 | 71.209, mit Zerbst 92.333 |
+| Anhalt-Bitterfeld | 153.035 | 60.702, ohne Zerbst | 92.333 |
 | Salzlandkreis | 180.771 | 110.239 | 70.532 |
 | Harz | 205.484 | 93.204 | 112.280, mit Quedlinburg 135.419 |
 | Wittenberg | 121.694 | 45.249 | 76.445 |
 
-Stand 31.12.2024, Statistischer Bericht A I, A II, A III, 2. Halbjahr 2024, PDF-S. 9 und 33–38. Belege je Stadt: `gemeinsam/wohngeld_zustaendigkeit.csv`. Die Internetseiten wurden über die Websuche ausgewertet, nicht im Original geöffnet.
+Stand 31.12.2024, Statistischer Bericht A I, A II, A III, 2. Halbjahr 2024, PDF-S. 9 und 33–38. Zerbst hat 21.124 Einwohner, dort bearbeitet der Landkreis das Wohngeld gegen Erstattung (153.000 EUR). Belege je Stadt: `gemeinsam/wohngeld_zustaendigkeit.csv`. Die Internetseiten wurden über die Websuche ausgewertet, nicht im Original geöffnet.

@@ -67,6 +67,7 @@ analysen/szenarien/erzeuge_t19_saldo.py
 analysen/szenarien/erzeuge_t19_leuna_t7.py
 analysen/szenarien/erzeuge_t19_kassenkredit.py
 analysen/szenarien/erzeuge_t19_abschluss.py
+analysen/szenarien/erzeuge_t19_zielpfad.py
 analysen/risiken/erzeuge_t30.py
 analysen/investitionen_tragbarkeit/erzeuge_t31.py
 analysen/investitionen_tragbarkeit/erzeuge_t31b.py
@@ -77,7 +78,10 @@ analysen/personalkosten/bericht.py
 analysen/kennzahlen/erzeuge_inventar.py
 analysen/kennzahlen/erzeuge_produktrecherche.py
 analysen/kennzahlen/erzeuge_bewertung.py
+analysen/vergleichskreise/hal/erfassen.py
 analysen/vergleichskreise/blk/erfassen.py
+analysen/vergleichskreise/hrz/erfassen.py
+analysen/vergleichskreise/slk/erfassen.py
 analysen/vergleichskreise/wb/erfassen.py
 analysen/vergleichskreise/baue_db.py
 gesamtanalyse/werkzeuge/erzeuge_punkteliste.py
@@ -96,8 +100,10 @@ gesamtanalyse/werkzeuge/erzeuge_einleitung_raster.py
 gesamtanalyse/werkzeuge/erzeuge_einleitung_12.py
 gesamtanalyse/werkzeuge/erzeuge_steckbrief_daten.py
 gesamtanalyse/werkzeuge/erzeuge_d07_hze.py
+gesamtanalyse/werkzeuge/erzeuge_c_ris.py
 gesamtanalyse/werkzeuge/erzeuge_d_grundlage.py
 gesamtanalyse/werkzeuge/erzeuge_d04_schulen.py
+gesamtanalyse/werkzeuge/erzeuge_d06_soz.py
 """.split()
 # Gesamtanalyse: Generatoren nur in werkzeuge/ (DOKUPRAXIS §5).
 GA_WERKZEUGE = "gesamtanalyse/werkzeuge"

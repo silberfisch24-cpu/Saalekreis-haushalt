@@ -4,7 +4,8 @@
 
 ## Ergebnis (vorläufig)
 - Zuschuss der Schulen Ist 2025 26,6 Mio. EUR, +75 % seit 2020 (+11,4). Davon Einzelmaßnahmen am Bau (Konto 521102) 3,8, Schul-IT 1,8, laufende Bauunterhaltung und Wartung 1,5, Energie und Reinigung 1,8, Abschreibung netto 1,0.
-- Pfad ohne Personal: Plan 2027 25,7; 2032 realistisch und Best Case 25,9 (+0,1 % im Jahr), ungünstig 29,5 (+2,8 %). Von 2028 bis 2032 +4,2 % im Jahr. Bereinigter Ist-Trend 26,4 (unbereinigt 48,8); einzige Abweichung nach unten sind die Gastschulbeiträge (−0,54). Best Case gleich, weil nichts belegt ist (B4); Bauprogramm wie 2020–2025 wäre 2032 1,3 weniger, nur offener Punkt.
+- Pfad ohne Personal: Plan 2027 25,7; 2032 realistisch und Best Case 28,6 (+2,2 % im Jahr), ungünstig 33,7 (+5,6 %). Best Case gleich, weil nichts belegt ist (B4).
+- Überleitung 2032: Trend unbereinigt 48,8; Bau −13,8, Unterhaltung −3,1, Energie −1,5, Schul-IT −1,4, Gastschulbeiträge getrennt +0,2; bereinigt 29,1; Gastschulbeiträge entfallen −0,5. Einzelmaßnahmen auf dem Niveau 2024–2027 (4,86), einmalig nur der Container Mücheln 2027 (1,85).
 - Angesetzte Maßnahmen: 0. Energie, Reinigung, Bauprogramm und Hallenentgelte sind offen, mit je einer Frage.
 - Schul-IT 2027: Personal zu 11161, Sachkosten überwiegend zu 24321. Kein Sparbeitrag.
 - Volkshochschule, Schülerwohnheime, Ausbildungsförderung (zusammen 1,3 Mio. EUR Zuschuss 2025) als Tabelle im Kapitel und mit eigenen Pfaden; Entgelte der Volkshochschule stehen im Sparbündel T19 und sind hier nicht enthalten.

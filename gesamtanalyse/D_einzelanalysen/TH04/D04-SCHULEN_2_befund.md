@@ -27,11 +27,11 @@ titel: Was die Zahlen zeigen
 
 ![Für 2027 waren 1,6 Mio. EUR vorgesehen, jetzt sind es 6,9](grafiken/D04-SCHULEN_3.svg)[^q3]
 
-Die Einzelmaßnahmen lagen in jedem dieser Jahre weit über der ersten Planung. Für 2029 und 2030 stehen wieder nur je 1,1 Mio. EUR im Plan. Deshalb rechnet dieses Kapitel mit dem Durchschnitt, nicht mit der Finanzplanung.
+Für 2029 und 2030 stehen wieder nur je 1,1 Mio. EUR im Plan. Dieses Kapitel rechnet deshalb mit dem Niveau der Jahre 2024 bis 2027.
 
 ## Die Schülerzahl sinkt erst nach 2030
 
-2025 besuchten 10.383 Schüler die weiterführenden öffentlichen Schulen im Kreis. Bis 2032 sinkt die Zahl nur um 3 %, bis 2035 um 13 %.[^q4] Zusätzlicher Raum wird also nur für einige Jahre gebraucht. Gebäude- und Reinigungskosten sinken nicht von selbst mit.
+2025 besuchten 10.383 Schüler die weiterführenden öffentlichen Schulen im Kreis. Bis 2032 sinkt die Zahl nur um 3 %, bis 2035 um 13 %.[^q4] Zusätzlicher Raum wird also nur für einige Jahre gebraucht.
 
 [^1]: 2021 rechnete der Kreis ab 2025 mit 1,4 Mio. EUR Folgekosten im Jahr aus eigenen Mitteln.
 [^2]: Medienzentrum 2026 auf 2027: Personal 1,2 Mio. EUR weniger, Sachkosten 0,7 Mio. EUR weniger. Zentrale IT: Personal 1,4 Mio. EUR mehr (Anhang D04-SCHULEN, Schul-IT).

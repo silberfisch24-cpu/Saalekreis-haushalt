@@ -15,5 +15,5 @@
 
 ## Offen
 - Eintrag in `kapitelpfade` und Kennung durch T20 in PR #407.
-- Straßenzustand, Umstufungskilometer, Nachfolgevertrag Straßenmeisterei, Mietlaufzeiten, Energieverbrauch: Fragen an die Verwaltung.
+- Straßenzustand, Umstufungskilometer, Kündigung und Kalkulation Vertrag Straßenmeisterei (nächste Frist 31.12.2027, § 8; ausgewertet ist der Entwurf aus BV 418/2017), Mietlaufzeiten, Energieverbrauch: Fragen an die Verwaltung.
 - Vergleich 54211/11171 mit anderen Kreisen erst nach Freigabe der Vergleichsdaten. Kandidat für eine geprüfte Ausnahme (P): Preis je Kilometer Straßenmeisterei im Salzlandkreis (Konsolidierungskonzept 2026–2034 S. 25).

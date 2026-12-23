@@ -10,7 +10,7 @@ titel: Spielraum und Maßnahmen
 
 - **Was Pflicht ist.** Der Kreis muss seine Straßen so unterhalten, dass sie dem üblichen Verkehr genügen, und zwar „nach ihrer Leistungsfähigkeit“ (§ 9 Abs. 1 StrG LSA). Verkehrssicherheit ist nicht verhandelbar. Räumen und Streuen ist eine Soll-Aufgabe im Rahmen der Leistungsfähigkeit.[^q1]
 - **Welche Straßen dem Kreis gehören, ist prüfbar.** Dient eine Kreisstraße nur noch dem örtlichen Verkehr, ist sie umzustufen (§ 7 Abs. 2). Der Kreis bereitet das vor: 0,5 Mio. EUR 2026, danach 0,25 Mio. EUR im Jahr. Mehrere Gemeinden sind laut Verwaltung bereit, Strecken als Wirtschafts- und Radwege zu übernehmen. Welche das sind, steht nicht im Haushalt.[^q2]
-- **Wer die Straßen betreut, ist frei.** Der Vertrag mit der kreiseigenen Gesellschaft gilt für zehn Jahre ab 2017 und ist jetzt neu zu regeln. Möglich sind ein neuer Vertrag, eine Ausschreibung, eigenes Personal oder die Übertragung der technischen Verwaltung auf das Land (§ 52).[^q3]
+- **Wer die Straßen betreut, ist frei.** Der Vertrag mit der kreiseigenen Gesellschaft lief zunächst bis Ende 2026 und verlängert sich ohne Kündigung um je zwei Jahre. Wurde nicht gekündigt, gilt er bis Ende 2028; **die nächste Kündigung muss bis Ende 2027 erklärt sein.** Einen niedrigeren Preis kann der Kreis jedes Jahr bis 31. Mai für das Folgejahr verlangen, wenn er die Kosten nachweist. Alternativen sind Ausschreibung, eigenes Personal oder das Land (§ 52).[^q3]
 - **Bei Gebäuden** bestimmt der Kreis Fläche, Mieten, Reinigung und Energieverbrauch selbst.
 - **Bei Bau und Umwelt** liegt der Spielraum fast nur beim Personal (Querschnitt) und bei Gebühren, soweit der Kreis sie festlegt.
 
@@ -21,8 +21,8 @@ titel: Spielraum und Maßnahmen
 | **Energie steuern:** Verbrauch je Gebäude messen, Anlagen nachregeln (10 / 20 % von Strom und Wärme) | ab 2028 | 0,1 / 0,2 | Landesenergieagentur |
 | **Seit 2020 zusätzlich gemietete Büros zurückgeben,** wenn Stellen wegfallen | ab 2030 | – / 0,2 | Landkreis Harz |
 | **Umstufungen abschließen,** Kosten der Vorbereitung enden | ab 2031 | – / 0,3 | Finanzplanung |
-| Kreisstraßen an Gemeinden abgeben | laufend | offen | § 7 StrG LSA |
-| Straßenmeisterei: Leistung und Preis neu regeln | ab 2028 | offen | Vertragsende |
+| Kreisstraßen an Gemeinden abgeben | laufend | offen | § 7 StrG LSA; Vertrag § 5 |
+| Straßenmeisterei: Preis prüfen, Vertrag neu regeln | ab 2028, neuer Vertrag ab 2029 | offen | Vertrag §§ 5, 8 |
 | Reinigung, Fuhrpark, Gebühren der Umwelt- und Baubehörden | ab 2028 | offen | Standards unbekannt |
 
 Werte realistisch / Best Case gegen die Finanzplanung, in der der Erhalt der Gebäude fortgeführt wird.[^1]
@@ -36,4 +36,4 @@ Werte realistisch / Best Case gegen die Finanzplanung, in der der Erhalt der Geb
 [^2]: Mittel der Jahre 2024–2028, danach 3,5 % Preisanstieg im Jahr. Den Bedarf aller Kreisgebäude behandelt Teil V; die Beträge dürfen nicht doppelt gezählt werden.
 [^q1]: Straßengesetz Sachsen-Anhalt §§ 9, 10, 42, Fassung vom 25.02.2026
 [^q2]: HH 2027 Teil I S. 103; 1. Nachtrag 2025 S. 15
-[^q3]: Beteiligungsbericht 2025 S. 27; HH 2026 Teil I S. 110
+[^q3]: Leistungsvertrag Straßenbetriebsdienst (Beschlussvorlage 418/2017, Entwurf) §§ 5, 8, S. 3–4

@@ -92,7 +92,7 @@ Hochbau bleibt ohne Personal bei null (−0,01). Straßen, Immobilien und Hochba
 - **Energie steuern (Einzelannahme):** Die Landesenergieagentur nennt 10 bis 20 % Ersparnis ohne große Investitionen. Angesetzt auf Strom und Wärme (0,80 Mio. EUR 2028), je ein Drittel ab 2028, 2029 und 2030. Der eigene Verbrauch ist nicht bekannt; wird er schon gesteuert, ist die Wirkung kleiner.[^q4]
 - **Gemietete Büros zurückgeben (Einzelannahme, nur Best Case):** Anstieg der Mieten 2020 bis 2025, 0,15 Mio. EUR. Voraussetzung ist der im Querschnitt angenommene Stellenabbau. Vertragslaufzeiten sind nicht bekannt.
 - **Umstufungen abschließen (Einzelannahme, nur Best Case):** Die Kosten der Vorbereitung (Bestandsaufnahmen, Studien, Vorplanungen) von 0,25 Mio. EUR im Jahr enden mit der Finanzplanung 2030. Realistisch laufen sie weiter.
-- **Nicht angesetzt:** Je 10 km abgegebener Straße sinken die Vertragskosten rechnerisch um rund 0,1 Mio. EUR im Jahr (2032). Kilometer, Kostenbeteiligung an der Übergabe und die Folge für die Landeszuweisung sind offen.
+- **Nicht angesetzt:** Je 10 km abgegebener Straße sinken die Vertragskosten rechnerisch um rund 0,1 Mio. EUR im Jahr (2032); der Vertrag sieht die Minderung nach Kilometern ausdrücklich vor (§ 5 Abs. 4). Der vereinbarte Kilometerpreis ist nicht veröffentlicht. Anzahl der Kilometer, Kostenbeteiligung an der Übergabe und die Folge für die Landeszuweisung sind offen.
 
 ## 4 Gegenprobe 2026/2027
 
@@ -149,16 +149,19 @@ Personal kann höher sein als der Zuschuss, weil Gebühren einen Teil decken. Di
 
 ## Straßenmeisterei: Vertrag und Kosten
 
-Der Abschnitt belegt, dass Leistung und Preis jetzt neu zu regeln sind und warum trotzdem keine Einsparung angesetzt ist.
+Der Abschnitt belegt, wann der Kreis Leistung und Preis ändern kann und warum trotzdem keine Einsparung angesetzt ist.
 
 | Leistungsvertrag, Mio. EUR | 2022 | 2023 | 2024 | 2025 | 2026 | 2027 | 2028 | 2029 | 2030 |
 |---|---|---|---|---|---|---|---|---|---|
 | Plan | 2,45 | 2,59 | 2,66 | 2,77 | 3,10 | 2,97 | 3,09 | 3,21 | 3,21 |
 
-- **Wer:** die Entsorgungsgesellschaft Saalekreis mbH, zu 100 % im Eigentum des Kreises. Vertrag vom 27.04.2017, rückwirkend ab 01.01.2017, zehn Jahre.[^q6]
-- **Wie teuer:** 2022 bis 2027 +3,9 % im Jahr, danach bis 2030 +2,6 %. 2026 kamen im Nachtrag 0,24 Mio. EUR für den Winterdienst hinzu.[^q7]
-- **Was die Gesellschaft damit verdient:** Der Kreis zahlt an sein eigenes Unternehmen. Es schloss 2025 über alle Sparten mit 0,56 Mio. EUR Überschuss ab und schüttete 0,15 Mio. EUR an den Kreis aus. Das Ergebnis der Straßensparte ist nicht veröffentlicht.[^q6]
-- **Warum offen:** Leistungsverzeichnis, Preis je Leistung und Standards im Winterdienst sind nicht öffentlich. Ohne sie lässt sich weder ein fairer Preis noch ein günstigerer Weg belegen.
+- **Wer:** die Entsorgungsgesellschaft Saalekreis mbH, zu 100 % im Eigentum des Kreises. Vertrag vom 27.04.2017, rückwirkend ab 01.01.2017.[^q6]
+- **Wie lange:** bis 31.12.2026, danach stillschweigend je zwei Jahre länger, wenn nicht zwölf Monate vorher gekündigt wird (§ 8). Eine Kündigung oder ein neuer Beschluss war öffentlich nicht zu finden.[^q12]
+- **Was der Kreis jedes Jahr ändern kann:** Beide Seiten können bis 31. Mai einen anderen Preis ab dem Folgejahr verlangen, belegt durch eine Kalkulation (§ 5 Abs. 1 bis 3). Für 2028 heißt das: bis 31.05.2027. Bei Umstufungen ändert sich die Pauschale nach Kilometern (§ 5 Abs. 4).[^q12]
+- **Welcher Standard vereinbart ist:** wichtige Straßen von 6 bis 22 Uhr innerhalb von 3 Stunden gestreut und 4 Stunden geräumt, übrige nach Bedarf; Streckenkontrolle jede oder jede zweite Woche; Bankette mähen, bevor das Gras höher als 50 cm ist.[^q13]
+- **Wie teuer:** 2017 waren 2,13 Mio. EUR vereinbart, 2027 sind 2,97 Mio. EUR geplant, 3,4 % mehr im Jahr. 2022 bis 2027 +3,9 % im Jahr, danach bis 2030 +2,6 %. 2026 kamen im Nachtrag 0,24 Mio. EUR für den Winterdienst hinzu.[^q7]
+- **Was die Gesellschaft damit verdient:** Der Kreis zahlt an sein eigenes Unternehmen. Es schloss 2025 über alle Sparten mit 0,56 Mio. EUR Überschuss ab und schüttete 0,15 Mio. EUR an den Kreis aus. Das Ergebnis der Straßensparte ist nicht veröffentlicht. Laut Verwaltung war der Preis 2017 zum Selbstkostenpreis kalkuliert; einen Wirtschaftlichkeitsvergleich lehnte der Kreistag ab.[^q6][^q12]
+- **Warum offen:** Die Leistungen sind öffentlich beschrieben, die Kalkulation (Preis je Leistung und je Kilometer) nicht. Ohne sie lässt sich weder ein fairer Preis noch ein günstigerer Weg belegen.
 
 ## Was das Straßengesetz verlangt und erlaubt
 
@@ -216,3 +219,5 @@ Ein Vergleich der Zuschüsse je Einwohner oder Kilometer folgt, sobald die Vergl
 [^q9]: HH 2025 Teil I S. 105–107; 1. Nachtrag 2026 S. 22–23; HH 2027 Teil I S. 104–105
 [^q10]: Landkreis Harz, Konsolidierungskonzept 2026–2034 S. 16–18; Mansfeld-Südharz, Konsolidierungskonzept 1. Fortschreibung S. 22–23; Burgenlandkreis, Konsolidierungskonzept 2026 PDF-S. 7, 22, 24; Salzlandkreis, Konsolidierungskonzept 2026–2034 S. 36–37
 [^q11]: HH 2022 Entwurf S. 322, 671, 674, 676, 679, 689, 692, 695, 698, 701; HH 2027 Teil I S. 347, 726, 729, 731, 734, 747, 750, 753, 756, 759; Abfallwirtschaft HH 2027 Teil I, Produkte 53710 und 53711
+[^q12]: Leistungsvertrag Straßenbetriebsdienst, Entwurf 27.01.2017 (Beschlussvorlage 418/2017) S. 2–4; Niederschrift Kreistag 12.04.2017 S. 16–17
+[^q13]: Leistungsbeschreibung, Anlage 1 zum Leistungsvertrag, S. 8, 22, 29

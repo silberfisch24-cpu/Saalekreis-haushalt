@@ -9,7 +9,7 @@ titel: Kritische Punkte und Fragen an die Verwaltung
 ## Kritische Punkte
 
 1. **Die Spitze 2025 ist einmalig, der Bedarf ist es nicht.** Nach Angabe der Verwaltung sind noch etwa 160 km zu sanieren, fast die Hälfte des Netzes. Teil V nennt dafür bis zu 5 Mio. EUR im Jahr zusätzlich; in diesem Pfad ist das nicht enthalten.[^q1]
-2. **Der Vertrag mit der Straßenmeisterei läuft aus, die Nachfolge ist nicht öffentlich geregelt.** Zehn Jahre ab Januar 2017 enden im Dezember 2026. Der Haushalt 2026 nannte 2027 als Ende und eine mögliche Neuausschreibung; im Haushalt 2027 fehlt der Hinweis. Geplant sind weiter rund 3 Mio. EUR im Jahr.[^q2]
+2. **Beim Vertrag der Straßenmeisterei droht eine Frist zu verstreichen.** Ohne Kündigung bis Ende 2025 gilt er bis Ende 2028, ohne Kündigung bis Ende 2027 bis Ende 2030. Ob gekündigt wurde, ist nicht öffentlich belegt. Der Haushalt 2026 nannte 2027 als Ende und eine mögliche Neuausschreibung; im Haushalt 2027 fehlt der Hinweis. Es geht um rund 3 Mio. EUR im Jahr. Einen Wirtschaftlichkeitsvergleich lehnte der Kreistag 2017 ab.[^q2]
 3. **Bei den Immobilien liegt der Plan seit 2022 jedes Jahr über dem Ergebnis,** 2025 um 1,4 Mio. EUR. Das ist ein Befund, keine Einsparung: Der Plan kann bei Erhalt und Energie auch ungenutzte Mittel enthalten.[^q3]
 4. **Abschreibungen steigen mit neuen Bauten.** Bei den Immobilien wachsen sie von 0,9 (2027) auf 1,3 Mio. EUR (2030). Das entscheidet sich bei den Investitionen, nicht hier.
 
@@ -17,8 +17,8 @@ titel: Kritische Punkte und Fragen an die Verwaltung
 
 1. **Straßenzustand:** Was zeigt die Straßeninformationsbank: Welche Strecken haben welche Zustandsnote, und welcher Betrag im Jahr hält das Netz dauerhaft auf diesem Stand?
 2. **Umstufung:** Welche Strecken mit wie vielen Kilometern sollen abgegeben werden, bis wann, und was verlangen die Gemeinden dafür?
-3. **Straßenmeisterei:** Wer erbringt die Leistung ab 2027, auf welcher Vertragsgrundlage und zu welchem Preis je Leistung? Wurden Eigenleistung (auch wegen der Umsatzsteuer) und Übertragung auf das Land verglichen?
-4. **Winterdienst und Grünpflege:** Welcher Standard gilt je Straße, und was davon geht über die Verkehrssicherheit hinaus?
+3. **Straßenmeisterei:** Wurde der Vertrag gekündigt oder geändert, und bis wann gilt er? Welcher Preis je Leistung und je Kilometer steckt in der aktuellen Kalkulation? Wurden Eigenleistung (auch wegen der Umsatzsteuer) und Übertragung auf das Land verglichen?
+4. **Winterdienst und Grünpflege:** Welche Straße hat welchen Rang, und welche Kosten entstehen je Rang?
 5. **Mietflächen:** Welche Büros sind angemietet, bis wann laufen die Verträge, und wie viele Arbeitsplätze sind belegt?
 6. **Energie:** Misst der Kreis den Verbrauch je Gebäude, und wer wertet ihn aus?
 7. **Reinigung:** Warum kostete sie 2025 0,16 Mio. EUR weniger als 2024, und warum steigt der Plan 2027 wieder auf 0,61 Mio. EUR?
@@ -30,5 +30,5 @@ titel: Kritische Punkte und Fragen an die Verwaltung
 Bei den Straßen ist mit laufenden Einsparungen kaum etwas zu gewinnen. Entscheidend sind zwei Weichen, die der Kreis mit dem Haushalt 2028 stellen kann: wie viele Kilometer er behält und wer sie zu welchem Preis betreut. Bei den Gebäuden hängt der größte Schritt am Personal: Weniger Stellen sparen nur dann Miete, wenn Flächen wirklich zurückgegeben werden.
 
 [^q1]: Finanzausschuss 13.01.2026, Niederschrift S. 3–5
-[^q2]: Beteiligungsbericht 2025 S. 27; HH 2026 Teil I S. 110; HH 2027 Teil I S. 103
+[^q2]: Leistungsvertrag (Beschlussvorlage 418/2017) § 8, S. 4; Niederschrift Kreistag 12.04.2017 S. 16; HH 2026 Teil I S. 110; HH 2027 Teil I S. 103
 [^q3]: HH 2022–2027, Produkt 11171 (Anhang D09-BAU, Abschnitt 4)

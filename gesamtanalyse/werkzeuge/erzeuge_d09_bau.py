@@ -189,6 +189,7 @@ def main():
                                mittel_2020_2025_preis_2029=r(sum(str_ist[j] * k ** (2029 - j) for j in range(2020, 2026)) / 6, 3), mittel_2028_2030=r(mittel_plan, 3),
                                je_km_eur={j: r(x * 1e6 / e["netz_km"], 0) for j, x in str_ist.items()},
                                vertrag_je_km_2027=r(e["vertrag_2027"] * 1e3 / e["netz_km"], 0), vertrag_anteil_2027=r(e["vertrag_2027"] / 1e3 / str_ist[2027] * 100, 0),
+                               vertrag_wachstum_2017_2027=r(rate(e["vertrag_2017"], e["vertrag_2027"], 10), 1),
                                vertrag_wachstum_2022_2027=r(rate(e["vertrag_2022"], e["vertrag_2027"], 5), 1),
                                vertrag_wachstum_2027_2030=r(rate(e["vertrag_2027"], e["vertrag_2030"], 3), 1),
                                zehn_km_vertrag_2032=r(e["vertrag_2030"] / 1e3 * k ** 2 / e["netz_km"] * 10, 3)),

@@ -8,6 +8,7 @@ zielpfad;3.5;% pro Jahr;A;Steuerungsseite Gesamtanalyse;2;Höchstwert für alle 
 kosten_steigerung;3.5;% pro Jahr;A;DOKUPRAXIS B5;;Kostenanstieg nach dem Ende der Finanzplanung (ab 2031)
 netz_km;348.81;km;F;HH2027_T1;742;Länge der Kreisstraßen
 bgf_qm;44485.43;m²;F;HH2027_T1;714;Bruttogrundfläche der Verwaltungsgebäude
+vertrag_2017;2129.902;TEUR;F;BV 418/2017, Leistungsvertrag Straßenbetriebsdienst § 4 Abs. 1;2;vereinbarte Vergütung je Jahr ab 2017 (Entwurf 27.01.2017)
 vertrag_2022;2450.0;TEUR;F;HH2022_HP;95;Leistungsvertrag Straßenmeisterei, Plan
 vertrag_2025;2770.1;TEUR;F;HH2025_T1;105;Leistungsvertrag Straßenmeisterei, Plan
 vertrag_2026;3100.0;TEUR;F;HH2027_T1;103;Leistungsvertrag Straßenmeisterei, Ansatz 2026 mit Nachtrag

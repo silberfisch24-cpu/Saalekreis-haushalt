@@ -13,6 +13,7 @@
   "kosten_steigerung": 3.5,
   "netz_km": 348.81,
   "bgf_qm": 44485.43,
+  "vertrag_2017": 2129.902,
   "vertrag_2022": 2450.0,
   "vertrag_2025": 2770.1,
   "vertrag_2026": 3100.0,
@@ -1124,6 +1125,7 @@
   },
   "vertrag_je_km_2027": 8515.0,
   "vertrag_anteil_2027": 64.0,
+  "vertrag_wachstum_2017_2027": 3.4,
   "vertrag_wachstum_2022_2027": 3.9,
   "vertrag_wachstum_2027_2030": 2.6,
   "zehn_km_vertrag_2032": 0.099

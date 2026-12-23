@@ -35,6 +35,10 @@ C-05,C,,,Asyl Erstattung über Pauschale,kurz,C,G3 1.2; G3 1.3; G1 T12 2 (Fakten
 C-06,C,,,Kostenrisiko Jugendhilfe in der Finanzplanung,voll,C,G3 4.2 (Jugendhilfe); G3 4.3; G1 T3 2 (FP 2028–2030); G3 9 Nr. 3; G6 2.4,,,,,,,GG1; L1; L3,Entwurf,original,2,C_risiken_szenarien/C-06_jugendhilfe_kostenrisiko.md
 C-10,C,,,Korrigierte Planung und Lücke bis 2032,voll,C,G6 2.9 (T19); T19-Bericht; ROH 1,,,,,,,GG1; K1,Entwurf,original,2,C_risiken_szenarien/C-10_korrigierte_planung.md
 C-11,C,,,Ausgleichspfad und Best Case,voll,C,G6 2.9 (T19); G6 4 Nr. 2; ROH 29,,,,,,,GG3; GG4; K1; K5,Entwurf,original,2,C_risiken_szenarien/C-11_ausgleichspfad_best_case.md
+C-RIS,C,,,Risiken der Finanzplanung bis 2032,,,,,,,,,,,vorläufig abgeschlossen,,0,C_risiken_szenarien/C-RIS_1_ueberblick.md
+C-RIS-2,C,,,Reicht die Finanzplanung?,,,,,,,,,,,vorläufig abgeschlossen,,0,C_risiken_szenarien/C-RIS_2_realszenario.md
+C-RIS-3,C,,,Risiken im Überblick,,,,,,,,,,,vorläufig abgeschlossen,,0,C_risiken_szenarien/C-RIS_3_risiken.md
+C-RIS-4,C,,,Was das bis 2032 bedeutet,,,,,,,,,,,vorläufig abgeschlossen,,0,C_risiken_szenarien/C-RIS_4_bedeutung.md
 C-09,C,10,,Kredite Zinsen Verpflichtungsermächtigungen,voll,C,G1 T10 V1 V3; G3 4.2 (Mittelfristige Themen); G6 2.2; G1 T10 3; ROH 12,,,,,,,GG2; GG3,Entwurf,original,2,C_risiken_szenarien/C-09_kredite_zinsen_ve.md
 V-01,V,,,Feste Folgelast aus Investitionen,voll,V,T26 (Netto-Abschreibung HH2027_T1 S. 37; Zinsen S. 121),,,,,,,,vorläufig abgeschlossen,original,0,V_vermoegen/V-01_feste_folgelast.md
 V-02,V,,,Was der Plan nicht enthält,voll,V,T26 (Anlage 2 Werterhaltung; Förderenden),,,,,,,,vorläufig abgeschlossen,original,2,V_vermoegen/V-02_nicht_im_plan.md

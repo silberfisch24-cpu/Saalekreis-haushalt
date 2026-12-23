@@ -15,8 +15,8 @@ status: vorläufig abgeschlossen
 |---|---:|---:|---:|---:|---:|
 | Finanzplanung | 40,5 | 48,0 | 54,6 | −149,3 | 184,4 |
 | Realszenario | 60,2 | 76,0 | 104,3 | −311,7 | 344,9 |
-| mit Fortführung politischer Leistungen | 64,1 | 82,9 | 111,9 | −343,9 | 377,1 |
-| zusätzlich alle erhöhten Risiken | 84,2 | 120,4 | 165,8 | −537,2 | 570,4 |
+| mit Fortführung politischer Leistungen | 66,3 | 85,9 | 115,9 | −359,1 | 392,4 |
+| zusätzlich alle erhöhten Risiken | 86,4 | 123,2 | 169,4 | −541,5 | 574,7 |
 
 ## Risiken ohne eigenen Betrag
 

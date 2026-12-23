@@ -41,21 +41,21 @@
 <circle cx="494.0" cy="102.8" r="3" fill="#c84f00"/>
 <circle cx="600.0" cy="132.6" r="3" fill="#c84f00"/>
 <text x="608.0" y="136.6" font-size="11.5" fill="#c84f00" text-anchor="start" font-weight="600">Real −311,7</text>
-<polyline points="70.0,17.9 176.0,36.3 282.0,58.5 388.0,82.2 494.0,109.8 600.0,141.8" fill="none" stroke="#e08a50" stroke-width="2.5"/>
+<polyline points="70.0,17.9 176.0,36.9 282.0,59.9 388.0,84.4 494.0,113.1 600.0,146.2" fill="none" stroke="#e08a50" stroke-width="2.5"/>
 <circle cx="70.0" cy="17.9" r="3" fill="#e08a50"/>
-<circle cx="176.0" cy="36.3" r="3" fill="#e08a50"/>
-<circle cx="282.0" cy="58.5" r="3" fill="#e08a50"/>
-<circle cx="388.0" cy="82.2" r="3" fill="#e08a50"/>
-<circle cx="494.0" cy="109.8" r="3" fill="#e08a50"/>
-<circle cx="600.0" cy="141.8" r="3" fill="#e08a50"/>
-<text x="608.0" y="158.8" font-size="11.5" fill="#e08a50" text-anchor="start" font-weight="600">+ Fortf. −343,9</text>
-<polyline points="70.0,17.9 176.0,42.0 282.0,74.7 388.0,109.1 494.0,149.7 600.0,197.0" fill="none" stroke="#8a3500" stroke-width="2.5" stroke-dasharray="2 3"/>
+<circle cx="176.0" cy="36.9" r="3" fill="#e08a50"/>
+<circle cx="282.0" cy="59.9" r="3" fill="#e08a50"/>
+<circle cx="388.0" cy="84.4" r="3" fill="#e08a50"/>
+<circle cx="494.0" cy="113.1" r="3" fill="#e08a50"/>
+<circle cx="600.0" cy="146.2" r="3" fill="#e08a50"/>
+<text x="608.0" y="150.2" font-size="11.5" fill="#e08a50" text-anchor="start" font-weight="600">+ Fortf. −359,1</text>
+<polyline points="70.0,17.9 176.0,42.6 282.0,73.2 388.0,108.3 494.0,149.9 600.0,198.3" fill="none" stroke="#8a3500" stroke-width="2.5" stroke-dasharray="2 3"/>
 <circle cx="70.0" cy="17.9" r="3" fill="#8a3500"/>
-<circle cx="176.0" cy="42.0" r="3" fill="#8a3500"/>
-<circle cx="282.0" cy="74.7" r="3" fill="#8a3500"/>
-<circle cx="388.0" cy="109.1" r="3" fill="#8a3500"/>
-<circle cx="494.0" cy="149.7" r="3" fill="#8a3500"/>
-<circle cx="600.0" cy="197.0" r="3" fill="#8a3500"/>
-<text x="608.0" y="201.0" font-size="11.5" fill="#8a3500" text-anchor="start" font-weight="600">ungünstig −537,2</text>
+<circle cx="176.0" cy="42.6" r="3" fill="#8a3500"/>
+<circle cx="282.0" cy="73.2" r="3" fill="#8a3500"/>
+<circle cx="388.0" cy="108.3" r="3" fill="#8a3500"/>
+<circle cx="494.0" cy="149.9" r="3" fill="#8a3500"/>
+<circle cx="600.0" cy="198.3" r="3" fill="#8a3500"/>
+<text x="608.0" y="202.3" font-size="11.5" fill="#8a3500" text-anchor="start" font-weight="600">ungünstig −541,5</text>
 <line x1="70.0" y1="43.6" x2="620.0" y2="43.6" stroke="#17211f" stroke-width="1.2"/>
 </svg>

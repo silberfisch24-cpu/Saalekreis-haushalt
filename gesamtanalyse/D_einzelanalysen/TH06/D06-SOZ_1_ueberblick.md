@@ -14,7 +14,7 @@ produkte: [31211, 31111, 31141, 31411, 34611, 31311, 31321, 31322, 31331, 31341,
 
 ## Kernaussage
 
-**Sechs soziale Leistungen kosten den Kreis 2025 aus eigenen Mitteln 22,4 Mio. EUR, 5,3 Mio. EUR mehr als 2020. Ab 2028 ist ein Wachstum von rund 3,5 % im Jahr erreichbar, also etwa die gesetzte Obergrenze, aber nur, wenn die Zahl der Haushalte beim Jobcenter weiter sinkt. Eine Maßnahme mit belegter Einsparung wurde nicht gefunden; zuerst muss die Verwaltung sechs Fragen beantworten.**
+**Sechs soziale Leistungen kosten den Kreis 2025 aus eigenen Mitteln 22,4 Mio. EUR, 5,3 Mio. EUR mehr als 2020. Wächst der Zuschuss ohne Personal weiter wie bisher um 4,1 % im Jahr, liegt er 2032 um 0,6 Mio. EUR über der gesetzten Obergrenze von 3,5 % im Jahr. Eine Maßnahme mit belegter Einsparung wurde nicht gefunden; zuerst muss die Verwaltung sechs Fragen beantworten.**
 
 ::: grundrechnung Unterkunft, Sozialhilfe, Eingliederungshilfe, Wohngeld und Asyl [^q1]
 kosten: 56,6565 (v) | 73,0169

@@ -7,15 +7,18 @@ Liest
     Personal und Konten je Produkt 2020–2030, Belege dort je Zeile). Vorher erzeuge_d_grundlage.py laufen lassen.
   - data/hh20xx/kennzahlen.csv (Fälle, Bedarfsgemeinschaften, Personen, Zahlfälle; nur Spalte „Ergebnis“) und
     data/hh20xx/stellenplan.csv (besetzte Stellen am 30.06., nur Summenzeilen)
-  - amtliche Statistik (unten als Konstanten mit Bericht und Seite): StaLa Sachsen-Anhalt 6K101 (Sozialhilfe), 6K701 (Wohngeld)
+  - amtliche Statistik (unten als Konstanten mit Bericht und Seite): StaLa Sachsen-Anhalt 6K101 (Sozialhilfe), 6K701 (Wohngeld);
+    Wohnkosten der Jobcenter BT-Drs. 21/8477; Angaben der Verwaltung im Sozial- und Gesundheitsausschuss
 Schreibt
-  - gesamtanalyse/D_einzelanalysen/TH06/daten/D06-SOZ.json und grafiken/D06-SOZ_1.svg … _3.svg
+  - gesamtanalyse/D_einzelanalysen/TH06/daten/D06-SOZ.json und grafiken/D06-SOZ_1.svg … _4.svg
 
-Rechenregeln
-  - Basis Ist 2025. Zielpfad: Zuschuss wächst höchstens 3,2 bis 4,2 % im Jahr (Vorgabe 23.12.2026). Reserve 2032 =
-    Zuschuss auf dem Zielpfad minus erreichbarer Zuschuss; positiv = frei, negativ = verbraucht.
-  - Realistisch: Plan 2027 wird erreicht, danach gleiche Menge und 3,5 % Preis im Jahr. Best Case: Menge 2025, 3,5 % im Jahr
-    ab Ist 2025. Einzelannahmen (E1–E4) bei Unterkunft, Krankenhilfe und Asyl siehe ANNAHMEN.
+Rechenregeln (Steuerungsseite 23.12.2026)
+  - Zielpfad: Zuschuss wächst ab dem Haushalt 2028 höchstens 3,5 % im Jahr, gemessen ab Plan 2027.
+    Reserve 2032 = Plan 2027 auf dem Zielpfad minus erreichbarer Zuschuss; positiv = frei, negativ = verbraucht.
+  - Erreichbar ab Plan 2027: gleiche Menge, 3,5 % Preis im Jahr (Tarif). Abweichungen sind Einzelannahmen (ANNAHMEN).
+  - Es gibt keine bezifferte Maßnahme: Für keine Stellschraube sind Spielraum UND Höhe belegt. Stückwerte (100 Haushalte,
+    1 % Unterkunftskosten, 10 Fälle Krankenhilfe) zeigen nur die Größenordnung in Preisen des Ist 2025.
+  - Eingliederungshilfe, Wohngeld und Asyl belasten den Kreis fast nur mit Personal: Dämpfung zählt allein im Querschnitt Personal.
 """
 import csv, json, sys
 from pathlib import Path
@@ -35,16 +38,15 @@ LEISTUNGEN = {  # Reihenfolge der Darstellung: Anstieg des Zuschusses 2020–202
     "WG": ("Wohngeld", ("34611",)),
     "ASYL": ("Asyl", ASYL),
 }
-NUR_PERSONAL = ("EGH", "WG")          # Zuschuss besteht fast nur aus Personal → Wirkung zählt im Querschnitt Personal
-ZIEL = (0.032, 0.042)                 # Zielpfad, Wachstum des Zuschusses pro Jahr
+NUR_PERSONAL = ("EGH", "WG", "ASYL")  # Zuschuss besteht fast nur aus Personal → Wirkung zählt im Querschnitt Personal
+ZIEL = 0.035                          # Zielpfad: höchstes Wachstum des Zuschusses pro Jahr ab Plan 2027
 PREIS = 0.035                         # DOKUPRAXIS B5
-ANNAHMEN = {
-    "E1_kdu_real": "Unterkunft realistisch: Plan 2027, danach Trend des Zuschusses 2020–2025",
-    "E2_kdu_best": "Unterkunft Best Case: Kosten je Haushalt +3,5 %, Zahl der Haushalte −1,5 % im Jahr (Plan 2025–2027: −1,5 %)",
-    "E3_kh_real": "Krankenhilfe realistisch: Plan 2027 (250 Fälle), danach +5 % im Jahr je Fall",
-    "E4_asyl_best": "Asyl Best Case: Zuschuss bleibt auf dem Betrag 2025 (2020–2025 ist er gesunken)",
-}
 KH_PREIS, BG_RUECKGANG = 0.05, -0.015
+ANNAHMEN = {
+    "E1_unterkunft_real": "ab Plan 2027 Trend des Zuschusses 2020–2025",
+    "E2_unterkunft_best": "Kosten je Haushalt +3,5 %, Zahl der Haushalte −1,5 % im Jahr (Plan 2025–2027: −1,5 %)",
+    "E3_krankenhilfe_real": "+5 % im Jahr je Fall bei gleicher Fallzahl; die Krankenkassen meldeten für 2025 +7,9 %",
+}
 START, ZIELJAHR = 2028, 2032
 
 # Statistische Berichte StaLa Sachsen-Anhalt. 6K101: Tab. 1.2 Nettoausgaben Hilfen zur Gesundheit einschl. Erstattungen an
@@ -62,6 +64,28 @@ HZG_KREISE = {  # Nettoausgaben Hilfen zur Gesundheit (EUR) 2021 (S. 6), 2025 (S
     "Burgenlandkreis": (182367, 2431677), "Harz": (253956, 839806), "Jerichower Land": (211031, 1031032),
     "Mansfeld-Südharz": (253306, 932969), "Saalekreis": (81504, 1376321), "Salzlandkreis": (73733, 1392084),
     "Stendal": (153990, 989312), "Wittenberg": (425589, 793325)}
+EMPFAENGER_2025 = {  # 6K101 2025: HLU am 31.12. (S. 11) gesamt, deutsch; Grundsicherung 4. Quartal (S. 22) gesamt, deutsch
+    "Altmarkkreis Salzwedel": (290, 250, 710, 590), "Anhalt-Bitterfeld": (315, 265, 1310, 1085), "Börde": (475, 415, 1280, 1055),
+    "Burgenlandkreis": (470, 365, 1720, 1265), "Harz": (670, 605, 1890, 1655), "Jerichower Land": (315, 260, 665, 550),
+    "Mansfeld-Südharz": (485, 435, 1355, 1200), "Saalekreis": (455, 350, 1640, 1315), "Salzlandkreis": (590, 505, 2025, 1715),
+    "Stendal": (395, 300, 885, 755), "Wittenberg": (345, 290, 1125, 980)}
+KDU_JOBCENTER = {  # BT-Drs. 21/8477 (Datenstand August 2026), Jahresdurchschnitt 2025, Haushalte zur Miete, nur die elf Landkreise:
+    # Tab. 1 S. 9–10 (Mieterhaushalte, anerkannte Kosten je Monat EUR, darunter mit anerkannten Kosten, mit ungedeckter Differenz), Tab. 7 S. 67–68 Alleinstehende,
+    # Tab. 9 S. 85–86 Familien (je Mieterhaushalte, anerkannte Kosten). Kreisfreie Städte bewusst nicht erfasst (andere Ebene).
+    "Altmarkkreis Salzwedel": (2766, 420.63, 2634, 455, 1720, 348.05, 748, 556.73), "Anhalt-Bitterfeld": (5903, 458.13, 5647, 1052, 3648, 378.63, 1680, 609.44),
+    "Börde": (3931, 425.85, 3786, 902, 2449, 354.20, 1090, 568.97), "Burgenlandkreis": (7051, 445.73, 6816, 890, 4265, 368.03, 2041, 589.79),
+    "Harz": (7019, 441.43, 6872, 1244, 4500, 376.89, 1804, 579.59), "Jerichower Land": (2646, 437.54, 2590, 662, 1622, 367.20, 763, 571.23),
+    "Mansfeld-Südharz": (5388, 482.51, 5291, 579, 3224, 394.30, 1611, 647.47), "Saalekreis": (5793, 484.70, 5639, 370, 3352, 395.38, 1847, 635.99),
+    "Salzlandkreis": (8067, 421.22, 8066, 833, 5172, 360.61, 2130, 557.15), "Stendal": (4845, 432.56, 4738, 1394, 2863, 357.15, 1483, 565.66),
+    "Wittenberg": (3658, 439.91, 3593, 404, 2180, 360.92, 1144, 579.76)}
+AUSSCHUSS = dict(  # Sozial- und Gesundheitsausschuss, Angaben der Verwaltung (Datum der Sitzung, Seite)
+    krankenhilfe_ukraine={"2023-08": dict(faelle=180, davon_ukraine=154, beleg="Niederschrift 25.09.2023 S. 4"),
+                          "2024-09": dict(personen_rund=200, anteil_ukraine_prozent_rund=90, beleg="Niederschrift 23.09.2024 S. 3")},
+    wohngeld=dict(arbeitsmenge={"2022-07": 1544, "2023-07": 2904, "2024-07": 3002, "beleg": "Wohngeldbearbeitung 23.09.2024 S. 1"},
+                  zahlfaelle_gerundet={"2022-12": 1100, "2023-08": 1965, "beleg": "Fallzahlen 25.09.2023 S. 1"},
+                  offene_erstantraege={"2022-12": 400, "2023-08": 680, "beleg": "Fallzahlen 25.09.2023 S. 1"},
+                  bearbeitungsdauer_monate={"2025-01": 9, "2025-08": 5, "beleg": "Wohngeldstatistik 22.09.2025 S. 1, aus Grafik abgelesen"},
+                  bedarf_stellen_laut_verwaltung=dict(wert=19, beleg="Niederschrift 22.09.2025 S. 2")))
 WOHNGELD_AMTLICH = {  # 6K701: Haushalte mit Wohngeld am 31.12., Saalekreis (mit den Fällen der Stadt Merseburg), Land; Tab. 7
     2020: (1425, 22880), 2021: (1385, 22390), 2022: (1450, 25175), 2023: (2270, 46355), 2024: (2430, 46550), 2025: (2790, 50275)}
 
@@ -100,7 +124,8 @@ def kennzahlen():
             for z in csv.DictReader(f):
                 if not z["wert"] or (z["art"] != "Ergebnis" and not (hh == 2027 and int(z["jahr"]) in (2026, 2027))):
                     continue
-                d.setdefault((z["produkt_nr"], z["kennzahl"]), {}).setdefault(
+                name = z["kennzahl"].split(" (Jahres")[0].replace("Anzahl der Personen", "Personen")  # Zusatz „(Jahresdurchschnitt)“ ab HH 2024
+                d.setdefault((z["produkt_nr"], name), {}).setdefault(
                     int(z["jahr"]), (abs(float(z["wert"])), f'{z["dokument_id"]} S. {z["seite"]}'))
     return d
 
@@ -148,6 +173,22 @@ def main():
         kreisanteil_je_100_haushalte=r(100 * je_bg[2025] / 1e6 * netto[2025] / kdu[2025], 3),
         kreisanteil_je_prozent_kosten=r(0.01 * netto[2025], 3))
 
+    def uebrige(menge_, wert):
+        zeilen = [v for n, v in KDU_JOBCENTER.items() if n != "Saalekreis"]
+        return sum(v[menge_] * v[wert] for v in zeilen) / sum(v[menge_] for v in zeilen)
+    sk = KDU_JOBCENTER["Saalekreis"]
+    abstand = sk[1] - uebrige(0, 1)
+    andere_jc = [v for n, v in KDU_JOBCENTER.items() if n != "Saalekreis"]
+    unterkunft["vergleich_landkreise_2025"] = dict(
+        einheit="anerkannte Kosten je Mieterhaushalt und Monat, EUR", saalekreis=sk[1], uebrige_zehn=r(uebrige(0, 1), 2),
+        abstand=r(abstand, 2), abstand_prozent=r(abstand / uebrige(0, 1) * 100, 1),
+        alleinstehende=dict(saalekreis=sk[5], uebrige_zehn=r(uebrige(4, 5), 2)), familien=dict(saalekreis=sk[7], uebrige_zehn=r(uebrige(6, 7), 2)),
+        anteil_mit_ungedeckter_miete=dict(saalekreis=r(sk[3] / sk[2] * 100, 1), uebrige_zehn=r(
+            sum(v[3] for v in andere_jc) / sum(v[2] for v in andere_jc) * 100, 1)),
+        groessenordnung_mio=r(abstand * sk[0] * 12 / 1e6, 2), davon_kreis_mio=r(abstand * sk[0] * 12 / 1e6 * netto[2025] / kdu[2025], 2),
+        hinweis="Größenordnung, kein Einsparbetrag: Mietniveau und Grenzwerte sind nicht getrennt",
+        je_landkreis={n: v[1] for n, v in KDU_JOBCENTER.items()}, beleg="BT-Drs. 21/8477 Tab. 1, 7, 9, S. 9–10, 67–68, 85–86")
+
     # ---- Krankenhilfe
     faelle = {j: v[0] for j, v in kz[("31141", "Fälle")].items()}
     leist = {j: k[("31141", "545400")][j] + k[("31141", "533902")][j] for j in range(2020, 2031)}
@@ -158,7 +199,11 @@ def main():
     quote_vorher = faelle[2021] / (nd[2021] + de_[2021])
     deutsche_mehr = (de_[2025] - de_[2021]) * quote_vorher
     preis_seit_23 = leist[2025] - leist[2023] - (faelle[2025] - faelle[2023]) * je_fall[2023] / 1e6
-    kreise = {n: dict(eur_2021=a, eur_2025=b, faktor=r(b / a, 1)) for n, (a, b) in HZG_KREISE.items()}
+    kreise = {}
+    for n, (a, b) in HZG_KREISE.items():
+        h, hd, u, ud = EMPFAENGER_2025[n]
+        kreise[n] = dict(eur_2021=a, eur_2025=b, faktor=r(b / a, 1), empfaenger=h + u, auslaendisch=h - hd + u - ud,
+                         auslaendisch_prozent=r((h - hd + u - ud) / (h + u) * 100, 0), eur_je_empfaenger=r(b / (h + u), 0))
     andere = [v for n, v in HZG_KREISE.items() if n != "Saalekreis"]
     krankenhilfe = dict(
         faelle={j: r(faelle[j], 0) for j in sorted(faelle)}, leistung={j: r(leist[j]) for j in leist},
@@ -172,12 +217,13 @@ def main():
                                  kosten_je_fall=r(preis_seit_23), anteil_kosten_je_fall=r(preis_seit_23 / (leist[2025] - leist[2023]) * 100, 0)),
         zuwachs_faelle_zu_kosten_2025=r(mehr * je_fall[2025] / 1e6, 2), kosten_je_10_faelle=r(10 * je_fall[2025] / 1e6),
         kreisvergleich=kreise, andere_kreise=dict(eur_2021=sum(a for a, _ in andere), eur_2025=sum(b for _, b in andere),
-                                                  faktor=r(sum(b for _, b in andere) / sum(a for a, _ in andere), 1)))
+                                                  faktor=r(sum(b for _, b in andere) / sum(a for a, _ in andere), 1),
+                                                  eur_je_empfaenger=r(sum(b for _, b in andere) / sum(v["empfaenger"] for n, v in kreise.items() if n != "Saalekreis"), 0)))
 
     # ---- Wohngeld, Eingliederungshilfe
     st_wg, st_eg = besetzt("34611"), besetzt("31411")
     zf = {j: v[0] for j, v in kz[("34611", "Zahlfälle")].items()}
-    pers = {j: v[0] for j, v in kz[("31411", "Anzahl der Personen")].items()}
+    pers = {j: v[0] for j, v in kz[("31411", "Personen")].items()}
     wohngeld = dict(
         zahlfaelle={j: r(zf[j], 0) for j in sorted(zf)}, stellen=st_wg,
         faelle_je_stelle={j: r(zf[j] / st_wg[j]["besetzt"], 0) for j in range(2019, 2027)},
@@ -190,62 +236,57 @@ def main():
         personen_je_stelle={j: r(pers[j] / st_eg[j]["besetzt"], 0) for j in range(2020, 2026)},
         personalanteil_2025=r(reihe["EGH"]["personal"][2025] / reihe["EGH"]["kosten"][2025] * 100, 0))
 
-    # ---- Erreichbares Wachstum
+    # ---- Erreichbares Wachstum ab Plan 2027
     zus = {kurz: reihe[kurz]["zuschuss"] for kurz in LEISTUNGEN}
     trend_kdu = rate(zus["KdU"][2020], zus["KdU"][2025], 5)
-    rest = zus["KdU"][2025] - netto[2025]
+    rest27 = zus["KdU"][2027] - netto[2027]
 
     def pfad(kurz, fall, j):
-        z = zus[kurz]
-        if fall == "real":
-            if j <= 2027:
-                return z[j]
-            satz = {"KdU": trend_kdu, "KH": KH_PREIS}.get(kurz, PREIS)
-            return z[2027] * (1 + satz) ** (j - 2027)
-        n = j - 2025
+        z27, n = zus[kurz][2027], j - 2027
         if kurz == "KdU":
-            return netto[2025] * ((1 + PREIS) * (1 + BG_RUECKGANG)) ** n + rest * (1 + PREIS) ** n
-        return z[2025] * (1 if kurz == "ASYL" else (1 + PREIS) ** n)
+            return z27 * (1 + trend_kdu) ** n if fall == "real" else \
+                netto[2027] * ((1 + PREIS) * (1 + BG_RUECKGANG)) ** n + rest27 * (1 + PREIS) ** n
+        if kurz == "KH" and fall == "real":
+            return z27 * (1 + KH_PREIS) ** n
+        return z27 * (1 + PREIS) ** n
 
-    wachstum = {}
-    for kurz, (name, ks) in list(LEISTUNGEN.items()):
-        a = zus[kurz][2025]
-        w = {f: pfad(kurz, f, ZIELJAHR) for f in ("real", "best")}
-        wachstum[kurz] = dict(
-            name=name, produkte=list(ks), zuschuss_2020=r(zus[kurz][2020]), zuschuss_2025=r(a), plan_2027=r(zus[kurz][2027]),
-            wachstum_2020_2025=r(rate(zus[kurz][2020], a, 5) * 100, 1),
-            zuschuss_2032=dict(real=r(w["real"]), best=r(w["best"])),
-            wachstum_2025_2032=dict(real=r(rate(a, w["real"], 7) * 100, 1), best=r(rate(a, w["best"], 7) * 100, 1)),
-            reserve_2032={f: dict(ziel_3_2=r(a * (1 + ZIEL[0]) ** 7 - w[f], 2), ziel_4_2=r(a * (1 + ZIEL[1]) ** 7 - w[f], 2))
-                          for f in w},
-            zaehlt_im_querschnitt_personal=kurz in NUR_PERSONAL,
-            abstand_real_best={j: r((pfad(kurz, "real", j) - pfad(kurz, "best", j)) * (j - 2027) / 5, 2)
-                               for j in range(START, ZIELJAHR + 1)})
-    ges = {j: sum(zus[x][j] for x in zus) for j in jahre}
+    # Gegenprobe Unterkunft: Haushalte bleiben gleich, Kosten je Haushalt steigen weiter wie 2020–2025
+    teuer = rate(je_bg[2020], je_bg[2025], 5)
+    risiko = netto[2027] * (1 + teuer) ** 5 + rest27 * (1 + PREIS) ** 5
+    unterkunft["risiko_2032"] = dict(annahme="Haushalte gleich, Kosten je Haushalt weiter wie 2020–2025", zuschuss=r(risiko),
+                                     wachstum=r(rate(zus["KdU"][2027], risiko, 5) * 100, 1),
+                                     reserve=r(zus["KdU"][2027] * (1 + ZIEL) ** 5 - risiko, 2))
 
-    def gruppe(namen):
-        a = sum(zus[x][2025] for x in namen)
-        w = {f: sum(pfad(x, f, ZIELJAHR) for x in namen) for f in ("real", "best")}
-        return dict(zuschuss_2020=r(sum(zus[x][2020] for x in namen)), zuschuss_2025=r(a), plan_2027=r(sum(zus[x][2027] for x in namen)),
-                    wachstum_2020_2025=r(rate(sum(zus[x][2020] for x in namen), a, 5) * 100, 1),
-                    zuschuss_2032={f: r(v) for f, v in w.items()},
-                    wachstum_2025_2032={f: r(rate(a, v, 7) * 100, 1) for f, v in w.items()},
-                    reserve_2032={f: dict(ziel_3_2=r(a * (1 + ZIEL[0]) ** 7 - w[f], 2), ziel_4_2=r(a * (1 + ZIEL[1]) ** 7 - w[f], 2))
-                                  for f in w},
-                    abstand_real_best={j: r(sum(wachstum[x]["abstand_real_best"][j] for x in namen), 2)
-                                       for j in range(START, ZIELJAHR + 1)})
+    def ergebnis(namen):
+        s_ = lambda j: sum(zus[x][j] for x in namen)
+        w = {f: {j: sum(pfad(x, f, j) for x in namen) for j in range(2027, ZIELJAHR + 1)} for f in ("real", "best")}
+        ziel = {j: s_(2027) * (1 + ZIEL) ** (j - 2027) for j in range(2027, ZIELJAHR + 1)}
+        ps = lambda j: sum(reihe[x]["personal"][j] for x in namen)
+        return dict(
+            zuschuss_2020=r(s_(2020)), zuschuss_2025=r(s_(2025)), plan_2027=r(s_(2027)), plan_2030=r(s_(2030)),
+            anstieg_2020_2025=r(s_(2025) - s_(2020)),
+            wachstum_2020_2025=r(rate(s_(2020), s_(2025), 5) * 100, 1), wachstum_2025_2027=r(rate(s_(2025), s_(2027), 2) * 100, 1),
+            finanzplan_2027_2030=r(rate(s_(2027), s_(2030), 3) * 100, 1), personal_2027=r(ps(2027)),
+            erreichbar_ab_2027={f: r(rate(s_(2027), w[f][ZIELJAHR], 5) * 100, 1) for f in w},
+            zuschuss_2032={f: r(w[f][ZIELJAHR]) for f in w}, zielpfad_2032=r(ziel[ZIELJAHR]),
+            reserve_jahr={f: {j: r(ziel[j] - w[f][j], 2) for j in range(START, ZIELJAHR + 1)} for f in w},
+            reserve_2032={f: r(ziel[ZIELJAHR] - w[f][ZIELJAHR], 2) for f in w})
+
     alle = list(LEISTUNGEN)
+    wachstum = {x: dict(name=LEISTUNGEN[x][0], produkte=list(LEISTUNGEN[x][1]),
+                        zaehlt_im_querschnitt_personal=x in NUR_PERSONAL, **ergebnis([x])) for x in alle}
+    ges = {j: sum(zus[x][j] for x in zus) for j in jahre}
     daten = dict(
-        status="vorläufig", einheit="Mio. EUR, falls nicht anders benannt", basisjahr=2025, zielpfad_prozent=[3.2, 4.2],
-        preis_prozent=3.5, einzelannahmen=ANNAHMEN,
+        status="vorläufig", einheit="Mio. EUR, falls nicht anders benannt", basis="Plan 2027", start="Haushalt 2028",
+        zielpfad_prozent=3.5, preis_prozent=3.5, einzelannahmen=ANNAHMEN, massnahmen_beziffert=0,
         grundrechnung=dict(kosten_2020=r(sum(reihe[x]["kosten"][2020] for x in alle), 4), kosten_2025=r(sum(reihe[x]["kosten"][2025] for x in alle), 4),
                            zuschuss_2020=r(ges[2020], 4), zuschuss_2025=r(ges[2025], 4)),
-        erreichbares_wachstum=wachstum, summe=gruppe(alle), summe_ohne_personalprodukte=gruppe([x for x in alle if x not in NUR_PERSONAL]),
-        summe_ohne_unterkunft=gruppe([x for x in alle if x != "KdU"]),
+        erreichbares_wachstum=wachstum, summe=ergebnis(alle), summe_ohne_personalprodukte=ergebnis([x for x in alle if x not in NUR_PERSONAL]),
         zeitreihe={x: {f: {j: r(v) for j, v in reihe[x][f].items()} for f in reihe[x]} for x in alle},
         unterkunft=unterkunft, krankenhilfe=krankenhilfe, wohngeld=wohngeld, eingliederungshilfe=eingliederung,
         belege_kennzahlen={f"{a} {b}": {j: v[1] for j, v in sorted(kz[(a, b)].items())} for a, b in (
-            ("31211", "Bedarfsgemeinschaft (BG)"), ("31141", "Fälle"), ("34611", "Zahlfälle"), ("31411", "Anzahl der Personen"))},
+            ("31211", "Bedarfsgemeinschaft (BG)"), ("31141", "Fälle"), ("34611", "Zahlfälle"), ("31411", "Personen"))},
+        ausschuss=AUSSCHUSS,
         amtliche_statistik=dict(bericht_6k101={j: dict(zip(("seite_ausgaben", "hilfen_zur_gesundheit_eur", "hlu_gesamt", "hlu_deutsch",
                                 "seite_grundsicherung", "grundsicherung_gesamt", "grundsicherung_deutsch"), v)) for j, v in STALA_6K101.items()}))
     g.speichere(AUS, "D06-SOZ", daten, erzeugt_von="gesamtanalyse/werkzeuge/erzeuge_d06_soz.py")
@@ -253,36 +294,36 @@ def main():
     grafik_2(krankenhilfe)
     grafik_3(wohngeld)
     grafik_4(unterkunft)
-    print("D06-SOZ:", json.dumps(dict(summe=daten["summe"], je={x: (w["wachstum_2025_2032"], w["reserve_2032"]) for x, w in wachstum.items()}),
+    print("D06-SOZ:", json.dumps(dict(summe=daten["summe"], je={x: (w["erreichbar_ab_2027"], w["reserve_2032"]) for x, w in wachstum.items()}),
                                  ensure_ascii=False))
 
 
 # ------------------------------------------------------------------ Grafiken
 def grafik_1(d):
     """Spanne erreichbares Wachstum je Leistung gegen den Zielpfad."""
-    svg = g.Svg("Nur die Unterkunft bleibt sicher unter dem Zielpfad; zusammen halten ihn die sechs Leistungen ein",
-                "Erreichbares Wachstum des Zuschusses 2025–2032 je Jahr, Best Case bis realistisch, je Leistung; "
-                "graues Band = Zielpfad 3,2 bis 4,2 %", b=760, h=300)
+    svg = g.Svg("Zusammen bleibt Soziales unter dem Zielpfad, nur die Krankenhilfe liegt darüber",
+                "Erreichbares Wachstum des Zuschusses je Jahr ab Plan 2027 bis 2032, Best Case bis realistisch, je Leistung; "
+                "senkrechte Linie = Zielpfad 3,5 %", b=760, h=246)
     zeilen = [(w["name"], w) for w in d["erreichbares_wachstum"].values()] + [("Zusammen", d["summe"])]
-    links, rechts, oben, dy = 190, 640, 34, 32
-    x = lambda v: links + v / 8 * (rechts - links)
+    links, rechts, oben, dy = 190, 640, 34, 24
+    x = lambda v: links + v / 6 * (rechts - links)
     unten = oben + dy * len(zeilen)
-    svg.rect(x(3.2), oben - 8, x(4.2) - x(3.2), unten - oben + 8, g.IST_HELL, rx=0)
-    svg.text(x(3.7), oben - 14, "Zielpfad", 11.5, g.GEDAEMPFT, "middle", 600)
-    for t in range(0, 9, 2):
+    for t in range(0, 7):
         svg.linie(x(t), oben - 8, x(t), unten, g.RASTER)
         svg.text(x(t), unten + 16, f"{t} %", 11, g.GEDAEMPFT, "middle")
+    svg.linie(x(3.5), oben - 8, x(3.5), unten, g.TEXT, 2)
+    svg.text(x(3.5), oben - 14, "Zielpfad 3,5 %", 11.5, g.TEXT, "middle", 600)
     for i, (name, w) in enumerate(zeilen):
-        yy = oben + i * dy + 12
-        a, b = w["wachstum_2025_2032"]["best"], w["wachstum_2025_2032"]["real"]
+        yy = oben + i * dy + 8
+        a, b = w["erreichbar_ab_2027"]["best"], w["erreichbar_ab_2027"]["real"]
         letzte = i == len(zeilen) - 1
         if letzte:
-            svg.linie(20, yy - 16, rechts, yy - 16, g.GEDAEMPFT)
+            svg.linie(20, yy - 12, rechts, yy - 12, g.GEDAEMPFT)
         svg.text(links - 12, yy + 4, name, 12.5, g.TEXT, "end", 600 if letzte else None)
         svg.linie(x(a), yy, x(b), yy, g.GUT_ZUSATZ, 6)
         svg.punkt(x(a), yy, g.GUT, 5, hohl=True)
-        svg.punkt(x(b), yy, g.GUT if b <= 4.2 else g.SCHLECHT, 5.5)
-        svg.text(rechts + 14, yy + 4, f"{g.de(a)} bis {g.de(b)} %", 12, g.TEXT, w=600)
+        svg.punkt(x(b), yy, g.GUT if b <= 3.5 else g.SCHLECHT, 5.5)
+        svg.text(rechts + 14, yy + 4, f"{g.de(a)} bis {g.de(b)} %" if a != b else f"{g.de(b)} %", 12, g.TEXT, w=600)
     yy = unten + 38
     svg.punkt(links + 6, yy - 4, g.GUT, 5, hohl=True)
     svg.text(links + 16, yy, "Best Case", 11.5)
@@ -296,41 +337,41 @@ def zwei_felder(svg, links_, rechts_):
     for (titel, einheit, reihen, jahre, l, r_) in ((*links_, 60, 330), (*rechts_, 440, 690)):
         svg.text(l - 40, 18, titel, 13, g.TEXT, w=600)
         hoch = max(v for q in reihen for v in q["werte"].values()) * 1.05
-        g.linien(svg, reihen, jahre, vmin=0, vmax=hoch, oben=58, unten=230, links=l, rechts=r_, einheit=einheit, nk=0)
+        g.linien(svg, reihen, jahre, vmin=0, vmax=hoch, oben=50, unten=145, links=l, rechts=r_, einheit=einheit, nk=0)
 
 
 def grafik_2(kh):
     svg = g.Svg("Die Fälle sprangen 2022/2023, seither verdoppelten sich die Kosten je Fall",
                 "Links: Fälle der Krankenhilfe und ausländische Empfänger von Sozialhilfe und Grundsicherung, rechts: Kosten je Fall und Jahr, "
-                "Ist 2020–2025", b=760, h=290)
+                "Ist 2020–2025", b=760, h=192)
     js = list(range(2020, 2026))
     zwei_felder(svg, ("Fälle und Empfänger", "Personen", [
         dict(name="", werte={j: kh["empfaenger_nichtdeutsch"][j] for j in js}, farbe=g.IST),
         dict(name="", werte={j: kh["faelle"][j] for j in js}, farbe=g.SCHLECHT)], js),
         ("Kosten je Fall und Jahr", "EUR", [dict(name="", werte={j: kh["je_fall_jahr"][j] for j in js if j > 2020}, farbe=g.SCHLECHT)], js[1:]))
-    svg.text(338, 82, str(kh["empfaenger_nichtdeutsch"][2025]), 11.5, g.IST, w=600)
-    g.legende(svg, 20, 276, [("Fälle Krankenhilfe", g.SCHLECHT, "linie"),
+    svg.text(338, 70, str(kh["empfaenger_nichtdeutsch"][2025]), 11.5, g.IST, w=600)
+    g.legende(svg, 20, 184, [("Fälle Krankenhilfe", g.SCHLECHT, "linie"),
                              ("ausländische Empfänger von Sozialhilfe und Grundsicherung", g.IST, "linie")])
     svg.schreibe(AUS / "grafiken" / "D06-SOZ_2.svg")
 
 
 def grafik_3(wg):
-    svg = g.Svg("Bis 2025 folgte das Personal den Fällen; der Sprung 2026 geht darüber hinaus",
-                "Links: Zahlfälle Wohngeld (2026 Plan), rechts: besetzte Stellen am 30.06., 2019–2026", b=760, h=290)
+    svg = g.Svg("Bis 2025 folgte das Personal den Fällen; der Sprung 2026 soll Rückstände abbauen",
+                "Links: Zahlfälle Wohngeld (2026 Plan), rechts: besetzte Stellen am 30.06., 2019–2026", b=760, h=192)
     js = list(range(2019, 2027))
     ist = {j: wg["zahlfaelle"][j] for j in js if j <= 2025}
     zwei_felder(svg, ("Zahlfälle im Jahr", "Fälle", [
         dict(name="", werte=ist, farbe=g.TEXT),
         dict(name="", werte={j: wg["zahlfaelle"][j] for j in (2025, 2026)}, farbe=g.IST, strich=g.STRICH_PLAN, hohl=True)], js),
         ("Besetzte Stellen am 30.06.", "Stellen", [dict(name="", werte={j: wg["stellen"][j]["besetzt"] for j in js}, farbe=g.SCHLECHT)], js))
-    g.legende(svg, 20, 276, [("Zahlfälle Ist", g.TEXT, "linie"), ("Zahlfälle Plan 2026", g.IST, "linie_plan"),
+    g.legende(svg, 20, 184, [("Zahlfälle Ist", g.TEXT, "linie"), ("Zahlfälle Plan 2026", g.IST, "linie_plan"),
                              ("besetzte Stellen", g.SCHLECHT, "linie")])
     svg.schreibe(AUS / "grafiken" / "D06-SOZ_3.svg")
 
 
 def grafik_4(ku):
     svg = g.Svg("Weniger Haushalte, aber deutlich höhere Kosten je Haushalt",
-                "Links: Bedarfsgemeinschaften, rechts: Kosten der Unterkunft je Bedarfsgemeinschaft und Monat, Ist 2020–2025", b=760, h=270)
+                "Links: Bedarfsgemeinschaften, rechts: Kosten der Unterkunft je Bedarfsgemeinschaft und Monat, Ist 2020–2025", b=760, h=168)
     js = list(range(2020, 2026))
     zwei_felder(svg, ("Haushalte mit Unterkunftskosten", "Anzahl", [dict(name="", werte={j: ku["haushalte"][j] for j in js}, farbe=g.TEXT)], js),
                 ("Kosten je Haushalt und Monat", "EUR", [dict(name="", werte={j: ku["je_haushalt_monat"][j] for j in js}, farbe=g.SCHLECHT)], js))

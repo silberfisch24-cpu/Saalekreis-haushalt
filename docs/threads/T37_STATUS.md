@@ -1,15 +1,31 @@
 # T37 – Soziales (Teil D): Status
 
-**Stand 23.12.2026, 9:05 Uhr: angehalten** auf Weisung des Koordinators, bis der berichtigte Auftrag vorliegt. Kein PR.
+**Stand 23.12.2026: Kapitel D06-SOZ „vorläufig“ fertig, PR `[B]` zur Prüfung an P.**
 
-## Gesichert
-- `gesamtanalyse/werkzeuge/erzeuge_d06_soz.py`: Entwurf, **läuft noch nicht durch** (Fallzahl Krankenhilfe 2022 fehlt in `kennzahlen.csv`, da HH 2024 dort nicht erfasst; Wert 87 laut HH 2024 S. 549 von Hand gelesen). Nicht in `GENERATOREN` eingetragen, keine Datendatei erzeugt.
-- Amtliche Zahlen des Statistischen Landesamts (6K101 Sozialhilfe, 6K701 Wohngeld) stehen mit Seite im Skript.
+## Geliefert
+- Kapitel `gesamtanalyse/D_einzelanalysen/TH06/D06-SOZ_1` bis `_4` (4 Seiten), Anhang `gesamtanalyse/anhang/AH-D06-SOZ_soziales.md`.
+- Generator `gesamtanalyse/werkzeuge/erzeuge_d06_soz.py` (in `GENERATOREN`), Daten `TH06/daten/D06-SOZ.json`, vier Grafiken.
+- Datengrundlage Teil D: eigene Zeilen in `befunde.csv`, drei Fragen in `hebel.csv` (31211, 34611, 31141) durch genauere ersetzt.
 
-## Befunde bisher (ungeprüft durch P)
-- Krankenhilfe: 25 Fälle (2021) → 236 (2025). Ausländische Empfänger von Hilfe zum Lebensunterhalt und Grundsicherung im Kreis 75 → 430. Der Sprung der Fälle passt zur Ukraine; die Statistik nennt aber nur „nichtdeutsch“, nicht die Staatsangehörigkeit. Seit 2023 kommt der Kostenanstieg überwiegend aus den Kosten je Fall (2.925 → 5.832 EUR).
-- Wohngeld: Haushalte laut Statistik 1.385 (2021) → 2.790 (2025), vermutlich einschließlich Stadt Merseburg. Zahlfälle je besetzter Stelle 2025 wieder wie 2019; auffällig ist erst der Stellensprung 2026.
-- Unterkunft: Zuschuss +2,7 % im Jahr (2020–2025), weniger Haushalte, höhere Kosten je Haushalt.
+## Ergebnis (ab Plan 2027, Start Haushalt 2028)
+| Leistung | erreichbares Wachstum real / Best (% im Jahr) | Reserve 2032 real / Best (Mio. EUR) |
+|---|---|---|
+| Unterkunft 31211 | 2,7 / 2,3 | +0,71 / +1,00 |
+| Krankenhilfe 31141 | 5,0 / 3,5 | −0,17 / 0,00 |
+| Lebensunterhalt 31111 | 3,5 / 3,5 (Annahme) | 0 |
+| Eingliederungshilfe 31411, Wohngeld 34611, Asyl | 3,5 / 3,5 (Annahme) | 0; nur Personal, zählt im Querschnitt |
+| **Zusammen** | **3,1 / 2,8** | **+0,54 / +1,00** |
 
-## Zu berichtigen nach dem neuen Auftrag
-- Christian, 23.12.: Basisstartjahr ist nur der Haushalt 2028; 2027 kann der Landrat nur in engen Ausnahmen selbst handeln. Der Entwurf lässt Maßnahmen ab 2028 wirken, rechnet den Zielpfad aber ab Ist 2025 und nimmt den Satz 3,2 bis 4,2 % an. Beides offen.
+- Keine Maßnahme beziffert: Für keine Stellschraube sind Spielraum **und** erreichbare Höhe belegt.
+- Risiko: Bleibt die Zahl der Haushalte gleich, liegt die Unterkunft 2032 um 1,05 Mio. EUR über dem Pfad.
+
+## Für P besonders zu prüfen
+- Abgetippte Konstanten im Generator: StaLa 6K101 und 6K701, BT-Drs. 21/8477 (elf Landkreise), Angaben aus dem Sozialausschuss.
+- Vergleich der Unterkunftskosten: nur Landkreise, kreisfreie Städte ausgelassen; 43 EUR Abstand = 1,1 Mio. EUR Kreisanteil ist als Größenordnung, nicht als Einsparung gekennzeichnet.
+- Bearbeitungsdauer Wohngeld 2025 ist aus einer Grafik abgelesen.
+- GKV-Kostenanstieg 2025 (+7,9 %) stammt aus einem Suchauszug, nicht aus dem Original; er stützt nur die Annahme von 5 %.
+
+## Offen
+- Neue Angemessenheitswerte ab 01.01.2027 sind nicht veröffentlicht.
+- Zahl der offenen Wohngeldanträge Ende 2026, Ergebnis einer externen Begutachtung.
+- Aufteilung der Krankenhilfe auf ambulant, stationär, Medikamente.

@@ -1,0 +1,72 @@
+plan;zeile_nr;typ;bezeichnung
+Ergebnisplan;1;ertrag;Steuern und ähnliche Abgaben
+Ergebnisplan;2;ertrag;Zuwendungen und allgemeine Umlagen
+Ergebnisplan;3;ertrag;Sonstige Transfererträge
+Ergebnisplan;4;ertrag;Öffentlich-rechtliche Leistungsentgelte
+Ergebnisplan;5;ertrag;Privatrechtliche Leistungsentgelte, Kostenerstattungen und Kostenumlagen
+Ergebnisplan;6;ertrag;Sonstige ordentliche Erträge
+Ergebnisplan;7;ertrag;Finanzerträge
+Ergebnisplan;8;ertrag;Aktivierte Eigenleistungen und Bestandsveränderungen
+Ergebnisplan;9;summe;Ordentliche Erträge
+Ergebnisplan;10;aufwand;Personalaufwendungen
+Ergebnisplan;11;aufwand;Versorgungsaufwendungen
+Ergebnisplan;12;aufwand;Aufwendungen für Sach- und Dienstleistungen
+Ergebnisplan;13;aufwand;Transferaufwendungen
+Ergebnisplan;14;aufwand;Sonstige ordentliche Aufwendungen
+Ergebnisplan;15;aufwand;Zinsen und sonstige Finanzaufwendungen
+Ergebnisplan;16;aufwand;Bilanzielle Abschreibungen
+Ergebnisplan;17;summe;Ordentliche Aufwendungen
+Ergebnisplan;18;saldo;Ordentliches Ergebnis (9 − 17)
+Ergebnisplan;19;ertrag;Außerordentliche Erträge
+Ergebnisplan;20;aufwand;Außerordentliche Aufwendungen
+Ergebnisplan;21;saldo;Außerordentliches Ergebnis (19 − 20)
+Ergebnisplan;22;saldo;Jahresergebnis bzw. Ergebnis vor interner Leistungsverrechnung (18 + 21)
+Ergebnisplan;23;ertrag;Erträge aus internen Leistungsbeziehungen
+Ergebnisplan;24;aufwand;Aufwendungen aus internen Leistungsbeziehungen
+Ergebnisplan;25;saldo;Ergebnis nach interner Leistungsverrechnung (22 + 23 − 24)
+Finanzplan;1;ertrag;Steuern und ähnliche Abgaben
+Finanzplan;2;ertrag;Zuwendungen und allgemeine Umlagen
+Finanzplan;3;ertrag;Sonstige Transfereinzahlungen
+Finanzplan;4;ertrag;Öffentlich-rechtliche Leistungsentgelte
+Finanzplan;5;ertrag;Privatrechtliche Leistungsentgelte, Kostenerstattungen und Kostenumlagen
+Finanzplan;6;ertrag;Sonstige Einzahlungen
+Finanzplan;7;ertrag;Zinsen und ähnliche Einzahlungen
+Finanzplan;8;summe;Einzahlungen aus laufender Verwaltungstätigkeit
+Finanzplan;9;aufwand;Personalauszahlungen
+Finanzplan;10;aufwand;Versorgungsauszahlungen
+Finanzplan;11;aufwand;Auszahlungen für Sach- und Dienstleistungen
+Finanzplan;12;aufwand;Transferauszahlungen
+Finanzplan;13;aufwand;Sonstige Auszahlungen
+Finanzplan;14;aufwand;Zinsen und ähnliche Auszahlungen
+Finanzplan;15;summe;Auszahlungen aus laufender Verwaltungstätigkeit
+Finanzplan;16;saldo;Saldo aus laufender Verwaltungstätigkeit (8 − 15)
+Finanzplan;17;ertrag;Einzahlungen aus Investitionszuwendungen und -beiträgen
+Finanzplan;18;ertrag;Einzahlungen aus der Veränderung des Anlagevermögens
+Finanzplan;19;summe;Einzahlungen aus Investitionstätigkeit
+Finanzplan;20;aufwand;Auszahlungen für eigene Investitionen
+Finanzplan;21;aufwand;Auszahlungen von Zuwendungen für Investitionsfördermaßnahmen
+Finanzplan;22;summe;Auszahlungen aus Investitionstätigkeit
+Finanzplan;23;saldo;Saldo aus Investitionstätigkeit (19 − 22)
+Finanzplan;24;saldo;Finanzmittelüberschuss/-fehlbetrag (16 + 23)
+Finanzplan;25;ertrag;Einzahlungen aus Kreditaufnahme
+Finanzplan;26;aufwand;Auszahlungen für Tilgung
+Finanzplan;27;saldo;Saldo aus Finanzierungstätigkeit (25 − 26)
+Finanzplan;28;saldo;Änderung des Finanzmittelbestandes (24 + 27)
+Finanzplan;29;bestand;Finanzmittelbestand am Anfang des Haushaltsjahres
+Finanzplan;30;bestand;Finanzmittelbestand am Ende des Haushaltsjahres (28 + 29)
+Investition;1;ertrag;Zuwendungen für Investitionen und Investitionsfördermaßnahmen
+Investition;2;ertrag;Veräußerung von Grundstücken, Gebäuden und Infrastrukturvermögen
+Investition;3;ertrag;Veräußerung von beweglichem Anlagevermögen
+Investition;4;ertrag;Veräußerung von Finanzanlagen
+Investition;5;ertrag;Baumaßnahmen (Einzahlungen)
+Investition;6;ertrag;Beiträge und ähnliche Entgelte
+Investition;7;ertrag;Sonstige Investitionseinzahlungen
+Investition;8;summe;Einzahlungen aus Investitionstätigkeit
+Investition;9;aufwand;Zuwendungen für Investitionsfördermaßnahmen
+Investition;10;aufwand;Erwerb von Grundstücken, Gebäuden und Infrastrukturvermögen
+Investition;11;aufwand;Erwerb von beweglichem Anlagevermögen
+Investition;12;aufwand;Erwerb von Finanzanlagen
+Investition;13;aufwand;Baumaßnahmen (Auszahlungen)
+Investition;14;aufwand;Sonstige Investitionsauszahlungen
+Investition;15;summe;Auszahlungen aus Investitionstätigkeit
+Investition;16;saldo;Saldo der Investitionstätigkeit (8 − 15)

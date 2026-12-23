@@ -5,6 +5,7 @@
 2. `docs/01_PHASENPLAN.md` – aktueller Stand, nächster Schritt
 3. `docs/threads/00_THREAD_PROTOKOLL.md` + `01_KENNUNGEN.md` – welcher Thread bist du, was darfst du schreiben
 4. Den eigenen Auftrag `docs/threads/Tx_AUFTRAG.md`
+5. **Gesamtanalyse-Threads zusätzlich:** `gesamtanalyse/00_steuerung/STEUERUNG.md` (vor Beginn, verbindlich), dann `DOKUPRAXIS.md` und `ARBEITSWEISE.md` im selben Ordner.
 Bei Bedarf: `docs/02_DATENMODELL.md`, `docs/03_ENTSCHEIDUNGEN.md`, `docs/04_QUELLEN.md`, `docs/05_OFFENE_PUNKTE.md`.
 
 ## Feste Regeln
@@ -14,6 +15,9 @@ Bei Bedarf: `docs/02_DATENMODELL.md`, `docs/03_ENTSCHEIDUNGEN.md`, `docs/04_QUEL
 - Nur in den Pfaden des eigenen Threads schreiben; Befunde an T0 über die eigene STATUS-Datei.
 - Am Session-Ende: eigene `docs/threads/Tx_STATUS.md` aktualisieren, committen.
 - **Vor jedem PR:** `python3 -I scripts/pruefen.py` muss GRÜN sein; Prüfklasse `[A]`–`[D]` in den PR-Titel; neue Generatoren in `GENERATOREN` (`scripts/pruefen.py`) eintragen (`docs/pruefung/QA_SYSTEM.md`).
+- **Steuerungsdateien** (Liste in `STEUERUNG.md` Abschnitt 7): Wer eine ändert, erneuert nach dem Merge die Kopie in `/mnt/project-files/steuerung/` samt `00_STAND.md`.
+- **Gesamtanalyse:** Basis-Startjahr HH 2028 (2027 nur enge Ausnahmen), Zielpfad und Regeln laut `STEUERUNG.md`. Passt ein Auftrag nicht dazu: erst nachfragen, dann arbeiten.
+- **Werte anderer Kreise** nur nach `analysen/vergleichskreise/README.md` verwenden (getrennt von der eigenen DB, nur HH 2026, nie in Modell oder Szenarien). Der Umfang E-007 ist damit durch Christian erweitert (23.12.2026).
 - Ratsinfo (`ratsinfo.saalekreis.de`) nur einzeln und gezielt abrufen, keine ID-Scans.
 - Rollen: Koordinator (Master) vergibt Aufträge; ausführende Threads liefern auf eigenem Branch per PR (E-006).
   Der Koordinator gibt PRs frei; Fragen, Karten und PRs aus dem Konzept-Thread K gibt nur Christian frei.

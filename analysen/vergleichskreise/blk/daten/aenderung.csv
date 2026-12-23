@@ -1,0 +1,56 @@
+haushaltsjahr;fassung;plan;produkt_nr;zeile_nr;sachkonto;bezeichnung;massnahme_nr;jahr;wertart;alt_eur;differenz_eur;neu_eur;dokument_id;pdf_seite
+2026;Beschluss;Ergebnisplan;61100;2;418200;Kreisumlage;;2026;Ansatz;91235500.0;-4235500.0;87000000.0;BLK_HH2026_AEND_KONTEN;1
+2026;Beschluss;Ergebnisplan;12231;10;501200;Dienstaufwendungen tarifl. Beschäftigte;;2026;Ansatz;3961600.0;152800.0;4114400.0;BLK_HH2026_AEND_KONTEN;1
+2026;Beschluss;Ergebnisplan;12231;10;502200;Beiträge ZVK für tariflich Beschäftigte;;2026;Ansatz;159600.0;6200.0;165800.0;BLK_HH2026_AEND_KONTEN;1
+2026;Beschluss;Ergebnisplan;12231;10;503200;SV-Arbeitgeberanteil für tariflich Beschäftigte;;2026;Ansatz;815400.0;31400.0;846800.0;BLK_HH2026_AEND_KONTEN;1
+2026;Beschluss;Ergebnisplan;12231;12;526120;Aus- und Fortbildung;;2026;Ansatz;29100.0;36000.0;65100.0;BLK_HH2026_AEND_KONTEN;1
+2026;Beschluss;Ergebnisplan;22102;12;524110;Energiekosten;;2026;Ansatz;15100.0;-1500.0;13600.0;BLK_HH2026_AEND_KONTEN;1
+2026;Beschluss;Ergebnisplan;22102;12;524120;Wasserkosten;;2026;Ansatz;10500.0;-1400.0;9100.0;BLK_HH2026_AEND_KONTEN;1
+2026;Beschluss;Ergebnisplan;22102;12;524130;Heizkosten;;2026;Ansatz;110000.0;-17600.0;92400.0;BLK_HH2026_AEND_KONTEN;1
+2026;Beschluss;Ergebnisplan;24320;13;531210;Zuweis. Sek.schulen Zeitz für Partizipation;;2026;Ansatz;0.0;7000.0;7000.0;BLK_HH2026_AEND_KONTEN;1
+2026;Beschluss;Ergebnisplan;24100;14;542910;Schülerbeförderungskosten;;2026;Ansatz;10911500.0;99700.0;11011200.0;BLK_HH2026_AEND_KONTEN;1
+2026;Beschluss;Ergebnisplan;31220;10;501200;Dienstaufwendungen für tariflich Beschäftigte;;2026;Ansatz;0.0;11800.0;11800.0;BLK_HH2026_AEND_KONTEN;1
+2026;Beschluss;Ergebnisplan;31220;10;501200;Dienstaufwendungen für tariflich Beschäftigte;;2027;Finanzplanung;0.0;12200.0;12200.0;BLK_HH2026_AEND_KONTEN;1
+2026;Beschluss;Ergebnisplan;31220;10;501200;Dienstaufwendungen für tariflich Beschäftigte;;2028;Finanzplanung;0.0;12300.0;12300.0;BLK_HH2026_AEND_KONTEN;1
+2026;Beschluss;Ergebnisplan;31220;10;501200;Dienstaufwendungen für tariflich Beschäftigte;;2029;Finanzplanung;0.0;12500.0;12500.0;BLK_HH2026_AEND_KONTEN;1
+2026;Beschluss;Ergebnisplan;31220;10;501210;Leistungsentgelt - Restguthaben;;2026;Ansatz;0.0;100.0;100.0;BLK_HH2026_AEND_KONTEN;1
+2026;Beschluss;Ergebnisplan;31220;10;501210;Leistungsentgelt - Restguthaben;;2027;Finanzplanung;0.0;100.0;100.0;BLK_HH2026_AEND_KONTEN;1
+2026;Beschluss;Ergebnisplan;31220;10;501210;Leistungsentgelt - Restguthaben;;2028;Finanzplanung;0.0;100.0;100.0;BLK_HH2026_AEND_KONTEN;1
+2026;Beschluss;Ergebnisplan;31220;10;501210;Leistungsentgelt - Restguthaben;;2029;Finanzplanung;0.0;100.0;100.0;BLK_HH2026_AEND_KONTEN;1
+2026;Beschluss;Ergebnisplan;31220;10;501211;Leistungsentgelt - Guthabenkarte;;2026;Ansatz;0.0;100.0;100.0;BLK_HH2026_AEND_KONTEN;1
+2026;Beschluss;Ergebnisplan;31220;10;501211;Leistungsentgelt - Guthabenkarte;;2027;Finanzplanung;0.0;100.0;100.0;BLK_HH2026_AEND_KONTEN;1
+2026;Beschluss;Ergebnisplan;31220;10;501211;Leistungsentgelt - Guthabenkarte;;2028;Finanzplanung;0.0;200.0;200.0;BLK_HH2026_AEND_KONTEN;1
+2026;Beschluss;Ergebnisplan;31220;10;501211;Leistungsentgelt - Guthabenkarte;;2029;Finanzplanung;0.0;200.0;200.0;BLK_HH2026_AEND_KONTEN;1
+2026;Beschluss;Ergebnisplan;31220;10;502200;Beiträge ZVK für tariflich Beschäftigte;;2026;Ansatz;0.0;500.0;500.0;BLK_HH2026_AEND_KONTEN;1
+2026;Beschluss;Ergebnisplan;31220;10;502200;Beiträge ZVK für tariflich Beschäftigte;;2027;Finanzplanung;0.0;500.0;500.0;BLK_HH2026_AEND_KONTEN;1
+2026;Beschluss;Ergebnisplan;31220;10;502200;Beiträge ZVK für tariflich Beschäftigte;;2028;Finanzplanung;0.0;500.0;500.0;BLK_HH2026_AEND_KONTEN;1
+2026;Beschluss;Ergebnisplan;31220;10;502200;Beiträge ZVK für tariflich Beschäftigte;;2029;Finanzplanung;0.0;600.0;600.0;BLK_HH2026_AEND_KONTEN;1
+2026;Beschluss;Ergebnisplan;31220;10;503200;SV-Arbeitgeberanteil für tariflich Beschäftigte;;2026;Ansatz;0.0;2500.0;2500.0;BLK_HH2026_AEND_KONTEN;1
+2026;Beschluss;Ergebnisplan;31220;10;503200;SV-Arbeitgeberanteil für tariflich Beschäftigte;;2027;Finanzplanung;0.0;2600.0;2600.0;BLK_HH2026_AEND_KONTEN;1
+2026;Beschluss;Ergebnisplan;31220;10;503200;SV-Arbeitgeberanteil für tariflich Beschäftigte;;2028;Finanzplanung;0.0;2600.0;2600.0;BLK_HH2026_AEND_KONTEN;1
+2026;Beschluss;Ergebnisplan;31220;10;503200;SV-Arbeitgeberanteil für tariflich Beschäftigte;;2029;Finanzplanung;0.0;2600.0;2600.0;BLK_HH2026_AEND_KONTEN;1
+2026;Beschluss;Ergebnisplan;33100;10;501200;Dienstaufwendungen für tariflich Beschäftigte;;2026;Ansatz;15300.0;-11800.0;3500.0;BLK_HH2026_AEND_KONTEN;1
+2026;Beschluss;Ergebnisplan;33100;10;501200;Dienstaufwendungen für tariflich Beschäftigte;;2027;Finanzplanung;15800.0;-12200.0;3600.0;BLK_HH2026_AEND_KONTEN;1
+2026;Beschluss;Ergebnisplan;33100;10;501200;Dienstaufwendungen für tariflich Beschäftigte;;2028;Finanzplanung;16000.0;-12400.0;3600.0;BLK_HH2026_AEND_KONTEN;1
+2026;Beschluss;Ergebnisplan;33100;10;501200;Dienstaufwendungen für tariflich Beschäftigte;;2029;Finanzplanung;16100.0;-12600.0;3500.0;BLK_HH2026_AEND_KONTEN;1
+2026;Beschluss;Ergebnisplan;33100;10;501210;Leistungsentgelt - Restguthaben;;2026;Ansatz;200.0;-100.0;100.0;BLK_HH2026_AEND_KONTEN;1
+2026;Beschluss;Ergebnisplan;33100;10;501210;Leistungsentgelt - Restguthaben;;2027;Finanzplanung;200.0;-100.0;100.0;BLK_HH2026_AEND_KONTEN;1
+2026;Beschluss;Ergebnisplan;33100;10;501210;Leistungsentgelt - Restguthaben;;2028;Finanzplanung;200.0;-100.0;100.0;BLK_HH2026_AEND_KONTEN;1
+2026;Beschluss;Ergebnisplan;33100;10;501210;Leistungsentgelt - Restguthaben;;2029;Finanzplanung;200.0;-100.0;100.0;BLK_HH2026_AEND_KONTEN;1
+2026;Beschluss;Ergebnisplan;33100;10;501211;Leistungsentgelt - Guthabenkarte;;2026;Ansatz;200.0;-100.0;100.0;BLK_HH2026_AEND_KONTEN;1
+2026;Beschluss;Ergebnisplan;33100;10;501211;Leistungsentgelt - Guthabenkarte;;2027;Finanzplanung;200.0;-100.0;100.0;BLK_HH2026_AEND_KONTEN;1
+2026;Beschluss;Ergebnisplan;33100;10;501211;Leistungsentgelt - Guthabenkarte;;2028;Finanzplanung;200.0;-100.0;100.0;BLK_HH2026_AEND_KONTEN;1
+2026;Beschluss;Ergebnisplan;33100;10;501211;Leistungsentgelt - Guthabenkarte;;2029;Finanzplanung;200.0;-100.0;100.0;BLK_HH2026_AEND_KONTEN;1
+2026;Beschluss;Ergebnisplan;33100;10;502200;Beiträge ZVK für tariflich Beschäftigte;;2026;Ansatz;700.0;-500.0;200.0;BLK_HH2026_AEND_KONTEN;1
+2026;Beschluss;Ergebnisplan;33100;10;502200;Beiträge ZVK für tariflich Beschäftigte;;2027;Finanzplanung;700.0;-500.0;200.0;BLK_HH2026_AEND_KONTEN;1
+2026;Beschluss;Ergebnisplan;33100;10;502200;Beiträge ZVK für tariflich Beschäftigte;;2028;Finanzplanung;700.0;-500.0;200.0;BLK_HH2026_AEND_KONTEN;1
+2026;Beschluss;Ergebnisplan;33100;10;502200;Beiträge ZVK für tariflich Beschäftigte;;2029;Finanzplanung;700.0;-600.0;100.0;BLK_HH2026_AEND_KONTEN;1
+2026;Beschluss;Ergebnisplan;33100;10;503200;SV-Arbeitgeberanteil für tariflich Beschäftigte;;2026;Ansatz;3200.0;-2500.0;700.0;BLK_HH2026_AEND_KONTEN;1
+2026;Beschluss;Ergebnisplan;33100;10;503200;SV-Arbeitgeberanteil für tariflich Beschäftigte;;2027;Finanzplanung;3300.0;-2600.0;700.0;BLK_HH2026_AEND_KONTEN;1
+2026;Beschluss;Ergebnisplan;33100;10;503200;SV-Arbeitgeberanteil für tariflich Beschäftigte;;2028;Finanzplanung;3300.0;-2600.0;700.0;BLK_HH2026_AEND_KONTEN;1
+2026;Beschluss;Ergebnisplan;33100;10;503200;SV-Arbeitgeberanteil für tariflich Beschäftigte;;2029;Finanzplanung;3300.0;-2600.0;700.0;BLK_HH2026_AEND_KONTEN;1
+2026;Beschluss;Investition;12800;1;681105;Zuweisungen vom Land - Sondervermögen;0235;2026;Ansatz;0.0;500000.0;500000.0;BLK_HH2026_AEND_KONTEN;1
+2026;Beschluss;Investition;12800;1;681105;Zuweisungen vom Land - Sondervermögen;0235;2027;Finanzplanung;0.0;1500000.0;1500000.0;BLK_HH2026_AEND_KONTEN;1
+2026;Beschluss;Investition;12800;11;783105;Auszahlungen für Erwerb bewegl. Vermögen;0235;2026;Ansatz;0.0;500000.0;500000.0;BLK_HH2026_AEND_KONTEN;1
+2026;Beschluss;Investition;12800;11;783105;Auszahlungen für Erwerb bewegl. Vermögen;0235;2027;Finanzplanung;0.0;1500000.0;1500000.0;BLK_HH2026_AEND_KONTEN;1
+2026;Beschluss;Investition;12800;11;783105;Auszahlungen für Erwerb bewegl. Vermögen;0235;2026;VE;0.0;1500000.0;1500000.0;BLK_HH2026_AEND_KONTEN;1

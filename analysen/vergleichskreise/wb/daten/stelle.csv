@@ -1,0 +1,1578 @@
+haushaltsjahr;fassung;ebene;schluessel;gruppe;funktion;bewertung;jahr;stellenart;stichtag;anzahl;zeilentyp;hinweis;dokument_id;pdf_seite
+2026;Beschluss;gesamt;gesamt;Beamte;LR;B5;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;7
+2026;Beschluss;gesamt;gesamt;Beamte;LR;B5;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;7
+2026;Beschluss;gesamt;gesamt;Beamte;LR;B5;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;7
+2026;Beschluss;gesamt;gesamt;Beamte;Kreisinspektor;A9;2026;Soll;;4.898;Detail;;WB_HH2026_STELLENPLAN;7
+2026;Beschluss;gesamt;gesamt;Beamte;Kreisinspektor;A9;2025;Soll;;4.898;Detail;;WB_HH2026_STELLENPLAN;7
+2026;Beschluss;gesamt;gesamt;Beamte;Kreisinspektor;A9;2025;Ist besetzt;2025-06-30;3.897;Detail;;WB_HH2026_STELLENPLAN;7
+2026;Beschluss;gesamt;gesamt;Beamte;Kreisoberinspektor;A10;2026;Soll;;13.000;Detail;1,000* KW 30.04.2026;WB_HH2026_STELLENPLAN;7
+2026;Beschluss;gesamt;gesamt;Beamte;Kreisoberinspektor;A10;2025;Soll;;10.000;Detail;1,000* KW 30.04.2026;WB_HH2026_STELLENPLAN;7
+2026;Beschluss;gesamt;gesamt;Beamte;Kreisoberinspektor;A10;2025;Ist besetzt;2025-06-30;6.673;Detail;1,000* KW 30.04.2026;WB_HH2026_STELLENPLAN;7
+2026;Beschluss;gesamt;gesamt;Beamte;Kreisamtmann;A11;2026;Soll;;16.550;Detail;1,000* KW 31.07.2028;WB_HH2026_STELLENPLAN;7
+2026;Beschluss;gesamt;gesamt;Beamte;Kreisamtmann;A11;2025;Soll;;16.550;Detail;1,000* KW 31.07.2028;WB_HH2026_STELLENPLAN;7
+2026;Beschluss;gesamt;gesamt;Beamte;Kreisamtmann;A11;2025;Ist besetzt;2025-06-30;14.725;Detail;1,000* KW 31.07.2028;WB_HH2026_STELLENPLAN;7
+2026;Beschluss;gesamt;gesamt;Beamte;Bauamtmann;A11;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;7
+2026;Beschluss;gesamt;gesamt;Beamte;Bauamtmann;A11;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;7
+2026;Beschluss;gesamt;gesamt;Beamte;Bauamtmann;A11;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;7
+2026;Beschluss;gesamt;gesamt;Beamte;Kreisamtsrat;A12;2026;Soll;;7.000;Detail;;WB_HH2026_STELLENPLAN;7
+2026;Beschluss;gesamt;gesamt;Beamte;Kreisamtsrat;A12;2025;Soll;;7.000;Detail;;WB_HH2026_STELLENPLAN;7
+2026;Beschluss;gesamt;gesamt;Beamte;Kreisamtsrat;A12;2025;Ist besetzt;2025-06-30;6.750;Detail;;WB_HH2026_STELLENPLAN;7
+2026;Beschluss;gesamt;gesamt;Beamte;Kreisverwaltungsrat;A13;2026;Soll;;5.000;Detail;;WB_HH2026_STELLENPLAN;7
+2026;Beschluss;gesamt;gesamt;Beamte;Kreisverwaltungsrat;A13;2025;Soll;;5.000;Detail;;WB_HH2026_STELLENPLAN;7
+2026;Beschluss;gesamt;gesamt;Beamte;Kreisverwaltungsrat;A13;2025;Ist besetzt;2025-06-30;4.000;Detail;;WB_HH2026_STELLENPLAN;7
+2026;Beschluss;gesamt;gesamt;Beamte;Kreisverwaltungsrat;A13hD;2026;Soll;;2.000;Detail;;WB_HH2026_STELLENPLAN;7
+2026;Beschluss;gesamt;gesamt;Beamte;Kreisverwaltungsrat;A13hD;2025;Soll;;2.000;Detail;;WB_HH2026_STELLENPLAN;7
+2026;Beschluss;gesamt;gesamt;Beamte;Kreisverwaltungsrat;A13hD;2025;Ist besetzt;2025-06-30;2.000;Detail;;WB_HH2026_STELLENPLAN;7
+2026;Beschluss;gesamt;gesamt;Beamte;Kreisverwaltungsoberrat;A14;2026;Soll;;5.000;Detail;;WB_HH2026_STELLENPLAN;7
+2026;Beschluss;gesamt;gesamt;Beamte;Kreisverwaltungsoberrat;A14;2025;Soll;;5.000;Detail;;WB_HH2026_STELLENPLAN;7
+2026;Beschluss;gesamt;gesamt;Beamte;Kreisverwaltungsoberrat;A14;2025;Ist besetzt;2025-06-30;4.500;Detail;;WB_HH2026_STELLENPLAN;7
+2026;Beschluss;gesamt;gesamt;Beamte;Veterinäroberrat;A14;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;7
+2026;Beschluss;gesamt;gesamt;Beamte;Veterinäroberrat;A14;2025;Soll;;0.000;Detail;;WB_HH2026_STELLENPLAN;7
+2026;Beschluss;gesamt;gesamt;Beamte;Veterinäroberrat;A14;2025;Ist besetzt;2025-06-30;0.000;Detail;;WB_HH2026_STELLENPLAN;7
+2026;Beschluss;gesamt;gesamt;Beamte;Medizinaldirektor;A15;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;7
+2026;Beschluss;gesamt;gesamt;Beamte;Medizinaldirektor;A15;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;7
+2026;Beschluss;gesamt;gesamt;Beamte;Medizinaldirektor;A15;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;7
+2026;Beschluss;gesamt;gesamt;Beamte;Baudirektor;A15;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;7
+2026;Beschluss;gesamt;gesamt;Beamte;Baudirektor;A15;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;7
+2026;Beschluss;gesamt;gesamt;Beamte;Baudirektor;A15;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;7
+2026;Beschluss;gesamt;gesamt;Beamte;Veterinärdirektor;A15;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;7
+2026;Beschluss;gesamt;gesamt;Beamte;Veterinärdirektor;A15;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;7
+2026;Beschluss;gesamt;gesamt;Beamte;Veterinärdirektor;A15;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;7
+2026;Beschluss;gesamt;gesamt;Beamte;Leitender Kreisverwaltungsdirektor;A16;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;7
+2026;Beschluss;gesamt;gesamt;Beamte;Leitender Kreisverwaltungsdirektor;A16;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;7
+2026;Beschluss;gesamt;gesamt;Beamte;Leitender Kreisverwaltungsdirektor;A16;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;7
+2026;Beschluss;gesamt;gesamt;Beamte;Kreissekretär;A6;2026;Soll;;2.000;Detail;;WB_HH2026_STELLENPLAN;7
+2026;Beschluss;gesamt;gesamt;Beamte;Kreissekretär;A6;2025;Soll;;2.000;Detail;;WB_HH2026_STELLENPLAN;7
+2026;Beschluss;gesamt;gesamt;Beamte;Kreissekretär;A6;2025;Ist besetzt;2025-06-30;2.000;Detail;;WB_HH2026_STELLENPLAN;7
+2026;Beschluss;gesamt;gesamt;Beamte;Kreisobersekretär;A7;2026;Soll;;2.000;Detail;;WB_HH2026_STELLENPLAN;7
+2026;Beschluss;gesamt;gesamt;Beamte;Kreisobersekretär;A7;2025;Soll;;2.000;Detail;;WB_HH2026_STELLENPLAN;7
+2026;Beschluss;gesamt;gesamt;Beamte;Kreisobersekretär;A7;2025;Ist besetzt;2025-06-30;2.000;Detail;;WB_HH2026_STELLENPLAN;7
+2026;Beschluss;gesamt;gesamt;Beamte;Kreishauptsekretär;A8;2026;Soll;;2.000;Detail;;WB_HH2026_STELLENPLAN;7
+2026;Beschluss;gesamt;gesamt;Beamte;Kreishauptsekretär;A8;2025;Soll;;3.000;Detail;;WB_HH2026_STELLENPLAN;7
+2026;Beschluss;gesamt;gesamt;Beamte;Kreishauptsekretär;A8;2025;Ist besetzt;2025-06-30;3.000;Detail;;WB_HH2026_STELLENPLAN;7
+2026;Beschluss;gesamt;gesamt;Beamte;Kreisamtsinspektor;A9mD;2026;Soll;;3.000;Detail;;WB_HH2026_STELLENPLAN;7
+2026;Beschluss;gesamt;gesamt;Beamte;Kreisamtsinspektor;A9mD;2025;Soll;;3.000;Detail;;WB_HH2026_STELLENPLAN;7
+2026;Beschluss;gesamt;gesamt;Beamte;Kreisamtsinspektor;A9mD;2025;Ist besetzt;2025-06-30;3.000;Detail;;WB_HH2026_STELLENPLAN;7
+2026;Beschluss;gesamt;gesamt;Beamte;;;2026;Soll;;69.448;Summe gedruckt;;WB_HH2026_STELLENPLAN;7
+2026;Beschluss;gesamt;gesamt;Beamte;;;2025;Soll;;66.448;Summe gedruckt;;WB_HH2026_STELLENPLAN;7
+2026;Beschluss;gesamt;gesamt;Beamte;;;2025;Ist besetzt;2025-06-30;58.545;Summe gedruckt;;WB_HH2026_STELLENPLAN;7
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;Tierarzt;E15;2026;Soll;;2.000;Detail;;WB_HH2026_STELLENPLAN;8
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;Tierarzt;E15;2025;Soll;;2.000;Detail;;WB_HH2026_STELLENPLAN;8
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;Tierarzt;E15;2025;Ist besetzt;2025-06-30;2.000;Detail;;WB_HH2026_STELLENPLAN;8
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;Arzt / Ärztin;E15;2026;Soll;;4.898;Detail;;WB_HH2026_STELLENPLAN;8
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;Arzt / Ärztin;E15;2025;Soll;;4.898;Detail;;WB_HH2026_STELLENPLAN;8
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;Arzt / Ärztin;E15;2025;Ist besetzt;2025-06-30;3.769;Detail;;WB_HH2026_STELLENPLAN;8
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;FDL;E15;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;8
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;FDL;E15;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;8
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;FDL;E15;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;8
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;Tierarzt;E14;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;8
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;Tierarzt;E14;2025;Soll;;2.000;Detail;;WB_HH2026_STELLENPLAN;8
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;Tierarzt;E14;2025;Ist besetzt;2025-06-30;2.000;Detail;;WB_HH2026_STELLENPLAN;8
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;Arzt / Ärztin;E14;2026;Soll;;0.872;Detail;;WB_HH2026_STELLENPLAN;8
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;Arzt / Ärztin;E14;2025;Soll;;0.872;Detail;;WB_HH2026_STELLENPLAN;8
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;Arzt / Ärztin;E14;2025;Ist besetzt;2025-06-30;0.872;Detail;;WB_HH2026_STELLENPLAN;8
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;FDL;E14;2026;Soll;;2.000;Detail;;WB_HH2026_STELLENPLAN;8
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;FDL;E14;2025;Soll;;2.000;Detail;;WB_HH2026_STELLENPLAN;8
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;FDL;E14;2025;Ist besetzt;2025-06-30;1.500;Detail;;WB_HH2026_STELLENPLAN;8
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;AL;E13;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;8
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;AL;E13;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;8
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;AL;E13;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;8
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;FDL;E13;2026;Soll;;2.000;Detail;;WB_HH2026_STELLENPLAN;8
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;FDL;E13;2025;Soll;;2.000;Detail;;WB_HH2026_STELLENPLAN;8
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;FDL;E13;2025;Ist besetzt;2025-06-30;2.000;Detail;;WB_HH2026_STELLENPLAN;8
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;Psychologe;E13;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;8
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;Psychologe;E13;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;8
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;Psychologe;E13;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;8
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;Jurist;E13;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;8
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;Jurist;E13;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;8
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;Jurist;E13;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;8
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;TSB Bauaufsicht;E12;2026;Soll;;2.000;Detail;;WB_HH2026_STELLENPLAN;8
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;TSB Bauaufsicht;E12;2025;Soll;;2.000;Detail;;WB_HH2026_STELLENPLAN;8
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;TSB Bauaufsicht;E12;2025;Ist besetzt;2025-06-30;1.821;Detail;;WB_HH2026_STELLENPLAN;8
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;AL;E12;2026;Soll;;2.000;Detail;;WB_HH2026_STELLENPLAN;8
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;AL;E12;2025;Soll;;2.000;Detail;;WB_HH2026_STELLENPLAN;8
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;AL;E12;2025;Ist besetzt;2025-06-30;2.000;Detail;;WB_HH2026_STELLENPLAN;8
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;Referent Stabsstelle Digitalis./eGovernment;E12;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;8
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;Referent Stabsstelle Digitalis./eGovernment;E12;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;8
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;Referent Stabsstelle Digitalis./eGovernment;E12;2025;Ist besetzt;2025-06-30;0.897;Detail;;WB_HH2026_STELLENPLAN;8
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SL;E12;2026;Soll;;0.000;Detail;;WB_HH2026_STELLENPLAN;8
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SL;E12;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;8
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SL;E12;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;8
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;Datenschutzbeauftragter;E11;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;8
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;Datenschutzbeauftragter;E11;2025;Soll;;0.000;Detail;;WB_HH2026_STELLENPLAN;8
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;Datenschutzbeauftragter;E11;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;8
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;Informationssicherheitsbeauftragter;E11;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;8
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;Informationssicherheitsbeauftragter;E11;2025;Soll;;0.000;Detail;;WB_HH2026_STELLENPLAN;8
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;Informationssicherheitsbeauftragter;E11;2025;Ist besetzt;2025-06-30;0.000;Detail;;WB_HH2026_STELLENPLAN;8
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB haus- u. betriebstechn. Anl. / DigitalPakt;E11;2026;Soll;;0.000;Detail;;WB_HH2026_STELLENPLAN;8
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB haus- u. betriebstechn. Anl. / DigitalPakt;E11;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;8
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB haus- u. betriebstechn. Anl. / DigitalPakt;E11;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;8
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB haus- und betriebstechnische Anlagen;E11;2026;Soll;;3.000;Detail;;WB_HH2026_STELLENPLAN;8
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB haus- und betriebstechnische Anlagen;E11;2025;Soll;;2.000;Detail;;WB_HH2026_STELLENPLAN;8
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB haus- und betriebstechnische Anlagen;E11;2025;Ist besetzt;2025-06-30;2.000;Detail;;WB_HH2026_STELLENPLAN;8
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;Leiter KVHS;E11;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;8
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;Leiter KVHS;E11;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;8
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;Leiter KVHS;E11;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;8
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;TSB Bauaufsicht;E11;2026;Soll;;8.000;Detail;;WB_HH2026_STELLENPLAN;8
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;TSB Bauaufsicht;E11;2025;Soll;;8.000;Detail;;WB_HH2026_STELLENPLAN;8
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;TSB Bauaufsicht;E11;2025;Ist besetzt;2025-06-30;7.000;Detail;;WB_HH2026_STELLENPLAN;8
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;AL;E11;2026;Soll;;14.000;Detail;;WB_HH2026_STELLENPLAN;8
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;AL;E11;2025;Soll;;14.000;Detail;;WB_HH2026_STELLENPLAN;8
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;AL;E11;2025;Ist besetzt;2025-06-30;14.423;Detail;;WB_HH2026_STELLENPLAN;8
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;Teamleiter;E11;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;8
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;Teamleiter;E11;2025;Soll;;2.000;Detail;;WB_HH2026_STELLENPLAN;8
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;Teamleiter;E11;2025;Ist besetzt;2025-06-30;0.897;Detail;;WB_HH2026_STELLENPLAN;8
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;Bildungsmanager Ü18;E11;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;8
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;Bildungsmanager Ü18;E11;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;8
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;Bildungsmanager Ü18;E11;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;8
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;Leiter Pressestelle/Pressesprecher;E11;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;8
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;Leiter Pressestelle/Pressesprecher;E11;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;8
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;Leiter Pressestelle/Pressesprecher;E11;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;8
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;Referent Tourismusmarketing;E11;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;8
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;Referent Tourismusmarketing;E11;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;8
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;Referent Tourismusmarketing;E11;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;8
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;Referent Stabsstelle Wirtschaft;E11;2026;Soll;;2.000;Detail;;WB_HH2026_STELLENPLAN;8
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;Referent Stabsstelle Wirtschaft;E11;2025;Soll;;2.000;Detail;;WB_HH2026_STELLENPLAN;8
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;Referent Stabsstelle Wirtschaft;E11;2025;Ist besetzt;2025-06-30;2.000;Detail;;WB_HH2026_STELLENPLAN;8
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Bauleitung;E11;2026;Soll;;5.000;Detail;1,000* KW 31.03.2030;WB_HH2026_STELLENPLAN;8
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Bauleitung;E11;2025;Soll;;5.000;Detail;1,000* KW 31.03.2030;WB_HH2026_STELLENPLAN;8
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Bauleitung;E11;2025;Ist besetzt;2025-06-30;3.667;Detail;1,000* KW 31.03.2030;WB_HH2026_STELLENPLAN;8
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB IT;E11;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;8
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB IT;E11;2025;Soll;;2.000;Detail;;WB_HH2026_STELLENPLAN;8
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB IT;E11;2025;Ist besetzt;2025-06-30;0.000;Detail;;WB_HH2026_STELLENPLAN;8
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SL;E11;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;8
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SL;E11;2025;Soll;;0.000;Detail;;WB_HH2026_STELLENPLAN;8
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SL;E11;2025;Ist besetzt;2025-06-30;0.000;Detail;;WB_HH2026_STELLENPLAN;8
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;Technischer SB;E11;2026;Soll;;5.000;Detail;;WB_HH2026_STELLENPLAN;8
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;Technischer SB;E11;2025;Soll;;4.000;Detail;;WB_HH2026_STELLENPLAN;8
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;Technischer SB;E11;2025;Ist besetzt;2025-06-30;2.846;Detail;;WB_HH2026_STELLENPLAN;8
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Schul-IT;E10;2026;Soll;;0.000;Detail;;WB_HH2026_STELLENPLAN;8
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Schul-IT;E10;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;8
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Schul-IT;E10;2025;Ist besetzt;2025-06-30;0.000;Detail;;WB_HH2026_STELLENPLAN;8
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;Prüfer;E10;2026;Soll;;2.000;Detail;1,000* KW 31.08.2027;WB_HH2026_STELLENPLAN;8
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;Prüfer;E10;2025;Soll;;2.000;Detail;1,000* KW 31.08.2027;WB_HH2026_STELLENPLAN;8
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;Prüfer;E10;2025;Ist besetzt;2025-06-30;2.000;Detail;1,000* KW 31.08.2027;WB_HH2026_STELLENPLAN;8
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Brandschutz;E10;2026;Soll;;4.000;Detail;;WB_HH2026_STELLENPLAN;8
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Brandschutz;E10;2025;Soll;;4.000;Detail;;WB_HH2026_STELLENPLAN;8
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Brandschutz;E10;2025;Ist besetzt;2025-06-30;4.000;Detail;;WB_HH2026_STELLENPLAN;8
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;Leiter Integrierte Leitstelle;E10;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;8
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;Leiter Integrierte Leitstelle;E10;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;8
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;Leiter Integrierte Leitstelle;E10;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;8
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;Futtermittelkontrolleur/SB Düngemittelüberw.;E10;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;8
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;Futtermittelkontrolleur/SB Düngemittelüberw.;E10;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;8
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;Futtermittelkontrolleur/SB Düngemittelüberw.;E10;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;8
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;Fachbereichsleiter KVHS;E10;2026;Soll;;3.000;Detail;;WB_HH2026_STELLENPLAN;9
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;Fachbereichsleiter KVHS;E10;2025;Soll;;3.000;Detail;;WB_HH2026_STELLENPLAN;9
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;Fachbereichsleiter KVHS;E10;2025;Ist besetzt;2025-06-30;3.000;Detail;;WB_HH2026_STELLENPLAN;9
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB untere Forstbehörde;E10;2026;Soll;;1.513;Detail;;WB_HH2026_STELLENPLAN;9
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB untere Forstbehörde;E10;2025;Soll;;2.000;Detail;;WB_HH2026_STELLENPLAN;9
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB untere Forstbehörde;E10;2025;Ist besetzt;2025-06-30;1.513;Detail;;WB_HH2026_STELLENPLAN;9
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;AL;E10;2026;Soll;;4.000;Detail;;WB_HH2026_STELLENPLAN;9
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;AL;E10;2025;Soll;;4.000;Detail;;WB_HH2026_STELLENPLAN;9
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;AL;E10;2025;Ist besetzt;2025-06-30;3.923;Detail;;WB_HH2026_STELLENPLAN;9
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;Musikschullehrer/in;E10;2026;Soll;;2.000;Detail;;WB_HH2026_STELLENPLAN;9
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;Musikschullehrer/in;E10;2025;Soll;;2.000;Detail;;WB_HH2026_STELLENPLAN;9
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;Musikschullehrer/in;E10;2025;Ist besetzt;2025-06-30;2.000;Detail;;WB_HH2026_STELLENPLAN;9
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;Digitalisierungskoordinator;E10;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;9
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;Digitalisierungskoordinator;E10;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;9
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;Digitalisierungskoordinator;E10;2025;Ist besetzt;2025-06-30;0.000;Detail;;WB_HH2026_STELLENPLAN;9
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Organisation;E10;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;9
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Organisation;E10;2025;Soll;;0.000;Detail;;WB_HH2026_STELLENPLAN;9
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Organisation;E10;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;9
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Kommunalaufsicht;E10;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;9
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Kommunalaufsicht;E10;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;9
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Kommunalaufsicht;E10;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;9
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Verwaltung;E10;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;9
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Verwaltung;E10;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;9
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Verwaltung;E10;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;9
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Immissionsschutz;E10;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;9
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Immissionsschutz;E10;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;9
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Immissionsschutz;E10;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;9
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB untere Abfallbehörde/Bodenschutzbehörde;E10;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;9
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB untere Abfallbehörde/Bodenschutzbehörde;E10;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;9
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB untere Abfallbehörde/Bodenschutzbehörde;E10;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;9
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB IT;E10;2026;Soll;;5.000;Detail;;WB_HH2026_STELLENPLAN;9
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB IT;E10;2025;Soll;;5.000;Detail;;WB_HH2026_STELLENPLAN;9
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB IT;E10;2025;Ist besetzt;2025-06-30;4.000;Detail;;WB_HH2026_STELLENPLAN;9
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB untere Wasserbehörde;E10;2026;Soll;;6.000;Detail;;WB_HH2026_STELLENPLAN;9
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB untere Wasserbehörde;E10;2025;Soll;;6.000;Detail;;WB_HH2026_STELLENPLAN;9
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB untere Wasserbehörde;E10;2025;Ist besetzt;2025-06-30;5.750;Detail;;WB_HH2026_STELLENPLAN;9
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SL;E10;2026;Soll;;3.000;Detail;;WB_HH2026_STELLENPLAN;9
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SL;E10;2025;Soll;;3.000;Detail;;WB_HH2026_STELLENPLAN;9
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SL;E10;2025;Ist besetzt;2025-06-30;3.000;Detail;;WB_HH2026_STELLENPLAN;9
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;Technischer SB;E10;2026;Soll;;0.000;Detail;;WB_HH2026_STELLENPLAN;9
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;Technischer SB;E10;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;9
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;Technischer SB;E10;2025;Ist besetzt;2025-06-30;0.000;Detail;;WB_HH2026_STELLENPLAN;9
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;Sachbearbeiter Rettungsdienst;E09c;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;9
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;Sachbearbeiter Rettungsdienst;E09c;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;9
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;Sachbearbeiter Rettungsdienst;E09c;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;9
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;Stellv. Leiter ILS;E09c;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;9
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;Stellv. Leiter ILS;E09c;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;9
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;Stellv. Leiter ILS;E09c;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;9
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Unterbringung;E09c;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;9
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Unterbringung;E09c;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;9
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Unterbringung;E09c;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;9
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB untere Forstbehörde;E09c;2026;Soll;;0.487;Detail;;WB_HH2026_STELLENPLAN;9
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB untere Forstbehörde;E09c;2025;Soll;;0.000;Detail;;WB_HH2026_STELLENPLAN;9
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB untere Forstbehörde;E09c;2025;Ist besetzt;2025-06-30;0.000;Detail;;WB_HH2026_STELLENPLAN;9
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;AL;E09c;2026;Soll;;2.000;Detail;;WB_HH2026_STELLENPLAN;9
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;AL;E09c;2025;Soll;;2.000;Detail;;WB_HH2026_STELLENPLAN;9
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;AL;E09c;2025;Ist besetzt;2025-06-30;2.000;Detail;;WB_HH2026_STELLENPLAN;9
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;Referent GBL I;E09c;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;9
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;Referent GBL I;E09c;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;9
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;Referent GBL I;E09c;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;9
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;Fallmanager;E09c;2026;Soll;;3.000;Detail;;WB_HH2026_STELLENPLAN;9
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;Fallmanager;E09c;2025;Soll;;3.000;Detail;;WB_HH2026_STELLENPLAN;9
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;Fallmanager;E09c;2025;Ist besetzt;2025-06-30;2.692;Detail;;WB_HH2026_STELLENPLAN;9
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;Gleichstellungsbeauftragter;E09c;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;9
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;Gleichstellungsbeauftragter;E09c;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;9
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;Gleichstellungsbeauftragter;E09c;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;9
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Organisation;E09c;2026;Soll;;5.000;Detail;;WB_HH2026_STELLENPLAN;9
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Organisation;E09c;2025;Soll;;7.000;Detail;;WB_HH2026_STELLENPLAN;9
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Organisation;E09c;2025;Ist besetzt;2025-06-30;2.821;Detail;;WB_HH2026_STELLENPLAN;9
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Personal;E09c;2026;Soll;;2.000;Detail;;WB_HH2026_STELLENPLAN;9
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Personal;E09c;2025;Soll;;2.000;Detail;;WB_HH2026_STELLENPLAN;9
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Personal;E09c;2025;Ist besetzt;2025-06-30;1.897;Detail;;WB_HH2026_STELLENPLAN;9
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Kommunalaufsicht;E09c;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;9
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Kommunalaufsicht;E09c;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;9
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Kommunalaufsicht;E09c;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;9
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;Sachbearbeiter;E09c;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;9
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;Sachbearbeiter;E09c;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;9
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;Sachbearbeiter;E09c;2025;Ist besetzt;2025-06-30;0.897;Detail;;WB_HH2026_STELLENPLAN;9
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Verwaltung;E09c;2026;Soll;;20.821;Detail;1,000* KW 31.12.2027;WB_HH2026_STELLENPLAN;9
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Verwaltung;E09c;2025;Soll;;21.821;Detail;1,000* KW 31.12.2027;WB_HH2026_STELLENPLAN;9
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Verwaltung;E09c;2025;Ist besetzt;2025-06-30;18.359;Detail;1,000* KW 31.12.2027;WB_HH2026_STELLENPLAN;9
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB untere Immissionsschutzbehörde;E09c;2026;Soll;;2.000;Detail;;WB_HH2026_STELLENPLAN;9
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB untere Immissionsschutzbehörde;E09c;2025;Soll;;2.000;Detail;;WB_HH2026_STELLENPLAN;9
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB untere Immissionsschutzbehörde;E09c;2025;Ist besetzt;2025-06-30;0.923;Detail;;WB_HH2026_STELLENPLAN;9
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Beistand;E09c;2026;Soll;;4.000;Detail;;WB_HH2026_STELLENPLAN;9
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Beistand;E09c;2025;Soll;;4.000;Detail;;WB_HH2026_STELLENPLAN;9
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Beistand;E09c;2025;Ist besetzt;2025-06-30;3.487;Detail;;WB_HH2026_STELLENPLAN;9
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB untere Naturschutzbehörde;E09c;2026;Soll;;6.000;Detail;1,000* KW 31.12.2032;WB_HH2026_STELLENPLAN;9
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB untere Naturschutzbehörde;E09c;2025;Soll;;6.000;Detail;1,000* KW 31.12.2032;WB_HH2026_STELLENPLAN;9
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB untere Naturschutzbehörde;E09c;2025;Ist besetzt;2025-06-30;5.590;Detail;1,000* KW 31.12.2032;WB_HH2026_STELLENPLAN;9
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Vormund;E09c;2026;Soll;;3.898;Detail;0,898* KW 31.03.2031;WB_HH2026_STELLENPLAN;9
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Vormund;E09c;2025;Soll;;3.898;Detail;0,898* KW 31.03.2031;WB_HH2026_STELLENPLAN;9
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Vormund;E09c;2025;Ist besetzt;2025-06-30;3.897;Detail;0,898* KW 31.03.2031;WB_HH2026_STELLENPLAN;9
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB untere Wasserbehörde;E09c;2026;Soll;;1.000;Detail;1,000* KW 01.09.2029;WB_HH2026_STELLENPLAN;9
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB untere Wasserbehörde;E09c;2025;Soll;;1.000;Detail;1,000* KW 01.09.2029;WB_HH2026_STELLENPLAN;9
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB untere Wasserbehörde;E09c;2025;Ist besetzt;2025-06-30;1.000;Detail;1,000* KW 01.09.2029;WB_HH2026_STELLENPLAN;9
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB überörtliche Sozialhilfeträger;E09c;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;9
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB überörtliche Sozialhilfeträger;E09c;2025;Soll;;0.000;Detail;;WB_HH2026_STELLENPLAN;9
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB überörtliche Sozialhilfeträger;E09c;2025;Ist besetzt;2025-06-30;0.000;Detail;;WB_HH2026_STELLENPLAN;9
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SL;E09c;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;9
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SL;E09c;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;9
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SL;E09c;2025;Ist besetzt;2025-06-30;0.872;Detail;;WB_HH2026_STELLENPLAN;9
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Schul-IT;E09b;2026;Soll;;4.000;Detail;;WB_HH2026_STELLENPLAN;9
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Schul-IT;E09b;2025;Soll;;4.000;Detail;;WB_HH2026_STELLENPLAN;9
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Schul-IT;E09b;2025;Ist besetzt;2025-06-30;4.000;Detail;;WB_HH2026_STELLENPLAN;9
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB IT Frontend;E09b;2026;Soll;;0.000;Detail;;WB_HH2026_STELLENPLAN;9
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB IT Frontend;E09b;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;9
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB IT Frontend;E09b;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;9
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Buchhaltung;E09b;2026;Soll;;2.000;Detail;;WB_HH2026_STELLENPLAN;10
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Buchhaltung;E09b;2025;Soll;;2.000;Detail;;WB_HH2026_STELLENPLAN;10
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Buchhaltung;E09b;2025;Ist besetzt;2025-06-30;1.897;Detail;;WB_HH2026_STELLENPLAN;10
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB haus- und betriebstechnische Anlagen;E09b;2026;Soll;;0.000;Detail;;WB_HH2026_STELLENPLAN;10
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB haus- und betriebstechnische Anlagen;E09b;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;10
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB haus- und betriebstechnische Anlagen;E09b;2025;Ist besetzt;2025-06-30;0.000;Detail;;WB_HH2026_STELLENPLAN;10
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Bevölkerungs- und Katastrophenschutz;E09b;2026;Soll;;2.000;Detail;;WB_HH2026_STELLENPLAN;10
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Bevölkerungs- und Katastrophenschutz;E09b;2025;Soll;;0.000;Detail;;WB_HH2026_STELLENPLAN;10
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Bevölkerungs- und Katastrophenschutz;E09b;2025;Ist besetzt;2025-06-30;0.000;Detail;;WB_HH2026_STELLENPLAN;10
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;Lebensmittelkontrolleur;E09b;2026;Soll;;6.000;Detail;;WB_HH2026_STELLENPLAN;10
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;Lebensmittelkontrolleur;E09b;2025;Soll;;6.000;Detail;;WB_HH2026_STELLENPLAN;10
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;Lebensmittelkontrolleur;E09b;2025;Ist besetzt;2025-06-30;6.000;Detail;;WB_HH2026_STELLENPLAN;10
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Unterbringung;E09b;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;10
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Unterbringung;E09b;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;10
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Unterbringung;E09b;2025;Ist besetzt;2025-06-30;0.000;Detail;;WB_HH2026_STELLENPLAN;10
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;Medienpädagoge;E09b;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;10
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;Medienpädagoge;E09b;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;10
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;Medienpädagoge;E09b;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;10
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB untere Denkmalschutzbehörde;E09b;2026;Soll;;2.000;Detail;;WB_HH2026_STELLENPLAN;10
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB untere Denkmalschutzbehörde;E09b;2025;Soll;;2.000;Detail;;WB_HH2026_STELLENPLAN;10
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB untere Denkmalschutzbehörde;E09b;2025;Ist besetzt;2025-06-30;2.000;Detail;;WB_HH2026_STELLENPLAN;10
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;AL;E09b;2026;Soll;;0.000;Detail;;WB_HH2026_STELLENPLAN;10
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;AL;E09b;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;10
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;AL;E09b;2025;Ist besetzt;2025-06-30;0.000;Detail;;WB_HH2026_STELLENPLAN;10
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;Arbeitsvermittler;E09b;2026;Soll;;5.000;Detail;1,000* KW 30.09.2031;WB_HH2026_STELLENPLAN;10
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;Arbeitsvermittler;E09b;2025;Soll;;5.000;Detail;1,000* KW 30.09.2031;WB_HH2026_STELLENPLAN;10
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;Arbeitsvermittler;E09b;2025;Ist besetzt;2025-06-30;4.000;Detail;1,000* KW 30.09.2031;WB_HH2026_STELLENPLAN;10
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;Musikschullehrer/in;E09b;2026;Soll;;20.871;Detail;;WB_HH2026_STELLENPLAN;10
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;Musikschullehrer/in;E09b;2025;Soll;;20.871;Detail;;WB_HH2026_STELLENPLAN;10
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;Musikschullehrer/in;E09b;2025;Ist besetzt;2025-06-30;18.198;Detail;;WB_HH2026_STELLENPLAN;10
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Stabsstelle Wirtschaft;E09b;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;10
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Stabsstelle Wirtschaft;E09b;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;10
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Stabsstelle Wirtschaft;E09b;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;10
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;Personalratsvorsitzender;E09b;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;10
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;Personalratsvorsitzender;E09b;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;10
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;Personalratsvorsitzender;E09b;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;10
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Personal;E09b;2026;Soll;;4.000;Detail;1,000* KU A10;WB_HH2026_STELLENPLAN;10
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Personal;E09b;2025;Soll;;4.000;Detail;1,000* KU A10;WB_HH2026_STELLENPLAN;10
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Personal;E09b;2025;Ist besetzt;2025-06-30;4.000;Detail;1,000* KU A10;WB_HH2026_STELLENPLAN;10
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;Sachbearbeiter;E09b;2026;Soll;;3.898;Detail;;WB_HH2026_STELLENPLAN;10
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;Sachbearbeiter;E09b;2025;Soll;;3.898;Detail;;WB_HH2026_STELLENPLAN;10
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;Sachbearbeiter;E09b;2025;Ist besetzt;2025-06-30;3.795;Detail;;WB_HH2026_STELLENPLAN;10
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Allgemeines Ordnungsrecht;E09b;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;10
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Allgemeines Ordnungsrecht;E09b;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;10
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Allgemeines Ordnungsrecht;E09b;2025;Ist besetzt;2025-06-30;0.000;Detail;;WB_HH2026_STELLENPLAN;10
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Zentrale Bußgeldstelle;E09b;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;10
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Zentrale Bußgeldstelle;E09b;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;10
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Zentrale Bußgeldstelle;E09b;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;10
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Ausländerbehörde;E09b;2026;Soll;;2.000;Detail;;WB_HH2026_STELLENPLAN;10
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Ausländerbehörde;E09b;2025;Soll;;3.000;Detail;;WB_HH2026_STELLENPLAN;10
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Ausländerbehörde;E09b;2025;Ist besetzt;2025-06-30;2.000;Detail;;WB_HH2026_STELLENPLAN;10
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Verkehrsrecht;E09b;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;10
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Verkehrsrecht;E09b;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;10
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Verkehrsrecht;E09b;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;10
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Katastrophenschutz;E09b;2026;Soll;;0.000;Detail;;WB_HH2026_STELLENPLAN;10
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Katastrophenschutz;E09b;2025;Soll;;2.000;Detail;;WB_HH2026_STELLENPLAN;10
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Katastrophenschutz;E09b;2025;Ist besetzt;2025-06-30;2.000;Detail;;WB_HH2026_STELLENPLAN;10
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Verwaltung;E09b;2026;Soll;;10.000;Detail;1,000* KW 31.12.2026;WB_HH2026_STELLENPLAN;10
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Verwaltung;E09b;2025;Soll;;10.000;Detail;1,000* KW 31.12.2026;WB_HH2026_STELLENPLAN;10
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Verwaltung;E09b;2025;Ist besetzt;2025-06-30;8.769;Detail;1,000* KW 31.12.2026;WB_HH2026_STELLENPLAN;10
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Betreuungsbehörde;E09b;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;10
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Betreuungsbehörde;E09b;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;10
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Betreuungsbehörde;E09b;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;10
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Unterhaltsvorschuss;E09b;2026;Soll;;7.000;Detail;;WB_HH2026_STELLENPLAN;10
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Unterhaltsvorschuss;E09b;2025;Soll;;7.000;Detail;;WB_HH2026_STELLENPLAN;10
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Unterhaltsvorschuss;E09b;2025;Ist besetzt;2025-06-30;6.590;Detail;;WB_HH2026_STELLENPLAN;10
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Raumordnung und Regionalplanung;E09b;2026;Soll;;2.000;Detail;;WB_HH2026_STELLENPLAN;10
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Raumordnung und Regionalplanung;E09b;2025;Soll;;2.000;Detail;;WB_HH2026_STELLENPLAN;10
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Raumordnung und Regionalplanung;E09b;2025;Ist besetzt;2025-06-30;1.718;Detail;;WB_HH2026_STELLENPLAN;10
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB IT;E09b;2026;Soll;;3.000;Detail;;WB_HH2026_STELLENPLAN;10
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB IT;E09b;2025;Soll;;3.000;Detail;;WB_HH2026_STELLENPLAN;10
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB IT;E09b;2025;Ist besetzt;2025-06-30;4.000;Detail;;WB_HH2026_STELLENPLAN;10
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB untere Naturschutzbehörde;E09b;2026;Soll;;4.000;Detail;;WB_HH2026_STELLENPLAN;10
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB untere Naturschutzbehörde;E09b;2025;Soll;;4.000;Detail;;WB_HH2026_STELLENPLAN;10
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB untere Naturschutzbehörde;E09b;2025;Ist besetzt;2025-06-30;2.000;Detail;;WB_HH2026_STELLENPLAN;10
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB überörtliche Träger Eingliederungshilfe;E09b;2026;Soll;;12.000;Detail;;WB_HH2026_STELLENPLAN;10
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB überörtliche Träger Eingliederungshilfe;E09b;2025;Soll;;12.000;Detail;;WB_HH2026_STELLENPLAN;10
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB überörtliche Träger Eingliederungshilfe;E09b;2025;Ist besetzt;2025-06-30;12.872;Detail;;WB_HH2026_STELLENPLAN;10
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Schul-IT;E09a;2026;Soll;;2.000;Detail;;WB_HH2026_STELLENPLAN;10
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Schul-IT;E09a;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;10
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Schul-IT;E09a;2025;Ist besetzt;2025-06-30;2.000;Detail;;WB_HH2026_STELLENPLAN;10
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Vollstreckung;E09a;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;10
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Vollstreckung;E09a;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;10
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Vollstreckung;E09a;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;10
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB haus- und betriebstechnische Anlagen;E09a;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;10
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB haus- und betriebstechnische Anlagen;E09a;2025;Soll;;0.000;Detail;;WB_HH2026_STELLENPLAN;10
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB haus- und betriebstechnische Anlagen;E09a;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;10
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Brandschutz;E09a;2026;Soll;;2.000;Detail;;WB_HH2026_STELLENPLAN;10
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Brandschutz;E09a;2025;Soll;;2.000;Detail;;WB_HH2026_STELLENPLAN;10
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Brandschutz;E09a;2025;Ist besetzt;2025-06-30;2.000;Detail;;WB_HH2026_STELLENPLAN;10
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Bevölkerungs- und Katastrophenschutz;E09a;2026;Soll;;2.000;Detail;;WB_HH2026_STELLENPLAN;10
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Bevölkerungs- und Katastrophenschutz;E09a;2025;Soll;;0.000;Detail;;WB_HH2026_STELLENPLAN;10
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Bevölkerungs- und Katastrophenschutz;E09a;2025;Ist besetzt;2025-06-30;0.000;Detail;;WB_HH2026_STELLENPLAN;10
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;Futtermittelkontrolleur;E09a;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;10
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;Futtermittelkontrolleur;E09a;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;10
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;Futtermittelkontrolleur;E09a;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;10
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Unterbringung;E09a;2026;Soll;;2.000;Detail;;WB_HH2026_STELLENPLAN;10
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Unterbringung;E09a;2025;Soll;;2.000;Detail;;WB_HH2026_STELLENPLAN;10
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Unterbringung;E09a;2025;Ist besetzt;2025-06-30;2.000;Detail;;WB_HH2026_STELLENPLAN;10
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;Fachadmin;E09a;2026;Soll;;0.898;Detail;;WB_HH2026_STELLENPLAN;10
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;Fachadmin;E09a;2025;Soll;;0.898;Detail;;WB_HH2026_STELLENPLAN;10
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;Fachadmin;E09a;2025;Ist besetzt;2025-06-30;0.897;Detail;;WB_HH2026_STELLENPLAN;10
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB AsylbLG;E09a;2026;Soll;;3.000;Detail;;WB_HH2026_STELLENPLAN;10
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB AsylbLG;E09a;2025;Soll;;3.000;Detail;;WB_HH2026_STELLENPLAN;10
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB AsylbLG;E09a;2025;Ist besetzt;2025-06-30;2.000;Detail;;WB_HH2026_STELLENPLAN;10
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;Fachassistent;E09a;2026;Soll;;13.821;Detail;;WB_HH2026_STELLENPLAN;10
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;Fachassistent;E09a;2025;Soll;;13.821;Detail;;WB_HH2026_STELLENPLAN;10
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;Fachassistent;E09a;2025;Ist besetzt;2025-06-30;11.949;Detail;;WB_HH2026_STELLENPLAN;10
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;Technischer Leiter BSZ;E09a;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;11
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;Technischer Leiter BSZ;E09a;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;11
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;Technischer Leiter BSZ;E09a;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;11
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Fernmeldewesen;E09a;2026;Soll;;2.000;Detail;;WB_HH2026_STELLENPLAN;11
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Fernmeldewesen;E09a;2025;Soll;;2.000;Detail;;WB_HH2026_STELLENPLAN;11
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Fernmeldewesen;E09a;2025;Ist besetzt;2025-06-30;2.000;Detail;;WB_HH2026_STELLENPLAN;11
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Bezügerechnung;E09a;2026;Soll;;3.000;Detail;;WB_HH2026_STELLENPLAN;11
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Bezügerechnung;E09a;2025;Soll;;3.000;Detail;;WB_HH2026_STELLENPLAN;11
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Bezügerechnung;E09a;2025;Ist besetzt;2025-06-30;2.897;Detail;;WB_HH2026_STELLENPLAN;11
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;Sachbearbeiter;E09a;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;11
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;Sachbearbeiter;E09a;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;11
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;Sachbearbeiter;E09a;2025;Ist besetzt;2025-06-30;0.897;Detail;;WB_HH2026_STELLENPLAN;11
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Allgemeines Ordnungsrecht;E09a;2026;Soll;;4.000;Detail;;WB_HH2026_STELLENPLAN;11
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Allgemeines Ordnungsrecht;E09a;2025;Soll;;3.000;Detail;;WB_HH2026_STELLENPLAN;11
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Allgemeines Ordnungsrecht;E09a;2025;Ist besetzt;2025-06-30;3.000;Detail;;WB_HH2026_STELLENPLAN;11
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Zentrale Bußgeldstelle;E09a;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;11
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Zentrale Bußgeldstelle;E09a;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;11
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Zentrale Bußgeldstelle;E09a;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;11
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Ausländerbehörde;E09a;2026;Soll;;8.000;Detail;;WB_HH2026_STELLENPLAN;11
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Ausländerbehörde;E09a;2025;Soll;;7.000;Detail;;WB_HH2026_STELLENPLAN;11
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Ausländerbehörde;E09a;2025;Ist besetzt;2025-06-30;6.821;Detail;;WB_HH2026_STELLENPLAN;11
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Verkehrsrecht;E09a;2026;Soll;;3.000;Detail;;WB_HH2026_STELLENPLAN;11
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Verkehrsrecht;E09a;2025;Soll;;3.000;Detail;;WB_HH2026_STELLENPLAN;11
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Verkehrsrecht;E09a;2025;Ist besetzt;2025-06-30;3.000;Detail;;WB_HH2026_STELLENPLAN;11
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Katastrophenschutz;E09a;2026;Soll;;0.000;Detail;;WB_HH2026_STELLENPLAN;11
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Katastrophenschutz;E09a;2025;Soll;;2.000;Detail;;WB_HH2026_STELLENPLAN;11
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Katastrophenschutz;E09a;2025;Ist besetzt;2025-06-30;1.795;Detail;;WB_HH2026_STELLENPLAN;11
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;Disponent ILS;E09a;2026;Soll;;14.000;Detail;;WB_HH2026_STELLENPLAN;11
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;Disponent ILS;E09a;2025;Soll;;14.000;Detail;;WB_HH2026_STELLENPLAN;11
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;Disponent ILS;E09a;2025;Ist besetzt;2025-06-30;14.000;Detail;;WB_HH2026_STELLENPLAN;11
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Verwaltung;E09a;2026;Soll;;32.872;Detail;1,000* KW 31.08.2030;WB_HH2026_STELLENPLAN;11
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Verwaltung;E09a;2025;Soll;;30.872;Detail;1,000* KW 31.08.2030;WB_HH2026_STELLENPLAN;11
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Verwaltung;E09a;2025;Ist besetzt;2025-06-30;33.641;Detail;1,000* KW 31.08.2030;WB_HH2026_STELLENPLAN;11
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Wohngeld;E09a;2026;Soll;;4.000;Detail;;WB_HH2026_STELLENPLAN;11
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Wohngeld;E09a;2025;Soll;;4.000;Detail;;WB_HH2026_STELLENPLAN;11
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Wohngeld;E09a;2025;Ist besetzt;2025-06-30;4.897;Detail;;WB_HH2026_STELLENPLAN;11
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Wirtschaftliche Jugendhilfe;E09a;2026;Soll;;6.000;Detail;;WB_HH2026_STELLENPLAN;11
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Wirtschaftliche Jugendhilfe;E09a;2025;Soll;;6.000;Detail;;WB_HH2026_STELLENPLAN;11
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Wirtschaftliche Jugendhilfe;E09a;2025;Ist besetzt;2025-06-30;5.359;Detail;;WB_HH2026_STELLENPLAN;11
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;Gesundheitsaufseher;E09a;2026;Soll;;7.668;Detail;;WB_HH2026_STELLENPLAN;11
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;Gesundheitsaufseher;E09a;2025;Soll;;6.668;Detail;;WB_HH2026_STELLENPLAN;11
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;Gesundheitsaufseher;E09a;2025;Ist besetzt;2025-06-30;7.436;Detail;;WB_HH2026_STELLENPLAN;11
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Infektionsschutz;E09a;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;11
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Infektionsschutz;E09a;2025;Soll;;2.000;Detail;;WB_HH2026_STELLENPLAN;11
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Infektionsschutz;E09a;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;11
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB BEEG;E09a;2026;Soll;;3.000;Detail;;WB_HH2026_STELLENPLAN;11
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB BEEG;E09a;2025;Soll;;3.000;Detail;;WB_HH2026_STELLENPLAN;11
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB BEEG;E09a;2025;Ist besetzt;2025-06-30;2.769;Detail;;WB_HH2026_STELLENPLAN;11
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Unterbringung und Brandschutzbeauftragter;E09a;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;11
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Unterbringung und Brandschutzbeauftragter;E09a;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;11
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Unterbringung und Brandschutzbeauftragter;E09a;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;11
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB untere Abfallbehörde/Bodenschutzbehörde;E09a;2026;Soll;;3.000;Detail;;WB_HH2026_STELLENPLAN;11
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB untere Abfallbehörde/Bodenschutzbehörde;E09a;2025;Soll;;3.000;Detail;;WB_HH2026_STELLENPLAN;11
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB untere Abfallbehörde/Bodenschutzbehörde;E09a;2025;Ist besetzt;2025-06-30;3.000;Detail;;WB_HH2026_STELLENPLAN;11
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Abfallwirtschaft;E09a;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;11
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Abfallwirtschaft;E09a;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;11
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Abfallwirtschaft;E09a;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;11
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB IT;E09a;2026;Soll;;2.000;Detail;;WB_HH2026_STELLENPLAN;11
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB IT;E09a;2025;Soll;;0.000;Detail;;WB_HH2026_STELLENPLAN;11
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB IT;E09a;2025;Ist besetzt;2025-06-30;0.000;Detail;;WB_HH2026_STELLENPLAN;11
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB untere Wasserbehörde;E09a;2026;Soll;;2.898;Detail;;WB_HH2026_STELLENPLAN;11
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB untere Wasserbehörde;E09a;2025;Soll;;2.898;Detail;;WB_HH2026_STELLENPLAN;11
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB untere Wasserbehörde;E09a;2025;Ist besetzt;2025-06-30;3.886;Detail;;WB_HH2026_STELLENPLAN;11
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB örtliche Sozialhilfeträger;E09a;2026;Soll;;9.668;Detail;;WB_HH2026_STELLENPLAN;11
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB örtliche Sozialhilfeträger;E09a;2025;Soll;;9.668;Detail;;WB_HH2026_STELLENPLAN;11
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB örtliche Sozialhilfeträger;E09a;2025;Ist besetzt;2025-06-30;10.231;Detail;;WB_HH2026_STELLENPLAN;11
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB überörtliche Sozialhilfeträger;E09a;2026;Soll;;7.821;Detail;0,821* KW 31.01.2026;WB_HH2026_STELLENPLAN;11
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB überörtliche Sozialhilfeträger;E09a;2025;Soll;;7.821;Detail;0,821* KW 31.01.2026;WB_HH2026_STELLENPLAN;11
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB überörtliche Sozialhilfeträger;E09a;2025;Ist besetzt;2025-06-30;6.892;Detail;0,821* KW 31.01.2026;WB_HH2026_STELLENPLAN;11
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB überörtliche Träger Eingliederungshilfe;E09a;2026;Soll;;10.770;Detail;1,000* KW 30.06.2030;WB_HH2026_STELLENPLAN;11
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB überörtliche Träger Eingliederungshilfe;E09a;2025;Soll;;10.770;Detail;1,000* KW 30.06.2030;WB_HH2026_STELLENPLAN;11
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB überörtliche Träger Eingliederungshilfe;E09a;2025;Ist besetzt;2025-06-30;9.231;Detail;1,000* KW 30.06.2030;WB_HH2026_STELLENPLAN;11
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SL;E09a;2026;Soll;;2.000;Detail;;WB_HH2026_STELLENPLAN;11
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SL;E09a;2025;Soll;;2.000;Detail;;WB_HH2026_STELLENPLAN;11
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SL;E09a;2025;Ist besetzt;2025-06-30;2.000;Detail;;WB_HH2026_STELLENPLAN;11
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Buchhaltung;E08;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;11
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Buchhaltung;E08;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;11
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Buchhaltung;E08;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;11
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Vollstreckung;E08;2026;Soll;;8.000;Detail;;WB_HH2026_STELLENPLAN;11
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Vollstreckung;E08;2025;Soll;;8.000;Detail;;WB_HH2026_STELLENPLAN;11
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Vollstreckung;E08;2025;Ist besetzt;2025-06-30;8.000;Detail;;WB_HH2026_STELLENPLAN;11
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB AsylbLG;E08;2026;Soll;;0.821;Detail;;WB_HH2026_STELLENPLAN;11
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB AsylbLG;E08;2025;Soll;;0.821;Detail;;WB_HH2026_STELLENPLAN;11
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB AsylbLG;E08;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;11
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;Fachassistent;E08;2026;Soll;;2.000;Detail;;WB_HH2026_STELLENPLAN;11
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;Fachassistent;E08;2025;Soll;;3.000;Detail;;WB_HH2026_STELLENPLAN;11
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;Fachassistent;E08;2025;Ist besetzt;2025-06-30;1.692;Detail;;WB_HH2026_STELLENPLAN;11
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Kfz-Zulassung;E08;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;11
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Kfz-Zulassung;E08;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;11
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Kfz-Zulassung;E08;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;11
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Verwaltung;E08;2026;Soll;;9.000;Detail;;WB_HH2026_STELLENPLAN;11
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Verwaltung;E08;2025;Soll;;11.000;Detail;;WB_HH2026_STELLENPLAN;11
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Verwaltung;E08;2025;Ist besetzt;2025-06-30;8.718;Detail;;WB_HH2026_STELLENPLAN;11
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Archiv;E08;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;11
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Archiv;E08;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;11
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Archiv;E08;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;11
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Abfallwirtschaft;E08;2026;Soll;;2.000;Detail;;WB_HH2026_STELLENPLAN;11
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Abfallwirtschaft;E08;2025;Soll;;2.000;Detail;;WB_HH2026_STELLENPLAN;11
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Abfallwirtschaft;E08;2025;Ist besetzt;2025-06-30;2.000;Detail;;WB_HH2026_STELLENPLAN;11
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Buchhaltung;E07;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;11
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Buchhaltung;E07;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;11
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Buchhaltung;E07;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;11
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB untere Denkmalschutzbehörde;E07;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;11
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB untere Denkmalschutzbehörde;E07;2025;Soll;;0.000;Detail;;WB_HH2026_STELLENPLAN;11
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB untere Denkmalschutzbehörde;E07;2025;Ist besetzt;2025-06-30;0.897;Detail;;WB_HH2026_STELLENPLAN;11
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;Fachassistent;E07;2026;Soll;;2.975;Detail;;WB_HH2026_STELLENPLAN;11
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;Fachassistent;E07;2025;Soll;;2.975;Detail;;WB_HH2026_STELLENPLAN;11
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;Fachassistent;E07;2025;Ist besetzt;2025-06-30;2.872;Detail;;WB_HH2026_STELLENPLAN;11
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Verwaltung;E07;2026;Soll;;14.000;Detail;;WB_HH2026_STELLENPLAN;12
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Verwaltung;E07;2025;Soll;;14.000;Detail;;WB_HH2026_STELLENPLAN;12
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Verwaltung;E07;2025;Ist besetzt;2025-06-30;12.436;Detail;;WB_HH2026_STELLENPLAN;12
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Elternbeiträge;E07;2026;Soll;;2.000;Detail;;WB_HH2026_STELLENPLAN;12
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Elternbeiträge;E07;2025;Soll;;3.000;Detail;;WB_HH2026_STELLENPLAN;12
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Elternbeiträge;E07;2025;Ist besetzt;2025-06-30;2.821;Detail;;WB_HH2026_STELLENPLAN;12
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Archiv;E07;2026;Soll;;2.000;Detail;;WB_HH2026_STELLENPLAN;12
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Archiv;E07;2025;Soll;;2.000;Detail;;WB_HH2026_STELLENPLAN;12
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Archiv;E07;2025;Ist besetzt;2025-06-30;2.000;Detail;;WB_HH2026_STELLENPLAN;12
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Buchhaltung;E06;2026;Soll;;5.000;Detail;1,000* KW 31.12.2027;WB_HH2026_STELLENPLAN;12
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Buchhaltung;E06;2025;Soll;;5.000;Detail;1,000* KW 31.12.2027;WB_HH2026_STELLENPLAN;12
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Buchhaltung;E06;2025;Ist besetzt;2025-06-30;4.000;Detail;1,000* KW 31.12.2027;WB_HH2026_STELLENPLAN;12
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Vollstreckung;E06;2026;Soll;;2.000;Detail;;WB_HH2026_STELLENPLAN;12
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Vollstreckung;E06;2025;Soll;;2.000;Detail;;WB_HH2026_STELLENPLAN;12
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Vollstreckung;E06;2025;Ist besetzt;2025-06-30;2.000;Detail;;WB_HH2026_STELLENPLAN;12
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;Medizinische Fachangestellte;E06;2026;Soll;;2.975;Detail;;WB_HH2026_STELLENPLAN;12
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;Medizinische Fachangestellte;E06;2025;Soll;;2.975;Detail;;WB_HH2026_STELLENPLAN;12
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;Medizinische Fachangestellte;E06;2025;Ist besetzt;2025-06-30;2.974;Detail;;WB_HH2026_STELLENPLAN;12
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB untere Denkmalschutzbehörde;E06;2026;Soll;;0.000;Detail;;WB_HH2026_STELLENPLAN;12
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB untere Denkmalschutzbehörde;E06;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;12
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB untere Denkmalschutzbehörde;E06;2025;Ist besetzt;2025-06-30;0.000;Detail;;WB_HH2026_STELLENPLAN;12
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;Hausmeister Förderschule;E06;2026;Soll;;5.898;Detail;;WB_HH2026_STELLENPLAN;12
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;Hausmeister Förderschule;E06;2025;Soll;;5.898;Detail;;WB_HH2026_STELLENPLAN;12
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;Hausmeister Förderschule;E06;2025;Ist besetzt;2025-06-30;6.897;Detail;;WB_HH2026_STELLENPLAN;12
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Vorzimmerdienst;E06;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;12
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Vorzimmerdienst;E06;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;12
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Vorzimmerdienst;E06;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;12
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Kfz-Zulassung;E06;2026;Soll;;9.385;Detail;1,000* KW 31.03.2028;WB_HH2026_STELLENPLAN;12
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Kfz-Zulassung;E06;2025;Soll;;9.385;Detail;1,000* KW 31.03.2028;WB_HH2026_STELLENPLAN;12
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Kfz-Zulassung;E06;2025;Ist besetzt;2025-06-30;9.462;Detail;1,000* KW 31.03.2028;WB_HH2026_STELLENPLAN;12
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;Gerätewart FTZ;E06;2026;Soll;;6.000;Detail;;WB_HH2026_STELLENPLAN;12
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;Gerätewart FTZ;E06;2025;Soll;;6.000;Detail;;WB_HH2026_STELLENPLAN;12
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;Gerätewart FTZ;E06;2025;Ist besetzt;2025-06-30;6.000;Detail;;WB_HH2026_STELLENPLAN;12
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Verwaltung;E06;2026;Soll;;7.513;Detail;;WB_HH2026_STELLENPLAN;12
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Verwaltung;E06;2025;Soll;;9.513;Detail;;WB_HH2026_STELLENPLAN;12
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Verwaltung;E06;2025;Ist besetzt;2025-06-30;9.590;Detail;;WB_HH2026_STELLENPLAN;12
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Abfallwirtschaft;E06;2026;Soll;;5.898;Detail;1,000* KW 31.08.2026;WB_HH2026_STELLENPLAN;12
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Abfallwirtschaft;E06;2025;Soll;;4.898;Detail;1,000* KW 31.08.2026;WB_HH2026_STELLENPLAN;12
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Abfallwirtschaft;E06;2025;Ist besetzt;2025-06-30;5.846;Detail;1,000* KW 31.08.2026;WB_HH2026_STELLENPLAN;12
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;Hausmeister;E05;2026;Soll;;4.000;Detail;1,000* KW 31.12.2030;WB_HH2026_STELLENPLAN;12
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;Hausmeister;E05;2025;Soll;;4.000;Detail;1,000* KW 31.12.2030;WB_HH2026_STELLENPLAN;12
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;Hausmeister;E05;2025;Ist besetzt;2025-06-30;4.000;Detail;1,000* KW 31.12.2030;WB_HH2026_STELLENPLAN;12
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;Medizinische Fachangestellte;E05;2026;Soll;;7.387;Detail;;WB_HH2026_STELLENPLAN;12
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;Medizinische Fachangestellte;E05;2025;Soll;;7.387;Detail;;WB_HH2026_STELLENPLAN;12
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;Medizinische Fachangestellte;E05;2025;Ist besetzt;2025-06-30;7.436;Detail;;WB_HH2026_STELLENPLAN;12
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;Hausmeister Verwaltung und Schulen außer;E05;2026;Soll;;27.270;Detail;;WB_HH2026_STELLENPLAN;12
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;Hausmeister Verwaltung und Schulen außer;E05;2025;Soll;;27.270;Detail;;WB_HH2026_STELLENPLAN;12
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;Hausmeister Verwaltung und Schulen außer;E05;2025;Ist besetzt;2025-06-30;28.269;Detail;;WB_HH2026_STELLENPLAN;12
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;Fachassistent;E05;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;12
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;Fachassistent;E05;2025;Soll;;0.000;Detail;;WB_HH2026_STELLENPLAN;12
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;Fachassistent;E05;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;12
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;Schulsachbearbeiter/in;E05;2026;Soll;;20.882;Detail;;WB_HH2026_STELLENPLAN;12
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;Schulsachbearbeiter/in;E05;2025;Soll;;20.882;Detail;;WB_HH2026_STELLENPLAN;12
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;Schulsachbearbeiter/in;E05;2025;Ist besetzt;2025-06-30;22.224;Detail;;WB_HH2026_STELLENPLAN;12
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Verwaltung;E05;2026;Soll;;5.425;Detail;0,500* KW 31.07.2027;WB_HH2026_STELLENPLAN;12
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Verwaltung;E05;2025;Soll;;6.425;Detail;0,500* KW 31.07.2027;WB_HH2026_STELLENPLAN;12
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Verwaltung;E05;2025;Ist besetzt;2025-06-30;5.077;Detail;0,500* KW 31.07.2027;WB_HH2026_STELLENPLAN;12
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Abfallwirtschaft;E05;2026;Soll;;0.000;Detail;;WB_HH2026_STELLENPLAN;12
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Abfallwirtschaft;E05;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;12
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Abfallwirtschaft;E05;2025;Ist besetzt;2025-06-30;0.000;Detail;;WB_HH2026_STELLENPLAN;12
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;MA Verwaltung;E04;2026;Soll;;4.796;Detail;;WB_HH2026_STELLENPLAN;12
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;MA Verwaltung;E04;2025;Soll;;4.796;Detail;;WB_HH2026_STELLENPLAN;12
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;MA Verwaltung;E04;2025;Ist besetzt;2025-06-30;4.795;Detail;;WB_HH2026_STELLENPLAN;12
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;MA Verwaltung;E02;2026;Soll;;0.167;Detail;;WB_HH2026_STELLENPLAN;12
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;MA Verwaltung;E02;2025;Soll;;0.167;Detail;;WB_HH2026_STELLENPLAN;12
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;MA Verwaltung;E02;2025;Ist besetzt;2025-06-30;0.167;Detail;;WB_HH2026_STELLENPLAN;12
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;AL;S17;2026;Soll;;2.000;Detail;;WB_HH2026_STELLENPLAN;12
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;AL;S17;2025;Soll;;2.000;Detail;;WB_HH2026_STELLENPLAN;12
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;AL;S17;2025;Ist besetzt;2025-06-30;2.000;Detail;;WB_HH2026_STELLENPLAN;12
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;AL;S15;2026;Soll;;2.000;Detail;;WB_HH2026_STELLENPLAN;12
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;AL;S15;2025;Soll;;1.821;Detail;;WB_HH2026_STELLENPLAN;12
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;AL;S15;2025;Ist besetzt;2025-06-30;2.000;Detail;;WB_HH2026_STELLENPLAN;12
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;Sozialarbeiter;S14;2026;Soll;;35.325;Detail;;WB_HH2026_STELLENPLAN;12
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;Sozialarbeiter;S14;2025;Soll;;33.376;Detail;;WB_HH2026_STELLENPLAN;12
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;Sozialarbeiter;S14;2025;Ist besetzt;2025-06-30;31.462;Detail;;WB_HH2026_STELLENPLAN;12
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Betreuungsbehörde;S12;2026;Soll;;5.000;Detail;;WB_HH2026_STELLENPLAN;12
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Betreuungsbehörde;S12;2025;Soll;;5.770;Detail;;WB_HH2026_STELLENPLAN;12
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;SB Betreuungsbehörde;S12;2025;Ist besetzt;2025-06-30;3.897;Detail;;WB_HH2026_STELLENPLAN;12
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;Sozialarbeiter;S12;2026;Soll;;17.000;Detail;1,000* KW 30.04.2030;WB_HH2026_STELLENPLAN;12
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;Sozialarbeiter;S12;2025;Soll;;16.000;Detail;1,000* KW 30.04.2030;WB_HH2026_STELLENPLAN;12
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;Sozialarbeiter;S12;2025;Ist besetzt;2025-06-30;15.462;Detail;1,000* KW 30.04.2030;WB_HH2026_STELLENPLAN;12
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;Sozialarbeiter;S11b;2026;Soll;;4.000;Detail;;WB_HH2026_STELLENPLAN;12
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;Sozialarbeiter;S11b;2025;Soll;;3.000;Detail;;WB_HH2026_STELLENPLAN;12
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;Sozialarbeiter;S11b;2025;Ist besetzt;2025-06-30;2.718;Detail;;WB_HH2026_STELLENPLAN;12
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;pädagogische Mitarbeiter;S08b;2026;Soll;;1.770;Detail;;WB_HH2026_STELLENPLAN;12
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;pädagogische Mitarbeiter;S08b;2025;Soll;;1.770;Detail;;WB_HH2026_STELLENPLAN;12
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;pädagogische Mitarbeiter;S08b;2025;Ist besetzt;2025-06-30;1.769;Detail;;WB_HH2026_STELLENPLAN;12
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;;;2026;Soll;;655.161;Summe gedruckt;;WB_HH2026_STELLENPLAN;12
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;;;2025;Soll;;656.803;Summe gedruckt;;WB_HH2026_STELLENPLAN;12
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;;;2025;Ist besetzt;2025-06-30;617.231;Summe gedruckt;;WB_HH2026_STELLENPLAN;12
+2026;Beschluss;gesamt;gesamt;zusammen;;;2026;Soll;;724.609;Summe gedruckt;;WB_HH2026_STELLENPLAN;13
+2026;Beschluss;gesamt;gesamt;zusammen;;;2025;Soll;;723.251;Summe gedruckt;;WB_HH2026_STELLENPLAN;13
+2026;Beschluss;gesamt;gesamt;zusammen;;;2025;Ist besetzt;2025-06-30;675.777;Summe gedruckt;;WB_HH2026_STELLENPLAN;13
+2026;Beschluss;teilhaushalt;90;Beamte;LR;B5;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;14
+2026;Beschluss;teilhaushalt;90;Beamte;LR;B5;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;14
+2026;Beschluss;teilhaushalt;90;Beamte;LR;B5;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;14
+2026;Beschluss;teilhaushalt;90;Beamte;Kreisamtsrat;A12;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;14
+2026;Beschluss;teilhaushalt;90;Beamte;Kreisamtsrat;A12;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;14
+2026;Beschluss;teilhaushalt;90;Beamte;Kreisamtsrat;A12;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;14
+2026;Beschluss;teilhaushalt;90;Beamte;Leitender Kreisverwaltungsdirektor;A16;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;14
+2026;Beschluss;teilhaushalt;90;Beamte;Leitender Kreisverwaltungsdirektor;A16;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;14
+2026;Beschluss;teilhaushalt;90;Beamte;Leitender Kreisverwaltungsdirektor;A16;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;14
+2026;Beschluss;teilhaushalt;90;Beamte;;;2026;Soll;;3.000;Summe gedruckt;;WB_HH2026_STELLENPLAN;14
+2026;Beschluss;teilhaushalt;90;Beamte;;;2025;Soll;;3.000;Summe gedruckt;;WB_HH2026_STELLENPLAN;14
+2026;Beschluss;teilhaushalt;90;Beamte;;;2025;Ist besetzt;2025-06-30;3.000;Summe gedruckt;;WB_HH2026_STELLENPLAN;14
+2026;Beschluss;teilhaushalt;90;Arbeitnehmer;Referent Stabsstelle Digitalis./eGovernment;E12;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;14
+2026;Beschluss;teilhaushalt;90;Arbeitnehmer;Referent Stabsstelle Digitalis./eGovernment;E12;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;14
+2026;Beschluss;teilhaushalt;90;Arbeitnehmer;Referent Stabsstelle Digitalis./eGovernment;E12;2025;Ist besetzt;2025-06-30;0.897;Detail;;WB_HH2026_STELLENPLAN;14
+2026;Beschluss;teilhaushalt;90;Arbeitnehmer;Leiter Pressestelle/Pressesprecher;E11;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;14
+2026;Beschluss;teilhaushalt;90;Arbeitnehmer;Leiter Pressestelle/Pressesprecher;E11;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;14
+2026;Beschluss;teilhaushalt;90;Arbeitnehmer;Leiter Pressestelle/Pressesprecher;E11;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;14
+2026;Beschluss;teilhaushalt;90;Arbeitnehmer;Referent Tourismusmarketing;E11;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;14
+2026;Beschluss;teilhaushalt;90;Arbeitnehmer;Referent Tourismusmarketing;E11;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;14
+2026;Beschluss;teilhaushalt;90;Arbeitnehmer;Referent Tourismusmarketing;E11;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;14
+2026;Beschluss;teilhaushalt;90;Arbeitnehmer;Referent Stabsstelle Wirtschaft;E11;2026;Soll;;2.000;Detail;;WB_HH2026_STELLENPLAN;14
+2026;Beschluss;teilhaushalt;90;Arbeitnehmer;Referent Stabsstelle Wirtschaft;E11;2025;Soll;;2.000;Detail;;WB_HH2026_STELLENPLAN;14
+2026;Beschluss;teilhaushalt;90;Arbeitnehmer;Referent Stabsstelle Wirtschaft;E11;2025;Ist besetzt;2025-06-30;2.000;Detail;;WB_HH2026_STELLENPLAN;14
+2026;Beschluss;teilhaushalt;90;Arbeitnehmer;Digitalisierungskoordinator;E10;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;14
+2026;Beschluss;teilhaushalt;90;Arbeitnehmer;Digitalisierungskoordinator;E10;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;14
+2026;Beschluss;teilhaushalt;90;Arbeitnehmer;Digitalisierungskoordinator;E10;2025;Ist besetzt;2025-06-30;0.000;Detail;;WB_HH2026_STELLENPLAN;14
+2026;Beschluss;teilhaushalt;90;Arbeitnehmer;Referent GBL I;E09c;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;14
+2026;Beschluss;teilhaushalt;90;Arbeitnehmer;Referent GBL I;E09c;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;14
+2026;Beschluss;teilhaushalt;90;Arbeitnehmer;Referent GBL I;E09c;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;14
+2026;Beschluss;teilhaushalt;90;Arbeitnehmer;Gleichstellungsbeauftragter;E09c;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;14
+2026;Beschluss;teilhaushalt;90;Arbeitnehmer;Gleichstellungsbeauftragter;E09c;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;14
+2026;Beschluss;teilhaushalt;90;Arbeitnehmer;Gleichstellungsbeauftragter;E09c;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;14
+2026;Beschluss;teilhaushalt;90;Arbeitnehmer;SB Verwaltung;E09c;2026;Soll;;2.000;Detail;;WB_HH2026_STELLENPLAN;14
+2026;Beschluss;teilhaushalt;90;Arbeitnehmer;SB Verwaltung;E09c;2025;Soll;;2.000;Detail;;WB_HH2026_STELLENPLAN;14
+2026;Beschluss;teilhaushalt;90;Arbeitnehmer;SB Verwaltung;E09c;2025;Ist besetzt;2025-06-30;1.821;Detail;;WB_HH2026_STELLENPLAN;14
+2026;Beschluss;teilhaushalt;90;Arbeitnehmer;SB Stabsstelle Wirtschaft;E09b;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;14
+2026;Beschluss;teilhaushalt;90;Arbeitnehmer;SB Stabsstelle Wirtschaft;E09b;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;14
+2026;Beschluss;teilhaushalt;90;Arbeitnehmer;SB Stabsstelle Wirtschaft;E09b;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;14
+2026;Beschluss;teilhaushalt;90;Arbeitnehmer;SB Verwaltung;E09a;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;14
+2026;Beschluss;teilhaushalt;90;Arbeitnehmer;SB Verwaltung;E09a;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;14
+2026;Beschluss;teilhaushalt;90;Arbeitnehmer;SB Verwaltung;E09a;2025;Ist besetzt;2025-06-30;1.897;Detail;;WB_HH2026_STELLENPLAN;14
+2026;Beschluss;teilhaushalt;90;Arbeitnehmer;SB Vorzimmerdienst;E06;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;14
+2026;Beschluss;teilhaushalt;90;Arbeitnehmer;SB Vorzimmerdienst;E06;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;14
+2026;Beschluss;teilhaushalt;90;Arbeitnehmer;SB Vorzimmerdienst;E06;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;14
+2026;Beschluss;teilhaushalt;90;Arbeitnehmer;MA Verwaltung;E04;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;14
+2026;Beschluss;teilhaushalt;90;Arbeitnehmer;MA Verwaltung;E04;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;14
+2026;Beschluss;teilhaushalt;90;Arbeitnehmer;MA Verwaltung;E04;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;14
+2026;Beschluss;teilhaushalt;90;Arbeitnehmer;;;2026;Soll;;14.000;Summe gedruckt;;WB_HH2026_STELLENPLAN;15
+2026;Beschluss;teilhaushalt;90;Arbeitnehmer;;;2025;Soll;;14.000;Summe gedruckt;;WB_HH2026_STELLENPLAN;15
+2026;Beschluss;teilhaushalt;90;Arbeitnehmer;;;2025;Ist besetzt;2025-06-30;13.615;Summe gedruckt;;WB_HH2026_STELLENPLAN;15
+2026;Beschluss;teilhaushalt;19;Beamte;;;2026;Soll;;0.000;Summe gedruckt;;WB_HH2026_STELLENPLAN;16
+2026;Beschluss;teilhaushalt;19;Beamte;;;2025;Soll;;0.000;Summe gedruckt;;WB_HH2026_STELLENPLAN;16
+2026;Beschluss;teilhaushalt;19;Beamte;;;2025;Ist besetzt;2025-06-30;0.000;Summe gedruckt;;WB_HH2026_STELLENPLAN;16
+2026;Beschluss;teilhaushalt;19;Arbeitnehmer;Personalratsvorsitzender;E09b;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;16
+2026;Beschluss;teilhaushalt;19;Arbeitnehmer;Personalratsvorsitzender;E09b;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;16
+2026;Beschluss;teilhaushalt;19;Arbeitnehmer;Personalratsvorsitzender;E09b;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;16
+2026;Beschluss;teilhaushalt;19;Arbeitnehmer;SB Verwaltung;E06;2026;Soll;;0.513;Detail;;WB_HH2026_STELLENPLAN;16
+2026;Beschluss;teilhaushalt;19;Arbeitnehmer;SB Verwaltung;E06;2025;Soll;;0.513;Detail;;WB_HH2026_STELLENPLAN;16
+2026;Beschluss;teilhaushalt;19;Arbeitnehmer;SB Verwaltung;E06;2025;Ist besetzt;2025-06-30;0.692;Detail;;WB_HH2026_STELLENPLAN;16
+2026;Beschluss;teilhaushalt;19;Arbeitnehmer;;;2026;Soll;;1.513;Summe gedruckt;;WB_HH2026_STELLENPLAN;16
+2026;Beschluss;teilhaushalt;19;Arbeitnehmer;;;2025;Soll;;1.513;Summe gedruckt;;WB_HH2026_STELLENPLAN;16
+2026;Beschluss;teilhaushalt;19;Arbeitnehmer;;;2025;Ist besetzt;2025-06-30;1.692;Summe gedruckt;;WB_HH2026_STELLENPLAN;16
+2026;Beschluss;teilhaushalt;10;Beamte;;;2026;Soll;;0.000;Summe gedruckt;;WB_HH2026_STELLENPLAN;17
+2026;Beschluss;teilhaushalt;10;Beamte;;;2025;Soll;;0.000;Summe gedruckt;;WB_HH2026_STELLENPLAN;17
+2026;Beschluss;teilhaushalt;10;Beamte;;;2025;Ist besetzt;2025-06-30;0.000;Summe gedruckt;;WB_HH2026_STELLENPLAN;17
+2026;Beschluss;teilhaushalt;10;Arbeitnehmer;FDL;E14;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;17
+2026;Beschluss;teilhaushalt;10;Arbeitnehmer;FDL;E14;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;17
+2026;Beschluss;teilhaushalt;10;Arbeitnehmer;FDL;E14;2025;Ist besetzt;2025-06-30;0.500;Detail;;WB_HH2026_STELLENPLAN;17
+2026;Beschluss;teilhaushalt;10;Arbeitnehmer;AL;E13;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;17
+2026;Beschluss;teilhaushalt;10;Arbeitnehmer;AL;E13;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;17
+2026;Beschluss;teilhaushalt;10;Arbeitnehmer;AL;E13;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;17
+2026;Beschluss;teilhaushalt;10;Arbeitnehmer;SL;E12;2026;Soll;;0.000;Detail;;WB_HH2026_STELLENPLAN;17
+2026;Beschluss;teilhaushalt;10;Arbeitnehmer;SL;E12;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;17
+2026;Beschluss;teilhaushalt;10;Arbeitnehmer;SL;E12;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;17
+2026;Beschluss;teilhaushalt;10;Arbeitnehmer;Datenschutzbeauftragter;E11;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;17
+2026;Beschluss;teilhaushalt;10;Arbeitnehmer;Datenschutzbeauftragter;E11;2025;Soll;;0.000;Detail;;WB_HH2026_STELLENPLAN;17
+2026;Beschluss;teilhaushalt;10;Arbeitnehmer;Datenschutzbeauftragter;E11;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;17
+2026;Beschluss;teilhaushalt;10;Arbeitnehmer;Informationssicherheitsbeauftragter;E11;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;17
+2026;Beschluss;teilhaushalt;10;Arbeitnehmer;Informationssicherheitsbeauftragter;E11;2025;Soll;;0.000;Detail;;WB_HH2026_STELLENPLAN;17
+2026;Beschluss;teilhaushalt;10;Arbeitnehmer;Informationssicherheitsbeauftragter;E11;2025;Ist besetzt;2025-06-30;0.000;Detail;;WB_HH2026_STELLENPLAN;17
+2026;Beschluss;teilhaushalt;10;Arbeitnehmer;SB IT;E11;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;17
+2026;Beschluss;teilhaushalt;10;Arbeitnehmer;SB IT;E11;2025;Soll;;2.000;Detail;;WB_HH2026_STELLENPLAN;17
+2026;Beschluss;teilhaushalt;10;Arbeitnehmer;SB IT;E11;2025;Ist besetzt;2025-06-30;0.000;Detail;;WB_HH2026_STELLENPLAN;17
+2026;Beschluss;teilhaushalt;10;Arbeitnehmer;SL;E11;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;17
+2026;Beschluss;teilhaushalt;10;Arbeitnehmer;SL;E11;2025;Soll;;0.000;Detail;;WB_HH2026_STELLENPLAN;17
+2026;Beschluss;teilhaushalt;10;Arbeitnehmer;SL;E11;2025;Ist besetzt;2025-06-30;0.000;Detail;;WB_HH2026_STELLENPLAN;17
+2026;Beschluss;teilhaushalt;10;Arbeitnehmer;SB Schul-IT;E10;2026;Soll;;0.000;Detail;;WB_HH2026_STELLENPLAN;17
+2026;Beschluss;teilhaushalt;10;Arbeitnehmer;SB Schul-IT;E10;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;17
+2026;Beschluss;teilhaushalt;10;Arbeitnehmer;SB Schul-IT;E10;2025;Ist besetzt;2025-06-30;0.000;Detail;;WB_HH2026_STELLENPLAN;17
+2026;Beschluss;teilhaushalt;10;Arbeitnehmer;AL;E10;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;17
+2026;Beschluss;teilhaushalt;10;Arbeitnehmer;AL;E10;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;17
+2026;Beschluss;teilhaushalt;10;Arbeitnehmer;AL;E10;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;17
+2026;Beschluss;teilhaushalt;10;Arbeitnehmer;SB IT;E10;2026;Soll;;5.000;Detail;;WB_HH2026_STELLENPLAN;17
+2026;Beschluss;teilhaushalt;10;Arbeitnehmer;SB IT;E10;2025;Soll;;5.000;Detail;;WB_HH2026_STELLENPLAN;17
+2026;Beschluss;teilhaushalt;10;Arbeitnehmer;SB IT;E10;2025;Ist besetzt;2025-06-30;4.000;Detail;;WB_HH2026_STELLENPLAN;17
+2026;Beschluss;teilhaushalt;10;Arbeitnehmer;SL;E10;2026;Soll;;2.000;Detail;;WB_HH2026_STELLENPLAN;17
+2026;Beschluss;teilhaushalt;10;Arbeitnehmer;SL;E10;2025;Soll;;2.000;Detail;;WB_HH2026_STELLENPLAN;17
+2026;Beschluss;teilhaushalt;10;Arbeitnehmer;SL;E10;2025;Ist besetzt;2025-06-30;2.000;Detail;;WB_HH2026_STELLENPLAN;17
+2026;Beschluss;teilhaushalt;10;Arbeitnehmer;SB Schul-IT;E09b;2026;Soll;;4.000;Detail;;WB_HH2026_STELLENPLAN;17
+2026;Beschluss;teilhaushalt;10;Arbeitnehmer;SB Schul-IT;E09b;2025;Soll;;4.000;Detail;;WB_HH2026_STELLENPLAN;17
+2026;Beschluss;teilhaushalt;10;Arbeitnehmer;SB Schul-IT;E09b;2025;Ist besetzt;2025-06-30;4.000;Detail;;WB_HH2026_STELLENPLAN;17
+2026;Beschluss;teilhaushalt;10;Arbeitnehmer;SB IT Frontend;E09b;2026;Soll;;0.000;Detail;;WB_HH2026_STELLENPLAN;17
+2026;Beschluss;teilhaushalt;10;Arbeitnehmer;SB IT Frontend;E09b;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;17
+2026;Beschluss;teilhaushalt;10;Arbeitnehmer;SB IT Frontend;E09b;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;17
+2026;Beschluss;teilhaushalt;10;Arbeitnehmer;SB IT;E09b;2026;Soll;;3.000;Detail;;WB_HH2026_STELLENPLAN;17
+2026;Beschluss;teilhaushalt;10;Arbeitnehmer;SB IT;E09b;2025;Soll;;3.000;Detail;;WB_HH2026_STELLENPLAN;17
+2026;Beschluss;teilhaushalt;10;Arbeitnehmer;SB IT;E09b;2025;Ist besetzt;2025-06-30;4.000;Detail;;WB_HH2026_STELLENPLAN;17
+2026;Beschluss;teilhaushalt;10;Arbeitnehmer;SB Schul-IT;E09a;2026;Soll;;2.000;Detail;;WB_HH2026_STELLENPLAN;17
+2026;Beschluss;teilhaushalt;10;Arbeitnehmer;SB Schul-IT;E09a;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;17
+2026;Beschluss;teilhaushalt;10;Arbeitnehmer;SB Schul-IT;E09a;2025;Ist besetzt;2025-06-30;2.000;Detail;;WB_HH2026_STELLENPLAN;17
+2026;Beschluss;teilhaushalt;10;Arbeitnehmer;SB Verwaltung;E09a;2026;Soll;;3.000;Detail;;WB_HH2026_STELLENPLAN;17
+2026;Beschluss;teilhaushalt;10;Arbeitnehmer;SB Verwaltung;E09a;2025;Soll;;3.000;Detail;;WB_HH2026_STELLENPLAN;17
+2026;Beschluss;teilhaushalt;10;Arbeitnehmer;SB Verwaltung;E09a;2025;Ist besetzt;2025-06-30;3.000;Detail;;WB_HH2026_STELLENPLAN;17
+2026;Beschluss;teilhaushalt;10;Arbeitnehmer;SB IT;E09a;2026;Soll;;2.000;Detail;;WB_HH2026_STELLENPLAN;17
+2026;Beschluss;teilhaushalt;10;Arbeitnehmer;SB IT;E09a;2025;Soll;;0.000;Detail;;WB_HH2026_STELLENPLAN;17
+2026;Beschluss;teilhaushalt;10;Arbeitnehmer;SB IT;E09a;2025;Ist besetzt;2025-06-30;0.000;Detail;;WB_HH2026_STELLENPLAN;17
+2026;Beschluss;teilhaushalt;10;Arbeitnehmer;SB Archiv;E08;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;17
+2026;Beschluss;teilhaushalt;10;Arbeitnehmer;SB Archiv;E08;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;17
+2026;Beschluss;teilhaushalt;10;Arbeitnehmer;SB Archiv;E08;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;17
+2026;Beschluss;teilhaushalt;10;Arbeitnehmer;SB Verwaltung;E07;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;18
+2026;Beschluss;teilhaushalt;10;Arbeitnehmer;SB Verwaltung;E07;2025;Soll;;0.000;Detail;;WB_HH2026_STELLENPLAN;18
+2026;Beschluss;teilhaushalt;10;Arbeitnehmer;SB Verwaltung;E07;2025;Ist besetzt;2025-06-30;0.000;Detail;;WB_HH2026_STELLENPLAN;18
+2026;Beschluss;teilhaushalt;10;Arbeitnehmer;SB Archiv;E07;2026;Soll;;2.000;Detail;;WB_HH2026_STELLENPLAN;18
+2026;Beschluss;teilhaushalt;10;Arbeitnehmer;SB Archiv;E07;2025;Soll;;2.000;Detail;;WB_HH2026_STELLENPLAN;18
+2026;Beschluss;teilhaushalt;10;Arbeitnehmer;SB Archiv;E07;2025;Ist besetzt;2025-06-30;2.000;Detail;;WB_HH2026_STELLENPLAN;18
+2026;Beschluss;teilhaushalt;10;Arbeitnehmer;SB Verwaltung;E06;2026;Soll;;0.000;Detail;;WB_HH2026_STELLENPLAN;18
+2026;Beschluss;teilhaushalt;10;Arbeitnehmer;SB Verwaltung;E06;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;18
+2026;Beschluss;teilhaushalt;10;Arbeitnehmer;SB Verwaltung;E06;2025;Ist besetzt;2025-06-30;0.897;Detail;;WB_HH2026_STELLENPLAN;18
+2026;Beschluss;teilhaushalt;10;Arbeitnehmer;SB Verwaltung;E05;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;18
+2026;Beschluss;teilhaushalt;10;Arbeitnehmer;SB Verwaltung;E05;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;18
+2026;Beschluss;teilhaushalt;10;Arbeitnehmer;SB Verwaltung;E05;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;18
+2026;Beschluss;teilhaushalt;10;Arbeitnehmer;MA Verwaltung;E04;2026;Soll;;3.796;Detail;;WB_HH2026_STELLENPLAN;18
+2026;Beschluss;teilhaushalt;10;Arbeitnehmer;MA Verwaltung;E04;2025;Soll;;3.796;Detail;;WB_HH2026_STELLENPLAN;18
+2026;Beschluss;teilhaushalt;10;Arbeitnehmer;MA Verwaltung;E04;2025;Ist besetzt;2025-06-30;3.795;Detail;;WB_HH2026_STELLENPLAN;18
+2026;Beschluss;teilhaushalt;10;Arbeitnehmer;MA Verwaltung;E02;2026;Soll;;0.167;Detail;;WB_HH2026_STELLENPLAN;18
+2026;Beschluss;teilhaushalt;10;Arbeitnehmer;MA Verwaltung;E02;2025;Soll;;0.167;Detail;;WB_HH2026_STELLENPLAN;18
+2026;Beschluss;teilhaushalt;10;Arbeitnehmer;MA Verwaltung;E02;2025;Ist besetzt;2025-06-30;0.167;Detail;;WB_HH2026_STELLENPLAN;18
+2026;Beschluss;teilhaushalt;10;Arbeitnehmer;;;2026;Soll;;36.963;Summe gedruckt;;WB_HH2026_STELLENPLAN;18
+2026;Beschluss;teilhaushalt;10;Arbeitnehmer;;;2025;Soll;;34.963;Summe gedruckt;;WB_HH2026_STELLENPLAN;18
+2026;Beschluss;teilhaushalt;10;Arbeitnehmer;;;2025;Ist besetzt;2025-06-30;33.359;Summe gedruckt;;WB_HH2026_STELLENPLAN;18
+2026;Beschluss;teilhaushalt;11;Beamte;Kreisoberinspektor;A10;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;19
+2026;Beschluss;teilhaushalt;11;Beamte;Kreisoberinspektor;A10;2025;Soll;;0.000;Detail;;WB_HH2026_STELLENPLAN;19
+2026;Beschluss;teilhaushalt;11;Beamte;Kreisoberinspektor;A10;2025;Ist besetzt;2025-06-30;0.000;Detail;;WB_HH2026_STELLENPLAN;19
+2026;Beschluss;teilhaushalt;11;Beamte;Kreisverwaltungsoberrat;A14;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;19
+2026;Beschluss;teilhaushalt;11;Beamte;Kreisverwaltungsoberrat;A14;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;19
+2026;Beschluss;teilhaushalt;11;Beamte;Kreisverwaltungsoberrat;A14;2025;Ist besetzt;2025-06-30;0.500;Detail;;WB_HH2026_STELLENPLAN;19
+2026;Beschluss;teilhaushalt;11;Beamte;;;2026;Soll;;2.000;Summe gedruckt;;WB_HH2026_STELLENPLAN;19
+2026;Beschluss;teilhaushalt;11;Beamte;;;2025;Soll;;1.000;Summe gedruckt;;WB_HH2026_STELLENPLAN;19
+2026;Beschluss;teilhaushalt;11;Beamte;;;2025;Ist besetzt;2025-06-30;0.500;Summe gedruckt;;WB_HH2026_STELLENPLAN;19
+2026;Beschluss;teilhaushalt;11;Arbeitnehmer;AL;E11;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;19
+2026;Beschluss;teilhaushalt;11;Arbeitnehmer;AL;E11;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;19
+2026;Beschluss;teilhaushalt;11;Arbeitnehmer;AL;E11;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;19
+2026;Beschluss;teilhaushalt;11;Arbeitnehmer;SB Organisation;E10;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;19
+2026;Beschluss;teilhaushalt;11;Arbeitnehmer;SB Organisation;E10;2025;Soll;;0.000;Detail;;WB_HH2026_STELLENPLAN;19
+2026;Beschluss;teilhaushalt;11;Arbeitnehmer;SB Organisation;E10;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;19
+2026;Beschluss;teilhaushalt;11;Arbeitnehmer;SB Organisation;E09c;2026;Soll;;5.000;Detail;;WB_HH2026_STELLENPLAN;19
+2026;Beschluss;teilhaushalt;11;Arbeitnehmer;SB Organisation;E09c;2025;Soll;;7.000;Detail;;WB_HH2026_STELLENPLAN;19
+2026;Beschluss;teilhaushalt;11;Arbeitnehmer;SB Organisation;E09c;2025;Ist besetzt;2025-06-30;2.821;Detail;;WB_HH2026_STELLENPLAN;19
+2026;Beschluss;teilhaushalt;11;Arbeitnehmer;SB Personal;E09c;2026;Soll;;2.000;Detail;;WB_HH2026_STELLENPLAN;19
+2026;Beschluss;teilhaushalt;11;Arbeitnehmer;SB Personal;E09c;2025;Soll;;2.000;Detail;;WB_HH2026_STELLENPLAN;19
+2026;Beschluss;teilhaushalt;11;Arbeitnehmer;SB Personal;E09c;2025;Ist besetzt;2025-06-30;1.897;Detail;;WB_HH2026_STELLENPLAN;19
+2026;Beschluss;teilhaushalt;11;Arbeitnehmer;SB Personal;E09b;2026;Soll;;4.000;Detail;1,000* KU A10;WB_HH2026_STELLENPLAN;19
+2026;Beschluss;teilhaushalt;11;Arbeitnehmer;SB Personal;E09b;2025;Soll;;4.000;Detail;1,000* KU A10;WB_HH2026_STELLENPLAN;19
+2026;Beschluss;teilhaushalt;11;Arbeitnehmer;SB Personal;E09b;2025;Ist besetzt;2025-06-30;4.000;Detail;1,000* KU A10;WB_HH2026_STELLENPLAN;19
+2026;Beschluss;teilhaushalt;11;Arbeitnehmer;SB Bezügerechnung;E09a;2026;Soll;;3.000;Detail;;WB_HH2026_STELLENPLAN;19
+2026;Beschluss;teilhaushalt;11;Arbeitnehmer;SB Bezügerechnung;E09a;2025;Soll;;3.000;Detail;;WB_HH2026_STELLENPLAN;19
+2026;Beschluss;teilhaushalt;11;Arbeitnehmer;SB Bezügerechnung;E09a;2025;Ist besetzt;2025-06-30;2.897;Detail;;WB_HH2026_STELLENPLAN;19
+2026;Beschluss;teilhaushalt;11;Arbeitnehmer;;;2026;Soll;;16.000;Summe gedruckt;;WB_HH2026_STELLENPLAN;19
+2026;Beschluss;teilhaushalt;11;Arbeitnehmer;;;2025;Soll;;17.000;Summe gedruckt;;WB_HH2026_STELLENPLAN;19
+2026;Beschluss;teilhaushalt;11;Arbeitnehmer;;;2025;Ist besetzt;2025-06-30;13.615;Summe gedruckt;;WB_HH2026_STELLENPLAN;19
+2026;Beschluss;teilhaushalt;14;Beamte;Kreisamtmann;A11;2026;Soll;;7.000;Detail;1,000* KW 31.07.2028;WB_HH2026_STELLENPLAN;20
+2026;Beschluss;teilhaushalt;14;Beamte;Kreisamtmann;A11;2025;Soll;;7.000;Detail;1,000* KW 31.07.2028;WB_HH2026_STELLENPLAN;20
+2026;Beschluss;teilhaushalt;14;Beamte;Kreisamtmann;A11;2025;Ist besetzt;2025-06-30;5.175;Detail;1,000* KW 31.07.2028;WB_HH2026_STELLENPLAN;20
+2026;Beschluss;teilhaushalt;14;Beamte;Kreisamtsrat;A12;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;20
+2026;Beschluss;teilhaushalt;14;Beamte;Kreisamtsrat;A12;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;20
+2026;Beschluss;teilhaushalt;14;Beamte;Kreisamtsrat;A12;2025;Ist besetzt;2025-06-30;0.875;Detail;;WB_HH2026_STELLENPLAN;20
+2026;Beschluss;teilhaushalt;14;Beamte;Kreisverwaltungsoberrat;A14;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;20
+2026;Beschluss;teilhaushalt;14;Beamte;Kreisverwaltungsoberrat;A14;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;20
+2026;Beschluss;teilhaushalt;14;Beamte;Kreisverwaltungsoberrat;A14;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;20
+2026;Beschluss;teilhaushalt;14;Beamte;;;2026;Soll;;9.000;Summe gedruckt;;WB_HH2026_STELLENPLAN;20
+2026;Beschluss;teilhaushalt;14;Beamte;;;2025;Soll;;9.000;Summe gedruckt;;WB_HH2026_STELLENPLAN;20
+2026;Beschluss;teilhaushalt;14;Beamte;;;2025;Ist besetzt;2025-06-30;7.050;Summe gedruckt;;WB_HH2026_STELLENPLAN;20
+2026;Beschluss;teilhaushalt;14;Arbeitnehmer;Prüfer;E10;2026;Soll;;2.000;Detail;1,000* KW 31.08.2027;WB_HH2026_STELLENPLAN;20
+2026;Beschluss;teilhaushalt;14;Arbeitnehmer;Prüfer;E10;2025;Soll;;2.000;Detail;1,000* KW 31.08.2027;WB_HH2026_STELLENPLAN;20
+2026;Beschluss;teilhaushalt;14;Arbeitnehmer;Prüfer;E10;2025;Ist besetzt;2025-06-30;2.000;Detail;1,000* KW 31.08.2027;WB_HH2026_STELLENPLAN;20
+2026;Beschluss;teilhaushalt;14;Arbeitnehmer;SB Verwaltung;E09a;2026;Soll;;1.000;Detail;1,000* KW 30.04.2031;WB_HH2026_STELLENPLAN;20
+2026;Beschluss;teilhaushalt;14;Arbeitnehmer;SB Verwaltung;E09a;2025;Soll;;1.000;Detail;1,000* KW 30.04.2031;WB_HH2026_STELLENPLAN;20
+2026;Beschluss;teilhaushalt;14;Arbeitnehmer;SB Verwaltung;E09a;2025;Ist besetzt;2025-06-30;1.000;Detail;1,000* KW 30.04.2031;WB_HH2026_STELLENPLAN;20
+2026;Beschluss;teilhaushalt;14;Arbeitnehmer;;;2026;Soll;;3.000;Summe gedruckt;;WB_HH2026_STELLENPLAN;20
+2026;Beschluss;teilhaushalt;14;Arbeitnehmer;;;2025;Soll;;3.000;Summe gedruckt;;WB_HH2026_STELLENPLAN;20
+2026;Beschluss;teilhaushalt;14;Arbeitnehmer;;;2025;Ist besetzt;2025-06-30;3.000;Summe gedruckt;;WB_HH2026_STELLENPLAN;20
+2026;Beschluss;teilhaushalt;15;Beamte;Kreisamtmann;A11;2026;Soll;;2.000;Detail;;WB_HH2026_STELLENPLAN;21
+2026;Beschluss;teilhaushalt;15;Beamte;Kreisamtmann;A11;2025;Soll;;2.000;Detail;;WB_HH2026_STELLENPLAN;21
+2026;Beschluss;teilhaushalt;15;Beamte;Kreisamtmann;A11;2025;Ist besetzt;2025-06-30;2.000;Detail;;WB_HH2026_STELLENPLAN;21
+2026;Beschluss;teilhaushalt;15;Beamte;Kreisamtsrat;A12;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;21
+2026;Beschluss;teilhaushalt;15;Beamte;Kreisamtsrat;A12;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;21
+2026;Beschluss;teilhaushalt;15;Beamte;Kreisamtsrat;A12;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;21
+2026;Beschluss;teilhaushalt;15;Beamte;Kreisverwaltungsrat;A13hD;2026;Soll;;2.000;Detail;;WB_HH2026_STELLENPLAN;21
+2026;Beschluss;teilhaushalt;15;Beamte;Kreisverwaltungsrat;A13hD;2025;Soll;;2.000;Detail;;WB_HH2026_STELLENPLAN;21
+2026;Beschluss;teilhaushalt;15;Beamte;Kreisverwaltungsrat;A13hD;2025;Ist besetzt;2025-06-30;2.000;Detail;;WB_HH2026_STELLENPLAN;21
+2026;Beschluss;teilhaushalt;15;Beamte;Kreisverwaltungsoberrat;A14;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;21
+2026;Beschluss;teilhaushalt;15;Beamte;Kreisverwaltungsoberrat;A14;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;21
+2026;Beschluss;teilhaushalt;15;Beamte;Kreisverwaltungsoberrat;A14;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;21
+2026;Beschluss;teilhaushalt;15;Beamte;;;2026;Soll;;6.000;Summe gedruckt;;WB_HH2026_STELLENPLAN;21
+2026;Beschluss;teilhaushalt;15;Beamte;;;2025;Soll;;6.000;Summe gedruckt;;WB_HH2026_STELLENPLAN;21
+2026;Beschluss;teilhaushalt;15;Beamte;;;2025;Ist besetzt;2025-06-30;6.000;Summe gedruckt;;WB_HH2026_STELLENPLAN;21
+2026;Beschluss;teilhaushalt;15;Arbeitnehmer;Jurist;E13;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;21
+2026;Beschluss;teilhaushalt;15;Arbeitnehmer;Jurist;E13;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;21
+2026;Beschluss;teilhaushalt;15;Arbeitnehmer;Jurist;E13;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;21
+2026;Beschluss;teilhaushalt;15;Arbeitnehmer;SB Kommunalaufsicht;E10;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;21
+2026;Beschluss;teilhaushalt;15;Arbeitnehmer;SB Kommunalaufsicht;E10;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;21
+2026;Beschluss;teilhaushalt;15;Arbeitnehmer;SB Kommunalaufsicht;E10;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;21
+2026;Beschluss;teilhaushalt;15;Arbeitnehmer;SB Kommunalaufsicht;E09c;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;21
+2026;Beschluss;teilhaushalt;15;Arbeitnehmer;SB Kommunalaufsicht;E09c;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;21
+2026;Beschluss;teilhaushalt;15;Arbeitnehmer;SB Kommunalaufsicht;E09c;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;21
+2026;Beschluss;teilhaushalt;15;Arbeitnehmer;SB Verwaltung;E08;2026;Soll;;3.000;Detail;;WB_HH2026_STELLENPLAN;21
+2026;Beschluss;teilhaushalt;15;Arbeitnehmer;SB Verwaltung;E08;2025;Soll;;3.000;Detail;;WB_HH2026_STELLENPLAN;21
+2026;Beschluss;teilhaushalt;15;Arbeitnehmer;SB Verwaltung;E08;2025;Ist besetzt;2025-06-30;3.000;Detail;;WB_HH2026_STELLENPLAN;21
+2026;Beschluss;teilhaushalt;15;Arbeitnehmer;SB Verwaltung;E06;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;21
+2026;Beschluss;teilhaushalt;15;Arbeitnehmer;SB Verwaltung;E06;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;21
+2026;Beschluss;teilhaushalt;15;Arbeitnehmer;SB Verwaltung;E06;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;21
+2026;Beschluss;teilhaushalt;15;Arbeitnehmer;;;2026;Soll;;7.000;Summe gedruckt;;WB_HH2026_STELLENPLAN;21
+2026;Beschluss;teilhaushalt;15;Arbeitnehmer;;;2025;Soll;;7.000;Summe gedruckt;;WB_HH2026_STELLENPLAN;21
+2026;Beschluss;teilhaushalt;15;Arbeitnehmer;;;2025;Ist besetzt;2025-06-30;7.000;Summe gedruckt;;WB_HH2026_STELLENPLAN;21
+2026;Beschluss;teilhaushalt;20;Beamte;Kreisinspektor;A9;2026;Soll;;1.898;Detail;;WB_HH2026_STELLENPLAN;22
+2026;Beschluss;teilhaushalt;20;Beamte;Kreisinspektor;A9;2025;Soll;;1.898;Detail;;WB_HH2026_STELLENPLAN;22
+2026;Beschluss;teilhaushalt;20;Beamte;Kreisinspektor;A9;2025;Ist besetzt;2025-06-30;1.897;Detail;;WB_HH2026_STELLENPLAN;22
+2026;Beschluss;teilhaushalt;20;Beamte;Kreisamtmann;A11;2026;Soll;;1.875;Detail;;WB_HH2026_STELLENPLAN;22
+2026;Beschluss;teilhaushalt;20;Beamte;Kreisamtmann;A11;2025;Soll;;1.875;Detail;;WB_HH2026_STELLENPLAN;22
+2026;Beschluss;teilhaushalt;20;Beamte;Kreisamtmann;A11;2025;Ist besetzt;2025-06-30;1.875;Detail;;WB_HH2026_STELLENPLAN;22
+2026;Beschluss;teilhaushalt;20;Beamte;Kreisverwaltungsoberrat;A14;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;22
+2026;Beschluss;teilhaushalt;20;Beamte;Kreisverwaltungsoberrat;A14;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;22
+2026;Beschluss;teilhaushalt;20;Beamte;Kreisverwaltungsoberrat;A14;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;22
+2026;Beschluss;teilhaushalt;20;Beamte;;;2026;Soll;;4.773;Summe gedruckt;;WB_HH2026_STELLENPLAN;22
+2026;Beschluss;teilhaushalt;20;Beamte;;;2025;Soll;;4.773;Summe gedruckt;;WB_HH2026_STELLENPLAN;22
+2026;Beschluss;teilhaushalt;20;Beamte;;;2025;Ist besetzt;2025-06-30;4.772;Summe gedruckt;;WB_HH2026_STELLENPLAN;22
+2026;Beschluss;teilhaushalt;20;Arbeitnehmer;AL;E11;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;22
+2026;Beschluss;teilhaushalt;20;Arbeitnehmer;AL;E11;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;22
+2026;Beschluss;teilhaushalt;20;Arbeitnehmer;AL;E11;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;22
+2026;Beschluss;teilhaushalt;20;Arbeitnehmer;SB Verwaltung;E10;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;22
+2026;Beschluss;teilhaushalt;20;Arbeitnehmer;SB Verwaltung;E10;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;22
+2026;Beschluss;teilhaushalt;20;Arbeitnehmer;SB Verwaltung;E10;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;22
+2026;Beschluss;teilhaushalt;20;Arbeitnehmer;SB Verwaltung;E09c;2026;Soll;;2.000;Detail;;WB_HH2026_STELLENPLAN;22
+2026;Beschluss;teilhaushalt;20;Arbeitnehmer;SB Verwaltung;E09c;2025;Soll;;2.000;Detail;;WB_HH2026_STELLENPLAN;22
+2026;Beschluss;teilhaushalt;20;Arbeitnehmer;SB Verwaltung;E09c;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;22
+2026;Beschluss;teilhaushalt;20;Arbeitnehmer;SB Buchhaltung;E09b;2026;Soll;;2.000;Detail;;WB_HH2026_STELLENPLAN;22
+2026;Beschluss;teilhaushalt;20;Arbeitnehmer;SB Buchhaltung;E09b;2025;Soll;;2.000;Detail;;WB_HH2026_STELLENPLAN;22
+2026;Beschluss;teilhaushalt;20;Arbeitnehmer;SB Buchhaltung;E09b;2025;Ist besetzt;2025-06-30;1.897;Detail;;WB_HH2026_STELLENPLAN;22
+2026;Beschluss;teilhaushalt;20;Arbeitnehmer;SB Verwaltung;E09b;2026;Soll;;2.000;Detail;;WB_HH2026_STELLENPLAN;22
+2026;Beschluss;teilhaushalt;20;Arbeitnehmer;SB Verwaltung;E09b;2025;Soll;;2.000;Detail;;WB_HH2026_STELLENPLAN;22
+2026;Beschluss;teilhaushalt;20;Arbeitnehmer;SB Verwaltung;E09b;2025;Ist besetzt;2025-06-30;1.897;Detail;;WB_HH2026_STELLENPLAN;22
+2026;Beschluss;teilhaushalt;20;Arbeitnehmer;SB Vollstreckung;E09a;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;22
+2026;Beschluss;teilhaushalt;20;Arbeitnehmer;SB Vollstreckung;E09a;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;22
+2026;Beschluss;teilhaushalt;20;Arbeitnehmer;SB Vollstreckung;E09a;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;22
+2026;Beschluss;teilhaushalt;20;Arbeitnehmer;SB Buchhaltung;E08;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;22
+2026;Beschluss;teilhaushalt;20;Arbeitnehmer;SB Buchhaltung;E08;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;22
+2026;Beschluss;teilhaushalt;20;Arbeitnehmer;SB Buchhaltung;E08;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;22
+2026;Beschluss;teilhaushalt;20;Arbeitnehmer;SB Vollstreckung;E08;2026;Soll;;8.000;Detail;;WB_HH2026_STELLENPLAN;22
+2026;Beschluss;teilhaushalt;20;Arbeitnehmer;SB Vollstreckung;E08;2025;Soll;;8.000;Detail;;WB_HH2026_STELLENPLAN;22
+2026;Beschluss;teilhaushalt;20;Arbeitnehmer;SB Vollstreckung;E08;2025;Ist besetzt;2025-06-30;8.000;Detail;;WB_HH2026_STELLENPLAN;22
+2026;Beschluss;teilhaushalt;20;Arbeitnehmer;SB Buchhaltung;E07;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;22
+2026;Beschluss;teilhaushalt;20;Arbeitnehmer;SB Buchhaltung;E07;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;22
+2026;Beschluss;teilhaushalt;20;Arbeitnehmer;SB Buchhaltung;E07;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;22
+2026;Beschluss;teilhaushalt;20;Arbeitnehmer;SB Buchhaltung;E06;2026;Soll;;5.000;Detail;1,000* KW 31.12.2027;WB_HH2026_STELLENPLAN;22
+2026;Beschluss;teilhaushalt;20;Arbeitnehmer;SB Buchhaltung;E06;2025;Soll;;5.000;Detail;1,000* KW 31.12.2027;WB_HH2026_STELLENPLAN;22
+2026;Beschluss;teilhaushalt;20;Arbeitnehmer;SB Buchhaltung;E06;2025;Ist besetzt;2025-06-30;4.000;Detail;1,000* KW 31.12.2027;WB_HH2026_STELLENPLAN;22
+2026;Beschluss;teilhaushalt;20;Arbeitnehmer;SB Vollstreckung;E06;2026;Soll;;2.000;Detail;;WB_HH2026_STELLENPLAN;22
+2026;Beschluss;teilhaushalt;20;Arbeitnehmer;SB Vollstreckung;E06;2025;Soll;;2.000;Detail;;WB_HH2026_STELLENPLAN;22
+2026;Beschluss;teilhaushalt;20;Arbeitnehmer;SB Vollstreckung;E06;2025;Ist besetzt;2025-06-30;2.000;Detail;;WB_HH2026_STELLENPLAN;22
+2026;Beschluss;teilhaushalt;20;Arbeitnehmer;;;2026;Soll;;26.000;Summe gedruckt;;WB_HH2026_STELLENPLAN;22
+2026;Beschluss;teilhaushalt;20;Arbeitnehmer;;;2025;Soll;;26.000;Summe gedruckt;;WB_HH2026_STELLENPLAN;22
+2026;Beschluss;teilhaushalt;20;Arbeitnehmer;;;2025;Ist besetzt;2025-06-30;23.794;Summe gedruckt;;WB_HH2026_STELLENPLAN;22
+2026;Beschluss;teilhaushalt;23;Beamte;;;2026;Soll;;0.000;Summe gedruckt;;WB_HH2026_STELLENPLAN;23
+2026;Beschluss;teilhaushalt;23;Beamte;;;2025;Soll;;0.000;Summe gedruckt;;WB_HH2026_STELLENPLAN;23
+2026;Beschluss;teilhaushalt;23;Beamte;;;2025;Ist besetzt;2025-06-30;0.000;Summe gedruckt;;WB_HH2026_STELLENPLAN;23
+2026;Beschluss;teilhaushalt;23;Arbeitnehmer;FDL;E14;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;23
+2026;Beschluss;teilhaushalt;23;Arbeitnehmer;FDL;E14;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;23
+2026;Beschluss;teilhaushalt;23;Arbeitnehmer;FDL;E14;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;23
+2026;Beschluss;teilhaushalt;23;Arbeitnehmer;AL;E12;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;23
+2026;Beschluss;teilhaushalt;23;Arbeitnehmer;AL;E12;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;23
+2026;Beschluss;teilhaushalt;23;Arbeitnehmer;AL;E12;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;23
+2026;Beschluss;teilhaushalt;23;Arbeitnehmer;SB haus- u. betriebstechn. Anl. / DigitalPakt;E11;2026;Soll;;0.000;Detail;;WB_HH2026_STELLENPLAN;23
+2026;Beschluss;teilhaushalt;23;Arbeitnehmer;SB haus- u. betriebstechn. Anl. / DigitalPakt;E11;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;23
+2026;Beschluss;teilhaushalt;23;Arbeitnehmer;SB haus- u. betriebstechn. Anl. / DigitalPakt;E11;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;23
+2026;Beschluss;teilhaushalt;23;Arbeitnehmer;SB haus- und betriebstechnische Anlagen;E11;2026;Soll;;3.000;Detail;;WB_HH2026_STELLENPLAN;23
+2026;Beschluss;teilhaushalt;23;Arbeitnehmer;SB haus- und betriebstechnische Anlagen;E11;2025;Soll;;2.000;Detail;;WB_HH2026_STELLENPLAN;23
+2026;Beschluss;teilhaushalt;23;Arbeitnehmer;SB haus- und betriebstechnische Anlagen;E11;2025;Ist besetzt;2025-06-30;2.000;Detail;;WB_HH2026_STELLENPLAN;23
+2026;Beschluss;teilhaushalt;23;Arbeitnehmer;AL;E11;2026;Soll;;2.000;Detail;;WB_HH2026_STELLENPLAN;23
+2026;Beschluss;teilhaushalt;23;Arbeitnehmer;AL;E11;2025;Soll;;2.000;Detail;;WB_HH2026_STELLENPLAN;23
+2026;Beschluss;teilhaushalt;23;Arbeitnehmer;AL;E11;2025;Ist besetzt;2025-06-30;2.000;Detail;;WB_HH2026_STELLENPLAN;23
+2026;Beschluss;teilhaushalt;23;Arbeitnehmer;SB Bauleitung;E11;2026;Soll;;5.000;Detail;1,000* KW 31.03.2030;WB_HH2026_STELLENPLAN;23
+2026;Beschluss;teilhaushalt;23;Arbeitnehmer;SB Bauleitung;E11;2025;Soll;;5.000;Detail;1,000* KW 31.03.2030;WB_HH2026_STELLENPLAN;23
+2026;Beschluss;teilhaushalt;23;Arbeitnehmer;SB Bauleitung;E11;2025;Ist besetzt;2025-06-30;3.667;Detail;1,000* KW 31.03.2030;WB_HH2026_STELLENPLAN;23
+2026;Beschluss;teilhaushalt;23;Arbeitnehmer;Technischer SB;E11;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;23
+2026;Beschluss;teilhaushalt;23;Arbeitnehmer;Technischer SB;E11;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;23
+2026;Beschluss;teilhaushalt;23;Arbeitnehmer;Technischer SB;E11;2025;Ist besetzt;2025-06-30;0.000;Detail;;WB_HH2026_STELLENPLAN;23
+2026;Beschluss;teilhaushalt;23;Arbeitnehmer;AL;E10;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;23
+2026;Beschluss;teilhaushalt;23;Arbeitnehmer;AL;E10;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;23
+2026;Beschluss;teilhaushalt;23;Arbeitnehmer;AL;E10;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;23
+2026;Beschluss;teilhaushalt;23;Arbeitnehmer;SB Verwaltung;E09c;2026;Soll;;1.000;Detail;1,000* KW 31.12.2027;WB_HH2026_STELLENPLAN;23
+2026;Beschluss;teilhaushalt;23;Arbeitnehmer;SB Verwaltung;E09c;2025;Soll;;1.000;Detail;1,000* KW 31.12.2027;WB_HH2026_STELLENPLAN;23
+2026;Beschluss;teilhaushalt;23;Arbeitnehmer;SB Verwaltung;E09c;2025;Ist besetzt;2025-06-30;1.000;Detail;1,000* KW 31.12.2027;WB_HH2026_STELLENPLAN;23
+2026;Beschluss;teilhaushalt;23;Arbeitnehmer;SB haus- und betriebstechnische Anlagen;E09b;2026;Soll;;0.000;Detail;;WB_HH2026_STELLENPLAN;23
+2026;Beschluss;teilhaushalt;23;Arbeitnehmer;SB haus- und betriebstechnische Anlagen;E09b;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;23
+2026;Beschluss;teilhaushalt;23;Arbeitnehmer;SB haus- und betriebstechnische Anlagen;E09b;2025;Ist besetzt;2025-06-30;0.000;Detail;;WB_HH2026_STELLENPLAN;23
+2026;Beschluss;teilhaushalt;23;Arbeitnehmer;SB Verwaltung;E09b;2026;Soll;;3.000;Detail;;WB_HH2026_STELLENPLAN;23
+2026;Beschluss;teilhaushalt;23;Arbeitnehmer;SB Verwaltung;E09b;2025;Soll;;3.000;Detail;;WB_HH2026_STELLENPLAN;23
+2026;Beschluss;teilhaushalt;23;Arbeitnehmer;SB Verwaltung;E09b;2025;Ist besetzt;2025-06-30;1.872;Detail;;WB_HH2026_STELLENPLAN;23
+2026;Beschluss;teilhaushalt;23;Arbeitnehmer;SB haus- und betriebstechnische Anlagen;E09a;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;23
+2026;Beschluss;teilhaushalt;23;Arbeitnehmer;SB haus- und betriebstechnische Anlagen;E09a;2025;Soll;;0.000;Detail;;WB_HH2026_STELLENPLAN;23
+2026;Beschluss;teilhaushalt;23;Arbeitnehmer;SB haus- und betriebstechnische Anlagen;E09a;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;23
+2026;Beschluss;teilhaushalt;23;Arbeitnehmer;Technischer Leiter BSZ;E09a;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;23
+2026;Beschluss;teilhaushalt;23;Arbeitnehmer;Technischer Leiter BSZ;E09a;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;23
+2026;Beschluss;teilhaushalt;23;Arbeitnehmer;Technischer Leiter BSZ;E09a;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;23
+2026;Beschluss;teilhaushalt;23;Arbeitnehmer;SB Verwaltung;E09a;2026;Soll;;12.000;Detail;1,000* KW 31.08.2030;WB_HH2026_STELLENPLAN;23
+2026;Beschluss;teilhaushalt;23;Arbeitnehmer;SB Verwaltung;E09a;2025;Soll;;11.000;Detail;1,000* KW 31.08.2030;WB_HH2026_STELLENPLAN;23
+2026;Beschluss;teilhaushalt;23;Arbeitnehmer;SB Verwaltung;E09a;2025;Ist besetzt;2025-06-30;10.744;Detail;1,000* KW 31.08.2030;WB_HH2026_STELLENPLAN;23
+2026;Beschluss;teilhaushalt;23;Arbeitnehmer;SL;E09a;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;23
+2026;Beschluss;teilhaushalt;23;Arbeitnehmer;SL;E09a;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;23
+2026;Beschluss;teilhaushalt;23;Arbeitnehmer;SL;E09a;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;23
+2026;Beschluss;teilhaushalt;23;Arbeitnehmer;SB Verwaltung;E08;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;23
+2026;Beschluss;teilhaushalt;23;Arbeitnehmer;SB Verwaltung;E08;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;23
+2026;Beschluss;teilhaushalt;23;Arbeitnehmer;SB Verwaltung;E08;2025;Ist besetzt;2025-06-30;0.897;Detail;;WB_HH2026_STELLENPLAN;23
+2026;Beschluss;teilhaushalt;23;Arbeitnehmer;Hausmeister Förderschule;E06;2026;Soll;;5.898;Detail;;WB_HH2026_STELLENPLAN;23
+2026;Beschluss;teilhaushalt;23;Arbeitnehmer;Hausmeister Förderschule;E06;2025;Soll;;5.898;Detail;;WB_HH2026_STELLENPLAN;23
+2026;Beschluss;teilhaushalt;23;Arbeitnehmer;Hausmeister Förderschule;E06;2025;Ist besetzt;2025-06-30;6.897;Detail;;WB_HH2026_STELLENPLAN;23
+2026;Beschluss;teilhaushalt;23;Arbeitnehmer;SB Verwaltung;E06;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;23
+2026;Beschluss;teilhaushalt;23;Arbeitnehmer;SB Verwaltung;E06;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;23
+2026;Beschluss;teilhaushalt;23;Arbeitnehmer;SB Verwaltung;E06;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;23
+2026;Beschluss;teilhaushalt;23;Arbeitnehmer;Hausmeister Verwaltung und Schulen außer;E05;2026;Soll;;27.270;Detail;;WB_HH2026_STELLENPLAN;24
+2026;Beschluss;teilhaushalt;23;Arbeitnehmer;Hausmeister Verwaltung und Schulen außer;E05;2025;Soll;;27.270;Detail;;WB_HH2026_STELLENPLAN;24
+2026;Beschluss;teilhaushalt;23;Arbeitnehmer;Hausmeister Verwaltung und Schulen außer;E05;2025;Ist besetzt;2025-06-30;28.269;Detail;;WB_HH2026_STELLENPLAN;24
+2026;Beschluss;teilhaushalt;23;Arbeitnehmer;Schulsachbearbeiter/in;E05;2026;Soll;;20.882;Detail;;WB_HH2026_STELLENPLAN;24
+2026;Beschluss;teilhaushalt;23;Arbeitnehmer;Schulsachbearbeiter/in;E05;2025;Soll;;20.882;Detail;;WB_HH2026_STELLENPLAN;24
+2026;Beschluss;teilhaushalt;23;Arbeitnehmer;Schulsachbearbeiter/in;E05;2025;Ist besetzt;2025-06-30;22.224;Detail;;WB_HH2026_STELLENPLAN;24
+2026;Beschluss;teilhaushalt;23;Arbeitnehmer;SB Verwaltung;E05;2026;Soll;;0.000;Detail;;WB_HH2026_STELLENPLAN;24
+2026;Beschluss;teilhaushalt;23;Arbeitnehmer;SB Verwaltung;E05;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;24
+2026;Beschluss;teilhaushalt;23;Arbeitnehmer;SB Verwaltung;E05;2025;Ist besetzt;2025-06-30;0.000;Detail;;WB_HH2026_STELLENPLAN;24
+2026;Beschluss;teilhaushalt;23;Arbeitnehmer;;;2026;Soll;;89.050;Summe gedruckt;;WB_HH2026_STELLENPLAN;24
+2026;Beschluss;teilhaushalt;23;Arbeitnehmer;;;2025;Soll;;89.050;Summe gedruckt;;WB_HH2026_STELLENPLAN;24
+2026;Beschluss;teilhaushalt;23;Arbeitnehmer;;;2025;Ist besetzt;2025-06-30;87.570;Summe gedruckt;;WB_HH2026_STELLENPLAN;24
+2026;Beschluss;teilhaushalt;32;Beamte;Kreisinspektor;A9;2026;Soll;;2.000;Detail;;WB_HH2026_STELLENPLAN;25
+2026;Beschluss;teilhaushalt;32;Beamte;Kreisinspektor;A9;2025;Soll;;2.000;Detail;;WB_HH2026_STELLENPLAN;25
+2026;Beschluss;teilhaushalt;32;Beamte;Kreisinspektor;A9;2025;Ist besetzt;2025-06-30;2.000;Detail;;WB_HH2026_STELLENPLAN;25
+2026;Beschluss;teilhaushalt;32;Beamte;Kreisoberinspektor;A10;2026;Soll;;5.000;Detail;;WB_HH2026_STELLENPLAN;25
+2026;Beschluss;teilhaushalt;32;Beamte;Kreisoberinspektor;A10;2025;Soll;;4.000;Detail;;WB_HH2026_STELLENPLAN;25
+2026;Beschluss;teilhaushalt;32;Beamte;Kreisoberinspektor;A10;2025;Ist besetzt;2025-06-30;3.000;Detail;;WB_HH2026_STELLENPLAN;25
+2026;Beschluss;teilhaushalt;32;Beamte;Kreisamtsrat;A12;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;25
+2026;Beschluss;teilhaushalt;32;Beamte;Kreisamtsrat;A12;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;25
+2026;Beschluss;teilhaushalt;32;Beamte;Kreisamtsrat;A12;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;25
+2026;Beschluss;teilhaushalt;32;Beamte;Kreisverwaltungsrat;A13;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;25
+2026;Beschluss;teilhaushalt;32;Beamte;Kreisverwaltungsrat;A13;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;25
+2026;Beschluss;teilhaushalt;32;Beamte;Kreisverwaltungsrat;A13;2025;Ist besetzt;2025-06-30;0.500;Detail;;WB_HH2026_STELLENPLAN;25
+2026;Beschluss;teilhaushalt;32;Beamte;Kreissekretär;A6;2026;Soll;;2.000;Detail;;WB_HH2026_STELLENPLAN;25
+2026;Beschluss;teilhaushalt;32;Beamte;Kreissekretär;A6;2025;Soll;;2.000;Detail;;WB_HH2026_STELLENPLAN;25
+2026;Beschluss;teilhaushalt;32;Beamte;Kreissekretär;A6;2025;Ist besetzt;2025-06-30;2.000;Detail;;WB_HH2026_STELLENPLAN;25
+2026;Beschluss;teilhaushalt;32;Beamte;Kreisobersekretär;A7;2026;Soll;;2.000;Detail;;WB_HH2026_STELLENPLAN;25
+2026;Beschluss;teilhaushalt;32;Beamte;Kreisobersekretär;A7;2025;Soll;;2.000;Detail;;WB_HH2026_STELLENPLAN;25
+2026;Beschluss;teilhaushalt;32;Beamte;Kreisobersekretär;A7;2025;Ist besetzt;2025-06-30;2.000;Detail;;WB_HH2026_STELLENPLAN;25
+2026;Beschluss;teilhaushalt;32;Beamte;Kreishauptsekretär;A8;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;25
+2026;Beschluss;teilhaushalt;32;Beamte;Kreishauptsekretär;A8;2025;Soll;;2.000;Detail;;WB_HH2026_STELLENPLAN;25
+2026;Beschluss;teilhaushalt;32;Beamte;Kreishauptsekretär;A8;2025;Ist besetzt;2025-06-30;2.000;Detail;;WB_HH2026_STELLENPLAN;25
+2026;Beschluss;teilhaushalt;32;Beamte;Kreisamtsinspektor;A9mD;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;25
+2026;Beschluss;teilhaushalt;32;Beamte;Kreisamtsinspektor;A9mD;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;25
+2026;Beschluss;teilhaushalt;32;Beamte;Kreisamtsinspektor;A9mD;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;25
+2026;Beschluss;teilhaushalt;32;Beamte;;;2026;Soll;;15.000;Summe gedruckt;;WB_HH2026_STELLENPLAN;25
+2026;Beschluss;teilhaushalt;32;Beamte;;;2025;Soll;;15.000;Summe gedruckt;;WB_HH2026_STELLENPLAN;25
+2026;Beschluss;teilhaushalt;32;Beamte;;;2025;Ist besetzt;2025-06-30;13.500;Summe gedruckt;;WB_HH2026_STELLENPLAN;25
+2026;Beschluss;teilhaushalt;32;Arbeitnehmer;SL;E10;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;25
+2026;Beschluss;teilhaushalt;32;Arbeitnehmer;SL;E10;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;25
+2026;Beschluss;teilhaushalt;32;Arbeitnehmer;SL;E10;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;25
+2026;Beschluss;teilhaushalt;32;Arbeitnehmer;AL;E09c;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;25
+2026;Beschluss;teilhaushalt;32;Arbeitnehmer;AL;E09c;2025;Soll;;0.000;Detail;;WB_HH2026_STELLENPLAN;25
+2026;Beschluss;teilhaushalt;32;Arbeitnehmer;AL;E09c;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;25
+2026;Beschluss;teilhaushalt;32;Arbeitnehmer;AL;E09b;2026;Soll;;0.000;Detail;;WB_HH2026_STELLENPLAN;25
+2026;Beschluss;teilhaushalt;32;Arbeitnehmer;AL;E09b;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;25
+2026;Beschluss;teilhaushalt;32;Arbeitnehmer;AL;E09b;2025;Ist besetzt;2025-06-30;0.000;Detail;;WB_HH2026_STELLENPLAN;25
+2026;Beschluss;teilhaushalt;32;Arbeitnehmer;SB Allgemeines Ordnungsrecht;E09b;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;25
+2026;Beschluss;teilhaushalt;32;Arbeitnehmer;SB Allgemeines Ordnungsrecht;E09b;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;25
+2026;Beschluss;teilhaushalt;32;Arbeitnehmer;SB Allgemeines Ordnungsrecht;E09b;2025;Ist besetzt;2025-06-30;0.000;Detail;;WB_HH2026_STELLENPLAN;25
+2026;Beschluss;teilhaushalt;32;Arbeitnehmer;SB Zentrale Bußgeldstelle;E09b;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;25
+2026;Beschluss;teilhaushalt;32;Arbeitnehmer;SB Zentrale Bußgeldstelle;E09b;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;25
+2026;Beschluss;teilhaushalt;32;Arbeitnehmer;SB Zentrale Bußgeldstelle;E09b;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;25
+2026;Beschluss;teilhaushalt;32;Arbeitnehmer;SB Allgemeines Ordnungsrecht;E09a;2026;Soll;;4.000;Detail;;WB_HH2026_STELLENPLAN;26
+2026;Beschluss;teilhaushalt;32;Arbeitnehmer;SB Allgemeines Ordnungsrecht;E09a;2025;Soll;;3.000;Detail;;WB_HH2026_STELLENPLAN;26
+2026;Beschluss;teilhaushalt;32;Arbeitnehmer;SB Allgemeines Ordnungsrecht;E09a;2025;Ist besetzt;2025-06-30;3.000;Detail;;WB_HH2026_STELLENPLAN;26
+2026;Beschluss;teilhaushalt;32;Arbeitnehmer;SB Zentrale Bußgeldstelle;E09a;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;26
+2026;Beschluss;teilhaushalt;32;Arbeitnehmer;SB Zentrale Bußgeldstelle;E09a;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;26
+2026;Beschluss;teilhaushalt;32;Arbeitnehmer;SB Zentrale Bußgeldstelle;E09a;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;26
+2026;Beschluss;teilhaushalt;32;Arbeitnehmer;SB Verwaltung;E09a;2026;Soll;;2.000;Detail;;WB_HH2026_STELLENPLAN;26
+2026;Beschluss;teilhaushalt;32;Arbeitnehmer;SB Verwaltung;E09a;2025;Soll;;2.000;Detail;;WB_HH2026_STELLENPLAN;26
+2026;Beschluss;teilhaushalt;32;Arbeitnehmer;SB Verwaltung;E09a;2025;Ist besetzt;2025-06-30;3.000;Detail;;WB_HH2026_STELLENPLAN;26
+2026;Beschluss;teilhaushalt;32;Arbeitnehmer;SB Kfz-Zulassung;E08;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;26
+2026;Beschluss;teilhaushalt;32;Arbeitnehmer;SB Kfz-Zulassung;E08;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;26
+2026;Beschluss;teilhaushalt;32;Arbeitnehmer;SB Kfz-Zulassung;E08;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;26
+2026;Beschluss;teilhaushalt;32;Arbeitnehmer;SB Verwaltung;E07;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;26
+2026;Beschluss;teilhaushalt;32;Arbeitnehmer;SB Verwaltung;E07;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;26
+2026;Beschluss;teilhaushalt;32;Arbeitnehmer;SB Verwaltung;E07;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;26
+2026;Beschluss;teilhaushalt;32;Arbeitnehmer;SB Kfz-Zulassung;E06;2026;Soll;;9.385;Detail;1,000* KW 31.03.2028;WB_HH2026_STELLENPLAN;26
+2026;Beschluss;teilhaushalt;32;Arbeitnehmer;SB Kfz-Zulassung;E06;2025;Soll;;9.385;Detail;1,000* KW 31.03.2028;WB_HH2026_STELLENPLAN;26
+2026;Beschluss;teilhaushalt;32;Arbeitnehmer;SB Kfz-Zulassung;E06;2025;Ist besetzt;2025-06-30;9.462;Detail;1,000* KW 31.03.2028;WB_HH2026_STELLENPLAN;26
+2026;Beschluss;teilhaushalt;32;Arbeitnehmer;SB Verwaltung;E06;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;26
+2026;Beschluss;teilhaushalt;32;Arbeitnehmer;SB Verwaltung;E06;2025;Soll;;2.000;Detail;;WB_HH2026_STELLENPLAN;26
+2026;Beschluss;teilhaushalt;32;Arbeitnehmer;SB Verwaltung;E06;2025;Ist besetzt;2025-06-30;2.000;Detail;;WB_HH2026_STELLENPLAN;26
+2026;Beschluss;teilhaushalt;32;Arbeitnehmer;;;2026;Soll;;23.385;Summe gedruckt;;WB_HH2026_STELLENPLAN;26
+2026;Beschluss;teilhaushalt;32;Arbeitnehmer;;;2025;Soll;;23.385;Summe gedruckt;;WB_HH2026_STELLENPLAN;26
+2026;Beschluss;teilhaushalt;32;Arbeitnehmer;;;2025;Ist besetzt;2025-06-30;23.462;Summe gedruckt;;WB_HH2026_STELLENPLAN;26
+2026;Beschluss;teilhaushalt;38;Beamte;Kreisamtsrat;A12;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;27
+2026;Beschluss;teilhaushalt;38;Beamte;Kreisamtsrat;A12;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;27
+2026;Beschluss;teilhaushalt;38;Beamte;Kreisamtsrat;A12;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;27
+2026;Beschluss;teilhaushalt;38;Beamte;Kreisverwaltungsrat;A13;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;27
+2026;Beschluss;teilhaushalt;38;Beamte;Kreisverwaltungsrat;A13;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;27
+2026;Beschluss;teilhaushalt;38;Beamte;Kreisverwaltungsrat;A13;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;27
+2026;Beschluss;teilhaushalt;38;Beamte;;;2026;Soll;;2.000;Summe gedruckt;;WB_HH2026_STELLENPLAN;27
+2026;Beschluss;teilhaushalt;38;Beamte;;;2025;Soll;;2.000;Summe gedruckt;;WB_HH2026_STELLENPLAN;27
+2026;Beschluss;teilhaushalt;38;Beamte;;;2025;Ist besetzt;2025-06-30;2.000;Summe gedruckt;;WB_HH2026_STELLENPLAN;27
+2026;Beschluss;teilhaushalt;38;Arbeitnehmer;SB Brandschutz;E10;2026;Soll;;4.000;Detail;;WB_HH2026_STELLENPLAN;27
+2026;Beschluss;teilhaushalt;38;Arbeitnehmer;SB Brandschutz;E10;2025;Soll;;4.000;Detail;;WB_HH2026_STELLENPLAN;27
+2026;Beschluss;teilhaushalt;38;Arbeitnehmer;SB Brandschutz;E10;2025;Ist besetzt;2025-06-30;4.000;Detail;;WB_HH2026_STELLENPLAN;27
+2026;Beschluss;teilhaushalt;38;Arbeitnehmer;Leiter Integrierte Leitstelle;E10;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;27
+2026;Beschluss;teilhaushalt;38;Arbeitnehmer;Leiter Integrierte Leitstelle;E10;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;27
+2026;Beschluss;teilhaushalt;38;Arbeitnehmer;Leiter Integrierte Leitstelle;E10;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;27
+2026;Beschluss;teilhaushalt;38;Arbeitnehmer;Sachbearbeiter Rettungsdienst;E09c;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;27
+2026;Beschluss;teilhaushalt;38;Arbeitnehmer;Sachbearbeiter Rettungsdienst;E09c;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;27
+2026;Beschluss;teilhaushalt;38;Arbeitnehmer;Sachbearbeiter Rettungsdienst;E09c;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;27
+2026;Beschluss;teilhaushalt;38;Arbeitnehmer;Stellv. Leiter ILS;E09c;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;27
+2026;Beschluss;teilhaushalt;38;Arbeitnehmer;Stellv. Leiter ILS;E09c;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;27
+2026;Beschluss;teilhaushalt;38;Arbeitnehmer;Stellv. Leiter ILS;E09c;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;27
+2026;Beschluss;teilhaushalt;38;Arbeitnehmer;SB Verwaltung;E09c;2026;Soll;;0.000;Detail;;WB_HH2026_STELLENPLAN;27
+2026;Beschluss;teilhaushalt;38;Arbeitnehmer;SB Verwaltung;E09c;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;27
+2026;Beschluss;teilhaushalt;38;Arbeitnehmer;SB Verwaltung;E09c;2025;Ist besetzt;2025-06-30;0.000;Detail;;WB_HH2026_STELLENPLAN;27
+2026;Beschluss;teilhaushalt;38;Arbeitnehmer;SB Bevölkerungs- und Katastrophenschutz;E09b;2026;Soll;;2.000;Detail;;WB_HH2026_STELLENPLAN;27
+2026;Beschluss;teilhaushalt;38;Arbeitnehmer;SB Bevölkerungs- und Katastrophenschutz;E09b;2025;Soll;;0.000;Detail;;WB_HH2026_STELLENPLAN;27
+2026;Beschluss;teilhaushalt;38;Arbeitnehmer;SB Bevölkerungs- und Katastrophenschutz;E09b;2025;Ist besetzt;2025-06-30;0.000;Detail;;WB_HH2026_STELLENPLAN;27
+2026;Beschluss;teilhaushalt;38;Arbeitnehmer;SB Katastrophenschutz;E09b;2026;Soll;;0.000;Detail;;WB_HH2026_STELLENPLAN;27
+2026;Beschluss;teilhaushalt;38;Arbeitnehmer;SB Katastrophenschutz;E09b;2025;Soll;;2.000;Detail;;WB_HH2026_STELLENPLAN;27
+2026;Beschluss;teilhaushalt;38;Arbeitnehmer;SB Katastrophenschutz;E09b;2025;Ist besetzt;2025-06-30;2.000;Detail;;WB_HH2026_STELLENPLAN;27
+2026;Beschluss;teilhaushalt;38;Arbeitnehmer;SB Brandschutz;E09a;2026;Soll;;2.000;Detail;;WB_HH2026_STELLENPLAN;27
+2026;Beschluss;teilhaushalt;38;Arbeitnehmer;SB Brandschutz;E09a;2025;Soll;;2.000;Detail;;WB_HH2026_STELLENPLAN;27
+2026;Beschluss;teilhaushalt;38;Arbeitnehmer;SB Brandschutz;E09a;2025;Ist besetzt;2025-06-30;2.000;Detail;;WB_HH2026_STELLENPLAN;27
+2026;Beschluss;teilhaushalt;38;Arbeitnehmer;SB Bevölkerungs- und Katastrophenschutz;E09a;2026;Soll;;2.000;Detail;;WB_HH2026_STELLENPLAN;27
+2026;Beschluss;teilhaushalt;38;Arbeitnehmer;SB Bevölkerungs- und Katastrophenschutz;E09a;2025;Soll;;0.000;Detail;;WB_HH2026_STELLENPLAN;27
+2026;Beschluss;teilhaushalt;38;Arbeitnehmer;SB Bevölkerungs- und Katastrophenschutz;E09a;2025;Ist besetzt;2025-06-30;0.000;Detail;;WB_HH2026_STELLENPLAN;27
+2026;Beschluss;teilhaushalt;38;Arbeitnehmer;SB Fernmeldewesen;E09a;2026;Soll;;2.000;Detail;;WB_HH2026_STELLENPLAN;27
+2026;Beschluss;teilhaushalt;38;Arbeitnehmer;SB Fernmeldewesen;E09a;2025;Soll;;2.000;Detail;;WB_HH2026_STELLENPLAN;27
+2026;Beschluss;teilhaushalt;38;Arbeitnehmer;SB Fernmeldewesen;E09a;2025;Ist besetzt;2025-06-30;2.000;Detail;;WB_HH2026_STELLENPLAN;27
+2026;Beschluss;teilhaushalt;38;Arbeitnehmer;SB Katastrophenschutz;E09a;2026;Soll;;0.000;Detail;;WB_HH2026_STELLENPLAN;27
+2026;Beschluss;teilhaushalt;38;Arbeitnehmer;SB Katastrophenschutz;E09a;2025;Soll;;2.000;Detail;;WB_HH2026_STELLENPLAN;27
+2026;Beschluss;teilhaushalt;38;Arbeitnehmer;SB Katastrophenschutz;E09a;2025;Ist besetzt;2025-06-30;1.795;Detail;;WB_HH2026_STELLENPLAN;27
+2026;Beschluss;teilhaushalt;38;Arbeitnehmer;Disponent ILS;E09a;2026;Soll;;14.000;Detail;;WB_HH2026_STELLENPLAN;27
+2026;Beschluss;teilhaushalt;38;Arbeitnehmer;Disponent ILS;E09a;2025;Soll;;14.000;Detail;;WB_HH2026_STELLENPLAN;27
+2026;Beschluss;teilhaushalt;38;Arbeitnehmer;Disponent ILS;E09a;2025;Ist besetzt;2025-06-30;14.000;Detail;;WB_HH2026_STELLENPLAN;27
+2026;Beschluss;teilhaushalt;38;Arbeitnehmer;SL;E09a;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;27
+2026;Beschluss;teilhaushalt;38;Arbeitnehmer;SL;E09a;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;27
+2026;Beschluss;teilhaushalt;38;Arbeitnehmer;SL;E09a;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;27
+2026;Beschluss;teilhaushalt;38;Arbeitnehmer;SB Verwaltung;E07;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;27
+2026;Beschluss;teilhaushalt;38;Arbeitnehmer;SB Verwaltung;E07;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;27
+2026;Beschluss;teilhaushalt;38;Arbeitnehmer;SB Verwaltung;E07;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;27
+2026;Beschluss;teilhaushalt;38;Arbeitnehmer;Gerätewart FTZ;E06;2026;Soll;;6.000;Detail;;WB_HH2026_STELLENPLAN;27
+2026;Beschluss;teilhaushalt;38;Arbeitnehmer;Gerätewart FTZ;E06;2025;Soll;;6.000;Detail;;WB_HH2026_STELLENPLAN;27
+2026;Beschluss;teilhaushalt;38;Arbeitnehmer;Gerätewart FTZ;E06;2025;Ist besetzt;2025-06-30;6.000;Detail;;WB_HH2026_STELLENPLAN;27
+2026;Beschluss;teilhaushalt;38;Arbeitnehmer;;;2026;Soll;;37.000;Summe gedruckt;;WB_HH2026_STELLENPLAN;28
+2026;Beschluss;teilhaushalt;38;Arbeitnehmer;;;2025;Soll;;38.000;Summe gedruckt;;WB_HH2026_STELLENPLAN;28
+2026;Beschluss;teilhaushalt;38;Arbeitnehmer;;;2025;Ist besetzt;2025-06-30;36.795;Summe gedruckt;;WB_HH2026_STELLENPLAN;28
+2026;Beschluss;teilhaushalt;39;Beamte;Veterinäroberrat;A14;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;29
+2026;Beschluss;teilhaushalt;39;Beamte;Veterinäroberrat;A14;2025;Soll;;0.000;Detail;;WB_HH2026_STELLENPLAN;29
+2026;Beschluss;teilhaushalt;39;Beamte;Veterinäroberrat;A14;2025;Ist besetzt;2025-06-30;0.000;Detail;;WB_HH2026_STELLENPLAN;29
+2026;Beschluss;teilhaushalt;39;Beamte;Veterinärdirektor;A15;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;29
+2026;Beschluss;teilhaushalt;39;Beamte;Veterinärdirektor;A15;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;29
+2026;Beschluss;teilhaushalt;39;Beamte;Veterinärdirektor;A15;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;29
+2026;Beschluss;teilhaushalt;39;Beamte;;;2026;Soll;;2.000;Summe gedruckt;;WB_HH2026_STELLENPLAN;29
+2026;Beschluss;teilhaushalt;39;Beamte;;;2025;Soll;;1.000;Summe gedruckt;;WB_HH2026_STELLENPLAN;29
+2026;Beschluss;teilhaushalt;39;Beamte;;;2025;Ist besetzt;2025-06-30;1.000;Summe gedruckt;;WB_HH2026_STELLENPLAN;29
+2026;Beschluss;teilhaushalt;39;Arbeitnehmer;Tierarzt;E15;2026;Soll;;2.000;Detail;;WB_HH2026_STELLENPLAN;29
+2026;Beschluss;teilhaushalt;39;Arbeitnehmer;Tierarzt;E15;2025;Soll;;2.000;Detail;;WB_HH2026_STELLENPLAN;29
+2026;Beschluss;teilhaushalt;39;Arbeitnehmer;Tierarzt;E15;2025;Ist besetzt;2025-06-30;2.000;Detail;;WB_HH2026_STELLENPLAN;29
+2026;Beschluss;teilhaushalt;39;Arbeitnehmer;Tierarzt;E14;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;29
+2026;Beschluss;teilhaushalt;39;Arbeitnehmer;Tierarzt;E14;2025;Soll;;2.000;Detail;;WB_HH2026_STELLENPLAN;29
+2026;Beschluss;teilhaushalt;39;Arbeitnehmer;Tierarzt;E14;2025;Ist besetzt;2025-06-30;2.000;Detail;;WB_HH2026_STELLENPLAN;29
+2026;Beschluss;teilhaushalt;39;Arbeitnehmer;Futtermittelkontrolleur/SB Düngemittelüberw.;E10;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;29
+2026;Beschluss;teilhaushalt;39;Arbeitnehmer;Futtermittelkontrolleur/SB Düngemittelüberw.;E10;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;29
+2026;Beschluss;teilhaushalt;39;Arbeitnehmer;Futtermittelkontrolleur/SB Düngemittelüberw.;E10;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;29
+2026;Beschluss;teilhaushalt;39;Arbeitnehmer;Lebensmittelkontrolleur;E09b;2026;Soll;;6.000;Detail;;WB_HH2026_STELLENPLAN;29
+2026;Beschluss;teilhaushalt;39;Arbeitnehmer;Lebensmittelkontrolleur;E09b;2025;Soll;;6.000;Detail;;WB_HH2026_STELLENPLAN;29
+2026;Beschluss;teilhaushalt;39;Arbeitnehmer;Lebensmittelkontrolleur;E09b;2025;Ist besetzt;2025-06-30;6.000;Detail;;WB_HH2026_STELLENPLAN;29
+2026;Beschluss;teilhaushalt;39;Arbeitnehmer;Futtermittelkontrolleur;E09a;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;29
+2026;Beschluss;teilhaushalt;39;Arbeitnehmer;Futtermittelkontrolleur;E09a;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;29
+2026;Beschluss;teilhaushalt;39;Arbeitnehmer;Futtermittelkontrolleur;E09a;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;29
+2026;Beschluss;teilhaushalt;39;Arbeitnehmer;SB Verwaltung;E09a;2026;Soll;;2.000;Detail;;WB_HH2026_STELLENPLAN;29
+2026;Beschluss;teilhaushalt;39;Arbeitnehmer;SB Verwaltung;E09a;2025;Soll;;2.000;Detail;;WB_HH2026_STELLENPLAN;29
+2026;Beschluss;teilhaushalt;39;Arbeitnehmer;SB Verwaltung;E09a;2025;Ist besetzt;2025-06-30;1.923;Detail;;WB_HH2026_STELLENPLAN;29
+2026;Beschluss;teilhaushalt;39;Arbeitnehmer;SB Verwaltung;E07;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;29
+2026;Beschluss;teilhaushalt;39;Arbeitnehmer;SB Verwaltung;E07;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;29
+2026;Beschluss;teilhaushalt;39;Arbeitnehmer;SB Verwaltung;E07;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;29
+2026;Beschluss;teilhaushalt;39;Arbeitnehmer;SB Verwaltung;E06;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;29
+2026;Beschluss;teilhaushalt;39;Arbeitnehmer;SB Verwaltung;E06;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;29
+2026;Beschluss;teilhaushalt;39;Arbeitnehmer;SB Verwaltung;E06;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;29
+2026;Beschluss;teilhaushalt;39;Arbeitnehmer;;;2026;Soll;;15.000;Summe gedruckt;;WB_HH2026_STELLENPLAN;29
+2026;Beschluss;teilhaushalt;39;Arbeitnehmer;;;2025;Soll;;16.000;Summe gedruckt;;WB_HH2026_STELLENPLAN;29
+2026;Beschluss;teilhaushalt;39;Arbeitnehmer;;;2025;Ist besetzt;2025-06-30;15.923;Summe gedruckt;;WB_HH2026_STELLENPLAN;29
+2026;Beschluss;teilhaushalt;49;Beamte;Kreisoberinspektor;A10;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;30
+2026;Beschluss;teilhaushalt;49;Beamte;Kreisoberinspektor;A10;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;30
+2026;Beschluss;teilhaushalt;49;Beamte;Kreisoberinspektor;A10;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;30
+2026;Beschluss;teilhaushalt;49;Beamte;Kreisamtsinspektor;A9mD;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;30
+2026;Beschluss;teilhaushalt;49;Beamte;Kreisamtsinspektor;A9mD;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;30
+2026;Beschluss;teilhaushalt;49;Beamte;Kreisamtsinspektor;A9mD;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;30
+2026;Beschluss;teilhaushalt;49;Beamte;;;2026;Soll;;2.000;Summe gedruckt;;WB_HH2026_STELLENPLAN;30
+2026;Beschluss;teilhaushalt;49;Beamte;;;2025;Soll;;2.000;Summe gedruckt;;WB_HH2026_STELLENPLAN;30
+2026;Beschluss;teilhaushalt;49;Beamte;;;2025;Ist besetzt;2025-06-30;2.000;Summe gedruckt;;WB_HH2026_STELLENPLAN;30
+2026;Beschluss;teilhaushalt;49;Arbeitnehmer;FDL;E13;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;30
+2026;Beschluss;teilhaushalt;49;Arbeitnehmer;FDL;E13;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;30
+2026;Beschluss;teilhaushalt;49;Arbeitnehmer;FDL;E13;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;30
+2026;Beschluss;teilhaushalt;49;Arbeitnehmer;Leiter KVHS;E11;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;30
+2026;Beschluss;teilhaushalt;49;Arbeitnehmer;Leiter KVHS;E11;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;30
+2026;Beschluss;teilhaushalt;49;Arbeitnehmer;Leiter KVHS;E11;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;30
+2026;Beschluss;teilhaushalt;49;Arbeitnehmer;AL;E11;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;30
+2026;Beschluss;teilhaushalt;49;Arbeitnehmer;AL;E11;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;30
+2026;Beschluss;teilhaushalt;49;Arbeitnehmer;AL;E11;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;30
+2026;Beschluss;teilhaushalt;49;Arbeitnehmer;Bildungsmanager Ü18;E11;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;30
+2026;Beschluss;teilhaushalt;49;Arbeitnehmer;Bildungsmanager Ü18;E11;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;30
+2026;Beschluss;teilhaushalt;49;Arbeitnehmer;Bildungsmanager Ü18;E11;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;30
+2026;Beschluss;teilhaushalt;49;Arbeitnehmer;Fachbereichsleiter KVHS;E10;2026;Soll;;3.000;Detail;;WB_HH2026_STELLENPLAN;30
+2026;Beschluss;teilhaushalt;49;Arbeitnehmer;Fachbereichsleiter KVHS;E10;2025;Soll;;3.000;Detail;;WB_HH2026_STELLENPLAN;30
+2026;Beschluss;teilhaushalt;49;Arbeitnehmer;Fachbereichsleiter KVHS;E10;2025;Ist besetzt;2025-06-30;3.000;Detail;;WB_HH2026_STELLENPLAN;30
+2026;Beschluss;teilhaushalt;49;Arbeitnehmer;Musikschullehrer/in;E10;2026;Soll;;2.000;Detail;;WB_HH2026_STELLENPLAN;30
+2026;Beschluss;teilhaushalt;49;Arbeitnehmer;Musikschullehrer/in;E10;2025;Soll;;2.000;Detail;;WB_HH2026_STELLENPLAN;30
+2026;Beschluss;teilhaushalt;49;Arbeitnehmer;Musikschullehrer/in;E10;2025;Ist besetzt;2025-06-30;2.000;Detail;;WB_HH2026_STELLENPLAN;30
+2026;Beschluss;teilhaushalt;49;Arbeitnehmer;SB Verwaltung;E09c;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;30
+2026;Beschluss;teilhaushalt;49;Arbeitnehmer;SB Verwaltung;E09c;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;30
+2026;Beschluss;teilhaushalt;49;Arbeitnehmer;SB Verwaltung;E09c;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;30
+2026;Beschluss;teilhaushalt;49;Arbeitnehmer;Musikschullehrer/in;E09b;2026;Soll;;20.871;Detail;;WB_HH2026_STELLENPLAN;30
+2026;Beschluss;teilhaushalt;49;Arbeitnehmer;Musikschullehrer/in;E09b;2025;Soll;;20.871;Detail;;WB_HH2026_STELLENPLAN;30
+2026;Beschluss;teilhaushalt;49;Arbeitnehmer;Musikschullehrer/in;E09b;2025;Ist besetzt;2025-06-30;18.198;Detail;;WB_HH2026_STELLENPLAN;30
+2026;Beschluss;teilhaushalt;49;Arbeitnehmer;SB Verwaltung;E09b;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;30
+2026;Beschluss;teilhaushalt;49;Arbeitnehmer;SB Verwaltung;E09b;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;30
+2026;Beschluss;teilhaushalt;49;Arbeitnehmer;SB Verwaltung;E09b;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;30
+2026;Beschluss;teilhaushalt;49;Arbeitnehmer;SB Verwaltung;E09a;2026;Soll;;3.000;Detail;;WB_HH2026_STELLENPLAN;30
+2026;Beschluss;teilhaushalt;49;Arbeitnehmer;SB Verwaltung;E09a;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;30
+2026;Beschluss;teilhaushalt;49;Arbeitnehmer;SB Verwaltung;E09a;2025;Ist besetzt;2025-06-30;3.000;Detail;;WB_HH2026_STELLENPLAN;30
+2026;Beschluss;teilhaushalt;49;Arbeitnehmer;SB Verwaltung;E08;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;30
+2026;Beschluss;teilhaushalt;49;Arbeitnehmer;SB Verwaltung;E08;2025;Soll;;2.000;Detail;;WB_HH2026_STELLENPLAN;30
+2026;Beschluss;teilhaushalt;49;Arbeitnehmer;SB Verwaltung;E08;2025;Ist besetzt;2025-06-30;0.872;Detail;;WB_HH2026_STELLENPLAN;30
+2026;Beschluss;teilhaushalt;49;Arbeitnehmer;SB Verwaltung;E07;2026;Soll;;0.000;Detail;;WB_HH2026_STELLENPLAN;30
+2026;Beschluss;teilhaushalt;49;Arbeitnehmer;SB Verwaltung;E07;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;30
+2026;Beschluss;teilhaushalt;49;Arbeitnehmer;SB Verwaltung;E07;2025;Ist besetzt;2025-06-30;0.000;Detail;;WB_HH2026_STELLENPLAN;30
+2026;Beschluss;teilhaushalt;49;Arbeitnehmer;Hausmeister;E05;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;30
+2026;Beschluss;teilhaushalt;49;Arbeitnehmer;Hausmeister;E05;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;30
+2026;Beschluss;teilhaushalt;49;Arbeitnehmer;Hausmeister;E05;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;30
+2026;Beschluss;teilhaushalt;49;Arbeitnehmer;SB Verwaltung;E05;2026;Soll;;2.501;Detail;0,500* KW 31.07.2027;WB_HH2026_STELLENPLAN;31
+2026;Beschluss;teilhaushalt;49;Arbeitnehmer;SB Verwaltung;E05;2025;Soll;;2.501;Detail;0,500* KW 31.07.2027;WB_HH2026_STELLENPLAN;31
+2026;Beschluss;teilhaushalt;49;Arbeitnehmer;SB Verwaltung;E05;2025;Ist besetzt;2025-06-30;2.385;Detail;0,500* KW 31.07.2027;WB_HH2026_STELLENPLAN;31
+2026;Beschluss;teilhaushalt;49;Arbeitnehmer;;;2026;Soll;;39.372;Summe gedruckt;;WB_HH2026_STELLENPLAN;31
+2026;Beschluss;teilhaushalt;49;Arbeitnehmer;;;2025;Soll;;39.372;Summe gedruckt;;WB_HH2026_STELLENPLAN;31
+2026;Beschluss;teilhaushalt;49;Arbeitnehmer;;;2025;Ist besetzt;2025-06-30;36.455;Summe gedruckt;;WB_HH2026_STELLENPLAN;31
+2026;Beschluss;teilhaushalt;50;Beamte;Kreisamtmann;A11;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;32
+2026;Beschluss;teilhaushalt;50;Beamte;Kreisamtmann;A11;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;32
+2026;Beschluss;teilhaushalt;50;Beamte;Kreisamtmann;A11;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;32
+2026;Beschluss;teilhaushalt;50;Beamte;Kreisverwaltungsrat;A13;2026;Soll;;2.000;Detail;;WB_HH2026_STELLENPLAN;32
+2026;Beschluss;teilhaushalt;50;Beamte;Kreisverwaltungsrat;A13;2025;Soll;;2.000;Detail;;WB_HH2026_STELLENPLAN;32
+2026;Beschluss;teilhaushalt;50;Beamte;Kreisverwaltungsrat;A13;2025;Ist besetzt;2025-06-30;2.000;Detail;;WB_HH2026_STELLENPLAN;32
+2026;Beschluss;teilhaushalt;50;Beamte;;;2026;Soll;;3.000;Summe gedruckt;;WB_HH2026_STELLENPLAN;32
+2026;Beschluss;teilhaushalt;50;Beamte;;;2025;Soll;;3.000;Summe gedruckt;;WB_HH2026_STELLENPLAN;32
+2026;Beschluss;teilhaushalt;50;Beamte;;;2025;Ist besetzt;2025-06-30;3.000;Summe gedruckt;;WB_HH2026_STELLENPLAN;32
+2026;Beschluss;teilhaushalt;50;Arbeitnehmer;AL;E11;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;32
+2026;Beschluss;teilhaushalt;50;Arbeitnehmer;AL;E11;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;32
+2026;Beschluss;teilhaushalt;50;Arbeitnehmer;AL;E11;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;32
+2026;Beschluss;teilhaushalt;50;Arbeitnehmer;Teamleiter;E11;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;32
+2026;Beschluss;teilhaushalt;50;Arbeitnehmer;Teamleiter;E11;2025;Soll;;2.000;Detail;;WB_HH2026_STELLENPLAN;32
+2026;Beschluss;teilhaushalt;50;Arbeitnehmer;Teamleiter;E11;2025;Ist besetzt;2025-06-30;0.897;Detail;;WB_HH2026_STELLENPLAN;32
+2026;Beschluss;teilhaushalt;50;Arbeitnehmer;AL;E10;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;32
+2026;Beschluss;teilhaushalt;50;Arbeitnehmer;AL;E10;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;32
+2026;Beschluss;teilhaushalt;50;Arbeitnehmer;AL;E10;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;32
+2026;Beschluss;teilhaushalt;50;Arbeitnehmer;Fallmanager;E09c;2026;Soll;;3.000;Detail;;WB_HH2026_STELLENPLAN;32
+2026;Beschluss;teilhaushalt;50;Arbeitnehmer;Fallmanager;E09c;2025;Soll;;3.000;Detail;;WB_HH2026_STELLENPLAN;32
+2026;Beschluss;teilhaushalt;50;Arbeitnehmer;Fallmanager;E09c;2025;Ist besetzt;2025-06-30;2.692;Detail;;WB_HH2026_STELLENPLAN;32
+2026;Beschluss;teilhaushalt;50;Arbeitnehmer;Sachbearbeiter;E09c;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;32
+2026;Beschluss;teilhaushalt;50;Arbeitnehmer;Sachbearbeiter;E09c;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;32
+2026;Beschluss;teilhaushalt;50;Arbeitnehmer;Sachbearbeiter;E09c;2025;Ist besetzt;2025-06-30;0.897;Detail;;WB_HH2026_STELLENPLAN;32
+2026;Beschluss;teilhaushalt;50;Arbeitnehmer;SB überörtliche Sozialhilfeträger;E09c;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;32
+2026;Beschluss;teilhaushalt;50;Arbeitnehmer;SB überörtliche Sozialhilfeträger;E09c;2025;Soll;;0.000;Detail;;WB_HH2026_STELLENPLAN;32
+2026;Beschluss;teilhaushalt;50;Arbeitnehmer;SB überörtliche Sozialhilfeträger;E09c;2025;Ist besetzt;2025-06-30;0.000;Detail;;WB_HH2026_STELLENPLAN;32
+2026;Beschluss;teilhaushalt;50;Arbeitnehmer;SL;E09c;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;32
+2026;Beschluss;teilhaushalt;50;Arbeitnehmer;SL;E09c;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;32
+2026;Beschluss;teilhaushalt;50;Arbeitnehmer;SL;E09c;2025;Ist besetzt;2025-06-30;0.872;Detail;;WB_HH2026_STELLENPLAN;32
+2026;Beschluss;teilhaushalt;50;Arbeitnehmer;Arbeitsvermittler;E09b;2026;Soll;;5.000;Detail;1,000* KW 30.09.2031;WB_HH2026_STELLENPLAN;32
+2026;Beschluss;teilhaushalt;50;Arbeitnehmer;Arbeitsvermittler;E09b;2025;Soll;;5.000;Detail;1,000* KW 30.09.2031;WB_HH2026_STELLENPLAN;32
+2026;Beschluss;teilhaushalt;50;Arbeitnehmer;Arbeitsvermittler;E09b;2025;Ist besetzt;2025-06-30;4.000;Detail;1,000* KW 30.09.2031;WB_HH2026_STELLENPLAN;32
+2026;Beschluss;teilhaushalt;50;Arbeitnehmer;Sachbearbeiter;E09b;2026;Soll;;3.898;Detail;;WB_HH2026_STELLENPLAN;32
+2026;Beschluss;teilhaushalt;50;Arbeitnehmer;Sachbearbeiter;E09b;2025;Soll;;3.898;Detail;;WB_HH2026_STELLENPLAN;32
+2026;Beschluss;teilhaushalt;50;Arbeitnehmer;Sachbearbeiter;E09b;2025;Ist besetzt;2025-06-30;3.795;Detail;;WB_HH2026_STELLENPLAN;32
+2026;Beschluss;teilhaushalt;50;Arbeitnehmer;SB Verwaltung;E09b;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;32
+2026;Beschluss;teilhaushalt;50;Arbeitnehmer;SB Verwaltung;E09b;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;32
+2026;Beschluss;teilhaushalt;50;Arbeitnehmer;SB Verwaltung;E09b;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;32
+2026;Beschluss;teilhaushalt;50;Arbeitnehmer;SB Betreuungsbehörde;E09b;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;32
+2026;Beschluss;teilhaushalt;50;Arbeitnehmer;SB Betreuungsbehörde;E09b;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;32
+2026;Beschluss;teilhaushalt;50;Arbeitnehmer;SB Betreuungsbehörde;E09b;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;32
+2026;Beschluss;teilhaushalt;50;Arbeitnehmer;SB überörtliche Träger Eingliederungshilfe;E09b;2026;Soll;;12.000;Detail;;WB_HH2026_STELLENPLAN;32
+2026;Beschluss;teilhaushalt;50;Arbeitnehmer;SB überörtliche Träger Eingliederungshilfe;E09b;2025;Soll;;12.000;Detail;;WB_HH2026_STELLENPLAN;32
+2026;Beschluss;teilhaushalt;50;Arbeitnehmer;SB überörtliche Träger Eingliederungshilfe;E09b;2025;Ist besetzt;2025-06-30;12.872;Detail;;WB_HH2026_STELLENPLAN;32
+2026;Beschluss;teilhaushalt;50;Arbeitnehmer;Fachassistent;E09a;2026;Soll;;13.821;Detail;;WB_HH2026_STELLENPLAN;32
+2026;Beschluss;teilhaushalt;50;Arbeitnehmer;Fachassistent;E09a;2025;Soll;;13.821;Detail;;WB_HH2026_STELLENPLAN;32
+2026;Beschluss;teilhaushalt;50;Arbeitnehmer;Fachassistent;E09a;2025;Ist besetzt;2025-06-30;11.949;Detail;;WB_HH2026_STELLENPLAN;32
+2026;Beschluss;teilhaushalt;50;Arbeitnehmer;Sachbearbeiter;E09a;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;32
+2026;Beschluss;teilhaushalt;50;Arbeitnehmer;Sachbearbeiter;E09a;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;32
+2026;Beschluss;teilhaushalt;50;Arbeitnehmer;Sachbearbeiter;E09a;2025;Ist besetzt;2025-06-30;0.897;Detail;;WB_HH2026_STELLENPLAN;32
+2026;Beschluss;teilhaushalt;50;Arbeitnehmer;SB Verwaltung;E09a;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;32
+2026;Beschluss;teilhaushalt;50;Arbeitnehmer;SB Verwaltung;E09a;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;32
+2026;Beschluss;teilhaushalt;50;Arbeitnehmer;SB Verwaltung;E09a;2025;Ist besetzt;2025-06-30;0.897;Detail;;WB_HH2026_STELLENPLAN;32
+2026;Beschluss;teilhaushalt;50;Arbeitnehmer;SB Wohngeld;E09a;2026;Soll;;4.000;Detail;;WB_HH2026_STELLENPLAN;33
+2026;Beschluss;teilhaushalt;50;Arbeitnehmer;SB Wohngeld;E09a;2025;Soll;;4.000;Detail;;WB_HH2026_STELLENPLAN;33
+2026;Beschluss;teilhaushalt;50;Arbeitnehmer;SB Wohngeld;E09a;2025;Ist besetzt;2025-06-30;4.897;Detail;;WB_HH2026_STELLENPLAN;33
+2026;Beschluss;teilhaushalt;50;Arbeitnehmer;SB BEEG;E09a;2026;Soll;;3.000;Detail;;WB_HH2026_STELLENPLAN;33
+2026;Beschluss;teilhaushalt;50;Arbeitnehmer;SB BEEG;E09a;2025;Soll;;3.000;Detail;;WB_HH2026_STELLENPLAN;33
+2026;Beschluss;teilhaushalt;50;Arbeitnehmer;SB BEEG;E09a;2025;Ist besetzt;2025-06-30;2.769;Detail;;WB_HH2026_STELLENPLAN;33
+2026;Beschluss;teilhaushalt;50;Arbeitnehmer;SB örtliche Sozialhilfeträger;E09a;2026;Soll;;9.668;Detail;;WB_HH2026_STELLENPLAN;33
+2026;Beschluss;teilhaushalt;50;Arbeitnehmer;SB örtliche Sozialhilfeträger;E09a;2025;Soll;;9.668;Detail;;WB_HH2026_STELLENPLAN;33
+2026;Beschluss;teilhaushalt;50;Arbeitnehmer;SB örtliche Sozialhilfeträger;E09a;2025;Ist besetzt;2025-06-30;10.231;Detail;;WB_HH2026_STELLENPLAN;33
+2026;Beschluss;teilhaushalt;50;Arbeitnehmer;SB überörtliche Sozialhilfeträger;E09a;2026;Soll;;7.821;Detail;;WB_HH2026_STELLENPLAN;33
+2026;Beschluss;teilhaushalt;50;Arbeitnehmer;SB überörtliche Sozialhilfeträger;E09a;2025;Soll;;7.821;Detail;;WB_HH2026_STELLENPLAN;33
+2026;Beschluss;teilhaushalt;50;Arbeitnehmer;SB überörtliche Sozialhilfeträger;E09a;2025;Ist besetzt;2025-06-30;6.892;Detail;;WB_HH2026_STELLENPLAN;33
+2026;Beschluss;teilhaushalt;50;Arbeitnehmer;SB überörtliche Träger Eingliederungshilfe;E09a;2026;Soll;;10.770;Detail;1,000* KW 30.06.2030;WB_HH2026_STELLENPLAN;33
+2026;Beschluss;teilhaushalt;50;Arbeitnehmer;SB überörtliche Träger Eingliederungshilfe;E09a;2025;Soll;;10.770;Detail;1,000* KW 30.06.2030;WB_HH2026_STELLENPLAN;33
+2026;Beschluss;teilhaushalt;50;Arbeitnehmer;SB überörtliche Träger Eingliederungshilfe;E09a;2025;Ist besetzt;2025-06-30;9.231;Detail;1,000* KW 30.06.2030;WB_HH2026_STELLENPLAN;33
+2026;Beschluss;teilhaushalt;50;Arbeitnehmer;Fachassistent;E08;2026;Soll;;2.000;Detail;;WB_HH2026_STELLENPLAN;33
+2026;Beschluss;teilhaushalt;50;Arbeitnehmer;Fachassistent;E08;2025;Soll;;3.000;Detail;;WB_HH2026_STELLENPLAN;33
+2026;Beschluss;teilhaushalt;50;Arbeitnehmer;Fachassistent;E08;2025;Ist besetzt;2025-06-30;1.692;Detail;;WB_HH2026_STELLENPLAN;33
+2026;Beschluss;teilhaushalt;50;Arbeitnehmer;Fachassistent;E07;2026;Soll;;2.975;Detail;;WB_HH2026_STELLENPLAN;33
+2026;Beschluss;teilhaushalt;50;Arbeitnehmer;Fachassistent;E07;2025;Soll;;2.975;Detail;;WB_HH2026_STELLENPLAN;33
+2026;Beschluss;teilhaushalt;50;Arbeitnehmer;Fachassistent;E07;2025;Ist besetzt;2025-06-30;2.872;Detail;;WB_HH2026_STELLENPLAN;33
+2026;Beschluss;teilhaushalt;50;Arbeitnehmer;SB Verwaltung;E07;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;33
+2026;Beschluss;teilhaushalt;50;Arbeitnehmer;SB Verwaltung;E07;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;33
+2026;Beschluss;teilhaushalt;50;Arbeitnehmer;SB Verwaltung;E07;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;33
+2026;Beschluss;teilhaushalt;50;Arbeitnehmer;SB Verwaltung;E06;2026;Soll;;2.000;Detail;;WB_HH2026_STELLENPLAN;33
+2026;Beschluss;teilhaushalt;50;Arbeitnehmer;SB Verwaltung;E06;2025;Soll;;2.000;Detail;;WB_HH2026_STELLENPLAN;33
+2026;Beschluss;teilhaushalt;50;Arbeitnehmer;SB Verwaltung;E06;2025;Ist besetzt;2025-06-30;2.000;Detail;;WB_HH2026_STELLENPLAN;33
+2026;Beschluss;teilhaushalt;50;Arbeitnehmer;Fachassistent;E05;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;33
+2026;Beschluss;teilhaushalt;50;Arbeitnehmer;Fachassistent;E05;2025;Soll;;0.000;Detail;;WB_HH2026_STELLENPLAN;33
+2026;Beschluss;teilhaushalt;50;Arbeitnehmer;Fachassistent;E05;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;33
+2026;Beschluss;teilhaushalt;50;Arbeitnehmer;SB Verwaltung;E05;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;33
+2026;Beschluss;teilhaushalt;50;Arbeitnehmer;SB Verwaltung;E05;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;33
+2026;Beschluss;teilhaushalt;50;Arbeitnehmer;SB Verwaltung;E05;2025;Ist besetzt;2025-06-30;0.872;Detail;;WB_HH2026_STELLENPLAN;33
+2026;Beschluss;teilhaushalt;50;Arbeitnehmer;AL;S15;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;33
+2026;Beschluss;teilhaushalt;50;Arbeitnehmer;AL;S15;2025;Soll;;0.821;Detail;;WB_HH2026_STELLENPLAN;33
+2026;Beschluss;teilhaushalt;50;Arbeitnehmer;AL;S15;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;33
+2026;Beschluss;teilhaushalt;50;Arbeitnehmer;SB Betreuungsbehörde;S12;2026;Soll;;5.000;Detail;;WB_HH2026_STELLENPLAN;33
+2026;Beschluss;teilhaushalt;50;Arbeitnehmer;SB Betreuungsbehörde;S12;2025;Soll;;5.770;Detail;;WB_HH2026_STELLENPLAN;33
+2026;Beschluss;teilhaushalt;50;Arbeitnehmer;SB Betreuungsbehörde;S12;2025;Ist besetzt;2025-06-30;3.897;Detail;;WB_HH2026_STELLENPLAN;33
+2026;Beschluss;teilhaushalt;50;Arbeitnehmer;;;2026;Soll;;98.953;Summe gedruckt;;WB_HH2026_STELLENPLAN;33
+2026;Beschluss;teilhaushalt;50;Arbeitnehmer;;;2025;Soll;;99.544;Summe gedruckt;;WB_HH2026_STELLENPLAN;33
+2026;Beschluss;teilhaushalt;50;Arbeitnehmer;;;2025;Ist besetzt;2025-06-30;92.121;Summe gedruckt;;WB_HH2026_STELLENPLAN;33
+2026;Beschluss;teilhaushalt;51;Beamte;Kreisinspektor;A9;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;34
+2026;Beschluss;teilhaushalt;51;Beamte;Kreisinspektor;A9;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;34
+2026;Beschluss;teilhaushalt;51;Beamte;Kreisinspektor;A9;2025;Ist besetzt;2025-06-30;0.000;Detail;;WB_HH2026_STELLENPLAN;34
+2026;Beschluss;teilhaushalt;51;Beamte;Kreisoberinspektor;A10;2026;Soll;;2.000;Detail;;WB_HH2026_STELLENPLAN;34
+2026;Beschluss;teilhaushalt;51;Beamte;Kreisoberinspektor;A10;2025;Soll;;2.000;Detail;;WB_HH2026_STELLENPLAN;34
+2026;Beschluss;teilhaushalt;51;Beamte;Kreisoberinspektor;A10;2025;Ist besetzt;2025-06-30;0.923;Detail;;WB_HH2026_STELLENPLAN;34
+2026;Beschluss;teilhaushalt;51;Beamte;;;2026;Soll;;3.000;Summe gedruckt;;WB_HH2026_STELLENPLAN;34
+2026;Beschluss;teilhaushalt;51;Beamte;;;2025;Soll;;3.000;Summe gedruckt;;WB_HH2026_STELLENPLAN;34
+2026;Beschluss;teilhaushalt;51;Beamte;;;2025;Ist besetzt;2025-06-30;0.923;Summe gedruckt;;WB_HH2026_STELLENPLAN;34
+2026;Beschluss;teilhaushalt;51;Arbeitnehmer;FDL;E15;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;34
+2026;Beschluss;teilhaushalt;51;Arbeitnehmer;FDL;E15;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;34
+2026;Beschluss;teilhaushalt;51;Arbeitnehmer;FDL;E15;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;34
+2026;Beschluss;teilhaushalt;51;Arbeitnehmer;AL;E11;2026;Soll;;3.000;Detail;;WB_HH2026_STELLENPLAN;34
+2026;Beschluss;teilhaushalt;51;Arbeitnehmer;AL;E11;2025;Soll;;3.000;Detail;;WB_HH2026_STELLENPLAN;34
+2026;Beschluss;teilhaushalt;51;Arbeitnehmer;AL;E11;2025;Ist besetzt;2025-06-30;2.923;Detail;;WB_HH2026_STELLENPLAN;34
+2026;Beschluss;teilhaushalt;51;Arbeitnehmer;SB Verwaltung;E09c;2026;Soll;;6.821;Detail;;WB_HH2026_STELLENPLAN;34
+2026;Beschluss;teilhaushalt;51;Arbeitnehmer;SB Verwaltung;E09c;2025;Soll;;6.821;Detail;;WB_HH2026_STELLENPLAN;34
+2026;Beschluss;teilhaushalt;51;Arbeitnehmer;SB Verwaltung;E09c;2025;Ist besetzt;2025-06-30;5.769;Detail;;WB_HH2026_STELLENPLAN;34
+2026;Beschluss;teilhaushalt;51;Arbeitnehmer;SB Beistand;E09c;2026;Soll;;4.000;Detail;;WB_HH2026_STELLENPLAN;34
+2026;Beschluss;teilhaushalt;51;Arbeitnehmer;SB Beistand;E09c;2025;Soll;;4.000;Detail;;WB_HH2026_STELLENPLAN;34
+2026;Beschluss;teilhaushalt;51;Arbeitnehmer;SB Beistand;E09c;2025;Ist besetzt;2025-06-30;3.487;Detail;;WB_HH2026_STELLENPLAN;34
+2026;Beschluss;teilhaushalt;51;Arbeitnehmer;SB Vormund;E09c;2026;Soll;;3.898;Detail;0,898* KW 31.03.2031;WB_HH2026_STELLENPLAN;34
+2026;Beschluss;teilhaushalt;51;Arbeitnehmer;SB Vormund;E09c;2025;Soll;;3.898;Detail;0,898* KW 31.03.2031;WB_HH2026_STELLENPLAN;34
+2026;Beschluss;teilhaushalt;51;Arbeitnehmer;SB Vormund;E09c;2025;Ist besetzt;2025-06-30;3.897;Detail;0,898* KW 31.03.2031;WB_HH2026_STELLENPLAN;34
+2026;Beschluss;teilhaushalt;51;Arbeitnehmer;Medienpädagoge;E09b;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;34
+2026;Beschluss;teilhaushalt;51;Arbeitnehmer;Medienpädagoge;E09b;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;34
+2026;Beschluss;teilhaushalt;51;Arbeitnehmer;Medienpädagoge;E09b;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;34
+2026;Beschluss;teilhaushalt;51;Arbeitnehmer;SB Verwaltung;E09b;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;34
+2026;Beschluss;teilhaushalt;51;Arbeitnehmer;SB Verwaltung;E09b;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;34
+2026;Beschluss;teilhaushalt;51;Arbeitnehmer;SB Verwaltung;E09b;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;34
+2026;Beschluss;teilhaushalt;51;Arbeitnehmer;SB Unterhaltsvorschuss;E09b;2026;Soll;;7.000;Detail;;WB_HH2026_STELLENPLAN;34
+2026;Beschluss;teilhaushalt;51;Arbeitnehmer;SB Unterhaltsvorschuss;E09b;2025;Soll;;7.000;Detail;;WB_HH2026_STELLENPLAN;34
+2026;Beschluss;teilhaushalt;51;Arbeitnehmer;SB Unterhaltsvorschuss;E09b;2025;Ist besetzt;2025-06-30;6.590;Detail;;WB_HH2026_STELLENPLAN;34
+2026;Beschluss;teilhaushalt;51;Arbeitnehmer;SB Verwaltung;E09a;2026;Soll;;2.000;Detail;;WB_HH2026_STELLENPLAN;34
+2026;Beschluss;teilhaushalt;51;Arbeitnehmer;SB Verwaltung;E09a;2025;Soll;;3.000;Detail;;WB_HH2026_STELLENPLAN;34
+2026;Beschluss;teilhaushalt;51;Arbeitnehmer;SB Verwaltung;E09a;2025;Ist besetzt;2025-06-30;2.538;Detail;;WB_HH2026_STELLENPLAN;34
+2026;Beschluss;teilhaushalt;51;Arbeitnehmer;SB Wirtschaftliche Jugendhilfe;E09a;2026;Soll;;6.000;Detail;;WB_HH2026_STELLENPLAN;34
+2026;Beschluss;teilhaushalt;51;Arbeitnehmer;SB Wirtschaftliche Jugendhilfe;E09a;2025;Soll;;6.000;Detail;;WB_HH2026_STELLENPLAN;34
+2026;Beschluss;teilhaushalt;51;Arbeitnehmer;SB Wirtschaftliche Jugendhilfe;E09a;2025;Ist besetzt;2025-06-30;5.359;Detail;;WB_HH2026_STELLENPLAN;34
+2026;Beschluss;teilhaushalt;51;Arbeitnehmer;SB Verwaltung;E07;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;34
+2026;Beschluss;teilhaushalt;51;Arbeitnehmer;SB Verwaltung;E07;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;34
+2026;Beschluss;teilhaushalt;51;Arbeitnehmer;SB Verwaltung;E07;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;34
+2026;Beschluss;teilhaushalt;51;Arbeitnehmer;SB Elternbeiträge;E07;2026;Soll;;2.000;Detail;;WB_HH2026_STELLENPLAN;34
+2026;Beschluss;teilhaushalt;51;Arbeitnehmer;SB Elternbeiträge;E07;2025;Soll;;3.000;Detail;;WB_HH2026_STELLENPLAN;34
+2026;Beschluss;teilhaushalt;51;Arbeitnehmer;SB Elternbeiträge;E07;2025;Ist besetzt;2025-06-30;2.821;Detail;;WB_HH2026_STELLENPLAN;34
+2026;Beschluss;teilhaushalt;51;Arbeitnehmer;AL;S17;2026;Soll;;2.000;Detail;;WB_HH2026_STELLENPLAN;34
+2026;Beschluss;teilhaushalt;51;Arbeitnehmer;AL;S17;2025;Soll;;2.000;Detail;;WB_HH2026_STELLENPLAN;34
+2026;Beschluss;teilhaushalt;51;Arbeitnehmer;AL;S17;2025;Ist besetzt;2025-06-30;2.000;Detail;;WB_HH2026_STELLENPLAN;34
+2026;Beschluss;teilhaushalt;51;Arbeitnehmer;Sozialarbeiter;S14;2026;Soll;;29.657;Detail;;WB_HH2026_STELLENPLAN;34
+2026;Beschluss;teilhaushalt;51;Arbeitnehmer;Sozialarbeiter;S14;2025;Soll;;28.478;Detail;;WB_HH2026_STELLENPLAN;34
+2026;Beschluss;teilhaushalt;51;Arbeitnehmer;Sozialarbeiter;S14;2025;Ist besetzt;2025-06-30;26.744;Detail;;WB_HH2026_STELLENPLAN;34
+2026;Beschluss;teilhaushalt;51;Arbeitnehmer;Sozialarbeiter;S12;2026;Soll;;7.000;Detail;;WB_HH2026_STELLENPLAN;34
+2026;Beschluss;teilhaushalt;51;Arbeitnehmer;Sozialarbeiter;S12;2025;Soll;;6.000;Detail;;WB_HH2026_STELLENPLAN;34
+2026;Beschluss;teilhaushalt;51;Arbeitnehmer;Sozialarbeiter;S12;2025;Ist besetzt;2025-06-30;6.795;Detail;;WB_HH2026_STELLENPLAN;34
+2026;Beschluss;teilhaushalt;51;Arbeitnehmer;Sozialarbeiter;S11b;2026;Soll;;4.000;Detail;;WB_HH2026_STELLENPLAN;35
+2026;Beschluss;teilhaushalt;51;Arbeitnehmer;Sozialarbeiter;S11b;2025;Soll;;3.000;Detail;;WB_HH2026_STELLENPLAN;35
+2026;Beschluss;teilhaushalt;51;Arbeitnehmer;Sozialarbeiter;S11b;2025;Ist besetzt;2025-06-30;2.718;Detail;;WB_HH2026_STELLENPLAN;35
+2026;Beschluss;teilhaushalt;51;Arbeitnehmer;pädagogische Mitarbeiter;S08b;2026;Soll;;1.770;Detail;;WB_HH2026_STELLENPLAN;35
+2026;Beschluss;teilhaushalt;51;Arbeitnehmer;pädagogische Mitarbeiter;S08b;2025;Soll;;1.770;Detail;;WB_HH2026_STELLENPLAN;35
+2026;Beschluss;teilhaushalt;51;Arbeitnehmer;pädagogische Mitarbeiter;S08b;2025;Ist besetzt;2025-06-30;1.769;Detail;;WB_HH2026_STELLENPLAN;35
+2026;Beschluss;teilhaushalt;51;Arbeitnehmer;;;2026;Soll;;83.146;Summe gedruckt;;WB_HH2026_STELLENPLAN;35
+2026;Beschluss;teilhaushalt;51;Arbeitnehmer;;;2025;Soll;;81.967;Summe gedruckt;;WB_HH2026_STELLENPLAN;35
+2026;Beschluss;teilhaushalt;51;Arbeitnehmer;;;2025;Ist besetzt;2025-06-30;77.410;Summe gedruckt;;WB_HH2026_STELLENPLAN;35
+2026;Beschluss;teilhaushalt;53;Beamte;Medizinaldirektor;A15;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;36
+2026;Beschluss;teilhaushalt;53;Beamte;Medizinaldirektor;A15;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;36
+2026;Beschluss;teilhaushalt;53;Beamte;Medizinaldirektor;A15;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;36
+2026;Beschluss;teilhaushalt;53;Beamte;;;2026;Soll;;1.000;Summe gedruckt;;WB_HH2026_STELLENPLAN;36
+2026;Beschluss;teilhaushalt;53;Beamte;;;2025;Soll;;1.000;Summe gedruckt;;WB_HH2026_STELLENPLAN;36
+2026;Beschluss;teilhaushalt;53;Beamte;;;2025;Ist besetzt;2025-06-30;1.000;Summe gedruckt;;WB_HH2026_STELLENPLAN;36
+2026;Beschluss;teilhaushalt;53;Arbeitnehmer;Arzt / Ärztin;E15;2026;Soll;;4.898;Detail;;WB_HH2026_STELLENPLAN;36
+2026;Beschluss;teilhaushalt;53;Arbeitnehmer;Arzt / Ärztin;E15;2025;Soll;;4.898;Detail;;WB_HH2026_STELLENPLAN;36
+2026;Beschluss;teilhaushalt;53;Arbeitnehmer;Arzt / Ärztin;E15;2025;Ist besetzt;2025-06-30;3.769;Detail;;WB_HH2026_STELLENPLAN;36
+2026;Beschluss;teilhaushalt;53;Arbeitnehmer;Arzt / Ärztin;E14;2026;Soll;;0.872;Detail;;WB_HH2026_STELLENPLAN;36
+2026;Beschluss;teilhaushalt;53;Arbeitnehmer;Arzt / Ärztin;E14;2025;Soll;;0.872;Detail;;WB_HH2026_STELLENPLAN;36
+2026;Beschluss;teilhaushalt;53;Arbeitnehmer;Arzt / Ärztin;E14;2025;Ist besetzt;2025-06-30;0.872;Detail;;WB_HH2026_STELLENPLAN;36
+2026;Beschluss;teilhaushalt;53;Arbeitnehmer;Psychologe;E13;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;36
+2026;Beschluss;teilhaushalt;53;Arbeitnehmer;Psychologe;E13;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;36
+2026;Beschluss;teilhaushalt;53;Arbeitnehmer;Psychologe;E13;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;36
+2026;Beschluss;teilhaushalt;53;Arbeitnehmer;SB Verwaltung;E09c;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;36
+2026;Beschluss;teilhaushalt;53;Arbeitnehmer;SB Verwaltung;E09c;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;36
+2026;Beschluss;teilhaushalt;53;Arbeitnehmer;SB Verwaltung;E09c;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;36
+2026;Beschluss;teilhaushalt;53;Arbeitnehmer;Fachadmin;E09a;2026;Soll;;0.898;Detail;;WB_HH2026_STELLENPLAN;36
+2026;Beschluss;teilhaushalt;53;Arbeitnehmer;Fachadmin;E09a;2025;Soll;;0.898;Detail;;WB_HH2026_STELLENPLAN;36
+2026;Beschluss;teilhaushalt;53;Arbeitnehmer;Fachadmin;E09a;2025;Ist besetzt;2025-06-30;0.897;Detail;;WB_HH2026_STELLENPLAN;36
+2026;Beschluss;teilhaushalt;53;Arbeitnehmer;SB Verwaltung;E09a;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;36
+2026;Beschluss;teilhaushalt;53;Arbeitnehmer;SB Verwaltung;E09a;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;36
+2026;Beschluss;teilhaushalt;53;Arbeitnehmer;SB Verwaltung;E09a;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;36
+2026;Beschluss;teilhaushalt;53;Arbeitnehmer;Gesundheitsaufseher;E09a;2026;Soll;;7.668;Detail;;WB_HH2026_STELLENPLAN;36
+2026;Beschluss;teilhaushalt;53;Arbeitnehmer;Gesundheitsaufseher;E09a;2025;Soll;;6.668;Detail;;WB_HH2026_STELLENPLAN;36
+2026;Beschluss;teilhaushalt;53;Arbeitnehmer;Gesundheitsaufseher;E09a;2025;Ist besetzt;2025-06-30;7.436;Detail;;WB_HH2026_STELLENPLAN;36
+2026;Beschluss;teilhaushalt;53;Arbeitnehmer;SB Infektionsschutz;E09a;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;36
+2026;Beschluss;teilhaushalt;53;Arbeitnehmer;SB Infektionsschutz;E09a;2025;Soll;;2.000;Detail;;WB_HH2026_STELLENPLAN;36
+2026;Beschluss;teilhaushalt;53;Arbeitnehmer;SB Infektionsschutz;E09a;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;36
+2026;Beschluss;teilhaushalt;53;Arbeitnehmer;SB Verwaltung;E08;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;36
+2026;Beschluss;teilhaushalt;53;Arbeitnehmer;SB Verwaltung;E08;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;36
+2026;Beschluss;teilhaushalt;53;Arbeitnehmer;SB Verwaltung;E08;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;36
+2026;Beschluss;teilhaushalt;53;Arbeitnehmer;Medizinische Fachangestellte;E06;2026;Soll;;2.975;Detail;;WB_HH2026_STELLENPLAN;36
+2026;Beschluss;teilhaushalt;53;Arbeitnehmer;Medizinische Fachangestellte;E06;2025;Soll;;2.975;Detail;;WB_HH2026_STELLENPLAN;36
+2026;Beschluss;teilhaushalt;53;Arbeitnehmer;Medizinische Fachangestellte;E06;2025;Ist besetzt;2025-06-30;2.974;Detail;;WB_HH2026_STELLENPLAN;36
+2026;Beschluss;teilhaushalt;53;Arbeitnehmer;Medizinische Fachangestellte;E05;2026;Soll;;7.387;Detail;;WB_HH2026_STELLENPLAN;36
+2026;Beschluss;teilhaushalt;53;Arbeitnehmer;Medizinische Fachangestellte;E05;2025;Soll;;7.387;Detail;;WB_HH2026_STELLENPLAN;36
+2026;Beschluss;teilhaushalt;53;Arbeitnehmer;Medizinische Fachangestellte;E05;2025;Ist besetzt;2025-06-30;7.436;Detail;;WB_HH2026_STELLENPLAN;36
+2026;Beschluss;teilhaushalt;53;Arbeitnehmer;SB Verwaltung;E05;2026;Soll;;0.924;Detail;;WB_HH2026_STELLENPLAN;36
+2026;Beschluss;teilhaushalt;53;Arbeitnehmer;SB Verwaltung;E05;2025;Soll;;0.924;Detail;;WB_HH2026_STELLENPLAN;36
+2026;Beschluss;teilhaushalt;53;Arbeitnehmer;SB Verwaltung;E05;2025;Ist besetzt;2025-06-30;0.821;Detail;;WB_HH2026_STELLENPLAN;36
+2026;Beschluss;teilhaushalt;53;Arbeitnehmer;Sozialarbeiter;S14;2026;Soll;;5.668;Detail;;WB_HH2026_STELLENPLAN;36
+2026;Beschluss;teilhaushalt;53;Arbeitnehmer;Sozialarbeiter;S14;2025;Soll;;4.898;Detail;;WB_HH2026_STELLENPLAN;36
+2026;Beschluss;teilhaushalt;53;Arbeitnehmer;Sozialarbeiter;S14;2025;Ist besetzt;2025-06-30;4.718;Detail;;WB_HH2026_STELLENPLAN;36
+2026;Beschluss;teilhaushalt;53;Arbeitnehmer;Sozialarbeiter;S12;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;36
+2026;Beschluss;teilhaushalt;53;Arbeitnehmer;Sozialarbeiter;S12;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;36
+2026;Beschluss;teilhaushalt;53;Arbeitnehmer;Sozialarbeiter;S12;2025;Ist besetzt;2025-06-30;0.000;Detail;;WB_HH2026_STELLENPLAN;36
+2026;Beschluss;teilhaushalt;53;Arbeitnehmer;;;2026;Soll;;37.290;Summe gedruckt;;WB_HH2026_STELLENPLAN;36
+2026;Beschluss;teilhaushalt;53;Arbeitnehmer;;;2025;Soll;;36.520;Summe gedruckt;;WB_HH2026_STELLENPLAN;36
+2026;Beschluss;teilhaushalt;53;Arbeitnehmer;;;2025;Ist besetzt;2025-06-30;33.923;Summe gedruckt;;WB_HH2026_STELLENPLAN;36
+2026;Beschluss;teilhaushalt;56;Beamte;Kreisamtmann;A11;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;37
+2026;Beschluss;teilhaushalt;56;Beamte;Kreisamtmann;A11;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;37
+2026;Beschluss;teilhaushalt;56;Beamte;Kreisamtmann;A11;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;37
+2026;Beschluss;teilhaushalt;56;Beamte;Kreishauptsekretär;A8;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;37
+2026;Beschluss;teilhaushalt;56;Beamte;Kreishauptsekretär;A8;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;37
+2026;Beschluss;teilhaushalt;56;Beamte;Kreishauptsekretär;A8;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;37
+2026;Beschluss;teilhaushalt;56;Beamte;Kreisamtsinspektor;A9mD;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;37
+2026;Beschluss;teilhaushalt;56;Beamte;Kreisamtsinspektor;A9mD;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;37
+2026;Beschluss;teilhaushalt;56;Beamte;Kreisamtsinspektor;A9mD;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;37
+2026;Beschluss;teilhaushalt;56;Beamte;;;2026;Soll;;3.000;Summe gedruckt;;WB_HH2026_STELLENPLAN;37
+2026;Beschluss;teilhaushalt;56;Beamte;;;2025;Soll;;3.000;Summe gedruckt;;WB_HH2026_STELLENPLAN;37
+2026;Beschluss;teilhaushalt;56;Beamte;;;2025;Ist besetzt;2025-06-30;3.000;Summe gedruckt;;WB_HH2026_STELLENPLAN;37
+2026;Beschluss;teilhaushalt;56;Arbeitnehmer;FDL;E13;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;37
+2026;Beschluss;teilhaushalt;56;Arbeitnehmer;FDL;E13;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;37
+2026;Beschluss;teilhaushalt;56;Arbeitnehmer;FDL;E13;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;37
+2026;Beschluss;teilhaushalt;56;Arbeitnehmer;SB Unterbringung;E09c;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;37
+2026;Beschluss;teilhaushalt;56;Arbeitnehmer;SB Unterbringung;E09c;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;37
+2026;Beschluss;teilhaushalt;56;Arbeitnehmer;SB Unterbringung;E09c;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;37
+2026;Beschluss;teilhaushalt;56;Arbeitnehmer;AL;E09c;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;37
+2026;Beschluss;teilhaushalt;56;Arbeitnehmer;AL;E09c;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;37
+2026;Beschluss;teilhaushalt;56;Arbeitnehmer;AL;E09c;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;37
+2026;Beschluss;teilhaushalt;56;Arbeitnehmer;SB Unterbringung;E09b;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;37
+2026;Beschluss;teilhaushalt;56;Arbeitnehmer;SB Unterbringung;E09b;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;37
+2026;Beschluss;teilhaushalt;56;Arbeitnehmer;SB Unterbringung;E09b;2025;Ist besetzt;2025-06-30;0.000;Detail;;WB_HH2026_STELLENPLAN;37
+2026;Beschluss;teilhaushalt;56;Arbeitnehmer;SB Ausländerbehörde;E09b;2026;Soll;;2.000;Detail;;WB_HH2026_STELLENPLAN;37
+2026;Beschluss;teilhaushalt;56;Arbeitnehmer;SB Ausländerbehörde;E09b;2025;Soll;;3.000;Detail;;WB_HH2026_STELLENPLAN;37
+2026;Beschluss;teilhaushalt;56;Arbeitnehmer;SB Ausländerbehörde;E09b;2025;Ist besetzt;2025-06-30;2.000;Detail;;WB_HH2026_STELLENPLAN;37
+2026;Beschluss;teilhaushalt;56;Arbeitnehmer;SB Unterbringung;E09a;2026;Soll;;2.000;Detail;;WB_HH2026_STELLENPLAN;37
+2026;Beschluss;teilhaushalt;56;Arbeitnehmer;SB Unterbringung;E09a;2025;Soll;;2.000;Detail;;WB_HH2026_STELLENPLAN;37
+2026;Beschluss;teilhaushalt;56;Arbeitnehmer;SB Unterbringung;E09a;2025;Ist besetzt;2025-06-30;2.000;Detail;;WB_HH2026_STELLENPLAN;37
+2026;Beschluss;teilhaushalt;56;Arbeitnehmer;SB AsylbLG;E09a;2026;Soll;;3.000;Detail;;WB_HH2026_STELLENPLAN;37
+2026;Beschluss;teilhaushalt;56;Arbeitnehmer;SB AsylbLG;E09a;2025;Soll;;3.000;Detail;;WB_HH2026_STELLENPLAN;37
+2026;Beschluss;teilhaushalt;56;Arbeitnehmer;SB AsylbLG;E09a;2025;Ist besetzt;2025-06-30;2.000;Detail;;WB_HH2026_STELLENPLAN;37
+2026;Beschluss;teilhaushalt;56;Arbeitnehmer;SB Ausländerbehörde;E09a;2026;Soll;;8.000;Detail;;WB_HH2026_STELLENPLAN;37
+2026;Beschluss;teilhaushalt;56;Arbeitnehmer;SB Ausländerbehörde;E09a;2025;Soll;;7.000;Detail;;WB_HH2026_STELLENPLAN;37
+2026;Beschluss;teilhaushalt;56;Arbeitnehmer;SB Ausländerbehörde;E09a;2025;Ist besetzt;2025-06-30;6.821;Detail;;WB_HH2026_STELLENPLAN;37
+2026;Beschluss;teilhaushalt;56;Arbeitnehmer;SB Unterbringung und Brandschutzbeauftragter;E09a;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;37
+2026;Beschluss;teilhaushalt;56;Arbeitnehmer;SB Unterbringung und Brandschutzbeauftragter;E09a;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;37
+2026;Beschluss;teilhaushalt;56;Arbeitnehmer;SB Unterbringung und Brandschutzbeauftragter;E09a;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;37
+2026;Beschluss;teilhaushalt;56;Arbeitnehmer;SB AsylbLG;E08;2026;Soll;;0.821;Detail;;WB_HH2026_STELLENPLAN;37
+2026;Beschluss;teilhaushalt;56;Arbeitnehmer;SB AsylbLG;E08;2025;Soll;;0.821;Detail;;WB_HH2026_STELLENPLAN;37
+2026;Beschluss;teilhaushalt;56;Arbeitnehmer;SB AsylbLG;E08;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;37
+2026;Beschluss;teilhaushalt;56;Arbeitnehmer;SB Verwaltung;E08;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;37
+2026;Beschluss;teilhaushalt;56;Arbeitnehmer;SB Verwaltung;E08;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;37
+2026;Beschluss;teilhaushalt;56;Arbeitnehmer;SB Verwaltung;E08;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;37
+2026;Beschluss;teilhaushalt;56;Arbeitnehmer;Hausmeister;E05;2026;Soll;;3.000;Detail;1,000* KW 31.12.2030;WB_HH2026_STELLENPLAN;37
+2026;Beschluss;teilhaushalt;56;Arbeitnehmer;Hausmeister;E05;2025;Soll;;3.000;Detail;1,000* KW 31.12.2030;WB_HH2026_STELLENPLAN;37
+2026;Beschluss;teilhaushalt;56;Arbeitnehmer;Hausmeister;E05;2025;Ist besetzt;2025-06-30;3.000;Detail;1,000* KW 31.12.2030;WB_HH2026_STELLENPLAN;37
+2026;Beschluss;teilhaushalt;56;Arbeitnehmer;AL;S15;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;37
+2026;Beschluss;teilhaushalt;56;Arbeitnehmer;AL;S15;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;37
+2026;Beschluss;teilhaushalt;56;Arbeitnehmer;AL;S15;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;37
+2026;Beschluss;teilhaushalt;56;Arbeitnehmer;Sozialarbeiter;S12;2026;Soll;;9.000;Detail;1,000* KW 30.04.2030;WB_HH2026_STELLENPLAN;38
+2026;Beschluss;teilhaushalt;56;Arbeitnehmer;Sozialarbeiter;S12;2025;Soll;;9.000;Detail;1,000* KW 30.04.2030;WB_HH2026_STELLENPLAN;38
+2026;Beschluss;teilhaushalt;56;Arbeitnehmer;Sozialarbeiter;S12;2025;Ist besetzt;2025-06-30;8.667;Detail;1,000* KW 30.04.2030;WB_HH2026_STELLENPLAN;38
+2026;Beschluss;teilhaushalt;56;Arbeitnehmer;;;2026;Soll;;34.821;Summe gedruckt;;WB_HH2026_STELLENPLAN;38
+2026;Beschluss;teilhaushalt;56;Arbeitnehmer;;;2025;Soll;;34.821;Summe gedruckt;;WB_HH2026_STELLENPLAN;38
+2026;Beschluss;teilhaushalt;56;Arbeitnehmer;;;2025;Ist besetzt;2025-06-30;31.488;Summe gedruckt;;WB_HH2026_STELLENPLAN;38
+2026;Beschluss;teilhaushalt;61;Beamte;Kreisamtmann;A11;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;39
+2026;Beschluss;teilhaushalt;61;Beamte;Kreisamtmann;A11;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;39
+2026;Beschluss;teilhaushalt;61;Beamte;Kreisamtmann;A11;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;39
+2026;Beschluss;teilhaushalt;61;Beamte;Kreisverwaltungsrat;A13;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;39
+2026;Beschluss;teilhaushalt;61;Beamte;Kreisverwaltungsrat;A13;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;39
+2026;Beschluss;teilhaushalt;61;Beamte;Kreisverwaltungsrat;A13;2025;Ist besetzt;2025-06-30;0.500;Detail;;WB_HH2026_STELLENPLAN;39
+2026;Beschluss;teilhaushalt;61;Beamte;;;2026;Soll;;2.000;Summe gedruckt;;WB_HH2026_STELLENPLAN;39
+2026;Beschluss;teilhaushalt;61;Beamte;;;2025;Soll;;2.000;Summe gedruckt;;WB_HH2026_STELLENPLAN;39
+2026;Beschluss;teilhaushalt;61;Beamte;;;2025;Ist besetzt;2025-06-30;1.500;Summe gedruckt;;WB_HH2026_STELLENPLAN;39
+2026;Beschluss;teilhaushalt;61;Arbeitnehmer;AL;E11;2026;Soll;;2.000;Detail;;WB_HH2026_STELLENPLAN;39
+2026;Beschluss;teilhaushalt;61;Arbeitnehmer;AL;E11;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;39
+2026;Beschluss;teilhaushalt;61;Arbeitnehmer;AL;E11;2025;Ist besetzt;2025-06-30;2.000;Detail;;WB_HH2026_STELLENPLAN;39
+2026;Beschluss;teilhaushalt;61;Arbeitnehmer;Technischer SB;E11;2026;Soll;;2.000;Detail;;WB_HH2026_STELLENPLAN;39
+2026;Beschluss;teilhaushalt;61;Arbeitnehmer;Technischer SB;E11;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;39
+2026;Beschluss;teilhaushalt;61;Arbeitnehmer;Technischer SB;E11;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;39
+2026;Beschluss;teilhaushalt;61;Arbeitnehmer;Technischer SB;E10;2026;Soll;;0.000;Detail;;WB_HH2026_STELLENPLAN;39
+2026;Beschluss;teilhaushalt;61;Arbeitnehmer;Technischer SB;E10;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;39
+2026;Beschluss;teilhaushalt;61;Arbeitnehmer;Technischer SB;E10;2025;Ist besetzt;2025-06-30;0.000;Detail;;WB_HH2026_STELLENPLAN;39
+2026;Beschluss;teilhaushalt;61;Arbeitnehmer;AL;E09c;2026;Soll;;0.000;Detail;;WB_HH2026_STELLENPLAN;39
+2026;Beschluss;teilhaushalt;61;Arbeitnehmer;AL;E09c;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;39
+2026;Beschluss;teilhaushalt;61;Arbeitnehmer;AL;E09c;2025;Ist besetzt;2025-06-30;0.000;Detail;;WB_HH2026_STELLENPLAN;39
+2026;Beschluss;teilhaushalt;61;Arbeitnehmer;SB Verwaltung;E09c;2026;Soll;;2.000;Detail;;WB_HH2026_STELLENPLAN;39
+2026;Beschluss;teilhaushalt;61;Arbeitnehmer;SB Verwaltung;E09c;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;39
+2026;Beschluss;teilhaushalt;61;Arbeitnehmer;SB Verwaltung;E09c;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;39
+2026;Beschluss;teilhaushalt;61;Arbeitnehmer;SB Verkehrsrecht;E09b;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;39
+2026;Beschluss;teilhaushalt;61;Arbeitnehmer;SB Verkehrsrecht;E09b;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;39
+2026;Beschluss;teilhaushalt;61;Arbeitnehmer;SB Verkehrsrecht;E09b;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;39
+2026;Beschluss;teilhaushalt;61;Arbeitnehmer;SB Verkehrsrecht;E09a;2026;Soll;;3.000;Detail;;WB_HH2026_STELLENPLAN;39
+2026;Beschluss;teilhaushalt;61;Arbeitnehmer;SB Verkehrsrecht;E09a;2025;Soll;;3.000;Detail;;WB_HH2026_STELLENPLAN;39
+2026;Beschluss;teilhaushalt;61;Arbeitnehmer;SB Verkehrsrecht;E09a;2025;Ist besetzt;2025-06-30;3.000;Detail;;WB_HH2026_STELLENPLAN;39
+2026;Beschluss;teilhaushalt;61;Arbeitnehmer;SB Verwaltung;E09a;2026;Soll;;2.872;Detail;;WB_HH2026_STELLENPLAN;39
+2026;Beschluss;teilhaushalt;61;Arbeitnehmer;SB Verwaltung;E09a;2025;Soll;;2.872;Detail;;WB_HH2026_STELLENPLAN;39
+2026;Beschluss;teilhaushalt;61;Arbeitnehmer;SB Verwaltung;E09a;2025;Ist besetzt;2025-06-30;2.641;Detail;;WB_HH2026_STELLENPLAN;39
+2026;Beschluss;teilhaushalt;61;Arbeitnehmer;SB Verwaltung;E08;2026;Soll;;2.000;Detail;;WB_HH2026_STELLENPLAN;39
+2026;Beschluss;teilhaushalt;61;Arbeitnehmer;SB Verwaltung;E08;2025;Soll;;3.000;Detail;;WB_HH2026_STELLENPLAN;39
+2026;Beschluss;teilhaushalt;61;Arbeitnehmer;SB Verwaltung;E08;2025;Ist besetzt;2025-06-30;1.949;Detail;;WB_HH2026_STELLENPLAN;39
+2026;Beschluss;teilhaushalt;61;Arbeitnehmer;SB Verwaltung;E07;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;39
+2026;Beschluss;teilhaushalt;61;Arbeitnehmer;SB Verwaltung;E07;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;39
+2026;Beschluss;teilhaushalt;61;Arbeitnehmer;SB Verwaltung;E07;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;39
+2026;Beschluss;teilhaushalt;61;Arbeitnehmer;;;2026;Soll;;15.872;Summe gedruckt;;WB_HH2026_STELLENPLAN;39
+2026;Beschluss;teilhaushalt;61;Arbeitnehmer;;;2025;Soll;;15.872;Summe gedruckt;;WB_HH2026_STELLENPLAN;39
+2026;Beschluss;teilhaushalt;61;Arbeitnehmer;;;2025;Ist besetzt;2025-06-30;13.590;Summe gedruckt;;WB_HH2026_STELLENPLAN;39
+2026;Beschluss;teilhaushalt;63;Beamte;Kreisoberinspektor;A10;2026;Soll;;2.000;Detail;;WB_HH2026_STELLENPLAN;40
+2026;Beschluss;teilhaushalt;63;Beamte;Kreisoberinspektor;A10;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;40
+2026;Beschluss;teilhaushalt;63;Beamte;Kreisoberinspektor;A10;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;40
+2026;Beschluss;teilhaushalt;63;Beamte;Kreisamtmann;A11;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;40
+2026;Beschluss;teilhaushalt;63;Beamte;Kreisamtmann;A11;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;40
+2026;Beschluss;teilhaushalt;63;Beamte;Kreisamtmann;A11;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;40
+2026;Beschluss;teilhaushalt;63;Beamte;Bauamtmann;A11;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;40
+2026;Beschluss;teilhaushalt;63;Beamte;Bauamtmann;A11;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;40
+2026;Beschluss;teilhaushalt;63;Beamte;Bauamtmann;A11;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;40
+2026;Beschluss;teilhaushalt;63;Beamte;Baudirektor;A15;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;40
+2026;Beschluss;teilhaushalt;63;Beamte;Baudirektor;A15;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;40
+2026;Beschluss;teilhaushalt;63;Beamte;Baudirektor;A15;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;40
+2026;Beschluss;teilhaushalt;63;Beamte;;;2026;Soll;;5.000;Summe gedruckt;;WB_HH2026_STELLENPLAN;40
+2026;Beschluss;teilhaushalt;63;Beamte;;;2025;Soll;;4.000;Summe gedruckt;;WB_HH2026_STELLENPLAN;40
+2026;Beschluss;teilhaushalt;63;Beamte;;;2025;Ist besetzt;2025-06-30;4.000;Summe gedruckt;;WB_HH2026_STELLENPLAN;40
+2026;Beschluss;teilhaushalt;63;Arbeitnehmer;TSB Bauaufsicht;E12;2026;Soll;;2.000;Detail;;WB_HH2026_STELLENPLAN;40
+2026;Beschluss;teilhaushalt;63;Arbeitnehmer;TSB Bauaufsicht;E12;2025;Soll;;2.000;Detail;;WB_HH2026_STELLENPLAN;40
+2026;Beschluss;teilhaushalt;63;Arbeitnehmer;TSB Bauaufsicht;E12;2025;Ist besetzt;2025-06-30;1.821;Detail;;WB_HH2026_STELLENPLAN;40
+2026;Beschluss;teilhaushalt;63;Arbeitnehmer;AL;E12;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;40
+2026;Beschluss;teilhaushalt;63;Arbeitnehmer;AL;E12;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;40
+2026;Beschluss;teilhaushalt;63;Arbeitnehmer;AL;E12;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;40
+2026;Beschluss;teilhaushalt;63;Arbeitnehmer;TSB Bauaufsicht;E11;2026;Soll;;8.000;Detail;;WB_HH2026_STELLENPLAN;40
+2026;Beschluss;teilhaushalt;63;Arbeitnehmer;TSB Bauaufsicht;E11;2025;Soll;;8.000;Detail;;WB_HH2026_STELLENPLAN;40
+2026;Beschluss;teilhaushalt;63;Arbeitnehmer;TSB Bauaufsicht;E11;2025;Ist besetzt;2025-06-30;7.000;Detail;;WB_HH2026_STELLENPLAN;40
+2026;Beschluss;teilhaushalt;63;Arbeitnehmer;AL;E11;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;40
+2026;Beschluss;teilhaushalt;63;Arbeitnehmer;AL;E11;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;40
+2026;Beschluss;teilhaushalt;63;Arbeitnehmer;AL;E11;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;40
+2026;Beschluss;teilhaushalt;63;Arbeitnehmer;Technischer SB;E11;2026;Soll;;2.000;Detail;;WB_HH2026_STELLENPLAN;40
+2026;Beschluss;teilhaushalt;63;Arbeitnehmer;Technischer SB;E11;2025;Soll;;2.000;Detail;;WB_HH2026_STELLENPLAN;40
+2026;Beschluss;teilhaushalt;63;Arbeitnehmer;Technischer SB;E11;2025;Ist besetzt;2025-06-30;1.846;Detail;;WB_HH2026_STELLENPLAN;40
+2026;Beschluss;teilhaushalt;63;Arbeitnehmer;AL;E10;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;40
+2026;Beschluss;teilhaushalt;63;Arbeitnehmer;AL;E10;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;40
+2026;Beschluss;teilhaushalt;63;Arbeitnehmer;AL;E10;2025;Ist besetzt;2025-06-30;0.923;Detail;;WB_HH2026_STELLENPLAN;40
+2026;Beschluss;teilhaushalt;63;Arbeitnehmer;SB Verwaltung;E09c;2026;Soll;;5.000;Detail;;WB_HH2026_STELLENPLAN;40
+2026;Beschluss;teilhaushalt;63;Arbeitnehmer;SB Verwaltung;E09c;2025;Soll;;6.000;Detail;;WB_HH2026_STELLENPLAN;40
+2026;Beschluss;teilhaushalt;63;Arbeitnehmer;SB Verwaltung;E09c;2025;Ist besetzt;2025-06-30;5.769;Detail;;WB_HH2026_STELLENPLAN;40
+2026;Beschluss;teilhaushalt;63;Arbeitnehmer;SB untere Denkmalschutzbehörde;E09b;2026;Soll;;2.000;Detail;;WB_HH2026_STELLENPLAN;40
+2026;Beschluss;teilhaushalt;63;Arbeitnehmer;SB untere Denkmalschutzbehörde;E09b;2025;Soll;;2.000;Detail;;WB_HH2026_STELLENPLAN;40
+2026;Beschluss;teilhaushalt;63;Arbeitnehmer;SB untere Denkmalschutzbehörde;E09b;2025;Ist besetzt;2025-06-30;2.000;Detail;;WB_HH2026_STELLENPLAN;40
+2026;Beschluss;teilhaushalt;63;Arbeitnehmer;SB Verwaltung;E09b;2026;Soll;;2.000;Detail;1,000* KW 31.12.2026;WB_HH2026_STELLENPLAN;40
+2026;Beschluss;teilhaushalt;63;Arbeitnehmer;SB Verwaltung;E09b;2025;Soll;;2.000;Detail;1,000* KW 31.12.2026;WB_HH2026_STELLENPLAN;40
+2026;Beschluss;teilhaushalt;63;Arbeitnehmer;SB Verwaltung;E09b;2025;Ist besetzt;2025-06-30;2.000;Detail;1,000* KW 31.12.2026;WB_HH2026_STELLENPLAN;40
+2026;Beschluss;teilhaushalt;63;Arbeitnehmer;SB Raumordnung und Regionalplanung;E09b;2026;Soll;;2.000;Detail;;WB_HH2026_STELLENPLAN;40
+2026;Beschluss;teilhaushalt;63;Arbeitnehmer;SB Raumordnung und Regionalplanung;E09b;2025;Soll;;2.000;Detail;;WB_HH2026_STELLENPLAN;40
+2026;Beschluss;teilhaushalt;63;Arbeitnehmer;SB Raumordnung und Regionalplanung;E09b;2025;Ist besetzt;2025-06-30;1.718;Detail;;WB_HH2026_STELLENPLAN;40
+2026;Beschluss;teilhaushalt;63;Arbeitnehmer;SB Verwaltung;E09a;2026;Soll;;2.000;Detail;;WB_HH2026_STELLENPLAN;40
+2026;Beschluss;teilhaushalt;63;Arbeitnehmer;SB Verwaltung;E09a;2025;Soll;;2.000;Detail;;WB_HH2026_STELLENPLAN;40
+2026;Beschluss;teilhaushalt;63;Arbeitnehmer;SB Verwaltung;E09a;2025;Ist besetzt;2025-06-30;2.000;Detail;;WB_HH2026_STELLENPLAN;40
+2026;Beschluss;teilhaushalt;63;Arbeitnehmer;SB untere Denkmalschutzbehörde;E07;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;40
+2026;Beschluss;teilhaushalt;63;Arbeitnehmer;SB untere Denkmalschutzbehörde;E07;2025;Soll;;0.000;Detail;;WB_HH2026_STELLENPLAN;40
+2026;Beschluss;teilhaushalt;63;Arbeitnehmer;SB untere Denkmalschutzbehörde;E07;2025;Ist besetzt;2025-06-30;0.897;Detail;;WB_HH2026_STELLENPLAN;40
+2026;Beschluss;teilhaushalt;63;Arbeitnehmer;SB Verwaltung;E07;2026;Soll;;5.000;Detail;;WB_HH2026_STELLENPLAN;40
+2026;Beschluss;teilhaushalt;63;Arbeitnehmer;SB Verwaltung;E07;2025;Soll;;5.000;Detail;;WB_HH2026_STELLENPLAN;40
+2026;Beschluss;teilhaushalt;63;Arbeitnehmer;SB Verwaltung;E07;2025;Ist besetzt;2025-06-30;4.538;Detail;;WB_HH2026_STELLENPLAN;40
+2026;Beschluss;teilhaushalt;63;Arbeitnehmer;SB untere Denkmalschutzbehörde;E06;2026;Soll;;0.000;Detail;;WB_HH2026_STELLENPLAN;41
+2026;Beschluss;teilhaushalt;63;Arbeitnehmer;SB untere Denkmalschutzbehörde;E06;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;41
+2026;Beschluss;teilhaushalt;63;Arbeitnehmer;SB untere Denkmalschutzbehörde;E06;2025;Ist besetzt;2025-06-30;0.000;Detail;;WB_HH2026_STELLENPLAN;41
+2026;Beschluss;teilhaushalt;63;Arbeitnehmer;;;2026;Soll;;34.000;Summe gedruckt;;WB_HH2026_STELLENPLAN;41
+2026;Beschluss;teilhaushalt;63;Arbeitnehmer;;;2025;Soll;;35.000;Summe gedruckt;;WB_HH2026_STELLENPLAN;41
+2026;Beschluss;teilhaushalt;63;Arbeitnehmer;;;2025;Ist besetzt;2025-06-30;32.512;Summe gedruckt;;WB_HH2026_STELLENPLAN;41
+2026;Beschluss;teilhaushalt;67;Beamte;Kreisoberinspektor;A10;2026;Soll;;2.000;Detail;;WB_HH2026_STELLENPLAN;42
+2026;Beschluss;teilhaushalt;67;Beamte;Kreisoberinspektor;A10;2025;Soll;;2.000;Detail;;WB_HH2026_STELLENPLAN;42
+2026;Beschluss;teilhaushalt;67;Beamte;Kreisoberinspektor;A10;2025;Ist besetzt;2025-06-30;0.750;Detail;;WB_HH2026_STELLENPLAN;42
+2026;Beschluss;teilhaushalt;67;Beamte;Kreisamtmann;A11;2026;Soll;;1.675;Detail;;WB_HH2026_STELLENPLAN;42
+2026;Beschluss;teilhaushalt;67;Beamte;Kreisamtmann;A11;2025;Soll;;1.675;Detail;;WB_HH2026_STELLENPLAN;42
+2026;Beschluss;teilhaushalt;67;Beamte;Kreisamtmann;A11;2025;Ist besetzt;2025-06-30;1.675;Detail;;WB_HH2026_STELLENPLAN;42
+2026;Beschluss;teilhaushalt;67;Beamte;Kreisamtsrat;A12;2026;Soll;;2.000;Detail;;WB_HH2026_STELLENPLAN;42
+2026;Beschluss;teilhaushalt;67;Beamte;Kreisamtsrat;A12;2025;Soll;;2.000;Detail;;WB_HH2026_STELLENPLAN;42
+2026;Beschluss;teilhaushalt;67;Beamte;Kreisamtsrat;A12;2025;Ist besetzt;2025-06-30;1.875;Detail;;WB_HH2026_STELLENPLAN;42
+2026;Beschluss;teilhaushalt;67;Beamte;Kreisverwaltungsoberrat;A14;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;42
+2026;Beschluss;teilhaushalt;67;Beamte;Kreisverwaltungsoberrat;A14;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;42
+2026;Beschluss;teilhaushalt;67;Beamte;Kreisverwaltungsoberrat;A14;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;42
+2026;Beschluss;teilhaushalt;67;Beamte;;;2026;Soll;;6.675;Summe gedruckt;;WB_HH2026_STELLENPLAN;42
+2026;Beschluss;teilhaushalt;67;Beamte;;;2025;Soll;;6.675;Summe gedruckt;;WB_HH2026_STELLENPLAN;42
+2026;Beschluss;teilhaushalt;67;Beamte;;;2025;Ist besetzt;2025-06-30;5.300;Summe gedruckt;;WB_HH2026_STELLENPLAN;42
+2026;Beschluss;teilhaushalt;67;Arbeitnehmer;AL;E11;2026;Soll;;2.000;Detail;;WB_HH2026_STELLENPLAN;42
+2026;Beschluss;teilhaushalt;67;Arbeitnehmer;AL;E11;2025;Soll;;3.000;Detail;;WB_HH2026_STELLENPLAN;42
+2026;Beschluss;teilhaushalt;67;Arbeitnehmer;AL;E11;2025;Ist besetzt;2025-06-30;2.500;Detail;;WB_HH2026_STELLENPLAN;42
+2026;Beschluss;teilhaushalt;67;Arbeitnehmer;SB untere Forstbehörde;E10;2026;Soll;;1.513;Detail;;WB_HH2026_STELLENPLAN;42
+2026;Beschluss;teilhaushalt;67;Arbeitnehmer;SB untere Forstbehörde;E10;2025;Soll;;2.000;Detail;;WB_HH2026_STELLENPLAN;42
+2026;Beschluss;teilhaushalt;67;Arbeitnehmer;SB untere Forstbehörde;E10;2025;Ist besetzt;2025-06-30;1.513;Detail;;WB_HH2026_STELLENPLAN;42
+2026;Beschluss;teilhaushalt;67;Arbeitnehmer;SB Immissionsschutz;E10;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;42
+2026;Beschluss;teilhaushalt;67;Arbeitnehmer;SB Immissionsschutz;E10;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;42
+2026;Beschluss;teilhaushalt;67;Arbeitnehmer;SB Immissionsschutz;E10;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;42
+2026;Beschluss;teilhaushalt;67;Arbeitnehmer;SB untere Abfallbehörde/Bodenschutzbehörde;E10;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;42
+2026;Beschluss;teilhaushalt;67;Arbeitnehmer;SB untere Abfallbehörde/Bodenschutzbehörde;E10;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;42
+2026;Beschluss;teilhaushalt;67;Arbeitnehmer;SB untere Abfallbehörde/Bodenschutzbehörde;E10;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;42
+2026;Beschluss;teilhaushalt;67;Arbeitnehmer;SB untere Wasserbehörde;E10;2026;Soll;;6.000;Detail;;WB_HH2026_STELLENPLAN;42
+2026;Beschluss;teilhaushalt;67;Arbeitnehmer;SB untere Wasserbehörde;E10;2025;Soll;;6.000;Detail;;WB_HH2026_STELLENPLAN;42
+2026;Beschluss;teilhaushalt;67;Arbeitnehmer;SB untere Wasserbehörde;E10;2025;Ist besetzt;2025-06-30;5.750;Detail;;WB_HH2026_STELLENPLAN;42
+2026;Beschluss;teilhaushalt;67;Arbeitnehmer;SB untere Forstbehörde;E09c;2026;Soll;;0.487;Detail;;WB_HH2026_STELLENPLAN;42
+2026;Beschluss;teilhaushalt;67;Arbeitnehmer;SB untere Forstbehörde;E09c;2025;Soll;;0.000;Detail;;WB_HH2026_STELLENPLAN;42
+2026;Beschluss;teilhaushalt;67;Arbeitnehmer;SB untere Forstbehörde;E09c;2025;Ist besetzt;2025-06-30;0.000;Detail;;WB_HH2026_STELLENPLAN;42
+2026;Beschluss;teilhaushalt;67;Arbeitnehmer;SB untere Immissionsschutzbehörde;E09c;2026;Soll;;2.000;Detail;;WB_HH2026_STELLENPLAN;42
+2026;Beschluss;teilhaushalt;67;Arbeitnehmer;SB untere Immissionsschutzbehörde;E09c;2025;Soll;;2.000;Detail;;WB_HH2026_STELLENPLAN;42
+2026;Beschluss;teilhaushalt;67;Arbeitnehmer;SB untere Immissionsschutzbehörde;E09c;2025;Ist besetzt;2025-06-30;0.923;Detail;;WB_HH2026_STELLENPLAN;42
+2026;Beschluss;teilhaushalt;67;Arbeitnehmer;SB untere Naturschutzbehörde;E09c;2026;Soll;;6.000;Detail;1,000* KW 31.12.2032;WB_HH2026_STELLENPLAN;42
+2026;Beschluss;teilhaushalt;67;Arbeitnehmer;SB untere Naturschutzbehörde;E09c;2025;Soll;;6.000;Detail;1,000* KW 31.12.2032;WB_HH2026_STELLENPLAN;42
+2026;Beschluss;teilhaushalt;67;Arbeitnehmer;SB untere Naturschutzbehörde;E09c;2025;Ist besetzt;2025-06-30;5.590;Detail;1,000* KW 31.12.2032;WB_HH2026_STELLENPLAN;42
+2026;Beschluss;teilhaushalt;67;Arbeitnehmer;SB untere Wasserbehörde;E09c;2026;Soll;;1.000;Detail;1,000* KW 01.09.2029;WB_HH2026_STELLENPLAN;42
+2026;Beschluss;teilhaushalt;67;Arbeitnehmer;SB untere Wasserbehörde;E09c;2025;Soll;;1.000;Detail;1,000* KW 01.09.2029;WB_HH2026_STELLENPLAN;42
+2026;Beschluss;teilhaushalt;67;Arbeitnehmer;SB untere Wasserbehörde;E09c;2025;Ist besetzt;2025-06-30;1.000;Detail;1,000* KW 01.09.2029;WB_HH2026_STELLENPLAN;42
+2026;Beschluss;teilhaushalt;67;Arbeitnehmer;SB untere Naturschutzbehörde;E09b;2026;Soll;;4.000;Detail;;WB_HH2026_STELLENPLAN;42
+2026;Beschluss;teilhaushalt;67;Arbeitnehmer;SB untere Naturschutzbehörde;E09b;2025;Soll;;4.000;Detail;;WB_HH2026_STELLENPLAN;42
+2026;Beschluss;teilhaushalt;67;Arbeitnehmer;SB untere Naturschutzbehörde;E09b;2025;Ist besetzt;2025-06-30;2.000;Detail;;WB_HH2026_STELLENPLAN;42
+2026;Beschluss;teilhaushalt;67;Arbeitnehmer;SB untere Abfallbehörde/Bodenschutzbehörde;E09a;2026;Soll;;3.000;Detail;;WB_HH2026_STELLENPLAN;42
+2026;Beschluss;teilhaushalt;67;Arbeitnehmer;SB untere Abfallbehörde/Bodenschutzbehörde;E09a;2025;Soll;;3.000;Detail;;WB_HH2026_STELLENPLAN;42
+2026;Beschluss;teilhaushalt;67;Arbeitnehmer;SB untere Abfallbehörde/Bodenschutzbehörde;E09a;2025;Ist besetzt;2025-06-30;3.000;Detail;;WB_HH2026_STELLENPLAN;42
+2026;Beschluss;teilhaushalt;67;Arbeitnehmer;SB Abfallwirtschaft;E09a;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;42
+2026;Beschluss;teilhaushalt;67;Arbeitnehmer;SB Abfallwirtschaft;E09a;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;42
+2026;Beschluss;teilhaushalt;67;Arbeitnehmer;SB Abfallwirtschaft;E09a;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;42
+2026;Beschluss;teilhaushalt;67;Arbeitnehmer;SB untere Wasserbehörde;E09a;2026;Soll;;2.898;Detail;;WB_HH2026_STELLENPLAN;42
+2026;Beschluss;teilhaushalt;67;Arbeitnehmer;SB untere Wasserbehörde;E09a;2025;Soll;;2.898;Detail;;WB_HH2026_STELLENPLAN;42
+2026;Beschluss;teilhaushalt;67;Arbeitnehmer;SB untere Wasserbehörde;E09a;2025;Ist besetzt;2025-06-30;3.886;Detail;;WB_HH2026_STELLENPLAN;42
+2026;Beschluss;teilhaushalt;67;Arbeitnehmer;SB Abfallwirtschaft;E08;2026;Soll;;2.000;Detail;;WB_HH2026_STELLENPLAN;43
+2026;Beschluss;teilhaushalt;67;Arbeitnehmer;SB Abfallwirtschaft;E08;2025;Soll;;2.000;Detail;;WB_HH2026_STELLENPLAN;43
+2026;Beschluss;teilhaushalt;67;Arbeitnehmer;SB Abfallwirtschaft;E08;2025;Ist besetzt;2025-06-30;2.000;Detail;;WB_HH2026_STELLENPLAN;43
+2026;Beschluss;teilhaushalt;67;Arbeitnehmer;SB Verwaltung;E07;2026;Soll;;2.000;Detail;;WB_HH2026_STELLENPLAN;43
+2026;Beschluss;teilhaushalt;67;Arbeitnehmer;SB Verwaltung;E07;2025;Soll;;2.000;Detail;;WB_HH2026_STELLENPLAN;43
+2026;Beschluss;teilhaushalt;67;Arbeitnehmer;SB Verwaltung;E07;2025;Ist besetzt;2025-06-30;1.897;Detail;;WB_HH2026_STELLENPLAN;43
+2026;Beschluss;teilhaushalt;67;Arbeitnehmer;SB Verwaltung;E06;2026;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;43
+2026;Beschluss;teilhaushalt;67;Arbeitnehmer;SB Verwaltung;E06;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;43
+2026;Beschluss;teilhaushalt;67;Arbeitnehmer;SB Verwaltung;E06;2025;Ist besetzt;2025-06-30;1.000;Detail;;WB_HH2026_STELLENPLAN;43
+2026;Beschluss;teilhaushalt;67;Arbeitnehmer;SB Abfallwirtschaft;E06;2026;Soll;;5.898;Detail;1,000* KW 31.08.2026;WB_HH2026_STELLENPLAN;43
+2026;Beschluss;teilhaushalt;67;Arbeitnehmer;SB Abfallwirtschaft;E06;2025;Soll;;4.898;Detail;1,000* KW 31.08.2026;WB_HH2026_STELLENPLAN;43
+2026;Beschluss;teilhaushalt;67;Arbeitnehmer;SB Abfallwirtschaft;E06;2025;Ist besetzt;2025-06-30;5.846;Detail;1,000* KW 31.08.2026;WB_HH2026_STELLENPLAN;43
+2026;Beschluss;teilhaushalt;67;Arbeitnehmer;SB Abfallwirtschaft;E05;2026;Soll;;0.000;Detail;;WB_HH2026_STELLENPLAN;43
+2026;Beschluss;teilhaushalt;67;Arbeitnehmer;SB Abfallwirtschaft;E05;2025;Soll;;1.000;Detail;;WB_HH2026_STELLENPLAN;43
+2026;Beschluss;teilhaushalt;67;Arbeitnehmer;SB Abfallwirtschaft;E05;2025;Ist besetzt;2025-06-30;0.000;Detail;;WB_HH2026_STELLENPLAN;43
+2026;Beschluss;teilhaushalt;67;Arbeitnehmer;;;2026;Soll;;42.796;Summe gedruckt;;WB_HH2026_STELLENPLAN;43
+2026;Beschluss;teilhaushalt;67;Arbeitnehmer;;;2025;Soll;;43.796;Summe gedruckt;;WB_HH2026_STELLENPLAN;43
+2026;Beschluss;teilhaushalt;67;Arbeitnehmer;;;2025;Ist besetzt;2025-06-30;39.905;Summe gedruckt;;WB_HH2026_STELLENPLAN;43
+2026;Beschluss;gesamt;gesamt;Nachwuchs;;;2026;Soll;;38.000;Summe gedruckt;Köpfe, nicht Teil der Stellensumme;WB_HH2026_STELLENPLAN;44
+2026;Beschluss;gesamt;gesamt;Nachwuchs;;;2025;Ist besetzt;2025-09-01;29.000;Summe gedruckt;Köpfe, nicht Teil der Stellensumme;WB_HH2026_STELLENPLAN;44

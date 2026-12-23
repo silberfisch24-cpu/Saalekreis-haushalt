@@ -135,7 +135,8 @@ D06-35172,D,06,35172,Stabsstelle Soziale Steuerung,kurz,D06,"DB (Zeile 25 ≥ 0,
 D06-54711,D,06,54711,ÖPNV (mit Linie 5),voll,D06,G2 3 (Linie 5); G2 1.2; G2 6 Nr. 2; G3 1.2 (ÖPNVG § 9); G4 T0 3 (P-08); G6 2.7; ROH 17,,,,,,,,geplant,,0,
 D07-REST,D,07,,Kleinere Produkte TH 07,Sammelzeile,D07,G1 T3 2 (36332 UMA Kennzahl); G1 T12 2 (36332 Wirkungskreis); G1 T3 2 (36363 Personal),,,,,,,,geplant,,0,
 D07-34111,D,07,34111,Unterhaltsvorschuss,voll,D07,G1 T3 2 (UVG 30/70); G1 T3 3; G1 T3 5; G6 2.4; ROH Zusatz 6,,,,,,,,geplant,,0,
-D07-36111,D,07,36111,Kindertagesbetreuung (Kita),voll,D07,G1 T3 2 (KiFöG); G2 3.2 (Kita-Transfers offen); G2 1.2; G1 T13 2; G5 1.2 (Kita S. 628/76),,,,,,,,geplant,,0,
+D07-36111,D,07,36111,Kindertagesbetreuung (Kita),voll,D07,G1 T3 2 (KiFöG); G2 3.2 (Kita-Transfers offen); G2 1.2; G1 T13 2; G5 1.2 (Kita S. 628/76),,,,,,,,im Sonderkapitel D07-KITA,,0,D_einzelanalysen/TH07/D07-KITA_1_ueberblick.md
+D07-KITA,D,07,36111,Kindertagesbetreuung,Sonderkapitel,,,echte Pflicht,,,,,,,Entwurf,,0,D_einzelanalysen/TH07/D07-KITA_1_ueberblick.md
 D07-36251,D,07,36251,Sonstige Jugendarbeit,kurz,D07,G1 T3 2 (§ 31 KJHG-LSA Eigenanteil); G2 5.2,,,,,,,,geplant,,0,
 D07-36311,D,07,36311,Jugendsozialarbeit und Jugendschutz,voll,D07,G2 5.2 (A-2 § 13a SGB VIII); G2 3.2 (Schulsozialarbeit offen),,,,,,,,geplant,,0,
 D07-36321,D,07,36321,Weitere Hilfen (u. a. § 19),voll,D07,G1 T3 3 (§ 19 fehlt im Atlas); G1 T13 2 (Reserve-Gruppe),,,,,,,,geplant,,0,

@@ -69,15 +69,16 @@ Anteil betreuter Kinder 2026: unter 3 Jahren 59,5 %, 3 bis 6 Jahre 96,2 %, 6 bis
 | Übernommene Elternbeiträge | 2,0 | 2,1 | 2,1 | 2,2 | 2,3 |
 | Personal, andere Kreise, Übriges | 1,4 | 1,5 | 1,5 | 1,6 | 1,6 |
 | **Erwarteter Zuschuss** | **16,9** | **17,0** | **17,1** | **17,3** | **17,7** |
-| Zielpfad (Plan 2027 und 3,5 % im Jahr) | 18,5 | 19,1 | 19,8 | 20,5 | 21,2 |
-| Reserve | 1,5 | 2,1 | 2,7 | 3,2 | 3,4 |
+| Erwarteter Zuschuss ohne Personal | 15,7 | 15,7 | 15,7 | 15,9 | 16,3 |
+| Zielpfad ohne Personal (Plan 2027 und 3,5 % im Jahr) | 17,0 | 17,6 | 18,2 | 18,9 | 19,5 |
+| Reserve ohne Personal | 1,3 | 2,0 | 2,5 | 3,0 | 3,2 |
 | Satzung mit aktuelleren Kinderzahlen (nicht eingerechnet) | 0,52 | 0,48 | 0,37 | 0,14 | 0,21 |
 
 **Maßnahmen:** angesetzt 0, weil keine belegt ist, die den Kreis entlastet, ohne die Gemeinden zu belasten. Die Satzung ist als Möglichkeit gezeigt; zahlungswirksam ab dem ersten Jahr. Personal steht nur im Querschnitt.
 
 **Abgleich mit dem Realszenario.** Dort wächst die Jugend ohne Personal ab Plan 2027 als ein Block mit 7,4 % im Jahr. Darin steckt die Kita rechnerisch mit 23,5 Mio. EUR 2032, erwartet sind ohne Personal 16,3. Trennt man sie heraus, wächst der Rest der Jugend mit 9,0 % statt 7,4 %. Unter dem Strich wäre das Realszenario 2032 um **2,2 Mio. EUR** besser. Dieser Betrag und die Reserve gegenüber dem Zielpfad beschreiben dieselbe Entwicklung und dürfen nicht addiert werden.
 
-**Abstand zum Trend 2020 bis 2025 (ohne Personal, 2032).** Der Trend ist um eine doppelte Zahlung bereinigt: 2020 überwies das Land die Zuweisung nach § 13a für 2019 und 2020.[^q11]
+**Abstand zum Trend 2020 bis 2025 (ohne Personal, 2032).** Der Trend ist um eine doppelte Zahlung bereinigt: 2020 überwies das Land die Zuweisung nach § 13a für 2019 und 2020.[^q10]
 
 | Mio. EUR | 2032 | Beleg |
 |---|---|---|
@@ -91,21 +92,21 @@ Anteil betreuter Kinder 2026: unter 3 Jahren 59,5 %, 3 bis 6 Jahre 96,2 %, 6 bis
 
 | Mio. EUR | 2026 | 2027 | 2028 | 2029 | 2030 |
 |---|---|---|---|---|---|
-| Plan HH 2027, Zuschuss | 17,5 | 17,8 | 18,4 | 18,9 | 19,4 |
-| Erwartet | 16,6 | 16,8 | 16,9 | 17,0 | 17,1 |
-| Plan minus erwartet | 0,9 | 1,0 | 1,4 | 1,9 | 2,4 |
+| Plan HH 2027, Zuschuss ohne Personal | 16,3 | 16,4 | 16,9 | 17,4 | 18,0 |
+| Erwartet ohne Personal | 15,4 | 15,6 | 15,7 | 15,7 | 15,7 |
+| Plan minus erwartet | 0,9 | 0,8 | 1,3 | 1,8 | 2,3 |
 
 - **Der Plan liegt über dem erwarteten Wert.** Das ist ein Befund ohne Betrag. 2027 legt die Verwaltung die 2026 gezahlten Beträge plus 3,5 % zugrunde. Daraus folgt für 2026 eine Zahlung von 13,6 Mio. EUR, fast genau der hier gerechnete Wert (13,7).
-- **Was die Rechnung kippen könnte** (Zuschuss 2032, Reserve gegenüber dem Zielpfad):
+- **Was die Rechnung kippen könnte** (2032 in Mio. EUR, ohne Personal; Reserve gegenüber dem Zielpfad):
 
 | Annahme | Zuschuss 2032 | Reserve |
 |---|---|---|
-| Sätze steigen 4 statt 3,5 % im Jahr | 18,1 | 3,0 |
-| Hortanteil steigt wie im Bedarfsplan von 42 auf 46 % bis 2031 | 18,2 | 3,0 |
-| Neue Entgeltverträge heben die Elternbeiträge 2028 einmalig um 10 % (Annahme) | 18,0 | 3,2 |
-| alle drei zugleich („ungünstig“) | 18,9 | 2,3 |
-| Prognose des Landes statt des Kreises | 17,3 | 3,9 |
-| Kinderzahl bleibt auf dem Stand 2026 | 20,4 | 0,8 |
+| Sätze steigen 4 statt 3,5 % im Jahr | 16,7 | 2,8 |
+| Hortanteil steigt wie im Bedarfsplan von 42 auf 46 % bis 2031 | 16,8 | 2,8 |
+| Neue Entgeltverträge heben die Elternbeiträge 2028 einmalig um 10 % (Annahme) | 16,5 | 3,0 |
+| alle drei zugleich („ungünstig“) | 17,4 | 2,1 |
+| Prognose des Landes statt des Kreises | 15,8 | 3,7 |
+| Kinderzahl bleibt auf dem Stand 2026 | 19,0 | 0,6 |
 
 **Zwei Prognosen.** Das Land hat seine Prognose auf den Stand 2022 gestützt. Ende 2025 lebten rund 8 % weniger Kinder unter 3 Jahren im Kreis als dort erwartet; das ist in der Vergleichsrechnung berichtigt. Der Kreis nutzt eine eigene, neuere Prognose.
 
@@ -122,7 +123,7 @@ Auch ohne jeden Rückgang bliebe der Bereich unter dem Zielpfad.
 
 Die Fragen stehen im Hauptteil. Ergänzend:
 
-- Wo ist die Demografiepauschale des Landes (§ 12d KiFöG, 2026 bis 2028) gebucht? 2026 erhielt der Kreis 869.275 EUR und gab sie an 12 von 31 Bewerbern weiter.[^q10] Im Haushalt 2027 ist sie nicht erkennbar.
+- Wo ist die Demografiepauschale des Landes (§ 12d KiFöG, 2026 bis 2028) gebucht? 2026 erhielt der Kreis 869.275 EUR und gab sie an 12 von 31 Bewerbern weiter.[^q11] Im Haushalt 2027 ist sie nicht erkennbar.
 - Wie viele Kinder aus dem Saalekreis besuchen Einrichtungen in anderen Kreisen und in Halle, und wie viele kommen von dort?
 - Der Bedarfsplan nennt für 2031 rechnerisch 4.150 freie Plätze. Welche Schließungen planen die Gemeinden, und ab wann?
 
@@ -208,6 +209,6 @@ Verglichen werden Planwerte, eine knappe oder großzügige Planung ist daraus ni
 [^q7]: Landkreis Jerichower Land, Satzung zur Ermittlung der Belegungszahlen für die Auszahlung der Zuweisungen nach §§ 12, 12a KiFöG, S. 1–2
 [^q8]: Kita-Bedarfsplan 2027+ (Anlage zu BV 015/2026) S. 25–32; Kabelsketal S. 109
 [^q9]: Kita-Bedarfsplan 2027+, Platzbilanz und Auslastung je Gemeinde S. 42–433; Stellen in der Tabelle; Entwürfe: Jugendhilfeausschuss 17.08.2026, Anlage 3, S. 8–20; Beschluss: Niederschrift Jugendhilfeausschuss 02.11.2026, TOP 10
-[^q11]: HH 2021 Teil I S. 62; HH 2022 Entwurf S. 595 (650.341 EUR); HH 2023 S. 607 (2021: 326.858 EUR)
+[^q10]: HH 2021 Teil I S. 62; HH 2022 Entwurf S. 595 (650.341 EUR); HH 2023 S. 607 (2021: 326.858 EUR)
+[^q11]: Jugendhilfeausschuss 15.06.2026, Niederschrift, Anlagen 4–6, S. 25–26
 [^q12]: HH 2026 Teil I S. 637, 639; Mansfeld-Südharz, Haushalt 2026 Teil I S. 641–642; Anhalt-Bitterfeld, Gesamtplan 2026 S. 6931; Burgenlandkreis, Planentwurf 2026 S. 505–506; Wittenberg, Produktübersicht 2026 S. 4; Harz, Teilplan 4 2026 S. 194, 198, 246, 281; Einwohner und Zusammenstellung: Kreisvergleich 2026; Kinder: 6K504 (2026) S. 24
-[^q10]: Jugendhilfeausschuss 15.06.2026, Niederschrift, Anlagen 4–6, S. 25–26

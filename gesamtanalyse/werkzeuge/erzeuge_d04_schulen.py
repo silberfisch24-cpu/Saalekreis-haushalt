@@ -63,9 +63,9 @@ NAMEN = {"bau_einzeln": "Einzelmaßnahmen am Bau", "bau_laufend": "Laufende Bauu
 
 BAU_BELEG = "Ist 521102: HH2025_T1 S. 375–507, HH2026_T1 S. 383–510, HH2027_T1 S. 375–492; Einzelmaßnahmen 2027: HH2027_T1 S. 98–102"
 # Stufen: Der Betrag bleibt im Niveau, der Sprung gilt nicht als jährliches Wachstum. mio = Sprung im Stufenjahr:
-# Bau und Schul-IT 2020 auf 2025, Unterhaltung 2023 auf 2024, Energie 2021 auf 2022 und 2023 auf 2024.
-STUFEN = [("bau", "Einzelmaßnahmen am Bau, netto nach Auflösung von Rückstellungen: 0,91 (2020) auf 4,73 Mio. EUR (2025: 5,38 − 0,65); Stufe mit weiterem "
-           "Anstieg, Plan 2027 6,89", BAU_BELEG),
+# Bau und Unterhaltung 2023 auf 2024, Schul-IT 2020 auf 2025, Energie 2021 auf 2022 und 2023 auf 2024.
+STUFEN = [("bau", "Einzelmaßnahmen am Bau, netto nach Auflösung von Rückstellungen: Sprung 2024 von 0,10 auf 3,17 Mio. EUR; Stufe mit weiterem Anstieg "
+           "(2025 4,73 = 5,38 − 0,65; Plan 2027 6,89)", BAU_BELEG),
           ("unterhalt", "Laufende Unterhaltung und Wartung: Sprung 2024 von 1,56 auf 2,67 Mio. EUR; Stufe mit weiterem Anstieg (2025 "
            "+8,6 %, Plan 2027 3,51)",
            "Bildungsausschuss 23.02.2026, Unterlage Sanierungsmaßnahmen an Schulen, PDF S. 18; Niederschrift, PDF S. 2; HH2027_T1 S. 375–492"),
@@ -312,7 +312,7 @@ def main():
     niveau["gast"] = {j: (gast["545200", j] - gast["448200", j]) / MIO for j in (2020, 2025)}
     niveau["uebrige_mit_schul_it"] = {j: ohne_personal[j] - sum(v[j] for v in niveau.values()) for j in (2020, 2025)}
     reihe = lambda k, j: sum(b[n][j] for n in netto[k])
-    sprung = {"bau": niveau["bau"][2025] - niveau["bau"][2020], "unterhalt": reihe("unterhalt", 2024) - reihe("unterhalt", 2023),
+    sprung = {"bau": reihe("bau", 2024) - reihe("bau", 2023), "unterhalt": reihe("unterhalt", 2024) - reihe("unterhalt", 2023),
               "energie": reihe("energie", 2022) - reihe("energie", 2021) + reihe("energie", 2024) - reihe("energie", 2023)}
     sprung["schul_it"] = medien[2025]["sach"] - medien[2020]["sach"]
     linear = lambda x, s=0.0: x[2025] + (x[2025] - x[2020] - s) / 5 * (ZIEL - 2025)

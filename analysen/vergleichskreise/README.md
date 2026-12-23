@@ -1,6 +1,6 @@
 # Vergleichskreise: Regeln für externe Haushalte
 
-> **Verbindlich für alle, die Haushaltsdaten anderer Kreise erfassen oder verwenden.** Gepflegt von T38; T39–T41 lesen sie nur.
+> **Verbindlich für alle, die Haushaltsdaten anderer Kreise erfassen oder verwenden.** Gepflegt von T38; T39–T44 lesen sie nur.
 > Änderungswünsche an T38. Das Schema ist die technische Fassung dieser Regeln: `gemeinsam/schema.sql`.
 
 | Kürzel | Kreis | Thread | Datenbank |
@@ -9,6 +9,9 @@
 | `msh` | Mansfeld-Südharz | T39 | `msh/vergleich_msh.sqlite` |
 | `abi` | Anhalt-Bitterfeld | T40 | `abi/vergleich_abi.sqlite` |
 | `hal` | Halle (Saale), kreisfreie Stadt | T41 | `hal/vergleich_hal.sqlite` |
+| `slk` | Salzlandkreis | T42 | `slk/vergleich_slk.sqlite` |
+| `hrz` | Harz | T43 | `hrz/vergleich_hrz.sqlite` |
+| `wb` | Wittenberg | T44 | `wb/vergleich_wb.sqlite` |
 
 ## A Regeln
 

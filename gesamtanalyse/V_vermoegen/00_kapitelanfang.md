@@ -18,7 +18,7 @@ notiz: Gesamtkosten = Abschreibungen; Zuschuss = Netto-Belastung (Abschreibungen
 
 ## Worum es geht
 
-Investitionen schaffen Vermögen, belasten den Ergebnishaushalt aber über Jahrzehnte mit Abschreibungen, Zinsen, Unterhalt und Betrieb. Fördermittel senken diese Last auf den Eigenanteil, binden aber Geld und Fristen. Der Teil dient allen drei Zielen: Feste Folgelasten und fehlende Ansätze verschlechtern Ergebnis und Eigenkapital, gebundenes Geld und Kredite treiben Kassenkredit und Zinsen. Zur Abschlussrechnung trägt er die Korrektur der Planung bei Werterhaltung und Ersatz bei (V-02) sowie Steuerungsregeln für alle Investitionen ab 2027 (V-05).
+Investitionen schaffen Vermögen, belasten den Ergebnishaushalt aber über Jahrzehnte mit Abschreibungen, Zinsen, Unterhalt und Betrieb. Fördermittel senken diese Last auf den Eigenanteil, binden aber Geld und Fristen. Der Teil dient allen drei Zielen und dem Nebenziel Kassenkredite: Feste Folgelasten und fehlende Ansätze verschlechtern Ergebnis und Eigenkapital, gebundenes Geld und Kredite treiben Kassenkredit und Zinsen. Zur Abschlussrechnung trägt er die Korrektur der Planung bei Werterhaltung und Ersatz bei (V-02) sowie Steuerungsregeln für alle Investitionen ab 2027 (V-05).
 
 Rechtsbindung: Unterhalt der Kreisstraßen ist Pflicht mit Spielraum; die Gebäude bewirtschaftet der Kreis als interne Querschnittsleistung, überwiegend für Pflichtaufgaben; Breitband ist freiwillig[^q3].
 

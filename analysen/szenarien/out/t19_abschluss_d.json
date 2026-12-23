@@ -232,11 +232,11 @@
    "bereich": "übrige Produkte des Blocks TH 07",
    "trend": "Rest",
    "plan_2027": 0,
-   "real": 0.161,
-   "best": 0.161,
+   "real": -2.205,
+   "best": -2.205,
    "abstand": [
-    -0.161,
-    -0.161
+    2.205,
+    2.205
    ],
    "kontrolle": null
   },
@@ -267,12 +267,12 @@
  ],
  "abgleich_2032": -0.003,
  "wachstum": {
-  "realistisch": 0.04452,
-  "best": 0.03614
+  "realistisch": 0.04283,
+  "best": 0.0344
  },
  "zaehlweise_12": {
-  "realistisch": 0.05766,
-  "best": 0.05364
+  "realistisch": 0.05604,
+  "best": 0.052
  },
  "realszenario_b0_2032": {
   "ergebnis": -85.088,
@@ -309,15 +309,15 @@
      32.619
     ],
     [
-     "K1 UVG nur Kapitelposten (Modellersetzung Rückgriff entfällt)",
+     "Unterhaltsvorschuss nur über den Kapitelposten (Korrektur der Prüfung)",
      2.367
     ],
     [
-     "K2 Umbuchung Landeserstattung → AKP auch im Ist 2020 der Landeszuweisungen",
+     "Umbuchung Landeserstattung → Auftragskostenpauschale auch im Ist 2020 der Landeszuweisungen (Korrektur der Prüfung)",
      -0.828
     ],
     [
-     "Zinsen auf den Kassenkredit (Rest; enthält K4 Haushaltsreste im Kassenkredit)",
+     "Zinsen auf den Kassenkredit (Rest; mit Haushaltsresten 2025 im Kassenkredit)",
      5.355
     ]
    ],
@@ -351,15 +351,15 @@
      32.619
     ],
     [
-     "K1 UVG nur Kapitelposten (Modellersetzung Rückgriff entfällt)",
+     "Unterhaltsvorschuss nur über den Kapitelposten (Korrektur der Prüfung)",
      2.367
     ],
     [
-     "K2 Umbuchung Landeserstattung → AKP auch im Ist 2020 der Landeszuweisungen",
+     "Umbuchung Landeserstattung → Auftragskostenpauschale auch im Ist 2020 der Landeszuweisungen (Korrektur der Prüfung)",
      -0.828
     ],
     [
-     "Zinsen auf den Kassenkredit (Rest; enthält K4 Haushaltsreste im Kassenkredit)",
+     "Zinsen auf den Kassenkredit (Rest; mit Haushaltsresten 2025 im Kassenkredit)",
      6.406
     ]
    ],
@@ -367,6 +367,6 @@
   }
  },
  "basis_korrekturen_offen": [
-  "UVG 34111: Modell ersetzt nur den Rückgriff (Plan 2,3 → Ist 0,92); Wertberichtigung und Abführung ans Land sinken mit. Realszenario rund 0,8 Mio. EUR je Jahr zu ungünstig (2032 rund 1). Befund T48 (PR #420): in der Abschlussrechnung korrigiert (K1, nur Kapitelposten); im Realszenario B1-a unverändert bis zur Entscheidung des Auftraggebers."
+  "UVG 34111: Modell ersetzt nur den Rückgriff (Plan 2,3 → Ist 0,92); Wertberichtigung und Abführung ans Land sinken mit. Realszenario rund 0,8 Mio. EUR je Jahr zu ungünstig (2032 rund 1). Befund T48 (PR #420): in der Abschlussrechnung korrigiert (nur Kapitelposten); im Realszenario B1-a unverändert bis zur Entscheidung des Auftraggebers."
  ]
 }

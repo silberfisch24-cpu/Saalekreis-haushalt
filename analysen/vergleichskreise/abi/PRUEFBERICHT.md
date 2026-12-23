@@ -43,7 +43,8 @@ Automatisch erzeugt von `baue_db.py`, nicht von Hand ändern.
 
 | Status | Zuordnungen |
 |---|---:|
-| gesperrt | 167 |
+| Ausnahme geprüft | 7 |
+| gesperrt | 160 |
 | verwendbar | 12 |
 
 ## Erklärte Abweichungen

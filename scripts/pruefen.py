@@ -77,6 +77,9 @@ analysen/personalkosten/bericht.py
 analysen/kennzahlen/erzeuge_inventar.py
 analysen/kennzahlen/erzeuge_produktrecherche.py
 analysen/kennzahlen/erzeuge_bewertung.py
+analysen/vergleichskreise/blk/erfassen.py
+analysen/vergleichskreise/wb/erfassen.py
+analysen/vergleichskreise/baue_db.py
 gesamtanalyse/werkzeuge/erzeuge_punkteliste.py
 gesamtanalyse/werkzeuge/erzeuge_0-01_1.py
 gesamtanalyse/werkzeuge/erzeuge_0-01_2.py

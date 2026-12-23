@@ -19,20 +19,19 @@ Rechenregeln
   - Kostenblöcke nach Konten (BLOCK). Preise 3,5 % im Jahr (DOKUPRAXIS B5) für alles, was nicht gesondert geregelt ist.
   - Einzelmaßnahmen am Bau (521102): Jedes Jahr kommen neue nach, deshalb gilt das Niveau der Jahre 2024–2027 (Durchschnitt), ab 2028 mit
     3,5 % im Jahr. Keine Maßnahme ist herausgerechnet, auch nicht Container: Für keine ist belegt, dass nichts Vergleichbares nachkommt.
-    Best Case = realistisch, weil keine Dämpfung belegt ist (DOKUPRAXIS B4).
   - Laufende Bauunterhaltung (521100, 522102): Plan 2027 mit 3,5 % im Jahr.
   - Abschreibung und Sonderposten: Finanzplanung bis 2030, danach mit dem mittleren Zuwachs 2027–2030.
   - Gastschulbeiträge (24321, Konten 545200 und 448200): entfallen ab 2028 (§ 70, § 86a SchulG LSA in der Fassung ab 15.07.2025).
-  - Pfad nicht ohne Beleg unter dem Ist-Trend (DOKUPRAXIS B0): Trend 2020–2025 ab Ist 2025, bereinigt um belegte Einmaleffekte (EINMAL).
-    Bereinigte Posten laufen auf ihrem Niveau mit 3,5 % weiter. Unter dem Trend liegt der Pfad nur um die gesetzlich entfallenen
-    Gastschulbeiträge; der übrige Abstand wird als „trendzuschlag“ bis 2032 gleichmäßig aufgebaut (Produkt 24321).
-  - Offen und in keinem Pfad: 10 % weniger Energie bis 2030, 10 % weniger Reinigung ab 2029. Es gibt Beispiele anderswo, aber keinen Beleg
-    für den Saalekreis (DOKUPRAXIS B4); gerechnet wird nur, was eine Antwort der Verwaltung wert wäre.
+  - Ist-Trend (DOKUPRAXIS B0, TH 04 linear): Ist 2020 und 2025 je Kostengruppe, Stufen nur in Höhe des Sprungs (STUFEN) abgezogen, fortgeschrieben
+    ab dem vollen Ist 2025. Der Pfad liegt über dem Trend. Belegt („entwicklung“) ist je Gruppe der Teil bis zur Höhe des Plans 2027, beim
+    Bau bis zum Mittel 2024–2027, bei der Abschreibung bis zur Finanzplanung 2030; der Rest sind Preise ohne eigenen Beleg („fortschreibung“).
+  - Best Case: Energie bis 2030 um 10 % niedriger (Einzelannahme, brutto; Landesrechnungshof Schleswig-Holstein 2022: 10 bis 16 %).
+  - Offen und in keinem Pfad: 10 % weniger Reinigung ab 2029. Belegt ist nur ein Fall anderswo; gerechnet wird, was eine Antwort wert wäre.
   - Schul-IT: 2027 wechselt das Personal vom Medienzentrum (24322) zur zentralen IT (11161), die Sachkosten stehen überwiegend in 24321.
     Der Rückgang im Medienzentrum ist kein Sparbeitrag; der Pfad ohne Personal ändert sich dadurch kaum.
   - Personal steht nur im Querschnitt Personal, der Pfad enthält es nicht.
 """
-import csv, functools, json, sqlite3, sys
+import csv, json, sqlite3, sys
 from collections import defaultdict
 from pathlib import Path
 
@@ -46,7 +45,7 @@ PREIS, START, ZIEL, MIO = 0.035, 2028, 2032, 1e6
 IST, PLAN = range(2020, 2026), range(2026, 2031)
 GESCHLOSSEN = "22114"
 ZENTRAL, MEDIEN = "24321", "24322"
-ENERGIE_OFFEN = {2028: 0.03, 2029: 0.07, 2030: 0.10, 2031: 0.10, 2032: 0.10}
+ENERGIE_BEST = {2028: 0.03, 2029: 0.07, 2030: 0.10, 2031: 0.10, 2032: 0.10}
 REINIGUNG_OFFEN = {2028: 0.0, 2029: 0.10, 2030: 0.10, 2031: 0.10, 2032: 0.10}
 
 BLOCK = {"521102": "bau_einzeln", "521100": "bau_laufend", "522102": "bau_laufend", "521101": "wartung", "523100": "miete",
@@ -63,14 +62,18 @@ NAMEN = {"bau_einzeln": "Einzelmaßnahmen am Bau", "bau_laufend": "Laufende Bauu
 
 
 BAU_BELEG = "Ist 521102: HH2025_T1 S. 375–507, HH2026_T1 S. 383–510, HH2027_T1 S. 375–492; Einzelmaßnahmen 2027: HH2027_T1 S. 98–102"
-# Alle vier sind Stufen (typ „stufe“): Der Betrag bleibt im Niveau, wird aber nicht als Wachstumsrate fortgeschrieben. mio = Ist 2025.
-EINMAL = [("bau", "Einzelmaßnahmen am Bau: Anlauf von 0,2 (2023) auf 5,4 (2025) ist kein Dauerwachstum; angesetzt ist das Niveau 2024–2027, "
-           "Auflösung von Rückstellungen entfällt (HH2027_T1 S. 55)", BAU_BELEG),
-          ("unterhalt", "Laufende Unterhaltung und Wartung: Stufe 2024 (1,6 auf 2,7 Mio. EUR), laut Verwaltung rund 2,60 Mio. EUR "
-           "fortlaufend", "Bildungsausschuss 23.02.2026, Unterlage Sanierungsmaßnahmen an Schulen, PDF S. 18; Niederschrift, PDF S. 2"),
-          ("energie", "Heizung und Strom: Stufen 2022 und 2024 (2023 auf 2024: 1,8 auf 2,2 Mio. EUR), 2025 nur 2 % mehr", "HH2023_HP S. 43; HH2025_T1 S. 44"),
+# Stufen: Der Betrag bleibt im Niveau, der Sprung gilt nicht als jährliches Wachstum. mio = Sprung im Stufenjahr:
+# Bau und Schul-IT 2020 auf 2025, Unterhaltung 2023 auf 2024, Energie 2021 auf 2022 und 2023 auf 2024.
+STUFEN = [("bau", "Einzelmaßnahmen am Bau, netto nach Auflösung von Rückstellungen: 0,91 (2020) auf 4,73 Mio. EUR (2025: 5,38 − 0,65); Stufe mit weiterem "
+           "Anstieg, Plan 2027 6,89", BAU_BELEG),
+          ("unterhalt", "Laufende Unterhaltung und Wartung: Sprung 2024 von 1,56 auf 2,67 Mio. EUR; Stufe mit weiterem Anstieg (2025 "
+           "+8,6 %, Plan 2027 3,51)",
+           "Bildungsausschuss 23.02.2026, Unterlage Sanierungsmaßnahmen an Schulen, PDF S. 18; Niederschrift, PDF S. 2; HH2027_T1 S. 375–492"),
+          ("energie", "Heizung und Strom: Stufen 2022 (1,57 auf 1,91) und 2024 (1,79 auf 2,20 Mio. EUR), 2025 nur 2 % mehr", "HH2023_HP S. 43; HH2025_T1 S. 44"),
           ("schul_it", "Schul-IT im Medienzentrum: neue Aufgabe, Sachkosten 2020 noch null", "Kreistag 2021, Folgekosten DigitalPakt; HH2027_T1 S. 463")]
+ENERGIE_BELEG = "Landesrechnungshof Schleswig-Holstein, Kommunalbericht Gebäude- und Energiemanagement, 30.09.2022, S. 13"
 WEITERE = ("24211", "27111", "36711", "36712")
+PLAN_WEITERE = {"27111": "HH2027_T1 S. 467–468", "36711": "HH2027_T1 S. 471", "36712": "HH2027_T1 S. 474"}
 
 
 def weitere_produkte():
@@ -96,20 +99,16 @@ def weitere_produkte():
         laufend = op27 - fest(2027)
         pfad = {j: laufend * (1 + PREIS) ** (j - 2027) + fest(min(j, 2030)) for j in range(2027, ZIEL + 1)}
         op = {j: w("zuschuss", j) - w("personal", j) for j in (2020, 2025)}
-        if p == "36711":                                        # sehr kleine Basis: Kosten und Erträge getrennt, neuer Dienstleister seit 2023 auf Niveau
-            neu = dienst[2025]
-            k = {j: op[j] + w("ertraege", j) - dienst[j] for j in op}
-            trend = k[2025] * (k[2025] / k[2020]) ** 1.4 + neu * (1 + PREIS) ** 7 - w("ertraege", 2025) * (w("ertraege", 2025) / w("ertraege", 2020)) ** 1.4
-            pfad = {j: v + max(0.0, trend - pfad[ZIEL]) * (j - 2027) / (ZIEL - 2027) for j, v in pfad.items()}
-            einmal = [dict(jahr=2025, mio=r(neu), typ="stufe", beleg="HH2027_T1 S. 470, Konto 529100")]
-            rechnung = "Kosten ohne Personal und Erträge getrennt mit ihrer Rate 2020–2025 ab Ist 2025; neue Dienstleistung mit 3,5 % im Jahr"
-        else:
-            trend = op[2025] * (op[2025] / op[2020]) ** 1.4 if p != "24211" else 0.0
-            einmal, rechnung = [], "Zuschuss ohne Personal mit der Rate 2020–2025 ab Ist 2025" if p != "24211" else "nur Personal, Zuschuss ohne Personal null"
-        rest = pfad[ZIEL] - trend
-        abw = dict(trend_2032=r(trend), trend_rechnung=rechnung, einmaleffekte=einmal,
-                   posten=[dict(art="fortschreibung", real_mio=r(rest), best_mio=r(rest), beleg="", text="Pfad liegt über dem Trend, keine Entlastung")]
-                   if rest > 0.0005 else [])
+        stufe = dienst[2025] - dienst[2020] if p == "36711" else 0.0        # neuer Dienstleister seit 2023
+        trend = op[2025] + 1.4 * (op[2025] - op[2020] - stufe) if p != "24211" else 0.0
+        einmal = [dict(jahr=2025, mio=r(stufe), typ="stufe", beleg="HH2027_T1 S. 470, Konto 529100", text="Neue Dienstleistung seit 2023")] if stufe else []
+        rechnung = "Zuschuss ohne Personal linear aus Ist 2020 und 2025, ab Ist 2025" if p != "24211" else "nur Personal, Zuschuss ohne Personal null"
+        fehlt = max(0.0, trend - pfad[ZIEL])                    # Finanzplanung unter dem Trend ist kein Beleg (36711): bis 2032 auf den Trend angehoben
+        pfad = {j: v + fehlt * (j - 2027) / (ZIEL - 2027) for j, v in pfad.items()}
+        belegt = max(0.0, min(pfad[ZIEL], op27) - trend)
+        posten = [dict(art="entwicklung", real_mio=r(belegt), best_mio=r(belegt), beleg=PLAN_WEITERE.get(p, ""), text="Höhere Kosten laut Plan 2027"),
+                  dict(art="fortschreibung", real_mio=r(pfad[ZIEL] - trend - belegt), best_mio=r(pfad[ZIEL] - trend - belegt), beleg="", text="Preise mit 3,5 % im Jahr ab Plan 2027")]
+        abw = dict(trend_2032=r(trend), trend_rechnung=rechnung, einmaleffekte=einmal, posten=[x for x in posten if x["real_mio"] > 0])
         aus[p] = dict(name=d["name"], abweichung_trend=abw, kosten=rund(d["kosten"]), zuschuss=rund(d["zuschuss"]), personal=rund(d["personal"]), ohne_personal=rund(pfad))
     return aus
 
@@ -298,53 +297,63 @@ def main():
             t["ertrag_uebrig"] = {j: v - gast_ein for j, v in t["ertrag_uebrig"].items()}
         t["verrechnung"] = {j: b["verrechnung"][2027] for j in n_}
         t["rueckstellung"] = {j: 0.0 for j in n_}
-        t["trendzuschlag"] = {j: zuschlag * (j - 2027) / (ZIEL - 2027) for j in n_}
+        t["zuschlag"] = {j: zuschlag * (j - 2027) / (ZIEL - 2027) for j in n_}      # nur ungünstiger Fall
         for n in ("heizung", "strom"):
             t[n] = {j: v * (1 - (energie or {}).get(j, 0.0)) for j, v in t[n].items()}
         t["reinigung"] = {j: v * (1 - (reinigung or {}).get(j, 0.0)) for j, v in t["reinigung"].items()}
         return t
 
     summe = lambda t: {2027: ohne_personal[2027], **{j: sum(v[j] for v in t.values()) for j in n_}}
-    # Bereinigter Ist-Trend 2032 der Gruppe und Zuschlag (B0)
-    netto = {"bau": ("bau_einzeln", "rueckstellung"), "unterhalt": ("bau_laufend", "wartung"), "energie": ("heizung", "strom")}
+    real_t, best_t = pfad(einzel_mittel), pfad(einzel_mittel, ENERGIE_BEST)
+    # Bereinigter Ist-Trend 2032 je Kostengruppe, linear (B0)
+    netto = {"bau": ("bau_einzeln", "rueckstellung"), "unterhalt": ("bau_laufend", "wartung"), "energie": ("heizung", "strom"),
+             "abschreibung": ("abschreibung", "sonderposten")}
     niveau = {k: {j: sum(b[n][j] for n in v) for j in (2020, 2025)} for k, v in netto.items()}
-    niveau["schul_it"] = {j: medien[j]["sach"] for j in (2020, 2025)}
     niveau["gast"] = {j: (gast["545200", j] - gast["448200", j]) / MIO for j in (2020, 2025)}
-    uebrig = {j: ohne_personal[j] - sum(v[j] for v in niveau.values()) for j in (2020, 2025)}
-    auf = (1 + PREIS) ** (ZIEL - 2025)
-    trend_teile = {"uebrige_kosten": uebrig[2025] * (uebrig[2025] / uebrig[2020]) ** 1.4, "bau": einzel_mittel * (1 + PREIS) ** (ZIEL - 2027),
-                   "unterhalt": sum(b[n][2027] for n in netto["unterhalt"]) * (1 + PREIS) ** (ZIEL - 2027),
-                   "energie": sum(b[n][2027] for n in netto["energie"]) * (1 + PREIS) ** (ZIEL - 2027), "schul_it": niveau["schul_it"][2025] * auf,
-                   "gast": gast_aus - gast_ein}
-    trend_2032 = sum(trend_teile.values())
-    # Überleitung vom unbereinigten Trend: Teile nacheinander herausgenommen, jeweils Rest mit seiner Rate 2020–2025
-    hoch = lambda x: x[2025] * (x[2025] / x[2020]) ** 1.4
-    rest, ueberleitung = {j: ohne_personal[j] for j in (2020, 2025)}, [["unbereinigter Trend", r(hoch(ohne_personal))]]
-    for k in ("bau", "unterhalt", "energie", "schul_it", "gast"):
-        neu = {j: rest[j] - niveau[k][j] for j in rest}
-        ueberleitung.append([k, r(hoch(neu) + trend_teile[k] - hoch(rest))])
-        rest = neu
-    ueberleitung += [["bereinigter Trend", r(trend_2032)], ["Gastschulbeiträge entfallen", r(-trend_teile["gast"])]]
-    assert abs(sum(x[1] for x in ueberleitung[:6]) - trend_2032) < 0.005
-    zuschlag = max(0.0, trend_2032 - trend_teile["gast"] - summe(pfad(einzel_mittel))[ZIEL])
-    pfad = functools.partial(pfad, zuschlag=zuschlag)
-    real_t = best_t = pfad(einzel_mittel)
+    niveau["uebrige_mit_schul_it"] = {j: ohne_personal[j] - sum(v[j] for v in niveau.values()) for j in (2020, 2025)}
+    reihe = lambda k, j: sum(b[n][j] for n in netto[k])
+    sprung = {"bau": niveau["bau"][2025] - niveau["bau"][2020], "unterhalt": reihe("unterhalt", 2024) - reihe("unterhalt", 2023),
+              "energie": reihe("energie", 2022) - reihe("energie", 2021) + reihe("energie", 2024) - reihe("energie", 2023)}
+    sprung["schul_it"] = medien[2025]["sach"] - medien[2020]["sach"]
+    linear = lambda x, s=0.0: x[2025] + (x[2025] - x[2020] - s) / 5 * (ZIEL - 2025)
+    trend_teile = {k: linear(v, sprung["schul_it"] if k == "uebrige_mit_schul_it" else sprung.get(k, 0.0)) for k, v in niveau.items()}
+    trend_2032, unbereinigt = sum(trend_teile.values()), linear(ohne_personal)
+    assert abs(linear(ohne_personal, sum(sprung.values())) - trend_2032) < 1e-6
+    # Abstand Pfad − Trend je Gruppe: belegt bis zur Höhe des Plans, Rest Preise
+    in_gruppe = {n: k for k, v in netto.items() for n in v}
+    teil = lambda t, k: sum(v[ZIEL] for n, v in t.items() if in_gruppe.get(n, "uebrige_mit_schul_it") == k)
+    gast_netto = gast_aus - gast_ein
+    planhoehe = {k: sum(b[n][2030 if k == "abschreibung" else 2027] for n in v) for k, v in netto.items()}
+    planhoehe["bau"] = einzel_mittel                            # belegt ist nur das Niveau 2024–2027, nicht der Spitzenwert 2027
+    planhoehe["uebrige_mit_schul_it"] = ohne_personal[2027] - sum(b[n][2027] for v in netto.values() for n in v) - gast_netto
+    abstand = {}
+    for k, plan in planhoehe.items():
+        p_, t_ = teil(real_t, k), trend_teile[k]
+        assert p_ > t_, (k, p_, t_)
+        belegt = max(0.0, min(p_, plan) - t_)
+        abstand[k] = dict(pfad=p_, trend=t_, plan=plan, entwicklung=belegt, fortschreibung=p_ - t_ - belegt)
+    ueberleitung = [["unbereinigter Trend", r(unbereinigt)], *[[k, r(-(ZIEL - 2025) / 5 * v)] for k, v in sprung.items()], ["bereinigter Trend", r(trend_2032)],
+                    *[[k, r(v["pfad"] - v["trend"])] for k, v in abstand.items()], ["Gastschulbeiträge entfallen", r(-trend_teile["gast"])],
+                    ["Pfad", r(sum(v[ZIEL] for v in real_t.values()))]]
+    assert abs(trend_2032 + sum(v["pfad"] - v["trend"] for v in abstand.values()) - trend_teile["gast"] - sum(v[ZIEL] for v in real_t.values())) < 1e-6
     weniger_bau = pfad(einzel_lang)
     real, best = summe(real_t), summe(best_t)
-    offen_t = pfad(einzel_mittel, ENERGIE_OFFEN, REINIGUNG_OFFEN)
-    schnell = {j: ohne_personal[j] - sum(b[n][j] for v in netto.values() for n in v) - medien[j]["sach"]
-               - (gast["545200", j] - gast["448200", j]) / MIO for j in (2020, 2021, 2022, 2023, 2024, 2025)}
+    offen_t = pfad(einzel_mittel, None, REINIGUNG_OFFEN)
+    # Übrige Kosten ohne Bau, Unterhaltung, Energie, Schul-IT und Gastschulbeiträge (mit Abschreibung): ungünstig mit ihrer Rate 2023–2025
+    schnell = {j: ohne_personal[j] - sum(b[n][j] for k in ("bau", "unterhalt", "energie") for n in netto[k]) - medien[j]["sach"]
+               - (gast["545200", j] - gast["448200", j]) / MIO for j in IST}
     raten = {j: rate(schnell[j], schnell[2025], 2025 - j) for j in (2020, 2021, 2022, 2023)}
-    mehr = uebrig[2025] * ((schnell[2025] / schnell[2023]) ** 3.5 - (uebrig[2025] / uebrig[2020]) ** 1.4)
+    mehr = (schnell[2025] * (schnell[2025] / schnell[2023]) ** 3.5 + medien[2025]["sach"] * (1 + PREIS) ** (ZIEL - 2025)
+            - teil(real_t, "uebrige_mit_schul_it") - teil(real_t, "abschreibung"))
     unterhalt = {j: sum(b[n][j] for n in netto["unterhalt"]) for j in (2024, 2025, 2027)}
     unterhalt_mehr = unterhalt[2027] * ((unterhalt[2025] / unterhalt[2024]) ** 5 - (1 + PREIS) ** 5)
     voll = einzel[2027]
     unguenstig = {"einzelmassnahmen_wie_plan_2027": summe(pfad(voll)), "gastschulbeitraege_bleiben": summe(pfad(einzel_mittel, gast_bleibt=True)),
-                  "uebrige_kosten_wachsen_wie_2023_bis_2025": summe(pfad(einzel_mittel, zuschlag=zuschlag + mehr)),
-                  "alle_drei": summe(pfad(voll, gast_bleibt=True, zuschlag=zuschlag + mehr))}
+                  "uebrige_kosten_wachsen_wie_2023_bis_2025": summe(pfad(einzel_mittel, zuschlag=mehr)),
+                  "alle_drei": summe(pfad(voll, gast_bleibt=True, zuschlag=mehr))}
     einzelwirkung = {
         "offen_einzelmassnahmen_wie_2020_bis_2027": {j: r(real_t["bau_einzeln"][j] - weniger_bau["bau_einzeln"][j]) for j in n_},
-        "offen_energie_10_prozent": {j: r(sum(real_t[n][j] - offen_t[n][j] for n in ("heizung", "strom"))) for j in n_},
+        "best_energie_10_prozent": {j: r(sum(real_t[n][j] - best_t[n][j] for n in ("heizung", "strom"))) for j in n_},
         "offen_reinigung_10_prozent": {j: r(real_t["reinigung"][j] - offen_t["reinigung"][j]) for j in n_},
         "real_gastschulbeitraege": {j: r(gast_aus - gast_ein) for j in n_}}
 
@@ -355,7 +364,7 @@ def main():
             for p in produkte:
                 s = 0.0
                 for n, v in t.items():
-                    if n in ("bau_einzeln", "bau_laufend", "trendzuschlag"):
+                    if n in ("bau_einzeln", "bau_laufend", "zuschlag"):
                         s += v[j] if p == ZENTRAL else 0.0
                     elif n in ("erstattung_gemeinden", "ertrag_uebrig"):
                         fest = {"erstattung_gemeinden": gast_aus, "ertrag_uebrig": -gast_ein}[n] if p == ZENTRAL else 0.0
@@ -373,27 +382,41 @@ def main():
     pfade = {p: dict(personal_2027=r(w.get((p, "personal", 2027), 0.0) / MIO), personal_beleg="HH2027_T1, Teilergebnisplan des Produkts, Zeilen 10 und 11",
                      ohne_personal=dict(real=rund(pr[p]), best=rund(pb[p]))) for p in produkte}
 
-    # Bereinigter Trend je Produkt nach Teilen (gleiche Verteilung wie der Pfad)
-    gruppen = {"bau": ("bau_einzeln",), "unterhalt": netto["unterhalt"], "energie": netto["energie"]}
-    gruppen["uebrige_kosten_und_schul_it"] = tuple(n for n in real_t if n not in sum(gruppen.values(), ()))
+    # Trend und Posten je Produkt: Anteil des Produkts am Pfad 2032 je Kostengruppe; bewertet wird nur die Gruppensumme
+    gruppen = {k: tuple(n for n in real_t if in_gruppe.get(n, "uebrige_mit_schul_it") == k) for k in planhoehe}
     teile_p = {k: je_produkt({n: real_t[n] for n in v}) for k, v in gruppen.items()}
     ist_p = {p: {j: sum(w.get((p, n, j), 0.0) for n in NAMEN if n != "personal") / MIO for j in (2020, 2025)} for p in produkte}
+    belege = {"bau": "HH2026_T1 S. 383–510; HH2027_T1 S. 55, 98–102, 375–492", "unterhalt": "HH2027_T1 S. 375–492, Konten 521100 und 522102", "energie": "HH2027_T1 S. 375–492, Heizung und Strom",
+              "abschreibung": "", "uebrige_mit_schul_it": ""}
+    texte = {"bau": "Einzelmaßnahmen am Bau", "unterhalt": "Laufende Unterhaltung und Wartung", "energie": "Heizung und Strom",
+             "abschreibung": "Abschreibung minus Sonderposten", "uebrige_mit_schul_it": "Übrige Kosten mit Schul-IT"}
     for p, x in pfade.items():
         zentral = p == ZENTRAL
-        gastwirkung = r(-trend_teile["gast"]) if zentral else 0.0
+        anteil = {k: teile_p[k][p][ZIEL] / abstand[k]["pfad"] for k in abstand}
+        tt = {k: r(anteil[k] * trend_teile[k]) for k in abstand} | ({"gast": r(trend_teile["gast"])} if zentral else {})
+        posten = []
+        for k, a in abstand.items():
+            for art, text in (("entwicklung", "Niveau 2024–2027 liegt über dem Trend" if k == "bau" else "Plan 2027 liegt über dem Trend"), ("fortschreibung", "Zuwachs wie Finanzplanung 2027–2030, kein eigener Beleg" if k == "abschreibung" else
+                               "Preise mit 3,5 % im Jahr ab Plan 2027, kein eigener Beleg")):
+                m = r(anteil[k] * a[art])
+                assert art == "fortschreibung" or not a[art] or belege[k], k
+                if m:
+                    posten.append(dict(art=art, real_mio=m, best_mio=m, beleg=belege[k] if art == "entwicklung" else "", text=f"{texte[k]}: {text}"))
+        if zentral:
+            posten.append(dict(art="entwicklung", real_mio=r(-trend_teile["gast"]), best_mio=r(-trend_teile["gast"]),
+                               beleg="SchulG LSA §§ 70, 86a (Änderung in Kraft seit 15.07.2025)", text="Gastschulbeiträge zwischen Kreisen entfallen"))
+        energie = r(pb[p][ZIEL] - pr[p][ZIEL])
+        if energie:
+            posten.append(dict(art="massnahme", real_mio=0.0, best_mio=energie, beleg=ENERGIE_BELEG,
+                               text="Energiemanagement, 10 % weniger Energiekosten bis 2030; Einzelannahme, brutto"))
         x["abweichung_trend"] = dict(
-            trend_2032=r(pr[p][ZIEL] - gastwirkung),
-            trend_rechnung=("Summe aus trend_teile. Trend der Schulgruppe, verteilt wie der Pfad: Anteil am Plan 2027 je Kostenart, Bau und laufende "
-                            "Unterhaltung bei 24321, weil sie 2027 dorthin wechseln. Nur als Gruppensumme bewerten"),
-            trend_teile={**{k: r(v[p][ZIEL]) for k, v in teile_p.items()}, **({"gast": r(trend_teile["gast"])} if zentral else {})},
-            ist_ohne_personal=rund(ist_p[p]),
-            einmaleffekte=[dict(jahr=2025, mio=r(niveau[k][2025]), typ="stufe", beleg=q, text=text) for k, text, q in EINMAL] if zentral else [],
-            posten=[dict(art="entwicklung", real_mio=gastwirkung, best_mio=gastwirkung, beleg="SchulG LSA §§ 70, 86a (Änderung in Kraft seit 15.07.2025)",
-                         text="Gastschulbeiträge zwischen Kreisen entfallen"),
-                    dict(art="fortschreibung", real_mio=0.0, best_mio=0.0, beleg="",
-                         text=f"Unterhaltung ({trend_teile['unterhalt']:.2f}) und Energie der Gruppe ({trend_teile['energie']:.2f} Mio. EUR 2032) sind Plan 2027 mit "
-                              "3,5 % im Jahr, eine Annahme ohne eigenen Beleg; sie steckt im Trend und im Pfad, daher kein Abstand")] if zentral else [])
-        assert abs(sum(x["abweichung_trend"]["trend_teile"].values()) - x["abweichung_trend"]["trend_2032"]) < 0.001, p
+            trend_2032=r(sum(tt.values())),
+            trend_rechnung="Linear aus Ist 2020 und 2025 der Schulgruppe ab Ist 2025, Sprünge abgezogen, je Kostengruppe nach dem Anteil am Pfad verteilt; Summe aus "
+                           "trend_teile. Nur als Gruppensumme bewerten, weil Unterhaltung 2027 von den Schulen zu 24321 wechselt",
+            trend_teile=tt, ist_ohne_personal=rund(ist_p[p]),
+            einmaleffekte=[dict(jahr=2025, mio=r(sprung[k]), typ="stufe", beleg=q, text=text) for k, text, q in STUFEN] if zentral else [], posten=posten)
+        for v, ziel in (("real_mio", pr), ("best_mio", pb)):
+            assert abs(x["abweichung_trend"]["trend_2032"] + sum(q[v] for q in posten) - ziel[p][ZIEL]) < 0.001, (p, v)
     assert abs(sum(x["abweichung_trend"]["trend_2032"] for x in pfade.values()) - trend_2032) < 0.005
     weitere = weitere_produkte()
     for p, x in weitere.items():
@@ -429,8 +452,10 @@ def main():
                         wachstum_real_2028_2032=rate(real[2028], real[ZIEL], 4), wachstum_best_2028_2032=rate(best[2028], best[ZIEL], 4),
                         wachstum_ist_2020_2025=trend_op,
                         kosten_ohne_personal_2027=r(kosten[2027] - b["personal"][2027])),
-        trend_gruppe=dict(trend_2032=r(trend_2032), teile=rund(trend_teile), uebrige_kosten=rund(uebrig), rate_uebrige_prozent=rate(uebrig[2020], uebrig[2025], 5),
-                          uebrige_kosten_ist=rund(schnell), rate_uebrige_ab_startjahr=raten, ueberleitung_2032=ueberleitung, unbereinigt_2032=r(ohne_personal[2025] * (ohne_personal[2025] / ohne_personal[2020]) ** 1.4), zuschlag_2032=r(zuschlag),
+        trend_gruppe=dict(trend_2032=r(trend_2032), unbereinigt_2032=r(unbereinigt), methode="linear", teile=rund(trend_teile), sprung=rund(sprung),
+                          abstand_pfad={k: rund(v) for k, v in abstand.items()}, ueberleitung_2032=ueberleitung,
+                          untergrenze_2032=r(trend_2032 - trend_teile["gast"] + sum(v["entwicklung"] for v in abstand.values())),
+                          uebrige_kosten_ist=rund(schnell), rate_uebrige_ab_startjahr=raten,
                           unterhalt_mit_rate_2024_2025=dict(rate=rate(unterhalt[2024], unterhalt[2025], 1), mehr_2032=r(unterhalt_mehr))),
         gegenprobe_unguenstig={n: dict(pfad=rund(v), wachstum_ab_plan_2027=rate(v[2027], v[ZIEL], 5)) for n, v in unguenstig.items()},
         einzelwirkung=einzelwirkung)

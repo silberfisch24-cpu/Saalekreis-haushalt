@@ -14,7 +14,7 @@ produkte: [34111, 36231, 36251, 36311, 36321, 36332, 36342, 36351, 36352, 36353,
 
 ## Kernaussage
 
-**Die Jugendleistungen außerhalb von Kita und Hilfen zur Erziehung kosten den Kreis 2025 aus eigenen Mitteln 10,1 Mio. EUR, 4,3 Mio. EUR mehr als 2020; die Hälfte des Anstiegs ist Personal, zwei Fünftel sind nur umgebucht oder einmalig. Ohne Personal wächst der Zuschuss ab dem Plan 2027 um 2,8 % im Jahr und bleibt 2032 mit 0,2 Mio. EUR knapp unter dem Zielpfad. Das gilt nur, wenn die Inobhutnahme nicht weiter so stark steigt wie bisher; sonst wird er um 1,0 Mio. EUR verfehlt.**[^3]
+**Die Jugendleistungen außerhalb von Kita und Hilfen zur Erziehung kosten den Kreis 2025 aus eigenen Mitteln 10,1 Mio. EUR, 4,3 Mio. EUR mehr als 2020; die Hälfte des Anstiegs ist Personal, zwei Fünftel sind nur umgebucht oder einmalig. Ohne Personal wächst der Zuschuss ab dem Plan 2027 um 5,8 % im Jahr und verfehlt den Zielpfad 2032 um 0,7 Mio. EUR, auch im besten Fall, weil bisher keine Dämpfung belegt ist. Steigt die Inobhutnahme weiter so stark wie bisher, sind es 1,6 Mio. EUR.**[^3]
 
 ::: grundrechnung Übrige Jugendleistungen [^q1]
 kosten: 16,8439 (v) | 25,0361

@@ -1,67 +1,77 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 192" width="760" height="192" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12" role="img" aria-labelledby="t d">
-<title id="t">Die Fälle sprangen 2022/2023, seither verdoppelten sich die Kosten je Fall</title>
-<desc id="d">Links: Fälle der Krankenhilfe und ausländische Empfänger von Sozialhilfe und Grundsicherung, rechts: Kosten je Fall und Jahr, Ist 2020–2025</desc>
-<rect width="760" height="192" fill="#ffffff"/>
-<text x="20.0" y="18.0" font-size="13" fill="#17211f" text-anchor="start" font-weight="600">Fälle und Empfänger</text>
-<line x1="60.0" y1="145.0" x2="330.0" y2="145.0" stroke="#5b6b67" stroke-width="1"/>
-<text x="52.0" y="149.0" font-size="11" fill="#5b6b67" text-anchor="end">0</text>
-<line x1="60.0" y1="126.0" x2="330.0" y2="126.0" stroke="#d5dedb" stroke-width="1"/>
-<text x="52.0" y="130.0" font-size="11" fill="#5b6b67" text-anchor="end">100</text>
-<line x1="60.0" y1="107.0" x2="330.0" y2="107.0" stroke="#d5dedb" stroke-width="1"/>
-<text x="52.0" y="111.0" font-size="11" fill="#5b6b67" text-anchor="end">200</text>
-<line x1="60.0" y1="88.0" x2="330.0" y2="88.0" stroke="#d5dedb" stroke-width="1"/>
-<text x="52.0" y="92.0" font-size="11" fill="#5b6b67" text-anchor="end">300</text>
-<line x1="60.0" y1="69.0" x2="330.0" y2="69.0" stroke="#d5dedb" stroke-width="1"/>
-<text x="52.0" y="73.0" font-size="11" fill="#5b6b67" text-anchor="end">400</text>
-<line x1="60.0" y1="50.0" x2="330.0" y2="50.0" stroke="#d5dedb" stroke-width="1"/>
-<text x="52.0" y="54.0" font-size="11" fill="#5b6b67" text-anchor="end">500</text>
-<text x="52.0" y="38.0" font-size="11" fill="#5b6b67" text-anchor="end">Personen</text>
-<text x="60.0" y="163.0" font-size="11.5" fill="#17211f" text-anchor="middle">2020</text>
-<text x="114.0" y="163.0" font-size="11.5" fill="#17211f" text-anchor="middle">2021</text>
-<text x="168.0" y="163.0" font-size="11.5" fill="#17211f" text-anchor="middle">2022</text>
-<text x="222.0" y="163.0" font-size="11.5" fill="#17211f" text-anchor="middle">2023</text>
-<text x="276.0" y="163.0" font-size="11.5" fill="#17211f" text-anchor="middle">2024</text>
-<text x="330.0" y="163.0" font-size="11.5" fill="#17211f" text-anchor="middle">2025</text>
-<polyline points="60.0,130.8 114.0,130.8 168.0,96.5 222.0,90.8 276.0,78.5 330.0,63.3" fill="none" stroke="#6e7b77" stroke-width="2.5"/>
-<circle cx="60.0" cy="130.8" r="3" fill="#6e7b77"/>
-<circle cx="114.0" cy="130.8" r="3" fill="#6e7b77"/>
-<circle cx="168.0" cy="96.5" r="3" fill="#6e7b77"/>
-<circle cx="222.0" cy="90.8" r="3" fill="#6e7b77"/>
-<circle cx="276.0" cy="78.5" r="3" fill="#6e7b77"/>
-<circle cx="330.0" cy="63.3" r="3" fill="#6e7b77"/>
-<polyline points="60.0,139.5 114.0,140.2 168.0,128.5 222.0,106.2 276.0,107.0 330.0,100.2" fill="none" stroke="#c84f00" stroke-width="2.5"/>
-<circle cx="60.0" cy="139.5" r="3" fill="#c84f00"/>
-<circle cx="114.0" cy="140.2" r="3" fill="#c84f00"/>
-<circle cx="168.0" cy="128.5" r="3" fill="#c84f00"/>
-<circle cx="222.0" cy="106.2" r="3" fill="#c84f00"/>
-<circle cx="276.0" cy="107.0" r="3" fill="#c84f00"/>
-<circle cx="330.0" cy="100.2" r="3" fill="#c84f00"/>
-<text x="400.0" y="18.0" font-size="13" fill="#17211f" text-anchor="start" font-weight="600">Kosten je Fall und Jahr</text>
-<line x1="440.0" y1="145.0" x2="690.0" y2="145.0" stroke="#5b6b67" stroke-width="1"/>
-<text x="432.0" y="149.0" font-size="11" fill="#5b6b67" text-anchor="end">0</text>
-<line x1="440.0" y1="121.2" x2="690.0" y2="121.2" stroke="#d5dedb" stroke-width="1"/>
-<text x="432.0" y="125.2" font-size="11" fill="#5b6b67" text-anchor="end">2.000</text>
-<line x1="440.0" y1="97.5" x2="690.0" y2="97.5" stroke="#d5dedb" stroke-width="1"/>
-<text x="432.0" y="101.5" font-size="11" fill="#5b6b67" text-anchor="end">4.000</text>
-<line x1="440.0" y1="73.8" x2="690.0" y2="73.8" stroke="#d5dedb" stroke-width="1"/>
-<text x="432.0" y="77.8" font-size="11" fill="#5b6b67" text-anchor="end">6.000</text>
-<line x1="440.0" y1="50.0" x2="690.0" y2="50.0" stroke="#d5dedb" stroke-width="1"/>
-<text x="432.0" y="54.0" font-size="11" fill="#5b6b67" text-anchor="end">8.000</text>
-<text x="432.0" y="38.0" font-size="11" fill="#5b6b67" text-anchor="end">EUR</text>
-<text x="440.0" y="163.0" font-size="11.5" fill="#17211f" text-anchor="middle">2021</text>
-<text x="502.5" y="163.0" font-size="11.5" fill="#17211f" text-anchor="middle">2022</text>
-<text x="565.0" y="163.0" font-size="11.5" fill="#17211f" text-anchor="middle">2023</text>
-<text x="627.5" y="163.0" font-size="11.5" fill="#17211f" text-anchor="middle">2024</text>
-<text x="690.0" y="163.0" font-size="11.5" fill="#17211f" text-anchor="middle">2025</text>
-<polyline points="440.0,93.4 502.5,133.2 565.0,110.3 627.5,77.5 690.0,75.7" fill="none" stroke="#c84f00" stroke-width="2.5"/>
-<circle cx="440.0" cy="93.4" r="3" fill="#c84f00"/>
-<circle cx="502.5" cy="133.2" r="3" fill="#c84f00"/>
-<circle cx="565.0" cy="110.3" r="3" fill="#c84f00"/>
-<circle cx="627.5" cy="77.5" r="3" fill="#c84f00"/>
-<circle cx="690.0" cy="75.7" r="3" fill="#c84f00"/>
-<text x="338.0" y="70.0" font-size="11.5" fill="#6e7b77" text-anchor="start" font-weight="600">430</text>
-<line x1="20.0" y1="180.0" x2="42.0" y2="180.0" stroke="#c84f00" stroke-width="3"/>
-<text x="48.0" y="184.0" font-size="11.5" fill="#17211f" text-anchor="start">Fälle Krankenhilfe</text>
-<line x1="177.4" y1="180.0" x2="199.4" y2="180.0" stroke="#6e7b77" stroke-width="3"/>
-<text x="205.4" y="184.0" font-size="11.5" fill="#17211f" text-anchor="start">ausländische Empfänger von Sozialhilfe und Grundsicherung</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 196" width="760" height="196" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12" role="img" aria-labelledby="t d">
+<title id="t">2024 stiegen die Kosten je Fall, 2025 die Zahl der Fälle</title>
+<desc id="d">Drei Felder, Ist 2020–2025: Fälle im Jahr (2023 und 2024 mit Anteil Ukraine nach Angabe der Verwaltung), Ausgaben in Mio. EUR, Ausgaben je Fall in EUR; helle Säulen 2022–2024: durch verspätete Abrechnung verzerrt</desc>
+<rect width="760" height="196" fill="#ffffff"/>
+<text x="10.0" y="16.0" font-size="13" fill="#17211f" text-anchor="start" font-weight="600">Fälle</text>
+<rect x="10.0" y="118.4" width="30.0" height="0.5" rx="2" fill="#c84f00"/>
+<rect x="10.0" y="118.4" width="30.0" height="9.6" rx="2" fill="#6e7b77"/>
+<text x="25.0" y="113.4" font-size="10.5" fill="#17211f" text-anchor="middle">29</text>
+<text x="25.0" y="143.0" font-size="11" fill="#5b6b67" text-anchor="middle">2020</text>
+<rect x="48.0" y="119.7" width="30.0" height="0.5" rx="2" fill="#c84f00"/>
+<rect x="48.0" y="119.7" width="30.0" height="8.3" rx="2" fill="#6e7b77"/>
+<text x="63.0" y="114.7" font-size="10.5" fill="#17211f" text-anchor="middle">25</text>
+<text x="63.0" y="143.0" font-size="11" fill="#5b6b67" text-anchor="middle">2021</text>
+<rect x="86.0" y="99.2" width="30.0" height="28.8" rx="2" fill="#ffffff" stroke="#c84f00" stroke-width="1.5"/>
+<text x="101.0" y="94.2" font-size="10.5" fill="#17211f" text-anchor="middle">87</text>
+<text x="101.0" y="143.0" font-size="11" fill="#5b6b67" text-anchor="middle">2022</text>
+<rect x="124.0" y="60.6" width="30.0" height="57.8" rx="2" fill="#c84f00"/>
+<rect x="124.0" y="118.4" width="30.0" height="9.6" rx="2" fill="#6e7b77"/>
+<text x="139.0" y="55.6" font-size="10.5" fill="#17211f" text-anchor="middle">204</text>
+<text x="139.0" y="143.0" font-size="11" fill="#5b6b67" text-anchor="middle">2023</text>
+<rect x="162.0" y="61.9" width="30.0" height="59.5" rx="2" fill="#c84f00"/>
+<rect x="162.0" y="121.4" width="30.0" height="6.6" rx="2" fill="#6e7b77"/>
+<text x="177.0" y="56.9" font-size="10.5" fill="#17211f" text-anchor="middle">200</text>
+<text x="177.0" y="143.0" font-size="11" fill="#5b6b67" text-anchor="middle">2024</text>
+<rect x="200.0" y="50.0" width="30.0" height="78.0" rx="2" fill="#ffffff" stroke="#c84f00" stroke-width="1.5"/>
+<text x="215.0" y="45.0" font-size="10.5" fill="#17211f" text-anchor="middle">236</text>
+<text x="215.0" y="143.0" font-size="11" fill="#5b6b67" text-anchor="middle">2025</text>
+<line x1="10.0" y1="128.0" x2="230.0" y2="128.0" stroke="#5b6b67" stroke-width="1"/>
+<text x="264.0" y="16.0" font-size="13" fill="#17211f" text-anchor="start" font-weight="600">Ausgaben, Mio. EUR</text>
+<rect x="264.0" y="109.0" width="30.0" height="19.0" rx="2" fill="#c84f00"/>
+<text x="279.0" y="104.0" font-size="10.5" fill="#17211f" text-anchor="middle">0,34</text>
+<text x="279.0" y="143.0" font-size="11" fill="#5b6b67" text-anchor="middle">2020</text>
+<rect x="302.0" y="121.8" width="30.0" height="6.2" rx="2" fill="#c84f00"/>
+<text x="317.0" y="116.8" font-size="10.5" fill="#17211f" text-anchor="middle">0,11</text>
+<text x="317.0" y="143.0" font-size="11" fill="#5b6b67" text-anchor="middle">2021</text>
+<rect x="340.0" y="123.1" width="30.0" height="4.9" rx="2" fill="#f6dcc9"/>
+<text x="355.0" y="118.1" font-size="10.5" fill="#17211f" text-anchor="middle">0,09</text>
+<text x="355.0" y="143.0" font-size="11" fill="#5b6b67" text-anchor="middle">2022</text>
+<rect x="378.0" y="94.2" width="30.0" height="33.8" rx="2" fill="#f6dcc9"/>
+<text x="393.0" y="89.2" font-size="10.5" fill="#17211f" text-anchor="middle">0,60</text>
+<text x="393.0" y="143.0" font-size="11" fill="#5b6b67" text-anchor="middle">2023</text>
+<rect x="416.0" y="63.6" width="30.0" height="64.4" rx="2" fill="#f6dcc9"/>
+<text x="431.0" y="58.6" font-size="10.5" fill="#17211f" text-anchor="middle">1,14</text>
+<text x="431.0" y="143.0" font-size="11" fill="#5b6b67" text-anchor="middle">2024</text>
+<rect x="454.0" y="50.0" width="30.0" height="78.0" rx="2" fill="#c84f00"/>
+<text x="469.0" y="45.0" font-size="10.5" fill="#17211f" text-anchor="middle">1,38</text>
+<text x="469.0" y="143.0" font-size="11" fill="#5b6b67" text-anchor="middle">2025</text>
+<line x1="264.0" y1="128.0" x2="484.0" y2="128.0" stroke="#5b6b67" stroke-width="1"/>
+<text x="518.0" y="16.0" font-size="13" fill="#17211f" text-anchor="start" font-weight="600">Ausgaben je Fall, EUR</text>
+<rect x="518.0" y="50.0" width="30.0" height="78.0" rx="2" fill="#c84f00"/>
+<text x="533.0" y="45.0" font-size="10.5" fill="#17211f" text-anchor="middle">11.575</text>
+<text x="533.0" y="143.0" font-size="11" fill="#5b6b67" text-anchor="middle">2020</text>
+<rect x="556.0" y="98.7" width="30.0" height="29.3" rx="2" fill="#c84f00"/>
+<text x="571.0" y="93.7" font-size="10.5" fill="#17211f" text-anchor="middle">4.342</text>
+<text x="571.0" y="143.0" font-size="11" fill="#5b6b67" text-anchor="middle">2021</text>
+<rect x="594.0" y="121.3" width="30.0" height="6.7" rx="2" fill="#f6dcc9"/>
+<text x="609.0" y="116.3" font-size="10.5" fill="#17211f" text-anchor="middle">990</text>
+<text x="609.0" y="143.0" font-size="11" fill="#5b6b67" text-anchor="middle">2022</text>
+<rect x="632.0" y="108.3" width="30.0" height="19.7" rx="2" fill="#f6dcc9"/>
+<text x="647.0" y="103.3" font-size="10.5" fill="#17211f" text-anchor="middle">2.925</text>
+<text x="647.0" y="143.0" font-size="11" fill="#5b6b67" text-anchor="middle">2023</text>
+<rect x="670.0" y="89.7" width="30.0" height="38.3" rx="2" fill="#f6dcc9"/>
+<text x="685.0" y="84.7" font-size="10.5" fill="#17211f" text-anchor="middle">5.681</text>
+<text x="685.0" y="143.0" font-size="11" fill="#5b6b67" text-anchor="middle">2024</text>
+<rect x="708.0" y="88.7" width="30.0" height="39.3" rx="2" fill="#c84f00"/>
+<text x="723.0" y="83.7" font-size="10.5" fill="#17211f" text-anchor="middle">5.832</text>
+<text x="723.0" y="143.0" font-size="11" fill="#5b6b67" text-anchor="middle">2025</text>
+<line x1="518.0" y1="128.0" x2="738.0" y2="128.0" stroke="#5b6b67" stroke-width="1"/>
+<rect x="10.0" y="156.0" width="11.0" height="11.0" rx="2" fill="#6e7b77"/>
+<text x="27.0" y="166.0" font-size="11.5" fill="#17211f" text-anchor="start">Fälle ohne Ukraine</text>
+<rect x="150.0" y="156.0" width="11.0" height="11.0" rx="2" fill="#c84f00"/>
+<text x="167.0" y="166.0" font-size="11.5" fill="#17211f" text-anchor="start">Fälle Ukraine (geschätzt)</text>
+<rect x="322.0" y="156.0" width="11.0" height="11.0" rx="2" fill="#ffffff" stroke="#c84f00" stroke-width="1.5"/>
+<text x="339.0" y="166.0" font-size="11.5" fill="#17211f" text-anchor="start">Fälle, Anteil Ukraine nicht bekannt</text>
+<rect x="10.0" y="176.0" width="11.0" height="11.0" rx="2" fill="#f6dcc9"/>
+<text x="27.0" y="186.0" font-size="11.5" fill="#17211f" text-anchor="start">Ausgaben vermutlich durch verspätete Rechnungen verzerrt: 2022 und 2023 zu niedrig, 2024 zu hoch</text>
 </svg>

@@ -47,10 +47,11 @@ V-04,V,,,Sondervermögen Infrastruktur,kurz,V,G1 T10 V2; G2 5.2 (LuKIFG); G3 4.2
 V-05,V,,,Förderquote und Pflichtangaben für Investitionen,voll,V,T26 (HH2027_T1 S. 35; § 11 Abs. 2 KomHVO LSA),,,,,,,,vorläufig abgeschlossen,original,1,V_vermoegen/V-05_foerderquote_pflichtangaben.md
 K-01,K,,,Was auf den Kreis zukommen kann,,,,,,,,,,,vorläufig abgeschlossen,,0,K_klinikum/K-01_spanne_und_entscheidungen.md
 D01-REST,D,01,,Kleinere Produkte TH 01,Sammelzeile,D01-03,G2 1.2 (11114 freiwillig),,,,,,,,geplant,,0,
-D01-11111,D,01,11111,Verwaltungssteuerung und Kreistag,voll,D01-03,G2 1.1 (E-012 Querschnitt),,,,,,,,geplant,,0,
-D01-11112,D,01,11112,Beschäftigtenvertretung,kurz,D01-03,"DB (Zeile 25 ≥ 0,25 Mio.)",,,,,,,,geplant,,0,
-D01-11122,D,01,11122,Rechnungsprüfung,kurz,D01-03,G2 5.2 (A-3 § 138 KVG),,,,,,,,geplant,,0,
-D01-11183,D,01,11183,Kommunikation/Öffentlichkeitsarbeit,kurz,D01-03,"DB (Zeile 25 ≥ 0,25 Mio.)",,,,,,,,geplant,,0,
+D01-11111,D,01,11111,Verwaltungssteuerung und Kreistag,voll,D01-03,G2 1.1 (E-012 Querschnitt),,,,,,,,im Sonderkapitel D01-VERW,,0,D_einzelanalysen/TH01/D01-VERW_1_ueberblick.md
+D01-VERW,D,01,11111; 11112; 11114; 11115; 11121; 11122; 11131; 11132; 11141; 11142; 11151; 11161; 11162; 11163; 11164; 11182; 11183,Verwaltung und Digitalisierung,Sonderkapitel,,,Pflicht mit Spielraum,,,,,,,Entwurf,,0,D_einzelanalysen/TH01/D01-VERW_1_ueberblick.md
+D01-11112,D,01,11112,Beschäftigtenvertretung,kurz,D01-03,"DB (Zeile 25 ≥ 0,25 Mio.)",,,,,,,,im Sonderkapitel D01-VERW,,0,D_einzelanalysen/TH01/D01-VERW_1_ueberblick.md
+D01-11122,D,01,11122,Rechnungsprüfung,kurz,D01-03,G2 5.2 (A-3 § 138 KVG),,,,,,,,im Sonderkapitel D01-VERW,,0,D_einzelanalysen/TH01/D01-VERW_1_ueberblick.md
+D01-11183,D,01,11183,Kommunikation/Öffentlichkeitsarbeit,kurz,D01-03,"DB (Zeile 25 ≥ 0,25 Mio.)",,,,,,,,im Sonderkapitel D01-VERW,,0,D_einzelanalysen/TH01/D01-VERW_1_ueberblick.md
 D02-REST,D,02,,Kleinere Produkte TH 02,Sammelzeile,D01-03,"DB (Zeile 25 < 0,25 Mio.)",,,,,,,,geplant,,0,
 D02-11121,D,02,11121,Finanzmanagement,voll,D01-03,"DB (Zeile 25 ≥ 0,25 Mio.)",,,,,,,,geplant,,0,
 D02-11132,D,02,11132,Vergabestelle,kurz,D01-03,"DB (Zeile 25 ≥ 0,25 Mio.)",,,,,,,,geplant,,0,
@@ -160,17 +161,18 @@ D08-41431,D,08,41431,Gesundheitshilfe,voll,D08-09,G1 T12 2 (§ 19 Abs. 2 GDG); G
 D08-41441,D,08,41441,Gesundheitsschutz,voll,D08-09,"DB (Zeile 25 ≥ 0,25 Mio.)",,,,,,,,geplant,,0,
 D09-REST,D,09,,Kleinere Produkte TH 09,Sammelzeile,D08-09,"G1 T13 2 (53711 Reserve-Gruppe); ROH 31 (53710 Abfall, siehe E-14)",,,,,,,,geplant,,0,
 D09-11131,D,09,11131,Zentrale Dienste,voll,D08-09,"DB (Zeile 25 ≥ 0,25 Mio.)",,,,,,,,geplant,,0,
-D09-11171,D,09,11171,Immobilienmanagement,voll,D08-09,G1 T13 2 (Reserve Immobilien); G2 1.2 (Gebäudeunterhalt verlagert); G3 1.2,,,,,,,,geplant,,0,
-D09-11172,D,09,11172,Hochbaumanagement,voll,D08-09,"DB (Zeile 25 ≥ 0,25 Mio.)",,,,,,,,geplant,,0,
+D09-11171,D,09,11171,Immobilienmanagement,voll,D08-09,G1 T13 2 (Reserve Immobilien); G2 1.2 (Gebäudeunterhalt verlagert); G3 1.2,,,,,,,,im Sonderkapitel D09-BAU,,0,D_einzelanalysen/TH09/D09-BAU_1_ueberblick.md
+D09-11172,D,09,11172,Hochbaumanagement,voll,D08-09,"DB (Zeile 25 ≥ 0,25 Mio.)",,,,,,,,im Sonderkapitel D09-BAU,,0,D_einzelanalysen/TH09/D09-BAU_1_ueberblick.md
 D09-11182,D,09,11182,Bürgerinformationsdienste,kurz,D08-09,"DB (Zeile 25 ≥ 0,25 Mio.)",,,,,,,,geplant,,0,
 D09-12622,D,09,12622,Brandsicherheitsschau,kurz,D08-09,"DB (Zeile 25 ≥ 0,25 Mio.)",,,,,,,,geplant,,0,
-D09-51111,D,09,51111,Räumliche Planung,kurz,D08-09,"DB (Zeile 25 ≥ 0,25 Mio.)",,,,,,,,geplant,,0,
-D09-52311,D,09,52311,Denkmalschutz und Denkmalpflege,kurz,D08-09,"DB (Zeile 25 ≥ 0,25 Mio.)",,,,,,,,geplant,,0,
-D09-54211,D,09,54211,Kreisstraßen,voll,D08-09,G3 1.2 (Kennzahl S. 742); G2 1.2 (RW-Kanal-Anteile); G6 2.7; ROH 20,,,,,,,,geplant,,0,
-D09-55211,D,09,55211,Gewässer und wasserbauliche Anlagen,voll,D08-09,"DB (Zeile 25 ≥ 0,25 Mio.)",,,,,,,,geplant,,0,
-D09-55411,D,09,55411,Naturschutz und Landschaftspflege,voll,D08-09,G1 T13 2 (Reserve-Gruppe),,,,,,,,geplant,,0,
-D09-56141,D,09,56141,Immissionsschutz,kurz,D08-09,"DB (Zeile 25 ≥ 0,25 Mio.)",,,,,,,,geplant,,0,
-D09-56151,D,09,56151,"Altlasten, Bodenschutz, Abfall",kurz,D08-09,"DB (Zeile 25 ≥ 0,25 Mio.)",,,,,,,,geplant,,0,
+D09-51111,D,09,51111,Räumliche Planung,kurz,D08-09,"DB (Zeile 25 ≥ 0,25 Mio.)",,,,,,,,im Sonderkapitel D09-BAU,,0,D_einzelanalysen/TH09/D09-BAU_1_ueberblick.md
+D09-52311,D,09,52311,Denkmalschutz und Denkmalpflege,kurz,D08-09,"DB (Zeile 25 ≥ 0,25 Mio.)",,,,,,,,im Sonderkapitel D09-BAU,,0,D_einzelanalysen/TH09/D09-BAU_1_ueberblick.md
+D09-54211,D,09,54211,Kreisstraßen,voll,D08-09,G3 1.2 (Kennzahl S. 742); G2 1.2 (RW-Kanal-Anteile); G6 2.7; ROH 20,,,,,,,,im Sonderkapitel D09-BAU,,0,D_einzelanalysen/TH09/D09-BAU_1_ueberblick.md
+D09-BAU,D,09,54211; 11171; 11172; 51111; 51151; 52111; 52211; 52311; 53710; 53711; 55211; 55411; 55511; 56141; 56151,"Straßen, Immobilien, Bau und Umwelt",Sonderkapitel,,,Pflicht mit Spielraum,,,,,,,Entwurf,,0,D_einzelanalysen/TH09/D09-BAU_1_ueberblick.md
+D09-55211,D,09,55211,Gewässer und wasserbauliche Anlagen,voll,D08-09,"DB (Zeile 25 ≥ 0,25 Mio.)",,,,,,,,im Sonderkapitel D09-BAU,,0,D_einzelanalysen/TH09/D09-BAU_1_ueberblick.md
+D09-55411,D,09,55411,Naturschutz und Landschaftspflege,voll,D08-09,G1 T13 2 (Reserve-Gruppe),,,,,,,,im Sonderkapitel D09-BAU,,0,D_einzelanalysen/TH09/D09-BAU_1_ueberblick.md
+D09-56141,D,09,56141,Immissionsschutz,kurz,D08-09,"DB (Zeile 25 ≥ 0,25 Mio.)",,,,,,,,im Sonderkapitel D09-BAU,,0,D_einzelanalysen/TH09/D09-BAU_1_ueberblick.md
+D09-56151,D,09,56151,"Altlasten, Bodenschutz, Abfall",kurz,D08-09,"DB (Zeile 25 ≥ 0,25 Mio.)",,,,,,,,im Sonderkapitel D09-BAU,,0,D_einzelanalysen/TH09/D09-BAU_1_ueberblick.md
 E-01,E,,,Personalbestand und Personalbedarf,voll,E,G1 T4; G3 5.2 (Personal); G3 5.5; G3 8.5; G6 2.5; ROH 22,,,,,,,,geplant,,0,
 E-02,E,,,Personalplanung Vakanz und Mischkalkulation,voll,E,G1 T4 2 (Methode Deckung Soll); G3 2.2 (A5 Personal); G3 9 Nr. 4; G6 2.5; G4 T2 5; ROH Zusatz 7,,,,,,,,geplant,,0,
 E-03,E,,,Höherbewertungen Befristungen Projektstellen,kurz,E,G1 T4 2; G1 T4 3; G2 4.3 (Personal Projektstellen); G2 6 Nr. 11; G6 2.5,,,,,,,,geplant,,0,

@@ -155,11 +155,11 @@ def g1(bedarf, deckung, plan_z, korr_z, korr_d):
     return svg
 
 
-# Kosten des Abwartens (Abschnitt 1.2): Gegenrechnung der Szenarienrechnung (T19, 22.12.2026) mit B1-a, Best Case B,
+# Kosten des Abwartens (Abschnitt 1.2): Gegenrechnung der Szenarienrechnung (T19, 23.12.2026, Personal nach T25 wie #399) mit B1-a, Best Case B,
 # Kreisumlage gestuft relativ zum Start (+4 im Startjahr, +7 ab Start+2, +10 ab Start+4), Zins 3 % auf Fehlbetrag über Plan.
 # Je Start: höchste Steigerung des Zuschussbedarfs TH 01–09 für Ergebnis 2032 ≥ 0 (%), Ergebnis 2032 und Eigenkapital Ende 2032
 # bei 3,5 % Steigerung (Mio. EUR) [M]. Fehlbeträge bis zum Start rechnet dieses Skript aus B1-a nach.
-ABWARTEN = {2028: (4.8, 17.6, 69.5), 2029: (2.9, -6.9, -41.6), 2030: (1.0, -20.9, -129.3), 2031: (-4.4, -44.4, -207.5)}
+ABWARTEN = {2028: (5.2, 22.4, 78.0), 2029: (3.1, -3.9, -38.5), 2030: (1.1, -19.9, -129.6), 2031: (-4.5, -44.9, -209.0)}
 ZIEL_STEIGERUNG = 3.5
 
 
@@ -210,21 +210,26 @@ def g2(ek_plan, ek_korr, ek_pfad_ziel):
 # ------------------------------------------------------------------ Teil 2
 def g4(ziele):
     svg = g.Svg("Bei allen drei Zielen ist der Abstand heute groß",
-                "Tafel: je Ziel Prüfgröße, Wert heute, Plan und korrigiert 2032, Zielwert 2032.", 760, 250)
+                "Tafel: je Ziel Prüfgröße, Wert heute, Plan und korrigiert 2032, Zielwert 2032; "
+                "vierte Zeile schwächer: Nebenziel Kassenkredite.", 760, 260)
     kopf = ["Ziel", "Ausgangswert", "Plan 2032", "korrigiert 2032", "Ziel 2032"]
     xs = [20, 330, 440, 560, 680]
     for xx, k in zip(xs, kopf):
         svg.text(xx, 34, k, 12, g.GEDAEMPFT, "start" if xx == 20 else "middle", 600)
     for i, z in enumerate(ziele):
         yy = 70 + i * 50
+        neben = z.get("neben", False)  # Nebenziel: schwächer gesetzt (kleiner, gedämpft, ohne Fettung)
         svg.linie(20, yy - 26, 740, yy - 26, g.RASTER)
-        svg.text(20, yy, z["name"], 12.5, g.TEXT, w=600)
-        svg.text(20, yy + 16, z["pruefgroesse"], 11, g.GEDAEMPFT)
+        svg.text(20, yy, z["name"], 11.5 if neben else 12.5, g.GEDAEMPFT if neben else g.TEXT, w=None if neben else 600)
+        svg.text(20, yy + 16, z["pruefgroesse"], 10.5 if neben else 11, g.GEDAEMPFT)
         for xx, k in zip(xs[1:], ["heute", "plan_2032", "korr_2032", "ziel"]):
             v = z[k]
             farbe = g.TEXT if k in ("heute", "ziel") else (g.SCHLECHT if z["schlecht"](v) else g.GUT)
-            svg.text(xx, yy + 6, z["fmt"](v), 13, farbe, "middle", 600)
-    svg.quelle("Ausgangswert: Ergebnis Plan 2027, Eigenkapital Ende 2025 nach Haushaltsresten, Hebesätze 2027.",
+            if neben:
+                farbe = g.GEDAEMPFT if k in ("heute", "ziel") else farbe
+            t = z["ziel_text"] if (k == "ziel" and "ziel_text" in z) else z["fmt"](v)
+            svg.text(xx, yy + 6, t, 12 if neben else 13, farbe, "middle", None if neben else 600)
+    svg.quelle("Ausgangswert: Ergebnis Plan 2027, Eigenkapital Ende 2025 nach Haushaltsresten, Hebesätze 2027, Kassenkredit Ende 2027.",
                "Quelle: HH2027_T1 S. 22, 92, 120; HH2027_VORLAGE S. 2; 2032 Fortschreibung und Korrektur Modell T19 [M].")
     return svg
 
@@ -310,7 +315,7 @@ def main():
         kosten_des_abwartens={str(s): dict(hoechste_steigerung_prozent=v[0], fehlbetraege_bis_start=fehl[s],
                                           ergebnis_2032_bei_3_5=v[1], eigenkapital_2032_bei_3_5=v[2]) for s, v in ABWARTEN.items()},
         ziel_steigerung_prozent=ZIEL_STEIGERUNG, ist_steigerung_prozent=round(wachstum * 100, 1),
-        herkunft="Szenarienrechnung T19 (B1-a, Best Case B, Kreisumlage gestuft +4/+7/+10 relativ zum Start, Zins 3 % auf Fehlbetrag über Plan; Hebelbasis Ist 2025, Regel B4), Stand 21.12.2026 [M]",
+        herkunft="Szenarienrechnung T19 (B1-a, Best Case B, Kreisumlage gestuft +4/+7/+10 relativ zum Start, Zins 3 % auf Fehlbetrag über Plan; Hebelbasis Ist 2025, Regel B4; Personal nach T25 wie #399), Stand 23.12.2026 [M]",
         kennzeichnung="[M]"), g_abwarten(round(wachstum * 100, 1)), VON)
     d2 = dict(ergebnis_plan={str(j): round(v, 2) for j, v in sz["B0"].items()},
               ergebnis_korrigiert={str(j): round(v, 2) for j, v in sz["B1-a"].items()},
@@ -331,6 +336,10 @@ def main():
                                    daempfung=daempf), None, VON)
 
     mio = lambda v: g.de(v) + " Mio."
+    # Nebenziel Kassenkredite (Christian 23.12.2026): Kassenkredit Ende 2032 aus der Vorabrechnung T19 (erzeuge_t19_kassenkredit.py) [M]
+    kk = json.loads((ROOT / "analysen" / "szenarien" / "out" / "t19_kassenkredit.json").read_text(encoding="utf-8"))["faelle"]
+    if abs(kk["Realszenario ohne Maßnahmen"]["ergebnis"]["2032"] - sz["B1-a"][2032]) > 0.05:
+        FEHLER.append("Kassenkredit-Rechnung und B1-a nicht auf demselben Stand (Ergebnis 2032)")
     ziele = [
         dict(name="1 Haushalt 2032 ausgeglichen", pruefgroesse="ordentliches Ergebnis im Jahr 2032",
              heute=erg27[2027], plan_2032=sz["B0"][2032], korr_2032=sz["B1-a"][2032], ziel=0.0, fmt=mio, schlecht=lambda v: v < 0),
@@ -339,6 +348,10 @@ def main():
         dict(name="3 Kreisumlage höchstens +10 Punkte", pruefgroesse="Hebesatzpunkte über 2027 (39/41/45 %)",
              heute=0.0, plan_2032=0.0, korr_2032=round(-sz["B1-a"][2032] / punkt_2032), ziel=10.0,
              fmt=lambda v: g.de(v, 0) + " Punkte", schlecht=lambda v: v > 10),
+        dict(name="Nebenziel: Kassenkredite vermeiden", pruefgroesse="Kassenkredit zum 31.12., Höchststand und Ende 2032",
+             heute=0.0, plan_2032=kk["Plan HH 2027"]["kassenkredit"]["2032"],
+             korr_2032=kk["Realszenario ohne Maßnahmen"]["kassenkredit"]["2032"], ziel=0.0, ziel_text="möglichst 0",
+             fmt=mio, schlecht=lambda v: v > 0, neben=True),
     ]
     g.speichere(ORD2, "2-00", dict(ziele=[{k: v for k, v in z.items() if k not in ("fmt", "schlecht")} for z in ziele],
                                    hebesaetze_2027={"schluesselzuweisungen": hebe[0], "grundsteuern_steueranteile": hebe[1],

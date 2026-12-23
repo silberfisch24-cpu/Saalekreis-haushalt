@@ -25,6 +25,16 @@
    "plan_2032": 0.0,
    "korr_2032": 32,
    "ziel": 10.0
+  },
+  {
+   "name": "Nebenziel: Kassenkredite vermeiden",
+   "pruefgroesse": "Kassenkredit zum 31.12., Höchststand und Ende 2032",
+   "heute": 0.0,
+   "plan_2032": 184.42,
+   "korr_2032": 344.95,
+   "ziel": 0.0,
+   "ziel_text": "möglichst 0",
+   "neben": true
   }
  ],
  "hebesaetze_2027": {

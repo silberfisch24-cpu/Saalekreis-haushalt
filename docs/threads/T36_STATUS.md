@@ -1,6 +1,6 @@
 # STATUS T36 – Kita-Kosten vertieft analysieren (Teil D, TH 07, Produkt 36111)
 
-**Stand 23.12.2026:** Sonderkapitel D07-KITA fertig, Status „vorläufig“. Zahlenprüfung durch P ohne Befund, Hinweise eingearbeitet (PR #400).
+**Stand 23.12.2026:** Sonderkapitel D07-KITA fertig, Status „vorläufig“. Zahlenprüfung durch P ohne Befund, Hinweise eingearbeitet (PR #400, gemergt).
 
 ## Ergebnis (vorläufig)
 - Zuschuss Ist 2025 16,4 Mio. EUR, +21 % seit 2020. 83 % sind die gesetzliche Pauschale je Kind (§ 12a KiFöG); der Anstieg kommt aus höheren Sätzen, nicht aus mehr Kindern.
@@ -18,7 +18,7 @@
 ## Befunde für andere Threads
 - T0: Kennung T36 fehlt in `01_KENNUNGEN.md`.
 - T20: `register.py` lässt jetzt Anhangskennungen wie `AH-D07-KITA` zu. § 12a Abs. 4 KiFöG ergänzt die Rechtsgrundlagen zu 36111.
-- T19: Jahrespfad ohne Personal 2027–2032 in `pfad_zuschussbedarf` (Regel B0). Daneben `produkte`, `erreichbares_wachstum` (Format D06-SOZ), `realszenario` in `D07-KITA.json`.
+- T19: Jahrespfad ohne Personal 2027–2032 in `pfad_zuschussbedarf` (Regel B0), Abstand zum Trend in `abweichung_trend`. Daneben `produkte`, `erreichbares_wachstum` (Format D06-SOZ), `realszenario` in `D07-KITA.json`.
 
 ## Offen (Fragen an die Verwaltung)
 - Hat der Saalekreis eine Satzung nach § 12a Abs. 4 KiFöG? Öffentlich nicht gefunden, kein Beweis des Fehlens.

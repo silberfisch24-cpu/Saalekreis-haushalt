@@ -61,25 +61,30 @@ Grundlage: rund 9.560 Berechtigte mit Ticket (54 % der Schülerinnen und Schüle
 
 ## 3 Rechenweg jeder Maßnahme mit Jahrespfad
 
-Ausgangspunkt ist der Plan 2027, alle Schritte beginnen mit dem Haushalt 2028. Der Zielpfad ist der Plan 2027 mit 3,5 % Wachstum im Jahr. Personalkosten der beiden Produkte (zusammen rund 0,5 Mio. EUR) sind enthalten und ohne Maßnahme fortgeschrieben.
+Alle Schritte beginnen mit dem Haushalt 2028. Ohne belegte Maßnahme oder Entwicklung folgt der Pfad dem Ist-Trend ab 2025; die Finanzplanung des Kreises allein gilt nicht als Beleg. Der Zielpfad ist der Plan 2027 mit 3,5 % Wachstum im Jahr. Personalkosten der beiden Produkte (zusammen rund 0,5 Mio. EUR) sind enthalten und mit 3,5 % im Jahr fortgeschrieben.
 
 | Zuschuss in Mio. EUR | 2027 | 2028 | 2029 | 2030 | 2031 | 2032 |
 |---|---|---|---|---|---|---|
-| ÖPNV ohne Maßnahmen | 14,8 | 15,4 | 16,0 | 16,7 | 17,4 | 18,2 |
+| ÖPNV Ist-Trend, bereinigt (ohne Maßnahmen) | 14,4 | 15,5 | 16,5 | 17,6 | 18,6 | 19,7 |
 | ÖPNV Zielpfad | 14,8 | 15,3 | 15,8 | 16,4 | 16,9 | 17,5 |
-| **ÖPNV realistisch** | 14,8 | 15,3 | 15,9 | 16,1 | 16,8 | **17,6** |
-| **ÖPNV Best Case** | 14,8 | 15,2 | 15,5 | 15,3 | 15,6 | **16,2** |
+| **ÖPNV realistisch** | 14,8 | 15,3 | 16,3 | 17,3 | 18,4 | **19,4** |
+| **ÖPNV Best Case** | 14,8 | 15,3 | 15,7 | 16,2 | 16,7 | **17,7** |
+| Schülerbeförderung Ist-Trend | 11,3 | 11,6 | 11,9 | 12,2 | 12,6 | 12,9 |
 | **Schülerbeförderung** (Zielpfad, realistisch und Best Case gleich) | 14,2 | 14,7 | 15,2 | 15,7 | 16,3 | **16,8** |
 
-**Wirkung je Maßnahme** gegen die Fortschreibung ohne Maßnahmen, Mio. EUR, realistisch / Best Case; alle zahlungswirksam:
+Die Spalte 2027 zeigt außer beim Trend den Plan 2027.
+
+**Wirkung der Maßnahme** gegen den Ist-Trend, Mio. EUR, realistisch / Best Case; zahlungswirksam:
 
 | Maßnahme | 2028 | 2029 | 2030 | 2031 | 2032 |
 |---|---|---|---|---|---|
-| Zahlungen an geprüften Bedarf binden | 0,3 / 0,3 | 0,3 / 0,7 | 0,3 / 1,1 | 0,3 / 1,5 | 0,3 / 1,6 |
-| Linie 5 laut Finanzplanung (keine Maßnahme) | −0,2 | −0,2 | 0,3 | 0,3 | 0,3 |
+| Zahlung an die PNVG an geprüften Bedarf binden | 0,2 / 0,2 | 0,2 / 0,8 | 0,2 / 1,4 | 0,2 / 2,0 | 0,2 / 2,0 |
 
-- **Ohne Maßnahmen:** Zahlungen an die Unternehmen +3,5 % im Jahr. Die Landesmittel steigen nur um 0,16 Mio. EUR im Jahr (Finanzplanung ohne durchgeleitete Mittel). Deshalb wächst der Zuschuss um 4,2 % im Jahr.[^q7]
-- **Zahlungen an geprüften Bedarf binden:** Die Allgemeine Vorschrift 2026 begrenzt den Anspruch der OBS auf Landesmittel und den Betrag im Haushaltsplan (§ 5 Abs. 4). Realistisch steigt dieser Betrag um 3,5 %, im Best Case um 3,0 % wie in der Finanzplanung. Die PNVG erhält 2028 9,5 Mio. EUR laut eigenem Wirtschaftsplan, danach realistisch +3,5 % im Jahr, im Best Case bis 2031 gleich bleibend. Der Wirtschaftsplan erwartet dabei noch kleine Überschüsse (131 bis 80 TEUR).[^q8]
+- **Ist-Trend ÖPNV:** Ohne Personal stieg der Zuschuss von 5,32 (2020) auf 12,16 Mio. EUR (2025). Darin stecken zwei einmalige Stufen im Jahr 2025: die Übernahme der StadtLand+-Linien und der Zubringer zur S 11 (1,40) und mehr Vertragskilometer der Linie 5 (0,26). Sie bleiben im Niveau, wiederholen sich aber nicht. Der bereinigte Anstieg beträgt deshalb 1,03 statt 1,37 Mio. EUR im Jahr. Ohne die Bereinigung läge der ÖPNV 2032 um 2,3 Mio. EUR höher.[^q4]
+- **Zahlung an die PNVG:** Von 2021 bis 2025 stieg sie ohne die neuen Linien um 0,58 Mio. EUR im Jahr, nach Trend wären es 9,7 Mio. EUR (2028) und 12,0 Mio. EUR (2032). Der eigene Wirtschaftsplan der PNVG kommt von 2028 bis 2031 mit 9,5 Mio. EUR im Jahr aus und erwartet dabei noch kleine Überschüsse (131 bis 80 TEUR). Realistisch zahlt der Kreis 2028 diese 9,5 Mio. EUR, danach steigt die Zahlung wieder nach Trend. Im Best Case bleibt sie bis 2031 gleich.[^q8]
+- **OBS:** Die Allgemeine Vorschrift 2026 begrenzt den Anspruch der OBS auf Landesmittel und den Betrag im Haushaltsplan (§ 5 Abs. 4). Welcher Betrag reicht, ist ohne die Kosten der OBS nicht belegt (Frage 1). Deshalb ist keine Wirkung angesetzt.[^q8]
+- **Schülerbeförderung:** Der Pfad liegt 2032 um 4,0 Mio. EUR über dem Ist-Trend. 2,9 Mio. EUR davon bringt schon der Plan 2027 mit: Die Beförderung ist ab dem Schuljahr 2026/27 neu vergeben, und das Ticket kostet mehr. Der Rest entsteht, weil dieses höhere Niveau um 3,5 % im Jahr wächst, also so stark wie der Zuschuss von 2020 bis 2025.[^q6]
+- **Landesmittel:** Sie steigen in der Finanzplanung ohne durchgeleitete Mittel nur um 0,16 Mio. EUR im Jahr. Wüchsen allein die Zahlungen an die Unternehmen um 3,5 % im Jahr, stiege der Zuschuss deshalb um 4,2 %.[^q7]
 - **Offen, nicht angesetzt:** Für die folgenden Schritte ist das Vorgehen anderer Kreise belegt, nicht die Höhe im Saalekreis. Die Beträge zeigen nur die Größenordnung im Jahr 2032 und sind keine Erwartung.
   - Schwach genutzte Fahrten ab Mai 2029 ersetzen: Fielen 2 bis 10 % der Buskilometer weg, wären es 0,2 bis 1,0 Mio. EUR. Gerechnet ist mit der Hälfte der Kosten, weil Fahrzeuge und Personal für die Schülerspitze bleiben (Frage 4).
   - Freigestellten Schülerverkehr neu planen: 5 bis 10 % von geschätzt 5,8 Mio. EUR (2027) wären 0,3 bis 0,7 Mio. EUR (Frage 5).
@@ -91,11 +96,11 @@ Ausgangspunkt ist der Plan 2027, alle Schritte beginnen mit dem Haushalt 2028. D
 | Zuschuss in Mio. EUR | 2026 | 2027 | 2028 | 2029 | 2030 |
 |---|---|---|---|---|---|
 | ÖPNV Plan HH 2027 | 13,9 | 14,8 | 15,5 | 15,8 | 15,8 |
-| ÖPNV Trend 2020–2025 | 13,7 | 15,0 | 16,4 | 17,8 | 19,2 |
+| ÖPNV Ist-Trend, bereinigt | 13,4 | 14,4 | 15,5 | 16,5 | 17,6 |
 | Schülerbeförderung Plan HH 2027 | 13,2 | 14,2 | 14,2 | 14,2 | 14,2 |
-| Schülerbeförderung Trend 2020–2025 | 11,0 | 11,3 | 11,6 | 12,0 | 12,3 |
+| Schülerbeförderung Ist-Trend | 10,9 | 11,3 | 11,6 | 11,9 | 12,2 |
 
-- **ÖPNV: bestätigt.** Plan und Trend liegen 2026 und 2027 eng beieinander. Ab 2028 plant der Kreis flacher, als die Entwicklung seit 2020 erwarten lässt.
+- **ÖPNV: bestätigt.** Plan und Trend liegen bis 2028 eng beieinander, der Plan 0,3 bis 0,5 Mio. EUR höher (2026, 2027). Ab 2029 plant der Kreis flacher, als die Entwicklung seit 2020 erwarten lässt.
 - **Schülerbeförderung: Plan über Trend.** Das ist ein Befund ohne Betrag. 2022, 2024 und 2025 lag das Ist unter dem Plan, 2023 darüber. Die Finanzplanung setzt ab 2028 keinen Anstieg an, eine Maßnahme dafür ist nicht genannt.
 
 ## 5 Fragen an die Verwaltung

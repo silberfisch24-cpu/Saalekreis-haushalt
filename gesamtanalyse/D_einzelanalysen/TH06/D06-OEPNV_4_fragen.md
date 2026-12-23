@@ -10,7 +10,7 @@ titel: Kritische Punkte und Fragen an die Verwaltung
 
 1. **Mehr Landesmittel entlasteten bisher die Betriebe, nicht den Kreis.** 2022 bis 2024 gingen 2,4 Mio. EUR ungeplante Landesmittel an die Unternehmen.[^q1]
 2. **Die PNVG erzielt Überschüsse:** 3,3 Mio. EUR von 2023 bis 2025. Ihr Wirtschaftsplan kommt bis 2031 mit gleichbleibend 9,5 Mio. EUR aus, der Kreis plant mehr ein.[^q2]
-3. **Neue Aufgaben sind geplant, aber nicht beziffert.** Der Nahverkehrsplan 2026 (Vorlage) sieht On-Demand-Verkehr und sieben Fahrten am Tag für Orte ab 200 Einwohnern vor; ein Betrag dafür ist nicht genannt.
+3. **Neue Aufgaben sind geplant, aber nicht beziffert.** Der Nahverkehrsplan 2026 (Vorlage) sieht On-Demand-Verkehr und sieben Fahrten am Tag für Orte ab 200 Einwohnern vor; ein Betrag dafür ist nicht genannt. Der Kreis begründet aber die höheren Zahlungen an OBS und PNVG 2027 (zusammen rund 0,4 Mio. EUR) mit dem On-Demand-Verkehr, bei der PNVG auch mit allgemein höheren Kosten.[^q4]
 4. **Wie viel ein neues Netz spart, ist noch nicht bewiesen.** Beispiel aus dem Konsolidierungskonzept 2026 des Burgenlandkreises: Er plant ab 2028 rund 2,0 Mio. EUR im Jahr, weil On-Demand-Verkehr schwach genutzte Parallellinien ersetzt; ein Ergebnis liegt noch nicht vor.[^q3]
 
 ## Die wichtigsten Fragen an die Verwaltung
@@ -33,3 +33,4 @@ Die größte Entscheidung fällt nicht im Haushalt, sondern bei der Neuordnung d
 [^q1]: Jahresabschlüsse 2022 S. 60, 2023 S. 69, 2024 S. 73 (Mehrerträge nach § 8 ÖPNVG LSA)
 [^q2]: HH 2026 Teil II S. 120; HH 2027 Teil II S. 140, 164; HH 2027 Teil I S. 618
 [^q3]: Burgenlandkreis, Konsolidierungskonzept 2026 S. 11
+[^q4]: HH 2027 Teil I S. 70

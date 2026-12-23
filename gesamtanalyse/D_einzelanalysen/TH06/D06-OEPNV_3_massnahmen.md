@@ -6,7 +6,7 @@ titel: Spielraum und Maßnahmen
 
 # Spielraum und Maßnahmen
 
-![Bis April 2029 ist wenig frei, danach wird der ganze Busverkehr neu entschieden](grafiken/D06-OEPNV_3.svg)[^q1]
+![Bis April 2029 ist wenig frei, danach wird der ganze Busverkehr neu entschieden (Beträge laut Plan 2027)](grafiken/D06-OEPNV_3.svg)[^q1]
 
 ## Wie groß der Spielraum ist
 
@@ -19,15 +19,15 @@ titel: Spielraum und Maßnahmen
 
 | Maßnahme | wann | Wirkung 2032 (Mio. EUR) | Beleg |
 |---|---|---|---|
-| **Zahlungen an geprüften Bedarf binden:** OBS-Höchstbetrag im Haushalt, PNVG nach Wirtschaftsplan | ab 2028 | 0,3 / 1,6 | Allgemeine Vorschrift 2026; Wirtschaftsplan PNVG |
+| **Zahlungen an geprüften Bedarf binden:** PNVG nach Wirtschaftsplan (OBS: Höhe offen) | ab 2028 | 0,2 / 2,0 | Wirtschaftsplan PNVG |
 | **Schwach genutzte Fahrten ersetzen** beim neuen Zuschnitt ab Mai 2029 | ab 2029 | offen | Vorbilder: Burgenlandkreis, Ostalbkreis |
 | **Freigestellten Schülerverkehr neu planen:** Touren bündeln, Linienbus prüfen | ab 2028 | offen | Vorbild: Friesland |
 | StadtLand+ und S 11: über Fortführung entscheiden | ab 2028 | offen | Fahrgastzahlen fehlen |
 | Schülerticket: günstigeren Tarif wählen | ab 2028 | offen | Vorlage zur Satzung 2025 |
 | Linie 5: Kilometer und Investitionen | laufend | offen | Vertrag § 6 |
 
-Werte realistisch / Best Case gegen eine Fortschreibung mit 3,5 % Kostenanstieg.[^1] „Offen“ heißt: Der Spielraum oder ein Vorbild ist belegt, die Höhe im Saalekreis nicht. Dazu fragt das Kapitel die Verwaltung.
+Werte realistisch / Best Case gegen den Ist-Trend.[^1] „Offen“ heißt: Der Spielraum oder ein Vorbild ist belegt, die Höhe im Saalekreis nicht. Dazu fragt das Kapitel die Verwaltung.
 
-[^1]: Weitere 0,3 Mio. EUR kommen aus der Finanzplanung der Linie 5, die ab 2030 sinkt; das ist keine Maßnahme. Ohne Maßnahmen: 18,2 Mio. EUR (ÖPNV) und 16,8 Mio. EUR (Schülerbeförderung) im Jahr 2032. Jahrespfade im Anhang D06-OEPNV, Abschnitt 3.
+[^1]: Die niedrigere Finanzplanung zählt nicht als Beleg. Ohne Maßnahmen: 19,7 Mio. EUR (ÖPNV) und 16,8 Mio. EUR (Schülerbeförderung) im Jahr 2032. Jahrespfade im Anhang D06-OEPNV, Abschnitt 3.
 [^q1]: HH 2023 S. 54; HH 2025 Teil I S. 61–62; Beschlussvorlage 505/2023, Vertragsentwurf § 6 S. 8; Finanzausschuss 21.04.2026
 [^q2]: Schülerbeförderungssatzung 2024 §§ 2, 5 (S. 3, 5); Vorlage zur 1. Änderung 2025 S. 2

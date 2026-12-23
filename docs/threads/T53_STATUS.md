@@ -13,5 +13,5 @@
 
 **Offen**
 - Übernahme entscheiden die Kapitel.
-- Werte aus #416 und #420 nach deren Merge einmal abgleichen (`eingabe/parameter.json`).
+- Mit #416 und #420 abgeglichen (Inobhutnahme 2032: Pfad 1,15, Risikofall 2,02, Start ab Plan 2027 nach PR #444).
 - Kennung T53 in `01_KENNUNGEN.md` trägt T20 ein.

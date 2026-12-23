@@ -31,7 +31,7 @@ Die Quellen beantworten zwei Fragen: Was bindet den Saalekreis, und was hat ande
 | Jerichower Land | mindestens 2 Mio. EUR | Investitionskredite gekürzt; Konzept „ausschlaggebend“ gegen eine Beanstandung |
 | Wittenberg | mindestens 2,9 Mio. EUR | Sperre nach § 27 KomHVO |
 | Stendal | mindestens 3,67 Mio. EUR | fortbestehende Überschuldung |
-| Stadt Halle | 20 Mio. EUR | „letztes Absehen“ von einer Beanstandung; Konzept mit „verbindlichen, nachvollziehbaren und wirksamen Maßnahmen“; externe Analyse der Hilfen zur Erziehung; Wiederbesetzungssperre |
+| Stadt Halle (kreisfrei, Betrag nicht vergleichbar) | 20 Mio. EUR | „letztes Absehen“ von einer Beanstandung; Konzept mit „verbindlichen, nachvollziehbaren und wirksamen Maßnahmen“; externe Analyse der Hilfen zur Erziehung; Wiederbesetzungssperre |
 
 Die Sperren gelten jeweils nur für Auszahlungen, zu denen der Kreis nicht rechtlich verpflichtet ist. Den Haushalt 2026 des Saalekreises hat die Aufsicht vollständig und ohne Auflagen genehmigt. Sie erwartet aber ein Konzept spätestens mit dem Haushalt 2027 und befürwortet eine Personalbedarfsermittlung; schon 2025 hatte sie empfohlen, „rechtzeitig“ Konsolidierungsmaßnahmen zu ergreifen.[^q6]
 

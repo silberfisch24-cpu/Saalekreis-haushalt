@@ -1,7 +1,7 @@
 ---
 id: T53-ANHANG
 titel: Belege und Rechenwege
-status: vorläufig, Zahlenprüfung offen
+status: vorläufig
 ---
 
 # Belege und Rechenwege
@@ -66,7 +66,7 @@ Angesetzt sind 2032 {{best2}} Mio. EUR, über fünf Jahre {{best_kum}} Mio. EUR,
 
 - Bremen zahlte 2008 wegen langer Dauer das Zwei- bis Dreifache. Nürnberg nannte die Verkürzung erfolgreich, ohne Zahl vorher und nachher. München begrenzt auf 10 Tage, danach folgt eine Kurzzeitgruppe.[^q10]
 - Das Modellprojekt der Universität Siegen erprobte Hilfeplangespräche alle acht Wochen. Einen Vergleich vorher und nachher hält der Bericht nach einem halben Jahr für nicht möglich.[^q11]
-- Rechengröße: Trend 2032 {{ino_pfad}} Mio. EUR minus Zuschuss 2025 (0,72) mit 3,5 % im Jahr ({{ino_konstant}}) = {{ino}} Mio. EUR. Der Trend selbst ist unsicher.[^q12]
+- Rechengröße: Risikofall 2032 {{ino_risiko}} Mio. EUR (ab Plan 2027 mit dem eigenen Anstieg seit 2020, 16,9 % im Jahr) minus erwarteter Wert {{ino_pfad}} Mio. EUR = {{ino}} Mio. EUR vermeidbare Mehrkosten. Beide Werte ohne Personal; der Anstieg ist unsicher.[^q12]
 
 **Arbeitsvermittlung im Jobcenter (§§ 6a, 22 SGB II).**
 

@@ -8,16 +8,14 @@ quellenstand: teilweise
 
 ## Kernaussage
 
-Belastbare Vergleichszahlen gibt es nur für die Jugendhilfe und nur mit drei Nachbarkreisen, gelesen aus deren Haushaltsplänen. Ein Vergleich der Gesamthaushalte je Einwohner fehlt, weil die Jahresrechnungsstatistik des Landes aus der Arbeitsumgebung nicht erreichbar ist.
+Vergleichszahlen anderer Kreise stammen aus deren genehmigten Haushalten 2026 und werden getrennt von der eigenen Datenbank geführt. Ein Vergleich der Gesamthaushalte je Einwohner fehlt, weil die Jahresrechnungsstatistik des Landes aus der Arbeitsumgebung nicht erreichbar ist.
 
 ## Befund · Fragen · Chancen
 
-- Befund: Heimerziehung (§ 34 SGB VIII) Ansatz 2027 je Einwohner: Saalekreis 134 EUR, Anhalt-Bitterfeld 135, Mansfeld-Südharz 189[^q1] [R]; Burgenlandkreis 119 EUR, Ansatz 2026[^q2] [R].
+- Befund: Vergleiche mit anderen Kreisen gelten nur Ansatz 2026 gegen Ansatz 2026 und nur nach den Regeln der Vergleichskreise (DOKUPRAXIS B9); die geprüfte Auswertung steht unter `analysen/vergleichskreise/auswertung/`.
 - Frage: 1. Nutzt die Verwaltung Vergleichsringe oder Kennzahlen des Landkreistags, und kann sie diese dem Kreistag vorlegen?
 - Chance: Mit der Statistik 6L202 über einen Rechner außerhalb der Arbeitsumgebung wird ein Vergleich aller Landkreise je Einwohner möglich (Teil 0 Vertiefung) ◇.
 
-[^q1]: HH2027_T1 S. 645; ABI_HH2027_Teil-3 S. 2297; MSH_HH2027_Entwurf_Teil-I S. 659.
-[^q2]: BLK_HH2026_Entwurf S. 518.
 
 <details><summary>Weitere Details</summary>
 

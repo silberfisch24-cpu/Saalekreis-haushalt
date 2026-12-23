@@ -32,5 +32,5 @@ notiz: (v) vorläufiges Ist laut Entwurf HH 2022. Enthalten sind 17 Produkte: Kr
 
 [^1]: Zuschuss ohne Personal. Im Ist enthalten sind auch die IT-Kosten, die bei Fachämtern außerhalb dieses Kapitels gebucht wurden (2025: 0,7 Mio. EUR), denn im Plan stehen sie gesammelt bei der IT. Ohne sie beträgt das Ist 2025 3,7 Mio. EUR.
 [^2]: Laufende Kosten steigen mit 3,5 % im Jahr, einmalige Ausgaben des Jahres 2027 (0,6 Mio. EUR) fallen weg. Rechenweg und ungünstige Fälle: Anhang D01-VERW, Abschnitte 3 und 4.
-[^3]: Zielpfad: höchstens 3,5 % im Jahr ab Plan 2027, ohne Personal. Das wären 2032 9,0 Mio. EUR. Die Reserve gilt nur, wenn kleinere Ausgaben 2028 wie in der Finanzplanung sinken; sonst läge der Bereich 0,2 Mio. EUR über dem Zielpfad.
+[^3]: Zielpfad: höchstens 3,5 % im Jahr ab Plan 2027, ohne Personal. Das wären 2032 9,0 Mio. EUR. Sinken kleinere Ausgaben 2028 nicht wie in der Finanzplanung, ist die Reserve aufgebraucht.
 [^q1]: HH 2022 Entwurf und HH 2027 Teil I S. 284–332 und 712–721 (Fundstellen je Produkt im Anhang D01-VERW, Abschnitt 1)

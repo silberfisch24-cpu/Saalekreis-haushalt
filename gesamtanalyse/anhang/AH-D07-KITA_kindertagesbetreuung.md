@@ -78,15 +78,19 @@ Anteil betreuter Kinder 2026: unter 3 Jahren 59,5 %, 3 bis 6 Jahre 96,2 %, 6 bis
 
 **Abgleich mit dem Realszenario.** Dort wächst die Jugend ohne Personal ab Plan 2027 als ein Block mit 7,4 % im Jahr. Darin steckt die Kita rechnerisch mit 23,5 Mio. EUR 2032, erwartet sind ohne Personal 16,3. Trennt man sie heraus, wächst der Rest der Jugend mit 9,0 % statt 7,4 %. Unter dem Strich wäre das Realszenario 2032 um **2,2 Mio. EUR** besser. Dieser Betrag und die Reserve gegenüber dem Zielpfad beschreiben dieselbe Entwicklung und dürfen nicht addiert werden.
 
-**Abstand zum Trend 2020 bis 2025 (ohne Personal, 2032).** Der Trend ist um eine doppelte Zahlung bereinigt: 2020 überwies das Land die Zuweisung nach § 13a für 2019 und 2020.[^q10]
+**Abstand zum Trend (ohne Personal, 2032).** Ausgangspunkt ist der Plan 2027, danach steigt der Trend wie das Ist von 2020 bis 2025. Er ist um eine doppelte Zahlung bereinigt: 2020 überwies das Land die Zuweisung nach § 13a für 2019 und 2020.[^q10]
 
 | Mio. EUR | 2032 | Beleg |
 |---|---|---|
-| Trend, 3,6 % im Jahr ab Ist 2025 | 19,6 | Ist 2020 und 2025 |
-| Weniger betreute Kinder als 2025 | −3,5 | Statistik 2026, Prognose des Kreises |
-| Ende der Zuweisung nach § 13a | +0,3 | Gesetz, HH 2027 |
-| Nicht belegter Rest | −0,1 | – |
+| Trend, 3,6 % im Jahr ab Plan 2027 (16,4) | 19,6 | Ist 2020 und 2025, HH 2027 |
+| Weniger betreute Kinder, Rückgang 2025 bis 2027 | −0,9 | Statistik 2026, Prognose des Kreises |
+| Weniger betreute Kinder, Rückgang 2027 bis 2032 | −2,6 | Prognose des Kreises |
+| Nicht belegter Rest | +0,2 | – |
 | **Erwarteter Zuschuss ohne Personal** | **16,3** | |
+
+Das Ende der Zuweisung nach § 13a (0,3 Mio. EUR) steht nicht in der Tabelle, weil der Plan 2027 sie schon mit null ansetzt.
+
+Der Rückgang bis 2027 ist im Plan 2027 nicht enthalten. Die Verwaltung hat die 2026 gezahlten Beträge um 3,5 % erhöht, und diese richten sich nach den Kindern vom 1. März 2025.[^q11] Der Plan nennt 14,1 Mio. EUR Kreispauschale. Mit den Kindern vom 1. März 2025 ergeben sich ebenfalls 14,1, mit den maßgeblichen vom 1. März 2026 nur 13,5.
 
 ## 4 Gegenprobe
 
@@ -123,7 +127,7 @@ Auch ohne jeden Rückgang bliebe der Bereich unter dem Zielpfad.
 
 Die Fragen stehen im Hauptteil. Ergänzend:
 
-- Wo ist die Demografiepauschale des Landes (§ 12d KiFöG, 2026 bis 2028) gebucht? 2026 erhielt der Kreis 869.275 EUR und gab sie an 12 von 31 Bewerbern weiter.[^q11] Im Haushalt 2027 ist sie nicht erkennbar.
+- Wo ist die Demografiepauschale des Landes (§ 12d KiFöG, 2026 bis 2028) gebucht? 2026 erhielt der Kreis 869.275 EUR und gab sie an 12 von 31 Bewerbern weiter.[^q12] Im Haushalt 2027 ist sie nicht erkennbar.
 - Wie viele Kinder aus dem Saalekreis besuchen Einrichtungen in anderen Kreisen und in Halle, und wie viele kommen von dort?
 - Der Bedarfsplan nennt für 2031 rechnerisch 4.150 freie Plätze. Welche Schließungen planen die Gemeinden, und ab wann?
 
@@ -184,7 +188,7 @@ Freie Plätze 2031: Plätze laut Betriebserlaubnis minus Platzbedarf des Bedarfs
 
 Verglichen werden nur Planwerte 2026 von Landkreisen; Bezug sind die Kinder am 1. März 2026. Planwerte sind Erwartungen, keine Ergebnisse. Die Pauschale liegt überall fast gleich, weil sie gesetzlich feststeht; kleine Unterschiede kommen vom Alter der Kinder und von der Ermittlung: Burgenlandkreis eigenes Konto „Kreisanteil“, Mansfeld-Südharz Beteiligung laut Erläuterung, Saalekreis weitergeleitete Pauschalen abzüglich Landeszuweisung. Bei den Elternbeiträgen ist der Saalekreis der günstigste der drei Kreise. Zur Zahl der Anträge, zur Bearbeitungsdauer und zu digitalen Verfahren wurde kein veröffentlichter Vergleich gefunden. Der Landesrechnungshof empfahl 2020 eine landesweit einheitliche Software von der Anmeldung bis zur Abrechnung und bemängelte, dass die Pauschalen auf den Kinderzahlen des Vorjahres beruhen.[^q6]
 
-**Zuschuss des Kreises, Ansatz 2026, vor Verrechnung**[^q12]
+**Zuschuss des Kreises, Ansatz 2026, vor Verrechnung**[^q13]
 
 | Landkreis | Zuschuss (Mio. EUR) | je Einwohner (EUR) | betreute Kinder je 1.000 Einwohner | je betreutem Kind (EUR) |
 |---|---|---|---|---|
@@ -210,5 +214,6 @@ Verglichen werden Planwerte, eine knappe oder großzügige Planung ist daraus ni
 [^q8]: Kita-Bedarfsplan 2027+ (Anlage zu BV 015/2026) S. 25–32; Kabelsketal S. 109
 [^q9]: Kita-Bedarfsplan 2027+, Platzbilanz und Auslastung je Gemeinde S. 42–433; Stellen in der Tabelle; Entwürfe: Jugendhilfeausschuss 17.08.2026, Anlage 3, S. 8–20; Beschluss: Niederschrift Jugendhilfeausschuss 02.11.2026, TOP 10
 [^q10]: HH 2021 Teil I S. 62; HH 2022 Entwurf S. 595 (650.341 EUR); HH 2023 S. 607 (2021: 326.858 EUR)
-[^q11]: Jugendhilfeausschuss 15.06.2026, Niederschrift, Anlagen 4–6, S. 25–26
-[^q12]: HH 2026 Teil I S. 637, 639; Mansfeld-Südharz, Haushalt 2026 Teil I S. 641–642; Anhalt-Bitterfeld, Gesamtplan 2026 S. 6931; Burgenlandkreis, Planentwurf 2026 S. 505–506; Wittenberg, Produktübersicht 2026 S. 4; Harz, Teilplan 4 2026 S. 194, 198, 246, 281; Einwohner und Zusammenstellung: Kreisvergleich 2026; Kinder: 6K504 (2026) S. 24
+[^q11]: HH 2027 Teil I S. 76, 629–630; KiFöG LSA §§ 12, 12a (Kinder am 1. März des Vorjahres)
+[^q12]: Jugendhilfeausschuss 15.06.2026, Niederschrift, Anlagen 4–6, S. 25–26
+[^q13]: HH 2026 Teil I S. 637, 639; Mansfeld-Südharz, Haushalt 2026 Teil I S. 641–642; Anhalt-Bitterfeld, Gesamtplan 2026 S. 6931; Burgenlandkreis, Planentwurf 2026 S. 505–506; Wittenberg, Produktübersicht 2026 S. 4; Harz, Teilplan 4 2026 S. 194, 198, 246, 281; Einwohner und Zusammenstellung: Kreisvergleich 2026; Kinder: 6K504 (2026) S. 24

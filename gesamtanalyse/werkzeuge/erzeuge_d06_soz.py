@@ -281,6 +281,10 @@ def main():
         zielpfad_prozent=3.5, preis_prozent=3.5, einzelannahmen=ANNAHMEN, massnahmen_beziffert=0,
         grundrechnung=dict(kosten_2020=r(sum(reihe[x]["kosten"][2020] for x in alle), 4), kosten_2025=r(sum(reihe[x]["kosten"][2025] for x in alle), 4),
                            zuschuss_2020=r(ges[2020], 4), zuschuss_2025=r(ges[2025], 4)),
+        # Übernahme in die Datengrundlage Teil D: Wirkung bezifferter Maßnahmen, Mio. EUR des Jahres. Die Reserve gegenüber dem
+        # Zielpfad (reserve_jahr) ist keine Wirkung; Maßnahmen sind nicht beziffert, deshalb überall 0.
+        produkte={x: {f"wirkung_{f}": {j: 0.0 for j in range(START, ZIELJAHR + 1)} for f in ("real", "best")}
+                  for _, ks in LEISTUNGEN.values() for x in ks},
         erreichbares_wachstum=wachstum, summe=ergebnis(alle), summe_ohne_personalprodukte=ergebnis([x for x in alle if x not in NUR_PERSONAL]),
         zeitreihe={x: {f: {j: r(v) for j, v in reihe[x][f].items()} for f in reihe[x]} for x in alle},
         unterkunft=unterkunft, krankenhilfe=krankenhilfe, wohngeld=wohngeld, eingliederungshilfe=eingliederung,

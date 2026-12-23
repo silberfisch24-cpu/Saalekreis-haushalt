@@ -29,6 +29,6 @@ Ausführliche Abnahmekriterien je Phase: Archivfassung (gelten weiter).
 
 ## Nächste Schritte
 1. QA-Gate für Code und Daten (Vorschlag `/mnt/project-files/qa/QA_ANALYSE_2026-12-16.md`) – wartet auf Christian.
-2. Gesamtanalyse Haushaltskonsolidierung (T20, E-022), Personalkostenmodell (T25, `analysen/personalkosten/`).
+2. Gesamtanalyse Haushaltskonsolidierung (T20, E-022; Steuerung `gesamtanalyse/00_steuerung/STEUERUNG.md`): Teil 1–6, A, B, C, V vorläufig abgeschlossen; V-06 Entwurf; Personal (T25) fertig. **Nächster Schritt Teil D:** ÖPNV (T35), Kita (T36), Soziales (T37) parallel, Maßstab Zielpfad 3,5 % ab Plan 2027, Startjahr HH 2028; danach Abschlussrechnung und Fahrplan.
 3. Offene Punkte und Fragen an die Kämmerei: `05_OFFENE_PUNKTE.md`.
 4. Aufräumlauf alle 2 Nächte (Thread A), Berichte in `/mnt/project-files/a/`.

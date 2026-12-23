@@ -65,8 +65,8 @@
     }
    },
    "abweichung_trend": {
-    "trend_2032": 19.5651,
-    "trend_rechnung": "Ist 2025 ohne Personal 15,2885 × (1 + 3,59 %)^7; Rate aus Ist 2020 12,4954 + doppelt gezahlte Zuweisung 0,3235 bis Ist 2025",
+    "trend_2032": 19.6105,
+    "trend_rechnung": "Plan 2027 ohne Personal 16,4428 × (1 + 3,59 %)^5; Rate aus Ist 2020 12,4954 + doppelt gezahlte Zuweisung 0,3235 bis Ist 2025 15,2885",
     "einmaleffekte": [
      {
       "jahr": 2020,
@@ -81,31 +81,27 @@
       "art": "entwicklung",
       "real_mio": -0.9267,
       "best_mio": -0.9267,
-      "planniveau": false,
       "beleg": "StaLA_6K504_2026-A S. 24–25; HH2027_T1 S. 76, 629–630; KT_2026-10-28_BV015-2026_Anl_Kita-Bedarfsplan-2027plus S. 25–26",
-      "text": "Weniger betreute Kinder bis 2027 gegenüber dem 1. März 2025, überwiegend amtlich gezählt (1. März 2026). Nicht im Plan 2027 enthalten, siehe planprobe_kinder."
+      "text": "Weniger betreute Kinder bis 2027 gegenüber dem 1. März 2025, überwiegend amtlich gezählt (1. März 2026). Im Plan 2027 nicht enthalten (planprobe_kinder), wirkt deshalb erst nach 2027."
      },
      {
       "art": "entwicklung",
       "real_mio": -2.6175,
       "best_mio": -2.6175,
-      "planniveau": false,
       "beleg": "KT_2026-10-28_BV015-2026_Anl_Kita-Bedarfsplan-2027plus S. 25–26",
       "text": "Weniger betreute Kinder 2027 bis 2032: eigene Rechnung mit der Bevölkerungsprognose des Kreises bei gleichem Anteil betreuter Kinder. Steigt der Hortanteil wie im Bedarfsplan geplant, liegt der Pfad 2032 um 0,47 Mio. EUR höher."
      },
      {
-      "art": "entwicklung",
+      "art": "plan_niveau",
       "real_mio": 0.3265,
       "best_mio": 0.3265,
-      "planniveau": true,
       "beleg": "HH2027_T1 S. 629; KiFöG LSA § 13a",
-      "text": "Die Zuweisung des Landes nach § 13a endet 2026, Betrag des Jahres 2025. Im Plan 2027 schon mit null angesetzt."
+      "text": "Die Zuweisung des Landes nach § 13a endet 2026, Betrag des Jahres 2025. Im Plan 2027 schon mit null angesetzt, zählt deshalb nicht."
      },
      {
       "art": "fortschreibung",
-      "real_mio": -0.0624,
-      "best_mio": -0.0624,
-      "planniveau": false,
+      "real_mio": 0.2187,
+      "best_mio": 0.2187,
       "beleg": "",
       "text": "Rest: Sätze und Übriges mit 3,5 % im Jahr, Elternbeiträge je Kind wie 2022 bis 2025, statt des Trends aller Teile zusammen."
      }
@@ -804,7 +800,7 @@
   }
  },
  "zielpfad": {
-  "bezug": "Zuschuss ohne Personal, Start Plan 2027; Trend bereinigt um den Einmaleffekt 2020",
+  "bezug": "Zuschuss ohne Personal, Start Plan 2027; Trend ab Plan 2027 mit der um den Einmaleffekt 2020 bereinigten Ist-Rate",
   "vorgabe_prozent": 3.5,
   "pfad": {
    "2027": 16.4428,
@@ -815,10 +811,10 @@
    "2032": 19.5289
   },
   "trend": {
-   "zuschuss_2032": 19.5651,
+   "zuschuss_2032": 19.6105,
    "wachstum_ab_ist_2025": 3.6,
-   "wachstum_ab_plan_2027": 3.5,
-   "reserve_2032": -0.0362
+   "wachstum_ab_plan_2027": 3.6,
+   "reserve_2032": -0.0816
   },
   "realistisch": {
    "zuschuss_2032": 16.285,

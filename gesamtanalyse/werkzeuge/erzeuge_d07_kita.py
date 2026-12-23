@@ -249,11 +249,12 @@ def main():
     vergleich_zuschuss = dict(hinweis="Planwerte (Ansatz 2026), Zuschuss vor Verrechnung; nur Vergleich, nicht im Modell", kreise=je_kreis,
                               median_andere={n: w[len(w) // 2] for n, w in andere.items()})
 
-    # Regel B0: Abstand des Pfads 2032 zum bereinigten Ist-Trend (ohne Personal), zerlegt in belegte Entwicklung und Rest
+    # Regel B0: Abstand des Pfads 2032 zum Trend (ohne Personal), zerlegt in belegte Entwicklung und Rest.
+    # Niveau Plan 2027, danach fünf Jahre mit der bereinigten Ist-Rate 2020–2025. Was der Plan 2027 schon enthält, zählt nicht (plan_niveau).
     # Zuweisung § 13a: 2020 flossen die Beträge für 2019 und 2020 (HH 2021 Teil I S. 62); üblich ist der Betrag des Jahres 2021
     doppelt_13a = k(2020, "414115") - k(2021, "414115")
     rate_op = wachstum(kita_op[2020] + doppelt_13a, kita_op[2025], 5)
-    trend_op = kita_op[2025] * (1 + rate_op) ** (ZIEL - 2025)
+    trend_op = kita_op[2027] * (1 + rate_op) ** (ZIEL - 2027)
     gleich_viele = pfad({**K, **{j: K[2025] for j in range(2026, ZIEL + 1)}})
     weniger_kinder = ohne[ZIEL]["zuschuss"] - gleich_viele[ZIEL]["zuschuss"]
     # Aufteilung: Kinder, nach denen 2027 gezahlt wird (Pauschale: 1. März 2026, Elternbeiträge: 2027), als Zwischenstand
@@ -266,23 +267,23 @@ def main():
                       mit_kindern_1_maerz_2026=r(ohne[2027]["pauschale"], 3), beleg="HH2027_T1 S. 76 (2026 gezahlte Beträge plus 3,5 %), S. 629–630",
                       text="Der Plan 2027 entspricht der Kinderzahl vom 1. März 2025. Der Rückgang danach steckt nicht im Planniveau.")
     ende_13a = k(2025, "414115")
-    rest_trend = ohne_personal[ZIEL] - trend_op - weniger_kinder - ende_13a
+    rest_trend = ohne_personal[ZIEL] - trend_op - weniger_kinder
     komma = lambda v, n=4: f"{v:.{n}f}".replace(".", ",")
     posten = [
-        ("entwicklung", kinder_bis_2027, False, "StaLA_6K504_2026-A S. 24–25; HH2027_T1 S. 76, 629–630; KT_2026-10-28_BV015-2026_Anl_Kita-Bedarfsplan-2027plus S. 25–26",
-         "Weniger betreute Kinder bis 2027 gegenüber dem 1. März 2025, überwiegend amtlich gezählt (1. März 2026). Nicht im Plan 2027 enthalten, siehe planprobe_kinder."),
-        ("entwicklung", kinder_ab_2027, False, "KT_2026-10-28_BV015-2026_Anl_Kita-Bedarfsplan-2027plus S. 25–26",
+        ("entwicklung", kinder_bis_2027, "StaLA_6K504_2026-A S. 24–25; HH2027_T1 S. 76, 629–630; KT_2026-10-28_BV015-2026_Anl_Kita-Bedarfsplan-2027plus S. 25–26",
+         "Weniger betreute Kinder bis 2027 gegenüber dem 1. März 2025, überwiegend amtlich gezählt (1. März 2026). Im Plan 2027 nicht enthalten (planprobe_kinder), wirkt deshalb erst nach 2027."),
+        ("entwicklung", kinder_ab_2027, "KT_2026-10-28_BV015-2026_Anl_Kita-Bedarfsplan-2027plus S. 25–26",
          "Weniger betreute Kinder 2027 bis 2032: eigene Rechnung mit der Bevölkerungsprognose des Kreises bei gleichem Anteil betreuter Kinder. "
          f"Steigt der Hortanteil wie im Bedarfsplan geplant, liegt der Pfad 2032 um {komma(pfad(mehr_hort(ki))[ZIEL]['zuschuss'] - ohne[ZIEL]['zuschuss'], 2)} Mio. EUR höher."),
-        ("entwicklung", ende_13a, True, "HH2027_T1 S. 629; KiFöG LSA § 13a", "Die Zuweisung des Landes nach § 13a endet 2026, Betrag des Jahres 2025. Im Plan 2027 schon mit null angesetzt."),
-        ("fortschreibung", rest_trend, False, "", "Rest: Sätze und Übriges mit 3,5 % im Jahr, Elternbeiträge je Kind wie 2022 bis 2025, statt des Trends aller Teile zusammen."),
+        ("plan_niveau", ende_13a, "HH2027_T1 S. 629; KiFöG LSA § 13a", "Die Zuweisung des Landes nach § 13a endet 2026, Betrag des Jahres 2025. Im Plan 2027 schon mit null angesetzt, zählt deshalb nicht."),
+        ("fortschreibung", rest_trend, "", "Rest: Sätze und Übriges mit 3,5 % im Jahr, Elternbeiträge je Kind wie 2022 bis 2025, statt des Trends aller Teile zusammen."),
     ]
     abweichung = dict(
         trend_2032=r(trend_op, 4),
-        trend_rechnung=f"Ist 2025 ohne Personal {komma(kita_op[2025])} × (1 + {komma(rate_op * 100, 2)} %)^7; Rate aus Ist 2020 {komma(kita_op[2020])} + doppelt gezahlte Zuweisung {komma(doppelt_13a)} bis Ist 2025",
+        trend_rechnung=f"Plan 2027 ohne Personal {komma(kita_op[2027])} × (1 + {komma(rate_op * 100, 2)} %)^5; Rate aus Ist 2020 {komma(kita_op[2020])} + doppelt gezahlte Zuweisung {komma(doppelt_13a)} bis Ist 2025 {komma(kita_op[2025])}",
         einmaleffekte=[dict(jahr=2020, mio=r(-doppelt_13a, 4), typ="einmalig", beleg="HH2021_T1 S. 62; HH2022_E S. 595; HH2023_HP S. 607",
                             text="Zuweisung § 13a für zwei Jahre (2019 und 2020) in einem Jahr; minderte den Zuschuss 2020")],
-        posten=[dict(art=a, real_mio=r(v, 4), best_mio=r(v, 4), planniveau=n, beleg=b, text=t) for a, v, n, b, t in posten],
+        posten=[dict(art=a, real_mio=r(v, 4), best_mio=r(v, 4), beleg=b, text=t) for a, v, b, t in posten],
         planprobe_kinder=probe_plan)
 
     wirk = lambda p: {j: r(ohne[j]["zuschuss"] - p[j]["zuschuss"]) for j in range(START, ZIEL + 1)}
@@ -329,7 +330,7 @@ def main():
             bezug="zuschuss_2032, zielpfad_2032 und Reserve ohne Personal", zuschuss_2032={f: r(ohne_personal[ZIEL]) for f in ("real", "best")}, zielpfad_2032=r(ziel[ZIEL]),
             reserve_jahr={f: {j: r(ziel[j] - ohne_personal[j], 2) for j in range(START, ZIEL + 1)} for f in ("real", "best")},
             reserve_2032={f: einordnung(ohne_p(z(ohne)))["reserve_2032"] for f in ("real", "best")})},
-        zielpfad=dict(bezug="Zuschuss ohne Personal, Start Plan 2027; Trend bereinigt um den Einmaleffekt 2020", vorgabe_prozent=r(ZIELPFAD * 100, 1), pfad=rund(ziel), trend=einordnung({ZIEL: trend_op}),
+        zielpfad=dict(bezug="Zuschuss ohne Personal, Start Plan 2027; Trend ab Plan 2027 mit der um den Einmaleffekt 2020 bereinigten Ist-Rate", vorgabe_prozent=r(ZIELPFAD * 100, 1), pfad=rund(ziel), trend=einordnung({ZIEL: trend_op}),
                       realistisch=einordnung(ohne_p(z(real))), best=einordnung(ohne_p(z(best)))),
         gegenprobe_unguenstig={n: einordnung(ohne_p(z(p))) for n, p in ungunst.items()},
         hebel=dict(satzung_nicht_angesetzt=wirk(best), elternbeitraege_je_punkt=wirk(ein_punkt),

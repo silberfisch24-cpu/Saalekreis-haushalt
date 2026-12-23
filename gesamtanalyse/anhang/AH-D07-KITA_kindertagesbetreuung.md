@@ -78,16 +78,17 @@ Anteil betreuter Kinder 2026: unter 3 Jahren 59,5 %, 3 bis 6 Jahre 96,2 %, 6 bis
 
 **Abgleich mit dem Realszenario.** Dort wächst die Jugend ohne Personal ab Plan 2027 als ein Block mit 7,4 % im Jahr. Darin steckt die Kita rechnerisch mit 23,5 Mio. EUR 2032, erwartet sind ohne Personal 16,3. Trennt man sie heraus, wächst der Rest der Jugend mit 9,0 % statt 7,4 %. Unter dem Strich wäre das Realszenario 2032 um **2,2 Mio. EUR** besser. Dieser Betrag und die Reserve gegenüber dem Zielpfad beschreiben dieselbe Entwicklung und dürfen nicht addiert werden.
 
-**Abstand zum Trend 2020 bis 2025 (ohne Personal, 2032).** Der Trend ist um eine doppelte Zahlung bereinigt: 2020 überwies das Land die Zuweisung nach § 13a für 2019 und 2020.[^q10]
+**Abstand zum Trend (ohne Personal, 2032).** Ausgangspunkt ist der Plan 2027, danach steigt der Trend wie das Ist von 2020 bis 2025. Er ist um eine doppelte Zahlung bereinigt: 2020 überwies das Land die Zuweisung nach § 13a für 2019 und 2020.[^q10]
 
 | Mio. EUR | 2032 | Beleg |
 |---|---|---|
-| Trend, 3,6 % im Jahr ab Ist 2025 | 19,6 | Ist 2020 und 2025 |
+| Trend, 3,6 % im Jahr ab Plan 2027 (16,4) | 19,6 | Ist 2020 und 2025, HH 2027 |
 | Weniger betreute Kinder, Rückgang 2025 bis 2027 | −0,9 | Statistik 2026, Prognose des Kreises |
 | Weniger betreute Kinder, Rückgang 2027 bis 2032 | −2,6 | Prognose des Kreises |
-| Ende der Zuweisung nach § 13a | +0,3 | Gesetz, HH 2027 |
-| Nicht belegter Rest | −0,1 | – |
+| Nicht belegter Rest | +0,2 | – |
 | **Erwarteter Zuschuss ohne Personal** | **16,3** | |
+
+Das Ende der Zuweisung nach § 13a (0,3 Mio. EUR) steht nicht in der Tabelle, weil der Plan 2027 sie schon mit null ansetzt.
 
 Der Rückgang bis 2027 ist im Plan 2027 nicht enthalten. Die Verwaltung hat die 2026 gezahlten Beträge um 3,5 % erhöht, und diese richten sich nach den Kindern vom 1. März 2025.[^q11] Der Plan nennt 14,1 Mio. EUR Kreispauschale. Mit den Kindern vom 1. März 2025 ergeben sich ebenfalls 14,1, mit den maßgeblichen vom 1. März 2026 nur 13,5.
 

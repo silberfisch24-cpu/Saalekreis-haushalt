@@ -57,19 +57,21 @@ PARAMETER = {
     # Ohne Angabe: schwache Belege nach QA (P2 5–7), sonst Kontozeile, wenn ein Konto genannt ist, sonst Ist.
     'belegstaerke_schwach': {'54711': 'Planwert', '31111': 'Schätzung', '31141': 'Schätzung', ('24321', 'Heizung und Strom'): 'Schätzung'},
     # Spanne „Stufen streng“ (Q B4): Preis- und Unterhaltsschritte, die nur in der ungünstigen Lesart im Trend bleiben
-    'stufen_preis': [('24321', 'Laufende Unterhaltung'), ('24321', 'Heizung und Strom'),
-                     ('11171', 'Erhöhter Erhalt')],   # Produkt + Textanfang; jeder Eintrag muss genau einen Effekt treffen
-    # Fester Rahmen Einzelmaßnahmen am Bau der Schulen (Vorgabe des Kreises, Posten massnahme im Kapitel Schulen, #465):
-    # der Bausprung 2024/2025 geht im Rahmen auf und bleibt deshalb auch in den Zeilen „Stufen streng“ bereinigt;
-    # Gegenrisiko „Rahmen nicht gehalten“ aus der Gegenprobe des Kapitels (D04-SCHULEN.json gegenprobe_unguenstig)
-    'rahmen_bau': {'posten': ('24321', 'Fester Rahmen für Einzelmaßnahmen am Bau'), 'stufe': ('24321', 'Einzelmaßnahmen am Bau'),
-                   'datei': 'TH04/daten/D04-SCHULEN.json',
-                   'gegenprobe': [('Niveau 2024–2027', 'bau_bleibt_wie_2024_bis_2027'), ('Trend', 'bau_folgt_dem_trend')]},
+    'stufen_preis': [('24321', 'Laufende Unterhaltung'), ('24321', 'Heizung und Strom')],   # Produkt + Textanfang; jeder Eintrag muss genau einen Effekt treffen
+    # Feste Rahmen für Einzelmaßnahmen am Bau (Vorgabe des Kreises, Posten massnahme im Kapitel; Schulen #465, Verwaltungsgebäude #469):
+    # der Bausprung geht im Rahmen auf und bleibt deshalb auch in „Stufen streng“ und beim Substanzerhalt bereinigt;
+    # Gegenrisiko „Rahmen nicht gehalten“: Gegenprobe des Kapitels (gegenprobe_unguenstig), sonst Posten voll zurück (Trend)
+    'rahmen_bau': [
+        {'name': 'Schulen', 'posten': ('24321', 'Fester Rahmen für Einzelmaßnahmen am Bau'), 'stufe': ('24321', 'Einzelmaßnahmen am Bau'),
+         'datei': 'TH04/daten/D04-SCHULEN.json',
+         'gegenprobe': [('Niveau 2024–2027', 'bau_bleibt_wie_2024_bis_2027'), ('Trend', 'bau_folgt_dem_trend')]},
+        {'name': 'Verwaltungsgebäude', 'posten': ('11171', 'Fester Rahmen für Einzelmaßnahmen an Verwaltungsgebäuden'),
+         'stufe': ('11171', 'Erhöhter Erhalt'), 'datei': None, 'gegenprobe': []},
+    ],
     # Substanzerhalt nach V-02 (nicht im Plan, daher kein Posten): Untergrenze aus V-02 (Gebäude ab 3, Schul-IT rund 1),
     # Obergrenze = die als Einmaleffekt bereinigten Erhaltungsschritte (Netto-Messung der Kapitel) wieder im Trend
     'substanz_untergrenze': 4.0,
-    'substanz_stufen': [('54211', 'Spitze Straßenunterhaltung'), ('24321', 'Laufende Unterhaltung'), ('24321', 'Schul-IT'),
-                        ('11171', 'Erhöhter Erhalt')],
+    'substanz_stufen': [('54211', 'Spitze Straßenunterhaltung'), ('24321', 'Laufende Unterhaltung'), ('24321', 'Schul-IT')],
     'investitionen': {'realistisch': 'realistisch', 'best': 'Best Case'},
     # Bekannte Abweichungen des Realszenarios, die erst mit dem gesammelten Basisstand korrigiert werden
     'basis_korrekturen_offen': [
@@ -87,6 +89,15 @@ W = json.load(open(os.path.join(GD, 'wirkung.json'), encoding='utf-8'))
 PERSONAL = {f: {int(j): v for j, v in d.items()} for f, d in json.load(open(os.path.join(
     ROOT, 'analysen', 'szenarien', 'personal_t25.json'), encoding='utf-8')).items() if f != 'quelle'}
 BEREINIGUNG = json.load(open(os.path.join(OUT, 't19_abschluss.json'), encoding='utf-8'))['bereinigung_kultur_personal']
+# Freiwillige Zuschüsse und Sachmittel stufenweise abbauen (PR #472): Entlastung je Produkt und Jahr ab Ist 2025, ohne Personal;
+# im Best Case ersetzt best_rest die −25-%-Kürzung der Kultur nach Abzug Personal (sonst doppelt)
+_T54 = json.load(open(os.path.join(ROOT, 'analysen', 'freiwillig_stufen', 'out', 't54_uebergabe.json'), encoding='utf-8'))
+T54_REAL = defaultdict(lambda: defaultdict(float))
+for _x in _T54['real']:
+    for _j, _v in _x['pfad'].items():
+        T54_REAL[_x['produkt']][int(_j)] += float(_v)
+T54_BEST_REST = {p: {int(j): float(v) for j, v in d.items()} for p, d in _T54['best_rest'].items()}
+assert all(abs(sum(T54_REAL[p][j] for p in T54_REAL) - float(_T54['summe_real'][str(j)])) < 0.001 for j in range(2028, 2033))
 
 # Produkte: Zuschuss ohne Personal Plan 2027, Teilhaushalt, Bereich
 prod = {}
@@ -169,7 +180,7 @@ def treffer(p, t):
     return [e for e in EINMAL.get(p, []) if str(e.get('text', '')).startswith(t)]
 
 
-for _p, _t in (PARAMETER['stufen_preis'] + PARAMETER['substanz_stufen'] + [PARAMETER['rahmen_bau']['stufe']]
+for _p, _t in (PARAMETER['stufen_preis'] + PARAMETER['substanz_stufen'] + [rb['stufe'] for rb in PARAMETER['rahmen_bau']]
                + [k for k in PARAMETER['belegstaerke_schwach'] if isinstance(k, tuple)]):
     assert len(treffer(_p, _t)) == 1, f'Einmaleffekt {_p} „{_t}“ nicht eindeutig gefunden ({len(treffer(_p, _t))} Treffer)'
 assert W.get('ohne_personal') is True, 'wirkung.json muss ohne Personal sein (Personal zählt nur über T25)'
@@ -249,15 +260,24 @@ def _produkt_pfad(p, fall, stufe=2):
     d = prod[p]
     trend = {j: d['ohne'] * blockfaktor(d['th'], j) for j in J}
     if p in KP:   # Regel B0: Trend des Realszenarios minus belegte Posten (linear ab 2028 bis 2032 [A]); Unbelegtes bleibt im Block
-        return ({j: trend[j] - posten(p, fall, j) for j in J},
+        return ({j: trend[j] - posten(p, fall, j) - T54_REAL[p][j] for j in J},
                 'Kapitel (belegte Posten' + (' + Einmaleffekte)' if stufe >= 2 else ')'), trend)
     if p in uebernahme:
         h = uebernahme[p]
         w_ = {j: float(h['real_mio' if fall == 'realistisch' else 'best_mio'].get(str(j), 0.0)) for j in J}
-        if fall == 'best' and p in BEREINIGUNG:
+        if fall == 'best' and p in T54_BEST_REST:   # −25 % (mit Personal) heraus, Rest aus dem stufenweisen Abbau hinein
+            w_ = {j: w_[j] - kuerzung_best(p)[j] + T54_BEST_REST[p][j] for j in J}
+        elif fall == 'best' and p in BEREINIGUNG:
             w_ = {j: w_[j] - BEREINIGUNG[p]['abzug'][str(j)] for j in J}
-        return {j: trend[j] - w_[j] for j in J}, 'Übernahme', trend
-    return trend, 'Trend (Platzhalter)', trend
+        return {j: trend[j] - w_[j] - T54_REAL[p][j] for j in J}, 'Übernahme', trend
+    return {j: trend[j] - T54_REAL[p][j] for j in J}, 'Trend (Platzhalter)', trend
+
+
+def kuerzung_best(p):
+    """Kürzung −25 % im Best Case der Kultur (mit Personal), aus der Einzelanalyse TH 05."""
+    d = json.load(open(os.path.join(TEIL_D, 'TH05', 'daten', f'D05-{p}.json'), encoding='utf-8'))
+    k = d['hebel']['pfad_kuerzung_best']
+    return {j: float(k.get(str(j), 0.0)) for j in J}
 
 
 def k1_uvg(j):
@@ -372,7 +392,7 @@ def bereichstabelle(fall):
     blockhr['TH 07'] += k1_uvg(2032)   # K1 wirkt auf die Blockrate TH 07
     for g, ps in GRUPPEN.items():
         tr, kenn = eigener_trend(ps, 2032)
-        bel = sum(BELEGT[p][0]['real' if fall == 'realistisch' else 'best'] for p in ps)
+        bel = sum(BELEGT[p][0]['real' if fall == 'realistisch' else 'best'] + T54_REAL[p][2032] for p in ps)
         name = prod[ps[0]]['bereich']
         zeilen[name]['plan_2027'] += sum(prod[p]['ohne'] for p in ps)
         zeilen[name]['wert'] += tr - bel
@@ -428,14 +448,21 @@ with open(os.path.join(OUT, 't19_zielpfad.json'), encoding='utf-8') as _fh:
     EZ = json.load(_fh)['eine_zaehlweise']    # gerade von erzeuge_t19_zielpfad.py geschrieben (läuft davor)
 
 
-_rb = PARAMETER['rahmen_bau']
-_rp = [x for x in POSTEN_JAHR.get(_rb['posten'][0], []) if str(x.get('text', '')).startswith(_rb['posten'][1])]
-assert len(_rp) == 1 and _rp[0].get('art') == 'massnahme', f'Rahmen-Posten {_rb["posten"]} nicht eindeutig gefunden'
-RAHMEN_POSTEN = _rp[0]
-_d04 = json.load(open(os.path.join(TEIL_D, _rb['datei']), encoding='utf-8'))
-_d04_basis = _d04['pfad_summe']['real']['2032']
-RAHMEN_GP = {n_: float(_d04['gegenprobe_unguenstig'][k]['pfad']['2032']) - _d04_basis for n_, k in _rb['gegenprobe']}
-assert abs(RAHMEN_GP['Trend'] + float(RAHMEN_POSTEN['real_mio'])) < 0.01, 'Gegenprobe Trend ≠ Rahmen-Posten (Kapitel Schulen prüfen)'
+def _rahmen(rb):
+    """Rahmen-Posten des Kapitels und Gegenrisiko 2032 vor Zins (+ belastet): {Lesart: Mio.}."""
+    p, t = rb['posten']
+    hit = [x for x in POSTEN_JAHR.get(p, []) if str(x.get('text', '')).startswith(t)]
+    assert len(hit) == 1 and hit[0].get('art') == 'massnahme', f'Rahmen-Posten {rb["posten"]} nicht eindeutig gefunden'
+    gp = {'Trend': -_anteil(hit[0], 'realistisch', 2032)}
+    if rb['gegenprobe']:
+        d = json.load(open(os.path.join(TEIL_D, rb['datei']), encoding='utf-8'))
+        basis = d['pfad_summe']['real']['2032']
+        gp = {n_: float(d['gegenprobe_unguenstig'][k]['pfad']['2032']) - basis for n_, k in rb['gegenprobe']}
+        assert abs(gp['Trend'] + _anteil(hit[0], 'realistisch', 2032)) < 0.01, f'Gegenprobe Trend ≠ Rahmen-Posten ({rb["name"]})'
+    return hit[0], gp
+
+
+RAHMEN = {rb['name']: _rahmen(rb) for rb in PARAMETER['rahmen_bau']}
 
 
 def ueberleitung(fall):
@@ -444,10 +471,11 @@ def ueberleitung(fall):
     start = M['SZ'][S][j]['ERG']
     pers = PERSONAL[fall][j]
     posten = sum(BELEGT[p][0]['real' if fall == 'realistisch' else 'best'] for p in KP if p in prod)
-    rahmen = -_anteil(RAHMEN_POSTEN, fall, j)
-    posten -= rahmen
+    rahmen = {n_: -_anteil(x, fall, j) for n_, (x, _) in RAHMEN.items()}
+    posten -= sum(rahmen.values())
     einmal = sum(einmal_wirkung(p, j) for p in prod)
-    kultur = sum(_produkt_pfad(p, fall)[2][j] - _produkt_pfad(p, fall)[0][j] for p in prod if p in uebernahme and p not in KP)
+    t54 = sum(T54_REAL[p][j] for p in prod)
+    kultur = sum(_produkt_pfad(p, fall)[2][j] - _produkt_pfad(p, fall)[0][j] - T54_REAL[p][j] for p in prod if p in uebernahme and p not in KP)
     alt = M['A']['investitionen']
     M['A']['investitionen'] = PARAMETER['investitionen'][fall]
     try:
@@ -456,8 +484,9 @@ def ueberleitung(fall):
         M['A']['investitionen'] = alt
     ku = PARAMETER['ku_gestuft'][j] * M['punkt'](S, j)
     ende = FAELLE[(fall, True)]['ergebnis'][j]
-    zeilen = [('Personal-Stopp (T25)', pers), ('Fester Rahmen Einzelmaßnahmen am Bau der Schulen (Vorgabe des Kreises)', rahmen),
+    zeilen = [('Personal-Stopp (T25)', pers)] + [(f'Fester Rahmen Einzelmaßnahmen am Bau, {n_} (Vorgabe des Kreises)', v) for n_, v in rahmen.items()] + [
               ('übrige belegte Posten der Kapitel', posten), ('belegte Einmaleffekte (Trend bereinigt)', einmal),
+              ('Freiwillige Zuschüsse und Sachmittel stufenweise abbauen (ab Ist 2025)', t54),
               ('Kultur und freiwillige Leistungen (Übernahme)', kultur), ('Investitionsvariante', inv), ('Kreisumlage gestuft (+10 Punkte 2032)', ku)]
     zeilen += [(n_, -v) for n_, v in qa_delta(j).items()]
     zeilen.append(('Zinsen auf den Kassenkredit (Rest; mit Haushaltsresten 2025 im Kassenkredit)', ende - start - sum(v for _, v in zeilen)))
@@ -529,16 +558,16 @@ OEPNV_RISIKO = {fl: szenario(fl, True, delta=delta_oepnv(fl, 'risiko')) for fl i
 OEPNV_LINEAR = {fl: szenario(fl, True, delta=delta_oepnv(fl, 'linear')) for fl in ('realistisch', 'best')}
 TOP3 = [p for _, p in sorted(((einmal_roh(p, 2032), p) for p in EINMAL if EINMAL[p]), reverse=True)[:3]]
 OHNE_TOP3 = {fl: szenario(fl, True, delta={j: sum(einmal_roh(p, j) for p in TOP3) for j in J}) for fl in ('realistisch', 'best')}
-_rahmen_stufe = treffer(*_rb['stufe'])[0]     # geht im Rahmen auf: bleibt auch in „Stufen streng“ bereinigt
-STUFEN_ALLE = {fl: szenario(fl, True, delta={j: sum(einmal_roh(p, j, lambda e: e.get('typ') == 'stufe' and e is not _rahmen_stufe)
+_rahmen_stufen = {id(treffer(*rb['stufe'])[0]) for rb in PARAMETER['rahmen_bau']}   # gehen im Rahmen auf: bleiben bereinigt
+STUFEN_ALLE = {fl: szenario(fl, True, delta={j: sum(einmal_roh(p, j, lambda e: e.get('typ') == 'stufe' and id(e) not in _rahmen_stufen)
                                                    for p in EINMAL) for j in J})
                for fl in ('realistisch', 'best')}
 _ss_ids = {id(treffer(p, t)[0]) for p, t in PARAMETER['substanz_stufen']}
 SUBSTANZ = {fl: szenario(fl, True, delta={j: sum(einmal_roh(p, j, lambda e: id(e) in _ss_ids) for p in EINMAL) for j in J})
             for fl in ('realistisch', 'best')}
 # Rahmen nicht gehalten: Wirkung 2032 laut Gegenprobe, Jahrespfad wie der Posten (sonst linear ab 2028)
-RAHMEN_NICHT = {n_: {fl: szenario(fl, True, delta={j: v * (-_anteil(RAHMEN_POSTEN, fl, j) / -_anteil(RAHMEN_POSTEN, fl, 2032)) for j in J})
-                     for fl in ('realistisch', 'best')} for n_, v in RAHMEN_GP.items()}
+RAHMEN_NICHT = {(r_, n_): {fl: szenario(fl, True, delta={j: v * _anteil(x, fl, j) / _anteil(x, fl, 2032) for j in J})
+                           for fl in ('realistisch', 'best')} for r_, (x, gp) in RAHMEN.items() for n_, v in gp.items()}
 _sp = PARAMETER['stufen_preis']
 _sp_ids = {id(treffer(p, t)[0]) for p, t in _sp}
 STUFEN_PREIS = {fl: szenario(fl, True, delta={j: sum(einmal_roh(p, j, lambda e: id(e) in _sp_ids) for p in EINMAL) for j in J})
@@ -651,21 +680,22 @@ SP_RECHNUNG = [('ÖPNV und Schülerbeförderung linear fortgeschrieben (Grenze, 
                ('Blockrest TH 07 nach eigenem Trend statt Blockrate', TH07_EIGEN, ''),
                (f"ÖPNV allein {f(OEPNV_IST['risiko_einzelraten']['rate_prozent']['54711'])} %/J (Einzelraten je Produkt)", OEPNV_RISIKO, ''),
                (f"Einmaleffekte ohne die drei größten ({', '.join(TOP3)})", OHNE_TOP3, 'a'),
-               ('Stufen streng: Preis- und Unterhaltsschritte im Trend (Schulen Unterhaltung, Energie; Verwaltungsgebäude)', STUFEN_PREIS, 'a'),
-               ('Stufen streng: alle Stufen im Trend außer dem Bausprung der Schulen (im Rahmen), nur einmalige Effekte bereinigt', STUFEN_ALLE, 'a'),
+               ('Stufen streng: Preis- und Unterhaltsschritte im Trend (Schulen Unterhaltung und Energie)', STUFEN_PREIS, 'a'),
+               ('Stufen streng: alle Stufen im Trend außer den Bausprüngen in den Rahmen (Schulen, Verwaltungsgebäude), nur einmalige Effekte bereinigt', STUFEN_ALLE, 'a'),
                ('ohne schwach belegte günstige Effekte (Planwert, Schätzung)', OHNE_SCHWACH_GUENSTIG, 'a')]
 if abs(OHNE_SCHWACH_UNGUENSTIG['realistisch']['ergebnis'][2032] - _hr['realistisch']['ergebnis'][2032]) > 0.05:   # sonst gibt es keine
     SP_RECHNUNG.append(('ohne schwach belegte ungünstige Effekte (Planwert, Schätzung)', OHNE_SCHWACH_UNGUENSTIG, ''))
 SP_RECHNUNG += [(f'Kreisumlage {n_}', d_, 'd') for n_, d_ in KU_EMPF.items()]
 _diff = lambda d_, fl: d_[fl]['ergebnis'][2032] - _hr[fl]['ergebnis'][2032]
 _sub = {fl: _diff(SUBSTANZ, fl) for fl in ('realistisch', 'best')}
-_rn = {n_: _diff(d_, 'realistisch') for n_, d_ in RAHMEN_NICHT.items()}
+_rn = {k_: _diff(d_, 'realistisch') for k_, d_ in RAHMEN_NICHT.items()}
 SP_FEST = [(n_, lo, hi, v) for n_, lo, hi, v in PARAMETER['spanne_qa']] + [
     ('Substanzerhalt nach V-02 nicht im Trend (nicht im Plan): V-02 Gebäude ab 3 und Schul-IT rund 1 bis bereinigte '
-     'Erhaltungsschritte wieder im Trend (Straßen, Schulen, Verwaltungsgebäude)',
+     'Erhaltungsschritte wieder im Trend (Straßen, Schulen Unterhaltung und IT)',
      min(_sub['realistisch'], -PARAMETER['substanz_untergrenze']), -PARAMETER['substanz_untergrenze'], 'a'),
-    ('Rahmen Bau Schulen nicht gehalten: ' + ' bis '.join(f'{n_} {f(-v)}' for n_, v in RAHMEN_GP.items()) + ' (vor Zins), mit Zins',
-     min(_rn.values()), max(_rn.values()), 'e'),
+] + [(f'Rahmen Bau {r_} nicht gehalten: ' + ' bis '.join(f'{n_} {f(-v)}' for n_, v in gp.items()) + ' (vor Zins), mit Zins',
+       min(v for k_, v in _rn.items() if k_[0] == r_), max(v for k_, v in _rn.items() if k_[0] == r_), 'e')
+      for r_, (_, gp) in RAHMEN.items()] + [
     ('Steigende Gebühren im Zuschusstrend (Ordnung 0,35; Bauaufsicht rund 0,25, geschätzt)', -sum(x[1] for x in _gs), -sum(x[1] for x in _gs), '')]
 
 
@@ -685,7 +715,7 @@ def spannentabelle():
 
 SP_HINWEIS = ('Jede Zeile einzeln gegen die Hauptrechnung (Ergebnis 2032 mit KU; Zeilen mit Festwert nur realistisch, mit Zins). '
               'Nicht addieren: [a] überschneiden sich (gleiche Effekte), die größte gilt; [b] können sich überschneiden; '
-              '[c] nicht miteinander addieren; [d] Alternativen; [e] überschneidet sich mit dem Substanzerhalt bei den Schulgebäuden. Festlegung: Hauptrechnung bleibt Blocksumme.')
+              '[c] nicht miteinander addieren; [d] Alternativen; [e] überschneiden sich mit dem Substanzerhalt (Gebäude). Festlegung: Hauptrechnung bleibt Blocksumme.')
 w('\n## Spanne und Empfindlichkeit (2032 mit KU)\n')
 for r in spannentabelle():
     w(r)
@@ -718,10 +748,11 @@ w(f"- 2032: Ergebnis {f(RS_B0['ergebnis'][2032])}, EK {f(RS_B0['ek'][2032])}, KK
 w(f"- Differenz {f(_d)}: Einmaleffekte {f(sum(_e.values()))} (TH 01–05, 08, 09 {f(_e.get('NSR', 0))}, TH 06 {f(_e.get('NS06', 0))}, "
   f"TH 07 {f(_e.get('NS07', 0))}), Zinsen {f(_d - sum(_e.values()))}; Startpunkt und Methode 0, weil B1-a schon Plan 2027 + Blocktrend rechnet.")
 w(f'\n- Abgleich: Blocktrend ohne Posten + Personal ohne Netto-Stopp = Realszenario 2032 (Rest {f(ABGLEICH_2032, 2)}).')
-w('- Substanzerhalt: Die Erhaltungsschritte bei Straßen, Schulen (Unterhaltung, IT) und Verwaltungsgebäuden sind als Einmaleffekte aus dem Trend '
-  'bereinigt; der Anstieg steckt also nicht mehr im Trend. Die Einzelmaßnahmen am Bau der Schulen hält der Kreis mit einem festen Rahmen '
-  f'(Posten {f(-float(RAHMEN_POSTEN["real_mio"]))} im Jahr 2032, Vorgabe des Kreises, getrennt vom Trend). Den Bedarf nach V-02 (nicht im Plan, '
-  'daher kein Posten) und das Risiko, dass der Rahmen nicht gehalten wird, zeigt die Spanne als ungünstige Seite.')
+w('- Substanzerhalt: Die Erhaltungsschritte bei Straßen und Schulen (Unterhaltung, IT) sind als Einmaleffekte aus dem Trend '
+  'bereinigt; der Anstieg steckt also nicht mehr im Trend. Die Einzelmaßnahmen am Bau hält der Kreis mit festen Rahmen (Vorgabe des Kreises, '
+  'getrennt vom Trend; Posten 2032: ' + ', '.join(f'{n_} {f(_anteil(x, "realistisch", 2032) * -1)}' for n_, (x, _) in RAHMEN.items())
+  + '). Den Bedarf nach V-02 (nicht im Plan, daher kein Posten) und das Risiko, dass ein Rahmen nicht gehalten wird, '
+  'zeigt die Spanne als ungünstige Seite.')
 w('- Kreisumlage gestuft +4/+7/+10 ab 2028; Zins 3 % auf den ganzen Kassenkredit; Investitionsvariante wie Abschlussrechnung.')
 w('\n## Belegte Einmaleffekte mit Belegstärke\n')
 w('| Produkt | Jahr | Sprung im Ist | Typ | Belegstärke | Wirkung 2032 auf den Trend | Beleg |')
@@ -741,8 +772,9 @@ _ar, _ab = FAELLE[('realistisch', True)], FAELLE[('best', True)]
 _a0, _b0 = FAELLE[('realistisch', False)], FAELLE[('best', False)]
 _neg = lambda z: next((str(j) for j in J if z['ek'][j] < 0), 'nie')
 GS = ['# Abschlussrechnung Teil D – Kurzfassung für das Gespräch (vorläufig)\n',
-      'Erzeugt von `analysen/szenarien/erzeuge_t19_abschluss_d.py` (Stand des Repos). Mio. EUR des jeweiligen Jahres, keine Maßnahmen außer '
-      'belegten Kapitelposten und Personal-Stopp T25. Kreisumlage (KU) gestuft +4/+4/+7/+7/+10 Punkte 2028–2032. Herleitung: ABSCHLUSS_D_VORLAEUFIG.md.\n',
+      'Erzeugt von `analysen/szenarien/erzeuge_t19_abschluss_d.py` (Stand des Repos). Mio. EUR des jeweiligen Jahres. Maßnahmen: '
+      'belegte Kapitelposten (darunter feste Rahmen für Einzelmaßnahmen am Bau), Personal-Stopp T25, Übernahmen Kultur, stufenweiser Abbau '
+      'freiwilliger Zuschüsse und Sachmittel. Kreisumlage (KU) gestuft +4/+4/+7/+7/+10 Punkte 2028–2032. Herleitung: ABSCHLUSS_D_VORLAEUFIG.md.\n',
       '## Hauptzahl 2032\n', '| | Ergebnis | Eigenkapital | Kassenkredit höchstens | EK erstmals negativ |', '|---|---:|---:|---:|---|',
       f"| realistisch, mit KU | **{f(_ar['ergebnis'][2032])}** | {f(_ar['ek'][2032])} | {f(max(_ar['kk'].values()))} | {_neg(_ar)} |",
       f"| Best Case, mit KU | **{f(_ab['ergebnis'][2032])}** | {f(_ab['ek'][2032])} | {f(max(_ab['kk'].values()))} | {_neg(_ab)} |",

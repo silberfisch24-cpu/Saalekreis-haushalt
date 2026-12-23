@@ -65,6 +65,7 @@ analysen/langfristlinien/pruefe_zitate.py
 analysen/szenarien/erzeuge_t19.py
 analysen/szenarien/erzeuge_t19_saldo.py
 analysen/szenarien/erzeuge_t19_leuna_t7.py
+analysen/personalkosten/strategie_pfad.py
 analysen/szenarien/erzeuge_t19_kassenkredit.py
 analysen/szenarien/erzeuge_t19_abschluss.py
 analysen/szenarien/erzeuge_t19_zielpfad.py

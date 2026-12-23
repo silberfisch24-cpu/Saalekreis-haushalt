@@ -15,11 +15,11 @@ Erzeugt von `analysen/szenarien/erzeuge_t19_abschluss.py`, Auftrag 22.12.2026. M
 | Investitionen über Bundesmittel hinaus (S4d) | 0,0 | 0,2 | 0,6 | 0,6 | 0,6 |
 | Kreisumlage | 10,2 | 10,6 | 21,2 | 22,0 | 32,6 |
 | Zinseffekt Kassenkredit | 0,2 | 0,6 | 1,3 | 2,3 | 3,6 |
-| Ergebnis mit allen Maßnahmen (− = fehlt noch) | −48,5 | −56,0 | −45,2 | −52,9 | −51,7 |
+| Ergebnis mit allen Maßnahmen (− = fehlt noch) | −48,5 | −56,0 | −45,2 | −52,9 | −51,6 |
 | Eigenkapital 31.12. | 41,2 | −14,9 | −60,1 | −112,9 | −164,6 |
 | Kassenkredit 31.12. | 15,1 | 59,3 | 100,5 | 149,4 | 197,0 |
 
-Kreisumlage-Punkte: 2028: 4, 2029: 4, 2030: 7, 2031: 7, 2032: 10. Kassenkredit: Höchststand 197,0 (2032), Ende 2032 197,0. Noch fehlend 2032: 51,7, das sind 15,8 weitere Hebesatzpunkte.
+Kreisumlage-Punkte: 2028: 4, 2029: 4, 2030: 7, 2031: 7, 2032: 10. Kassenkredit: Höchststand 197,0 (2032), Ende 2032 197,0. Noch fehlend 2032: 51,6, das sind 15,8 weitere Hebesatzpunkte.
 
 ## Fall realistisch ohne Kreisumlage (vorläufig)
 

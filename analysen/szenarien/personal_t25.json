@@ -1,5 +1,5 @@
 {
- "quelle": "T25 Personalstrategie_2027_Jahrespfad (22.12.2026, P geprüft): Netto-Stopp ab 01.04.2027 plus kleinere Schritte; Entlastung gegen Trend B1-a, Mio. EUR nominal; 2027 = 0",
- "realistisch": {"2028": 0.90, "2029": 3.31, "2030": 6.78, "2031": 10.55, "2032": 14.39},
+ "quelle": "T25 Personalstrategie (analysen/personalkosten/strategie_pfad.py): Netto-Stopp ab 01.04.2027 plus kleinere Schritte; Entlastung gegen Trend B1-a, Mio. EUR nominal; 2027 = 0",
+ "realistisch": {"2028": 0.9, "2029": 3.31, "2030": 6.78, "2031": 10.56, "2032": 14.4},
  "best": {"2028": 2.52, "2029": 6.39, "2030": 10.77, "2031": 15.36, "2032": 20.17}
 }

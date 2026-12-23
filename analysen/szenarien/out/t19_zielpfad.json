@@ -59,17 +59,17 @@
     },
     {
      "schritt": "+ Personal (T25)",
-     "beitrag_2032": 14.39,
-     "ergebnis_2032": 2.2389,
-     "ek_2032": -11.9001,
-     "ek_min": -14.139
+     "beitrag_2032": 14.4,
+     "ergebnis_2032": 2.2493,
+     "ek_2032": -11.8795,
+     "ek_min": -14.1288
     },
     {
      "schritt": "+ freiwillige Leistungen und Entgelte (Teil D Kultur)",
-     "beitrag_2032": 15.856,
-     "ergebnis_2032": 3.8289,
-     "ek_2032": -6.9087,
-     "ek_min": -10.7376
+     "beitrag_2032": 15.866,
+     "ergebnis_2032": 3.8393,
+     "ek_2032": -6.8881,
+     "ek_min": -10.7275
     }
    ],
    "best": [
@@ -267,8 +267,8 @@
    "ek_2032": -12.5959,
    "ek_min": -12.5959,
    "realistisch": {
-    "offen_2032": 43.7323,
-    "offen_wachstum": -0.0132
+    "offen_2032": 43.7423,
+    "offen_wachstum": -0.0131
    },
    "best": {
     "offen_2032": 56.603,
@@ -281,8 +281,8 @@
    "ek_2032": 6.7828,
    "ek_min": 0.0,
    "realistisch": {
-    "offen_2032": 37.422,
-    "offen_wachstum": -0.0435
+    "offen_2032": 37.432,
+    "offen_wachstum": -0.0434
    },
    "best": {
     "offen_2032": 50.2928,
@@ -295,7 +295,7 @@
    "ek_2032": -49.5356,
    "ek_min": -49.5356,
    "realistisch": {
-    "offen_2032": 55.8709,
+    "offen_2032": 55.8809,
     "offen_wachstum": 0.0364
    },
    "best": {

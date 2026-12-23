@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 230" width="760" height="230" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12" role="img" aria-labelledby="t d">
+<title id="t">Nur die Fleischuntersuchung deckt ihre Kosten annähernd, die übrigen eigenen Gebühren decken 5 bis 16 %</title>
+<desc id="d">Linien Kostendeckung in Prozent, Ist 2018–2025 Quelle: Haushalte 2020–2027, Produkte 12232, 11122, 55411</desc>
+<rect width="760" height="230" fill="#ffffff"/>
+<line x1="70.0" y1="195.0" x2="600.0" y2="195.0" stroke="#5b6b67" stroke-width="1"/>
+<text x="62.0" y="199.0" font-size="11" fill="#5b6b67" text-anchor="end">0</text>
+<line x1="70.0" y1="167.2" x2="600.0" y2="167.2" stroke="#d5dedb" stroke-width="1"/>
+<text x="62.0" y="171.2" font-size="11" fill="#5b6b67" text-anchor="end">20</text>
+<line x1="70.0" y1="139.3" x2="600.0" y2="139.3" stroke="#d5dedb" stroke-width="1"/>
+<text x="62.0" y="143.3" font-size="11" fill="#5b6b67" text-anchor="end">40</text>
+<line x1="70.0" y1="111.5" x2="600.0" y2="111.5" stroke="#d5dedb" stroke-width="1"/>
+<text x="62.0" y="115.5" font-size="11" fill="#5b6b67" text-anchor="end">60</text>
+<line x1="70.0" y1="83.7" x2="600.0" y2="83.7" stroke="#d5dedb" stroke-width="1"/>
+<text x="62.0" y="87.7" font-size="11" fill="#5b6b67" text-anchor="end">80</text>
+<line x1="70.0" y1="55.8" x2="600.0" y2="55.8" stroke="#d5dedb" stroke-width="1"/>
+<text x="62.0" y="59.8" font-size="11" fill="#5b6b67" text-anchor="end">100</text>
+<line x1="70.0" y1="28.0" x2="600.0" y2="28.0" stroke="#d5dedb" stroke-width="1"/>
+<text x="62.0" y="32.0" font-size="11" fill="#5b6b67" text-anchor="end">120</text>
+<text x="62.0" y="16.0" font-size="11" fill="#5b6b67" text-anchor="end">%</text>
+<text x="70.0" y="213.0" font-size="11.5" fill="#17211f" text-anchor="middle">2018</text>
+<text x="145.7" y="213.0" font-size="11.5" fill="#17211f" text-anchor="middle">2019</text>
+<text x="221.4" y="213.0" font-size="11.5" fill="#17211f" text-anchor="middle">2020</text>
+<text x="297.1" y="213.0" font-size="11.5" fill="#17211f" text-anchor="middle">2021</text>
+<text x="372.9" y="213.0" font-size="11.5" fill="#17211f" text-anchor="middle">2022</text>
+<text x="448.6" y="213.0" font-size="11.5" fill="#17211f" text-anchor="middle">2023</text>
+<text x="524.3" y="213.0" font-size="11.5" fill="#17211f" text-anchor="middle">2024</text>
+<text x="600.0" y="213.0" font-size="11.5" fill="#17211f" text-anchor="middle">2025</text>
+<polyline points="70.0,115.3 145.7,93.3 221.4,67.1 297.1,51.8 372.9,96.7 448.6,75.5 524.3,89.5 600.0,52.9" fill="none" stroke="#0072b2" stroke-width="2.5"/>
+<circle cx="70.0" cy="115.3" r="3" fill="#0072b2"/>
+<circle cx="145.7" cy="93.3" r="3" fill="#0072b2"/>
+<circle cx="221.4" cy="67.1" r="3" fill="#0072b2"/>
+<circle cx="297.1" cy="51.8" r="3" fill="#0072b2"/>
+<circle cx="372.9" cy="96.7" r="3" fill="#0072b2"/>
+<circle cx="448.6" cy="75.5" r="3" fill="#0072b2"/>
+<circle cx="524.3" cy="89.5" r="3" fill="#0072b2"/>
+<circle cx="600.0" cy="52.9" r="3" fill="#0072b2"/>
+<text x="608.0" y="56.9" font-size="11.5" fill="#0072b2" text-anchor="start" font-weight="600">Fleisch 102</text>
+<polyline points="70.0,173.2 145.7,180.2 221.4,175.4 297.1,178.6 372.9,172.9 448.6,173.7 524.3,183.9 600.0,179.7" fill="none" stroke="#6e7b77" stroke-width="2.5"/>
+<circle cx="70.0" cy="173.2" r="3" fill="#6e7b77"/>
+<circle cx="145.7" cy="180.2" r="3" fill="#6e7b77"/>
+<circle cx="221.4" cy="175.4" r="3" fill="#6e7b77"/>
+<circle cx="297.1" cy="178.6" r="3" fill="#6e7b77"/>
+<circle cx="372.9" cy="172.9" r="3" fill="#6e7b77"/>
+<circle cx="448.6" cy="173.7" r="3" fill="#6e7b77"/>
+<circle cx="524.3" cy="183.9" r="3" fill="#6e7b77"/>
+<circle cx="600.0" cy="179.7" r="3" fill="#6e7b77"/>
+<text x="608.0" y="183.7" font-size="11.5" fill="#6e7b77" text-anchor="start" font-weight="600">Prüfung 11</text>
+<polyline points="70.0,187.8 145.7,178.7 221.4,177.7 297.1,181.6 372.9,184.6 448.6,186.0 524.3,184.6 600.0,182.6" fill="none" stroke="#c84f00" stroke-width="2.5"/>
+<circle cx="70.0" cy="187.8" r="3" fill="#c84f00"/>
+<circle cx="145.7" cy="178.7" r="3" fill="#c84f00"/>
+<circle cx="221.4" cy="177.7" r="3" fill="#c84f00"/>
+<circle cx="297.1" cy="181.6" r="3" fill="#c84f00"/>
+<circle cx="372.9" cy="184.6" r="3" fill="#c84f00"/>
+<circle cx="448.6" cy="186.0" r="3" fill="#c84f00"/>
+<circle cx="524.3" cy="184.6" r="3" fill="#c84f00"/>
+<circle cx="600.0" cy="182.6" r="3" fill="#c84f00"/>
+<text x="608.0" y="199.6" font-size="11.5" fill="#c84f00" text-anchor="start" font-weight="600">Naturschutz 9</text>
+</svg>

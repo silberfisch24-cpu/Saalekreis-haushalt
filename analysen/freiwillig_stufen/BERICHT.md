@@ -12,11 +12,16 @@ Einzelwerte, Konten und Seiten: [`out/TABELLEN.md`](out/TABELLEN.md), `out/t54_z
 ## Rechenweg
 
 - **Ausgangsbetrag** ist das Ist 2025 je Posten (HH2027_T1): Zuschüsse 917 TEUR, Sachmittel 627 TEUR.
-- **Zuschüsse:** Es zählt nur die Kürzung gegen den festen Betrag. Die Steigerung von 3,5 % im Jahr zählt nicht mit, weil der größte Posten seit 2020 unverändert ist und der Plan bis 2030 gleich bleibt (S. 520).
+- **Vorsichtig gemessen:** Maßnahmen zählen ab Ist 2025, nicht ab Plan 2027. Die Hauptrechnung geht vom höheren Plan 2027 aus (Zuschüsse 992 TEUR, Sachmittel 797 TEUR). Dieser Abstand ist nur ein Befund und nicht als Einsparung gezählt.
+- **Zuschüsse:** Es zählt nur die Kürzung, weil es feste Beträge sind. Sie steigen nicht von selbst: Der größte Posten ist seit 2020 unverändert, und der Plan bleibt bis 2030 gleich (S. 520). Die Sachmittel steigen dagegen mit den Preisen, deshalb zählt dort auch das Einfrieren.
 - **Goethe-Theater:** Kürzung ab 2030, dann mit 15, 20 und 25 %.
 - **Sachmittel:** Es zählen die Kürzung und das Einfrieren gegenüber 3,5 % Steigerung im Jahr. Die Entgeltziele (Museen und Burg 15 %, Musikschulen 40 % der Kosten) bringen bei niedrigeren Kosten weniger ein; das ist abgezogen.
 - **Nicht gekürzt:** Personal, Gebäude (Unterhalt, Miete, Energie, Reinigung, Versicherung), Abschreibungen, interne Verrechnung, Reisekosten, GEMA, Verkaufsware und geförderte Projekte.
 - **Keine Doppelzählung:** Im Best Case standen für diese Bereiche −25 %, ohne Personal 0,77 Mio. EUR im Jahr 2032. Nach Abzug der hier gezählten Posten bleiben dort 0,39 Mio. EUR.
+
+## Was das für den Haushaltsplan heißt
+
+Die Sachmittel sinken ab 2028 auf 470 TEUR im Jahr. Das sind 25 % weniger als 2025 ausgegeben wurde, aber **41 % weniger als im Plan 2027** (797 TEUR). Am stärksten wirkt das bei der Burg Querfurt: Ist 2025 402 TEUR, Plan 2027 502 TEUR, Zielwert 301 TEUR.
 
 ## Nicht enthalten
 

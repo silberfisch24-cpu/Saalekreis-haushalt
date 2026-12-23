@@ -4,94 +4,94 @@
  "faelle": {
   "realistisch|ohne_ku": {
    "ergebnis": {
-    "2028": -51.897,
-    "2029": -53.246,
-    "2030": -46.989,
-    "2031": -49.435,
-    "2032": -52.535
+    "2028": -51.655,
+    "2029": -52.959,
+    "2030": -46.597,
+    "2031": -48.964,
+    "2032": -51.982
    },
    "ek": {
-    "2028": 37.81,
-    "2029": -15.436,
-    "2030": -62.425,
-    "2031": -111.859,
-    "2032": -164.394
+    "2028": 38.052,
+    "2029": -14.907,
+    "2030": -61.504,
+    "2031": -110.467,
+    "2032": -162.449
    },
    "kk": {
-    "2028": 24.08,
-    "2029": 65.514,
-    "2030": 108.534,
-    "2031": 153.986,
-    "2032": 202.539
+    "2028": 23.838,
+    "2029": 64.985,
+    "2030": 107.613,
+    "2031": 152.594,
+    "2032": 200.594
    }
   },
   "realistisch|ku": {
    "ergebnis": {
-    "2028": -41.515,
-    "2029": -42.145,
-    "2030": -24.861,
-    "2031": -25.816,
-    "2032": -17.41
+    "2028": -41.272,
+    "2029": -41.859,
+    "2030": -24.469,
+    "2031": -25.345,
+    "2032": -16.857
    },
    "ek": {
-    "2028": 48.192,
-    "2029": 6.047,
-    "2030": -18.814,
-    "2031": -44.63,
-    "2032": -62.04
+    "2028": 48.435,
+    "2029": 6.576,
+    "2030": -17.893,
+    "2031": -43.238,
+    "2032": -60.095
    },
    "kk": {
-    "2028": 13.698,
-    "2029": 44.032,
-    "2030": 64.923,
-    "2031": 86.757,
-    "2032": 100.184
+    "2028": 13.455,
+    "2029": 43.503,
+    "2030": 64.002,
+    "2031": 85.365,
+    "2032": 98.24
    }
   },
   "best|ohne_ku": {
    "ergebnis": {
-    "2028": -48.813,
-    "2029": -47.143,
-    "2030": -38.599,
-    "2031": -38.79,
-    "2032": -39.406
+    "2028": -48.647,
+    "2029": -47.014,
+    "2030": -38.446,
+    "2031": -38.642,
+    "2032": -39.263
    },
    "ek": {
-    "2028": 40.894,
-    "2029": -6.249,
-    "2030": -44.848,
-    "2031": -83.639,
-    "2032": -123.045
+    "2028": 41.06,
+    "2029": -5.954,
+    "2030": -44.4,
+    "2031": -83.042,
+    "2032": -122.305
    },
    "kk": {
-    "2028": 20.896,
-    "2029": 56.027,
-    "2030": 90.457,
-    "2031": 125.065,
-    "2032": 160.288
+    "2028": 20.73,
+    "2029": 55.732,
+    "2030": 90.008,
+    "2031": 124.468,
+    "2032": 159.549
    }
   },
   "best|ku": {
    "ergebnis": {
-    "2028": -38.43,
-    "2029": -36.043,
-    "2030": -16.471,
-    "2031": -15.172,
-    "2032": -4.281
+    "2028": -38.265,
+    "2029": -35.913,
+    "2030": -16.318,
+    "2031": -15.024,
+    "2032": -4.138
    },
    "ek": {
-    "2028": 51.277,
-    "2029": 15.234,
-    "2030": -1.238,
-    "2031": -16.41,
-    "2032": -20.69
+    "2028": 51.442,
+    "2029": 15.529,
+    "2030": -0.789,
+    "2031": -15.813,
+    "2032": -19.951
    },
    "kk": {
-    "2028": 10.514,
-    "2029": 34.544,
-    "2030": 46.846,
-    "2031": 57.836,
-    "2032": 57.934
+    "2028": 10.348,
+    "2029": 34.249,
+    "2030": 46.397,
+    "2031": 57.239,
+    "2032": 57.195
    }
   }
  },
@@ -124,11 +124,11 @@
    "bereich": "Schulen",
    "trend": "1,09 Mio./J",
    "plan_2027": 25.558,
-   "real": 23.73,
-   "best": 23.431,
+   "real": 23.729,
+   "best": 23.43,
    "abstand": [
-    6.625,
-    6.924
+    6.626,
+    6.925
    ],
    "kontrolle": 23.561
   },
@@ -184,11 +184,11 @@
    "bereich": "Bau, Straßen, Umwelt",
    "trend": "0,00 Mio./J",
    "plan_2027": 3.325,
-   "real": 5.091,
-   "best": 4.814,
+   "real": 5.073,
+   "best": 4.796,
    "abstand": [
-    -1.141,
-    -0.864
+    -1.124,
+    -0.847
    ],
    "kontrolle": 5.091
   },
@@ -196,11 +196,11 @@
    "bereich": "Kultur und freiwillige Leistungen (Übernahme)",
    "trend": "Wirkung gegen Blocktrend",
    "plan_2027": 1.94,
-   "real": 0.84,
-   "best": -0.426,
+   "real": 0.411,
+   "best": -0.474,
    "abstand": [
-    1.464,
-    2.73
+    1.892,
+    2.778
    ],
    "kontrolle": null
   },
@@ -220,11 +220,11 @@
    "bereich": "Gesundheit",
    "trend": "0,03 Mio./J",
    "plan_2027": 0.446,
-   "real": 0.617,
-   "best": 0.617,
+   "real": 0.597,
+   "best": 0.597,
    "abstand": [
-    -0.087,
-    -0.087
+    -0.067,
+    -0.067
    ],
    "kontrolle": 0.616
   },
@@ -244,11 +244,11 @@
    "bereich": "übrige Produkte des Blocks TH 01–05, 08, 09",
    "trend": "Rest",
    "plan_2027": -0.166,
-   "real": -4.924,
-   "best": -4.924,
+   "real": -4.949,
+   "best": -4.948,
    "abstand": [
-    4.789,
-    4.789
+    4.814,
+    4.813
    ],
    "kontrolle": null
   },
@@ -256,19 +256,19 @@
    "bereich": "Ordnung",
    "trend": "0,00 Mio./J",
    "plan_2027": -1.489,
-   "real": -1.208,
-   "best": -1.208,
+   "real": -1.22,
+   "best": -1.22,
    "abstand": [
-    -0.001,
-    -0.001
+    0.01,
+    0.01
    ],
    "kontrolle": -1.216
   }
  ],
  "abgleich_2032": -0.003,
  "wachstum": {
-  "realistisch": 0.03768,
-  "best": 0.02908
+  "realistisch": 0.03731,
+  "best": 0.02898
  },
  "eine_zaehlweise": {
   "bezug": "Wachstum des Zuschussbedarfs TH 01–09 nach ILV je Jahr; Rate ab Beginn auf den Zuschussbedarf des Vorjahres nach Realszenario B1-a (vor Beginn B1-a); alle Maßnahmen innerhalb der Rate, kein Sparbündel zusätzlich; Kreisumlage gestuft +4/+4/+7/+7/+10 Punkte ab Beginn; Zins 3 % auf den ganzen Kassenkredit (Regel #466)",
@@ -280,14 +280,14 @@
   "hauptrechnung": {
    "inhalt": "mit allen belegten Maßnahmen (Kapitelposten, Einmaleffekte, Personal-Stopp T25, Übernahmen), mit gestufter Kreisumlage ab 2028; Wachstum Plan 2027 → 2032",
    "realistisch": {
-    "wachstum": 0.03768,
-    "ergebnis_2032": -17.41,
-    "ek_2032": -62.04
+    "wachstum": 0.03731,
+    "ergebnis_2032": -16.857,
+    "ek_2032": -60.095
    },
    "best": {
-    "wachstum": 0.02908,
-    "ergebnis_2032": -4.281,
-    "ek_2032": -20.69
+    "wachstum": 0.02898,
+    "ergebnis_2032": -4.138,
+    "ek_2032": -19.951
    }
   },
   "noetig_je_beginn": {
@@ -399,16 +399,24 @@
      14.4
     ],
     [
-     "Fester Rahmen Einzelmaßnahmen am Bau der Schulen (Vorgabe des Kreises)",
+     "Fester Rahmen Einzelmaßnahmen am Bau, Schulen (Vorgabe des Kreises)",
      6.783
     ],
     [
+     "Fester Rahmen Einzelmaßnahmen am Bau, Verwaltungsgebäude (Vorgabe des Kreises)",
+     0.502
+    ],
+    [
      "übrige belegte Posten der Kapitel",
-     5.837
+     5.336
     ],
     [
      "belegte Einmaleffekte (Trend bereinigt)",
      17.72
+    ],
+    [
+     "Freiwillige Zuschüsse und Sachmittel stufenweise abbauen (ab Ist 2025)",
+     0.503
     ],
     [
      "Kultur und freiwillige Leistungen (Übernahme)",
@@ -432,10 +440,10 @@
     ],
     [
      "Zinsen auf den Kassenkredit (Rest; mit Haushaltsresten 2025 im Kassenkredit)",
-     5.944
+     5.993
     ]
    ],
-   "ende": -17.41
+   "ende": -16.857
   },
   "best": {
    "start": -104.287,
@@ -445,20 +453,28 @@
      20.17
     ],
     [
-     "Fester Rahmen Einzelmaßnahmen am Bau der Schulen (Vorgabe des Kreises)",
+     "Fester Rahmen Einzelmaßnahmen am Bau, Schulen (Vorgabe des Kreises)",
      6.783
     ],
     [
+     "Fester Rahmen Einzelmaßnahmen am Bau, Verwaltungsgebäude (Vorgabe des Kreises)",
+     0.502
+    ],
+    [
      "übrige belegte Posten der Kapitel",
-     10.42
+     9.918
     ],
     [
      "belegte Einmaleffekte (Trend bereinigt)",
      17.72
     ],
     [
+     "Freiwillige Zuschüsse und Sachmittel stufenweise abbauen (ab Ist 2025)",
+     0.503
+    ],
+    [
      "Kultur und freiwillige Leistungen (Übernahme)",
-     2.732
+     2.352
     ],
     [
      "Investitionsvariante",
@@ -478,10 +494,10 @@
     ],
     [
      "Zinsen auf den Kassenkredit (Rest; mit Haushaltsresten 2025 im Kassenkredit)",
-     6.995
+     7.015
     ]
    ],
-   "ende": -4.281
+   "ende": -4.138
   }
  },
  "basis_korrekturen_offen": [

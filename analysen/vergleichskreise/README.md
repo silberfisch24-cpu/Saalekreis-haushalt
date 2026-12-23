@@ -27,6 +27,8 @@
 - Grundlage ist je Kreis immer der eine Haushalt 2026, Standard der genehmigte Hauptplan. Ein Nachtrag 2026 steht als eigene Fassung daneben.
 - Verglichen wird der **Ansatz 2026** mit dem **Ansatz 2026 des Saalekreises**, nicht mit dessen Ist 2025 oder Plan 2027.
 - Trenddaten aus Vorjahren und Werte aus dem Haushalt 2027 liegen für die anderen Kreise nicht vor. Deshalb gibt es für sie keine Zeitreihen, Wachstumsraten oder Trendaussagen.
+- Jahresabschlüsse der anderen Kreise werden nicht beschafft: Das wäre eine zweite, wechselnde Vergleichsbasis.
+- Zu jedem Vergleich gehört der Hinweis: **„Verglichen werden Planwerte, eine knappe oder großzügige Planung ist daraus nicht erkennbar.“**
 - Die übrigen Spalten desselben Plans (Ergebnis 2024, Ansatz 2025, Finanzplanung 2027–2029) werden mit Jahr und Wertart erfasst, sind aber für Vergleiche gesperrt. Die Vergleichssichten zeigen sie nicht.
 
 ### 4 Vergleichsstatus

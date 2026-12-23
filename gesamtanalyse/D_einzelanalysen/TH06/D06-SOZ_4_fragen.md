@@ -6,14 +6,14 @@ titel: Was bis 2032 erreichbar ist und was zu klären bleibt
 
 # Was bis 2032 erreichbar ist und was zu klären bleibt
 
-## Bis 2032: etwa auf dem Zielpfad, ohne Reserve
+## Bis 2032: etwas über dem Zielpfad
 
 Der Zuschuss soll ab 2028 höchstens um 3,5 % im Jahr wachsen. Das ist der **Zielpfad**. Personal zählt hier nicht mit, es hat ein eigenes Kapitel.
 
-![2032 liegt Soziales etwa auf dem Zielpfad, das Risiko geht nach oben](grafiken/D06-SOZ_5.svg)[^1]
+![2032 liegt Soziales etwas über dem Zielpfad, das Risiko geht nach oben](grafiken/D06-SOZ_5.svg)[^1]
 
-- **Kein Spielraum für andere Bereiche.** Realistisch liegt Soziales 2032 um 0,1 Mio. EUR über dem Zielpfad, im günstigen Fall 0,1 Mio. EUR darunter.
-- **Das größte Risiko.** Wachsen Lebensunterhalt und Krankenhilfe so schnell weiter wie seit 2020, sind es 5,0 Mio. EUR über dem Zielpfad.
+- **Kein Spielraum für andere Bereiche.** Bei 4,1 % Wachstum im Jahr wie bisher liegt Soziales 2032 um 0,6 Mio. EUR über dem Zielpfad. Einen günstigeren Fall belegt bisher nichts.
+- **Das größte Risiko.** Wachsen Lebensunterhalt und Krankenhilfe so schnell weiter wie seit 2020, sind es 4,5 Mio. EUR über dem Zielpfad.
 - **Der große Sprung liegt vor 2028.** Von 2025 bis zum Plan 2027 steigt der Zuschuss um 5,8 % im Jahr. Danach plant der Kreis nur noch 1,1 %, ohne eine Maßnahme dafür zu nennen.
 
 ## Was die Stellschrauben bringen könnten

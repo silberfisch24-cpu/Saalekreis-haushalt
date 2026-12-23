@@ -1,21 +1,18 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 152" width="760" height="152" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12" role="img" aria-labelledby="t d">
-<title id="t">2032 liegt Soziales etwa auf dem Zielpfad, das Risiko geht nach oben</title>
-<desc id="d">Zuschuss ohne Personal in Mio. EUR: Plan 2027 und vier Werte für 2032 (Zielpfad, Best Case, realistisch, Risiko)</desc>
-<rect width="760" height="152" fill="#ffffff"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 124" width="760" height="124" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12" role="img" aria-labelledby="t d">
+<title id="t">2032 liegt Soziales etwas über dem Zielpfad, das Risiko geht nach oben</title>
+<desc id="d">Zuschuss ohne Personal in Mio. EUR: Plan 2027 und drei Werte für 2032 (Zielpfad, erwartet, Risiko)</desc>
+<rect width="760" height="124" fill="#ffffff"/>
 <text x="288.0" y="19.0" font-size="12.5" fill="#17211f" text-anchor="end">Plan 2027</text>
 <rect x="300.0" y="4.0" width="257.4" height="21.0" rx="2" fill="#6e7b77"/>
 <text x="565.4" y="19.0" font-size="12.5" fill="#17211f" text-anchor="start" font-weight="600">19,0</text>
 <text x="288.0" y="48.0" font-size="12.5" fill="#17211f" text-anchor="end">2032: Zielpfad, höchstens 3,5 % im Jahr</text>
 <rect x="300.0" y="33.0" width="305.7" height="21.0" rx="2" fill="#17211f"/>
 <text x="613.7" y="48.0" font-size="12.5" fill="#17211f" text-anchor="start" font-weight="600">22,5</text>
-<text x="288.0" y="77.0" font-size="12.5" fill="#17211f" text-anchor="end">2032: günstiger Fall (Best Case)</text>
-<rect x="300.0" y="62.0" width="303.7" height="21.0" rx="2" fill="#0072b2"/>
-<text x="611.7" y="77.0" font-size="12.5" fill="#17211f" text-anchor="start" font-weight="600">22,4</text>
-<text x="288.0" y="106.0" font-size="12.5" fill="#17211f" text-anchor="end">2032: realistisch</text>
-<rect x="300.0" y="91.0" width="307.5" height="21.0" rx="2" fill="#c84f00"/>
-<text x="615.5" y="106.0" font-size="12.5" fill="#17211f" text-anchor="start" font-weight="600">22,7</text>
-<text x="288.0" y="135.0" font-size="12.5" fill="#17211f" text-anchor="end">2032: Risiko, Anstieg wie seit 2020</text>
-<rect x="300.0" y="120.0" width="373.9" height="21.0" rx="2" fill="#f6dcc9" stroke="#c84f00" stroke-width="1.5" stroke-dasharray="3 2"/>
-<text x="681.9" y="135.0" font-size="12.5" fill="#17211f" text-anchor="start" font-weight="600">27,6</text>
-<line x1="605.7" y1="28.0" x2="605.7" y2="146.0" stroke="#17211f" stroke-width="1.5" stroke-dasharray="3 3"/>
+<text x="288.0" y="77.0" font-size="12.5" fill="#17211f" text-anchor="end">2032: erwartet</text>
+<rect x="300.0" y="62.0" width="314.0" height="21.0" rx="2" fill="#c84f00"/>
+<text x="622.0" y="77.0" font-size="12.5" fill="#17211f" text-anchor="start" font-weight="600">23,1</text>
+<text x="288.0" y="106.0" font-size="12.5" fill="#17211f" text-anchor="end">2032: Risiko, jede Leistung wie seit 2020</text>
+<rect x="300.0" y="91.0" width="366.7" height="21.0" rx="2" fill="#f6dcc9" stroke="#c84f00" stroke-width="1.5" stroke-dasharray="3 2"/>
+<text x="674.7" y="106.0" font-size="12.5" fill="#17211f" text-anchor="start" font-weight="600">27,0</text>
+<line x1="605.7" y1="28.0" x2="605.7" y2="118.0" stroke="#17211f" stroke-width="1.5" stroke-dasharray="3 3"/>
 </svg>

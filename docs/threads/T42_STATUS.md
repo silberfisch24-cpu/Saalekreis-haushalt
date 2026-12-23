@@ -1,6 +1,6 @@
 # T42 – Status: Vergleichsdaten Salzlandkreis 2026
 
-**Stand 23.12.2026: Datenbank fertig, Zahlenprüfung durch P steht aus.**
+**Stand 23.12.2026: Datenbank fertig, Zahlen und Freigaben durch P geprüft (PR #410).**
 
 - Ergebnis: `analysen/vergleichskreise/slk/` (README zuerst lesen, dann `PRUEFBERICHT.md`).
 - Grundlage: beschlossener Haushalt vom 03.12.2025 (B/0152/2025), genehmigt mit Auflagen und Haushaltssperre; Haushaltskonsolidierungskonzept 2026–2034.

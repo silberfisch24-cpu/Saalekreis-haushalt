@@ -7,7 +7,7 @@
 - Beschlossener Haushalt vom 03.12.2025, vom Landesverwaltungsamt mit Haushaltssperre genehmigt. Kreisumlage 38,22 v. H. Ein Nachtrag wurde nicht gefunden.
 - Alle Teilhaushalte, Produkte, Leistungen, Investitionsmaßnahmen und Stellen sind erfasst. Die Summen stimmen mit dem Druck und mit § 1 der Satzung überein.
 - **Zuschüsse je Produkt sind gesperrt.** Der Plan druckt sie nur mit verteilten Gemeinkosten für Gebäude, IT und zentrale Dienste. Der Saalekreis verteilt diese Kosten nicht auf diese Weise.
-- Verwendbar sind vier Produkte des Jobcenters (31230 bis 31260), neun reine Leistungsaufwendungen aus dem Vorbericht und der Umlagesatz.
+- Verwendbar sind vier Produkte des Jobcenters (31230 bis 31260), neun reine Leistungsaufwendungen aus dem Vorbericht und der Umlagesatz. Den Umlagesatz nur je Umlagegrundlage vergleichen, weil der Saalekreis 2026 staffelt (39, 41 und 45 v. H., HH2026_T1 S. 9).
 
 ## Dateien
 

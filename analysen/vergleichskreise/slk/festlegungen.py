@@ -262,7 +262,8 @@ def freigabe(name, definition, jahr):
     if (definition, name) in _FREI:
         return "verwendbar", _FREI[(definition, name)] + ". Reiner Leistungsaufwand ohne Personal und Verteilung; nur dem Leistungsaufwand 2026 des Saalekreises gegenüberstellen, nicht dem Zuschuss. Planwert"
     if name == "Umlagesatz der Kreisumlage":
-        return "verwendbar", "Umlagesatz der beschlossenen und genehmigten Haushaltssatzung 2026, ein Satz für alle Umlagegrundlagen"
+        return "verwendbar", "Umlagesatz der beschlossenen und genehmigten Haushaltssatzung 2026, ein Satz für alle Umlagegrundlagen. Der Saalekreis staffelt 2026: 39 v. H. der Schlüsselzuweisungen, " \
+            "41 v. H. der Grundsteuern und der Gemeindeanteile an Einkommen- und Umsatzsteuer, 45 v. H. der Gewerbesteuer (HH2026_T1 S. 9). Nur je Umlagegrundlage vergleichen, keinen Durchschnitt bilden. Planwert"
     if name == "Hilfe zur Erziehung" and definition == "Transferaufwendungen":
         return "gesperrt", "Reiner Leistungsaufwand, aber der Plan trennt Hilfen für unbegleitete minderjährige Ausländer nicht ab; nur der Summe aus 36331 und 36332 gegenüberstellen. Ausnahme durch P zu prüfen"
     if name == "Vorläufige Maßnahmen zum Schutz von Kindern" and definition == "Transferaufwendungen":

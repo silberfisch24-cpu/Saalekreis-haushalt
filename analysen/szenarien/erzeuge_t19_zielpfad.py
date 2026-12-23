@@ -35,13 +35,13 @@ PARAMETER = {
     'erreichbar': {
         'Hilfen zur Erziehung': (6.1, 'D07-HZE, korridor real_prozent'),        # Best Case: ERREICHBAR_BEST
         'ÖPNV und Schülerbeförderung': (3.2, 'T35 vorläufig: 54711 + 24111 realistisch 28,94 → 33,86'),
-        'Kita': (None, 'T36'),
+        'Kita': (-0.6, 'T36 vorläufig, PR 400: 17,84 → 17,30, reine Entwicklung'),
         'Soziales': (None, 'T37'),
         'Kultur und freiwillige Leistungen': ('trend', 'Maßnahmen im Bündel, Abschnitt 2'),
     },
 }
 # Best Case der Bereiche mit Analyse (%/J ab Plan 2027): HzE D07 best_prozent; ÖPNV T35 vorläufig 28,94 → 15,32 + 16,15
-ERREICHBAR_BEST = {'Hilfen zur Erziehung': 4.5, 'ÖPNV und Schülerbeförderung': 1.7}
+ERREICHBAR_BEST = {'Hilfen zur Erziehung': 4.5, 'ÖPNV und Schülerbeförderung': 1.7, 'Kita': -0.6}   # Kita: T36 ohne eigene Maßnahmen
 PERSONAL = {f: {int(j): v for j, v in d.items()} for f, d in json.load(open(os.path.join(
     ROOT, 'analysen', 'szenarien', 'personal_t25.json'), encoding='utf-8')).items() if f != 'quelle'}
 STARTS = (2028, 2029, 2030)
@@ -259,6 +259,7 @@ for nr, a in ALLES.items():
 t35 = ALLES['Zielpfad 3,5 %']
 w('\nFestgelegt 2032 (realistisch / Best Case): ' + '; '.join(
     f'{k} {f(v)} / {f(t35["best"]["teile"][k])}' for k, v in t35['realistisch']['teile'].items()) + '.\n')
+w('- Kita (T36): Die Entwicklung steht nur hier als erreichbarer Wert; das Realszenario bleibt unverändert (sonst doppelt, T36: 2,7 Mio. 2032).')
 w('- Personal: Trend und Netto-Stopp stehen auf derselben Basis (Realszenario B1-a; T25 rechnet gegen diesen Trend).')
 w('- Abschnitt 3 (−0,8 %) ist eine andere Lesart, nicht dieselbe Zahl: Dort schließen Netto-Stopp und Kultur zusätzlich die Lücke des '
   '3,5-%-Pfads. Hier zählen sie in der Rate; bei 3,5 % bleibt dann die Lücke 2032 offen, bei der Ausgleichsrate nicht.')

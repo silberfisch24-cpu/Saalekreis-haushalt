@@ -158,10 +158,10 @@
    "trend": "4,1 %",
    "trend_2032": 20.1182,
    "pfad_2032": 19.5289,
-   "erreichbar_proz": null,
-   "quelle": "T36",
-   "erreichbar_2032": null,
-   "reserve": null
+   "erreichbar_proz": -0.6,
+   "quelle": "T36 vorläufig, PR 400: 17,84 → 17,30, reine Entwicklung",
+   "erreichbar_2032": 15.9554,
+   "reserve": 3.5735
   },
   {
    "bereich": "Verwaltung",
@@ -256,12 +256,12 @@
    "ek_2032": -12.5959,
    "ek_min": -12.5959,
    "realistisch": {
-    "offen_2032": 82.5601,
-    "offen_wachstum": 0.001
+    "offen_2032": 66.6047,
+    "offen_wachstum": 0.0028
    },
    "best": {
-    "offen_2032": 96.0732,
-    "offen_wachstum": 0.0318
+    "offen_2032": 80.1178,
+    "offen_wachstum": 0.0405
    }
   },
   "Ausgleich 2032 und EK ≥ 0 (B)": {
@@ -270,12 +270,12 @@
    "ek_2032": 6.7828,
    "ek_min": 0.0,
    "realistisch": {
-    "offen_2032": 76.2499,
-    "offen_wachstum": -0.0148
+    "offen_2032": 60.2945,
+    "offen_wachstum": -0.017
    },
    "best": {
-    "offen_2032": 89.763,
-    "offen_wachstum": 0.0179
+    "offen_2032": 73.8076,
+    "offen_wachstum": 0.0236
    }
   },
   "Zielpfad 3,5 %": {
@@ -284,19 +284,19 @@
    "ek_2032": -49.5356,
    "ek_min": -49.5356,
    "realistisch": {
-    "offen_2032": 94.6987,
-    "offen_wachstum": 0.0289
+    "offen_2032": 78.7433,
+    "offen_wachstum": 0.0369
    },
    "best": {
-    "offen_2032": 108.2118,
-    "offen_wachstum": 0.0567
+    "offen_2032": 92.2564,
+    "offen_wachstum": 0.0703
    }
   }
  },
  "uebrige": {
-  "basis_2027": 82.1377,
-  "budget_2032": 78.8427,
-  "wachstum": -0.0082,
-  "wachstum_netto_stopp_im_pfad": 0.0257
+  "basis_2027": 65.6949,
+  "budget_2032": 62.8873,
+  "wachstum": -0.0087,
+  "wachstum_netto_stopp_im_pfad": 0.033
  }
 }

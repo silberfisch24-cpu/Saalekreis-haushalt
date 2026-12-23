@@ -36,7 +36,7 @@ Zuschussbedarf TH 01–09 wächst ab Plan 2027 um 3,5 % je Jahr; Ergebnis 2032 o
 | ÖPNV und Schülerbeförderung | 14,1 | 22,5 | 28,5 | 9,8 % | 45,4 | 33,8 | 3,2 (T35 vorläufig: 54711 + 24111 realistisch 28,94 → 33,86) | 33,3 | 0,5 |
 | Schulen | 10,4 | 20,1 | 25,6 | 14,0 % | 49,2 | 30,4 | offen | offen | offen |
 | Soziales | 14,7 | 18,2 | 20,3 | 4,5 % | 25,2 | 24,1 | offen (T37) | offen | offen |
-| Kita | 12,5 | 15,3 | 16,4 | 4,1 % | 20,1 | 19,5 | offen (T36) | offen | offen |
+| Kita | 12,5 | 15,3 | 16,4 | 4,1 % | 20,1 | 19,5 | −0,6 (T36 vorläufig, PR 400: 17,84 → 17,30, reine Entwicklung) | 16,0 | 3,6 |
 | Verwaltung | 5,5 | 9,4 | 13,3 | 11,6 % | 23,0 | 15,8 | offen | offen | offen |
 | Übrige Jugend | 2,8 | 4,6 | 4,9 | 10,9 % | 8,1 | 5,8 | offen | offen | offen |
 | Bau, Straßen, Umwelt | 1,5 | 8,4 | 2,8 | 41,2 % | 15,6 | 3,3 | offen | offen | offen |
@@ -46,24 +46,25 @@ Zuschussbedarf TH 01–09 wächst ab Plan 2027 um 3,5 % je Jahr; Ergebnis 2032 o
 | Personal (Querschnitt) | | | 82,3 | B1-a | 109,8 | 97,8 | Trend | 109,8 | −12,0 |
 | **Summe TH 01–09** | | | 236,8 | | | 281,2 | | | |
 
-- Bekannte Bereiche und Personal: Reserve −18,7 (davon Personal −12,0).
-- Für die Bereiche mit „offen“ (Plan 2027 ohne Personal 82,1) bleiben 2032 78,8, das sind höchstens −0,82 % je Jahr.
-- Zählt man den Netto-Stopp stattdessen in die 3,5 % (dann bleibt die Restlücke 2032 von −13,0 offen), wären es 2,57 % je Jahr.
+- Bekannte Bereiche und Personal: Reserve −15,1 (davon Personal −12,0).
+- Für die Bereiche mit „offen“ (Plan 2027 ohne Personal 65,7) bleiben 2032 62,9, das sind höchstens −0,87 % je Jahr.
+- Zählt man den Netto-Stopp stattdessen in die 3,5 % (dann bleibt die Restlücke 2032 von −13,0 offen), wären es 3,30 % je Jahr.
 - Zuschuss ohne Personal = Zuschuss − Personalaufwand des Produkts. Wo das negativ ist (Erträge decken mehr als die Sachkosten), Trend linear und Zielpfad auf den Betrag. Trend sonst geometrisch 2020–2025, ab Plan 2027 fortgeschrieben.
 - Personal: Plan 2027 der Produkte, Trend wie Realszenario (Personalaufwand B1-a). Netto-Stopp (T25) und Kultur/Entgelte sind Bündelmaßnahmen: Sie schließen die Restlücke des 3,5-%-Pfads (Abschnitt 2) und sind deshalb hier keine Reserve (keine Doppelzählung).
 - Erreichbare Werte der Bereiche ohne Personalmaßnahmen; HzE und ÖPNV vorläufig, P hat sie noch nicht geprüft.
 
 ## 4 Alles in einem (Netto-Stopp, Kultur und alle Maßnahmen innerhalb der Rate, nichts obendrauf)
 
-Offene Bereiche: Schulen, Soziales, Kita, Verwaltung, Übrige Jugend, Bau, Straßen, Umwelt, Gesundheit, Ordnung. Zuschuss ohne Personal: Ist 2020 45,5, Ist 2025 74,2 (10,3 % je Jahr), Plan 2027 82,1.
+Offene Bereiche: Schulen, Soziales, Verwaltung, Übrige Jugend, Bau, Straßen, Umwelt, Gesundheit, Ordnung. Zuschuss ohne Personal: Ist 2020 33,1, Ist 2025 58,9 (12,3 % je Jahr), Plan 2027 65,7.
 
 | Gesamtrate TH 01–09 (KU gestuft) | Ergebnis 2032 | EK 2032 | EK niedrigster Stand | offen 2032 realistisch | offen %/J realistisch | offen 2032 Best Case | offen %/J Best Case |
 |---|---:|---:|---:|---:|---:|---:|---:|
-| Ausgleich 2032 (B, Start 2028): 2,6 % | 0,0 | −12,6 | −12,6 | 82,6 | 0,1 % | 96,1 | 3,2 % |
-| Ausgleich 2032 und EK ≥ 0 (B): 2,1 % | 6,8 | 6,8 | 0,0 | 76,2 | −1,5 % | 89,8 | 1,8 % |
-| Zielpfad 3,5 %: 3,5 % | −13,0 | −49,5 | −49,5 | 94,7 | 2,9 % | 108,2 | 5,7 % |
+| Ausgleich 2032 (B, Start 2028): 2,6 % | 0,0 | −12,6 | −12,6 | 66,6 | 0,3 % | 80,1 | 4,0 % |
+| Ausgleich 2032 und EK ≥ 0 (B): 2,1 % | 6,8 | 6,8 | 0,0 | 60,3 | −1,7 % | 73,8 | 2,4 % |
+| Zielpfad 3,5 %: 3,5 % | −13,0 | −49,5 | −49,5 | 78,7 | 3,7 % | 92,3 | 7,0 % |
 
-Festgelegt 2032 (realistisch / Best Case): Hilfen zur Erziehung 55,8 / 51,7; ÖPNV und Schülerbeförderung 33,3 / 31,0; Kultur und freiwillige Leistungen 2,0 / 0,7; Personal (Trend − Netto-Stopp T25) 95,4 / 89,6.
+Festgelegt 2032 (realistisch / Best Case): Hilfen zur Erziehung 55,8 / 51,7; ÖPNV und Schülerbeförderung 33,3 / 31,0; Kita 16,0 / 16,0; Kultur und freiwillige Leistungen 2,0 / 0,7; Personal (Trend − Netto-Stopp T25) 95,4 / 89,6.
 
+- Kita (T36): Die Entwicklung steht nur hier als erreichbarer Wert; das Realszenario bleibt unverändert (sonst doppelt, T36: 2,7 Mio. 2032).
 - Personal: Trend und Netto-Stopp stehen auf derselben Basis (Realszenario B1-a; T25 rechnet gegen diesen Trend).
 - Abschnitt 3 (−0,8 %) ist eine andere Lesart, nicht dieselbe Zahl: Dort schließen Netto-Stopp und Kultur zusätzlich die Lücke des 3,5-%-Pfads. Hier zählen sie in der Rate; bei 3,5 % bleibt dann die Lücke 2032 offen, bei der Ausgleichsrate nicht.

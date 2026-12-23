@@ -78,6 +78,8 @@ analysen/personalkosten/bericht.py
 analysen/kennzahlen/erzeuge_inventar.py
 analysen/kennzahlen/erzeuge_produktrecherche.py
 analysen/kennzahlen/erzeuge_bewertung.py
+analysen/vergleichskreise/msh/erfassen.py
+analysen/vergleichskreise/abi/erfassen.py
 analysen/vergleichskreise/hal/erfassen.py
 analysen/vergleichskreise/blk/erfassen.py
 analysen/vergleichskreise/hrz/erfassen.py

@@ -8,7 +8,7 @@ titel: Kritische Punkte und Fragen an die Verwaltung
 
 ## Kritische Punkte
 
-1. **Die Spitze 2025 ist einmalig, der Bedarf ist es nicht.** Nach Angabe der Verwaltung sind noch etwa 160 km zu sanieren, fast die Hälfte des Netzes. Teil V nennt dafür bis zu 5 Mio. EUR im Jahr zusätzlich; in diesem Pfad ist das nicht enthalten.[^q1]
+1. **Die Spitze 2025 ist einmalig, der Bedarf ist es nicht.** Nach Angabe der Verwaltung sind noch etwa 160 km zu sanieren, fast die Hälfte des Netzes. Teil V nennt dafür bis zu 5 Mio. EUR im Jahr zusätzlich; der Pfad enthält davon nur, was der Trend hergibt (2032 1,3 Mio. EUR über der fortgeschriebenen Finanzplanung).[^q1]
 2. **Beim Vertrag der Straßenmeisterei droht eine Frist zu verstreichen.** Ohne Kündigung bis Ende 2025 gilt er bis Ende 2028, ohne Kündigung bis Ende 2027 bis Ende 2030. Ob gekündigt wurde, ist nicht öffentlich belegt. Der Haushalt 2026 nannte 2027 als Ende und eine mögliche Neuausschreibung; im Haushalt 2027 fehlt der Hinweis. Es geht um rund 3 Mio. EUR im Jahr. Einen Wirtschaftlichkeitsvergleich lehnte der Kreistag 2017 ab.[^q2]
 3. **Bei den Immobilien liegt der Plan seit 2022 jedes Jahr über dem Ergebnis,** 2025 um 1,4 Mio. EUR. Das ist ein Befund, keine Einsparung: Der Plan kann bei Erhalt und Energie auch ungenutzte Mittel enthalten.[^q3]
 4. **Abschreibungen steigen mit neuen Bauten.** Bei den Immobilien wachsen sie von 0,9 (2027) auf 1,3 Mio. EUR (2030). Das entscheidet sich bei den Investitionen, nicht hier.

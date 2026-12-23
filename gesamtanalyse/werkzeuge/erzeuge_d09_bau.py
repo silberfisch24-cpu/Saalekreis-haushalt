@@ -20,10 +20,11 @@ Rechenweg (Mio. EUR des jeweiligen Jahres, ohne Personal, Start Plan 2027)
   Hochbau und kleinere Produkte (KLEIN): Finanzplanung; 2031 und 2032 Kosten ohne Personal und Abschreibungen +3,5 % im Jahr,
   Erträge und Abschreibungen wie 2030. Abfallwirtschaft und duale Systeme (53710, 53711) gelten als haushaltsneutral.
   Erhalt wird in keinem Fall gekürzt. erhalt_ueber_plan weist den Betrag aus, den der Pfad über der Finanzplanung führt.
-  abweichung_trend (DOKUPRAXIS B0): Abstand des Pfads 2032 zum linearen Ist-Trend 2020–2025 ohne Personal; beide Eckjahre sind um
-  die Einmaleffekte aus D09-BAU_einmaleffekte.csv bereinigt. Unbelegtes steht als „fortschreibung“.
+  Regel B0: Kein Produkt liegt ohne Beleg unter seinem linearen Ist-Trend 2020–2025 (ohne Personal, beide Eckjahre um die Einmaleffekte aus
+  D09-BAU_einmaleffekte.csv bereinigt). Je Jahr ab 2028 gilt der höhere Wert aus Finanzplanung und Trend; der Aufschlag steht in
+  trendzuschlag, bei den Kreisstraßen wird er dem Unterhalt zugerechnet. Belegte Abweichungen stehen in abweichung_trend.
 """
-import csv, sqlite3, sys
+import csv, math, sqlite3, sys
 from pathlib import Path
 
 REPO = Path(__file__).resolve().parents[2]
@@ -42,12 +43,6 @@ STR = ("522100", "522110", "522120")  # Straßenunterhalt 54211: Unterhaltung, B
 SONDERPOSTEN = ("453100", "453400")
 BETRIEB = {"mieten": "523100", "leasing": "523101", "waerme": "524101", "reinigung": "524102", "strom": "524104",
            "versicherungen": "524107", "fahrzeuge": "525100"}  # Konten 11171
-
-
-REST_TEXT = {
-    "54211": "Straßenunterhalt auf dem Mittel der Finanzplanung statt weiter steigend, abzüglich höherer Abschreibungen. Seit 2026 laufen Erneuerungen "
-             "teils als Investition (1. Nachtrag 2026 S. 22–23); wie viel das 2032 ausmacht, ist nicht belegt",
-    "11171": "Saldo aus Betriebskosten, allgemeinem Erhalt und Erträgen laut Finanzplanung"}
 
 
 def r(x, n=2):
@@ -93,19 +88,40 @@ def konten():
     return aus
 
 
-def abweichung_trend(p, ohne, einmal, pfad, posten):
-    """Bereinigter linearer Ist-Trend 2032 und die Posten, die den Abstand des Pfads dazu erklären (Mio. EUR, minus = Pfad liegt darunter)."""
-    liste = [dict(jahr=int(x["jahr"]), mio=r(float(x["mio"]), 4), beleg=f"{x['dokument']} S. {x['seite']}", text=x["text"]) for x in einmal if x["produkt"] == p]
-    a, b = (ohne[j] + sum(x["mio"] for x in liste if x["jahr"] == j) for j in (2020, 2025))
-    trend = b + (b - a) / 5 * 7
-    rest = {nm: pfad[nm][p][2032] - trend - sum(x[f"{nm}_mio"] for x in posten) for nm in ("real", "best")}
+def ist_trend(p, ohne, einmal, stufe=None):
+    """Linearer Ist-Trend 2020–2025 ohne Personal, um belegte Einmaleffekte bereinigt; Werte bis 2032 und Rechnung.
+    mio der Einmaleffekte = Betrag, um den das Ist des Jahres dadurch höher (+) oder niedriger (−) liegt. typ „stufe“ zählt nicht in die
+    Steigung, sondern bleibt als Niveau (stufe = {Jahr: Mio.} im Preisstand des Jahres) im Trend."""
+    liste = [dict(typ=x["typ"], jahr=int(x["jahr"]), mio=r(float(x["mio"]), 4), beleg=f"{x['dokument']} S. {x['seite']}", text=x["text"]) for x in einmal if x["produkt"] == p]
+    rein = {j: ohne[j] - sum(x["mio"] for x in liste if x["jahr"] == j) for j in range(2020, 2026)}
+    a, b = rein[2020], rein[2025]
+    werte = {j: linear(a, b, j) + (stufe or {}).get(j, 0.0) for j in WIRK}
+    rechnung = f"linear 2020–2025 ohne Personal, bereinigt: {g.de(b, 2)} + 7 × ({g.de(b, 2)} − {g.de(a, 2)}) / 5".replace("− −", "+ ")
+    rechnung += (f" + {g.de(stufe[2032], 2)} (Stufe im Preisstand 2032)" if stufe else "") + f" = {g.de(werte[2032], 2)}"
+    aus = dict(ist_2020=a, ist_2025=b, werte=werte, rechnung=rechnung, einmal=liste)
+    if not stufe and min(rein.values()) > 0.5:                                      # zur Unsicherheit: Ausgleichsgerade (logarithmisch) derselben Reihe
+        lg = {j: math.log(x) for j, x in rein.items()}
+        m = sum(lg.values()) / 6
+        steigung = sum((j - 2022.5) * (x - m) for j, x in lg.items()) / 17.5
+        aus["ausgleich_2032"] = math.exp(m + steigung * 9.5)
+    return aus
+
+
+def linear(a, b, j):
+    return b + (b - a) / 5 * (j - 2025)
+
+
+def abweichung_trend(t, pfad, posten):
+    """Posten, die den Abstand des Pfads 2032 zum bereinigten Ist-Trend erklären (Mio. EUR, minus = Pfad liegt darunter)."""
+    trend = t["werte"][2032]
+    rest = {nm: pfad[nm] - trend - sum(x[f"{nm}_mio"] for x in posten) for nm in ("real", "best")}
+    if max(abs(x) for x in rest.values()) >= 0.0005:
+        posten = posten + [dict(art="fortschreibung", real_mio=rest["real"], best_mio=rest["best"], beleg="", text="Finanzplanung HH 2027 liegt über dem Trend; nicht einzeln belegt")]
     return dict(
-        trend_2032=r(trend, 3), ist_2020_bereinigt=r(a, 3), ist_2025_bereinigt=r(b, 3),
-        trend_rechnung=f"linear 2020–2025 ohne Personal, bereinigt: {g.de(b, 2)} + 7 × ({g.de(b, 2)} − {g.de(a, 2)}) / 5 = {g.de(trend, 2)}".replace("− −", "+ "),
-        vorzeichen="einmaleffekte: Korrektur des Zuschusses im Jahr (+ erhöht); posten: Pfad 2032 minus Trend 2032 (− Pfad liegt niedriger)",
-        einmaleffekte=liste, abstand={nm: r(pfad[nm][p][2032] - trend, 3) for nm in rest},
-        posten=[x | {k: r(x[k], 3) for k in ("real_mio", "best_mio")} for x in posten]
-        + [dict(art="fortschreibung", real_mio=r(rest["real"], 3), best_mio=r(rest["best"], 3), beleg="", text=REST_TEXT.get(p, "Finanzplanung HH 2027, ab 2031 fortgeschrieben; nicht einzeln belegt"))])
+        trend_2032=r(trend, 3), **({"trend_2032_ausgleichsgerade": r(t["ausgleich_2032"], 3)} if "ausgleich_2032" in t else {}), ist_2020_bereinigt=r(t["ist_2020"], 3), ist_2025_bereinigt=r(t["ist_2025"], 3), trend_rechnung=t["rechnung"],
+        vorzeichen="einmaleffekte: Betrag im Ist des Jahres (+ erhöht den Zuschuss); posten: Pfad 2032 minus Trend 2032 (− Pfad liegt niedriger)",
+        einmaleffekte=t["einmal"], abstand={nm: r(pfad[nm] - trend, 3) for nm in rest},
+        posten=[x | {k: r(x[k], 3) for k in ("real_mio", "best_mio")} for x in posten])
 
 
 def main():
@@ -153,6 +169,17 @@ def main():
         for j in range(2027, 2033):
             pf[p][j] = ohne[p][min(j, 2030)] + kosten_30 * (k ** max(0, j - 2030) - 1)
 
+    # Regel B0: ohne Beleg nicht unter dem bereinigten Ist-Trend. Jedes Jahr gilt der höhere Wert aus Finanzplanung und Trend samt belegter Entwicklung.
+    einmal = lies(AUS / "daten" / f"{PID}_einmaleffekte.csv")
+    # Gebäudeerhalt 521102: einmaliger Sprung 2024 (Stufe), bleibt auf dem Niveau des Pfads
+    trend = {p: ist_trend(p, ohne[p], einmal, {j: gebaeude[j] for j in WIRK} if p == "11171" else None) for p in PRODUKTE}
+    afa_mehr = {j: afa_g[min(j, 2030)] - linear(zr["11171"][16, 2020][0], zr["11171"][16, 2025][0], j) for j in WIRK}
+    zuschlag = {p: {j: max(0.0, trend[p]["werte"][j] + (afa_mehr[j] if p == "11171" else 0.0) - pf[p][j]) for j in WIRK} for p in PRODUKTE}
+    for p in PRODUKTE:
+        for j in WIRK:
+            pf[p][j] += zuschlag[p][j]
+    str_pfad = {j: str_unterhalt[j] + zuschlag["54211"].get(j, 0.0) for j in str_unterhalt}
+
     energie = {j: kw("11171", (BETRIEB["strom"], BETRIEB["waerme"]), min(j, 2030)) * k ** max(0, j - 2030) for j in range(2025, 2033)}
     stufe = {2028: 1 / 3, 2029: 2 / 3}
     miete = lambda j: kw("11171", ("523100",), min(j, 2030)) * k ** max(0, j - 2030)
@@ -171,23 +198,16 @@ def main():
             pfad[nm]["11171"][j] -= s["energie"][j] + s["miete"][j]
             pfad[nm]["54211"][j] -= s["umstufung"][j]
 
-    # ---- 3 Abstand zum bereinigten Ist-Trend (B0): nur Maßnahmen und belegte Entwicklungen zählen
-    einmal = lies(AUS / "daten" / f"{PID}_einmaleffekte.csv")
-    linear = lambda a, b: b + (b - a) / 5 * 7
-    # Programm Verwaltungsgebäude abzüglich der Landesmittel, die 2025 einen Teil davon bezahlten (414107)
-    programm = {j: kw("11171", ("521102",), j) - kw("11171", ("414107",), j) for j in (2020, 2025)}
+    # ---- 3 Posten gegen den bereinigten Ist-Trend (B0)
     massnahme = lambda s, beleg, text: dict(art="massnahme", real_mio=-schritte["real"][s][2032], best_mio=-schritte["best"][s][2032], beleg=beleg, text=text)
-    erhalt = gebaeude[2032] - linear(programm[2020], programm[2025])
-    afa_mehr = afa_g[2030] - linear(zr["11171"][16, 2020][0], zr["11171"][16, 2025][0])
+    entw = lambda w, beleg, text: dict(art="entwicklung", real_mio=w[2032], best_mio=w[2032], beleg=beleg, text=text)
     posten = {
         "54211": [massnahme("umstufung", "HH2027_T1 S. 103", "Umstufungen abschließen, Kosten der Vorbereitung enden")],
         "11171": [massnahme("energie", "Landesenergieagentur Sachsen-Anhalt, Pressemitteilung 14.09.2018 S. 1", "Energie steuern"),
                   massnahme("miete", "Landkreis Harz, Konsolidierungskonzept 2026–2034 S. 16–18", "Gemietete Büros zurückgeben"),
-                  dict(art="entwicklung", real_mio=erhalt, best_mio=erhalt, beleg="HH2027_T1 S. 97–98, 716; HH2026_T1 S. 93–95, 722",
-                       text="Erhöhter Erhalt der Verwaltungsgebäude: einzeln benannte Bauvorhaben, 2024 einmal auf rund 1 Mio. EUR gestiegen und seither etwa gleich; "
-                            "der Pfad führt dieses Niveau mit Preisanstieg fort, der Trend würde den Sprung wiederholen"),
-                  dict(art="entwicklung", real_mio=afa_mehr, best_mio=afa_mehr, beleg="HH2027_T1 S. 717",
-                       text="Höhere Abschreibungen laut Finanzplanung; erhöht den Pfad und wird deshalb vorsichtshalber mitgezählt")]}
+                  entw(afa_mehr, "HH2027_T1 S. 106, 113, 717",
+                       "Höhere Abschreibungen aus dem Investitionsprogramm der Verwaltungsgebäude (Amtsvorschloss, Domstraße 4, Domplatz 2, Blösien); erhöht den Pfad. "
+                       "Brutto: höhere Auflösung von Sonderposten ist nicht gegengerechnet")]}
 
     pfade = {}
     for p in PRODUKTE:
@@ -198,7 +218,7 @@ def main():
             ohne_personal={nm: {j: r(y, 4) for j, y in w.items()} for nm, w in o.items()},
             mit_personal={nm: {j: r(y + pers * k ** (j - 2027), 4) for j, y in w.items()} for nm, w in o.items()},
             wachstum_ohne_personal={nm: r(rate(w[2027], w[2032], 5), 1) if w[2027] > 0.1 else None for nm, w in o.items()},
-            abweichung_trend=abweichung_trend(p, ohne[p], einmal, pfad, posten.get(p, [])))
+            abweichung_trend=abweichung_trend(trend[p], {nm: w[2032] for nm, w in o.items()}, posten.get(p, [])))
 
     def wachstum(name, nummern):
         s = {nm: {j: sum(pfad[nm][p][j] for p in nummern) for j in range(2027, 2033)} for nm in ("real", "best")}
@@ -226,7 +246,7 @@ def main():
                    | {"belege": {j: zr[p][25, j][1] for j in range(2018, 2031) if (25, j) in zr[p]}} for p in PRODUKTE},
         zerlegung=dict(anstieg=r(anstieg, 3), bereinigt=r(bereinigt, 3), gruppen={n: r(x, 3) for n, x in gruppen.items()},
                        gebaeude_betrieb={n: dict(ist_2020=r(kw("11171", (c,), 2020), 3), ist_2025=r(kw("11171", (c,), 2025), 3), plan_2027=r(kw("11171", (c,), 2027), 3)) for n, c in BETRIEB.items()}),
-        strassenunterhalt=dict(ist_plan={j: r(x, 3) for j, x in str_ist.items()}, pfad={j: r(x, 3) for j, x in str_unterhalt.items()},
+        strassenunterhalt=dict(ist_plan={j: r(x, 3) for j, x in str_ist.items()}, pfad={j: r(x, 3) for j, x in str_pfad.items()}, ohne_trendzuschlag={j: r(x, 3) for j, x in str_unterhalt.items()},
                                mittel_2020_2024=r(sum(str_ist[j] for j in range(2020, 2025)) / 5, 3), mittel_2020_2025=r(sum(str_ist[j] for j in range(2020, 2026)) / 6, 3),
                                mittel_2020_2025_preis_2029=r(sum(str_ist[j] * k ** (2029 - j) for j in range(2020, 2026)) / 6, 3), mittel_2028_2030=r(mittel_plan, 3),
                                je_km_eur={j: r(x * 1e6 / e["netz_km"], 0) for j, x in str_ist.items()},
@@ -241,16 +261,17 @@ def main():
         landesmittel_kreisstrassen_2020_2025=[r(e["landesmittel_2020"] / 1e3, 3), r(e["landesmittel_2025"] / 1e3, 3)],
         ohne_massnahmen={p: {j: r(x, 4) for j, x in w.items()} for p, w in pf.items()},
         schritte_real=aus_s(schritte["real"]), schritte_best=aus_s(schritte["best"]),
-        wirkung_bezug="Mio. EUR des jeweiligen Jahres gegen den Pfad ohne Maßnahmen (Finanzplanung HH 2027, Erhalt der Gebäude fortgeführt), nicht gegen den Trend 2020–2025",
+        wirkung_bezug="Mio. EUR des jeweiligen Jahres gegen den Pfad ohne Maßnahmen (Finanzplanung HH 2027 mit fortgeführtem Gebäudeerhalt, mindestens bereinigter Ist-Trend)",
         produkte={"54211": {f"wirkung_{nm}": {j: r(s["umstufung"][j], 3) for j in WIRK} for nm, s in schritte.items()},
                   "11171": {f"wirkung_{nm}": {j: r(s["energie"][j] + s["miete"][j], 3) for j in WIRK} for nm, s in schritte.items()}},
+        trendzuschlag={p: {j: r(x, 3) for j, x in w.items()} for p, w in zuschlag.items() if max(w.values()) >= 0.0005},
         pfad_zuschussbedarf=pfade, erreichbares_wachstum=erreichbar,
         bau_umwelt_ohne_personal=klein,
         erhalt_ueber_plan={j: r(gebaeude[j] - (e102[j] if j <= 2030 else e102[2030] * k ** (j - 2030)), 3) for j in range(2028, 2033)})
     g.speichere(AUS, PID, daten, erzeugt_von="gesamtanalyse/werkzeuge/erzeuge_d09_bau.py")
     grafik_pfade(erreichbar, {"STRASSEN": ohne["54211"], "IMMOBILIEN": {j: ohne["11171"][j] + ohne["11172"][j] for j in range(2018, 2031)}})
     grafik_zerlegung(su(25, 2020), su(25, 2025), gruppen)
-    grafik_unterhalt(str_unterhalt, str_ist)
+    grafik_unterhalt(str_pfad, str_ist)
 
 
 # ------------------------------------------------------------------ Grafiken
@@ -302,9 +323,9 @@ def grafik_zerlegung(a, b, z):
 
 
 def grafik_unterhalt(pfad, ist):
-    svg = g.Svg("Nach dem Nachholen 2025 fällt der Straßenunterhalt 2027 unter das übliche Maß und steigt danach wieder",
+    svg = g.Svg("Nach dem Nachholen 2025 fällt der Straßenunterhalt 2027 unter das übliche Maß; danach rechnet der Pfad mit dem Trend",
                 "Unterhaltung der Kreisstraßen 2020–2032: Ist, Plan, Fortschreibung", b=760, h=280)
-    werte = {j: ist[j] for j in range(2020, 2031)} | {j: pfad[j] for j in (2031, 2032)}
+    werte = {j: ist[j] for j in range(2020, 2028)} | {j: pfad[j] for j in range(2028, 2033)}
     y = g.achse_y(svg, 0, 12, 2, 40, 230, 60, 740)
     bw = 680 / len(werte)
     for i, (j, v) in enumerate(werte.items()):
@@ -312,10 +333,12 @@ def grafik_unterhalt(pfad, ist):
         if j <= 2025:
             svg.rect(x, y(v), bw * 0.7, y(0) - y(v), g.IST)
         else:
-            svg.rect(x, y(v), bw * 0.7, y(0) - y(v), g.IST_HELL if j <= 2030 else g.GUT_ZUSATZ, g.IST if j <= 2030 else g.GUT, "3 2")
+            plan = ist.get(j, 0.0)
+            svg.rect(x, y(plan), bw * 0.7, y(0) - y(plan), g.IST_HELL, g.IST, "3 2") if plan else None
+            svg.rect(x, y(v), bw * 0.7, y(plan) - y(v), g.GUT_ZUSATZ, g.GUT, "3 2") if v - plan > 0.005 else None
         svg.text(x + bw * 0.35, y(v) - 6, g.de(v), 12, g.TEXT, "middle", 600)
         svg.text(x + bw * 0.35, 248, str(j), 11.5, g.TEXT, "middle")
-    g.legende(svg, 60, 270, [("Ist", g.IST, "flaeche"), ("Plan HH 2027", g.IST_HELL, "flaeche"), ("fortgeschrieben auf dem Mittel 2028–2030", g.GUT_ZUSATZ, "flaeche")])
+    g.legende(svg, 60, 270, [("Ist", g.IST, "flaeche"), ("Plan HH 2027", g.IST_HELL, "flaeche"), ("im Pfad des Kapitels: mindestens Trend 2020–2025", g.GUT_ZUSATZ, "flaeche")])
     svg.schreibe(AUS / "grafiken" / f"{PID}_3.svg")
 
 

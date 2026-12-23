@@ -47,8 +47,8 @@ produkt;art;befund;dokument;seite
 54211;E;Ist 2025 enthält einmalig hohe Straßenunterhaltung (10,17 Mio. EUR). Üblich sind 4 bis 5 Mio. EUR, deshalb bereinigt.;daten/konten_zeitreihe.csv;54211
 12241;F;Abschussprämie 35 TEUR;HH2027_T1;86
 31331;E;Der Anstieg von 0 (2020) auf 1,50 Mio. EUR (2025) ist vor allem eine Umbuchung. Für alle Asylprodukte zusammen blieb der Zuschuss bei rund 1,1 Mio. EUR, weil das Land die Mehrkosten von 8,8 Mio. EUR trägt.;daten/rangliste.csv;G-ASYL
-54211;E;Erreichbares Wachstum 2028 bis 2032 ab Plan 2027, ohne Personal: realistisch 5,0 %, Best Case 4,3 % im Jahr. Zielpfad 3,5 %. Der Plan 2027 liegt beim Unterhalt am unteren Rand.;TH09/daten/D09-BAU.json;erreichbares_wachstum
-11171;E;Erreichbares Wachstum 2028 bis 2032 ab Plan 2027 zusammen mit dem Hochbau, ohne Personal: realistisch 2,3 %, Best Case 1,5 % im Jahr.;TH09/daten/D09-BAU.json;erreichbares_wachstum
+54211;E;Erreichbares Wachstum 2028 bis 2032 ab Plan 2027, ohne Personal: realistisch 8,1 %, Best Case 7,4 % im Jahr (bereinigter Trend 2020–2025). Zielpfad 3,5 %. Der Plan 2027 liegt beim Unterhalt am unteren Rand.;TH09/daten/D09-BAU.json;erreichbares_wachstum
+11171;E;Erreichbares Wachstum 2028 bis 2032 ab Plan 2027 zusammen mit dem Hochbau, ohne Personal: realistisch 2,5 %, Best Case 1,7 % im Jahr.;TH09/daten/D09-BAU.json;erreichbares_wachstum
 56151;F;0,34 Mio. EUR des Anstiegs seit 2020 sind eine Umbuchung. Das Land zahlt seit 2022 über die Auftragskostenpauschale statt im Produkt.;HH2022_HP;27, 70, 71, 73
 31141;F;Ausländische Empfänger von Hilfe zum Lebensunterhalt und Grundsicherung im Saalekreis: 75 (2021), 255 (2022), 285 (2023), 350 (2024), 430 (2025). Nach Angabe der Verwaltung stammten im September 2024 rund 90 % der etwa 200 Krankenhilfe-Fälle aus der Ukraine (Sozialausschuss 23.09.2024 S. 3).;StaLa 6K101 2021–2025;10 (2021), 11 (ab 2022), 22
 31211;E;2020 bis 2025 stiegen die Unterkunftskosten je Haushalt um 5,0 % im Jahr, die Zahl der Haushalte sank um 2,7 % im Jahr.;HH2022_E, HH2027_T1;537, 561

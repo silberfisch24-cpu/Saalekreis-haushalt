@@ -17,7 +17,7 @@ Abgrenzung Christian 21.12.: A = Realszenario T19 B1-a (Trends, Kassenkreditzins
 
 - Förderprojekte (Liste T26, Kategorie A 4,06 Mio.): Schulsozialarbeit 2,78 Mio. als B6 „hoch“ (Kreistag 2022/2024), übrige 1,27 Mio. B7 „mittel“.
 
-- Kassenkredit (Christian 21.12. 14:18, Basis B-04 aus #365): B10 Zinsen auf den Kassenkredit des Plans (hoch, 5,5–7,5 Mio. 2032),
+- Kassenkredit (Vorgabe 21.12., Basis B-04 aus #365): B10 Zinsen auf den Kassenkredit des Plans (hoch, 5,5–7,5 Mio. 2032),
   B9 Zinsänderung +1 Prozentpunkt (niedrig, bis 3,9 Mio. 2032), Kreditrahmen/Aufsicht ohne eigenen Betrag (hoch: Höchstbetrag 20 Mio.
   ab 2028 überschritten, Genehmigungsgrenze ab 2029). Fall „günstig“ enthält jetzt auch die B-Risiken „hoch“ (untere Werte).
 
@@ -26,7 +26,7 @@ Abgrenzung Christian 21.12.: A = Realszenario T19 B1-a (Trends, Kassenkreditzins
 **Abhängigkeit:** Generator liest `gesamtanalyse/V_vermoegen/eingabe/foerderprojekte_2027.csv` aus PR #354 (T26); Gate erst nach dessen Merge grün.
 **Lokal:** `scripts/pruefen.py` hängt im Container (bekannt), Generator deterministisch geprüft; maßgeblich ist die CI-Action.
 
-**Stand 23.12.2026, Teil C im Repo (Christian 23.12.: „Teil C bestätigt“), Status „vorläufig abgeschlossen“:**
+**Stand 23.12.2026, Teil C im Repo (vom Auftraggeber am 23.12. bestätigt), Status „vorläufig abgeschlossen“:**
 Sonderkapitel C-RIS (`gesamtanalyse/C_risiken_szenarien/C-RIS_1–4`, je eine Seite) mit Anhang `gesamtanalyse/anhang/AH-C_risiken.md`;
 Grafiken und Anhang erzeugt `gesamtanalyse/werkzeuge/erzeuge_c_ris.py` (in GENERATOREN) aus den T30- und T19-Ausgaben.
 Lesefassung: `python3 -I gesamtanalyse/werkzeuge/erzeuge_pdf.py --sonder C-RIS`. Volle Risikoliste im Anhang, Schulsozialarbeit politisch,

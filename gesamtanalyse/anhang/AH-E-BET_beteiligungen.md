@@ -68,7 +68,7 @@ Baukosten 59,25 Mio. EUR, Förderung 56,29 Mio. EUR (95 %), Eigenanteil 2,96 Mio
 ## 3. Rechenweg
 
 - **Keine Maßnahme, Wirkung 0.** Für eine Einsparung fehlt ein Beleg; Verkauf oder Auflösung einer Gesellschaft ist nicht Gegenstand der Analyse.
-- **Jahrespfad Produkt 57311 ohne Personal:** 0,3 TEUR im Plan 2027, mit 3,5 % im Jahr 0,4 TEUR im Jahr 2032. Realistisch und Best Case sind gleich. Das Personal zählt im Querschnitt Personal.
+- **Jahrespfad Produkt 57311 ohne Personal:** 0,3 TEUR im Plan 2027, mit 3,5 % im Jahr 0,4 TEUR im Jahr 2032. Realistisch und Best Case sind gleich. Das Personal zählt im Querschnitt Personal. Der bisherige Verlauf wäre ein Überschuss von 126 TEUR im Jahr, weil die Gewinnanteile eingingen; der Pfad folgt dem Plan, der sie mit 0 ansetzt, und ist damit vorsichtig.
 - **Lücke im laufenden Geschäft der Kreisentwicklungsgesellschaft:** Summe 2026–2031 = 688 + 577 + 547 + 801 + 1.226 + 1.774 = 5.613 TEUR [R]. Der Plan deckt sie über Kredite. Den Ertrag gleicht er aus, indem er Projektkosten als Wert der Grundstücke bucht.
 - **Gewinnanteile:** Die Ausschüttung von 150 TEUR ist durch die geplanten Gewinne 2026 und 2027 gedeckt, 2028–2031 nicht. Der Gewinnvortrag von rund 4,3 Mio. EUR könnte sie weiter tragen[^q6]. Ob ausgeschüttet wird, beschließt die Gesellschafterversammlung.
 

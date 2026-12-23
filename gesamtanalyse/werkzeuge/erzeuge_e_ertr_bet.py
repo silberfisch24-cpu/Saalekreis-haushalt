@@ -132,6 +132,25 @@ pruefe("57311 Zuschuss Klinikum 2025", klinikum["2025"], 2e6)
 start = (produkt["2027"]["zuschuss"] - produkt["2027"]["personal"]) / 1e6
 pfad = {str(j): round(start * PREIS ** (j - 2027), 6) for j in range(2027, 2033)}
 
+# Ist-Trend ohne Personal (DOKUPRAXIS B0): ohne einmalige Zahlungen bleibt nur der jährlich gleiche Gewinnanteil der
+# Entsorgungsgesellschaft; der Pfad folgt dem Plan, der ihn mit 0 ansetzt, und liegt deshalb über dem Trend.
+EINMAL = [  # Jahr, EUR (− = Ertrag), Beleg, Text
+    (2020, 500000.0, "HH2022_E S. 285", "Zuschuss Klinikum"),
+    (2024, 196400.0, "Jahresabschluss 2024 S. 59", "Gutachten zum Klinikum"),
+    (2024, -139000.0, "Jahresabschluss 2024 S. 59", "Erlös aus der aufgelösten Arbeitsförderungsgesellschaft"),
+    (2025, 2e6, "HH2027_T1 S. 301", "Zuschuss Klinikum (eigenes Kapitel)")]
+bereinigt = {j: (produkt[str(j)]["zuschuss"] - produkt[str(j)]["personal"] - sum(e[1] for e in EINMAL if e[0] == j)) / 1e6
+             for j in range(2020, 2026)}
+pruefe("57311 bereinigter Zuschuss 2020 gleich 2025, TEUR", round(bereinigt[2020] * 1e3), round(bereinigt[2025] * 1e3))
+trend_2032 = round(bereinigt[2025], 6)
+abstand = round(pfad["2032"] - trend_2032, 6)
+abweichung = dict(
+    trend_2032=trend_2032,
+    trend_rechnung="Ist 2025 ohne Personal und ohne Einmaleffekte; 2020 und 2025 gleich hoch, Wachstum 0 %. − = Überschuss",
+    einmaleffekte=[dict(jahr=j, mio=round(b / 1e6, 6), typ="einmalig", beleg=q, text=t) for j, b, q, t in EINMAL],
+    posten=[dict(art="fortschreibung", real_mio=abstand, best_mio=abstand, beleg="HH2027_T1 S. 301",
+                 text="Plan setzt den Gewinnanteil der Entsorgungsgesellschaft mit 0 an; bis 2025 ging er jedes Jahr ein")])
+
 WP = "HH2027_T2WP"
 
 
@@ -190,7 +209,7 @@ g.speichere(ZIEL, "E-BET", dict(
     produkt_57311=produkt, kreisentwicklungsgesellschaft=keg, kreisentwicklung_unterdeckung_2026_2031=unterdeckung,
     entsorgungsgesellschaft_ergebnis=egs, flugplatz_ergebnis=flugplatz,
     pfad_zuschussbedarf={"57311": dict(personal_2027=round(produkt["2027"]["personal"] / 1e6, 6), personal_beleg="HH2027_T1 S. 301",
-                                       ohne_personal=dict(real=pfad, best=pfad))}), svg, SKRIPT)
+                                       ohne_personal=dict(real=pfad, best=pfad), abweichung_trend=abweichung)}), svg, SKRIPT)
 
 if FEHLER:
     print("FEHLER:\n  " + "\n  ".join(FEHLER))

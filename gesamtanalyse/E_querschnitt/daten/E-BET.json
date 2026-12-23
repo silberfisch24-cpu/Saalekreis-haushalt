@@ -239,6 +239,49 @@
      "2031": 0.000344,
      "2032": 0.000356
     }
+   },
+   "abweichung_trend": {
+    "trend_2032": -0.126171,
+    "trend_rechnung": "Ist 2025 ohne Personal und ohne Einmaleffekte; 2020 und 2025 gleich hoch, Wachstum 0 %. − = Überschuss",
+    "einmaleffekte": [
+     {
+      "jahr": 2020,
+      "mio": 0.5,
+      "typ": "einmalig",
+      "beleg": "HH2022_E S. 285",
+      "text": "Zuschuss Klinikum"
+     },
+     {
+      "jahr": 2024,
+      "mio": 0.1964,
+      "typ": "einmalig",
+      "beleg": "Jahresabschluss 2024 S. 59",
+      "text": "Gutachten zum Klinikum"
+     },
+     {
+      "jahr": 2024,
+      "mio": -0.139,
+      "typ": "einmalig",
+      "beleg": "Jahresabschluss 2024 S. 59",
+      "text": "Erlös aus der aufgelösten Arbeitsförderungsgesellschaft"
+     },
+     {
+      "jahr": 2025,
+      "mio": 2.0,
+      "typ": "einmalig",
+      "beleg": "HH2027_T1 S. 301",
+      "text": "Zuschuss Klinikum (eigenes Kapitel)"
+     }
+    ],
+    "posten": [
+     {
+      "art": "fortschreibung",
+      "real_mio": 0.126527,
+      "best_mio": 0.126527,
+      "beleg": "HH2027_T1 S. 301",
+      "text": "Plan setzt den Gewinnanteil der Entsorgungsgesellschaft mit 0 an; bis 2025 ging er jedes Jahr ein"
+     }
+    ]
    }
   }
  }

@@ -23,4 +23,4 @@ Nahverkehrsgesellschaft (T35): Zuschüsse, Verlustausgleich, Bürgschaften, Risi
 - Quellen von T34 eingearbeitet (`/mnt/project-files/t34/gebuehren/`). Nicht gefunden: Gebührenfestsetzung 2019, eigene Gebührenordnung Naturschutz/Forst,
   Regelung zum Straßenbetriebsdienst ab 2027, Genehmigung der Bürgschaft → Fragen an die Verwaltung (Anhänge, Abschnitt 5).
 - T20: Pfad 57311 in die Datengrundlage eintragen; Kennung T50. T30: Risiko Kreisentwicklungsgesellschaft in die Risikoliste (Obergrenze Bürgschaft 17,6 Mio. EUR, wahrscheinliche Höhe offen).
-- T20.V: `erzeuge_pdf.py --sonder` kennt den Ordner `E_querschnitt` noch nicht; die Lesefassung entstand mit denselben Funktionen außerhalb des Repos.
+- Erledigt: `erzeuge_pdf.py --sonder` findet auch `E_querschnitt` (z. B. `--sonder E-BET`).

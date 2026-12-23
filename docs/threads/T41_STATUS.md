@@ -7,17 +7,14 @@
 - Die Planwerte sind der Stand 25.03.2026. Haushaltssperre (mindestens 20 Mio. EUR) und Kürzung der Kredite sind darin nicht eingerechnet.
 
 **Kommunale Ebene (177 Produkte)**
-- 16 verwendbar: Hilfen zur Erziehung und § 35a SGB VIII, Leistungen nach SGB XII, SGB II ohne Unterkunft, SGB IX, Unterhaltsvorschuss, Bildung und Teilhabe BKGG, Elterngeld, BAföG.
-- 44 Kreisaufgaben gesperrt, weil die Abgrenzung nicht passt oder noch nicht geprüft ist. 87 nicht trennbar, 30 reine Gemeindeaufgaben.
+- 13 verwendbar: Leistungen nach SGB XII, SGB II ohne Unterkunft, SGB IX, unbegleitete minderjährige Ausländer, Unterhaltsvorschuss, Bildung und Teilhabe BKGG, Elterngeld, BAföG.
+- 5 als Ausnahme geprüft (P2, PR #411), nur als Summe und nur Zeile 22: 1.36303 gegen 36331 + 36321; 1.36304 + 1.36343 gegen 36341 + 36343; 1.36307 + 1.36701 gegen 36342.
+- 42 Kreisaufgaben gesperrt, weil die Abgrenzung nicht passt oder noch nicht geprüft ist. 87 nicht trennbar, 30 reine Gemeindeaufgaben.
+- Alle Kennzahlen gesperrt: Der Saalekreis druckt keine gleich abgegrenzten Werte oder die Abgrenzung ist nicht geprüft.
 - Ergänzungszuweisungen nach §§ 9–11 FAG: Halle bucht das gesamte Finanzausgleichsgesetz in 1.61101 (261,1 Mio. EUR, Band I S. 52 und 1178), nicht in den Fachprodukten. Das entspricht dem Saalekreis.
 - Interne Leistungsverrechnung: bei den verwendbaren Produkten höchstens 470 EUR. Für Vergleiche Zeile 22 verwenden.
 
-**Vorschläge für Ausnahmen (nicht freigegeben, Prüfung durch P)**
-1. Unterkunft und Heizung: nur Leistung 1.31210.01.
-2. Schülerbeförderung: Leistungen 1.24101.01, .02 und .04 ohne Unterrichtsfahrten (.03).
-3. Asylbewerberleistungen: Summe der fünf Produkte 1.31311 bis 1.31351.
-4. Inobhutnahme: Summe aus 1.36307 und 1.36701.
-5. Kita: nur Zahl der betreuten Kinder, keine Beträge.
+**Als Ausnahme nicht genehmigt (P2):** Unterkunft und Heizung, Schülerbeförderung, Asylbewerberleistungen, Zahl der Kita-Kinder.
 
 **Lücken**
 - Für Leistungen nach SGB II, SGB XII, SGB IX, AsylbLG und Wohngeld druckt Halle keine Fallzahlen. Bei den Hilfen zur Erziehung gibt es Kostensätze, aber keine Fallzahlen.

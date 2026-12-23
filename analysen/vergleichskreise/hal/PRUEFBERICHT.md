@@ -22,7 +22,7 @@ Automatisch erzeugt von `baue_db.py`, nicht von Hand ändern.
 | stelle | 4907 |
 | textabschnitt | 42 |
 | textbezug | 98 |
-| zuordnung | 185 |
+| zuordnung | 188 |
 | luecke | 14 |
 
 ## Summenprüfungen
@@ -39,8 +39,9 @@ Automatisch erzeugt von `baue_db.py`, nicht von Hand ändern.
 
 | Status | Zuordnungen |
 |---|---:|
-| gesperrt | 169 |
-| verwendbar | 16 |
+| Ausnahme geprüft | 8 |
+| gesperrt | 167 |
+| verwendbar | 13 |
 
 ## Erklärte Abweichungen
 

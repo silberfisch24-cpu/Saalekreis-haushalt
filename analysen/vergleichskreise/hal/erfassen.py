@@ -3,7 +3,7 @@
 Aufruf (Repo-Root): python3 -I analysen/vergleichskreise/hal/erfassen.py
 Fehlen die PDFs oder sind PDFs, Skript und einstufung.csv unverändert (stand.txt), endet das Skript ohne Änderung mit Exit 0.
 Keine Rechnung und keine Schätzung: Jeder Wert steht gedruckt auf der angegebenen PDF-Seite. Eigene Zuordnungen: einstufung.csv
-und die Listen FREIGABE/NORM unten. Regeln: ../README.md.
+und die Listen SPERRE/NORM unten. Regeln: ../README.md.
 """
 import csv, hashlib, pathlib, re, subprocess, sys
 
@@ -280,7 +280,7 @@ def leistungen(pdf, p, seiten):
         if nr in text and nr in tafel:
             name = tafel[nr][0] if not re.match(r"^" + z3 + "$", tafel[nr][0]) else name
             if len(w) == 3 and [betrag(x) for x in w] != [betrag(x) if x else None for x in tafel[nr][1]]:
-                w = tafel[nr][1]                     # Textzeile gehört zur Tabelle Gender Budgeting (S. 1071)
+                w, s = tafel[nr][1:]                 # Textzeile gehört zur Tabelle Gender Budgeting (S. 1071)
         for j, d in zip((2024, 2025, 2026) if len(w) == 3 else (2025, 2026), w):
             if d and d != "-":
                 neu("wert", haushaltsjahr=2026, fassung=FASSUNG, plan="Ergebnisplan", ebene="leistung", schluessel=nr[2:].replace(".", ""), zeile_nr=25,
@@ -322,12 +322,10 @@ NORM = [("36303", r"Kostensatz je Tag stationär", "HZE_KOSTEN_STAT_TAG"), ("363
         ("34101", r"Zahlfälle", "UVG_FAELLE"), ("24101", r"anspruchsberechtigten", "SBEF_SCHUELER"),
         ("24101", r"besonderen Beförderungsdienst", "SBEF_FREIGESTELLT"), ("36501", r"betreute Kinder|^Kinder$", "KITA_KINDER"),
         *((p, r"^Schülerinnen und Schüler \(an", "SCHULE_SCHUELER") for p in ("21101", "21601", "21701", "21801", "21901", "22101", "23101"))]
-# Zum Vergleich freigegebene Kennzahlen des Planjahrs: (Produkt, Muster) → (Bezugsgröße, Begründung). Alles andere bleibt gesperrt.
-PREIS = "Preis je Leistungseinheit, unabhängig von der Einwohnerzahl; Halle ist örtlicher Träger der Jugendhilfe wie der Saalekreis (§ 69 SGB VIII). "
-NETTO = "Laut Plan Nettobetrag ohne Sonderleistungen und Beihilfen, nur Leistungen in Halle. Vor dem Vergleich prüfen, ob der andere Wert ebenso abgegrenzt ist."
-FREIGABE = [(("36303", "36304", "36308", "36343"), r"Kostensatz", "keine", PREIS + NETTO),
-            (("34101",), r"Zahlfälle", "Einwohner gesamt", "Unterhaltsvorschuss ist Aufgabe des örtlichen Trägers der Jugendhilfe, in Landkreis und kreisfreier Stadt gleich."),
-            (("34101",), r"Rückholquote", "keine", "Verhältnis von Ein- zu Auszahlungen nach UVG, Aufgabe in Landkreis und kreisfreier Stadt gleich.")]
+# Begründung der Sperre für Kennzahlen, die P einzeln geprüft hat (PR #411); freigegeben ist keine Kennzahl
+SPERRE = [(("36303", "36304", "36308", "36343"), r"Kostensatz", "Der Saalekreis druckt keinen gleich abgegrenzten Wert, sondern den Aufwand je Hilfe und Monat."),
+          (("34101",), r"Zahlfälle", "Halle nennt den Durchschnitt der Zahlfälle, der Saalekreis offenbar die Monatsfälle über das ganze Jahr."),
+          (("34101",), r"Rückholquote", "Es ist nicht geklärt, ob beide Haushalte die Quote gleich berechnen.")]
 
 
 def kennzahlen(pdf, p, seiten, einst):
@@ -420,15 +418,13 @@ def kennzahlzeile(p, z, einst):
         for n, e, roh, d in paare:
             w = kennzahlwert(roh)
             n = re.sub(r"\*+|[¹²³⁴]", "", n).strip()
-            frei = next((f for f in FREIGABE if p in f[0] and re.search(f[1], n) and jahr == 2026 and w is not None), None)
+            geprueft = next((g for q, m, g in SPERRE if p in q and re.search(m, n)), None)
             neu("kennzahl", haushaltsjahr=2026, fassung=FASSUNG, produkt_nr=p, ziel_druck=z["ziel"], name_druck=n, definition_druck=defi, einheit=e or "ohne Angabe", jahr=jahr,
                 stichtag=stichtag, wertart="Ist" if ist else "Plan", wert=w, wert_druck=d,
                 kennzahl_norm=next((c for q, m, c in NORM if q == p and re.search(m, n)), ""), fundort="Produktblatt", kommunale_ebene=einst["kommunale_ebene"],
-                bezugsgroesse=frei[2] if frei else "Einwohner gesamt", bezug_stichtag="" if frei and frei[2] == "keine" else STICHTAG,
-                vergleichsstatus="verwendbar" if frei else "gesperrt",
-                vergleich_begruendung=frei[3] if frei else ("Nur das Planjahr 2026 ist für Vergleiche zugelassen (README Regel 3)." if jahr != 2026
-                                                           else einst["begruendung"] if einst["vergleichsstatus"] == "gesperrt"
-                                                           else "Kennzahl noch nicht auf gleiche Abgrenzung mit dem Saalekreis geprüft."),
+                bezugsgroesse="Einwohner gesamt", bezug_stichtag=STICHTAG, vergleichsstatus="gesperrt",
+                vergleich_begruendung="Nur das Planjahr 2026 ist für Vergleiche zugelassen (README Regel 3)." if jahr != 2026
+                else geprueft or (einst["begruendung"] if einst["vergleichsstatus"] == "gesperrt" else "Kennzahl noch nicht auf gleiche Abgrenzung mit dem Saalekreis geprüft."),
                 dokument_id=B1, pdf_seite=z["s"])
 
 
@@ -710,7 +706,7 @@ def main():
     for r in einst.values():
         for sk in r["sk_produkt_nr"].split() or [""]:
             neu("zuordnung", haushaltsjahr=2026, produkt_nr=r["produkt_nr"], sk_produkt_nr=sk, abgrenzung=r["abgrenzung"], kommunale_ebene=r["kommunale_ebene"],
-                bezugsgroesse="Einwohner gesamt", bezug_stichtag=STICHTAG, vergleichsstatus=r["vergleichsstatus"], begruendung=r["begruendung"])
+                bezugsgroesse="Einwohner gesamt", bezug_stichtag=STICHTAG, vergleichsstatus=r["vergleichsstatus"], begruendung=r["begruendung"], ausnahme_pruefung=r["ausnahme_pruefung"])
     for o in stellenplan():
         print("   Stellen:", o)
     schreibe()

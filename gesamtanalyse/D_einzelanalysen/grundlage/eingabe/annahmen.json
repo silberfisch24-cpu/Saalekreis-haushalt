@@ -33,6 +33,6 @@
  "_warnzeichen_personal": "Schwellen nur zum Auffinden: Stellen 2020 → 2027 oder Personalaufwand Ist 2020 (v) → 2025. Kein Betrag, keine Aussage zur Pflichterfüllung.",
  "rangliste_oben": 20,
  "_rangliste_oben": "beide_oben = ja, wenn ein Produkt bei Zuschuss 2025 und beim Anstieg des Zuschusses 2020–2025 (jeweils in EUR) unter den ersten 20 steht",
- "kapitelpfade": ["TH06/daten/D06-OEPNV.json", "TH06/daten/D06-SOZ.json", "TH07/daten/D07-KITA.json", "TH04/daten/D04-SCHULEN.json", "TH07/daten/D07-UEJ.json", "TH09/daten/D09-BAU.json", "TH01/daten/D01-VERW.json", "TH02/daten/D02-ORDG.json", "E_querschnitt/daten/E-BET.json"],
+ "kapitelpfade": ["TH06/daten/D06-OEPNV.json", "TH06/daten/D06-SOZ.json", "TH07/daten/D07-KITA.json", "TH07/daten/D07-HZE.json", "TH04/daten/D04-SCHULEN.json", "TH07/daten/D07-UEJ.json", "TH09/daten/D09-BAU.json", "TH01/daten/D01-VERW.json", "TH02/daten/D02-ORDG.json", "E_querschnitt/daten/E-BET.json"],
  "_kapitelpfade": "Regel B0 (Beschluss 23.12.2026): Kapitel in Teil D liefern unter pfad_zuschussbedarf je Produkt ohne_personal.real/best (2027–2032, Mio. EUR des Jahres, Start Plan 2027). Der Generator übernimmt die Pfade unverändert nach daten/wirkung.json (kapitelpfade); Abstände zu Zielpfad und Trend rechnen die Szenarien zentral. Bezüge werden nicht gemischt."
 }

@@ -370,7 +370,9 @@ def dokument_lesen(pfad, band=None, wegweiser=None):
     m_id = re.fullmatch(r"(\d)-(\d\d)", str(k.get("id", "")))
     if m_id and m_id.group(2) != "00":
         titel = f"{m_id.group(1)}.{int(m_id.group(2))} {titel}"
-    inhalt = md_html(rest, pfad.parent) + "".join(f"<h2>{inline(n)}</h2>{md_html(v, pfad.parent)}" for n, v in ab.items())
+    inhalt = md_html(rest, pfad.parent) + "".join(  # „## Titel {.neue-seite}“ beginnt wie im Kapitelanfang eine neue Druckseite
+        f"<h2{' class=' + chr(34) + 'neue-seite' + chr(34) if n.endswith('{.neue-seite}') else ''}>"
+        f"{inline(n.replace('{.neue-seite}', '').strip())}</h2>{md_html(v, pfad.parent)}" for n, v in ab.items())
     kopf = f'<div class="kapitelband">{html.escape(band)}</div><h1>{html.escape(titel)}</h1>' if band else \
         f'<h1 class="dok">{html.escape(titel)}</h1>'
     status = ""

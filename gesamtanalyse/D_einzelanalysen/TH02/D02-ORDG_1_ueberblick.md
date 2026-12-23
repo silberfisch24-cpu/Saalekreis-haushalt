@@ -24,10 +24,10 @@ notiz: (v) vorläufiges Ist laut Entwurf HH 2022. Enthalten sind 13 Produkte der
 
 ![Der Zuschuss besteht nur aus Personal, die übrigen Kosten sind durch Einnahmen gedeckt](grafiken/D02-ORDG_1.svg)[^1]
 
-**Erwartete Entwicklung ohne Personal ab Plan 2027:** Der Überschuss von 1,0 Mio. EUR schrumpft bis 2032 auf 0,2 Mio. EUR, im Best Case auf 0,4. Der Kreis zahlt dann 0,8 Mio. EUR mehr als 2027 (Best Case 0,7). Kosten steigen mit den Preisen, Gebühren dagegen nicht.[^2]
+**Erwartete Entwicklung ohne Personal ab Plan 2027:** Der Überschuss von 1,0 Mio. EUR ist 2032 aufgebraucht, der Kreis zahlt dann 1,1 Mio. EUR mehr als 2027. Im Best Case ist es fast gleich viel. Kosten steigen mit den Preisen, Gebühren dagegen nicht.[^2]
 
 **Fast alles ist Pflicht.** Vieles erledigt der Kreis im Auftrag des Landes. Brandschutz und Rettungsdienst sind eigene Pflichtaufgaben. Spielraum gibt es bei der Organisation, kaum beim Ob.
 
 [^1]: Unter null heißt: Gebühren, Entgelte und Erstattungen sind höher als die Kosten ohne Personal. Sie decken dann auch einen Teil des Personals. Plan ab 2026 laut HH 2027.
-[^2]: Ein Prozentwert je Jahr ist hier nicht sinnvoll, weil der Ausgangswert unter null liegt. Die gemeinsame Leitstelle ist nicht eingerechnet. Ungünstig gerechnet entsteht 2032 ein Zuschuss von 0,5 Mio. EUR (Anhang D02-ORDG, Abschnitte 3 und 4).
+[^2]: Ein Prozentwert je Jahr ist hier nicht sinnvoll, weil der Ausgangswert unter null liegt. Die gemeinsame Leitstelle ist nicht eingerechnet. Ungünstig gerechnet entsteht 2032 ein Zuschuss von 0,8 Mio. EUR (Anhang D02-ORDG, Abschnitte 3 und 4).
 [^q1]: HH 2022 Entwurf und HH 2027 Teil I, Teilergebnispläne der Produkte (Seiten im Anhang D02-ORDG, Abschnitt 1)

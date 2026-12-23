@@ -18,7 +18,9 @@ Rechenregeln (Pfad ohne Personal, ab Haushalt 2028)
   - Rettungsdienst: Zuschuss 0, weil die Kostenträger zahlen. Ohne Personal steht deshalb der negative Personalaufwand, mit 3,5 % im Jahr.
   - Wahlen: 2029 laut Finanzplanung, 2031 wie die Landtagswahl ohne Landratswahl (Kostenersatz des Landes, netto 0), 2032 keine Wahl.
   - Tierfortnahme: realistisch Durchschnitt der Ist-Jahre 2020–2025, Best Case wie Plan 2027.
-  - Suchtberatung und Suchtprävention: realistisch 3,5 % im Jahr, Best Case wie die Finanzplanung (rund 2 % im Jahr).
+  - Pfad nicht ohne Beleg unter dem Ist-Trend (DOKUPRAXIS B0): Ist 2025 ohne Personal plus siebenmal der mittlere Jahresanstieg 2020–2025, in EUR,
+    weil viele Produkte ohne Personal unter null liegen. Belegte Einmaleffekte sind herausgerechnet (EINMAL). Liegt die Fortschreibung 2032 darunter,
+    kommt ein Zuschlag hinzu, der von 2028 bis 2032 gleichmäßig aufgebaut wird. Er gilt für beide Fälle.
   - Gemeinsame Leitstelle ab 2029: offen, in keinem Pfad („leitstelle_gemeinsam“). Die Unterlagen ergeben Entlastung oder Mehrkosten.
   - Personal steht nur im Querschnitt Personal, der Pfad enthält es nicht.
 """
@@ -43,7 +45,7 @@ GRUPPEN = {
     "uebrige_ordnung": ["12121", "12211", "12212", "12251", "12271"], "gesundheitsamt": GESUNDHEIT}
 AFA, SOPO = {"571100"}, {"453100", "453400"}
 WIE_ERTRAG = {"547300", "547301", "531809"}
-LEITSTELLE_HALLE, TIERFORTNAHME, SUCHT, PAKT = ("12621", "545200"), ("12241", "529125"), {("41431", "531800"), ("41431", "531801")}, "414105"
+LEITSTELLE_HALLE, TIERFORTNAHME, FUNKTIONALREFORM, PAKT = ("12621", "545200"), ("12241", "529125"), ("12241", "448103"), "414105"
 
 # Gemeinsame Leitstelle mit Halle, EUR im Jahr. FinA = Niederschrift Finanzausschuss 03.03.2026 S. 6 und 8; BV = Vorlage BV 897/2026 S. 3–4;
 # KV = Kostenvergleich vom 02.08.2023 zur BV 541/2023. Bauanteil auf 30 Jahre verteilt wie FinA S. 8.
@@ -84,6 +86,33 @@ def leitstelle():
                 wirkung_kostenvergleich_2023_eur=x["kv_gemeinsam"] - x["kv_heute"],
                 gegen_erneuerte_eigene_leitstelle_2023_eur=x["kv_gemeinsam"] - x["kv_eigene_erneuert"],
                 ergebnis="offen", hinweis="Einschließlich Personal, in keinem Pfad enthalten, ohne Preisfortschreibung")
+
+
+def trendabstand(p, ist, trend, real, best, ende_pakt, tier, reform):
+    """Schlüssel abweichung_trend nach Regel B0: bereinigter Ist-Trend 2032 ohne Personal und Posten bis zum Pfad 2032."""
+    posten, einmal = [], []
+    rechnung = f"Ist 2025 {g.de(ist[2025], 3)} + 7 × ({g.de(ist[2025], 3)} − {g.de(ist[2020], 3)}) / 5 Mio. EUR, ohne Personal; 2020 vorläufig"
+    text = "Pfad liegt nicht unter dem Trend, keine Entlastung"
+    if p == "12121":
+        rechnung, text = "Kosten nur in Wahljahren; 2032 ist keine Wahl, für die der Kreis zahlt", "wie Trend"
+    if p == "41442":
+        rechnung, text = "2032 null, weil das Impfzentrum seit 2024 geschlossen ist", "wie Trend"
+        einmal = [dict(jahr=2020, mio=r(ist[2020]), beleg="Impfzentrum, seit 2024 ohne Kosten (HH2022_E und HH2027_T1, Teilergebnisplan 41442)")]
+    if p == "12241":
+        rechnung = "Trend ohne Tierfortnahme und ohne die bis 2021 gezahlten Mittel des Funktionalreformgesetzes, dazu Tierfortnahme im Durchschnitt 2020–2025 mit 3,5 % im Jahr"
+        einmal = [dict(jahr=2025, mio=r(tier[2025]), beleg="Tierfortnahme aus 2024, ab 2027 nicht mehr geplant (HH2027_T1 S. 86)"),
+                  dict(jahr=2020, mio=r(-reform[2020]), beleg="Mittel nach dem 2. Funktionalreformgesetz, ab 2022 in der Auftragskostenpauschale (HH2022 S. 28)")]
+    if ende_pakt:
+        posten.append(dict(art="entwicklung", real_mio=r(ende_pakt), best_mio=r(ende_pakt), beleg="HH2027_T1 S. 37, 86, 689–703 (Konto 414105)",
+                           text="Landesgeld für Personal aus dem Pakt für den öffentlichen Gesundheitsdienst endet 2026, der Trend hätte es weiter wachsen lassen"))
+    if p == "12711":
+        posten.append(dict(art="entwicklung", real_mio=r(real - trend), best_mio=r(best - trend), beleg="HH2027_T1 S. 49–50, 361–363; RettDG LSA § 39 Abs. 7",
+                           text="Zuschuss 0, weil die Kostenträger zahlen; der Wert gleicht nur den Personalaufwand aus"))
+    else:
+        rest = [x - trend - (ende_pakt or 0.0) for x in (real, best)]
+        assert min(rest) > -1e-6, p
+        posten.append(dict(art="fortschreibung", real_mio=r(rest[0]), best_mio=r(rest[1]), beleg="", text=text))
+    return dict(trend_2032=r(trend), trend_rechnung=rechnung, einmaleffekte=einmal, posten=posten)
 
 
 def main():
@@ -133,19 +162,33 @@ def main():
                     s += preis(d[2027], j, leitstelle_plus) if leitstelle_plus else d[min(j, 2030)] + 0.03 * max(j - 2030, 0)
                 elif (p, nr) == TIERFORTNAHME:
                     s += preis(d[2027] if best else sum(d[i] for i in IST) / len(IST), j, teuer)
-                elif (p, nr) in SUCHT and best:
-                    s += d[j] if j <= 2030 else d[2030] * (d[2030] / d[2029]) ** (j - 2030)
                 else:
                     s += preis(min(d[2027], d[2028]), j, teuer)
             aus[j] = s
         return aus
 
-    real, best = {p: pfad(p) for p in PRODUKTE}, {p: pfad(p, best=True) for p in PRODUKTE}
+    # ------------------------------------------------ Ist-Trend und Zuschlag (Regel B0)
+    ist = {p: {j: w(p, "zuschuss")[j] - w(p, "personal")[j] for j in (2020, 2025)} for p in PRODUKTE}
+    linear = lambda a, b: b + (ZIEL - 2025) * (b - a) / 5
+    tier, reform = konto(*TIERFORTNAHME), konto(*FUNKTIONALREFORM)
+    tier_mittel = preis(sum(tier[j] for j in IST) / len(IST), ZIEL, PREIS)
+    trend = {p: linear(ist[p][2020], ist[p][2025]) for p in PRODUKTE}
+    trend["12241"] = linear(ist["12241"][2020] - tier[2020] + reform[2020], ist["12241"][2025] - tier[2025]) + tier_mittel
+    trend["12121"] = trend["41442"] = 0.0
+    pakt_je = {p: next((d for q, nr, _, d, _ in konten if q == p and nr == PAKT), None) for p in GESUNDHEIT}
+    pakt_je = {p: d for p, d in pakt_je.items() if d and d[2025]}
+    ende_pakt = {p: linear(d[2020], d[2025]) - d[2030] for p, d in pakt_je.items()}   # entgangenes Landesgeld gegenüber dem Trend 2032
+    roh = {b: {p: pfad(p, best=b) for p in PRODUKTE} for b in (False, True)}
+    boden = {p: trend[p] + ende_pakt.get(p, 0.0) for p in PRODUKTE if p != "12711"}
+    zuschlag = {b: {p: max(0.0, boden.get(p, -9.0) - roh[b][p][ZIEL]) for p in PRODUKTE} for b in roh}
+    mit_zuschlag = lambda p, werte, b=False: {j: v + zuschlag[b][p] * (j - 2027) / (ZIEL - 2027) for j, v in werte.items()}
+    real, best = ({p: mit_zuschlag(p, roh[b][p], b) for p in PRODUKTE} for b in (False, True))
+    abweichung = {p: trendabstand(p, ist[p], trend[p], real[p][ZIEL], best[p][ZIEL], ende_pakt.get(p), tier, reform) for p in PRODUKTE}
     ges = lambda t, ps=PRODUKTE: {j: sum(t[p][j] for p in ps) for j in range(2027, ZIEL + 1)}
     manv = 0.65 / 10                                           # drei Fahrzeuge 2029/2030, HH2027_T1 S. 114; Nutzung 10 Jahre = Annahme
-    ung_l = {p: pfad(p, leitstelle_plus=0.10) for p in PRODUKTE}
-    ung_p = {p: pfad(p, teuer=0.05) for p in PRODUKTE}
-    alle = {p: pfad(p, teuer=0.05, leitstelle_plus=0.10) for p in PRODUKTE}
+    ung_l = {p: mit_zuschlag(p, pfad(p, leitstelle_plus=0.10)) for p in PRODUKTE}
+    ung_p = {p: mit_zuschlag(p, pfad(p, teuer=0.05)) for p in PRODUKTE}
+    alle = {p: mit_zuschlag(p, pfad(p, teuer=0.05, leitstelle_plus=0.10)) for p in PRODUKTE}
     mit_manv = lambda t: {j: v + (manv if j > 2030 else manv * 0.15 / 0.65 if j == 2030 else 0) for j, v in ges(t).items()}
     ohne_personal = {j: summe("zuschuss")[j] - summe("personal")[j] for j in jahre}
     assert abs(ges(real)[2027] - ohne_personal[2027]) < 1e-6
@@ -163,7 +206,7 @@ def main():
     teurer = fusion["wirkung_nach_vorlage"]
     pfade = {p: dict(bezeichnung=produkt[p]["name"], personal_2027=r(w(p, "personal")[2027]),
                      personal_beleg="HH2027_T1, Teilergebnisplan des Produkts, Zeilen 10 und 11",
-                     ohne_personal=dict(real=rund(real[p]), best=rund(best[p]))) for p in PRODUKTE}
+                     ohne_personal=dict(real=rund(real[p]), best=rund(best[p])), abweichung_trend=abweichung[p]) for p in PRODUKTE}
     pfade["12711"]["hinweis"] = "Zuschuss 0; der Wert gleicht den Personalaufwand aus und wächst mit ihm"
     daten = dict(
         titel="Ordnung und Gesundheit", status="vorläufig", basis="Plan 2027", start="Haushalt 2028", produkte_gruppe=PRODUKTE,
@@ -181,6 +224,9 @@ def main():
         pfad_summe=dict(real=rund(ges(real)), best=rund(ges(best)), finanzplanung={j: r(ohne_personal[j]) for j in range(2027, 2031)},
                         zuwachs_2027_2032_real=r(ges(real)[ZIEL] - ges(real)[2027]), zuwachs_2027_2032_best=r(ges(best)[ZIEL] - ges(best)[2027]),
                         hinweis="Negativ, weil Gebühren, Entgelte und Erstattungen auch Personal decken. Prozentwerte sind deshalb nicht aussagekräftig."),
+        trend_summe=dict(trend_2032=r(sum(trend.values())), unbereinigt_2032=r(sum(linear(x[2020], x[2025]) for x in ist.values())),
+                         ende_landesgeld_personal=r(sum(ende_pakt.values())), zuschlag_real=rund({p: v for p, v in zuschlag[False].items() if v}),
+                         zuschlag_real_summe=r(sum(zuschlag[False].values())), zuschlag_best_summe=r(sum(zuschlag[True].values()))),
         leitstelle_gemeinsam=fusion,
         gegenprobe_unguenstig=dict(leitstelle_10_prozent=rund(ges(ung_l)), preise_5_prozent=rund(ges(ung_p)),
                                    fahrzeuge_massenanfall_zahlt_kreis=rund(mit_manv(real)), gemeinsame_leitstelle_nach_vorlage=rund({j: v + teurer[j] for j, v in ges(real).items()}),

@@ -33,20 +33,20 @@ Der Anhang belegt die Zahlen des Sonderkapitels. Abschnitte 1 bis 6 folgen der f
 | Mio. EUR | 2020 | 2025 | Plan 2027 | Pfad 2032 ohne Personal |
 |---|---|---|---|---|
 | Wahlen (12121) | 0,03 | 0,07 | 0,08 | 0,00 |
-| Öffentliche Ordnungsangelegenheiten und Gewerbewesen (12211) | 0,66 | 0,77 | 0,74 | −0,06 |
+| Öffentliche Ordnungsangelegenheiten und Gewerbewesen (12211) | 0,66 | 0,77 | 0,74 | 0,05 |
 | Jagd- und Fischereiwesen, Waffen (12212) | 0,22 | 0,30 | 0,34 | −0,17 |
-| Lebensmittelüberwachung (12231) | 1,01 | 1,30 | 1,41 | −0,01 |
+| Lebensmittelüberwachung (12231) | 1,01 | 1,30 | 1,41 | 0,02 |
 | Schlachttier- und Fleischuntersuchung (12232) | 0,01 | 0,00 | 0,01 | −0,08 |
 | Tierseuchenbekämpfung und Tierschutz (12241) | 0,65 | 1,33 | 1,27 | 0,21 |
-| Angelegenheiten des Straßenverkehrs (12251) | 0,40 | 0,51 | 0,52 | −0,28 |
-| Fahrerlaubnisse, Kfz-Angelegenheiten (12261) | 0,62 | 0,80 | 0,48 | −1,98 |
+| Angelegenheiten des Straßenverkehrs (12251) | 0,40 | 0,51 | 0,52 | −0,24 |
+| Fahrerlaubnisse, Kfz-Angelegenheiten (12261) | 0,62 | 0,80 | 0,48 | −1,92 |
 | Personenstand (12271) | 0,15 | 0,13 | 0,11 | 0,01 |
 | Brandschutz (12621) | 2,50 | 2,87 | 3,13 | 1,84 |
-| Brandsicherheitsschauen/-schutzprüfung (12622) | 0,00 | 0,30 | 0,36 | 0,00 |
+| Brandsicherheitsschauen/-schutzprüfung (12622) | 0,00 | 0,30 | 0,36 | 0,01 |
 | Rettungsdienst (12711) | 0,00 | 0,01 | 0,00 | −1,05 |
 | Katastrophenschutz (12811) | 0,44 | 0,61 | 0,95 | 0,69 |
 | Gesundheitsförderung (41411) | 0,87 | 0,85 | 1,07 | 0,04 |
-| Gesundheitshilfe (41431) | 1,56 | 1,91 | 2,24 | 0,59 |
+| Gesundheitshilfe (41431) | 1,56 | 1,91 | 2,24 | 0,67 |
 | Gesundheitsschutz (41441) | 0,66 | 0,85 | 1,17 | 0,00 |
 | Impfzentrum (41442) | 0,00 | 0,00 | 0,00 | 0,00 |
 
@@ -95,26 +95,26 @@ Bei den Kontrollen von Kitas, Horten und Heimen druckt der Haushalt für 2024 un
 - **Rettungsdienst:** Zuschuss 0. Weil der Pfad kein Personal enthält, steht hier der Personalaufwand mit umgekehrtem Vorzeichen. Er wächst mit 3,5 % im Jahr.
 - **Wahlen:** 2029 laut Finanzplanung. Die Landtagswahl 2031 erstattet das Land, wie 2021.
 - **Tierfortnahme:** realistisch der Durchschnitt 2020 bis 2025 (57 TEUR), Best Case wie Plan 2027 (1 TEUR).
-- **Suchtberatung und Suchtprävention:** realistisch 3,5 % im Jahr, Best Case 2 % wie in der Finanzplanung.
+- **Nicht unter dem bisherigen Trend:** Der Pfad liegt bei keinem Produkt ohne Beleg unter dem Ist-Trend 2020 bis 2025. Wo die Fortschreibung darunter läge, kommt ein Zuschlag hinzu, der bis 2032 gleichmäßig wächst (Abschnitt 4).
 - **Personal** steht nur im Querschnitt Personal.
 
 **Jahrespfad, Zuschussbedarf ohne Personal, Gruppen realistisch**
 
 | Mio. EUR | Plan 2027 | 2028 | 2029 | 2030 | 2031 | 2032 |
 |---|---|---|---|---|---|---|
-| Brandschutz mit Leitstelle | 1,47 | 1,45 | 1,54 | 1,65 | 1,74 | 1,84 |
+| Brandschutz mit Leitstelle | 1,47 | 1,45 | 1,54 | 1,65 | 1,75 | 1,85 |
 | Rettungsdienst | −0,88 | −0,91 | −0,94 | −0,98 | −1,01 | −1,05 |
 | Katastrophenschutz | 0,41 | 0,45 | 0,53 | 0,55 | 0,62 | 0,69 |
-| Tiere und Lebensmittel | 0,03 | 0,09 | 0,10 | 0,10 | 0,11 | 0,12 |
-| Zulassung und Führerschein | −2,02 | −2,02 | −2,02 | −2,01 | −1,99 | −1,98 |
-| Übrige Ordnung mit Wahlen | −0,49 | −0,52 | −0,35 | −0,52 | −0,51 | −0,50 |
-| Gesundheitsamt | 0,45 | 0,48 | 0,51 | 0,55 | 0,59 | 0,63 |
-| **Realistisch** | −1,04 | −0,99 | −0,63 | −0,65 | −0,45 | −0,25 |
-| **Best Case** | −1,04 | −1,06 | −0,71 | −0,74 | −0,56 | −0,37 |
+| Tiere und Lebensmittel | 0,03 | 0,10 | 0,11 | 0,12 | 0,14 | 0,16 |
+| Zulassung und Führerschein | −2,02 | −2,01 | −1,99 | −1,97 | −1,95 | −1,92 |
+| Übrige Ordnung mit Wahlen | −0,49 | −0,49 | −0,29 | −0,43 | −0,39 | −0,35 |
+| Gesundheitsamt | 0,45 | 0,49 | 0,54 | 0,60 | 0,65 | 0,70 |
+| **Realistisch** | −1,04 | −0,92 | −0,50 | −0,45 | −0,19 | 0,08 |
+| **Best Case** | −1,04 | −0,98 | −0,56 | −0,51 | −0,25 | 0,01 |
 
 **Gemeinsame Leitstelle:** in keinem Pfad enthalten, weil die Unterlagen je nach Rechnung 0,26 Mio. EUR Entlastung oder 0,22 Mio. EUR Mehrkosten im Jahr ergeben. Werden die 18 Stellen in Merseburg im Querschnitt Personal als Abbau gezählt, muss dort die höhere Zahlung an Halle gegengerechnet werden.
 
-**Maßnahmen:** angesetzt 0. Der Unterschied zwischen realistisch und Best Case im Pfad ist eine Annahme über Tierfortnahme und Suchtberatung.
+**Maßnahmen:** angesetzt 0. Der Unterschied zwischen realistisch und Best Case im Pfad ist eine Annahme über die Tierfortnahme.
 
 **Keine doppelte Zählung:** Der Wegfall des Landesgelds für den Gesundheitsdienst steckt schon im Plan 2027 und damit im Pfad. Er darf nicht zusätzlich aus Teil V übernommen werden. Freiwillige Zuschüsse zählen nur in der gemeinsamen Rechnung der freiwilligen Leistungen.
 
@@ -126,15 +126,29 @@ Bei den Kontrollen von Kitas, Horten und Heimen druckt der Haushalt für 2024 un
 
 | Annahme, Mio. EUR | 2028 | 2030 | 2032 |
 |---|---|---|---|
-| Kostenanteil Leitstelle Halle steigt um 10 % im Jahr | −0,95 | −0,52 | −0,01 |
-| Alle Preise steigen um 5 statt 3,5 % | −0,95 | −0,52 | −0,02 |
-| Kreis zahlt die drei Fahrzeuge für Unglücke mit vielen Verletzten | −0,99 | −0,63 | −0,18 |
-| Gemeinsame Leitstelle kostet so viel wie nach der Kreistagsvorlage | −0,99 | −0,43 | −0,03 |
-| alle vier zugleich („ungünstig“) | −0,91 | −0,16 | 0,50 |
+| Kostenanteil Leitstelle Halle steigt um 10 % im Jahr | −0,89 | −0,33 | 0,32 |
+| Alle Preise steigen um 5 statt 3,5 % | −0,88 | −0,32 | 0,31 |
+| Kreis zahlt die drei Fahrzeuge für Unglücke mit vielen Verletzten | −0,92 | −0,44 | 0,14 |
+| Gemeinsame Leitstelle kostet so viel wie nach der Kreistagsvorlage | −0,92 | −0,23 | 0,30 |
+| alle vier zugleich („ungünstig“) | −0,85 | 0,03 | 0,83 |
 
 Für die Fahrzeuge sind 0,65 Mio. EUR und eine Nutzung von zehn Jahren angesetzt. Die Nutzungsdauer ist eine Annahme.
 
-**Gegen die Finanzplanung.** Sie sieht 2030 ohne Personal −0,90 Mio. EUR vor, der realistische Pfad −0,65. Der Unterschied sind Preise, die die Finanzplanung bei den meisten Konten nicht fortschreibt, und die Tierfortnahme.
+**Gegen die Finanzplanung.** Sie sieht 2030 ohne Personal −0,90 Mio. EUR vor, der realistische Pfad −0,45. Der Unterschied sind Preise, die die Finanzplanung bei den meisten Konten nicht fortschreibt, der Zuschlag zum Trend und die Tierfortnahme.
+
+**Gegen den Ist-Trend.** Trend heißt: Ist 2025 plus siebenmal der mittlere Jahresanstieg 2020 bis 2025, je Produkt und ohne Personal.
+
+| Mio. EUR, 2032 ohne Personal | Wert |
+|---|---|
+| Ist-Trend ohne Bereinigung | −2,17 |
+| Tierfortnahme 2025, Funktionalreform, Wahlen und Impfzentrum bereinigt | −0,82 |
+| **Bereinigter Ist-Trend** | −2,99 |
+| Landesgeld für das Gesundheitsamt endet, der Trend hätte es weiter wachsen lassen | +2,04 |
+| Rettungsdienst: Zuschuss bleibt 0 | +0,21 |
+| Übrige Fortschreibung, vor allem Katastrophenschutz | +0,81 |
+| **Pfad realistisch** | 0,08 |
+
+Der Pfad liegt also deutlich über dem Trend. Ein Zuschlag war bei sieben Produkten nötig, zusammen 0,33 Mio. EUR im Jahr 2032: Ordnungsangelegenheiten 0,11, Gesundheitshilfe 0,07, Zulassung 0,06, Straßenverkehr 0,04, Lebensmittelüberwachung 0,03, Brandsicherheitsschau 0,01 und Personenstand 0,00. Die Tierfortnahme von 2025 ist ein Einmaleffekt, weil die Verwaltung ab 2027 keine Kosten mehr plant. Die Mittel nach dem Funktionalreformgesetz sind seit 2022 in einer anderen Zuweisung enthalten.[^q8]
 
 ## 5 Fragen an die Verwaltung
 
@@ -202,4 +216,5 @@ Ein Vergleich ist nicht enthalten. Für Brandschutz, Rettungsdienst, Veterinära
 [^q4]: Vorlage BV 897/2026 S. 2–4; Amtsblatt Halle 21/2026 S. 14–15; Kreistag 18.03.2026, Niederschrift, S. 6–7; Stadt Halle, Pressemitteilung 19.08.2026
 [^q5]: HH 2027 Teil I S. 49–50, 361–363; HH 2026 Teil I S. 43, 45; Vorlage zum Rettungsdienstbereichsplan (Kreistag 09.12.2026) S. 2
 [^q6]: Landesrecht Sachsen-Anhalt (gelesen 03.12. und 23.12.2026)
+[^q8]: HH 2027 Teil I S. 86; HH 2022 S. 28, 70
 [^q7]: Sozial- und Gesundheitsausschuss 2026, Zuwendungsübersicht Gesundheitsamt

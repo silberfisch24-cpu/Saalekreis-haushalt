@@ -158,19 +158,19 @@
    },
    "ohne_personal_real": {
     "2027": 1.4667,
-    "2028": 1.4506,
-    "2029": 1.5387,
-    "2030": 1.6461,
-    "2031": 1.7418,
-    "2032": 1.8383
+    "2028": 1.4524,
+    "2029": 1.5424,
+    "2030": 1.6516,
+    "2031": 1.7491,
+    "2032": 1.8474
    },
    "ohne_personal_best": {
     "2027": 1.4667,
-    "2028": 1.4506,
-    "2029": 1.5387,
-    "2030": 1.6461,
-    "2031": 1.7418,
-    "2032": 1.8383
+    "2028": 1.4524,
+    "2029": 1.5424,
+    "2030": 1.6516,
+    "2031": 1.7491,
+    "2032": 1.8474
    }
   },
   "rettungsdienst": {
@@ -340,19 +340,19 @@
    },
    "ohne_personal_real": {
     "2027": 0.0253,
-    "2028": 0.0907,
-    "2029": 0.099,
-    "2030": 0.1026,
-    "2031": 0.113,
-    "2032": 0.1237
+    "2028": 0.0973,
+    "2029": 0.1122,
+    "2030": 0.1225,
+    "2031": 0.1394,
+    "2032": 0.1568
    },
    "ohne_personal_best": {
     "2027": 0.0253,
-    "2028": 0.0323,
-    "2029": 0.0386,
-    "2030": 0.0401,
-    "2031": 0.0483,
-    "2032": 0.0567
+    "2028": 0.0389,
+    "2029": 0.0518,
+    "2030": 0.0599,
+    "2031": 0.0747,
+    "2032": 0.0898
    }
   },
   "zulassung_fahrerlaubnis": {
@@ -400,19 +400,19 @@
    },
    "ohne_personal_real": {
     "2027": -2.0178,
-    "2028": -2.0173,
-    "2029": -2.0162,
-    "2030": -2.0078,
-    "2031": -1.9935,
-    "2032": -1.9788
+    "2028": -2.0057,
+    "2029": -1.9929,
+    "2030": -1.9727,
+    "2031": -1.9468,
+    "2032": -1.9204
    },
    "ohne_personal_best": {
     "2027": -2.0178,
-    "2028": -2.0173,
-    "2029": -2.0162,
-    "2030": -2.0078,
-    "2031": -1.9935,
-    "2032": -1.9788
+    "2028": -2.0057,
+    "2029": -1.9929,
+    "2030": -1.9727,
+    "2031": -1.9468,
+    "2032": -1.9204
    }
   },
   "uebrige_ordnung": {
@@ -464,19 +464,19 @@
    },
    "ohne_personal_real": {
     "2027": -0.4931,
-    "2028": -0.5243,
-    "2029": -0.3495,
-    "2030": -0.516,
-    "2031": -0.51,
-    "2032": -0.5038
+    "2028": -0.4942,
+    "2029": -0.2892,
+    "2030": -0.4256,
+    "2031": -0.3895,
+    "2032": -0.3531
    },
    "ohne_personal_best": {
     "2027": -0.4931,
-    "2028": -0.5243,
-    "2029": -0.3495,
-    "2030": -0.516,
-    "2031": -0.51,
-    "2032": -0.5038
+    "2028": -0.4942,
+    "2029": -0.2892,
+    "2030": -0.4256,
+    "2031": -0.3895,
+    "2032": -0.3531
    }
   },
   "gesundheitsamt": {
@@ -527,19 +527,19 @@
    },
    "ohne_personal_real": {
     "2027": 0.4458,
-    "2028": 0.4786,
-    "2029": 0.5143,
-    "2030": 0.5511,
-    "2031": 0.5875,
-    "2032": 0.6252
+    "2028": 0.4935,
+    "2029": 0.5441,
+    "2030": 0.5958,
+    "2031": 0.6472,
+    "2032": 0.6998
    },
    "ohne_personal_best": {
     "2027": 0.4458,
-    "2028": 0.4685,
-    "2029": 0.4935,
-    "2030": 0.5191,
-    "2031": 0.5437,
-    "2032": 0.569
+    "2028": 0.4935,
+    "2029": 0.5441,
+    "2030": 0.5958,
+    "2031": 0.6472,
+    "2032": 0.6998
    }
   }
  },
@@ -1443,6 +1443,20 @@
      "2031": 0.0001,
      "2032": 0.0001
     }
+   },
+   "abweichung_trend": {
+    "trend_2032": 0.0,
+    "trend_rechnung": "Kosten nur in Wahljahren; 2032 ist keine Wahl, für die der Kreis zahlt",
+    "einmaleffekte": [],
+    "posten": [
+     {
+      "art": "fortschreibung",
+      "real_mio": 0.0001,
+      "best_mio": 0.0001,
+      "beleg": "",
+      "text": "wie Trend"
+     }
+    ]
    }
   },
   "12211": {
@@ -1452,20 +1466,34 @@
    "ohne_personal": {
     "real": {
      "2027": -0.0586,
-     "2028": -0.0583,
-     "2029": -0.0581,
-     "2030": -0.058,
-     "2031": -0.0576,
-     "2032": -0.0573
+     "2028": -0.0369,
+     "2029": -0.0153,
+     "2030": 0.0062,
+     "2031": 0.028,
+     "2032": 0.0497
     },
     "best": {
      "2027": -0.0586,
-     "2028": -0.0583,
-     "2029": -0.0581,
-     "2030": -0.058,
-     "2031": -0.0576,
-     "2032": -0.0573
+     "2028": -0.0369,
+     "2029": -0.0153,
+     "2030": 0.0062,
+     "2031": 0.028,
+     "2032": 0.0497
     }
+   },
+   "abweichung_trend": {
+    "trend_2032": 0.0497,
+    "trend_rechnung": "Ist 2025 −0,068 + 7 × (−0,068 − −0,152) / 5 Mio. EUR, ohne Personal; 2020 vorläufig",
+    "einmaleffekte": [],
+    "posten": [
+     {
+      "art": "fortschreibung",
+      "real_mio": 0.0,
+      "best_mio": 0.0,
+      "beleg": "",
+      "text": "Pfad liegt nicht unter dem Trend, keine Entlastung"
+     }
+    ]
    }
   },
   "12212": {
@@ -1489,6 +1517,20 @@
      "2031": -0.177,
      "2032": -0.1733
     }
+   },
+   "abweichung_trend": {
+    "trend_2032": -0.2408,
+    "trend_rechnung": "Ist 2025 −0,167 + 7 × (−0,167 − −0,114) / 5 Mio. EUR, ohne Personal; 2020 vorläufig",
+    "einmaleffekte": [],
+    "posten": [
+     {
+      "art": "fortschreibung",
+      "real_mio": 0.0675,
+      "best_mio": 0.0675,
+      "beleg": "",
+      "text": "Pfad liegt nicht unter dem Trend, keine Entlastung"
+     }
+    ]
    }
   },
   "12231": {
@@ -1498,20 +1540,34 @@
    "ohne_personal": {
     "real": {
      "2027": -0.0176,
-     "2028": -0.0165,
-     "2029": -0.0159,
-     "2030": -0.0152,
-     "2031": -0.0142,
-     "2032": -0.0131
+     "2028": -0.0099,
+     "2029": -0.0027,
+     "2030": 0.0046,
+     "2031": 0.0123,
+     "2032": 0.02
     },
     "best": {
      "2027": -0.0176,
-     "2028": -0.0165,
-     "2029": -0.0159,
-     "2030": -0.0152,
-     "2031": -0.0142,
-     "2032": -0.0131
+     "2028": -0.0099,
+     "2029": -0.0027,
+     "2030": 0.0046,
+     "2031": 0.0123,
+     "2032": 0.02
     }
+   },
+   "abweichung_trend": {
+    "trend_2032": 0.02,
+    "trend_rechnung": "Ist 2025 0,016 + 7 × (0,016 − 0,013) / 5 Mio. EUR, ohne Personal; 2020 vorläufig",
+    "einmaleffekte": [],
+    "posten": [
+     {
+      "art": "fortschreibung",
+      "real_mio": 0.0,
+      "best_mio": 0.0,
+      "beleg": "",
+      "text": "Pfad liegt nicht unter dem Trend, keine Entlastung"
+     }
+    ]
    }
   },
   "12232": {
@@ -1535,6 +1591,20 @@
      "2031": -0.0777,
      "2032": -0.0773
     }
+   },
+   "abweichung_trend": {
+    "trend_2032": -0.1072,
+    "trend_rechnung": "Ist 2025 −0,085 + 7 × (−0,085 − −0,070) / 5 Mio. EUR, ohne Personal; 2020 vorläufig",
+    "einmaleffekte": [],
+    "posten": [
+     {
+      "art": "fortschreibung",
+      "real_mio": 0.03,
+      "best_mio": 0.03,
+      "beleg": "",
+      "text": "Pfad liegt nicht unter dem Trend, keine Entlastung"
+     }
+    ]
    }
   },
   "12241": {
@@ -1558,6 +1628,31 @@
      "2031": 0.1401,
      "2032": 0.1471
     }
+   },
+   "abweichung_trend": {
+    "trend_2032": 0.0956,
+    "trend_rechnung": "Trend ohne Tierfortnahme und ohne die bis 2021 gezahlten Mittel des Funktionalreformgesetzes, dazu Tierfortnahme im Durchschnitt 2020–2025 mit 3,5 % im Jahr",
+    "einmaleffekte": [
+     {
+      "jahr": 2025,
+      "mio": 0.2855,
+      "beleg": "Tierfortnahme aus 2024, ab 2027 nicht mehr geplant (HH2027_T1 S. 86)"
+     },
+     {
+      "jahr": 2020,
+      "mio": -0.1097,
+      "beleg": "Mittel nach dem 2. Funktionalreformgesetz, ab 2022 in der Auftragskostenpauschale (HH2022 S. 28)"
+     }
+    ],
+    "posten": [
+     {
+      "art": "fortschreibung",
+      "real_mio": 0.1185,
+      "best_mio": 0.0515,
+      "beleg": "",
+      "text": "Pfad liegt nicht unter dem Trend, keine Entlastung"
+     }
+    ]
    }
   },
   "12251": {
@@ -1567,20 +1662,34 @@
    "ohne_personal": {
     "real": {
      "2027": -0.2444,
-     "2028": -0.2806,
-     "2029": -0.2809,
-     "2030": -0.2813,
-     "2031": -0.281,
-     "2032": -0.2807
+     "2028": -0.2723,
+     "2029": -0.2642,
+     "2030": -0.2562,
+     "2031": -0.2476,
+     "2032": -0.239
     },
     "best": {
      "2027": -0.2444,
-     "2028": -0.2806,
-     "2029": -0.2809,
-     "2030": -0.2813,
-     "2031": -0.281,
-     "2032": -0.2807
+     "2028": -0.2723,
+     "2029": -0.2642,
+     "2030": -0.2562,
+     "2031": -0.2476,
+     "2032": -0.239
     }
+   },
+   "abweichung_trend": {
+    "trend_2032": -0.239,
+    "trend_rechnung": "Ist 2025 −0,230 + 7 × (−0,230 − −0,224) / 5 Mio. EUR, ohne Personal; 2020 vorläufig",
+    "einmaleffekte": [],
+    "posten": [
+     {
+      "art": "fortschreibung",
+      "real_mio": 0.0,
+      "best_mio": 0.0,
+      "beleg": "",
+      "text": "Pfad liegt nicht unter dem Trend, keine Entlastung"
+     }
+    ]
    }
   },
   "12261": {
@@ -1590,20 +1699,34 @@
    "ohne_personal": {
     "real": {
      "2027": -2.0178,
-     "2028": -2.0173,
-     "2029": -2.0162,
-     "2030": -2.0078,
-     "2031": -1.9935,
-     "2032": -1.9788
+     "2028": -2.0057,
+     "2029": -1.9929,
+     "2030": -1.9727,
+     "2031": -1.9468,
+     "2032": -1.9204
     },
     "best": {
      "2027": -2.0178,
-     "2028": -2.0173,
-     "2029": -2.0162,
-     "2030": -2.0078,
-     "2031": -1.9935,
-     "2032": -1.9788
+     "2028": -2.0057,
+     "2029": -1.9929,
+     "2030": -1.9727,
+     "2031": -1.9468,
+     "2032": -1.9204
     }
+   },
+   "abweichung_trend": {
+    "trend_2032": -1.9204,
+    "trend_rechnung": "Ist 2025 −1,702 + 7 × (−1,702 − −1,547) / 5 Mio. EUR, ohne Personal; 2020 vorläufig",
+    "einmaleffekte": [],
+    "posten": [
+     {
+      "art": "fortschreibung",
+      "real_mio": 0.0,
+      "best_mio": 0.0,
+      "beleg": "",
+      "text": "Pfad liegt nicht unter dem Trend, keine Entlastung"
+     }
+    ]
    }
   },
   "12271": {
@@ -1613,20 +1736,34 @@
    "ohne_personal": {
     "real": {
      "2027": -0.001,
-     "2028": 0.0006,
-     "2029": 0.0022,
-     "2030": 0.0038,
-     "2031": 0.0056,
-     "2032": 0.0074
+     "2028": 0.0009,
+     "2029": 0.0029,
+     "2030": 0.005,
+     "2031": 0.0071,
+     "2032": 0.0093
     },
     "best": {
      "2027": -0.001,
-     "2028": 0.0006,
-     "2029": 0.0022,
-     "2030": 0.0038,
-     "2031": 0.0056,
-     "2032": 0.0074
+     "2028": 0.0009,
+     "2029": 0.0029,
+     "2030": 0.005,
+     "2031": 0.0071,
+     "2032": 0.0093
     }
+   },
+   "abweichung_trend": {
+    "trend_2032": 0.0093,
+    "trend_rechnung": "Ist 2025 0,001 + 7 × (0,001 − −0,005) / 5 Mio. EUR, ohne Personal; 2020 vorläufig",
+    "einmaleffekte": [],
+    "posten": [
+     {
+      "art": "fortschreibung",
+      "real_mio": 0.0,
+      "best_mio": 0.0,
+      "beleg": "",
+      "text": "Pfad liegt nicht unter dem Trend, keine Entlastung"
+     }
+    ]
    }
   },
   "12621": {
@@ -1650,6 +1787,20 @@
      "2031": 1.7445,
      "2032": 1.8409
     }
+   },
+   "abweichung_trend": {
+    "trend_2032": 1.7309,
+    "trend_rechnung": "Ist 2025 1,173 + 7 × (1,173 − 0,775) / 5 Mio. EUR, ohne Personal; 2020 vorläufig",
+    "einmaleffekte": [],
+    "posten": [
+     {
+      "art": "fortschreibung",
+      "real_mio": 0.11,
+      "best_mio": 0.11,
+      "beleg": "",
+      "text": "Pfad liegt nicht unter dem Trend, keine Entlastung"
+     }
+    ]
    }
   },
   "12622": {
@@ -1659,20 +1810,34 @@
    "ohne_personal": {
     "real": {
      "2027": -0.0026,
-     "2028": -0.0025,
-     "2029": -0.0025,
-     "2030": -0.0028,
-     "2031": -0.0027,
-     "2032": -0.0026
+     "2028": -0.0007,
+     "2029": 0.0012,
+     "2030": 0.0027,
+     "2031": 0.0046,
+     "2032": 0.0065
     },
     "best": {
      "2027": -0.0026,
-     "2028": -0.0025,
-     "2029": -0.0025,
-     "2030": -0.0028,
-     "2031": -0.0027,
-     "2032": -0.0026
+     "2028": -0.0007,
+     "2029": 0.0012,
+     "2030": 0.0027,
+     "2031": 0.0046,
+     "2032": 0.0065
     }
+   },
+   "abweichung_trend": {
+    "trend_2032": 0.0065,
+    "trend_rechnung": "Ist 2025 0,003 + 7 × (0,003 − 0,000) / 5 Mio. EUR, ohne Personal; 2020 vorläufig",
+    "einmaleffekte": [],
+    "posten": [
+     {
+      "art": "fortschreibung",
+      "real_mio": 0.0,
+      "best_mio": 0.0,
+      "beleg": "",
+      "text": "Pfad liegt nicht unter dem Trend, keine Entlastung"
+     }
+    ]
    }
   },
   "12711": {
@@ -1697,6 +1862,20 @@
      "2032": -1.046
     }
    },
+   "abweichung_trend": {
+    "trend_2032": -1.2532,
+    "trend_rechnung": "Ist 2025 −0,921 + 7 × (−0,921 − −0,684) / 5 Mio. EUR, ohne Personal; 2020 vorläufig",
+    "einmaleffekte": [],
+    "posten": [
+     {
+      "art": "entwicklung",
+      "real_mio": 0.2072,
+      "best_mio": 0.2072,
+      "beleg": "HH2027_T1 S. 49–50, 361–363; RettDG LSA § 39 Abs. 7",
+      "text": "Zuschuss 0, weil die Kostenträger zahlen; der Wert gleicht nur den Personalaufwand aus"
+     }
+    ]
+   },
    "hinweis": "Zuschuss 0; der Wert gleicht den Personalaufwand aus und wächst mit ihm"
   },
   "12811": {
@@ -1720,6 +1899,20 @@
      "2031": 0.6233,
      "2032": 0.6922
     }
+   },
+   "abweichung_trend": {
+    "trend_2032": 0.3387,
+    "trend_rechnung": "Ist 2025 0,219 + 7 × (0,219 − 0,133) / 5 Mio. EUR, ohne Personal; 2020 vorläufig",
+    "einmaleffekte": [],
+    "posten": [
+     {
+      "art": "fortschreibung",
+      "real_mio": 0.3534,
+      "best_mio": 0.3534,
+      "beleg": "",
+      "text": "Pfad liegt nicht unter dem Trend, keine Entlastung"
+     }
+    ]
    }
   },
   "41411": {
@@ -1743,6 +1936,27 @@
      "2031": 0.0325,
      "2032": 0.0359
     }
+   },
+   "abweichung_trend": {
+    "trend_2032": -0.461,
+    "trend_rechnung": "Ist 2025 −0,179 + 7 × (−0,179 − 0,023) / 5 Mio. EUR, ohne Personal; 2020 vorläufig",
+    "einmaleffekte": [],
+    "posten": [
+     {
+      "art": "entwicklung",
+      "real_mio": 0.4517,
+      "best_mio": 0.4517,
+      "beleg": "HH2027_T1 S. 37, 86, 689–703 (Konto 414105)",
+      "text": "Landesgeld für Personal aus dem Pakt für den öffentlichen Gesundheitsdienst endet 2026, der Trend hätte es weiter wachsen lassen"
+     },
+     {
+      "art": "fortschreibung",
+      "real_mio": 0.0452,
+      "best_mio": 0.0452,
+      "beleg": "",
+      "text": "Pfad liegt nicht unter dem Trend, keine Entlastung"
+     }
+    ]
    }
   },
   "41431": {
@@ -1752,20 +1966,41 @@
    "ohne_personal": {
     "real": {
      "2027": 0.4601,
-     "2028": 0.4849,
-     "2029": 0.5106,
-     "2030": 0.5371,
-     "2031": 0.565,
-     "2032": 0.5938
+     "2028": 0.4998,
+     "2029": 0.5404,
+     "2030": 0.5819,
+     "2031": 0.6246,
+     "2032": 0.6684
     },
     "best": {
      "2027": 0.4601,
-     "2028": 0.4749,
-     "2029": 0.4899,
-     "2030": 0.5052,
-     "2031": 0.5212,
-     "2032": 0.5376
+     "2028": 0.4998,
+     "2029": 0.5404,
+     "2030": 0.5819,
+     "2031": 0.6246,
+     "2032": 0.6684
     }
+   },
+   "abweichung_trend": {
+    "trend_2032": -0.2572,
+    "trend_rechnung": "Ist 2025 0,030 + 7 × (0,030 − 0,234) / 5 Mio. EUR, ohne Personal; 2020 vorläufig",
+    "einmaleffekte": [],
+    "posten": [
+     {
+      "art": "entwicklung",
+      "real_mio": 0.9256,
+      "best_mio": 0.9256,
+      "beleg": "HH2027_T1 S. 37, 86, 689–703 (Konto 414105)",
+      "text": "Landesgeld für Personal aus dem Pakt für den öffentlichen Gesundheitsdienst endet 2026, der Trend hätte es weiter wachsen lassen"
+     },
+     {
+      "art": "fortschreibung",
+      "real_mio": 0.0,
+      "best_mio": 0.0,
+      "beleg": "",
+      "text": "Pfad liegt nicht unter dem Trend, keine Entlastung"
+     }
+    ]
    }
   },
   "41441": {
@@ -1789,6 +2024,27 @@
      "2031": -0.0099,
      "2032": -0.0045
     }
+   },
+   "abweichung_trend": {
+    "trend_2032": -0.7593,
+    "trend_rechnung": "Ist 2025 −0,322 + 7 × (−0,322 − −0,009) / 5 Mio. EUR, ohne Personal; 2020 vorläufig",
+    "einmaleffekte": [],
+    "posten": [
+     {
+      "art": "entwicklung",
+      "real_mio": 0.6669,
+      "best_mio": 0.6669,
+      "beleg": "HH2027_T1 S. 37, 86, 689–703 (Konto 414105)",
+      "text": "Landesgeld für Personal aus dem Pakt für den öffentlichen Gesundheitsdienst endet 2026, der Trend hätte es weiter wachsen lassen"
+     },
+     {
+      "art": "fortschreibung",
+      "real_mio": 0.0879,
+      "best_mio": 0.0879,
+      "beleg": "",
+      "text": "Pfad liegt nicht unter dem Trend, keine Entlastung"
+     }
+    ]
    }
   },
   "41442": {
@@ -1812,25 +2068,45 @@
      "2031": 0.0,
      "2032": 0.0
     }
+   },
+   "abweichung_trend": {
+    "trend_2032": 0.0,
+    "trend_rechnung": "2032 null, weil das Impfzentrum seit 2024 geschlossen ist",
+    "einmaleffekte": [
+     {
+      "jahr": 2020,
+      "mio": -0.0214,
+      "beleg": "Impfzentrum, seit 2024 ohne Kosten (HH2022_E und HH2027_T1, Teilergebnisplan 41442)"
+     }
+    ],
+    "posten": [
+     {
+      "art": "fortschreibung",
+      "real_mio": 0.0,
+      "best_mio": 0.0,
+      "beleg": "",
+      "text": "wie Trend"
+     }
+    ]
    }
   }
  },
  "pfad_summe": {
   "real": {
    "2027": -1.0432,
-   "2028": -0.9873,
-   "2029": -0.6278,
-   "2030": -0.6457,
-   "2031": -0.4486,
-   "2032": -0.2492
+   "2028": -0.9222,
+   "2029": -0.4974,
+   "2030": -0.4502,
+   "2031": -0.1879,
+   "2032": 0.0767
   },
   "best": {
    "2027": -1.0432,
-   "2028": -1.0558,
-   "2029": -0.7089,
-   "2030": -0.7402,
-   "2031": -0.5571,
-   "2032": -0.3724
+   "2028": -0.9805,
+   "2029": -0.5579,
+   "2030": -0.5127,
+   "2031": -0.2526,
+   "2032": 0.0097
   },
   "finanzplanung": {
    "2027": -1.0432,
@@ -1838,9 +2114,25 @@
    "2029": -0.8108,
    "2030": -0.8976
   },
-  "zuwachs_2027_2032_real": 0.794,
-  "zuwachs_2027_2032_best": 0.6708,
+  "zuwachs_2027_2032_real": 1.1199,
+  "zuwachs_2027_2032_best": 1.0529,
   "hinweis": "Negativ, weil Gebühren, Entgelte und Erstattungen auch Personal decken. Prozentwerte sind deshalb nicht aussagekräftig."
+ },
+ "trend_summe": {
+  "trend_2032": -2.9874,
+  "unbereinigt_2032": -2.1675,
+  "ende_landesgeld_personal": 2.0442,
+  "zuschlag_real": {
+   "12211": 0.107,
+   "12231": 0.033,
+   "12251": 0.0417,
+   "12261": 0.0584,
+   "12271": 0.002,
+   "12622": 0.0092,
+   "41431": 0.0746
+  },
+  "zuschlag_real_summe": 0.3258,
+  "zuschlag_best_summe": 0.3258
  },
  "leitstelle_gemeinsam": {
   "angaben": {
@@ -1893,43 +2185,43 @@
  "gegenprobe_unguenstig": {
   "leitstelle_10_prozent": {
    "2027": -1.0432,
-   "2028": -0.9533,
-   "2029": -0.5534,
-   "2030": -0.5238,
-   "2031": -0.2716,
-   "2032": -0.0084
+   "2028": -0.8882,
+   "2029": -0.423,
+   "2030": -0.3283,
+   "2031": -0.0109,
+   "2032": 0.3174
   },
   "preise_5_prozent": {
    "2027": -1.0432,
-   "2028": -0.9486,
-   "2029": -0.547,
-   "2030": -0.5194,
-   "2031": -0.273,
-   "2032": -0.0204
+   "2028": -0.8834,
+   "2029": -0.4167,
+   "2030": -0.3239,
+   "2031": -0.0123,
+   "2032": 0.3055
   },
   "fahrzeuge_massenanfall_zahlt_kreis": {
    "2027": -1.0432,
-   "2028": -0.9873,
-   "2029": -0.6278,
-   "2030": -0.6307,
-   "2031": -0.3836,
-   "2032": -0.1842
+   "2028": -0.9222,
+   "2029": -0.4974,
+   "2030": -0.4352,
+   "2031": -0.1229,
+   "2032": 0.1417
   },
   "gemeinsame_leitstelle_nach_vorlage": {
    "2027": -1.0432,
-   "2028": -0.9873,
-   "2029": -0.4093,
-   "2030": -0.4272,
-   "2031": -0.2301,
-   "2032": -0.0307
+   "2028": -0.9222,
+   "2029": -0.2789,
+   "2030": -0.2317,
+   "2031": 0.0306,
+   "2032": 0.2952
   },
   "alle_vier": {
    "2027": -1.0432,
-   "2028": -0.9146,
-   "2029": -0.2541,
-   "2030": -0.164,
-   "2031": 0.1875,
-   "2032": 0.5039
+   "2028": -0.8494,
+   "2029": -0.1238,
+   "2030": 0.0315,
+   "2031": 0.4482,
+   "2032": 0.8297
   }
  }
 }

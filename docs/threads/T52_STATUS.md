@@ -4,7 +4,7 @@
 
 ## Ergebnis (vorläufig)
 - Zuschuss Ist 2025 12,6 Mio. EUR (Ordnung 9,0, Gesundheit 3,6), +29 % seit 2020 (+2,8). Der Anstieg entspricht dem Personal (+3,0).
-- Pfad ohne Personal: Plan 2027 −1,04; 2032 realistisch −0,25, Best Case −0,37, ungünstig +0,50 Mio. EUR. Negativ, weil Gebühren und Entgelte auch Personal decken; nur in EUR lesen, nicht in Prozent.
+- Pfad ohne Personal: Plan 2027 −1,04; 2032 realistisch +0,08, Best Case +0,01, ungünstig +0,83 Mio. EUR. Nach Regel B0 bei keinem Produkt ohne Beleg unter dem bereinigten Ist-Trend (Schlüssel `abweichung_trend`). Negativ, weil Gebühren und Entgelte auch Personal decken; nur in EUR lesen, nicht in Prozent.
 - Gemeinsame Leitstelle mit Halle ab 2029 (Kreistag 18.03.2026, Vertrag unterzeichnet 19.08.2026): Wirkung offen. Finanzausschuss 1.290.000 EUR im Jahr (−0,26 Mio.), nach BV 897/2026 rund 1.771.600 (+0,22 Mio.). Im HH 2027 nicht enthalten. In keinem Pfad; Datendatei: `leitstelle_gemeinsam`.
 - Rettungsdienst: Kostenträger zahlen, Kreis nicht belastet (Zuschuss 2025 15 TEUR, Plan 2027 0).
 - Impfzentrum (41442) ausgelaufen, keine Kosten seit 2024.

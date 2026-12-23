@@ -85,7 +85,11 @@ def belegte_posten(p):
     at = (v.get('abweichung_trend') or {}) if isinstance(v, dict) else {}
     op = v.get('ohne_personal') if isinstance(v, dict) else None
     if isinstance(op, dict) and 'real' in op:   # Kapitelpfad (Untergrenze) aus der Kapiteldatei selbst, nicht aus einer Kopie
-        KP[p]['real_mio'], KP[p]['best_mio'] = op['real'], op.get('best', op['real'])
+        unb = {k: sum(float(x.get(k) or 0) for x in at.get('posten', []) if x.get('art') not in BELEGT_ARTEN)
+               for k in ('real_mio', 'best_mio')}
+        for k, q in (('real_mio', 'real'), ('best_mio', 'best')):   # Untergrenze = Kapiteltrend + belegte Posten (B0, #407)
+            reihe = op.get(q, op['real'])
+            KP[p][k] = {str(j): float(reihe[str(j)]) - unb[k] * (j - 2027) / 5 for j in range(2027, 2033) if str(j) in reihe}
     po = at.get('posten', [])
     EINMAL[p] = [dict(x, _korrektur='Korrektur' in str(at.get('vorzeichen', ''))) for x in at.get('einmaleffekte', []) if x.get('beleg')]
     bel = [x for x in po if x.get('art') in BELEGT_ARTEN]
@@ -94,6 +98,7 @@ def belegte_posten(p):
 
 EINMAL = {}
 BELEGT = {p: belegte_posten(p) for p in KP}
+assert W.get('ohne_personal') is True, 'wirkung.json muss ohne Personal sein (Personal zählt nur über T25)'
 
 
 def einmal_wirkung(p, j):
@@ -112,7 +117,11 @@ def einmal_wirkung(p, j):
         if y == 2027:
             fak = 1.0 if b == 'NSR' else (1 + M['RATE'][b]) ** n
             w_ -= k * fak
-        elif y in (2020, 2025):
+        else:
+            if 2020 < y < 2025:
+                if e.get('typ') != 'stufe':
+                    continue          # einmalig im Zwischenjahr: Endpunkte unberührt
+                y = 2025              # Sprung im Zwischenjahr wird vom Ist 2025 abgezogen (B0, #407)
             a20, a25 = z20 + (k if y == 2020 else 0), z25 + (k if y == 2025 else 0)
             if b == 'NSR':
                 w_ -= ((a25 - a20) - (z25 - z20)) / 5 * n
@@ -205,7 +214,7 @@ w('|---|---:|---:|---:|---:|')
 for nst, F in (('1 nur belegte Posten', STUFE1), ('2 zusätzlich belegte Einmaleffekte, Untergrenze Kapitelpfad', FAELLE)):
     w(f'| {nst} | ' + ' | '.join(f'{f(F[k]["ergebnis"][2032])} / {f(F[k]["ek"][2032])} / {f(max(F[k]["kk"].values()))}'
                               for k in (('realistisch', False), ('realistisch', True), ('best', False), ('best', True))) + ' |')
-w('\nUntergrenze Kapitelpfad greift 2032 (realistisch / Best Case): ' + (', '.join(
+w('\nUntergrenze (Kapiteltrend + belegte Posten) greift 2032 (realistisch / Best Case): ' + (', '.join(
     f"{n} {f(FAELLE[('realistisch', True)]['bereiche'][n]['grenze'][2032])} / {f(FAELLE[('best', True)]['bereiche'][n].get('grenze', {2032: 0})[2032])}"
     for n, b in sorted(FAELLE[('realistisch', True)]['bereiche'].items()) if 'grenze' in b and (b['grenze'][2032] > 0.005 or FAELLE[('best', True)]['bereiche'][n].get('grenze', {2032: 0})[2032] > 0.005)) or 'nirgends') + '\n')
 _st3 = {n: any(prod[p]['bereich'] == n and (abs(BELEGT[p][0]['real']) > 1e-9 or EINMAL.get(p)) for p in KP) for n in ('Kita', 'Soziales')}

@@ -10,18 +10,19 @@ titel: Personal bei Wohngeld, Eingliederungshilfe und Asyl; Stellschrauben
 
 ![Bis 2025 folgte das Personal den Fällen; der Sprung 2026 soll Rückstände abbauen](grafiken/D06-SOZ_3.svg)[^q1]
 
-- **Aus befristet wurde dauerhaft.** 2024 waren vier befristete Stellen für die Wohngeldreform eingeplant. Heute ist nur noch **eine Stelle befristet, bis 31. Oktober 2027**. Die Dauerstellen stiegen von 7,1 (2024) auf 15,2 (2026 und 2027); besetzt waren am 30. Juni 2026 13,8.[^q7]
-- **Mehr Dauerstellen als berechnet.** Geplant sind 19,0 Stellen für Wohngeld und Bildung und Teilhabe, besetzt 17,2. Die eigene Berechnung ergibt **13,1**, mit der höheren Menge auf derselben Folie 15,9; übliche Fehlzeiten sind enthalten. Das Mehr hilft beim Rückstand, ist aber unbefristet.[^q6]
+- **Aus befristet wurde dauerhaft.** 2024 waren vier befristete Stellen für die Wohngeldreform eingeplant. Heute ist nur noch **eine Stelle befristet, bis 31. Oktober 2027**. Die Dauerstellen stiegen von 7,1 (2024) auf 15,2 (2027, mit Leitung).[^q7]
+- **Mehr Dauerstellen als berechnet.** Nur Wohngeld: berechnet **9,1** Stellen, mit Anteil an gemeinsamen Arbeiten **10,7**; besetzt 13,1, geplant 14,45. Übliche Fehlzeiten sind enthalten, die Zahl der Vorgänge ist unklar.[^q6]
+- **Mit Bildung und Teilhabe:** berechnet 13,1, besetzt 17,2, geplant 19,0.
 
 | Möglichkeit | Rechtslage | Angabe der Verwaltung | Ergebnis |
 |---|---|---|---|
-| Stellen nach Berechnung planen | Kreis entscheidet | 19 genannt, 13,1 berechnet | **Zuerst klären** |
+| Stellen nach Berechnung planen | Kreis entscheidet | 10,7 berechnet, 14,45 geplant | **Zuerst klären** |
 | Übliche Rentenerhöhung nicht neu bescheiden | Pflicht erst über 15 % mehr Einkommen[^1] | „vier- bis fünfmal jährlich“; berechnet gut zweimal | Offen |
 | Rentnern 24 Monate bewilligen | Ermessen[^2] | keine Aussage gefunden | Möglich, wenig Wirkung |
 | Weniger Gegenprüfung | nur mit Fachaufsicht[^2] | alle Fälle, 0,9 Stellen | Möglich, begrenzt |
 | Stellen sofort streichen | Kreis entscheidet | Rückstände bestehen | Derzeit verworfen |
 
-**Keine doppelte Zählung.** Wohngeld, Eingliederungshilfe und Asyl kosten den Kreis fast nur Personal. Jede Ersparnis dort zählt **allein im Querschnitt Personal**; dieses Kapitel setzt dafür 0 EUR an.
+**Keine doppelte Zählung.** Jede Ersparnis bei diesen drei Leistungen zählt **allein im Querschnitt Personal**, hier 0 EUR.
 
 Bei der Eingliederungshilfe wuchs das Personal mit den Fällen (95 bis 99 Personen je Stelle);[^q2] mit dem Land ist zu klären, wer die Verwaltungskosten trägt. Beim Asyl enthält die Landespauschale kein Verwaltungspersonal.[^q3]
 

@@ -28,7 +28,7 @@
 - Für 2023 gibt es zwei Zählungen: 204 (Haushaltsplan) und 184 (Schreiben an den Landkreistag).
 
 ## Wohngeld: Aussagen der Verwaltung, Rechtslage, Stellen (23.12.)
-- **Kernbefund:** Die Verwaltung nannte am 22.09.2025 einen Bedarf von 19 Stellen; ihre eigene Berechnung vom 10.11.2025 ergibt 13,1 (Wohngeld 9,1, Bildung und Teilhabe 2,0, gemeinsam 1,9). Stellenplan 2027, nur Sachbearbeitung: 19,0 (14,45 + 4,55), besetzt 17,2. Rückstände sind in der Berechnung nicht enthalten.
+- **Kernbefund:** Nur Wohngeld: berechnet 9,1 Stellen (10.11.2025), mit Anteil an gemeinsamen Arbeiten 10,7; besetzt 13,1, geplant 14,45. Mit Bildung und Teilhabe: berechnet 13,1, besetzt 17,2, geplant 19,0. Am 22.09.2025 nannte die Verwaltung 19. Rückstände sind nicht enthalten, übliche Fehlzeiten schon (1.590 Stunden).
 - Prüfhäufigkeit: genannt „vier- bis fünfmal jährlich“, berechnet 5.522 Vorgänge für rund 2.500 Fälle (gut zwei je Fall).
 - Fünf Möglichkeiten in Kapitel Seite 3 mit Rechtslage und Aussage der Verwaltung, Langfassung im Anhang. Verworfen: Stellen sofort streichen. Kein eigener Vorschlag mehr: neues Recht, externe Prüfung (läuft bzw. begrüßt).
 - 24 Monate bei Rentnern: Ermessen, wirkt nur auf Folgeanträge, nicht auf Zwischenprüfungen.

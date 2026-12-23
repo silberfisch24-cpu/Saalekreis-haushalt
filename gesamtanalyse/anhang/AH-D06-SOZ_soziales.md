@@ -147,6 +147,8 @@ VwV ist die Verwaltungsvorschrift des Bundes von 2017.[^q19] Sie nennt noch höc
 | Stellenplan 2027, nur Sachbearbeitung | 14,45 | 4,55 | – | 19,0 |
 | davon besetzt am 30.06.2026 | 13,1 | 4,1 | – | 17,2 |
 
+**So sind die Zahlen zu lesen.** Für das Wohngeld allein berechnet der Kreis 9,1 Stellen. Telefon, Sprechtage und Post erledigt das Team für beide Aufgaben gemeinsam (1,9); nach Arbeitsstunden entfallen davon rund 1,6 auf das Wohngeld, zusammen also 10,7. Diese Zahl ist mit den 13,1 besetzten und 14,45 geplanten Stellen beim Wohngeld zu vergleichen. Die berechneten 13,1 gelten dagegen für Wohngeld und Bildung und Teilhabe zusammen; dass beide Werte gleich lauten, ist Zufall.
+
 Die 19 Stellen stimmen genau mit der Sachbearbeitung im Stellenplan überein; gemeint ist also vermutlich der heutige Plan und keine weitere Aufstockung. Die Berechnung enthält keinen Posten für Rückstände und keinen für Leitung.[^q22] Im Vorbericht 2026 hält die Verwaltung selbst „mittelfristig ein Abschmelzen“ des Bedarfs für möglich, wenn Abläufe digitaler werden (HH 2026 S. 36, für alle befristet verstärkten Bereiche).
 
 **Übliche Fehlzeiten sind schon eingerechnet.** Der Kreis teilt die Stunden durch 1.590 Stunden je Kraft und Jahr und schlägt vorher 10 % Rüstzeit auf. Die 1.590 Stunden sind die Normalarbeitszeit der KGSt; Urlaub, Feiertage und durchschnittliche Krankheit sind darin abgezogen.[^q26] Ob auch Fortbildung abgezogen ist und welche Wochenarbeitszeit zugrunde liegt, ist nicht belegt. Ein weiterer Zuschlag für gewöhnliche Ausfälle wäre also doppelt gerechnet.

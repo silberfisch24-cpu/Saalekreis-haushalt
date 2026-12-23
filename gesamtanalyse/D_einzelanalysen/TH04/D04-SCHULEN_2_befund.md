@@ -13,7 +13,7 @@ titel: Was die Zahlen zeigen
 | Anstieg 2020 bis 2025 | Mio. EUR | Einordnung |
 |---|---|---|
 | Einzelmaßnahmen am Bau | +3,8 | jede einmalig; Höhe entscheidet der Kreis |
-| Schul-IT: Personal (+1,2), Sachkosten (+0,6) | +1,8 | neu mit dem DigitalPakt, nicht fortgeschrieben[^1] |
+| Schul-IT: Personal (+1,2), Sachkosten (+0,6) | +1,8 | neu, nicht fortgeschrieben[^1] |
 | Laufende Bauunterhaltung und Wartung | +1,5 | dauerhaft |
 | Energie (+0,9) und Reinigung (+0,8) | +1,8 | dauerhaft |
 | Abschreibung nach Abzug der Fördermittel | +1,0 | dauerhaft, Folge früherer Investitionen |
@@ -21,7 +21,7 @@ titel: Was die Zahlen zeigen
 | **Summe** (gerundet) | **+11,4** | |
 
 - **Die Kosten steigen stärker als die Schülerzahl.** 2019 bis 2025 kamen 10 % Schüler dazu. Die Reinigung kostet je Quadratmeter 24 % mehr als 2023, der Mindestlohn der Branche stieg nur um 10 %. Der Rest ist nicht erklärt.[^q2]
-- **Die Schul-IT wechselt 2027 den Ort, sie wird nicht billiger.** Das Personal (1,2 Mio. EUR) steht nun bei der zentralen IT, die Sachkosten stehen überwiegend bei den zentralen Schulleistungen. Das ist kein Sparbeitrag. Ihr Aufbau zählt nicht zum jährlichen Wachstum: Das Personal steht im Personalkapitel, der Zuwachs der Sachkosten ist herausgerechnet.[^2]
+- **Die Schul-IT wechselt 2027 den Ort, sie wird nicht billiger.** Personal und Sachkosten stehen nur an anderer Stelle im Haushalt. Ihr Aufbau zählt nicht zum jährlichen Wachstum: Personal steht im Personalkapitel, der Zuwachs der Sachkosten ist herausgerechnet.[^2]
 
 ## Der Bau ist der größte Unsicherheitsfaktor
 

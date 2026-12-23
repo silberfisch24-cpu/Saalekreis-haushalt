@@ -117,7 +117,7 @@ Gegen ein Konsolidierungskonzept selbst kommen sechs Einwände immer wieder. Jed
 [^q27]: LK Vorpommern-Greifswald (wie Fn. q20), S. 103–106; HMdF Hessen (wie Fn. q19), S. 20 f.
 [^q28]: LVwA (wie Fn. q5); LRH LSA, Jahresbericht 2022 Teil 3, S. 103; § 27 KomHVO LSA.
 [^q29]: § 100 Abs. 3 KVG LSA; LVwA_GEN_HH2026 S. 3–4; HH2027_T1 S. 47.
-[^q30]: LVwA_GEN_HH2026 S. 3; C-11.
+[^q30]: LVwA_GEN_HH2026 S. 3; Abschlussrechnung (vorläufig `analysen/szenarien/out/ABSCHLUSS_VORLAEUFIG.md`).
 
 <details><summary>Prüfstand der Quellen</summary>
 

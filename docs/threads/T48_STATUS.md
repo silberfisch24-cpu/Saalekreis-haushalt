@@ -26,6 +26,6 @@
 - Von Hand gesetzte Zahlen im Anhang: Inobhutnahme (Tage, 89 und 15 Unterbringungen), Zuschuss je Einwohner beim Vergleich.
 
 ## Offen
-- Nur aus Suchauszügen: Quoten 2025, Achte Änderungsverordnung zum Mindestunterhalt, finanzielle Folgen des Gesetzentwurfs, Stuttgart, Sächsischer Rechnungshof.
+- Nur aus Suchauszügen: Quoten 2025, Achte Änderungsverordnung zum Mindestunterhalt, finanzielle Folgen des Gesetzentwurfs, Stuttgart.
 - Der Vergleich mit Burgenlandkreis und Mansfeld-Südharz ist vorläufig, bis deren Datenbanken geprüft sind.
 - Ändern sich die Kita-Werte (D07-KITA), Generator neu laufen lassen.

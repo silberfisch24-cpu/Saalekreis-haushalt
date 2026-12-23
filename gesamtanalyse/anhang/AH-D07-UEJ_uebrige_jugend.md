@@ -286,7 +286,7 @@ Dieser Abschnitt ordnet den Rückgriff ein. Kein Wert daraus geht in die Rechnun
 [^q8]: HH-Pläne 2022–2027, Teilergebnisplan Unterhaltsvorschuss (HH 2027 S. 626–627); HH 2025 Nachtrag S. 13; HH 2026 Teil I S. 70–71
 [^q9]: HH-Pläne 2022–2027, Teilergebnisplan unbegleitete minderjährige Flüchtlinge (HH 2027 S. 650–651); HH 2020 S. 61
 [^q10]: jugendaemter.org, Auswertung der Zahlen des Bundesfamilienministeriums 2025 (Suchauszug)
-[^q11]: Sächsischer Rechnungshof, Jahresbericht 2025, Band I, Vollzug des Unterhaltsvorschussgesetzes (Suchauszug)
+[^q11]: Sächsischer Rechnungshof, Jahresbericht 2025, Band I, Vollzug des Unterhaltsvorschussgesetzes, S. 152–153
 [^q12]: Landeshauptstadt Stuttgart, Ratsvorlage zur Unterhaltsvorschusskasse (Suchauszug)
 [^q13]: HH 2026 Teil I und Nachtrag, Produkt 34111; Haushalte 2026 Burgenlandkreis und Mansfeld-Südharz (Vergleichsdatenbanken); Einwohner 31.12.2024, StaLA 6A102, PDF-Seite 9
 [^q14]: Bundesfamilienministerium, Gesetzgebungsvorhaben Unterhaltsrückgriff, Stand 18.11.2026

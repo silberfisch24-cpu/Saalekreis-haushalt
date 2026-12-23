@@ -7,7 +7,6 @@
 - Verwendung: ÖPNV-Kapitel in Teil D. Regeln zeigen keine Kosten.
 
 **Offen**
-- Geltende Satzung Wittenberg (nur Fassung 2009 ausgewertet) und Änderung 2023 der Satzung Mansfeld-Südharz.
 - Beschlussergebnis Nahverkehrsplan 2026 Saalekreis (BV 957/2026).
 - Frage an die Verwaltung: Zahlen Merseburg, Querfurt und Mücheln etwas für ihre Stadtverkehre?
 - Kennung T45 fehlt noch in `docs/threads/01_KENNUNGEN.md` (Koordinator).

@@ -30,10 +30,10 @@ Die Regeln sagen nichts darüber, was der Verkehr kostet oder wie viel tatsächl
 | Burgenlandkreis | 2 / 3 / 4 | 30 / 60 | 30 | 2, die zweite auf Antrag |
 | Harz | 2 / 3 / 4 | keine Grenze | 30 / 45 | keine Zahl |
 | Jerichower Land | 1,5 / 3 / 4 | 45 / 75 | keine Grenze | 2 (Nahverkehrsplan) |
-| Mansfeld-Südharz (Fassung 2019) | 2 / 3 / 4,5 | 60 / 90 | keine Grenze | 2 |
+| Mansfeld-Südharz | 2 / 3 / 4,5 | 60 / 90 | keine Grenze | 2 |
 | Salzlandkreis | 2 / 3 (Kl. 5–6), 3,5 (Kl. 7–10) / 4 | 45 / 60 | 60 | 2, Gymnasium und Ganztagsschule höchstens 3 |
 | Stendal | 2 / 5 / 5 | 30 / 60 | 30 | 2 |
-| Wittenberg (Fassung 2009) | 2 / 3 / 5 | 45 / 60 | 30 | 2 |
+| Wittenberg | 2 / 3 / 5 | 30 / 45, Gymnasium 60 | 30 | 2 |
 
 Alle Fundstellen und zehn weitere Merkmale stehen in `schuelerbefoerderung.csv`. Die Schulwegzeiten sind nur grob vergleichbar: Manche Kreise zählen Fußweg und Warten mit, andere nur die Fahrt. Jerichower Land regelt Hin- und Rückweg zusammen, hier halbiert.
 
@@ -83,10 +83,10 @@ Alle Fundstellen stehen in `nahverkehrsplaene.csv`.
 ## 5. Lücken und offene Punkte
 
 - **Nahverkehrsplan 2026 des Saalekreises:** Ausgewertet ist die Vorlage für den 30.06.2026. Das Ergebnis der Abstimmung ist nicht belegt, denn zur Sitzung ist nur die Bekanntmachung veröffentlicht.
-- **Wittenberg:** Die Satzung liegt nur in der Fassung von 2009 vor. Diese Fassung ist überholt: Der Kreis nennt eine Lesefassung von 2017 und eine Satzung vom 18.06.2018. Die Werte in der Tabelle sind deshalb nur ein Anhaltspunkt.
-- **Mansfeld-Südharz:** Die Satzung wurde 2023 geändert (1. Änderungssatzung im Ratsinformationssystem). Ausgewertet ist nur die Fassung von 2019, einzelne Werte können überholt sein.
+- **Wittenberg:** Ausgewertet ist die Satzung vom 20.11.2017 mit der Änderung vom 18.06.2018. Eine spätere Änderung ist nicht zu finden, aber nicht ausgeschlossen.
+- **Mansfeld-Südharz:** Die Änderung von 2023 liegt nur als Entwurf vor. Sie ändert keinen Wert in den Tabellen.
 - **Anhalt-Bitterfeld:** Der Nahverkehrsplan ist nach der Beschlussvorlage ausgewertet.
-- **Rechtsrahmen:** nach den Auszügen im Repo, nicht erneut am vollständigen Gesetz geprüft.
+- **Antragsfrist:** Das Schulgesetz nennt den 30. September.[^13] In den Satzungen von Burgenlandkreis, Anhalt-Bitterfeld (31.10.) und Jerichower Land (30.11.) steht noch ein späterer Tag.
 - „Keine Regel gesehen“ heißt: im ausgewerteten Dokument nicht gefunden. Es heißt nicht, dass es keine gibt.
 - **Frage an die Verwaltung:** Zahlen Merseburg, Querfurt und Mücheln etwas für ihre Stadtverkehre?
 
@@ -95,7 +95,7 @@ Alle Fundstellen stehen in `nahverkehrsplaene.csv`.
 `schuelerbefoerderung.csv` (15 Merkmale), `nahverkehrsplaene.csv` (11 Merkmale), `bestand.csv` (Fassung und Beschluss je Dokument). Die Originale liegen im Projektordner `satzungsvergleich_oepnv/`, je Landkreis ein Unterordner.
 
 [^1]: § 71 Abs. 1, 2, 5, 6 SchulG LSA, Auszug in `docs/recht/WORTLAUT_AUSZUEGE.md`, R-Q19.
-[^2]: § 71 Abs. 4a SchulG LSA; die 100 € stehen in den Satzungen der Kreise.
+[^2]: § 71 Abs. 4a SchulG LSA; Wortlaut geprüft, Stand 02.12.2025.
 [^3]: § 1 Abs. 2, § 4 Abs. 1, § 8 Abs. 1 ÖPNVG LSA, Auszug ebenda, R-Q22; § 8 Abs. 3 PBefG.
 [^4]: Satzung für die Schülerbeförderung im Landkreis Saalekreis, § 3 Abs. 4 (`sb_2024_Schuelerbefoerderungssatzung_Lesefassung.pdf`); ebenso Nahverkehrsplan 2026, Tab. 4, S. 19.
 [^5]: Ebenda, § 5 Abs. 1, 2, 6.
@@ -106,3 +106,4 @@ Alle Fundstellen stehen in `nahverkehrsplaene.csv`.
 [^10]: Nahverkehrsplan 2026 Saalekreis, S. 10, 11, 14.
 [^11]: Ebenda, S. 10, 11 und Finanzierung S. 65–67.
 [^12]: Allgemeine Vorschrift, BV 927/2026, Anlage 1, S. 6.
+[^13]: § 71 Abs. 2 Satz 7 und Abs. 4a SchulG LSA, Stand 02.12.2025.

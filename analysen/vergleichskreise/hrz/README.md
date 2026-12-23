@@ -10,11 +10,13 @@ Eine Fassung: **Beschluss** KT IV/1402 vom 08.04.2026, genehmigt mit Auflagen am
 - **Produkt vor Teilplan:** Der Plan rechnet einzelne Beträge einem anderen Teilplan zu als dem, in dem das Produkt gedruckt ist. Beispiel: Die Ausgleichsleistung nach SGB II (5.366.200 EUR) steht in Produkt 611100 (Teilplan II), zählt aber zu Teilplan IV. Alle 262 Differenzen heben sich je Zeile und Jahr auf 0 auf. Verglichen wird immer das Produkt.
 - **Keine internen Leistungsbeziehungen:** Zeile 25 ist gleich Zeile 22. Mit dem Saalekreis Zeile 22 vergleichen, nicht Zeile 25.
 - **Ergänzungszuweisungen** §§ 9–11 FAG stehen zentral in Produkt 611100, wie im Saalekreis.
-- **Jugendhilfe:** 363300 und 363400 nur als Summe gegen fünf Produkte des Saalekreises vergleichbar; gesperrt, bis P die Ausnahme geprüft hat. Unbegleitete Minderjährige sind nicht getrennt.
-- **Kita:** vier Produkte gegen eines im Saalekreis, ebenfalls nur als Summe; gesperrt.
+- **Jugendhilfe:** 363300 und 363400 nur zusammen gegen fünf Produkte des Saalekreises vergleichbar, nur Zeile 22. Ausnahme von P geprüft (PR #412). Einzelprodukte nie vergleichen. Unbegleitete Minderjährige sind nicht getrennt.
+- **Kita:** vier Produkte gegen eines im Saalekreis, ebenfalls nur zusammen und nur Zeile 22. Ausnahme von P geprüft (PR #412).
+- **Kreisumlagesatz:** Harz einheitlich 40,5 %, der Saalekreis staffelt. Nur je Umlagegrundlage vergleichen.
+- **Finanzwirtschaft** (612100): gesperrt, weil der Saalekreis dort auch Finanzerträge bucht.
 - **Asyl:** Der Kreis zahlt für die Zentrale Anlaufstelle des Landes in Halberstadt mit aus. Gesperrt.
 - **Sondereffekt 2026:** 13.666.000 EUR Verlustausgleich für das Harzklinikum in Produkt 111203.
-- **Investitionen:** Ebene `massnahme`, `schluessel` = Produkt/Maßnahmennummer. Von 304 Maßnahmen haben 164 Werte in den Jahren 2024–2029; die übrigen sind abgeschlossen.
+- **Investitionen:** Ebene `massnahme`, `schluessel` = Produkt/Maßnahmennummer. Von 304 Maßnahmen haben 164 Werte in den Jahren 2024–2029; die übrigen haben in diesen Jahren keinen Betrag. Leer gedruckte Felder fehlen.
 - **Druckfehler im Plan:** Finanzmittelbestand Ende 2024 passt nicht zu den Zeilen darüber (22.691.872,61 EUR). In Zeile 25 (2029) steht die Umschuldung von 8.961.200 EUR mit Minuszeichen. Beides ist übernommen wie gedruckt.
 - **Vorbericht und Plan** weichen bei 312100, 312300 und 312600 voneinander ab. Es gilt der Plan.
 - **Stellen:** Stellenquoten des Kreises beziehen sich auf 209.859 Einwohner, nicht auf 205.484 (31.12.2024). Arbeitnehmer je Funktion sind nur als Scan vorhanden und nicht erfasst.

@@ -72,20 +72,21 @@ THEMEN = [("3633", "HZE"), ("3634", "HZE"), ("547", "OEPNV"), ("2411", "SBEF"), 
 
 # Produkt → [(Saalekreis-Produkt, Abgrenzung, Status, Begründung)]. Grundlage: Produktbeschreibungen und Teilpläne beider Haushalte 2026.
 _g, _u, _t, _k, _n = "gleich", "überwiegend gleich", "teilweise", "kein Gegenstück", "ungeprüft"
-_ja, _nein = "verwendbar", "gesperrt"
+_ja, _nein, _ausn = "verwendbar", "gesperrt", "Ausnahme geprüft"
+VERMERK_P = "P2, PR #412, 23.12.2026"
 _ohne10 = "Personal unterschiedlich zugeordnet, daher ohne Zeile 10 vergleichen"
 _hze = ("Harz teilt die Hilfen auf zwei Produkte (363300, 363400) auf, der Saalekreis auf fünf. Unbegleitete minderjährige Ausländer sind im Harz nicht getrennt. "
-        "Vergleichbar nur als Summe beider Produkte gegen 36331, 36332, 36341, 36342 und 36343; Ausnahme durch P zu prüfen")
+        "Nur beide Produkte zusammen gegen 36331, 36332, 36341, 36342 und 36343 zusammen vergleichen, nur Zuschuss Zeile 22. Einzelprodukte nie vergleichen")
 _kita = ("Harz führt Zuweisungen nach KiFöG (361100), übernommene Elternbeiträge (361101), Tagespflege (361200) und Fachberatung (365100) getrennt, der Saalekreis in 36111. "
-         "Vergleichbar nur als Summe; Ausnahme durch P zu prüfen")
+         "Nur alle vier Produkte zusammen gegen 36111 vergleichen, nur Zuschuss Zeile 22. Einzelprodukte nie vergleichen")
 _zast = "Harz zahlt für die Zentrale Anlaufstelle des Landes in Halberstadt mit aus und bekommt das vom Land erstattet (Vorbericht S. 50). Der Anteil ist im Plan nicht getrennt, daher kein Vergleich"
 ZUORDNUNG = {
-    "363300": [("36331", _u, _nein, _hze), ("36332", _t, _nein, _hze)],
-    "363400": [("36341", _t, _nein, _hze), ("36342", _t, _nein, _hze), ("36343", _t, _nein, _hze), ("36332", _t, _nein, _hze)],
+    "363300": [("36331", _u, _ausn, _hze), ("36332", _t, _ausn, _hze)],
+    "363400": [("36341", _t, _ausn, _hze), ("36342", _t, _ausn, _hze), ("36343", _t, _ausn, _hze), ("36332", _t, _ausn, _hze)],
     "547100": [("54711", _u, _ja, "Aufgabenträger des ÖPNV nach ÖPNVG LSA, Landesmittel nach §§ 8 und 9 ÖPNVG in beiden Plänen im Produkt. Unterschiede: Harz mit Zuschuss an die Harzer Schmalspurbahnen "
                                   "und Modellprojekt harzbewegt, Saalekreis mit Straßenbahnlinie 5")],
     "241100": [("24111", _u, _ja, "Träger der Schülerbeförderung nach § 71 SchulG LSA. Die Zuweisung nach § 10 FAG steht in beiden Kreisen zentral in Produktgruppe 611 (Vorbericht S. 34)")],
-    "361100": [("36111", _t, _nein, _kita)], "361101": [("36111", _t, _nein, _kita)], "361200": [("36111", _t, _nein, _kita)], "365100": [("36111", _t, _nein, _kita)],
+    "361100": [("36111", _t, _ausn, _kita)], "361101": [("36111", _t, _ausn, _kita)], "361200": [("36111", _t, _ausn, _kita)], "365100": [("36111", _t, _ausn, _kita)],
     "312100": [("31211", _u, _ja, "Beide Landkreise sind Optionskommunen mit Eigenbetrieb. Nur den Zuschuss vergleichen: Verwaltungskosten des Jobcenters und Bundeserstattung stehen in verschiedenen Zeilen")],
     "312200": [("31221", _n, _nein, "Harz mit Sozial- und Familienpass, Umfang der Beratungsleistungen nicht verglichen")],
     "312300": [("31231", _g, _ja, "Einmalige Leistungen nach § 24 Abs. 3 SGB II, nur Leistungsaufwand")],
@@ -107,7 +108,7 @@ ZUORDNUNG = {
     "343100": [("34311", _u, _ja, "Betreuungsbehörde, in beiden Plänen vor allem Personalaufwand")],
     "345100": [("34511", _g, _ja, "Bildung und Teilhabe nach § 6b BKGG. " + _ohne10)],
     "611100": [("61111", _u, _ja, "Schlüsselzuweisungen, besondere Zuweisungen nach §§ 9–11 FAG, Auftragskostenpauschale und Kreisumlage in beiden Plänen in diesem Produkt (Vorbericht S. 34)")],
-    "612100": [("61211", _u, _ja, "Zinsen für Investitions- und Liquiditätskredite. Harz verbucht hier nur Zinsen, keine sonstigen Erträge")],
+    "612100": [("61211", _t, _nein, "Harz plant hier nur Zinsaufwand, der Saalekreis auch 962.200 EUR Finanzerträge (HH2026_T1 S. 771). Der Saldo ist nicht vergleichbar")],
 }
 UNGEPRUEFT = [("", _n, _nein, "Abgrenzung zum Saalekreis noch nicht geprüft (kein Vorrangthema)")]
 
@@ -141,7 +142,8 @@ for _n1, _p, _v in (("Sekundarschulen", "216100", ("4.489", "4.540")), ("Gemeins
     for _j, _x in zip((2024, 2025), _v):
         _k1(VB, 10, f"Schülerzahl {_n1}", "Schüler", _j, "Ist", _x, "Schuljahr, nicht Haushaltsjahr; Schulformen je Kreis verschieden", prod=_p, norm="SCHULE_SCHUELER", defi=f"Schuljahr {_j}/{str(_j + 1)[2:]}")
 # Kreisumlage und Finanzausgleich
-_k1(VB, 21, "Umlagesatz der Kreisumlage", "%", 2026, "Plan", "40,50", "Einheitlicher Satz auf alle Umlagegrundlagen, genehmigt", prod="611100", norm="KU_SATZ", status=_ja)
+_k1(VB, 21, "Umlagesatz der Kreisumlage", "%", 2026, "Plan", "40,50", "Harz erhebt einen einheitlichen Satz auf alle Umlagegrundlagen. Der Saalekreis staffelt 2026: 39 % Schlüsselzuweisungen, 41 % Grundsteuern und "
+    "Gemeindeanteile, 45 % Gewerbesteuer (HH2026_T1 S. 9). Nur je Umlagegrundlage vergleichen, keinen Durchschnitt bilden", prod="611100", norm="KU_SATZ", status=_ja)
 _k1(VB, 21, "Gewichteter Umlagesatz nach Abwägung", "%", 2026, "Plan", "43,85", "Rechengröße aus der Abwägung nach § 99 KVG LSA; Rechenweg je Kreis verschieden", prod="611100")
 _k1(VB, 21, "Umlagesatz für einen ausgeglichenen Ergebnishaushalt", "%", 2026, "Plan", "48,50", "Rechengröße aus der Abwägung nach § 99 KVG LSA; Rechenweg je Kreis verschieden", prod="611100")
 _reihe(VB, 36, "Umlagegrundlagen der Kreisumlage", "EUR", {2024: ("Ist", "220.596.647"), 2025: ("Ist", "241.683.113"), 2026: ("Plan", "258.103.447")},
@@ -228,6 +230,7 @@ LUECKEN = [
     ("wert", "Teilpläne und Produkte", "nicht im Dokument", "Der Plan rechnet einzelne Beträge einem anderen Teilplan zu als dem, in dem das Produkt gedruckt ist, z. B. die Ausgleichsleistung des Landes nach SGB II "
      "(5.366.200 EUR): Produkt 611100 in Teilplan II, Summe in Teilplan IV. Welche Beträge das sonst sind, sagt der Plan nicht. Für Vergleiche immer das Produkt nehmen, nicht den Teilplan", TP4, 1),
     ("wert", "Teilfinanzplan B, letzte Spalte", "noch nicht erfasst", "„Bisher bereitgestellt“ und „Gesamteinzahlungen/-auszahlungen“ je Maßnahme: dafür hat das Schema kein Feld", TP5, 74),
+    ("wert", "Leere Felder je Maßnahme", "nicht im Dokument", "In Teilfinanzplan B lässt der Plan Jahre ohne Betrag leer. Diese Felder sind nicht erfasst und nicht als 0 zu zitieren", TP2, 74),
     ("wert", "Investition 315600", "nicht im Dokument", "Zuweisung und Weitergabe von je 3.100 EUR im Jahr stehen im Teilfinanzplan, aber nicht als Einzelmaßnahme", TP4, 1),
     ("wert", "Investition Ergebnis 2024", "nicht im Dokument", "Bei 15 Produktzeilen ist die Summe der Einzelmaßnahmen 2024 kleiner als der Teilfinanzplan. Für 2025 bis 2029 stimmen beide überein", TP5, 74),
     ("erlaeuterung", "Produkte", "nicht im Dokument", "Keine Begründungen zu Planzeilen in den Teilplänen, nur Vermerke zur Übertragbarkeit und kurze Texte zu Einzelmaßnahmen. Begründungen stehen im Vorbericht (textabschnitt)", TP4, 1),

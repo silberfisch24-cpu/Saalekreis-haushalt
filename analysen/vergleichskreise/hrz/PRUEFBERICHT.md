@@ -15,7 +15,7 @@ Automatisch erzeugt von `baue_db.py`, nicht von Hand ändern.
 | einwohner | 1 |
 | teilhaushalt | 5 |
 | produkt | 134 |
-| wert | 19266 |
+| wert | 18368 |
 | aenderung | 0 |
 | erlaeuterung | 76 |
 | kennzahl | 107 |
@@ -23,7 +23,7 @@ Automatisch erzeugt von `baue_db.py`, nicht von Hand ändern.
 | textabschnitt | 146 |
 | textbezug | 137 |
 | zuordnung | 138 |
-| luecke | 20 |
+| luecke | 21 |
 
 ## Summenprüfungen
 
@@ -39,8 +39,9 @@ Automatisch erzeugt von `baue_db.py`, nicht von Hand ändern.
 
 | Status | Zuordnungen |
 |---|---:|
-| gesperrt | 121 |
-| verwendbar | 17 |
+| Ausnahme geprüft | 10 |
+| gesperrt | 112 |
+| verwendbar | 16 |
 
 ## Erklärte Abweichungen
 
@@ -340,6 +341,7 @@ Automatisch erzeugt von `baue_db.py`, nicht von Hand ändern.
 - wert Ämter (noch nicht erfasst): Zwischensummen der 19 Ämter und Stabsstellen sind gelesen und geprüft, aber nicht gespeichert, weil das Schema nur Teilhaushalte und Produkte kennt
 - wert Teilpläne und Produkte (nicht im Dokument): Der Plan rechnet einzelne Beträge einem anderen Teilplan zu als dem, in dem das Produkt gedruckt ist, z. B. die Ausgleichsleistung des Landes nach SGB II (5.366.200 EUR): Produkt 611100 in Teilplan II, Summe in Teilplan IV. Welche Beträge das sonst sind, sagt der Plan nicht. Für Vergleiche immer das Produkt nehmen, nicht den Teilplan
 - wert Teilfinanzplan B, letzte Spalte (noch nicht erfasst): „Bisher bereitgestellt“ und „Gesamteinzahlungen/-auszahlungen“ je Maßnahme: dafür hat das Schema kein Feld
+- wert Leere Felder je Maßnahme (nicht im Dokument): In Teilfinanzplan B lässt der Plan Jahre ohne Betrag leer. Diese Felder sind nicht erfasst und nicht als 0 zu zitieren
 - wert Investition 315600 (nicht im Dokument): Zuweisung und Weitergabe von je 3.100 EUR im Jahr stehen im Teilfinanzplan, aber nicht als Einzelmaßnahme
 - wert Investition Ergebnis 2024 (nicht im Dokument): Bei 15 Produktzeilen ist die Summe der Einzelmaßnahmen 2024 kleiner als der Teilfinanzplan. Für 2025 bis 2029 stimmen beide überein
 - erlaeuterung Produkte (nicht im Dokument): Keine Begründungen zu Planzeilen in den Teilplänen, nur Vermerke zur Übertragbarkeit und kurze Texte zu Einzelmaßnahmen. Begründungen stehen im Vorbericht (textabschnitt)

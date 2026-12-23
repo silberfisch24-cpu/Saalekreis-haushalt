@@ -14,7 +14,7 @@ DATEN = HIER / "daten"
 HJ, FASSUNG = 2026, "Beschluss"
 sys.path.insert(0, str(HIER))
 from festlegungen import (AUFSICHT, DOKUMENTE, ERKLAERUNGEN, EW, FASSUNGEN, GESAMT, HKK, KENNZAHLEN, LUECKEN, ORDNER, SATZUNG, STP, THEMEN, TP1, TP2, TP3, TP4,
-                          TP5, UNGEPRUEFT, VB, ZUORDNUNG)
+                          TP5, UNGEPRUEFT, VB, VERMERK_P, ZUORDNUNG)
 
 N = r"-?\d{1,3}(?:\.\d{3})*,\d{2}"
 NZ = re.compile(N)
@@ -198,7 +198,7 @@ def wert_zeilen(werte, massnahmen):
 
     def dazu(dok, s, ds, plan, ebene, schl, z, text, paare):
         for (jahr, art), d in paare:
-            if art == "VE" and not zahl(d):
+            if d is None or art == "VE" and not zahl(d):
                 continue
             aus.append(dict(haushaltsjahr=HJ, fassung=FASSUNG, plan=plan, ebene=ebene, schluessel=schl, zeile_nr=z, bezeichnung=text, jahr=jahr, wertart=art,
                             betrag_eur=f"{zahl(d):.2f}".removesuffix(".00"), betrag_druck=d, vorlaeufig=0, herkunft="gedruckt", dokument_id=dok, pdf_seite=s, druck_seite=ds))
@@ -208,8 +208,8 @@ def wert_zeilen(werte, massnahmen):
             dazu(dok, s, ds, plan, ebene, schl, z, text, zip(MIT_VE if len(v) == 7 else JAHRE, v))
     for (p, nr), m in massnahmen.items():
         for pos, (text, w, s, ds) in m["pos"].items():
-            v = [w.get(i, "0,00") for i in range(7)]
-            if any(zahl(x) for x in v):
+            v = [w.get(i) for i in range(7)]                          # leer gedruckte Felder bleiben weg
+            if any(zahl(x) for x in v if x):
                 dazu(m["dok"], s, ds, "Investition", "massnahme", f"{p}/{nr}", POS_ZEILE[pos], f"{m['name']}: {pos} {verbinde(text)}", zip(MIT_VE, v))
     return aus
 
@@ -545,7 +545,8 @@ def main():
     schreibe("textabschnitt", [dict(abschnitt_id=i, haushaltsjahr=HJ, fassung=FASSUNG, **a) for i, a in enumerate(abschn, 1)])
     schreibe("textbezug", [dict(abschnitt_id=i, produkt_nr=p, thema=t) for i, p, t in bezug])
     schreibe("zuordnung", [dict(haushaltsjahr=HJ, produkt_nr=p["produkt_nr"], sk_produkt_nr=sk, abgrenzung=a, kommunale_ebene="Kreis", bezugsgroesse="Einwohner gesamt",
-                                bezug_stichtag="2024-12-31", vergleichsstatus=st, begruendung=g) for p in produkte for sk, a, st, g in ZUORDNUNG.get(p["produkt_nr"], UNGEPRUEFT)])
+                                bezug_stichtag="2024-12-31", vergleichsstatus=st, begruendung=g,
+                                ausnahme_pruefung=VERMERK_P if st == "Ausnahme geprüft" else "") for p in produkte for sk, a, st, g in ZUORDNUNG.get(p["produkt_nr"], UNGEPRUEFT)])
     schreibe("luecke", [dict(zip(("haushaltsjahr", "bereich", "bezug", "art", "text", "dokument_id", "pdf_seite"), (HJ, *z))) for z in LUECKEN])
     (pr, erkl), n = eigene_pruefungen(werte, massnahmen), Counter()
     for art, bez, g, b, s in sp:

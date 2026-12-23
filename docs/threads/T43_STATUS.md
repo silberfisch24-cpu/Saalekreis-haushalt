@@ -5,11 +5,11 @@ Stand 23.12.2026. Auftrag: beschlossenen Haushalt 2026 als eigene Datenbank aufb
 ## Ergebnis
 - `analysen/vergleichskreise/hrz/vergleich_hrz.sqlite`: 134 Produkte, 5 Teilpläne, Gesamtpläne, Investitionen je Maßnahme, Stellen je Amt und Produkt, 107 Kennzahlenwerte, Vorbericht, Stellenplan-Vorbericht und Haushaltskonsolidierungskonzept als Text, Zuordnung zu Saalekreis-Produkten.
 - Prüfung: `analysen/vergleichskreise/hrz/PRUEFBERICHT.md`, keine offene Abweichung. Fassung und Eigenheiten: `analysen/vergleichskreise/hrz/README.md`.
+- Zahlenprüfung durch P2 am 23.12.2026: Werte stimmen. Ausnahmen für Hilfen zur Erziehung und Kita genehmigt, nur als Summe und nur Zeile 22; Finanzwirtschaft gesperrt.
 
 ## Offen
 | Punkt | Wer |
 |---|---|
-| Ausnahmen prüfen: Hilfen zur Erziehung (363300 + 363400) und Kita (361100, 361101, 361200, 365100) jeweils als Summe | P |
 | Wohngeld: ob kreisangehörige Städte eigene Wohngeldstellen haben | offen |
 | Beteiligungsbericht (Leistungsdaten ÖPNV) und Abwägung zur Kreisumlage liegen vor, sind nicht erfasst | T43 bei Bedarf |
 

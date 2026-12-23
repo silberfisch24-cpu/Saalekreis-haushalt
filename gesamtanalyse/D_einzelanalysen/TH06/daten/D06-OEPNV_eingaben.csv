@@ -1,6 +1,5 @@
 schluessel;wert;einheit;art;dokument;seite;hinweis
-zielpfad_unten;3.2;% pro Jahr;A;Vorgabe Auftraggeber 23.12.2026;;vorläufig, Prüfung in der Abschlussrechnung
-zielpfad_oben;4.2;% pro Jahr;A;Vorgabe Auftraggeber 23.12.2026;;vorläufig, Prüfung in der Abschlussrechnung
+zielpfad;3.5;% pro Jahr;A;Steuerungsseite Gesamtanalyse;2;Höchstwert für alle Teilhaushalte zusammen ab Plan 2027
 kosten_steigerung;3.5;% pro Jahr;A;DOKUPRAXIS B5;;Tarif- und Kostenanstieg nach 2027
 stadtland_obs;800;TEUR 2025;F;HH2025_T1;61;Weiterführung von 3 Linien nach Förderende
 stadtland_pnvg;500;TEUR 2025;F;HH2025_T1;61;Weiterführung von 2 Linien nach Förderende
@@ -11,14 +10,6 @@ linie5_fahrgaeste;1400000;Fahrgäste 2024;F;Nahverkehrsplan 2026 (BV 957/2026);5
 bus_regional_fahrgaeste;5570000;Fahrgäste 2024;F;Nahverkehrsplan 2026 (BV 957/2026);52;ohne Stadtverkehre
 bus_stadt_fahrgaeste;796800;Fahrgäste 2024;F;Nahverkehrsplan 2026 (BV 957/2026);53;Merseburg 687.300, Mücheln 39.400, Querfurt 70.100
 linie5_aenderung_max;25;% der Kilometer;F;Vertragsentwurf Linie 5 § 6 Abs. 2 (Anlage zu BV 505/2023);8;Umsetzung innerhalb von 3 Monaten
-vermeidbar;50;% der Zahlung je km;A;Einzelannahme;;Fahrzeuge und Personal für die Schülerspitze und die Gleise bleiben (HH2027_T2WP S. 152)
-linien_real;25;% des Betrags StadtLand+ und S 11;A;Einzelannahme;;
-linien_best;50;% des Betrags StadtLand+ und S 11;A;Einzelannahme;;
-netz_real;5;% der Buskilometer ab Mai 2029;A;Einzelannahme;;
-netz_best;10;% der Buskilometer ab Mai 2029;A;Einzelannahme;;
-linie5_best;10;% der Kilometer Linie 5 ab 2028;A;Einzelannahme;;
-frei_real;5;% des freigestellten Schülerverkehrs, voll ab 2030;A;Einzelannahme;;
-frei_best;10;% des freigestellten Schülerverkehrs, voll ab 2030;A;Einzelannahme;;
 pnvg_wp_2028;9500;TEUR;F;HH2027_T2WP;164;Zahlung des Kreises laut Wirtschaftsplan der PNVG, gleich bis 2031, Ergebnis 80 bis 131 TEUR
 schueler_ticket;9560;Schülerinnen und Schüler mit Fahrberechtigung 2025/26;F;Nahverkehrsplan 2026 (BV 957/2026);54;ca., ohne Berufsbildende Schulen
 schueler_gesamt;17800;Schülerinnen und Schüler 2025/26;F;Nahverkehrsplan 2026 (BV 957/2026);54;ca.
@@ -35,3 +26,26 @@ pnvg_guthaben_2025;4265.9;TEUR;F;HH2027_T2WP;152;Finanzmittelbestand 31.12.2025
 pnvg_gewinnaufschlag;817.2;TEUR;F;HH2027_T2WP;148;5 % der Kosten nach öDA, realisiert im Linienverkehr 422,1
 schuelerkarten_pnvg_2025;2913.1;TEUR;F;HH2027_T2WP;159;Erlös der PNVG aus Schülerzeitkarten
 landesnetz_2027;2991;TEUR;F;HH2027_T1;71;durchgeleitete Landesmittel für Linien des Landesnetzes
+vermeidbar;50;% der Zahlung je km;A;Einzelannahme;;Fahrzeuge und Personal für die Schülerspitze bleiben (HH2027_T2WP S. 152)
+netz_real;2;% der Buskilometer ab Mai 2029;A;Einzelannahme;;Höhe wie Ziel Ostalbkreis 2025: zunächst 2 % der Fahrplankilometer schwach nachgefragter Linien
+netz_best;10;% der Buskilometer ab Mai 2029;A;Einzelannahme;;Burgenlandkreis plant 2,0 Mio. EUR im Jahr durch On-Demand statt paralleler Linien, rund 10 % seines Zuschusses an die PVG
+frei_real;5;% des freigestellten Schülerverkehrs, voll ab 2030;A;Einzelannahme;;Beispiel Ostalbkreis 2025: rund 0,5 Mio. EUR geplant
+frei_best;10;% des freigestellten Schülerverkehrs, voll ab 2030;A;Einzelannahme;;
+offen_linien;25;% des Betrags StadtLand+ und S 11, nur Größenordnung;A;Rechenbeispiel;;nicht angesetzt, Fahrgastzahlen fehlen
+offen_linie5;10;% der Kilometer Linie 5, nur Größenordnung;A;Rechenbeispiel;;nicht angesetzt, Mindestangebot steht im Nahverkehrsplan
+pnvg_km_2025;5044;Tausend Fahrplankilometer;F;HH2027_T2WP;147;
+ew_saalekreis;188414;Einwohner 2024;F;Nahverkehrsplan 2026 (BV 957/2026), Tabelle Strukturdaten;;
+msh_ew;127668;Einwohner 31.12.2025;F;Mansfeld-Südharz, Entwurf HH 2027 Teil I;;Angabe im Vorbericht nach StaLA
+msh_ausgleich_2025;12802.3;TEUR;F;Mansfeld-Südharz, Gesamtbericht Art. 7 VO 1370/2007 für 2025;1;Verkehrsgesellschaft Südharz
+msh_km_2025;4700;Tausend Nutzwagenkilometer;F;Mansfeld-Südharz, Gesamtbericht Art. 7 VO 1370/2007 für 2025;1;
+msh_oepnv_2025;6566.1;TEUR Zuschuss;F;Mansfeld-Südharz, Entwurf HH 2027 Teil I;721;PDF-Seite, Produkt 54.7
+msh_oepnv_2027;10184.7;TEUR Zuschuss;F;Mansfeld-Südharz, Entwurf HH 2027 Teil I;721;PDF-Seite
+msh_schueler_2025;6406.7;TEUR Zuschuss;F;Mansfeld-Südharz, Entwurf HH 2027 Teil I;536;PDF-Seite, Produkt 24.1.1.01
+msh_schueler_2027;7480.2;TEUR Zuschuss;F;Mansfeld-Südharz, Entwurf HH 2027 Teil I;536;PDF-Seite
+jl_ausgleich_2025;6755.7;TEUR;F;Jerichower Land, Gesamtbericht ÖPNV 2025;5;ohne 1.551,4 TEUR Deutschlandticket
+jl_km_2025;4124.716;Tausend Fahrplankilometer;F;Jerichower Land, Gesamtbericht ÖPNV 2025;5;
+blk_schueler_2024;8840.4;TEUR Zuschuss;F;Burgenlandkreis, Planentwurf HH 2026;389;
+blk_schueler_2026;11563.9;TEUR Zuschuss;F;Burgenlandkreis, Planentwurf HH 2026;389;
+blk_pvg_2026;19318.1;TEUR;F;Burgenlandkreis, Planentwurf HH 2026;240;Zuschuss an die PVG
+blk_pvg_2028;20252.6;TEUR;F;Burgenlandkreis, Planentwurf HH 2026;240;
+blk_ondemand_2028;1971.2;TEUR;F;Burgenlandkreis, Konsolidierungskonzept 2026, Maßnahme 02/2026;11;Planwert, noch kein Ergebnis

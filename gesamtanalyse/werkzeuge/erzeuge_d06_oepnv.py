@@ -17,7 +17,9 @@ Rechenweg (Mio. EUR des jeweiligen Jahres)
     PNVG   9,5 Mio. in 2028, danach +3,5 % / 9,5 Mio. bis 2031 laut eigenem Wirtschaftsplan, 2032 +3,5 %
     HAVAG  Finanzplanung bis 2030, danach +3,5 %
     Land   Anstieg je Jahr laut Finanzplanung ohne durchgeleitete Landesnetz-Linien
-    Schritte: StadtLand+/S 11, Netz ab Mai 2029, Kilometer Linie 5 (nur Best Case), siehe Eingaben
+    Schritt: schwach genutzte Buskilometer im neuen Netz ab Mai 2029, siehe Eingaben
+    Linien aus StadtLand+/S 11 und Kilometer der Linie 5 sind offen und nicht angesetzt (nur Größenordnung).
+  Zielpfad = Plan 2027 mal 3,5 % im Jahr. Alle Schritte beginnen ab dem Haushalt 2028.
   Zuschuss Schülerbeförderung = Plan 2027, danach +3,5 %, abzüglich Schritt im freigestellten Verkehr.
   Trend = linear aus Ist 2020 (vorläufig) und Ist 2025.
 """
@@ -145,21 +147,19 @@ def main():
             z["OBS"][j] = z["OBS"][j - 1] * (obs_fp if best else k)
             z["PNVG"][j] = e["pnvg_wp_2028"] / 1e3 if j == 2028 or (best and j <= 2031) else z["PNVG"][j - 1] * k
             z["HAVAG"][j] = havag[j] if j in havag else z["HAVAG"][j - 1] * k
-        a_linien, a_netz = (e["linien_best"], e["netz_best"]) if best else (e["linien_real"], e["netz_real"])
-        a_5 = e["linie5_best"] if best else 0
-        schritt = {n: {} for n in ("linien", "netz", "linie5")}
+        a_netz = e["netz_best"] if best else e["netz_real"]
+        schritt = {"netz": {}}
         zuschuss = {}
         for j in WIRK:
-            schritt["linien"][j] = linien_2025 * k ** (j - 2025) * a_linien / 100
             anteil_jahr = 0 if j < 2029 else (8 / 12 if j == 2029 else 1)
             rest = z["OBS"][j] + z["PNVG"][j] - linien_2025 * k ** (j - 2025)
             schritt["netz"][j] = rest * a_netz / 100 * v * anteil_jahr
-            schritt["linie5"][j] = z["HAVAG"][j] * a_5 / 100 * v
             zuschuss[j] = (sum(z[u][j] for u in UN) - (land[2027] + land_plus * (j - 2027)) + ur[2027] * k ** (j - 2027)
                            - sum(s[j] for s in schritt.values()))
         return z, schritt, zuschuss
     z_real, s_real, real = pfad(False)
     z_best, s_best, best = pfad(True)
+    z_ohne = {(u, j): zahl[u, 2027][0] * k ** (j - 2027) for u in UN for j in WIRK}
     nur_kosten = {j: summe(2027, 0) * k ** (j - 2027) - (land[2027] + land_plus * (j - 2027)) + ur[2027] * k ** (j - 2027) for j in WIRK}
 
     # ---- 3 Schülerbeförderung
@@ -185,17 +185,15 @@ def main():
         i25, p27 = ist[25, 2025][0], ist[25, 2027][0]
         tr = {j: i25 + (i25 - ist[25, 2020][0]) / 5 * (j - 2025) for j in range(2025, 2033)}
         aus = dict(ist_2020=r(ist[25, 2020][0]), ist_2025=r(i25), ansatz_2026=r(ist[25, 2026][0]), plan_2027=r(p27),
-                   trend={j: r(x) for j, x in tr.items()}, trend_2020_2025_prozent=r(rate(ist[25, 2020][0], i25, 5), 1),
+                   trend={j: r(x, 4) for j, x in tr.items()}, trend_2020_2025_prozent=r(rate(ist[25, 2020][0], i25, 5), 1),
                    finanzplan={j: r(ist[25, j][0]) for j in (2028, 2029, 2030)},
-                   real={j: r(x) for j, x in re.items()}, best={j: r(x) for j, x in be.items()},
+                   real={j: r(x, 4) for j, x in re.items()}, best={j: r(x, 4) for j, x in be.items()},
                    plan_2025_2027_prozent=r(rate(i25, p27, 2), 1))
         for name, w in (("real", re[2032]), ("best", be[2032])):
             aus[f"wachstum_{name}_ab_ist_2025"] = r(rate(i25, w, 7), 1)
             aus[f"wachstum_{name}_ab_plan_2027"] = r(rate(p27, w, 5), 1)
-        aus["zielpfad_2032"] = {f"ab_{b}": {q: r(s * (1 + e[f"zielpfad_{q}"] / 100) ** n) for q in ("unten", "oben")}
-                                for b, s, n in (("ist_2025", i25, 7), ("plan_2027", p27, 5))}
-        aus["reserve_2032"] = {b: {f"{nm}_{q}": r(w - x[q]) for nm, w in (("real", re[2032]), ("best", be[2032])) for q in x}
-                               for b, x in aus["zielpfad_2032"].items()}
+        aus["zielpfad"] = {j: r(p27 * (1 + e["zielpfad"] / 100) ** (j - 2027), 4) for j in range(2027, 2033)}
+        aus["abstand_zum_zielpfad"] = {nm: {j: r(w[j] - p27 * (1 + e["zielpfad"] / 100) ** (j - 2027)) for j in WIRK} for nm, w in (("real", re), ("best", be))}
         aus["wirkung_gegen_trend"] = {nm: {j: r(tr[j] - w[j]) for j in WIRK} for nm, w in (("real", re), ("best", be))}
         return aus
     v_oe, v_sb = vergleich(oe, real, best), vergleich(sb, sreal, sbest)
@@ -226,8 +224,18 @@ def main():
         bus_2024_je_fahrgast=r((zahl["OBS", 2024][0] + zahl["PNVG", 2024][0]) * 1e6 / fg_bus),
         fahrgaeste_je_km=r(e["linie5_fahrgaeste"] / e["linie5_km_alt"], 1),
         hoechstens_25_prozent=r(havag[2030] * k ** 2 * e["linie5_aenderung_max"] / 100 * v),
-        zehn_prozent_2032=r(s_best["linie5"][2032]))
+        zehn_prozent_2032=r(z_real["HAVAG"][2032] * e["offen_linie5"] / 100 * v))
 
+    ew_s, ew_m = e["ew_saalekreis"], e["msh_ew"]
+    kreisvergleich = dict(
+        je_km_2025=dict(pnvg=r(zahl["PNVG", 2025][0] * 1e3 / e["pnvg_km_2025"]), jerichower_land=r(e["jl_ausgleich_2025"] / e["jl_km_2025"]),
+                        mansfeld_suedharz=r(e["msh_ausgleich_2025"] / e["msh_km_2025"])),
+        zuschuss_je_einwohner={f"{n}_{j}": dict(saalekreis=r(x[25, j][0] * 1e6 / ew_s, 0), mansfeld_suedharz=r(e[f"msh_{n}_{j}"] * 1e3 / ew_m, 0))
+                               for n, x in (("oepnv", oe), ("schueler", sb)) for j in (2025, 2027)},
+        schueler_anstieg_prozent=dict(saalekreis_2025_2027=r((sb[25, 2027][0] / sb[25, 2025][0] - 1) * 100, 0), saalekreis_2024_2026=r((sb[25, 2026][0] / sb[25, 2024][0] - 1) * 100, 0),
+                                      mansfeld_suedharz_2025_2027=r((e["msh_schueler_2027"] / e["msh_schueler_2025"] - 1) * 100, 0),
+                                      burgenlandkreis_2024_2026=r((e["blk_schueler_2026"] / e["blk_schueler_2024"] - 1) * 100, 0)),
+        blk_ondemand_anteil_prozent=r(e["blk_ondemand_2028"] / e["blk_pvg_2028"] * 100, 0))
     bez = bez_fag()
     aus_s = lambda s: {n: {j: r(x) for j, x in w.items()} for n, w in s.items()}
     daten = dict(
@@ -247,38 +255,38 @@ def main():
         obs_finanzplan_prozent=r((obs_fp - 1) * 100, 1),
         schritte_real=aus_s(s_real) | {"freigestellt": {j: r(x) for j, x in ss_real.items()}},
         schritte_best=aus_s(s_best) | {"freigestellt": {j: r(x) for j, x in ss_best.items()}},
-        deckel_2032=dict(real=r(nur_kosten[2032] - real[2032] - sum(s[2032] for s in s_real.values())),
-                         best=r(nur_kosten[2032] - best[2032] - sum(s[2032] for s in s_best.values()))),
+        zahlung_nach_bedarf={nm: {j: r(sum(z_ohne[u, j] - w[u][j] for u in ("OBS", "PNVG"))) for j in WIRK} for nm, w in (("real", z_real), ("best", z_best))},
+        linie5_finanzplanung={j: r(z_ohne["HAVAG", j] - z_real["HAVAG"][j]) for j in WIRK},
         schueler=dict(schaetzung=schaetz, frei_2027_mitte=r(frei27), konten={"542901": {j: r(x) for j, x in bk.items()}, "542902": {j: r(x) for j, x in pf.items()}},
                       bez_fag={j: r(x) for j, x in bez.items()}, eigenlast_2025=r(sb[25, 2025][0] - bez[2025]), eigenlast_2027=r(sb[25, 2027][0] - bez[2027]),
                       anteil_ticket_prozent=r(e["schueler_ticket"] / e["schueler_gesamt"] * 100, 0)),
+        kreisvergleich=kreisvergleich,
+        offen_2032=dict(linien_25_prozent=r(linien_2025 * k ** 7 * e["offen_linien"] / 100), linien_gesamt=r(linien_2025 * k ** 7)),
         bindung=bindung, linie5=linie5)
     g.speichere(AUS, PID, daten, erzeugt_von="gesamtanalyse/werkzeuge/erzeuge_d06_oepnv.py")
-    grafik_pfade(oe, sb, v_oe, v_sb, e)
+    grafik_pfade(oe, sb, v_oe, v_sb)
     grafik_zerlegung(zerlegung)
     grafik_bindung(bindung)
     grafik_linie5(linie5)
 
 
 # ------------------------------------------------------------------ Grafiken
-def grafik_pfade(oe, sb, v_oe, v_sb, e):
+def grafik_pfade(oe, sb, v_oe, v_sb):
     svg = g.Svg("Beide Zuschüsse springen bis 2027, danach lässt sich der Anstieg bremsen",
-                "Zuschuss je Produkt, Ist 2018–2025, Plan 2026–2030, erreichbarer Pfad 2028–2032 und Zielpfad ab Plan 2027", b=760, h=350)
+                "Zuschuss je Produkt, Ist 2018–2025, Plan 2026–2030, erreichbarer Pfad 2028–2032 und Zielpfad 3,5 % ab Plan 2027", b=760, h=350)
     for i, (name, x, v) in enumerate((("ÖPNV", oe, v_oe), ("Schülerbeförderung", sb, v_sb))):
         li, re_ = 50 + i * 375, 300 + i * 375
         y = g.achse_y(svg, 0, 24, 4, 50, 290, li, re_, "" if i else "Mio. EUR")
         px = lambda j: li + 8 + (j - 2018) / 14 * (re_ - li - 16)
         svg.text(li, 18, name, 14, g.TEXT, w=600)
-        ziel = lambda q: [(px(j), y(v["plan_2027"] * (1 + e[f"zielpfad_{q}"] / 100) ** (j - 2027))) for j in range(2027, 2033)]
-        svg.add('<polygon points="' + " ".join(f"{a:.1f},{b:.1f}" for a, b in ziel("oben") + ziel("unten")[::-1])
-                + f'" fill="{g.RASTER}" stroke="none"/>')
+        svg.pfad([(px(j), y(v["zielpfad"][j])) for j in range(2027, 2033)], "#6b4c9a", 2, "6 3")
         svg.pfad([(px(j), y(v["trend"][j])) for j in range(2025, 2033)], g.SCHLECHT, 2, "3 3")
         svg.pfad([(px(j), y(x[25, j][0])) for j in range(2018, 2026)], g.TEXT, 2.5)
         svg.pfad([(px(j), y(x[25, j][0])) for j in range(2025, 2031)], g.IST, 2.2, g.STRICH_PLAN)
         for q, d in (("real", None), ("best", "2 2")):
             svg.pfad([(px(2027), y(v["plan_2027"]))] + [(px(j), y(v[q][j])) for j in WIRK], g.GUT, 2.4, d)
         ends = sorted([(v["trend"][2032], f"Trend {g.de(v['trend'][2032])}", g.SCHLECHT), (v["real"][2032], f"real. {g.de(v['real'][2032])}", g.GUT),
-                       (v["best"][2032], f"Best {g.de(v['best'][2032])}", g.GUT)], reverse=True)
+                       (v["best"][2032], f"Best {g.de(v['best'][2032])}", g.GUT), (v["zielpfad"][2032], f"Ziel {g.de(v['zielpfad'][2032])}", "#6b4c9a")], reverse=True)
         letzte = -99
         for w, t, f in ends:
             yy = max(y(w) + 4, letzte + 13)
@@ -289,7 +297,7 @@ def grafik_pfade(oe, sb, v_oe, v_sb, e):
         for j in (2018, 2020, 2025, 2027, 2030, 2032):
             svg.text(px(j), 306, str(j), 10.5, g.TEXT, "middle")
     g.legende(svg, 20, 338, [("Ist", g.TEXT, "linie"), ("Plan HH 2027", g.IST, "linie_plan"), ("Trend 2020–2025", g.SCHLECHT, "linie_plan"),
-                             ("erreichbar", g.GUT, "linie"), ("Zielpfad 3,2–4,2 % ab 2027", g.RASTER, "flaeche")])
+                             ("erreichbar", g.GUT, "linie"), ("Zielpfad 3,5 %", "#6b4c9a", "linie_plan")])
     svg.schreibe(AUS / "grafiken" / f"{PID}_1.svg")
 
 
@@ -323,8 +331,8 @@ def grafik_bindung(b):
     svg = g.Svg("Bis April 2029 ist wenig frei, danach wird der ganze Busverkehr neu entschieden",
                 "Zahlungen an die drei Unternehmen 2027–2032 nach Bindung, realistischer Pfad vor den Schritten", b=760, h=330)
     y = g.achse_y(svg, 0, 30, 5, 40, 262, 60, 740)
-    felder = [("linie5", "Linie 5: Vertrag bis 2039", g.IST), ("bus_sued_vertrag", "Bus Süd: Vertrag bis 04/2029", "#a9b4b0"),
-              ("bus_nord_haushaltsplan", "Bus Nord: Höchstbetrag im Haushaltsplan", g.GUT_ZUSATZ), ("linien_entscheidbar", "neue Linien: ab 2027 entscheidbar", "#6b4c9a"),
+    felder = [("linie5", "Linie 5: Vertrag bis 2039", g.IST), ("bus_sued_vertrag", "Bus Süd: Vertrag bis 04/2029", g.RASTER),
+              ("bus_nord_haushaltsplan", "Bus Nord: Höchstbetrag im Haushaltsplan", g.GUT_ZUSATZ), ("linien_entscheidbar", "neue Linien: Beschluss mit Haushalt 2028", "#6b4c9a"),
               ("bus_neu_ab_mai_2029", "Bus: ab 05/2029 neu zu regeln", g.GUT)]
     bw = 680 / len(b)
     for i, (j, w) in enumerate(b.items()):
@@ -333,7 +341,7 @@ def grafik_bindung(b):
             if w[f] > 0:
                 svg.rect(x, y(unten + w[f]), bw * 0.66, y(unten) - y(unten + w[f]), farbe, rx=0)
                 if w[f] > 1.2:
-                    svg.text(x + bw * 0.33, y(unten + w[f] / 2) + 4, g.de(w[f]), 11, g.TEXT if farbe in ("#a9b4b0", g.GUT_ZUSATZ) else g.WEISS, "middle")
+                    svg.text(x + bw * 0.33, y(unten + w[f] / 2) + 4, g.de(w[f]), 11, g.TEXT if farbe in (g.RASTER, g.GUT_ZUSATZ) else g.WEISS, "middle")
                 unten += w[f]
         svg.text(x + bw * 0.33, y(unten) - 6, g.de(unten), 12, g.TEXT, "middle", 600)
         svg.text(x + bw * 0.33, 280, str(j), 11.5, g.TEXT, "middle")

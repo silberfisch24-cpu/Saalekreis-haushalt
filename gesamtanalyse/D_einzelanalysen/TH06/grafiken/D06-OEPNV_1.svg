@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 350" width="760" height="350" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12" role="img" aria-labelledby="t d">
 <title id="t">Beide Zuschüsse springen bis 2027, danach lässt sich der Anstieg bremsen</title>
-<desc id="d">Zuschuss je Produkt, Ist 2018–2025, Plan 2026–2030, erreichbarer Pfad 2028–2032 und Zielpfad ab Plan 2027</desc>
+<desc id="d">Zuschuss je Produkt, Ist 2018–2025, Plan 2026–2030, erreichbarer Pfad 2028–2032 und Zielpfad 3,5 % ab Plan 2027</desc>
 <rect width="760" height="350" fill="#ffffff"/>
 <line x1="50.0" y1="290.0" x2="300.0" y2="290.0" stroke="#5b6b67" stroke-width="1"/>
 <text x="42.0" y="294.0" font-size="11" fill="#5b6b67" text-anchor="end">0</text>
@@ -18,15 +18,16 @@
 <text x="42.0" y="54.0" font-size="11" fill="#5b6b67" text-anchor="end">24</text>
 <text x="4.0" y="38.0" font-size="11" fill="#5b6b67" text-anchor="start">Mio. EUR</text>
 <text x="50.0" y="18.0" font-size="14" fill="#17211f" text-anchor="start" font-weight="600">ÖPNV</text>
-<polygon points="208.4,142.4 225.1,136.2 241.9,129.7 258.6,123.0 275.3,116.0 292.0,108.7 292.0,117.2 275.3,122.6 258.6,127.8 241.9,132.8 225.1,137.7 208.4,142.4" fill="#d5dedb" stroke="none"/>
+<polyline points="208.4,142.4 225.1,137.3 241.9,131.9 258.6,126.4 275.3,120.7 292.0,114.7" fill="none" stroke="#6b4c9a" stroke-width="2" stroke-dasharray="6 3"/>
 <polyline points="175.0,166.9 191.7,153.2 208.4,139.5 225.1,125.8 241.9,112.2 258.6,98.5 275.3,84.8 292.0,71.1" fill="none" stroke="#c84f00" stroke-width="2" stroke-dasharray="3 3"/>
 <polyline points="58.0,241.9 74.7,240.9 91.4,235.3 108.1,235.6 124.9,218.2 141.6,205.5 158.3,198.3 175.0,166.9" fill="none" stroke="#17211f" stroke-width="2.5"/>
 <polyline points="175.0,166.9 191.7,150.7 208.4,142.4 225.1,135.5 241.9,132.2 258.6,131.6" fill="none" stroke="#6e7b77" stroke-width="2.2" stroke-dasharray="6 4"/>
-<polyline points="208.4,142.4 225.1,141.0 241.9,137.6 258.6,137.3 275.3,130.7 292.0,123.8" fill="none" stroke="#0072b2" stroke-width="2.4"/>
-<polyline points="208.4,142.4 225.1,147.1 241.9,150.6 258.6,155.6 275.3,153.2 292.0,147.6" fill="none" stroke="#0072b2" stroke-width="2.4" stroke-dasharray="2 2"/>
+<polyline points="208.4,142.4 225.1,137.1 241.9,131.8 258.6,130.4 275.3,123.5 292.0,116.4" fill="none" stroke="#0072b2" stroke-width="2.4"/>
+<polyline points="208.4,142.4 225.1,137.5 241.9,140.6 258.6,145.5 275.3,142.8 292.0,136.8" fill="none" stroke="#0072b2" stroke-width="2.4" stroke-dasharray="2 2"/>
 <text x="296.0" y="75.1" font-size="11" fill="#c84f00" text-anchor="start" font-weight="600">Trend 21,9</text>
-<text x="296.0" y="127.8" font-size="11" fill="#0072b2" text-anchor="start" font-weight="600">real. 16,6</text>
-<text x="296.0" y="151.6" font-size="11" fill="#0072b2" text-anchor="start" font-weight="600">Best 14,2</text>
+<text x="296.0" y="118.7" font-size="11" fill="#6b4c9a" text-anchor="start" font-weight="600">Ziel 17,5</text>
+<text x="296.0" y="131.7" font-size="11" fill="#0072b2" text-anchor="start" font-weight="600">real. 17,4</text>
+<text x="296.0" y="144.7" font-size="11" fill="#0072b2" text-anchor="start" font-weight="600">Best 15,3</text>
 <text x="175.0" y="157.9" font-size="11" fill="#17211f" text-anchor="end" font-weight="600">12,3</text>
 <text x="208.4" y="133.4" font-size="11" fill="#6e7b77" text-anchor="end" font-weight="600">14,8</text>
 <text x="58.0" y="306.0" font-size="10.5" fill="#17211f" text-anchor="middle">2018</text>
@@ -51,15 +52,16 @@
 <text x="417.0" y="54.0" font-size="11" fill="#5b6b67" text-anchor="end">24</text>
 <text x="417.0" y="38.0" font-size="11" fill="#5b6b67" text-anchor="end"></text>
 <text x="425.0" y="18.0" font-size="14" fill="#17211f" text-anchor="start" font-weight="600">Schülerbeförderung</text>
-<polygon points="583.4,148.2 600.1,142.2 616.9,136.0 633.6,129.6 650.3,122.8 667.0,115.8 667.0,124.0 650.3,129.2 633.6,134.1 616.9,139.0 600.1,143.7 583.4,148.2" fill="#d5dedb" stroke="none"/>
+<polyline points="583.4,148.2 600.1,143.2 616.9,138.1 633.6,132.8 650.3,127.3 667.0,121.6" fill="none" stroke="#6b4c9a" stroke-width="2" stroke-dasharray="6 3"/>
 <polyline points="550.0,183.7 566.7,180.4 583.4,177.0 600.1,173.7 616.9,170.3 633.6,167.0 650.3,163.6 667.0,160.3" fill="none" stroke="#c84f00" stroke-width="2" stroke-dasharray="3 3"/>
 <polyline points="433.0,205.9 449.7,200.5 466.4,200.5 483.1,195.8 499.9,198.4 516.6,188.0 533.3,193.3 550.0,183.7" fill="none" stroke="#17211f" stroke-width="2.5"/>
 <polyline points="550.0,183.7 566.7,157.7 583.4,148.2 600.1,147.9 616.9,147.8 633.6,147.7" fill="none" stroke="#6e7b77" stroke-width="2.2" stroke-dasharray="6 4"/>
 <polyline points="583.4,148.2 600.1,144.2 616.9,140.2 633.6,136.0 650.3,130.6 667.0,125.0" fill="none" stroke="#0072b2" stroke-width="2.4"/>
 <polyline points="583.4,148.2 600.1,145.2 616.9,142.2 633.6,139.2 650.3,133.9 667.0,128.5" fill="none" stroke="#0072b2" stroke-width="2.4" stroke-dasharray="2 2"/>
-<text x="671.0" y="129.0" font-size="11" fill="#0072b2" text-anchor="start" font-weight="600">real. 16,5</text>
-<text x="671.0" y="142.0" font-size="11" fill="#0072b2" text-anchor="start" font-weight="600">Best 16,1</text>
-<text x="671.0" y="164.3" font-size="11" fill="#c84f00" text-anchor="start" font-weight="600">Trend 13,0</text>
+<text x="671.0" y="125.6" font-size="11" fill="#6b4c9a" text-anchor="start" font-weight="600">Ziel 16,8</text>
+<text x="671.0" y="138.6" font-size="11" fill="#0072b2" text-anchor="start" font-weight="600">real. 16,5</text>
+<text x="671.0" y="151.6" font-size="11" fill="#0072b2" text-anchor="start" font-weight="600">Best 16,2</text>
+<text x="671.0" y="164.6" font-size="11" fill="#c84f00" text-anchor="start" font-weight="600">Trend 13,0</text>
 <text x="550.0" y="174.7" font-size="11" fill="#17211f" text-anchor="end" font-weight="600">10,6</text>
 <text x="583.4" y="139.2" font-size="11" fill="#6e7b77" text-anchor="end" font-weight="600">14,2</text>
 <text x="433.0" y="306.0" font-size="10.5" fill="#17211f" text-anchor="middle">2018</text>
@@ -76,6 +78,6 @@
 <text x="230.5" y="338.0" font-size="11.5" fill="#17211f" text-anchor="start">Trend 2020–2025</text>
 <line x1="341.0" y1="334.0" x2="363.0" y2="334.0" stroke="#0072b2" stroke-width="3"/>
 <text x="369.0" y="338.0" font-size="11.5" fill="#17211f" text-anchor="start">erreichbar</text>
-<rect x="448.0" y="328.0" width="12.0" height="10.0" rx="2" fill="#d5dedb"/>
-<text x="466.0" y="338.0" font-size="11.5" fill="#17211f" text-anchor="start">Zielpfad 3,2–4,2 % ab 2027</text>
+<line x1="448.0" y1="334.0" x2="470.0" y2="334.0" stroke="#6b4c9a" stroke-width="3" stroke-dasharray="6 4"/>
+<text x="476.0" y="338.0" font-size="11.5" fill="#17211f" text-anchor="start">Zielpfad 3,5 %</text>
 </svg>

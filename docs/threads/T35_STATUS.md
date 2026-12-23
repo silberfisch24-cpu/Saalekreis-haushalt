@@ -1,13 +1,15 @@
 # T35 – ÖPNV und Schülerbeförderung (Teil D) – Status
 
-**Stand 23.12.2026, 09:05 Uhr: angehalten auf Weisung des Auftraggebers.** Der Auftrag wird mit dem Projektwissen abgeglichen (Basisstartjahr HH 2028), danach folgt eine berichtigte Fassung.
+**Stand 23.12.2026:** Sonderkapitel D06-OEPNV mit Anhang AH-D06-OEPNV im Stand Entwurf (vorläufig), PR der Klasse [B] an P.
 
-## Gesichert (Zwischenstand, ungeprüft, kein PR)
-- `gesamtanalyse/werkzeuge/erzeuge_d06_oepnv.py` mit Eingaben, Datendatei und vier Grafiken unter `D_einzelanalysen/TH06/`; noch nicht in `GENERATOREN`.
-- Alle Schritte im Modell wirken ab 2028; 2026 und 2027 sind Planwerte ohne eigene Maßnahme.
-- Parameter Zielpfad 3,2–4,2 % ist vorläufig (nur Eingabe).
+## Geliefert
+- `gesamtanalyse/D_einzelanalysen/TH06/D06-OEPNV_1`–`_4`, Anhang, Daten, vier Grafiken; Generator `erzeuge_d06_oepnv.py` (in `GENERATOREN`).
+- Eigene Zeilen (54711, 24111) in der Datengrundlage Teil D, `daten/` neu erzeugt.
+- Erreichbares Wachstum 2028–2032 ab Plan 2027 an T19 gemeldet: ÖPNV 3,3 / 0,7 %, Schülerbeförderung 3,1 / 2,6 % im Jahr (Zielpfad 3,5 %).
+- Werkzeuge: Anhang-ID mit zwei Gliedern (AH-D06-OEPNV) in `register.py` und `qa/pruefe_form.py` zugelassen.
 
 ## Offen
-- Berichtigter Auftrag; Bezugspunkt und Höhe des Zielpfads (T19).
-- Beschriftung in Grafik 3 „neue Linien: ab 2027 entscheidbar“ an das Startjahr 2028 anpassen.
-- Kapitel 1–4 und Anhang `AH-D06-OEPNV` (noch nicht geschrieben), Zeilen in der Datengrundlage Teil D, Prüfungen, PR.
+- Vergleichswerte der Nachbarkreise aus deren Haushalten und Berichten (T34); Bautzen nur aus der Presse.
+- `daten/wirkung.json` rechnet für 54711 noch mit den alten pauschalen Sätzen aus `annahmen.json` (Änderung nur durch T20).
+- Unterschriebener Vertrag Linie 5, Kosten der OBS, Kosten On-Demand-Verkehr, Tarif Schülerticket: Fragen an die Verwaltung.
+- T34–T37 in `01_KENNUNGEN.md` prüfen (Koordinator).

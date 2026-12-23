@@ -19,7 +19,7 @@
 <text x="52.0" y="28.0" font-size="11" fill="#5b6b67" text-anchor="end">Mio. EUR</text>
 <rect x="75.0" y="236.9" width="74.8" height="25.1" rx="0" fill="#6e7b77"/>
 <text x="112.4" y="253.5" font-size="11" fill="#ffffff" text-anchor="middle">3,4</text>
-<rect x="75.0" y="171.7" width="74.8" height="65.2" rx="0" fill="#a9b4b0"/>
+<rect x="75.0" y="171.7" width="74.8" height="65.2" rx="0" fill="#d5dedb"/>
 <text x="112.4" y="208.3" font-size="11" fill="#17211f" text-anchor="middle">8,8</text>
 <rect x="75.0" y="110.7" width="74.8" height="61.0" rx="0" fill="#9cc9e6"/>
 <text x="112.4" y="145.2" font-size="11" fill="#17211f" text-anchor="middle">8,2</text>
@@ -29,7 +29,7 @@
 <text x="112.4" y="280.0" font-size="11.5" fill="#17211f" text-anchor="middle">2027</text>
 <rect x="188.3" y="234.6" width="74.8" height="27.4" rx="0" fill="#6e7b77"/>
 <text x="225.7" y="252.3" font-size="11" fill="#ffffff" text-anchor="middle">3,7</text>
-<rect x="188.3" y="169.3" width="74.8" height="65.3" rx="0" fill="#a9b4b0"/>
+<rect x="188.3" y="169.3" width="74.8" height="65.3" rx="0" fill="#d5dedb"/>
 <text x="225.7" y="205.9" font-size="11" fill="#17211f" text-anchor="middle">8,8</text>
 <rect x="188.3" y="106.2" width="74.8" height="63.1" rx="0" fill="#9cc9e6"/>
 <text x="225.7" y="141.7" font-size="11" fill="#17211f" text-anchor="middle">8,5</text>
@@ -39,7 +39,7 @@
 <text x="225.7" y="280.0" font-size="11.5" fill="#17211f" text-anchor="middle">2028</text>
 <rect x="301.7" y="233.7" width="74.8" height="28.3" rx="0" fill="#6e7b77"/>
 <text x="339.1" y="251.8" font-size="11" fill="#ffffff" text-anchor="middle">3,8</text>
-<rect x="301.7" y="211.1" width="74.8" height="22.6" rx="0" fill="#a9b4b0"/>
+<rect x="301.7" y="211.1" width="74.8" height="22.6" rx="0" fill="#d5dedb"/>
 <text x="339.1" y="226.4" font-size="11" fill="#17211f" text-anchor="middle">3,0</text>
 <rect x="301.7" y="189.3" width="74.8" height="21.8" rx="0" fill="#9cc9e6"/>
 <text x="339.1" y="204.2" font-size="11" fill="#17211f" text-anchor="middle">2,9</text>
@@ -75,12 +75,12 @@
 <text x="679.1" y="280.0" font-size="11.5" fill="#17211f" text-anchor="middle">2032</text>
 <rect x="60.0" y="293.0" width="12.0" height="10.0" rx="2" fill="#6e7b77"/>
 <text x="78.0" y="303.0" font-size="11.5" fill="#17211f" text-anchor="start">Linie 5: Vertrag bis 2039</text>
-<rect x="251.5" y="293.0" width="12.0" height="10.0" rx="2" fill="#a9b4b0"/>
+<rect x="251.5" y="293.0" width="12.0" height="10.0" rx="2" fill="#d5dedb"/>
 <text x="269.5" y="303.0" font-size="11.5" fill="#17211f" text-anchor="start">Bus Süd: Vertrag bis 04/2029</text>
 <rect x="461.9" y="293.0" width="12.0" height="10.0" rx="2" fill="#9cc9e6"/>
 <text x="479.9" y="303.0" font-size="11.5" fill="#17211f" text-anchor="start">Bus Nord: Höchstbetrag im Haushaltsplan</text>
 <rect x="60.0" y="312.0" width="12.0" height="10.0" rx="2" fill="#6b4c9a"/>
-<text x="78.0" y="322.0" font-size="11.5" fill="#17211f" text-anchor="start">neue Linien: ab 2027 entscheidbar</text>
-<rect x="301.9" y="312.0" width="12.0" height="10.0" rx="2" fill="#0072b2"/>
-<text x="319.9" y="322.0" font-size="11.5" fill="#17211f" text-anchor="start">Bus: ab 05/2029 neu zu regeln</text>
+<text x="78.0" y="322.0" font-size="11.5" fill="#17211f" text-anchor="start">neue Linien: Beschluss mit Haushalt 2028</text>
+<rect x="346.0" y="312.0" width="12.0" height="10.0" rx="2" fill="#0072b2"/>
+<text x="364.0" y="322.0" font-size="11.5" fill="#17211f" text-anchor="start">Bus: ab 05/2029 neu zu regeln</text>
 </svg>

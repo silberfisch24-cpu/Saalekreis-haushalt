@@ -7,6 +7,6 @@
 - Goethe-Theater nach Vertragsende: 2030 gleich −15 %, 2032 −25 %.
 - Sachmittel eigener Kultureinrichtungen: 2028 −25 %, danach bis 2032 eingefroren.
 
-**Übergabe:** `out/t54_uebergabe.json` (Entlastung je Posten, Teilhaushalt und Jahr; Best Case Rest TH 05). Übernahme in die Hauptrechnung durch T19 erst nach unabhängiger Prüfung; danach Kapitel TH 05.
+**Übergabe:** `out/t54_uebergabe.json` (Entlastung je Posten, Teilhaushalt und Jahr; Best Case Rest TH 05). Unabhängig geprüft (PR #472). Gemessen wird ab Ist 2025; der Abstand zum Plan 2027 ist nur Befund. Nächster Schritt: Übernahme in die Hauptrechnung durch T19, danach Kapitel TH 05.
 
 **Offen:** Originale zu Goethe-Theater, Museum Petersberg und Kassendienst (Anfrage bei T34); Laufzeiten übriger Verträge.

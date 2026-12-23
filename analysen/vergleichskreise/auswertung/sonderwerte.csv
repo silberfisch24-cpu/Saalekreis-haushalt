@@ -1,0 +1,11 @@
+code;kreis;art;produkt_nr;schluessel;begruendung
+KDU;sk;konten;31211;546100,546110;Leistungen nach § 22 SGB II (README A6)
+KDU;blk;konten;31210;546100,546110,546120;README A6
+KDU;msh;konten;312101;546100;README A6
+KDU;abi;konten;312101;533300;Freigabe P2 zu PR #427
+KDU;slk;kennzahl;31210;Leistungen SGB II - Kosten der Unterkunft;README A6
+KRH;slk;kennzahl;31140;Hilfe zur Gesundheit SGB XII (Krankenhilfe);Leistungsaufwand laut Vorbericht, Produktwert nach Verteilung
+BUT_BKGG;slk;kennzahl;34510;Bildung und Teilhabe nach § 6b BKGG/ BuT;Leistungsaufwand laut Vorbericht, Produktwert nach Verteilung
+KDU_EINMALIG;wb;ohne_personal;312300;;Reiner Leistungsaufwand, Prüfbefund P2 zu PR #427
+HZE;abi;abzug;363301;411100/41110.00002;Zuweisung nach § 9 FAG, im Saalekreis zentral in 61111
+OEPNV_SBEF;abi;abzug;241101;411100/41110.00003;Zuweisung nach § 10 FAG, im Saalekreis zentral in 61111

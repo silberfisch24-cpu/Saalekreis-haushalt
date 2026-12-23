@@ -280,6 +280,38 @@ def r(x):
     return round(x, 4) if isinstance(x, float) else x
 
 
+# 5 Eine Zählweise (Regel „Einsparung ist die Bremse“, STEUERUNG/DOKUPRAXIS #466): Kennzahl ist allein das Wachstum des
+#   Zuschussbedarfs TH 01–09 (nach ILV) je Jahr, alle Maßnahmen in der Rate, gestufte Kreisumlage ab Beginn; kein Bündel zusätzlich.
+#   Rate ab Beginn auf den Zuschussbedarf des Vorjahres nach B1-a (vor Beginn gilt B1-a); Fall B dieser Datei.
+def lauf_kk(g, start):
+    """Wie lauf(g, start, mit_ku=True), zusätzlich Kassenkredit Jahresende und Zinsen 3 % je Jahr."""
+    basis = M['zuschuss_fach'](S, start - 1)
+    erg, kk, zins, mehr = {}, {}, {}, 0.0
+    for j in J:
+        zus = min(basis * (1 + g) ** (j - start + 1), M['zuschuss_fach'](S, j)) if j >= start else M['zuschuss_fach'](S, j)
+        o = M['SZ'][S][j]['Z10X'] - M['SZ'][S][j]['P10'] + ku(start, j) * M['punkt'](S, j) - zus
+        zins[j] = M['zins_kk'](j, mehr, o)
+        erg[j] = o - zins[j]
+        mehr += M['erg_b0'](j) - erg[j]
+        kk[j] = max(0.0, mehr - M['inv_kasse_mehr'](j) - M['PLAN_BESTAND'][j])
+    ek = M['ek_pfad']({2026: M['SZ'][S][2026]['ERG'], 2027: M['SZ'][S][2027]['ERG'], **erg})
+    assert abs(erg[2032] - lauf(g, start, True)[0][2032]) < 1e-9
+    return erg, ek, kk, zins
+
+
+BEGINN = (2028, 2029, 2030, 2031)
+EINE = {}
+for st in BEGINN:
+    gm = TAB1[st]['B'] if st in TAB1 else gmax(st, True)
+    e35, k35, kk35, z35 = lauf_kk(PARAMETER['zielpfad'], st)
+    EINE[str(st)] = {
+        'noetig_ausgleich_2032': r(gm['ausgleich']),
+        'noetig_ek_nie_negativ': None if gm['mit_ek'] is None else r(gm['mit_ek']),
+        'bei_3_5': {'ergebnis_2032': r(e35[2032]), 'ek_2032': r(k35[2032]), 'ek_min': r(min(k35.values())),
+                    'kassenkredit_jahresende': {str(j): r(kk35[j]) for j in J}, 'zinsen_kk': {str(j): r(z35[j]) for j in J}}}
+REAL_RATE = (M['zuschuss_fach'](S, 2032) / Z27) ** 0.2 - 1
+
+
 with open(os.path.join(OUT, 't19_zielpfad.json'), 'w', encoding='utf-8') as fh:
     json.dump({'status': 'vorläufig', 'zielpfad': PARAMETER['zielpfad'],
                'hoechstes_wachstum': {str(st): {k: {a: r(b) for a, b in v.items()} for k, v in z.items()} for st, z in TAB1.items()},
@@ -287,7 +319,14 @@ with open(os.path.join(OUT, 't19_zielpfad.json'), 'w', encoding='utf-8') as fh:
                             'schritte': {f_: [{k: r(v) for k, v in s.items()} for s in x] for f_, x in FALL35.items()}},
                'bereiche': [{k: r(v) for k, v in z.items()} for z in zeilen], 'personal': {k: r(v) for k, v in pers.items()},
                'alles_in_einem': {nr: {'rate': r(a['rate']), 'ergebnis_2032': r(a['ergebnis_2032']), 'ek_2032': r(a['ek_2032']), 'ek_min': r(a['ek_min']), **{fl: {'offen_2032': r(a[fl]['offen_2032']), 'offen_wachstum': r(a[fl]['offen_wachstum'])} for fl in ('realistisch', 'best')}} for nr, a in ALLES.items()},
-               'uebrige': {'basis_2027': r(rest_basis), 'budget_2032': r(rest_2032), 'wachstum': r(g_rest), 'wachstum_netto_stopp_im_pfad': r(g_rest_ns)}},
+               'uebrige': {'basis_2027': r(rest_basis), 'budget_2032': r(rest_2032), 'wachstum': r(g_rest), 'wachstum_netto_stopp_im_pfad': r(g_rest_ns)},
+               'eine_zaehlweise': {
+                   'bezug': 'Wachstum des Zuschussbedarfs TH 01–09 nach ILV je Jahr; Rate ab Beginn auf den Zuschussbedarf des Vorjahres '
+                            'nach Realszenario B1-a (vor Beginn B1-a); alle Maßnahmen innerhalb der Rate, kein Sparbündel zusätzlich; '
+                            'Kreisumlage gestuft +4/+4/+7/+7/+10 Punkte ab Beginn; Zins 3 % auf den ganzen Kassenkredit (Regel #466)',
+                   'realszenario_ohne_massnahmen': {'inhalt': 'B1-a, ohne Maßnahmen, ohne Kreisumlage; Wachstum Plan 2027 → 2032',
+                                                    'wachstum': r(REAL_RATE), 'ergebnis_2032': r(M['SZ'][S][2032]['ERG'])},
+                   'beginn': EINE}},
               fh, ensure_ascii=False, indent=1)
 print('Zielpfad (vorläufig):', {st: {k: round(100 * z[k]['ausgleich'], 1) for k in 'ABC'} for st, z in TAB1.items()},
       '| 3,5 %:', round(e0[2032], 1), '| übrige', round(100 * g_rest, 2))

@@ -21,7 +21,7 @@ Rechenregeln
   - Gastschulbeiträge (24321, Konten 545200 und 448200): entfallen ab 2028 (§ 70, § 86a SchulG LSA in der Fassung ab 15.07.2025), „entwicklung“.
   - Kostenarten (BLOCK) verteilen den Betrag jeder Gruppe nur innerhalb der Gruppe und auf die Produkte: Preise 3,5 % im Jahr (DOKUPRAXIS B5),
     Abschreibung und Sonderposten nach der Finanzplanung bis 2030, danach mit dem mittleren Zuwachs 2027–2030. Die Gruppensumme ändert das nicht.
-  - Best Case: Energie bis 2030 um 10 % niedriger (Einzelannahme, brutto; Landesrechnungshof Schleswig-Holstein 2022: 10 bis 16 %), gerechnet auf
+  - Best Case: Energie bis 2030 um 10 % niedriger (dokumentierte Wirkung, brutto; Landesrechnungshof Schleswig-Holstein 2022: 10 bis 16 %), gerechnet auf
     die Energiekosten des Plans 2027 mit 3,5 % im Jahr („massnahme“).
   - „plan_niveau“ zeigt nur, wie weit der Plan 2027 über dem Ist-Trend 2027 liegt, und zählt nicht.
   - Offen und in keinem Pfad: Einzelmaßnahmen am Bau (521102) auf niedrigerem Niveau, 10 % weniger Reinigung ab 2029. Gerechnet wird, was eine
@@ -61,16 +61,17 @@ NAMEN = {"bau_einzeln": "Einzelmaßnahmen am Bau", "bau_laufend": "Laufende Bauu
          "sach_uebrig": "Übrige Sachkosten", "ertrag_uebrig": "Übrige Erträge", "verrechnung": "Interne Verrechnung"}
 
 
-BAU_BELEG = "Ist 521102: HH2025_T1 S. 375–507, HH2026_T1 S. 383–510, HH2027_T1 S. 375–492; Einzelmaßnahmen 2027: HH2027_T1 S. 98–102"
-# Stufen: Der Betrag bleibt im Niveau, der Sprung gilt nicht als jährliches Wachstum. mio = Sprung im Stufenjahr:
-# Bau und Unterhaltung 2023 auf 2024, Schul-IT 2020 auf 2025, Energie 2021 auf 2022 und 2023 auf 2024.
-STUFEN = [("bau", "Einzelmaßnahmen am Bau, netto nach Auflösung von Rückstellungen: Sprung 2024 von 0,10 auf 3,17 Mio. EUR; Stufe mit weiterem Anstieg "
+BAU_BELEG = "Ist 521102: HH2024_T1 PDF S. 366–500, HH2025_T1 S. 375–507, HH2026_T1 S. 383–510, HH2027_T1 S. 375–492; Einzelmaßnahmen 2027: HH2027_T1 S. 98–102"
+# Stufen: Der Betrag bleibt im Niveau, der Sprung gilt nicht als jährliches Wachstum. mio = Nettoänderung gegen das Niveau vor dem Sprung:
+# Bau und Unterhaltung 2022 auf 2024 (2023 war ein Tiefpunkt), Schul-IT 2020 auf 2025, Energie 2021 auf 2024 (Rückgang 2023 abgezogen).
+STUFEN = [("bau", "Einzelmaßnahmen am Bau, netto nach Auflösung von Rückstellungen: Sprung 2024 auf 3,17 gegen 1,01 Mio. EUR 2022 (2023 nur 0,10); Stufe mit weiterem Anstieg "
            "(2025 4,73 = 5,38 − 0,65; Plan 2027 6,89)", BAU_BELEG),
-          ("unterhalt", "Laufende Unterhaltung und Wartung: Sprung 2024 von 1,56 auf 2,67 Mio. EUR; Stufe mit weiterem Anstieg (2025 "
+          ("unterhalt", "Laufende Unterhaltung und Wartung: Sprung 2024 auf 2,67 gegen 1,75 Mio. EUR 2022 (2023 nur 1,56); Stufe mit weiterem Anstieg (2025 "
            "+8,6 %, Plan 2027 3,51)",
-           "Bildungsausschuss 23.02.2026, Unterlage Sanierungsmaßnahmen an Schulen, PDF S. 18; Niederschrift, PDF S. 2; HH2027_T1 S. 375–492"),
-          ("energie", "Heizung und Strom: Stufen 2022 (1,57 auf 1,91) und 2024 (1,79 auf 2,20 Mio. EUR), 2025 nur 2 % mehr", "HH2023_HP S. 43; HH2025_T1 S. 44"),
-          ("schul_it", "Schul-IT im Medienzentrum: neue Aufgabe, Sachkosten 2020 noch null", "Kreistag 2021, Folgekosten DigitalPakt; HH2027_T1 S. 463")]
+           "Bildungsausschuss 23.02.2026, Unterlage Sanierungsmaßnahmen an Schulen, PDF S. 18; Niederschrift, PDF S. 2; HH2024_T1 PDF S. 366–500; HH2027_T1 S. 375–492"),
+          ("energie", "Heizung und Strom: Stufen 2022 (1,57 auf 1,91) und 2024 (1,79 auf 2,20 Mio. EUR), Rückgang 2023 abgezogen, 2025 nur 2 % mehr",
+           "Ist der Konten 524101 und 524104: HH2023_HP PDF S. 354–485, HH2024_T1 PDF S. 366–500, HH2025_T1 S. 375–507, HH2026_T1 S. 383–510, HH2027_T1 S. 375–492"),
+          ("schul_it", "Schul-IT im Medienzentrum: neue Aufgabe, Sachkosten 2020 noch null", "Kreistag 21.04.2021, BV 092/2020/1, Anlage 5 „Übersicht zu den Folgekosten“, S. 1; HH2027_T1 S. 463")]
 ENERGIE_BELEG = "Landesrechnungshof Schleswig-Holstein, Kommunalbericht Gebäude- und Energiemanagement, 30.09.2022, S. 13"
 WEITERE = ("24211", "27111", "36711", "36712")
 PLAN_WEITERE = {"27111": "HH2027_T1 S. 467–468", "36711": "HH2027_T1 S. 471", "36712": "HH2027_T1 S. 474"}
@@ -298,8 +299,9 @@ def main():
     niveau["gast"] = {j: (gast["545200", j] - gast["448200", j]) / MIO for j in (2020, 2025)}
     niveau["uebrige_mit_schul_it"] = {j: ohne_personal[j] - sum(v[j] for v in niveau.values()) for j in (2020, 2025)}
     reihe = lambda k, j: sum(b[n][j] for n in netto[k])
-    sprung = {"bau": reihe("bau", 2024) - reihe("bau", 2023), "unterhalt": reihe("unterhalt", 2024) - reihe("unterhalt", 2023),
-              "energie": reihe("energie", 2022) - reihe("energie", 2021) + reihe("energie", 2024) - reihe("energie", 2023)}
+    # Sprung = Nettoänderung gegen das Niveau davor; der Tiefpunkt 2023 ist nicht das Niveau vor dem Sprung
+    sprung = {"bau": reihe("bau", 2024) - reihe("bau", 2022), "unterhalt": reihe("unterhalt", 2024) - reihe("unterhalt", 2022),
+              "energie": reihe("energie", 2024) - reihe("energie", 2021)}      # Stufen 2022 und 2024 abzüglich des Rückgangs 2023
     sprung["schul_it"] = medien[2025]["sach"] - medien[2020]["sach"]
     in_gruppe = {n: k for k, v in netto.items() for n in v}
     gast_netto = gast_aus - gast_ein
@@ -333,11 +335,10 @@ def main():
     unterhalt_mehr = unterhalt[2027] * (unterhalt[2025] / unterhalt[2024]) ** 5 - trend_teile["unterhalt"]
     preis_j = lambda j: (1 + PREIS) ** (j - 2027)
     # Abweichungen vom realistischen Pfad, je Jahr
-    dazu = {"einzelmassnahmen_plan_2027_mit_preisen": {j: einzel[2027] * preis_j(j) - verlauf["bau"][j] for j in n_},
-            "gastschulbeitraege_bleiben": verlauf["gast"],
+    dazu = {"gastschulbeitraege_bleiben": verlauf["gast"],
             "uebrige_kosten_wachsen_wie_2023_bis_2025": {j: mehr * (j - 2027) / (ZIEL - 2027) for j in n_}}
     plus = lambda *namen: {2027: real[2027], **{j: real[j] + sum(dazu[n][j] for n in namen) for j in n_}}
-    unguenstig = {**{n: plus(n) for n in dazu}, "alle_drei": plus(*dazu)}
+    unguenstig = {**{n: plus(n) for n in dazu}, "beide": plus(*dazu)}
     einzelwirkung = {
         "offen_einzelmassnahmen_wie_2024_bis_2027": {j: r(verlauf["bau"][j] - einzel_mittel * preis_j(j)) for j in n_},
         "offen_einzelmassnahmen_wie_2020_bis_2027": {j: r(verlauf["bau"][j] - einzel_lang * preis_j(j)) for j in n_},
@@ -393,7 +394,7 @@ def main():
         energie = r(pb[p][ZIEL] - pr[p][ZIEL])
         if energie:
             posten.append(dict(art="massnahme", real_mio=0.0, best_mio=energie, beleg=ENERGIE_BELEG,
-                               text="Energiemanagement, 10 % weniger Energiekosten bis 2030; Einzelannahme, brutto"))
+                               text="Energiemanagement, 10 % weniger Energiekosten bis 2030; dokumentierte Wirkung aus anderen Kommunen, nur Best Case, brutto"))
         x["abweichung_trend"] = dict(
             trend_2032=r(sum(tt.values())),
             trend_rechnung="Plan 2027 der Schulgruppe, danach fünf Jahre linear mit der Ist-Steigung 2020–2025 ohne Sprünge, je Kostengruppe nach dem Anteil am "
@@ -456,7 +457,7 @@ def grafik_1(op, einzel, rueck, real):
     svg = g.Svg("Ohne Einzelmaßnahmen am Bau wächst der Zuschuss stetig, die Spitzen kommen vom Bau",
                 "Zuschuss ohne Personal in Mio. EUR, Ist 2020–2025, Plan 2026–2030, erwarteter Pfad bis 2032", b=760, h=330)
     jahre = list(range(2020, ZIEL + 1))
-    x, y = g.linien(svg, [dict(name="", werte={j: op[j] for j in IST}, farbe=g.TEXT)], jahre, vmin=0, vmax=30, oben=30, unten=280, links=60, rechts=610)
+    x, y = g.linien(svg, [dict(name="", werte={j: op[j] for j in IST}, farbe=g.TEXT)], jahre, vmin=0, vmax=35, oben=30, unten=280, links=60, rechts=610)
     svg.pfad([(x(j), y(op[j])) for j in range(2025, 2031)], g.IST, 2.2, g.STRICH_PLAN)
     ohne = {j: op[j] - einzel[j] - rueck[j] for j in range(2020, 2028)}
     svg.pfad([(x(j), y(ohne[j])) for j in range(2020, 2026)], "#0c6466", 2.2)

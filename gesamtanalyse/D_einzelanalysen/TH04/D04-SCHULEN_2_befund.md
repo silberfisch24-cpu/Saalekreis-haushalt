@@ -33,7 +33,7 @@ Für 2029 und 2030 stehen wieder nur je 1,1 Mio. EUR im Plan. Dieses Kapitel üb
 
 2025 besuchten 10.383 Schüler die weiterführenden öffentlichen Schulen im Kreis. Bis 2032 sinkt die Zahl nur um 3 %, bis 2035 um 13 %.[^q4] Zusätzlicher Raum wird also nur für einige Jahre gebraucht.
 
-[^1]: 2021 rechnete der Kreis ab 2025 mit 1,4 Mio. EUR Folgekosten im Jahr aus eigenen Mitteln.
+[^1]: 2021 rechnete der Kreis ab 2025 mit 1,4 Mio. EUR Folgekosten im Jahr aus eigenen Mitteln (Kreistag 21.04.2021, BV 092/2020/1, Anlage 5, S. 1).
 [^2]: Medienzentrum 2026 auf 2027: Personal 1,2 Mio. EUR weniger, Sachkosten 0,7 Mio. EUR weniger. Zentrale IT: Personal 1,4 Mio. EUR mehr (Anhang D04-SCHULEN, Schul-IT).
 [^q1]: SchulG LSA §§ 64, 65, 69, 70
 [^q2]: Statistisches Landesamt, 6B101 (2019/20 bis 2025/26); HH 2025 Teil I und HH 2027 Teil I, Kennzahlen; Gebäudereinigungs-Mindestlohnverordnungen

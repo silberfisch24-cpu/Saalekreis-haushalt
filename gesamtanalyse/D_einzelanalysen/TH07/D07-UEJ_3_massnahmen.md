@@ -34,5 +34,5 @@ titel: Unterhaltsvorschuss und Stellschrauben
 [^2]: Rückholquote 2025 laut Haushaltsplan. Einordnung zum Landeswert im Anhang.
 [^q1]: HH 2022 Entwurf S. 591; HH 2027 Teil I S. 74, 625
 [^q2]: HH-Pläne 2020–2027, Produkt 34111 (HH 2027 S. 625–627); HH 2026 Teil I S. 70–71
-[^q3]: HH 2027 Teil I S. 75; Achte Verordnung zur Änderung der Mindestunterhaltsverordnung (Suchauszug)
+[^q3]: HH 2027 Teil I S. 75; Achte Verordnung zur Änderung der Mindestunterhaltsverordnung, BGBl. 2026 I Nr. 376
 [^q4]: § 7 Abs. 3 UhVorschG; §§ 19, 42, 55 SGB VIII; § 31 Abs. 3 KJHG-LSA

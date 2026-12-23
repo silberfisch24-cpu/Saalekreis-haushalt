@@ -16,8 +16,8 @@ Rechenregeln (Steuerungsseite 23.12.2026)
   - Unterhaltsvorschuss ab 2028 nicht nach Plan, sondern: Kinder je Altersstufe × gesetzlicher Betrag × Kreisanteil 30 %,
     Rückgriff nach der erreichten Quote. Grund: Der Plan 2027 enthält einen Rückgriff, den das Ist nicht deckt.
   - Trend (Regel B0, Teilhaushalt 07): eine Jahresrate aus Ist 2020 und Ist 2025 für die Summe der Gruppe, bereinigt um Einmaleffekte, mit der
-    Inobhutnahme auch 2020 (damals bei 36341, im Kapitel Hilfen zur Erziehung herausgerechnet). Fortgeschrieben ab Ist 2025 und nach
-    Plan 2027 auf die Produkte verteilt; bewertet wird nur die Gruppensumme. Raten einzelner Produkte stehen nur als Spanne für das Risikoband.
+    Inobhutnahme auch 2020 (damals bei 36341, im Kapitel Hilfen zur Erziehung herausgerechnet). Niveau ist der Plan 2027, danach
+    fünf Jahre mit dieser Rate; bewertet wird nur die Gruppensumme. Raten einzelner Produkte stehen nur als Spanne für das Risikoband.
   - Alle Produkte ohne eigenen Beleg folgen diesem Trend.
   - Jugendsozialarbeit nach Finanzplanung bis 2030 (Schulsozialarbeit endet im Plan 2028; politisches Risiko, Teil C).
 """
@@ -49,7 +49,7 @@ KREISANTEIL = 0.30                            # § 23 Abs. 2, § 24 Abs. 1 FamBe
 # Zahlfälle (Monatszahlungen) je Altersstufe 0–5, 6–11, 12–17: HH2027_T1 S. 74
 ZAHLFAELLE = {2023: (5049, 11348, 13452), 2024: (4885, 11399, 13439), 2025: (4490, 10978, 12912)}
 # Mindestunterhalt je Altersstufe und Kindergeld für ein erstes Kind (EUR im Monat); Vorschuss = Differenz (§ 2 UhVorschG).
-# 2025–2026: Mindestunterhaltsverordnung; 2027/2028: Achte Änderungsverordnung. Kindergeld 259 EUR = geltendes Recht 23.12.2026.
+# 2025–2026: Mindestunterhaltsverordnung; 2027/2028: Achte Änderungsverordnung, BGBl. 2026 I Nr. 376. Kindergeld 259 EUR = geltendes Recht 23.12.2026.
 MINDESTUNTERHALT = {2025: (482, 554, 649), 2026: (486, 558, 653), 2027: (497, 571, 669), 2028: (507, 582, 681)}
 KINDERGELD = {2025: 255, 2026: 259, 2027: 259, 2028: 259}
 KINDERGELD_ENTWURF = {**KINDERGELD, 2027: 267, 2028: 272}      # Entwurf Einkommensteuerreformgesetz 2027, noch nicht beschlossen
@@ -251,7 +251,7 @@ def main():
                 nur_tarif_2032=r(netto(("36342",), 2025) * (1 + PREIS) ** (ZIELJAHR - 2025)),
                 zehn_prozent_kuerzer=r(netto(("36342",), 2025) * 0.1, 2))
 
-    # ---- Ist-Trend der Gruppe ab Ist 2025, ohne Personal, bereinigt um Einmaleffekte (Regel B0)
+    # ---- Ist-Rate der Gruppe 2020–2025, fortgeschrieben ab Plan 2027, ohne Personal, bereinigt um Einmaleffekte (Regel B0)
     assert all(abs(kz[("36342", "Aufwendungen - Inobhutnahmen in Einrichtungen")][j][0] / 1e6 - INOBHUTNAHME_KOSTEN[j]) < 1e-4 for j in (2024, 2025))
     rueckst = {j: k[("36311", "458202")][j] for j in (2024, 2025)}             # Auflösung der Rückstellung für Schulsozialarbeit
     einmal = {
@@ -261,12 +261,11 @@ def main():
 
     effekt = lambda nr, jahr, typ: sum(e["mio"] for e in einmal.get(nr, []) if e["jahr"] in jahr and e["typ"] == typ)
     spaeter = range(2021, 2026)
-    start = {nr: netto((nr,), 2025) - effekt(nr, (2025,), "einmalig") for nr in PRODUKTE}      # Niveau, ab dem fortgeschrieben wird
+    start = {nr: netto((nr,), 2025) - effekt(nr, (2025,), "einmalig") for nr in PRODUKTE}      # Ist 2025 ohne einmalige Beträge
     basis_2020 = netto(PRODUKTE, 2020) + INOBHUTNAHME_KOSTEN[2020] - sum(effekt(nr, (2020,), "einmalig") for nr in PRODUKTE)
     basis_2025 = sum(start.values()) - sum(effekt(nr, spaeter, "stufe") for nr in PRODUKTE)
     gruppenrate = rate(basis_2020, basis_2025, 5)
-    anteil = {nr: netto((nr,), 2027) / netto(PRODUKTE, 2027) for nr in PRODUKTE}               # Verteilung nach Plan 2027, nur Darstellung (Regel B0)
-    trend = lambda nr, j: sum(start.values()) * (1 + gruppenrate) ** (j - 2025) * anteil[nr]
+    trend = lambda nr, j: netto((nr,), 2027) * (1 + gruppenrate) ** (j - 2027)
 
     # ---- Jahrespfad je Produkt, ohne Personal, absolut (Regel B0): Gruppentrend, wo keine Abweichung belegt ist
     def pfad(nr, fall, j):
@@ -285,35 +284,41 @@ def main():
 
     def spanne(nr):
         w = einzelreihen[nr]
-        g25, gr = ausgleichsgerade(w)
+        gr = ausgleichsgerade(w)[1]
         eigen = rate(w[2020], w[2025], 5)
-        werte = [trend(nr, ZIELJAHR), w[2025] * (1 + PREIS) ** 7, w[2025] * (1 + eigen) ** 7, w[2025] * (1 + gr) ** 7, g25 * (1 + gr) ** 7]
+        werte = [netto((nr,), 2027) * (1 + x) ** 5 for x in (gruppenrate, PREIS, eigen, gr)]
         return dict(spanne_2032=dict(niedrig=r(min(werte)), eigene_rate=r(werte[2]), hoch=r(max(werte))),
                     spanne_raten_prozent=dict(eigene_rate=r(eigen * 100, 1), ausgleichsgerade=r(gr * 100, 1)),
-                    spanne_text="Nur für das Risikoband. Eigene Rate: Ist 2020 und Ist 2025 des Produkts; hoch und niedrig: kleinster und größter Wert aus "
+                    spanne_text="Nur für das Risikoband, jeweils Plan 2027 mit fünf Jahren Wachstum. Eigene Rate: Ist 2020 und Ist 2025 des Produkts; hoch und niedrig: kleinster und größter Wert aus "
                                 "Gruppentrend, 3,5 % im Jahr, eigener Rate und Ausgleichsgerade 2020–2025")
+
+    rueckgriff_fehlt = (uvg(2027) - netto(("34111",), 2027)) * uvg(ZIELJAHR) / uvg(2027)       # Niveaulücke des Plans 2027, im Wert von 2032
 
     def abweichung(nr):
         t32, real, best = trend(nr, ZIELJAHR), pfad(nr, "real", ZIELJAHR), pfad(nr, "best", ZIELJAHR)
         posten = {
-            "34111": [dict(art="entwicklung", real_mio=real - t32, best_mio=best - t32, text="Eigene Rechnung aus Kindern je Altersstufe, gesetzlichen Beträgen und erreichter Rückholquote; über dem Anteil am Gruppentrend, weil der Plan 2027 mehr Rückgriff bucht, als das Ist deckt",
-                           beleg="StaLA 6A111 PDF S. 118–119; Mindestunterhaltsverordnung, Achte Änderungsverordnung; HH2027_T1 S. 74")],
+            "34111": [dict(art="entwicklung", real_mio=rueckgriff_fehlt, best_mio=rueckgriff_fehlt, beleg="HH2027_T1 S. 74–75, 625–627; HH2026_T1 S. 70–71",
+                           text="Der Plan 2027 liegt unter dem erwartbaren Wert, weil er mehr Rückgriff bucht, als das Ist deckt; der Betrag fehlt auch nach 2027 in jedem Jahr"),
+                      dict(art="entwicklung", real_mio=real - t32 - rueckgriff_fehlt, best_mio=best - t32 - rueckgriff_fehlt,
+                           text="Schwächeres Wachstum nach 2027: weniger Kinder je Altersstufe, gesetzlich festgelegte Beträge",
+                           beleg="StaLA 6A111 PDF S. 118–119; Mindestunterhaltsverordnung, Achte Änderungsverordnung (BGBl. 2026 I Nr. 376)")],
             "36311": [dict(art="entwicklung", real_mio=real - t32, best_mio=best - t32, beleg="HH2027_T1 S. 78–79, 639",
                            text="Eigenanteil für die Schulsozialarbeit entfällt mit dem Ende der Förderung im Juli 2028; eine Weiterführung ist Risiko in Teil C")]}.get(nr, [])
         assert abs(sum(x["real_mio"] for x in posten) - (real - t32)) < 1e-6 and abs(sum(x["best_mio"] for x in posten) - (best - t32)) < 1e-6, nr
-        rechnung = f"Anteil {anteil[nr] * 100:.1f} % am Plan 2027 × bereinigtes Ist 2025 der Gruppe × (1 {gruppenrate * 100:+.2f} %)^7; Rate der Gruppe, siehe trend_gruppe. Nur als Gruppensumme bewerten".replace(".", ",", 2)
+        rechnung = f"Plan 2027 × (1 {gruppenrate * 100:+.2f} %)^5; Rate der Gruppe, siehe trend_gruppe. Kontrollwert, nur als Gruppensumme bewerten".replace(".", ",", 1)
         return dict(trend_2032=r(t32, 4), **(spanne(nr) if nr in einzelreihen else {}), trend_rechnung=rechnung, einmaleffekte=einmal.get(nr, []),
                     posten=[{**x, "real_mio": r(x["real_mio"], 4), "best_mio": r(x["best_mio"], 4)} for x in posten])
     ion_spanne = spanne("36342")["spanne_2032"]
     summe_2032 = sum(pfad(x, "real", ZIELJAHR) for x in PRODUKTE)
     trend_gruppe = dict(
-        rate_prozent=r(gruppenrate * 100, 2), trend_2032=r(sum(trend(x, ZIELJAHR) for x in PRODUKTE), 4), start_2025=r(sum(start.values()), 4),
+        rate_prozent=r(gruppenrate * 100, 2), trend_2032=r(sum(trend(x, ZIELJAHR) for x in PRODUKTE), 4), niveau_plan_2027=r(netto(PRODUKTE, 2027), 4), ist_2025_ohne_einmaliges=r(sum(start.values()), 4),
         basis_2020=r(basis_2020, 4), basis_2025=r(basis_2025, 4), ist_2020=r(netto(PRODUKTE, 2020), 4), ist_2025=r(netto(PRODUKTE, 2025), 4),
         inobhutnahme_2020_bei_36341=INOBHUTNAHME_KOSTEN[2020],
         abgrenzung="Inobhutnahme 2020 zugerechnet, weil sie bis 2022 bei 36341 stand; das Kapitel Hilfen zur Erziehung rechnet sie dort heraus. Kein Einmaleffekt des Teilhaushalts",
         unbereinigt=dict(rate_prozent=r(rate(netto(PRODUKTE, 2020) + INOBHUTNAHME_KOSTEN[2020], netto(PRODUKTE, 2025), 5) * 100, 2),
-                         trend_2032=r(netto(PRODUKTE, 2025) * (netto(PRODUKTE, 2025) / (netto(PRODUKTE, 2020) + INOBHUTNAHME_KOSTEN[2020])) ** 1.4)),
-        risiko_inobhutnahme={j: r(sum(pfad(x, "real", j) for x in PRODUKTE) - trend("36342", j) + ion_ist * (1 + rate(INOBHUTNAHME_KOSTEN[2020], INOBHUTNAHME_KOSTEN[2025], 5)) ** (j - 2025))
+                         trend_2032=r(netto(PRODUKTE, 2027) * (netto(PRODUKTE, 2025) / (netto(PRODUKTE, 2020) + INOBHUTNAHME_KOSTEN[2020])))),
+        risiko_inobhutnahme={j: r(sum(pfad(x, "real", j) for x in PRODUKTE) - trend("36342", j)
+                                  + netto(("36342",), 2027) * (1 + rate(INOBHUTNAHME_KOSTEN[2020], INOBHUTNAHME_KOSTEN[2025], 5)) ** (j - 2027))
                              for j in range(START, ZIELJAHR + 1)},
         pfad_2032=r(summe_2032), pfad_2032_mit_inobhutnahme=dict(
             eigene_rate=r(summe_2032 + ion_spanne["eigene_rate"] - trend("36342", ZIELJAHR)), hoch=r(summe_2032 + ion_spanne["hoch"] - trend("36342", ZIELJAHR))))

@@ -205,7 +205,9 @@ def main():
     kita_op = {j: zuschuss[j] - personal[j] for j in (2020, 2025, 2027)}
     rate_jugend = wachstum(jugend[2020], jugend[2025], 5)
     rate_rest = wachstum(jugend[2020] - kita_op[2020], jugend[2025] - kita_op[2025], 5)
-    kita_op_2032 = ohne[ZIEL]["zuschuss"] - personal[2025] * (1 + TARIF) ** 7
+    ohne_personal = {2027: kita_op[2027], **{j: ohne[j]["zuschuss"] - personal[2025] * (1 + TARIF) ** (j - 2025) for j in range(START, ZIEL + 1)}}
+    mit_personal = {2027: zuschuss[2027], **{j: ohne[j]["zuschuss"] for j in range(START, ZIEL + 1)}}
+    kita_op_2032 = ohne_personal[ZIEL]
     gemeinsam = jugend[2027] * (1 + rate_jugend) ** 5
     getrennt = (jugend[2027] - kita_op[2027]) * (1 + rate_rest) ** 5 + kita_op_2032
     szenario = dict(jugend_ohne_personal=rund_(jugend), kita_ohne_personal=rund_(kita_op), rate_jugend_prozent=r(rate_jugend * 100, 1),
@@ -233,6 +235,10 @@ def main():
     daten = dict(
         titel="Kindertagesbetreuung", status="vorläufig", basis="Plan 2027", start="Haushalt 2028",
         produkte={"36111": {w: {j: 0.0 for j in range(START, ZIEL + 1)} for w in ("wirkung_real", "wirkung_best")}},   # keine Maßnahme angesetzt
+        wirkung_bezug="Eigene Maßnahmen gegenüber dem erwarteten Zuschuss (mit Personal), nicht gegenüber Trend oder Zielpfad; erreichbares_wachstum: Zuschuss mit Personal",
+        pfad_zuschussbedarf={"36111": dict(                     # Regel B0: Start Plan 2027, ab 2028 Erwartung; Best Case gleich, weil keine Maßnahme belegt ist
+            personal_2027=r(personal[2027], 4), personal_beleg=belege[2027],
+            ohne_personal={f: rund(ohne_personal) for f in ("real", "best")}, mit_personal={f: rund(mit_personal) for f in ("real", "best")})},
         grundrechnung=dict(kosten_2020=r(kosten[2020], 4), kosten_2025=r(kosten[2025], 4), zuschuss_2020=r(zuschuss[2020], 4),
                            zuschuss_2025=r(zuschuss[2025], 4), art_2020="vorläufiges Ist",
                            kosten_prozent_je_jahr=r(wachstum(kosten[2020], kosten[2025], 5) * 100, 1),

@@ -23,6 +23,49 @@
    }
   }
  },
+ "wirkung_bezug": "Eigene Maßnahmen gegenüber dem erwarteten Zuschuss (mit Personal), nicht gegenüber Trend oder Zielpfad; erreichbares_wachstum: Zuschuss mit Personal",
+ "pfad_zuschussbedarf": {
+  "36111": {
+   "personal_2027": 1.3937,
+   "personal_beleg": "HH2027_T1 S. 631",
+   "ohne_personal": {
+    "real": {
+     "2027": 16.4428,
+     "2028": 15.6706,
+     "2029": 15.6603,
+     "2030": 15.7055,
+     "2031": 15.884,
+     "2032": 16.285
+    },
+    "best": {
+     "2027": 16.4428,
+     "2028": 15.6706,
+     "2029": 15.6603,
+     "2030": 15.7055,
+     "2031": 15.884,
+     "2032": 16.285
+    }
+   },
+   "mit_personal": {
+    "real": {
+     "2027": 17.8365,
+     "2028": 16.9408,
+     "2029": 16.9749,
+     "2030": 17.0662,
+     "2031": 17.2923,
+     "2032": 17.7426
+    },
+    "best": {
+     "2027": 17.8365,
+     "2028": 16.9408,
+     "2029": 16.9749,
+     "2030": 17.0662,
+     "2031": 17.2923,
+     "2032": 17.7426
+    }
+   }
+  }
+ },
  "grundrechnung": {
   "kosten_2020": 54.0285,
   "kosten_2025": 66.0378,

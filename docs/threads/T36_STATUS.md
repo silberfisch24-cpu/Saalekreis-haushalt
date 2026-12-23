@@ -18,7 +18,7 @@
 ## Befunde für andere Threads
 - T0: Kennung T36 fehlt in `01_KENNUNGEN.md`.
 - T20: `register.py` lässt jetzt Anhangskennungen wie `AH-D07-KITA` zu. § 12a Abs. 4 KiFöG ergänzt die Rechtsgrundlagen zu 36111.
-- T19: Schlüssel `produkte`, `erreichbares_wachstum` (Format D06-SOZ), `realszenario` in `D07-KITA.json`.
+- T19: Jahrespfad ohne Personal 2027–2032 in `pfad_zuschussbedarf` (Regel B0). Daneben `produkte`, `erreichbares_wachstum` (Format D06-SOZ), `realszenario` in `D07-KITA.json`.
 
 ## Offen (Fragen an die Verwaltung)
 - Hat der Saalekreis eine Satzung nach § 12a Abs. 4 KiFöG? Öffentlich nicht gefunden, kein Beweis des Fehlens.

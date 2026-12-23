@@ -92,7 +92,7 @@ Bei den Kontrollen von Kitas, Horten und Heimen druckt der Haushalt für 2024 un
 - **Gebühren und andere Erträge:** Finanzplanung bis 2030, danach gleich.
 - **Abschreibung abzüglich Sonderposten:** Finanzplanung bis 2030, danach mittlerer Zuwachs 2027 bis 2030.
 - **Kostenanteil Leitstelle Halle:** Finanzplanung bis 2030, danach weiter plus 30 TEUR im Jahr. Die Fusion ist hier nicht enthalten.
-- **Rettungsdienst:** Zuschuss 0. Weil der Pfad kein Personal enthält, steht hier der Personalaufwand mit umgekehrtem Vorzeichen. Er wächst mit 3,5 % im Jahr.
+- **Rettungsdienst:** Zuschuss 0. Weil der Pfad kein Personal enthält, steht hier der Personalaufwand mit umgekehrtem Vorzeichen. Er wächst mit 3,5 % im Jahr. Er ist keine Ersparnis und darf nicht zusätzlich zum Querschnitt Personal gezählt werden.
 - **Wahlen:** 2029 laut Finanzplanung. Die Landtagswahl 2031 erstattet das Land, wie 2021.
 - **Tierfortnahme:** realistisch der Durchschnitt 2020 bis 2025 (57 TEUR), Best Case wie Plan 2027 (1 TEUR).
 - **Nicht unter dem bisherigen Trend:** Der Pfad liegt bei keinem Produkt ohne Beleg unter dem Ist-Trend 2020 bis 2025. Wo die Fortschreibung darunter läge, kommt ein Zuschlag hinzu, der bis 2032 gleichmäßig wächst (Abschnitt 4).
@@ -143,11 +143,12 @@ Für die Fahrzeuge sind 0,65 Mio. EUR und eine Nutzung von zehn Jahren angesetzt
 | Mio. EUR, 2032 ohne Personal | Wert |
 |---|---|
 | Ist-Trend ohne Bereinigung | −2,17 |
-| Tierfortnahme 2025, Funktionalreform, Wahlen und Impfzentrum bereinigt | −0,82 |
+| Tierfortnahme 2025, Funktionalreform, Wahlen und Impfzentrum bereinigt | −0,89 |
 | Landesgeld für Personal im Gesundheitsamt bereinigt (0,89 in 2025, ab 2027 noch 0,09) | +2,04 |
-| **Bereinigter Ist-Trend** | −0,94 |
-| Rettungsdienst: Zuschuss bleibt 0 | +0,21 |
-| Übrige Fortschreibung, vor allem Katastrophenschutz | +0,81 |
+| **Bereinigter Ist-Trend** | −1,01 |
+| Rettungsdienst: gleicht nur den Personalaufwand aus, keine Ersparnis | +0,21 |
+| Höhere Kosten, die der Kreis für 2030 selbst plant, vor allem Katastrophenschutz | +0,46 |
+| Übrige Fortschreibung mit Preisen, ohne eigenen Beleg | +0,42 |
 | **Pfad realistisch** | 0,08 |
 
 Der Pfad liegt also über dem Trend. Die +2,04 sind höher als das Landesgeld selbst, weil der unbereinigte Trend dessen Anstieg seit 2020 bis 2032 fortgesetzt hätte.

@@ -19,7 +19,7 @@ Rechenregeln (Steuerungsseite 23.12.2026)
   - Jugendsozialarbeit nach Finanzplanung bis 2030 (Schulsozialarbeit endet im Plan 2028; politisches Risiko, Teil C).
   - Übrige Produkte: Plan 2027 mit 3,5 % im Jahr.
 """
-import csv, json, sys
+import csv, json, math, sys
 from pathlib import Path
 
 REPO = Path(__file__).resolve().parents[2]
@@ -57,7 +57,8 @@ PROGNOSE = {2025: (7944, 6888, 10370, 5213), 2026: (7699, 6735, 10488, 5249), 20
             2031: (7052, 5595, 10328, 5136), 2032: (6967, 5466, 10008, 5268)}
 QUOTE_BEST = {2028: 12.5, 2029: 13.8, 2030: 15.2, 2031: 15.2, 2032: 15.2}   # Landeswert 2025: 15,2 %
 REFORM_ANTEIL = 265 / 3270                    # Gesetzentwurf 18.11.2026: 265 Mio. EUR weniger bei 3,27 Mrd. EUR Ausgaben, ab 2029
-INOBHUTNAHME_KOSTEN_2020 = 0.3334             # Einrichtungen, damals in 36341 gebucht: HH2022_HP S. 66; Vergleichswert 2025 aus den Kennzahlen 36342
+# Aufwand für Inobhutnahmen in Einrichtungen (Mio. EUR), bis 2022 bei 36341 gebucht: HH2025_T1 S. 72 (2020–2023), HH2026_T1 S. 663, HH2027_T1 S. 655
+INOBHUTNAHME_KOSTEN = {2020: 0.3334, 2021: 0.2294, 2022: 0.1500, 2023: 0.3658, 2024: 0.4760, 2025: 0.7266}
 INOBHUTNAHME_TAGE = {2020: (117, 13.66, "HH2022_HP S. 66"), 2021: (63, 12.04, "HH2024 Kurzfassung S. 71"),
                      2022: (47, 11.11, "HH2024 Kurzfassung S. 71"), 2024: (48, 23, "HH2026_T1 S. 78"), 2025: (68, 41, "HH2026_T1 S. 78, Stand 30.09.2025")}
 
@@ -102,6 +103,14 @@ def stellen():
                     a["soll_folgejahr"] += float(z["soll_planjahr"] or 0)
     return {p: {j: dict(besetzt=r(v["besetzt"], 2), soll_folgejahr=r(v["soll_folgejahr"], 2), beleg=v["beleg"])
                 for j, v in sorted(x.items())} for p, x in d.items()}
+
+
+def ausgleichsgerade(reihe):
+    """Logarithmische Ausgleichsgerade über 2020–2025: (Wert auf der Geraden 2025, Wachstumsrate)."""
+    xs, ys = list(reihe), [math.log(v) for v in reihe.values()]
+    mx, my = sum(xs) / len(xs), sum(ys) / len(ys)
+    b = sum((x - mx) * (y - my) for x, y in zip(xs, ys)) / sum((x - mx) ** 2 for x in xs)
+    return math.exp(my + b * (2025 - mx)), math.exp(b) - 1
 
 
 def rate(a, b, n):
@@ -239,25 +248,30 @@ def main():
     wohn = dict(faelle={2020: 23, 2021: 25.33, 2022: 22.92, 2023: 25.25, 2024: 19, 2025: 16},
                 je_fall_monat={2024: 4108, 2025: 4872, "Plan 2027": 6250, "Plan 2028": 7143},
                 beleg="HH2022_E S. 606 bis HH2027_T1 S. 641")
-    inob = dict(kosten_einrichtungen={2020: INOBHUTNAHME_KOSTEN_2020, 2025: r(kz[("36342", "Aufwendungen - Inobhutnahmen in Einrichtungen")][2025][0] / 1e6, 4)}, tage={j: dict(faelle=v[0], tage=v[1], beleg=v[2]) for j, v in INOBHUTNAHME_TAGE.items()},
+    inob = dict(kosten_einrichtungen=INOBHUTNAHME_KOSTEN, tage={j: dict(faelle=v[0], tage=v[1], beleg=v[2]) for j, v in INOBHUTNAHME_TAGE.items()},
                 nur_tarif_2032=r(netto(("36342",), 2025) * (1 + PREIS) ** (ZIELJAHR - 2025)),
                 zehn_prozent_kuerzer=r(netto(("36342",), 2025) * 0.1, 2))
 
     # ---- Ist-Trend je Produkt ab Ist 2025, ohne Personal, bereinigt um Einmaleffekte (Regel B0)
-    ion_2025 = kz[("36342", "Aufwendungen - Inobhutnahmen in Einrichtungen")][2025][0] / 1e6
-    raten = {"34111": rate(netto(("34111",), 2020), netto(("34111",), 2025), 5), "36321": rate(netto(("36321",), 2020), netto(("36321",), 2025), 5),
-             "36342": rate(INOBHUTNAHME_KOSTEN_2020, ion_2025, 5), "36251": rate(netto(("36251",), 2020), netto(("36251",), 2025), 5)}
+    assert all(abs(kz[("36342", "Aufwendungen - Inobhutnahmen in Einrichtungen")][j][0] / 1e6 - INOBHUTNAHME_KOSTEN[j]) < 1e-4 for j in (2024, 2025))
+    # stark schwankende Reihen: Ausgleichsgerade statt Endpunkte (Regel B0)
+    ion_ist = netto(("36342",), 2025)
+    gerade = {"36342": ausgleichsgerade({j: v * ion_ist / INOBHUTNAHME_KOSTEN[2025] for j, v in INOBHUTNAHME_KOSTEN.items()}),
+              "36251": ausgleichsgerade({j: netto(("36251",), j) for j in range(2020, 2026)})}
+    raten = {"34111": rate(netto(("34111",), 2020), netto(("34111",), 2025), 5), "36321": rate(netto(("36321",), 2020), netto(("36321",), 2025), 5)}
     raten.update({x: rate(netto(GRUPPEN["BSD"][1], 2020), netto(GRUPPEN["BSD"][1], 2025), 5) for x in GRUPPEN["BSD"][1]})
     rueckst = {j: k[("36311", "458202")][j] for j in (2024, 2025)}             # Auflösung der Rückstellung für Schulsozialarbeit
     uma_mittel = sum(netto(("36332",), j) for j in range(2022, 2026)) / 4
     einmal = {
-        "36311": [dict(jahr=j, mio=r(-v), beleg="HH2027_T1 S. 639, HH2026_T1 S. 647, Konto 458202: Auflösung einer Rückstellung, läuft 2027 aus") for j, v in rueckst.items()],
-        "36332": [dict(jahr=2020, mio=r(-uma_einmal), beleg="Konto 458300: Auflösung zweifelhafter Forderungen"),
-                  dict(jahr=2025, mio=r(netto(("36332",), 2025) - uma_mittel), beleg="Erstattung des Landes noch offen; § 89d SGB VIII, Mittel 2022–2025")],
-        "36371": [dict(jahr=2020, mio=r(-elg), beleg="HH2023_HP S. 24, 643: Erstattung seit 2022 in der allgemeinen Zuweisung")]}
+        "36311": [dict(jahr=j, mio=r(-v), typ="einmalig", beleg="HH2027_T1 S. 639, HH2026_T1 S. 647, Konto 458202: Auflösung einer Rückstellung, läuft 2027 aus") for j, v in rueckst.items()],
+        "36332": [dict(jahr=2020, mio=r(-uma_einmal), typ="einmalig", beleg="Konto 458300: Auflösung zweifelhafter Forderungen"),
+                  dict(jahr=2025, mio=r(netto(("36332",), 2025) - uma_mittel), typ="einmalig", beleg="Erstattung des Landes noch offen; § 89d SGB VIII, Mittel 2022–2025")],
+        "36371": [dict(jahr=2022, mio=r(elg), typ="stufe", beleg="HH2023_HP S. 24, 643: Erstattung seit 2022 in der allgemeinen Zuweisung")]}
 
     def trend(nr, j):
         n25 = netto((nr,), 2025)
+        if nr in gerade:
+            return gerade[nr][0] * (1 + gerade[nr][1]) ** (j - 2025)
         if nr in raten:
             return n25 * (1 + raten[nr]) ** (j - 2025)
         if nr == "36332":
@@ -282,9 +296,11 @@ def main():
     def abweichung(nr):
         t32, real, best = trend(nr, ZIELJAHR), pfad(nr, "real", ZIELJAHR), pfad(nr, "best", ZIELJAHR)
         if nr in raten:
-            von = "Aufwand in Einrichtungen 2020–2025 (2020 noch bei 36341)" if nr == "36342" else (
-                "Gruppe Beistandschaft und Sonderdienste 2020–2025" if nr in GRUPPEN["BSD"][1] else "Zuschuss ohne Personal 2020–2025")
+            von = "Gruppe Beistandschaft und Sonderdienste 2020–2025" if nr in GRUPPEN["BSD"][1] else "Zuschuss ohne Personal 2020–2025"
             rechnung = f"Ist 2025 × (1 {raten[nr] * 100:+.1f} %)^7; Rate aus: {von}".replace(".", ",", 1)
+        elif nr in gerade:
+            aus = "Aufwand in Einrichtungen (bis 2022 bei 36341)" if nr == "36342" else "Zuschuss ohne Personal"
+            rechnung = f"logarithmische Ausgleichsgerade 2020–2025, {gerade[nr][1] * 100:+.1f} % im Jahr, aus: {aus}".replace(".", ",", 1)
         else:
             rechnung = {"36332": "Mittel 2022–2025, da das Land die Hilfen erstattet", "36371": "Ist 2025, konstant"}.get(
                 nr, "linear ab Ist 2025 mit dem mittleren Zuwachs 2020–2025, da der Startwert nahe null liegt")
@@ -298,7 +314,11 @@ def main():
             "36311": [dict(art="entwicklung", real_mio=real - t32, best_mio=best - t32, beleg="HH2027_T1 S. 78–79: Förderung der Schulsozialarbeit endet im Juli 2028",
                            text="Eigenanteil für die Schulsozialarbeit entfällt mit dem Ende der Förderung; Weiterführung ist Risiko in Teil C")]}.get(nr, [])
         assert abs(sum(x["real_mio"] for x in posten) - (real - t32)) < 1e-6 and abs(sum(x["best_mio"] for x in posten) - (best - t32)) < 1e-6, nr
-        return dict(trend_2032=r(t32, 4), trend_rechnung=rechnung, einmaleffekte=einmal.get(nr, []),
+        rand = [netto((nr,), 2025) * (1 + x) ** 7 for x in (PREIS, gerade[nr][1])] + [t32] if nr in gerade else []
+        unsicher = {} if nr not in gerade else dict(trend_unsicher=True, spanne_2032=dict(
+            zip(("niedrig", "hoch"), (r(v) for v in (min(rand), max(rand))))),
+            spanne_text="Spanne aus: Ist 2025 mit 3,5 % im Jahr, Ist 2025 mit der Rate der Ausgleichsgeraden, Wert auf der Geraden")
+        return dict(trend_2032=r(t32, 4), **unsicher, trend_rechnung=rechnung, einmaleffekte=einmal.get(nr, []),
                     posten=[{**x, "real_mio": r(x["real_mio"], 4), "best_mio": r(x["best_mio"], 4)} for x in posten])
     alle_j = range(2027, ZIELJAHR + 1)
     pers = lambda nr, j: s((nr,), "personal", 2027) * (1 + PREIS) ** (j - 2027)

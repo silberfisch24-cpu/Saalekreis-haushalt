@@ -71,6 +71,7 @@ Die Arbeitsweise (Prüfung, Merge, Sparregeln, Regelvorschläge, Rückwirkung ne
 
 - **Anhang-ID = AH-<Kapitel-ID>** (A6), z. B. `AH-D05` Kultur, `AH-D07` Hilfen zur Erziehung, `AH-V` Teil V, `AH-G` Glossar. AH-01 bis AH-03 behalten ihre Nummer bis zur Schlussredaktion.
 - **Köpfe:** Steckbrief voller Kopf laut `VORLAGE_Steckbrief.md`; Kapiteldokumente und Kapitelanfänge (`00_kapitelanfang.md`, id `X-00` bzw. `Dxx-00`) mindestens `id`, `teil`, `titel`, `status`; Anhänge zusätzlich `dient`, Ordner `anhang/`. Sonderkapitel zusätzlich `seitentyp: sonderkapitel` und `produkte: [..]`, id `Dxx-<KÜRZEL>`. Kapitel nennen ihren Anhang im Kopf `anhang:`, sofern er nicht `AH-<Kapitel-ID>` heißt. Optional `quellenstand` (`original` | `teilweise` | `suchauszug`, betroffene Aussagen mit ◇).
+- **Archiv:** Ein Ordner `archiv/` in einem Teil enthält Altstände mit einer README „Zahlen nicht mehr verwenden“; Register und Formprüfung überspringen ihn, verwiesen wird nicht darauf.
 - **Ablage:** Hilfsskripte nach `werkzeuge/`, Daten nach `daten/<id>.json`, Grafiken nach `grafiken/`. Im sichtbaren Text keine Dateipfade, keine Chat-Zitate, keine Personennamen (Vorname des Auftraggebers nur in `00_steuerung/`).
 - **Grundrechnung im Markdown:**
   ```

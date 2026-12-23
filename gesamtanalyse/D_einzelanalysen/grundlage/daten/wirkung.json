@@ -46,7 +46,9 @@
   "kapitelpfade": [
    "TH06/daten/D06-OEPNV.json",
    "TH06/daten/D06-SOZ.json",
-   "TH07/daten/D07-KITA.json"
+   "TH07/daten/D07-KITA.json",
+   "TH04/daten/D04-SCHULEN.json",
+   "TH07/daten/D07-UEJ.json"
   ]
  },
  "gesamt": {

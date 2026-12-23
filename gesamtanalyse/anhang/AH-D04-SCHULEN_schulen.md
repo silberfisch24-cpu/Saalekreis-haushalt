@@ -69,62 +69,51 @@ Der Mindestlohn für die Unterhaltsreinigung stieg von 13,00 EUR (2023) auf 14,2
 
 ## 3 Rechenweg mit Jahrespfad
 
-- **Preise:** 3,5 % im Jahr für alles, was nicht gesondert genannt ist.
-- **Einzelmaßnahmen am Bau:** Jedes Jahr kommen neue Maßnahmen nach. Angesetzt ist deshalb das volle Niveau der Jahre 2024 bis 2027 (5,32 Mio. EUR), ab 2028 mit 3,5 % im Jahr. Auch die Containeranlage in Mücheln (1,85 im Plan 2027) ist nicht herausgerechnet, denn für den Brandschutz dort erwartet die Verwaltung weitere Container.[^q12]
-- **Laufende Unterhaltung, Heizung und Strom:** Plan 2027, mit 3,5 % im Jahr. Das ist eine Fortschreibung ohne eigenen Beleg.
-- **Abschreibung und Sonderposten:** Finanzplanung bis 2030, danach mit dem mittleren Zuwachs 2027 bis 2030.
-- **Gastschulbeiträge:** entfallen ab 2028 (Ausgaben 0,80, Einnahmen 0,26 Mio. EUR).
-- **Personal** steht nur im Querschnitt Personal.
+Der Pfad beginnt beim Plan 2027. Danach steigt der Zuschuss jedes Jahr um den Betrag, um den er von 2020 bis 2025 im Schnitt gestiegen ist. Sprünge auf ein höheres Niveau zählen nicht als jährliches Wachstum. So rechnen alle Kapitel. Abweichungen zählen nur mit belegter Ursache.
 
-| Mio. EUR, realistisch | 2028 | 2029 | 2030 | 2031 | 2032 |
-|---|---|---|---|---|---|
-| Einzelmaßnahmen am Bau | 5,5 | 5,7 | 5,9 | 6,1 | 6,3 |
-| Laufende Unterhaltung und Wartung | 3,6 | 3,8 | 3,9 | 4,0 | 4,2 |
-| Heizung und Strom | 2,6 | 2,7 | 2,8 | 2,9 | 3,0 |
-| Reinigung | 3,4 | 3,5 | 3,6 | 3,7 | 3,8 |
-| Mieten | 1,0 | 1,1 | 1,1 | 1,2 | 1,2 |
-| IT und Telefon | 0,5 | 0,6 | 0,6 | 0,6 | 0,6 |
-| Unfallkasse | 1,3 | 1,4 | 1,4 | 1,5 | 1,5 |
-| Erstattungen an Gemeinden | 0,3 | 0,3 | 0,4 | 0,4 | 0,4 |
-| Abschreibung minus Sonderposten | 4,9 | 5,1 | 5,4 | 5,6 | 5,8 |
-| Übriges, abzüglich übriger Erträge | 1,2 | 1,2 | 1,3 | 1,4 | 1,4 |
+| Zuschuss ohne Personal 2032 | Mio. EUR | Grund und Beleg |
+|---|---|---|
+| Plan 2027 | 25,7 | Ausgangsniveau |
+| Anstieg wie 2020 bis 2025 (1,9 im Jahr) | +9,4 | Ist 10,9 (2020) auf 20,4 (2025)[^q1] |
+| Sprung Einzelmaßnahmen am Bau | −3,1 | 2024 von 0,1 auf 3,2, nach Abzug aufgelöster Rückstellungen[^q1][^q7] |
+| Sprung laufende Unterhaltung und Wartung | −1,1 | 2024 von 1,6 auf 2,7[^q12] |
+| Sprünge Heizung und Strom | −0,7 | 2022 von 1,6 auf 1,9 und 2024 von 1,8 auf 2,2[^q13] |
+| Sprung Schul-IT im Medienzentrum | −0,6 | neue Aufgabe, 2020 noch ohne Kosten |
+| **Bereinigter Trend** (0,8 im Jahr) | **29,7** | |
+| Gastschulbeiträge entfallen ab 2028 | −0,5 | gesetzlich belegt, im Plan 2027 noch enthalten |
+| **Erwarteter Wert, realistisch** | **29,1** | |
+| Weniger Energiekosten | −0,3 | Einzelannahme[^q14] |
+| **Best Case** | **28,8** | |
 
 **Jahrespfad, Zuschussbedarf ohne Personal (Mio. EUR)**
 
 |  | Plan 2027 | 2028 | 2029 | 2030 | 2031 | 2032 | im Jahr ab Plan 2027 |
 |---|---|---|---|---|---|---|---|
-| **Realistisch** | 25,7 | 24,5 | 25,4 | 26,4 | 27,4 | **28,4** | +2,0 % |
-| **Best Case** | 25,7 | 24,4 | 25,2 | 26,1 | 27,1 | **28,1** | +1,8 % |
+| **Realistisch** | 25,7 | 26,0 | 26,8 | 27,6 | 28,3 | **29,1** | +2,6 % |
+| **Best Case** | 25,7 | 25,9 | 26,6 | 27,3 | 28,1 | **28,8** | +2,3 % |
 
-Bezogen auf das Ist 2025 (20,4) wächst der Zuschuss bis 2032 realistisch um 4,9 % im Jahr. Den Abstand zum Zielpfad rechnen die Szenarien für alle Kapitel gemeinsam.
+| Mio. EUR, realistisch | Plan 2027 | 2028 | 2029 | 2030 | 2031 | 2032 |
+|---|---|---|---|---|---|---|
+| Einzelmaßnahmen am Bau | 6,9 | 7,0 | 7,2 | 7,3 | 7,5 | 7,6 |
+| Laufende Unterhaltung und Wartung | 3,5 | 3,6 | 3,7 | 3,8 | 3,9 | 3,9 |
+| Heizung und Strom | 2,5 | 2,6 | 2,6 | 2,6 | 2,6 | 2,7 |
+| Abschreibung minus Sonderposten | 4,7 | 4,9 | 5,1 | 5,3 | 5,5 | 5,6 |
+| Übrige Kosten mit Schul-IT | 7,5 | 7,9 | 8,2 | 8,6 | 8,9 | 9,2 |
+| Gastschulbeiträge (Ausgaben 0,80, Einnahmen 0,26) | 0,5 | – | – | – | – | – |
 
-**Überleitung vom bisherigen Trend.** Der Trend ist für alle Kapitel gleich gerechnet, hier linear aus Ist 2020 und Ist 2025. Sprünge auf ein höheres Niveau zählen nicht als jährliches Wachstum. Abgezogen ist nur ihr Beitrag zum Anstieg, das Niveau von 2025 bleibt enthalten.
+Bezogen auf das Ist 2025 (20,4) wächst der Zuschuss bis 2032 realistisch um 5,3 % im Jahr.
 
-| Zuschuss ohne Personal 2032 | Mio. EUR | Grund und Beleg |
-|---|---|---|
-| Bisheriger Trend, unbereinigt (+1,9 im Jahr) | 33,6 | Ist 2020 bis 2025 fortgeschrieben |
-| Einzelmaßnahmen am Bau, Sprung 3,1 | −4,3 | 2024 von 0,1 auf 3,2, nach Abzug aufgelöster Rückstellungen[^q1][^q7] |
-| Laufende Unterhaltung und Wartung, Sprung 1,1 | −1,6 | 2024 von 1,6 auf 2,7[^q12] |
-| Heizung und Strom, Sprünge zusammen 0,7 | −1,0 | 2022 von 1,6 auf 1,9 und 2024 von 1,8 auf 2,2[^q13] |
-| Schul-IT im Medienzentrum, Sprung 0,6 | −0,8 | neue Aufgabe, 2020 noch ohne Kosten |
-| **Bereinigter Trend** | **25,9** | etwa so hoch wie der Plan 2027 (25,7) |
-| Bau über dem Trend | +0,5 | Preise. Der Trend liegt mit 5,8 schon über dem Niveau 2024 bis 2027 (5,3) |
-| Unterhaltung und Wartung über dem Trend | +0,7 | fast ganz Preise |
-| Heizung und Strom über dem Trend | +0,5 | fast ganz Preise |
-| Abschreibung minus Sonderposten | +0,4 | Zuwachs wie in der Finanzplanung 2027 bis 2030 |
-| Übrige Kosten | +0,8 | Preise |
-| Gastschulbeiträge entfallen | −0,5 | gesetzlich, einzige Abweichung nach unten |
-| **Erwarteter Zuschuss, realistisch** | **28,4** | |
+**Abstand zum Zielpfad.** Der Zielpfad steigt vom Plan 2027 aus um 3,5 % im Jahr und liegt 2032 bei 30,5. Der realistische Wert liegt 1,4 darunter, der Best Case 1,7. Diese Reserve steht anderen Bereichen zur Verfügung. Sie ist Entwicklung und keine Einsparung.
 
-**Echte Stufen und weiterer Anstieg.** Energie und Schul-IT sind auf ein neues Niveau gestiegen und dort geblieben. Bei Bau und Unterhaltung geht der Anstieg nach der Stufe weiter: Der Bau stieg 2025 netto auf 4,7 und steht im Plan 2027 mit 6,9, die Unterhaltung stieg 2025 um 8,6 % und steht im Plan 2027 mit 3,5. Deshalb liegt der erwartete Wert über dem bereinigten Trend.
+**Personal** steht nur im Querschnitt Personal.
 
-**Was davon belegt ist.** Belegt sind 2032 mindestens 25,5 Mio. EUR: der Trend abzüglich der entfallenden Gastschulbeiträge. Der hohe Plan 2027 für den Bau (6,9) gilt als Spitze und belegt kein dauerhaftes Niveau. Die übrigen 2,9 Mio. EUR sind Fortschreibung ohne eigenen Beleg, überwiegend Preise mit 3,5 % im Jahr.
+**Echte Stufen und weiterer Anstieg.** Energie und Schul-IT sind auf ein neues Niveau gestiegen und dort geblieben. Bei Bau und Unterhaltung geht der Anstieg nach der Stufe weiter: Der Bau stieg 2025 netto auf 4,7 und steht im Plan 2027 mit 6,9, die Unterhaltung stieg 2025 um 8,6 % und steht im Plan 2027 mit 3,5.
 
-**Wie sicher ist das?** Das Niveau der Einzelmaßnahmen beruht nur auf vier Jahren, zwei davon Planwerte. Für 2029 und 2030 plant der Kreis nur je 1,1. Umgekehrt stiegen die Kosten ohne Bau, Unterhaltung, Energie und Schul-IT zuletzt schneller: ab 2020 gerechnet um 6,8 % im Jahr, ab 2023 um 8,9 %. Stiege die Unterhaltung ab 2027 weiter um 8,6 % im Jahr, wären es 2032 weitere 1,1 Mio. EUR mehr; das ist in keinem Fall eingerechnet.
+**Wie sicher ist das?** Beim Bau ist der Plan 2027 der höchste Wert der ganzen Reihe. Dass er so bleibt und weiter steigt, ist nicht belegt; dass er sinkt, auch nicht. Der Durchschnitt der Jahre 2024 bis 2027 beträgt 5,3. Für 2029 und 2030 plant der Kreis nur je 1,1, aber seine Finanzplanung lag bisher regelmäßig zu niedrig. Auch die Containeranlage in Mücheln (1,85 im Plan 2027) ist nicht herausgerechnet, denn für den Brandschutz dort erwartet die Verwaltung weitere Container.[^q12] Höher werden kann es auch: Die Kosten ohne Bau, Unterhaltung, Energie und Schul-IT stiegen zuletzt schneller: ab 2020 gerechnet um 6,8 % im Jahr, ab 2023 um 8,9 %. Stiege die Unterhaltung ab 2027 weiter um 8,6 % im Jahr, wären es 2032 weitere 1,4 Mio. EUR mehr; das ist in keinem Fall eingerechnet.
 
-**Maßnahmen:** realistisch 0. Im Best Case 10 % weniger Energiekosten bis 2030, das sind 0,08 (2028), 0,19, 0,28, 0,29 und 0,30 Mio. EUR (2032). Das ist eine Einzelannahme ohne Abzug der Kosten des Energiemanagements. Der Landesrechnungshof Schleswig-Holstein nennt 10 bis 16 %; angesetzt ist der untere Wert. Nur 4 von 33 Kommunen betrieben es dort dauerhaft, und der Saalekreis hat bereits eine Stelle dafür.[^q14] Der Rückgang von 2027 auf 2028 ist Entwicklung, keine Einsparung: 2027 liegt bei den Einzelmaßnahmen über dem Niveau der vier Jahre, und die Gastschulbeiträge entfallen.
+**Maßnahmen:** realistisch 0. Im Best Case 10 % weniger Energiekosten bis 2030, das sind 0,08 (2028), 0,19, 0,28, 0,29 und 0,30 Mio. EUR (2032). Das ist eine Einzelannahme ohne Abzug der Kosten des Energiemanagements. Der Landesrechnungshof Schleswig-Holstein nennt 10 bis 16 %; angesetzt ist der untere Wert. Nur 4 von 33 Kommunen betrieben es dort dauerhaft, und der Saalekreis hat bereits eine Stelle dafür.[^q14] Gerechnet ist sie auf die Energiekosten des Plans 2027 mit 3,5 % Preissteigerung im Jahr.
 
-**Zuordnung zu den Produkten:** Künftige Einzelmaßnahmen und laufende Unterhaltung stehen im Pfad bei 24321, weil sie noch keiner Schule zugeordnet sind.
+**Zuordnung zu den Produkten:** Jede Kostengruppe ist nach den Anteilen im Plan 2027 verteilt, die Abschreibung nach der Finanzplanung. Künftige Einzelmaßnahmen und laufende Unterhaltung stehen im Pfad bei 24321, weil sie noch keiner Schule zugeordnet sind.
 
 **Keine doppelte Zählung:** Die Unterhaltung der Schulgebäude ist in diesem Pfad enthalten. Sie darf nicht zusätzlich aus den Werterhaltungskosten in Teil V übernommen werden.
 
@@ -136,18 +125,21 @@ Bezogen auf das Ist 2025 (20,4) wächst der Zuschuss bis 2032 realistisch um 4,9
 
 | Annahme | 2028 | 2030 | 2032 | im Jahr ab Plan 2027 |
 |---|---|---|---|---|
-| Einzelmaßnahmen so hoch wie im Plan 2027 (6,89) | 26,1 | 28,1 | 30,2 | +3,3 % |
-| Gastschulbeiträge bleiben wie geplant | 25,0 | 26,9 | 28,9 | +2,4 % |
-| Übrige Kosten wachsen wie 2023 bis 2025, 8,9 % im Jahr | 25,1 | 28,2 | 31,3 | +4,1 % |
-| alle drei zugleich („ungünstig“) | 27,2 | 30,4 | 33,7 | +5,6 % |
+| Einzelmaßnahmen steigen vom Plan 2027 (6,9) aus mit 3,5 % im Jahr | 26,0 | 27,8 | 29,7 | +2,9 % |
+| Gastschulbeiträge bleiben wie geplant | 26,5 | 28,1 | 29,7 | +2,9 % |
+| Übrige Kosten wachsen wie 2023 bis 2025, 8,9 % im Jahr | 26,5 | 29,3 | 32,1 | +4,6 % |
+| alle drei zugleich („ungünstig“) | 27,2 | 30,2 | 33,2 | +5,2 % |
 
-**Gegen die Finanzplanung.** Der realistische Wert liegt 2030 um 7,3 Mio. EUR über der Finanzplanung (19,0). Davon entfallen 4,8 auf Einzelmaßnahmen und 1,9 auf laufende Bauunterhaltung. Der Rest sind Preise, abzüglich der entfallenden Gastschulbeiträge. Die Finanzplanung schreibt Energie, Reinigung und Mieten bis 2030 ohne Preissteigerung fort.
+Der Fall „Übrige Kosten“ rechnet die 8,9 % ab dem Ist 2025, der erwartete Pfad beginnt beim Plan 2027.
+
+**Gegen die Finanzplanung.** Der realistische Wert liegt 2030 um 8,5 Mio. EUR über der Finanzplanung (19,0). Davon entfallen 6,2 auf Einzelmaßnahmen und 1,8 auf laufende Bauunterhaltung. Der Rest ist der weitere Anstieg der übrigen Kosten, abzüglich der entfallenden Gastschulbeiträge. Die Finanzplanung schreibt Energie, Reinigung und Mieten bis 2030 ohne Preissteigerung fort.
 
 **Offene Punkte, nicht eingerechnet (Mio. EUR):**
 
 |  | 2028 | 2029 | 2030 | 2031 | 2032 |
 |---|---|---|---|---|---|
-| Einzelmaßnahmen wie im Durchschnitt 2020 bis 2027 (3,07) | 2,33 | 2,42 | 2,50 | 2,59 | 2,68 |
+| Einzelmaßnahmen wie im Durchschnitt 2024 bis 2027 (5,32), mit Preisen | 1,53 | 1,49 | 1,44 | 1,38 | 1,32 |
+| Einzelmaßnahmen wie im Durchschnitt 2020 bis 2027 (3,07), mit Preisen | 3,86 | 3,90 | 3,94 | 3,97 | 4,00 |
 | Reinigung, 10 % weniger ab 2029 | 0,00 | 0,35 | 0,36 | 0,37 | 0,38 |
 
 Die 10 % bei der Reinigung sind eine Rechengröße. Belegt ist nur ein Fall: Eine Stadt in Rheinland-Pfalz sparte nach eigener Rechnung 39 %.[^q15] Auf den Saalekreis lässt sich das nicht übertragen, solange Verträge und Häufigkeit nicht bekannt sind.
@@ -178,12 +170,12 @@ Siehe Fußnoten. Daten und Rechenweg: Datendatei D04-SCHULEN, erzeugt aus der Ha
 
 |  | Plan 2027 | 2028 | 2029 | 2030 | 2031 | 2032 |
 |---|---|---|---|---|---|---|
-| Kreisvolkshochschule | −0,42 | −0,38 | −0,36 | −0,36 | −0,35 | −0,33 |
-| Schülerwohnheim Leuna | 0,19 | 0,24 | 0,15 | 0,16 | 0,17 | 0,18 |
-| Schülerwohnheim Burg Wettin | 0,09 | 0,10 | 0,10 | 0,11 | 0,11 | 0,12 |
+| Kreisvolkshochschule | −0,42 | −0,43 | −0,45 | −0,46 | −0,48 | −0,49 |
+| Schülerwohnheim Leuna | 0,19 | 0,20 | 0,21 | 0,22 | 0,22 | 0,23 |
+| Schülerwohnheim Burg Wettin | 0,09 | 0,09 | 0,09 | 0,09 | 0,10 | 0,10 |
 | Ausbildungsförderung | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
 
-Laufende Kosten steigen mit 3,5 % im Jahr. Erträge, Abschreibung, weitergeleitete Zuweisungen und einzelne Baumaßnahmen folgen der Finanzplanung und bleiben nach 2030 gleich. Leuna ist auf den bereinigten Trend angehoben; Wettin und die Volkshochschule liegen schon darüber. Negative Werte bei der Volkshochschule bedeuten: Die Erträge sind höher als die Kosten ohne Personal.[^q11]
+Die Rechnung ist dieselbe wie bei den Schulen: Plan 2027, danach der jährliche Anstieg aus 2020 bis 2025. In Leuna ist der neue Dienstleister (0,06) als Sprung herausgerechnet. Negative Werte bei der Volkshochschule bedeuten: Die Erträge sind höher als die Kosten ohne Personal.[^q11]
 
 - **Kreisvolkshochschule (freiwillig).** Das Entgeltziel von 50 % Kostendeckung und die weitere Senkung im Best Case stehen in den Szenarien und sind hier nicht enthalten. Entgelte und Erstattungen deckten 2025 bereits rund 55 % der Kosten.
 - **Schülerwohnheime (Pflicht mit Spielraum).** Wettin hat 38 Plätze und kostet je Platz rund 10.300 EUR im Jahr (2025), die Bewohner zahlen im Schnitt rund 1.400 EUR. Laut Haushalt kommen sie überwiegend nicht aus dem Saalekreis. Leuna hat 110 Plätze für Berufsschüler.

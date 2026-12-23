@@ -45,11 +45,17 @@ def inv_zusatz(stufe):
     return lambda j: M['INV'][stufe].get(j, (0.0, 0.0))[0]
 
 
+PERSONAL = {f: {int(j): v for j, v in d.items()} for f, d in json.load(open(os.path.join(
+    ROOT, 'analysen', 'szenarien', 'personal_t25.json'), encoding='utf-8')).items() if f != 'quelle'}
+BB_OHNE_STELLEN = dict(BB, stellen2022=False)      # Personal statt „Stellen wie 2022“ nach T25 (Prüfliste Nr. 14)
+
+
 def buendel(st, d, ku='gestuft', inv='realistisch'):
-    """Maßnahmen Best Case B ab Start st, Zuschussbedarf danach höchstens +d je Jahr, Kreisumlage nach ku."""
+    """Maßnahmen Best Case B ab Start st (Personal nach T25-Pfad, um st−2028 verschoben), Zuschussbedarf danach höchstens
+    +d je Jahr, Kreisumlage nach ku."""
     o = {}
     for j in J:
-        zus = M['best_case_zus'](BB, d, S, j, start=st)
+        zus = M['best_case_zus'](BB_OHNE_STELLEN, d, S, j, start=st) - PERSONAL[inv].get(j - (st - 2028), 0.0)
         o[j] = (M['SZ'][S][j]['Z10X'] - M['SZ'][S][j]['P10'] + ku_punkte(st, j, ku) * M['punkt'](S, j) - zus
                 + inv_zusatz(inv)(j))
     alt = M['A']['investitionen']

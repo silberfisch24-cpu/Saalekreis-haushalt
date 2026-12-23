@@ -1,43 +1,54 @@
-# Zielpfad und Budgettabelle je Bereich – VORLÄUFIG
+# Zielpfad, Fall 3,5 % und Budgettabelle je Bereich – VORLÄUFIG
 
-Erzeugt von `analysen/szenarien/erzeuge_t19_zielpfad.py` (Auftrag 23.12.2026). Mio. EUR des jeweiligen Jahres. [M] Modell. Bezugsgröße: Zuschussbedarf der Teilhaushalte 01–09 inkl. Personal (Ist 2025 204,7, Plan 2027 236,8; Realszenario B1-a 2032 333,4, das sind 7,1 % je Jahr ab 2027). Ziele: Ergebnis 2032 ≥ 0 und Eigenkapital jedes Jahr ≥ 0.
+Erzeugt von `analysen/szenarien/erzeuge_t19_zielpfad.py` (Auftrag 23.12.2026). Mio. EUR des jeweiligen Jahres. [M] Modell T19, Realszenario B1-a. Bezugsgröße: Zuschussbedarf der Teilhaushalte 01–09 nach interner Leistungsverrechnung (Zeile 18), inkl. Personal: Ist 2025 204,7, Plan 2027 236,8, Realszenario 2032 333,4 (7,1 % je Jahr). Basis-Startjahr Haushalt 2028.
 
-## 1 Höchstes Wachstum je Jahr
+## 1 Höchstes Wachstum je Jahr für den Ausgleich 2032
 
-Je Spalte: Ausgleich 2032 / zusätzlich Eigenkapital jedes Jahr ≥ 0. „nicht erreichbar“: Eigenkapital ist schon vor dem Start negativ.
+Je Zelle: Ausgleich 2032 / zusätzlich Eigenkapital jedes Jahr ≥ 0.
 
-| Start (Basisjahr, Zuschussbedarf) | A wie Teil 1.2: Sparbündel + KU gestuft | B ohne Bündel, KU gestuft | C ohne Bündel, ohne KU |
+| Start (Basis: Zuschussbedarf Vorjahr) | A wie Teil 1.2: Sparbündel + KU gestuft | B ohne Bündel, KU gestuft | C ohne Bündel, ohne KU |
 |---|---:|---:|---:|
-| 2027 (2026: 226,2) | 4,8 % / 4,8 % | 3,0 % / 3,0 % | 0,8 % / 0,8 % |
-| 2028 (2027: 236,8) | 4,8 % / 4,8 % | 2,6 % / 2,1 % | 0,0 % / −0,6 % |
-| 2029 (2028: 254,9) | 2,9 % / 0,2 % | 0,3 % / −4,9 % | −2,0 % / −9,1 % |
-| 2030 (2029: 273,0) | 1,0 % / nicht erreichbar | −2,0 % / nicht erreichbar | −5,0 % / nicht erreichbar |
+| 2028 (236,8) | 4,8 % / 4,8 % | 2,6 % / 2,1 % | 0,0 % / −0,6 % |
+| 2029 (254,9) | 2,9 % / 0,2 % | 0,3 % / −4,9 % | −2,0 % / −9,1 % |
+| 2030 (273,0) | 1,0 % / nicht erreichbar | −2,0 % / nicht erreichbar | −5,0 % / nicht erreichbar |
 
-- Bezugsgröße wie Teil 1.1/1.2: Zuschussbedarf der Teilhaushalte 01–09 nach interner Leistungsverrechnung (Zeile 18, „Kosten der Fachbereiche“), inkl. Personal; Start = erstes Jahr mit Deckel, Wachstum je Jahr ab dem Basisjahr.
-- Kreisumlage gestuft +4/+7/+10 Punkte im 1./3./5. Jahr, frühestens ab 2028 (Satzung 2027 steht).
-- Spalte A = Rechnung Teil 1.2 (Sparbündel Best Case B: Stellen wie 2022, Regenschirm −10 %, freiwillige Leistungen −25 %, Entgelte nach Zieldeckung; rund 17 → 27 Mio. EUR). Die Grenze gilt für das Wachstum NACH dem Bündel. Wer Spalte A nutzt, darf Netto-Stopp (Personal), Kürzungen freiwilliger Leistungen und Entgelte aus Teil D nicht noch einmal als Dämpfung zählen.
-- Spalte B = Grenze für das Gesamtwachstum, wenn ALLE Maßnahmen (Teil D, Personal) als Dämpfung zählen. Sie ist die Grundlage der Budgettabelle.
+- A: Wachstum NACH dem Sparbündel (Personal, Regenschirm −10 %, freiwillige Leistungen −25 %, Entgelte; rund 17 → 27 Mio. EUR). Wer A nutzt, zählt Personal, freiwillige Leistungen und Entgelte nicht noch einmal als Dämpfung.
+- B: Grenze, wenn alle Maßnahmen als Dämpfung im Wachstum stecken. Kreisumlage +4/+7/+10 Punkte im 1./3./5. Jahr ab Start.
 
-## 2 Budgettabelle je Bereich (Spalte B, Start 2027, Basis 2026: 2,95 %/J, Eigenkapital ≥ 0)
+## 2 Fall 3,5 % ab 2028
 
-| Bereich | Ist 2020 | Ist 2025 | Basis | davon Personal | Trend 2020–25 %/J | 2032 Trend | 2032 Zielpfad | Differenz | erreichbar %/J | verbraucht Reserve |
-|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|
-| Hilfen zur Erziehung | 23,8 | 35,6 | 41,7 | 3,8 | 8,4 | 67,6 | 49,7 | 17,9 | 6,1 (D07-HZE korridor real_prozent) | 9,8 |
-| Verwaltung | 17,7 | 25,7 | 30,4 | 18,3 | 7,8 | 47,8 | 36,2 | 11,6 | offen | – |
-| Soziales | 22,5 | 29,3 | 34,0 | 13,1 | 5,4 | 46,7 | 40,5 | 6,2 | offen (T37) | – |
-| Schulen | 16,1 | 28,0 | 29,7 | 8,5 | 11,6 | 57,3 | 35,3 | 22,0 | offen | – |
-| ÖPNV und Schülerbeförderung | 14,4 | 22,9 | 27,2 | 0,5 | 9,7 | 47,4 | 32,3 | 15,1 | offen (T35) | – |
-| Kita | 13,6 | 16,4 | 17,5 | 1,2 | 3,9 | 22,1 | 20,8 | 1,2 | offen (T36) | – |
-| Bau, Straßen, Umwelt | 8,2 | 16,5 | 13,1 | 8,3 | 15,1 | 30,3 | 15,6 | 14,8 | offen | – |
-| Übrige Jugend | 5,9 | 10,1 | 10,6 | 5,9 | 11,5 | 20,4 | 12,6 | 7,8 | offen | – |
-| Ordnung | 6,7 | 9,0 | 9,7 | 10,9 | 6,1 | 13,9 | 11,6 | 2,3 | offen | – |
-| Kultur und freiwillige Leistungen | 5,6 | 7,5 | 8,0 | 5,1 | 6,2 | 11,5 | 9,6 | 2,0 | offen | – |
-| Gesundheit | 3,1 | 3,6 | 4,2 | 4,6 | 3,2 | 5,1 | 5,0 | 0,1 | offen | – |
-| **Summe** | 137,5 | 204,7 | 226,2 | 80,3 | | 370,2 | 269,4 | 100,8 | | 9,8 |
-| Netto-Stopp Personal (T25, alle Bereiche einmal) | | | | | | | | | | −14,4 |
+Zuschussbedarf TH 01–09 wächst ab Plan 2027 um 3,5 % je Jahr; Ergebnis 2032 ohne Kreisumlage −48,2, mit gestufter Kreisumlage −13,0. Danach kommen die Bündelmaßnahmen hinzu, die NICHT in den 3,5 % stecken:
 
-- Realszenario B1-a 2032: 333,4; die Summe „2032 Trend“ rechnet je Bereich mit dem eigenen Trend ab dem Basisjahr und weicht deshalb ab.
-- Bereiche mit bekanntem erreichbarem Wachstum über dem Pfad verbrauchen 9,8 Reserve; der Netto-Stopp schafft 14,4.
-- Für die übrigen Bereiche (Basis 184,4) bleiben 2032 224,2, das sind höchstens 3,31 % je Jahr (inkl. Personal zum Trend; Bereiche mit „offen“ zählen hier mit).
-- Start 2027 heißt: Der Zuschussbedarf 2027 darf höchstens 232,9 betragen (Plan 2027: 236,8), also Gegensteuern schon im laufenden Jahr.
-- Trend in % je Jahr 2020–2025 (geometrisch); 2032 Trend und Zielpfad je ab dem Basisjahr (Plan); erreichbares Wachstum ebenso.
+| Schritt | realistisch: Beitrag 2032 | Ergebnis 2032 | EK 2032 | Best Case: Beitrag 2032 | Ergebnis 2032 | EK 2032 |
+|---|---:|---:|---:|---:|---:|---:|
+| Zielpfad 3,5 % + Kreisumlage gestuft | 0,0 | −13,0 | −49,5 | 0,0 | −13,0 | −49,5 |
+| + Personal (T25) | 14,4 | 2,2 | −11,9 | 20,2 | 8,5 | 8,6 |
+| + freiwillige Leistungen und Entgelte (Teil D Kultur) | 15,9 | 3,8 | −6,9 | 22,9 | 11,5 | 17,7 |
+
+- Beitrag kumuliert je Schritt; Ergebnis mit Zinseffekt. Personal: T25-Jahrespfad (2027 = 0). Kultur: wirkung.json, Best Case ohne Personalanteil der 25-%-Kürzung (wie Abschlussrechnung).
+- Die übrigen Maßnahmen aus Teil D sind der Weg zu den 3,5 % und zählen nicht zusätzlich.
+
+## 3 Budgettabelle je Bereich (Zielpfad 3,5 %, Basis Plan 2027, ohne Personal)
+
+| Bereich | Ist 2020 | Ist 2025 | Plan 2027 | Trend 2020–25 | 2032 Trend | 2032 Zielpfad | erreichbar %/J | 2032 erreichbar | Reserve 2032 (+ frei / − verbraucht) |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
+| Hilfen zur Erziehung | 21,2 | 32,1 | 41,5 | 8,7 % | 63,0 | 49,3 | 6,1 (D07-HZE, korridor real_prozent) | 55,8 | −6,5 |
+| ÖPNV und Schülerbeförderung | 14,1 | 22,5 | 28,5 | 9,8 % | 45,4 | 33,8 | 3,2 (T35 vorläufig: 54711 + 24111 realistisch 28,94 → 33,86) | 33,3 | 0,5 |
+| Schulen | 10,4 | 20,1 | 25,6 | 14,0 % | 49,2 | 30,4 | offen | offen | offen |
+| Soziales | 14,7 | 18,2 | 20,3 | 4,5 % | 25,2 | 24,1 | offen (T37) | offen | offen |
+| Kita | 12,5 | 15,3 | 16,4 | 4,1 % | 20,1 | 19,5 | offen (T36) | offen | offen |
+| Verwaltung | 5,5 | 9,4 | 13,3 | 11,6 % | 23,0 | 15,8 | offen | offen | offen |
+| Übrige Jugend | 2,8 | 4,6 | 4,9 | 10,9 % | 8,1 | 5,8 | offen | offen | offen |
+| Bau, Straßen, Umwelt | 1,5 | 8,4 | 2,8 | 41,2 % | 15,6 | 3,3 | offen | offen | offen |
+| Kultur und freiwillige Leistungen | 1,4 | 2,0 | 2,3 | 8,2 % | 3,5 | 2,8 | 8,2 (Maßnahmen im Bündel, Abschnitt 2) | 3,5 | −0,7 |
+| Gesundheit | 0,2 | −0,5 | 0,4 | −0,14 Mio./J | −0,3 | 0,5 | offen | offen | offen |
+| Ordnung | −2,0 | −1,5 | −1,5 | +0,11 Mio./J | −1,0 | −1,2 | offen | offen | offen |
+| Personal (Querschnitt) | | | 82,3 | B1-a | 109,8 | 97,8 | Trend | 109,8 | −12,0 |
+| **Summe TH 01–09** | | | 236,8 | | | 281,2 | | | |
+
+- Bekannte Bereiche und Personal: Reserve −18,7 (davon Personal −12,0).
+- Für die Bereiche mit „offen“ (Plan 2027 ohne Personal 82,1) bleiben 2032 78,8, das sind höchstens −0,82 % je Jahr.
+- Zählt man den Netto-Stopp stattdessen in die 3,5 % (dann bleibt die Restlücke 2032 von −13,0 offen), wären es 2,57 % je Jahr.
+- Zuschuss ohne Personal = Zuschuss − Personalaufwand des Produkts. Wo das negativ ist (Erträge decken mehr als die Sachkosten), Trend linear und Zielpfad auf den Betrag. Trend sonst geometrisch 2020–2025, ab Plan 2027 fortgeschrieben.
+- Personal: Plan 2027 der Produkte, Trend wie Realszenario (Personalaufwand B1-a). Netto-Stopp (T25) und Kultur/Entgelte sind Bündelmaßnahmen: Sie schließen die Restlücke des 3,5-%-Pfads (Abschnitt 2) und sind deshalb hier keine Reserve (keine Doppelzählung).
+- Erreichbare Werte der Bereiche ohne Personalmaßnahmen; HzE und ÖPNV vorläufig, P hat sie noch nicht geprüft.

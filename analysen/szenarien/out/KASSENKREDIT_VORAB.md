@@ -11,18 +11,18 @@ Stand 22.12.2026, Auftrag Auftraggeber 22.12.2026. Mio. EUR, Kassenkredit zum Ja
 | Paket 1 „Dämpfen“ | 17,1 | 63,2 | 117,7 | 181,1 | 254,4 | 254,4 (2032) | 15,0 | −77,1 | kein Abbau, wächst weiter |
 | Paket 2 „Konsequent“ | 8,8 | 45,7 | 90,0 | 141,9 | 202,5 | 202,5 (2032) | 11,5 | −64,3 | kein Abbau, wächst weiter |
 | Paket 3 „Inflationsdeckel“ | 13,2 | 45,4 | 75,1 | 101,6 | 124,7 | 124,7 (2032) | 8,8 | −26,9 | kein Abbau, wächst weiter |
-| realistisch (Bündel 1.2), Start 2028 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 (2028) | 0,0 | 18,1 | kein Kassenkredit |
-| realistisch (Bündel 1.2), Start 2029 | 26,7 | 47,3 | 64,5 | 69,7 | 72,0 | 72,0 (2032) | 7,2 | −6,2 | kein Abbau, wächst weiter |
-| realistisch (Bündel 1.2), Start 2030 | 26,7 | 86,1 | 115,5 | 143,4 | 159,7 | 159,7 (2032) | 13,3 | −20,2 | kein Abbau, wächst weiter |
-| Best Case B (Deckel 2 %, ohne Kreisumlage) | 0,0 | 7,1 | 11,9 | 10,3 | 1,8 | 11,9 (2030) | 0,9 | 4,4 | rund 1 Jahr(e) mit dem Überschuss 2032 |
+| realistisch (Bündel 1.2), Start 2028 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 (2028) | 0,0 | 23,0 | kein Kassenkredit |
+| realistisch (Bündel 1.2), Start 2029 | 26,7 | 48,1 | 65,6 | 69,6 | 68,9 | 69,6 (2031) | 7,2 | −3,3 | kein Abbau, wächst weiter |
+| realistisch (Bündel 1.2), Start 2030 | 26,7 | 86,1 | 116,4 | 144,7 | 159,9 | 159,9 (2032) | 13,4 | −19,2 | kein Abbau, wächst weiter |
+| Best Case B (Deckel 2 %, ohne Kreisumlage) | 0,0 | 3,2 | 2,5 | 0,0 | 0,0 | 3,2 (2029) | 0,2 | 15,2 | kein Kassenkredit |
 
 ## 2 Was „vermeiden“ verlangt (Start 2028, Maßnahmen des Best Case B) [M]
 
 | Kreisumlage | höchstes Wachstum des Zuschussbedarfs danach | Ergebnis 2032 | Hauptziel Ausgleich 2032 |
 |---|---:|---:|---|
-| ohne Kreisumlage | 0,8 % | 17,9 | erreicht |
-| Kreisumlage gestuft (+4/+7/+10) | 3,9 % | 13,0 | erreicht |
-| Kreisumlage +10 ab 2028 | 5,9 % | −13,3 | verfehlt (Kassenkredit beginnt nach 2032) |
+| ohne Kreisumlage | 0,7 % | 24,3 | erreicht |
+| Kreisumlage gestuft (+4/+7/+10) | 3,8 % | 19,5 | erreicht |
+| Kreisumlage +10 ab 2028 | 6,1 % | −11,5 | verfehlt (Kassenkredit beginnt nach 2032) |
 
 ## Annahmen
 

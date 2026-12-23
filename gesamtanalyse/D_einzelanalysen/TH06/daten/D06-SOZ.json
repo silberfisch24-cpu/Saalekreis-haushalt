@@ -1833,6 +1833,13 @@
    "2025": 50275
   },
   "personal_je_stelle_plan27": 0.0696,
+  "stellenvergleich": {
+   "berechnet": 9.1,
+   "berechnet_mit_gemeinsamen_arbeiten": 10.7,
+   "besetzt_30_06_2026": 13.1,
+   "plan_2027": 14.45,
+   "beleg": "Sozial- und Gesundheitsausschuss 10.11.2025, Stellenbemessung S. 9–11 (Stunden × 1,1 ÷ 1.590; gemeinsame Arbeiten nach Stunden aufgeteilt); HH2027_T1 S. 225–226"
+  },
   "stellen_bei_quote_2025": 9.3
  },
  "eingliederungshilfe": {

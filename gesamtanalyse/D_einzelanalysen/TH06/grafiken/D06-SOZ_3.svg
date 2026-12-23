@@ -1,67 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 192" width="760" height="192" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12" role="img" aria-labelledby="t d">
-<title id="t">Bis 2025 folgte das Personal den Fällen; der Sprung 2026 soll Rückstände abbauen</title>
-<desc id="d">Links: Zahlfälle Wohngeld (2026 Plan), rechts: besetzte Stellen am 30.06., 2019–2026</desc>
-<rect width="760" height="192" fill="#ffffff"/>
-<text x="20.0" y="18.0" font-size="13" fill="#17211f" text-anchor="start" font-weight="600">Zahlfälle im Jahr</text>
-<line x1="60.0" y1="145.0" x2="330.0" y2="145.0" stroke="#5b6b67" stroke-width="1"/>
-<text x="52.0" y="149.0" font-size="11" fill="#5b6b67" text-anchor="end">0</text>
-<line x1="60.0" y1="113.3" x2="330.0" y2="113.3" stroke="#d5dedb" stroke-width="1"/>
-<text x="52.0" y="117.3" font-size="11" fill="#5b6b67" text-anchor="end">500</text>
-<line x1="60.0" y1="81.7" x2="330.0" y2="81.7" stroke="#d5dedb" stroke-width="1"/>
-<text x="52.0" y="85.7" font-size="11" fill="#5b6b67" text-anchor="end">1.000</text>
-<line x1="60.0" y1="50.0" x2="330.0" y2="50.0" stroke="#d5dedb" stroke-width="1"/>
-<text x="52.0" y="54.0" font-size="11" fill="#5b6b67" text-anchor="end">1.500</text>
-<text x="52.0" y="38.0" font-size="11" fill="#5b6b67" text-anchor="end">Fälle</text>
-<text x="60.0" y="163.0" font-size="11.5" fill="#17211f" text-anchor="middle">2019</text>
-<text x="98.6" y="163.0" font-size="11.5" fill="#17211f" text-anchor="middle">2020</text>
-<text x="137.1" y="163.0" font-size="11.5" fill="#17211f" text-anchor="middle">2021</text>
-<text x="175.7" y="163.0" font-size="11.5" fill="#17211f" text-anchor="middle">2022</text>
-<text x="214.3" y="163.0" font-size="11.5" fill="#17211f" text-anchor="middle">2023</text>
-<text x="252.9" y="163.0" font-size="11.5" fill="#17211f" text-anchor="middle">2024</text>
-<text x="291.4" y="163.0" font-size="11.5" fill="#17211f" text-anchor="middle">2025</text>
-<text x="330.0" y="163.0" font-size="11.5" fill="#17211f" text-anchor="middle">2026</text>
-<polyline points="60.0,94.2 98.6,92.0 137.1,89.0 175.7,88.8 214.3,77.9 252.9,70.0 291.4,71.7" fill="none" stroke="#17211f" stroke-width="2.5"/>
-<circle cx="60.0" cy="94.2" r="3" fill="#17211f"/>
-<circle cx="98.6" cy="92.0" r="3" fill="#17211f"/>
-<circle cx="137.1" cy="89.0" r="3" fill="#17211f"/>
-<circle cx="175.7" cy="88.8" r="3" fill="#17211f"/>
-<circle cx="214.3" cy="77.9" r="3" fill="#17211f"/>
-<circle cx="252.9" cy="70.0" r="3" fill="#17211f"/>
-<circle cx="291.4" cy="71.7" r="3" fill="#17211f"/>
-<polyline points="291.4,71.7 330.0,65.8" fill="none" stroke="#6e7b77" stroke-width="2.5" stroke-dasharray="6 4"/>
-<circle cx="291.4" cy="71.7" r="3" fill="#ffffff" stroke="#6e7b77" stroke-width="2"/>
-<circle cx="330.0" cy="65.8" r="3" fill="#ffffff" stroke="#6e7b77" stroke-width="2"/>
-<text x="400.0" y="18.0" font-size="13" fill="#17211f" text-anchor="start" font-weight="600">Besetzte Stellen am 30.06.</text>
-<line x1="440.0" y1="145.0" x2="690.0" y2="145.0" stroke="#5b6b67" stroke-width="1"/>
-<text x="432.0" y="149.0" font-size="11" fill="#5b6b67" text-anchor="end">0</text>
-<line x1="440.0" y1="113.3" x2="690.0" y2="113.3" stroke="#d5dedb" stroke-width="1"/>
-<text x="432.0" y="117.3" font-size="11" fill="#5b6b67" text-anchor="end">5</text>
-<line x1="440.0" y1="81.7" x2="690.0" y2="81.7" stroke="#d5dedb" stroke-width="1"/>
-<text x="432.0" y="85.7" font-size="11" fill="#5b6b67" text-anchor="end">10</text>
-<line x1="440.0" y1="50.0" x2="690.0" y2="50.0" stroke="#d5dedb" stroke-width="1"/>
-<text x="432.0" y="54.0" font-size="11" fill="#5b6b67" text-anchor="end">15</text>
-<text x="432.0" y="38.0" font-size="11" fill="#5b6b67" text-anchor="end">Stellen</text>
-<text x="440.0" y="163.0" font-size="11.5" fill="#17211f" text-anchor="middle">2019</text>
-<text x="475.7" y="163.0" font-size="11.5" fill="#17211f" text-anchor="middle">2020</text>
-<text x="511.4" y="163.0" font-size="11.5" fill="#17211f" text-anchor="middle">2021</text>
-<text x="547.1" y="163.0" font-size="11.5" fill="#17211f" text-anchor="middle">2022</text>
-<text x="582.9" y="163.0" font-size="11.5" fill="#17211f" text-anchor="middle">2023</text>
-<text x="618.6" y="163.0" font-size="11.5" fill="#17211f" text-anchor="middle">2024</text>
-<text x="654.3" y="163.0" font-size="11.5" fill="#17211f" text-anchor="middle">2025</text>
-<text x="690.0" y="163.0" font-size="11.5" fill="#17211f" text-anchor="middle">2026</text>
-<polyline points="440.0,105.4 475.7,107.8 511.4,115.7 547.1,116.5 582.9,108.5 618.6,97.8 654.3,90.4 690.0,57.4" fill="none" stroke="#c84f00" stroke-width="2.5"/>
-<circle cx="440.0" cy="105.4" r="3" fill="#c84f00"/>
-<circle cx="475.7" cy="107.8" r="3" fill="#c84f00"/>
-<circle cx="511.4" cy="115.7" r="3" fill="#c84f00"/>
-<circle cx="547.1" cy="116.5" r="3" fill="#c84f00"/>
-<circle cx="582.9" cy="108.5" r="3" fill="#c84f00"/>
-<circle cx="618.6" cy="97.8" r="3" fill="#c84f00"/>
-<circle cx="654.3" cy="90.4" r="3" fill="#c84f00"/>
-<circle cx="690.0" cy="57.4" r="3" fill="#c84f00"/>
-<line x1="20.0" y1="180.0" x2="42.0" y2="180.0" stroke="#17211f" stroke-width="3"/>
-<text x="48.0" y="184.0" font-size="11.5" fill="#17211f" text-anchor="start">Zahlfälle Ist</text>
-<line x1="145.9" y1="180.0" x2="167.9" y2="180.0" stroke="#6e7b77" stroke-width="3" stroke-dasharray="6 4"/>
-<text x="173.9" y="184.0" font-size="11.5" fill="#17211f" text-anchor="start">Zahlfälle Plan 2026</text>
-<line x1="309.6" y1="180.0" x2="331.6" y2="180.0" stroke="#c84f00" stroke-width="3"/>
-<text x="337.6" y="184.0" font-size="11.5" fill="#17211f" text-anchor="start">besetzte Stellen</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 122" width="760" height="122" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12" role="img" aria-labelledby="t d">
+<title id="t">Beim Wohngeld sind mehr Stellen geplant, als der Kreis selbst berechnet hat</title>
+<desc id="d">Stellen der Sachbearbeitung nur für Wohngeld: berechnet im November 2025, besetzt am 30.06.2026, Stellenplan 2027</desc>
+<rect width="760" height="122" fill="#ffffff"/>
+<text x="288.0" y="20.0" font-size="12.5" fill="#17211f" text-anchor="end">Berechnet vom Kreis</text>
+<rect x="300.0" y="4.0" width="271.1" height="23.0" rx="2" fill="#6e7b77"/>
+<text x="579.1" y="20.0" font-size="12.5" fill="#17211f" text-anchor="start" font-weight="600">10,7</text>
+<text x="288.0" y="52.0" font-size="12.5" fill="#17211f" text-anchor="end">Besetzt am 30. Juni 2026</text>
+<rect x="300.0" y="36.0" width="331.9" height="23.0" rx="2" fill="#c84f00"/>
+<text x="639.9" y="52.0" font-size="12.5" fill="#17211f" text-anchor="start" font-weight="600">13,1</text>
+<text x="288.0" y="84.0" font-size="12.5" fill="#17211f" text-anchor="end">Geplant für 2027</text>
+<rect x="300.0" y="68.0" width="366.1" height="23.0" rx="2" fill="#c84f00"/>
+<text x="674.1" y="84.0" font-size="12.5" fill="#17211f" text-anchor="start" font-weight="600">14,45</text>
+<rect x="530.5" y="4.0" width="40.5" height="23.0" rx="2" fill="#e7ecea" stroke="#6e7b77" stroke-width="1.5"/>
+<text x="522.5" y="20.0" font-size="11.5" fill="#ffffff" text-anchor="end">9,1 nur Wohngeld</text>
+<text x="110.0" y="114.0" font-size="11.5" fill="#5b6b67" text-anchor="start">Helles Feld: Anteil an gemeinsamen Arbeiten mit Bildung und Teilhabe, etwa Telefon und Post</text>
 </svg>

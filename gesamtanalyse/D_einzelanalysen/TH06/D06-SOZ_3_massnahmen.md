@@ -1,48 +1,45 @@
 ---
 id: D06-SOZ-3
 teil: D
-titel: Personal bei Wohngeld, Eingliederungshilfe und Asyl; Stellschrauben
+titel: Wohngeld und die übrigen Leistungen
 ---
 
-# Personal und Stellschrauben
+# Wohngeld und die übrigen Leistungen
 
-## Wohngeld, Eingliederungshilfe und Asyl: Der Kreis zahlt vor allem Personal
+## Wohngeld: Der Kreis zahlt nur das Personal, und das wächst
 
-![Bis 2025 folgte das Personal den Fällen; der Sprung 2026 soll Rückstände abbauen](grafiken/D06-SOZ_3.svg)[^q1]
+Das Wohngeld zahlen Bund und Land. Seit der Reform 2023 gibt es mehr Fälle, und Rückstände entstanden.
 
-- **Aus befristet wurde dauerhaft.** 2024 waren vier befristete Stellen für die Wohngeldreform eingeplant. Heute ist nur noch **eine Stelle befristet, bis 31. Oktober 2027**. Die Dauerstellen stiegen von 7,1 (2024) auf 15,2 (2027, mit Leitung).[^q7]
-- **Mehr Dauerstellen als berechnet.** Nur Wohngeld: berechnet **9,1** Stellen, mit Anteil an gemeinsamen Arbeiten 10,7; besetzt 13,1, geplant 14,45. Übliche Fehlzeiten sind enthalten, Rückstände nicht.[^q6]
-- **Mit Bildung und Teilhabe:** berechnet 13,1, besetzt 17,2, geplant 19,0.
+![Beim Wohngeld sind mehr Stellen geplant, als der Kreis selbst berechnet hat](grafiken/D06-SOZ_3.svg)[^q1]
 
-| Möglichkeit | Rechtslage | Angabe der Verwaltung | Ergebnis |
-|---|---|---|---|
-| Stellen nach Berechnung planen | Kreis entscheidet | 10,7 berechnet, 14,45 geplant | **Zuerst klären** |
-| Übliche Rentenerhöhung nicht neu bescheiden | Pflicht erst über 15 % mehr Einkommen[^1] | „vier- bis fünfmal jährlich“; berechnet gut zweimal | Offen |
-| Rentnern 24 Monate bewilligen | Ermessen[^2] | keine Aussage gefunden | Möglich, wenig Wirkung |
-| Weniger Gegenprüfung | nur mit Fachaufsicht[^2] | alle Fälle, 0,9 Stellen | Möglich, begrenzt |
-| Stellen sofort streichen | Kreis entscheidet | Rückstände bestehen | Derzeit verworfen |
+- **Was die Berechnung enthält.** Urlaub, Feiertage und übliche Krankheit sind eingerechnet. Rückstände, Einarbeitung und lange Ausfälle sind es nicht.[^1]
+- **Aus befristet wurde dauerhaft.** Rückstände lassen sich abbauen, die neuen Stellen bleiben: Nur noch **eine Stelle ist befristet, bis 31. Oktober 2027**.[^q2] Ob so viele Dauerstellen nötig bleiben, ist **offen**.
+- **Zwei Angaben passen nicht zusammen.** Im Ausschuss hieß es, jeder Fall werde vier- bis fünfmal im Jahr geprüft. Die Berechnung enthält gut zwei Vorgänge je Fall. Stimmt die höhere Zahl, sind die Stellen nicht zu hoch.[^q3]
 
-**Keine doppelte Zählung.** Jede Ersparnis bei diesen drei Leistungen zählt **allein im Querschnitt Personal**, hier 0 EUR.
-
-Bei der Eingliederungshilfe wuchs das Personal mit den Fällen (95 bis 99 Personen je Stelle);[^q2] mit dem Land ist zu klären, wer die Verwaltungskosten trägt. Beim Asyl enthält die Landespauschale kein Verwaltungspersonal.[^q3]
-
-## Unterkunft und Krankenhilfe: Was gesetzlich möglich ist
-
-| Stellschraube | Spielraum | Größenordnung |
+| Möglichkeit | Ist das erlaubt? | Einschätzung |
 |---|---|---|
-| Mietgrenzen und Heizkosten prüfen | Höchstmiete je m² möglich[^q4] | 1 % = 0,11 Mio. EUR |
-| Schneller in Arbeit bringen | eigenes Jobcenter | 100 Haushalte = 0,17 Mio. EUR |
-| Rechnungen der Krankenhilfe prüfen | Aufgabe des Dienstleisters[^q5] | 1 % = 0,01 Mio. EUR |
-| Vorrangige Krankenversicherung klären | Einzelfall | 10 Fälle = 0,06 Mio. EUR |
+| Dauerstellen an der Berechnung ausrichten | ja, entscheidet der Kreis | **zuerst klären**, wenn Rückstände abgebaut sind |
+| Bei üblicher Rentenerhöhung nicht neu entscheiden | ja, Pflicht erst ab mehr als 15 % Einkommen[^q4] | offen, ob der Kreis es schon so macht |
+| Rentnern für 24 statt 12 Monate bewilligen | ja, bei gleichbleibenden Verhältnissen[^q4] | möglich, kleine Wirkung |
+| Weniger Fälle doppelt prüfen | nur mit Zustimmung der Fachaufsicht[^q4] | möglich, höchstens 0,9 Stellen |
+| Aufgabe abgeben | nein, das Land legt die Zuständigkeit fest[^q5] | scheidet aus |
 
-Die erreichbare Höhe ist nicht belegt, deshalb steht hier **kein Einsparbetrag**.
+**Empfehlung:** Keine Stelle sofort streichen. Zuerst den dauerhaften Bedarf klären, danach frei werdende Stellen nur noch bis zu diesem Bedarf besetzen. Jede Ersparnis zählt allein im Querschnitt Personal, hier 0 EUR.
 
-[^1]: § 27 WoGG; Verwaltungsvorschrift (BR-Drs. 284/17), Nr. 25.11 Abs. 3 und 27.22 Abs. 2
-[^2]: § 25 WoGG; Hinweise des Bundesbauministeriums vom 14.07.2023, S. 4 und 6
-[^q1]: HH-Pläne 2020–2027, Produkt 34611 (z. B. HH 2027 S. 226, 608); Zahlfälle 2026 = Plan
-[^q2]: HH-Pläne 2021–2027, Produkt 31411
-[^q3]: § 2 Abs. 2 AufnG LSA
-[^q4]: § 22 Abs. 1 und 3 SGB II
-[^q5]: § 264 Abs. 7 SGB V; Ausschuss 23.09.2024, S. 3
-[^q6]: Ausschuss 22.09.2025, S. 2–3; 10.11.2025, S. 9–13; HH 2027 S. 225–226
-[^q7]: HH 2024 S. 222, 271; HH 2025 S. 230; HH 2026 S. 234; HH 2027 S. 226, 279
+## Die übrigen drei Leistungen
+
+| Leistung | Kernaussage | Was offen ist |
+|---|---|---|
+| Hilfe zum Lebensunterhalt | Der Zuschuss hat sich seit 2020 auf 2,5 Mio. EUR verdoppelt. Die Höhe der Leistung legt der Bund fest. | Geflüchtete aus der Ukraine erklären nur einen Teil des Anstiegs.[^q6] |
+| Eingliederungshilfe | Das Land zahlt die Leistungen. Das Personal wuchs mit der Zahl der Fälle.[^q7] | Wer die Verwaltungskosten trägt, regelt das Gesetz nicht ausdrücklich. |
+| Asyl | Das Land zahlt eine Pauschale je Person, aber kein Verwaltungspersonal.[^q8] | Ob die Pauschale die übrigen Kosten deckt. |
+
+[^1]: Ohne Leitung. Mit Bildung und Teilhabe, das dasselbe Team bearbeitet: berechnet 13,1, besetzt 17,2, geplant 19,0 Stellen.
+[^q1]: Ausschuss 10.11.2025, S. 9–11; HH 2027 S. 225–226
+[^q2]: HH 2024 S. 222, 271; HH 2027 S. 226, 279
+[^q3]: Ausschuss 22.09.2025, S. 2; 10.11.2025, S. 9
+[^q4]: §§ 25, 27 WoGG; BR-Drs. 284/17, Nr. 25.11 Abs. 3, 27.22 Abs. 2; Hinweise des Bundesbauministeriums 14.07.2023, S. 4, 6
+[^q5]: § 3 Abs. 3 AllgZustVO-Kom LSA
+[^q6]: HH 2023 S. 46–47; HH 2027 S. 60
+[^q7]: HH-Pläne 2021–2027, Produkt 31411
+[^q8]: § 2 Abs. 2 AufnG LSA

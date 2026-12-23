@@ -1614,10 +1614,17 @@
      },
      {
       "art": "entwicklung",
-      "real_mio": 0.471,
-      "best_mio": 0.471,
+      "real_mio": 0.337,
+      "best_mio": 0.337,
       "beleg": "HH2027_T1 S. 106, 113, 717",
-      "text": "Höhere Abschreibungen aus dem Investitionsprogramm der Verwaltungsgebäude (Amtsvorschloss, Domstraße 4, Domplatz 2, Blösien); erhöht den Pfad. Brutto: höhere Auflösung von Sonderposten ist nicht gegengerechnet"
+      "text": "Abschreibungen steigen nach 2027 stärker als im Trend: Investitionsprogramm der Verwaltungsgebäude (Amtsvorschloss, Domstraße 4, Domplatz 2, Blösien). Brutto: höhere Auflösung von Sonderposten ist nicht gegengerechnet"
+     },
+     {
+      "art": "plan_niveau",
+      "real_mio": 0.134,
+      "best_mio": 0.134,
+      "beleg": "HH2027_T1 S. 717",
+      "text": "Abschreibungen: Plan 2027 liegt schon über dem Trend 2027; zählt nicht als Abweichung"
      },
      {
       "art": "fortschreibung",

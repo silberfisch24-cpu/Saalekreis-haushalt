@@ -122,30 +122,30 @@ Im ganzen Jahr 2025 waren es 89 Unterbringungen in Einrichtungen (0,73 Mio. EUR)
 |---|---|---|
 | Unterhaltsvorschuss | Kinder je Altersstufe laut Prognose des Landes mal gesetzlicher Betrag mal 30 %; Rückholquote 11,3 % wie 2025; Beträge ab 2029 +3,5 % im Jahr | wie realistisch |
 | Jugendsozialarbeit | Finanzplanung bis 2030 (Schulsozialarbeit endet 2028), danach 3,5 % | wie realistisch |
-| Alle übrigen Leistungen | gemeinsamer Trend der Gruppe, +4,38 % im Jahr ab dem bereinigten Ist 2025, nach dem Plan 2027 verteilt | wie realistisch |
+| Alle übrigen Leistungen | gemeinsamer Trend der Gruppe, +4,38 % im Jahr ab dem Plan 2027 | wie realistisch |
 
 **Jahrespfad ohne Personal (Mio. EUR, laufende Preise)**
 
 | | Plan 2027 | 2028 | 2029 | 2030 | 2031 | 2032 |
 |---|---|---|---|---|---|---|
 | Unterhaltsvorschuss | 2,00 | 2,54 | 2,60 | 2,65 | 2,70 | 2,75 |
-| Gemeinsame Wohnformen für Eltern und Kind | 1,18 | 1,31 | 1,37 | 1,43 | 1,49 | 1,56 |
+| Gemeinsame Wohnformen für Eltern und Kind | 1,18 | 1,23 | 1,28 | 1,34 | 1,40 | 1,46 |
 | Jugendsozialarbeit | 0,27 | 0,30 | 0,24 | 0,24 | 0,25 | 0,26 |
-| Inobhutnahme | 0,93 | 1,03 | 1,08 | 1,13 | 1,18 | 1,23 |
-| Jugendarbeit | 0,44 | 0,49 | 0,52 | 0,54 | 0,56 | 0,59 |
-| Sonderdienste, Flüchtlinge, Elterngeld | 0,04 | 0,05 | 0,05 | 0,05 | 0,05 | 0,06 |
-| **Zusammen** | 4,85 | 5,73 | 5,86 | 6,04 | 6,24 | 6,44 |
+| Inobhutnahme | 0,93 | 0,97 | 1,01 | 1,05 | 1,10 | 1,15 |
+| Jugendarbeit | 0,44 | 0,46 | 0,48 | 0,50 | 0,52 | 0,55 |
+| Sonderdienste, Flüchtlinge, Elterngeld | 0,04 | 0,04 | 0,05 | 0,05 | 0,05 | 0,05 |
+| **Zusammen** | 4,85 | 5,54 | 5,66 | 5,84 | 6,02 | 6,22 |
 | Zielpfad 3,5 % | 4,85 | 5,02 | 5,20 | 5,38 | 5,57 | 5,76 |
 
 | Abstand zum Zielpfad (Mio. EUR) | 2028 | 2029 | 2030 | 2031 | 2032 |
 |---|---|---|---|---|---|
-| realistisch und Best Case | −0,71 | −0,66 | −0,66 | −0,67 | −0,68 |
+| realistisch und Best Case | −0,52 | −0,46 | −0,46 | −0,45 | −0,45 |
 
 Ein negativer Abstand verbraucht Reserve anderer Bereiche. Personal kostet 2027 5,87 Mio. EUR und ist im Pfad nicht enthalten.
 
 **Pfad 2032 gegen den bisherigen Trend (Mio. EUR)**
 
-Ohne Beleg gilt der Trend. Er wird für alle Leistungen dieses Kapitels zusammen gerechnet, weil sich Raten kleiner Reihen nicht zur Rate der Summe addieren. Bewertet wird nur die Summe. Die Verteilung auf die Leistungen folgt dem Plan 2027 und dient nur der Darstellung.
+Ohne Beleg gilt der Trend. Er wird für alle Leistungen dieses Kapitels zusammen gerechnet, weil sich Raten kleiner Reihen nicht zur Rate der Summe addieren. Bewertet wird nur die Summe. Ausgangsniveau ist der Plan 2027, danach wächst es fünf Jahre mit der bereinigten Rate.
 
 | Trend der Gruppe ohne Personal | Mio. EUR |
 |---|---|
@@ -155,23 +155,24 @@ Ohne Beleg gilt der Trend. Er wird für alle Leistungen dieses Kapitels zusammen
 | **Vergleichswert 2020** | **3,66** |
 | Ist 2025 | 4,65 |
 | + Auflösung der Rückstellung für Schulsozialarbeit 2025 | 0,12 |
-| **Startwert für die Fortschreibung** | **4,77** |
+| Ist 2025 ohne einmalige Beträge | 4,77 |
 | − Erstattung Elterngeld, seit 2022 nicht mehr hier gebucht | −0,23 |
 | **Vergleichswert 2025** | **4,53** |
 | Rate 2020–2025 | 4,38 % im Jahr |
-| **Trend 2032** (Startwert, sieben Jahre fortgeschrieben) | **6,44** |
+| Plan 2027 | 4,85 |
+| **Trend 2032** (Plan 2027, fünf Jahre fortgeschrieben) | **6,01** |
 
-Ohne die Bereinigung um Einmaleffekte betrüge die Rate 8,4 % im Jahr und der Trend 2032 8,16 Mio. EUR. Das Ergebnis hängt also stark an diesen Beträgen. Für die Lücke von 0,2 Mio. EUR bei der Erstattung für Flüchtlinge 2025 druckt der Plan nicht, ob das Land noch zahlt. Sie ist deshalb nicht bereinigt. Käme das Geld noch, läge der Trend 2032 bei 5,78 Mio. EUR.
+Ohne die Bereinigung um Einmaleffekte betrüge die Rate 8,4 % im Jahr und der Trend 2032 7,25 Mio. EUR. Das Ergebnis hängt also stark an diesen Beträgen. Für die Lücke von 0,2 Mio. EUR bei der Erstattung für Flüchtlinge 2025 druckt der Plan nicht, ob das Land noch zahlt. Sie ist deshalb nicht bereinigt. Käme das Geld noch, läge die Rate bei 3,4 % und der Trend 2032 bei 5,74 Mio. EUR.
 
 | Leistung | Trend 2032 | Pfad 2032 | Warum der Pfad abweicht |
 |---|---|---|---|
-| Unterhaltsvorschuss | 2,65 | 2,75 | belegt: Kinderzahl, gesetzliche Beträge und erreichter Rückgriff; der Plan 2027 bucht mehr Rückgriff, als das Ist deckt |
-| Jugendsozialarbeit | 0,36 | 0,26 | belegt: Förderung der Schulsozialarbeit endet im Juli 2028 |
-| Gemeinsame Wohnformen | 1,56 | 1,56 | keine Abweichung |
-| Inobhutnahme | 1,23 | 1,23 | keine Abweichung, Risiko siehe unten |
-| Jugendarbeit | 0,59 | 0,59 | keine Abweichung |
-| Sonderdienste, Flüchtlinge, Elterngeld | 0,06 | 0,06 | keine Abweichung |
-| **Zusammen** | **6,44** | **6,44** | |
+| Unterhaltsvorschuss | 2,47 | 2,75 | belegt: +0,54, weil der im Plan 2027 gebuchte Rückgriff auch danach fehlt; −0,26 durch weniger Kinder und gesetzlich festgelegte Beträge |
+| Jugendsozialarbeit | 0,34 | 0,26 | belegt: Förderung der Schulsozialarbeit endet im Juli 2028 |
+| Gemeinsame Wohnformen | 1,46 | 1,46 | keine Abweichung |
+| Inobhutnahme | 1,15 | 1,15 | keine Abweichung, Risiko siehe unten |
+| Jugendarbeit | 0,55 | 0,55 | keine Abweichung |
+| Sonderdienste, Flüchtlinge, Elterngeld | 0,05 | 0,05 | keine Abweichung |
+| **Zusammen** | **6,01** | **6,22** | |
 
 **Einmaleffekte, die im Trend nicht mitzählen:** Jugendsozialarbeit: Auflösung einer Rückstellung für Schulsozialarbeit 2024 (0,21) und 2025 (0,12), die 2027 ausläuft. Flüchtlinge: einmaliger Ertrag 2020 (0,55). Elterngeld: Erstattung 2020 (0,23), seit 2022 in der allgemeinen Zuweisung.[^q15]
 
@@ -181,7 +182,7 @@ Ohne die Bereinigung um Einmaleffekte betrüge die Rate 8,4 % im Jahr und der Tr
 |---|---|---|---|---|---|---|
 | Kosten in Einrichtungen | 0,33 | 0,23 | 0,15 | 0,37 | 0,48 | 0,73 |
 
-Im Pfad wächst die Inobhutnahme mit der Rate der Gruppe auf 1,23 Mio. EUR 2032. Der Kreis plant für 2027 bis 2030 0,93 Mio. EUR im Jahr. Für sich allein stieg sie aber um 16,9 % im Jahr (Ist 2020 und Ist 2025). Hielte das an, wären es 2032 2,15 Mio. EUR; die Summe läge dann bei 7,36 statt 6,44 Mio. EUR und 1,60 Mio. EUR über dem Zielpfad. Mit der Ausgleichsgeraden über alle sechs Jahre (22,1 % im Jahr) wären es 2,92 Mio. EUR. Die Spanne von 0,92 (nur 3,5 % im Jahr) bis 2,92 Mio. EUR gehört in das Risikoband. Bei der Jugendarbeit ist sie klein: 0,43 bis 0,55 Mio. EUR ohne internationale Jugendarbeit.
+Im Pfad wächst die Inobhutnahme mit der Rate der Gruppe auf 1,15 Mio. EUR 2032. Der Kreis plant für 2027 bis 2030 0,93 Mio. EUR im Jahr. Für sich allein stieg sie aber um 16,9 % im Jahr (Ist 2020 und Ist 2025). Hielte das ab dem Plan 2027 an, wären es 2032 2,02 Mio. EUR; die Summe läge dann bei 7,09 statt 6,22 Mio. EUR und 1,32 Mio. EUR über dem Zielpfad. Mit der Ausgleichsgeraden über alle sechs Jahre (22,1 % im Jahr) wären es 2,51 Mio. EUR. Die Spanne von 1,10 (nur 3,5 % im Jahr) bis 2,51 Mio. EUR gehört in das Risikoband. Bei der Jugendarbeit ist sie klein: 0,50 bis 0,59 Mio. EUR ohne internationale Jugendarbeit.
 
 **Keine Maßnahme ist beziffert.** Deshalb sind realistisch und Best Case gleich. Für den Rückgriff gilt: Ein Prozentpunkt mehr bringt 0,094 Mio. EUR, davon bleiben 0,028 beim Kreis. Wie viele Punkte erreichbar sind, ist offen (Frage 2).
 
@@ -295,7 +296,7 @@ Dieser Abschnitt ordnet den Rückgriff ein. Kein Wert daraus geht in die Rechnun
 [^q4]: Stellenpläne HH 2021 S. 207–225 bis HH 2027 S. 222–248
 [^q5]: HH 2022 S. 66; HH 2024 Kurzfassung S. 71; HH 2025 Teil I S. 72; HH 2026 Teil I S. 78; HH 2026 Teil I S. 663; HH 2027 Teil I S. 655
 [^q6]: HH 2022 Entwurf S. 606; HH 2023 S. 618; HH 2024 S. 653; HH 2025 S. 654; HH 2026 S. 649; HH 2027 S. 641
-[^q7]: Mindestunterhaltsverordnung und Achte Änderungsverordnung für 2027 und 2028 (Suchauszug); § 2 UhVorschG; Kinderprognose: StaLA Sachsen-Anhalt, 6A111, PDF-Seiten 118–119
+[^q7]: Mindestunterhaltsverordnung und Achte Änderungsverordnung für 2027 und 2028, BGBl. 2026 I Nr. 376 vom 14.12.2026; § 2 UhVorschG; Kinderprognose: StaLA Sachsen-Anhalt, 6A111, PDF-Seiten 118–119
 [^q8]: HH-Pläne 2022–2027, Teilergebnisplan Unterhaltsvorschuss (HH 2027 S. 626–627); HH 2025 Nachtrag S. 13; HH 2026 Teil I S. 70–71
 [^q9]: HH-Pläne 2022–2027, Teilergebnisplan unbegleitete minderjährige Flüchtlinge (HH 2027 S. 650–651); HH 2020 S. 61
 [^q10]: jugendaemter.org, Auswertung der Zahlen des Bundesfamilienministeriums 2025 (Suchauszug)

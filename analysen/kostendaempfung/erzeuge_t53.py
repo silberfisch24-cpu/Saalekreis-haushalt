@@ -52,10 +52,9 @@ def rechne():
         "energie_2032": block(energie, 2032), "reinigung_2032": block(reinigung, 2032),
         "pfad_energie": pfad(energie, "energie"), "rechengroesse_reinigung": pfad(reinigung, "reinigung"),
         "ungeklaert_m2": 1 - m2["2023"] * lohn["2025"] / lohn["2023"] / m2["2025"],
-        "ino_konstant": ino["zuschuss_2025"] * Q ** 7,
         "kdu_kreis": kdu["kosten_2025"] * kdu["kreisanteil"],
     }
-    w["ino_rechengroesse"] = ino["pfad_2032"] - w["ino_konstant"]
+    w["ino_rechengroesse"] = ino["risikofall_2032"] - ino["pfad_2032"]     # vermeidbare Mehrkosten, senkt nicht den Pfad
     w["kdu_1_prozent"] = w["kdu_kreis"] * 0.01
     w["best_2032"] = w["pfad_energie"][2032]          # Reinigung nur Rechengröße (Prüfung P2, B4)
     w["best_kumuliert"] = sum(w["pfad_energie"].values())
@@ -69,7 +68,7 @@ def grafik_wirkung(w):
                 h=188)
     zeilen = [("Energiemanagement Schulen", w["pfad_energie"][2032], g.GUT),
               ("Schulreinigung: 10 % weniger Kosten", w["rechengroesse_reinigung"][2032], g.IST),
-              ("Inobhutnahme: Dauer wie 2025 halten", w["ino_rechengroesse"], g.IST),
+              ("Inobhutnahme: Mehrkosten im Risikofall", w["ino_rechengroesse"], g.IST),
               ("Unterkunft: je 1 % weniger Kosten", w["kdu_1_prozent"], g.IST)]
     g.balken_h(svg, [dict(label=a, wert=b, farbe=c) for a, b, c in zeilen], oben=44, links=290)
     svg.rect(290, 14, 12, 12, g.GUT)
@@ -93,7 +92,7 @@ def uebergabe(w):
          f"ein umgesetzter Fall, von der Stadt errechnet; Rechengröße 10 % = {de(w['rechengroesse_reinigung'][2032])}, nicht angesetzt",
          "Rechnungshof Rheinland-Pfalz, Kommunalbericht 2026, S. 95, 98",
          "Wann enden die Reinigungsverträge, und wie oft wird welche Fläche gereinigt?"],
-        [3, "Inobhutnahme schneller klären", "D07-UEJ", "36342", 3, "offen", "offen", *leer, "", "", "ja", "keine Messung vorher/nachher",
+        [3, "Inobhutnahme schneller klären", "D07-UEJ", "36342", 3, "offen", "offen", *leer, "", "", "ja", f"keine Messung vorher/nachher; vermeidet Mehrkosten bis {de(w['ino_rechengroesse'], 1)} im Risikofall, senkt nicht den Pfad",
          "GISS 2008, S. 30, 50, 301-302; Universität Siegen, Chance Bereitschaftspflege, S. 115",
          "Warum stieg die Dauer von 11 auf 41 Tage: fehlende Plätze, Gerichtsverfahren oder die Klärung der Anschlusshilfe?"],
         [4, "Vermittlung im Jobcenter verstärken", "D06-SOZ", "31211", 2, "offen", "offen", *leer, "", "", "Vorzeichen offen",
@@ -131,7 +130,7 @@ def fuelle(w):
         "r20": de(r["ist_2020"]), "r25": de(r["ist_2025"]), "r27": de(r["plan_2027"]),
         "zeile_energie": zeile(w["pfad_energie"]), "zeile_reinigung": zeile(w["rechengroesse_reinigung"]),
         "ungeklaert": de(w["ungeklaert_m2"] * 100, 1),
-        "ino": de(w["ino_rechengroesse"], 1), "ino_konstant": de(w["ino_konstant"]), "ino_pfad": de(P["inobhutnahme"]["pfad_2032"]),
+        "ino": de(w["ino_rechengroesse"], 1), "ino_risiko": de(P["inobhutnahme"]["risikofall_2032"]), "ino_pfad": de(P["inobhutnahme"]["pfad_2032"]),
         "kdu_kreis": de(w["kdu_kreis"], 1), "kdu1": de(w["kdu_1_prozent"]),
     }
     for vorlage, ziel in (("BERICHT.vorlage.md", "BERICHT.md"), ("ANHANG.vorlage.md", "ANHANG.md")):

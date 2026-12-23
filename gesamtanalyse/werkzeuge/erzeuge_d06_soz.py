@@ -10,7 +10,7 @@ Liest
   - amtliche Statistik (unten als Konstanten mit Bericht und Seite): StaLa Sachsen-Anhalt 6K101 (Sozialhilfe), 6K701 (Wohngeld);
     Wohnkosten der Jobcenter BT-Drs. 21/8477; Angaben der Verwaltung im Sozial- und Gesundheitsausschuss
 Schreibt
-  - gesamtanalyse/D_einzelanalysen/TH06/daten/D06-SOZ.json und grafiken/D06-SOZ_1.svg … _4.svg
+  - gesamtanalyse/D_einzelanalysen/TH06/daten/D06-SOZ.json und grafiken/D06-SOZ_1.svg … _5.svg
 
 Rechenregeln (Steuerungsseite 23.12.2026)
   - Zielpfad: Zuschuss wächst ab dem Haushalt 2028 höchstens 3,5 % im Jahr, gemessen ab Plan 2027.
@@ -94,6 +94,9 @@ AUSSCHUSS = dict(  # Sozial- und Gesundheitsausschuss, Angaben der Verwaltung (D
                   offene_erstantraege={"2022-12": 400, "2023-08": 680, "beleg": "Fallzahlen 25.09.2023 S. 1"},
                   bearbeitungsdauer_monate={"2025-01": 9, "2025-08": 5, "beleg": "Wohngeldstatistik 22.09.2025 S. 1, aus Grafik abgelesen"},
                   bedarf_stellen_laut_verwaltung=dict(wert=19, beleg="Niederschrift 22.09.2025 S. 2")))
+STELLEN_WOHNGELD = dict(  # nur Sachbearbeitung Wohngeld, ohne Bildung und Teilhabe und ohne Leitung; übliche Fehlzeiten in 1.590 Stunden enthalten
+    berechnet=9.1, berechnet_mit_gemeinsamen_arbeiten=10.7, besetzt_30_06_2026=13.1, plan_2027=14.45,
+    beleg="Sozial- und Gesundheitsausschuss 10.11.2025, Stellenbemessung S. 9–11 (Stunden × 1,1 ÷ 1.590; gemeinsame Arbeiten nach Stunden aufgeteilt); HH2027_T1 S. 225–226")
 WOHNGELD_AMTLICH = {  # 6K701 Tab. 7, S. 12: Haushalte mit Wohngeld am 31.12., Saalekreis (mit den Fällen der Stadt Merseburg), Land
     2020: (1425, 22880), 2021: (1385, 22390), 2022: (1450, 25175), 2023: (2270, 46355), 2024: (2430, 46550), 2025: (2790, 50275)}
 
@@ -242,6 +245,7 @@ def main():
         personal={j: r(v) for j, v in reihe["WG"]["personal"].items()},
         haushalte_amtlich={j: v[0] for j, v in WOHNGELD_AMTLICH.items()}, haushalte_land={j: v[1] for j, v in WOHNGELD_AMTLICH.items()},
         personal_je_stelle_plan27=r(reihe["WG"]["personal"][2027] / st_wg[2026]["soll_folgejahr"], 4),
+        stellenvergleich=STELLEN_WOHNGELD,
         stellen_bei_quote_2025=r(zf[2027] / (zf[2025] / st_wg[2025]["besetzt"]), 1))
     eingliederung = dict(
         personen={j: r(pers[j], 0) for j in sorted(pers)}, stellen=st_eg,
@@ -385,107 +389,105 @@ def main():
     grafik_2(krankenhilfe)
     grafik_3(wohngeld)
     grafik_4(unterkunft)
+    grafik_5(daten)
     print("D06-SOZ:", json.dumps(dict(summe=daten["summe"], je={x: (w["erreichbar_ab_2027"], w["reserve_2032"]) for x, w in wachstum.items()}),
                                  ensure_ascii=False))
 
 
 # ------------------------------------------------------------------ Grafiken
+def saeulenfeld(svg, links, titel, werte, farbe, nk=0, unten=122, hoch=76, breite=52):
+    """Ein Feld mit Säulen und Wert an jeder Säule, ohne Achse. farbe: Funktion(jahr) → (Füllung, Rand). Gibt {jahr: (x, Breite, Höhe)} zurück."""
+    svg.text(links, 16, titel, 13, g.TEXT, w=600)
+    lage, spitze = {}, max(werte.values())
+    for i, (j, v) in enumerate(werte.items()):
+        h, x0, b = v / spitze * hoch, links + i * breite, breite - 12
+        svg.rect(x0, unten - h, b, h, *farbe(j))
+        svg.text(x0 + b / 2, unten - h - 5, g.de(v, nk), 11, g.TEXT, "middle")
+        svg.text(x0 + b / 2, unten + 15, str(j), 11, g.GEDAEMPFT, "middle")
+        lage[j] = (x0, b, h)
+    svg.linie(links, unten, links + len(werte) * breite - 12, unten, g.GEDAEMPFT)
+    return lage
+
+
 def grafik_1(d):
-    """Spanne erreichbares Wachstum je Leistung gegen den Zielpfad."""
-    svg = g.Svg("Zusammen liegt Soziales etwa auf dem Zielpfad, Lebensunterhalt und Krankenhilfe darüber",
-                "Erreichbares Wachstum des Zuschusses ohne Personal je Jahr ab Plan 2027 bis 2032, Best Case bis realistisch, je Leistung; "
-                "senkrechte Linie = Zielpfad 3,5 %", b=760, h=174)
-    zeilen = [(w["name"], w) for w in d["erreichbares_wachstum"].values() if not w["zaehlt_im_querschnitt_personal"]] + [("Zusammen", d["summe"])]
-    links, rechts, oben, dy = 190, 640, 34, 24
-    x = lambda v: links + v / 8 * (rechts - links)
-    unten = oben + dy * len(zeilen)
-    for t in range(0, 9):
-        svg.linie(x(t), oben - 8, x(t), unten, g.RASTER)
-        svg.text(x(t), unten + 16, f"{t} %", 11, g.GEDAEMPFT, "middle")
-    svg.linie(x(3.5), oben - 8, x(3.5), unten, g.TEXT, 2)
-    svg.text(x(3.5), oben - 14, "Zielpfad 3,5 %", 11.5, g.TEXT, "middle", 600)
-    for i, (name, w) in enumerate(zeilen):
-        yy = oben + i * dy + 8
-        a, b = w["erreichbar_ab_2027"]["best"], w["erreichbar_ab_2027"]["real"]
-        letzte = i == len(zeilen) - 1
-        if letzte:
-            svg.linie(20, yy - 12, rechts, yy - 12, g.GEDAEMPFT)
-        svg.text(links - 12, yy + 4, name, 12.5, g.TEXT, "end", 600 if letzte else None)
-        svg.linie(x(a), yy, x(b), yy, g.GUT_ZUSATZ, 6)
-        svg.punkt(x(a), yy, g.GUT, 5, hohl=True)
-        svg.punkt(x(b), yy, g.GUT if b <= 3.5 else g.SCHLECHT, 5.5)
-        svg.text(rechts + 14, yy + 4, f"{g.de(a)} bis {g.de(b)} %" if a != b else f"{g.de(b)} %", 12, g.TEXT, w=600)
-    yy = unten + 38
-    svg.punkt(links + 6, yy - 4, g.GUT, 5, hohl=True)
-    svg.text(links + 16, yy, "Best Case", 11.5)
-    svg.punkt(links + 96, yy - 4, g.GUT, 5.5)
-    svg.punkt(links + 109, yy - 4, g.SCHLECHT, 5.5)
-    svg.text(links + 120, yy, "realistisch, innerhalb / über dem Zielpfad", 11.5)
+    """Zuschuss je Leistung 2020 und 2025."""
+    svg = g.Svg("Die Unterkunft kostet am meisten, Krankenhilfe und Lebensunterhalt wachsen am schnellsten",
+                "Zuschuss des Kreises je Leistung in Mio. EUR, Ist 2020 (vorläufig) und Ist 2025", b=760, h=226)
+    links, oben, dy = 190, 6, 33
+    x = lambda v: v / 14.5 * 500
+    for i, w in enumerate(d["erreichbares_wachstum"].values()):
+        y = oben + i * dy
+        svg.text(links - 12, y + 17, w["name"], 12.5, g.TEXT, "end")
+        for k, (v, f) in enumerate(((w["zuschuss_2020"], g.IST), (w["zuschuss_2025"], g.SCHLECHT))):
+            svg.rect(links, y + k * 13, x(v), 11, f)
+            svg.text(links + x(v) + 6, y + k * 13 + 10, g.de(v), 11, g.TEXT, w=600 if k else None)
+    g.legende(svg, links, 220, [("2020", g.IST, "flaeche"), ("2025", g.SCHLECHT, "flaeche")])
     svg.schreibe(AUS / "grafiken" / "D06-SOZ_1.svg")
 
 
-def zwei_felder(svg, links_, rechts_):
-    for (titel, einheit, reihen, jahre, l, r_) in ((*links_, 60, 330), (*rechts_, 440, 690)):
-        svg.text(l - 40, 18, titel, 13, g.TEXT, w=600)
-        hoch = max(v for q in reihen for v in q["werte"].values()) * 1.05
-        g.linien(svg, reihen, jahre, vmin=0, vmax=hoch, oben=50, unten=145, links=l, rechts=r_, einheit=einheit, nk=0)
-
-
 def grafik_2(kh):
-    """Fälle × Kosten je Fall = Ausgaben: drei Felder mit denselben Jahren und Werten an jeder Säule."""
-    svg = g.Svg("2024 stiegen die Kosten je Fall, 2025 die Zahl der Fälle",
-                "Drei Felder, Ist 2020–2025: Fälle im Jahr (2023 und 2024 mit Anteil Ukraine nach Angabe der Verwaltung), Ausgaben in Mio. EUR, "
-                "Ausgaben je Fall in EUR; helle Säulen 2022–2024: durch verspätete Abrechnung verzerrt", b=760, h=196)
-    js, unten, hoch = list(range(2020, 2026)), 128, 78
-    for nr, (titel, werte, nk) in enumerate((("Fälle", kh["faelle"], 0), ("Ausgaben, Mio. EUR", kh["leistung"], 2),
-                                             ("Ausgaben je Fall, EUR", kh["je_fall_jahr"], 0))):
-        links, breite = 10 + nr * 254, 38
-        svg.text(links, 16, titel, 13, g.TEXT, w=600)
-        for i, j in enumerate(js):
-            h = werte[j] / max(werte[x] for x in js) * hoch
-            hell = nr > 0 and j in (2022, 2023, 2024)
-            x0, b = links + i * breite, breite - 8
-            if nr == 0 and j in kh["faelle_ohne_ukraine_geschaetzt"]:  # 2020/2021 vor dem Krieg: alle Fälle ohne Ukraine
-                ohne_ukr = kh["faelle_ohne_ukraine_geschaetzt"][j] / werte[j] * h
-                svg.rect(x0, unten - h, b, h - ohne_ukr, g.SCHLECHT)
-                svg.rect(x0, unten - ohne_ukr, b, ohne_ukr, g.IST)
-            elif nr == 0:
-                svg.rect(x0, unten - h, b, h, g.WEISS, g.SCHLECHT)
-            else:
-                svg.rect(x0, unten - h, b, h, g.SCHLECHT_HELL if hell else g.SCHLECHT)
-            svg.text(links + i * breite + 15, unten - h - 5, g.de(werte[j], nk), 10.5, g.TEXT, "middle")
-            svg.text(links + i * breite + 15, unten + 15, str(j), 11, g.GEDAEMPFT, "middle")
-        svg.linie(links, unten, links + 6 * breite - 8, unten, g.GEDAEMPFT)
-    for x0, text, fuell, rand in ((10, "Fälle ohne Ukraine", g.IST, None), (150, "Fälle Ukraine (geschätzt)", g.SCHLECHT, None),
-                                  (322, "Fälle, Anteil Ukraine nicht bekannt", g.WEISS, g.SCHLECHT)):
-        svg.rect(x0, 156, 11, 11, fuell, rand)
-        svg.text(x0 + 17, 166, text, 11.5)
-    svg.rect(10, 176, 11, 11, g.SCHLECHT_HELL)
-    svg.text(27, 186, "Ausgaben vermutlich durch verspätete Rechnungen verzerrt: 2022 und 2023 zu niedrig, 2024 zu hoch", 11.5)
+    """Fälle und Ausgaben nebeneinander; Ausgaben je Fall stehen im Anhang."""
+    svg = g.Svg("Seit dem Krieg in der Ukraine gibt es viel mehr Fälle und höhere Ausgaben",
+                "Ist 2020–2025: Fälle im Jahr (2023 und 2024 mit geschätztem Anteil Ukraine nach Angabe der Verwaltung) und Ausgaben in Mio. EUR", b=760, h=184)
+    js, ohne = range(2020, 2026), kh["faelle_ohne_ukraine_geschaetzt"]
+    farbe = lambda j: (g.SCHLECHT, None) if j in (2023, 2024) else (g.IST, None) if j in ohne else (g.WEISS, g.SCHLECHT)
+    lage = saeulenfeld(svg, 10, "Fälle", {j: kh["faelle"][j] for j in js}, farbe)
+    for j in (2023, 2024):
+        x0, b, h = lage[j]
+        t = ohne[j] / kh["faelle"][j] * h
+        svg.rect(x0, 122 - t, b, t, g.IST)
+    saeulenfeld(svg, 400, "Ausgaben, Mio. EUR", {j: kh["leistung"][j] for j in js}, lambda j: (g.SCHLECHT, None), nk=2)
+    for x0, text, fuell, rand in ((10, "Ukraine (geschätzt)", g.SCHLECHT, None), (150, "alle übrigen", g.IST, None),
+                                  (250, "Anteil nicht bekannt", g.WEISS, g.SCHLECHT)):
+        svg.rect(x0, 158, 11, 11, fuell, rand)
+        svg.text(x0 + 17, 168, text, 11.5)
+    svg.text(400, 168, "Rechnungen kommen verspätet: 2023 eher zu niedrig, 2024 zu hoch", 11.5, g.GEDAEMPFT)
     svg.schreibe(AUS / "grafiken" / "D06-SOZ_2.svg")
 
 
 def grafik_3(wg):
-    svg = g.Svg("Bis 2025 folgte das Personal den Fällen; der Sprung 2026 soll Rückstände abbauen",
-                "Links: Zahlfälle Wohngeld (2026 Plan), rechts: besetzte Stellen am 30.06., 2019–2026", b=760, h=192)
-    js = list(range(2019, 2027))
-    ist = {j: wg["zahlfaelle"][j] for j in js if j <= 2025}
-    zwei_felder(svg, ("Zahlfälle im Jahr", "Fälle", [
-        dict(name="", werte=ist, farbe=g.TEXT),
-        dict(name="", werte={j: wg["zahlfaelle"][j] for j in (2025, 2026)}, farbe=g.IST, strich=g.STRICH_PLAN, hohl=True)], js),
-        ("Besetzte Stellen am 30.06.", "Stellen", [dict(name="", werte={j: wg["stellen"][j]["besetzt"] for j in js}, farbe=g.SCHLECHT)], js))
-    g.legende(svg, 20, 184, [("Zahlfälle Ist", g.TEXT, "linie"), ("Zahlfälle Plan 2026", g.IST, "linie_plan"),
-                             ("besetzte Stellen", g.SCHLECHT, "linie")])
+    """Stellen beim Wohngeld (nur Sachbearbeitung): berechnet, besetzt, geplant."""
+    svg = g.Svg("Beim Wohngeld sind mehr Stellen geplant, als der Kreis selbst berechnet hat",
+                "Stellen der Sachbearbeitung nur für Wohngeld: berechnet im November 2025, besetzt am 30.06.2026, Stellenplan 2027", b=760, h=122)
+    v = wg["stellenvergleich"]
+    links, x = 300, lambda w: w / 15 * 380
+    kern, gem = v["berechnet"], v["berechnet_mit_gemeinsamen_arbeiten"]
+    for i, (name, wert, farbe) in enumerate((("Berechnet vom Kreis", gem, g.IST), ("Besetzt am 30. Juni 2026", v["besetzt_30_06_2026"], g.SCHLECHT),
+                                            ("Geplant für 2027", v["plan_2027"], g.SCHLECHT))):
+        y = 4 + i * 32
+        svg.text(links - 12, y + 16, name, 12.5, g.TEXT, "end")
+        svg.rect(links, y, x(wert), 23, farbe)
+        svg.text(links + x(wert) + 8, y + 16, g.de(wert, 2 if i == 2 else 1), 12.5, g.TEXT, w=600)
+    svg.rect(links + x(kern), 4, x(gem - kern), 23, g.IST_HELL, g.IST)
+    svg.text(links + x(kern) - 8, 20, f"{g.de(kern)} nur Wohngeld", 11.5, g.WEISS, "end")
+    svg.text(110, 114, "Helles Feld: Anteil an gemeinsamen Arbeiten mit Bildung und Teilhabe, etwa Telefon und Post", 11.5, g.GEDAEMPFT)
     svg.schreibe(AUS / "grafiken" / "D06-SOZ_3.svg")
 
 
 def grafik_4(ku):
     svg = g.Svg("Weniger Haushalte, aber deutlich höhere Kosten je Haushalt",
-                "Links: Bedarfsgemeinschaften, rechts: Kosten der Unterkunft je Bedarfsgemeinschaft und Monat, Ist 2020–2025", b=760, h=168)
-    js = list(range(2020, 2026))
-    zwei_felder(svg, ("Haushalte mit Unterkunftskosten", "Anzahl", [dict(name="", werte={j: ku["haushalte"][j] for j in js}, farbe=g.TEXT)], js),
-                ("Kosten je Haushalt und Monat", "EUR", [dict(name="", werte={j: ku["je_haushalt_monat"][j] for j in js}, farbe=g.SCHLECHT)], js))
+                "Links: Haushalte mit Leistungen des Jobcenters, rechts: Unterkunftskosten je Haushalt und Monat, Ist 2020–2025", b=760, h=150)
+    js = range(2020, 2026)
+    saeulenfeld(svg, 10, "Haushalte beim Jobcenter", {j: ku["haushalte"][j] for j in js}, lambda j: (g.IST, None))
+    saeulenfeld(svg, 400, "Kosten je Haushalt und Monat, EUR", {j: ku["je_haushalt_monat"][j] for j in js}, lambda j: (g.SCHLECHT, None))
     svg.schreibe(AUS / "grafiken" / "D06-SOZ_4.svg")
+
+
+def grafik_5(d):
+    """Zuschuss ohne Personal 2032 gegen den Zielpfad."""
+    svg = g.Svg("2032 liegt Soziales etwa auf dem Zielpfad, das Risiko geht nach oben",
+                "Zuschuss ohne Personal in Mio. EUR: Plan 2027 und vier Werte für 2032 (Zielpfad, Best Case, realistisch, Risiko)", b=760, h=152)
+    s, links, x = d["summe"], 300, lambda w: w / 28 * 380
+    for i, (name, wert, farbe) in enumerate((
+            ("Plan 2027", s["plan_2027_ohne_personal"], g.IST), ("2032: Zielpfad, höchstens 3,5 % im Jahr", s["zielpfad_2032"], g.TEXT),
+            ("2032: günstiger Fall (Best Case)", s["ohne_personal_2032"]["best"], g.GUT), ("2032: realistisch", s["ohne_personal_2032"]["real"], g.SCHLECHT),
+            ("2032: Risiko, Anstieg wie seit 2020", d["ist_trend"]["spanne_rate_je_leistung"]["summe_2032"], g.SCHLECHT_HELL))):
+        y = 4 + i * 29
+        svg.text(links - 12, y + 15, name, 12.5, g.TEXT, "end")
+        svg.rect(links, y, x(wert), 21, farbe, g.SCHLECHT if i == 4 else None, "3 2" if i == 4 else None)
+        svg.text(links + x(wert) + 8, y + 15, g.de(wert), 12.5, g.TEXT, w=600)
+    svg.linie(links + x(s["zielpfad_2032"]), 28, links + x(s["zielpfad_2032"]), 146, g.TEXT, 1.5, "3 3")
+    svg.schreibe(AUS / "grafiken" / "D06-SOZ_5.svg")
 
 
 if __name__ == "__main__":

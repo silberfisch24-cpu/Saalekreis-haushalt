@@ -1,10 +1,11 @@
 # T37 – Soziales (Teil D): Status
 
-**Stand 23.12.2026: Kapitel D06-SOZ „vorläufig“ fertig (PR #402). Nachtrag: Pfade gegen den Ist-Trend geprüft (Regel B0, Schlüssel `abweichung_trend`), neuer PR `[B]` an P.**
+**Stand 23.12.2026: Kapitel D06-SOZ „vorläufig“ fertig (PR #402). Pfade nach Regel B0 (PR #432, gemergt). Danach Haupttext und Anhang vereinfacht (KISS), Zahlen unverändert, eigener PR `[C]`.**
 
 ## Geliefert
 - Kapitel `gesamtanalyse/D_einzelanalysen/TH06/D06-SOZ_1` bis `_4` (4 Seiten), Anhang `gesamtanalyse/anhang/AH-D06-SOZ_soziales.md`.
-- Generator `gesamtanalyse/werkzeuge/erzeuge_d06_soz.py` (in `GENERATOREN`), Daten `TH06/daten/D06-SOZ.json`, vier Grafiken.
+- Generator `gesamtanalyse/werkzeuge/erzeuge_d06_soz.py` (in `GENERATOREN`), Daten `TH06/daten/D06-SOZ.json`, fünf Grafiken.
+- Vereinfachung 23.12.: Lesefassung 9 statt 17 Seiten. Aus dem Anhang entfernt: Vergleich Krankenhilfe („ungeprüft“), Vergleich der Ansätze 2026 je Einwohner, Zeitleiste und Aufteilung der Wohngeldstellen, Richtwerte anderer. Die Langfassung liegt im Projektordner unter teil_d/th06/langfassung/ und in der Git-Historie (47fe800).
 - Datengrundlage Teil D: eigene Zeilen in `befunde.csv`, drei Fragen in `hebel.csv` (31211, 34611, 31141) durch genauere ersetzt.
 
 ## Ergebnis (ab Plan 2027 ohne Personal: 18,96 von 25,04 Mio. EUR, Start Haushalt 2028)
@@ -16,7 +17,7 @@
 | Eingliederungshilfe, Wohngeld, Asyl | nur Personal | 0,00 / 0,00 |
 | **Zusammen** | **3,6 / 3,4** | **−0,13 / +0,14** |
 
-- Trend nach B0 als Jahresrate für die Summe der sechs Leistungen: 4,06 % im Jahr, 22,38 Mio. EUR 2032 (vorher linear: +0,20 / +0,56). Zustimmung P2; Festlegung in B0 durch T20 steht aus.
+- Trend nach B0 als Jahresrate für die Summe der sechs Leistungen: 4,06 % im Jahr, 22,38 Mio. EUR 2032 (vorher linear: +0,20 / +0,56). Festlegung steht in B0 (T20).
 - Spanne offen genannt: Rate je Leistung ergibt 27,55 Mio. EUR, Reserve −5,0 (kleine Startwerte 2020).
 - T19 führt „Soziales“ mit 20,25 Mio. EUR ohne Personal; die Differenz von 1,29 sind die übrigen Produkte des Teilhaushalts 06.
 - Keine Maßnahme beziffert: Für keine Stellschraube sind Spielraum **und** erreichbare Höhe belegt.
@@ -30,7 +31,7 @@
 ## Wohngeld: Aussagen der Verwaltung, Rechtslage, Stellen (23.12.)
 - **Kernbefund:** Nur Wohngeld: berechnet 9,1 Stellen (10.11.2025), mit Anteil an gemeinsamen Arbeiten 10,7; besetzt 13,1, geplant 14,45. Mit Bildung und Teilhabe: berechnet 13,1, besetzt 17,2, geplant 19,0. Am 22.09.2025 nannte die Verwaltung 19. Rückstände sind nicht enthalten, übliche Fehlzeiten schon (1.590 Stunden).
 - Prüfhäufigkeit: genannt „vier- bis fünfmal jährlich“, berechnet 5.522 Vorgänge für rund 2.500 Fälle (gut zwei je Fall).
-- Fünf Möglichkeiten in Kapitel Seite 3 mit Rechtslage und Aussage der Verwaltung, Langfassung im Anhang. Verworfen: Stellen sofort streichen. Kein eigener Vorschlag mehr: neues Recht, externe Prüfung (läuft bzw. begrüßt).
+- Fünf Möglichkeiten in Kapitel Seite 3 mit Rechtslage und Aussage der Verwaltung. Rechtslage im Anhang, Vertiefung 2. Verworfen: Stellen sofort streichen. Kein eigener Vorschlag mehr: neues Recht, externe Prüfung (läuft bzw. begrüßt).
 - 24 Monate bei Rentnern: Ermessen, wirkt nur auf Folgeanträge, nicht auf Zwischenprüfungen.
 - Befristet laut Stellenplan 2027: eine Stelle bis 31.10.2027 (S. 279). Dauerstellen 7,07 (2024) → 15,17 (2026/2027).
 - Kein Personalbetrag im Kapitel; zählt nur im Querschnitt Personal.
@@ -51,7 +52,7 @@
 - GKV-Kostenanstieg 2025 (+7,9 %) stammt aus einem Suchauszug, nicht aus dem Original; er dient nur als Vergleich.
 
 ## Prüfung durch P (23.12.)
-- Eingearbeitet: Kernzahl ohne Personal, bei anderen Kreisen nur Ist 2025, Vergleich Krankenhilfe aus dem Kapitel gestrichen und im Anhang als „ungeprüft“ geführt, Fundstellen vereinheitlicht. Berichte 6K101 und 6K701 liegen im Projektordner unter teil_d/th06/quellen/stala/.
+- Eingearbeitet: Kernzahl ohne Personal, bei anderen Kreisen nur Ist 2025, Vergleich Krankenhilfe aus dem Kapitel gestrichen und (zunächst im Anhang als „ungeprüft“, seit der Vereinfachung entfernt), Fundstellen vereinheitlicht. Berichte 6K101 und 6K701 liegen im Projektordner unter teil_d/th06/quellen/stala/.
 
 ## Offen
 - Neue Angemessenheitswerte ab 01.01.2027 sind nicht veröffentlicht.

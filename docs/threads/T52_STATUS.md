@@ -1,6 +1,6 @@
 # STATUS T52 – Ordnung und Gesundheit vertieft analysieren (Teil D, 17 Produkte aus TH 02, 03, 08, 09)
 
-**Stand 23.12.2026:** Sonderkapitel D02-ORDG mit Anhang gemergt (PR #426), Status „vorläufig“. Nachtrag: Trendrechnung nach der neuen Fassung von B0.
+**Stand 23.12.2026:** Sonderkapitel D02-ORDG mit Anhang gemergt (PR #426), Status „vorläufig“. Nachträge: Trendrechnung nach den neuen Fassungen von B0 (PR #438 und Folge-PR mit `plan_niveau`).
 
 ## Ergebnis (vorläufig)
 - Zuschuss Ist 2025 12,6 Mio. EUR (Ordnung 9,0, Gesundheit 3,6), +29 % seit 2020 (+2,8). Der Anstieg entspricht dem Personal (+3,0).

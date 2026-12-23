@@ -203,6 +203,8 @@ def main():
             pfad[nm]["11171"][j] -= s["energie"][j] + s["miete"][j]
             pfad[nm]["54211"][j] -= s["umstufung"][j]
 
+    afa_plan = afa_g[2027] - linear(zr["11171"][16, 2020][0], zr["11171"][16, 2025][0], 2027)   # schon im Plan 2027 enthalten
+
     # ---- 3 Posten gegen den bereinigten Ist-Trend (B0)
     massnahme = lambda s, beleg, text: dict(art="massnahme", real_mio=-schritte["real"][s][2032], best_mio=-schritte["best"][s][2032], beleg=beleg, text=text)
     entw = lambda w, beleg, text: dict(art="entwicklung", real_mio=w[2032], best_mio=w[2032], beleg=beleg, text=text)
@@ -210,9 +212,11 @@ def main():
         "54211": [massnahme("umstufung", "HH2027_T1 S. 103", "Umstufungen abschließen, Kosten der Vorbereitung enden")],
         "11171": [massnahme("energie", "Landesrechnungshof Schleswig-Holstein, Gebäude- und Energiemanagement in den Kommunen, 30.09.2022 S. 5, 13", "Energie steuern"),
                   massnahme("miete", "Landkreis Harz, Konsolidierungskonzept 2026–2034 S. 16–18", "Gemietete Büros zurückgeben"),
-                  entw(afa_mehr, "HH2027_T1 S. 106, 113, 717",
-                       "Höhere Abschreibungen aus dem Investitionsprogramm der Verwaltungsgebäude (Amtsvorschloss, Domstraße 4, Domplatz 2, Blösien); erhöht den Pfad. "
-                       "Brutto: höhere Auflösung von Sonderposten ist nicht gegengerechnet")]}
+                  entw({2032: afa_mehr[2032] - afa_plan}, "HH2027_T1 S. 106, 113, 717",
+                       "Abschreibungen steigen nach 2027 stärker als im Trend: Investitionsprogramm der Verwaltungsgebäude (Amtsvorschloss, Domstraße 4, Domplatz 2, "
+                       "Blösien). Brutto: höhere Auflösung von Sonderposten ist nicht gegengerechnet"),
+                  dict(art="plan_niveau", real_mio=afa_plan, best_mio=afa_plan, beleg="HH2027_T1 S. 717",
+                       text="Abschreibungen: Plan 2027 liegt schon über dem Trend 2027; zählt nicht als Abweichung")]}
 
     pfade = {}
     for p in PRODUKTE:

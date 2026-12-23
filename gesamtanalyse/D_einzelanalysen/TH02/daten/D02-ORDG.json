@@ -1450,9 +1450,16 @@
     "einmaleffekte": [],
     "posten": [
      {
+      "art": "plan_niveau",
+      "real_mio": -0.006,
+      "best_mio": -0.006,
+      "beleg": "HH2027_T1, Teilergebnisplan des Produkts, Plan 2027",
+      "text": "Plan 2027 gegenüber dem bereinigten Trend 2027, zählt nicht"
+     },
+     {
       "art": "fortschreibung",
-      "real_mio": 0.0001,
-      "best_mio": 0.0001,
+      "real_mio": 0.0061,
+      "best_mio": 0.0061,
       "beleg": "",
       "text": "wie Trend"
      }
@@ -1492,11 +1499,18 @@
     "einmaleffekte": [],
     "posten": [
      {
+      "art": "plan_niveau",
+      "real_mio": -0.0241,
+      "best_mio": -0.0241,
+      "beleg": "HH2027_T1, Teilergebnisplan des Produkts, Plan 2027",
+      "text": "Plan 2027 gegenüber dem bereinigten Trend 2027, zählt nicht"
+     },
+     {
       "art": "fortschreibung",
-      "real_mio": 0.0,
-      "best_mio": 0.0,
+      "real_mio": 0.0241,
+      "best_mio": 0.0241,
       "beleg": "",
-      "text": "Pfad liegt nicht unter dem Trend, keine Entlastung"
+      "text": "Verlauf nach 2027 gegenüber dem Trend, ohne eigenen Beleg, zählt nicht"
      }
     ]
    }
@@ -1529,18 +1543,18 @@
     "einmaleffekte": [],
     "posten": [
      {
-      "art": "entwicklung",
-      "real_mio": 0.0288,
-      "best_mio": 0.0288,
-      "beleg": "HH2027_T1, Teilergebnisplan des Produkts, Finanzplanung 2030",
-      "text": "Der Kreis plant 2030 selbst höhere Kosten oder niedrigere Erträge als nach dem Trend"
+      "art": "plan_niveau",
+      "real_mio": -0.0012,
+      "best_mio": -0.0012,
+      "beleg": "HH2027_T1, Teilergebnisplan des Produkts, Plan 2027",
+      "text": "Plan 2027 gegenüber dem bereinigten Trend 2027, zählt nicht"
      },
      {
       "art": "fortschreibung",
-      "real_mio": 0.0387,
-      "best_mio": 0.0387,
+      "real_mio": 0.0687,
+      "best_mio": 0.0687,
       "beleg": "",
-      "text": "Pfad liegt nicht unter dem Trend, keine Entlastung"
+      "text": "Verlauf nach 2027 gegenüber dem Trend, ohne eigenen Beleg, zählt nicht"
      }
     ]
    }
@@ -1573,11 +1587,18 @@
     "einmaleffekte": [],
     "posten": [
      {
+      "art": "plan_niveau",
+      "real_mio": -0.0345,
+      "best_mio": -0.0345,
+      "beleg": "HH2027_T1, Teilergebnisplan des Produkts, Plan 2027",
+      "text": "Plan 2027 gegenüber dem bereinigten Trend 2027, zählt nicht"
+     },
+     {
       "art": "fortschreibung",
-      "real_mio": 0.0,
-      "best_mio": 0.0,
+      "real_mio": 0.0345,
+      "best_mio": 0.0345,
       "beleg": "",
-      "text": "Pfad liegt nicht unter dem Trend, keine Entlastung"
+      "text": "Verlauf nach 2027 gegenüber dem Trend, ohne eigenen Beleg, zählt nicht"
      }
     ]
    }
@@ -1610,18 +1631,18 @@
     "einmaleffekte": [],
     "posten": [
      {
-      "art": "entwicklung",
-      "real_mio": 0.0229,
-      "best_mio": 0.0229,
-      "beleg": "HH2027_T1, Teilergebnisplan des Produkts, Finanzplanung 2030",
-      "text": "Der Kreis plant 2030 selbst höhere Kosten oder niedrigere Erträge als nach dem Trend"
+      "art": "plan_niveau",
+      "real_mio": 0.0128,
+      "best_mio": 0.0128,
+      "beleg": "HH2027_T1, Teilergebnisplan des Produkts, Plan 2027",
+      "text": "Plan 2027 gegenüber dem bereinigten Trend 2027, zählt nicht"
      },
      {
       "art": "fortschreibung",
-      "real_mio": 0.0071,
-      "best_mio": 0.0071,
+      "real_mio": 0.0172,
+      "best_mio": 0.0172,
       "beleg": "",
-      "text": "Pfad liegt nicht unter dem Trend, keine Entlastung"
+      "text": "Verlauf nach 2027 gegenüber dem Trend, ohne eigenen Beleg, zählt nicht"
      }
     ]
    }
@@ -1667,18 +1688,18 @@
     ],
     "posten": [
      {
-      "art": "entwicklung",
-      "real_mio": 0.0953,
-      "best_mio": 0.0953,
-      "beleg": "HH2027_T1, Teilergebnisplan des Produkts, Finanzplanung 2030",
-      "text": "Der Kreis plant 2030 selbst höhere Kosten oder niedrigere Erträge als nach dem Trend"
+      "art": "plan_niveau",
+      "real_mio": 0.1139,
+      "best_mio": 0.1139,
+      "beleg": "HH2027_T1, Teilergebnisplan des Produkts, Plan 2027",
+      "text": "Plan 2027 gegenüber dem bereinigten Trend 2027, zählt nicht"
      },
      {
       "art": "fortschreibung",
-      "real_mio": 0.0913,
-      "best_mio": 0.0243,
+      "real_mio": 0.0728,
+      "best_mio": 0.0058,
       "beleg": "",
-      "text": "Pfad liegt nicht unter dem Trend, keine Entlastung"
+      "text": "Verlauf nach 2027 gegenüber dem Trend, ohne eigenen Beleg, zählt nicht"
      }
     ]
    }
@@ -1711,11 +1732,18 @@
     "einmaleffekte": [],
     "posten": [
      {
+      "art": "plan_niveau",
+      "real_mio": -0.0115,
+      "best_mio": -0.0115,
+      "beleg": "HH2027_T1, Teilergebnisplan des Produkts, Plan 2027",
+      "text": "Plan 2027 gegenüber dem bereinigten Trend 2027, zählt nicht"
+     },
+     {
       "art": "fortschreibung",
-      "real_mio": 0.0,
-      "best_mio": 0.0,
+      "real_mio": 0.0115,
+      "best_mio": 0.0115,
       "beleg": "",
-      "text": "Pfad liegt nicht unter dem Trend, keine Entlastung"
+      "text": "Verlauf nach 2027 gegenüber dem Trend, ohne eigenen Beleg, zählt nicht"
      }
     ]
    }
@@ -1748,11 +1776,18 @@
     "einmaleffekte": [],
     "posten": [
      {
+      "art": "plan_niveau",
+      "real_mio": -0.2531,
+      "best_mio": -0.2531,
+      "beleg": "HH2027_T1, Teilergebnisplan des Produkts, Plan 2027",
+      "text": "Plan 2027 gegenüber dem bereinigten Trend 2027, zählt nicht"
+     },
+     {
       "art": "fortschreibung",
-      "real_mio": 0.0,
-      "best_mio": 0.0,
+      "real_mio": 0.2531,
+      "best_mio": 0.2531,
       "beleg": "",
-      "text": "Pfad liegt nicht unter dem Trend, keine Entlastung"
+      "text": "Verlauf nach 2027 gegenüber dem Trend, ohne eigenen Beleg, zählt nicht"
      }
     ]
    }
@@ -1785,11 +1820,18 @@
     "einmaleffekte": [],
     "posten": [
      {
+      "art": "plan_niveau",
+      "real_mio": -0.0042,
+      "best_mio": -0.0042,
+      "beleg": "HH2027_T1, Teilergebnisplan des Produkts, Plan 2027",
+      "text": "Plan 2027 gegenüber dem bereinigten Trend 2027, zählt nicht"
+     },
+     {
       "art": "fortschreibung",
-      "real_mio": 0.0,
-      "best_mio": 0.0,
+      "real_mio": 0.0042,
+      "best_mio": 0.0042,
       "beleg": "",
-      "text": "Pfad liegt nicht unter dem Trend, keine Entlastung"
+      "text": "Verlauf nach 2027 gegenüber dem Trend, ohne eigenen Beleg, zählt nicht"
      }
     ]
    }
@@ -1822,18 +1864,18 @@
     "einmaleffekte": [],
     "posten": [
      {
-      "art": "entwicklung",
-      "real_mio": 0.0098,
-      "best_mio": 0.0098,
-      "beleg": "HH2027_T1, Teilergebnisplan des Produkts, Finanzplanung 2030",
-      "text": "Der Kreis plant 2030 selbst höhere Kosten oder niedrigere Erträge als nach dem Trend"
+      "art": "plan_niveau",
+      "real_mio": 0.1366,
+      "best_mio": 0.1366,
+      "beleg": "HH2027_T1, Teilergebnisplan des Produkts, Plan 2027",
+      "text": "Plan 2027 gegenüber dem bereinigten Trend 2027, zählt nicht"
      },
      {
       "art": "fortschreibung",
-      "real_mio": 0.1002,
-      "best_mio": 0.1002,
+      "real_mio": -0.0266,
+      "best_mio": -0.0266,
       "beleg": "",
-      "text": "Pfad liegt nicht unter dem Trend, keine Entlastung"
+      "text": "Verlauf nach 2027 gegenüber dem Trend, ohne eigenen Beleg, zählt nicht"
      }
     ]
    }
@@ -1866,11 +1908,18 @@
     "einmaleffekte": [],
     "posten": [
      {
+      "art": "plan_niveau",
+      "real_mio": -0.0064,
+      "best_mio": -0.0064,
+      "beleg": "HH2027_T1, Teilergebnisplan des Produkts, Plan 2027",
+      "text": "Plan 2027 gegenüber dem bereinigten Trend 2027, zählt nicht"
+     },
+     {
       "art": "fortschreibung",
-      "real_mio": 0.0,
-      "best_mio": 0.0,
+      "real_mio": 0.0064,
+      "best_mio": 0.0064,
       "beleg": "",
-      "text": "Pfad liegt nicht unter dem Trend, keine Entlastung"
+      "text": "Verlauf nach 2027 gegenüber dem Trend, ohne eigenen Beleg, zählt nicht"
      }
     ]
    }
@@ -1903,9 +1952,16 @@
     "einmaleffekte": [],
     "posten": [
      {
+      "art": "plan_niveau",
+      "real_mio": 0.1354,
+      "best_mio": 0.1354,
+      "beleg": "HH2027_T1, Teilergebnisplan des Produkts, Plan 2027",
+      "text": "Plan 2027 gegenüber dem bereinigten Trend 2027, zählt nicht"
+     },
+     {
       "art": "entwicklung",
-      "real_mio": 0.2072,
-      "best_mio": 0.2072,
+      "real_mio": 0.0718,
+      "best_mio": 0.0718,
       "beleg": "HH2027_T1 S. 49–50, 361–363; RettDG LSA § 39 Abs. 7",
       "text": "Zuschuss 0, weil die Kostenträger zahlen; der Wert gleicht nur den Personalaufwand aus und ist keine Ersparnis"
      }
@@ -1941,18 +1997,18 @@
     "einmaleffekte": [],
     "posten": [
      {
-      "art": "entwicklung",
-      "real_mio": 0.2268,
-      "best_mio": 0.2268,
-      "beleg": "HH2027_T1, Teilergebnisplan des Produkts, Finanzplanung 2030",
-      "text": "Der Kreis plant 2030 selbst höhere Kosten oder niedrigere Erträge als nach dem Trend"
+      "art": "plan_niveau",
+      "real_mio": 0.1577,
+      "best_mio": 0.1577,
+      "beleg": "HH2027_T1, Teilergebnisplan des Produkts, Plan 2027",
+      "text": "Plan 2027 gegenüber dem bereinigten Trend 2027, zählt nicht"
      },
      {
       "art": "fortschreibung",
-      "real_mio": 0.1266,
-      "best_mio": 0.1266,
+      "real_mio": 0.1957,
+      "best_mio": 0.1957,
       "beleg": "",
-      "text": "Pfad liegt nicht unter dem Trend, keine Entlastung"
+      "text": "Verlauf nach 2027 gegenüber dem Trend, ohne eigenen Beleg, zählt nicht"
      }
     ]
    }
@@ -1992,18 +2048,18 @@
     ],
     "posten": [
      {
-      "art": "entwicklung",
-      "real_mio": 0.0238,
-      "best_mio": 0.0238,
-      "beleg": "HH2027_T1, Teilergebnisplan des Produkts, Finanzplanung 2030",
-      "text": "Der Kreis plant 2030 selbst höhere Kosten oder niedrigere Erträge als nach dem Trend"
+      "art": "plan_niveau",
+      "real_mio": 0.0115,
+      "best_mio": 0.0115,
+      "beleg": "HH2027_T1, Teilergebnisplan des Produkts, Plan 2027",
+      "text": "Plan 2027 gegenüber dem bereinigten Trend 2027, zählt nicht"
      },
      {
       "art": "fortschreibung",
-      "real_mio": 0.0214,
-      "best_mio": 0.0214,
+      "real_mio": 0.0337,
+      "best_mio": 0.0337,
       "beleg": "",
-      "text": "Pfad liegt nicht unter dem Trend, keine Entlastung"
+      "text": "Verlauf nach 2027 gegenüber dem Trend, ohne eigenen Beleg, zählt nicht"
      }
     ],
     "trend_spanne_2032": [
@@ -2054,11 +2110,18 @@
     ],
     "posten": [
      {
+      "art": "plan_niveau",
+      "real_mio": 0.0103,
+      "best_mio": 0.0103,
+      "beleg": "HH2027_T1, Teilergebnisplan des Produkts, Plan 2027",
+      "text": "Plan 2027 gegenüber dem bereinigten Trend 2027, zählt nicht"
+     },
+     {
       "art": "fortschreibung",
-      "real_mio": 0.0,
-      "best_mio": 0.0,
+      "real_mio": -0.0103,
+      "best_mio": -0.0103,
       "beleg": "",
-      "text": "Pfad liegt nicht unter dem Trend, keine Entlastung"
+      "text": "Verlauf nach 2027 gegenüber dem Trend, ohne eigenen Beleg, zählt nicht"
      }
     ]
    }
@@ -2098,18 +2161,18 @@
     ],
     "posten": [
      {
-      "art": "entwicklung",
-      "real_mio": 0.0486,
-      "best_mio": 0.0486,
-      "beleg": "HH2027_T1, Teilergebnisplan des Produkts, Finanzplanung 2030",
-      "text": "Der Kreis plant 2030 selbst höhere Kosten oder niedrigere Erträge als nach dem Trend"
+      "art": "plan_niveau",
+      "real_mio": 0.0278,
+      "best_mio": 0.0278,
+      "beleg": "HH2027_T1, Teilergebnisplan des Produkts, Plan 2027",
+      "text": "Plan 2027 gegenüber dem bereinigten Trend 2027, zählt nicht"
      },
      {
       "art": "fortschreibung",
-      "real_mio": 0.0394,
-      "best_mio": 0.0394,
+      "real_mio": 0.0602,
+      "best_mio": 0.0602,
       "beleg": "",
-      "text": "Pfad liegt nicht unter dem Trend, keine Entlastung"
+      "text": "Verlauf nach 2027 gegenüber dem Trend, ohne eigenen Beleg, zählt nicht"
      }
     ],
     "trend_spanne_2032": [
@@ -2154,9 +2217,16 @@
     ],
     "posten": [
      {
+      "art": "plan_niveau",
+      "real_mio": -0.0002,
+      "best_mio": -0.0002,
+      "beleg": "HH2027_T1, Teilergebnisplan des Produkts, Plan 2027",
+      "text": "Plan 2027 gegenüber dem bereinigten Trend 2027, zählt nicht"
+     },
+     {
       "art": "fortschreibung",
-      "real_mio": 0.0,
-      "best_mio": 0.0,
+      "real_mio": 0.0002,
+      "best_mio": 0.0002,
       "beleg": "",
       "text": "wie Trend"
      }

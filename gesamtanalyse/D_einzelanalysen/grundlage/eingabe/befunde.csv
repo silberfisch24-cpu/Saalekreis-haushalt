@@ -48,3 +48,9 @@ produkt;art;befund;dokument;seite
 54211;E;Ist 2025 enthält einmalig hohe Straßenunterhaltung (10,17 Mio. EUR). Üblich sind 4 bis 5 Mio. EUR, deshalb bereinigt.;daten/konten_zeitreihe.csv;54211
 12241;F;Abschussprämie 35 TEUR;HH2027_T1;86
 31331;E;Der Anstieg von 0 (2020) auf 1,50 Mio. EUR (2025) ist vor allem eine Umbuchung. Für alle Asylprodukte zusammen blieb der Zuschuss bei rund 1,1 Mio. EUR, weil das Land die Mehrkosten von 8,8 Mio. EUR trägt.;daten/rangliste.csv;G-ASYL
+31141;F;Ausländische Empfänger von Hilfe zum Lebensunterhalt und Grundsicherung im Saalekreis: 75 (2021), 255 (2022), 285 (2023), 350 (2024), 430 (2025). Nach Angabe der Verwaltung stammten im September 2024 rund 90 % der etwa 200 Krankenhilfe-Fälle aus der Ukraine (Sozialausschuss 23.09.2024 S. 3).;StaLa 6K101 2021–2025;10 (2021), 11 (ab 2022), 22
+31211;E;2020 bis 2025 stiegen die Unterkunftskosten je Haushalt um 5,0 % im Jahr, die Zahl der Haushalte sank um 2,7 % im Jahr.;HH2022_E, HH2027_T1;537, 561
+31411;E;Personen je besetzter Stelle 99 (2020) und 95 (2025): Das Personal wuchs mit den Fällen.;HH2021_T1, HH2026_T1;204–205, 228
+34611;F;Haushalte mit Wohngeld im Kreisgebiet laut Statistik (31.12.): 1.450 (2022), 2.270 (2023), 2.430 (2024), 2.790 (2025), einschließlich Gemeinden mit eigener Wohngeldbehörde.;StaLa 6K701 2022–2025;12 (Tab. 7)
+34611;E;Besetzte Stellen 2025 → 2026 8,62 → 13,83 bei 8 % mehr geplanten Zahlfällen. Die Verwaltung begründet das mit Rückständen (Bearbeitungsdauer Anfang 2025 neun Monate, Sozialausschuss 22.09.2025). Der Bedarf nach dem Abbau ist offen.;HH2026_T1, HH2027_T1;234, 226
+31211;E;Anerkannte Unterkunftskosten je Mieterhaushalt 2025: Saalekreis 485 EUR im Monat, übrige zehn Landkreise 442 EUR (+10 %), höchster Wert der elf Landkreise. Ursache (Mietniveau oder Grenzwerte) offen.;BT-Drs. 21/8477;9–10

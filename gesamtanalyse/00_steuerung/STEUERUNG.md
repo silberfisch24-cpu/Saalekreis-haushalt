@@ -12,7 +12,7 @@
   Im Jahrespfad steht für 2027 die Wirkung 0.
 - **Zielpfad:** Der Zuschussbedarf der Teilhaushalte 01–09 zusammen wächst ab dem Plan 2027 höchstens um 3,5 % im Jahr. Die Maßnahmen rechnen vom Ist 2025. Was der Plan 2027 schon enthält, zählt nicht doppelt.
 - **Vergleich, vorläufig (Szenarien):** höchstes Wachstum für den Ausgleich 2032 bei Start 2028
-  - 4,8 % mit Sparbündel und gestufter Kreisumlage
+  - 5,2 % mit Sparbündel (Personal nach dem Querschnitt) und gestufter Kreisumlage
   - 2,6 % ohne Sparbündel
   - 0 % ohne beides
 - **Jedes Kapitel in Teil D** zeigt das erreichbare Wachstum seines Bereichs und den Abstand zum Pfad. Ein Bereich über dem Pfad verbraucht Reserve der übrigen.
@@ -22,7 +22,7 @@
   - Geprüft werden: Spielraum mit Fundstelle, Vergleichskennzahlen, Fallbearbeitung, Digitalisierung, günstigere Form und kürzere Dauer.
   - Eine Dämpfung zählt nur, wenn sie belegt ist. Sonst steht „offen“ mit einer Frage.
   - Was schon erarbeitet ist, wird zuerst genutzt: Kennzahlen, Konsolidierungsvergleich, Jugendhilfe-Konzepte, Controlling und Rahmenverträge.
-- **Personal zählt nur im Querschnitt.** Die Personalersparnis aus Fallbearbeitung oder Digitalisierung gehört ebenfalls dorthin. Teil D zählt nur die Leistungskosten.
+- **GRUNDSATZ: Personal nie doppelt zählen.** Personal zählt nur einmal, im Querschnitt. Die Personalersparnis aus Fallbearbeitung, Digitalisierung, auslaufenden Befristungen oder Fallsteuerung gehört ebenfalls dorthin. Teil D, Hilfen zur Erziehung, belegte Kostendämpfung und Sparbündel zählen nur Leistungs- und Sachkosten; Leistungen, die nur aus Personal bestehen, haben dort die Wirkung 0 (DOKUPRAXIS, Grundsatz vor B0).
 - **Keine Doppelzählung mit dem Sparbündel:** Stellen, freiwillige Leistungen, Entgelte und Dämpfung zählen nur einmal.
 - **Eigene Einsparung und Kreisumlage** werden nie in einer Zahl zusammengefasst (B6).
 - **Vergleiche (B9):** Werte anderer Kreise nur nach `analysen/vergleichskreise/README.md` verwenden: gleiche kommunale Ebene und Bezugsgröße, nur Ansatz 2026 gegen Ansatz 2026, keine Trends, nie in Modell oder Szenarien. Halle und andere nicht sauber trennbare Werte nur nach Prüfung durch P.

@@ -8,7 +8,7 @@ quellenstand: original
 
 ## Kernaussage
 
-Die Finanzplanung enthält den Substanzerhalt für Gebäude, Kreisstraßen und Ersatz ab 2028 nicht; die korrigierte Rechnung (C-10) deckt ihn ab 2029 über den Verlauf der übrigen Bereiche ab, weil die Werterhaltung 2025 schon auf 20,5 Mio. EUR gestiegen ist [R]. Zusätzlich kommt das Ende von Förderprogrammen: die Schulsozialarbeit nach ESF+ mit rund 3 Mio. EUR im Jahr ab 2029 (2028 anteilig) und die übrigen Projekte mit 0 bis 1,5 Mio. EUR [E]. Ob darüber hinaus Substanz fehlt, hängt vom Zustand der Gebäude und Straßen ab und ist eine Frage an die Verwaltung.
+Die Finanzplanung enthält den Substanzerhalt für Gebäude, Kreisstraßen und Ersatz ab 2028 nicht; das Realszenario (C-RIS-2) deckt ihn ab 2029 über den Verlauf der übrigen Bereiche ab, weil die Werterhaltung 2025 schon auf 20,5 Mio. EUR gestiegen ist [R]. Zusätzlich kommt das Ende von Förderprogrammen: die Schulsozialarbeit nach ESF+ mit rund 3 Mio. EUR im Jahr ab 2029 (2028 anteilig) und die übrigen Projekte mit 0 bis 1,5 Mio. EUR [E]. Ob darüber hinaus Substanz fehlt, hängt vom Zustand der Gebäude und Straßen ab und ist eine Frage an die Verwaltung.
 
 ![Nach dem Abbau des Sanierungsstaus sinkt die geplante Werterhaltung ab 2028 wieder](grafiken/V-02_1.svg)[^q1]
 
@@ -17,7 +17,7 @@ Die Finanzplanung enthält den Substanzerhalt für Gebäude, Kreisstraßen und E
 - Für Gebäude gab der Kreis bis 2023 jährlich 2,4 bis 3,4 Mio. EUR aus, 2024 8,6 und 2025 10,4 Mio. EUR. Geplant sind 12,3 Mio. EUR für 2027, danach 6,6, 3,9 und 5,3 Mio. EUR; die Zahl der Einzelmaßnahmen sinkt von 35 auf 10 [R][^q1]. Die Kreisstraßen erhielten 2025 10,2 Mio. EUR Unterhalt, geplant sind 4,2 bis 5,8 Mio. EUR [R][^q2].
 - Bewertung: Ab 2028 laufen Maßnahmen aus, ohne dass neue nachrücken. Das spricht für noch nicht geplanten Bedarf, nicht für eine bewusste Kürzung [E].
 
-| Was im Plan fehlt | Produkte | Größe ab 2028 [E] (die ersten drei Zeilen ab 2029 im Trend von C-10 enthalten) |
+| Was im Plan fehlt | Produkte | Größe ab 2028 [E] (die ersten drei Zeilen ab 2029 im Trend des Realszenarios enthalten) |
 |---|---|---|
 | Werterhaltung nach Gebäudezustand | Immobilien und Schulen (TH 09, TH 04) | 3–6 Mio. EUR im Jahr |
 | Unterhalt nach Straßenzustand | Kreisstraßen 54211 (TH 09) | bis 5 Mio. EUR im Jahr |

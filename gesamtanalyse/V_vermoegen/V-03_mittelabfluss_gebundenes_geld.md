@@ -20,7 +20,7 @@ Seit 2019 fließt höchstens die Hälfte der verfügbaren Investitionsmittel ab,
 |---|---|---|
 | Übertragene Ermächtigungen für Investitionen | 51,3 | Ende 2025 |
 | davon aus der Sonderrücklage finanziert (Rücklage Ende 2026 nur noch 2,2) | 22,8 | Ende 2025 |
-| Verpflichtungsermächtigungen für Folgejahre, davon Hochbau 30,1 (C-09) | 34,1 | HH 2027 |
+| Verpflichtungsermächtigungen für Folgejahre, davon Hochbau 30,1 | 34,1 | HH 2027 |
 | Fördergeld für nicht abgeschlossene Projekte (Sonderposten aus Anzahlungen)[^1] | 51,8 | Ende 2024 |
 
 - Der Finanzmittelbestand sinkt nach Plan von 109,2 (Ende 2025) auf 31,7 (2027) und −7,2 Mio. EUR (2028) [R][^q2]; Liquidität im Einzelnen: B-04.
@@ -30,7 +30,7 @@ Seit 2019 fließt höchstens die Hälfte der verfügbaren Investitionsmittel ab,
 
 ## Maßnahmen
 
-- Überträge jährlich bereinigen: Was nicht beauftragt ist, entfällt oder wird neu veranschlagt. Investitionen mit realistischer Abflussquote planen; das senkt Kreditaufnahme, Zinsen und Verpflichtungsermächtigungen, ohne ein Vorhaben aufzugeben [KI]. Die Wirkung auf Zinsen und Kassenkredit rechnet das Modell aus dem Jahrespfad (C-09, C-11).
+- Überträge jährlich bereinigen: Was nicht beauftragt ist, entfällt oder wird neu veranschlagt. Investitionen mit realistischer Abflussquote planen; das senkt Kreditaufnahme, Zinsen und Verpflichtungsermächtigungen, ohne ein Vorhaben aufzugeben [KI]. Die Wirkung auf Zinsen und Kassenkredit rechnet das Modell aus dem Jahrespfad (B-04; Abschlussrechnung).
 
 ## Fragen an die Verwaltung
 

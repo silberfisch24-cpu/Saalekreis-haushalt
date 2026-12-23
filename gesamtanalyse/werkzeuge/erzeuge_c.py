@@ -8,7 +8,7 @@ Jede Zahl steht mit Beleg (dokument_id, Seite) bzw. Herkunftsdatei in daten/<id>
 dieselben Werte. Die Gegenproben vergleichen mit den Werten der Quellberichte (Exit 1 bei Abweichung).
 
 Aufruf aus dem Repo-Root:  python3 -I gesamtanalyse/werkzeuge/erzeuge_c.py
-Schreibt: gesamtanalyse/C_risiken_szenarien/{daten,grafiken}/
+Schreibt: gesamtanalyse/C_risiken_szenarien/archiv/{daten,grafiken}/ (Archiv, Stand vor dem Realszenario)
 """
 import csv
 import json
@@ -21,7 +21,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 ROOT = Path(__file__).resolve().parents[2]
 GA = ROOT / "gesamtanalyse"
-ZIEL = GA / "C_risiken_szenarien"
+ZIEL = GA / "C_risiken_szenarien" / "archiv"   # seit 23.12.2026 archiviert (Stand vor dem Realszenario)
 DB = ROOT / "db" / "haushalt.sqlite"
 T7 = ROOT / "analysen" / "leuna_kreisumlage"
 T9 = ROOT / "analysen" / "hauptbefunde" / "out"

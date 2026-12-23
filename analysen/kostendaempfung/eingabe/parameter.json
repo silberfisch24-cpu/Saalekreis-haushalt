@@ -10,7 +10,7 @@
   "reinigung_anlauf": {"2028": 0.0, "2029": 1.0, "2030": 1.0, "2031": 1.0, "2032": 1.0},
   "reinigung_je_m2": {"2023": 13.24, "2025": 16.39, "quelle": "HH 2025 Teil I S. 372-505; HH 2027 Teil I S. 373-490; Anhang Schulen"},
   "mindestlohn": {"2023": 13.00, "2025": 14.25, "quelle": "Gebäudereinigungsarbeitsbedingungenverordnungen, § 2; Anhang Schulen"},
-  "inobhutnahme": {"zuschuss_2025": 0.722, "pfad_2032": 1.23, "risikofall_2032": 2.15, "dauer_2022": 11, "dauer_2025": 41, "quelle": "HH 2027 Teil I S. 655; Datendatei D07-UEJ (Zuschuss 2025, Pfad 2032, Risikofall mit eigener Rate 16,9 % im Jahr)"},
+  "inobhutnahme": {"zuschuss_2025": 0.722, "pfad_2032": 1.147, "risikofall_2032": 2.018, "dauer_2022": 11, "dauer_2025": 41, "quelle": "HH 2027 Teil I S. 655; Datendatei D07-UEJ (Zuschuss 2025, Pfad 2032, Risikofall mit eigener Rate 16,9 % im Jahr)"},
   "unterkunft": {"kosten_2025": 29.8, "kreisanteil": 0.37, "quelle": "HH 2027 Teil I, Kennzahlen Produkt 31211; Anhang Soziales"},
   "fehlbetrag_2032": {"wert": 104.3, "quelle": "analysen/szenarien/out/TABELLEN.md, Realszenario"}
 }

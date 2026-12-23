@@ -33,7 +33,7 @@ Beträge in Mio. EUR, Preise von 2032. „Offen“ heißt: Erst eine Antwort der
 
 ## Die größte offene Frage
 
-**Inobhutnahme:** Kinder blieben 2025 im Schnitt 41 Tage in der Notunterbringung, 2022 waren es 11.[^q9] Gerechnet wird für 2032 mit 1,23 Mio. EUR im Jahr. Steigen die Kosten weiter so stark wie seit 2020, sind es 2,15 Mio. EUR. Schnelleres Klären kann also Mehrkosten von bis zu 0,9 Mio. EUR vermeiden; es senkt nicht den erwarteten Wert. Anderswo ist gut untersucht, warum es lange dauert: ungeklärte Perspektive, fehlende Pflegefamilien, Verfahren beim Familiengericht. Eine Messung, wie viel kürzer es nach einer Änderung wurde, fand sich nicht. Starre Fristen halfen nicht.[^q4]
+**Inobhutnahme:** Kinder blieben 2025 im Schnitt 41 Tage in der Notunterbringung, 2022 waren es 11.[^q9] Gerechnet wird für 2032 mit 1,15 Mio. EUR im Jahr. Steigen die Kosten weiter so stark wie seit 2020, sind es 2,02 Mio. EUR. Schnelleres Klären kann also Mehrkosten von bis zu 0,9 Mio. EUR vermeiden; es senkt nicht den erwarteten Wert. Anderswo ist gut untersucht, warum es lange dauert: ungeklärte Perspektive, fehlende Pflegefamilien, Verfahren beim Familiengericht. Eine Messung, wie viel kürzer es nach einer Änderung wurde, fand sich nicht. Starre Fristen halfen nicht.[^q4]
 
 ## Was anderswo nicht half oder nicht nachweisbar ist
 

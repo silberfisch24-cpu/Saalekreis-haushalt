@@ -20,7 +20,7 @@ titel: Kritische Punkte und Fragen an die Verwaltung
 3. **Straßenmeisterei:** Wurde der Vertrag gekündigt oder geändert, und bis wann gilt er? Welcher Preis je Leistung und je Kilometer steckt in der aktuellen Kalkulation? Wurden Eigenleistung (auch wegen der Umsatzsteuer) und Übertragung auf das Land verglichen?
 4. **Winterdienst und Grünpflege:** Welche Straße hat welchen Rang, und welche Kosten entstehen je Rang?
 5. **Mietflächen:** Welche Büros sind angemietet, bis wann laufen die Verträge, und wie viele Arbeitsplätze sind belegt?
-6. **Energie:** Misst der Kreis den Verbrauch je Gebäude, und wer wertet ihn aus?
+6. **Energie:** Eine Stelle für Hochbau und Energiemanagement gibt es. Wie hoch ist der Verbrauch je Gebäude, und was wurde bisher erreicht?
 7. **Reinigung:** Warum kostete sie 2025 0,16 Mio. EUR weniger als 2024, und warum steigt der Plan 2027 wieder auf 0,61 Mio. EUR?
 8. **Gebäudeerhalt:** Warum enden die zusätzlichen Mittel 2029, und welche Arbeiten stehen dann noch aus?
 9. **Gebühren:** Welche Gebühren in Bau, Wasser, Naturschutz und Immissionsschutz legt der Kreis selbst fest, und welchen Teil der Kosten decken sie?

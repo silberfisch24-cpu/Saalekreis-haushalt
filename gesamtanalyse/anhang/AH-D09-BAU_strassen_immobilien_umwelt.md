@@ -73,16 +73,16 @@ Ausgangspunkt ist der Plan 2027 ohne Personal, alle Schritte beginnen mit dem Ha
 | **Kreisstraßen Best Case** | 6,49 | 8,14 | 8,49 | 8,85 | 8,94 | **9,29** |
 | Kreisstraßen laut Finanzplanung, ab 2031 fortgeschrieben | 6,49 | 7,24 | 7,48 | 8,28 | 8,07 | 8,29 |
 | Immobilien ohne Maßnahmen | 5,70 | 5,95 | 5,91 | 6,13 | 6,30 | 6,52 |
-| **Immobilien realistisch** | 5,70 | 5,92 | 5,86 | 6,05 | 6,22 | **6,44** |
-| **Immobilien Best Case** | 5,70 | 5,90 | 5,83 | 5,85 | 6,01 | **6,22** |
+| **Immobilien realistisch** | 5,70 | 5,95 | 5,91 | 6,13 | 6,30 | **6,52** |
+| **Immobilien Best Case** | 5,70 | 5,92 | 5,86 | 5,90 | 6,06 | **6,28** |
 
-Hochbau bleibt ohne Personal bei null (−0,01). Straßen, Immobilien und Hochbau zusammen: Zielpfad 14,47, realistisch 16,00, Best Case 15,51 Mio. EUR im Jahr 2032. Die zehn Produkte Bau und Umwelt bringen ohne Personal einen Überschuss aus Gebühren: 3,16 Mio. EUR (2027), 2,89 Mio. EUR (2032).
+Hochbau bleibt ohne Personal bei null (−0,01). Straßen, Immobilien und Hochbau zusammen: Zielpfad 14,47, realistisch 16,09, Best Case 15,56 Mio. EUR im Jahr 2032. Die zehn Produkte Bau und Umwelt bringen ohne Personal einen Überschuss aus Gebühren: 3,16 Mio. EUR (2027), 2,89 Mio. EUR (2032).
 
 **Wirkung je Maßnahme**, Mio. EUR, realistisch / Best Case; alle zahlungswirksam:
 
 | Maßnahme | 2028 | 2029 | 2030 | 2031 | 2032 |
 |---|---|---|---|---|---|
-| Energie steuern | 0,03 / 0,04 | 0,05 / 0,09 | 0,08 / 0,13 | 0,08 / 0,13 | 0,09 / 0,14 |
+| Energie steuern | – / 0,03 | – / 0,05 | – / 0,08 | – / 0,08 | – / 0,09 |
 | Gemietete Büros zurückgeben | – | – | – / 0,15 | – / 0,16 | – / 0,16 |
 | Umstufungen abschließen | – | – | – | – / 0,27 | – / 0,28 |
 
@@ -91,7 +91,7 @@ Hochbau bleibt ohne Personal bei null (−0,01). Straßen, Immobilien und Hochba
 - **Immobilien:** Finanzplanung, aber der zusätzliche Erhalt (Konto 521102) läuft weiter statt 2029 zu enden: Mittel 2024–2028 0,92 Mio. EUR im Preisstand 2026. Das kostet 2029 1,02 und 2030 0,81 Mio. EUR mehr als geplant.
 - **Bau und Umwelt:** Finanzplanung bis 2030, danach Kosten ohne Personal +3,5 % im Jahr, Gebühren wie 2030; mindestens der Trend. Das hebt den Zuschuss 2028 um 0,45 und 2032 um 0,16 Mio. EUR.
 - **Nicht enthalten:** der Mehrbedarf nach Straßenzustand von bis zu 5 Mio. EUR im Jahr, siehe Teil V (V-02). Der Trend hebt die Mittel 2032 schon um 1,3 Mio. EUR; wer den Mehrbedarf ansetzt, muss sie abziehen.
-- **Energie steuern (Einzelannahme):** Der Landesrechnungshof Schleswig-Holstein nennt 10 bis 16 % der Energiekosten und bestätigt das aus eigenen Prüfungen. Die Landesenergieagentur Sachsen-Anhalt nennt bis 20 %; angesetzt ist der niedrigere Wert. Angesetzt auf Strom und Wärme (0,80 Mio. EUR 2028), je ein Drittel ab 2028, 2029 und 2030. Der eigene Verbrauch ist nicht bekannt; wird er schon gesteuert, ist die Wirkung kleiner.[^q4]
+- **Energie steuern (Einzelannahme, nur Best Case):** Der Landesrechnungshof Schleswig-Holstein nennt 10 bis 16 % der Energiekosten und bestätigt das aus eigenen Prüfungen. Angesetzt ist das untere Ende, 10 %, ohne die Kosten der Umsetzung, auf Strom und Wärme (0,80 Mio. EUR 2028), je ein Drittel ab 2028, 2029 und 2030. Eine Stelle für Hochbau und Energiemanagement gibt es schon; Verbrauch und bisherige Ergebnisse sind nicht bekannt. Realistisch bleibt die Wirkung deshalb offen.[^q4]
 - **Gemietete Büros zurückgeben (Einzelannahme, nur Best Case):** Anstieg der Mieten 2020 bis 2025, 0,15 Mio. EUR. Voraussetzung ist der im Querschnitt angenommene Stellenabbau. Vertragslaufzeiten sind nicht bekannt.
 - **Umstufungen abschließen (Einzelannahme, nur Best Case):** Die Kosten der Vorbereitung (Bestandsaufnahmen, Studien, Vorplanungen) von 0,25 Mio. EUR im Jahr enden mit der Finanzplanung 2030. Realistisch laufen sie weiter.
 - **Nicht angesetzt:** Je 10 km abgegebener Straße sinken die Vertragskosten rechnerisch um rund 0,1 Mio. EUR im Jahr (2032); der Vertrag sieht die Minderung nach Kilometern ausdrücklich vor (§ 5 Abs. 4). Der vereinbarte Kilometerpreis ist nicht veröffentlicht. Anzahl der Kilometer, Kostenbeteiligung an der Übergabe und die Folge für die Landeszuweisung sind offen.
@@ -116,9 +116,9 @@ Hochbau bleibt ohne Personal bei null (−0,01). Straßen, Immobilien und Hochba
 | Ist 2025, bereinigt | 7,06 | 3,54 |
 | dazu Erhalt der Gebäude: Sprung 2024, im Preisstand 2032 | – | 1,13 |
 | **Trend 2032** | **9,57** | **6,05** |
-| Maßnahmen | 0 / −0,28 | −0,09 / −0,30 |
+| Maßnahmen | 0 / −0,28 | 0 / −0,25 |
 | höhere Abschreibungen aus geplanten Bauten | im Trend | +0,47 |
-| **Pfad 2032** | **9,57 / 9,29** | **6,44 / 6,22** |
+| **Pfad 2032** | **9,57 / 9,29** | **6,52 / 6,28** |
 
 - **Herausgerechnet, Kreisstraßen:** die Spitze 2025 (5,10 Mio. EUR, Unterhaltung auf den Stand 2024 gesetzt), aufgelöste Rückstellungen (0,43 Mio. EUR 2020, 0,05 Mio. EUR 2025) und Zuweisungen für Radwege (0,24 Mio. EUR 2020).
 - **Herausgerechnet, Immobilien:** aufgelöste Rückstellungen (0,33 Mio. EUR 2020, 0,49 Mio. EUR 2025). Der zusätzliche Erhalt der Gebäude (2025 0,85 Mio. EUR nach Abzug der Landesmittel) besteht aus einzeln benannten Bauvorhaben. Er sprang 2024 einmal nach oben und blieb seither etwa gleich; deshalb bleibt er im Niveau, erhöht aber nicht die Steigung.
@@ -222,9 +222,9 @@ Der Abschnitt belegt, dass die vorgeschlagenen Wege in Kreisen des Landes schon 
 
 | Wer | Was | Für den Saalekreis |
 |---|---|---|
-| Landkreis Harz | Verwaltung auf drei Standorte gebündelt, sechs Standorte bis Ende 2025 abgemietet und drei verkauft; 0,43 Mio. EUR im Jahr erreicht | belegtes Ergebnis; setzt Übersicht über Flächen und Belegung voraus |
+| Landkreis Harz | Verwaltung auf drei Standorte gebündelt, sechs Standorte bis Ende 2025 abgemietet und drei verkauft | setzt Übersicht über Flächen und Belegung voraus |
 | Mansfeld-Südharz | Raumkonzept, angemietete Büros zum 30.04.2024 gekündigt | gleicher Weg in kleinerem Umfang |
-| Burgenlandkreis | Glasreinigung einmal statt zweimal im Jahr; Reinigungsroboter brachten statt geplanter 50 TEUR nichts | Standard senken wirkt, Technik nicht von allein |
+| Burgenlandkreis | Glasreinigung einmal statt zweimal im Jahr; Reinigungsroboter brachten nicht die geplante Ersparnis | Standard senken wirkt, Technik nicht von allein |
 | Salzlandkreis | Verbrauch und Flächen werden laufend erfasst und ausgewertet | Vorbild für die Steuerung |
 
 Ein Vergleich der Zuschüsse je Einwohner oder Kilometer folgt, sobald die Vergleichsdaten der Kreise geprüft sind.[^q10]
@@ -232,7 +232,7 @@ Ein Vergleich der Zuschüsse je Einwohner oder Kilometer folgt, sobald die Vergl
 [^q1]: HH 2020 S. 649, 652, 669, 684; HH 2022 Entwurf S. 665, 668, 686, 701; HH 2023 S. 684, 687, 707, 722; HH 2024 S. 722, 725, 747, 762; HH 2025 Teil I S. 725, 728, 753, 768; HH 2026 Teil I S. 723, 725, 749, 764; HH 2027 Teil I S. 717, 719, 744, 759; die übrigen Produkte mit Seite je Jahr in der Datendatei D09-BAU
 [^q2]: HH 2027 Teil I S. 742, 743
 [^q3]: HH 2027 Teil I S. 714–717; HH 2020 S. 62–63; HH 2022 S. 70–71; HH 2023 S. 68; HH 2024 S. 76
-[^q4]: Landesrechnungshof Schleswig-Holstein, Gebäude- und Energiemanagement in den Kommunen, 30.09.2022 S. 5, 13; Landesenergieagentur Sachsen-Anhalt, Pressemitteilung vom 14.09.2018 S. 1
+[^q4]: Landesrechnungshof Schleswig-Holstein, Gebäude- und Energiemanagement in den Kommunen, 30.09.2022 S. 5, 13; Stelle Hochbau/Energiemanagement: HH 2027 Teil I S. 155
 [^q5]: Ergebnispläne der HH 2022–2025 (Ansatz) und HH 2024–2027 (Ist), Produkte 11171 und 54211
 [^q6]: Beteiligungsbericht 2025 S. 27, 28, 31
 [^q7]: HH 2022 S. 95; HH 2023 S. 90; HH 2024 S. 100; HH 2025 Teil I S. 105; HH 2027 Teil I S. 103; 1. Nachtrag 2026 S. 14–15

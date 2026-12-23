@@ -15,7 +15,7 @@ Rechenweg (Mio. EUR des jeweiligen Jahres, ohne Personal, Start Plan 2027)
   (521102) läuft im Plan aus; er wird ab 2029 auf dem Mittel 2024–2028 (Preisstand 2026) fortgeführt.
   2031 und 2032: Straßenunterhalt = Mittel der Finanzplanung 2028–2030 (Preisstand 2029), Abschreibungen netto wie 2030,
   Übriges +3,5 % im Jahr.
-  Maßnahmen: Energiemanagement 10 / 16 % von Strom und Wärme, je ein Drittel ab 2028; nur Best Case: Mieten für Gebäude
+  Maßnahmen, nur Best Case: Energiemanagement 10 % von Strom und Wärme, je ein Drittel ab 2028; Mieten für Gebäude
   zurück auf den Stand 2020 ab 2030, Kosten der Umstufungsverfahren enden 2030.
   Hochbau und kleinere Produkte (KLEIN): Finanzplanung; 2031 und 2032 Kosten ohne Personal und Abschreibungen +3,5 % im Jahr,
   Erträge und Abschreibungen wie 2030. Abfallwirtschaft und duale Systeme (53710, 53711) gelten als haushaltsneutral.

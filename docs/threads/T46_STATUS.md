@@ -6,7 +6,7 @@
 - `gesamtanalyse/D_einzelanalysen/TH09/D09-BAU_1`–`_4`, Anhang, Daten, drei Grafiken; Generator `erzeuge_d09_bau.py` (in `GENERATOREN`).
 - Umfang laut T20: 13 Produkte des Bereichs „Bau, Straßen, Umwelt“ plus 11171 und 11172. Straßen und Immobilien vertieft, übrige als Sammelzeilen im Anhang, Abfallwirtschaft haushaltsneutral.
 - Eigene Zeilen (54211, 11171, 56151) in der Datengrundlage Teil D, `daten/` neu erzeugt.
-- Jahrespfad ohne Personal ab Plan 2027 (`pfad_zuschussbedarf`): Kreisstraßen 8,1 / 7,4 %, Immobilien und Hochbau 2,5 / 1,8 %, zusammen 5,6 / 4,9 % im Jahr (Zielpfad 3,5 %). Bau und Umwelt nur als Betrag (Überschuss ohne Personal).
+- Jahrespfad ohne Personal ab Plan 2027 (`pfad_zuschussbedarf`): Kreisstraßen 8,1 / 7,4 %, Immobilien und Hochbau 2,7 / 1,9 %, zusammen 5,7 / 5,0 % im Jahr (Zielpfad 3,5 %). Bau und Umwelt nur als Betrag (Überschuss ohne Personal).
 - Werkzeuge: Anhang-ID mit zwei Gliedern in `register.py` und `qa/pruefe_form.py` (wortgleich mit PR #401).
 
 ## Festlegungen

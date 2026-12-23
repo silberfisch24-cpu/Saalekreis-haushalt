@@ -17,7 +17,7 @@ titel: Spielraum und Maßnahmen
 
 | Maßnahme | wann | Wirkung 2032 (Mio. EUR) | Beleg |
 |---|---|---|---|
-| **Energie steuern:** Verbrauch je Gebäude messen, Anlagen nachregeln (10 / 16 % von Strom und Wärme) | ab 2028 | 0,1 / 0,1 | Landesrechnungshof SH |
+| **Energie steuern:** Verbrauch je Gebäude messen, Anlagen nachregeln (10 % von Strom und Wärme) | ab 2028 | offen / 0,1 | Landesrechnungshof SH |
 | **Seit 2020 zusätzlich gemietete Büros zurückgeben,** wenn Stellen wegfallen | ab 2030 | – / 0,2 | Landkreis Harz |
 | **Umstufungen abschließen,** Kosten der Vorbereitung enden | ab 2031 | – / 0,3 | Finanzplanung |
 | Kreisstraßen an Gemeinden abgeben | laufend | offen | § 7 StrG LSA; Vertrag § 5 |

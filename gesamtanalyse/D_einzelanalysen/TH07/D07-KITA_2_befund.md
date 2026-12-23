@@ -14,7 +14,7 @@ titel: Was die Zahlen zeigen
 |---|---|---|---|
 | Kreispauschale je Kind (§ 12a KiFöG) | 13,6 | +2,1 höhere Sätze, −0,2 weniger jüngere Kinder | Land, Tarif |
 | Übernommene Elternbeiträge (§ 90 SGB VIII) | 1,8 | +0,6 | Bund (Anspruch), Gemeinden (Höhe) |
-| Personal des Kreises, abzüglich Landesmittel | 1,0 | 0,0 | Kreis (Querschnitt Personal) |
+| Personal, netto | 1,0 | 0,0 | Kreis (Querschnitt Personal) |
 | Kinder in Einrichtungen anderer Kreise | 0,3 | +0,1 | Eltern (Wunschrecht) |
 | Zuweisung des Landes nach § 13a KiFöG | −0,3 | +0,3 weniger Zuweisung | Land |
 | **Zuschuss** | **16,4** | **+2,9** | |

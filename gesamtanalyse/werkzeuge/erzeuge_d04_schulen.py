@@ -63,13 +63,14 @@ NAMEN = {"bau_einzeln": "Einzelmaßnahmen am Bau", "bau_laufend": "Laufende Bauu
 
 
 CONTAINER = 1.85                                                # Mio. EUR, Ansatz 2027, 22118-521102-01.0163
-BAU_BELEG = "HH2027_T1 S. 101 (22118-521102-01.0163); Bildungsausschuss 12.10.2026, Niederschrift (letzte Erweiterung in Mücheln)"
+BAU_BELEG = "Ist 521102: HH2025_T1 S. 375–507, HH2026_T1 S. 383–510, HH2027_T1 S. 375–492; Container: HH2027_T1 S. 101 (22118-521102-01.0163); Bildungsausschuss 12.10.2026, Niederschrift (letzte Erweiterung in Mücheln)"
+# Alle vier sind Stufen (typ „stufe“): Der Betrag bleibt im Niveau, wird aber nicht als Wachstumsrate fortgeschrieben. mio = Ist 2025.
 EINMAL = [("bau", "Einzelmaßnahmen am Bau: Anlauf von 0,2 (2023) auf 5,4 (2025) ist kein Dauerwachstum; angesetzt ist das Niveau 2024–2027 ohne den "
-           "Container Mücheln 2027 (1,85), Auflösung von Rückstellungen entfällt (HH2027_T1 S. 55)", 2025, BAU_BELEG),
+           "Container Mücheln 2027 (1,85), Auflösung von Rückstellungen entfällt (HH2027_T1 S. 55)", BAU_BELEG),
           ("unterhalt", "Laufende Unterhaltung und Wartung: einmaliger Sprung 2024 auf ein neues Niveau; fortgeschrieben wird der höhere Plan 2027 "
-           "(Verwaltung: rund 2,60 Mio. EUR fortlaufend)", 2024, "Bildungsausschuss 23.02.2026, Unterlage Sanierungsmaßnahmen an Schulen"),
-          ("energie", "Heizung und Strom: Preissprung 2022/2023, seither fast gleich", 2023, "HH2023_HP S. 43; HH2025_T1 S. 44"),
-          ("schul_it", "Schul-IT im Medienzentrum: neue Aufgabe, Sachkosten 2020 noch null", 2025, "Kreistag 2021, Folgekosten DigitalPakt; HH2027_T1 S. 463")]
+           "(Verwaltung: rund 2,60 Mio. EUR fortlaufend)", "Bildungsausschuss 23.02.2026, Unterlage Sanierungsmaßnahmen an Schulen"),
+          ("energie", "Heizung und Strom: Preissprung 2022/2023, seither fast gleich", "HH2023_HP S. 43; HH2025_T1 S. 44"),
+          ("schul_it", "Schul-IT im Medienzentrum: neue Aufgabe, Sachkosten 2020 noch null", "Kreistag 2021, Folgekosten DigitalPakt; HH2027_T1 S. 463")]
 WEITERE = ("24211", "27111", "36711", "36712")
 
 
@@ -101,7 +102,7 @@ def weitere_produkte():
             k = {j: op[j] + w("ertraege", j) - dienst[j] for j in op}
             trend = k[2025] * (k[2025] / k[2020]) ** 1.4 + neu * (1 + PREIS) ** 7 - w("ertraege", 2025) * (w("ertraege", 2025) / w("ertraege", 2020)) ** 1.4
             pfad = {j: v + max(0.0, trend - pfad[ZIEL]) * (j - 2027) / (ZIEL - 2027) for j, v in pfad.items()}
-            einmal = [dict(jahr=2023, mio=r(neu), beleg="HH2027_T1 S. 470, Konto 529100")]
+            einmal = [dict(jahr=2025, mio=r(neu), typ="stufe", beleg="HH2027_T1 S. 470, Konto 529100")]
             rechnung = "Kosten ohne Personal und Erträge getrennt mit ihrer Rate 2020–2025 ab Ist 2025; neue Dienstleistung mit 3,5 % im Jahr"
         else:
             trend = op[2025] * (op[2025] / op[2020]) ** 1.4 if p != "24211" else 0.0
@@ -378,7 +379,7 @@ def main():
             trend_2032=r(pr[p][ZIEL] - gastwirkung),
             trend_rechnung=("Trend der Schulgruppe (Zuschuss ohne Personal 2020–2025 ab Ist 2025, bereinigt), verteilt wie der Pfad, weil Unterhaltung und "
                             "Wartung 2027 von den Schulen zu 24321 wechseln; Rechnung in trend_gruppe"),
-            einmaleffekte=[dict(jahr=j, mio=r(niveau[k][2025]), beleg=q, text=text) for k, text, j, q in EINMAL] if zentral else [],
+            einmaleffekte=[dict(jahr=2025, mio=r(niveau[k][2025]), typ="stufe", beleg=q, text=text) for k, text, q in EINMAL] if zentral else [],
             posten=[dict(art="entwicklung", real_mio=gastwirkung, best_mio=gastwirkung, beleg="SchulG LSA §§ 70, 86a (Änderung in Kraft seit 15.07.2025)",
                          text="Gastschulbeiträge zwischen Kreisen entfallen")] if zentral else [])
     assert abs(sum(x["abweichung_trend"]["trend_2032"] for x in pfade.values()) - trend_2032) < 0.005

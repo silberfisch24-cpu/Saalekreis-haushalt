@@ -171,8 +171,9 @@
     "trend_rechnung": "Kosten ohne Personal und Erträge getrennt mit ihrer Rate 2020–2025 ab Ist 2025; neue Dienstleistung mit 3,5 % im Jahr",
     "einmaleffekte": [
      {
-      "jahr": 2023,
+      "jahr": 2025,
       "mio": 0.0585,
+      "typ": "stufe",
       "beleg": "HH2027_T1 S. 470, Konto 529100"
      }
     ],
@@ -1577,24 +1578,28 @@
      {
       "jahr": 2025,
       "mio": 4.7262,
-      "beleg": "HH2027_T1 S. 101 (22118-521102-01.0163); Bildungsausschuss 12.10.2026, Niederschrift (letzte Erweiterung in Mücheln)",
+      "typ": "stufe",
+      "beleg": "Ist 521102: HH2025_T1 S. 375–507, HH2026_T1 S. 383–510, HH2027_T1 S. 375–492; Container: HH2027_T1 S. 101 (22118-521102-01.0163); Bildungsausschuss 12.10.2026, Niederschrift (letzte Erweiterung in Mücheln)",
       "text": "Einzelmaßnahmen am Bau: Anlauf von 0,2 (2023) auf 5,4 (2025) ist kein Dauerwachstum; angesetzt ist das Niveau 2024–2027 ohne den Container Mücheln 2027 (1,85), Auflösung von Rückstellungen entfällt (HH2027_T1 S. 55)"
      },
      {
-      "jahr": 2024,
+      "jahr": 2025,
       "mio": 2.9045,
+      "typ": "stufe",
       "beleg": "Bildungsausschuss 23.02.2026, Unterlage Sanierungsmaßnahmen an Schulen",
       "text": "Laufende Unterhaltung und Wartung: einmaliger Sprung 2024 auf ein neues Niveau; fortgeschrieben wird der höhere Plan 2027 (Verwaltung: rund 2,60 Mio. EUR fortlaufend)"
      },
      {
-      "jahr": 2023,
+      "jahr": 2025,
       "mio": 2.2527,
+      "typ": "stufe",
       "beleg": "HH2023_HP S. 43; HH2025_T1 S. 44",
       "text": "Heizung und Strom: Preissprung 2022/2023, seither fast gleich"
      },
      {
       "jahr": 2025,
       "mio": 0.5504,
+      "typ": "stufe",
       "beleg": "Kreistag 2021, Folgekosten DigitalPakt; HH2027_T1 S. 463",
       "text": "Schul-IT im Medienzentrum: neue Aufgabe, Sachkosten 2020 noch null"
      }
@@ -1897,8 +1902,9 @@
     "trend_rechnung": "Kosten ohne Personal und Erträge getrennt mit ihrer Rate 2020–2025 ab Ist 2025; neue Dienstleistung mit 3,5 % im Jahr",
     "einmaleffekte": [
      {
-      "jahr": 2023,
+      "jahr": 2025,
       "mio": 0.0585,
+      "typ": "stufe",
       "beleg": "HH2027_T1 S. 470, Konto 529100"
      }
     ],

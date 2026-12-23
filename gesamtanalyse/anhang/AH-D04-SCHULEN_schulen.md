@@ -104,7 +104,7 @@ Bezogen auf das Ist 2025 (20,4) wächst der Zuschuss bis 2032 um 5,0 % im Jahr. 
 | Zuschuss ohne Personal 2032 | Mio. EUR | Grund und Beleg |
 |---|---|---|
 | Bisheriger Trend, unbereinigt (13,3 % im Jahr) | 48,8 | Ist 2020 bis 2025 fortgeschrieben |
-| Einzelmaßnahmen am Bau | −13,8 | Anlauf von 0,2 (2023) auf 5,4 (2025) wiederholt sich nicht jedes Jahr. Sie bleiben mit 5,8 enthalten.[^q7] |
+| Einzelmaßnahmen am Bau | −13,8 | Anlauf von 0,2 (2023) auf 5,4 (2025) wiederholt sich nicht jedes Jahr. Sie bleiben mit 5,8 enthalten.[^q1][^q7] |
 | Laufende Unterhaltung und Wartung | −3,1 | Sprung 2024 auf ein neues Niveau, seither Anstieg langsamer. Sie bleibt mit 4,2 auf dem hohen Stand des Plans 2027 enthalten.[^q12] |
 | Heizung und Strom | −1,5 | Preissprung bis 2023; mit 3,0 enthalten.[^q13] |
 | Schul-IT im Medienzentrum | −1,4 | neue Aufgabe, 2020 noch ohne Kosten; mit 0,7 enthalten |

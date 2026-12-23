@@ -110,6 +110,7 @@ Die acht wichtigsten Fragen stehen im Hauptteil. Ergänzend:
 - Welche Kosten der OBS entfallen auf das Deutschlandticket, und welche Ausgleichsbeträge des Landes erhält sie dafür direkt?
 - Warum plant der Kreis für die PNVG 2030 rund 0,5 Mio. EUR mehr ein als ihr Wirtschaftsplan?
 - Wo ist der Anteil des Kreises am Erneuerungsprogramm der Linie 5 ab 2026 veranschlagt?
+- Warum liegt der Zuschuss je Einwohner auch ohne die Linie 5 über dem der meisten Landkreise: Umfang des Angebots, Schülerfahrten oder Preise?
 - Was würde das Schülerticket mit dem günstigsten zulässigen Tarif kosten, und was fehlte dann den Betrieben?
 - Wird vor jeder Vergabe geprüft, ob eine Tour durch eine Linienfahrt ersetzt werden kann?
 
@@ -172,17 +173,19 @@ Eine Verschärfung der Satzung ist nicht angesetzt. Offen ist, ob der günstiger
 
 **Kreise in Sachsen-Anhalt**
 
-| Zuschuss ohne Personal je Einwohner, Ansatz 2026 | Saalekreis | Mansfeld-Südharz |
-|---|---|---|
-| ÖPNV | 68 EUR | 73 EUR |
-| Schülerbeförderung | 71 EUR | 50 EUR |
-| zusammen | 139 EUR | 123 EUR |
+Zuschuss je Einwohner für ÖPNV und Schülerbeförderung zusammen, Ansatz 2026:
 
-- **ÖPNV:** Beide Kreise liegen nah beieinander, obwohl der Saalekreis zusätzlich eine Straßenbahn bezahlt.
-- **Schülerbeförderung:** Je Einwohner gut 40 % mehr als Mansfeld-Südharz. Weil Schülerverkehr auch im ÖPNV stecken kann, zählt vor allem die Summe: 13 % mehr. Ob mehr Kinder, längere Wege oder höhere Preise der Grund sind, zeigen die Haushalte nicht (Frage 5).
-- **Grenzen:** Verglichen werden Planwerte, eine knappe oder großzügige Planung ist daraus nicht erkennbar. Grundlage sind die beschlossenen Haushalte 2026 beider Kreise ohne Nachträge (der Nachtrag des Saalekreises erhöht den ÖPNV-Zuschuss um 1,4 Mio. EUR) und die Einwohner am 31.12.2024. Das Personal beider Kreise ist abgezogen. Weitere Kreise folgen, sobald ihre Vergleichsdaten geprüft sind.[^q14]
+| EUR je Einwohner | Saalekreis | Burgenlandkreis | Mansfeld-Südharz | Harz | Wittenberg | Anhalt-Bitterfeld |
+|---|---|---|---|---|---|---|
+| Zuschuss 2026 | **141** | 137 | 126 | 103 | 67 | 61 |
 
-**Satzungen und Nahverkehrspläne der elf Landkreise (vorläufig, Prüfung der Vergleichsdaten steht aus)**
+- **Befund:** Der Saalekreis plant mehr als alle fünf Landkreise, für die ein vergleichbarer Wert vorliegt. Der mittlere Wert der fünf ist 103 EUR.
+- **Linie 5:** Sie kostet den Kreis 2026 2,6 Mio. EUR, das sind 14 EUR je Einwohner. Ohne sie läge der Saalekreis mit 127 EUR zwischen dem Burgenlandkreis und Mansfeld-Südharz. Die Straßenbahn erklärt also nur einen Teil des Abstands.
+- **Offen:** Ob der Rest an mehr Fahrten, mehr Schülerverkehr oder höheren Preisen liegt, zeigen die Haushalte nicht. Ein Sparbetrag lässt sich daraus nicht ableiten.
+- **Warum nur die Summe:** Jeder Kreis trennt Linien- und Schülerverkehr anders, einzeln wären die Produkte nicht vergleichbar.
+- **Grenzen:** Verglichen werden Planwerte der Haushalte 2026 ohne Nachträge, mit Personal; eine knappe oder großzügige Planung ist daraus nicht erkennbar. Mit dem 1. Nachtrag sind es im Saalekreis 149 EUR. Im Harz ist die Schmalspurbahn enthalten. Bei Anhalt-Bitterfeld ist die Landeszuweisung nach § 10 FAG herausgerechnet, weil sie im Saalekreis in einem anderen Produkt steht. Für den Salzlandkreis gibt es keinen vergleichbaren Wert. Einwohner am 31.12.2024.[^q14]
+
+**Satzungen und Nahverkehrspläne der elf Landkreise**
 
 Bei den meisten Festlegungen liegt der Saalekreis im üblichen Bereich, auch bei der Mindestentfernung. An zwei Stellen legt er mehr fest als die meisten anderen:
 
@@ -219,8 +222,8 @@ Eine belegte Einsparung durch digitale Tourenplanung war nicht zu finden.[^q16]
 [^q11]: HH 2025 Teil I S. 62; HH 2026 Teil I S. 64; HH 2027 Teil I S. 618
 [^q12]: Nahverkehrsplan 2026 S. 52, 53, 57 (Beschlussvorlage 957/2026); Beschlussvorlage 234/2021; HH 2023 S. 55
 [^q13]: Jahresabschlüsse 2022 S. 60, 2023 S. 69, 2024 S. 65, 73, 74; HH 2027 Teil II S. 155
-[^q14]: HH 2026 Teil I S. 462–463, 626–627; HH 2027 Teil I S. 619 (mit Nachtrag); Mansfeld-Südharz, HH 2026 Teil I, PDF-S. 534–535, 721–722; Einwohner: Statistisches Landesamt, Bevölkerung der Gemeinden, 2. Halbjahr 2024, PDF-S. 9 (Saalekreis 182.451, Mansfeld-Südharz 129.029)
 [^q15]: Schülerbeförderungssatzung 2024 §§ 2–5 (S. 3–5); Vorlage zur 1. Änderung 2025 S. 2
 [^q16]: Burgenlandkreis, Konsolidierungskonzept 2026 S. 11; Ostalbkreis, Vorlage 042/2025, Abschnitt „Sachverhalt“; Friesland, Vorlage 0431/2023, Abschnitte „Begründung“ und „Finanzielle Auswirkungen“ (beide nur als Webseite ohne Seitenzahlen); Berliner Zeitung (Bautzen). Abruf 23.12.2026
 [^q17]: Saalekreis: Schülerbeförderungssatzung § 3 Abs. 4, Nahverkehrsplan 2026 S. 10, 11, 14, 19 (Beschlussvorlage 957/2026). Satzungen: Burgenlandkreis § 3 Ziff. 4, Stendal § 1 Abs. 3, Salzwedel § 4 Abs. 3, Mansfeld-Südharz § 6 Ziff. 2, Wittenberg (2017, geändert 2018) § 6 Abs. 1, Salzlandkreis § 5 Abs. 2. Nahverkehrspläne: Jerichower Land S. 48, Salzlandkreis S. 60, Mansfeld-Südharz S. 95, Burgenlandkreis S. 55
 [^q18]: Niederschrift Kreistag 06.09.2023 S. 13; Niederschrift Kreistag 15.05.2024 S. 15
+[^q14]: Haushaltspläne 2026: Saalekreis Teil I S. 66, 462–463, 626–627, 1. Nachtrag S. 20; Burgenlandkreis Entwurf S. 239–240, 389 mit Änderungsliste S. 1; Mansfeld-Südharz Teil I PDF-S. 534–535, 721–722; Anhalt-Bitterfeld Gesamtplan S. 6591, 6619; Harz Teilplan 4 S. 47, Teilplan 5 S. 20; Wittenberg Produktübersicht S. 3, 5. Einwohner: Statistisches Landesamt, Bevölkerung der Gemeinden, 2. Halbjahr 2024, PDF-S. 9

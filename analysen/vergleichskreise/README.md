@@ -67,7 +67,7 @@
 - **Hilfen zur Erziehung:** nur als Gesamtsumme gegen 36331 + 36332 + 36341 + 36342 + 36343, Zeile 22 ohne Zeile 10. Die Kreise teilen die Hilfen verschieden auf. Genehmigte Ausnahmen sind Teilsummen: Wittenberg 363300 gegen 36331 + 36341 + 36343 (Zeile 22 mit Personal, weil es dort nicht getrennt gedruckt ist), Halle nach seiner Tabelle `zuordnung`. Sie nur einzeln gegen dieselbe Teilsumme des Saalekreises stellen, nie neben die Gesamtsummen der anderen Kreise.
 - **Schulen:** gesperrt, solange offen ist, welche Schulkosten im Gebäudemanagement stehen.
 - **Wohngeld:** Städte ab 20.000 Einwohnern bearbeiten es selbst (§ 3 Abs. 3 AllgZustVO-Kom). Bezugsgröße sind deshalb die Einwohner außerhalb dieser Städte, `gemeinsam/wohngeld_zustaendigkeit.csv`. Gesperrt, bis die Zuständigkeit der Städte amtlich belegt ist.
-- **Überblick:** Welche Größen bei mindestens drei Kreisen passen, steht in `VERGLEICHBARKEIT.md`.
+- **Überblick:** Welche Größen bei mindestens drei Kreisen passen, steht in `VERGLEICHBARKEIT.md`, die Ergebnisse in `auswertung/`.
 
 | | Beispiel (Zahlen durch Platzhalter ersetzt) |
 |---|---|

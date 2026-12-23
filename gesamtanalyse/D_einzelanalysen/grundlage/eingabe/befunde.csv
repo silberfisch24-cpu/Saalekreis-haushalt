@@ -24,8 +24,8 @@ produkt;art;befund;dokument;seite
 24111;F;Schüler nutzen seit August 2023 das Deutschlandticket, begründet durch die Satzung des Kreises.;HH2027_T2WP;155
 24111;E;2025 bis 2027: rund 3,5 Mio. EUR Mehrkosten durch höhere Kosten je Schüler, kaum durch mehr Schüler.;daten/menge_preis.csv;24111
 24321;F;Budget Schulgebäude: Mehrbedarf für Werterhalt 3.200,1 TEUR gegenüber 2026;HH2027_T1;55
-24321;E;Der Sprung im Plan 2027 ist überwiegend eine Verlagerung: Gebäudeunterhaltung steht jetzt hier statt beim Immobilienmanagement oder den einzelnen Schulen.;HH2027_T1;55
-24322;E;Schul-IT ist 2027 zur zentralen IT (11161) verlagert. Kein echter Rückgang.;daten/produkte_zeitreihe.csv;24322
+24321;E;Der Sprung im Plan 2027 ist überwiegend eine Verlagerung: Laufende Unterhaltung und Wartung stehen jetzt hier statt bei den einzelnen Schulen.;HH2027_T1;55
+24322;E;Schul-IT ist 2027 verlagert: Personal zur zentralen IT (11161), Sachkosten überwiegend zu 24321. Kein echter Rückgang.;daten/produkte_zeitreihe.csv;24322
 23111;F;Zuschuss für die Berufsbildenden Schulen laut Übersicht 2.652,9 TEUR;HH2027_T1;52
 27111;F;Zuschuss für die Kreisvolkshochschule laut Übersicht 438,4 TEUR;HH2027_T1;52
 27111;E;Entgelte und Erstattungen decken bereits rund 55 % der Kosten. Das Ziel von 50 % bringt deshalb keine Wirkung.;daten/konten_zeitreihe.csv;27111

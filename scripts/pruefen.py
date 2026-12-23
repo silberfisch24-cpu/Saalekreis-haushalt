@@ -86,6 +86,7 @@ analysen/vergleichskreise/hrz/erfassen.py
 analysen/vergleichskreise/slk/erfassen.py
 analysen/vergleichskreise/wb/erfassen.py
 analysen/vergleichskreise/baue_db.py
+analysen/vergleichskreise/auswertung/auswerten.py
 gesamtanalyse/werkzeuge/erzeuge_punkteliste.py
 gesamtanalyse/werkzeuge/erzeuge_0-01_1.py
 gesamtanalyse/werkzeuge/erzeuge_0-01_2.py
@@ -109,6 +110,7 @@ gesamtanalyse/werkzeuge/erzeuge_d07_kita.py
 gesamtanalyse/werkzeuge/erzeuge_c_ris.py
 gesamtanalyse/werkzeuge/erzeuge_d_grundlage.py
 gesamtanalyse/werkzeuge/erzeuge_d01_verw.py
+gesamtanalyse/werkzeuge/erzeuge_d04_schulen.py
 gesamtanalyse/werkzeuge/erzeuge_d06_soz.py
 """.split()
 # Gesamtanalyse: Generatoren nur in werkzeuge/ (DOKUPRAXIS §5).

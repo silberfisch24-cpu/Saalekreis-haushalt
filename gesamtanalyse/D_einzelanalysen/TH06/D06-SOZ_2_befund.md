@@ -22,10 +22,11 @@ titel: Was die Zahlen zeigen – Unterkunft und Krankenhilfe
 - **Wer Krankenhilfe erhält.** Menschen in der Sozialhilfe ohne Krankenversicherung. Sie werden wie Versicherte behandelt, der Kreis zahlt die Rechnungen.[^q5]
 - **Der Sprung der Fälle geht auf Geflüchtete aus der Ukraine zurück.** Von 2021 bis 2025 stieg die Zahl von 25 auf 236. Im September 2024 kamen nach Angabe der Verwaltung rund 90 % der etwa 200 Personen aus der Ukraine, meist Ältere und Erwerbsgeminderte.[^q6]
 - **Seit 2023 steigen vor allem die Kosten je Fall:** von 2.925 auf 5.832 EUR im Jahr. Das erklärt 88 % des Anstiegs. Ein Teil davon ist nur verschoben, weil Rechnungen stark verspätet eingehen.[^1] Warum die Fälle teurer werden, ist **offen**: Der Plan nennt teure Einzelfälle, im Ausschuss wurden extrem teure Fälle verneint.[^q6]
-- **Kein Ausreißer.** Je Empfänger von Sozialhilfe und Grundsicherung zahlt der Kreis 657 EUR, die anderen zehn Landkreise im Schnitt 649 EUR.
+- **Kein Ausreißer.** Je Empfänger von Sozialhilfe und Grundsicherung zahlt der Kreis 657 EUR, die anderen zehn Landkreise im Schnitt 649 EUR.[^3]
 
 [^1]: Im September 2024 war das Jahr 2023 noch nicht vollständig abgerechnet. Die Kosten je Fall 2022 und 2023 sind deshalb zu niedrig, die späteren teilweise zu hoch.
-[^2]: Miete, Betriebskosten und Heizung, nur Haushalte zur Miete. Die 379 EUR der Grafik verteilen die Kosten auf alle Haushalte, auch ohne Mietkosten; beide Werte sind nicht direkt vergleichbar. Kreisfreie Städte sind nicht einbezogen.
+[^2]: Amtliche Statistik 2025, Vergleich vorbehaltlich Regel B9. Miete, Betriebskosten und Heizung, nur Haushalte zur Miete. Die 379 EUR der Grafik verteilen die Kosten auf alle Haushalte, auch ohne Mietkosten; beide Werte sind nicht direkt vergleichbar. Kreisfreie Städte sind nicht einbezogen.
+[^3]: Amtliche Statistik 2025, Vergleich vorbehaltlich Regel B9.
 [^q1]: HH 2022 Entwurf S. 537; HH 2023 S. 544; HH 2024 S. 559; HH 2025 S. 565; HH 2026 S. 565; HH 2027 S. 561
 [^q2]: BT-Drs. 21/8477, Tab. 1, 7 und 9, S. 9–10, 67–68, 85–86; eigene Rechnung
 [^q3]: HH 2027 Teil I S. 72–73

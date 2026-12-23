@@ -154,7 +154,7 @@ Siehe Fußnoten. Daten und Rechenweg: Datendatei D06-SOZ, erzeugt aus der Dateng
 
 ## Vergleich der Landkreise bei den Unterkunftskosten
 
-Diese Tabelle belegt den höheren Wert im Saalekreis. Verglichen werden nur Landkreise; Halle, Magdeburg und Dessau-Roßlau sind als kreisfreie Städte nicht vergleichbar.[^q10]
+*Amtliche Statistik 2025, Vergleich vorbehaltlich Regel B9.* Diese Tabelle belegt den höheren Wert im Saalekreis. Verglichen werden nur Landkreise; Halle, Magdeburg und Dessau-Roßlau sind als kreisfreie Städte nicht vergleichbar.[^q10]
 
 | Jobcenter | Anerkannte Kosten je Mieterhaushalt und Monat (EUR) | Alleinstehende | Familien | Haushalte mit ungedeckter Miete |
 |---|---|---|---|---|
@@ -186,7 +186,7 @@ Die Werte werden alle vier Jahre neu erhoben und nach zwei Jahren fortgeschriebe
 
 ## Vergleich der Landkreise bei der Krankenhilfe
 
-Diese Tabelle belegt, dass der Saalekreis kein Ausreißer ist.[^q6]
+*Amtliche Statistik 2025, Vergleich vorbehaltlich Regel B9.* Diese Tabelle belegt, dass der Saalekreis kein Ausreißer ist.[^q6]
 
 | Landkreis | Ausgaben 2025 (Tsd. EUR) | Empfänger 2025 | davon ausländisch | EUR je Empfänger 2025 |
 |---|---|---|---|---|

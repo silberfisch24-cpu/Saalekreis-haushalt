@@ -166,8 +166,8 @@ ZUORDNUNG = {
     "363401": [(sk, _t3, "Ausnahme geprüft", f"Ein Produkt für {was}: nur gegen die Summe aus 36341, 36342 und 36343 vergleichen. " + _pers, "P2, PR #414, 23.12.2026")
                for sk, was in (("36341", "§ 41"), ("36342", "§ 42"), ("36343", "§ 35a SGB VIII"))],
     "363002": [("", "kein Gegenstück", "gesperrt", "Jugendamt allgemein mit dem Personal des Sozialen Dienstes; im Saalekreis auf die Hilfeprodukte verteilt")],
-    "547101": [("54711", _u3, "verwendbar", "Aufgabenträger des Straßenpersonennahverkehrs. Unterschied: Saalekreis mit Straßenbahnlinie 5; Schülerverkehr im Linienverkehr mitbetrachten (241101)")],
-    "241101": [("24111", _u3, "verwendbar", "Träger der Schülerbeförderung nach § 71 SchulG LSA. Der Anteil des Linienverkehrs kann in 547101 liegen, daher zusammen mit ÖPNV betrachten")],
+    "547101": [("54711", _u3, "verwendbar", "Aufgabenträger des Straßenpersonennahverkehrs. Unterschied: Saalekreis mit Straßenbahnlinie 5. Nur den Zuschuss (Zeile 22) und nur die Summe aus 241101 und 547101 mit der Summe aus 24111 und 54711 vergleichen, weil jeder Kreis Schülerverkehr und ÖPNV anders trennt")],
+    "241101": [("24111", _u3, "verwendbar", "Träger der Schülerbeförderung nach § 71 SchulG LSA. Nur den Zuschuss (Zeile 22) und nur die Summe aus 241101 und 547101 mit der Summe aus 24111 und 54711 vergleichen, weil jeder Kreis Schülerverkehr und ÖPNV anders trennt")],
     "361001": [("36111", _u3, "verwendbar", "Finanzierung nach KiFöG LSA auf Kreisebene, einschließlich übernommener Elternbeiträge und durchgereichter Landesmittel. Nur den Zuschuss vergleichen: Saalekreis bucht in 36111 auch investive Weiterleitungen (2.417.000 EUR, HH2026_T1 S. 637)")],
     "312101": [("31211", _t3, "gesperrt", "Mansfeld-Südharz: gemeinsame Einrichtung mit eigenem Personal (3,12 Mio. EUR kommunaler Finanzierungsanteil). Saalekreis: Optionskommune mit Eigenbetrieb. Eine Ausnahme für Konto 546100 (Unterkunft) hat P nicht genehmigt (PR #414)")],
     "312201": [("31221", "ungeprüft", "gesperrt", "Eingliederungsleistungen bei gemeinsamer Einrichtung und Optionskommune verschieden organisiert")],
@@ -178,7 +178,7 @@ ZUORDNUNG = {
     "313401": [("31341", "ungeprüft", "gesperrt", "Arbeitsgelegenheiten nach § 5 AsylbLG, Kleinstbetrag, nicht geprüft")],
     "313301": [("31331", _t3, "gesperrt", "Krankenleistungen nach § 4 AsylbLG. Asyl ist nur als Summe aller Asylprodukte vergleichbar, und das Personal ist verschieden verteilt")],
     "315501": [("", "kein Gegenstück", "gesperrt", "Gemeinkosten der Unterkünfte nach Aufnahmegesetz; im Saalekreis in 31311 und 31321 enthalten")],
-    "346101": [("34611", _g3, "gesperrt", "In beiden Plänen nur Verwaltungsaufwand, das Wohngeld zahlt das Land. Offen: ob kreisangehörige Städte eigene Wohngeldstellen haben")],
+    "346101": [("34611", _g3, "gesperrt", "In beiden Plänen nur Verwaltungsaufwand, das Wohngeld zahlt das Land. Lutherstadt Eisleben und Sangerhausen bearbeiten Wohngeld selbst: Bezug sind 81.132 Einwohner (129.029 − 22.505 − 25.392, STALA_6A102_2024_12 S. 9 und 36), nicht der ganze Kreis. Freigabe durch P offen")],
     "311402": [("31141", _g3, "verwendbar", "Hilfen zur Gesundheit nach 5. Kapitel SGB XII samt Erstattungen an Krankenkassen. Saalekreis mit Personal: ohne Zeile 10 vergleichen")],
     "311101": [("31111", _g3, "verwendbar", "Hilfe zum Lebensunterhalt nach 3. Kapitel SGB XII")],
     "311202": [("31121", _g3, "verwendbar", "Leistung zahlt das Land; in beiden Plänen nur Verwaltungsaufwand")],
@@ -191,6 +191,9 @@ ZUORDNUNG = {
     "611101": [("61111", _u3, "verwendbar", "Schlüsselzuweisungen, Auftragskostenpauschale, Kreisumlage und Landesmittel SGB II in beiden Plänen in diesem Produkt")],
     "612101": [("61211", _t3, "gesperrt", "Zinsen für Investitions- und Liquiditätskredite. Saalekreis bucht in 61211 auch 962.200 EUR Finanzerträge (HH2026_T1 S. 771), Mansfeld-Südharz die Zinserträge in 614001 (S. 760)")],
 }
+
+# Abweichende Bezugsgröße der Zuordnung, sonst „Einwohner gesamt“
+BEZUG = {"346101": "Einwohner außerhalb der Städte mit eigener Wohngeldstelle"}
 
 LUECKEN = [
     ("fassung", "Neufassung", "Dokument fehlt", "Ein Planband mit eingearbeiteter Kreisumlage ist nicht veröffentlicht. Die Neufassung ist aus Planband und Tabelle aenderung berechnet und gegen Satzung und Vorbericht geprüft", PLAN, 97),

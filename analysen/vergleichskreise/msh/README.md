@@ -18,6 +18,7 @@ Die Neufassung ist nicht als Planband veröffentlicht. Sie entsteht aus dem Plan
 - **Jugendhilfe:** Das Personal des Sozialen Dienstes steht in Produkt 363002, nicht bei den Hilfen. Mit dem Saalekreis nur Zeile 22 ohne Zeile 10 vergleichen. Produkt 363401 fasst §§ 35a, 41 und 42 SGB VIII zusammen und ist nur gegen die Summe 36341 bis 36343 vergleichbar (Ausnahme von P).
 - **SGB II:** gemeinsame Einrichtung mit eigenem Kreispersonal; der Saalekreis ist Optionskommune.
 - **Asyl:** Unterkünfte stehen in 315501, im Saalekreis in den Leistungsprodukten.
+- **Landesmittel zum SGB II** (Konten 405200 und 405300, zusammen 4.980.000 EUR) stehen wie im Saalekreis nur in 611101.
 - **Ergänzungszuweisungen** §§ 9–11 FAG stehen wie im Saalekreis zentral in Produkt 611101 (Konto 411100), nicht bei den Aufgaben: Jugendhilfe 6.595.800 EUR, Schülerbeförderung 1.698.100 EUR, Kreisstraßen 1.712.600 EUR (Teil I S. 757).
 - **Ergebnis 2024** ist im Vorbericht zweimal verschieden gedruckt: −54.934.023 EUR (S. 74) und −45.579.950 EUR (S. 69).
 - **Nullen:** Zeilen, die in allen Jahren 0 drucken, sind weggelassen, Summen und Salden nicht.

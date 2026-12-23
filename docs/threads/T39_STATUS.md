@@ -9,7 +9,7 @@ Stand 23.12.2026. Auftrag: genehmigten Haushalt 2026 beschaffen und als eigene D
 ## Offen
 | Punkt | Wer |
 |---|---|
-| Wohngeld: ob kreisangehörige Städte eigene Wohngeldstellen haben | offen |
+| Freigabe Wohngeld (346101) mit 81.132 Einwohnern ohne Eisleben und Sangerhausen | P |
 | Teilfinanzplan B, Anlage zum Stellenplan (S. 61–64), Wirtschaftspläne nicht erfasst | T39 bei Bedarf |
 
 ## Befunde für andere

@@ -14,7 +14,7 @@ ROOT = HIER.parents[2]
 DATEN = HIER / "daten"
 HJ = 2026
 sys.path.insert(0, str(HIER))
-from festlegungen import (ABWEICHUNG_ERKLAERT, AENDERUNGEN, AUFSICHT, DOKUMENTE, ERKLAERUNGEN, FASSUNGEN, GEDRUCKT_NEU, KENNZAHL_NORM, LUECKEN, NACHTRAG_ORDNER,
+from festlegungen import (ABWEICHUNG_ERKLAERT, AENDERUNGEN, AUFSICHT, BEZUG, DOKUMENTE, ERKLAERUNGEN, FASSUNGEN, GEDRUCKT_NEU, KENNZAHL_NORM, LUECKEN, NACHTRAG_ORDNER,
                           SATZUNG, THEMEN, UNTERTITEL, VB_KENNZAHLEN, ZUORDNUNG)
 
 HKK, HKK_A = "MSH_HKK2026", "MSH_HKK2026_ANLAGEN"
@@ -529,7 +529,7 @@ def main():
     for p in produkte:
         eintrag = ZUORDNUNG.get(p["produkt_nr"])
         for sk, abgr, status, grund, *vermerk in eintrag or [("", "ungeprüft", "gesperrt", "Abgrenzung zum Saalekreis noch nicht geprüft (kein Vorrangthema)")]:
-            zu.append(dict(haushaltsjahr=HJ, produkt_nr=p["produkt_nr"], sk_produkt_nr=sk, abgrenzung=abgr, kommunale_ebene="Kreis", bezugsgroesse="Einwohner gesamt",
+            zu.append(dict(haushaltsjahr=HJ, produkt_nr=p["produkt_nr"], sk_produkt_nr=sk, abgrenzung=abgr, kommunale_ebene="Kreis", bezugsgroesse=BEZUG.get(p["produkt_nr"], "Einwohner gesamt"),
                            bezug_stichtag="2024-12-31", vergleichsstatus=status, begruendung=grund, ausnahme_pruefung=vermerk[0] if vermerk else ""))
     schreibe("zuordnung", zu)
     schreibe("luecke", luecken + [dict(zip(("haushaltsjahr", "bereich", "bezug", "art", "text", "dokument_id", "pdf_seite"), (HJ, *z))) for z in LUECKEN])

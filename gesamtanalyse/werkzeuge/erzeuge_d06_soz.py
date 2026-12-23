@@ -15,6 +15,7 @@ Schreibt
 Rechenregeln (Steuerungsseite 23.12.2026)
   - Zielpfad: Zuschuss wächst ab dem Haushalt 2028 höchstens 3,5 % im Jahr, gemessen ab Plan 2027.
     Reserve 2032 = Plan 2027 auf dem Zielpfad minus erreichbarer Zuschuss; positiv = frei, negativ = verbraucht.
+  - Alle Raten und Reserven ab 2027 ohne Personal (Regel B4); der Zuschuss der Zeitreihe enthält es.
   - Erreichbar ab Plan 2027: gleiche Menge, 3,5 % Preis im Jahr (Tarif). Abweichungen sind Einzelannahmen (ANNAHMEN).
   - Es gibt keine bezifferte Maßnahme: Für keine Stellschraube sind Spielraum UND Höhe belegt. Stückwerte (100 Haushalte,
     1 % Unterkunftskosten, 10 Fälle Krankenhilfe) zeigen nur die Größenordnung in Preisen des Ist 2025.
@@ -59,11 +60,11 @@ STALA_6K101 = {  # jahr: (Seite Ausgaben, HzG EUR Saalekreis, HLU gesamt, HLU de
     2024: (7, 1136278, 430, 345, 22, 1570, 1305),
     2025: (7, 1376321, 455, 350, 22, 1640, 1315),
 }
-HZG_KREISE = {  # Nettoausgaben Hilfen zur Gesundheit (EUR) 2021 (S. 6), 2025 (S. 7), alle elf Landkreise
-    "Altmarkkreis Salzwedel": (122985, 646851), "Anhalt-Bitterfeld": (165897, 889106), "Börde": (325248, 1299286),
-    "Burgenlandkreis": (182367, 2431677), "Harz": (253956, 839806), "Jerichower Land": (211031, 1031032),
-    "Mansfeld-Südharz": (253306, 932969), "Saalekreis": (81504, 1376321), "Salzlandkreis": (73733, 1392084),
-    "Stendal": (153990, 989312), "Wittenberg": (425589, 793325)}
+HZG_KREISE = {  # Nettoausgaben Hilfen zur Gesundheit (EUR) 2025 (S. 7), alle elf Landkreise; nur ein Jahr, keine Trends anderer Kreise (Regel B9)
+    "Altmarkkreis Salzwedel": 646851, "Anhalt-Bitterfeld": 889106, "Börde": 1299286,
+    "Burgenlandkreis": 2431677, "Harz": 839806, "Jerichower Land": 1031032,
+    "Mansfeld-Südharz": 932969, "Saalekreis": 1376321, "Salzlandkreis": 1392084,
+    "Stendal": 989312, "Wittenberg": 793325}
 EMPFAENGER_2025 = {  # 6K101 2025: HLU am 31.12. (S. 11) gesamt, deutsch; Grundsicherung 4. Quartal (S. 22) gesamt, deutsch
     "Altmarkkreis Salzwedel": (290, 250, 710, 590), "Anhalt-Bitterfeld": (315, 265, 1310, 1085), "Börde": (475, 415, 1280, 1055),
     "Burgenlandkreis": (470, 365, 1720, 1265), "Harz": (670, 605, 1890, 1655), "Jerichower Land": (315, 260, 665, 550),
@@ -86,12 +87,12 @@ AUSSCHUSS = dict(  # Sozial- und Gesundheitsausschuss, Angaben der Verwaltung (D
                   offene_erstantraege={"2022-12": 400, "2023-08": 680, "beleg": "Fallzahlen 25.09.2023 S. 1"},
                   bearbeitungsdauer_monate={"2025-01": 9, "2025-08": 5, "beleg": "Wohngeldstatistik 22.09.2025 S. 1, aus Grafik abgelesen"},
                   bedarf_stellen_laut_verwaltung=dict(wert=19, beleg="Niederschrift 22.09.2025 S. 2")))
-WOHNGELD_AMTLICH = {  # 6K701: Haushalte mit Wohngeld am 31.12., Saalekreis (mit den Fällen der Stadt Merseburg), Land; Tab. 7
+WOHNGELD_AMTLICH = {  # 6K701 Tab. 7, S. 12: Haushalte mit Wohngeld am 31.12., Saalekreis (mit den Fällen der Stadt Merseburg), Land
     2020: (1425, 22880), 2021: (1385, 22390), 2022: (1450, 25175), 2023: (2270, 46355), 2024: (2430, 46550), 2025: (2790, 50275)}
 
 
 def r(x, n=3):
-    return None if x is None else round(x, n)
+    return None if x is None else round(x, n) + 0  # + 0: aus -0.0 wird 0.0
 
 
 def zahl(s):
@@ -200,9 +201,9 @@ def main():
     deutsche_mehr = (de_[2025] - de_[2021]) * quote_vorher
     preis_seit_23 = leist[2025] - leist[2023] - (faelle[2025] - faelle[2023]) * je_fall[2023] / 1e6
     kreise = {}
-    for n, (a, b) in HZG_KREISE.items():
+    for n, b in HZG_KREISE.items():
         h, hd, u, ud = EMPFAENGER_2025[n]
-        kreise[n] = dict(eur_2021=a, eur_2025=b, faktor=r(b / a, 1), empfaenger=h + u, auslaendisch=h - hd + u - ud,
+        kreise[n] = dict(eur_2025=b, empfaenger=h + u, auslaendisch=h - hd + u - ud,
                          auslaendisch_prozent=r((h - hd + u - ud) / (h + u) * 100, 0), eur_je_empfaenger=r(b / (h + u), 0))
     andere = [v for n, v in HZG_KREISE.items() if n != "Saalekreis"]
     krankenhilfe = dict(
@@ -216,9 +217,8 @@ def main():
         zerlegung_2023_2025=dict(gesamt=r(leist[2025] - leist[2023]), faelle=r((faelle[2025] - faelle[2023]) * je_fall[2023] / 1e6),
                                  kosten_je_fall=r(preis_seit_23), anteil_kosten_je_fall=r(preis_seit_23 / (leist[2025] - leist[2023]) * 100, 0)),
         zuwachs_faelle_zu_kosten_2025=r(mehr * je_fall[2025] / 1e6, 2), kosten_je_10_faelle=r(10 * je_fall[2025] / 1e6),
-        kreisvergleich=kreise, andere_kreise=dict(eur_2021=sum(a for a, _ in andere), eur_2025=sum(b for _, b in andere),
-                                                  faktor=r(sum(b for _, b in andere) / sum(a for a, _ in andere), 1),
-                                                  eur_je_empfaenger=r(sum(b for _, b in andere) / sum(v["empfaenger"] for n, v in kreise.items() if n != "Saalekreis"), 0)))
+        kreisvergleich_status="ungeprüft: Bezugsgröße ist eine eigene Rechnung (Empfänger am 31.12. plus Grundsicherung im 4. Quartal)",
+        kreisvergleich=kreise, andere_kreise=dict(eur_2025=sum(andere), eur_je_empfaenger=r(sum(andere) / sum(v["empfaenger"] for n, v in kreise.items() if n != "Saalekreis"), 0)))
 
     # ---- Wohngeld, Eingliederungshilfe
     st_wg, st_eg = besetzt("34611"), besetzt("31411")
@@ -253,22 +253,26 @@ def main():
     # Gegenprobe Unterkunft: Haushalte bleiben gleich, Kosten je Haushalt steigen weiter wie 2020–2025
     teuer = rate(je_bg[2020], je_bg[2025], 5)
     risiko = netto[2027] * (1 + teuer) ** 5 + rest27 * (1 + PREIS) ** 5
+    pers_kdu = reihe["KdU"]["personal"][2027]
     unterkunft["risiko_2032"] = dict(annahme="Haushalte gleich, Kosten je Haushalt weiter wie 2020–2025", zuschuss=r(risiko),
-                                     wachstum=r(rate(zus["KdU"][2027], risiko, 5) * 100, 1),
+                                     wachstum=r(rate(zus["KdU"][2027] - pers_kdu, risiko - pers_kdu * (1 + PREIS) ** 5, 5) * 100, 1),
                                      reserve=r(zus["KdU"][2027] * (1 + ZIEL) ** 5 - risiko, 2))
 
     def ergebnis(namen):
         s_ = lambda j: sum(zus[x][j] for x in namen)
-        w = {f: {j: sum(pfad(x, f, j) for x in namen) for j in range(2027, ZIELJAHR + 1)} for f in ("real", "best")}
-        ziel = {j: s_(2027) * (1 + ZIEL) ** (j - 2027) for j in range(2027, ZIELJAHR + 1)}
         ps = lambda j: sum(reihe[x]["personal"][j] for x in namen)
+        # Erreichbares Wachstum ohne Personal (Regel B4); Personal wächst mit PREIS und wird abgezogen.
+        start = s_(2027) - ps(2027)
+        w = {f: {j: sum(pfad(x, f, j) for x in namen) - ps(2027) * (1 + PREIS) ** (j - 2027) for j in range(2027, ZIELJAHR + 1)}
+             for f in ("real", "best")}
+        ziel = {j: start * (1 + ZIEL) ** (j - 2027) for j in range(2027, ZIELJAHR + 1)}
         return dict(
             zuschuss_2020=r(s_(2020)), zuschuss_2025=r(s_(2025)), plan_2027=r(s_(2027)), plan_2030=r(s_(2030)),
             anstieg_2020_2025=r(s_(2025) - s_(2020)),
             wachstum_2020_2025=r(rate(s_(2020), s_(2025), 5) * 100, 1), wachstum_2025_2027=r(rate(s_(2025), s_(2027), 2) * 100, 1),
             finanzplan_2027_2030=r(rate(s_(2027), s_(2030), 3) * 100, 1), personal_2027=r(ps(2027)),
-            erreichbar_ab_2027={f: r(rate(s_(2027), w[f][ZIELJAHR], 5) * 100, 1) for f in w},
-            zuschuss_2032={f: r(w[f][ZIELJAHR]) for f in w}, zielpfad_2032=r(ziel[ZIELJAHR]),
+            plan_2027_ohne_personal=r(start), erreichbar_ab_2027={f: r(rate(start, w[f][ZIELJAHR], 5) * 100, 1) for f in w},
+            ohne_personal_2032={f: r(w[f][ZIELJAHR]) for f in w}, zielpfad_2032=r(ziel[ZIELJAHR]),
             reserve_jahr={f: {j: r(ziel[j] - w[f][j], 2) for j in range(START, ZIELJAHR + 1)} for f in w},
             reserve_2032={f: r(ziel[ZIELJAHR] - w[f][ZIELJAHR], 2) for f in w})
 
@@ -296,7 +300,7 @@ def main():
                            zuschuss_2020=r(ges[2020], 4), zuschuss_2025=r(ges[2025], 4)),
         pfad_zuschussbedarf=pfad_zuschussbedarf,
         wirkung_bezug="Wirkung bezifferter Maßnahmen (keine beziffert, deshalb 0); reserve_jahr und reserve_2032 dagegen: "
-                      "Abstand zum Zielpfad 3,5 % im Jahr ab Plan 2027, mit Personal",
+                      "Abstand zum Zielpfad 3,5 % im Jahr ab Plan 2027, ohne Personal",
         # Wirkung bezifferter Maßnahmen, Mio. EUR des Jahres. Die Reserve gegenüber dem
         # Zielpfad (reserve_jahr) ist keine Wirkung; Maßnahmen sind nicht beziffert, deshalb überall 0.
         produkte={x: {f"wirkung_{f}": {j: 0.0 for j in range(START, ZIELJAHR + 1)} for f in ("real", "best")}
@@ -322,9 +326,9 @@ def main():
 def grafik_1(d):
     """Spanne erreichbares Wachstum je Leistung gegen den Zielpfad."""
     svg = g.Svg("Zusammen bleibt Soziales unter dem Zielpfad, nur die Krankenhilfe liegt darüber",
-                "Erreichbares Wachstum des Zuschusses je Jahr ab Plan 2027 bis 2032, Best Case bis realistisch, je Leistung; "
-                "senkrechte Linie = Zielpfad 3,5 %", b=760, h=246)
-    zeilen = [(w["name"], w) for w in d["erreichbares_wachstum"].values()] + [("Zusammen", d["summe"])]
+                "Erreichbares Wachstum des Zuschusses ohne Personal je Jahr ab Plan 2027 bis 2032, Best Case bis realistisch, je Leistung; "
+                "senkrechte Linie = Zielpfad 3,5 %", b=760, h=174)
+    zeilen = [(w["name"], w) for w in d["erreichbares_wachstum"].values() if not w["zaehlt_im_querschnitt_personal"]] + [("Zusammen", d["summe"])]
     links, rechts, oben, dy = 190, 640, 34, 24
     x = lambda v: links + v / 6 * (rechts - links)
     unten = oben + dy * len(zeilen)

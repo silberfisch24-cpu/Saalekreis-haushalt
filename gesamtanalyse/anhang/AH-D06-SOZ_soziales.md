@@ -47,7 +47,7 @@ Der Anhang belegt die Zahlen des Sonderkapitels. Abschnitte 1 bis 6 folgen der f
 | Rest beim Kreis (Mio. EUR) | 9,5 | 9,4 | 8,7 | 9,2 | 10,6 | 11,1 | 11,6 |
 | Verwaltungsanteil Jobcenter (Mio. EUR) | 2,59 | 2,60 | 2,48 | 2,57 | 2,65 | 2,72 | 3,07 |
 
-Kosten je Haushalt und Monat: 2020 296, 2021 308, 2022 322, 2023 343, 2024 357, 2025 379 EUR (eigene Rechnung: Unterkunftskosten geteilt durch Haushalte und zwölf Monate). Der Bundesanteil enthält bis 2023 die gesonderte Erstattung für Geflüchtete. Das Jobcenter selbst plant 2027 mit 6.106 Haushalten, die Unterkunftskosten erhalten, und 436 EUR je Monat; 2030 mit 463 EUR.[^q7]
+Kosten je Haushalt und Monat: 2020 296, 2021 308, 2022 322, 2023 343, 2024 357, 2025 379 EUR (eigene Rechnung: Unterkunftskosten geteilt durch Haushalte und zwölf Monate). Der Bundesanteil enthält bis 2023 die gesonderte Erstattung für Geflüchtete. Der Plan 2027 rechnet mit 6.106 Haushalten, die Unterkunftskosten erhalten, und 436 EUR je Monat; für 2030 plant das Jobcenter 463 EUR.[^q7]
 
 | Krankenhilfe | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 | Plan 2027 |
 |---|---|---|---|---|---|---|---|
@@ -90,27 +90,27 @@ Am 30.06.2026 waren 33,4 Stellen besetzt, der Stellenplan 2027 sieht 37,4 vor.
 
 ## 3 Rechenweg mit Jahrespfad
 
-**Maßstab.** Der Zuschuss darf ab dem Haushalt 2028 höchstens 3,5 % im Jahr wachsen, gemessen ab Plan 2027. Reserve = erlaubter minus erreichbarer Zuschuss. Für 2027 ist keine Wirkung angesetzt.
+**Maßstab.** Der Zuschuss darf ab dem Haushalt 2028 höchstens 3,5 % im Jahr wachsen, gemessen ab Plan 2027 und ohne Personal; das zählt im Querschnitt Personal. Reserve = erlaubter minus erreichbarer Zuschuss. Für 2027 ist keine Wirkung angesetzt.
 
 **Einzelannahmen**
 
 | Leistung | realistisch | Best Case |
 |---|---|---|
-| Unterkunft | Trend des Zuschusses 2020–2025: 2,7 % im Jahr | Kosten je Haushalt +3,5 %, Haushalte −1,5 % im Jahr (Plan 2025–2027: −1,5 %) |
+| Unterkunft | Trend des Zuschusses 2020–2025: 2,7 % im Jahr (ohne Personal 2,6 %) | Kosten je Haushalt +3,5 %, Haushalte −1,5 % im Jahr (Plan 2025–2027: −1,5 %) |
 | Krankenhilfe | 250 Fälle, Kosten je Fall +5 % im Jahr; die Krankenkassen meldeten für 2025 +7,9 %[^q5] | +3,5 % im Jahr |
 | Übrige vier | gleiche Menge, +3,5 % im Jahr | wie realistisch |
 
-**Ergebnis (Mio. EUR, laufende Preise)**
+**Ergebnis ohne Personal (Mio. EUR, laufende Preise)**
 
-| | Plan 2027 | Zielpfad 2032 | realistisch 2032 | Best Case 2032 | Reserve |
-|---|---|---|---|---|---|
-| Unterkunft und Heizung | 15,06 | 17,89 | 17,18 | 16,89 | 0,71 / 1,00 |
-| Hilfe zum Lebensunterhalt | 3,06 | 3,64 | 3,64 | 3,64 | 0,00 / 0,00 |
-| Krankenhilfe | 1,87 | 2,22 | 2,38 | 2,22 | −0,17 / 0,00 |
-| Eingliederungshilfe | 2,89 | 3,43 | 3,43 | 3,43 | 0,00 / 0,00 |
-| Wohngeld | 1,06 | 1,26 | 1,26 | 1,26 | 0,00 / 0,00 |
-| Asyl | 1,10 | 1,31 | 1,31 | 1,31 | 0,00 / 0,00 |
-| **Zusammen** | 25,04 | 29,74 | 29,20 | 28,74 | 0,54 / 1,00 |
+| | Plan 2027 | davon ohne Personal | Zielpfad 2032 | realistisch 2032 | Best Case 2032 | Wachstum im Jahr | Reserve |
+|---|---|---|---|---|---|---|---|
+| Unterkunft und Heizung | 15,06 | 14,59 | 17,33 | 16,62 | 16,33 | 2,6 / 2,3 % | 0,71 / 1,00 |
+| Hilfe zum Lebensunterhalt | 3,06 | 2,54 | 3,01 | 3,01 | 3,01 | 3,5 / 3,5 % | 0,00 / 0,00 |
+| Krankenhilfe | 1,87 | 1,82 | 2,16 | 2,32 | 2,16 | 5,0 / 3,5 % | −0,17 / 0,00 |
+| Eingliederungshilfe | 2,89 | −0,07 | −0,08 | −0,08 | −0,08 | nur Personal | 0,00 / 0,00 |
+| Wohngeld | 1,06 | 0,00 | 0,00 | 0,00 | 0,00 | nur Personal | 0,00 / 0,00 |
+| Asyl | 1,10 | 0,08 | 0,10 | 0,10 | 0,10 | nur Personal | 0,00 / 0,00 |
+| **Zusammen** | 25,04 | 18,96 | 22,52 | 21,98 | 21,52 | **3,0 / 2,6 %** | 0,54 / 1,00 |
 
 | Reserve zusammen (Mio. EUR) | 2028 | 2029 | 2030 | 2031 | 2032 |
 |---|---|---|---|---|---|
@@ -125,7 +125,7 @@ Die Reserve ist **keine Einsparung**, sondern der Abstand der erwarteten Entwick
 
 ## 4 Gegenprobe 2026/2027
 
-| Wachstum des Zuschusses im Jahr | 2020–2025 | 2025–2027 (Plan) | 2027–2030 (Plan) |
+| Wachstum des Zuschusses im Jahr (mit Personal) | 2020–2025 | 2025–2027 (Plan) | 2027–2030 (Plan) |
 |---|---|---|---|
 | Unterkunft und Heizung | 2,7 % | 3,6 % | 0,6 % |
 | Hilfe zum Lebensunterhalt | 16,5 % | 11,0 % | 2,5 % |
@@ -154,7 +154,7 @@ Siehe Fußnoten. Daten und Rechenweg: Datendatei D06-SOZ, erzeugt aus der Dateng
 
 ## Vergleich der Landkreise bei den Unterkunftskosten
 
-*Amtliche Statistik 2025, Vergleich vorbehaltlich Regel B9.* Diese Tabelle belegt den höheren Wert im Saalekreis. Verglichen werden nur Landkreise; Halle, Magdeburg und Dessau-Roßlau sind als kreisfreie Städte nicht vergleichbar.[^q10]
+*Amtliche Statistik, Ist 2025.* Diese Tabelle belegt den höheren Wert im Saalekreis. Verglichen werden nur Landkreise; Halle, Magdeburg und Dessau-Roßlau sind als kreisfreie Städte nicht vergleichbar.[^q10]
 
 | Jobcenter | Anerkannte Kosten je Mieterhaushalt und Monat (EUR) | Alleinstehende | Familien | Haushalte mit ungedeckter Miete |
 |---|---|---|---|---|
@@ -186,7 +186,7 @@ Die Werte werden alle vier Jahre neu erhoben und nach zwei Jahren fortgeschriebe
 
 ## Vergleich der Landkreise bei der Krankenhilfe
 
-*Amtliche Statistik 2025, Vergleich vorbehaltlich Regel B9.* Diese Tabelle belegt, dass der Saalekreis kein Ausreißer ist.[^q6]
+**Ungeprüft.** Amtliche Statistik, Ist 2025. Die Ausgaben je Empfänger sind eine eigene Rechnung: Empfänger von Hilfe zum Lebensunterhalt am 31.12. und von Grundsicherung im 4. Quartal zusammen. Danach läge der Saalekreis nahe am Durchschnitt der anderen zehn Landkreise (649 EUR). Das Kapitel stützt darauf keine Aussage.[^q6]
 
 | Landkreis | Ausgaben 2025 (Tsd. EUR) | Empfänger 2025 | davon ausländisch | EUR je Empfänger 2025 |
 |---|---|---|---|---|
@@ -219,11 +219,11 @@ Für die Stellschrauben wurde kein übertragbares Beispiel mit geprüfter Einspa
 
 [^q1]: HH 2022 Entwurf S. 522–580; HH 2023 S. 528–588; HH 2024 S. 544–622; HH 2025 S. 551–622; HH 2026 S. 550–618; HH 2027 S. 546–610 (je Produkt in der Datengrundlage Teil D)
 [^q2]: HH 2027 Teil I S. 60
-[^q3]: HH-Pläne 2022–2027, Kennzahlen Produkte 31211 und 31141; StaLa Sachsen-Anhalt, Bericht 6K101, 2020–2025, S. 6–7, 10–11, 22
-[^q4]: StaLa Sachsen-Anhalt, Bericht 6K701 Wohngeld, 2020–2025; Stellenpläne HH 2020 S. 205 bis HH 2027 S. 226
+[^q3]: HH-Pläne 2022–2027, Kennzahlen Produkte 31211 und 31141; StaLa Sachsen-Anhalt, Bericht 6K101, Ausgaben S. 6 (2020, 2021) und S. 7 (ab 2022), Lebensunterhalt S. 10 (2020, 2021) und S. 11 (ab 2022), Grundsicherung S. 22
+[^q4]: StaLa Sachsen-Anhalt, Bericht 6K701 Wohngeld, 2020–2025, Tab. 7, S. 12; Stellenpläne HH 2020 S. 205 bis HH 2027 S. 226
 [^q5]: Bundesgesundheitsministerium, Finanzentwicklung der gesetzlichen Krankenversicherung 2025 (Suchauszug)
 [^q6]: StaLa Sachsen-Anhalt, Bericht 6K101, 2025 S. 7, 11, 22; eigene Rechnung
-[^q7]: Jobcenter Saalekreis, Wirtschaftsplan 2027, Vorbericht S. 4 und 7 (Betriebsausschuss 17.11.2026)
+[^q7]: HH 2027 Teil I S. 72; Jobcenter Saalekreis, Wirtschaftsplan 2027, Vorbericht S. 7 (Betriebsausschuss 17.11.2026)
 [^q8]: Sozial- und Gesundheitsausschuss, Niederschriften 25.09.2023, S. 4, und 23.09.2024, S. 3–4
 [^q9]: Sozial- und Gesundheitsausschuss: Fallzahlen Wohngeld 25.09.2023, S. 1; Wohngeldbearbeitung 23.09.2024, S. 1, und Niederschrift S. 4; Wohngeldstatistik 22.09.2025, S. 1, und Niederschrift S. 2
 [^q10]: BT-Drs. 21/8477, Tab. 1 (S. 9–10), Tab. 7 (S. 67–68), Tab. 9 (S. 85–86); eigene Rechnung

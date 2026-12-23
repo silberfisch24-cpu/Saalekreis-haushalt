@@ -22,13 +22,12 @@ titel: Was die Zahlen zeigen – Unterkunft und Krankenhilfe
 - **Wer Krankenhilfe erhält.** Menschen in der Sozialhilfe ohne Krankenversicherung. Sie werden wie Versicherte behandelt, der Kreis zahlt die Rechnungen.[^q5]
 - **Der Sprung der Fälle geht auf Geflüchtete aus der Ukraine zurück.** Von 2021 bis 2025 stieg die Zahl von 25 auf 236. Im September 2024 kamen nach Angabe der Verwaltung rund 90 % der etwa 200 Personen aus der Ukraine, meist Ältere und Erwerbsgeminderte.[^q6]
 - **Seit 2023 steigen vor allem die Kosten je Fall:** von 2.925 auf 5.832 EUR im Jahr. Das erklärt 88 % des Anstiegs. Ein Teil davon ist nur verschoben, weil Rechnungen stark verspätet eingehen.[^1] Warum die Fälle teurer werden, ist **offen**: Der Plan nennt teure Einzelfälle, im Ausschuss wurden extrem teure Fälle verneint.[^q6]
-- **Kein Ausreißer.** Je Empfänger von Sozialhilfe und Grundsicherung zahlt der Kreis 657 EUR, die anderen zehn Landkreise im Schnitt 649 EUR.[^2]
 
 [^1]: Im September 2024 war das Jahr 2023 noch nicht vollständig abgerechnet. Die Kosten je Fall 2022 und 2023 sind deshalb zu niedrig, die späteren teilweise zu hoch.
-[^2]: Amtliche Statistik 2025, Vergleich vorbehaltlich Regel B9, ohne kreisfreie Städte. Unterkunft: mit Heizung, nur Mieter; die 379 EUR der Grafik zählen alle Haushalte und sind nicht direkt vergleichbar.
+[^2]: Amtliche Statistik, Ist 2025, ohne kreisfreie Städte. Mit Heizung, nur Mieter; die 379 EUR der Grafik zählen alle Haushalte und sind nicht direkt vergleichbar.
 [^q1]: HH 2022 Entwurf S. 537; HH 2023 S. 544; HH 2024 S. 559; HH 2025 S. 565; HH 2026 S. 565; HH 2027 S. 561
 [^q2]: BT-Drs. 21/8477, Tab. 1, 7 und 9, S. 9–10, 67–68, 85–86; eigene Rechnung
 [^q3]: HH 2027 Teil I S. 72–73
-[^q4]: HH-Pläne 2022–2027, Kennzahlen Produkt 31141; StaLa Sachsen-Anhalt, Bericht 6K101 Sozialhilfe, 2020–2025, S. 6–7, 10–11, 22
+[^q4]: HH-Pläne 2022–2027, Kennzahlen Produkt 31141; StaLa Sachsen-Anhalt, Bericht 6K101 Sozialhilfe, 2025, S. 7, 11 und 22 (Vorjahre im Anhang)
 [^q5]: § 48 SGB XII; § 264 Abs. 2 und 7 SGB V
 [^q6]: Sozial- und Gesundheitsausschuss, Niederschrift 23.09.2024, S. 3–4; Information der Verwaltung zum 18.11.2024, S. 1

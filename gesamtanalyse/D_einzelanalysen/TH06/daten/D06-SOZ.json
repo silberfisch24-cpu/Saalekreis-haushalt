@@ -489,7 +489,7 @@
    }
   }
  },
- "wirkung_bezug": "Wirkung bezifferter Maßnahmen (keine beziffert, deshalb 0); reserve_jahr und reserve_2032 dagegen: Abstand zum Zielpfad 3,5 % im Jahr ab Plan 2027, mit Personal",
+ "wirkung_bezug": "Wirkung bezifferter Maßnahmen (keine beziffert, deshalb 0); reserve_jahr und reserve_2032 dagegen: Abstand zum Zielpfad 3,5 % im Jahr ab Plan 2027, ohne Personal",
  "produkte": {
   "31211": {
    "wirkung_real": {
@@ -700,15 +700,16 @@
    "wachstum_2025_2027": 3.6,
    "finanzplan_2027_2030": 0.6,
    "personal_2027": 0.471,
+   "plan_2027_ohne_personal": 14.592,
    "erreichbar_ab_2027": {
-    "real": 2.7,
+    "real": 2.6,
     "best": 2.3
    },
-   "zuschuss_2032": {
-    "real": 17.183,
-    "best": 16.889
+   "ohne_personal_2032": {
+    "real": 16.623,
+    "best": 16.329
    },
-   "zielpfad_2032": 17.89,
+   "zielpfad_2032": 17.331,
    "reserve_jahr": {
     "real": {
      "2028": 0.13,
@@ -745,15 +746,16 @@
    "wachstum_2025_2027": 11.0,
    "finanzplan_2027_2030": 2.5,
    "personal_2027": 0.527,
+   "plan_2027_ohne_personal": 2.538,
    "erreichbar_ab_2027": {
     "real": 3.5,
     "best": 3.5
    },
-   "zuschuss_2032": {
-    "real": 3.64,
-    "best": 3.64
+   "ohne_personal_2032": {
+    "real": 3.014,
+    "best": 3.014
    },
-   "zielpfad_2032": 3.64,
+   "zielpfad_2032": 3.014,
    "reserve_jahr": {
     "real": {
      "2028": 0.0,
@@ -790,15 +792,16 @@
    "wachstum_2025_2027": 13.7,
    "finanzplan_2027_2030": 0.1,
    "personal_2027": 0.049,
+   "plan_2027_ohne_personal": 1.817,
    "erreichbar_ab_2027": {
     "real": 5.0,
     "best": 3.5
    },
-   "zuschuss_2032": {
-    "real": 2.381,
-    "best": 2.216
+   "ohne_personal_2032": {
+    "real": 2.323,
+    "best": 2.158
    },
-   "zielpfad_2032": 2.216,
+   "zielpfad_2032": 2.158,
    "reserve_jahr": {
     "real": {
      "2028": -0.03,
@@ -835,15 +838,16 @@
    "wachstum_2025_2027": 9.4,
    "finanzplan_2027_2030": 2.2,
    "personal_2027": 2.958,
+   "plan_2027_ohne_personal": -0.069,
    "erreichbar_ab_2027": {
     "real": 3.5,
     "best": 3.5
    },
-   "zuschuss_2032": {
-    "real": 3.432,
-    "best": 3.432
+   "ohne_personal_2032": {
+    "real": -0.082,
+    "best": -0.082
    },
-   "zielpfad_2032": 3.432,
+   "zielpfad_2032": -0.082,
    "reserve_jahr": {
     "real": {
      "2028": 0.0,
@@ -880,15 +884,16 @@
    "wachstum_2025_2027": 9.7,
    "finanzplan_2027_2030": 2.2,
    "personal_2027": 1.056,
+   "plan_2027_ohne_personal": 0.002,
    "erreichbar_ab_2027": {
     "real": 3.5,
     "best": 3.5
    },
-   "zuschuss_2032": {
-    "real": 1.256,
-    "best": 1.256
+   "ohne_personal_2032": {
+    "real": 0.003,
+    "best": 0.003
    },
-   "zielpfad_2032": 1.256,
+   "zielpfad_2032": 0.003,
    "reserve_jahr": {
     "real": {
      "2028": 0.0,
@@ -931,15 +936,16 @@
    "wachstum_2025_2027": 0.6,
    "finanzplan_2027_2030": 2.1,
    "personal_2027": 1.017,
+   "plan_2027_ohne_personal": 0.084,
    "erreichbar_ab_2027": {
     "real": 3.5,
     "best": 3.5
    },
-   "zuschuss_2032": {
-    "real": 1.307,
-    "best": 1.307
+   "ohne_personal_2032": {
+    "real": 0.099,
+    "best": 0.099
    },
-   "zielpfad_2032": 1.307,
+   "zielpfad_2032": 0.099,
    "reserve_jahr": {
     "real": {
      "2028": 0.0,
@@ -972,15 +978,16 @@
   "wachstum_2025_2027": 5.8,
   "finanzplan_2027_2030": 1.1,
   "personal_2027": 6.078,
+  "plan_2027_ohne_personal": 18.964,
   "erreichbar_ab_2027": {
-   "real": 3.1,
-   "best": 2.8
+   "real": 3.0,
+   "best": 2.6
   },
-  "zuschuss_2032": {
-   "real": 29.2,
-   "best": 28.74
+  "ohne_personal_2032": {
+   "real": 21.981,
+   "best": 21.521
   },
-  "zielpfad_2032": 29.742,
+  "zielpfad_2032": 22.523,
   "reserve_jahr": {
    "real": {
     "2028": 0.1,
@@ -1012,15 +1019,16 @@
   "wachstum_2025_2027": 5.5,
   "finanzplan_2027_2030": 0.8,
   "personal_2027": 1.048,
+  "plan_2027_ohne_personal": 18.947,
   "erreichbar_ab_2027": {
    "real": 3.0,
    "best": 2.6
   },
-  "zuschuss_2032": {
-   "real": 23.205,
-   "best": 22.745
+  "ohne_personal_2032": {
+   "real": 21.96,
+   "best": 21.501
   },
-  "zielpfad_2032": 23.747,
+  "zielpfad_2032": 22.503,
   "reserve_jahr": {
    "real": {
     "2028": 0.1,
@@ -1497,101 +1505,80 @@
   },
   "zuwachs_faelle_zu_kosten_2025": 1.23,
   "kosten_je_10_faelle": 0.058,
+  "kreisvergleich_status": "ungeprüft: Bezugsgröße ist eine eigene Rechnung (Empfänger am 31.12. plus Grundsicherung im 4. Quartal)",
   "kreisvergleich": {
    "Altmarkkreis Salzwedel": {
-    "eur_2021": 122985,
     "eur_2025": 646851,
-    "faktor": 5.3,
     "empfaenger": 1000,
     "auslaendisch": 160,
     "auslaendisch_prozent": 16.0,
     "eur_je_empfaenger": 647.0
    },
    "Anhalt-Bitterfeld": {
-    "eur_2021": 165897,
     "eur_2025": 889106,
-    "faktor": 5.4,
     "empfaenger": 1625,
     "auslaendisch": 275,
     "auslaendisch_prozent": 17.0,
     "eur_je_empfaenger": 547.0
    },
    "Börde": {
-    "eur_2021": 325248,
     "eur_2025": 1299286,
-    "faktor": 4.0,
     "empfaenger": 1755,
     "auslaendisch": 285,
     "auslaendisch_prozent": 16.0,
     "eur_je_empfaenger": 740.0
    },
    "Burgenlandkreis": {
-    "eur_2021": 182367,
     "eur_2025": 2431677,
-    "faktor": 13.3,
     "empfaenger": 2190,
     "auslaendisch": 560,
     "auslaendisch_prozent": 26.0,
     "eur_je_empfaenger": 1110.0
    },
    "Harz": {
-    "eur_2021": 253956,
     "eur_2025": 839806,
-    "faktor": 3.3,
     "empfaenger": 2560,
     "auslaendisch": 300,
     "auslaendisch_prozent": 12.0,
     "eur_je_empfaenger": 328.0
    },
    "Jerichower Land": {
-    "eur_2021": 211031,
     "eur_2025": 1031032,
-    "faktor": 4.9,
     "empfaenger": 980,
     "auslaendisch": 170,
     "auslaendisch_prozent": 17.0,
     "eur_je_empfaenger": 1052.0
    },
    "Mansfeld-Südharz": {
-    "eur_2021": 253306,
     "eur_2025": 932969,
-    "faktor": 3.7,
     "empfaenger": 1840,
     "auslaendisch": 205,
     "auslaendisch_prozent": 11.0,
     "eur_je_empfaenger": 507.0
    },
    "Saalekreis": {
-    "eur_2021": 81504,
     "eur_2025": 1376321,
-    "faktor": 16.9,
     "empfaenger": 2095,
     "auslaendisch": 430,
     "auslaendisch_prozent": 21.0,
     "eur_je_empfaenger": 657.0
    },
    "Salzlandkreis": {
-    "eur_2021": 73733,
     "eur_2025": 1392084,
-    "faktor": 18.9,
     "empfaenger": 2615,
     "auslaendisch": 395,
     "auslaendisch_prozent": 15.0,
     "eur_je_empfaenger": 532.0
    },
    "Stendal": {
-    "eur_2021": 153990,
     "eur_2025": 989312,
-    "faktor": 6.4,
     "empfaenger": 1280,
     "auslaendisch": 225,
     "auslaendisch_prozent": 18.0,
     "eur_je_empfaenger": 773.0
    },
    "Wittenberg": {
-    "eur_2021": 425589,
     "eur_2025": 793325,
-    "faktor": 1.9,
     "empfaenger": 1470,
     "auslaendisch": 200,
     "auslaendisch_prozent": 14.0,
@@ -1599,9 +1586,7 @@
    }
   },
   "andere_kreise": {
-   "eur_2021": 2168102,
    "eur_2025": 11245448,
-   "faktor": 5.2,
    "eur_je_empfaenger": 649.0
   }
  },

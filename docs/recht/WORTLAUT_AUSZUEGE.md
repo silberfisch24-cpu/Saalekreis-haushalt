@@ -247,6 +247,12 @@ Quelle: `landesrecht.sachsen-anhalt.de/bsst/document/jlr-NNLST0000418A` (Gesamta
 - § 71 Abs. 1: „Die Landkreise und kreisfreien Städte sind Träger der Schülerbeförderung.“ Abs. 2: Schüler allgemeinbildender Schulen bis Jg. 10 (Förderschulen darüber hinaus), BVJ, 1. Jg. bestimmter BFS „unter zumutbaren Bedingungen zur Schule zu befördern oder ... notwendige Aufwendungen ... zu erstatten“; Wahl per Satzung; nur bis nächstgelegene Schule der gewählten Schulform. Abs. 4a: Sek II/BFS/FS/FOS/BG: Entlastung von Fahrtkosten bei ÖPNV/freigestelltem Schülerverkehr. Abs. 5: andere Schüler „können ... Zuschüsse ... erhalten“ (freiwillig). Abs. 6: Träger „bestimmen die Mindestentfernung“; Belastbarkeit und Sicherheit berücksichtigen; bei Behinderung Pflicht in jedem Fall. Abs. 7: Land beteiligt sich nach FAG.
 - § 74 Abs. 1: Landkreis „kann“ Gemeinden Zuwendungen für Schulbau gewähren (freiwillig); Abs. 2 Kreisschulbaukasse möglich.
 
+**Abgleich 23.12.2026** an der Gesamtausgabe „gültig 09.12.2025 bis 31.07.2027“ (Abruf T34 am 23.12.2026, `/mnt/project-files/t34/schulen/`):
+die Kernsätze zu §§ 22, 64, 65, 70 Abs. 1, 71, 74 oben sind wortgleich. Neu aufgenommen:
+- § 70 Abs. 2 S. 1 (gültig ab 15.07.2025): „Das Land erstattet den Trägern von Berufsschulen für die Beschulung von Schülerinnen und Schülern aus einem anderen Land die Kosten in Höhe eines pauschalierten Beitrags gemäß der Verordnung nach Satz 3.“
+- § 86a (Übergangsregelung zu § 70, gültig ab 15.07.2025): „Für Schülerinnen und Schüler, für die zum Zeitpunkt des Inkrafttretens des Achtzehnten Gesetzes zur Änderung des Schulgesetzes des Landes Sachsen-Anhalt Gastschulbeiträge geleistet wurden, sind diese noch für bis zu zwei weitere Schuljahre nach Inkrafttreten des Achtzehnten Gesetzes zur Änderung des Schulgesetzes des Landes Sachsen-Anhalt zu leisten, wenn und solange das Gastschulverhältnis fortbesteht.“
+- § 23 Abs. 1: „Das Schuljahr beginnt am 1. August jeden Jahres und endet am 31. Juli des folgenden Jahres.“
+
 ---
 
 ## R-Q20 · KiFöG LSA (jlr-NNLST00004156), v. 05.03.2003, letzte Änderung: §§ 12d, 12e neu durch G v. 16.02.2026 (GVBl. LSA S. 46)
@@ -277,6 +283,7 @@ Quelle: `landesrecht.sachsen-anhalt.de/bsst/document/jlr-NNLST000046C1` (Gesamta
 - § 4 Abs. 1: Landkreise/kreisfreie Städte sind Aufgabenträger i. S. v. § 8 Abs. 3 PBefG, § 1 Abs. 2 RegG, zuständige Stelle § 8a Abs. 1 S. 3 PBefG. Abs. 2: Gemeinden können Aufgaben wahrnehmen ohne Aufgabenträger zu werden (Zustimmung).
 - § 8 Abs. 1: „Die Finanzverantwortung obliegt dem jeweiligen Aufgabenträger.“ Abs. 2: grundsätzlich Finanzierung durch Fahrgelderlöse; Zuwendungen an Unternehmen als Ausgleich gemeinwirtschaftlicher Verpflichtungen zulässig. Abs. 3: zweckgebundene Landeszuweisungen aus RegG-Mitteln (2011: 40 Mio. €, dynamisiert).
 - § 9 Abs. 1: Land zahlt jährlich 31 Mio. € (dynamisiert mit RegG-Mitteln) für Rabatte im Ausbildungsverkehr; Anteil Saalekreis 11,10 v. H.
+- **Abgleich 23.12.2026** (Abruf T34, `/mnt/project-files/satzungsvergleich_oepnv/recht/OEPNVG-LSA_P6-8-9.txt`, Stand weiter G v. 04.08.2026): § 8 Abs. 1–3 und § 9 Abs. 1 wortgleich. Ergänzt: § 9 Abs. 3: „Die Zuweisungen werden nur geleistet, wenn die Aufgabenträger jeweils Rechtsgrundlagen geschaffen haben, die eine offene, transparente und diskriminierungsfreie Ausreichung an die Verkehrsunternehmen gewährleisten und einen Rechtsanspruch der Verkehrsunternehmen begründen.“ § 9 Abs. 4 S. 1: „Die Zuweisungen sind auf die Gewährung eines Rabattes in Höhe von 25 v. H. des Tarifes eines vergleichbaren Zeitfahrausweises des Nichtausbildungsverkehrs begrenzt.“ § 9 Abs. 8 S. 2: Verwendungsnachweis „bis zum 31. Dezember 2027 beim Landesverwaltungsamt und ab dem 1. Januar 2028 bei der Investitionsbank“ (die Datenbank vermerkt einen redaktionellen Fehler in der Änderungsanweisung).
 
 ---
 
@@ -436,6 +443,8 @@ Quelle: `landesrecht.sachsen-anhalt.de/bsst/document/jlr-NNLST000042A6`, abgeruf
 - § 1 Abs. 1: pauschalierte Gastschulbeiträge (nach § 70 Abs. 2 S. 1 SchulG a. F.) je Schüler und Schuljahr: Sekundarschulen, Gymnasien, Gesamtschulen, 2. Bildungsweg 460,16 €; Sonderschulen Blinde/Seh-/Körper-/Geistigbehinderte 818,07 €; sonstige Sonderschulen 613,55 €; BbS Vollzeit 766,94 €; BbS Teilzeit 357,90 €. Abs. 2: Wohnheimplatz allgemeinbildend 2.556,46 €, berufsbildend 1.380,49 € (abzüglich Elternbeiträge).
 - § 2 Abs. 1: behinderte Schüler an BbS 1.124,84 / 869,20 / 511,29 €.
 - Beträge seit 2001 unverändert (Stand Portal 03.12.2026).
+- Eingangsformel: „Auf Grund des § 70 Abs. 2 Satz 2 des Schulgesetzes des Landes Sachsen-Anhalt in der Fassung vom 30. Juni 1993 (GVBl. LSA S. 314) wird verordnet“ (Ausdruck in der Vorlage Bildungsausschuss August 2026, Ratsinfo id 78403, S. 1).
+- **Abgleich 23.12.2026:** Die in § 1 Abs. 1 genannte Grundlage „§ 70 Abs. 2 Satz 1“ SchulG ist in der seit 15.07.2025 gültigen Fassung durch die Landeserstattung für Berufsschüler aus anderen Ländern ersetzt; Übergang § 86a SchulG (siehe R-Q19).
 
 ---
 
@@ -666,3 +675,13 @@ Arbeitsvertrages zulässig. Eine Befristung nach Satz 1 ist nicht zulässig, wen
 oder unbefristetes Arbeitsverhältnis bestanden hat. Durch Tarifvertrag kann die Anzahl der Verlängerungen oder die Höchstdauer der
 Befristung abweichend von Satz 1 festgelegt werden. Im Geltungsbereich eines solchen Tarifvertrages können nicht tarifgebundene Arbeitgeber
 und Arbeitnehmer die Anwendung der tariflichen Regelungen vereinbaren.“
+
+---
+
+## R-Q57 · Krankenhausgesetz Sachsen-Anhalt (KHG LSA) (jlr-NNLST00004146), i. d. F. d. Bek. v. 14.04.2005 (GVBl. LSA 2005, 203), zuletzt geändert G v. 22.07.2026 (GVBl. LSA S. 352)
+Quelle: Gesamtausgabe aus `landesrecht.sachsen-anhalt.de`, Abruf T34 am 23.12.2026 (`/mnt/project-files/t34/klinikum/KHG-LSA_Gesamtausgabe_Stand-2026-07-22.txt`).
+
+- § 3 Abs. 1: „Die Landkreise und kreisfreien Städte haben die Krankenhausversorgung der Bevölkerung als Aufgabe des eigenen Wirkungskreises nach Maßgabe des Krankenhausplanes sicherzustellen. Die Vielfalt der Krankenhausträger ist zu beachten, dabei ist öffentlichen, freigemeinnützigen und privaten Krankenhausträgern ausreichend Raum zu geben.“
+- § 3 Abs. 2 S. 1: „Zuständige Behörde im Sinne dieses Gesetzes ist das für Krankenhausplanung und -finanzierung zuständige Ministerium, soweit in diesem Gesetz nichts anderes bestimmt ist.“
+- § 10 Abs. 2: „Der Krankenhausträger ist verpflichtet, dem sicherstellungsverpflichteten Landkreis oder der sicherstellungsverpflichteten kreisfreien Stadt die beabsichtigte Einstellung des Betriebs oder Änderung des Standortes unverzüglich anzuzeigen.“
+- § 13 Abs. 1: „Das Investitionsprogramm wird von der zuständigen Behörde aufgestellt und von der Landesregierung beschlossen.“ §§ 14, 15: Einzel- und Pauschalförderung an die Krankenhausträger nach § 9 KHG (Bund).

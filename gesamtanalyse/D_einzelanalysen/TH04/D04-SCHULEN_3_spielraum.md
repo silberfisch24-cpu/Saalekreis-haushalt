@@ -22,6 +22,7 @@ Besucht ein Kind die Schule eines anderen Kreises, zahlte der Heimatkreis bisher
 
 ## Was offene Punkte wert wären
 
+- **Einzelmaßnahmen am Bau:** Lägen sie wieder so niedrig wie im Durchschnitt 2020 bis 2025, wären es 2032 1,3 Mio. EUR weniger im Jahr.
 - **Energie:** 10 % weniger Verbrauch wären 2032 0,3 Mio. EUR im Jahr. Ein Leitfaden für Kommunen nennt 10 bis 20 % ohne größere Investition.[^1]
 - **Reinigung:** 10 % weniger Kosten wären 2032 0,4 Mio. EUR im Jahr.
 - **Container oder Dauerbau:** Weil die Schülerzahl nach 2030 sinkt, passt befristeter Raum besser als ein neues Gebäude. Er muss dann auch wieder abgebaut werden, sonst laufen Mieten von 1,0 Mio. EUR im Jahr weiter.
@@ -30,4 +31,4 @@ Besucht ein Kind die Schule eines anderen Kreises, zahlte der Heimatkreis bisher
 
 [^1]: Leitfaden zum kommunalen Energiemanagement „Kom.EMS“. Der Wert stammt aus einer Zusammenfassung, die Veröffentlichung selbst liegt nicht vor.
 [^q1]: SchulG LSA § 64 Abs. 1 und 4
-[^q2]: SchulG LSA §§ 66 Abs. 2, 70, 86a (Fassung ab 09.12.2025); HH 2027 Teil I S. 458–461
+[^q2]: SchulG LSA §§ 66 Abs. 2, 70, 86a (Änderung in Kraft seit 15.07.2025); HH 2027 Teil I S. 458–461

@@ -46,6 +46,12 @@
  "weitere_produkte": {
   "24211": {
    "name": "Ausbildungsförderung",
+   "abweichung_trend": {
+    "trend_2032": 0.0,
+    "trend_rechnung": "nur Personal, Zuschuss ohne Personal null",
+    "einmaleffekte": [],
+    "posten": []
+   },
    "kosten": {
     "2020": 0.1178,
     "2021": 0.1463,
@@ -96,6 +102,20 @@
   },
   "27111": {
    "name": "Kreisvolkshochschule Saalekreis",
+   "abweichung_trend": {
+    "trend_2032": -0.5889,
+    "trend_rechnung": "Zuschuss ohne Personal mit der Rate 2020–2025 ab Ist 2025",
+    "einmaleffekte": [],
+    "posten": [
+     {
+      "art": "fortschreibung",
+      "real_mio": 0.254,
+      "best_mio": 0.254,
+      "beleg": "",
+      "text": "Pfad liegt über dem Trend, keine Entlastung"
+     }
+    ]
+   },
    "kosten": {
     "2020": 1.0231,
     "2021": 0.7892,
@@ -146,6 +166,18 @@
   },
   "36711": {
    "name": "Schülerwohnheim Leuna",
+   "abweichung_trend": {
+    "trend_2032": 0.252,
+    "trend_rechnung": "Kosten ohne Personal und Erträge getrennt mit ihrer Rate 2020–2025 ab Ist 2025; neue Dienstleistung mit 3,5 % im Jahr",
+    "einmaleffekte": [
+     {
+      "jahr": 2023,
+      "mio": 0.0585,
+      "beleg": "HH2027_T1 S. 470, Konto 529100"
+     }
+    ],
+    "posten": []
+   },
    "kosten": {
     "2020": 0.3915,
     "2021": 0.4165,
@@ -187,15 +219,29 @@
    },
    "ohne_personal": {
     "2027": 0.193,
-    "2028": 0.2389,
-    "2029": 0.1437,
-    "2030": 0.1495,
-    "2031": 0.1563,
-    "2032": 0.1632
+    "2028": 0.2566,
+    "2029": 0.1792,
+    "2030": 0.2027,
+    "2031": 0.2272,
+    "2032": 0.252
    }
   },
   "36712": {
    "name": "Schülerwohnheim Burg Wettin",
+   "abweichung_trend": {
+    "trend_2032": 0.071,
+    "trend_rechnung": "Zuschuss ohne Personal mit der Rate 2020–2025 ab Ist 2025",
+    "einmaleffekte": [],
+    "posten": [
+     {
+      "art": "fortschreibung",
+      "real_mio": 0.0458,
+      "best_mio": 0.0458,
+      "beleg": "",
+      "text": "Pfad liegt über dem Trend, keine Entlastung"
+     }
+    ]
+   },
    "kosten": {
     "2020": 0.2914,
     "2021": 0.284,
@@ -826,6 +872,12 @@
      "2031": 0.3687,
      "2032": 0.3826
     }
+   },
+   "abweichung_trend": {
+    "trend_2032": 0.3826,
+    "trend_rechnung": "Trend der Schulgruppe (Zuschuss ohne Personal 2020–2025 ab Ist 2025, bereinigt), verteilt wie der Pfad, weil Unterhaltung und Wartung 2027 von den Schulen zu 24321 wechseln; Rechnung in trend_gruppe",
+    "einmaleffekte": [],
+    "posten": []
    }
   },
   "21612": {
@@ -848,6 +900,12 @@
      "2031": 0.5983,
      "2032": 0.62
     }
+   },
+   "abweichung_trend": {
+    "trend_2032": 0.62,
+    "trend_rechnung": "Trend der Schulgruppe (Zuschuss ohne Personal 2020–2025 ab Ist 2025, bereinigt), verteilt wie der Pfad, weil Unterhaltung und Wartung 2027 von den Schulen zu 24321 wechseln; Rechnung in trend_gruppe",
+    "einmaleffekte": [],
+    "posten": []
    }
   },
   "21613": {
@@ -870,6 +928,12 @@
      "2031": 0.2033,
      "2032": 0.2107
     }
+   },
+   "abweichung_trend": {
+    "trend_2032": 0.2107,
+    "trend_rechnung": "Trend der Schulgruppe (Zuschuss ohne Personal 2020–2025 ab Ist 2025, bereinigt), verteilt wie der Pfad, weil Unterhaltung und Wartung 2027 von den Schulen zu 24321 wechseln; Rechnung in trend_gruppe",
+    "einmaleffekte": [],
+    "posten": []
    }
   },
   "21615": {
@@ -892,6 +956,12 @@
      "2031": 0.4273,
      "2032": 0.4446
     }
+   },
+   "abweichung_trend": {
+    "trend_2032": 0.4446,
+    "trend_rechnung": "Trend der Schulgruppe (Zuschuss ohne Personal 2020–2025 ab Ist 2025, bereinigt), verteilt wie der Pfad, weil Unterhaltung und Wartung 2027 von den Schulen zu 24321 wechseln; Rechnung in trend_gruppe",
+    "einmaleffekte": [],
+    "posten": []
    }
   },
   "21616": {
@@ -914,6 +984,12 @@
      "2031": 0.2557,
      "2032": 0.2656
     }
+   },
+   "abweichung_trend": {
+    "trend_2032": 0.2656,
+    "trend_rechnung": "Trend der Schulgruppe (Zuschuss ohne Personal 2020–2025 ab Ist 2025, bereinigt), verteilt wie der Pfad, weil Unterhaltung und Wartung 2027 von den Schulen zu 24321 wechseln; Rechnung in trend_gruppe",
+    "einmaleffekte": [],
+    "posten": []
    }
   },
   "21619": {
@@ -936,6 +1012,12 @@
      "2031": 0.4397,
      "2032": 0.4564
     }
+   },
+   "abweichung_trend": {
+    "trend_2032": 0.4564,
+    "trend_rechnung": "Trend der Schulgruppe (Zuschuss ohne Personal 2020–2025 ab Ist 2025, bereinigt), verteilt wie der Pfad, weil Unterhaltung und Wartung 2027 von den Schulen zu 24321 wechseln; Rechnung in trend_gruppe",
+    "einmaleffekte": [],
+    "posten": []
    }
   },
   "21620": {
@@ -958,6 +1040,12 @@
      "2031": 0.257,
      "2032": 0.2663
     }
+   },
+   "abweichung_trend": {
+    "trend_2032": 0.2663,
+    "trend_rechnung": "Trend der Schulgruppe (Zuschuss ohne Personal 2020–2025 ab Ist 2025, bereinigt), verteilt wie der Pfad, weil Unterhaltung und Wartung 2027 von den Schulen zu 24321 wechseln; Rechnung in trend_gruppe",
+    "einmaleffekte": [],
+    "posten": []
    }
   },
   "21621": {
@@ -980,6 +1068,12 @@
      "2031": 0.344,
      "2032": 0.3567
     }
+   },
+   "abweichung_trend": {
+    "trend_2032": 0.3567,
+    "trend_rechnung": "Trend der Schulgruppe (Zuschuss ohne Personal 2020–2025 ab Ist 2025, bereinigt), verteilt wie der Pfad, weil Unterhaltung und Wartung 2027 von den Schulen zu 24321 wechseln; Rechnung in trend_gruppe",
+    "einmaleffekte": [],
+    "posten": []
    }
   },
   "21622": {
@@ -1002,6 +1096,12 @@
      "2031": 0.3042,
      "2032": 0.3156
     }
+   },
+   "abweichung_trend": {
+    "trend_2032": 0.3156,
+    "trend_rechnung": "Trend der Schulgruppe (Zuschuss ohne Personal 2020–2025 ab Ist 2025, bereinigt), verteilt wie der Pfad, weil Unterhaltung und Wartung 2027 von den Schulen zu 24321 wechseln; Rechnung in trend_gruppe",
+    "einmaleffekte": [],
+    "posten": []
    }
   },
   "21624": {
@@ -1024,6 +1124,12 @@
      "2031": 0.3088,
      "2032": 0.3215
     }
+   },
+   "abweichung_trend": {
+    "trend_2032": 0.3215,
+    "trend_rechnung": "Trend der Schulgruppe (Zuschuss ohne Personal 2020–2025 ab Ist 2025, bereinigt), verteilt wie der Pfad, weil Unterhaltung und Wartung 2027 von den Schulen zu 24321 wechseln; Rechnung in trend_gruppe",
+    "einmaleffekte": [],
+    "posten": []
    }
   },
   "21625": {
@@ -1046,6 +1152,12 @@
      "2031": 0.4133,
      "2032": 0.4298
     }
+   },
+   "abweichung_trend": {
+    "trend_2032": 0.4298,
+    "trend_rechnung": "Trend der Schulgruppe (Zuschuss ohne Personal 2020–2025 ab Ist 2025, bereinigt), verteilt wie der Pfad, weil Unterhaltung und Wartung 2027 von den Schulen zu 24321 wechseln; Rechnung in trend_gruppe",
+    "einmaleffekte": [],
+    "posten": []
    }
   },
   "21711": {
@@ -1068,6 +1180,12 @@
      "2031": 0.636,
      "2032": 0.6593
     }
+   },
+   "abweichung_trend": {
+    "trend_2032": 0.6593,
+    "trend_rechnung": "Trend der Schulgruppe (Zuschuss ohne Personal 2020–2025 ab Ist 2025, bereinigt), verteilt wie der Pfad, weil Unterhaltung und Wartung 2027 von den Schulen zu 24321 wechseln; Rechnung in trend_gruppe",
+    "einmaleffekte": [],
+    "posten": []
    }
   },
   "21712": {
@@ -1090,6 +1208,12 @@
      "2031": 0.6992,
      "2032": 0.7253
     }
+   },
+   "abweichung_trend": {
+    "trend_2032": 0.7253,
+    "trend_rechnung": "Trend der Schulgruppe (Zuschuss ohne Personal 2020–2025 ab Ist 2025, bereinigt), verteilt wie der Pfad, weil Unterhaltung und Wartung 2027 von den Schulen zu 24321 wechseln; Rechnung in trend_gruppe",
+    "einmaleffekte": [],
+    "posten": []
    }
   },
   "21713": {
@@ -1112,6 +1236,12 @@
      "2031": 0.4201,
      "2032": 0.4358
     }
+   },
+   "abweichung_trend": {
+    "trend_2032": 0.4358,
+    "trend_rechnung": "Trend der Schulgruppe (Zuschuss ohne Personal 2020–2025 ab Ist 2025, bereinigt), verteilt wie der Pfad, weil Unterhaltung und Wartung 2027 von den Schulen zu 24321 wechseln; Rechnung in trend_gruppe",
+    "einmaleffekte": [],
+    "posten": []
    }
   },
   "21714": {
@@ -1134,6 +1264,12 @@
      "2031": 1.2554,
      "2032": 1.3021
     }
+   },
+   "abweichung_trend": {
+    "trend_2032": 1.3021,
+    "trend_rechnung": "Trend der Schulgruppe (Zuschuss ohne Personal 2020–2025 ab Ist 2025, bereinigt), verteilt wie der Pfad, weil Unterhaltung und Wartung 2027 von den Schulen zu 24321 wechseln; Rechnung in trend_gruppe",
+    "einmaleffekte": [],
+    "posten": []
    }
   },
   "21715": {
@@ -1156,6 +1292,12 @@
      "2031": 0.6402,
      "2032": 0.6634
     }
+   },
+   "abweichung_trend": {
+    "trend_2032": 0.6634,
+    "trend_rechnung": "Trend der Schulgruppe (Zuschuss ohne Personal 2020–2025 ab Ist 2025, bereinigt), verteilt wie der Pfad, weil Unterhaltung und Wartung 2027 von den Schulen zu 24321 wechseln; Rechnung in trend_gruppe",
+    "einmaleffekte": [],
+    "posten": []
    }
   },
   "21911": {
@@ -1178,6 +1320,12 @@
      "2031": 0.4403,
      "2032": 0.4569
     }
+   },
+   "abweichung_trend": {
+    "trend_2032": 0.4569,
+    "trend_rechnung": "Trend der Schulgruppe (Zuschuss ohne Personal 2020–2025 ab Ist 2025, bereinigt), verteilt wie der Pfad, weil Unterhaltung und Wartung 2027 von den Schulen zu 24321 wechseln; Rechnung in trend_gruppe",
+    "einmaleffekte": [],
+    "posten": []
    }
   },
   "21912": {
@@ -1200,6 +1348,12 @@
      "2031": 0.3502,
      "2032": 0.3643
     }
+   },
+   "abweichung_trend": {
+    "trend_2032": 0.3643,
+    "trend_rechnung": "Trend der Schulgruppe (Zuschuss ohne Personal 2020–2025 ab Ist 2025, bereinigt), verteilt wie der Pfad, weil Unterhaltung und Wartung 2027 von den Schulen zu 24321 wechseln; Rechnung in trend_gruppe",
+    "einmaleffekte": [],
+    "posten": []
    }
   },
   "21913": {
@@ -1222,6 +1376,12 @@
      "2031": 0.3914,
      "2032": 0.4065
     }
+   },
+   "abweichung_trend": {
+    "trend_2032": 0.4065,
+    "trend_rechnung": "Trend der Schulgruppe (Zuschuss ohne Personal 2020–2025 ab Ist 2025, bereinigt), verteilt wie der Pfad, weil Unterhaltung und Wartung 2027 von den Schulen zu 24321 wechseln; Rechnung in trend_gruppe",
+    "einmaleffekte": [],
+    "posten": []
    }
   },
   "21914": {
@@ -1244,6 +1404,12 @@
      "2031": 0.1865,
      "2032": 0.1968
     }
+   },
+   "abweichung_trend": {
+    "trend_2032": 0.1968,
+    "trend_rechnung": "Trend der Schulgruppe (Zuschuss ohne Personal 2020–2025 ab Ist 2025, bereinigt), verteilt wie der Pfad, weil Unterhaltung und Wartung 2027 von den Schulen zu 24321 wechseln; Rechnung in trend_gruppe",
+    "einmaleffekte": [],
+    "posten": []
    }
   },
   "22111": {
@@ -1266,6 +1432,12 @@
      "2031": 0.5248,
      "2032": 0.5437
     }
+   },
+   "abweichung_trend": {
+    "trend_2032": 0.5437,
+    "trend_rechnung": "Trend der Schulgruppe (Zuschuss ohne Personal 2020–2025 ab Ist 2025, bereinigt), verteilt wie der Pfad, weil Unterhaltung und Wartung 2027 von den Schulen zu 24321 wechseln; Rechnung in trend_gruppe",
+    "einmaleffekte": [],
+    "posten": []
    }
   },
   "22116": {
@@ -1288,6 +1460,12 @@
      "2031": 0.2547,
      "2032": 0.2641
     }
+   },
+   "abweichung_trend": {
+    "trend_2032": 0.2641,
+    "trend_rechnung": "Trend der Schulgruppe (Zuschuss ohne Personal 2020–2025 ab Ist 2025, bereinigt), verteilt wie der Pfad, weil Unterhaltung und Wartung 2027 von den Schulen zu 24321 wechseln; Rechnung in trend_gruppe",
+    "einmaleffekte": [],
+    "posten": []
    }
   },
   "22117": {
@@ -1310,6 +1488,12 @@
      "2031": 0.2975,
      "2032": 0.3083
     }
+   },
+   "abweichung_trend": {
+    "trend_2032": 0.3083,
+    "trend_rechnung": "Trend der Schulgruppe (Zuschuss ohne Personal 2020–2025 ab Ist 2025, bereinigt), verteilt wie der Pfad, weil Unterhaltung und Wartung 2027 von den Schulen zu 24321 wechseln; Rechnung in trend_gruppe",
+    "einmaleffekte": [],
+    "posten": []
    }
   },
   "22118": {
@@ -1332,6 +1516,12 @@
      "2031": 1.3277,
      "2032": 1.3749
     }
+   },
+   "abweichung_trend": {
+    "trend_2032": 1.3749,
+    "trend_rechnung": "Trend der Schulgruppe (Zuschuss ohne Personal 2020–2025 ab Ist 2025, bereinigt), verteilt wie der Pfad, weil Unterhaltung und Wartung 2027 von den Schulen zu 24321 wechseln; Rechnung in trend_gruppe",
+    "einmaleffekte": [],
+    "posten": []
    }
   },
   "23111": {
@@ -1354,6 +1544,12 @@
      "2031": 1.273,
      "2032": 1.3204
     }
+   },
+   "abweichung_trend": {
+    "trend_2032": 1.3204,
+    "trend_rechnung": "Trend der Schulgruppe (Zuschuss ohne Personal 2020–2025 ab Ist 2025, bereinigt), verteilt wie der Pfad, weil Unterhaltung und Wartung 2027 von den Schulen zu 24321 wechseln; Rechnung in trend_gruppe",
+    "einmaleffekte": [],
+    "posten": []
    }
   },
   "24321": {
@@ -1362,20 +1558,59 @@
    "ohne_personal": {
     "real": {
      "2027": 6.6463,
-     "2028": 9.3732,
-     "2029": 9.8087,
-     "2030": 10.2496,
-     "2031": 10.6214,
-     "2032": 11.0048
+     "2028": 9.4922,
+     "2029": 10.0466,
+     "2030": 10.6065,
+     "2031": 11.0973,
+     "2032": 11.5997
     },
     "best": {
      "2027": 6.6463,
-     "2028": 8.2596,
-     "2029": 8.6561,
-     "2030": 9.0567,
-     "2031": 9.3867,
-     "2032": 9.7269
+     "2028": 9.4922,
+     "2029": 10.0466,
+     "2030": 10.6065,
+     "2031": 11.0973,
+     "2032": 11.5997
     }
+   },
+   "abweichung_trend": {
+    "trend_2032": 12.1397,
+    "trend_rechnung": "Trend der Schulgruppe (Zuschuss ohne Personal 2020–2025 ab Ist 2025, bereinigt), verteilt wie der Pfad, weil Unterhaltung und Wartung 2027 von den Schulen zu 24321 wechseln; Rechnung in trend_gruppe",
+    "einmaleffekte": [
+     {
+      "jahr": 2025,
+      "mio": 4.7262,
+      "beleg": "HH2027_T1 S. 98–102 (Anlage 2, einzeln benannte Maßnahmen)",
+      "text": "Einzelmaßnahmen am Bau abzüglich Rückstellungen: im Trend durch den Durchschnitt 2020–2027 ersetzt"
+     },
+     {
+      "jahr": 2024,
+      "mio": 2.9045,
+      "beleg": "Bildungsausschuss 23.02.2026, Unterlage Sanierungsmaßnahmen an Schulen",
+      "text": "Laufende Unterhaltung und Wartung: einmaliger Sprung 2024 auf ein neues Niveau, das die Verwaltung mit rund 2,60 Mio. EUR fortlaufend angibt"
+     },
+     {
+      "jahr": 2023,
+      "mio": 2.2527,
+      "beleg": "HH2023_HP S. 43; HH2025_T1 S. 44",
+      "text": "Heizung und Strom: Preissprung 2022/2023, seither fast gleich"
+     },
+     {
+      "jahr": 2025,
+      "mio": 0.5504,
+      "beleg": "Kreistag 2021, Folgekosten DigitalPakt; HH2027_T1 S. 463",
+      "text": "Schul-IT im Medienzentrum: neue Aufgabe, Sachkosten 2020 noch null"
+     }
+    ],
+    "posten": [
+     {
+      "art": "entwicklung",
+      "real_mio": -0.54,
+      "best_mio": -0.54,
+      "beleg": "SchulG LSA §§ 70, 86a (Änderung in Kraft seit 15.07.2025)",
+      "text": "Gastschulbeiträge zwischen Kreisen entfallen"
+     }
+    ]
    }
   },
   "24322": {
@@ -1398,6 +1633,12 @@
      "2031": 0.0128,
      "2032": 0.0133
     }
+   },
+   "abweichung_trend": {
+    "trend_2032": 0.0133,
+    "trend_rechnung": "Trend der Schulgruppe (Zuschuss ohne Personal 2020–2025 ab Ist 2025, bereinigt), verteilt wie der Pfad, weil Unterhaltung und Wartung 2027 von den Schulen zu 24321 wechseln; Rechnung in trend_gruppe",
+    "einmaleffekte": [],
+    "posten": []
    }
   },
   "42411": {
@@ -1420,6 +1661,12 @@
      "2031": 0.2821,
      "2032": 0.295
     }
+   },
+   "abweichung_trend": {
+    "trend_2032": 0.295,
+    "trend_rechnung": "Trend der Schulgruppe (Zuschuss ohne Personal 2020–2025 ab Ist 2025, bereinigt), verteilt wie der Pfad, weil Unterhaltung und Wartung 2027 von den Schulen zu 24321 wechseln; Rechnung in trend_gruppe",
+    "einmaleffekte": [],
+    "posten": []
    }
   },
   "42412": {
@@ -1442,6 +1689,12 @@
      "2031": 0.1615,
      "2032": 0.1672
     }
+   },
+   "abweichung_trend": {
+    "trend_2032": 0.1672,
+    "trend_rechnung": "Trend der Schulgruppe (Zuschuss ohne Personal 2020–2025 ab Ist 2025, bereinigt), verteilt wie der Pfad, weil Unterhaltung und Wartung 2027 von den Schulen zu 24321 wechseln; Rechnung in trend_gruppe",
+    "einmaleffekte": [],
+    "posten": []
    }
   },
   "42413": {
@@ -1464,6 +1717,12 @@
      "2031": 0.1105,
      "2032": 0.1148
     }
+   },
+   "abweichung_trend": {
+    "trend_2032": 0.1148,
+    "trend_rechnung": "Trend der Schulgruppe (Zuschuss ohne Personal 2020–2025 ab Ist 2025, bereinigt), verteilt wie der Pfad, weil Unterhaltung und Wartung 2027 von den Schulen zu 24321 wechseln; Rechnung in trend_gruppe",
+    "einmaleffekte": [],
+    "posten": []
    }
   },
   "42414": {
@@ -1486,6 +1745,12 @@
      "2031": 0.2069,
      "2032": 0.2154
     }
+   },
+   "abweichung_trend": {
+    "trend_2032": 0.2154,
+    "trend_rechnung": "Trend der Schulgruppe (Zuschuss ohne Personal 2020–2025 ab Ist 2025, bereinigt), verteilt wie der Pfad, weil Unterhaltung und Wartung 2027 von den Schulen zu 24321 wechseln; Rechnung in trend_gruppe",
+    "einmaleffekte": [],
+    "posten": []
    }
   },
   "42415": {
@@ -1508,6 +1773,12 @@
      "2031": 0.2296,
      "2032": 0.2378
     }
+   },
+   "abweichung_trend": {
+    "trend_2032": 0.2378,
+    "trend_rechnung": "Trend der Schulgruppe (Zuschuss ohne Personal 2020–2025 ab Ist 2025, bereinigt), verteilt wie der Pfad, weil Unterhaltung und Wartung 2027 von den Schulen zu 24321 wechseln; Rechnung in trend_gruppe",
+    "einmaleffekte": [],
+    "posten": []
    }
   },
   "42416": {
@@ -1530,6 +1801,12 @@
      "2031": 0.1288,
      "2032": 0.1344
     }
+   },
+   "abweichung_trend": {
+    "trend_2032": 0.1344,
+    "trend_rechnung": "Trend der Schulgruppe (Zuschuss ohne Personal 2020–2025 ab Ist 2025, bereinigt), verteilt wie der Pfad, weil Unterhaltung und Wartung 2027 von den Schulen zu 24321 wechseln; Rechnung in trend_gruppe",
+    "einmaleffekte": [],
+    "posten": []
    }
   },
   "24211": {
@@ -1552,6 +1829,12 @@
      "2031": 0.0,
      "2032": 0.0
     }
+   },
+   "abweichung_trend": {
+    "trend_2032": 0.0,
+    "trend_rechnung": "nur Personal, Zuschuss ohne Personal null",
+    "einmaleffekte": [],
+    "posten": []
    }
   },
   "27111": {
@@ -1575,6 +1858,20 @@
      "2032": -0.3349
     }
    },
+   "abweichung_trend": {
+    "trend_2032": -0.5889,
+    "trend_rechnung": "Zuschuss ohne Personal mit der Rate 2020–2025 ab Ist 2025",
+    "einmaleffekte": [],
+    "posten": [
+     {
+      "art": "fortschreibung",
+      "real_mio": 0.254,
+      "best_mio": 0.254,
+      "beleg": "",
+      "text": "Pfad liegt über dem Trend, keine Entlastung"
+     }
+    ]
+   },
    "wirkung_bezug": "Entgelte KVHS im Sparbündel T19, hier nicht enthalten"
   },
   "36711": {
@@ -1583,20 +1880,32 @@
    "ohne_personal": {
     "real": {
      "2027": 0.193,
-     "2028": 0.2389,
-     "2029": 0.1437,
-     "2030": 0.1495,
-     "2031": 0.1563,
-     "2032": 0.1632
+     "2028": 0.2566,
+     "2029": 0.1792,
+     "2030": 0.2027,
+     "2031": 0.2272,
+     "2032": 0.252
     },
     "best": {
      "2027": 0.193,
-     "2028": 0.2389,
-     "2029": 0.1437,
-     "2030": 0.1495,
-     "2031": 0.1563,
-     "2032": 0.1632
+     "2028": 0.2566,
+     "2029": 0.1792,
+     "2030": 0.2027,
+     "2031": 0.2272,
+     "2032": 0.252
     }
+   },
+   "abweichung_trend": {
+    "trend_2032": 0.252,
+    "trend_rechnung": "Kosten ohne Personal und Erträge getrennt mit ihrer Rate 2020–2025 ab Ist 2025; neue Dienstleistung mit 3,5 % im Jahr",
+    "einmaleffekte": [
+     {
+      "jahr": 2023,
+      "mio": 0.0585,
+      "beleg": "HH2027_T1 S. 470, Konto 529100"
+     }
+    ],
+    "posten": []
    }
   },
   "36712": {
@@ -1619,44 +1928,58 @@
      "2031": 0.1111,
      "2032": 0.1168
     }
+   },
+   "abweichung_trend": {
+    "trend_2032": 0.071,
+    "trend_rechnung": "Zuschuss ohne Personal mit der Rate 2020–2025 ab Ist 2025",
+    "einmaleffekte": [],
+    "posten": [
+     {
+      "art": "fortschreibung",
+      "real_mio": 0.0458,
+      "best_mio": 0.0458,
+      "beleg": "",
+      "text": "Pfad liegt über dem Trend, keine Entlastung"
+     }
+    ]
    }
   }
  },
  "pfad_summe_mit_weiteren": {
   "real": {
    "2027": 25.558,
-   "2028": 21.741,
-   "2029": 22.491,
-   "2030": 23.388,
-   "2031": 24.292,
-   "2032": 25.219
+   "2028": 21.877,
+   "2029": 22.764,
+   "2030": 23.798,
+   "2031": 24.839,
+   "2032": 25.903
   },
   "best": {
    "2027": 25.558,
-   "2028": 20.627,
-   "2029": 21.338,
-   "2030": 22.195,
-   "2031": 23.057,
-   "2032": 23.942
+   "2028": 21.877,
+   "2029": 22.764,
+   "2030": 23.798,
+   "2031": 24.839,
+   "2032": 25.903
   }
  },
  "pfad_summe": {
   "personal_2027": 5.2922,
   "real": {
    "2027": 25.6938,
-   "2028": 21.7893,
-   "2029": 22.6037,
-   "2030": 23.4898,
-   "2031": 24.3707,
-   "2032": 25.2744
+   "2028": 21.9083,
+   "2029": 22.8417,
+   "2030": 23.8467,
+   "2031": 24.8466,
+   "2032": 25.8692
   },
   "best": {
    "2027": 25.6938,
-   "2028": 20.6757,
-   "2029": 21.4511,
-   "2030": 22.2969,
-   "2031": 23.136,
-   "2032": 23.9965
+   "2028": 21.9083,
+   "2029": 22.8417,
+   "2030": 23.8467,
+   "2031": 24.8466,
+   "2032": 25.8692
   },
   "finanzplanung": {
    "2027": 25.6938,
@@ -1783,6 +2106,13 @@
     "2030": 0.0,
     "2031": 0.0,
     "2032": 0.0
+   },
+   "trendzuschlag": {
+    "2028": 0.119,
+    "2029": 0.2379,
+    "2030": 0.3569,
+    "2031": 0.4759,
+    "2032": 0.5949
    }
   },
   "teile_best": {
@@ -1850,11 +2180,11 @@
     "2032": 1.4073
    },
    "bau_einzeln": {
-    "2028": 2.0613,
-    "2029": 2.1335,
-    "2030": 2.2082,
-    "2031": 2.2855,
-    "2032": 2.3654
+    "2028": 3.175,
+    "2029": 3.2861,
+    "2030": 3.4011,
+    "2031": 3.5201,
+    "2032": 3.6434
    },
    "bau_laufend": {
     "2028": 2.5939,
@@ -1904,65 +2234,90 @@
     "2030": 0.0,
     "2031": 0.0,
     "2032": 0.0
+   },
+   "trendzuschlag": {
+    "2028": 0.119,
+    "2029": 0.2379,
+    "2030": 0.3569,
+    "2031": 0.4759,
+    "2032": 0.5949
    }
   },
-  "wachstum_real_ab_plan_2027": -0.3,
-  "wachstum_best_ab_plan_2027": -1.4,
-  "wachstum_real_ab_ist_2025": 3.1,
-  "wachstum_best_ab_ist_2025": 2.4,
-  "wachstum_real_2028_2032": 3.8,
-  "wachstum_best_2028_2032": 3.8,
+  "wachstum_real_ab_plan_2027": 0.1,
+  "wachstum_best_ab_plan_2027": 0.1,
+  "wachstum_real_ab_ist_2025": 3.5,
+  "wachstum_best_ab_ist_2025": 3.5,
+  "wachstum_real_2028_2032": 4.2,
+  "wachstum_best_2028_2032": 4.2,
   "wachstum_ist_2020_2025": 13.3,
   "kosten_ohne_personal_2027": 29.1066
+ },
+ "trend_gruppe": {
+  "trend_2032": 26.4092,
+  "teile": {
+   "uebrige_kosten": 14.9643,
+   "bau": 3.6434,
+   "unterhalt": 3.6953,
+   "energie": 2.866,
+   "schul_it": 0.7002,
+   "gast": 0.54
+  },
+  "uebrige_kosten": {
+   "2020": 6.7774,
+   "2025": 9.4274
+  },
+  "rate_uebrige_prozent": 6.8,
+  "unbereinigt_2032": 48.7633,
+  "zuschlag_2032": 0.5949
  },
  "gegenprobe_unguenstig": {
   "einzelmassnahmen_wie_2023_bis_2027": {
    "pfad": {
     "2027": 25.6938,
-    "2028": 23.0626,
-    "2029": 23.9216,
-    "2030": 24.8538,
-    "2031": 25.7824,
-    "2032": 26.7355
+    "2028": 23.1815,
+    "2029": 24.1595,
+    "2030": 25.2107,
+    "2031": 26.2583,
+    "2032": 27.3303
    },
-   "wachstum_ab_plan_2027": 0.8
+   "wachstum_ab_plan_2027": 1.2
   },
   "gastschulbeitraege_bleiben": {
    "pfad": {
     "2027": 25.6938,
-    "2028": 22.3293,
-    "2029": 23.1437,
-    "2030": 24.0298,
-    "2031": 24.9107,
-    "2032": 25.8144
+    "2028": 22.4483,
+    "2029": 23.3817,
+    "2030": 24.3867,
+    "2031": 25.3866,
+    "2032": 26.4092
    },
-   "wachstum_ab_plan_2027": 0.1
+   "wachstum_ab_plan_2027": 0.6
   },
   "preise_steigen_5_prozent": {
    "pfad": {
     "2027": 25.6938,
-    "2028": 22.0409,
-    "2029": 23.1283,
-    "2030": 24.3102,
-    "2031": 25.5111,
-    "2032": 26.7605
+    "2028": 22.1599,
+    "2029": 23.3663,
+    "2030": 24.6671,
+    "2031": 25.987,
+    "2032": 27.3553
    },
-   "wachstum_ab_plan_2027": 0.8
+   "wachstum_ab_plan_2027": 1.3
   },
   "alle_drei": {
    "pfad": {
     "2027": 25.6938,
-    "2028": 23.8726,
-    "2029": 25.0246,
-    "2030": 26.2743,
-    "2031": 27.5464,
-    "2032": 28.8706
+    "2028": 23.9916,
+    "2029": 25.2626,
+    "2030": 26.6312,
+    "2031": 28.0223,
+    "2032": 29.4654
    },
-   "wachstum_ab_plan_2027": 2.4
+   "wachstum_ab_plan_2027": 2.8
   }
  },
  "einzelwirkung": {
-  "best_einzelmassnahmen": {
+  "offen_einzelmassnahmen_wie_2020_bis_2025": {
    "2028": 1.1136,
    "2029": 1.1526,
    "2030": 1.1929,

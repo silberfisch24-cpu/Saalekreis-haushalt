@@ -4,7 +4,7 @@
 
 ## Ergebnis (vorläufig)
 - Zuschuss der Schulen Ist 2025 26,6 Mio. EUR, +75 % seit 2020 (+11,4). Davon Einzelmaßnahmen am Bau (Konto 521102) 3,8, Schul-IT 1,8, laufende Bauunterhaltung und Wartung 1,5, Energie und Reinigung 1,8, Abschreibung netto 1,0.
-- Pfad ohne Personal: Plan 2027 25,7; 2032 realistisch 25,3 (−0,3 % im Jahr), Best Case 24,0 (−1,4 %), ungünstig 28,9 (+2,4 %). Von 2028 bis 2032 in beiden Fällen +3,8 % im Jahr.
+- Pfad ohne Personal: Plan 2027 25,7; 2032 realistisch und Best Case 25,9 (+0,1 % im Jahr), ungünstig 29,5 (+2,8 %). Von 2028 bis 2032 +4,2 % im Jahr. Bereinigter Ist-Trend 26,4 (unbereinigt 48,8); einzige Abweichung nach unten sind die Gastschulbeiträge (−0,54). Best Case gleich, weil nichts belegt ist (B4); Bauprogramm wie 2020–2025 wäre 2032 1,3 weniger, nur offener Punkt.
 - Angesetzte Maßnahmen: 0. Energie, Reinigung, Bauprogramm und Hallenentgelte sind offen, mit je einer Frage.
 - Schul-IT 2027: Personal zu 11161, Sachkosten überwiegend zu 24321. Kein Sparbeitrag.
 - Volkshochschule, Schülerwohnheime, Ausbildungsförderung (zusammen 1,3 Mio. EUR Zuschuss 2025) als Tabelle im Kapitel und mit eigenen Pfaden; Entgelte der Volkshochschule stehen im Sparbündel T19 und sind hier nicht enthalten.
@@ -24,10 +24,11 @@ Projektordner `t47/quellen/` (Statistisches Landesamt) und `t34/schulen/` (Schul
 - `6B101_2023-24-A.pdf`: ed5df3fe0989878b6ca3b4675a2944191ae78823c54802eac107188895bc9d18
 - `6B101_2024_25_A.pdf`: bdc67581a233095b4028740631973a33c7fd6edfbd2d3d623524d9dbd3b5faa3
 - `6B101_2025_26_A.pdf`: e9a03ba349f34da5494baace093da328885284a084af7478a1f3ada0247e92c7
+- `6B201_2025-26-A.pdf`: cc6d835aa3d578867ac497abc83938c85a27db85f3c14b899eb6a545ee054bf2
 
 ## Befunde für andere Threads
 - T0/T20: Gastschulbeiträge zwischen Kreisen sind seit 15.07.2025 entfallen (SchulG LSA §§ 70, 86a; Übergang bis Schuljahr 2026/27). In `docs/06` berichtigt (R-Q39, R-Q19, PR #419).
-- T19: Jahrespfad je Produkt in `pfad_zuschussbedarf` (Regel B0). Der Bauunterhalt der Schulen ist darin enthalten, nicht zusätzlich aus Teil V ansetzen.
+- T19: Jahrespfad je Produkt in `pfad_zuschussbedarf` (Regel B0) mit `abweichung_trend`; Trendrechnung der Gruppe in `trend_gruppe`. Der Bauunterhalt der Schulen ist darin enthalten, nicht zusätzlich aus Teil V ansetzen.
 - T46: Laufende Unterhaltung und Wartung wandern 2027 von den einzelnen Schulen zu 24321, nicht vom Immobilienmanagement. Der Befund zu 24321 ist entsprechend berichtigt.
 
 ## Offen

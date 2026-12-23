@@ -63,15 +63,15 @@ Die amtliche Zahl umfasst alle öffentlichen Schulen dieser Schulformen im Kreis
 | Heizung und Strom | 10,67 | 13,56 | +27 % |
 | Laufende Unterhaltung und Wartung | 9,17 | 17,37 | +89 % |
 
-Zwei fehlende Flächenwerte sind aus anderen Jahren ergänzt: Burgstadt-Gymnasium Querfurt 2025 und Gemeinschaftsschule Teutschenthal 2023. Die Turnhalle Dürerstraße Merseburg ist ohne Fläche und nicht enthalten. Containerflächen sind teilweise erst später erfasst.
+Für die Gemeinschaftsschule Teutschenthal ist 2023 die Fläche von 2024 angesetzt, weil der Haushalt dort 0 druckt. Die Turnhalle Dürerstraße Merseburg ist ohne Fläche und nicht enthalten. Containerflächen sind teilweise erst später erfasst.
 
 Der Mindestlohn für die Unterhaltsreinigung stieg von 13,00 EUR (2023) auf 14,25 EUR (2025), also um 10 %, und 2026 auf 15,00 EUR.[^q4] Er erklärt weniger als die Hälfte des Anstiegs je Quadratmeter. Ob sich Umfang, Häufigkeit oder Vertrag geändert haben, ist nicht veröffentlicht.
 
 ## 3 Rechenweg mit Jahrespfad
 
 - **Preise:** 3,5 % im Jahr für alles, was nicht gesondert genannt ist.
-- **Einzelmaßnahmen am Bau:** realistisch Durchschnitt 2020 bis 2027 (3,07 Mio. EUR), Best Case Durchschnitt der Ist-Jahre 2020 bis 2025 (1,99), jeweils ab 2028 mit 3,5 % im Jahr.
-- **Laufende Bauunterhaltung:** Durchschnitt 2024 bis 2026, mit 3,5 % im Jahr fortgeschrieben.
+- **Einzelmaßnahmen am Bau:** Durchschnitt 2020 bis 2027 (3,07 Mio. EUR), ab 2028 mit 3,5 % im Jahr.
+- **Laufende Bauunterhaltung:** Durchschnitt 2024 bis 2026 als Wert des Jahres 2025, mit 3,5 % im Jahr fortgeschrieben. 2028 sind das 2,6 Mio. EUR, weniger als im Plan 2027 (2,9). Ob der höhere Plan dauerhaft nötig ist, ist offen; bliebe er, läge der Zuschuss 2032 um rund 0,4 Mio. EUR höher.
 - **Abschreibung und Sonderposten:** Finanzplanung bis 2030, danach mit dem mittleren Zuwachs 2027 bis 2030.
 - **Gastschulbeiträge:** entfallen ab 2028 (Ausgaben 0,80, Einnahmen 0,26 Mio. EUR).
 - **Personal** steht nur im Querschnitt Personal.
@@ -88,19 +88,36 @@ Der Mindestlohn für die Unterhaltsreinigung stieg von 13,00 EUR (2023) auf 14,2
 | Erstattungen an Gemeinden | 0,3 | 0,3 | 0,4 | 0,4 | 0,4 |
 | Abschreibung minus Sonderposten | 4,9 | 5,1 | 5,4 | 5,6 | 5,8 |
 | Übriges, abzüglich übriger Erträge | 1,2 | 1,2 | 1,3 | 1,4 | 1,4 |
+| Zuschlag bis zum bereinigten Trend | 0,1 | 0,2 | 0,4 | 0,5 | 0,6 |
 
 **Jahrespfad, Zuschussbedarf ohne Personal (Mio. EUR)**
 
 |  | Plan 2027 | 2028 | 2029 | 2030 | 2031 | 2032 | im Jahr ab Plan 2027 |
 |---|---|---|---|---|---|---|---|
-| **Realistisch** | 25,7 | 21,8 | 22,6 | 23,5 | 24,4 | **25,3** | −0,3 % |
-| **Best Case** | 25,7 | 20,7 | 21,5 | 22,3 | 23,1 | **24,0** | −1,4 % |
+| **Realistisch** | 25,7 | 21,9 | 22,8 | 23,8 | 24,8 | **25,9** | +0,1 % |
+| **Best Case** | 25,7 | 21,9 | 22,8 | 23,8 | 24,8 | **25,9** | +0,1 % |
 
-Bezogen auf das Ist 2025 (20,4) wächst der Zuschuss bis 2032 um 3,1 % im Jahr, im Best Case um 2,4 %. Den Abstand zum Zielpfad rechnen die Szenarien für alle Kapitel gemeinsam.
+Bezogen auf das Ist 2025 (20,4) wächst der Zuschuss bis 2032 um 3,5 % im Jahr. Den Abstand zum Zielpfad rechnen die Szenarien für alle Kapitel gemeinsam.
 
-**Maßnahmen:** angesetzt 0. Der Rückgang von 2027 auf 2028 entsteht, weil das hohe Bauprogramm ausläuft und die Gastschulbeiträge entfallen. Beides ist Entwicklung, keine Einsparung. Der Unterschied zwischen realistisch und Best Case ist eine Annahme über das Bauprogramm.
+**Abgleich mit dem bisherigen Trend.** Der Pfad darf nur mit Beleg unter dem Trend liegen. Schreibt man den Zuschuss ohne Personal mit der Rate 2020 bis 2025 fort (13,3 % im Jahr), ergeben sich 2032 48,8 Mio. EUR. Darin stecken Sprünge, die sich nicht wiederholen. Bereinigt sind es 26,4 Mio. EUR:
 
-**Zuordnung zu den Produkten:** Künftige Einzelmaßnahmen und die laufende Unterhaltung stehen im Pfad bei 24321, weil sie noch keiner Schule zugeordnet sind.
+| Teil des Trends | Ist 2025 | 2032 | Behandlung und Beleg |
+|---|---|---|---|
+| Einzelmaßnahmen am Bau, abzüglich Rückstellungen | 4,7 | 3,6 | einzeln benannte Maßnahmen; statt der Spitze der Durchschnitt 2020 bis 2027[^q7] |
+| Laufende Unterhaltung und Wartung | 2,9 | 3,7 | einmaliger Sprung 2024; die Verwaltung nennt rund 2,60 Mio. EUR als fortlaufend[^q12] |
+| Heizung und Strom | 2,3 | 2,9 | Preissprung der Jahre 2022 und 2023, seither fast gleich[^q13] |
+| Schul-IT im Medienzentrum, Sachkosten | 0,6 | 0,7 | neue Aufgabe, 2020 noch ohne Kosten |
+| Gastschulbeiträge netto | 0,5 | 0,5 | Planwert |
+| Alle übrigen Kosten | 9,4 | 15,0 | Trend 2020 bis 2025 unverändert: 6,8 % im Jahr |
+| **Bereinigter Trend** | **20,4** | **26,4** | |
+| Gastschulbeiträge entfallen | | −0,5 | gesetzlich, einzige Abweichung nach unten |
+| **Erwarteter Zuschuss** | | **25,9** | |
+
+Bereinigte Teile steigen ab 2025 mit 3,5 % im Jahr, Einzelmaßnahmen ab 2027. Die Rechnung nach Kostenarten ergab zuerst 25,3 Mio. EUR. Der Abstand von 0,6 war nicht belegt und wird deshalb als Zuschlag bis 2032 gleichmäßig aufgebaut.
+
+**Maßnahmen:** angesetzt 0. Der Rückgang von 2027 auf 2028 entsteht, weil das hohe Bauprogramm ausläuft und die Gastschulbeiträge entfallen. Beides ist Entwicklung, keine Einsparung. Best Case und realistisch sind gleich, weil für den Saalekreis keine Dämpfung belegt ist.
+
+**Zuordnung zu den Produkten:** Künftige Einzelmaßnahmen, laufende Unterhaltung und Zuschlag stehen im Pfad bei 24321, weil sie noch keiner Schule zugeordnet sind.
 
 **Keine doppelte Zählung:** Die Unterhaltung der Schulgebäude ist in diesem Pfad enthalten. Sie darf nicht zusätzlich aus den Werterhaltungskosten in Teil V übernommen werden.
 
@@ -112,17 +129,18 @@ Bezogen auf das Ist 2025 (20,4) wächst der Zuschuss bis 2032 um 3,1 % im Jahr, 
 
 | Annahme | 2028 | 2030 | 2032 | im Jahr ab Plan 2027 |
 |---|---|---|---|---|
-| Einzelmaßnahmen wie im Durchschnitt 2023 bis 2027 (4,30) | 23,1 | 24,9 | 26,7 | +0,8 % |
-| Gastschulbeiträge bleiben wie geplant | 22,3 | 24,0 | 25,8 | +0,1 % |
-| Alle Preise steigen um 5 statt 3,5 % | 22,0 | 24,3 | 26,8 | +0,8 % |
-| alle drei zugleich („ungünstig“) | 23,9 | 26,3 | 28,9 | +2,4 % |
+| Einzelmaßnahmen wie im Durchschnitt 2023 bis 2027 (4,30) | 23,2 | 25,2 | 27,3 | +1,2 % |
+| Gastschulbeiträge bleiben wie geplant | 22,4 | 24,4 | 26,4 | +0,6 % |
+| Alle Preise steigen um 5 statt 3,5 % | 22,2 | 24,7 | 27,4 | +1,3 % |
+| alle drei zugleich („ungünstig“) | 24,0 | 26,6 | 29,5 | +2,8 % |
 
-**Gegen die Finanzplanung.** Der realistische Wert liegt 2030 um 4,4 Mio. EUR über der Finanzplanung (19,0). Davon entfallen 2,3 auf Einzelmaßnahmen und 1,5 auf laufende Bauunterhaltung. Der Rest sind Preise, abzüglich der entfallenden Gastschulbeiträge. Die Finanzplanung schreibt Energie, Reinigung und Mieten bis 2030 ohne Preissteigerung fort.
+**Gegen die Finanzplanung.** Der realistische Wert liegt 2030 um 4,8 Mio. EUR über der Finanzplanung (19,0). Davon entfallen 2,3 auf Einzelmaßnahmen und 1,5 auf laufende Bauunterhaltung. Der Rest sind Preise und der Zuschlag, abzüglich der entfallenden Gastschulbeiträge. Die Finanzplanung schreibt Energie, Reinigung und Mieten bis 2030 ohne Preissteigerung fort.
 
 **Offene Punkte, nicht eingerechnet (Mio. EUR):**
 
 |  | 2028 | 2029 | 2030 | 2031 | 2032 |
 |---|---|---|---|---|---|
+| Einzelmaßnahmen wie im Durchschnitt 2020 bis 2025 (1,99) | 1,11 | 1,15 | 1,19 | 1,23 | 1,28 |
 | Energie, 10 % weniger bis 2030 | 0,08 | 0,19 | 0,28 | 0,29 | 0,30 |
 | Reinigung, 10 % weniger ab 2029 | 0,00 | 0,35 | 0,36 | 0,37 | 0,38 |
 
@@ -155,11 +173,11 @@ Siehe Fußnoten. Daten und Rechenweg: Datendatei D04-SCHULEN, erzeugt aus der Ha
 |  | Plan 2027 | 2028 | 2029 | 2030 | 2031 | 2032 |
 |---|---|---|---|---|---|---|
 | Kreisvolkshochschule | −0,42 | −0,38 | −0,36 | −0,36 | −0,35 | −0,33 |
-| Schülerwohnheim Leuna | 0,19 | 0,24 | 0,14 | 0,15 | 0,16 | 0,16 |
+| Schülerwohnheim Leuna | 0,19 | 0,26 | 0,18 | 0,20 | 0,23 | 0,25 |
 | Schülerwohnheim Burg Wettin | 0,09 | 0,10 | 0,10 | 0,11 | 0,11 | 0,12 |
 | Ausbildungsförderung | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 | 0,00 |
 
-Laufende Kosten steigen mit 3,5 % im Jahr. Erträge, Abschreibung, weitergeleitete Zuweisungen und einzelne Baumaßnahmen folgen der Finanzplanung und bleiben nach 2030 gleich. Negative Werte bei der Volkshochschule bedeuten: Die Erträge sind höher als die Kosten ohne Personal.[^q11]
+Laufende Kosten steigen mit 3,5 % im Jahr. Erträge, Abschreibung, weitergeleitete Zuweisungen und einzelne Baumaßnahmen folgen der Finanzplanung und bleiben nach 2030 gleich. Leuna ist auf den bereinigten Trend angehoben; Wettin und die Volkshochschule liegen schon darüber. Negative Werte bei der Volkshochschule bedeuten: Die Erträge sind höher als die Kosten ohne Personal.[^q11]
 
 - **Kreisvolkshochschule (freiwillig).** Das Entgeltziel von 50 % Kostendeckung und die weitere Senkung im Best Case stehen in den Szenarien und sind hier nicht enthalten. Entgelte und Erstattungen deckten 2025 bereits rund 55 % der Kosten.
 - **Schülerwohnheime (Pflicht mit Spielraum).** Wettin hat 38 Plätze und kostet je Platz rund 10.300 EUR im Jahr (2025), die Bewohner zahlen im Schnitt rund 1.400 EUR. Laut Haushalt kommen sie überwiegend nicht aus dem Saalekreis. Leuna hat 110 Plätze für Berufsschüler.
@@ -177,7 +195,7 @@ Laufende Kosten steigen mit 3,5 % im Jahr. Erträge, Abschreibung, weitergeleite
 | § 70 Abs. 1 | Schulträger trägt die Sachkosten | Kern des Zuschusses |
 | § 86a | Gastschulbeiträge nur noch für bestehende Fälle, höchstens zwei weitere Schuljahre | läuft mit dem Schuljahr 2026/27 aus |
 
-Gelesen wurde die Gesamtausgabe mit Gültigkeit ab 9. Dezember 2025. Das Achtzehnte Änderungsgesetz trat am 15. Juli 2025 in Kraft. Die Gastschulbeitragsverordnung mit Beträgen von 358 bis 818 EUR je Schüler und Schuljahr (ohne Sonderfälle) stammt aus dem Jahr 1994 und wurde zuletzt 2001 geändert.[^q6]
+Die Änderung zu den Gastschulbeiträgen gilt seit 15. Juli 2025 (Achtzehntes Änderungsgesetz); gelesen wurde die Gesamtausgabe vom 9. Dezember 2025. Werden Beiträge für das Schuljahr 2026/27 erst später abgerechnet, kann 2028 noch ein einmaliger Rest anfallen. Die Gastschulbeitragsverordnung mit Beträgen von 358 bis 818 EUR je Schüler und Schuljahr (ohne Sonderfälle) stammt aus dem Jahr 1994 und wurde zuletzt 2001 geändert.[^q6]
 
 ## Schul-IT: Wechsel 2027
 
@@ -236,3 +254,5 @@ Ein Vergleich ist nicht enthalten. Geprüft wurden drei Kreise mit dem Haushalt 
 [^q9]: HH 2027 Teil I S. 450; Statistisches Landesamt, 6B201 (2025/26) S. 28
 [^q10]: Entgeltordnung für Einrichtungen des Landkreises vom 17.12.2008; HH 2027 Teil I S. 475–492
 [^q11]: HH 2022 Entwurf S. 443, 461–467; HH 2023 S. 441–468; HH 2024 S. 456–483; HH 2025 Teil I S. 462–489; HH 2026 Teil I S. 466–492; HH 2027 Teil I S. 456–457, 465–474
+[^q12]: Bildungsausschuss 23.02.2026, Unterlage zu Sanierungsmaßnahmen an Schulen
+[^q13]: HH 2023 S. 43 (Mehrbedarf Energie); HH 2025 Teil I S. 44 (geringere Kosten für Heizung und Strom erwartet)

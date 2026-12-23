@@ -18,6 +18,7 @@ titel: Was die Zahlen zeigen
 | Energie (+0,9) und Reinigung (+0,8) | +1,8 | dauerhaft |
 | Abschreibung nach Abzug der Fördermittel | +1,0 | dauerhaft, Folge früherer Investitionen |
 | Übriges Personal (+0,8), Container-Mieten (+0,4), Rest (+0,4) | +1,6 | überwiegend dauerhaft |
+| **Summe** (gerundet) | **+11,4** | |
 
 - **Die Kosten steigen stärker als die Schülerzahl.** 2019 bis 2025 kamen 10 % Schüler dazu. Die Reinigung kostet je Quadratmeter 24 % mehr als 2023, der Mindestlohn der Branche stieg nur um 10 %. Der Rest ist nicht erklärt.[^q2]
 - **Die Schul-IT wechselt 2027 den Ort, sie wird nicht billiger.** Das Personal (1,2 Mio. EUR) steht nun bei der zentralen IT, die Sachkosten stehen überwiegend bei den zentralen Schulleistungen. Das ist kein Sparbeitrag.[^2]

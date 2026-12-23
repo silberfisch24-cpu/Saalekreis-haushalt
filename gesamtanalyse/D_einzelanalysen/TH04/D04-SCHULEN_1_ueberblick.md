@@ -14,7 +14,7 @@ produkte: [21611, 21612, 21613, 21615, 21616, 21619, 21620, 21621, 21622, 21624,
 
 ## Kernaussage
 
-**Der Kreis zahlt 2025 für seine Schulen 26,6 Mio. EUR aus eigenen Mitteln, 75 % mehr als 2020. Ein Drittel des Anstiegs sind einzelne Baumaßnahmen: Jede ist einmalig, zusammen kehren sie regelmäßig wieder. Ohne Personal ist 2032 ein Zuschuss von 25,3 Mio. EUR realistisch, etwas weniger als der hohe Plan 2027.**
+**Der Kreis zahlt 2025 für seine Schulen 26,6 Mio. EUR aus eigenen Mitteln, 75 % mehr als 2020. Ein Drittel des Anstiegs sind einzelne Baumaßnahmen: Jede ist einmalig, zusammen kehren sie regelmäßig wieder. Ohne Personal ist 2032 ein Zuschuss von 25,9 Mio. EUR realistisch, etwa so viel wie im hohen Plan 2027.**
 
 ::: grundrechnung Schulen [^q1]
 kosten: 17,4383 (v) | 30,2914
@@ -24,10 +24,10 @@ notiz: (v) vorläufiges Ist laut Entwurf HH 2022. Enthalten sind alle Schulen de
 
 ![Ohne Einzelmaßnahmen am Bau wächst der Zuschuss stetig, die Spitzen kommen vom Bau](grafiken/D04-SCHULEN_1.svg)[^1]
 
-**Erreichbares Wachstum ohne Personal ab Plan 2027:** realistisch 0,3 % weniger im Jahr, im Best Case 1,4 % weniger. Das ist keine Einsparung: Das Bauprogramm 2027 ist ungewöhnlich hoch und läuft aus. Von 2028 bis 2032 wächst der Zuschuss in beiden Fällen um 3,8 % im Jahr.[^2]
+**Erreichbares Wachstum ohne Personal ab Plan 2027:** 0,1 % im Jahr, realistisch und im Best Case gleich, weil bisher keine Dämpfung belegt ist. Das ist keine Einsparung: Das Bauprogramm 2027 ist ungewöhnlich hoch und läuft aus. Von 2028 bis 2032 wächst der Zuschuss um 4,2 % im Jahr.[^2]
 
 **Der Kreis muss die Schulen unterhalten, aber wie er baut, reinigt und heizt, entscheidet er selbst.** Eine Maßnahme ist trotzdem noch nicht angesetzt: Für den Saalekreis ist keine Dämpfung belegt. Die offenen Punkte stehen als Fragen auf der letzten Seite.
 
 [^1]: Zuschuss ohne Personal. Plan ab 2026 laut HH 2027. „Einzelmaßnahmen am Bau“ sind im Haushalt einzeln benannte Arbeiten wie Dach, Brandschutz oder Container, die den Wert des Gebäudes nicht wesentlich erhöhen.
-[^2]: Realistisch: Einzelmaßnahmen im Durchschnitt der Jahre 2020 bis 2027. Best Case: im Durchschnitt der Jahre 2020 bis 2025. Ungünstig gerechnet sind es 2032 28,9 Mio. EUR, also 2,4 % mehr im Jahr ab Plan 2027 (Anhang D04-SCHULEN, Abschnitte 3 und 4).
+[^2]: Der Wert folgt dem bisherigen Trend, bereinigt um einmalige Effekte. Einzelmaßnahmen stehen darin mit dem Durchschnitt der Jahre 2020 bis 2027. Ungünstig gerechnet sind es 2032 29,5 Mio. EUR, also 2,8 % mehr im Jahr ab Plan 2027 (Anhang D04-SCHULEN, Abschnitte 3 und 4).
 [^q1]: HH 2022 Entwurf S. 360–487; HH 2027 Teil I S. 375–492 (Produkte im Anhang D04-SCHULEN, Abschnitt 1)

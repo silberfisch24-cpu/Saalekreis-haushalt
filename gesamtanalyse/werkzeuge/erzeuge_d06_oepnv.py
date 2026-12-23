@@ -329,8 +329,8 @@ def grafik_zerlegung(z):
 
 def grafik_bindung(b):
     svg = g.Svg("Bis April 2029 ist wenig frei, danach wird der ganze Busverkehr neu entschieden",
-                "Zahlungen an die drei Unternehmen 2027–2032 nach Bindung, realistischer Pfad vor den Schritten", b=760, h=330)
-    y = g.achse_y(svg, 0, 30, 5, 40, 262, 60, 740)
+                "Zahlungen an die drei Unternehmen 2027–2032 nach Bindung, realistischer Pfad vor den Schritten", b=760, h=270)
+    y = g.achse_y(svg, 0, 30, 5, 28, 202, 60, 740)
     felder = [("linie5", "Linie 5: Vertrag bis 2039", g.IST), ("bus_sued_vertrag", "Bus Süd: Vertrag bis 04/2029", g.RASTER),
               ("bus_nord_haushaltsplan", "Bus Nord: Höchstbetrag im Haushaltsplan", g.GUT_ZUSATZ), ("linien_entscheidbar", "neue Linien: Beschluss mit Haushalt 2028", "#6b4c9a"),
               ("bus_neu_ab_mai_2029", "Bus: ab 05/2029 neu zu regeln", g.GUT)]
@@ -344,9 +344,9 @@ def grafik_bindung(b):
                     svg.text(x + bw * 0.33, y(unten + w[f] / 2) + 4, g.de(w[f]), 11, g.TEXT if farbe in (g.RASTER, g.GUT_ZUSATZ) else g.WEISS, "middle")
                 unten += w[f]
         svg.text(x + bw * 0.33, y(unten) - 6, g.de(unten), 12, g.TEXT, "middle", 600)
-        svg.text(x + bw * 0.33, 280, str(j), 11.5, g.TEXT, "middle")
-    g.legende(svg, 60, 303, [(n, f, "flaeche") for _, n, f in felder[:3]])
-    g.legende(svg, 60, 322, [(n, f, "flaeche") for _, n, f in felder[3:]])
+        svg.text(x + bw * 0.33, 220, str(j), 11.5, g.TEXT, "middle")
+    g.legende(svg, 60, 243, [(n, f, "flaeche") for _, n, f in felder[:3]])
+    g.legende(svg, 60, 262, [(n, f, "flaeche") for _, n, f in felder[3:]])
     svg.schreibe(AUS / "grafiken" / f"{PID}_3.svg")
 
 

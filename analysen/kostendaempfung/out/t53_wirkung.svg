@@ -4,25 +4,29 @@
 <rect width="760" height="188" fill="#ffffff"/>
 <line x1="290.0" y1="40.0" x2="290.0" y2="140.0" stroke="#d5dedb" stroke-width="1"/>
 <text x="290.0" y="154.0" font-size="11" fill="#5b6b67" text-anchor="middle">0,0</text>
-<line x1="426.7" y1="40.0" x2="426.7" y2="140.0" stroke="#d5dedb" stroke-width="1"/>
-<text x="426.7" y="154.0" font-size="11" fill="#5b6b67" text-anchor="middle">0,5</text>
-<line x1="563.3" y1="40.0" x2="563.3" y2="140.0" stroke="#d5dedb" stroke-width="1"/>
-<text x="563.3" y="154.0" font-size="11" fill="#5b6b67" text-anchor="middle">1,0</text>
+<line x1="372.0" y1="40.0" x2="372.0" y2="140.0" stroke="#d5dedb" stroke-width="1"/>
+<text x="372.0" y="154.0" font-size="11" fill="#5b6b67" text-anchor="middle">0,2</text>
+<line x1="454.0" y1="40.0" x2="454.0" y2="140.0" stroke="#d5dedb" stroke-width="1"/>
+<text x="454.0" y="154.0" font-size="11" fill="#5b6b67" text-anchor="middle">0,4</text>
+<line x1="536.0" y1="40.0" x2="536.0" y2="140.0" stroke="#d5dedb" stroke-width="1"/>
+<text x="536.0" y="154.0" font-size="11" fill="#5b6b67" text-anchor="middle">0,6</text>
+<line x1="618.0" y1="40.0" x2="618.0" y2="140.0" stroke="#d5dedb" stroke-width="1"/>
+<text x="618.0" y="154.0" font-size="11" fill="#5b6b67" text-anchor="middle">0,8</text>
 <line x1="700.0" y1="40.0" x2="700.0" y2="140.0" stroke="#d5dedb" stroke-width="1"/>
-<text x="700.0" y="154.0" font-size="11" fill="#5b6b67" text-anchor="middle">1,5</text>
+<text x="700.0" y="154.0" font-size="11" fill="#5b6b67" text-anchor="middle">1,0</text>
 <text x="268.0" y="154.0" font-size="11" fill="#5b6b67" text-anchor="end">Mio. EUR</text>
 <text x="282.0" y="59.0" font-size="12" fill="#17211f" text-anchor="end">Energiemanagement Schulen</text>
-<rect x="290.0" y="48.0" width="81.7" height="16.0" rx="0" fill="#0072b2"/>
-<text x="376.7" y="59.0" font-size="12" fill="#17211f" text-anchor="start" font-weight="600">0,30</text>
+<rect x="290.0" y="48.0" width="122.6" height="16.0" rx="0" fill="#0072b2"/>
+<text x="417.6" y="59.0" font-size="12" fill="#17211f" text-anchor="start" font-weight="600">0,30</text>
 <text x="282.0" y="83.0" font-size="12" fill="#17211f" text-anchor="end">Schulreinigung: 10 % weniger Kosten</text>
-<rect x="290.0" y="72.0" width="105.1" height="16.0" rx="0" fill="#6e7b77"/>
-<text x="400.1" y="83.0" font-size="12" fill="#17211f" text-anchor="start" font-weight="600">0,38</text>
-<text x="282.0" y="107.0" font-size="12" fill="#17211f" text-anchor="end">Inobhutnahme: Dauer wie 2025 halten</text>
-<rect x="290.0" y="96.0" width="355.7" height="16.0" rx="0" fill="#6e7b77"/>
-<text x="650.7" y="107.0" font-size="12" fill="#17211f" text-anchor="start" font-weight="600">1,30</text>
+<rect x="290.0" y="72.0" width="157.7" height="16.0" rx="0" fill="#6e7b77"/>
+<text x="452.7" y="83.0" font-size="12" fill="#17211f" text-anchor="start" font-weight="600">0,38</text>
+<text x="282.0" y="107.0" font-size="12" fill="#17211f" text-anchor="end">Inobhutnahme: Mehrkosten im Risikofall</text>
+<rect x="290.0" y="96.0" width="377.2" height="16.0" rx="0" fill="#6e7b77"/>
+<text x="672.2" y="107.0" font-size="12" fill="#17211f" text-anchor="start" font-weight="600">0,92</text>
 <text x="282.0" y="131.0" font-size="12" fill="#17211f" text-anchor="end">Unterkunft: je 1 % weniger Kosten</text>
-<rect x="290.0" y="120.0" width="30.1" height="16.0" rx="0" fill="#6e7b77"/>
-<text x="325.1" y="131.0" font-size="12" fill="#17211f" text-anchor="start" font-weight="600">0,11</text>
+<rect x="290.0" y="120.0" width="45.2" height="16.0" rx="0" fill="#6e7b77"/>
+<text x="340.2" y="131.0" font-size="12" fill="#17211f" text-anchor="start" font-weight="600">0,11</text>
 <rect x="290.0" y="14.0" width="12.0" height="12.0" rx="2" fill="#0072b2"/>
 <text x="307.0" y="24.0" font-size="11.5" fill="#17211f" text-anchor="start">nur im günstigen Fall angesetzt</text>
 <rect x="500.0" y="14.0" width="12.0" height="12.0" rx="2" fill="#6e7b77"/>

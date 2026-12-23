@@ -57,7 +57,7 @@ Alle Fundstellen und zehn weitere Merkmale stehen in `schuelerbefoerderung.csv`.
 | Burgenlandkreis, 2019–2029 | keine Zahl gesehen | 5–8, in den Ferien 3–5 | Straßenbahn Naumburg ohne Kreismittel | Vorbehalt der Finanzierbarkeit |
 | Harz, Fassung 2021 | 200 | nach Nachfrage | mehr als der Stundentakt nur mit gemeinsamer Finanzierung | jährliche Prüfung durch den Kreistag |
 | Jerichower Land, 2019–2029 | 50 | 2 / 4 / 6 / 8 / 12 nach Ortsgröße | Ziel: Burg und Genthin beteiligen sich | Ziel: nur geringe Belastung des Haushalts |
-| Mansfeld-Südharz, Fassung 2024 | 200 | 2; ab 500 Einwohner 3 ins Grund- und 6 ins Mittelzentrum | keine Regel gesehen | **4,6 bis 5,0 Mio. Fahrplankilometer im Jahr** |
+| Mansfeld-Südharz, Fassung 2024 | 200 | je 2 ins Grund- und ins Mittelzentrum; ab 500 Einwohnern 3 und 6 | keine Regel gesehen | **4,6 bis 5,0 Mio. Fahrplankilometer im Jahr** |
 | Salzlandkreis, 2020–2030 | 200 | 2 / 5 / 7 nach Ortsgröße | mehr als das Mindestangebot nur mit Geld der Städte | unter 5 Fahrgästen Rufbus |
 | Stendal, ab 2017 | 50 | meist nach Nachfrage oder als Rufbus | keine Regel gesehen | feste Beträge im Verkehrsvertrag |
 | Wittenberg, 2023–2033 | 50 | Bedarfsverkehr; mehr feste Fahrten gelten als Überangebot | keine Regel gesehen | keine gesehen |
@@ -65,7 +65,7 @@ Alle Fundstellen und zehn weitere Merkmale stehen in `schuelerbefoerderung.csv`.
 Alle Fundstellen stehen in `nahverkehrsplaene.csv`.
 
 **Einordnung [E]**
-- **Fahrten in der Fläche: großzügig.** Der Saalekreis verlangt sieben Fahrten schon ab 200 Einwohnern.[^7] Der Salzlandkreis erreicht diesen Wert erst ab 1.000 Einwohnern[^8], Mansfeld-Südharz verlangt bei 200 bis 500 Einwohnern zwei Fahrten.[^9] Dazu kommt im Saalekreis der kreisweite Bedarfsverkehr.
+- **Fahrten in der Fläche: großzügig.** Der Saalekreis verlangt sieben Fahrten schon ab 200 Einwohnern.[^7] Der Salzlandkreis erreicht diesen Wert erst ab 1.000 Einwohnern[^8], Mansfeld-Südharz verlangt bei 200 bis 500 Einwohnern je zwei Fahrten ins Grund- und ins Mittelzentrum.[^9] Dazu kommt im Saalekreis der kreisweite Bedarfsverkehr.
 - **Der Plan ist hier nicht eindeutig.** Seite 10 verlangt für diese Orte feste Linienfahrten. Tabelle 1 auf Seite 11 stuft dasselbe Netz als bedarfsorientiert ein, und nach Seite 14 genügt zur Erschließung auch Bedarfsverkehr.[^10] Ob die sieben Fahrten fest fahren müssen, ist deshalb offen.
 - **Ortsgröße: nicht großzügig.** Fünf Kreise machen Vorgaben schon ab 50 Einwohnern, oft aber über Rufbus.
 - **Bedarfsverkehr: übliche Zeiten.** Montag bis Samstag 5 bis 21 Uhr; Anhalt-Bitterfeld und Wittenberg gehen bis 23 Uhr.

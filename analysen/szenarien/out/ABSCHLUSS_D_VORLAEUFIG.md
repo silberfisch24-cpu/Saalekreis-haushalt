@@ -59,6 +59,8 @@ Prüfstein (B0): Blockrest gegen den eigenen Ist-Trend der übrigen Produkte des
 - TH 07: Rest 0,6, eigener Trend der übrigen Produkte 0,0, Unterschied 0,6.
 - Zusammen −1,5: so viel ungünstiger (+) bzw. günstiger (−) ist die Blocksumme als die Summe der eigenen Trends.
 
+Ungünstige Seite der Spanne (offengelegt, nicht in der Hauptrechnung): steigende Gebühren im Zuschusstrend, 2032 zusammen rund 0,6 Mio. EUR: Ordnung, Zulassungsgebühren (Gegenrechnung je Konto, #453) 0,35; Bau und Umwelt, Bauaufsicht (aus 0,22 über Finanzplanung 2030, #456) 0,25 (Schätzung).
+
 - Abgleich: Blocktrend ohne Posten + Personal ohne Netto-Stopp = Realszenario 2032 (Rest 0,00).
 - Substanzerhalt (Bau, Schulen) steckt nur im Blocktrend und zählt einmal. Den Mehrbedarf nach Straßenzustand (V-02) enthält kein Pfad.
 - Kreisumlage gestuft +4/+7/+10 ab 2028; Zins 3 % auf den ganzen Kassenkredit; Investitionsvariante wie Abschlussrechnung.

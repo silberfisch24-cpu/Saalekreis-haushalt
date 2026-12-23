@@ -29,6 +29,9 @@ J = list(range(2028, 2033))
 PARAMETER = {
     'ku_gestuft': {2028: 4, 2029: 4, 2030: 7, 2031: 7, 2032: 10},
     'raten': (0.026, 0.035),                 # Vergleichsraten ab Plan 2027 (Ausgleichsrate B, Zielpfad)
+    # Festlegung Koordinator 23.12. 15:37: steigende Gebühren im Zuschusstrend bleiben in der Hauptrechnung, nur ungünstige Spanne (2032)
+    'gebuehren_spanne': [('Ordnung, Zulassungsgebühren (Gegenrechnung je Konto, #453)', 0.35, ''),
+                         ('Bau und Umwelt, Bauaufsicht (aus 0,22 über Finanzplanung 2030, #456)', 0.25, 'Schätzung')],
     'investitionen': {'realistisch': 'realistisch', 'best': 'Best Case'},
     # Bekannte Abweichungen des Realszenarios, die erst mit dem gesammelten Basisstand korrigiert werden
     'basis_korrekturen_offen': [
@@ -351,6 +354,9 @@ w(f'- Zusammen {f(_d)}: so viel ungünstiger (+) bzw. günstiger (−) ist die B
 _oe = json.load(open(os.path.join(TEIL_D, 'TH06', 'daten', 'D06-OEPNV.json'), encoding='utf-8')).get('risiko_einzelraten', {})
 if _oe:
     w(f"- Risiko ÖPNV (nur Risikoband, B0): Einzelrate 54711 {f(_oe['rate_prozent']['54711'])} %/J statt gemeinsamer Rate.")
+_gs = PARAMETER['gebuehren_spanne']
+w(f'\nUngünstige Seite der Spanne (offengelegt, nicht in der Hauptrechnung): steigende Gebühren im Zuschusstrend, 2032 zusammen rund '
+  f'{f(sum(x[1] for x in _gs))} Mio. EUR: ' + '; '.join(f'{n} {f(v, 2)}' + (f' ({k})' if k else '') for n, v, k in _gs) + '.')
 w(f'\n- Abgleich: Blocktrend ohne Posten + Personal ohne Netto-Stopp = Realszenario 2032 (Rest {f(ABGLEICH_2032, 2)}).')
 w('- Substanzerhalt (Bau, Schulen) steckt nur im Blocktrend und zählt einmal. Den Mehrbedarf nach Straßenzustand (V-02) enthält kein Pfad.')
 w('- Kreisumlage gestuft +4/+7/+10 ab 2028; Zins 3 % auf den ganzen Kassenkredit; Investitionsvariante wie Abschlussrechnung.')

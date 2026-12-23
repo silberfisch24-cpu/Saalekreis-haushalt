@@ -13,7 +13,7 @@ titel: Spielraum und Maßnahmen
 - **Bis April 2029 klein.** Frei entscheiden kann der Kreistag mit dem Haushalt 2028 über die fünf StadtLand+-Linien und die Zubringer zur S 11 (rund 1,5 Mio. EUR im Jahr) und über den Höchstbetrag für die OBS.
 - **Ab Mai 2029 groß.** Verträge und Genehmigungen aller Buslinien laufen am 30.04.2029 aus. Umfang und Qualität legt der Kreis selbst im Nahverkehrsplan fest (§ 8 Abs. 3 PBefG).
 - **Linie 5 bis 2039 gebunden.** Der Vertragsentwurf erlaubt, die Kilometer um bis zu 25 % zu ändern. Der Nahverkehrsplan schreibt aber den 30-Minuten-Takt fest.
-- **Schülerbeförderung:** Mindestentfernung und Art der Beförderung bestimmt der Kreis per Satzung (§ 71 Abs. 2, 6 SchulG LSA). Die Satzung ist schon streng: 2 km (Grundschule) bis 4 km, Einzelnachweis für den freigestellten Verkehr, Bewilligung für höchstens zwei Schuljahre. Spielraum liegt bei Touren, Vergabe und Ticketart.[^q2]
+- **Schülerbeförderung:** Mindestentfernung und Art der Beförderung bestimmt der Kreis per Satzung (§ 71 Abs. 2, 6 SchulG LSA). Die Entfernungen (2 bis 4 km) sind im Land üblich. Bei den Rückfahrten legt der Kreis mehr fest als die meisten: drei je Schule statt zwei. Spielraum liegt auch bei Touren, Vergabe und Ticketart.[^q2]
 
 ## Maßnahmen
 

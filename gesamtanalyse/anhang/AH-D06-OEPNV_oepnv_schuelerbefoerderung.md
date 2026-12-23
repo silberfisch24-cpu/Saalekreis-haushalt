@@ -147,7 +147,7 @@ Siehe Fußnoten. Daten und Rechenweg: Datendatei D06-OEPNV, erzeugt aus der Haus
 | Zubringer zur S 11 in Braunsbedra und Merseburg | Nachtrag 2025 | 0,1 Mio. EUR im Jahr |
 | Neuvergabe der Linie 5 bis 2039 | Kreistag 15.05.2024 | Zahlung 2025 +0,56 Mio. EUR |
 | Allgemeine Vorschrift und Kooperation mit der OBS | Kreistag 06.05.2026 | Anspruch auf Betrag im Haushaltsplan begrenzt |
-| Nahverkehrsplan 2026 | 2026 | StadtLand+ wird fortgeführt, alle Orte angebunden, On-Demand-Verkehr |
+| Nahverkehrsplan 2026 | Vorlage für den Kreistag 30.06.2026, Ergebnis nicht belegt | StadtLand+ wird fortgeführt, alle Orte angebunden, On-Demand-Verkehr |
 
 Der Stadtverkehr Merseburg hatte 2024 rund 687.000 Fahrgäste, 35 % mehr als 2019; der regionale Busverkehr legte um 22 % zu. Der Nahverkehrsplan führt das auch auf StadtLand+ zurück. Das spricht für diese Linien; Zahlen je Linie sind nicht veröffentlicht.[^q12]
 
@@ -164,7 +164,7 @@ Seit August 2023 fahren anspruchsberechtigte Schülerinnen und Schüler mit dem 
 | Fahrzeit | Klasse 1–4 45 Minuten, Klasse 5–10 75 Minuten | gilt nicht für Förderschulen |
 | Schülerticket | Deutschlandticket, im vollen Ferienmonat abgeschaltet (11 Monate) | Der Kreistag zog es dem „Abo-Azubi“ vor, das nach Angabe der Verwaltung für 12 Monate weniger kostete als das Deutschlandticket für 11 Monate |
 
-Eine Verschärfung der Satzung ist nicht angesetzt. Offen ist, ob der günstigere Tarif heute noch Vorteile hätte und wie hoch sie wären; ein Teil käme über den Ausgleich an die Betriebe zurück.[^q15]
+Eine Verschärfung der Satzung ist nicht angesetzt. Offen ist, ob der günstigere Tarif heute noch Vorteile hätte und wie hoch sie wären; ein Teil käme über den Ausgleich an die Betriebe zurück. Wie andere Landkreise dieselben Punkte regeln, steht im nächsten Abschnitt.[^q15]
 
 ## Was andere zeigen
 
@@ -179,7 +179,18 @@ Eine Verschärfung der Satzung ist nicht angesetzt. Offen ist, ob der günstiger
 - **Schülerbeförderung:** Je Einwohner ein Drittel mehr als Mansfeld-Südharz. Ob mehr Kinder, längere Wege oder höhere Preise der Grund sind, zeigen die Haushalte nicht (Frage 5).
 - **Grenzen:** Verglichen sind Planwerte: die beschlossenen Haushalte 2026 ohne Nachtrag. Die Kreise verbuchen Landesmittel zum Teil verschieden. Weitere Kreise folgen, sobald ihre Vergleichsdaten geprüft sind.[^q14]
 
-**Vergleich der Satzungen und Nahverkehrspläne aller Landkreise:** Eine eigene Auswertung läuft. Sie zeigt, welche Festlegungen jeder Kreistag selbst trifft (Mindestentfernung, Fahrzeit, freigestellter Verkehr, Takt), und wird hier ergänzt.
+**Satzungen und Nahverkehrspläne der elf Landkreise**
+
+Bei den meisten Festlegungen liegt der Saalekreis im üblichen Bereich, auch bei der Mindestentfernung. An zwei Stellen legt er mehr fest als die meisten anderen:
+
+| Festlegung des Kreistags | Saalekreis | Andere Landkreise |
+|---|---|---|
+| Rückfahrten je Schule, Klasse 5–10 | 3 im Regelfall, für alle Schulen | 2: Burgenlandkreis, Stendal, Salzwedel, Mansfeld-Südharz (Satzung 2019), Jerichower Land, Wittenberg (Satzung 2009); bis zu 3 nur an bestimmten Schulformen: Börde, Salzlandkreis; keine Zahl: Anhalt-Bitterfeld, Harz |
+| Fahrten je Richtung in kleinen Orten, Montag bis Freitag | 7 ab 200 Einwohnern | Salzlandkreis 2 ab 200, 5 ab 400, 7 ab 1.000 Einwohnern; Mansfeld-Südharz je 2 zum Grund- und zum Mittelzentrum bei 200 bis 500 Einwohnern; Burgenlandkreis 5–8, in den Ferien 3–5 |
+
+- **Was offen ist:** Der Nahverkehrsplan verlangt für diese Orte feste Linien (S. 10), stuft das Netz aber als bedarfsorientiert ein (S. 11) und lässt zur Erschließung auch Bedarfsverkehr genügen (S. 14). Ob die sieben Fahrten fest fahren müssen, ist unklar.
+- **Stadtverkehr:** Harz und Salzlandkreis knüpfen Zusatzangebote an Geld der Städte. Im Nahverkehrsplan des Saalekreises war dazu keine Regel zu finden (Frage 8).
+- **Grenzen:** Verglichen sind Regeln, keine Kosten und keine tatsächlichen Fahrten. Eine Einsparung ist daraus nicht abgeleitet. Die Fassungen sind verschieden alt; der Nahverkehrsplan 2026 liegt nur als Vorlage für den 30.06.2026 vor, das Beschlussergebnis ist nicht belegt.[^q17]
 
 **Beispiele für Maßnahmen**
 
@@ -208,3 +219,4 @@ Eine belegte Einsparung durch digitale Tourenplanung war nicht zu finden; deshal
 [^q14]: HH 2026 Teil I S. 463, 627; Nahverkehrsplan 2026 (Einwohner 2024); Mansfeld-Südharz, HH 2026 Teil I, PDF-S. 30, 535, 722
 [^q15]: Schülerbeförderungssatzung 2024 §§ 2–5 (S. 3–5); Vorlage zur 1. Änderung 2025 S. 2
 [^q16]: Burgenlandkreis, Konsolidierungskonzept 2026 S. 11 und Planentwurf S. 240; Ostalbkreis, Vorlage 042/2025; Friesland, Vorlage 0431/2023; Berliner Zeitung (Bautzen). Abruf 23.12.2026
+[^q17]: Saalekreis: Schülerbeförderungssatzung § 3 Abs. 4, Nahverkehrsplan 2026 S. 10, 11, 14, 19 (Beschlussvorlage 957/2026). Satzungen: Burgenlandkreis § 3 Ziff. 4, Stendal § 1 Abs. 3, Salzwedel § 4 Abs. 3, Mansfeld-Südharz § 6 Ziff. 2, Salzlandkreis § 5 Abs. 2. Nahverkehrspläne: Jerichower Land S. 48, Salzlandkreis S. 60, Mansfeld-Südharz S. 95, Burgenlandkreis S. 55

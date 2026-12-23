@@ -13,3 +13,9 @@
 - `daten/wirkung.json` rechnet für 54711 noch mit den alten pauschalen Sätzen aus `annahmen.json` (Änderung nur durch T20).
 - Unterschriebener Vertrag Linie 5, Kosten der OBS, Kosten On-Demand-Verkehr, Tarif Schülerticket: Fragen an die Verwaltung.
 - T34–T37 in `01_KENNUNGEN.md` prüfen (Koordinator).
+
+## Nachtrag 23.12.2026: Satzungsvergleich eingebaut
+- Ergebnis T45 (PR #408, dort Prüfung durch P offen) steht im Anhang unter „Was andere zeigen“, dazu Frage 8 (Stadtverkehr).
+- Werte des Saalekreises, des Salzlandkreises (Text S. 60) und von Mansfeld-Südharz (Tab. 12) am Original gegengelesen, übrige Kreise aus den CSV von T45 übernommen.
+- Nahverkehrsplan 2026 gilt überall als Vorlage, weil das Beschlussergebnis nicht belegt ist. Keine Einsparung aus dem Vergleich abgeleitet.
+- Datendatei: `pfad_zuschussbedarf` ohne/mit Personal (für T19/T20).

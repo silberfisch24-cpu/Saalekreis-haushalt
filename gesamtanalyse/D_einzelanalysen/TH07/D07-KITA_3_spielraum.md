@@ -16,6 +16,8 @@ Geprüft ist, wo das Gesetz dem Kreis eine Wahl lässt und ob Zahlen anderer Kre
 
 Je betreutem Kind plant der Saalekreis 2026 für Elternbeiträge 159 EUR, der Burgenlandkreis 176, Mansfeld-Südharz 339 EUR.[^q1] Der niedrigere Wert belegt keine bessere Bearbeitung. Er hängt auch davon ab, wie viele Familien wenig verdienen.
 
+**Je Einwohner plant der Saalekreis mehr als andere, je Kind nicht.** Im Ansatz 2026 liegt sein Zuschuss mit 96 EUR je Einwohner über fünf anderen Landkreisen (77 bis 88 EUR). Er hat aber auch die meisten betreuten Kinder je Einwohner. Je Kind sind es 1.343 EUR, die anderen planen 1.285 bis 1.485 EUR. Verglichen werden Planwerte.[^q3]
+
 ## Was den Kreis trifft und was die Gemeinden
 
 | Entwicklung laut Bedarfsplan des Kreises[^q2] | Kreis | Gemeinden |
@@ -34,3 +36,4 @@ Die Pauschale folgt heute der Kinderzahl vom 1. März des Vorjahres. Sinken die 
 [^2]: Landesrechnungshof Sachsen-Anhalt, Sonderbericht 2020 zum KiFöG, S. 44–45
 [^q1]: HH 2026 Teil I S. 637–638; Burgenlandkreis, Planentwurf 2026 S. 505–506; Mansfeld-Südharz, Haushalt 2026 Teil I S. 642–645; Statistisches Landesamt 6K504 (2026)
 [^q2]: Kita-Bedarfsplan 2027+ (BV 015/2026) S. 25–33; Verträge und Schließungen je Gemeinde: Anhang D07-KITA
+[^q3]: Haushaltspläne 2026 der sechs Landkreise und Statistisches Landesamt 6K504 (2026) S. 24; Werte je Kreis: Anhang D07-KITA

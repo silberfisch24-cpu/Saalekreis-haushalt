@@ -6,7 +6,7 @@ KDU;landkreise;Unterkunft und Heizung;31211;kdu;;Liegt der Unterschied an der Za
 UVG;landkreise;Unterhaltsvorschuss;34111;zuschuss;;Welche Rolle spielen Fallzahl und Rückgriff auf die Unterhaltspflichtigen?;Rückgriff und Wertberichtigungen verschieden gebucht
 HLU;landkreise;Hilfe zum Lebensunterhalt;31111;zuschuss;;Liegt es an der Zahl der Leistungsberechtigten?;Harz mit Minderjährigen in Pflegefamilien
 EGH;landkreise;Eingliederungshilfe SGB IX;31411;zuschuss;;Wie viele Fälle bearbeitet eine Stelle?;nur Verwaltung, die Leistung zahlt das Land
-KRH;landkreise;Krankenhilfe SGB XII;31141;aufwand_ohne_personal;;Welche Personengruppen und welche Erstattungen an die Krankenkassen stehen dahinter?;Erstattungen an Krankenkassen
+KRH;landkreise;Krankenhilfe SGB XII;31141;aufwand_ohne_personal;;Welche Personengruppen und welche Erstattungen an die Krankenkassen stehen dahinter?;Erstattungen an Krankenkassen, der Saalekreis erwartet 2026 weniger Kosten als geplant laut HH2027_T1 S. 60
 GRUSI;landkreise;Grundsicherung im Alter;31161;zuschuss;;Wie viele Fälle bearbeitet eine Stelle?;vor allem Verwaltung
 BUT_SGB2;landkreise;Bildung und Teilhabe SGB II;31261;aufwand_ohne_personal;wb;Wie viele Kinder nutzen die Leistung?;nach § 28 SGB II
 BUT_BKGG;landkreise;Bildung und Teilhabe BKGG;34511;aufwand_ohne_personal;wb;Wie viele Kinder nutzen die Leistung?;nach § 6b BKGG

@@ -313,6 +313,7 @@ Nur Leistungen, die 1:1 in EUR festgeschrieben oder durchgereicht werden. Bedarf
 | 31351 Sonstige Leistungen nach § 6 AsylbLG | 0,1 | AsylbLG § 6 (Leistungsumfang gesetzlich) |
 | 34511 Leistungen für Bildung und Teilhabe nach | 0,1 | Bildung und Teilhabe BKGG (Beträge gesetzlich, Bund erstattet) |
 | 31161 Grundsicherung im Alter und bei Erwerbsm | 0,0 | Grundsicherung im Alter: 100 % Bundeserstattung (durchgereicht) |
+| 24211 Ausbildungsförderung | 0,0 | Ausbildungsförderung: übertragene Pflicht (BAföG), Zuschuss nur Personal (HH2027_T1 S. 457; Hinweis T47) |
 | 31121 Hilfe zur Pflege (7. Kap. SGB XII) | 0,0 | Hilfe zur Pflege: Leistung nach SGB XII, Kostenbeteiligung nach AG SGB XII LSA |
 | 31241 Arbeitslosengeld II (ohne KdU)/Optionsge | 0,0 | SGB II Optionskommune: durchgereicht (Bund) |
 | 31311 Leistungen in besonderen Fällen nach § 2 | 0,0 | AsylbLG § 2 (Land erstattet) |

@@ -40,16 +40,7 @@
   "offen_linie5": 10.0,
   "pnvg_km_2025": 5044.0,
   "ew_saalekreis": 182451.0,
-  "msh_ew": 129029.0,
-  "msh_oepnv_2026": 9593.1,
-  "msh_schueler_2026": 6702.4,
-  "sk_oepnv_2026": 12574.8,
-  "sk_schueler_2026": 13227.3,
-  "msh_oepnv_personal_2026": 188.8,
-  "msh_schueler_personal_2026": 289.8,
-  "sk_oepnv_personal_2026": 202.3,
-  "sk_schueler_personal_2026": 295.0,
-  "sk_oepnv_2026_nachtrag": 13926.8
+  "sk_linie5_kreis_2026": 2592.8
  },
  "grundrechnung": {
   "54711": {
@@ -939,21 +930,16 @@
  },
  "pnvg_je_km_ist_2025": 1.59,
  "kreisvergleich": {
-  "zuschuss_ohne_personal_je_einwohner_ansatz_2026": {
-   "oepnv": {
-    "saalekreis": 67.8,
-    "mansfeld_suedharz": 72.9
-   },
-   "schueler": {
-    "saalekreis": 70.9,
-    "mansfeld_suedharz": 49.7
-   },
-   "zusammen": {
-    "saalekreis": 138.7,
-    "mansfeld_suedharz": 122.6
-   }
+  "zuschuss_je_einwohner_ansatz_2026": {
+   "sk": 141.42,
+   "blk": 136.66,
+   "msh": 126.29,
+   "abi": 61.31,
+   "hrz": 102.55,
+   "wb": 67.27
   },
-  "saalekreis_oepnv_nachtrag_plus_mio": 1.35
+  "saalekreis_linie5_je_einwohner": 14.2,
+  "saalekreis_ohne_linie5": 127.2
  },
  "offen_2032": {
   "schwach_genutzte_fahrten": [

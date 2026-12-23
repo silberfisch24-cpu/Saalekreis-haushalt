@@ -77,6 +77,16 @@ Anteil betreuter Kinder 2026: unter 3 Jahren 59,5 %, 3 bis 6 Jahre 96,2 %, 6 bis
 
 **Abgleich mit dem Realszenario.** Dort wächst die Jugend ohne Personal ab Plan 2027 als ein Block mit 7,4 % im Jahr. Darin steckt die Kita rechnerisch mit 23,5 Mio. EUR 2032, erwartet sind ohne Personal 16,3. Trennt man sie heraus, wächst der Rest der Jugend mit 9,0 % statt 7,4 %. Unter dem Strich wäre das Realszenario 2032 um **2,2 Mio. EUR** besser. Dieser Betrag und die Reserve gegenüber dem Zielpfad beschreiben dieselbe Entwicklung und dürfen nicht addiert werden.
 
+**Abstand zum Trend 2020 bis 2025 (ohne Personal, 2032).** Der Trend ist um eine doppelte Zahlung bereinigt: 2020 überwies das Land die Zuweisung nach § 13a für 2019 und 2020.[^q11]
+
+| Mio. EUR | 2032 | Beleg |
+|---|---|---|
+| Trend, 3,6 % im Jahr ab Ist 2025 | 19,6 | Ist 2020 und 2025 |
+| Weniger betreute Kinder als 2025 | −3,5 | Statistik 2026, Prognose des Kreises |
+| Ende der Zuweisung nach § 13a | +0,3 | Gesetz, HH 2027 |
+| Nicht belegter Rest | −0,1 | – |
+| **Erwarteter Zuschuss ohne Personal** | **16,3** | |
+
 ## 4 Gegenprobe
 
 | Mio. EUR | 2026 | 2027 | 2028 | 2029 | 2030 |
@@ -173,6 +183,19 @@ Freie Plätze 2031: Plätze laut Betriebserlaubnis minus Platzbedarf des Bedarfs
 
 Verglichen werden nur Planwerte 2026 von Landkreisen; Bezug sind die Kinder am 1. März 2026. Planwerte sind Erwartungen, keine Ergebnisse. Die Pauschale liegt überall fast gleich, weil sie gesetzlich feststeht; kleine Unterschiede kommen vom Alter der Kinder und von der Ermittlung: Burgenlandkreis eigenes Konto „Kreisanteil“, Mansfeld-Südharz Beteiligung laut Erläuterung, Saalekreis weitergeleitete Pauschalen abzüglich Landeszuweisung. Bei den Elternbeiträgen ist der Saalekreis der günstigste der drei Kreise. Zur Zahl der Anträge, zur Bearbeitungsdauer und zu digitalen Verfahren wurde kein veröffentlichter Vergleich gefunden. Der Landesrechnungshof empfahl 2020 eine landesweit einheitliche Software von der Anmeldung bis zur Abrechnung und bemängelte, dass die Pauschalen auf den Kinderzahlen des Vorjahres beruhen.[^q6]
 
+**Zuschuss des Kreises, Ansatz 2026, vor Verrechnung**[^q12]
+
+| Landkreis | Zuschuss (Mio. EUR) | je Einwohner (EUR) | betreute Kinder je 1.000 Einwohner | je betreutem Kind (EUR) |
+|---|---|---|---|---|
+| **Saalekreis** | 17,5 | 95,94 | 71,4 | 1.343 |
+| Mansfeld-Südharz | 11,4 | 88,12 | 59,4 | 1.485 |
+| Anhalt-Bitterfeld | 13,3 | 86,86 | 63,8 | 1.362 |
+| Burgenlandkreis | 14,9 | 86,01 | 66,9 | 1.285 |
+| Wittenberg | 10,2 | 83,93 | 65,0 | 1.291 |
+| Harz | 15,8 | 77,11 | 59,1 | 1.306 |
+
+Verglichen werden Planwerte, eine knappe oder großzügige Planung ist daraus nicht erkennbar. Je Einwohner liegt der Saalekreis 12 % über dem mittleren Wert der fünf anderen (86,01 EUR), je Kind 3 % (1.306 EUR). Der Abstand kommt also vor allem daher, dass im Saalekreis mehr Kinder betreut werden. Ob das an mehr Kindern in der Bevölkerung, an der Betreuungsquote oder an Kindern aus anderen Kreisen liegt, ist hier nicht getrennt. Ein Sparbetrag folgt daraus nicht. Einwohner: Stand 31. Dezember 2024; Kinder: 1. März 2026.
+
 **Beispiel Jerichower Land:** Seit dem 1. Januar 2024 zählen dort die Kinder am 1. Januar des laufenden Jahres. Die Träger melden sie bis zum 15. Januar über ein Fachverfahren. Beschlossen hat das der Kreistag am 14. Juni 2023.[^q7] Ob der Saalekreis eine solche Satzung hat, ist offen (Frage 1): Im Ratsinformationssystem und im veröffentlichten Kreisrecht wurde keine gefunden.
 
 [^1]: Konten 531207, 531700, 531809 und 531118 abzüglich 414107. Dieselbe Rechnung ergibt für 2024 13,46 statt der gedruckten 13,42 Mio. EUR.
@@ -185,4 +208,6 @@ Verglichen werden nur Planwerte 2026 von Landkreisen; Bezug sind die Kinder am 1
 [^q7]: Landkreis Jerichower Land, Satzung zur Ermittlung der Belegungszahlen für die Auszahlung der Zuweisungen nach §§ 12, 12a KiFöG, S. 1–2
 [^q8]: Kita-Bedarfsplan 2027+ (Anlage zu BV 015/2026) S. 25–32; Kabelsketal S. 109
 [^q9]: Kita-Bedarfsplan 2027+, Platzbilanz und Auslastung je Gemeinde S. 42–433; Stellen in der Tabelle; Entwürfe: Jugendhilfeausschuss 17.08.2026, Anlage 3, S. 8–20; Beschluss: Niederschrift Jugendhilfeausschuss 02.11.2026, TOP 10
+[^q11]: HH 2021 Teil I S. 62; HH 2022 Entwurf S. 595 (650.341 EUR); HH 2023 S. 607 (2021: 326.858 EUR)
+[^q12]: HH 2026 Teil I S. 637, 639; Mansfeld-Südharz, Haushalt 2026 Teil I S. 641–642; Anhalt-Bitterfeld, Gesamtplan 2026 S. 6931; Burgenlandkreis, Planentwurf 2026 S. 505–506; Wittenberg, Produktübersicht 2026 S. 4; Harz, Teilplan 4 2026 S. 194, 198, 246, 281; Einwohner und Zusammenstellung: Kreisvergleich 2026; Kinder: 6K504 (2026) S. 24
 [^q10]: Jugendhilfeausschuss 15.06.2026, Niederschrift, Anlagen 4–6, S. 25–26

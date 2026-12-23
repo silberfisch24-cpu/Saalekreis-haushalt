@@ -4,6 +4,10 @@ kosten_steigerung;3.5;% pro Jahr;A;DOKUPRAXIS B5;;Tarif- und Kostenanstieg nach 
 stadtland_obs;800;TEUR 2025;F;HH2025_T1;61;Weiterführung von 3 Linien nach Förderende
 stadtland_pnvg;500;TEUR 2025;F;HH2025_T1;61;Weiterführung von 2 Linien nach Förderende
 s11;100;TEUR 2025;F;HH2025_NT1;12;neue Zubringerlinien Braunsbedra und Merseburg
+linie5_land_weg;200;TEUR;F;HH2023_HP;54;Fördermittel Linie 5 im Ist 2021, ab 2022 null (Wegfall auch HH2022_HP S. 55)
+linie708_rest;27;TEUR 2023;F;HH2023_HP;55;letzte Rate der Anschubförderung für zusätzliche Fahrten
+linie708_anteil;30;% der zusätzlichen Kosten;F;HH2023_HP;55;ergibt 90 TEUR Kosten, ab 2024 beim Kreis
+obs_endabrechnung_2024;230.6;TEUR;F;HH2025_NT1;12;Planwert, Ist-Buchung 2025 nicht einzeln belegt; nur einmalig
 linie5_km_alt;349000;km pro Jahr;F;HH2025_T1;62;
 linie5_km_neu;389439;km pro Jahr;F;HH2025_T1;62;
 linie5_fahrgaeste;1400000;Fahrgäste 2024;F;Nahverkehrsplan 2026 (BV 957/2026);53;ca., +18 % gegenüber 2019

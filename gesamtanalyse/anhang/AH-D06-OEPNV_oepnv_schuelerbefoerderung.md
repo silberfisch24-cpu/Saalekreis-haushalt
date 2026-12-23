@@ -185,7 +185,7 @@ Bei den meisten Festlegungen liegt der Saalekreis im üblichen Bereich, auch bei
 
 | Festlegung des Kreistags | Saalekreis | Andere Landkreise |
 |---|---|---|
-| Rückfahrten je Schule, Klasse 5–10 | 3 im Regelfall, für alle Schulen | 2: Burgenlandkreis, Stendal, Salzwedel, Mansfeld-Südharz (Satzung 2019), Jerichower Land, Wittenberg (Satzung 2009); bis zu 3 nur an bestimmten Schulformen: Börde, Salzlandkreis; keine Zahl: Anhalt-Bitterfeld, Harz |
+| Rückfahrten je Schule, Klasse 5–10 | 3 im Regelfall, für alle Schulen | 2: Burgenlandkreis, Stendal, Salzwedel, Mansfeld-Südharz (Satzung 2019), Jerichower Land, Wittenberg; bis zu 3 nur an bestimmten Schulformen: Börde, Salzlandkreis; keine Zahl: Anhalt-Bitterfeld, Harz |
 | Fahrten je Richtung in kleinen Orten, Montag bis Freitag | 7 ab 200 Einwohnern | Salzlandkreis 2 ab 200, 5 ab 400, 7 ab 1.000 Einwohnern; Mansfeld-Südharz je 2 zum Grund- und zum Mittelzentrum bei 200 bis 500 Einwohnern; Burgenlandkreis 5–8, in den Ferien 3–5 |
 
 - **Was offen ist:** Der Nahverkehrsplan verlangt für diese Orte feste Linien (S. 10), stuft das Netz aber als bedarfsorientiert ein (S. 11) und lässt zur Erschließung auch Bedarfsverkehr genügen (S. 14). Ob die sieben Fahrten fest fahren müssen, ist unklar.
@@ -219,4 +219,4 @@ Eine belegte Einsparung durch digitale Tourenplanung war nicht zu finden; deshal
 [^q14]: HH 2026 Teil I S. 463, 627; Nahverkehrsplan 2026 (Einwohner 2024); Mansfeld-Südharz, HH 2026 Teil I, PDF-S. 30, 535, 722
 [^q15]: Schülerbeförderungssatzung 2024 §§ 2–5 (S. 3–5); Vorlage zur 1. Änderung 2025 S. 2
 [^q16]: Burgenlandkreis, Konsolidierungskonzept 2026 S. 11 und Planentwurf S. 240; Ostalbkreis, Vorlage 042/2025; Friesland, Vorlage 0431/2023; Berliner Zeitung (Bautzen). Abruf 23.12.2026
-[^q17]: Saalekreis: Schülerbeförderungssatzung § 3 Abs. 4, Nahverkehrsplan 2026 S. 10, 11, 14, 19 (Beschlussvorlage 957/2026). Satzungen: Burgenlandkreis § 3 Ziff. 4, Stendal § 1 Abs. 3, Salzwedel § 4 Abs. 3, Mansfeld-Südharz § 6 Ziff. 2, Salzlandkreis § 5 Abs. 2. Nahverkehrspläne: Jerichower Land S. 48, Salzlandkreis S. 60, Mansfeld-Südharz S. 95, Burgenlandkreis S. 55
+[^q17]: Saalekreis: Schülerbeförderungssatzung § 3 Abs. 4, Nahverkehrsplan 2026 S. 10, 11, 14, 19 (Beschlussvorlage 957/2026). Satzungen: Burgenlandkreis § 3 Ziff. 4, Stendal § 1 Abs. 3, Salzwedel § 4 Abs. 3, Mansfeld-Südharz § 6 Ziff. 2, Wittenberg (2017, geändert 2018) § 6 Abs. 1, Salzlandkreis § 5 Abs. 2. Nahverkehrspläne: Jerichower Land S. 48, Salzlandkreis S. 60, Mansfeld-Südharz S. 95, Burgenlandkreis S. 55

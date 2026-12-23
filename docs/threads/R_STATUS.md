@@ -1,6 +1,6 @@
 # R – Rechtsgrundlagen LSA · Status
 
-**Stand:** 03.12.2026 spätabends · Auftrag vom Koordinator (E-014, PR #10)
+**Stand:** 23.12.2026 · Auftrag vom Koordinator (E-014, PR #10)
 
 ## Erledigt
 - `docs/06_RECHTSGRUNDLAGEN.md` erstellt: Grundlagen (Wirkungskreise, Systematik zu `aufgabenart`), Teil B (Aufgaben des
@@ -28,6 +28,10 @@
 - 04.12.2026: Konnexität (Anlass T12, PR #175) übernommen: R-Q47 Verf LSA Art. 87, 88 am Wortlaut gegengelesen, R-Q48 GG
   Art. 84, 104a gegengelesen; FAG § 2 Abs. 3, § 4 gegengelesen. Neuer Abschnitt 0.4 in 06.
 - Nachtrag 4 (R-Q43 bis R-Q46): Musikschulgesetz, EBG, LWaldG, LJagdG; A-16, A-17 in 06.
+- 23.12.2026 (Anlass T47, Auftrag Koordinator): Abgleich SchulG, ÖPNVG, KHG an Gesamtausgaben von T34. Gastschulbeiträge
+  (R-Q39): § 70 Abs. 2 SchulG a. F. seit 15.07.2025 ersetzt, Übergang § 86a bis längstens Schuljahr 2026/27 (31.07.2027).
+  ÖPNVG unverändert (§ 9 Abs. 3, 4, 8 ergänzt). KHG LSA neu als R-Q57 (§ 3 Abs. 1 Sicherstellung, eigener Wirkungskreis).
+  Offen: SchulG-Fassung ab 01.08.2027, Fundstelle 18. Änderungsgesetz.
 
 ## Befunde (an Koordinator)
 - `landesrecht.sachsen-anhalt.de` ist aus der Cloud gesperrt (TLS-Reset, wie Ratsinfo). Alle LSA-Fachgesetze außer KVG und FAG

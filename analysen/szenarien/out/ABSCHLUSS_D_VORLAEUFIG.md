@@ -7,7 +7,7 @@ Erzeugt von `analysen/szenarien/erzeuge_t19_abschluss_d.py`. Mio. EUR des jeweil
 | Stufe | realistisch ohne KU | realistisch KU gestuft | Best Case ohne KU | Best Case KU gestuft |
 |---|---:|---:|---:|---:|
 | 1 nur belegte Posten | −81,0 / −250,0 / 282,5 | −45,9 / −147,7 / 180,1 | −67,7 / −208,1 / 239,7 | −32,6 / −105,8 / 137,4 |
-| 2 Hauptrechnung: zusätzlich belegte Einmaleffekte | −59,1 / −187,7 / 220,1 | −24,0 / −85,3 / 117,8 | −45,8 / −145,8 / 177,3 | −10,7 / −43,4 / 75,0 |
+| 2 Hauptrechnung: zusätzlich belegte Einmaleffekte | −59,1 / −187,6 / 220,1 | −24,0 / −85,3 / 117,7 | −45,8 / −145,8 / 177,3 | −10,7 / −43,4 / 75,0 |
 
 Einmaleffekte bereinigen nur den Sprung: im linearen Block senken (oder erhöhen) sie den Trend 2032 genau um ihren Betrag, in TH 06/07 wirken sie über die Jahresrate (z. B. ÖPNV 2,18 Sprung → 3,8 im Jahr 2032). Beleg je Effekt, P bestätigt.
 
@@ -16,11 +16,11 @@ Einmaleffekte bereinigen nur den Sprung: im linearen Block senken (oder erhöhen
 | Fall | Größe | 2028 | 2029 | 2030 | 2031 | 2032 |
 |---|---|---:|---:|---:|---:|---:|
 | realistisch, ohne KU | Ergebnis | −54,1 | −57,1 | −51,9 | −55,1 | −59,1 |
-| realistisch, ohne KU | Eigenkapital 31.12. | 35,6 | −21,5 | −73,4 | −128,5 | −187,7 |
+| realistisch, ohne KU | Eigenkapital 31.12. | 35,6 | −21,5 | −73,4 | −128,5 | −187,6 |
 | realistisch, ohne KU | Kassenkredit 31.12. | 20,6 | 65,9 | 113,8 | 165,0 | 220,1 |
 | realistisch, KU gestuft | Ergebnis | −43,7 | −46,0 | −29,7 | −31,5 | −24,0 |
 | realistisch, KU gestuft | Eigenkapital 31.12. | 46,0 | 0,0 | −29,8 | −61,3 | −85,3 |
-| realistisch, KU gestuft | Kassenkredit 31.12. | 10,2 | 44,5 | 70,2 | 97,7 | 117,8 |
+| realistisch, KU gestuft | Kassenkredit 31.12. | 10,2 | 44,5 | 70,2 | 97,7 | 117,7 |
 | Best Case, ohne KU | Ergebnis | −51,0 | −51,0 | −43,4 | −44,3 | −45,8 |
 | Best Case, ohne KU | Eigenkapital 31.12. | 38,7 | −12,2 | −55,6 | −99,9 | −145,8 |
 | Best Case, ohne KU | Kassenkredit 31.12. | 17,4 | 56,4 | 95,6 | 135,7 | 177,3 |

@@ -31,7 +31,7 @@ notiz: (v) vorläufiges Ist laut Entwurf HH 2022. Kosten enthalten durchgeleitet
 | Wohngeld | 0,5 | 0,9 | 1,1 | nur Personal, Leistungen zahlen Bund und Land |
 | Asyl | 1,3 | 1,1 | 1,1 | vor allem Personal, Leistungen erstattet das Land |
 
-![Zusammen bleibt Soziales unter dem Zielpfad, Sozialhilfe und Krankenhilfe liegen darüber](grafiken/D06-SOZ_1.svg)[^1]
+![Zusammen bleibt Soziales unter dem Zielpfad, Lebensunterhalt und Krankenhilfe liegen darüber](grafiken/D06-SOZ_1.svg)[^1]
 
 **Abstand zum Zielpfad 2032:** 0,2 (realistisch) / 0,6 Mio. EUR (Best Case) weniger als erlaubt; diese kleine Reserve steht anderen Bereichen zur Verfügung. Gegenprobe: Bleibt die Zahl der Haushalte gleich und steigen die Kosten je Haushalt wie bisher, liegt allein die Unterkunft 2032 um 1,1 Mio. EUR über dem Pfad.[^2]
 

@@ -91,6 +91,30 @@ Die Statistik zählt alle Haushalte im Kreisgebiet, auch die Fälle von Gemeinde
 
 Der Ausschuss nennt gerundete Stichtagswerte. Sie liegen deutlich über der Kennzahl im Haushaltsplan; warum, ist offen. Beide Reihen dürfen nicht gemischt werden. Bearbeitungsdauer: 6 bis 7 Monate im September 2024, 9 Monate Anfang 2025, 5 Monate im August 2025 (aus der Grafik abgelesen); Richtwert des Landes vier bis sechs Wochen. Rund 2.500 Fälle werden nach Angabe der Verwaltung vier- bis fünfmal im Jahr neu geprüft; daraus leitet sie einen Bedarf von 19 Stellen ab.[^q9]
 
+**Befristete Stellen beim Wohngeld laut Stellenplan**
+
+| Plan | Befristete Stellen | Ende | Begründung im Plan | Dauerstellen im Plan |
+|---|---|---|---|---|
+| 2024 | 3 Wohngeld, 1 Bildung und Teilhabe | 31.03.2025 | Mehrbedarf Wohngeldrecht | 7,07 |
+| 2024 | 1 Wohngeld | 31.12.2024 | Ausgleich von Teilzeit | – |
+| 2025 | 1 Wohngeld | 31.07.2026 | Ausgleich von Teilzeit | 13,02 |
+| 2025 | 1 Bildung und Teilhabe | 30.06.2025 | Mehrbedarf Wohngeldrecht | – |
+| 2026 | 1 Wohngeld | 31.08.2026 | Ausgleich von Teilzeit | 15,17 |
+| 2026 | 1 Bildung und Teilhabe | 30.06.2026 | Mehrbedarf Wohngeldrecht | – |
+| **2027** | **1 Wohngeld, besetzt** | **31.10.2027** | Ausgleich von Teilzeit | **15,17** |
+
+Die befristeten Stellen gelten für Wohngeld und Bildung und Teilhabe zusammen und stehen nur nachrichtlich im Stellenplan, also zusätzlich zu den Dauerstellen.[^q18] Eine solche Stelle zum Ausgleich von Teilzeit steht seit 2021 in jedem Plan, jeweils mit neuem Enddatum. Einen Vermerk, dass Dauerstellen später wegfallen, enthält der Stellenplan 2027 beim Wohngeld nicht. Im September 2024 sprach der Ausschuss von sechs befristeten Stellen, von denen vier entfristet werden sollten; das ist im März 2025 geschehen.[^q9]
+
+**Weitere Möglichkeiten beim Wohngeld**
+
+- **Zwischenprüfung:** Von Amts wegen ist neu zu entscheiden, wenn das Einkommen um mehr als 15 % steigt, die Miete um mehr als 15 % sinkt oder der Haushalt kleiner wird. Mehr Wohngeld gibt es auf Antrag ab 10 % Änderung (§ 27 Abs. 1 und 2 WoGG). Die Verwaltung nennt vier bis fünf Prüfungen je Fall und Jahr wegen Renten-, Miet- und Betriebskostenanpassungen.[^q9] Ob ein Teil davon entbehrlich ist, ist offen.
+- **Neues Recht ab 2027:** Nach dem Entwurf genügen beim Einkommen häufiger Pauschalen, Änderungen zählen erst ab drei Monaten Dauer, und bei Bewilligung für höchstens sechs Monate entfällt die Zwischenprüfung.[^q19]
+- **Online-Antrag:** Nach Angaben des Landes ist der Erstantrag in allen Wohngeldbehörden nutzbar und mit dem Fachverfahren verbunden.[^q20] Wie viele Anträge im Saalekreis so eingehen, ist offen.
+- **Vorläufige Zahlung:** Bei langer Bearbeitung kann Wohngeld vorläufig gezahlt werden (§ 26a WoGG). Das verkürzt das Warten, spart aber keine Arbeit.
+- **Zusammenarbeit:** Gemeinden ab 20.000 Einwohnern haben eine eigene Zuständigkeit (§ 3 Abs. 3 AllgZustVO-Kom). Eine gemeinsame Bearbeitung mit der Stadt Merseburg wäre zu prüfen; Vorteil und Bereitschaft sind nicht bekannt.
+
+**Abgrenzung zum Querschnitt Personal.** In der realistischen Rechnung des Querschnitts ist die befristete Stelle nicht enthalten, weil er nur mit Dauerstellen rechnet. Im Best Case sind befristete Stellen pauschal enthalten. Weniger Dauerstellen beim Wohngeld wären Teil der dort angesetzten Wirkung. Im Kapitel Soziales wird deshalb in keinem Fall ein Betrag gezählt.
+
 | Eingliederungshilfe | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
 |---|---|---|---|---|---|---|
 | Personen | 2.225 | 2.716 | 2.704 | 2.579 | 2.907 | 2.825 |
@@ -108,8 +132,8 @@ Am 30.06.2026 waren 33,4 Stellen besetzt, der Stellenplan 2027 sieht 37,4 vor.
 | Leistung | realistisch | Best Case |
 |---|---|---|
 | Unterkunft | Trend des Zuschusses 2020–2025: 2,7 % im Jahr (ohne Personal 2,6 %) | Kosten je Haushalt +3,5 %, Haushalte −1,5 % im Jahr (Plan 2025–2027: −1,5 %) |
-| Krankenhilfe | 250 Fälle, Kosten je Fall +5 % im Jahr; die Krankenkassen meldeten für 2025 +7,9 %[^q5] | Ist-Trend: 4,4 % im Jahr (3,5 % lägen darunter) |
-| Lebensunterhalt | Ist-Trend: 4,7 % im Jahr | wie realistisch |
+| Krankenhilfe | 250 Fälle, Kosten je Fall +5 % im Jahr; die Krankenkassen meldeten für 2025 +7,9 %[^q5] | auf den Ist-Trend 2032 zulaufend, das sind 4,4 % im Jahr ab Plan 2027 |
+| Lebensunterhalt | auf den Ist-Trend 2032 zulaufend, das sind 4,7 % im Jahr ab Plan 2027 | wie realistisch |
 | Eingliederungshilfe, Wohngeld | Ist-Trend (sehr kleine Beträge) | wie realistisch |
 | Asyl | gleiche Menge, +3,5 % im Jahr | wie realistisch |
 
@@ -124,7 +148,7 @@ Am 30.06.2026 waren 33,4 Stellen besetzt, der Stellenplan 2027 sieht 37,4 vor.
 | Wohngeld | 0,00 | 0,06 | – | 0,13 | 0,13 / 0,13 |
 | Asyl (nur als Gruppe) | 0,58 | 0,19 | – | −0,36 | 0,10 / 0,10 |
 
-- **Stufe Krankenhilfe 2023:** 154 Fälle aus der Ukraine mal 2.925 EUR je Fall.[^q8] Weil 2023 noch nicht voll abgerechnet war, ist die Stufe eher zu klein und der Trend eher zu hoch angesetzt; das ist die vorsichtige Seite.
+- **Stufe Krankenhilfe 2023:** 154 Fälle aus der Ukraine (Stand August) mal 2.925 EUR Ausgaben je Fall im Jahresdurchschnitt.[^q8] Der Stichtag und die Bruttoausgaben machen den Wert ungenau. Weil 2023 noch nicht voll abgerechnet war, ist die Stufe eher zu klein und der Trend eher zu hoch angesetzt; das ist die vorsichtige Seite.
 - **Stufe Lebensunterhalt 2022:** 65 ausländische Empfänger mehr als 2021 mal rund 3.500 EUR Zuschuss je Empfänger. Der Haushaltsplan nennt Geflüchtete aus der Ukraine als Grund; der weitere Anstieg nach 2022 ist nicht als einmalig belegt und bleibt im Trend.[^q15]
 - **Unsicher bleibt beides.** Ohne die Stufen läge der Trend 2032 beim Lebensunterhalt bei 3,51, bei der Krankenhilfe bei 2,89 Mio. EUR, zusammen 0,95 Mio. EUR höher. Dann wäre die Reserve aufgebraucht.
 - **Unterkunft:** Der Plan 2027 liegt 0,52 Mio. EUR über dem Trend.
@@ -212,7 +236,7 @@ Kosten der Unterkunft einschließlich Heizung, Jahresdurchschnitt 2025. Der Durc
 | 3 Personen | 452,90 | 493,50 | 434,70 | 454,30 |
 | 4 Personen | 503,20 | 616,00 | 511,20 | 533,60 |
 
-Die Werte werden alle vier Jahre neu erhoben und nach zwei Jahren fortgeschrieben. Zum 1. Januar 2027 steigen sie erneut; die neuen Werte sind nicht veröffentlicht.
+Die Werte werden alle vier Jahre neu erhoben und nach zwei Jahren fortgeschrieben. Sie müssen dem Mietmarkt folgen, Gerichte prüfen sie; das Konzept von 2016 für Merseburg hielt 2025 der Prüfung stand (Betriebsausschuss Jobcenter, Niederschrift 18.11.2025, S. 8). Zum 1. Januar 2027 steigen sie erneut; die neuen Werte sind nicht veröffentlicht.
 
 ## Vergleich der Landkreise bei der Krankenhilfe
 
@@ -278,3 +302,6 @@ Für die Stellschrauben wurde kein übertragbares Beispiel mit geprüfter Einspa
 [^q15]: HH 2023 S. 46; StaLa Sachsen-Anhalt, Bericht 6K101, 2021 S. 10 und 2022 S. 11; eigene Rechnung
 [^q16]: Sozial- und Gesundheitsausschuss 23.09.2024, Schreiben an den Landkreistag vom 12.08.2024, S. 2, und Niederschrift S. 4; 10.02.2025, Jahresübersicht 2024, S. 2; § 264 Abs. 7 SGB V
 [^q17]: Vergleich der Landkreise, Haushaltspläne 2026 (Saalekreis: HH 2026 S. 555–556); Einwohner am 31.12.2024; Fundstellen je Kreis in der Auswertung der Vergleichskreise
+[^q18]: HH 2024 S. 222, 271; HH 2025 S. 230, 281; HH 2026 S. 234, 287; HH 2027 S. 38, 226, 279; frühere Verlängerungen: HH 2021 S. 256, HH 2022 S. 260, HH 2023 S. 258
+[^q19]: BT-Drs. 21/8284, S. 2 und 13; Zustimmung des Bundesrats am 18.12.2026, BR-Drs. 738/26 (Suchauszug). Der beschlossene Wortlaut lag nicht vor
+[^q20]: Land Sachsen-Anhalt, Online-Dienst Wohngeld, Stand Mai 2026 (Suchauszug)

@@ -256,10 +256,10 @@ def main():
     hlu_neu = (STALA_6K101[2022][2] - STALA_6K101[2022][3]) - (STALA_6K101[2021][2] - STALA_6K101[2021][3])
     stufen = {
         "HLU": [dict(jahr=2022, typ="stufe", mio=r(hlu_neu * ohne["HLU"][2022] / STALA_6K101[2022][2], 3), beleg="HH2023_HP S. 46; StaLA 6K101 2021 S. 10, 2022 S. 11",
-                     text=f"Wechsel Geflüchteter aus der Ukraine in die Sozialhilfe: {hlu_neu} ausländische Empfänger mehr als 2021, mal Zuschuss je Empfänger 2022")],
+                     text=f"Wechsel Geflüchteter aus der Ukraine in die Sozialhilfe: {hlu_neu} ausländische Empfänger mehr als 2021, mal Zuschuss je Empfänger 2022; Annahme: Zuwachs Nichtdeutsche = Ukraine")],
         "KH": [dict(jahr=2023, typ="stufe", mio=r(AUSSCHUSS["krankenhilfe_ukraine"]["2023-08"]["davon_ukraine"] * je_fall[2023] / 1e6, 3),
                     beleg="Sozial- und Gesundheitsausschuss 25.09.2023, Niederschrift S. 4; HH2025_T1 S. 555",
-                    text="154 Fälle aus der Ukraine (August 2023) mal Kosten je Fall 2023")]}
+                    text="154 Fälle aus der Ukraine (Stichtag August 2023) mal Ausgaben je Fall 2023 (brutto, Jahresdurchschnitt)")]}
     anstieg = {x: (ohne[x][2025] - ohne[x][2020] - sum(s["mio"] for s in stufen.get(x, []))) / 5 for x in LEISTUNGEN}
     trend_2032 = {x: ohne[x][2025] + 7 * anstieg[x] for x in LEISTUNGEN}
 
@@ -380,7 +380,7 @@ def main():
 # ------------------------------------------------------------------ Grafiken
 def grafik_1(d):
     """Spanne erreichbares Wachstum je Leistung gegen den Zielpfad."""
-    svg = g.Svg("Zusammen bleibt Soziales unter dem Zielpfad, Sozialhilfe und Krankenhilfe liegen darüber",
+    svg = g.Svg("Zusammen bleibt Soziales unter dem Zielpfad, Lebensunterhalt und Krankenhilfe liegen darüber",
                 "Erreichbares Wachstum des Zuschusses ohne Personal je Jahr ab Plan 2027 bis 2032, Best Case bis realistisch, je Leistung; "
                 "senkrechte Linie = Zielpfad 3,5 %", b=760, h=174)
     zeilen = [(w["name"], w) for w in d["erreichbares_wachstum"].values() if not w["zaehlt_im_querschnitt_personal"]] + [("Zusammen", d["summe"])]

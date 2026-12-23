@@ -44,11 +44,11 @@ Kreisumlage-Punkte: 2028: 0, 2029: 0, 2030: 0, 2031: 0, 2032: 0. Kassenkredit: H
 | Investitionen über Bundesmittel hinaus (S4d) | 0,3 | 0,7 | 1,1 | 1,1 | 1,0 |
 | Kreisumlage | 0,0 | 0,0 | 0,0 | 0,0 | 0,0 |
 | Zinseffekt Kassenkredit | 0,1 | 0,2 | 0,6 | 1,1 | 1,8 |
-| Ergebnis mit allen Maßnahmen (− = fehlt noch) | −56,6 | −62,7 | −61,6 | −69,6 | −78,4 |
-| Eigenkapital 31.12. | 33,1 | −29,7 | −91,3 | −160,9 | −239,2 |
-| Kassenkredit 31.12. | 23,1 | 73,8 | 131,3 | 196,6 | 270,8 |
+| Ergebnis mit allen Maßnahmen (− = fehlt noch) | −56,7 | −62,8 | −61,7 | −69,6 | −78,4 |
+| Eigenkapital 31.12. | 33,0 | −29,7 | −91,4 | −161,0 | −239,5 |
+| Kassenkredit 31.12. | 23,1 | 73,9 | 131,4 | 196,8 | 271,0 |
 
-Kreisumlage-Punkte: 2028: 0, 2029: 0, 2030: 0, 2031: 0, 2032: 0. Kassenkredit: Höchststand 270,8 (2032), Ende 2032 270,8. Noch fehlend 2032: 78,4, das sind 24,0 weitere Hebesatzpunkte.
+Kreisumlage-Punkte: 2028: 0, 2029: 0, 2030: 0, 2031: 0, 2032: 0. Kassenkredit: Höchststand 271,0 (2032), Ende 2032 271,0. Noch fehlend 2032: 78,4, das sind 24,0 weitere Hebesatzpunkte.
 
 ## Fall best mit Kreisumlage (vorläufig)
 
@@ -60,11 +60,11 @@ Kreisumlage-Punkte: 2028: 0, 2029: 0, 2030: 0, 2031: 0, 2032: 0. Kassenkredit: H
 | Investitionen über Bundesmittel hinaus (S4d) | 0,3 | 0,7 | 1,1 | 1,1 | 1,0 |
 | Kreisumlage | 10,2 | 10,6 | 21,2 | 22,0 | 32,6 |
 | Zinseffekt Kassenkredit | 0,2 | 0,7 | 1,6 | 2,7 | 4,3 |
-| Ergebnis mit allen Maßnahmen (− = fehlt noch) | −46,2 | −51,6 | −39,5 | −45,9 | −43,3 |
-| Eigenkapital 31.12. | 43,5 | −8,2 | −47,7 | −93,6 | −136,9 |
-| Kassenkredit 31.12. | 12,7 | 52,3 | 87,7 | 129,4 | 168,5 |
+| Ergebnis mit allen Maßnahmen (− = fehlt noch) | −46,3 | −51,7 | −39,6 | −46,0 | −43,3 |
+| Eigenkapital 31.12. | 43,4 | −8,3 | −47,8 | −93,8 | −137,1 |
+| Kassenkredit 31.12. | 12,7 | 52,4 | 87,8 | 129,6 | 168,7 |
 
-Kreisumlage-Punkte: 2028: 4, 2029: 4, 2030: 7, 2031: 7, 2032: 10. Kassenkredit: Höchststand 168,5 (2032), Ende 2032 168,5. Noch fehlend 2032: 43,3, das sind 13,3 weitere Hebesatzpunkte.
+Kreisumlage-Punkte: 2028: 4, 2029: 4, 2030: 7, 2031: 7, 2032: 10. Kassenkredit: Höchststand 168,7 (2032), Ende 2032 168,7. Noch fehlend 2032: 43,3, das sind 13,3 weitere Hebesatzpunkte.
 
 ## Bereinigung Personal in der Kultur-Kürzung (Best Case)
 

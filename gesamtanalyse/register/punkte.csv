@@ -47,10 +47,11 @@ V-04,V,,,Sondervermögen Infrastruktur,kurz,V,G1 T10 V2; G2 5.2 (LuKIFG); G3 4.2
 V-05,V,,,Förderquote und Pflichtangaben für Investitionen,voll,V,T26 (HH2027_T1 S. 35; § 11 Abs. 2 KomHVO LSA),,,,,,,,vorläufig abgeschlossen,original,1,V_vermoegen/V-05_foerderquote_pflichtangaben.md
 K-01,K,,,Was auf den Kreis zukommen kann,,,,,,,,,,,vorläufig abgeschlossen,,0,K_klinikum/K-01_spanne_und_entscheidungen.md
 D01-REST,D,01,,Kleinere Produkte TH 01,Sammelzeile,D01-03,G2 1.2 (11114 freiwillig),,,,,,,,geplant,,0,
-D01-11111,D,01,11111,Verwaltungssteuerung und Kreistag,voll,D01-03,G2 1.1 (E-012 Querschnitt),,,,,,,,geplant,,0,
-D01-11112,D,01,11112,Beschäftigtenvertretung,kurz,D01-03,"DB (Zeile 25 ≥ 0,25 Mio.)",,,,,,,,geplant,,0,
-D01-11122,D,01,11122,Rechnungsprüfung,kurz,D01-03,G2 5.2 (A-3 § 138 KVG),,,,,,,,geplant,,0,
-D01-11183,D,01,11183,Kommunikation/Öffentlichkeitsarbeit,kurz,D01-03,"DB (Zeile 25 ≥ 0,25 Mio.)",,,,,,,,geplant,,0,
+D01-11111,D,01,11111,Verwaltungssteuerung und Kreistag,voll,D01-03,G2 1.1 (E-012 Querschnitt),,,,,,,,im Sonderkapitel D01-VERW,,0,D_einzelanalysen/TH01/D01-VERW_1_ueberblick.md
+D01-VERW,D,01,11111; 11112; 11114; 11115; 11121; 11122; 11131; 11132; 11141; 11142; 11151; 11161; 11162; 11163; 11164; 11182; 11183,Verwaltung und Digitalisierung,Sonderkapitel,,,Pflicht mit Spielraum,,,,,,,Entwurf,,0,D_einzelanalysen/TH01/D01-VERW_1_ueberblick.md
+D01-11112,D,01,11112,Beschäftigtenvertretung,kurz,D01-03,"DB (Zeile 25 ≥ 0,25 Mio.)",,,,,,,,im Sonderkapitel D01-VERW,,0,D_einzelanalysen/TH01/D01-VERW_1_ueberblick.md
+D01-11122,D,01,11122,Rechnungsprüfung,kurz,D01-03,G2 5.2 (A-3 § 138 KVG),,,,,,,,im Sonderkapitel D01-VERW,,0,D_einzelanalysen/TH01/D01-VERW_1_ueberblick.md
+D01-11183,D,01,11183,Kommunikation/Öffentlichkeitsarbeit,kurz,D01-03,"DB (Zeile 25 ≥ 0,25 Mio.)",,,,,,,,im Sonderkapitel D01-VERW,,0,D_einzelanalysen/TH01/D01-VERW_1_ueberblick.md
 D02-REST,D,02,,Kleinere Produkte TH 02,Sammelzeile,D01-03,"DB (Zeile 25 < 0,25 Mio.)",,,,,,,,geplant,,0,
 D02-11121,D,02,11121,Finanzmanagement,voll,D01-03,"DB (Zeile 25 ≥ 0,25 Mio.)",,,,,,,,geplant,,0,
 D02-11132,D,02,11132,Vergabestelle,kurz,D01-03,"DB (Zeile 25 ≥ 0,25 Mio.)",,,,,,,,geplant,,0,

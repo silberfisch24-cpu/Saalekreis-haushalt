@@ -22,7 +22,7 @@ Besucht ein Kind die Schule eines anderen Kreises, zahlte der Heimatkreis bisher
 
 ## Was offene Punkte wert wären
 
-- **Einzelmaßnahmen am Bau:** Der Plan 2027 ist besonders hoch. Lägen sie im Durchschnitt der Jahre 2024 bis 2027, wären es 2032 1,3 Mio. EUR weniger im Jahr, im Durchschnitt 2020 bis 2027 sogar 4,0 Mio. EUR weniger.
+- **Einzelmaßnahmen am Bau:** Der Plan 2027 ist besonders hoch. Lägen sie im Durchschnitt der Jahre 2024 bis 2027, wären es 2032 2,2 Mio. EUR weniger im Jahr, im Durchschnitt 2020 bis 2027 sogar 4,9 Mio. EUR weniger.
 - **Energie:** 10 % weniger Kosten bis 2030 sind 2032 0,3 Mio. EUR im Jahr. Nur dieser Betrag zählt im Best Case. Es ist eine dokumentierte Wirkung aus anderen Kommunen, kein Wert des Kreises, und ohne Abzug eigener Kosten. Der Kreis stellt die Beleuchtung schon auf LED um, die Ersparnis nennt er nicht.[^q3] Ein Teil kann schon erreicht sein, und nur wenige Kommunen hielten das Energiemanagement durch.[^1]
 - **Reinigung:** 10 % weniger Kosten wären 2032 0,4 Mio. EUR im Jahr.
 - **Container oder Dauerbau:** Weil die Schülerzahl nach 2030 sinkt, passt befristeter Raum besser als ein neues Gebäude. Er muss dann auch wieder abgebaut werden, sonst laufen Mieten von 1,0 Mio. EUR im Jahr weiter.

@@ -5,7 +5,7 @@
 ## Ergebnis (vorläufig)
 - Zuschuss der Schulen Ist 2025 26,6 Mio. EUR, +75 % seit 2020 (+11,4). Davon Einzelmaßnahmen am Bau (Konto 521102) 3,8, Schul-IT 1,8, laufende Bauunterhaltung und Wartung 1,5, Energie und Reinigung 1,8, Abschreibung netto 1,0.
 - Pfad ohne Personal: Plan 2027 25,7; 2032 realistisch 28,4 (+2,0 % im Jahr), Best Case 28,1 (+1,8 %), ungünstig 33,7 (+5,6 %).
-- Überleitung 2032 nach Regel B0 (linear, Stufen nur als Sprung): Trend unbereinigt 33,6; Sprünge Bau −5,3, Unterhaltung −2,2, Energie −1,3, Schul-IT −0,8; bereinigt 24,0; darüber belegt durch den Plan 2,5, Preise ohne Beleg 2,3; Gastschulbeiträge entfallen −0,5. Untergrenze (Trend plus belegte Posten) 26,0.
+- Überleitung 2032 nach Regel B0 (linear, Stufen nur als Sprung): Trend unbereinigt 33,6; Sprünge Bau −5,3, Unterhaltung −1,6, Energie −1,0, Schul-IT −0,8; bereinigt 24,9; darüber belegt 0,6 (Bauniveau 2024–2027), Fortschreibung ohne eigenen Beleg 3,3; Gastschulbeiträge entfallen −0,5. Untergrenze (Trend plus belegte Posten) 25,0.
 - Maßnahmen: realistisch 0; Best Case nur Energie, 0,30 Mio. EUR 2032 (Einzelannahme, brutto; Entscheidung P2 zu PR #431). Reinigung, Bauprogramm und Hallenentgelte offen, mit je einer Frage.
 - Schul-IT 2027: Personal zu 11161, Sachkosten überwiegend zu 24321. Kein Sparbeitrag.
 - Volkshochschule, Schülerwohnheime, Ausbildungsförderung (zusammen 1,3 Mio. EUR Zuschuss 2025) als Tabelle im Kapitel und mit eigenen Pfaden; Entgelte der Volkshochschule stehen im Sparbündel T19 und sind hier nicht enthalten.

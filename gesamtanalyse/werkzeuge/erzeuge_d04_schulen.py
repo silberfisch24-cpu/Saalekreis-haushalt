@@ -23,8 +23,8 @@ Rechenregeln
   - Abschreibung und Sonderposten: Finanzplanung bis 2030, danach mit dem mittleren Zuwachs 2027–2030.
   - Gastschulbeiträge (24321, Konten 545200 und 448200): entfallen ab 2028 (§ 70, § 86a SchulG LSA in der Fassung ab 15.07.2025).
   - Ist-Trend (DOKUPRAXIS B0, TH 04 linear): Ist 2020 und 2025 je Kostengruppe, Stufen nur in Höhe des Sprungs (STUFEN) abgezogen, fortgeschrieben
-    ab dem vollen Ist 2025. Der Pfad liegt über dem Trend. Belegt („entwicklung“) ist je Gruppe der Teil bis zur Höhe des Plans 2027, bei der
-    Abschreibung bis zur Finanzplanung 2030; der Rest sind Preise ohne eigenen Beleg („fortschreibung“).
+    ab dem vollen Ist 2025. Der Pfad liegt über dem Trend. Belegt („entwicklung“) ist je Gruppe der Teil bis zur Höhe des Plans 2027, beim
+    Bau bis zum Mittel 2024–2027, bei der Abschreibung bis zur Finanzplanung 2030; der Rest sind Preise ohne eigenen Beleg („fortschreibung“).
   - Best Case: Energie bis 2030 um 10 % niedriger (Einzelannahme, brutto; Landesrechnungshof Schleswig-Holstein 2022: 10 bis 16 %).
   - Offen und in keinem Pfad: 10 % weniger Reinigung ab 2029. Belegt ist nur ein Fall anderswo; gerechnet wird, was eine Antwort wert wäre.
   - Schul-IT: 2027 wechselt das Personal vom Medienzentrum (24322) zur zentralen IT (11161), die Sachkosten stehen überwiegend in 24321.
@@ -62,13 +62,14 @@ NAMEN = {"bau_einzeln": "Einzelmaßnahmen am Bau", "bau_laufend": "Laufende Bauu
 
 
 BAU_BELEG = "Ist 521102: HH2025_T1 S. 375–507, HH2026_T1 S. 383–510, HH2027_T1 S. 375–492; Einzelmaßnahmen 2027: HH2027_T1 S. 98–102"
-# Stufen: Der Betrag bleibt im Niveau, der Sprung gilt nicht als jährliches Wachstum. mio = Sprung Ist 2020 auf Ist 2025.
+# Stufen: Der Betrag bleibt im Niveau, der Sprung gilt nicht als jährliches Wachstum. mio = Sprung im Stufenjahr:
+# Bau und Schul-IT 2020 auf 2025, Unterhaltung 2023 auf 2024, Energie 2021 auf 2022 und 2023 auf 2024.
 STUFEN = [("bau", "Einzelmaßnahmen am Bau, netto nach Auflösung von Rückstellungen: 0,91 (2020) auf 4,73 Mio. EUR (2025: 5,38 − 0,65); Stufe mit weiterem "
            "Anstieg, Plan 2027 6,89", BAU_BELEG),
-          ("unterhalt", "Laufende Unterhaltung und Wartung: 1,37 (2020) auf 2,90 Mio. EUR (2025), Sprung vor allem 2024; Stufe mit weiterem Anstieg (2025 "
+          ("unterhalt", "Laufende Unterhaltung und Wartung: Sprung 2024 von 1,56 auf 2,67 Mio. EUR; Stufe mit weiterem Anstieg (2025 "
            "+8,6 %, Plan 2027 3,51)",
            "Bildungsausschuss 23.02.2026, Unterlage Sanierungsmaßnahmen an Schulen, PDF S. 18; Niederschrift, PDF S. 2; HH2027_T1 S. 375–492"),
-          ("energie", "Heizung und Strom: 1,34 (2020) auf 2,25 Mio. EUR (2025), Stufen 2022 und 2024, 2025 nur 2 % mehr", "HH2023_HP S. 43; HH2025_T1 S. 44"),
+          ("energie", "Heizung und Strom: Stufen 2022 (1,57 auf 1,91) und 2024 (1,79 auf 2,20 Mio. EUR), 2025 nur 2 % mehr", "HH2023_HP S. 43; HH2025_T1 S. 44"),
           ("schul_it", "Schul-IT im Medienzentrum: neue Aufgabe, Sachkosten 2020 noch null", "Kreistag 2021, Folgekosten DigitalPakt; HH2027_T1 S. 463")]
 ENERGIE_BELEG = "Landesrechnungshof Schleswig-Holstein, Kommunalbericht Gebäude- und Energiemanagement, 30.09.2022, S. 13"
 WEITERE = ("24211", "27111", "36711", "36712")
@@ -310,7 +311,9 @@ def main():
     niveau = {k: {j: sum(b[n][j] for n in v) for j in (2020, 2025)} for k, v in netto.items()}
     niveau["gast"] = {j: (gast["545200", j] - gast["448200", j]) / MIO for j in (2020, 2025)}
     niveau["uebrige_mit_schul_it"] = {j: ohne_personal[j] - sum(v[j] for v in niveau.values()) for j in (2020, 2025)}
-    sprung = {k: niveau[k][2025] - niveau[k][2020] for k in ("bau", "unterhalt", "energie")}
+    reihe = lambda k, j: sum(b[n][j] for n in netto[k])
+    sprung = {"bau": niveau["bau"][2025] - niveau["bau"][2020], "unterhalt": reihe("unterhalt", 2024) - reihe("unterhalt", 2023),
+              "energie": reihe("energie", 2022) - reihe("energie", 2021) + reihe("energie", 2024) - reihe("energie", 2023)}
     sprung["schul_it"] = medien[2025]["sach"] - medien[2020]["sach"]
     linear = lambda x, s=0.0: x[2025] + (x[2025] - x[2020] - s) / 5 * (ZIEL - 2025)
     trend_teile = {k: linear(v, sprung["schul_it"] if k == "uebrige_mit_schul_it" else sprung.get(k, 0.0)) for k, v in niveau.items()}
@@ -321,6 +324,7 @@ def main():
     teil = lambda t, k: sum(v[ZIEL] for n, v in t.items() if in_gruppe.get(n, "uebrige_mit_schul_it") == k)
     gast_netto = gast_aus - gast_ein
     planhoehe = {k: sum(b[n][2030 if k == "abschreibung" else 2027] for n in v) for k, v in netto.items()}
+    planhoehe["bau"] = einzel_mittel                            # belegt ist nur das Niveau 2024–2027, nicht der Spitzenwert 2027
     planhoehe["uebrige_mit_schul_it"] = ohne_personal[2027] - sum(b[n][2027] for v in netto.values() for n in v) - gast_netto
     abstand = {}
     for k, plan in planhoehe.items():
@@ -382,7 +386,7 @@ def main():
     gruppen = {k: tuple(n for n in real_t if in_gruppe.get(n, "uebrige_mit_schul_it") == k) for k in planhoehe}
     teile_p = {k: je_produkt({n: real_t[n] for n in v}) for k, v in gruppen.items()}
     ist_p = {p: {j: sum(w.get((p, n, j), 0.0) for n in NAMEN if n != "personal") / MIO for j in (2020, 2025)} for p in produkte}
-    belege = {"bau": "HH2027_T1 S. 55, 98–102", "unterhalt": "HH2027_T1 S. 375–492, Konten 521100 und 522102", "energie": "HH2027_T1 S. 375–492, Heizung und Strom",
+    belege = {"bau": "HH2026_T1 S. 383–510; HH2027_T1 S. 55, 98–102, 375–492", "unterhalt": "HH2027_T1 S. 375–492, Konten 521100 und 522102", "energie": "HH2027_T1 S. 375–492, Heizung und Strom",
               "abschreibung": "", "uebrige_mit_schul_it": ""}
     texte = {"bau": "Einzelmaßnahmen am Bau", "unterhalt": "Laufende Unterhaltung und Wartung", "energie": "Heizung und Strom",
              "abschreibung": "Abschreibung minus Sonderposten", "uebrige_mit_schul_it": "Übrige Kosten mit Schul-IT"}
@@ -392,7 +396,7 @@ def main():
         tt = {k: r(anteil[k] * trend_teile[k]) for k in abstand} | ({"gast": r(trend_teile["gast"])} if zentral else {})
         posten = []
         for k, a in abstand.items():
-            for art, text in (("entwicklung", "Plan 2027 liegt über dem Trend"), ("fortschreibung", "Zuwachs wie Finanzplanung 2027–2030, kein eigener Beleg" if k == "abschreibung" else
+            for art, text in (("entwicklung", "Niveau 2024–2027 liegt über dem Trend" if k == "bau" else "Plan 2027 liegt über dem Trend"), ("fortschreibung", "Zuwachs wie Finanzplanung 2027–2030, kein eigener Beleg" if k == "abschreibung" else
                                "Preise mit 3,5 % im Jahr ab Plan 2027, kein eigener Beleg")):
                 m = r(anteil[k] * a[art])
                 assert art == "fortschreibung" or not a[art] or belege[k], k

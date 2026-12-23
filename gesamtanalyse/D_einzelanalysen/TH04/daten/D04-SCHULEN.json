@@ -887,12 +887,12 @@
     }
    },
    "abweichung_trend": {
-    "trend_2032": 0.3359,
+    "trend_2032": 0.3431,
     "trend_rechnung": "Linear aus Ist 2020 und 2025 der Schulgruppe ab Ist 2025, Sprünge abgezogen, je Kostengruppe nach dem Anteil am Pfad verteilt; Summe aus trend_teile. Nur als Gruppensumme bewerten, weil Unterhaltung 2027 von den Schulen zu 24321 wechselt",
     "trend_teile": {
      "bau": 0.0,
      "unterhalt": 0.0,
-     "energie": 0.0715,
+     "energie": 0.0787,
      "abschreibung": 0.1026,
      "uebrige_mit_schul_it": 0.1618
     },
@@ -904,8 +904,8 @@
     "posten": [
      {
       "art": "entwicklung",
-      "real_mio": 0.0084,
-      "best_mio": 0.0084,
+      "real_mio": 0.0012,
+      "best_mio": 0.0012,
       "beleg": "HH2027_T1 S. 375–492, Heizung und Strom",
       "text": "Heizung und Strom: Plan 2027 liegt über dem Trend"
      },
@@ -962,12 +962,12 @@
     }
    },
    "abweichung_trend": {
-    "trend_2032": 0.5577,
+    "trend_2032": 0.563,
     "trend_rechnung": "Linear aus Ist 2020 und 2025 der Schulgruppe ab Ist 2025, Sprünge abgezogen, je Kostengruppe nach dem Anteil am Pfad verteilt; Summe aus trend_teile. Nur als Gruppensumme bewerten, weil Unterhaltung 2027 von den Schulen zu 24321 wechselt",
     "trend_teile": {
      "bau": 0.0,
      "unterhalt": 0.0,
-     "energie": 0.0529,
+     "energie": 0.0582,
      "abschreibung": 0.1669,
      "uebrige_mit_schul_it": 0.3379
     },
@@ -979,8 +979,8 @@
     "posten": [
      {
       "art": "entwicklung",
-      "real_mio": 0.0062,
-      "best_mio": 0.0062,
+      "real_mio": 0.0009,
+      "best_mio": 0.0009,
       "beleg": "HH2027_T1 S. 375–492, Heizung und Strom",
       "text": "Heizung und Strom: Plan 2027 liegt über dem Trend"
      },
@@ -1037,12 +1037,12 @@
     }
    },
    "abweichung_trend": {
-    "trend_2032": 0.1858,
+    "trend_2032": 0.189,
     "trend_rechnung": "Linear aus Ist 2020 und 2025 der Schulgruppe ab Ist 2025, Sprünge abgezogen, je Kostengruppe nach dem Anteil am Pfad verteilt; Summe aus trend_teile. Nur als Gruppensumme bewerten, weil Unterhaltung 2027 von den Schulen zu 24321 wechselt",
     "trend_teile": {
      "bau": 0.0,
      "unterhalt": 0.0,
-     "energie": 0.031,
+     "energie": 0.0342,
      "abschreibung": 0.014,
      "uebrige_mit_schul_it": 0.1408
     },
@@ -1054,8 +1054,8 @@
     "posten": [
      {
       "art": "entwicklung",
-      "real_mio": 0.0037,
-      "best_mio": 0.0037,
+      "real_mio": 0.0005,
+      "best_mio": 0.0005,
       "beleg": "HH2027_T1 S. 375–492, Heizung und Strom",
       "text": "Heizung und Strom: Plan 2027 liegt über dem Trend"
      },
@@ -1112,12 +1112,12 @@
     }
    },
    "abweichung_trend": {
-    "trend_2032": 0.3906,
+    "trend_2032": 0.3988,
     "trend_rechnung": "Linear aus Ist 2020 und 2025 der Schulgruppe ab Ist 2025, Sprünge abgezogen, je Kostengruppe nach dem Anteil am Pfad verteilt; Summe aus trend_teile. Nur als Gruppensumme bewerten, weil Unterhaltung 2027 von den Schulen zu 24321 wechselt",
     "trend_teile": {
      "bau": 0.0,
      "unterhalt": 0.0,
-     "energie": 0.0806,
+     "energie": 0.0888,
      "abschreibung": 0.1086,
      "uebrige_mit_schul_it": 0.2014
     },
@@ -1129,8 +1129,8 @@
     "posten": [
      {
       "art": "entwicklung",
-      "real_mio": 0.0095,
-      "best_mio": 0.0095,
+      "real_mio": 0.0013,
+      "best_mio": 0.0013,
       "beleg": "HH2027_T1 S. 375–492, Heizung und Strom",
       "text": "Heizung und Strom: Plan 2027 liegt über dem Trend"
      },
@@ -1187,12 +1187,12 @@
     }
    },
    "abweichung_trend": {
-    "trend_2032": 0.2325,
+    "trend_2032": 0.2378,
     "trend_rechnung": "Linear aus Ist 2020 und 2025 der Schulgruppe ab Ist 2025, Sprünge abgezogen, je Kostengruppe nach dem Anteil am Pfad verteilt; Summe aus trend_teile. Nur als Gruppensumme bewerten, weil Unterhaltung 2027 von den Schulen zu 24321 wechselt",
     "trend_teile": {
      "bau": 0.0,
      "unterhalt": 0.0,
-     "energie": 0.0524,
+     "energie": 0.0577,
      "abschreibung": 0.0685,
      "uebrige_mit_schul_it": 0.1116
     },
@@ -1204,8 +1204,8 @@
     "posten": [
      {
       "art": "entwicklung",
-      "real_mio": 0.0062,
-      "best_mio": 0.0062,
+      "real_mio": 0.0009,
+      "best_mio": 0.0009,
       "beleg": "HH2027_T1 S. 375–492, Heizung und Strom",
       "text": "Heizung und Strom: Plan 2027 liegt über dem Trend"
      },
@@ -1262,12 +1262,12 @@
     }
    },
    "abweichung_trend": {
-    "trend_2032": 0.3993,
+    "trend_2032": 0.4088,
     "trend_rechnung": "Linear aus Ist 2020 und 2025 der Schulgruppe ab Ist 2025, Sprünge abgezogen, je Kostengruppe nach dem Anteil am Pfad verteilt; Summe aus trend_teile. Nur als Gruppensumme bewerten, weil Unterhaltung 2027 von den Schulen zu 24321 wechselt",
     "trend_teile": {
      "bau": 0.0,
      "unterhalt": 0.0,
-     "energie": 0.093,
+     "energie": 0.1025,
      "abschreibung": 0.1348,
      "uebrige_mit_schul_it": 0.1715
     },
@@ -1279,8 +1279,8 @@
     "posten": [
      {
       "art": "entwicklung",
-      "real_mio": 0.011,
-      "best_mio": 0.011,
+      "real_mio": 0.0015,
+      "best_mio": 0.0015,
       "beleg": "HH2027_T1 S. 375–492, Heizung und Strom",
       "text": "Heizung und Strom: Plan 2027 liegt über dem Trend"
      },
@@ -1337,12 +1337,12 @@
     }
    },
    "abweichung_trend": {
-    "trend_2032": 0.2414,
+    "trend_2032": 0.2423,
     "trend_rechnung": "Linear aus Ist 2020 und 2025 der Schulgruppe ab Ist 2025, Sprünge abgezogen, je Kostengruppe nach dem Anteil am Pfad verteilt; Summe aus trend_teile. Nur als Gruppensumme bewerten, weil Unterhaltung 2027 von den Schulen zu 24321 wechselt",
     "trend_teile": {
      "bau": 0.0,
      "unterhalt": 0.0,
-     "energie": 0.0089,
+     "energie": 0.0098,
      "abschreibung": 0.0199,
      "uebrige_mit_schul_it": 0.2126
     },
@@ -1354,8 +1354,8 @@
     "posten": [
      {
       "art": "entwicklung",
-      "real_mio": 0.001,
-      "best_mio": 0.001,
+      "real_mio": 0.0001,
+      "best_mio": 0.0001,
       "beleg": "HH2027_T1 S. 375–492, Heizung und Strom",
       "text": "Heizung und Strom: Plan 2027 liegt über dem Trend"
      },
@@ -1412,12 +1412,12 @@
     }
    },
    "abweichung_trend": {
-    "trend_2032": 0.321,
+    "trend_2032": 0.3244,
     "trend_rechnung": "Linear aus Ist 2020 und 2025 der Schulgruppe ab Ist 2025, Sprünge abgezogen, je Kostengruppe nach dem Anteil am Pfad verteilt; Summe aus trend_teile. Nur als Gruppensumme bewerten, weil Unterhaltung 2027 von den Schulen zu 24321 wechselt",
     "trend_teile": {
      "bau": 0.0,
      "unterhalt": 0.0,
-     "energie": 0.0343,
+     "energie": 0.0377,
      "abschreibung": 0.1457,
      "uebrige_mit_schul_it": 0.141
     },
@@ -1429,8 +1429,8 @@
     "posten": [
      {
       "art": "entwicklung",
-      "real_mio": 0.004,
-      "best_mio": 0.004,
+      "real_mio": 0.0006,
+      "best_mio": 0.0006,
       "beleg": "HH2027_T1 S. 375–492, Heizung und Strom",
       "text": "Heizung und Strom: Plan 2027 liegt über dem Trend"
      },
@@ -1487,12 +1487,12 @@
     }
    },
    "abweichung_trend": {
-    "trend_2032": 0.28,
+    "trend_2032": 0.2848,
     "trend_rechnung": "Linear aus Ist 2020 und 2025 der Schulgruppe ab Ist 2025, Sprünge abgezogen, je Kostengruppe nach dem Anteil am Pfad verteilt; Summe aus trend_teile. Nur als Gruppensumme bewerten, weil Unterhaltung 2027 von den Schulen zu 24321 wechselt",
     "trend_teile": {
      "bau": 0.0,
      "unterhalt": 0.0,
-     "energie": 0.0472,
+     "energie": 0.052,
      "abschreibung": 0.1076,
      "uebrige_mit_schul_it": 0.1252
     },
@@ -1504,8 +1504,8 @@
     "posten": [
      {
       "art": "entwicklung",
-      "real_mio": 0.0056,
-      "best_mio": 0.0056,
+      "real_mio": 0.0008,
+      "best_mio": 0.0008,
       "beleg": "HH2027_T1 S. 375–492, Heizung und Strom",
       "text": "Heizung und Strom: Plan 2027 liegt über dem Trend"
      },
@@ -1562,12 +1562,12 @@
     }
    },
    "abweichung_trend": {
-    "trend_2032": 0.2852,
+    "trend_2032": 0.2901,
     "trend_rechnung": "Linear aus Ist 2020 und 2025 der Schulgruppe ab Ist 2025, Sprünge abgezogen, je Kostengruppe nach dem Anteil am Pfad verteilt; Summe aus trend_teile. Nur als Gruppensumme bewerten, weil Unterhaltung 2027 von den Schulen zu 24321 wechselt",
     "trend_teile": {
      "bau": 0.0,
      "unterhalt": 0.0,
-     "energie": 0.0485,
+     "energie": 0.0534,
      "abschreibung": 0.1061,
      "uebrige_mit_schul_it": 0.1306
     },
@@ -1579,8 +1579,8 @@
     "posten": [
      {
       "art": "entwicklung",
-      "real_mio": 0.0057,
-      "best_mio": 0.0057,
+      "real_mio": 0.0008,
+      "best_mio": 0.0008,
       "beleg": "HH2027_T1 S. 375–492, Heizung und Strom",
       "text": "Heizung und Strom: Plan 2027 liegt über dem Trend"
      },
@@ -1637,12 +1637,12 @@
     }
    },
    "abweichung_trend": {
-    "trend_2032": 0.3754,
+    "trend_2032": 0.3849,
     "trend_rechnung": "Linear aus Ist 2020 und 2025 der Schulgruppe ab Ist 2025, Sprünge abgezogen, je Kostengruppe nach dem Anteil am Pfad verteilt; Summe aus trend_teile. Nur als Gruppensumme bewerten, weil Unterhaltung 2027 von den Schulen zu 24321 wechselt",
     "trend_teile": {
      "bau": 0.0,
      "unterhalt": 0.0,
-     "energie": 0.093,
+     "energie": 0.1025,
      "abschreibung": 0.1546,
      "uebrige_mit_schul_it": 0.1278
     },
@@ -1654,8 +1654,8 @@
     "posten": [
      {
       "art": "entwicklung",
-      "real_mio": 0.011,
-      "best_mio": 0.011,
+      "real_mio": 0.0015,
+      "best_mio": 0.0015,
       "beleg": "HH2027_T1 S. 375–492, Heizung und Strom",
       "text": "Heizung und Strom: Plan 2027 liegt über dem Trend"
      },
@@ -1712,12 +1712,12 @@
     }
    },
    "abweichung_trend": {
-    "trend_2032": 0.5915,
+    "trend_2032": 0.5989,
     "trend_rechnung": "Linear aus Ist 2020 und 2025 der Schulgruppe ab Ist 2025, Sprünge abgezogen, je Kostengruppe nach dem Anteil am Pfad verteilt; Summe aus trend_teile. Nur als Gruppensumme bewerten, weil Unterhaltung 2027 von den Schulen zu 24321 wechselt",
     "trend_teile": {
      "bau": 0.0,
      "unterhalt": 0.0,
-     "energie": 0.073,
+     "energie": 0.0804,
      "abschreibung": 0.2853,
      "uebrige_mit_schul_it": 0.2332
     },
@@ -1729,8 +1729,8 @@
     "posten": [
      {
       "art": "entwicklung",
-      "real_mio": 0.0086,
-      "best_mio": 0.0086,
+      "real_mio": 0.0012,
+      "best_mio": 0.0012,
       "beleg": "HH2027_T1 S. 375–492, Heizung und Strom",
       "text": "Heizung und Strom: Plan 2027 liegt über dem Trend"
      },
@@ -1787,12 +1787,12 @@
     }
    },
    "abweichung_trend": {
-    "trend_2032": 0.6412,
+    "trend_2032": 0.6537,
     "trend_rechnung": "Linear aus Ist 2020 und 2025 der Schulgruppe ab Ist 2025, Sprünge abgezogen, je Kostengruppe nach dem Anteil am Pfad verteilt; Summe aus trend_teile. Nur als Gruppensumme bewerten, weil Unterhaltung 2027 von den Schulen zu 24321 wechselt",
     "trend_teile": {
      "bau": 0.0,
      "unterhalt": 0.0,
-     "energie": 0.1233,
+     "energie": 0.1358,
      "abschreibung": 0.2867,
      "uebrige_mit_schul_it": 0.2312
     },
@@ -1804,8 +1804,8 @@
     "posten": [
      {
       "art": "entwicklung",
-      "real_mio": 0.0145,
-      "best_mio": 0.0145,
+      "real_mio": 0.002,
+      "best_mio": 0.002,
       "beleg": "HH2027_T1 S. 375–492, Heizung und Strom",
       "text": "Heizung und Strom: Plan 2027 liegt über dem Trend"
      },
@@ -1862,12 +1862,12 @@
     }
    },
    "abweichung_trend": {
-    "trend_2032": 0.3839,
+    "trend_2032": 0.3913,
     "trend_rechnung": "Linear aus Ist 2020 und 2025 der Schulgruppe ab Ist 2025, Sprünge abgezogen, je Kostengruppe nach dem Anteil am Pfad verteilt; Summe aus trend_teile. Nur als Gruppensumme bewerten, weil Unterhaltung 2027 von den Schulen zu 24321 wechselt",
     "trend_teile": {
      "bau": 0.0,
      "unterhalt": 0.0,
-     "energie": 0.0733,
+     "energie": 0.0807,
      "abschreibung": 0.096,
      "uebrige_mit_schul_it": 0.2146
     },
@@ -1879,8 +1879,8 @@
     "posten": [
      {
       "art": "entwicklung",
-      "real_mio": 0.0086,
-      "best_mio": 0.0086,
+      "real_mio": 0.0012,
+      "best_mio": 0.0012,
       "beleg": "HH2027_T1 S. 375–492, Heizung und Strom",
       "text": "Heizung und Strom: Plan 2027 liegt über dem Trend"
      },
@@ -1937,12 +1937,12 @@
     }
    },
    "abweichung_trend": {
-    "trend_2032": 1.1594,
+    "trend_2032": 1.1791,
     "trend_rechnung": "Linear aus Ist 2020 und 2025 der Schulgruppe ab Ist 2025, Sprünge abgezogen, je Kostengruppe nach dem Anteil am Pfad verteilt; Summe aus trend_teile. Nur als Gruppensumme bewerten, weil Unterhaltung 2027 von den Schulen zu 24321 wechselt",
     "trend_teile": {
      "bau": 0.0,
      "unterhalt": 0.0,
-     "energie": 0.1947,
+     "energie": 0.2144,
      "abschreibung": 0.6487,
      "uebrige_mit_schul_it": 0.316
     },
@@ -1954,8 +1954,8 @@
     "posten": [
      {
       "art": "entwicklung",
-      "real_mio": 0.0229,
-      "best_mio": 0.0229,
+      "real_mio": 0.0032,
+      "best_mio": 0.0032,
       "beleg": "HH2027_T1 S. 375–492, Heizung und Strom",
       "text": "Heizung und Strom: Plan 2027 liegt über dem Trend"
      },
@@ -2012,12 +2012,12 @@
     }
    },
    "abweichung_trend": {
-    "trend_2032": 0.587,
+    "trend_2032": 0.597,
     "trend_rechnung": "Linear aus Ist 2020 und 2025 der Schulgruppe ab Ist 2025, Sprünge abgezogen, je Kostengruppe nach dem Anteil am Pfad verteilt; Summe aus trend_teile. Nur als Gruppensumme bewerten, weil Unterhaltung 2027 von den Schulen zu 24321 wechselt",
     "trend_teile": {
      "bau": 0.0,
      "unterhalt": 0.0,
-     "energie": 0.0988,
+     "energie": 0.1088,
      "abschreibung": 0.1382,
      "uebrige_mit_schul_it": 0.35
     },
@@ -2029,8 +2029,8 @@
     "posten": [
      {
       "art": "entwicklung",
-      "real_mio": 0.0116,
-      "best_mio": 0.0116,
+      "real_mio": 0.0016,
+      "best_mio": 0.0016,
       "beleg": "HH2027_T1 S. 375–492, Heizung und Strom",
       "text": "Heizung und Strom: Plan 2027 liegt über dem Trend"
      },
@@ -2087,12 +2087,12 @@
     }
    },
    "abweichung_trend": {
-    "trend_2032": 0.4084,
+    "trend_2032": 0.4142,
     "trend_rechnung": "Linear aus Ist 2020 und 2025 der Schulgruppe ab Ist 2025, Sprünge abgezogen, je Kostengruppe nach dem Anteil am Pfad verteilt; Summe aus trend_teile. Nur als Gruppensumme bewerten, weil Unterhaltung 2027 von den Schulen zu 24321 wechselt",
     "trend_teile": {
      "bau": 0.0,
      "unterhalt": 0.0,
-     "energie": 0.0572,
+     "energie": 0.063,
      "abschreibung": 0.1844,
      "uebrige_mit_schul_it": 0.1668
     },
@@ -2104,8 +2104,8 @@
     "posten": [
      {
       "art": "entwicklung",
-      "real_mio": 0.0067,
-      "best_mio": 0.0067,
+      "real_mio": 0.0009,
+      "best_mio": 0.0009,
       "beleg": "HH2027_T1 S. 375–492, Heizung und Strom",
       "text": "Heizung und Strom: Plan 2027 liegt über dem Trend"
      },
@@ -2162,12 +2162,12 @@
     }
    },
    "abweichung_trend": {
-    "trend_2032": 0.3156,
+    "trend_2032": 0.3246,
     "trend_rechnung": "Linear aus Ist 2020 und 2025 der Schulgruppe ab Ist 2025, Sprünge abgezogen, je Kostengruppe nach dem Anteil am Pfad verteilt; Summe aus trend_teile. Nur als Gruppensumme bewerten, weil Unterhaltung 2027 von den Schulen zu 24321 wechselt",
     "trend_teile": {
      "bau": 0.0,
      "unterhalt": 0.0,
-     "energie": 0.0883,
+     "energie": 0.0973,
      "abschreibung": 0.0981,
      "uebrige_mit_schul_it": 0.1292
     },
@@ -2179,8 +2179,8 @@
     "posten": [
      {
       "art": "entwicklung",
-      "real_mio": 0.0104,
-      "best_mio": 0.0104,
+      "real_mio": 0.0014,
+      "best_mio": 0.0014,
       "beleg": "HH2027_T1 S. 375–492, Heizung und Strom",
       "text": "Heizung und Strom: Plan 2027 liegt über dem Trend"
      },
@@ -2237,12 +2237,12 @@
     }
    },
    "abweichung_trend": {
-    "trend_2032": 0.3561,
+    "trend_2032": 0.3647,
     "trend_rechnung": "Linear aus Ist 2020 und 2025 der Schulgruppe ab Ist 2025, Sprünge abgezogen, je Kostengruppe nach dem Anteil am Pfad verteilt; Summe aus trend_teile. Nur als Gruppensumme bewerten, weil Unterhaltung 2027 von den Schulen zu 24321 wechselt",
     "trend_teile": {
      "bau": 0.0,
      "unterhalt": 0.0,
-     "energie": 0.0848,
+     "energie": 0.0934,
      "abschreibung": 0.1666,
      "uebrige_mit_schul_it": 0.1047
     },
@@ -2254,8 +2254,8 @@
     "posten": [
      {
       "art": "entwicklung",
-      "real_mio": 0.01,
-      "best_mio": 0.01,
+      "real_mio": 0.0014,
+      "best_mio": 0.0014,
       "beleg": "HH2027_T1 S. 375–492, Heizung und Strom",
       "text": "Heizung und Strom: Plan 2027 liegt über dem Trend"
      },
@@ -2312,12 +2312,12 @@
     }
    },
    "abweichung_trend": {
-    "trend_2032": 0.174,
+    "trend_2032": 0.1776,
     "trend_rechnung": "Linear aus Ist 2020 und 2025 der Schulgruppe ab Ist 2025, Sprünge abgezogen, je Kostengruppe nach dem Anteil am Pfad verteilt; Summe aus trend_teile. Nur als Gruppensumme bewerten, weil Unterhaltung 2027 von den Schulen zu 24321 wechselt",
     "trend_teile": {
      "bau": 0.0,
      "unterhalt": 0.0,
-     "energie": 0.0361,
+     "energie": 0.0397,
      "abschreibung": 0.1063,
      "uebrige_mit_schul_it": 0.0316
     },
@@ -2329,8 +2329,8 @@
     "posten": [
      {
       "art": "entwicklung",
-      "real_mio": 0.0042,
-      "best_mio": 0.0042,
+      "real_mio": 0.0006,
+      "best_mio": 0.0006,
       "beleg": "HH2027_T1 S. 375–492, Heizung und Strom",
       "text": "Heizung und Strom: Plan 2027 liegt über dem Trend"
      },
@@ -2387,12 +2387,12 @@
     }
    },
    "abweichung_trend": {
-    "trend_2032": 0.4752,
+    "trend_2032": 0.4862,
     "trend_rechnung": "Linear aus Ist 2020 und 2025 der Schulgruppe ab Ist 2025, Sprünge abgezogen, je Kostengruppe nach dem Anteil am Pfad verteilt; Summe aus trend_teile. Nur als Gruppensumme bewerten, weil Unterhaltung 2027 von den Schulen zu 24321 wechselt",
     "trend_teile": {
      "bau": 0.0,
      "unterhalt": 0.0,
-     "energie": 0.109,
+     "energie": 0.12,
      "abschreibung": 0.1139,
      "uebrige_mit_schul_it": 0.2523
     },
@@ -2404,8 +2404,8 @@
     "posten": [
      {
       "art": "entwicklung",
-      "real_mio": 0.0128,
-      "best_mio": 0.0128,
+      "real_mio": 0.0018,
+      "best_mio": 0.0018,
       "beleg": "HH2027_T1 S. 375–492, Heizung und Strom",
       "text": "Heizung und Strom: Plan 2027 liegt über dem Trend"
      },
@@ -2462,12 +2462,12 @@
     }
    },
    "abweichung_trend": {
-    "trend_2032": 0.238,
+    "trend_2032": 0.2402,
     "trend_rechnung": "Linear aus Ist 2020 und 2025 der Schulgruppe ab Ist 2025, Sprünge abgezogen, je Kostengruppe nach dem Anteil am Pfad verteilt; Summe aus trend_teile. Nur als Gruppensumme bewerten, weil Unterhaltung 2027 von den Schulen zu 24321 wechselt",
     "trend_teile": {
      "bau": 0.0,
      "unterhalt": 0.0,
-     "energie": 0.0222,
+     "energie": 0.0244,
      "abschreibung": 0.0905,
      "uebrige_mit_schul_it": 0.1253
     },
@@ -2479,8 +2479,8 @@
     "posten": [
      {
       "art": "entwicklung",
-      "real_mio": 0.0026,
-      "best_mio": 0.0026,
+      "real_mio": 0.0004,
+      "best_mio": 0.0004,
       "beleg": "HH2027_T1 S. 375–492, Heizung und Strom",
       "text": "Heizung und Strom: Plan 2027 liegt über dem Trend"
      },
@@ -2537,12 +2537,12 @@
     }
    },
    "abweichung_trend": {
-    "trend_2032": 0.2673,
+    "trend_2032": 0.275,
     "trend_rechnung": "Linear aus Ist 2020 und 2025 der Schulgruppe ab Ist 2025, Sprünge abgezogen, je Kostengruppe nach dem Anteil am Pfad verteilt; Summe aus trend_teile. Nur als Gruppensumme bewerten, weil Unterhaltung 2027 von den Schulen zu 24321 wechselt",
     "trend_teile": {
      "bau": 0.0,
      "unterhalt": 0.0,
-     "energie": 0.0758,
+     "energie": 0.0835,
      "abschreibung": 0.1037,
      "uebrige_mit_schul_it": 0.0878
     },
@@ -2554,8 +2554,8 @@
     "posten": [
      {
       "art": "entwicklung",
-      "real_mio": 0.0089,
-      "best_mio": 0.0089,
+      "real_mio": 0.0012,
+      "best_mio": 0.0012,
       "beleg": "HH2027_T1 S. 375–492, Heizung und Strom",
       "text": "Heizung und Strom: Plan 2027 liegt über dem Trend"
      },
@@ -2612,12 +2612,12 @@
     }
    },
    "abweichung_trend": {
-    "trend_2032": 1.2422,
+    "trend_2032": 1.251,
     "trend_rechnung": "Linear aus Ist 2020 und 2025 der Schulgruppe ab Ist 2025, Sprünge abgezogen, je Kostengruppe nach dem Anteil am Pfad verteilt; Summe aus trend_teile. Nur als Gruppensumme bewerten, weil Unterhaltung 2027 von den Schulen zu 24321 wechselt",
     "trend_teile": {
      "bau": 0.0,
      "unterhalt": 0.0,
-     "energie": 0.0862,
+     "energie": 0.095,
      "abschreibung": 0.3218,
      "uebrige_mit_schul_it": 0.8342
     },
@@ -2629,8 +2629,8 @@
     "posten": [
      {
       "art": "entwicklung",
-      "real_mio": 0.0102,
-      "best_mio": 0.0102,
+      "real_mio": 0.0014,
+      "best_mio": 0.0014,
       "beleg": "HH2027_T1 S. 375–492, Heizung und Strom",
       "text": "Heizung und Strom: Plan 2027 liegt über dem Trend"
      },
@@ -2687,12 +2687,12 @@
     }
    },
    "abweichung_trend": {
-    "trend_2032": 1.1699,
+    "trend_2032": 1.189,
     "trend_rechnung": "Linear aus Ist 2020 und 2025 der Schulgruppe ab Ist 2025, Sprünge abgezogen, je Kostengruppe nach dem Anteil am Pfad verteilt; Summe aus trend_teile. Nur als Gruppensumme bewerten, weil Unterhaltung 2027 von den Schulen zu 24321 wechselt",
     "trend_teile": {
      "bau": 0.0,
      "unterhalt": 0.0,
-     "energie": 0.1891,
+     "energie": 0.2082,
      "abschreibung": 0.2667,
      "uebrige_mit_schul_it": 0.7141
     },
@@ -2704,8 +2704,8 @@
     "posten": [
      {
       "art": "entwicklung",
-      "real_mio": 0.0222,
-      "best_mio": 0.0222,
+      "real_mio": 0.0031,
+      "best_mio": 0.0031,
       "beleg": "HH2027_T1 S. 375–492, Heizung und Strom",
       "text": "Heizung und Strom: Plan 2027 liegt über dem Trend"
      },
@@ -2762,11 +2762,11 @@
     }
    },
    "abweichung_trend": {
-    "trend_2032": 11.4037,
+    "trend_2032": 12.0041,
     "trend_rechnung": "Linear aus Ist 2020 und 2025 der Schulgruppe ab Ist 2025, Sprünge abgezogen, je Kostengruppe nach dem Anteil am Pfad verteilt; Summe aus trend_teile. Nur als Gruppensumme bewerten, weil Unterhaltung 2027 von den Schulen zu 24321 wechselt",
     "trend_teile": {
      "bau": 4.7262,
-     "unterhalt": 2.9045,
+     "unterhalt": 3.5049,
      "energie": 0.0,
      "abschreibung": 0.96,
      "uebrige_mit_schul_it": 2.3517,
@@ -2786,17 +2786,17 @@
      },
      {
       "jahr": 2025,
-      "mio": 1.5394,
+      "mio": 1.1105,
       "typ": "stufe",
       "beleg": "Bildungsausschuss 23.02.2026, Unterlage Sanierungsmaßnahmen an Schulen, PDF S. 18; Niederschrift, PDF S. 2; HH2027_T1 S. 375–492",
-      "text": "Laufende Unterhaltung und Wartung: 1,37 (2020) auf 2,90 Mio. EUR (2025), Sprung vor allem 2024; Stufe mit weiterem Anstieg (2025 +8,6 %, Plan 2027 3,51)"
+      "text": "Laufende Unterhaltung und Wartung: Sprung 2024 von 1,56 auf 2,67 Mio. EUR; Stufe mit weiterem Anstieg (2025 +8,6 %, Plan 2027 3,51)"
      },
      {
       "jahr": 2025,
-      "mio": 0.9103,
+      "mio": 0.7472,
       "typ": "stufe",
       "beleg": "HH2023_HP S. 43; HH2025_T1 S. 44",
-      "text": "Heizung und Strom: 1,34 (2020) auf 2,25 Mio. EUR (2025), Stufen 2022 und 2024, 2025 nur 2 % mehr"
+      "text": "Heizung und Strom: Stufen 2022 (1,57 auf 1,91) und 2024 (1,79 auf 2,20 Mio. EUR), 2025 nur 2 % mehr"
      },
      {
       "jahr": 2025,
@@ -2809,15 +2809,22 @@
     "posten": [
      {
       "art": "entwicklung",
-      "real_mio": 1.5953,
-      "best_mio": 1.5953,
-      "beleg": "HH2027_T1 S. 55, 98–102",
-      "text": "Einzelmaßnahmen am Bau: Plan 2027 liegt über dem Trend"
+      "real_mio": 0.5963,
+      "best_mio": 0.5963,
+      "beleg": "HH2026_T1 S. 383–510; HH2027_T1 S. 55, 98–102, 375–492",
+      "text": "Einzelmaßnahmen am Bau: Niveau 2024–2027 liegt über dem Trend"
+     },
+     {
+      "art": "fortschreibung",
+      "real_mio": 0.999,
+      "best_mio": 0.999,
+      "beleg": "",
+      "text": "Einzelmaßnahmen am Bau: Preise mit 3,5 % im Jahr ab Plan 2027, kein eigener Beleg"
      },
      {
       "art": "entwicklung",
-      "real_mio": 0.6103,
-      "best_mio": 0.6103,
+      "real_mio": 0.0099,
+      "best_mio": 0.0099,
       "beleg": "HH2027_T1 S. 375–492, Konten 521100 und 522102",
       "text": "Laufende Unterhaltung und Wartung: Plan 2027 liegt über dem Trend"
      },
@@ -2928,12 +2935,12 @@
     }
    },
    "abweichung_trend": {
-    "trend_2032": 0.2544,
+    "trend_2032": 0.2628,
     "trend_rechnung": "Linear aus Ist 2020 und 2025 der Schulgruppe ab Ist 2025, Sprünge abgezogen, je Kostengruppe nach dem Anteil am Pfad verteilt; Summe aus trend_teile. Nur als Gruppensumme bewerten, weil Unterhaltung 2027 von den Schulen zu 24321 wechselt",
     "trend_teile": {
      "bau": 0.0,
      "unterhalt": 0.0,
-     "energie": 0.0834,
+     "energie": 0.0918,
      "abschreibung": 0.1478,
      "uebrige_mit_schul_it": 0.0232
     },
@@ -2945,8 +2952,8 @@
     "posten": [
      {
       "art": "entwicklung",
-      "real_mio": 0.0098,
-      "best_mio": 0.0098,
+      "real_mio": 0.0014,
+      "best_mio": 0.0014,
       "beleg": "HH2027_T1 S. 375–492, Heizung und Strom",
       "text": "Heizung und Strom: Plan 2027 liegt über dem Trend"
      },
@@ -3003,12 +3010,12 @@
     }
    },
    "abweichung_trend": {
-    "trend_2032": 0.1409,
+    "trend_2032": 0.1468,
     "trend_rechnung": "Linear aus Ist 2020 und 2025 der Schulgruppe ab Ist 2025, Sprünge abgezogen, je Kostengruppe nach dem Anteil am Pfad verteilt; Summe aus trend_teile. Nur als Gruppensumme bewerten, weil Unterhaltung 2027 von den Schulen zu 24321 wechselt",
     "trend_teile": {
      "bau": 0.0,
      "unterhalt": 0.0,
-     "energie": 0.0582,
+     "energie": 0.0641,
      "abschreibung": 0.0355,
      "uebrige_mit_schul_it": 0.0472
     },
@@ -3020,8 +3027,8 @@
     "posten": [
      {
       "art": "entwicklung",
-      "real_mio": 0.0069,
-      "best_mio": 0.0069,
+      "real_mio": 0.001,
+      "best_mio": 0.001,
       "beleg": "HH2027_T1 S. 375–492, Heizung und Strom",
       "text": "Heizung und Strom: Plan 2027 liegt über dem Trend"
      },
@@ -3078,12 +3085,12 @@
     }
    },
    "abweichung_trend": {
-    "trend_2032": 0.0961,
+    "trend_2032": 0.1005,
     "trend_rechnung": "Linear aus Ist 2020 und 2025 der Schulgruppe ab Ist 2025, Sprünge abgezogen, je Kostengruppe nach dem Anteil am Pfad verteilt; Summe aus trend_teile. Nur als Gruppensumme bewerten, weil Unterhaltung 2027 von den Schulen zu 24321 wechselt",
     "trend_teile": {
      "bau": 0.0,
      "unterhalt": 0.0,
-     "energie": 0.0431,
+     "energie": 0.0475,
      "abschreibung": 0.0205,
      "uebrige_mit_schul_it": 0.0325
     },
@@ -3095,8 +3102,8 @@
     "posten": [
      {
       "art": "entwicklung",
-      "real_mio": 0.0051,
-      "best_mio": 0.0051,
+      "real_mio": 0.0007,
+      "best_mio": 0.0007,
       "beleg": "HH2027_T1 S. 375–492, Heizung und Strom",
       "text": "Heizung und Strom: Plan 2027 liegt über dem Trend"
      },
@@ -3153,12 +3160,12 @@
     }
    },
    "abweichung_trend": {
-    "trend_2032": 0.186,
+    "trend_2032": 0.1919,
     "trend_rechnung": "Linear aus Ist 2020 und 2025 der Schulgruppe ab Ist 2025, Sprünge abgezogen, je Kostengruppe nach dem Anteil am Pfad verteilt; Summe aus trend_teile. Nur als Gruppensumme bewerten, weil Unterhaltung 2027 von den Schulen zu 24321 wechselt",
     "trend_teile": {
      "bau": 0.0,
      "unterhalt": 0.0,
-     "energie": 0.0586,
+     "energie": 0.0645,
      "abschreibung": 0.0948,
      "uebrige_mit_schul_it": 0.0326
     },
@@ -3170,8 +3177,8 @@
     "posten": [
      {
       "art": "entwicklung",
-      "real_mio": 0.0069,
-      "best_mio": 0.0069,
+      "real_mio": 0.001,
+      "best_mio": 0.001,
       "beleg": "HH2027_T1 S. 375–492, Heizung und Strom",
       "text": "Heizung und Strom: Plan 2027 liegt über dem Trend"
      },
@@ -3228,12 +3235,12 @@
     }
    },
    "abweichung_trend": {
-    "trend_2032": 0.2074,
+    "trend_2032": 0.2127,
     "trend_rechnung": "Linear aus Ist 2020 und 2025 der Schulgruppe ab Ist 2025, Sprünge abgezogen, je Kostengruppe nach dem Anteil am Pfad verteilt; Summe aus trend_teile. Nur als Gruppensumme bewerten, weil Unterhaltung 2027 von den Schulen zu 24321 wechselt",
     "trend_teile": {
      "bau": 0.0,
      "unterhalt": 0.0,
-     "energie": 0.0529,
+     "energie": 0.0582,
      "abschreibung": 0.0835,
      "uebrige_mit_schul_it": 0.071
     },
@@ -3245,8 +3252,8 @@
     "posten": [
      {
       "art": "entwicklung",
-      "real_mio": 0.0062,
-      "best_mio": 0.0062,
+      "real_mio": 0.0009,
+      "best_mio": 0.0009,
       "beleg": "HH2027_T1 S. 375–492, Heizung und Strom",
       "text": "Heizung und Strom: Plan 2027 liegt über dem Trend"
      },
@@ -3303,12 +3310,12 @@
     }
    },
    "abweichung_trend": {
-    "trend_2032": 0.117,
+    "trend_2032": 0.1202,
     "trend_rechnung": "Linear aus Ist 2020 und 2025 der Schulgruppe ab Ist 2025, Sprünge abgezogen, je Kostengruppe nach dem Anteil am Pfad verteilt; Summe aus trend_teile. Nur als Gruppensumme bewerten, weil Unterhaltung 2027 von den Schulen zu 24321 wechselt",
     "trend_teile": {
      "bau": 0.0,
      "unterhalt": 0.0,
-     "energie": 0.0314,
+     "energie": 0.0346,
      "abschreibung": 0.0519,
      "uebrige_mit_schul_it": 0.0337
     },
@@ -3320,8 +3327,8 @@
     "posten": [
      {
       "art": "entwicklung",
-      "real_mio": 0.0037,
-      "best_mio": 0.0037,
+      "real_mio": 0.0005,
+      "best_mio": 0.0005,
       "beleg": "HH2027_T1 S. 375–492, Heizung und Strom",
       "text": "Heizung und Strom: Plan 2027 liegt über dem Trend"
      },
@@ -3816,43 +3823,43 @@
   "kosten_ohne_personal_2027": 29.1066
  },
  "trend_gruppe": {
-  "trend_2032": 24.0325,
+  "trend_2032": 24.8612,
   "unbereinigt_2032": 33.5847,
   "methode": "linear",
   "teile": {
    "bau": 4.7262,
-   "unterhalt": 2.9045,
-   "energie": 2.2527,
+   "unterhalt": 3.5049,
+   "energie": 2.481,
    "abschreibung": 5.441,
    "gast": 0.4613,
    "uebrige_mit_schul_it": 8.2469
   },
   "sprung": {
    "bau": 3.8205,
-   "unterhalt": 1.5394,
-   "energie": 0.9103,
+   "unterhalt": 1.1105,
+   "energie": 0.7472,
    "schul_it": 0.5528
   },
   "abstand_pfad": {
    "bau": {
     "pfad": 6.3215,
     "trend": 4.7262,
-    "plan": 6.889,
-    "entwicklung": 1.5953,
-    "fortschreibung": 0.0
+    "plan": 5.3225,
+    "entwicklung": 0.5963,
+    "fortschreibung": 0.999
    },
    "unterhalt": {
     "pfad": 4.1745,
-    "trend": 2.9045,
+    "trend": 3.5049,
     "plan": 3.5148,
-    "entwicklung": 0.6103,
+    "entwicklung": 0.0099,
     "fortschreibung": 0.6597
    },
    "energie": {
     "pfad": 2.9904,
-    "trend": 2.2527,
+    "trend": 2.481,
     "plan": 2.5178,
-    "entwicklung": 0.2651,
+    "entwicklung": 0.0368,
     "fortschreibung": 0.4726
    },
    "abschreibung": {
@@ -3881,11 +3888,11 @@
    ],
    [
     "unterhalt",
-    -2.1551
+    -1.5548
    ],
    [
     "energie",
-    -1.2744
+    -1.0461
    ],
    [
     "schul_it",
@@ -3893,7 +3900,7 @@
    ],
    [
     "bereinigter Trend",
-    24.0325
+    24.8612
    ],
    [
     "bau",
@@ -3901,11 +3908,11 @@
    ],
    [
     "unterhalt",
-    1.27
+    0.6696
    ],
    [
     "energie",
-    0.7377
+    0.5094
    ],
    [
     "abschreibung",
@@ -3924,7 +3931,7 @@
     28.3755
    ]
   ],
-  "untergrenze_2032": 26.0419,
+  "untergrenze_2032": 25.043,
   "uebrige_kosten_ist": {
    "2020": 6.7774,
    "2021": 6.9124,

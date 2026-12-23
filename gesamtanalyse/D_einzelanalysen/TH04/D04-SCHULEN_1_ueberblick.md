@@ -29,5 +29,5 @@ notiz: (v) vorläufiges Ist laut Entwurf HH 2022. Enthalten sind alle Schulen de
 **Der Kreis muss die Schulen unterhalten, aber wie er baut, reinigt und heizt, entscheidet er selbst.** Angesetzt ist nur weniger Energieverbrauch, und nur im Best Case. Für alles andere fehlt ein Beleg. Die offenen Punkte stehen als Fragen auf der letzten Seite.
 
 [^1]: Zuschuss ohne Personal. Plan ab 2026 laut HH 2027. „Einzelmaßnahmen am Bau“ sind im Haushalt einzeln benannte Arbeiten wie Dach, Brandschutz oder Container, die den Wert des Gebäudes nicht wesentlich erhöhen.
-[^2]: Der Wert schreibt die Kosten nach Plan 2027 mit 3,5 % im Jahr fort. Einzelmaßnahmen stehen darin auf dem Niveau der Jahre 2024 bis 2027. Er liegt über dem bereinigten Trend (24,0). Ungünstig gerechnet sind es 2032 33,7 Mio. EUR, also 5,6 % mehr im Jahr ab Plan 2027 (Anhang D04-SCHULEN, Abschnitte 3 und 4).
+[^2]: Der Wert schreibt die Kosten nach Plan 2027 mit 3,5 % im Jahr fort. Einzelmaßnahmen stehen darin auf dem Niveau der Jahre 2024 bis 2027. Er liegt über dem bereinigten Trend (24,9). Ungünstig gerechnet sind es 2032 33,7 Mio. EUR, also 5,6 % mehr im Jahr ab Plan 2027 (Anhang D04-SCHULEN, Abschnitte 3 und 4).
 [^q1]: HH 2022 Entwurf S. 360–487; HH 2027 Teil I S. 375–492 (Produkte im Anhang D04-SCHULEN, Abschnitt 1)

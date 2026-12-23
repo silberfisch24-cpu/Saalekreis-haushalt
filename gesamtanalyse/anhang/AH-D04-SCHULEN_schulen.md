@@ -104,13 +104,13 @@ Bezogen auf das Ist 2025 (20,4) wächst der Zuschuss bis 2032 realistisch um 4,9
 |---|---|---|
 | Bisheriger Trend, unbereinigt (+1,9 im Jahr) | 33,6 | Ist 2020 bis 2025 fortgeschrieben |
 | Einzelmaßnahmen am Bau, Sprung 3,8 | −5,3 | 0,9 (2020) auf 4,7 (2025), nach Abzug aufgelöster Rückstellungen (5,4 − 0,7)[^q1][^q7] |
-| Laufende Unterhaltung und Wartung, Sprung 1,5 | −2,2 | 1,4 auf 2,9, vor allem 2024[^q12] |
-| Heizung und Strom, Sprung 0,9 | −1,3 | 1,3 auf 2,3, Stufen 2022 und 2024, 2025 nur 2 % mehr[^q13] |
+| Laufende Unterhaltung und Wartung, Sprung 1,1 | −1,6 | 2024 von 1,6 auf 2,7[^q12] |
+| Heizung und Strom, Sprünge zusammen 0,7 | −1,0 | 2022 von 1,6 auf 1,9 und 2024 von 1,8 auf 2,2[^q13] |
 | Schul-IT im Medienzentrum, Sprung 0,6 | −0,8 | neue Aufgabe, 2020 noch ohne Kosten |
-| **Bereinigter Trend** | **24,0** | liegt unter dem Plan 2027 (25,7) |
-| Bau über dem Trend | +1,6 | belegt: Plan 2027 mit 6,9 höher als der erwartete Wert von 6,3[^q7] |
-| Unterhaltung und Wartung über dem Trend | +1,3 | 0,6 belegt durch den Plan 2027, Rest Preise |
-| Heizung und Strom über dem Trend | +0,7 | 0,3 belegt durch den Plan 2027, Rest Preise |
+| **Bereinigter Trend** | **24,9** | liegt unter dem Plan 2027 (25,7) |
+| Bau über dem Trend | +1,6 | 0,6 belegt durch das Niveau 2024 bis 2027 (5,3 statt 4,7), Rest Preise[^q7] |
+| Unterhaltung und Wartung über dem Trend | +0,7 | fast ganz Preise |
+| Heizung und Strom über dem Trend | +0,5 | fast ganz Preise |
 | Abschreibung minus Sonderposten | +0,4 | Zuwachs wie in der Finanzplanung 2027 bis 2030 |
 | Übrige Kosten | +0,8 | Preise |
 | Gastschulbeiträge entfallen | −0,5 | gesetzlich, einzige Abweichung nach unten |
@@ -118,7 +118,7 @@ Bezogen auf das Ist 2025 (20,4) wächst der Zuschuss bis 2032 realistisch um 4,9
 
 **Echte Stufen und weiterer Anstieg.** Energie und Schul-IT sind auf ein neues Niveau gestiegen und dort geblieben. Bei Bau und Unterhaltung geht der Anstieg nach der Stufe weiter: Der Bau steht im Plan 2027 mit 6,9, die Unterhaltung stieg 2025 um 8,6 % und steht im Plan 2027 mit 3,5. Deshalb liegt der erwartete Wert über dem bereinigten Trend.
 
-**Was davon belegt ist.** Belegt sind 2032 mindestens 26,0 Mio. EUR: der Trend, höhere Kosten bis zur Höhe des Plans 2027 und die entfallenden Gastschulbeiträge. Die übrigen 2,3 Mio. EUR sind Fortschreibung ohne eigenen Beleg, überwiegend Preise mit 3,5 % im Jahr.
+**Was davon belegt ist.** Belegt sind 2032 mindestens 25,0 Mio. EUR: der Trend, das höhere Bauniveau der Jahre 2024 bis 2027 und die entfallenden Gastschulbeiträge. Der hohe Plan 2027 für den Bau (6,9) gilt als Spitze und belegt kein dauerhaftes Niveau. Die übrigen 3,3 Mio. EUR sind Fortschreibung ohne eigenen Beleg, überwiegend Preise mit 3,5 % im Jahr.
 
 **Wie sicher ist das?** Das Niveau der Einzelmaßnahmen beruht nur auf vier Jahren, zwei davon Planwerte. Für 2029 und 2030 plant der Kreis nur je 1,1. Umgekehrt stiegen die Kosten ohne Bau, Unterhaltung, Energie und Schul-IT zuletzt schneller: ab 2020 gerechnet um 6,8 % im Jahr, ab 2023 um 8,9 %. Stiege die Unterhaltung ab 2027 weiter um 8,6 % im Jahr, wären es 2032 weitere 1,1 Mio. EUR mehr; das ist in keinem Fall eingerechnet.
 

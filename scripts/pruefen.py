@@ -97,6 +97,7 @@ gesamtanalyse/werkzeuge/erzeuge_einleitung_12.py
 gesamtanalyse/werkzeuge/erzeuge_steckbrief_daten.py
 gesamtanalyse/werkzeuge/erzeuge_d07_hze.py
 gesamtanalyse/werkzeuge/erzeuge_d_grundlage.py
+gesamtanalyse/werkzeuge/erzeuge_d04_schulen.py
 """.split()
 # Gesamtanalyse: Generatoren nur in werkzeuge/ (DOKUPRAXIS §5).
 GA_WERKZEUGE = "gesamtanalyse/werkzeuge"

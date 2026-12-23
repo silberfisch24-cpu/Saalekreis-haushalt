@@ -1,0 +1,40 @@
+---
+id: D04-SCHULEN-2
+teil: D
+titel: Was die Zahlen zeigen
+---
+
+# Was die Zahlen zeigen
+
+**Worum es geht.** Der Kreis ist Träger der weiterführenden Schulen, der Förderschulen und der Berufsbildenden Schulen. Er zahlt Gebäude, Ausstattung, Sekretariate und Hausmeister. Die Lehrkräfte bezahlt das Land. Die Schülerbeförderung hat ein eigenes Kapitel.[^q1]
+
+## Was den Zuschuss erhöht hat
+
+| Anstieg 2020 bis 2025 | Mio. EUR | Einordnung |
+|---|---|---|
+| Einzelmaßnahmen am Bau | +3,8 | jede einmalig, zusammen dauerhaft |
+| Schul-IT (Personal und Sachkosten) | +1,8 | neue Daueraufgabe nach dem DigitalPakt[^1] |
+| Laufende Bauunterhaltung und Wartung | +1,5 | dauerhaft |
+| Energie (+0,9) und Reinigung (+0,8) | +1,8 | dauerhaft |
+| Abschreibung nach Abzug der Fördermittel | +1,0 | dauerhaft, Folge früherer Investitionen |
+| Übriges Personal (+0,8), Container-Mieten (+0,4), Rest (+0,4) | +1,6 | überwiegend dauerhaft |
+
+- **Die Kosten steigen stärker als die Schülerzahl.** 2019 bis 2025 kamen 10 % Schüler dazu. Die Reinigung kostet je Quadratmeter 24 % mehr als 2023, der Mindestlohn der Branche stieg nur um 10 %. Der Rest ist nicht erklärt.[^q2]
+- **Die Schul-IT wechselt 2027 den Ort, sie wird nicht billiger.** Das Personal (1,2 Mio. EUR) steht nun bei der zentralen IT, die Sachkosten stehen überwiegend bei den zentralen Schulleistungen. Das ist kein Sparbeitrag.[^2]
+
+## Die Finanzplanung zeigt zu wenig Bau
+
+![Für 2027 waren 1,6 Mio. EUR vorgesehen, jetzt sind es 6,9](grafiken/D04-SCHULEN_3.svg)[^q3]
+
+Die Einzelmaßnahmen lagen in jedem dieser Jahre weit über der ersten Planung. Für 2029 und 2030 stehen wieder nur je 1,1 Mio. EUR im Plan. Deshalb rechnet dieses Kapitel mit dem Durchschnitt, nicht mit der Finanzplanung.
+
+## Die Schülerzahl sinkt erst nach 2030
+
+2025 besuchten 10.383 Schüler die weiterführenden öffentlichen Schulen im Kreis. Bis 2032 sinkt die Zahl nur um 3 %, bis 2035 um 13 %.[^q4] Zusätzlicher Raum wird also nur für einige Jahre gebraucht. Gebäude- und Reinigungskosten sinken nicht von selbst mit.
+
+[^1]: 2021 rechnete der Kreis ab 2025 mit 1,4 Mio. EUR Folgekosten im Jahr aus eigenen Mitteln.
+[^2]: Medienzentrum 2026 auf 2027: Personal 1,2 Mio. EUR weniger, Sachkosten 0,7 Mio. EUR weniger. Zentrale IT: Personal 1,4 Mio. EUR mehr (Anhang D04-SCHULEN, Schul-IT).
+[^q1]: SchulG LSA §§ 64, 65, 69, 70
+[^q2]: Statistisches Landesamt, 6B101 (2019/20 bis 2025/26); HH 2025 Teil I und HH 2027 Teil I, Kennzahlen; Gebäudereinigungs-Mindestlohnverordnungen
+[^q3]: HH 2023, HH 2024, HH 2026 und HH 2027 Teil I, Konto 521102; Maßnahmen: HH 2027 Teil I S. 98–102
+[^q4]: 6B101; 6A111 (Bevölkerungsprognose des Landes) S. 118–119

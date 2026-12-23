@@ -1,0 +1,33 @@
+---
+id: D04-SCHULEN-3
+teil: D
+titel: Spielraum und Maßnahmen
+---
+
+# Spielraum und Maßnahmen
+
+Ob der Kreis Schulen unterhält, steht nicht zur Wahl. Das Gesetz verlangt Gebäude und Ausstattung „im erforderlichen Umfang“. Was erforderlich ist, legt es nicht genau fest; das Land darf nur Empfehlungen geben.[^q1] Angesetzt wird nur, was für den Saalekreis belegt ist.
+
+| Bereich (Plan 2027, Mio. EUR) | Was das Gesetz zulässt | Was belegt ist | Ergebnis |
+|---|---|---|---|
+| **Einzelmaßnahmen am Bau** (6,9) | Zeitpunkt und Umfang frei, Sicherheit und Brandschutz gehen vor | Plan und Ist weichen jedes Jahr weit ab | offen, Frage 1 |
+| **Gastschulbeiträge** (Ausgaben 0,8, Einnahmen 0,3) | Seit Juli 2025 entfallen; Übergang bis zum Schuljahr 2026/27 | Der Plan führt sie bis 2030 fort | ab 2028 nicht mehr gerechnet, Frage 2 |
+| **Reinigung** (3,2) | Häufigkeit und Vergabe frei, Hygiene ist Pflicht | Kosten je m² steigen schneller als der Mindestlohn, Grund nicht veröffentlicht | offen, Frage 3 |
+| **Energie** (2,5) | Betrieb und Technik frei | Eine Stelle für Energiemanagement gibt es, Ergebnisse sind nicht veröffentlicht | offen, Frage 4 |
+| **Sporthallen für Vereine** | Vereinssport ist freiwillig | Vereine im Kreissportbund zahlen seit 2008 nichts | offen, Frage 5 |
+
+## Gastschulbeiträge: eine Rechtsänderung, die im Plan fehlt
+
+Besucht ein Kind die Schule eines anderen Kreises, zahlte der Heimatkreis bisher einen festen Betrag. Diese Pflicht ist im Juli 2025 entfallen. Für Kinder, die damals schon dort waren, gilt sie höchstens zwei weitere Schuljahre.[^q2] Entfallen Ausgaben und Einnahmen, sinkt der Zuschuss ab 2028 um **0,5 Mio. EUR im Jahr**. Das ist im realistischen Wert enthalten. Es ist die Folge eines Gesetzes, keine Maßnahme des Kreises. Bestehen freiwillige Vereinbarungen mit Nachbarn weiter, bleibt der Betrag.
+
+## Was offene Punkte wert wären
+
+- **Energie:** 10 % weniger Verbrauch wären 2032 0,3 Mio. EUR im Jahr. Ein Leitfaden für Kommunen nennt 10 bis 20 % ohne größere Investition.[^1]
+- **Reinigung:** 10 % weniger Kosten wären 2032 0,4 Mio. EUR im Jahr.
+- **Container oder Dauerbau:** Weil die Schülerzahl nach 2030 sinkt, passt befristeter Raum besser als ein neues Gebäude. Er muss dann auch wieder abgebaut werden, sonst laufen Mieten von 1,0 Mio. EUR im Jahr weiter.
+
+**Diese Beträge sind nicht eingerechnet.** Erst die Antworten der Verwaltung zeigen, was davon im Saalekreis noch möglich ist.
+
+[^1]: Leitfaden zum kommunalen Energiemanagement „Kom.EMS“. Der Wert stammt aus einer Zusammenfassung, die Veröffentlichung selbst liegt nicht vor.
+[^q1]: SchulG LSA § 64 Abs. 1 und 4
+[^q2]: SchulG LSA §§ 66 Abs. 2, 70, 86a (Fassung ab 09.12.2025); HH 2027 Teil I S. 458–461

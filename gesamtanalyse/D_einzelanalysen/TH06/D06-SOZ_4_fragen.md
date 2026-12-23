@@ -19,7 +19,7 @@ Gefragt wird nur, was Haushalt, Ausschussunterlagen und amtliche Statistik nicht
 
 1. **Unterkunft:** Warum erkennt das Jobcenter je Mieterhaushalt 10 % mehr an als die anderen Landkreise: Mietniveau, Heizkosten oder Grenzwerte? Und um wie viel steigen die Grenzwerte 2027?
 2. **Krankenhilfe:** Wie verteilen sich die Kosten nach Behandlungsjahr auf ambulant, stationär und Medikamente, und wie viel hat die Rechnungsprüfung des Dienstleisters 2023 bis 2025 gekürzt?
-3. **Wohngeld:** Warum sind 19 Stellen nötig, wenn die eigene Berechnung vom November 2025 13,1 ergibt: wegen der Rückstände oder wegen der vier bis fünf Prüfungen je Fall?
+3. **Wohngeld:** Warum sind 19 Dauerstellen nötig, wenn die eigene Berechnung 13,1 ergibt? Wie viele Erstanträge, Folgeanträge und Änderungen gab es 2025, und wie viele Anträge sind Ende 2026 offen?
 4. **Eingliederungshilfe:** Was ergab die Organisationsuntersuchung im Sozialamt als Fallzahl je Stelle, und erstattet das Land die Verwaltungskosten über den Finanzausgleich?
 5. **Asyl:** Deckt die Landespauschale je Person 2025 die tatsächlichen Kosten ohne Personal, und mit welcher Zahl von Leistungsberechtigten rechnet der Plan 2027 (1.300 oder 1.500)?
 6. **Hilfe zum Lebensunterhalt:** Wie viele Haushalte könnten wegen Erwerbsfähigkeit, Rente oder Wohngeld eine andere, vorrangige Leistung erhalten, und wird das regelmäßig geprüft?

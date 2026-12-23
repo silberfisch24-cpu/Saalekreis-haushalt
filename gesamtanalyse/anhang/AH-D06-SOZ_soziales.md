@@ -81,7 +81,7 @@ Ab 2022 weist der Plan die Fälle als Jahresdurchschnitt aus, davor ohne diesen 
 | Zahlfälle je besetzter Stelle | 128 | 142 | 191 | 197 | 184 | 159 | 134 | 90 |
 | Haushalte mit Wohngeld laut Statistik (31.12.) | – | 1.425 | 1.385 | 1.450 | 2.270 | 2.430 | 2.790 | – |
 
-Die Statistik zählt alle Haushalte im Kreisgebiet, auch die Fälle von Gemeinden mit eigener Wohngeldbehörde; deshalb liegt sie über den Zahlfällen des Kreises.[^q4] Mit der Fallzahl je Stelle von 2025 bräuchten die geplanten 1.250 Zahlfälle 9,3 Stellen. Das ist ein Rechenvergleich, kein Urteil über den Bedarf: Rückstände und Mehraufwand je Fall sind darin nicht enthalten.
+Zahlfälle und Stellen betreffen nur den Landkreis. Die Statistik zählt alle Haushalte im Kreisgebiet, auch die der Stadt Merseburg, die Wohngeld selbst bearbeitet.[^q4] Merseburg allein erklärt den Abstand nicht: 2025 wären das rund 1.600 Haushalte bei 35.770 Einwohnern, im übrigen Kreisgebiet nur 1.157 bei rund 151.700. Im Ausschuss nannte die Verwaltung für 2025 rund 2.500 Fälle. Was der Haushaltsplan als „Zahlfall“ zählt, ist deshalb offen, und die Werte je Stelle sind nur untereinander vergleichbar. Mit der Fallzahl je Stelle von 2025 bräuchten die geplanten 1.250 Zahlfälle 9,3 Stellen. Das ist ein Rechenvergleich, kein Urteil über den Bedarf: Rückstände und Mehraufwand je Fall sind darin nicht enthalten.
 
 | Wohngeld im Sozialausschuss[^q9] | 07/2022 | 12/2022 | 07–08/2023 | 07/2024 |
 |---|---|---|---|---|
@@ -135,7 +135,7 @@ Die befristeten Stellen gelten für Wohngeld und Bildung und Teilhabe zusammen u
 
 VwV ist die Verwaltungsvorschrift des Bundes von 2017.[^q19] Sie nennt noch höchstens 18 Monate und bei Erhöhungen 15 %; das Gesetz geht mit 24 Monaten und 10 % vor. Nach Angabe des Bundesrats ist 2017 die letzte Änderung.
 
-**Zuständigkeit und Kosten.** Zuständig sind Landkreise, kreisfreie Städte und Gemeinden ab 20.000 Einwohnern (§ 3 Abs. 3 AllgZustVO-Kom). Das Wohngeld tragen Bund und Land je zur Hälfte (§ 32 WoGG). Die Verwaltungskosten trägt der Kreis; die Pauschale des Landes für übertragene Aufgaben wird nach Einwohnern verteilt (§ 4 FAG), nicht nach Fällen. Mehr Fälle bringen dem Kreis also nicht unmittelbar mehr Geld.
+**Zuständigkeit und Kosten.** Das Land legt durch Verordnung fest, wer das Wohngeld bearbeitet: Landkreise, kreisfreie Städte und „Gemeinden ab 20000 Einwohner“ (§ 3 Abs. 3 AllgZustVO-Kom). Im Saalekreis erreicht das nur Merseburg (35.770 Einwohner am 30.06.2025; die nächstgrößere Stadt Landsberg hat 15.409). Die Stadt bearbeitet die Anträge aus dem Stadtgebiet selbst, der Landkreis die übrigen.[^q24] Der Kreis kann die Aufgabe also nicht von sich aus abgeben. Das Wohngeld tragen Bund und Land je zur Hälfte (§ 32 WoGG). Die Verwaltungskosten trägt der Kreis; die Pauschale des Landes für übertragene Aufgaben wird nach Einwohnern verteilt (§ 4 FAG), nicht nach Fällen. Mehr Fälle bringen dem Kreis also nicht unmittelbar mehr Geld.
 
 **Wie viele Stellen das Wohngeld braucht**
 
@@ -161,13 +161,89 @@ Die 19 Stellen stimmen genau mit der Sachbearbeitung im Stellenplan überein; ge
 
 **Zeit je Vorgang.** Der Kreis rechnet im Mittel mit 122 Minuten je Vorgang (11.251 Stunden für 5.522 Vorgänge), der Bund setzt pauschal 70 Minuten je Wohngeldantrag an.[^q23] Was beide jeweils mitzählen, ist nicht gleich beschrieben; der Unterschied ist deshalb nur ein Anlass zur Nachfrage, kein Beleg für zu viel Aufwand.
 
+**Erstbearbeitung und laufende Bearbeitung.** Die Berechnung des Kreises trennt beides nicht. Die Aufteilung unten ist eine **eigene Annahme**: 2.500 Fälle, je Fall ein Folgeantrag im Jahr, und jeder fünfte Antrag ist ein Erstantrag (Wert für den Bund 2024).[^q23]
+
+| Art | Vorgänge im Jahr | Stellen |
+|---|---|---|
+| Erstanträge | rund 600 | 0,9 |
+| Folgeanträge | rund 2.500 | 3,5 |
+| Übrige: Erhöhungen, Änderungen, Ablehnungen, Rückforderungen | rund 2.400 | 3,4 |
+
+Für Änderungen bleibt damit rund **ein Vorgang je Fall und Jahr**, nicht vier bis fünf. Belastbar wird das erst mit der Zahl der Vorgänge je Art aus dem Fachverfahren.
+
+**Dauerbedarf beim Wohngeld (Spanne, eigene Rechnung)**
+
+| Weg | Stellen Wohngeld | Einordnung |
+|---|---|---|
+| Berechnung des Kreises mit Anteil an gemeinsamen Arbeiten | 10,7 | Hauptwert |
+| Tatsächliche Leistung 2025: rund 600 Vorgänge je anwesender Kraft, 5.700 Vorgänge | 9,4 | stützt den Hauptwert; Grafik abgelesen, ab September Prognose |
+| Vier Vorgänge je Fall, wie im Ausschuss genannt | 17 bis 18 | nur wenn die Menge belegt wird |
+| **Sachbearbeitung im Plan 2027 / besetzt am 30.06.2026** | **14,45 / 13,1** | |
+
+Einschließlich Bildung und Teilhabe stehen 13,1 berechnete Stellen 19,0 geplanten und 17,2 besetzten gegenüber. Der Kreis besetzt im Schnitt rund 90 % seiner Dauerstellen (HH 2027 S. 40); mit diesem Zuschlag wären rund 14,5 Stellen im Plan nötig.
+
+**Richtwerte anderer.** Die Gemeindeprüfungsanstalt NRW nennt für 34 kleine Städte und Gemeinden 2021 im Mittel 416 Fälle je Stelle (mittlere Hälfte 329 bis 589).[^q25] Das sind Gemeinden statt Landkreise, ein Jahr vor der Reform und eine andere Fallzählung. Der Wert taugt deshalb nur zur Orientierung und geht nicht in die Spanne ein. Ein Richtwert der KGSt für Wohngeld wurde nicht gefunden; der Kreis nutzt von ihr nur die Jahresarbeitszeit von 1.590 Stunden.
+
+**Dauerbedarf oder Rückstand?**
+
+- **Rückstand.** Die letzte veröffentlichte Zahl offener Anträge ist 680 (August 2023). Ende 2025 rechnete die Verwaltung mit vier Monaten Bearbeitungsdauer. Bei rund 575 Vorgängen im Monat wären das höchstens 2.300 offene Vorgänge; rund 700 wären beim Richtwert des Landes normal. Abzubauen wären also höchstens rund 1.600.
+- **Abbau.** Beim Wohngeld sind 2,4 Stellen mehr besetzt als dauerhaft berechnet. Sie schaffen rechnerisch rund 1.300 bis 1.500 Vorgänge im Jahr. Der Rückstand wäre damit nach gut einem Jahr abgebaut, spätestens im Lauf des Jahres 2027.
+- **Folge für die Frage.** Stimmen die Mengen des Kreises, war das zusätzliche Personal für den Rückstand nötig, aber nicht auf Dauer. Dann passen unbefristete Stellen nicht zum vorübergehenden Zweck. Stimmen vier Vorgänge je Fall, ist der Plan nicht zu hoch.
+
+**Wie aus befristeten Stellen dauerhafte wurden**
+
+| Zeitpunkt | Was geschah | Begründung und Arbeitsmenge |
+|---|---|---|
+| 2023 und 2024 | 4 und 5 befristete Stellen neben 10 unbefristeten (mit Bildung und Teilhabe) | Reform; 2.904 Fälle und offene Anträge im Juli 2023, 3.002 im Juli 2024 |
+| 11.12.2024 | Kreistag beschließt den Haushalt 2025: 17 unbefristete, 2 befristete Stellen | mehr Fälle im Sozialamt; für Juli 2025 erwartete die Verwaltung aber weniger Arbeit (2.723) |
+| 24.03.2025 | vier Stellen sind entfristet, weitere ausgeschrieben | Bearbeitungsdauer rund 6 Monate |
+| Mai 2025 | Einstellungen laufen, nachdem der Sperrvermerk aufgehoben wurde | Rückstände; erste Wirkung ab Herbst erwartet |
+| 10.11.2025 | Stellenberechnung im Ausschuss: 13,1 | 5.522 Vorgänge |
+| 10.12.2025 | Kreistag beschließt den Haushalt 2026: 20 unbefristete, 2 befristete Stellen | „nach wie vor bestehende Herausforderungen“ beim Wohngeld |
+
+Quellen: Folie des Sozialamts vom 10.11.2025, S. 8; Arbeitsmenge aus der Anlage vom 23.09.2024; Vorberichte HH 2025 S. 33 und HH 2026 S. 34–35. Die Folie zählt anders als der Stellenplan (19,0 Stellen).
+
+**Was gegen „zu viele Stellen“ spricht**
+
+- Rückstände, Leitung und Einarbeitung sind in der Berechnung nicht enthalten. Von rund 12,9 geführten Stellen arbeiteten 2025 im Schnitt nur 8,2 wirklich mit (Grafik abgelesen); Krankheit und Einarbeitung zählt die Verwaltung dabei ab.
+- Einarbeitung dauert rund sechs Monate, eine Neubesetzung insgesamt elf (Kreisausschuss 19.02.2025, S. 4). Befristet Beschäftigte wechselten häufig auf Dauerstellen.
+- Das Ministerium hat 2025 die lange Bearbeitungsdauer angesprochen. Lange Wartezeiten treffen Haushalte mit wenig Geld.
+- Nach der Reform sind Fälle aufwendiger, nach Angabe der Verwaltung um den Faktor 1,5.
+
+**Was die Verwaltung im November 2025 vorgelegt hat und was nicht**
+
+| Angabe | Unterlagen vom 10.11.2025 |
+|---|---|
+| Zahl der Vorgänge und Zeit je Vorgang | liegt vor, nur als Summe aller Antragsarten |
+| Trennung nach Erstantrag, Folgeantrag und Änderung | liegt nicht vor |
+| Herkunft der Fallzahlen (Jahr, Fachverfahren) | liegt nicht vor |
+| Rückstand, Zeit zum Abbau, Leitung, Einarbeitung | liegt nicht vor |
+| Begründung, warum aus 13,1 berechneten 19 Stellen werden | liegt nicht vor |
+
+Die Folien wurden nach der Sitzung bereitgestellt. Die Niederschrift erwähnt weder die Stellenberechnung noch eine Frage dazu (10.11.2025, S. 2–3).
+
+Die Unterlagen der Haushaltsberatung im November 2026 werden noch geprüft.
+
+**Angaben, die zur Klärung nötig sind**
+
+1. Vorgänge 2024, 2025 und 2026 je Monat, getrennt nach Erstantrag, Folgeantrag, Erhöhungsantrag, Änderung von Amts wegen, Ablehnung und Rückforderung.
+2. Offene Anträge am 31.12.2025 und 31.12.2026, dazu das Alter der ältesten Anträge.
+3. Anlass der Zwischenprüfungen, und wie oft sich dadurch der Bescheid änderte.
+4. Herleitung der Zeiten (105, 120 und 180 Minuten): gemessen, geschätzt oder übernommen?
+5. Rechenweg von 13,1 zu 19 Stellen, mit Zuschlägen für Rückstand, Ausfall und Einarbeitung.
+6. Tatsächlich anwesende Kräfte je Monat seit Januar 2025.
+7. Anteil der Bewilligungen über mehr als zwölf Monate.
+8. Zeitpunkt, zu dem der Rückstand abgebaut sein soll, und Verwendung der Stellen danach.
+
+**Mögliche Folgen, falls sich der niedrigere Dauerbedarf bestätigt:** Abgänge nicht nachbesetzen, die befristete Stelle Ende Oktober 2027 auslaufen lassen oder Beschäftigte in Bereiche mit offenem Bedarf umsetzen. Beträge stehen allein im Querschnitt Personal.
+
 **Möglichkeiten und Aussagen der Verwaltung**
 
 | Möglichkeit | Was die Verwaltung sagt | Was Recht und Zahlen zeigen | Ergebnis |
 |---|---|---|---|
 | Stellen an der Bemessung ausrichten | Die Organisation habe den Bedarf „sehr sorgfältig“ geprüft; eine externe Betrachtung „werde ausdrücklich begrüßt“ (22.09.2025, S. 2–3) | 13,1 berechnet, 19 geplant; Rückstände nicht beziffert | zuerst klären |
 | Übliche Rentenerhöhung nicht neu bescheiden | Prüfung „aufgrund von Renten-, Miet- und Betriebskostenanpassungen“ (22.09.2025, S. 2) | keine Pflicht unter 15 % Änderung. Meldet der Haushalt etwas, ist aber ein Bescheid nötig | offen |
-| Rentnern 24 Monate bewilligen | keine Aussage gefunden; Fälle seien schwieriger, „oftmals Mehrpersonenhaushalte“ (23.09.2024, S. 4) | Bund nennt Rentner ausdrücklich. 66 % der Haushalte leben 2025 vor allem von Rente (2022: 68 %); Mehrpersonenhaushalte stiegen von 405 auf 920[^q21] | möglich |
+| Rentnern 24 Monate bewilligen | keine Aussage gefunden; Fälle seien schwieriger, „oftmals Mehrpersonenhaushalte“ (23.09.2024, S. 4) | Bund nennt Rentner ausdrücklich. 66 % der Haushalte im Kreisgebiet mit Merseburg leben 2025 vor allem von Rente (2022: 68 %); Mehrpersonenhaushalte stiegen von 405 auf 920[^q21] | möglich |
 | Gegenprüfung begrenzen | alle Fälle, davon 30 % vollständig (10.11.2025, S. 9) | nur bei Überlastung und mit Zustimmung der Fachaufsicht | möglich, höchstens 0,9 Stellen |
 | Befristete Stelle auslaufen lassen, freie Stellen nicht besetzen | Erst unbefristete Einstellungen brachten „eine spürbare Entlastung“ (22.09.2025, S. 3) | Rückstände bestehen; Richtwert verfehlt | verworfen |
 | Neues Recht nutzen | 2023: „Es fehlt an (wirksamen) Verfahrenserleichterungen“ (Präsentation, S. 9) | gilt ohnehin ab 2027, Wirkung klein | kein eigener Vorschlag |
@@ -372,4 +448,6 @@ Für die Stellschrauben wurde kein übertragbares Beispiel mit geprüfter Einspa
 [^q20]: Land Sachsen-Anhalt, Statusbericht Online-Dienst Wohngeld, Dezember 2026
 [^q21]: StaLa Sachsen-Anhalt, Bericht 6K701 Wohngeld, 2022 und 2025, Tab. 8 (S. 13) und Tab. 9 (S. 14); reine Wohngeldhaushalte im Kreisgebiet einschließlich Gemeinden mit eigener Wohngeldbehörde
 [^q22]: Sozial- und Gesundheitsausschuss 10.11.2025, Stellenplan 2026 und Stellenbemessung, S. 8–13 (S. 12–13: Schreiben des Ministeriums für Infrastruktur und Digitales); Bundesbauministerium, Hinweise zum Wohngeld vom 14.07.2023, S. 3–6; HH 2027 S. 225–226; Stellen = Stunden plus 10 % Rüstzeit, geteilt durch 1.590 Stunden
-[^q23]: BT-Drs. 21/8284, S. 75 (Gesetzentwurf); zur Verwaltungsvorschrift S. 98–99
+[^q23]: BT-Drs. 21/8284, S. 74–75 (Gesetzentwurf); zur Verwaltungsvorschrift S. 98–99
+[^q24]: AllgZustVO-Kom LSA, Fassung vom 23.12.2026; Webseite der Stadt Merseburg „Wohngeld“, Abruf 23.12.2026; Einwohner: Sozial- und Gesundheitsausschuss 10.11.2025, Haushaltsplanung 2026, S. 5
+[^q25]: gpaNRW, Fälle je Vollzeit-Stelle Wohngeld, 29.11.2022; Wohngeldfälle der amtlichen Statistik 2021

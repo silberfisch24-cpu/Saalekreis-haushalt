@@ -32,6 +32,10 @@
 - 24 Monate bei Rentnern: Ermessen, wirkt nur auf Folgeanträge, nicht auf Zwischenprüfungen.
 - Befristet laut Stellenplan 2027: eine Stelle bis 31.10.2027 (S. 279). Dauerstellen 7,07 (2024) → 15,17 (2026/2027).
 - Kein Personalbetrag im Kapitel; zählt nur im Querschnitt Personal.
+- Dauerbedarf Wohngeld (eigene Rechnung): 10,7 Stellen nach der Berechnung des Kreises einschließlich gemeinsamer Arbeiten, 9,4 nach der Leistung 2025, 17 bis 18 nur bei vier Vorgängen je Fall. Rückstand höchstens rund 1.600 Vorgänge über dem Normalmaß, rechnerisch in gut einem Jahr abzubauen.
+- Aufteilung Erst-/Folgeantrag/Änderung ist Annahme (Bundeswert 20 % Erstanträge); Ist-Zahlen je Art fehlen.
+- Zuständigkeit: Das Land legt sie fest (§ 3 Abs. 3 AllgZustVO-Kom); im Kreis bearbeitet nur Merseburg selbst. Kreiszahlen ohne, StaLa-Zahlen mit Merseburg; der „Zahlfall“ im Haushaltsplan ist nicht erklärt.
+- Offen: Unterlagen des Sozialausschusses November 2026 (T34).
 - Nicht verwenden: Entlastung der Länder 11,84 Mio. EUR (BT-Drs. 21/9694), sie beruht auf gestrichenen Kürzungen.
 - Nicht gefunden: Landeserlasse 21.12.2022 und 17.07.2023, Verkündung des neuen Gesetzes.
 

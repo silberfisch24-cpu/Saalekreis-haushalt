@@ -11,11 +11,11 @@ titel: Personal bei Wohngeld, Eingliederungshilfe und Asyl; Stellschrauben
 ![Bis 2025 folgte das Personal den Fällen; der Sprung 2026 soll Rückstände abbauen](grafiken/D06-SOZ_3.svg)[^q1]
 
 - **Aus befristet wurde dauerhaft.** 2024 waren vier befristete Stellen für die Wohngeldreform eingeplant. Heute ist nur noch **eine Stelle befristet, bis 31. Oktober 2027**. Die Dauerstellen stiegen von 7,1 (2024) auf 15,2 (2026 und 2027); besetzt waren am 30. Juni 2026 13,8.[^q7]
-- **Der Bedarf ist widersprüchlich.** Im September 2025 nannte die Verwaltung 19 Stellen; so viele stehen auch im Plan 2027 (mit Bildung und Teilhabe). Ihre eigene Berechnung vom November 2025 ergibt **13,1 Stellen**.[^q6]
+- **Mehr Dauerstellen als berechnet.** Geplant sind 19,0 Stellen für Wohngeld und Bildung und Teilhabe, besetzt 17,2. Die eigene Berechnung vom November 2025 ergibt **13,1**. Das Mehr hilft beim Rückstand, ist aber unbefristet.[^q6]
 
 | Möglichkeit | Rechtslage | Angabe der Verwaltung | Ergebnis |
 |---|---|---|---|
-| Stellen nach Berechnung planen | Kreis entscheidet | 19 gefordert, 13,1 berechnet | **Zuerst klären** |
+| Stellen nach Berechnung planen | Kreis entscheidet | 19 genannt, 13,1 berechnet | **Zuerst klären** |
 | Übliche Rentenerhöhung nicht neu bescheiden | Pflicht erst über 15 % mehr Einkommen[^1] | „vier- bis fünfmal jährlich“; berechnet gut zweimal | Offen |
 | Rentnern 24 Monate bewilligen | Ermessen[^2] | keine Aussage gefunden | Möglich, wirkt nur auf Folgeanträge |
 | Weniger Gegenprüfung | nur mit Fachaufsicht[^2] | alle Fälle, 0,9 Stellen | Möglich, begrenzt |

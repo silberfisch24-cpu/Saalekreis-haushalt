@@ -26,9 +26,9 @@ notiz: (v) vorläufiges Ist laut Entwurf HH 2022. Ohne Abfallwirtschaft, weil Ge
 
 ![Beide Bereiche: Straßen nach der Spitze 2025 über dem Zielpfad, Immobilien darunter](grafiken/D09-BAU_1.svg)[^1][^q2]
 
-**Erreichbares Wachstum 2028–2032 im Jahr:** Kreisstraßen 8,1 % (realistisch) bzw. 7,4 % (Best Case), Immobilien und Hochbau 2,7 % bzw. 1,9 %. **Abstand zum Zielpfad 2032:** zusammen 1,6 bzw. 1,1 Mio. EUR darüber · ab 2028 · zahlungswirksam[^2]
+**Erreichbares Wachstum 2028–2032 im Jahr:** Kreisstraßen 8,1 % (realistisch) bzw. 7,4 % (Best Case), Immobilien und Hochbau 2,6 % bzw. 1,8 %. **Abstand zum Zielpfad 2032:** zusammen 1,6 bzw. 1,0 Mio. EUR darüber · ab 2028 · zahlungswirksam[^2]
 
 [^1]: Zuschuss ohne Personal. Personal zählt nur im Querschnitt. Bau- und Umweltaufgaben fehlen im Bild: Ohne Personal decken Gebühren dort mehr als die Kosten.
-[^2]: Kreisstraßen, Immobilien und Hochbau. Bezug ist der Plan 2027 ohne Personal (12,2 Mio. EUR), Zielpfad danach 3,5 % im Jahr. Gemessen am Ansatz 2026 (13,6 Mio. EUR) wächst der Zuschuss nur um 2,8 bzw. 2,3 % im Jahr. Jahreswerte im Anhang D09-BAU, Abschnitt 3.
+[^2]: Kreisstraßen, Immobilien und Hochbau. Bezug ist der Plan 2027 ohne Personal (12,2 Mio. EUR), Zielpfad danach 3,5 % im Jahr. Gemessen am Ansatz 2026 (13,6 Mio. EUR) wächst der Zuschuss nur um 2,8 bzw. 2,2 % im Jahr. Jahreswerte im Anhang D09-BAU, Abschnitt 3.
 [^q1]: HH 2027 Teil I und HH 2022 Entwurf, Ergebnispläne von 13 Produkten (Seiten im Anhang D09-BAU, Abschnitt 1)
 [^q2]: HH 2020–2027, Ergebnispläne der Produkte 54211, 11171 und 11172 (Anhang D09-BAU, Abschnitt 1)

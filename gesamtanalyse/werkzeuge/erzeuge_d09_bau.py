@@ -45,6 +45,10 @@ BETRIEB = {"mieten": "523100", "leasing": "523101", "waerme": "524101", "reinigu
            "versicherungen": "524107", "fahrzeuge": "525100"}  # Konten 11171
 
 
+REST_TEXT = {"11171": "Preisanstieg des erhöhten Gebäudeerhalts mit 3,5 % im Jahr (allgemeine Annahme, die Finanzplanung zeigt ihn nicht) abzüglich "
+                      "kleiner Abweichungen der Finanzplanung vom Trend"}
+
+
 def r(x, n=2):
     return None if x is None else round(x + 0.0, n)
 
@@ -112,12 +116,12 @@ def linear(a, b, j):
     return b + (b - a) / 5 * (j - 2025)
 
 
-def abweichung_trend(t, pfad, posten):
+def abweichung_trend(p, t, pfad, posten):
     """Posten, die den Abstand des Pfads 2032 zum bereinigten Ist-Trend erklären (Mio. EUR, minus = Pfad liegt darunter)."""
     trend = t["werte"][2032]
     rest = {nm: pfad[nm] - trend - sum(x[f"{nm}_mio"] for x in posten) for nm in ("real", "best")}
     if max(abs(x) for x in rest.values()) >= 0.0005:
-        posten = posten + [dict(art="fortschreibung", real_mio=rest["real"], best_mio=rest["best"], beleg="", text="Finanzplanung HH 2027 liegt über dem Trend; nicht einzeln belegt")]
+        posten = posten + [dict(art="fortschreibung", real_mio=rest["real"], best_mio=rest["best"], beleg="", text=REST_TEXT.get(p, "Finanzplanung HH 2027 liegt über dem Trend; nicht einzeln belegt"))]
     return dict(
         trend_2032=r(trend, 3), **({"trend_2032_ausgleichsgerade": r(t["ausgleich_2032"], 3)} if "ausgleich_2032" in t else {}), ist_2020_bereinigt=r(t["ist_2020"], 3), ist_2025_bereinigt=r(t["ist_2025"], 3), trend_rechnung=t["rechnung"],
         vorzeichen="einmaleffekte: Betrag im Ist des Jahres (+ erhöht den Zuschuss); posten: Pfad 2032 minus Trend 2032 (− Pfad liegt niedriger)",
@@ -175,8 +179,7 @@ def main():
     # Gebäudeerhalt 521102: einmaliger Sprung 2024 (Stufe). Der Trend hält ihn auf dem Betrag von 2025, der Pfad führt ihn mit Preisanstieg fort.
     trend = {p: ist_trend(p, ohne[p], einmal) for p in PRODUKTE}
     afa_mehr = {j: afa_g[min(j, 2030)] - linear(zr["11171"][16, 2020][0], zr["11171"][16, 2025][0], j) for j in WIRK}
-    erhalt_mehr = {j: gebaeude[j] - trend["11171"]["stufe"] for j in WIRK}
-    zuschlag = {p: {j: max(0.0, trend[p]["werte"][j] + (afa_mehr[j] + erhalt_mehr[j] if p == "11171" else 0.0) - pf[p][j]) for j in WIRK} for p in PRODUKTE}
+    zuschlag = {p: {j: max(0.0, trend[p]["werte"][j] + (afa_mehr[j] if p == "11171" else 0.0) - pf[p][j]) for j in WIRK} for p in PRODUKTE}
     for p in PRODUKTE:
         for j in WIRK:
             pf[p][j] += zuschlag[p][j]
@@ -207,8 +210,6 @@ def main():
         "54211": [massnahme("umstufung", "HH2027_T1 S. 103", "Umstufungen abschließen, Kosten der Vorbereitung enden")],
         "11171": [massnahme("energie", "Landesrechnungshof Schleswig-Holstein, Gebäude- und Energiemanagement in den Kommunen, 30.09.2022 S. 5, 13", "Energie steuern"),
                   massnahme("miete", "Landkreis Harz, Konsolidierungskonzept 2026–2034 S. 16–18", "Gemietete Büros zurückgeben"),
-                  entw(erhalt_mehr, "Mittel 2024–2028: HH2026_T1 S. 722, HH2027_T1 S. 716; Preisanstieg 3,5 % nach DOKUPRAXIS B5",
-                       "Preisanstieg des erhöhten Gebäudeerhalts, damit die Substanz erhalten bleibt; der Trend hält die Stufe auf dem Betrag von 2025"),
                   entw(afa_mehr, "HH2027_T1 S. 106, 113, 717",
                        "Höhere Abschreibungen aus dem Investitionsprogramm der Verwaltungsgebäude (Amtsvorschloss, Domstraße 4, Domplatz 2, Blösien); erhöht den Pfad. "
                        "Brutto: höhere Auflösung von Sonderposten ist nicht gegengerechnet")]}
@@ -222,7 +223,7 @@ def main():
             ohne_personal={nm: {j: r(y, 4) for j, y in w.items()} for nm, w in o.items()},
             mit_personal={nm: {j: r(y + pers * k ** (j - 2027), 4) for j, y in w.items()} for nm, w in o.items()},
             wachstum_ohne_personal={nm: r(rate(w[2027], w[2032], 5), 1) if w[2027] > 0.1 else None for nm, w in o.items()},
-            abweichung_trend=abweichung_trend(trend[p], {nm: w[2032] for nm, w in o.items()}, posten.get(p, [])))
+            abweichung_trend=abweichung_trend(p, trend[p], {nm: w[2032] for nm, w in o.items()}, posten.get(p, [])))
 
     def wachstum(name, nummern):
         s = {nm: {j: sum(pfad[nm][p][j] for p in nummern) for j in range(2027, 2033)} for nm in ("real", "best")}

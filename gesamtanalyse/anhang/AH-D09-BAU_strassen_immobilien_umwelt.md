@@ -72,11 +72,11 @@ Ausgangspunkt ist der Plan 2027 ohne Personal, alle Schritte beginnen mit dem Ha
 | **Kreisstraßen realistisch** | 6,49 | 8,14 | 8,49 | 8,85 | 9,21 | **9,57** |
 | **Kreisstraßen Best Case** | 6,49 | 8,14 | 8,49 | 8,85 | 8,94 | **9,29** |
 | Kreisstraßen laut Finanzplanung, ab 2031 fortgeschrieben | 6,49 | 7,24 | 7,48 | 8,28 | 8,07 | 8,29 |
-| Immobilien ohne Maßnahmen | 5,70 | 5,95 | 5,91 | 6,13 | 6,30 | 6,52 |
-| **Immobilien realistisch** | 5,70 | 5,95 | 5,91 | 6,13 | 6,30 | **6,52** |
-| **Immobilien Best Case** | 5,70 | 5,92 | 5,86 | 5,90 | 6,06 | **6,28** |
+| Immobilien ohne Maßnahmen | 5,70 | 5,95 | 5,91 | 6,13 | 6,30 | 6,48 |
+| **Immobilien realistisch** | 5,70 | 5,95 | 5,91 | 6,13 | 6,30 | **6,48** |
+| **Immobilien Best Case** | 5,70 | 5,92 | 5,86 | 5,90 | 6,06 | **6,23** |
 
-Hochbau bleibt ohne Personal bei null (−0,01). Straßen, Immobilien und Hochbau zusammen: Zielpfad 14,47, realistisch 16,09, Best Case 15,56 Mio. EUR im Jahr 2032. Die zehn Produkte Bau und Umwelt bringen ohne Personal einen Überschuss aus Gebühren: 3,16 Mio. EUR (2027), 2,89 Mio. EUR (2032).
+Hochbau bleibt ohne Personal bei null (−0,01). Straßen, Immobilien und Hochbau zusammen: Zielpfad 14,47, realistisch 16,04, Best Case 15,51 Mio. EUR im Jahr 2032. Die zehn Produkte Bau und Umwelt bringen ohne Personal einen Überschuss aus Gebühren: 3,16 Mio. EUR (2027), 2,89 Mio. EUR (2032).
 
 **Wirkung je Maßnahme**, Mio. EUR, realistisch / Best Case; alle zahlungswirksam:
 
@@ -86,7 +86,7 @@ Hochbau bleibt ohne Personal bei null (−0,01). Straßen, Immobilien und Hochba
 | Gemietete Büros zurückgeben | – | – | – / 0,15 | – / 0,16 | – / 0,16 |
 | Umstufungen abschließen | – | – | – | – / 0,27 | – / 0,28 |
 
-- **Trend als Untergrenze:** Kein Produkt liegt ohne Beleg unter seinem bereinigten Trend 2020–2025 (Abschnitt 4). Jedes Jahr gilt der höhere Wert aus Finanzplanung und Trend. Bei den Kreisstraßen ist das ab 2028 durchgehend der Trend, bei den Immobilien nur 2032 (+0,05 Mio. EUR).
+- **Trend als Untergrenze:** Kein Produkt liegt ohne Beleg unter seinem bereinigten Trend 2020–2025 (Abschnitt 4). Jedes Jahr gilt der höhere Wert aus Finanzplanung und Trend. Bei den Kreisstraßen ist das ab 2028 durchgehend der Trend, bei den Immobilien nirgends.
 - **Kreisstraßen laut Finanzplanung:** bis 2030 ohne Änderung. 2031 und 2032: Unterhalt auf dem Mittel 2028–2030 (5,75 Mio. EUR, Preisstand 2029) mit 3,5 % Preisanstieg im Jahr; Abschreibungen nach Abzug der Sonderposten wie 2030; Übriges +3,5 %. Der Wert 2031 liegt unter 2030, weil 2030 ein Jahr mit vielen Fahrbahnerneuerungen ist.
 - **Immobilien:** Finanzplanung, aber der zusätzliche Erhalt (Konto 521102) läuft weiter statt 2029 zu enden: Mittel 2024–2028 0,92 Mio. EUR im Preisstand 2026. Das kostet 2029 1,02 und 2030 0,81 Mio. EUR mehr als geplant.
 - **Bau und Umwelt:** Finanzplanung bis 2030, danach Kosten ohne Personal +3,5 % im Jahr, Gebühren wie 2030; mindestens der Trend. Das hebt den Zuschuss 2028 um 0,45 und 2032 um 0,16 Mio. EUR.
@@ -117,12 +117,12 @@ Hochbau bleibt ohne Personal bei null (−0,01). Straßen, Immobilien und Hochba
 | dazu Erhalt der Gebäude: Sprung 2024, bleibt im Niveau | – | 0,85 |
 | **Trend 2032** | **9,57** | **5,77** |
 | Maßnahmen | 0 / −0,28 | 0 / −0,25 |
-| Preisanstieg des Gebäudeerhalts (3,5 % im Jahr) | – | +0,28 |
 | höhere Abschreibungen aus geplanten Bauten | im Trend | +0,47 |
-| **Pfad 2032** | **9,57 / 9,29** | **6,52 / 6,28** |
+| nicht belegter Rest, vor allem Preisanstieg des Gebäudeerhalts | – | +0,24 |
+| **Pfad 2032** | **9,57 / 9,29** | **6,48 / 6,23** |
 
 - **Herausgerechnet, Kreisstraßen:** die Spitze 2025 (5,10 Mio. EUR, Unterhaltung auf den Stand 2024 gesetzt), aufgelöste Rückstellungen (0,43 Mio. EUR 2020, 0,05 Mio. EUR 2025) und Zuweisungen für Radwege (0,24 Mio. EUR 2020).
-- **Herausgerechnet, Immobilien:** aufgelöste Rückstellungen (0,33 Mio. EUR 2020, 0,49 Mio. EUR 2025). Der zusätzliche Erhalt der Gebäude (2025 0,85 Mio. EUR nach Abzug der Landesmittel) besteht aus einzeln benannten Bauvorhaben. Er sprang 2024 einmal nach oben und blieb seither etwa gleich; deshalb bleibt er im Niveau, erhöht aber nicht die Steigung. Den Preisanstieg rechnet der Pfad hinzu, damit die Substanz erhalten bleibt.
+- **Herausgerechnet, Immobilien:** aufgelöste Rückstellungen (0,33 Mio. EUR 2020, 0,49 Mio. EUR 2025). Der zusätzliche Erhalt der Gebäude (2025 0,85 Mio. EUR nach Abzug der Landesmittel) besteht aus einzeln benannten Bauvorhaben. Er sprang 2024 einmal nach oben und blieb seither etwa gleich; deshalb bleibt er im Niveau, erhöht aber nicht die Steigung. Den Preisanstieg von 3,5 % im Jahr rechnet der Pfad hinzu, damit die Substanz erhalten bleibt. Die Finanzplanung zeigt ihn nicht; er zählt deshalb als nicht belegt.
 - **Abschreibungen, Immobilien:** Geplant sind bis 2029 unter anderem Amtsvorschloss, Domstraße 4, Domplatz 2 und die Feuerwehrtechnische Zentrale Blösien. Höhere Auflösungen von Fördermitteln sind nicht gegengerechnet.
 - **Warum bei den Straßen kein niedrigerer Wert gilt:** Die Finanzplanung ergibt 2032 1,28 Mio. EUR weniger. Seit 2026 laufen Erneuerungen teils als Investition, was den Unterhalt senkt und die Abschreibungen erhöht. Wie viel das 2032 ausmacht, ist nicht belegt.
 - **Wie sicher der Trend ist:** Eine Ausgleichsgerade über alle sechs Jahre ergibt 9,1 statt 9,6 Mio. EUR. Von 2018 bis 2023 stieg der Zuschuss ohne Personal nicht (5,6 auf 4,6 Mio. EUR), der Anstieg kam 2024. Bleibt er aus, ist der Pfad zu hoch.

@@ -10,11 +10,10 @@
   - bei direkten Auszahlungen für freiwillige Leistungen
 
   Im Jahrespfad steht für 2027 die Wirkung 0.
-- **Zielpfad:** Der Zuschussbedarf der Teilhaushalte 01–09 zusammen wächst ab dem Plan 2027 höchstens um 3,5 % im Jahr. Die Maßnahmen rechnen vom Ist 2025. Was der Plan 2027 schon enthält, zählt nicht doppelt.
-- **Vergleich, vorläufig (Szenarien):** höchstes Wachstum für den Ausgleich 2032 bei Start 2028
-  - 5,2 % mit Sparbündel (Personal nach dem Querschnitt) und gestufter Kreisumlage
-  - 2,6 % ohne Sparbündel
-  - 0 % ohne beides
+- **EINE ZÄHLWEISE (Entscheidung 23.12.2026): Die Einsparung ist die Bremse.** Im ganzen Dokument gibt es nur eine Kennzahl für das Wachstum: das **Wachstum des Zuschussbedarfs** der Teilhaushalte 01–09 zusammen (nach ILV, Zeile 25), **pro Jahr ab Plan 2027, mit allen Maßnahmen**. Ein Wachstum und eine Einsparsumme werden nie nebeneinander als getrennte Wirkungen genannt. Kein „Sparbündel“ als zusätzliche Wirkung, keine pauschalen Sätze (die früheren 5,2 % und 10 % entfallen).
+  - Zulässige Begriffe: „Realszenario (ohne Maßnahmen)“, „Hauptrechnung (mit allen Maßnahmen)“, „nötig für den Ausgleich 2032“, „nötig für ein nie negatives Eigenkapital“. Jede Prozentzahl nennt ihren Bezug und sagt, was enthalten ist (mit oder ohne Maßnahmen, mit oder ohne Kreisumlage).
+  - Die Werte liefern die Szenarien (T19) aus einer Datendatei; sie stehen nicht fest in diesem Text.
+- **Zielpfad 3,5 %:** Das Wachstum des Zuschussbedarfs (mit allen Maßnahmen) soll ab Plan 2027 höchstens 3,5 % im Jahr betragen. Das ist eine Zwischenstufe: 3,5 % reichen allein nicht für den Ausgleich 2032. Die Maßnahmen rechnen vom Ist 2025; was der Plan 2027 schon enthält, zählt nicht doppelt.
 - **Jedes Kapitel in Teil D** zeigt das erreichbare Wachstum seines Bereichs und den Abstand zum Pfad. Ein Bereich über dem Pfad verbraucht Reserve der übrigen.
 
 **3 Was gilt (B4).**
@@ -23,7 +22,7 @@
   - Eine Dämpfung zählt nur, wenn sie belegt ist. Sonst steht „offen“ mit einer Frage.
   - Was schon erarbeitet ist, wird zuerst genutzt: Kennzahlen, Konsolidierungsvergleich, Jugendhilfe-Konzepte, Controlling und Rahmenverträge.
 - **GRUNDSATZ: Personal nie doppelt zählen.** Personal zählt nur einmal, im Querschnitt. Die Personalersparnis aus Fallbearbeitung, Digitalisierung, auslaufenden Befristungen oder Fallsteuerung gehört ebenfalls dorthin. Teil D, Hilfen zur Erziehung, belegte Kostendämpfung und Sparbündel zählen nur Leistungs- und Sachkosten; Leistungen, die nur aus Personal bestehen, haben dort die Wirkung 0 (DOKUPRAXIS, Grundsatz vor B0).
-- **Keine Doppelzählung mit dem Sparbündel:** Stellen, freiwillige Leistungen, Entgelte und Dämpfung zählen nur einmal.
+- **Keine Doppelzählung:** Jede Maßnahme (Stellen, freiwillige Leistungen, Entgelte, Dämpfung, Prioritätenplan Bau) steckt genau einmal im Wachstum des Zuschussbedarfs.
 - **Eigene Einsparung und Kreisumlage** werden nie in einer Zahl zusammengefasst (B6).
 - **Vergleiche (B9):** Werte anderer Kreise nur nach `analysen/vergleichskreise/README.md` verwenden: gleiche kommunale Ebene und Bezugsgröße, nur Ansatz 2026 gegen Ansatz 2026, keine Trends, nie in Modell oder Szenarien. Halle und andere nicht sauber trennbare Werte nur nach Prüfung durch P.
 - **Jede Zahl** kommt aus einer Datendatei mit Dokument und Seite (B7). Werte zu Teil D sind vorläufig und stehen deshalb nicht fest im Fließtext.

@@ -270,16 +270,126 @@
   "realistisch": 0.03805,
   "best": 0.02945
  },
- "zaehlweise_12": {
-  "realistisch": 0.05144,
-  "best": 0.04733
+ "eine_zaehlweise": {
+  "bezug": "Wachstum des Zuschussbedarfs TH 01–09 nach ILV je Jahr; Rate ab Beginn auf den Zuschussbedarf des Vorjahres nach Realszenario B1-a (vor Beginn B1-a); alle Maßnahmen innerhalb der Rate, kein Sparbündel zusätzlich; Kreisumlage gestuft +4/+4/+7/+7/+10 Punkte ab Beginn; Zins 3 % auf den ganzen Kassenkredit (Regel #466)",
+  "realszenario_ohne_massnahmen": {
+   "inhalt": "B1-a, ohne Maßnahmen, ohne Kreisumlage; Wachstum Plan 2027 → 2032",
+   "wachstum": 0.0709,
+   "ergebnis_2032": -104.2867
+  },
+  "hauptrechnung": {
+   "inhalt": "mit allen belegten Maßnahmen (Kapitelposten, Einmaleffekte, Personal-Stopp T25, Übernahmen), mit gestufter Kreisumlage ab 2028; Wachstum Plan 2027 → 2032",
+   "realistisch": {
+    "wachstum": 0.03805,
+    "ergebnis_2032": -17.984,
+    "ek_2032": -64.801
+   },
+   "best": {
+    "wachstum": 0.02945,
+    "ergebnis_2032": -4.855,
+    "ek_2032": -23.451
+   }
+  },
+  "noetig_je_beginn": {
+   "2028": {
+    "noetig_ausgleich_2032": 0.0259,
+    "noetig_ek_nie_negativ": 0.021,
+    "bei_3_5": {
+     "ergebnis_2032": -13.0378,
+     "ek_2032": -49.5376,
+     "ek_min": -49.5376,
+     "kassenkredit_jahresende": {
+      "2028": 6.4288,
+      "2029": 35.0518,
+      "2030": 54.3196,
+      "2031": 73.5324,
+      "2032": 82.8289
+     },
+     "zinsen_kk": {
+      "2028": 0.095,
+      "2029": 0.613,
+      "2030": 1.3208,
+      "2031": 1.8894,
+      "2032": 2.3108
+     }
+    }
+   },
+   "2029": {
+    "noetig_ausgleich_2032": 0.0033,
+    "noetig_ek_nie_negativ": -0.0491,
+    "bei_3_5": {
+     "ergebnis_2032": -36.3161,
+     "ek_2032": -137.4143,
+     "ek_min": -137.4143,
+     "kassenkredit_jahresende": {
+      "2028": 26.7525,
+      "2029": 66.2745,
+      "2030": 106.3354,
+      "2031": 138.1309,
+      "2032": 170.7056
+     },
+     "zinsen_kk": {
+      "2028": 0.3954,
+      "2029": 1.3748,
+      "2030": 2.5509,
+      "2031": 3.6128,
+      "2032": 4.5641
+     }
+    }
+   },
+   "2030": {
+    "noetig_ausgleich_2032": -0.0205,
+    "noetig_ek_nie_negativ": null,
+    "bei_3_5": {
+     "ergebnis_2032": -48.1835,
+     "ek_2032": -200.1222,
+     "ek_min": -200.1222,
+     "kassenkredit_jahresende": {
+      "2028": 26.7525,
+      "2029": 86.3916,
+      "2030": 136.7106,
+      "2031": 188.9713,
+      "2032": 233.4135
+     },
+     "zinsen_kk": {
+      "2028": 0.3954,
+      "2029": 1.6721,
+      "2030": 3.2971,
+      "2031": 4.813,
+      "2032": 6.2421
+     }
+    }
+   },
+   "2031": {
+    "noetig_ausgleich_2032": -0.0832,
+    "noetig_ek_nie_negativ": null,
+    "bei_3_5": {
+     "ergebnis_2032": -69.4592,
+     "ek_2032": -254.0221,
+     "ek_min": -254.0221,
+     "kassenkredit_jahresende": {
+      "2028": 26.7525,
+      "2029": 86.3916,
+      "2030": 158.6622,
+      "2031": 221.5955,
+      "2032": 287.3134
+     },
+     "zinsen_kk": {
+      "2028": 0.3954,
+      "2029": 1.6721,
+      "2030": 3.6215,
+      "2031": 5.6196,
+      "2032": 7.5208
+     }
+    }
+   }
+  }
  },
  "realszenario_b0_2032": {
   "ergebnis": -85.242,
   "ek": -257.29,
   "kk": 290.581
  },
- "grenze_12_ohne_regenschirm": 0.03981,
  "ueberleitung_2032": {
   "realistisch": {
    "start": -104.287,
@@ -289,8 +399,12 @@
      14.4
     ],
     [
-     "belegte Posten der Kapitel",
-     12.118
+     "Fester Rahmen Einzelmaßnahmen am Bau der Schulen (Vorgabe des Kreises)",
+     6.783
+    ],
+    [
+     "übrige belegte Posten der Kapitel",
+     5.335
     ],
     [
      "belegte Einmaleffekte (Trend bereinigt)",
@@ -331,8 +445,12 @@
      20.17
     ],
     [
-     "belegte Posten der Kapitel",
-     16.701
+     "Fester Rahmen Einzelmaßnahmen am Bau der Schulen (Vorgabe des Kreises)",
+     6.783
+    ],
+    [
+     "übrige belegte Posten der Kapitel",
+     9.918
     ],
     [
      "belegte Einmaleffekte (Trend bereinigt)",

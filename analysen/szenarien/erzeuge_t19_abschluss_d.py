@@ -63,8 +63,8 @@ PARAMETER = {
     # Bekannte Abweichungen des Realszenarios, die erst mit dem gesammelten Basisstand korrigiert werden
     'basis_korrekturen_offen': [
         'UVG 34111: Modell ersetzt nur den Rückgriff (Plan 2,3 → Ist 0,92); Wertberichtigung und Abführung ans Land sinken mit. '
-        'Realszenario rund 0,8 Mio. EUR je Jahr zu ungünstig (2032 rund 1). Befund T48 (PR #420), Korrektur nach P-Bestätigung; '
-        'dann nicht zusätzlich über den Kapitelpfad Jugend zählen.',
+        'Realszenario rund 0,8 Mio. EUR je Jahr zu ungünstig (2032 rund 1). Befund T48 (PR #420): in der Abschlussrechnung korrigiert '
+        '(K1, nur Kapitelposten); im Realszenario B1-a unverändert bis zur Entscheidung des Auftraggebers.',
     ],
 }
 BLOCK = {'07': 'NS07', '06': 'NS06'}

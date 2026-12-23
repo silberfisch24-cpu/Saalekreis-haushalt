@@ -69,8 +69,9 @@ STUFEN = [("bau", "Einzelmaßnahmen am Bau, netto nach Auflösung von Rückstell
           ("unterhalt", "Laufende Unterhaltung und Wartung: Sprung 2024 von 1,56 auf 2,67 Mio. EUR; Stufe mit weiterem Anstieg (2025 "
            "+8,6 %, Plan 2027 3,51)",
            "Bildungsausschuss 23.02.2026, Unterlage Sanierungsmaßnahmen an Schulen, PDF S. 18; Niederschrift, PDF S. 2; HH2027_T1 S. 375–492"),
-          ("energie", "Heizung und Strom: Stufen 2022 (1,57 auf 1,91) und 2024 (1,79 auf 2,20 Mio. EUR), 2025 nur 2 % mehr", "HH2023_HP S. 43; HH2025_T1 S. 44"),
-          ("schul_it", "Schul-IT im Medienzentrum: neue Aufgabe, Sachkosten 2020 noch null", "Kreistag 2021, Folgekosten DigitalPakt; HH2027_T1 S. 463")]
+          ("energie", "Heizung und Strom: Stufen 2022 (1,57 auf 1,91) und 2024 (1,79 auf 2,20 Mio. EUR), Rückgang 2023 abgezogen, 2025 nur 2 % mehr",
+           "Ist der Konten 524101 und 524104: HH2023_HP PDF S. 354–485, HH2024_T1 PDF S. 366–500, HH2025_T1 S. 375–507, HH2026_T1 S. 383–510, HH2027_T1 S. 375–492"),
+          ("schul_it", "Schul-IT im Medienzentrum: neue Aufgabe, Sachkosten 2020 noch null", "Kreistag 21.04.2021, BV 092/2020/1, Anlage 5 „Übersicht zu den Folgekosten“, S. 1; HH2027_T1 S. 463")]
 ENERGIE_BELEG = "Landesrechnungshof Schleswig-Holstein, Kommunalbericht Gebäude- und Energiemanagement, 30.09.2022, S. 13"
 WEITERE = ("24211", "27111", "36711", "36712")
 PLAN_WEITERE = {"27111": "HH2027_T1 S. 467–468", "36711": "HH2027_T1 S. 471", "36712": "HH2027_T1 S. 474"}
@@ -299,7 +300,7 @@ def main():
     niveau["uebrige_mit_schul_it"] = {j: ohne_personal[j] - sum(v[j] for v in niveau.values()) for j in (2020, 2025)}
     reihe = lambda k, j: sum(b[n][j] for n in netto[k])
     sprung = {"bau": reihe("bau", 2024) - reihe("bau", 2023), "unterhalt": reihe("unterhalt", 2024) - reihe("unterhalt", 2023),
-              "energie": reihe("energie", 2022) - reihe("energie", 2021) + reihe("energie", 2024) - reihe("energie", 2023)}
+              "energie": reihe("energie", 2024) - reihe("energie", 2021)}      # Stufen 2022 und 2024 abzüglich des Rückgangs 2023
     sprung["schul_it"] = medien[2025]["sach"] - medien[2020]["sach"]
     in_gruppe = {n: k for k, v in netto.items() for n in v}
     gast_netto = gast_aus - gast_ein

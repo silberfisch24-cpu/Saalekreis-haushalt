@@ -14,7 +14,7 @@ produkte: [21611, 21612, 21613, 21615, 21616, 21619, 21620, 21621, 21622, 21624,
 
 ## Kernaussage
 
-**Der Kreis zahlt 2025 für seine Schulen 26,6 Mio. EUR aus eigenen Mitteln, 75 % mehr als 2020. Ein Drittel des Anstiegs sind einzelne Baumaßnahmen, die in ähnlicher Höhe wiederkehren. Ohne Personal ist 2032 ein Zuschuss von 29,1 Mio. EUR realistisch. Gegenüber dem hohen Plan 2027 sind das 2,6 % mehr im Jahr.**
+**Der Kreis zahlt 2025 für seine Schulen 26,6 Mio. EUR aus eigenen Mitteln, 75 % mehr als 2020. Ein Drittel des Anstiegs sind einzelne Baumaßnahmen, die in ähnlicher Höhe wiederkehren. Ohne Personal ist 2032 ein Zuschuss von 29,3 Mio. EUR realistisch. Gegenüber dem hohen Plan 2027 sind das 2,6 % mehr im Jahr.**
 
 ::: grundrechnung Schulen [^q1]
 kosten: 17,4383 (v) | 30,2914
@@ -24,10 +24,10 @@ notiz: (v) vorläufiges Ist laut Entwurf HH 2022. Enthalten sind alle Schulen de
 
 ![Ohne Einzelmaßnahmen am Bau wächst der Zuschuss stetig, die Spitzen kommen vom Bau](grafiken/D04-SCHULEN_1.svg)[^1]
 
-**Erreichbares Wachstum ohne Personal ab Plan 2027:** realistisch 2,6 % im Jahr, im Best Case 2,3 %. **Reserve gegenüber dem Zielpfad 2032:** 1,4 Mio. EUR, im Best Case 1,7 Mio. EUR. Der Anstieg war bisher steiler, vor allem weil der Bau auf ein höheres Niveau sprang.[^2]
+**Erreichbares Wachstum ohne Personal ab Plan 2027:** realistisch 2,6 % im Jahr, im Best Case 2,4 %. **Reserve gegenüber dem Zielpfad 2032:** 1,2 Mio. EUR, im Best Case 1,5 Mio. EUR. Der Anstieg war bisher steiler, vor allem weil der Bau auf ein höheres Niveau sprang.[^2]
 
 **Der Kreis muss die Schulen unterhalten, aber wie er baut, reinigt und heizt, entscheidet er selbst.** Angesetzt ist nur weniger Energieverbrauch, und nur im Best Case. Für alles andere fehlt ein Beleg. Die offenen Punkte stehen als Fragen auf der letzten Seite.
 
 [^1]: Zuschuss ohne Personal. Plan ab 2026 laut HH 2027. „Einzelmaßnahmen am Bau“ sind im Haushalt einzeln benannte Arbeiten wie Dach, Brandschutz oder Container, die den Wert des Gebäudes nicht wesentlich erhöhen.
-[^2]: Ausgangspunkt ist der Plan 2027. Danach steigt der Zuschuss jedes Jahr so stark wie im Schnitt von 2020 bis 2025, ohne die Sprünge auf ein höheres Niveau und ohne Gastschulbeiträge. Zielpfad: Plan 2027 (25,7 Mio. EUR) mit 3,5 % im Jahr, 2032 also 30,5 Mio. EUR. Ungünstig gerechnet sind es 33,2 Mio. EUR, also 2,7 über dem Zielpfad (Anhang D04-SCHULEN, Abschnitte 3 und 4).
+[^2]: Ausgangspunkt ist der Plan 2027. Danach steigt der Zuschuss jedes Jahr so stark wie im Schnitt von 2020 bis 2025, ohne die Sprünge auf ein höheres Niveau und ohne Gastschulbeiträge. Zielpfad: Plan 2027 (25,7 Mio. EUR) mit 3,5 % im Jahr, 2032 also 30,5 Mio. EUR. Ungünstig gerechnet sind es 33,3 Mio. EUR, also 2,8 über dem Zielpfad (Anhang D04-SCHULEN, Abschnitte 3 und 4).
 [^q1]: HH 2022 Entwurf S. 360–487; HH 2027 Teil I S. 375–492 (Produkte im Anhang D04-SCHULEN, Abschnitt 1)

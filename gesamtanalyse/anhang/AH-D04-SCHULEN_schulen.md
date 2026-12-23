@@ -77,33 +77,33 @@ Der Pfad beginnt beim Plan 2027. Danach steigt der Zuschuss jedes Jahr um den Be
 | Anstieg wie 2020 bis 2025 (1,9 im Jahr) | +9,4 | Ist 10,9 (2020) auf 20,4 (2025)[^q1] |
 | Sprung Einzelmaßnahmen am Bau | −3,1 | 2024 von 0,1 auf 3,2, nach Abzug aufgelöster Rückstellungen[^q1][^q7] |
 | Sprung laufende Unterhaltung und Wartung | −1,1 | 2024 von 1,6 auf 2,7[^q12] |
-| Sprünge Heizung und Strom | −0,7 | 2022 von 1,6 auf 1,9 und 2024 von 1,8 auf 2,2[^q13] |
-| Sprung Schul-IT im Medienzentrum | −0,6 | neue Aufgabe, 2020 noch ohne Kosten |
-| **Bereinigter Trend** (0,8 im Jahr) | **29,7** | |
+| Sprünge Heizung und Strom | −0,6 | 2022 von 1,6 auf 1,9 und 2024 von 1,8 auf 2,2; der Rückgang 2023 ist abgezogen[^q13] |
+| Sprung Schul-IT im Medienzentrum | −0,6 | neue Aufgabe, 2020 noch ohne Kosten[^q17] |
+| **Bereinigter Trend** (0,8 im Jahr) | **29,8** | |
 | Gastschulbeiträge entfallen ab 2028 | −0,5 | gesetzlich belegt, im Plan 2027 noch enthalten |
-| **Erwarteter Wert, realistisch** | **29,1** | |
+| **Erwarteter Wert, realistisch** | **29,3** | |
 | Weniger Energiekosten | −0,3 | dokumentierte Wirkung aus anderen Kommunen[^q14] |
-| **Best Case** | **28,8** | |
+| **Best Case** | **29,0** | |
 
 **Jahrespfad, Zuschussbedarf ohne Personal (Mio. EUR)**
 
 |  | Plan 2027 | 2028 | 2029 | 2030 | 2031 | 2032 | im Jahr ab Plan 2027 |
 |---|---|---|---|---|---|---|---|
-| **Realistisch** | 25,7 | 26,0 | 26,8 | 27,6 | 28,3 | **29,1** | +2,6 % |
-| **Best Case** | 25,7 | 25,9 | 26,6 | 27,3 | 28,1 | **28,8** | +2,3 % |
+| **Realistisch** | 25,7 | 26,0 | 26,8 | 27,6 | 28,4 | **29,3** | +2,6 % |
+| **Best Case** | 25,7 | 25,9 | 26,6 | 27,3 | 28,2 | **29,0** | +2,4 % |
 
 | Mio. EUR, realistisch | Plan 2027 | 2028 | 2029 | 2030 | 2031 | 2032 |
 |---|---|---|---|---|---|---|
 | Einzelmaßnahmen am Bau | 6,9 | 7,0 | 7,2 | 7,3 | 7,5 | 7,6 |
 | Laufende Unterhaltung und Wartung | 3,5 | 3,6 | 3,7 | 3,8 | 3,9 | 3,9 |
-| Heizung und Strom | 2,5 | 2,6 | 2,6 | 2,6 | 2,6 | 2,7 |
+| Heizung und Strom | 2,5 | 2,6 | 2,6 | 2,7 | 2,7 | 2,8 |
 | Abschreibung minus Sonderposten | 4,7 | 4,9 | 5,1 | 5,3 | 5,5 | 5,6 |
 | Übrige Kosten mit Schul-IT | 7,5 | 7,9 | 8,2 | 8,6 | 8,9 | 9,2 |
 | Gastschulbeiträge (Ausgaben 0,80, Einnahmen 0,26) | 0,5 | – | – | – | – | – |
 
 Bezogen auf das Ist 2025 (20,4) wächst der Zuschuss bis 2032 realistisch um 5,3 % im Jahr.
 
-**Abstand zum Zielpfad.** Der Zielpfad steigt vom Plan 2027 aus um 3,5 % im Jahr und liegt 2032 bei 30,5. Der realistische Wert liegt 1,4 darunter, der Best Case 1,7. Diese Reserve steht anderen Bereichen zur Verfügung. Sie ist Entwicklung und keine Einsparung.
+**Abstand zum Zielpfad.** Der Zielpfad steigt vom Plan 2027 aus um 3,5 % im Jahr und liegt 2032 bei 30,5. Der realistische Wert liegt 1,2 darunter, der Best Case 1,5. Diese Reserve steht anderen Bereichen zur Verfügung. Sie ist Entwicklung und keine Einsparung.
 
 **Personal** steht nur im Querschnitt Personal.
 
@@ -127,14 +127,14 @@ Bezogen auf das Ist 2025 (20,4) wächst der Zuschuss bis 2032 realistisch um 5,3
 
 | Annahme | 2028 | 2030 | 2032 | im Jahr ab Plan 2027 |
 |---|---|---|---|---|
-| Einzelmaßnahmen steigen vom Plan 2027 (6,9) aus mit 3,5 % im Jahr | 26,0 | 27,8 | 29,7 | +2,9 % |
-| Gastschulbeiträge bleiben wie geplant | 26,5 | 28,1 | 29,7 | +2,9 % |
-| Übrige Kosten wachsen wie 2023 bis 2025, 8,9 % im Jahr | 26,5 | 29,3 | 32,1 | +4,6 % |
-| alle drei zugleich („ungünstig“) | 27,2 | 30,2 | 33,2 | +5,2 % |
+| Einzelmaßnahmen steigen vom Plan 2027 (6,9) aus mit 3,5 % im Jahr | 26,1 | 27,9 | 29,8 | +3,0 % |
+| Gastschulbeiträge bleiben wie geplant | 26,5 | 28,1 | 29,8 | +3,0 % |
+| Übrige Kosten wachsen wie 2023 bis 2025, 8,9 % im Jahr | 26,6 | 29,4 | 32,2 | +4,6 % |
+| alle drei zugleich („ungünstig“) | 27,2 | 30,2 | 33,3 | +5,3 % |
 
 Der Fall „Übrige Kosten“ rechnet die 8,9 % ab dem Ist 2025, der erwartete Pfad beginnt beim Plan 2027.
 
-**Gegen die Finanzplanung.** Der realistische Wert liegt 2030 um 8,5 Mio. EUR über der Finanzplanung (19,0). Davon entfallen 6,2 auf Einzelmaßnahmen und 1,8 auf laufende Bauunterhaltung. Der Rest ist der weitere Anstieg der übrigen Kosten, abzüglich der entfallenden Gastschulbeiträge. Die Finanzplanung schreibt Energie, Reinigung und Mieten bis 2030 ohne Preissteigerung fort.
+**Gegen die Finanzplanung.** Der realistische Wert liegt 2030 um 8,6 Mio. EUR über der Finanzplanung (19,0). Davon entfallen 6,2 auf Einzelmaßnahmen und 1,8 auf laufende Bauunterhaltung. Der Rest ist der weitere Anstieg der übrigen Kosten, abzüglich der entfallenden Gastschulbeiträge. Die Finanzplanung schreibt Energie, Reinigung und Mieten bis 2030 ohne Preissteigerung fort.
 
 **Offene Punkte, nicht eingerechnet (Mio. EUR):**
 
@@ -255,7 +255,8 @@ Ein Vergleich ist nicht enthalten. Reinigung, Heizung und Strom stehen je Kreis 
 [^q10]: Entgeltordnung für Einrichtungen des Landkreises vom 17.12.2008; HH 2027 Teil I S. 475–492
 [^q11]: HH 2022 Entwurf S. 443, 461–467; HH 2023 S. 441–468; HH 2024 S. 456–483; HH 2025 Teil I S. 462–489; HH 2026 Teil I S. 466–492; HH 2027 Teil I S. 456–457, 465–474
 [^q12]: Bildungsausschuss 23.02.2026, Unterlage zu Sanierungsmaßnahmen an Schulen, PDF S. 18, und Niederschrift, PDF S. 2 (Bauunterhaltung und Wartung rund 2,60 Mio. EUR fortlaufend); Bildungsausschuss 12.10.2026, Niederschrift, PDF S. 6 (Container als Interimslösung); HH 2027 Teil I S. 101
-[^q13]: HH 2023 S. 43 (Mehrbedarf Energie); HH 2025 Teil I S. 44 (geringere Kosten für Heizung und Strom erwartet)
+[^q13]: Ist der Konten 524101 und 524104: HH 2023 PDF S. 354–485 (2021), HH 2024 Teil I PDF S. 366–500 (2022), HH 2025 Teil I S. 375–507 (2023), HH 2026 Teil I S. 383–510 (2024), HH 2027 Teil I S. 375–492 (2025)
 [^q14]: Landesrechnungshof Schleswig-Holstein, Kommunalbericht Gebäude- und Energiemanagement, 30.09.2022, S. 5, 13 und 36
 [^q15]: Rechnungshof Rheinland-Pfalz, Kommunalbericht 2026, S. 98
 [^q16]: HH 2026 Teil I S. 107, Konto 24321-521100; HH 2027 Teil I S. 98
+[^q17]: Kreistag 21.04.2021, BV 092/2020/1, Anlage 5 „Übersicht zu den Folgekosten“, S. 1; HH 2027 Teil I S. 463

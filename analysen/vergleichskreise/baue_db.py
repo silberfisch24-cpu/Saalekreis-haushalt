@@ -194,10 +194,15 @@ def summenpruefung(con, hj, kette, pruef):
             summe[s] += r["betrag_eur"]
             n[s] += 1
         plaene = {s[0] for s in summe}
+        je_ziel = Counter()                          # Zahl der Produkte je Teilhaushalt und Jahr
+        for p in {(k[0], *k[2:4], *k[7:9]) for k in zeile if k[1] == unten == "produkt"}:
+            je_ziel[(p[0], p[2] or (next(iter(th[p[1]])) if len(th[p[1]]) == 1 else "?"), *p[3:])] += 1
         unten_gedruckt = {(s[0], s[4]) for s in summe}
         for k, r in zeile.items():
-            if (k[0] == "Finanzplan" or knapp and k[0] == "Ergebnisplan" and unten == "produkt") and (k[0], k[4]) not in unten_gedruckt:
+            if k[0] == "Finanzplan" and (k[0], k[4]) not in unten_gedruckt:
                 continue                             # Teilfinanzpläne drucken oft nur die laufende Verwaltungstätigkeit (Zeilen 1–16)
+            if knapp and k[0] == "Ergebnisplan" and unten == "produkt" and n[k] < je_ziel[(k[0], k[2], *k[7:9])]:
+                continue                             # Eckwerte: nur Zeilen prüfen, die alle Produkte des Teilhaushalts haben
             if k[1] == oben and k[0] in plaene and k[8] != "VE":
                 pruef(f"{unten.capitalize()}e → {oben.capitalize()}", f"{name} {k[0]} {k[2]} Z. {k[4]} {k[7]}", r["betrag_eur"], summe.get(k, 0.0), r["dokument_id"], r["pdf_seite"], max(n[k], 1))
         if oben == "gesamt" and "Investition" in plaene:     # Investitionsblöcke der Teilhaushalte gegen den Gesamtfinanzplan

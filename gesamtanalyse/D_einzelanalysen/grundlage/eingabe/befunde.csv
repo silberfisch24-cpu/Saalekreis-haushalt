@@ -32,7 +32,7 @@ produkt;art;befund;dokument;seite
 36711;F;Zuschuss beider Wohnheime zusammen laut Übersicht 926,9 TEUR;HH2027_T1;52
 36111;F;Elternbeiträge übernommen für 1.371 Kinder (Ist 2025), 1,84 Mio. EUR. Plan 2027: 2,32 Mio. EUR.;HH2027_T1;75–76
 36111;F;Das Land zahlt eine Pauschale, im Mittel 51 % der Personalkosten.;HH2027_T1;75–76
-36111;E;Der Kreis reicht den größten Teil nur weiter. Eigener Spielraum ist im Haushalt nicht erkennbar.;HH2027_T1;75–76
+36111;E;83 % des Zuschusses 2025 sind die gesetzliche Pauschale je Kind (§ 12a KiFöG). Eigener Spielraum: nur Satzung zu aktuelleren Kinderzahlen und mittelbar die Elternbeiträge. Einzelheiten in D07-KITA.;HH2027_T1;629–630
 34111;E;Rückgriff auf Unterhaltspflichtige (Einzahlungen § 7 UVG) sank von 3,33 (2023) auf 0,92 Mio. EUR (2025). Der Plan 2027 rechnet mit 2,3 Mio. EUR.;daten/mengen.csv;34111
 36311;F;Schulsozialarbeit: Eigenanteil 438,0 TEUR im Plan 2027, Förderung bis Juli 2028;HH2027_T1;78–79
 36251;F;Eigenanteil an der Jugendförderung 38 %, verlangt sind mindestens 30 %;HH2027_T1;77
@@ -51,6 +51,10 @@ produkt;art;befund;dokument;seite
 54711;E;Erreichbares Wachstum 2028 bis 2032 ab Plan 2027: realistisch 5,7 %, Best Case 3,7 % im Jahr (bereinigter Ist-Trend abzüglich belegter Maßnahme). Zielpfad 3,5 %.;TH06/daten/D06-OEPNV.json;oepnv
 24111;E;Erreichbares Wachstum 2028 bis 2032 ab Plan 2027: realistisch und Best Case 3,5 % im Jahr. Zielpfad 3,5 %.;TH06/daten/D06-OEPNV.json;schuelerbefoerderung
 24111;E;Etwa 70 % des Anstiegs der Beförderungskosten 2025 bis 2027 entfallen geschätzt auf den freigestellten Verkehr.;TH06/daten/D06-OEPNV.json;schueler
+36111;R;Zuschuss 2020 bis 2025 +2,9 Mio. EUR: höhere Sätze der Pauschale +2,1, Elternbeiträge +0,6, geringere Landeszuweisung § 13a +0,3, Kinderzahl −0,2.;HH2022_E, HH2027_T1;595–597, 628–631
+36111;R;Betreute Kinder 13.031 (März 2026), bis 2031 −15 % (eigene Rechnung mit der Bevölkerungsprognose des Kreises). Erwarteter Zuschuss 2032 17,7 Mio. EUR, 0,1 % weniger im Jahr ab Plan 2027. Keine Maßnahme, sondern Entwicklung.;StaLA_6K504_2026-A, KT_2026-10-28_BV015-2026_Anl_Kita-Bedarfsplan-2027plus;24–25, 25–26
+36111;R;Finanzplanung 2030 liegt 2,4 Mio. EUR über dem erwarteten Wert, weil sie mit gleich vielen Kindern rechnet. Befund ohne Betrag.;HH2027_T1;629–631
+36111;F;Entgeltverträge mit den Trägern sind nach dem Bedarfsplan in 9 von 15 Kommunen veraltet, fehlend oder strittig.;KT_2026-10-28_BV015-2026_Anl_Kita-Bedarfsplan-2027plus;47, 83, 127, 167, 197, 201, 259, 296, 389
 31141;F;Ausländische Empfänger von Hilfe zum Lebensunterhalt und Grundsicherung im Saalekreis: 75 (2021), 255 (2022), 285 (2023), 350 (2024), 430 (2025). Nach Angabe der Verwaltung stammten im September 2024 rund 90 % der etwa 200 Krankenhilfe-Fälle aus der Ukraine (Sozialausschuss 23.09.2024 S. 3).;StaLa 6K101 2021–2025;10 (2021), 11 (ab 2022), 22
 31211;E;2020 bis 2025 stiegen die Unterkunftskosten je Haushalt um 5,0 % im Jahr, die Zahl der Haushalte sank um 2,7 % im Jahr.;HH2022_E, HH2027_T1;537, 561
 31411;E;Personen je besetzter Stelle 99 (2020) und 95 (2025): Das Personal wuchs mit den Fällen.;HH2021_T1, HH2026_T1;204–205, 228

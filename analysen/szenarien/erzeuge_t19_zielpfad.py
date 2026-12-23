@@ -36,15 +36,16 @@ PARAMETER = {
         'Hilfen zur Erziehung': (6.1, 'D07-HZE, korridor real_prozent'),        # Best Case: ERREICHBAR_BEST
         'ÖPNV und Schülerbeförderung': (3.2, 'nur Rate, T35 vorläufig, Kapitelbasis mit Personal 28,94 → 33,86'),
         'Kita': (-0.1, 'nur Rate, T36 vorläufig PR 400, Kapitelbasis mit Personal 17,84 → 17,74'),
-        'Soziales': (3.1, 'nur Rate, T37 vorläufig PR 402, Kapitelbasis mit Personal 25,04'),
+        'Soziales': (3.0, 'T37 PR 402, ohne Personal, gilt nur für 12 Produkte mit 18,96; Rest offen'),
         'Kultur und freiwillige Leistungen': ('trend', 'Maßnahmen im Bündel, Abschnitt 2'),
     },
 }
 # Best Case der Bereiche mit Analyse (%/J ab Plan 2027): HzE D07 best_prozent; ÖPNV T35 vorläufig 28,94 → 15,32 + 16,15
-ERREICHBAR_BEST = {'Hilfen zur Erziehung': 4.5, 'ÖPNV und Schülerbeförderung': 1.7, 'Kita': -0.1, 'Soziales': 2.8}   # Kita: T36 ohne eigene Maßnahmen
+ERREICHBAR_BEST = {'Hilfen zur Erziehung': 4.5, 'ÖPNV und Schülerbeförderung': 1.7, 'Kita': -0.1, 'Soziales': 2.6}   # Kita: T36 ohne eigene Maßnahmen
 PERSONAL = {f: {int(j): v for j, v in d.items()} for f, d in json.load(open(os.path.join(
     ROOT, 'analysen', 'szenarien', 'personal_t25.json'), encoding='utf-8')).items() if f != 'quelle'}
 STARTS = (2028, 2029, 2030)
+TEILBASIS = {'Soziales': 18.96}   # T37: Rate gilt nur für diesen Teil (Plan 2027 ohne Personal), Rest des Bereichs offen
 
 with contextlib.redirect_stdout(io.StringIO()):
     G = runpy.run_path(os.path.join(ROOT, 'gesamtanalyse', 'werkzeuge', 'erzeuge_6.py'), run_name='zielpfad')
@@ -139,8 +140,9 @@ for name, b in ber.items():
     e, q = PARAMETER['erreichbar'].get(name, (None, ''))
     if e == 'trend':                                               # Bündelmaßnahme: hier zum Trend, Wirkung in Abschnitt 2
         e = 100 * t if isinstance(t, float) and o[0] > 0 and o[1] > 0 else 0.0
-    err = o[2] + abs(o[2]) * ((1 + e / 100) ** n - 1) if e is not None else None
-    zeilen.append({'bereich': name, 'ist_2020': o[0], 'ist_2025': o[1], 'plan_2027': o[2], 'trend': tart, 'trend_2032': trend,
+    teil = TEILBASIS.get(name, o[2]) if e is not None else o[2]
+    err = (teil + abs(teil) * ((1 + e / 100) ** n - 1) + (o[2] - teil) * (1 + g) ** n) if e is not None else None
+    zeilen.append({'teil': teil, 'bereich': name, 'ist_2020': o[0], 'ist_2025': o[1], 'plan_2027': o[2], 'trend': tart, 'trend_2032': trend,
                    'pfad_2032': pfad, 'erreichbar_proz': e, 'quelle': q, 'erreichbar_2032': err,
                    'reserve': None if err is None else pfad - err})
 zeilen.sort(key=lambda z: -z['plan_2027'])
@@ -152,8 +154,8 @@ pers['reserve'] = pers['pfad_2032'] - pers['erreichbar_2032']
 PFAD_GESAMT = Z27 * (1 + g) ** n
 bekannt = [z for z in zeilen if z['erreichbar_proz'] is not None]
 uebrige = [z for z in zeilen if z['erreichbar_proz'] is None]
-rest_basis = sum(z['plan_2027'] for z in uebrige)
-rest_2032 = PFAD_GESAMT - pers['erreichbar_2032'] - sum(z['erreichbar_2032'] for z in bekannt)
+rest_basis = sum(z['plan_2027'] for z in uebrige) + sum(z['plan_2027'] - z['teil'] for z in bekannt)
+rest_2032 = PFAD_GESAMT - pers['erreichbar_2032'] - sum(z['erreichbar_2032'] - (z['plan_2027'] - z['teil']) * (1 + g) ** n for z in bekannt)
 g_rest = (rest_2032 / rest_basis) ** (1 / n) - 1
 g_rest_ns = ((rest_2032 + PERSONAL['realistisch'][2032]) / rest_basis) ** (1 / n) - 1   # Netto-Stopp in den 3,5 %
 
@@ -172,7 +174,7 @@ def alles(gr, fall):
             teile[z['bereich']] = z['trend_2032'] - KULTUR[fall][2032]
         else:
             e = z['erreichbar_proz'] if fall == 'realistisch' else ERREICHBAR_BEST[z['bereich']]
-            teile[z['bereich']] = wachse(z['plan_2027'], e)
+            teile[z['bereich']] = wachse(z['teil'], e)
     teile['Personal (Trend − Netto-Stopp T25)'] = pers['trend_2032'] - PERSONAL[fall][2032]
     rest = budget - sum(teile.values())
     return {'budget_2032': budget, 'teile': teile, 'offen_2032': rest, 'offen_wachstum': (rest / rest_basis) ** (1 / n) - 1}

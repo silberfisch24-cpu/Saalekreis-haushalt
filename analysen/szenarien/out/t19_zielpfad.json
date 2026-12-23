@@ -99,6 +99,7 @@
  },
  "bereiche": [
   {
+   "teil": 41.5017,
    "bereich": "Hilfen zur Erziehung",
    "ist_2020": 21.1537,
    "ist_2025": 32.1051,
@@ -112,6 +113,7 @@
    "reserve": -6.5101
   },
   {
+   "teil": 28.4711,
    "bereich": "ÖPNV und Schülerbeförderung",
    "ist_2020": 14.136,
    "ist_2025": 22.5395,
@@ -125,6 +127,7 @@
    "reserve": 0.4872
   },
   {
+   "teil": 25.558,
    "bereich": "Schulen",
    "ist_2020": 10.4283,
    "ist_2025": 20.0792,
@@ -138,6 +141,7 @@
    "reserve": null
   },
   {
+   "teil": 18.96,
    "bereich": "Soziales",
    "ist_2020": 14.6533,
    "ist_2025": 18.2316,
@@ -145,12 +149,13 @@
    "trend": "4,5 %",
    "trend_2032": 25.1995,
    "pfad_2032": 24.0549,
-   "erreichbar_proz": 3.1,
-   "quelle": "nur Rate, T37 vorläufig PR 402, Kapitelbasis mit Personal 25,04",
-   "erreichbar_2032": 23.5937,
-   "reserve": 0.4613
+   "erreichbar_proz": 3.0,
+   "quelle": "T37 PR 402, ohne Personal, gilt nur für 12 Produkte mit 18,96; Rest offen",
+   "erreichbar_2032": 23.5162,
+   "reserve": 0.5387
   },
   {
+   "teil": 16.4428,
    "bereich": "Kita",
    "ist_2020": 12.4954,
    "ist_2025": 15.2885,
@@ -164,6 +169,7 @@
    "reserve": 3.1681
   },
   {
+   "teil": 13.299,
    "bereich": "Verwaltung",
    "ist_2020": 5.4701,
    "ist_2025": 9.449,
@@ -177,6 +183,7 @@
    "reserve": null
   },
   {
+   "teil": 4.8534,
    "bereich": "Übrige Jugend",
    "ist_2020": 2.7777,
    "ist_2025": 4.6491,
@@ -190,6 +197,7 @@
    "reserve": null
   },
   {
+   "teil": 2.7741,
    "bereich": "Bau, Straßen, Umwelt",
    "ist_2020": 1.502,
    "ist_2025": 8.4435,
@@ -203,6 +211,7 @@
    "reserve": null
   },
   {
+   "teil": 2.325,
    "bereich": "Kultur und freiwillige Leistungen",
    "ist_2020": 1.3688,
    "ist_2025": 2.0328,
@@ -216,6 +225,7 @@
    "reserve": -0.6915
   },
   {
+   "teil": 0.4458,
    "bereich": "Gesundheit",
    "ist_2020": 0.2269,
    "ist_2025": -0.4706,
@@ -229,6 +239,7 @@
    "reserve": null
   },
   {
+   "teil": -1.489,
    "bereich": "Ordnung",
    "ist_2020": -2.0046,
    "ist_2025": -1.4695,
@@ -256,12 +267,12 @@
    "ek_2032": -12.5959,
    "ek_min": -12.5959,
    "realistisch": {
-    "offen_2032": 42.6057,
-    "offen_wachstum": -0.0128
+    "offen_2032": 44.2195,
+    "offen_wachstum": -0.011
    },
    "best": {
-    "offen_2032": 56.4601,
-    "offen_wachstum": 0.0444
+    "offen_2032": 58.1561,
+    "offen_wachstum": 0.0447
    }
   },
   "Ausgleich 2032 und EK ≥ 0 (B)": {
@@ -270,12 +281,12 @@
    "ek_2032": 6.7828,
    "ek_min": 0.0,
    "realistisch": {
-    "offen_2032": 36.2954,
-    "offen_wachstum": -0.044
+    "offen_2032": 37.9093,
+    "offen_wachstum": -0.041
    },
    "best": {
-    "offen_2032": 50.1498,
-    "offen_wachstum": 0.0199
+    "offen_2032": 51.8459,
+    "offen_wachstum": 0.021
    }
   },
   "Zielpfad 3,5 %": {
@@ -284,19 +295,19 @@
    "ek_2032": -49.5356,
    "ek_min": -49.5356,
    "realistisch": {
-    "offen_2032": 54.7443,
-    "offen_wachstum": 0.038
+    "offen_2032": 56.3582,
+    "offen_wachstum": 0.0382
    },
    "best": {
-    "offen_2032": 68.5987,
-    "offen_wachstum": 0.0859
+    "offen_2032": 70.2947,
+    "offen_wachstum": 0.0851
    }
   }
  },
  "uebrige": {
-  "basis_2027": 45.4413,
-  "budget_2032": 38.8883,
-  "wachstum": -0.0307,
-  "wachstum_netto_stopp_im_pfad": 0.0323
+  "basis_2027": 46.7349,
+  "budget_2032": 40.5022,
+  "wachstum": -0.0282,
+  "wachstum_netto_stopp_im_pfad": 0.0327
  }
 }

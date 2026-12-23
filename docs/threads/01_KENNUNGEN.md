@@ -18,6 +18,7 @@
 | T25 / T25.x | Personalkosten-Stellschrauben (T25.1 Stellenplan je Entgeltgruppe, T25.R Recherche) | `analysen/personalkosten/` |
 | T27 / T33 | Teil D: Hilfen zur Erziehung / Datengrundlage | `gesamtanalyse/D_einzelanalysen/`, `…/grundlage/` |
 | T28 / T30 / T31 | Kennzahlen der Produkte / Risiken bis 2032 / Tragbarkeit Investitionen | `analysen/kennzahlen/`, `risiken/`, `investitionen_tragbarkeit/` |
+| T38–T41 | Vergleichsdaten HH 2026: Burgenlandkreis (T38, Schema und Regeln), Mansfeld-Südharz, Anhalt-Bitterfeld, Halle | `analysen/vergleichskreise/` (je Kreis eigener Unterordner) |
 | P | Unabhängige Prüfung (prüft und merged PRs) | `docs/pruefung/` |
 | R | Rechtsgrundlagen LSA | `docs/06_RECHTSGRUNDLAGEN.md`, `docs/recht/` |
 | A | Aufräumlauf alle 2 Nächte (Struktur, keine Inhalte) | `docs/` (Struktur), `docs/archiv/` |

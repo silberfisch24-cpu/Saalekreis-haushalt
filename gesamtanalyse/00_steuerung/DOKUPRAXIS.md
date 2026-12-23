@@ -4,7 +4,7 @@
 
 Die Arbeitsweise (Prüfung, Merge, Sparregeln, Regelvorschläge, Rückwirkung neuer Regeln) steht in `ARBEITSWEISE.md`.
 
-**Maßstab jeder Regel:** (Z1) Sie zeigt, wie die drei Ziele erreichbar sind: Haushalt 2032 ausgeglichen, Eigenkapital nie negativ, Kreisumlage höchstens +10 Punkte, dazu das Nebenziel, Kassenkredite zu vermeiden, mindestens aber so niedrig wie möglich zu halten (nachrangig zu den drei Zielen). (Z2) Sie macht den Text kürzer und klarer für Leser ohne Datenkenntnis. (Z3) Sie sorgt dafür, dass jedes Kapitel gleich aufgebaut ist und gleich aussieht.
+**Maßstab jeder Regel:** (Z1) Sie zeigt, wie die drei Ziele erreichbar sind (Startjahr 2028, Zielpfad nach B0): Haushalt 2032 ausgeglichen, Eigenkapital nie negativ, Kreisumlage höchstens +10 Punkte, dazu das Nebenziel, Kassenkredite zu vermeiden, mindestens aber so niedrig wie möglich zu halten (nachrangig zu den drei Zielen). (Z2) Sie macht den Text kürzer und klarer für Leser ohne Datenkenntnis. (Z3) Sie sorgt dafür, dass jedes Kapitel gleich aufgebaut ist und gleich aussieht.
 
 ## A Was der Leser sieht
 
@@ -28,6 +28,11 @@ Die Arbeitsweise (Prüfung, Merge, Sparregeln, Regelvorschläge, Rückwirkung ne
 
 ## B Wie wir rechnen
 
+- **B0 Startjahr und Zielpfad** (Christian 23.12.2026).
+  - Basis-Startjahr ist der Haushalt 2028. Maßnahmen wirken über das Konsolidierungskonzept und die Haushalte ab 2028. 2027 sind nur eng begrenzte Ausnahmen durch den Landrat möglich (Besetzung von Stellen, direkte Auszahlungen bei freiwilligen Leistungen); im Jahrespfad steht für 2027 die Wirkung 0.
+  - Zielpfad: Der Zuschussbedarf der Teilhaushalte 01–09 zusammen (Zeile 25) wächst ab dem Plan 2027 höchstens um 3,5 % im Jahr. Maßnahmen werden vom Ist 2025 aus gerechnet (B1).
+  - Jedes Kapitel in Teil D nennt das erreichbare Wachstum seines Bereichs ab 2028 und den Abstand zum Zielpfad als Betrag 2032. Ein Bereich über dem Pfad verbraucht Reserve der übrigen, einer darunter gibt Reserve ab. Kultur und Hilfen zur Erziehung bekommen nur diese Kennzeile, ihre Texte werden nicht neu geschrieben.
+  - Keine Doppelzählung mit dem Sparbündel der Szenarien (Stellen, freiwillige Leistungen, Entgelte, Dämpfung): Jede Wirkung geht nur einmal in die Abschlussrechnung.
 - **B1 Basis Ist 2025 mit Gegenprobe.** Ist 2025 aus dem HH 2027 ist der Ausgangspunkt für Niveau und Trend. Auffälligkeiten kommen in die Mastertabelle. Jeder Vorschlag wird gegen den Plan 2027, den Ansatz 2026 und den Vorbericht 2027 geprüft:
   - bestätigt
   - schon im Plan enthalten (dann zählt nur der Teil darüber)
@@ -36,12 +41,9 @@ Die Arbeitsweise (Prüfung, Merge, Sparregeln, Regelvorschläge, Rückwirkung ne
 - **B3 Grundrechnung** am Anfang jeder Analyse: Gesamtkosten und Zuschuss, Ist 2020 und 2025, Steigerung gesamt und pro Jahr. Der **Zuschuss** gilt überall nach interner Leistungsverrechnung (Zeile 25). Lücken werden geschlossen über (ü) oder „–“. Vorläufige Werte (Ist vor Jahresabschluss, etwa Ist 2019/2020 aus den Planentwürfen) tragen (v) hinter dem Wert und in der Notiz, z. B. „zuschuss: 23,8099 (v) | 35,5854“. Es gibt keine Doppelrechnung.
 - **B4 Hebel je Rechtsbindung und Kostenart.**
   - Echte Pflicht: 0.
-  - Pflicht mit Spielraum und Rechtsanspruch: Wirkung gegenüber dem Trendpfad über Preis, Menge, Form und Dauer. Ein Plan über dem erwartbaren Ist ist nur ein Befund ohne Betrag.
+  - Pflicht mit Spielraum (mit oder ohne Rechtsanspruch): Die Pflicht wird gesetzeskonform und kostensparend erfüllt – Kostendämpfung, nicht Kürzung; keine pauschalen Sätze. Geprüft werden: gesetzlicher Spielraum mit Fundstelle, Vergleichskennzahlen anderer Kreise, Fallbearbeitung, Digitalisierung, günstigere Leistungsform, kürzere Dauer. Eine Dämpfung gegenüber dem Trendpfad wird nur angesetzt, wo Spielraum und Kennzahl oder Beispiel belegt sind; sonst „offen“ mit einer klärenden Frage. Vorhandene Kennzahlen und Belege (Kennzahlen, Konsolidierungsvergleich, Jugendhilfe-Konzepte, Controlling, Rahmenverträge) zuerst nutzen. Ein Plan über dem erwartbaren Ist ist nur ein Befund ohne Betrag.
   - Freiwillig: Entgelt-Zieldeckung, im Best Case zusätzlich 25 % des Rests.
-  - **Maßstab je Bereich ist der Zielpfad** (seit 23.12.2026): das höchste jährliche Wachstum des Zuschussbedarfs, mit dem die Ziele erreichbar sind (Wert aus der Datendatei der Szenarien, derzeit rund 3,2 bis 4,2 % bei Start 2027). Er ersetzt die vorläufigen 5 und 10 % für Pflicht mit Spielraum ohne Rechtsanspruch.
-  - Jedes Kapitel in Teil D nennt das erreichbare Wachstum seines Bereichs und den Abstand zum Zielpfad als Betrag 2032. Liegt ein Bereich darüber, verbraucht er Reserve der übrigen Bereiche; liegt er darunter, gibt er Reserve ab. Die Budgettabelle je Bereich führt beides zusammen.
-  - Bestehende Kapitel (Kultur, Hilfen zur Erziehung) bekommen nur die Kennzeile zum Zielpfad; ihre Texte werden nicht neu geschrieben.
-  - Sachkosten sind ab 2028 kürzbar. Personal sinkt nur über Abgänge: Altersabgänge laut Plan plus sonstige Abgänge als gekennzeichnete Annahme (2 %), höchstens bis zum Stand 2022, ohne Fallsteuerung/ASD.
+  - Sachkosten sind ab 2028 kürzbar. Personal zählt nur im Querschnitt und sinkt nur über Abgänge (Netto-Stopp ab April 2027 als zulässige Ausnahme, Wirkung 2027 = 0): Altersabgänge laut Plan plus sonstige Abgänge als gekennzeichnete Annahme (2 %), höchstens bis zum Stand 2022, ohne Fallsteuerung/ASD. Spart Fallbearbeitung oder Digitalisierung Personal, gehört das in den Querschnitt; in Teil D zählt nur die Wirkung auf die Leistungskosten.
 - **B5 Wirkung 2032 und Zeitverlauf.**
   - Jede Maßnahme hat eine Zahl, die Wirkung 2032 in Euro von 2032. Mengenhebel werden mit 1,27 gerechnet (Tarif 3,5 % pro Jahr), Trendhebel als Differenz der Pfade, Prozenthebel als Prozent des Blockwerts 2032.
   - Dazu kommt der Jahrespfad 2028–2032 mit erstem und vollem Wirkungsjahr sowie der Angabe, ob die Maßnahme zahlungswirksam ist.
@@ -49,6 +51,7 @@ Die Arbeitsweise (Prüfung, Merge, Sparregeln, Regelvorschläge, Rückwirkung ne
 - **B6 Eigene Einsparung und Kreisumlage nie in einer Zahl.** Zuerst wird der Aufwand gesenkt, dann der Ertrag erhöht, zuletzt die Kreisumlage.
 - **B7 Zahlen nur einmal erzeugen.** Jede Zahl kommt aus einer Datendatei und hat eine Herkunft.
 - **B8 Früh wirken.** Bei gleicher Wirkung 2032 hat die Maßnahme Vorrang, die früher wirkt. Der Jahrespfad weist dafür zusätzlich die kumulierte Wirkung 2028–2032 aus; zahlungswirksame Maßnahmen senken den Kassenkredit (Nebenziel).
+- **B9 Vergleiche mit anderen Kommunen.** Verglichen wird nur die gleiche kommunale Ebene mit gleicher Bezugsgröße. Werte anderer Kreise stammen nur aus deren Haushalt 2026 (Ansatz 2026 gegen Ansatz 2026 des Saalekreises), ohne Trendaussagen und ohne HH 2027. Ist eine Ebene nicht sauber trennbar (etwa kreisfreie Stadt Halle), wird der Wert gekennzeichnet und in der Regel nicht verwendet; Ausnahmen nur nach gesonderter Prüfung durch P. Externe Werte liegen getrennt von der eigenen Datenbank, erscheinen nur als gekennzeichneter Vergleich und fließen nie in Modell oder Szenarien. Einzelheiten: `analysen/vergleichskreise/README.md`.
 
 ## C Wie das Werkzeug setzt
 

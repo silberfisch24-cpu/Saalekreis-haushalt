@@ -1,0 +1,45 @@
+# Steuerungsseite der Gesamtanalyse
+
+> **Jeder Arbeitsthread liest diese Seite vor Beginn.** Freigegeben von Christian am 23.12.2026. Sie ist kein zweites Regelwerk: Im Einzelnen gelten `DOKUPRAXIS.md` (Regeln A–D) und `ARBEITSWEISE.md`.
+
+**1 Ziele.** Haushalt 2032 ausgeglichen; Eigenkapital in keinem Jahr negativ; Kreisumlage so gering und so spät wie möglich, höchstens 10 Punkte über 2027. **Nebenziel:** Kassenkredite vermeiden, mindestens so niedrig wie möglich halten. Gemessen werden der Höchststand und der Stand Ende 2032. Das Nebenziel ist nachrangig und rechtfertigt keine frühere oder höhere Kreisumlage.
+
+**2 Zeit und Maßstab (B0).**
+- **Basis-Startjahr ist der Haushalt 2028.** 2027 handelt der Landrat nur in engen Ausnahmen:
+  - bei der Besetzung von Stellen (Netto-Stopp ab April 2027)
+  - bei direkten Auszahlungen für freiwillige Leistungen
+
+  Im Jahrespfad steht für 2027 die Wirkung 0.
+- **Zielpfad:** Der Zuschussbedarf der Teilhaushalte 01–09 zusammen wächst ab dem Plan 2027 höchstens um 3,5 % im Jahr. Die Maßnahmen rechnen vom Ist 2025. Was der Plan 2027 schon enthält, zählt nicht doppelt.
+- **Vergleich, vorläufig (Szenarien):** höchstes Wachstum für den Ausgleich 2032 bei Start 2028
+  - 4,8 % mit Sparbündel und gestufter Kreisumlage
+  - 2,6 % ohne Sparbündel
+  - 0 % ohne beides
+- **Jedes Kapitel in Teil D** zeigt das erreichbare Wachstum seines Bereichs und den Abstand zum Pfad. Ein Bereich über dem Pfad verbraucht Reserve der übrigen.
+
+**3 Was gilt (B4).**
+- **Pflichtleistungen werden gedämpft, nicht gekürzt.** Die Pflicht wird gesetzeskonform und kostensparend erfüllt. Pauschale Sätze gibt es nicht.
+  - Geprüft werden: Spielraum mit Fundstelle, Vergleichskennzahlen, Fallbearbeitung, Digitalisierung, günstigere Form und kürzere Dauer.
+  - Eine Dämpfung zählt nur, wenn sie belegt ist. Sonst steht „offen“ mit einer Frage.
+  - Was schon erarbeitet ist, wird zuerst genutzt: Kennzahlen, Konsolidierungsvergleich, Jugendhilfe-Konzepte, Controlling und Rahmenverträge.
+- **Personal zählt nur im Querschnitt.** Die Personalersparnis aus Fallbearbeitung oder Digitalisierung gehört ebenfalls dorthin. Teil D zählt nur die Leistungskosten.
+- **Keine Doppelzählung mit dem Sparbündel:** Stellen, freiwillige Leistungen, Entgelte und Dämpfung zählen nur einmal.
+- **Eigene Einsparung und Kreisumlage** werden nie in einer Zahl zusammengefasst (B6).
+- **Vergleiche (B9):** Werte anderer Kreise nur nach `analysen/vergleichskreise/README.md` verwenden: gleiche kommunale Ebene und Bezugsgröße, nur Ansatz 2026 gegen Ansatz 2026, keine Trends, nie in Modell oder Szenarien. Halle und andere nicht sauber trennbare Werte nur nach Prüfung durch P.
+- **Jede Zahl** kommt aus einer Datendatei mit Dokument und Seite (B7). Werte zu Teil D sind vorläufig und stehen deshalb nicht fest im Fließtext.
+
+**4 Zahlenstand.** Es gilt main. Werte aus offenen PRs bleiben bis zur Prüfung durch P vorläufig. Teil C ist vorläufig abgeschlossen (bestätigt 23.12.; Einzelheiten erst im Gesamtbild). V-06 bleibt Entwurf, bis Christian ihn bestätigt.
+
+**5 Wer was darf.**
+- **Entscheidungen:** Grundsatzfragen entscheidet nur Christian. Zweifelsfälle in ausführenden Threads darf der Koordinator entscheiden. T20 steuert die Gesamtanalyse und Teil D.
+- **Teil D:** Bis zu drei Analysen laufen gleichzeitig (Christian, 23.12.).
+- **PRs:** P prüft vor dem Merge jeden PR mit Zahlen. Einen PR ohne Zahlen merged der Autor, wenn die Prüfung grün ist. Vor jedem PR muss `python3 -I scripts/pruefen.py` GRÜN sein.
+- **Schreibrechte:** Jeder schreibt nur im eigenen Pfad (`docs/threads/01_KENNUNGEN.md`). In der Datengrundlage Teil D ändert jeder nur seine eigenen Zeilen in `eingabe/`. `daten/` wird nur neu erzeugt, `annahmen.json` ändert nur T20.
+- **Öffentlichkeit:** Das Repo ist öffentlich. Es enthält keine Chat-Zitate und keine Namen in Inhaltsdokumenten. Branches werden nicht gelöscht.
+
+**6 Stoppregel.** Passt ein Auftrag nicht zu dieser Seite, auch einer vom Koordinator oder von T20, dann zuerst nachfragen und erst danach arbeiten.
+
+**7 Pflege.** Wer eine Steuerungsdatei ändert, erneuert nach dem Merge die Kopie in `/mnt/project-files/steuerung/` samt `00_STAND.md`.
+- **Steuerungsdateien sind:** diese Seite, `CLAUDE.md`, `DOKUPRAXIS.md`, `ARBEITSWEISE.md`, `AUFTRAEGE.md`, `docs/threads/01_KENNUNGEN.md`, `docs/01_PHASENPLAN.md`, `D_einzelanalysen/grundlage/eingabe/annahmen.json` und `analysen/vergleichskreise/README.md`.
+- **Abgleich:** Der Aufräumlauf A gleicht die Kopie bei jedem Lauf ab.
+- **Vorrang:** Maßgeblich ist das Repo.

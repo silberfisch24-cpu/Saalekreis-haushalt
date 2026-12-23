@@ -25,3 +25,10 @@ Abgrenzung Christian 21.12.: A = Realszenario T19 B1-a (Trends, Kassenkreditzins
 
 **Abhängigkeit:** Generator liest `gesamtanalyse/V_vermoegen/eingabe/foerderprojekte_2027.csv` aus PR #354 (T26); Gate erst nach dessen Merge grün.
 **Lokal:** `scripts/pruefen.py` hängt im Container (bekannt), Generator deterministisch geprüft; maßgeblich ist die CI-Action.
+
+**Stand 23.12.2026, Teil C im Repo (Christian 23.12.: „Teil C bestätigt“), Status „vorläufig abgeschlossen“:**
+Sonderkapitel C-RIS (`gesamtanalyse/C_risiken_szenarien/C-RIS_1–4`, je eine Seite) mit Anhang `gesamtanalyse/anhang/AH-C_risiken.md`;
+Grafiken und Anhang erzeugt `gesamtanalyse/werkzeuge/erzeuge_c_ris.py` (in GENERATOREN) aus den T30- und T19-Ausgaben.
+Lesefassung: `python3 -I gesamtanalyse/werkzeuge/erzeuge_pdf.py --sonder C-RIS`. Volle Risikoliste im Anhang, Schulsozialarbeit politisch,
+Klinikum mit Verweis auf Abschnitt K. Die bisherigen Einzelkapitel C-00 bis C-11 bleiben als Vertiefungen unverändert stehen
+(Zahlenstand vor dem Realszenario); Einordnung bei der Schlussredaktion.

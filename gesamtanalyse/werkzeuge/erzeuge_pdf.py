@@ -435,9 +435,10 @@ def seiten_einleitung():
 
 
 def sonder_dateien(kid):
-    """Seiten eines Sonderkapitels (Kopf `id` = kid oder kid-<n>) in D_einzelanalysen/, nach id sortiert."""
+    """Seiten eines Sonderkapitels (Kopf `id` = kid oder kid-<n>) in D_einzelanalysen/ oder C_risiken_szenarien/,
+    nach id sortiert."""
     treffer = []
-    for f in (GA / "D_einzelanalysen").glob("TH*/*.md"):
+    for f in [*(GA / "D_einzelanalysen").glob("TH*/*.md"), *(GA / "C_risiken_szenarien").glob("*.md")]:
         k, _ = trenne_kopf(f.read_text(encoding="utf-8"))
         i = str(k.get("id", ""))
         if i == kid or re.fullmatch(re.escape(kid) + r"-\d+", i):
@@ -515,7 +516,7 @@ def main():
     ap.add_argument("--th")
     ap.add_argument("--einleitung", action="store_true", help="Lese-PDF Einleitung Teil 1–6 und Anhänge")
     ap.add_argument("--nur-html", action="store_true")
-    ap.add_argument("--sonder", help="Sonderkapitel Teil D nach id der ersten Seite, z. B. D07-HZE")
+    ap.add_argument("--sonder", help="Sonderkapitel Teil C/D nach id der ersten Seite, z. B. D07-HZE oder C-RIS")
     a = ap.parse_args()
     if a.muster:
         d = GA / "D_einzelanalysen" / "TH05"
@@ -529,7 +530,7 @@ def main():
         name, titel = "EINLEITUNG_Teile_1-6_Lesefassung", "Gesamtanalyse – Einleitung Teil 1–6 und Anhänge"
     elif a.sonder:
         seiten, kopf = seiten_sonder(a.sonder)
-        name, titel = f"Sonderkapitel_{a.sonder}", f"Gesamtanalyse – Teil D, {kopf.get('titel', a.sonder)}"
+        name, titel = f"Sonderkapitel_{a.sonder}", f"Gesamtanalyse – Teil {kopf.get('teil', 'D')}, {kopf.get('titel', a.sonder)}"
     elif a.th:
         d = GA / "D_einzelanalysen" / f"TH{a.th}"
         md = sorted(p for p in d.glob("*.md") if re.match(r"\d{5}_", p.name))

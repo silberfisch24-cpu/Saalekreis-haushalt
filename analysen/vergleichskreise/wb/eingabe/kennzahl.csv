@@ -1,0 +1,65 @@
+produkt_nr;name_druck;definition_druck;einheit;jahr;stichtag;wertart;wert_druck;kennzahl_norm;fundort;bezugsgroesse;bezug_stichtag;vergleich_begruendung;dokument;pdf_seite
+;Einwohner;Stand per 31.12. laut Statistischem Landesamt;Personen;2024;2024-12-31;Ist;121.694;EINWOHNER;Vorbericht;keine;;Bezugsgröße, kein Vergleichswert;VB;5
+;Fläche;;km²;2024;2024-12-31;Ist;1.933,65;;Vorbericht;keine;;Strukturangabe, kein Vergleichswert;VB;5
+;Länge der Kreisstraßen;;km;2024;2024-12-31;Ist;319,791;;Vorbericht;keine;;Strukturangabe, kein Vergleichswert;VB;5
+;Überregionale Radwege;;km;2024;2024-12-31;Ist;120,95;;Vorbericht;keine;;Strukturangabe, kein Vergleichswert;VB;5
+;Schülerzahl Grundschule;Schuljahr 2025/2026;Schüler;2025;;Ist;4.089;;Vorbericht;keine;;Schulen aller Träger im Kreisgebiet, nicht nur Kreisschulen;VB;9
+;Schülerzahl Sekundarschule;Schuljahr 2025/2026;Schüler;2025;;Ist;2.521;;Vorbericht;keine;;Schulen aller Träger im Kreisgebiet, Trägerschaft nicht genannt;VB;9
+;Schülerzahl Gemeinschaftsschule;Schuljahr 2025/2026;Schüler;2025;;Ist;916;;Vorbericht;keine;;Schulen aller Träger im Kreisgebiet, Trägerschaft nicht genannt;VB;9
+;Schülerzahl Gymnasium;Schuljahr 2025/2026;Schüler;2025;;Ist;2.522;;Vorbericht;keine;;Schulen aller Träger im Kreisgebiet, Trägerschaft nicht genannt;VB;9
+;Schülerzahl Förderschule;Schuljahr 2025/2026;Schüler;2025;;Ist;662;;Vorbericht;keine;;Schulen aller Träger im Kreisgebiet, Trägerschaft nicht genannt;VB;9
+;Schülerzahl Gesamtschule in freier Trägerschaft;Schuljahr 2025/2026;Schüler;2025;;Ist;611;;Vorbericht;keine;;Freie Trägerschaft, keine Kreisaufgabe;VB;9
+;Schülerzahl Berufsschule;Schuljahr 2025/2026;Schüler;2025;;Ist;1.435;;Vorbericht;keine;;Trägerschaft nicht genannt;VB;9
+611100;Kreisumlagehebesatz;;%;2026;;Plan;38,36;KU_SATZ;Vorbericht;keine;;Umlagegrundlagen je Kreis verschieden, Freigabe durch P offen;VB;10
+611100;Kreisumlage je Einwohner;;EUR;2026;;Plan;464,28;;Vorbericht;Einwohner gesamt;2024-12-31;Freigabe durch P offen;VB;23
+611100;Schlüsselzuweisung für Hilfe zur Erziehung nach §§ 27 - 35 SGB VIII (411103);Verteilung nach Einwohnern unter 27 Jahren;EUR;2026;;Plan;6.397.200;;Vorbericht;keine;;Zentral in 611100 gebucht, nicht im Produkt 363300;VB;22
+611100;Schlüsselzuweisung für Schülerbeförderung (411104);;EUR;2026;;Plan;1.964.300;;Vorbericht;keine;;Zentral in 611100 gebucht, nicht im Produkt 241100;VB;22
+611100;Schlüsselzuweisung für Unterhaltung Kreisstraßen (411105);;EUR;2026;;Plan;2.408.100;;Vorbericht;keine;;Zentral in 611100 gebucht, nicht im Produkt 542100;VB;22
+611100;Auftragskostenpauschale nach § 4 FAG (413104);;EUR;2026;;Plan;22.613.500;;Vorbericht;keine;;Zentral in 611100 gebucht;VB;22
+;Anteil der Aufwendungen für freiwillige Aufgaben an den Gesamtaufwendungen;rund;%;2026;;Plan;1,1;;Vorbericht;keine;;Abgrenzung der freiwilligen Aufgaben im Plan nicht genannt;VB;35
+;Anteil der Personalaufwendungen an den ordentlichen Aufwendungen;Der Text nennt als Bezug 289.075.800 EUR, Plan und Satzung 289.495.800 EUR;%;2026;;Plan;19,93;;Vorbericht;keine;;Quote hängt von durchlaufenden Fördermitteln ab;VB;38
+;Tarif- und Besoldungssteigerung in der Personalkostenplanung;Kostensteigerung für die Angestellten, enthält Tariferhöhungen 2025 und 2026;%;2026;;Plan;6,4;;Vorbericht;keine;;Planungsannahme, keine Leistungskennzahl;VB;36
+;Wegfall unbesetzter Stellen in der Personalkostenplanung;Erstmalige Nichtberücksichtigung der bei der Planung 2026 unbesetzten Stellen;EUR;2026;;Plan;-2.336.000;;Vorbericht;keine;;Planungsannahme, erklärt den Vergleich zum Vorjahr;VB;38
+361100;Betreute Kinder unter drei Jahren;Statistik des Landkreises zum 01.03.2025;Kinder;2025;2025-03-01;Ist;1.357;KITA_KINDER;Vorbericht;keine;;Stichtag 01.03.2025, Ist-Wert, nicht Plan 2026;VB;52
+361100;Betreute Kinder von drei Jahren bis zum Eintritt in die Schule;Statistik des Landkreises zum 01.03.2025;Kinder;2025;2025-03-01;Ist;3.504;KITA_KINDER;Vorbericht;keine;;Stichtag 01.03.2025, Ist-Wert, nicht Plan 2026;VB;52
+361100;Betreute Schulkinder;Statistik des Landkreises zum 01.03.2025;Kinder;2025;2025-03-01;Ist;3.384;KITA_KINDER;Vorbericht;keine;;Stichtag 01.03.2025, Ist-Wert, nicht Plan 2026;VB;52
+361100;Landesanteil § 12 KiFöG je Kind unter drei Jahren und Monat;Bescheid des Landesjugendamtes für 2025;EUR/Monat;2025;;Ist;561,54;;Vorbericht;Kinder unter 3;2025-03-01;Bescheid 2025, nicht Plan 2026;VB;52
+361100;Landesanteil § 12 KiFöG je Kind von drei Jahren bis Schule und Monat;Bescheid des Landesjugendamtes für 2025;EUR/Monat;2025;;Ist;255,18;;Vorbericht;Kinder 3 bis Schule;2025-03-01;Bescheid 2025, nicht Plan 2026;VB;52
+361100;Landesanteil § 12 KiFöG je Schulkind und Monat;Bescheid des Landesjugendamtes für 2025;EUR/Monat;2025;;Ist;92,95;;Vorbericht;Schulkinder;2025-03-01;Bescheid 2025, nicht Plan 2026;VB;52
+361100;Eigene Mittel des Landkreises § 12a Abs. 2 KiFöG je Kind unter drei Jahren und Monat;Aufstockung der zugewiesenen Mittel;EUR/Monat;2025;;Ist;156,99;;Vorbericht;Kinder unter 3;2025-03-01;Jahr im Text nicht ausdrücklich genannt, Stand Bescheid 2025;VB;52
+361100;Eigene Mittel des Landkreises § 12a Abs. 2 KiFöG je Kind von drei Jahren bis Schule und Monat;Aufstockung der zugewiesenen Mittel;EUR/Monat;2025;;Ist;92,85;;Vorbericht;Kinder 3 bis Schule;2025-03-01;Jahr im Text nicht ausdrücklich genannt, Stand Bescheid 2025;VB;52
+361100;Eigene Mittel des Landkreises § 12a Abs. 2 KiFöG je Schulkind und Monat;Aufstockung der zugewiesenen Mittel;EUR/Monat;2025;;Ist;42,66;;Vorbericht;Schulkinder;2025-03-01;Jahr im Text nicht ausdrücklich genannt, Stand Bescheid 2025;VB;52
+312100;Reine Leistungsaufwendungen Kosten der Unterkunft und Heizung;rund, in Mio. EUR gedruckt;Mio. EUR;2026;;Plan;17,6;;Vorbericht;keine;;Gerundete Textangabe;VB;54
+312100;Beteiligung des Bundes an den Kosten der Unterkunft und Heizung;;%;2026;;Plan;62,8;;Vorbericht;keine;;Gesetzliche Quote, kein Steuerungswert;VB;54
+312100;Erstattungssatz Landesmittel und Sonderbedarfs-Bundesergänzungszuweisungen;Anteil an den Aufwendungen für Unterkunft und Heizung;%;2026;;Plan;16,2;;Vorbericht;keine;;Planungsannahme des Kreises;VB;54
+312100;Eigenanteil des Landkreises an den Leistungen für Unterkunft und Heizung;rund, in TEUR gedruckt;TEUR;2026;;Plan;2.279,2;;Vorbericht;keine;;Freigabe durch P offen;VB;54
+311600;Leistungsberechtigte Grundsicherung im Alter über 65 Jahre;Fallzahl der Haushaltsplanung;Fälle;2026;;Plan;450;GRUSI_FAELLE;Vorbericht;keine;;Teilgruppe, nur mit den erwerbsgeminderten Fällen zusammen vergleichbar;VB;55
+311600;Leistungsberechtigte Grundsicherung bei dauerhafter Erwerbsminderung;Fallzahl der Haushaltsplanung;Fälle;2026;;Plan;690;GRUSI_FAELLE;Vorbericht;keine;;Teilgruppe, nur mit den Altersfällen zusammen vergleichbar;VB;55
+341100;Fälle Unterhaltsvorschuss gesamt;Fallzahl der Haushaltsplanung;Fälle;2026;;Plan;1.762;UVG_FAELLE;Vorbericht;keine;;Freigabe durch P offen;VB;58
+341100;Fälle Unterhaltsvorschuss 0 bis 5 Jahre;Fallzahl der Haushaltsplanung;Fälle;2026;;Plan;313;;Vorbericht;keine;;Teilgruppe;VB;58
+341100;Fälle Unterhaltsvorschuss 6 bis 11 Jahre;Fallzahl der Haushaltsplanung;Fälle;2026;;Plan;664;;Vorbericht;keine;;Teilgruppe;VB;58
+341100;Fälle Unterhaltsvorschuss 12 bis 17 Jahre;Fallzahl der Haushaltsplanung;Fälle;2026;;Plan;785;;Vorbericht;keine;;Teilgruppe;VB;58
+341100;Durchschnittlicher Zahlbetrag 0 bis 5 Jahre;;EUR/Monat;2026;;Plan;222;;Vorbericht;Zahlfälle 0–5;;Stichtag der Fallzahl nicht genannt;VB;58
+341100;Durchschnittlicher Zahlbetrag 6 bis 11 Jahre;;EUR/Monat;2026;;Plan;277;;Vorbericht;Zahlfälle 6–11;;Stichtag der Fallzahl nicht genannt;VB;58
+341100;Durchschnittlicher Zahlbetrag 12 bis 17 Jahre;;EUR/Monat;2026;;Plan;337;;Vorbericht;Zahlfälle 12–17;;Stichtag der Fallzahl nicht genannt;VB;58
+241100;Kosten der Schülerbeförderung nach § 71 SchulG LSA;;EUR;2026;;Plan;8.410.200;;Vorbericht;keine;;Abgrenzung zum ÖPNV je Kreis nicht geprüft;VB;57
+241100;Davon Schülerbeförderung im Linienverkehr;;EUR;2026;;Plan;6.117.100;;Vorbericht;keine;;Abgrenzung zum ÖPNV je Kreis nicht geprüft;VB;57
+241100;Davon freigestellte Schülerbeförderung;;EUR;2026;;Plan;1.877.900;;Vorbericht;keine;;Schülerzahl im freigestellten Verkehr nicht genannt;VB;57
+241100;Davon sonstige Schülerbeförderung;;EUR;2026;;Plan;127.700;;Vorbericht;keine;;Teilbetrag;VB;57
+241100;Davon Schülerbeförderung Sekundarstufe II;;EUR;2026;;Plan;287.500;;Vorbericht;keine;;Teilbetrag;VB;57
+;Budget präventive Jugendhilfe;Beschluss I/158-16/2022, jährlich +2 %, vier Leistungsbereiche;EUR;2026;;Plan;2.431.700;;Vorbericht;keine;;Kreiseigene Abgrenzung über mehrere Produkte;VB;58
+;Kostensatz des Landes je Asylbewerber und Jahr;Pauschalerstattung;EUR/Jahr;2026;;Plan;12.300;;Vorbericht;keine;;Landeseinheitlicher Satz, kein Kreiswert;VB;80
+612100;Schuldenstand aus Investitionskrediten am Jahresende;voraussichtlich;EUR;2026;2026-12-31;Plan;35.450.905;;Vorbericht;keine;;Freigabe durch P offen;VB;76
+612100;Höchstbetrag der Liquiditätskredite ohne Genehmigung;ein Fünftel der Einzahlungen aus laufender Verwaltungstätigkeit;EUR;2026;;Plan;53.565.940;;Vorbericht;keine;;Rechengröße aus dem Finanzplan;VB;79
+612100;Verbindlichkeiten aus Liquiditätskrediten;voraussichtlicher Stand zu Beginn des Haushaltsjahres;EUR;2026;2026-01-01;Plan;43.500.000;;Anlage;keine;;Freigabe durch P offen;VBK;1
+612100;Verbindlichkeiten aus Kreditaufnahmen für Investitionen;voraussichtlicher Stand zu Beginn des Haushaltsjahres;EUR;2026;2026-01-01;Plan;32.785.305;;Anlage;keine;;Freigabe durch P offen;VBK;1
+612100;Summe aller Verbindlichkeiten;voraussichtlicher Stand zu Beginn des Haushaltsjahres;EUR;2026;2026-01-01;Plan;81.676.369;;Anlage;keine;;Freigabe durch P offen;VBK;1
+612100;Rücklagen;voraussichtlicher Stand zu Beginn des Haushaltsjahres;EUR;2026;2026-01-01;Plan;3.145.504;;Anlage;keine;;Freigabe durch P offen;RL;1
+;Verpflichtungsermächtigungen: fällig 2027;;EUR;2026;;Plan;10.950.000;;Anlage;keine;;Kreiseigene Bauvorhaben;VE;2
+;Verpflichtungsermächtigungen: fällig 2028;;EUR;2026;;Plan;18.150.000;;Anlage;keine;;Kreiseigene Bauvorhaben;VE;2
+;Verpflichtungsermächtigungen: fällig 2029;;EUR;2026;;Plan;19.080.000;;Anlage;keine;;Kreiseigene Bauvorhaben;VE;2
+;Verpflichtungsermächtigungen: fällig 2030;;EUR;2026;;Plan;4.720.000;;Anlage;keine;;Kreiseigene Bauvorhaben;VE;2
+;Lücke zur angerechneten Kreisumlage im FAG;rund, in Mio. EUR gedruckt;Mio. EUR;2026;;Plan;7,4;;Konsolidierungskonzept;keine;;Berechnung des Kreises;HKK;18
+;Einsparung Personalmaßnahmen (Maßnahme 03/2026);mindestens 2 Stellen im Jahr, ca.;EUR;2026;;Plan;100.000;;Konsolidierungskonzept;keine;;Erwartung des Kreises, nicht belegt;HKK;19
+;Einsparung digitaler Versanddienstleister (Maßnahme 04/2026);theoretisch, 240.000 Briefe je 1 EUR;EUR;2026;;Plan;240.000;;Konsolidierungskonzept;keine;;Theoretischer Wert laut Konzept, noch in Prüfung;HKK;20
+;Einsparung Mitarbeiterbeteiligung (Maßnahme 05/2026);jährlich erhofft;EUR;2026;;Plan;100.000;;Konsolidierungskonzept;keine;;Erwartung des Kreises, nicht belegt;HKK;20

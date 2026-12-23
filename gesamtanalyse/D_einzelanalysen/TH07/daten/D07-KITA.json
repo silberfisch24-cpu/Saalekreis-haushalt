@@ -63,6 +63,42 @@
      "2031": 17.2923,
      "2032": 17.7426
     }
+   },
+   "abweichung_trend": {
+    "trend_2032": 19.5651,
+    "trend_rechnung": "Ist 2025 ohne Personal 15,2885 × (1 + 3,59 %)^7; Rate aus Ist 2020 12,4954 + doppelt gezahlte Zuweisung 0,3235 bis Ist 2025",
+    "einmaleffekte": [
+     {
+      "jahr": 2020,
+      "mio": -0.3235,
+      "typ": "einmalig",
+      "beleg": "HH2021_T1 S. 62; HH2022_E S. 595; HH2023_HP S. 607",
+      "text": "Zuweisung § 13a für zwei Jahre (2019 und 2020) in einem Jahr; minderte den Zuschuss 2020"
+     }
+    ],
+    "posten": [
+     {
+      "art": "entwicklung",
+      "real_mio": -3.5442,
+      "best_mio": -3.5442,
+      "beleg": "StaLA_6K504_2026-A S. 24–25; KT_2026-10-28_BV015-2026_Anl_Kita-Bedarfsplan-2027plus S. 25–26",
+      "text": "Weniger betreute Kinder als am 1. März 2025: Stand 2026 amtlich gezählt, danach eigene Rechnung mit der Bevölkerungsprognose des Kreises bei gleichem Anteil betreuter Kinder. Steigt der Hortanteil wie im Bedarfsplan geplant, liegt der Pfad 2032 um 0,47 Mio. EUR höher."
+     },
+     {
+      "art": "entwicklung",
+      "real_mio": 0.3265,
+      "best_mio": 0.3265,
+      "beleg": "HH2027_T1 S. 629; KiFöG LSA § 13a",
+      "text": "Die Zuweisung des Landes nach § 13a endet 2026, Betrag des Jahres 2025."
+     },
+     {
+      "art": "fortschreibung",
+      "real_mio": -0.0624,
+      "best_mio": -0.0624,
+      "beleg": "",
+      "text": "Rest: Sätze und Übriges mit 3,5 % im Jahr, Elternbeiträge je Kind wie 2022 bis 2025, statt des Trends aller Teile zusammen."
+     }
+    ]
    }
   }
  },
@@ -874,6 +910,82 @@
    "kreisanteil_je_kind": 1109.0
   }
  ],
+ "vergleich_zuschuss": {
+  "hinweis": "Planwerte (Ansatz 2026), Zuschuss vor Verrechnung; nur Vergleich, nicht im Modell",
+  "kreise": [
+   {
+    "kreis": "Saalekreis",
+    "zuschuss_eur": 17505200.0,
+    "einwohner": 182451,
+    "kinder": 13031,
+    "je_einwohner": 95.94,
+    "je_kind": 1343.0,
+    "kinder_je_1000_einwohner": 71.4,
+    "beleg_haushalt": "HH2026_T1 S. 637/639",
+    "beleg_kinder": "StaLA_6K504_2026-A S. 24"
+   },
+   {
+    "kreis": "Burgenlandkreis",
+    "zuschuss_eur": 14939300.0,
+    "einwohner": 173684,
+    "kinder": 11622,
+    "je_einwohner": 86.01,
+    "je_kind": 1285.0,
+    "kinder_je_1000_einwohner": 66.9,
+    "beleg_haushalt": "BLK_HH2026_ENTWURF S. 505/506",
+    "beleg_kinder": "StaLA_6K504_2026-A S. 24"
+   },
+   {
+    "kreis": "Mansfeld-Südharz",
+    "zuschuss_eur": 11370000.0,
+    "einwohner": 129029,
+    "kinder": 7659,
+    "je_einwohner": 88.12,
+    "je_kind": 1485.0,
+    "kinder_je_1000_einwohner": 59.4,
+    "beleg_haushalt": "MSH_HH2026_T1 S. 641/642",
+    "beleg_kinder": "StaLA_6K504_2026-A S. 24"
+   },
+   {
+    "kreis": "Anhalt-Bitterfeld",
+    "zuschuss_eur": 13292300.0,
+    "einwohner": 153035,
+    "kinder": 9758,
+    "je_einwohner": 86.86,
+    "je_kind": 1362.0,
+    "kinder_je_1000_einwohner": 63.8,
+    "beleg_haushalt": "ABI_HH2026_GESAMTPLAN S. 6931",
+    "beleg_kinder": "StaLA_6K504_2026-A S. 24"
+   },
+   {
+    "kreis": "Harz",
+    "zuschuss_eur": 15844300.0,
+    "einwohner": 205484,
+    "kinder": 12136,
+    "je_einwohner": 77.11,
+    "je_kind": 1306.0,
+    "kinder_je_1000_einwohner": 59.1,
+    "beleg_haushalt": "HRZ_HH2026_09_TEILPLAN4 S. 194/198/246/281",
+    "beleg_kinder": "StaLA_6K504_2026-A S. 24"
+   },
+   {
+    "kreis": "Wittenberg",
+    "zuschuss_eur": 10213600.0,
+    "einwohner": 121694,
+    "kinder": 7913,
+    "je_einwohner": 83.93,
+    "je_kind": 1291.0,
+    "kinder_je_1000_einwohner": 65.0,
+    "beleg_haushalt": "WB_HH2026_PRODUKTUEBERSICHT S. 4",
+    "beleg_kinder": "StaLA_6K504_2026-A S. 24"
+   }
+  ],
+  "median_andere": {
+   "je_einwohner": 86.01,
+   "je_kind": 1306.0,
+   "kinder_je_1000_einwohner": 63.8
+  }
+ },
  "gegenprobe_plan": {
   "2026": {
    "plan": 17.5052,

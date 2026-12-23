@@ -22,7 +22,7 @@
   - Hilfen zur Erziehung (363301, 363302, 363401), nur als Gesamtsumme. 363301 enthält 8.230.600 EUR nach § 9 FAG (S. 6947).
   - Schülerbeförderung und ÖPNV (241101, 547001), nur als Summe. 241101 enthält 1.915.200 EUR nach § 10 FAG (S. 6591).
   - Unterkunft (312101). Das Produkt enthält die Landesmittel zum SGB II, Konten 405200 (3.641.000 EUR) und 405300 (362.400 EUR; S. 7024).
-  - Wohngeld (346101). Der Landkreis bearbeitet es auch für die Stadt Zerbst, gegen Erstattung von 153.000 EUR (S. 6913).
+  - Wohngeld (346101). Der Landkreis bearbeitet es auch für die Stadt Zerbst, gegen Erstattung von 153.000 EUR (S. 6913). Bezugsgröße: Aufwand mit Zerbst (92.333 Einwohner), Zuschuss ohne Zerbst (71.209 Einwohner).
   - Der Saalekreis bucht FAG-Zuweisungen und Landesmittel zum SGB II zentral in 61111 (HH2026_T1, S. 769).
 - **Gesperrt:** Asyl (Unterkunft steht in 315501), Kreisstraßen (3.141.300 EUR nach § 11 FAG), Schulen und Kultur (Gebäudekosten stehen zentral in 111701). Alle übrigen Produkte sind noch nicht geprüft.
 - **Geteilte Produkte:** Einige Produktblätter stehen vollständig in mehreren Budgets. Sie sind einmal erfasst, im Hauptbudget. Daraus folgen Abweichungen zwischen Budget und Produktsumme, jede ist im Prüfbericht genannt.

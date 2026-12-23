@@ -83,7 +83,7 @@ EINSTUFUNG = {
     "3.4.1.1.01": ("überwiegend gleich", "verwendbar", "Beide: Unterhaltsvorschuss (S. 6920, HH2026_T1 S. 633). Nur Zuschuss vergleichen: Rückgriff, Wertberichtigungen und Auflösungen sind verschieden gebucht (S. 6921 bis 6923)."),
     "3.4.3.1.01": ("gleich", "verwendbar", "Beide: Betreuungsbehörde, vor allem Personal (S. 6925, HH2026_T1 S. 608)."),
     "3.4.6.1.01": ("überwiegend gleich", "gesperrt", "Beide: nur Verwaltungskosten der Wohngeldstelle. Nicht je Einwohner des ganzen Kreises vergleichen, weil Städte ab 20.000 Einwohnern Wohngeld selbst bearbeiten. "
-                   "Für die Stadt Zerbst arbeitet der Landkreis gegen Erstattung (153.000 EUR, Konto 448219, S. 6913). Freigabe durch P offen."),
+                   "Für die Stadt Zerbst arbeitet der Landkreis gegen Erstattung (153.000 EUR, Konto 448219, S. 6913). Zähler und Bezugsgröße müssen zusammenpassen: Aufwand mit 92.333 Einwohnern (einschließlich Zerbst) oder Zuschuss, in dem die Erstattung schon abgezogen ist, mit 71.209 Einwohnern (ohne Zerbst). Freigabe durch P offen."),
     "2.4.1.1.01": ("überwiegend gleich", "gesperrt", _LINIE), "5.4.7.0.01": ("überwiegend gleich", "gesperrt", _LINIE)}
 _GEBAEUDE = "Gebäudekosten stehen zentral in 111701 und kommen erst durch interne Verrechnung zum Produkt, soweit es Gebäude nutzt. Buchung im Saalekreis und Abgrenzung noch nicht geprüft."
 FAG = {"5.4.2.1.01": "3.141.300 EUR nach § 11 FAG"}

@@ -13,14 +13,14 @@ Schreibt
 Rechenweg (Mio. EUR des jeweiligen Jahres)
   Zuschuss ÖPNV = Zahlungen an OBS, PNVG, HAVAG − Landesmittel §§ 8, 9 ÖPNVG + übriger Zuschuss des Produkts.
   Regel B0: Ein Pfad liegt nur mit Beleg unter dem Ist-Trend. Die Finanzplanung des Kreises allein ist kein Beleg.
-  Trendmethode TH 06: Jahresrate aus Ist 2020 und Ist 2025 ohne Personal, fortgeschrieben ab Ist 2025. Ausnahme von „Gruppe nur im selben
+  Trendmethode TH 06: Jahresrate aus Ist 2020 und Ist 2025 ohne Personal, fortgeschrieben ab Plan 2027. Ausnahme von „Gruppe nur im selben
     Teilhaushalt“: ÖPNV (TH 06) und Schülerbeförderung (TH 04) werden zusammen gerechnet, weil das Deutschlandticket seit 2023 Kosten von
     der Schülerbeförderung zum ÖPNV verschiebt (JA 2023 S. 61, JA 2024 S. 65, 74; Richtung belegt, Höhe nicht).
-    Stufen (StadtLand+ und S 11, mehr Vertragskilometer und weggefallene Landesmittel Linie 5, Linie 708) werden vor der Rate abgezogen und
-    bleiben im Niveau. Einmalig im Ist 2025 steckt die Endabrechnung der OBS für 2024; sie wird vor der Rate und im Niveau abgezogen.
-    Der ÖPNV allein (eigene Rate) steht nur als Risiko daneben.
-  Pfad = Trend + belegte Entwicklung (Neuvergabe Schülerbeförderung: Plan 2027 über dem Wert, den der Gruppentrend für sie enthält; fester Betrag)
-    − Maßnahme „Zahlung an die PNVG nach geprüftem Bedarf“: realistisch 9,5 Mio. in 2028 laut Wirtschaftsplan der PNVG, danach mit der
+    Stufen (StadtLand+ und S 11, mehr Vertragskilometer und weggefallene Landesmittel Linie 5, Linie 708) werden vor der Rate abgezogen.
+    Einmalig im Ist 2025 steckt die Endabrechnung der OBS für 2024; sie wird ebenso abgezogen.
+    Die Einzelraten beider Produkte stehen nur als Risiko daneben.
+  Die Neuvergabe der Schülerbeförderung erklärt nur, warum der Plan 2027 über dem Trend aus dem Ist liegt (Posten plan_niveau, zählt nicht).
+  Pfad = Trend − Maßnahme „Zahlung an die PNVG nach geprüftem Bedarf“: realistisch 9,5 Mio. in 2028 laut Wirtschaftsplan der PNVG, danach mit der
     Rate des Trends; Best Case 9,5 Mio. bis 2031.
   Rückverteilung auf die beiden Teilhaushalte nach dem Anteil am Plan 2027. Bewertet wird die Summe ohne Personal.
   Schwach genutzte Fahrten, freigestellter Verkehr, StadtLand+/S 11 und Linie 5 sind offen und nicht angesetzt (nur Größenordnung).
@@ -163,35 +163,36 @@ def main():
     einmalig = e["obs_endabrechnung_2024"] / 1e3
     niveau = ges[2025] - einmalig
     q = ((niveau - stufen) / ges[2020]) ** (1 / 5)
-    trend = {j: niveau * q ** (j - 2025) for j in range(2025, 2033)}
+    trend_ist = {j: niveau * q ** (j - 2025) for j in (2025, 2026, 2027)}
+    trend = {j: ges[2027] * q ** (j - 2027) for j in range(2027, 2033)}
 
-    # Entwicklung: Der Plan 2027 der Schülerbeförderung liegt nach der Neuvergabe über dem Wert, den der Gruppentrend für sie enthält
+    # Nur Erklärung des Niveaus: Der Plan 2027 der Schülerbeförderung liegt nach der Neuvergabe über dem Wert, den der Trend aus dem Ist für sie enthält
     neuvergabe = ohne["24111"][2027] - ohne["24111"][2025] * q ** 2
 
     # Maßnahme: Zahlung an die PNVG nach dem Bedarf laut ihrem Wirtschaftsplan statt mit der Rate des Trends
-    p25, wp = zahl["PNVG", 2025][0], e["pnvg_wp_2028"] / 1e3
-    pnvg_trend = {j: p25 * q ** (j - 2025) for j in WIRK}
+    pnvg27, wp = zahl["PNVG", 2027][0], e["pnvg_wp_2028"] / 1e3
+    pnvg_trend = {j: pnvg27 * q ** (j - 2027) for j in WIRK}
     pnvg = {"real": {j: wp * q ** (j - 2028) for j in WIRK}, "best": {j: wp * q ** max(0, j - 2031) for j in WIRK}}
     bedarf = {nm: {j: pnvg_trend[j] - w[j] for j in WIRK} for nm, w in pnvg.items()}
-    pfad = {nm: {2027: ges[2027]} | {j: trend[j] + neuvergabe - bedarf[nm][j] for j in WIRK} for nm in ("real", "best")}
+    pfad = {nm: {2027: ges[2027]} | {j: trend[j] - bedarf[nm][j] for j in WIRK} for nm in ("real", "best")}
     ziel = {j: ges[2027] * (1 + e["zielpfad"] / 100) ** (j - 2027) for j in range(2027, 2033)}
 
     # Unsicherheit (nur Risikoband): Einzelraten je Produkt, gleicher Betrag je Jahr und logarithmische Ausgleichsgerade
     je_niveau = {p: ohne[p][2025] - (einmalig if p == "54711" else 0) for p in REIHEN}
     je_rate = {p: ((je_niveau[p] - (stufen if p == "54711" else 0)) / ohne[p][2020]) ** (1 / 5) for p in REIHEN}
-    je_trend = {p: {j: je_niveau[p] * je_rate[p] ** (j - 2025) for j in range(2025, 2033)} for p in REIHEN}
+    je_trend = {p: {j: ohne[p][2027] * je_rate[p] ** (j - 2027) for j in range(2027, 2033)} for p in REIHEN}
     abzug = {j: (stufe_land5 if j >= 2022 else 0) + (stufe_708 if j >= 2024 else 0) for j in range(2020, 2025)} | {2025: stufen + einmalig}
     lg = {j: math.log(ges[j] - abzug[j]) for j in range(2020, 2026)}
     steigung = sum((j - 2022.5) * w for j, w in lg.items()) / sum((j - 2022.5) ** 2 for j in lg)
     unsicherheit = dict(
         rate_je_produkt_prozent={p: r((x - 1) * 100, 1) for p, x in je_rate.items()},
         trend_2032=dict(je_produkt=r(sum(w[2032] for w in je_trend.values())),
-                        linear=r(niveau + 7 * (niveau - stufen - ges[2020]) / 5),
-                        ausgleichsgerade=r(niveau * math.exp(steigung) ** 7)))
-    risiko_oepnv = dict(
-        rate_prozent=r((je_rate["54711"] - 1) * 100, 1), trend={j: r(w, 3) for j, w in je_trend["54711"].items()},
-        anteil_gruppentrend_2032=r(trend[2032] * ohne["54711"][2027] / ges[2027], 3),
-        summe_je_produkt_2032=r(sum(w[2032] for w in je_trend.values()), 3), mehr_als_gruppentrend_2032=r(sum(w[2032] for w in je_trend.values()) - trend[2032], 3),
+                        linear=r(ges[2027] + (niveau - stufen - ges[2020])),
+                        ausgleichsgerade=r(ges[2027] * math.exp(steigung) ** 5)))
+    summe_je = sum(w[2032] for w in je_trend.values())
+    risiko_einzelraten = dict(
+        rate_prozent={p: r((x - 1) * 100, 1) for p, x in je_rate.items()}, trend={p: {j: r(w, 3) for j, w in x.items()} for p, x in je_trend.items()},
+        summe_2032=r(summe_je, 3), mehr_als_gruppentrend_2032=r(summe_je - trend[2032], 3),
         hinweis="nur Risikoband; die Höhe der Verschiebung durch das Deutschlandticket ist nicht belegt")
     nur_kosten = {j: summe(2027, 0) * k ** (j - 2027) - (land[2027] + land_plus * (j - 2027)) + ur[2027] * k ** (j - 2027) for j in WIRK}
 
@@ -256,8 +257,8 @@ def main():
 
     # Pfade je Produkt: Pfad, Trend und Posten der Summe nach dem Anteil am Plan 2027 verteilt, nur zur Darstellung. Personal +3,5 % im Jahr,
     # zählt nur im Querschnitt; für die Abschlussrechnung gilt die Summe ohne Personal.
-    rechnung = (f"Trend nur für ÖPNV und Schülerbeförderung zusammen: {g.de(trend[2032], 2)} = (Ist 2025 {g.de(ges[2025], 2)} − einmalig {g.de(einmalig, 2)}) × (1 + {g.de((q - 1) * 100, 2)} %)^7; "
-                f"Rate aus Ist 2020 (vorläufig) {g.de(ges[2020], 2)} und Ist 2025 − einmalig − Stufen {g.de(stufen, 2)}, Mio. EUR ohne Personal. "
+    rechnung = (f"Trend nur für ÖPNV und Schülerbeförderung zusammen: {g.de(trend[2032], 2)} = Plan 2027 {g.de(ges[2027], 2)} × (1 + {g.de((q - 1) * 100, 2)} %)^5; "
+                f"Rate aus Ist 2020 (vorläufig) {g.de(ges[2020], 2)} und Ist 2025 {g.de(ges[2025], 2)} − einmalig {g.de(einmalig, 2)} − Stufen {g.de(stufen, 2)}, Mio. EUR ohne Personal. "
                 "Ausnahme Gruppe über zwei Teilhaushalte wegen der Kostenverschiebung durch das Deutschlandticket; "
                 "je Produkt der Anteil am Plan 2027")
     stufen_liste = [
@@ -269,8 +270,8 @@ def main():
              text="Endabrechnung der OBS für 2024; Planwert, Ist-Buchung nicht einzeln belegt")]
 
     def posten(anteil):
-        return [dict(art="entwicklung", real_mio=r(neuvergabe * anteil, 3), best_mio=r(neuvergabe * anteil, 3), beleg="HH2027_T1 S. 51–52",
-                     text="Schülerbeförderung: Neuvergabe ab Schuljahr 2026/27 und höherer Ticketpreis, Plan 2027 über dem Trend"),
+        return [dict(art="plan_niveau", real_mio=r(neuvergabe * anteil, 3), best_mio=r(neuvergabe * anteil, 3), beleg="HH2027_T1 S. 51–52",
+                     text="Schülerbeförderung: Neuvergabe ab Schuljahr 2026/27 und höherer Ticketpreis, erklärt nur den Plan 2027 über dem Trend, zählt nicht"),
                 dict(art="massnahme", real_mio=r(-bedarf["real"][2032] * anteil, 3), best_mio=r(-bedarf["best"][2032] * anteil, 3), beleg="HH2027_T2WP S. 164",
                      text="Zahlung an die PNVG nach dem Bedarf laut ihrem Wirtschaftsplan (9,5 Mio. EUR; realistisch 2028, Best Case bis 2031)")]
     pfade = {}
@@ -286,8 +287,8 @@ def main():
                                   einmaleffekte=stufen_liste if p == "54711" else [], posten=posten(anteil)))
     ist_trend = dict(
         ist_2020=r(ges[2020], 3), ist_2025=r(ges[2025], 3), stufen=r(stufen, 3), einmalig=r(einmalig, 3), rate_prozent=r((q - 1) * 100, 2),
-        trend={j: r(x, 3) for j, x in trend.items()}, trend_2032=r(trend[2032], 3), posten=posten(1), unsicherheit=unsicherheit,
-        risiko_oepnv_allein=risiko_oepnv)
+        trend_aus_ist={j: r(x, 3) for j, x in trend_ist.items()}, trend={j: r(x, 3) for j, x in trend.items()}, trend_2032=r(trend[2032], 3), posten=posten(1), unsicherheit=unsicherheit,
+        risiko_einzelraten=risiko_einzelraten)
     reserve = {nm: {j: r(ziel[j] - pfad[nm][j]) for j in WIRK} for nm in pfad}
     erreichbar = {"OEPNV_SCHUELER": dict(
         name="ÖPNV und Schülerbeförderung", produkte=list(REIHEN), zaehlt_im_querschnitt_personal=False, basis="ohne Personal",
@@ -316,7 +317,7 @@ def main():
         schueler=dict(schaetzung=schaetz, frei_2027_mitte=r(frei27), konten={"542901": {j: r(x) for j, x in bk.items()}, "542902": {j: r(x) for j, x in pf.items()}},
                       bez_fag={j: r(x) for j, x in bez.items()}, eigenlast_2025=r(sb[25, 2025][0] - bez[2025]), eigenlast_2027=r(sb[25, 2027][0] - bez[2027]),
                       anteil_ticket_prozent=r(e["schueler_ticket"] / e["schueler_gesamt"] * 100, 0)),
-        wirkung_bezug="Mio. EUR des jeweiligen Jahres gegen den bereinigten Ist-Trend beider Produkte zusammen (Regel B0)",
+        wirkung_bezug="Mio. EUR des jeweiligen Jahres gegen den Trend beider Produkte zusammen: Plan 2027, danach bereinigte Jahresrate 2020–2025 (Regel B0)",
         ist_trend=ist_trend, pfad_zuschussbedarf=pfade, produkte=produkte, erreichbares_wachstum=erreichbar,
         pnvg_je_km_ist_2025=r(zahl["PNVG", 2025][0] * 1e3 / e["pnvg_km_2025"]),
         kreisvergleich=kreisvergleich,
@@ -363,7 +364,7 @@ def grafik_pfade(oe, sb, ges, trend, pfad, ziel):
             svg.text(px(2027), y(ges[2027]) - 9, g.de(ges[2027]), 11, g.IST, "end", 600)
         for j in (2018, 2020, 2025, 2027, 2030, 2032):
             svg.text(px(j), 306, str(j), 10.5, g.TEXT, "middle")
-    g.legende(svg, 20, 338, [("Ist", g.TEXT, "linie"), ("Plan HH 2027", g.IST, "linie_plan"), ("Ist-Trend", g.SCHLECHT, "linie_plan"),
+    g.legende(svg, 20, 338, [("Ist", g.TEXT, "linie"), ("Plan HH 2027", g.IST, "linie_plan"), ("Trend ab Plan 2027", g.SCHLECHT, "linie_plan"),
                              ("erreichbar", g.GUT, "linie"), ("Zielpfad 3,5 %", "#6b4c9a", "linie_plan")])
     svg.schreibe(AUS / "grafiken" / f"{PID}_1.svg")
 

@@ -371,11 +371,11 @@
  },
  "pnvg_zahlung": {
   "trend": {
-   "2028": 9.96,
-   "2029": 10.71,
-   "2030": 11.52,
-   "2031": 12.39,
-   "2032": 13.33
+   "2028": 10.17,
+   "2029": 10.94,
+   "2030": 11.77,
+   "2031": 12.66,
+   "2032": 13.62
   },
   "real": {
    "2028": 9.5,
@@ -394,18 +394,18 @@
  },
  "zahlung_nach_bedarf": {
   "real": {
-   "2028": 0.46,
-   "2029": 0.49,
-   "2030": 0.53,
-   "2031": 0.57,
-   "2032": 0.61
+   "2028": 0.67,
+   "2029": 0.72,
+   "2030": 0.78,
+   "2031": 0.83,
+   "2032": 0.9
   },
   "best": {
-   "2028": 0.46,
-   "2029": 1.21,
-   "2030": 2.02,
-   "2031": 2.89,
-   "2032": 3.11
+   "2028": 0.67,
+   "2029": 1.44,
+   "2030": 2.27,
+   "2031": 3.16,
+   "2032": 3.4
   }
  },
  "schueler": {
@@ -460,36 +460,39 @@
   "eigenlast_2027": 12.06,
   "anteil_ticket_prozent": 54.0
  },
- "wirkung_bezug": "Mio. EUR des jeweiligen Jahres gegen den bereinigten Ist-Trend beider Produkte zusammen (Regel B0)",
+ "wirkung_bezug": "Mio. EUR des jeweiligen Jahres gegen den Trend beider Produkte zusammen: Plan 2027, danach bereinigte Jahresrate 2020–2025 (Regel B0)",
  "ist_trend": {
   "ist_2020": 14.136,
   "ist_2025": 22.539,
   "stufen": 1.952,
   "einmalig": 0.231,
   "rate_prozent": 7.57,
-  "trend": {
+  "trend_aus_ist": {
    "2025": 22.309,
    "2026": 23.997,
-   "2027": 25.812,
-   "2028": 27.765,
-   "2029": 29.866,
-   "2030": 32.126,
-   "2031": 34.557,
-   "2032": 37.171
+   "2027": 25.812
   },
-  "trend_2032": 37.171,
+  "trend": {
+   "2027": 28.471,
+   "2028": 30.625,
+   "2029": 32.942,
+   "2030": 35.435,
+   "2031": 38.116,
+   "2032": 41.0
+  },
+  "trend_2032": 41.0,
   "posten": [
    {
-    "art": "entwicklung",
+    "art": "plan_niveau",
     "real_mio": 1.917,
     "best_mio": 1.917,
     "beleg": "HH2027_T1 S. 51–52",
-    "text": "Schülerbeförderung: Neuvergabe ab Schuljahr 2026/27 und höherer Ticketpreis, Plan 2027 über dem Trend"
+    "text": "Schülerbeförderung: Neuvergabe ab Schuljahr 2026/27 und höherer Ticketpreis, erklärt nur den Plan 2027 über dem Trend, zählt nicht"
    },
    {
     "art": "massnahme",
-    "real_mio": -0.611,
-    "best_mio": -3.111,
+    "real_mio": -0.897,
+    "best_mio": -3.397,
     "beleg": "HH2027_T2WP S. 164",
     "text": "Zahlung an die PNVG nach dem Bedarf laut ihrem Wirtschaftsplan (9,5 Mio. EUR; realistisch 2028, Best Case bis 2031)"
    }
@@ -500,26 +503,36 @@
     "24111": 3.3
    },
    "trend_2032": {
-    "je_produkt": 41.78,
-    "linear": 31.02,
-    "ausgleichsgerade": 37.46
+    "je_produkt": 43.66,
+    "linear": 34.69,
+    "ausgleichsgerade": 41.23
    }
   },
-  "risiko_oepnv_allein": {
-   "rate_prozent": 13.4,
-   "trend": {
-    "2025": 11.925,
-    "2026": 13.52,
-    "2027": 15.329,
-    "2028": 17.38,
-    "2029": 19.705,
-    "2030": 22.341,
-    "2031": 25.331,
-    "2032": 28.72
+  "risiko_einzelraten": {
+   "rate_prozent": {
+    "54711": 13.4,
+    "24111": 3.3
    },
-   "anteil_gruppentrend_2032": 18.982,
-   "summe_je_produkt_2032": 41.785,
-   "mehr_als_gruppentrend_2032": 4.613,
+   "trend": {
+    "54711": {
+     "2027": 14.539,
+     "2028": 16.484,
+     "2029": 18.689,
+     "2030": 21.19,
+     "2031": 24.025,
+     "2032": 27.239
+    },
+    "24111": {
+     "2027": 13.932,
+     "2028": 14.397,
+     "2029": 14.877,
+     "2030": 15.373,
+     "2031": 15.886,
+     "2032": 16.416
+    }
+   },
+   "summe_2032": 43.655,
+   "mehr_als_gruppentrend_2032": 2.655,
    "hinweis": "nur Risikoband; die Höhe der Verschiebung durch das Deutschlandticket ist nicht belegt"
   }
  },
@@ -531,42 +544,42 @@
    "ohne_personal": {
     "real": {
      "2027": 14.5388,
-     "2028": 14.9242,
-     "2029": 15.9793,
-     "2030": 17.1143,
-     "2031": 18.3351,
-     "2032": 19.6483
+     "2028": 15.2965,
+     "2029": 16.4539,
+     "2030": 17.6988,
+     "2031": 19.0379,
+     "2032": 20.4784
     },
     "best": {
      "2027": 14.5388,
-     "2028": 14.9242,
-     "2029": 15.6123,
-     "2030": 16.3524,
-     "2031": 17.1485,
-     "2032": 18.372
+     "2028": 15.2965,
+     "2029": 16.0868,
+     "2030": 16.9369,
+     "2031": 17.8513,
+     "2032": 19.202
     }
    },
    "mit_personal": {
     "real": {
      "2027": 14.7574,
-     "2028": 15.1505,
-     "2029": 16.2135,
-     "2030": 17.3567,
-     "2031": 18.586,
-     "2032": 19.9079
+     "2028": 15.5228,
+     "2029": 16.688,
+     "2030": 17.9412,
+     "2031": 19.2888,
+     "2032": 20.738
     },
     "best": {
      "2027": 14.7574,
-     "2028": 15.1505,
-     "2029": 15.8465,
-     "2030": 16.5948,
-     "2031": 17.3994,
-     "2032": 18.6316
+     "2028": 15.5228,
+     "2029": 16.321,
+     "2030": 17.1793,
+     "2031": 18.1022,
+     "2032": 19.4616
     }
    },
    "abweichung_trend": {
-    "trend_2032": 18.982,
-    "trend_rechnung": "Trend nur für ÖPNV und Schülerbeförderung zusammen: 37,17 = (Ist 2025 22,54 − einmalig 0,23) × (1 + 7,57 %)^7; Rate aus Ist 2020 (vorläufig) 14,14 und Ist 2025 − einmalig − Stufen 1,95, Mio. EUR ohne Personal. Ausnahme Gruppe über zwei Teilhaushalte wegen der Kostenverschiebung durch das Deutschlandticket; je Produkt der Anteil am Plan 2027",
+    "trend_2032": 20.937,
+    "trend_rechnung": "Trend nur für ÖPNV und Schülerbeförderung zusammen: 41,00 = Plan 2027 28,47 × (1 + 7,57 %)^5; Rate aus Ist 2020 (vorläufig) 14,14 und Ist 2025 22,54 − einmalig 0,23 − Stufen 1,95, Mio. EUR ohne Personal. Ausnahme Gruppe über zwei Teilhaushalte wegen der Kostenverschiebung durch das Deutschlandticket; je Produkt der Anteil am Plan 2027",
     "einmaleffekte": [
      {
       "typ": "stufe",
@@ -606,16 +619,16 @@
     ],
     "posten": [
      {
-      "art": "entwicklung",
+      "art": "plan_niveau",
       "real_mio": 0.979,
       "best_mio": 0.979,
       "beleg": "HH2027_T1 S. 51–52",
-      "text": "Schülerbeförderung: Neuvergabe ab Schuljahr 2026/27 und höherer Ticketpreis, Plan 2027 über dem Trend"
+      "text": "Schülerbeförderung: Neuvergabe ab Schuljahr 2026/27 und höherer Ticketpreis, erklärt nur den Plan 2027 über dem Trend, zählt nicht"
      },
      {
       "art": "massnahme",
-      "real_mio": -0.312,
-      "best_mio": -1.589,
+      "real_mio": -0.458,
+      "best_mio": -1.735,
       "beleg": "HH2027_T2WP S. 164",
       "text": "Zahlung an die PNVG nach dem Bedarf laut ihrem Wirtschaftsplan (9,5 Mio. EUR; realistisch 2028, Best Case bis 2031)"
      }
@@ -629,55 +642,55 @@
    "ohne_personal": {
     "real": {
      "2027": 13.9323,
-     "2028": 14.3016,
-     "2029": 15.3127,
-     "2030": 16.4003,
-     "2031": 17.5702,
-     "2032": 18.8287
+     "2028": 14.6584,
+     "2029": 15.7675,
+     "2030": 16.9605,
+     "2031": 18.2437,
+     "2032": 19.6241
     },
     "best": {
      "2027": 13.9323,
-     "2028": 14.3016,
-     "2029": 14.961,
-     "2030": 15.6703,
-     "2031": 16.4332,
-     "2032": 17.6056
+     "2028": 14.6584,
+     "2029": 15.4157,
+     "2030": 16.2304,
+     "2031": 17.1067,
+     "2032": 18.401
     }
    },
    "mit_personal": {
     "real": {
      "2027": 14.1809,
-     "2028": 14.5589,
-     "2029": 15.579,
-     "2030": 16.676,
-     "2031": 17.8555,
-     "2032": 19.1239
+     "2028": 14.9157,
+     "2029": 16.0338,
+     "2030": 17.2361,
+     "2031": 18.529,
+     "2032": 19.9193
     },
     "best": {
      "2027": 14.1809,
-     "2028": 14.5589,
-     "2029": 15.2273,
-     "2030": 15.9459,
-     "2031": 16.7185,
-     "2032": 17.9008
+     "2028": 14.9157,
+     "2029": 15.682,
+     "2030": 16.506,
+     "2031": 17.3919,
+     "2032": 18.6962
     }
    },
    "abweichung_trend": {
-    "trend_2032": 18.19,
-    "trend_rechnung": "Trend nur für ÖPNV und Schülerbeförderung zusammen: 37,17 = (Ist 2025 22,54 − einmalig 0,23) × (1 + 7,57 %)^7; Rate aus Ist 2020 (vorläufig) 14,14 und Ist 2025 − einmalig − Stufen 1,95, Mio. EUR ohne Personal. Ausnahme Gruppe über zwei Teilhaushalte wegen der Kostenverschiebung durch das Deutschlandticket; je Produkt der Anteil am Plan 2027",
+    "trend_2032": 20.063,
+    "trend_rechnung": "Trend nur für ÖPNV und Schülerbeförderung zusammen: 41,00 = Plan 2027 28,47 × (1 + 7,57 %)^5; Rate aus Ist 2020 (vorläufig) 14,14 und Ist 2025 22,54 − einmalig 0,23 − Stufen 1,95, Mio. EUR ohne Personal. Ausnahme Gruppe über zwei Teilhaushalte wegen der Kostenverschiebung durch das Deutschlandticket; je Produkt der Anteil am Plan 2027",
     "einmaleffekte": [],
     "posten": [
      {
-      "art": "entwicklung",
+      "art": "plan_niveau",
       "real_mio": 0.938,
       "best_mio": 0.938,
       "beleg": "HH2027_T1 S. 51–52",
-      "text": "Schülerbeförderung: Neuvergabe ab Schuljahr 2026/27 und höherer Ticketpreis, Plan 2027 über dem Trend"
+      "text": "Schülerbeförderung: Neuvergabe ab Schuljahr 2026/27 und höherer Ticketpreis, erklärt nur den Plan 2027 über dem Trend, zählt nicht"
      },
      {
       "art": "massnahme",
-      "real_mio": -0.299,
-      "best_mio": -1.522,
+      "real_mio": -0.439,
+      "best_mio": -1.662,
       "beleg": "HH2027_T2WP S. 164",
       "text": "Zahlung an die PNVG nach dem Bedarf laut ihrem Wirtschaftsplan (9,5 Mio. EUR; realistisch 2028, Best Case bis 2031)"
      }
@@ -688,18 +701,18 @@
  "produkte": {
   "54711": {
    "wirkung_real": {
-    "2028": 0.457,
-    "2029": 0.491,
-    "2030": 0.528,
-    "2031": 0.568,
-    "2032": 0.611
+    "2028": 0.67,
+    "2029": 0.721,
+    "2030": 0.776,
+    "2031": 0.834,
+    "2032": 0.897
    },
    "wirkung_best": {
-    "2028": 0.457,
-    "2029": 1.21,
-    "2030": 2.02,
-    "2031": 2.892,
-    "2032": 3.111
+    "2028": 0.67,
+    "2029": 1.44,
+    "2030": 2.268,
+    "2031": 3.158,
+    "2032": 3.397
    }
   },
   "24111": {
@@ -734,25 +747,25 @@
    "wachstum_2020_2025": 9.8,
    "wachstum_2025_2027": 12.4,
    "erreichbar_ab_2027": {
-    "real": 6.2,
-    "best": 4.8
+    "real": 7.1,
+    "best": 5.7
    },
    "zuschuss_jahr": {
     "real": {
      "2027": 28.471,
-     "2028": 29.226,
-     "2029": 31.292,
-     "2030": 33.515,
-     "2031": 35.905,
-     "2032": 38.477
+     "2028": 29.955,
+     "2029": 32.221,
+     "2030": 34.659,
+     "2031": 37.282,
+     "2032": 40.102
     },
     "best": {
      "2027": 28.471,
-     "2028": 29.226,
-     "2029": 30.573,
-     "2030": 32.023,
-     "2031": 33.582,
-     "2032": 35.978
+     "2028": 29.955,
+     "2029": 31.503,
+     "2030": 33.167,
+     "2031": 34.958,
+     "2032": 37.603
     }
    },
    "zielpfad": {
@@ -766,23 +779,23 @@
    "zielpfad_2032": 33.815,
    "reserve_jahr": {
     "real": {
-     "2028": 0.24,
-     "2029": -0.79,
-     "2030": -1.95,
-     "2031": -3.23,
-     "2032": -4.66
+     "2028": -0.49,
+     "2029": -1.72,
+     "2030": -3.09,
+     "2031": -4.61,
+     "2032": -6.29
     },
     "best": {
-     "2028": 0.24,
-     "2029": -0.07,
-     "2030": -0.46,
-     "2031": -0.91,
-     "2032": -2.16
+     "2028": -0.49,
+     "2029": -1.0,
+     "2030": -1.6,
+     "2031": -2.29,
+     "2032": -3.79
     }
    },
    "reserve_2032": {
-    "real": -4.66,
-    "best": -2.16
+    "real": -6.29,
+    "best": -3.79
    }
   }
  },

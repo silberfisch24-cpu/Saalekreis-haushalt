@@ -1,0 +1,36 @@
+code;bezeichnung;einheit
+HZE_FAELLE_STAT;Fälle stationäre Hilfen (§§ 34, 35a stationär);Fälle
+HZE_FAELLE_AMB;Fälle ambulante Hilfen (§§ 29–31, 35);Fälle
+HZE_FAELLE_TEILSTAT;Fälle Tagesgruppe (§ 32);Fälle
+HZE_FAELLE_VZP;Fälle Vollzeitpflege (§ 33);Fälle
+HZE_FAELLE_35A;Fälle Eingliederungshilfe § 35a;Fälle
+HZE_FAELLE_UMA;Fälle unbegleitete minderjährige Ausländer;Fälle
+HZE_ION;Inobhutnahmen (§ 42);Fälle
+HZE_KOSTEN_STAT_TAG;Kostensatz stationär je Tag;EUR/Tag
+HZE_KOSTEN_FLS;Kostensatz je Fachleistungsstunde;EUR/Stunde
+HZE_QUOTE_STAT;Anteil Kinder in stationärer Hilfe an der Altersgruppe;%
+KITA_KINDER;Betreute Kinder;Kinder
+KITA_PLAETZE;Plätze laut Bedarfsplanung oder Betriebserlaubnis;Plätze
+KITA_QUOTE;Betreuungsquote;%
+SBEF_SCHUELER;Beförderte Schülerinnen und Schüler;Personen
+SBEF_FREIGESTELLT;Davon im freigestellten Verkehr;Personen
+OEPNV_KM;Fahrplankilometer;km
+OEPNV_FAHRGAESTE;Fahrgäste;Personen
+KDU_BG;Bedarfsgemeinschaften SGB II;BG
+KDU_KOSTEN_BG;Kosten der Unterkunft je Bedarfsgemeinschaft und Monat;EUR/Monat
+GRUSI_FAELLE;Leistungsberechtigte Grundsicherung (4. Kap. SGB XII);Personen
+HZP_FAELLE;Leistungsberechtigte Hilfe zur Pflege;Personen
+EGH_FAELLE;Leistungsberechtigte Eingliederungshilfe SGB IX;Personen
+ASYL_PERSONEN;Leistungsberechtigte AsylbLG;Personen
+ASYL_PLAETZE;Unterbringungsplätze;Plätze
+WOGG_ANTRAEGE;Anträge Wohngeld;Anträge
+WOGG_FAELLE;Bewilligte Haushalte Wohngeld;Haushalte
+KRH_FAELLE;Leistungsberechtigte Krankenhilfe;Personen
+UVG_FAELLE;Zahlfälle Unterhaltsvorschuss;Fälle
+STELLEN_GESAMT;Stellen gesamt;VZÄ
+STELLEN_ASD;Stellen Allgemeiner Sozialer Dienst;VZÄ
+FAELLE_JE_VZAE;Fälle je Vollzeitstelle;Fälle/VZÄ
+KU_SATZ;Hebesatz Kreisumlage;%
+EINWOHNER;Einwohner;Personen
+SCHULE_SCHUELER;Schülerinnen und Schüler;Personen
+SCHULDEN_EW;Verschuldung je Einwohner;EUR/Einwohner

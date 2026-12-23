@@ -231,9 +231,23 @@ def main():
         zuschuss_je_einwohner_ansatz_2026={n: dict(saalekreis=r(e[f"sk_{n}_2026"] * 1e3 / ew_s, 0), mansfeld_suedharz=r(e[f"msh_{n}_2026"] * 1e3 / ew_m, 0))
                                            for n in ("oepnv", "schueler")},
         blk_ondemand_anteil_prozent=r(e["blk_ondemand_2028"] / e["blk_pvg_2028"] * 100, 0))
-    wirkung = {nm: {"54711": {j: r(sum(z_ohne[u, j] - z[u][j] for u in ("OBS", "PNVG")) + st["netz"][j], 3) for j in WIRK},
-                    "24111": {j: r(fr[j], 3) for j in WIRK}}
-               for nm, z, st, fr in (("real", z_real, s_real, ss_real), ("best", z_best, s_best, ss_best))}
+    # ---- 7 Übergabe an die Abschlussrechnung (Format wie D06-SOZ): Wirkung der Maßnahmen getrennt von der Reserve zum Zielpfad
+    bedarf = {nm: {j: sum(z_ohne[u, j] - z[u][j] for u in ("OBS", "PNVG")) for j in WIRK} for nm, z in (("real", z_real), ("best", z_best))}
+    produkte = {
+        "54711": {f"wirkung_{nm}": {j: r(bedarf[nm][j] + st["netz"][j], 3) for j in WIRK} for nm, st in (("real", s_real), ("best", s_best))},
+        "24111": {f"wirkung_{nm}": {j: r(st[j], 3) for j in WIRK} for nm, st in (("real", ss_real), ("best", ss_best))}}
+
+    def wachstum(name, nummern, x, v):
+        reserve = {nm: {j: r(v["zielpfad"][j] - v[nm][j]) for j in WIRK} for nm in ("real", "best")}
+        return dict(
+            name=name, produkte=nummern, zaehlt_im_querschnitt_personal=False,
+            zuschuss_2020=r(x[25, 2020][0], 3), zuschuss_2025=r(x[25, 2025][0], 3), plan_2027=r(x[25, 2027][0], 3), plan_2030=r(x[25, 2030][0], 3),
+            anstieg_2020_2025=r(x[25, 2025][0] - x[25, 2020][0], 3), wachstum_2020_2025=v["trend_2020_2025_prozent"],
+            wachstum_2025_2027=v["plan_2025_2027_prozent"], finanzplan_2027_2030=r(rate(x[25, 2027][0], x[25, 2030][0], 3), 1),
+            erreichbar_ab_2027={nm: v[f"wachstum_{nm}_ab_plan_2027"] for nm in ("real", "best")},
+            zuschuss_2032={nm: r(v[nm][2032], 3) for nm in ("real", "best")}, zielpfad_2032=r(v["zielpfad"][2032], 3),
+            reserve_jahr=reserve, reserve_2032={nm: w[2032] for nm, w in reserve.items()})
+    erreichbar = {"OEPNV": wachstum("ÖPNV", ["54711"], oe, v_oe), "SCHUELER": wachstum("Schülerbeförderung", ["24111"], sb, v_sb)}
     bez = bez_fag()
     aus_s = lambda s: {n: {j: r(x) for j, x in w.items()} for n, w in s.items()}
     daten = dict(
@@ -259,7 +273,7 @@ def main():
                       bez_fag={j: r(x) for j, x in bez.items()}, eigenlast_2025=r(sb[25, 2025][0] - bez[2025]), eigenlast_2027=r(sb[25, 2027][0] - bez[2027]),
                       anteil_ticket_prozent=r(e["schueler_ticket"] / e["schueler_gesamt"] * 100, 0)),
         wirkung_bezug="Mio. EUR des jeweiligen Jahres gegen die Fortschreibung ohne Maßnahmen (Plan 2027, Kosten +3,5 % im Jahr), nicht gegen den Trend 2020–2025",
-        wirkung_real=wirkung["real"], wirkung_best=wirkung["best"],
+        produkte=produkte, erreichbares_wachstum=erreichbar,
         pnvg_je_km_ist_2025=r(zahl["PNVG", 2025][0] * 1e3 / e["pnvg_km_2025"]),
         kreisvergleich=kreisvergleich,
         offen_2032=dict(linien_25_prozent=r(linien_2025 * k ** 7 * e["offen_linien"] / 100), linien_gesamt=r(linien_2025 * k ** 7)),

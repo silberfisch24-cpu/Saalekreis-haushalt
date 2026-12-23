@@ -1611,16 +1611,16 @@
     "posten": [
      {
       "art": "massnahme",
-      "real_mio": -2.64,
-      "best_mio": -5.28,
-      "text": "Pflegefamilie statt Heim (M8) und unabhängige Revision der Heimfälle (M9), für alle drei Produkte",
-      "beleg": "M8 eigene Kennzahl: Pflegeanteil Minderjährige 2016 56 %, 2025 48 % (Vorberichte HH 2018–2027, Fälle je Hilfeart; Anhang D07 Abschnitt 2); M9 Beispiel: Berlin Steglitz-Zehlendorf prüfte alle 197 jungen Volljährigen im Heim, 49 Hilfen beendet, 1,15 Mio. EUR (Abgeordnetenhaus Berlin, Vorlage 19/2418 B)"
+      "real_mio": -1.42,
+      "best_mio": -2.84,
+      "text": "Pflegefamilie statt Heim (M8), für die Gruppe der drei Produkte",
+      "beleg": "M8 eigene Kennzahl: Pflegeanteil Minderjährige 2016 56 %, 2025 48 % (Vorberichte HH 2018–2027, Fälle je Hilfeart; Anhang D07 Abschnitt 2); Risiko: im Kreis Düren war die Einsparung laut Rechnungsprüfung nur errechnet, im Haushalt nicht ablesbar"
      },
      {
       "art": "fortschreibung",
-      "real_mio": -0.3452,
-      "best_mio": -0.8548,
-      "beleg": "ohne Beleg nach B4: Zielkorridor als Steuerungsziel, Entgelte (M3), ambulante Richtwerte (M7), Schulbegleitung (M11)",
+      "real_mio": -1.5652,
+      "best_mio": -3.2948,
+      "beleg": "ohne Beleg nach B4: Zielkorridor als Steuerungsziel, Entgelte (M3), ambulante Richtwerte (M7), Revision der Heimfälle (M9), Schulbegleitung (M11)",
       "text": "Start Plan 2027, danach Kosten je Fall Tarif plus 2,6 (Best Case 1) Punkte; unbelegter Rest des Abstands"
      }
     ]
@@ -1674,7 +1674,7 @@
       "art": "fortschreibung",
       "real_mio": -0.2156,
       "best_mio": -0.9677,
-      "beleg": "ohne Beleg nach B4: Zielkorridor als Steuerungsziel, Entgelte (M3), ambulante Richtwerte (M7), Schulbegleitung (M11)",
+      "beleg": "ohne Beleg nach B4: Zielkorridor als Steuerungsziel, Entgelte (M3), ambulante Richtwerte (M7), Revision der Heimfälle (M9), Schulbegleitung (M11)",
       "text": "Start Plan 2027, danach Kosten je Fall Tarif plus 2,6 (Best Case 1) Punkte; unbelegter Rest des Abstands"
      }
     ]
@@ -1728,7 +1728,7 @@
       "art": "fortschreibung",
       "real_mio": 0.1333,
       "best_mio": -0.0492,
-      "beleg": "ohne Beleg nach B4: Zielkorridor als Steuerungsziel, Entgelte (M3), ambulante Richtwerte (M7), Schulbegleitung (M11)",
+      "beleg": "ohne Beleg nach B4: Zielkorridor als Steuerungsziel, Entgelte (M3), ambulante Richtwerte (M7), Revision der Heimfälle (M9), Schulbegleitung (M11)",
       "text": "Start Plan 2027, danach Kosten je Fall Tarif plus 2,6 (Best Case 1) Punkte; unbelegter Rest des Abstands"
      }
     ]

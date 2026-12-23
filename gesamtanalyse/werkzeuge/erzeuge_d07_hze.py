@@ -57,10 +57,11 @@ GRUNDLAGE = REPO / "gesamtanalyse" / "D_einzelanalysen" / "grundlage" / "daten" 
 # Inobhutnahme in Einrichtungen, bis 2022 bei 36341 gebucht, seit 2023 bei 36342 (zählt im Kapitel Übrige Jugendleistungen):
 # Aufwand Mio. EUR laut HH2025_T1 S. 72. Wird aus 36341 herausgerechnet (Verschiebung bereinigt, B2).
 INOBHUTNAHME_36341 = {2020: 0.3334, 2021: 0.2294, 2022: 0.1500}
-# Belegte Werkzeuge nach B4 (Spielraum und Kennzahl oder Beispiel mit Höhe): M8 eigene Pflegequote 2016, M9 Revisionsteam
-# Berlin Steglitz-Zehlendorf. M3 (nur Annahme), M7 (Satz ohne Beleg), M11 (Pool laut Northeim teurer) bleiben unbelegt.
-BELEGT = {"M8": "M8 eigene Kennzahl: Pflegeanteil Minderjährige 2016 56 %, 2025 48 % (Vorberichte HH 2018–2027, Fälle je Hilfeart; Anhang D07 Abschnitt 2)",
-          "M9": "M9 Beispiel: Berlin Steglitz-Zehlendorf prüfte alle 197 jungen Volljährigen im Heim, 49 Hilfen beendet, 1,15 Mio. EUR (Abgeordnetenhaus Berlin, Vorlage 19/2418 B)"}
+# Belegte Werkzeuge nach B4 (Spielraum und Kennzahl oder Beispiel mit Höhe): nur M8 (eigene Pflegequote 2016).
+# Unbelegt: M3 (nur Annahme), M7 (Satz ohne Beleg), M9 (Beispiel betrifft nur junge Volljährige, Satz 3/6 % ohne Quelle),
+# M11 (Pool laut Northeim teurer).
+BELEGT = {"M8": "M8 eigene Kennzahl: Pflegeanteil Minderjährige 2016 56 %, 2025 48 % (Vorberichte HH 2018–2027, Fälle je Hilfeart; "
+                "Anhang D07 Abschnitt 2); Risiko: im Kreis Düren war die Einsparung laut Rechnungsprüfung nur errechnet, im Haushalt nicht ablesbar"}
 
 
 def r(x, n=3):
@@ -325,11 +326,11 @@ def kapitelpfad(k_real, k_best, mass):
         posten = []
         if p == "36331":                       # Gruppenwerkzeuge hier gebucht; bewertet wird nur die Summe der Gruppe
             posten.append(dict(art="massnahme", real_mio=r(belegt["real"], 4), best_mio=r(belegt["best"], 4),
-                               text="Pflegefamilie statt Heim (M8) und unabhängige Revision der Heimfälle (M9), für alle drei Produkte",
+                               text="Pflegefamilie statt Heim (M8), für die Gruppe der drei Produkte",
                                beleg="; ".join(BELEGT.values())))
         rest = {f: abst[f] - (belegt[f] if p == "36331" else 0.0) for f in abst}
         posten.append(dict(art="fortschreibung", real_mio=r(rest["real"], 4), best_mio=r(rest["best"], 4),
-                           beleg="ohne Beleg nach B4: Zielkorridor als Steuerungsziel, Entgelte (M3), ambulante Richtwerte (M7), Schulbegleitung (M11)",
+                           beleg="ohne Beleg nach B4: Zielkorridor als Steuerungsziel, Entgelte (M3), ambulante Richtwerte (M7), Revision der Heimfälle (M9), Schulbegleitung (M11)",
                            text="Start Plan 2027, danach Kosten je Fall Tarif plus 2,6 (Best Case 1) Punkte; unbelegter Rest des Abstands"))
         pers27 = reihe[(p, "personal")][2027]
         aus[p] = dict(

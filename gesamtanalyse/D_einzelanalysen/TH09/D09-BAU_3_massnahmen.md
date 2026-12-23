@@ -38,7 +38,7 @@ Der Rahmen ist der Durchschnitt 2020 bis 2024 (0,19 Mio. EUR) mit 3 % im Jahr, g
 | Frei für Unbenanntes | – | – | – | 0,17 | 0,01 | 0,19 |
 | **Zu viel ausgegeben, aufgelaufen** | 0,57 | 0,33 | 0,08 | 0 | 0 | |
 
-**Bis 2030 fehlen 0,08 Mio. EUR, ab 2031 geht die Rechnung auf.** 2029 und 2030 ist nichts frei. Der Rang ist ein Vorschlag nach der Bezeichnung im Haushalt, nicht nach dem Zustand.
+**Bis 2030 fehlen 0,08 Mio. EUR, ab 2031 geht die Rechnung auf.** 2029 und 2030 ist nichts frei. Der Rahmen ist niedrig, weil es solche Vorhaben vor 2024 kaum gab; die laufende Unterhaltung läuft getrennt und ungekürzt weiter. Der Rang ist ein Vorschlag nach der Bezeichnung im Haushalt, nicht nach dem Zustand.
 
 [^1]: Energie: Landesrechnungshof Schleswig-Holstein, unterer Wert, nicht im Kreis gemessen. Zeitpunkte sind Einzelannahmen. Jahrespfade: Anhang D09-BAU, Abschnitte 3 und 4.
 [^2]: HH 2022 Entwurf S. 665 bis HH 2026 Teil I S. 722 (Konto 521102); HH 2027 Teil I S. 97–98. Weiteren Bedarf behandelt Teil V.

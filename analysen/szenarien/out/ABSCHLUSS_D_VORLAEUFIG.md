@@ -67,14 +67,15 @@ Prüfstein (B0): Blockrest gegen den eigenen Ist-Trend der übrigen Produkte des
 | **Hauptrechnung (Blocksummen)** | 0 | **−17,4 / −4,3** | −62,0 / −20,7 |
 | *ungünstiger* | | | |
 | Einmaleffekte ohne die drei größten (54211, 24321, 54711) [a] | −14,1 / −14,1 | −31,6 / −18,4 | −102,5 / −61,2 |
-| Stufen streng: alle Stufen im Trend, nur einmalige Effekte bereinigt [a] | −10,8 / −10,8 | −28,2 / −15,0 | −92,3 / −50,9 |
 | Kreisumlage ein Jahr später (0/4/4/7/7) [d] | −10,6 / −10,6 | −28,0 / −14,8 | −93,4 / −52,1 |
 | Stufen im Trend der Landeszuweisungen gleich behandelt (Grundsatzfrage an den Auftraggeber) | −18,0 bis 0,0 | | |
-| Substanzerhalt nach V-02 nicht im Trend: Gebäude 3–6, Straßen bis 5, Schul-IT rund 1 (nicht im Plan) [a] | −10,7 bis −4,0 | | |
+| Stufen streng: alle Stufen im Trend außer dem Bausprung der Schulen (im Rahmen), nur einmalige Effekte bereinigt [a] | −8,4 / −8,4 | −25,8 / −12,7 | −85,4 / −44,1 |
 | ÖPNV allein 13,4 %/J (Einzelraten je Produkt) | −6,9 / −6,9 | −24,3 / −11,2 | −79,9 / −38,6 |
+| Rahmen Bau Schulen nicht gehalten: Niveau 2024–2027 −4,6 bis Trend −6,8 (vor Zins), mit Zins [e] | −7,3 bis −4,9 | | |
 | ohne schwach belegte günstige Effekte (Planwert, Schätzung) [a] | −6,0 / −6,0 | −23,4 / −10,3 | −78,2 / −36,9 |
-| Stufen streng: Preis- und Unterhaltsschritte im Trend (Schulen Bau, Unterhaltung, Energie; Verwaltungsgebäude) [a] | −4,9 / −4,9 | −22,3 / −9,2 | −76,5 / −35,2 |
+| Substanzerhalt nach V-02 nicht im Trend (nicht im Plan): V-02 Gebäude ab 3 und Schul-IT rund 1 bis bereinigte Erhaltungsschritte wieder im Trend (Straßen, Schulen, Verwaltungsgebäude) [a] | −7,9 bis −4,0 | | |
 | Personal-Stopp zusätzlich mit Preis 4,92 %/J: 10,3 statt 14,4 [d] | −4,1 | | |
+| Stufen streng: Preis- und Unterhaltsschritte im Trend (Schulen Unterhaltung, Energie; Verwaltungsgebäude) [a] | −2,6 / −2,6 | −20,0 / −6,9 | −69,7 / −28,3 |
 | Rückfluss der Kreisumlage über das FAG bei KU über Plan | −2,8 bis −2,1 | | |
 | Blockrest TH 07 nach eigenem Trend statt Blockrate | −2,4 / −2,4 | −19,8 / −6,7 | −69,0 / −27,7 |
 | Personal-Stopp mit Stellenmenge 0,95 %/J (Stand 30.06. des Vorjahres): 13,0 statt 14,4 [d] | −1,4 | | |
@@ -86,10 +87,9 @@ Prüfstein (B0): Blockrest gegen den eigenen Ist-Trend der übrigen Produkte des
 | Planvorsicht: Ist 2020–2025 besser als Plan [b] | 5,7 bis 11,0 | | |
 | ÖPNV und Schülerbeförderung linear fortgeschrieben (Grenze, nicht Methode B0) | 2,6 / 2,6 | −14,8 / −1,7 | −55,2 / −13,8 |
 | Kreisumlage sofort +10 ab 2028 [d] | 1,6 / 1,6 | −15,8 / −2,7 | −7,3 / 34,0 |
-| Hoher Startpunkt Schulen: 6,9 Einzelmaßnahmen im Plan 2027, Mittel 2024–2027 [b] | 1,3 | | |
 | Kreisumlage ein Jahr früher (4/7/7/10/10) [d] | 0,5 / 0,5 | −16,9 / −3,7 | −43,3 / −2,0 |
 
-Jede Zeile einzeln gegen die Hauptrechnung (Ergebnis 2032 mit KU; Zeilen mit Festwert nur realistisch, mit Zins). Nicht addieren: [a] überschneiden sich (gleiche Effekte), die größte gilt; [b] können sich überschneiden; [c] nicht miteinander addieren; [d] Alternativen. Festlegung: Hauptrechnung bleibt Blocksumme.
+Jede Zeile einzeln gegen die Hauptrechnung (Ergebnis 2032 mit KU; Zeilen mit Festwert nur realistisch, mit Zins). Nicht addieren: [a] überschneiden sich (gleiche Effekte), die größte gilt; [b] können sich überschneiden; [c] nicht miteinander addieren; [d] Alternativen; [e] überschneidet sich mit dem Substanzerhalt bei den Schulgebäuden. Festlegung: Hauptrechnung bleibt Blocksumme.
 
 ## 3 Wachstum und Überleitung (mit gestufter Kreisumlage)
 
@@ -101,7 +101,8 @@ Jede Zeile einzeln gegen die Hauptrechnung (Ergebnis 2032 mit KU; Zeilen mit Fes
 |---|---:|---:|
 | Realszenario B1-a | −104,3 | −104,3 |
 | Personal-Stopp (T25) | 14,4 | 20,2 |
-| belegte Posten der Kapitel | 12,6 | 17,2 |
+| Fester Rahmen Einzelmaßnahmen am Bau der Schulen (Vorgabe des Kreises) | 6,8 | 6,8 |
+| übrige belegte Posten der Kapitel | 5,8 | 10,4 |
 | belegte Einmaleffekte (Trend bereinigt) | 17,7 | 17,7 |
 | Kultur und freiwillige Leistungen (Übernahme) | 1,5 | 2,7 |
 | Investitionsvariante | 0,6 | 1,0 |
@@ -117,7 +118,7 @@ Jede Zeile einzeln gegen die Hauptrechnung (Ergebnis 2032 mit KU; Zeilen mit Fes
 - Differenz 19,0: Einmaleffekte 17,7 (TH 01–05, 08, 09 11,7, TH 06 3,7, TH 07 2,3), Zinsen 1,3; Startpunkt und Methode 0, weil B1-a schon Plan 2027 + Blocktrend rechnet.
 
 - Abgleich: Blocktrend ohne Posten + Personal ohne Netto-Stopp = Realszenario 2032 (Rest 0,00).
-- Substanzerhalt: Die Stufen Bau, Schulen und IT sind als Einmaleffekte aus dem Trend bereinigt; der Anstieg steckt also nicht mehr im Trend. Den Bedarf nach V-02 (nicht im Plan, daher kein Posten) zeigt die Spanne als ungünstige Seite.
+- Substanzerhalt: Die Erhaltungsschritte bei Straßen, Schulen (Unterhaltung, IT) und Verwaltungsgebäuden sind als Einmaleffekte aus dem Trend bereinigt; der Anstieg steckt also nicht mehr im Trend. Die Einzelmaßnahmen am Bau der Schulen hält der Kreis mit einem festen Rahmen (Posten 6,8 im Jahr 2032, Vorgabe des Kreises, getrennt vom Trend). Den Bedarf nach V-02 (nicht im Plan, daher kein Posten) und das Risiko, dass der Rahmen nicht gehalten wird, zeigt die Spanne als ungünstige Seite.
 - Kreisumlage gestuft +4/+7/+10 ab 2028; Zins 3 % auf den ganzen Kassenkredit; Investitionsvariante wie Abschlussrechnung.
 
 ## Belegte Einmaleffekte mit Belegstärke

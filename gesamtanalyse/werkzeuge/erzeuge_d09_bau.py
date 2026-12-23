@@ -14,8 +14,8 @@ Rechenweg (Mio. EUR des jeweiligen Jahres, ohne Personal, Start Plan 2027)
   D09-BAU_einmaleffekte.csv bereinigt), für jedes Produkt gleich. Dazu kommen nur belegte Posten, soweit sie nach 2027 wirken:
   bei Kreisstraßen und Immobilien die Abschreibungen aus dem Investitionsprogramm, soweit sie nach 2027 über ihren eigenen Trend
   2020–2025 hinaus steigen, höchstens mit dem Betrag von 2030 (letztes Planjahr). Kreisstraßen nach Abzug der Sonderposten.
-  Maßnahmen, nur Best Case: Energiemanagement 10 % von Strom und Wärme, je ein Drittel ab 2028; Mieten für Gebäude
-  zurück auf den Stand 2020 ab 2030, Kosten der Umstufungsverfahren enden 2030.
+  Maßnahmen, nur Best Case: Energiemanagement 10 % von Strom und Wärme (unterer Wert einer dokumentierten Wirkung), je ein Drittel ab 2028;
+  Kosten der Umstufungsverfahren enden 2030. Gemietete Büros zurückgeben steht ohne Betrag, bis Mietverträge mit Laufzeit vorliegen.
   Zum Vergleich steht für die Kreisstraßen die Finanzplanung: 2031 und 2032 Straßenunterhalt = Mittel 2028–2030 (Preisstand 2029),
   Abschreibungen netto wie 2030, Übriges +3,5 % im Jahr. Sie geht nicht in den Pfad ein.
   Abfallwirtschaft und duale Systeme (53710, 53711) gelten als haushaltsneutral.
@@ -171,17 +171,15 @@ def main():
     miete = lambda j: kw("11171", ("523100",), min(j, 2030)) * k ** max(0, j - 2030)
     miete_mehr = kw("11171", ("523100",), 2025) - kw("11171", ("523100",), 2020)
     schritte = {
-        "real": {"energie": {j: energie[j] * e["energie_real"] / 100 * stufe.get(j, 1) for j in WIRK},
-                 "miete": {j: 0.0 for j in WIRK}, "umstufung": {j: 0.0 for j in WIRK}},
+        "real": {"energie": {j: energie[j] * e["energie_real"] / 100 * stufe.get(j, 1) for j in WIRK}, "umstufung": {j: 0.0 for j in WIRK}},
         "best": {"energie": {j: energie[j] * e["energie_best"] / 100 * stufe.get(j, 1) for j in WIRK},
-                 "miete": {j: 0.0 if j < e["miete_ab"] else miete_mehr * k ** max(0, j - 2030) for j in WIRK},
                  "umstufung": {j: 0.0 if j <= e["umstufung_ende"] else
                                sum(kw("54211", ("522120",), i) for i in (2028, 2029, 2030)) / 3 * k ** (j - 2029) for j in WIRK}}}
     pfad = {}
     for nm, s in schritte.items():
         pfad[nm] = {p: dict(w) for p, w in pf.items()}
         for j in WIRK:
-            pfad[nm]["11171"][j] -= s["energie"][j] + s["miete"][j]
+            pfad[nm]["11171"][j] -= s["energie"][j]
             pfad[nm]["54211"][j] -= s["umstufung"][j]
 
     # ---- 3 Posten gegen den bereinigten Ist-Trend (B0)
@@ -192,8 +190,8 @@ def main():
                   entw(afa_mehr["54211"], "HH2027_T1 S. 110–112, 744",
                        "Abschreibungen nach Abzug der Sonderposten steigen nach 2027 stärker als im Trend: Investitionsprogramm Tiefbau mit benannten Straßen und Brücken "
                        "(u. a. K 2139, K 2128, K 2135). Höchstens der Betrag von 2030")],
-        "11171": [massnahme("energie", "Landesrechnungshof Schleswig-Holstein, Gebäude- und Energiemanagement in den Kommunen, 30.09.2022 S. 5, 13", "Energie steuern"),
-                  massnahme("miete", "Landkreis Harz, Konsolidierungskonzept 2026–2034 S. 16–18", "Gemietete Büros zurückgeben"),
+        "11171": [massnahme("energie", "Landesrechnungshof Schleswig-Holstein, Gebäude- und Energiemanagement in den Kommunen, 30.09.2022 S. 5, 13",
+                            "Energie steuern (dokumentierte Wirkung, Beleggrad 2, unterer Wert)"),
                   entw(afa_mehr["11171"], "HH2027_T1 S. 106, 113, 717",
                        "Abschreibungen steigen nach 2027 stärker als im Trend: Investitionsprogramm der Verwaltungsgebäude (Amtsvorschloss, Domstraße 4, Domplatz 2, "
                        "Blösien). Brutto: höhere Auflösung von Sonderposten ist nicht gegengerechnet"),
@@ -253,7 +251,7 @@ def main():
         schritte_real=aus_s(schritte["real"]), schritte_best=aus_s(schritte["best"]),
         wirkung_bezug="Mio. EUR des jeweiligen Jahres gegen den Pfad ohne Maßnahmen (Plan 2027 plus bereinigter Anstieg 2020–2025 und belegte Posten)",
         produkte={"54211": {f"wirkung_{nm}": {j: r(s["umstufung"][j], 3) for j in WIRK} for nm, s in schritte.items()},
-                  "11171": {f"wirkung_{nm}": {j: r(s["energie"][j] + s["miete"][j], 3) for j in WIRK} for nm, s in schritte.items()}},
+                  "11171": {f"wirkung_{nm}": {j: r(s["energie"][j], 3) for j in WIRK} for nm, s in schritte.items()}},
         kreisstrassen_finanzplanung={j: r(x, 3) for j, x in str_finanzplan.items()},
         pfad_zuschussbedarf=pfade, erreichbares_wachstum=erreichbar,
         bau_umwelt_ohne_personal=klein)

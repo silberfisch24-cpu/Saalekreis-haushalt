@@ -31,6 +31,8 @@ Basis: `https://ratsinfo.saalekreis.de/bi/` · Vorlage: `vo0050.asp?__kvonr=<id>
 | BV 014/2026 | Wirtschaftsplan 2027 EfA (Jobcenter) | 09.12.2026 | – | ⏳ optional |
 | BV 048/2026 | Beteiligungsbericht 2025 | 09.12.2026 | `__kvonr=5229` · Vorlage 80908; Bericht 80909 | ✅ seit 05.12.2026 (`raw/pdf/2025_Beteiligungsbericht*.pdf`) |
 | FinA-Niederschriften | Finanzausschuss 25.11.2025, 13.01., 03.03., 21.04., 16.06.2026 | – | 73634, 73599, 76625, 77555, 78577 | ✅ seit 05.12.2026 (`raw/pdf/FinA_*_Niederschrift.pdf`); 25.08./13.10./24.11.2026 noch nicht eingestellt |
+| ÖPNV-Beschlüsse | StadtLand+ (BV 234/2021/1), Linie 5 (BV 505/2023), Allgemeine Vorschrift (BV 927/2026), Nahverkehrsplan 2026 (BV 957/2026), je mit Anlagen | 03.11.2021, 06.09.2023, 15.05.2024, 06.05.2026, 30.06.2026 | `__kvonr=3348` 43899–43902 · `3641` 51237, 52195, 52167 · `5100` 75010–75012 · `5132` 77225, 77246, 77247 · Niederschriften 44267, 53927, 58336, 77304 | ✅ seit 23.12.2026 (`raw/pdf/KT_*.pdf`); Vergabe Linie 5 am 15.05.2024 nichtöffentlich, Niederschrift 30.06.2026 nicht eingestellt |
+| Hauptsatzung | Lesefassung, Stand 3. Änderung (Amtsblatt 30.01.2020) | – | saalekreis.de, Kreisrecht, Datei 382730 | ✅ seit 23.12.2026 (`raw/pdf/Hauptsatzung_Lesefassung_2020-01-30.pdf`) |
 
 ### Ins Repo übernommen am 02.12.2026 (T1, aus Google Drive)
 Vollständige Liste mit SHA-256, Seitenzahl und Bytes: `raw/pdf/MANIFEST.csv`. Bytegröße jeweils gegen Drive-Metadaten geprüft.

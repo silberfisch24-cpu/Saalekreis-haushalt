@@ -1,6 +1,6 @@
 # A – Status (Aufräumlauf)
 
-**Stand:** 19.12.2026 · Thread „A – Aufräumlauf alle 2 Nächte“ · Konzept `/mnt/project-files/a/KONZEPT_Aufraeumlauf.md` (E-020)
+**Stand:** 23.12.2026 · Thread „A – Aufräumlauf alle 2 Nächte“ · Konzept `/mnt/project-files/a/KONZEPT_Aufraeumlauf.md` (E-020)
 Berichte: `/mnt/project-files/a/BERICHT_JJJJ-MM-TT.md`. Lauf nur, wenn seit dem letzten Bericht auf `main` gearbeitet wurde (Christian 17.12.).
 
 ## Regeln (Kurzfassung)
@@ -11,7 +11,8 @@ Berichte: `/mnt/project-files/a/BERICHT_JJJJ-MM-TT.md`. Lauf nur, wenn seit dem 
 - 16.12.: Grundreinigung der Führungsdokumente (PR #223), Kennungsdatei `01_KENNUNGEN.md` (PR #259).
 - 17.12.: Probelauf (Bericht ohne Änderungen).
 - 19.12.: Phasenplan auf Stand (Vorjahre 2020–2023, Gesamtanalyse), Kennungen T21–T24 nachgetragen (PR #326).
-- 21.12.: Kennung T25 nachgetragen, Phasenplan um Personalkostenmodell ergänzt.
+- 21.12.: Kennungen T25 und T27, Phasenplan um Personalkostenmodell ergänzt (PR #337).
+- 23.12.: Kennungen T29 und T33 nachgetragen, Kennungsdatei gestrafft; Phasenplan: HH 2024 voll, Genehmigungen 2020–2025 vorhanden.
 
 ## Offen für die nächsten Läufe
 - Zu groß (Arbeitsdokumente): `05_OFFENE_PUNKTE.md` 10 KB (offen/erledigt trennen), `03_ENTSCHEIDUNGEN.md` 23 KB (Kurzindex),

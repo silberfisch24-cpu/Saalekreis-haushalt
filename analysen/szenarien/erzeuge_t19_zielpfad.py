@@ -34,9 +34,9 @@ PARAMETER = {
     # erreichbares Wachstum je Jahr (%) ab Plan 2027, ohne Personal; None = offen (Steuerungsseite 2)
     'erreichbar': {
         'Hilfen zur Erziehung': (6.1, 'D07-HZE, korridor real_prozent'),        # Best Case: ERREICHBAR_BEST
-        'ÖPNV und Schülerbeförderung': (3.2, 'T35 vorläufig: 54711 + 24111 realistisch 28,94 → 33,86'),
-        'Kita': (-0.1, 'T36 vorläufig, PR 400: 17,84 → 17,74, reine Entwicklung'),
-        'Soziales': (3.1, 'T37 vorläufig, PR 402: Plan 2027 25,04 → 2032 nach erreichbarem Wachstum'),
+        'ÖPNV und Schülerbeförderung': (3.2, 'nur Rate, T35 vorläufig, Kapitelbasis mit Personal 28,94 → 33,86'),
+        'Kita': (-0.1, 'nur Rate, T36 vorläufig PR 400, Kapitelbasis mit Personal 17,84 → 17,74'),
+        'Soziales': (3.1, 'nur Rate, T37 vorläufig PR 402, Kapitelbasis mit Personal 25,04'),
         'Kultur und freiwillige Leistungen': ('trend', 'Maßnahmen im Bündel, Abschnitt 2'),
     },
 }
@@ -248,7 +248,7 @@ w('- Zuschuss ohne Personal = Zuschuss − Personalaufwand des Produkts. Wo das 
   'Trend linear und Zielpfad auf den Betrag. Trend sonst geometrisch 2020–2025, ab Plan 2027 fortgeschrieben.')
 w('- Personal: Plan 2027 der Produkte, Trend wie Realszenario (Personalaufwand B1-a). Netto-Stopp (T25) und Kultur/Entgelte sind '
   'Bündelmaßnahmen: Sie schließen die Restlücke des 3,5-%-Pfads (Abschnitt 2) und sind deshalb hier keine Reserve (keine Doppelzählung).')
-w('- Erreichbare Werte der Bereiche ohne Personalmaßnahmen; HzE und ÖPNV vorläufig, P hat sie noch nicht geprüft.')
+w('- Erreichbare Werte: Übernommen ist nur die Rate je Jahr; die Kapitel rechnen auf ihrer Basis mit Personal (Klammer), die Tabelle wendet die Rate auf den Zuschuss ohne Personal an. Alle Kapitelwerte vorläufig. Sobald wirkung.json „kapitelpfade“ (ohne Personal) enthält, liest der Generator nur diese.')
 w('\n## 4 Alles in einem (Netto-Stopp, Kultur und alle Maßnahmen innerhalb der Rate, nichts obendrauf)\n')
 w(f'Offene Bereiche: {", ".join(z["bereich"] for z in uebrige)}. Zuschuss ohne Personal: Ist 2020 {f(o20)}, Ist 2025 {f(o25)} '
   f'({f(100 * ((o25 / o20) ** 0.2 - 1))} % je Jahr), Plan 2027 {f(rest_basis)}.\n')

@@ -120,7 +120,7 @@
    "trend_2032": 45.3965,
    "pfad_2032": 33.8147,
    "erreichbar_proz": 3.2,
-   "quelle": "T35 vorläufig: 54711 + 24111 realistisch 28,94 → 33,86",
+   "quelle": "nur Rate, T35 vorläufig, Kapitelbasis mit Personal 28,94 → 33,86",
    "erreichbar_2032": 33.3275,
    "reserve": 0.4872
   },
@@ -146,7 +146,7 @@
    "trend_2032": 25.1995,
    "pfad_2032": 24.0549,
    "erreichbar_proz": 3.1,
-   "quelle": "T37 vorläufig, PR 402: Plan 2027 25,04 → 2032 nach erreichbarem Wachstum",
+   "quelle": "nur Rate, T37 vorläufig PR 402, Kapitelbasis mit Personal 25,04",
    "erreichbar_2032": 23.5937,
    "reserve": 0.4613
   },
@@ -159,7 +159,7 @@
    "trend_2032": 20.1182,
    "pfad_2032": 19.5289,
    "erreichbar_proz": -0.1,
-   "quelle": "T36 vorläufig, PR 400: 17,84 → 17,74, reine Entwicklung",
+   "quelle": "nur Rate, T36 vorläufig PR 400, Kapitelbasis mit Personal 17,84 → 17,74",
    "erreichbar_2032": 16.3608,
    "reserve": 3.1681
   },

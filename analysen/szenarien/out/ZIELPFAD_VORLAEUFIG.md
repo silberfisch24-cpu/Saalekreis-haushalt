@@ -33,10 +33,10 @@ Zuschussbedarf TH 01–09 wächst ab Plan 2027 um 3,5 % je Jahr; Ergebnis 2032 o
 | Bereich | Ist 2020 | Ist 2025 | Plan 2027 | Trend 2020–25 | 2032 Trend | 2032 Zielpfad | erreichbar %/J | 2032 erreichbar | Reserve 2032 (+ frei / − verbraucht) |
 |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|
 | Hilfen zur Erziehung | 21,2 | 32,1 | 41,5 | 8,7 % | 63,0 | 49,3 | 6,1 (D07-HZE, korridor real_prozent) | 55,8 | −6,5 |
-| ÖPNV und Schülerbeförderung | 14,1 | 22,5 | 28,5 | 9,8 % | 45,4 | 33,8 | 3,2 (T35 vorläufig: 54711 + 24111 realistisch 28,94 → 33,86) | 33,3 | 0,5 |
+| ÖPNV und Schülerbeförderung | 14,1 | 22,5 | 28,5 | 9,8 % | 45,4 | 33,8 | 3,2 (nur Rate, T35 vorläufig, Kapitelbasis mit Personal 28,94 → 33,86) | 33,3 | 0,5 |
 | Schulen | 10,4 | 20,1 | 25,6 | 14,0 % | 49,2 | 30,4 | offen | offen | offen |
-| Soziales | 14,7 | 18,2 | 20,3 | 4,5 % | 25,2 | 24,1 | 3,1 (T37 vorläufig, PR 402: Plan 2027 25,04 → 2032 nach erreichbarem Wachstum) | 23,6 | 0,5 |
-| Kita | 12,5 | 15,3 | 16,4 | 4,1 % | 20,1 | 19,5 | −0,1 (T36 vorläufig, PR 400: 17,84 → 17,74, reine Entwicklung) | 16,4 | 3,2 |
+| Soziales | 14,7 | 18,2 | 20,3 | 4,5 % | 25,2 | 24,1 | 3,1 (nur Rate, T37 vorläufig PR 402, Kapitelbasis mit Personal 25,04) | 23,6 | 0,5 |
+| Kita | 12,5 | 15,3 | 16,4 | 4,1 % | 20,1 | 19,5 | −0,1 (nur Rate, T36 vorläufig PR 400, Kapitelbasis mit Personal 17,84 → 17,74) | 16,4 | 3,2 |
 | Verwaltung | 5,5 | 9,4 | 13,3 | 11,6 % | 23,0 | 15,8 | offen | offen | offen |
 | Übrige Jugend | 2,8 | 4,6 | 4,9 | 10,9 % | 8,1 | 5,8 | offen | offen | offen |
 | Bau, Straßen, Umwelt | 1,5 | 8,4 | 2,8 | 41,2 % | 15,6 | 3,3 | offen | offen | offen |
@@ -51,7 +51,7 @@ Zuschussbedarf TH 01–09 wächst ab Plan 2027 um 3,5 % je Jahr; Ergebnis 2032 o
 - Zählt man den Netto-Stopp stattdessen in die 3,5 % (dann bleibt die Restlücke 2032 von −13,0 offen), wären es 3,23 % je Jahr.
 - Zuschuss ohne Personal = Zuschuss − Personalaufwand des Produkts. Wo das negativ ist (Erträge decken mehr als die Sachkosten), Trend linear und Zielpfad auf den Betrag. Trend sonst geometrisch 2020–2025, ab Plan 2027 fortgeschrieben.
 - Personal: Plan 2027 der Produkte, Trend wie Realszenario (Personalaufwand B1-a). Netto-Stopp (T25) und Kultur/Entgelte sind Bündelmaßnahmen: Sie schließen die Restlücke des 3,5-%-Pfads (Abschnitt 2) und sind deshalb hier keine Reserve (keine Doppelzählung).
-- Erreichbare Werte der Bereiche ohne Personalmaßnahmen; HzE und ÖPNV vorläufig, P hat sie noch nicht geprüft.
+- Erreichbare Werte: Übernommen ist nur die Rate je Jahr; die Kapitel rechnen auf ihrer Basis mit Personal (Klammer), die Tabelle wendet die Rate auf den Zuschuss ohne Personal an. Alle Kapitelwerte vorläufig. Sobald wirkung.json „kapitelpfade“ (ohne Personal) enthält, liest der Generator nur diese.
 
 ## 4 Alles in einem (Netto-Stopp, Kultur und alle Maßnahmen innerhalb der Rate, nichts obendrauf)
 

@@ -6,6 +6,7 @@ Kennzahlen aus dem Fließtext, Zuordnungen und Lücken. Rein maschinell gelesene
 RAW, NACHTRAG_ORDNER = "raw/pdf/vergleich", "/mnt/project-files/vergleichskreise/mansfeld-suedharz"
 PLAN, STELLEN, VB, VERF, SATZ, NT = "MSH_HH2026_T1", "MSH_HH2026_T2", "MSH_HH2026_VB_BEITRITT", "MSH_HH2026_LVWA", "MSH_HH2026_SATZUNG", "MSH_HH2026_NT1"
 EW = "STALA_6A102_2024_12"
+HKK, HKK_A = "MSH_HKK2026", "MSH_HKK2026_ANLAGEN"
 PM1 = "MSH_HH2026_PM_BEANSTANDUNG"
 SESSION = "session.mansfeldsuedharz.de getfile-id "
 
@@ -25,6 +26,11 @@ DOKUMENTE = {
               stand_datum="2026-01-19", quelle_url="presse.sachsen-anhalt.de", vollstaendig=1),
     NT: dict(ordner=NACHTRAG_ORDNER, datei="_1.NT_2026_Satzung_mit_Vorbericht_23.06.2026_.pdf", fassung="Nachtrag1", art="Satzung", titel="1. Nachtragshaushaltssatzung 2026 mit Bekanntmachung",
              stand_datum="2026-09-01", quelle_url="www.mansfeldsuedharz.de, Amt für Finanzen", vollstaendig=1, hinweis="Trotz des Dateinamens ohne Vorbericht"),
+    HKK: dict(ordner=NACHTRAG_ORDNER, datei="MSH_HKK2026_1-Fortschreibung_2026-2034_Stand-2026-01-13.pdf", fassung="Neufassung", art="Konsolidierungskonzept",
+              titel="1. Fortschreibung des Haushaltskonsolidierungsprogramms 2025 (2026–2034)", vorlage_nr="KT 121/2026", stand_datum="2026-01-13",
+              quelle_url="session.mansfeldsuedharz.de kvonr 12648", vollstaendig=1, hinweis="Beschluss KT 115-11/2026 vom 11.02.2026 (Verfügung S. 1)"),
+    HKK_A: dict(ordner=NACHTRAG_ORDNER, datei="MSH_HKK2026_Anlagen.pdf", fassung="Neufassung", art="Konsolidierungskonzept", titel="Anlagen zum Haushaltskonsolidierungsprogramm (Maßnahmenliste, Einzelmaßnahmen)",
+                vorlage_nr="KT 121/2026", stand_datum="2026-01-13", quelle_url="session.mansfeldsuedharz.de kvonr 12648", vollstaendig=1),
     EW: dict(ordner="/mnt/project-files/vergleichskreise/gemeinsam", datei="6A102_06_2024_A.pdf", fassung="", art="Statistik", titel="Statistischer Bericht A I, A II, A III: Bevölkerung der Gemeinden, 2. Halbjahr 2024",
              stand_datum="2024-12-31", quelle_url="www.statistischebibliothek.de", vollstaendig=1),
 }
@@ -192,7 +198,7 @@ LUECKEN = [
     ("aenderung", "216101", "nicht im Dokument", "Änderungen 2027 bei Investitionen (Erweiterungsbau Sekundarschule Th. Müntzer) nur im Text, nicht als Planwert erfasst", VB, 65),
     ("aenderung", "Kredit", "nicht im Dokument", "Minderung der Kreditermächtigung um 935.700 EUR steht nur im Gesamtfinanzplan, weil Teilfinanzpläne keine Finanzierungstätigkeit drucken", VB, 67),
     ("wert", "Finanzplan Konto 785100", "nicht im Dokument", "Vorbericht druckt für Hochbau weiter 30.293.700 EUR, obwohl die Einzelposten und Zeile 20 die Erhöhung um 950.000 EUR enthalten. Kontowert daher berechnet (31.243.700 EUR)", VB, 62),
-    ("Haushaltskonsolidierungskonzept", "1. Fortschreibung 2026–2034", "Dokument fehlt", "Beschluss KT 115-11/2026 vom 11.02.2026, Stand 13.01.2026; in der Verfügung zitiert (S. 5), liegt nicht vor", VERF, 5),
+    ("textabschnitt", "Konsolidierungskonzept Anlagen S. 1–2", "noch nicht erfasst", "Ergebnis- und Finanzrechnung bis 2034 nicht erfasst: Folgejahre sind für Vergleiche gesperrt", HKK_A, 1),
     ("Nachtrag1", "Nachtragsplan", "Dokument fehlt", "Kein Nachtragsplan und kein Vorbericht veröffentlicht. Wofür die 23.514.500 EUR höheren Auszahlungen anfallen, steht nicht in der Satzung", NT, 1),
     ("Beschluss", "Planwerte 10.12.2025", "Dokument fehlt", "Planband der beanstandeten Fassung liegt nicht vor; für den Vergleich nicht nötig", PM1, 1),
     ("teilhaushalt", "Budgets", "nicht im Dokument", "Der Plan hat keine Teilhaushalte. Die 62 Budgets (S. 15–17) folgen den Ämtern und Kostenstellen und lassen sich nicht auf Produkte verteilen. th_nr ist hier der Produktbereich, ohne eigene Planwerte", PLAN, 15),
@@ -233,8 +239,13 @@ UNTERTITEL = {
     "verfuegung": [((2, "Begründung:"), "Begründung: Sachverhalt"), ((3, "Der Beschluss des Landkreises Mansfeld-Südharz über die Haushaltssatzung für das Jahr 2026"), "Begründung 1: Haushaltssatzung und Konsolidierungskonzept"),
                    ((7, "2."), "Begründung 2: Kreditaufnahmen"), ((8, "3."), "Begründung 3: Verpflichtungsermächtigungen"), ((9, "4."), "Begründung 4: Aufschiebende Bedingung"),
                    ((10, "5."), "Begründung 5: Liquiditätskredite"), ((10, "6."), "Begründung 6: Kreisumlage"), ((12, "7."), "Begründung 7: Haushaltssperre"), ((13, "Hinweise:"), "Hinweise")],
-    "themen": [(r"[Kk]reisumlage|Steuerkraft", "KU"), (r"Personalaufwendungen", "PERS"), (r"Soziale Leistungen in|Soziale Leistungen an natürliche Personen in", "HZE"),
+    "hkk": ["1. Allgemeines/ Aufstellungsverpflichtung", "2.1 Haushaltssituation des Landkreises", "2.2 Schuldenstand", "2.3 Umsetzung des Haushaltskonsolidierungsprogramms",
+            "2.4 Darstellung der Wahrnehmung der Aufgaben im übertragenen Wirkungskreis und eigenem Wirkungskreis", "2.5 Mitgliedschaft in Verbänden und Vereinen/ Freiwillige Aufgaben",
+            "2.6 Entwicklung der Produktbereiche", "2.7 Zuschüsse an Gesellschaften", "2.8 Eigenbetriebe", "3 Weitere Haushaltskonsolidierung", "3.1 Mittelfristige Finanzplanung",
+            "3.2.1 Bisherige, weiterführende Konsolidierungsmaßnahmen", "3.2.2 Weitere Konsolidierungspotentiale"],
+    "themen": [(r"[Kk]reisumlage|Steuerkraft", "KU"), (r"Soziale Leistungen in|Soziale Leistungen an natürliche Personen in", "HZE"),
                (r"Soziale Leistungen", "SOZ"), (r"^Transferaufwendungen", "KITA"), (r"^Transferaufwendungen", "OEPNV"), (r"^Aufgabenbezogene Leistungsbeteiligungen|Sonstige ordentliche Aufwendungen", "KDU"),
                (r"Sonstige ordentliche Aufwendungen", "SBEF"), (r"Sonstige ordentliche Aufwendungen", "KRH"), (r"Investition|Kreditaufnahmen|Verpflichtungsermächtigungen", "INV"),
-               (r"Liquiditätskredite|Verbindlichkeiten", "LIQ"), (r"Konsolidierungskonzept|Haushaltssperre", "HKK")],
+               (r"Liquiditätskredite|Verbindlichkeiten", "LIQ"), (r"Konsolidierungskonzept|Haushaltssperre|[Kk]onsolidierung|Einzelmaßnahme|Maßnahme", "HKK"),
+               (r"Kosten der Unterkunft|Jobcenter", "KDU"), (r"Personal", "PERS"), (r"Novalis", "KULTUR"), (r"VGS Südharz", "OEPNV")],
 }

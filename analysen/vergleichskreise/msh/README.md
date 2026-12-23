@@ -21,4 +21,4 @@ Die Neufassung ist nicht als Planband veröffentlicht. Sie entsteht aus dem Plan
 - **Ergänzungszuweisungen** §§ 9–11 FAG (zusammen 10.006.500 EUR, Vorbericht S. 22) weist der Plan nicht einzeln aus. Konto 411* gibt es nur in Produkt 611101, und die Hilfeprodukte und die Schülerbeförderung enthalten keine Landeszuweisung.
 - **Ergebnis 2024** ist im Vorbericht zweimal verschieden gedruckt: −54.934.023 EUR (S. 74) und −45.579.950 EUR (S. 69).
 - **Nullen:** Zeilen, die in allen Jahren 0 drucken, sind weggelassen, Summen und Salden nicht.
-- **Lücken** stehen in der Tabelle `luecke`, vor allem Haushaltskonsolidierungskonzept, Nachtragsplan und Fallzahlen.
+- **Lücken** stehen in der Tabelle `luecke`, vor allem Nachtragsplan und Fallzahlen.

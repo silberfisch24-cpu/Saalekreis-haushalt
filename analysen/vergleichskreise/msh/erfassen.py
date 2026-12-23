@@ -17,6 +17,7 @@ sys.path.insert(0, str(HIER))
 from festlegungen import (ABWEICHUNG_ERKLAERT, AENDERUNGEN, AUFSICHT, DOKUMENTE, ERKLAERUNGEN, FASSUNGEN, GEDRUCKT_NEU, KENNZAHL_NORM, LUECKEN, NACHTRAG_ORDNER,
                           SATZUNG, THEMEN, UNTERTITEL, VB_KENNZAHLEN, ZUORDNUNG)
 
+HKK, HKK_A = "MSH_HKK2026", "MSH_HKK2026_ANLAGEN"
 PLAN, STELLEN, VB, VERF = "MSH_HH2026_T1", "MSH_HH2026_T2", "MSH_HH2026_VB_BEITRITT", "MSH_HH2026_LVWA"
 N = r"-?\d{1,3}(?:\.\d{3})*(?:,\d{2})?"
 SPALTEN = {n: re.compile(r"^(.*?)\s+(" + r"\s+".join([N] * n) + r")\s*$") for n in (6, 7)}
@@ -431,6 +432,35 @@ def lies_verfuegung(seiten):
     return [dict(quelle="Genehmigung", gliederung="", titel=a["titel"], text="\n".join(a["z"]), dokument_id=VERF, pdf_seite=a["von"], pdf_seite_bis=a["bis"]) for a in ab]
 
 
+def lies_konzept(seiten, anlagen):
+    """Konsolidierungskonzept: Text nach Gliederung, Anlagen seitenweise (je Seite eine Maßnahme). „Verantwortliche Person“ entfällt."""
+    ab, zeile = [], lambda l: re.sub(r"\s{3,}", "  ", l.strip())
+    for s in range(3, len(seiten) + 1):                # S. 1–2: Titel und Inhalt
+        for l in seiten[s - 1].split("\n"):
+            t = glatt(l)
+            if not t or re.fullmatch(r"(Seite )?\d+( von \d+)?", t):
+                continue
+            if t in UNTERTITEL["hkk"] and t not in {a["druck"] for a in ab}:
+                g, titel = t.split(" ", 1)
+                ab.append(dict(druck=t, gliederung=g, titel=titel, z=[], von=s, dok=HKK))
+            if ab:
+                ab[-1]["z"].append(zeile(l))
+                ab[-1]["bis"] = s
+    fehlt = set(UNTERTITEL["hkk"]) - {a["druck"] for a in ab}
+    if fehlt:
+        sys.exit(f"Konsolidierungskonzept: Überschrift nicht gefunden: {fehlt}")
+    for s in range(3, len(anlagen) + 1):               # S. 1–2: Rechnung bis 2034, siehe luecke
+        L = [l for l in anlagen[s - 1].split("\n") if l.strip() and "Verantwortliche Person" not in l]
+        if not L:
+            continue
+        nummer = next((m.group(1).replace(" ", "") for l in L for m in [re.search(r"Einzelmaßnahme des Konsolidierungskonzeptes - (\d+/ ?\d+)", l)] if m), "")
+        name = next((glatt(l.split(":", 1)[1]) for l in L if l.startswith("Bezeichnung der Maßnahme:")), "")
+        titel = f"Einzelmaßnahme {nummer}: {name}" if nummer else "Übersicht über die geplanten Maßnahmen" if s == 3 else "Maßnahmen mit indirektem Haushaltsbezug"
+        ab.append(dict(gliederung=f"Anlage {1 if s == 3 else 2 if nummer else 3}", titel=titel, z=[zeile(l) for l in L], von=s, bis=s, dok=HKK_A))
+    return [dict(quelle="Konsolidierungskonzept", gliederung=a["gliederung"], titel=a["titel"], text=ohne_person("\n".join(a["z"]), a["von"]), dokument_id=a["dok"],
+                 pdf_seite=a["von"], pdf_seite_bis=a["bis"]) for a in ab if len(a["z"]) > 1]
+
+
 # ---------------------------------------------------------------- Ablauf
 
 def main():
@@ -490,7 +520,7 @@ def main():
     schreibe("kennzahl", kennz)
     stellen, sp = lies_stellen(s2)
     schreibe("stelle", stellen)
-    texte = lies_vorbericht(vb) + lies_verfuegung(vf)
+    texte = lies_vorbericht(vb) + lies_verfuegung(vf) + lies_konzept(text_seiten(HKK), text_seiten(HKK_A))
     schreibe("textabschnitt", [dict(abschnitt_id=i, haushaltsjahr=HJ, fassung="Neufassung", **t) for i, t in enumerate(texte, 1)])
     schreibe("textbezug", [dict(abschnitt_id=i, produkt_nr="", thema=th) for i, t in enumerate(texte, 1) for muster, th in UNTERTITEL["themen"] if re.search(muster, t["titel"])])
     zu = []

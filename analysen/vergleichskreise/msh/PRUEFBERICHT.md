@@ -8,7 +8,7 @@ Automatisch erzeugt von `baue_db.py`, nicht von Hand ändern.
 
 | Tabelle | Zeilen |
 |---|---:|
-| dokument | 8 |
+| dokument | 10 |
 | fassung | 4 |
 | satzung | 31 |
 | aufsicht | 10 |
@@ -20,8 +20,8 @@ Automatisch erzeugt von `baue_db.py`, nicht von Hand ändern.
 | erlaeuterung | 925 |
 | kennzahl | 997 |
 | stelle | 2409 |
-| textabschnitt | 63 |
-| textbezug | 22 |
+| textabschnitt | 99 |
+| textbezug | 53 |
 | zuordnung | 135 |
 | luecke | 18 |
 
@@ -79,7 +79,7 @@ Automatisch erzeugt von `baue_db.py`, nicht von Hand ändern.
 - aenderung 216101 (nicht im Dokument): Änderungen 2027 bei Investitionen (Erweiterungsbau Sekundarschule Th. Müntzer) nur im Text, nicht als Planwert erfasst
 - aenderung Kredit (nicht im Dokument): Minderung der Kreditermächtigung um 935.700 EUR steht nur im Gesamtfinanzplan, weil Teilfinanzpläne keine Finanzierungstätigkeit drucken
 - wert Finanzplan Konto 785100 (nicht im Dokument): Vorbericht druckt für Hochbau weiter 30.293.700 EUR, obwohl die Einzelposten und Zeile 20 die Erhöhung um 950.000 EUR enthalten. Kontowert daher berechnet (31.243.700 EUR)
-- Haushaltskonsolidierungskonzept 1. Fortschreibung 2026–2034 (Dokument fehlt): Beschluss KT 115-11/2026 vom 11.02.2026, Stand 13.01.2026; in der Verfügung zitiert (S. 5), liegt nicht vor
+- textabschnitt Konsolidierungskonzept Anlagen S. 1–2 (noch nicht erfasst): Ergebnis- und Finanzrechnung bis 2034 nicht erfasst: Folgejahre sind für Vergleiche gesperrt
 - Nachtrag1 Nachtragsplan (Dokument fehlt): Kein Nachtragsplan und kein Vorbericht veröffentlicht. Wofür die 23.514.500 EUR höheren Auszahlungen anfallen, steht nicht in der Satzung
 - Beschluss Planwerte 10.12.2025 (Dokument fehlt): Planband der beanstandeten Fassung liegt nicht vor; für den Vergleich nicht nötig
 - teilhaushalt Budgets (nicht im Dokument): Der Plan hat keine Teilhaushalte. Die 62 Budgets (S. 15–17) folgen den Ämtern und Kostenstellen und lassen sich nicht auf Produkte verteilen. th_nr ist hier der Produktbereich, ohne eigene Planwerte

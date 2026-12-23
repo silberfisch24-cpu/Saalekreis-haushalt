@@ -117,7 +117,8 @@ Hochbau bleibt ohne Personal bei null (−0,01). Straßen, Immobilien und Hochba
 | dazu Erhalt der Gebäude: Sprung 2024, bleibt im Niveau | – | 0,85 |
 | **Trend 2032** | **9,57** | **5,77** |
 | Maßnahmen | 0 / −0,28 | 0 / −0,25 |
-| höhere Abschreibungen aus geplanten Bauten | im Trend | +0,47 |
+| höhere Abschreibungen, Anstieg nach 2027 aus geplanten Bauten | im Trend | +0,34 |
+| höhere Abschreibungen, schon im Plan 2027 enthalten | im Trend | +0,13 |
 | nicht belegter Rest, vor allem Preisanstieg des Gebäudeerhalts | – | +0,24 |
 | **Pfad 2032** | **9,57 / 9,29** | **6,48 / 6,23** |
 

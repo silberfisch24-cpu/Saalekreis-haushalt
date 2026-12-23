@@ -94,8 +94,15 @@ Jede Zeile einzeln gegen die Hauptrechnung (Ergebnis 2032 mit KU; Zeilen mit Fes
 ## 3 Wachstum und Überleitung (mit gestufter Kreisumlage)
 
 - Wachstum Zuschussbedarf TH 01–09 je Jahr ab Plan 2027 (236,8), alles in einer Zahl: realistisch 3,77 %, Best Case 2,91 %.
-- Dieselbe Prognose in der Zählweise Teil 1.2 (Personal T25, freiwillige Leistungen −25 % und Entgelte zusätzlich zur Rate, ohne pauschale 10 %): realistisch 5,11 %, Best Case 4,70 %.
-- Grenze für den Ausgleich 2032 in dieser Zählweise (Start 2028, KU gestuft, ohne pauschale 10 %): 3,98 % je Jahr. Nur Vergleichsrechnung; Teil 1–6 unverändert.
+- Realszenario B1-a ohne Maßnahmen und ohne KU: 7,09 % je Jahr (Ergebnis 2032 −104,3).
+- Eine Zählweise (Regel „Einsparung ist die Bremse“): alle Maßnahmen stecken in der Rate, kein Sparbündel zusätzlich. Nötig je Beginn (Rate ab Beginn auf den Zuschussbedarf des Vorjahres nach B1-a, KU gestuft ab Beginn; erzeuge_t19_zielpfad.py):
+
+| Beginn | nötig für Ausgleich 2032 | nötig für EK nie negativ | bei 3,5 %: Ergebnis 2032 | EK 2032 | Kassenkredit Ende 2032 |
+|---|---:|---:|---:|---:|---:|
+| 2028 | 2,59 % | 2,10 % | −13,0 | −49,5 | 82,8 |
+| 2029 | 0,33 % | −4,91 % | −36,3 | −137,4 | 170,7 |
+| 2030 | −2,05 % | nicht erreichbar | −48,2 | −200,1 | 233,4 |
+| 2031 | −8,32 % | nicht erreichbar | −69,5 | −254,0 | 287,3 |
 
 | Überleitung Ergebnis 2032 | realistisch | Best Case |
 |---|---:|---:|

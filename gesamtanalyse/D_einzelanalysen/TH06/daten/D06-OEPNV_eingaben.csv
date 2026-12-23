@@ -1,0 +1,37 @@
+schluessel;wert;einheit;art;dokument;seite;hinweis
+zielpfad_unten;3.2;% pro Jahr;A;Vorgabe Auftraggeber 23.12.2026;;vorläufig, Prüfung in der Abschlussrechnung
+zielpfad_oben;4.2;% pro Jahr;A;Vorgabe Auftraggeber 23.12.2026;;vorläufig, Prüfung in der Abschlussrechnung
+kosten_steigerung;3.5;% pro Jahr;A;DOKUPRAXIS B5;;Tarif- und Kostenanstieg nach 2027
+stadtland_obs;800;TEUR 2025;F;HH2025_T1;61;Weiterführung von 3 Linien nach Förderende
+stadtland_pnvg;500;TEUR 2025;F;HH2025_T1;61;Weiterführung von 2 Linien nach Förderende
+s11;100;TEUR 2025;F;HH2025_NT1;12;neue Zubringerlinien Braunsbedra und Merseburg
+linie5_km_alt;349000;km pro Jahr;F;HH2025_T1;62;
+linie5_km_neu;389439;km pro Jahr;F;HH2025_T1;62;
+linie5_fahrgaeste;1400000;Fahrgäste 2024;F;Nahverkehrsplan 2026 (BV 957/2026);53;ca., +18 % gegenüber 2019
+bus_regional_fahrgaeste;5570000;Fahrgäste 2024;F;Nahverkehrsplan 2026 (BV 957/2026);52;ohne Stadtverkehre
+bus_stadt_fahrgaeste;796800;Fahrgäste 2024;F;Nahverkehrsplan 2026 (BV 957/2026);53;Merseburg 687.300, Mücheln 39.400, Querfurt 70.100
+linie5_aenderung_max;25;% der Kilometer;F;Vertragsentwurf Linie 5 § 6 Abs. 2 (Anlage zu BV 505/2023);8;Umsetzung innerhalb von 3 Monaten
+vermeidbar;50;% der Zahlung je km;A;Einzelannahme;;Fahrzeuge und Personal für die Schülerspitze und die Gleise bleiben (HH2027_T2WP S. 152)
+linien_real;25;% des Betrags StadtLand+ und S 11;A;Einzelannahme;;
+linien_best;50;% des Betrags StadtLand+ und S 11;A;Einzelannahme;;
+netz_real;5;% der Buskilometer ab Mai 2029;A;Einzelannahme;;
+netz_best;10;% der Buskilometer ab Mai 2029;A;Einzelannahme;;
+linie5_best;10;% der Kilometer Linie 5 ab 2028;A;Einzelannahme;;
+frei_real;5;% des freigestellten Schülerverkehrs, voll ab 2030;A;Einzelannahme;;
+frei_best;10;% des freigestellten Schülerverkehrs, voll ab 2030;A;Einzelannahme;;
+pnvg_wp_2028;9500;TEUR;F;HH2027_T2WP;164;Zahlung des Kreises laut Wirtschaftsplan der PNVG, gleich bis 2031, Ergebnis 80 bis 131 TEUR
+schueler_ticket;9560;Schülerinnen und Schüler mit Fahrberechtigung 2025/26;F;Nahverkehrsplan 2026 (BV 957/2026);54;ca., ohne Berufsbildende Schulen
+schueler_gesamt;17800;Schülerinnen und Schüler 2025/26;F;Nahverkehrsplan 2026 (BV 957/2026);54;ca.
+ticket_2025;58;EUR je Monat;F;HH2025_T1;45;
+ticket_2027;66.8;EUR je Monat;F;HH2027_T1;51;mindestens
+mitarbeiter_2021;132;Beschäftigte PNVG;F;2024_Beschluss_HH-Plan_Teil-II-WP_Teil-2.pdf;17;
+mitarbeiter_2025;138;Beschäftigte PNVG;F;HH2027_T2WP;150;
+par8_mehr_2022;526.4;TEUR;F;JA 2022;60;Mehreinnahme § 8 ÖPNVG gegenüber Plan, für Mehrausgaben der Unternehmen eingesetzt
+par8_mehr_2023;628.7;TEUR;F;JA 2023;69;wie 2022, OBS und PNVG
+par8_mehr_2024;1230.7;TEUR;F;JA 2024;73;davon Sonderzahlung 805,7
+schueler_minder_2024;1826.8;TEUR;F;JA 2024;65;weniger Aufwand als geplant durch das Deutschlandticket
+obs_mehr_2024;1190.2;TEUR;F;JA 2024;74;mehr als geplant: Deutschlandticket als Schülerticket und Preissteigerung
+pnvg_guthaben_2025;4265.9;TEUR;F;HH2027_T2WP;152;Finanzmittelbestand 31.12.2025
+pnvg_gewinnaufschlag;817.2;TEUR;F;HH2027_T2WP;148;5 % der Kosten nach öDA, realisiert im Linienverkehr 422,1
+schuelerkarten_pnvg_2025;2913.1;TEUR;F;HH2027_T2WP;159;Erlös der PNVG aus Schülerzeitkarten
+landesnetz_2027;2991;TEUR;F;HH2027_T1;71;durchgeleitete Landesmittel für Linien des Landesnetzes

@@ -155,25 +155,28 @@ def g1(bedarf, deckung, plan_z, korr_z, korr_d):
     return svg
 
 
-# Kosten des Abwartens (Abschnitt 1.2): Gegenrechnung der Szenarienrechnung (T19, 23.12.2026, Personal nach T25 wie #399) mit B1-a, Best Case B,
-# Kreisumlage gestuft relativ zum Start (+4 im Startjahr, +7 ab Start+2, +10 ab Start+4), Zins 3 % auf Fehlbetrag über Plan.
-# Je Start: höchste Steigerung des Zuschussbedarfs TH 01–09 für Ergebnis 2032 ≥ 0 (%), Ergebnis 2032 und Eigenkapital Ende 2032
-# bei 3,5 % Steigerung (Mio. EUR) [M]. Fehlbeträge bis zum Start rechnet dieses Skript aus B1-a nach.
-ABWARTEN = {2028: (5.2, 22.4, 78.0), 2029: (3.1, -3.9, -38.5), 2030: (1.1, -19.9, -129.6), 2031: (-4.5, -44.9, -209.0)}
+# Kosten des Abwartens (Abschnitt 1.2), eine Zählweise (Regel #466, 23.12.2026): Werte aus der Datendatei der Szenarien
+# (T19, analysen/szenarien/out/t19_zielpfad.json, Block eine_zaehlweise). Je Beginn: Wachstum des Zuschussbedarfs TH 01–09,
+# nötig für den Ausgleich 2032, mit allen Maßnahmen und gestufter Kreisumlage (%), Ergebnis 2032 und Eigenkapital Ende 2032
+# bei 3,5 % mit allen Maßnahmen und Kreisumlage (Mio. EUR) [M]. Fehlbeträge bis zum Beginn rechnet dieses Skript aus B1-a nach.
+EZ = json.loads((ROOT / "analysen" / "szenarien" / "out" / "t19_zielpfad.json").read_text(encoding="utf-8"))["eine_zaehlweise"]
+ABWARTEN = {int(j): (round(b["noetig_ausgleich_2032"] * 100, 1), round(b["bei_3_5"]["ergebnis_2032"], 1), round(b["bei_3_5"]["ek_2032"], 1))
+            for j, b in sorted(EZ["beginn"].items())}
 ZIEL_STEIGERUNG = 3.5
 
 
 def g_abwarten(ist_wachstum):
-    svg = g.Svg("Je später der Kreis beginnt, desto weniger dürfen die Kosten danach noch steigen",
-                "Säulen: höchste Steigerung des Zuschussbedarfs je Jahr bis 2032 nach Startjahr der Konsolidierung", h=355)
+    svg = g.Svg("Je später der Kreis beginnt, desto weniger darf der Zuschussbedarf danach noch wachsen",
+                "Säulen: Wachstum des Zuschussbedarfs TH 01–09 je Jahr, nötig für den Ausgleich 2032, mit allen Maßnahmen "
+                "und gestufter Kreisumlage, nach Beginn der Konsolidierung", h=355)
     werte = [(f"Start {s}", v[0], "Ist") for s, v in ABWARTEN.items()]
     yy = g.saeulen(svg, werte, vmin=-10, vmax=10, schritt=2.5, einheit="% je Jahr", rechts=600)
     svg.linie(70, yy(ist_wachstum), 600, yy(ist_wachstum), g.TEXT, 1.5, "4 3")
-    svg.text(606, yy(ist_wachstum) + 4, f"bisher (2020–2025): {g.de(ist_wachstum)} %", 12, g.TEXT, "start", 600)
+    svg.text(606, yy(ist_wachstum) + 4, f"bisher: {g.de(ist_wachstum)} %", 12, g.TEXT, "start", 600)
     svg.text(606, yy(0) + 4, "keine Steigerung", 12, g.GEDAEMPFT, "start", 600)
     svg.linie(70, yy(ZIEL_STEIGERUNG), 600, yy(ZIEL_STEIGERUNG), g.GUT, 1.5, "4 3")
-    svg.text(606, yy(ZIEL_STEIGERUNG) + 4, f"Ziel: {g.de(ZIEL_STEIGERUNG)} %", 12, g.GUT, "start", 600)
-    svg.quelle("Modellrechnung T19 (B1-a, Best Case B, Kreisumlage gestuft, Zins 3 % auf Fehlbetrag über Plan) [M].")
+    svg.text(606, yy(ZIEL_STEIGERUNG) + 4, f"Zielpfad: {g.de(ZIEL_STEIGERUNG)} %", 12, g.GUT, "start", 600)
+    svg.quelle("Modellrechnung T19, eine Zählweise: " + EZ["bezug"] + " [M].")
     return svg
 
 
@@ -312,10 +315,13 @@ def main():
     pruefe("10 % pauschal", nah(daempf["pauschal_10_prozent"], 23.6), daempf)
     pruefe("Dämpfung 3,5 %", nah(daempf["differenz_2032_bei_3_5"], 52.8, 0.1), daempf)
     g.speichere(ORD1, "1-02", dict(
-        kosten_des_abwartens={str(s): dict(hoechste_steigerung_prozent=v[0], fehlbetraege_bis_start=fehl[s],
+        kosten_des_abwartens={str(s): dict(noetig_fuer_ausgleich_2032_prozent=v[0], fehlbetraege_bis_start=fehl[s],
                                           ergebnis_2032_bei_3_5=v[1], eigenkapital_2032_bei_3_5=v[2]) for s, v in ABWARTEN.items()},
         ziel_steigerung_prozent=ZIEL_STEIGERUNG, ist_steigerung_prozent=round(wachstum * 100, 1),
-        herkunft="Szenarienrechnung T19 (B1-a, Best Case B, Kreisumlage gestuft +4/+7/+10 relativ zum Start, Zins 3 % auf Fehlbetrag über Plan; Hebelbasis Ist 2025, Regel B4; Personal nach T25 wie #399), Stand 23.12.2026 [M]",
+        bezug=EZ["bezug"],
+        kassenkredit_bei_3_5={str(j): {k: round(v, 1) for k, v in b["bei_3_5"]["kassenkredit_jahresende"].items()} for j, b in EZ["beginn"].items()},
+        zinsen_bei_3_5_beginn_2028={k: round(v, 1) for k, v in EZ["beginn"]["2028"]["bei_3_5"]["zinsen_kk"].items()},
+        herkunft="Szenarienrechnung T19, analysen/szenarien/out/t19_zielpfad.json, Block eine_zaehlweise (Regel #466) [M]",
         kennzeichnung="[M]"), g_abwarten(round(wachstum * 100, 1)), VON)
     d2 = dict(ergebnis_plan={str(j): round(v, 2) for j, v in sz["B0"].items()},
               ergebnis_korrigiert={str(j): round(v, 2) for j, v in sz["B1-a"].items()},

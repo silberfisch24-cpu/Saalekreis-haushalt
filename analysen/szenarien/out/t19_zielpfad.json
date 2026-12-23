@@ -249,6 +249,50 @@
   "erreichbar_2032": 109.7874,
   "reserve": -11.9967
  },
+ "alles_in_einem": {
+  "Ausgleich 2032 (B, Start 2028)": {
+   "rate": 0.0259,
+   "ergebnis_2032": 0.0,
+   "ek_2032": -12.5959,
+   "ek_min": -12.5959,
+   "realistisch": {
+    "offen_2032": 82.5601,
+    "offen_wachstum": 0.001
+   },
+   "best": {
+    "offen_2032": 96.0732,
+    "offen_wachstum": 0.0318
+   }
+  },
+  "Ausgleich 2032 und EK ≥ 0 (B)": {
+   "rate": 0.021,
+   "ergebnis_2032": 6.7828,
+   "ek_2032": 6.7828,
+   "ek_min": 0.0,
+   "realistisch": {
+    "offen_2032": 76.2499,
+    "offen_wachstum": -0.0148
+   },
+   "best": {
+    "offen_2032": 89.763,
+    "offen_wachstum": 0.0179
+   }
+  },
+  "Zielpfad 3,5 %": {
+   "rate": 0.035,
+   "ergebnis_2032": -13.0378,
+   "ek_2032": -49.5356,
+   "ek_min": -49.5356,
+   "realistisch": {
+    "offen_2032": 94.6987,
+    "offen_wachstum": 0.0289
+   },
+   "best": {
+    "offen_2032": 108.2118,
+    "offen_wachstum": 0.0567
+   }
+  }
+ },
  "uebrige": {
   "basis_2027": 82.1377,
   "budget_2032": 78.8427,

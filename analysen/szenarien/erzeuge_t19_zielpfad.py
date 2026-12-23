@@ -33,13 +33,15 @@ PARAMETER = {
     'kultur_bereich': 'Kultur und freiwillige Leistungen',
     # erreichbares Wachstum je Jahr (%) ab Plan 2027, ohne Personal; None = offen (Steuerungsseite 2)
     'erreichbar': {
-        'Hilfen zur Erziehung': (6.1, 'D07-HZE, korridor real_prozent'),
+        'Hilfen zur Erziehung': (6.1, 'D07-HZE, korridor real_prozent'),        # Best Case: ERREICHBAR_BEST
         'ÖPNV und Schülerbeförderung': (3.2, 'T35 vorläufig: 54711 + 24111 realistisch 28,94 → 33,86'),
         'Kita': (None, 'T36'),
         'Soziales': (None, 'T37'),
         'Kultur und freiwillige Leistungen': ('trend', 'Maßnahmen im Bündel, Abschnitt 2'),
     },
 }
+# Best Case der Bereiche mit Analyse (%/J ab Plan 2027): HzE D07 best_prozent; ÖPNV T35 vorläufig 28,94 → 15,32 + 16,15
+ERREICHBAR_BEST = {'Hilfen zur Erziehung': 4.5, 'ÖPNV und Schülerbeförderung': 1.7}
 PERSONAL = {f: {int(j): v for j, v in d.items()} for f, d in json.load(open(os.path.join(
     ROOT, 'analysen', 'szenarien', 'personal_t25.json'), encoding='utf-8')).items() if f != 'quelle'}
 STARTS = (2028, 2029, 2030)
@@ -155,6 +157,37 @@ g_rest = (rest_2032 / rest_basis) ** (1 / n) - 1
 g_rest_ns = ((rest_2032 + PERSONAL['realistisch'][2032]) / rest_basis) ** (1 / n) - 1   # Netto-Stopp in den 3,5 %
 
 
+# 4 Alles in einem: Netto-Stopp, Kultur und alle Maßnahmen innerhalb der Gesamtrate
+def wachse(b, e):
+    return b + abs(b) * ((1 + e / 100) ** n - 1)
+
+
+def alles(gr, fall):
+    """Was den offenen Bereichen 2032 bleibt, wenn TH 01–09 insgesamt um gr wächst (alles innerhalb der Rate)."""
+    budget = Z27 * (1 + gr) ** n
+    teile = {}
+    for z in bekannt:
+        if z['bereich'] == PARAMETER['kultur_bereich']:
+            teile[z['bereich']] = z['trend_2032'] - KULTUR[fall][2032]
+        else:
+            e = z['erreichbar_proz'] if fall == 'realistisch' else ERREICHBAR_BEST[z['bereich']]
+            teile[z['bereich']] = wachse(z['plan_2027'], e)
+    teile['Personal (Trend − Netto-Stopp T25)'] = pers['trend_2032'] - PERSONAL[fall][2032]
+    rest = budget - sum(teile.values())
+    return {'budget_2032': budget, 'teile': teile, 'offen_2032': rest, 'offen_wachstum': (rest / rest_basis) ** (1 / n) - 1}
+
+
+o20 = sum(z['ist_2020'] for z in uebrige)
+o25 = sum(z['ist_2025'] for z in uebrige)
+RATEN = {'Ausgleich 2032 (B, Start 2028)': TAB1[2028]['B']['ausgleich'],
+         'Ausgleich 2032 und EK ≥ 0 (B)': TAB1[2028]['B']['mit_ek'], 'Zielpfad 3,5 %': PARAMETER['zielpfad']}
+ALLES = {}
+for nr, gr in RATEN.items():
+    e, k = lauf(gr, 2028, True)
+    ALLES[nr] = {'rate': gr, 'ergebnis_2032': e[2032], 'ek_2032': k[2032], 'ek_min': min(k.values()),
+                 'realistisch': alles(gr, 'realistisch'), 'best': alles(gr, 'best')}
+
+
 def f(x, nd=1):
     if x is None:
         return 'offen'
@@ -215,6 +248,20 @@ w('- Zuschuss ohne Personal = Zuschuss − Personalaufwand des Produkts. Wo das 
 w('- Personal: Plan 2027 der Produkte, Trend wie Realszenario (Personalaufwand B1-a). Netto-Stopp (T25) und Kultur/Entgelte sind '
   'Bündelmaßnahmen: Sie schließen die Restlücke des 3,5-%-Pfads (Abschnitt 2) und sind deshalb hier keine Reserve (keine Doppelzählung).')
 w('- Erreichbare Werte der Bereiche ohne Personalmaßnahmen; HzE und ÖPNV vorläufig, P hat sie noch nicht geprüft.')
+w('\n## 4 Alles in einem (Netto-Stopp, Kultur und alle Maßnahmen innerhalb der Rate, nichts obendrauf)\n')
+w(f'Offene Bereiche: {", ".join(z["bereich"] for z in uebrige)}. Zuschuss ohne Personal: Ist 2020 {f(o20)}, Ist 2025 {f(o25)} '
+  f'({f(100 * ((o25 / o20) ** 0.2 - 1))} % je Jahr), Plan 2027 {f(rest_basis)}.\n')
+w('| Gesamtrate TH 01–09 (KU gestuft) | Ergebnis 2032 | EK 2032 | EK niedrigster Stand | offen 2032 realistisch | offen %/J realistisch | offen 2032 Best Case | offen %/J Best Case |')
+w('|---|---:|---:|---:|---:|---:|---:|---:|')
+for nr, a in ALLES.items():
+    w(f'| {nr}: {f(100 * a["rate"])} % | {f(a["ergebnis_2032"])} | {f(a["ek_2032"])} | {f(a["ek_min"])} | {f(a["realistisch"]["offen_2032"])} | '
+      f'{f(100 * a["realistisch"]["offen_wachstum"])} % | {f(a["best"]["offen_2032"])} | {f(100 * a["best"]["offen_wachstum"])} % |')
+t35 = ALLES['Zielpfad 3,5 %']
+w('\nFestgelegt 2032 (realistisch / Best Case): ' + '; '.join(
+    f'{k} {f(v)} / {f(t35["best"]["teile"][k])}' for k, v in t35['realistisch']['teile'].items()) + '.\n')
+w('- Personal: Trend und Netto-Stopp stehen auf derselben Basis (Realszenario B1-a; T25 rechnet gegen diesen Trend).')
+w('- Abschnitt 3 (−0,8 %) ist eine andere Lesart, nicht dieselbe Zahl: Dort schließen Netto-Stopp und Kultur zusätzlich die Lücke des '
+  '3,5-%-Pfads. Hier zählen sie in der Rate; bei 3,5 % bleibt dann die Lücke 2032 offen, bei der Ausgleichsrate nicht.')
 with open(os.path.join(OUT, 'ZIELPFAD_VORLAEUFIG.md'), 'w', encoding='utf-8') as fh:
     fh.write('\n'.join(L) + '\n')
 
@@ -229,6 +276,7 @@ with open(os.path.join(OUT, 't19_zielpfad.json'), 'w', encoding='utf-8') as fh:
                'fall_3_5': {'ohne_ku_2032': r(e_ohne_ku[2032]), 'mit_ku_2032': r(e0[2032]),
                             'schritte': {f_: [{k: r(v) for k, v in s.items()} for s in x] for f_, x in FALL35.items()}},
                'bereiche': [{k: r(v) for k, v in z.items()} for z in zeilen], 'personal': {k: r(v) for k, v in pers.items()},
+               'alles_in_einem': {nr: {'rate': r(a['rate']), 'ergebnis_2032': r(a['ergebnis_2032']), 'ek_2032': r(a['ek_2032']), 'ek_min': r(a['ek_min']), **{fl: {'offen_2032': r(a[fl]['offen_2032']), 'offen_wachstum': r(a[fl]['offen_wachstum'])} for fl in ('realistisch', 'best')}} for nr, a in ALLES.items()},
                'uebrige': {'basis_2027': r(rest_basis), 'budget_2032': r(rest_2032), 'wachstum': r(g_rest), 'wachstum_netto_stopp_im_pfad': r(g_rest_ns)}},
               fh, ensure_ascii=False, indent=1)
 print('Zielpfad (vorläufig):', {st: {k: round(100 * z[k]['ausgleich'], 1) for k in 'ABC'} for st, z in TAB1.items()},

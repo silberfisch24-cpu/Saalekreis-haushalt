@@ -52,3 +52,18 @@ Zuschussbedarf TH 01–09 wächst ab Plan 2027 um 3,5 % je Jahr; Ergebnis 2032 o
 - Zuschuss ohne Personal = Zuschuss − Personalaufwand des Produkts. Wo das negativ ist (Erträge decken mehr als die Sachkosten), Trend linear und Zielpfad auf den Betrag. Trend sonst geometrisch 2020–2025, ab Plan 2027 fortgeschrieben.
 - Personal: Plan 2027 der Produkte, Trend wie Realszenario (Personalaufwand B1-a). Netto-Stopp (T25) und Kultur/Entgelte sind Bündelmaßnahmen: Sie schließen die Restlücke des 3,5-%-Pfads (Abschnitt 2) und sind deshalb hier keine Reserve (keine Doppelzählung).
 - Erreichbare Werte der Bereiche ohne Personalmaßnahmen; HzE und ÖPNV vorläufig, P hat sie noch nicht geprüft.
+
+## 4 Alles in einem (Netto-Stopp, Kultur und alle Maßnahmen innerhalb der Rate, nichts obendrauf)
+
+Offene Bereiche: Schulen, Soziales, Kita, Verwaltung, Übrige Jugend, Bau, Straßen, Umwelt, Gesundheit, Ordnung. Zuschuss ohne Personal: Ist 2020 45,5, Ist 2025 74,2 (10,3 % je Jahr), Plan 2027 82,1.
+
+| Gesamtrate TH 01–09 (KU gestuft) | Ergebnis 2032 | EK 2032 | EK niedrigster Stand | offen 2032 realistisch | offen %/J realistisch | offen 2032 Best Case | offen %/J Best Case |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Ausgleich 2032 (B, Start 2028): 2,6 % | 0,0 | −12,6 | −12,6 | 82,6 | 0,1 % | 96,1 | 3,2 % |
+| Ausgleich 2032 und EK ≥ 0 (B): 2,1 % | 6,8 | 6,8 | 0,0 | 76,2 | −1,5 % | 89,8 | 1,8 % |
+| Zielpfad 3,5 %: 3,5 % | −13,0 | −49,5 | −49,5 | 94,7 | 2,9 % | 108,2 | 5,7 % |
+
+Festgelegt 2032 (realistisch / Best Case): Hilfen zur Erziehung 55,8 / 51,7; ÖPNV und Schülerbeförderung 33,3 / 31,0; Kultur und freiwillige Leistungen 2,0 / 0,7; Personal (Trend − Netto-Stopp T25) 95,4 / 89,6.
+
+- Personal: Trend und Netto-Stopp stehen auf derselben Basis (Realszenario B1-a; T25 rechnet gegen diesen Trend).
+- Abschnitt 3 (−0,8 %) ist eine andere Lesart, nicht dieselbe Zahl: Dort schließen Netto-Stopp und Kultur zusätzlich die Lücke des 3,5-%-Pfads. Hier zählen sie in der Rate; bei 3,5 % bleibt dann die Lücke 2032 offen, bei der Ausgleichsrate nicht.

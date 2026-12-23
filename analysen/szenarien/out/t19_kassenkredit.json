@@ -115,7 +115,7 @@
     "2032": -26.89
    }
   },
-  "realistisch (Bündel 1.2), Start 2028": {
+  "realistisch (Bündel 1.2, Personal T25), Start 2028": {
    "kassenkredit": {
     "2028": 0.0,
     "2029": 0.0,
@@ -138,7 +138,7 @@
     "2032": 22.98
    }
   },
-  "realistisch (Bündel 1.2), Start 2029": {
+  "realistisch (Bündel 1.2, Personal T25), Start 2029": {
    "kassenkredit": {
     "2028": 26.7,
     "2029": 48.11,
@@ -161,7 +161,7 @@
     "2032": -3.28
    }
   },
-  "realistisch (Bündel 1.2), Start 2030": {
+  "realistisch (Bündel 1.2, Personal T25), Start 2030": {
    "kassenkredit": {
     "2028": 26.7,
     "2029": 86.08,
@@ -184,7 +184,7 @@
     "2032": -19.21
    }
   },
-  "Best Case B (Deckel 2 %, ohne Kreisumlage)": {
+  "Best Case B mit Personal T25 (Deckel 2 %, ohne Kreisumlage)": {
    "kassenkredit": {
     "2028": 0.0,
     "2029": 3.19,

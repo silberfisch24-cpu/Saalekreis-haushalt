@@ -4,9 +4,9 @@
 
 ## Ergebnis (vorläufig)
 - Zuschuss der Schulen Ist 2025 26,6 Mio. EUR, +75 % seit 2020 (+11,4). Davon Einzelmaßnahmen am Bau (Konto 521102) 3,8, Schul-IT 1,8, laufende Bauunterhaltung und Wartung 1,5, Energie und Reinigung 1,8, Abschreibung netto 1,0.
-- Pfad ohne Personal: Plan 2027 25,7; 2032 realistisch 29,1 (+2,6 % im Jahr), Best Case 28,8 (+2,3 %), ungünstig 33,2 (+5,2 %). Zielpfad 30,5, Reserve 1,4 bzw. 1,7.
-- Rechnung nach Regel B0 (Plan 2027, danach fünf Jahre lineare Ist-Steigung): 25,7 + 9,4 − Sprünge 5,5 (Bau 3,1, Unterhaltung 1,1, Energie 0,7, Schul-IT 0,6) = 29,7; abzüglich Gastschulbeiträge 0,5 = 29,1 realistisch, 28,8 Best Case. Kapitelpfad und Szenarien rechnen gleich (vorläufige Regel, Trendbasis entscheidet Christian). Offen: Bau 2027 als Spitze, 1,3 weniger beim Durchschnitt 2024 bis 2027.
-- Maßnahmen: realistisch 0; Best Case nur Energie, 0,30 Mio. EUR 2032 (Einzelannahme, brutto; Entscheidung P2 zu PR #431). Reinigung, Bauprogramm und Hallenentgelte offen, mit je einer Frage.
+- Pfad ohne Personal: Plan 2027 25,7; 2032 realistisch 30,4 (+3,4 % im Jahr), Best Case 30,1 (+3,2 %), ungünstig 33,8 (+5,7 %). Zielpfad 30,5, Reserve 0,2 bzw. 0,5.
+- Rechnung nach Regel B0 (Plan 2027, danach fünf Jahre lineare Ist-Steigung): 25,7 + 9,4 − Sprünge 4,3 gegen das Niveau davor (Bau 2,2, Unterhaltung 0,9, Energie 0,6, Schul-IT 0,6) = 30,9; abzüglich Gastschulbeiträge 0,5 = 30,4 realistisch, 30,1 Best Case. Kapitelpfad und Szenarien rechnen gleich (vorläufige Regel, Trendbasis entscheidet Christian). Offen: Bau 2027 als Spitze, 2,2 weniger beim Durchschnitt 2024 bis 2027.
+- Maßnahmen: realistisch 0; Best Case nur Energie, 0,30 Mio. EUR 2032 (dokumentierte Wirkung aus anderen Kommunen, brutto; Festlegung T20 23.12.2026). Reinigung, Bauprogramm und Hallenentgelte offen, mit je einer Frage.
 - Schul-IT 2027: Personal zu 11161, Sachkosten überwiegend zu 24321. Kein Sparbeitrag.
 - Volkshochschule, Schülerwohnheime, Ausbildungsförderung (zusammen 1,3 Mio. EUR Zuschuss 2025) als Tabelle im Kapitel und mit eigenen Pfaden; Entgelte der Volkshochschule stehen im Sparbündel T19 und sind hier nicht enthalten.
 

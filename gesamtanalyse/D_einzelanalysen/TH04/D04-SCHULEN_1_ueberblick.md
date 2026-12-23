@@ -14,7 +14,7 @@ produkte: [21611, 21612, 21613, 21615, 21616, 21619, 21620, 21621, 21622, 21624,
 
 ## Kernaussage
 
-**Der Kreis zahlt 2025 für seine Schulen 26,6 Mio. EUR aus eigenen Mitteln, 75 % mehr als 2020. Ein Drittel des Anstiegs sind einzelne Baumaßnahmen, über die der Kreis selbst entscheidet. Führt er sie ab 2028 auf das Niveau von 2020 bis 2024 zurück, sinkt der Zuschuss ohne Personal von 25,7 (Plan 2027) auf 23,6 Mio. EUR im Jahr 2032; ohne diesen Schritt steigt er auf 30,4.**
+**Der Kreis zahlt 2025 für seine Schulen 26,6 Mio. EUR aus eigenen Mitteln, 75 % mehr als 2020. Ein Drittel des Anstiegs sind einzelne Baumaßnahmen, über die der Kreis selbst entscheidet. Führt er sie ab 2028 auf das Niveau von 2020 bis 2024 zurück, sinkt der Zuschuss ohne Personal von 25,7 (Plan 2027) auf 23,7 Mio. EUR im Jahr 2032; ohne diesen Schritt steigt er auf 30,5.**
 
 ::: grundrechnung Schulen [^q1]
 kosten: 17,4383 (v) | 30,2914
@@ -24,7 +24,7 @@ notiz: (v) vorläufiges Ist laut Entwurf HH 2022. Enthalten sind alle Schulen de
 
 ![Ohne Einzelmaßnahmen am Bau wächst der Zuschuss stetig, die Spitzen kommen vom Bau](grafiken/D04-SCHULEN_1.svg)[^1]
 
-**Erreichbares Wachstum ohne Personal ab Plan 2027:** realistisch −1,7 % im Jahr, im Best Case −2,0 %. **Reserve gegenüber dem Zielpfad 2032:** 6,9 Mio. EUR, im Best Case 7,2 Mio. EUR. Davon kommen 6,8 Mio. EUR allein aus dem festen Rahmen für den Bau.[^2]
+**Erreichbares Wachstum ohne Personal ab Plan 2027:** realistisch −1,6 % im Jahr, im Best Case −1,8 %. **Reserve gegenüber dem Zielpfad 2032:** 6,8 Mio. EUR, im Best Case 7,1 Mio. EUR. Sie kommt fast ganz aus dem festen Rahmen für den Bau.[^2]
 
 **Der Kreis muss die Schulen unterhalten, aber wie er baut, reinigt und heizt, entscheidet er selbst.** Angesetzt sind der Rahmen für Einzelmaßnahmen am Bau und, nur im Best Case, weniger Energieverbrauch. Für alles andere fehlt ein Beleg. Die offenen Punkte stehen als Fragen auf der letzten Seite.
 

@@ -34,7 +34,7 @@ Rang 1 und 2 passen in jedem Jahr in den Rahmen, Rang 3 folgt ab 2029. Bis 2032 
 
 - **Schul-IT:** Sieben statt fünf Jahre Nutzung senken die Beschaffung um 0,2 bis 0,3 Mio. EUR im Jahr. Das entlastet zuerst die Kasse, das Ergebnis erst nach und nach.
 - **Reinigung:** 10 % weniger Kosten wären 2032 0,4 Mio. EUR im Jahr.
-- **Übrige Kosten:** Stiegen auch Unterhaltung, Abschreibung und übrige Kosten nur um 3 % im Jahr, wären es 2032 0,8 Mio. EUR weniger. Das ist ein Ziel ohne belegte Maßnahme.
+- **Übrige Kosten:** Stiegen auch Unterhaltung, Abschreibung und übrige Kosten nur um 3 % im Jahr, wären es 2032 0,9 Mio. EUR weniger. Das ist ein Ziel ohne belegte Maßnahme.
 
 **Davon ist nichts eingerechnet.**
 

@@ -80,13 +80,13 @@ Der Pfad beginnt beim Plan 2027. Danach steigt der Zuschuss jedes Jahr um den Be
 | Sprung Einzelmaßnahmen am Bau | −2,2 | 2024 auf 3,2 gegen 1,0 im Jahr 2022 (2023 nur 0,1), nach Abzug aufgelöster Rückstellungen[^q7][^q18] |
 | Sprung laufende Unterhaltung und Wartung | −0,9 | 2024 auf 2,7 gegen 1,8 im Jahr 2022 (2023 nur 1,6)[^q12][^q18] |
 | Sprünge Heizung und Strom | −0,6 | 2022 von 1,6 auf 1,9 und 2024 von 1,8 auf 2,2; der Rückgang 2023 ist abgezogen[^q13] |
-| Sprung Schul-IT im Medienzentrum | −0,6 | neue Aufgabe, 2020 noch ohne Kosten[^q17] |
-| **Bereinigter Trend** (1,0 im Jahr) | **30,9** | davon Einzelmaßnahmen am Bau 8,5 |
+| Sprung Schul-IT nach dem DigitalPakt | −0,4 | Sachkosten 2020 0,14, 2025 0,55[^q17] |
+| **Bereinigter Trend** (1,1 im Jahr) | **31,0** | davon Einzelmaßnahmen am Bau 8,5 |
 | Gastschulbeiträge entfallen ab 2028 | −0,5 | gesetzlich belegt, im Plan 2027 noch enthalten |
 | Fester Rahmen für Einzelmaßnahmen am Bau | −6,8 | 1,8 statt 8,5; Entscheidung des Kreises[^q1][^q7] |
-| **Erwarteter Wert, realistisch** | **23,6** | |
+| **Erwarteter Wert, realistisch** | **23,7** | |
 | Weniger Energiekosten | −0,3 | dokumentierte Wirkung aus anderen Kommunen[^q14] |
-| **Best Case** | **23,3** | |
+| **Best Case** | **23,4** | |
 
 **Was neu dazukommt.** Der Sprung von 2,2 war schon vorher aus dem Trend herausgerechnet. Der Bau stieg trotzdem von 6,9 (Plan 2027) auf 8,5 im Jahr 2032. Der Rahmen ersetzt diesen ganzen Betrag durch 1,8. Zusätzlich wirken deshalb nur die 6,8, nichts zählt doppelt.
 
@@ -96,9 +96,9 @@ Der Pfad beginnt beim Plan 2027. Danach steigt der Zuschuss jedes Jahr um den Be
 
 |  | Plan 2027 | 2028 | 2029 | 2030 | 2031 | 2032 | im Jahr ab Plan 2027 |
 |---|---|---|---|---|---|---|---|
-| **Realistisch** | 25,7 | 20,5 | 21,3 | 22,1 | 22,8 | **23,6** | −1,7 % |
-| **Best Case** | 25,7 | 20,5 | 21,1 | 21,8 | 22,5 | **23,3** | −2,0 % |
-| Zum Vergleich: Bau folgt weiter dem Trend | 25,7 | 26,2 | 27,2 | 28,3 | 29,3 | 30,4 | +3,4 % |
+| **Realistisch** | 25,7 | 20,6 | 21,4 | 22,1 | 22,9 | **23,7** | −1,6 % |
+| **Best Case** | 25,7 | 20,5 | 21,2 | 21,9 | 22,6 | **23,4** | −1,8 % |
+| Zum Vergleich: Bau folgt weiter dem Trend | 25,7 | 26,2 | 27,3 | 28,4 | 29,4 | 30,5 | +3,5 % |
 
 | Mio. EUR, realistisch | Plan 2027 | 2028 | 2029 | 2030 | 2031 | 2032 |
 |---|---|---|---|---|---|---|
@@ -106,14 +106,18 @@ Der Pfad beginnt beim Plan 2027. Danach steigt der Zuschuss jedes Jahr um den Be
 | Laufende Unterhaltung und Wartung | 3,5 | 3,6 | 3,8 | 3,9 | 4,0 | 4,1 |
 | Heizung und Strom | 2,5 | 2,6 | 2,6 | 2,7 | 2,7 | 2,8 |
 | Abschreibung minus Sonderposten | 4,7 | 4,9 | 5,1 | 5,3 | 5,5 | 5,6 |
-| Übrige Kosten mit Schul-IT | 7,5 | 7,9 | 8,2 | 8,6 | 8,9 | 9,2 |
+| Übrige Kosten mit Schul-IT | 7,5 | 7,9 | 8,3 | 8,6 | 9,0 | 9,4 |
 | Gastschulbeiträge (Ausgaben 0,80, Einnahmen 0,26) | 0,5 | – | – | – | – | – |
 
-Ab 2028 wächst der Zuschuss realistisch um 3,5 % im Jahr. Bezogen auf das Ist 2025 (20,4) sind es bis 2032 2,1 % im Jahr.
+Ab 2028 wächst der Zuschuss realistisch um 3,6 % im Jahr. Bezogen auf das Ist 2025 (20,4) sind es bis 2032 2,2 % im Jahr.
 
-**Abstand zum Zielpfad.** Der Zielpfad steigt vom Plan 2027 aus um 3,5 % im Jahr und liegt 2032 bei 30,5. Der realistische Wert liegt 6,9 darunter, der Best Case 7,2. Fast alles davon kommt aus dem festen Rahmen für den Bau. Die Reserve steht anderen Bereichen nur zur Verfügung, wenn der Kreis ihn einhält.
+**Abstand zum Zielpfad.** Der Zielpfad steigt vom Plan 2027 aus um 3,5 % im Jahr und liegt 2032 bei 30,5. Der realistische Wert liegt 6,8 darunter, der Best Case 7,1. Fast alles davon kommt aus dem festen Rahmen für den Bau. Die Reserve steht anderen Bereichen nur zur Verfügung, wenn der Kreis ihn einhält.
 
 **Personal** steht nur im Querschnitt Personal.
+
+**Schul-IT und DigitalPakt.** Die Sachkosten der Schul-IT stiegen von 0,14 (2020) auf 0,55 Mio. EUR (2025). Dieser Zuwachs von 0,41 ist ganz herausgerechnet: Die Schul-IT erhöht die Fortschreibung nach 2027 nicht. Ihr Niveau im Plan 2027 (0,57) bleibt enthalten, denn der Betrieb ist eine Daueraufgabe. Das Personal zählt nur im Querschnitt. Nicht trennbar ist die Abschreibung: Sie sprang 2025 an fast allen Schulen, zugleich stiegen die Zuschüsse, die sie decken. Netto waren es 2025 0,3 Mio. EUR mehr, in den Jahren davor im Schnitt 0,2. Wäre der ganze Unterschied DigitalPakt, läge der Wert 2032 um rund 0,1 niedriger.
+
+**Was die übrigen Kosten treibt.** Ohne Schul-IT stiegen sie 2020 bis 2025 vor allem durch Reinigung (+0,8), Container-Mieten (+0,4), Ausstattung und sonstige Sachkosten (+0,3) und die Unfallkasse (+0,2).
 
 **Echte Stufen und weiterer Anstieg.** Energie und Schul-IT sind auf ein neues Niveau gestiegen und dort geblieben. Bei Bau und Unterhaltung geht der Anstieg nach der Stufe weiter: Der Bau stieg 2025 netto auf 4,7 und steht im Plan 2027 mit 6,9, die Unterhaltung stieg 2025 um 8,6 % und steht im Plan 2027 mit 3,5.
 
@@ -135,20 +139,20 @@ Ab 2028 wächst der Zuschuss realistisch um 3,5 % im Jahr. Bezogen auf das Ist 2
 
 | Annahme | 2028 | 2030 | 2032 | im Jahr ab Plan 2027 |
 |---|---|---|---|---|
-| Bau bleibt auf dem Durchschnitt 2024 bis 2027 (5,32), mit Preisen | 24,5 | 26,3 | 28,1 | +1,8 % |
-| Gastschulbeiträge bleiben wie geplant | 21,1 | 22,6 | 24,1 | −1,3 % |
+| Bau bleibt auf dem Durchschnitt 2024 bis 2027 (5,32), mit Preisen | 24,5 | 26,4 | 28,3 | +1,9 % |
+| Gastschulbeiträge bleiben wie geplant | 21,1 | 22,7 | 24,2 | −1,2 % |
 | Übrige Kosten wachsen wie 2023 bis 2025, 8,9 % im Jahr | 21,1 | 23,8 | 26,5 | +0,7 % |
 | alle drei zugleich („ungünstig“) | 25,6 | 28,6 | 31,6 | +4,2 % |
 
 Der Fall „Übrige Kosten“ rechnet die 8,9 % ab dem Ist 2025, der erwartete Pfad beginnt beim Plan 2027.
 
-**Gegen die Finanzplanung.** Der realistische Wert liegt 2030 um 3,0 Mio. EUR über der Finanzplanung (19,0). Davon entfallen 0,5 auf Einzelmaßnahmen und 1,9 auf laufende Bauunterhaltung. Der Rest ist der weitere Anstieg der übrigen Kosten, abzüglich der entfallenden Gastschulbeiträge. Die Finanzplanung schreibt Energie, Reinigung und Mieten bis 2030 ohne Preissteigerung fort.
+**Gegen die Finanzplanung.** Der realistische Wert liegt 2030 um 3,1 Mio. EUR über der Finanzplanung (19,0). Davon entfallen 0,5 auf Einzelmaßnahmen und 1,9 auf laufende Bauunterhaltung. Der Rest ist der weitere Anstieg der übrigen Kosten, abzüglich der entfallenden Gastschulbeiträge. Die Finanzplanung schreibt Energie, Reinigung und Mieten bis 2030 ohne Preissteigerung fort.
 
 **Offene Punkte, nicht eingerechnet (Mio. EUR):**
 
 |  | 2028 | 2029 | 2030 | 2031 | 2032 |
 |---|---|---|---|---|---|
-| Unterhaltung, Abschreibung und übrige Kosten nur +3 % im Jahr | 0,18 | 0,35 | 0,50 | 0,64 | 0,76 |
+| Unterhaltung, Abschreibung und übrige Kosten nur +3 % im Jahr | 0,21 | 0,40 | 0,59 | 0,75 | 0,90 |
 | Reinigung, 10 % weniger ab 2029 | 0,00 | 0,35 | 0,36 | 0,37 | 0,38 |
 
 Die 3 % sind ein Ziel ohne belegte Maßnahme; Heizung und Strom liegen mit 2,1 % im Jahr schon darunter. Reinigung und übrige Kosten überschneiden sich, die Zeilen darf man nicht addieren. Die 10 % bei der Reinigung sind eine Rechengröße. Belegt ist nur ein Fall: Eine Stadt in Rheinland-Pfalz sparte nach eigener Rechnung 39 %.[^q15] Auf den Saalekreis lässt sich das nicht übertragen, solange Verträge und Häufigkeit nicht bekannt sind.

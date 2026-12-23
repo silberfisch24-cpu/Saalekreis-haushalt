@@ -706,6 +706,19 @@
      0.2538
     ]
    }
+  },
+  "sachkosten_gesamt": {
+   "2020": 0.1441,
+   "2021": 0.161,
+   "2022": 0.0288,
+   "2023": 0.1119,
+   "2024": -0.0008,
+   "2025": 0.5542,
+   "2026": 0.7686,
+   "2027": 0.5749,
+   "2028": 0.5682,
+   "2029": 0.5517,
+   "2030": 0.5392
   }
  },
  "einzelmassnahmen": {
@@ -921,30 +934,30 @@
    "ohne_personal": {
     "real": {
      "2027": 0.3536,
-     "2028": 0.3593,
-     "2029": 0.3641,
-     "2030": 0.3525,
-     "2031": 0.3645,
-     "2032": 0.3766
+     "2028": 0.3599,
+     "2029": 0.3653,
+     "2030": 0.3542,
+     "2031": 0.3668,
+     "2032": 0.3794
     },
     "best": {
      "2027": 0.3536,
-     "2028": 0.3568,
-     "2029": 0.3582,
-     "2030": 0.3436,
-     "2031": 0.3554,
-     "2032": 0.3671
+     "2028": 0.3574,
+     "2029": 0.3593,
+     "2030": 0.3453,
+     "2031": 0.3576,
+     "2032": 0.3699
     }
    },
    "abweichung_trend": {
-    "trend_2032": 0.3766,
+    "trend_2032": 0.3794,
     "trend_rechnung": "Plan 2027 der Schulgruppe, danach fünf Jahre linear mit der Ist-Steigung 2020–2025 ohne Sprünge, je Kostengruppe nach dem Anteil am Pfad verteilt; Summe aus trend_teile. Nur als Gruppensumme bewerten, weil Unterhaltung 2027 von den Schulen zu 24321 wechselt",
     "trend_teile": {
      "bau": 0.0,
      "unterhalt": 0.0,
      "energie": 0.0889,
      "abschreibung": 0.1065,
-     "uebrige_mit_schul_it": 0.1812
+     "uebrige_mit_schul_it": 0.184
     },
     "ist_ohne_personal": {
      "2020": 0.2831,
@@ -968,8 +981,8 @@
      },
      {
       "art": "plan_niveau",
-      "real_mio": 0.0194,
-      "best_mio": 0.0194,
+      "real_mio": 0.0183,
+      "best_mio": 0.0183,
       "beleg": "HH2027_T1 S. 375–492",
       "text": "Übrige Kosten mit Schul-IT: Plan 2027 gegen Ist-Trend 2027, zählt nicht"
      },
@@ -989,30 +1002,30 @@
    "ohne_personal": {
     "real": {
      "2027": 1.586,
-     "2028": 0.5572,
-     "2029": 0.5651,
-     "2030": 0.577,
-     "2031": 0.5972,
-     "2032": 0.6173
+     "2028": 0.5583,
+     "2029": 0.5675,
+     "2030": 0.5806,
+     "2031": 0.6019,
+     "2032": 0.6232
     },
     "best": {
      "2027": 1.586,
-     "2028": 0.5553,
-     "2029": 0.5607,
-     "2030": 0.5705,
-     "2031": 0.5904,
-     "2032": 0.6103
+     "2028": 0.5565,
+     "2029": 0.563,
+     "2030": 0.574,
+     "2031": 0.5951,
+     "2032": 0.6162
     }
    },
    "abweichung_trend": {
-    "trend_2032": 0.6173,
+    "trend_2032": 0.6231,
     "trend_rechnung": "Plan 2027 der Schulgruppe, danach fünf Jahre linear mit der Ist-Steigung 2020–2025 ohne Sprünge, je Kostengruppe nach dem Anteil am Pfad verteilt; Summe aus trend_teile. Nur als Gruppensumme bewerten, weil Unterhaltung 2027 von den Schulen zu 24321 wechselt",
     "trend_teile": {
      "bau": 0.0,
      "unterhalt": 0.0,
      "energie": 0.0657,
      "abschreibung": 0.1732,
-     "uebrige_mit_schul_it": 0.3784
+     "uebrige_mit_schul_it": 0.3842
     },
     "ist_ohne_personal": {
      "2020": 0.3095,
@@ -1036,8 +1049,8 @@
      },
      {
       "art": "plan_niveau",
-      "real_mio": 0.0405,
-      "best_mio": 0.0405,
+      "real_mio": 0.0381,
+      "best_mio": 0.0381,
       "beleg": "HH2027_T1 S. 375–492",
       "text": "Übrige Kosten mit Schul-IT: Plan 2027 gegen Ist-Trend 2027, zählt nicht"
      },
@@ -1057,30 +1070,30 @@
    "ohne_personal": {
     "real": {
      "2027": 0.1862,
-     "2028": 0.1905,
-     "2029": 0.1926,
-     "2030": 0.197,
-     "2031": 0.2039,
-     "2032": 0.2109
+     "2028": 0.1909,
+     "2029": 0.1936,
+     "2030": 0.1984,
+     "2031": 0.2059,
+     "2032": 0.2133
     },
     "best": {
      "2027": 0.1862,
-     "2028": 0.1894,
-     "2029": 0.19,
-     "2030": 0.1931,
-     "2031": 0.1999,
-     "2032": 0.2067
+     "2028": 0.1899,
+     "2029": 0.191,
+     "2030": 0.1946,
+     "2031": 0.2019,
+     "2032": 0.2092
     }
    },
    "abweichung_trend": {
-    "trend_2032": 0.2109,
+    "trend_2032": 0.2133,
     "trend_rechnung": "Plan 2027 der Schulgruppe, danach fünf Jahre linear mit der Ist-Steigung 2020–2025 ohne Sprünge, je Kostengruppe nach dem Anteil am Pfad verteilt; Summe aus trend_teile. Nur als Gruppensumme bewerten, weil Unterhaltung 2027 von den Schulen zu 24321 wechselt",
     "trend_teile": {
      "bau": 0.0,
      "unterhalt": 0.0,
      "energie": 0.0386,
      "abschreibung": 0.0146,
-     "uebrige_mit_schul_it": 0.1577
+     "uebrige_mit_schul_it": 0.1601
     },
     "ist_ohne_personal": {
      "2020": 0.1161,
@@ -1104,8 +1117,8 @@
      },
      {
       "art": "plan_niveau",
-      "real_mio": 0.0169,
-      "best_mio": 0.0169,
+      "real_mio": 0.0159,
+      "best_mio": 0.0159,
       "beleg": "HH2027_T1 S. 375–492",
       "text": "Übrige Kosten mit Schul-IT: Plan 2027 gegen Ist-Trend 2027, zählt nicht"
      },
@@ -1125,30 +1138,30 @@
    "ohne_personal": {
     "real": {
      "2027": 0.3209,
-     "2028": 0.3639,
-     "2029": 0.4023,
-     "2030": 0.4079,
-     "2031": 0.4232,
-     "2032": 0.4385
+     "2028": 0.3646,
+     "2029": 0.4037,
+     "2030": 0.41,
+     "2031": 0.426,
+     "2032": 0.442
     },
     "best": {
      "2027": 0.3209,
-     "2028": 0.3611,
-     "2029": 0.3955,
-     "2030": 0.3979,
-     "2031": 0.4129,
-     "2032": 0.4278
+     "2028": 0.3618,
+     "2029": 0.3969,
+     "2030": 0.4,
+     "2031": 0.4156,
+     "2032": 0.4313
     }
    },
    "abweichung_trend": {
-    "trend_2032": 0.4385,
+    "trend_2032": 0.4419,
     "trend_rechnung": "Plan 2027 der Schulgruppe, danach fünf Jahre linear mit der Ist-Steigung 2020–2025 ohne Sprünge, je Kostengruppe nach dem Anteil am Pfad verteilt; Summe aus trend_teile. Nur als Gruppensumme bewerten, weil Unterhaltung 2027 von den Schulen zu 24321 wechselt",
     "trend_teile": {
      "bau": 0.0,
      "unterhalt": 0.0,
      "energie": 0.1002,
      "abschreibung": 0.1127,
-     "uebrige_mit_schul_it": 0.2256
+     "uebrige_mit_schul_it": 0.229
     },
     "ist_ohne_personal": {
      "2020": 0.1332,
@@ -1172,8 +1185,8 @@
      },
      {
       "art": "plan_niveau",
-      "real_mio": 0.0241,
-      "best_mio": 0.0241,
+      "real_mio": 0.0227,
+      "best_mio": 0.0227,
       "beleg": "HH2027_T1 S. 375–492",
       "text": "Übrige Kosten mit Schul-IT: Plan 2027 gegen Ist-Trend 2027, zählt nicht"
      },
@@ -1193,30 +1206,30 @@
    "ohne_personal": {
     "real": {
      "2027": 0.2276,
-     "2028": 0.2355,
-     "2029": 0.2403,
-     "2030": 0.2441,
-     "2031": 0.2527,
-     "2032": 0.2612
+     "2028": 0.2359,
+     "2029": 0.2411,
+     "2030": 0.2452,
+     "2031": 0.2542,
+     "2032": 0.2632
     },
     "best": {
      "2027": 0.2276,
-     "2028": 0.2337,
-     "2029": 0.2359,
-     "2030": 0.2376,
-     "2031": 0.2459,
-     "2032": 0.2543
+     "2028": 0.2341,
+     "2029": 0.2367,
+     "2030": 0.2387,
+     "2031": 0.2475,
+     "2032": 0.2562
     }
    },
    "abweichung_trend": {
-    "trend_2032": 0.2612,
+    "trend_2032": 0.2632,
     "trend_rechnung": "Plan 2027 der Schulgruppe, danach fünf Jahre linear mit der Ist-Steigung 2020–2025 ohne Sprünge, je Kostengruppe nach dem Anteil am Pfad verteilt; Summe aus trend_teile. Nur als Gruppensumme bewerten, weil Unterhaltung 2027 von den Schulen zu 24321 wechselt",
     "trend_teile": {
      "bau": 0.0,
      "unterhalt": 0.0,
      "energie": 0.0652,
      "abschreibung": 0.0711,
-     "uebrige_mit_schul_it": 0.1249
+     "uebrige_mit_schul_it": 0.1269
     },
     "ist_ohne_personal": {
      "2020": 0.1891,
@@ -1240,8 +1253,8 @@
      },
      {
       "art": "plan_niveau",
-      "real_mio": 0.0134,
-      "best_mio": 0.0134,
+      "real_mio": 0.0126,
+      "best_mio": 0.0126,
       "beleg": "HH2027_T1 S. 375–492",
       "text": "Übrige Kosten mit Schul-IT: Plan 2027 gegen Ist-Trend 2027, zählt nicht"
      },
@@ -1261,30 +1274,30 @@
    "ohne_personal": {
     "real": {
      "2027": 0.4843,
-     "2028": 0.4813,
-     "2029": 0.4712,
-     "2030": 0.4191,
-     "2031": 0.4334,
-     "2032": 0.4476
+     "2028": 0.4819,
+     "2029": 0.4724,
+     "2030": 0.4209,
+     "2031": 0.4358,
+     "2032": 0.4506
     },
     "best": {
      "2027": 0.4843,
-     "2028": 0.4781,
-     "2029": 0.4634,
-     "2030": 0.4076,
-     "2031": 0.4214,
-     "2032": 0.4353
+     "2028": 0.4787,
+     "2029": 0.4646,
+     "2030": 0.4093,
+     "2031": 0.4238,
+     "2032": 0.4383
     }
    },
    "abweichung_trend": {
-    "trend_2032": 0.4477,
+    "trend_2032": 0.4506,
     "trend_rechnung": "Plan 2027 der Schulgruppe, danach fünf Jahre linear mit der Ist-Steigung 2020–2025 ohne Sprünge, je Kostengruppe nach dem Anteil am Pfad verteilt; Summe aus trend_teile. Nur als Gruppensumme bewerten, weil Unterhaltung 2027 von den Schulen zu 24321 wechselt",
     "trend_teile": {
      "bau": 0.0,
      "unterhalt": 0.0,
      "energie": 0.1157,
      "abschreibung": 0.1399,
-     "uebrige_mit_schul_it": 0.1921
+     "uebrige_mit_schul_it": 0.195
     },
     "ist_ohne_personal": {
      "2020": 0.3771,
@@ -1308,8 +1321,8 @@
      },
      {
       "art": "plan_niveau",
-      "real_mio": 0.0205,
-      "best_mio": 0.0205,
+      "real_mio": 0.0194,
+      "best_mio": 0.0194,
       "beleg": "HH2027_T1 S. 375–492",
       "text": "Übrige Kosten mit Schul-IT: Plan 2027 gegen Ist-Trend 2027, zählt nicht"
      },
@@ -1329,30 +1342,30 @@
    "ohne_personal": {
     "real": {
      "2027": 0.5873,
-     "2028": 0.2437,
-     "2029": 0.2458,
-     "2030": 0.2509,
-     "2031": 0.2604,
-     "2032": 0.2698
+     "2028": 0.2444,
+     "2029": 0.2472,
+     "2030": 0.2532,
+     "2031": 0.2633,
+     "2032": 0.2735
     },
     "best": {
      "2027": 0.5873,
-     "2028": 0.2434,
-     "2029": 0.245,
-     "2030": 0.2498,
-     "2031": 0.2592,
-     "2032": 0.2686
+     "2028": 0.2441,
+     "2029": 0.2465,
+     "2030": 0.2521,
+     "2031": 0.2622,
+     "2032": 0.2723
     }
    },
    "abweichung_trend": {
-    "trend_2032": 0.2698,
+    "trend_2032": 0.2735,
     "trend_rechnung": "Plan 2027 der Schulgruppe, danach fünf Jahre linear mit der Ist-Steigung 2020–2025 ohne Sprünge, je Kostengruppe nach dem Anteil am Pfad verteilt; Summe aus trend_teile. Nur als Gruppensumme bewerten, weil Unterhaltung 2027 von den Schulen zu 24321 wechselt",
     "trend_teile": {
      "bau": 0.0,
      "unterhalt": 0.0,
      "energie": 0.011,
      "abschreibung": 0.0207,
-     "uebrige_mit_schul_it": 0.2381
+     "uebrige_mit_schul_it": 0.2418
     },
     "ist_ohne_personal": {
      "2020": 0.1583,
@@ -1376,8 +1389,8 @@
      },
      {
       "art": "plan_niveau",
-      "real_mio": 0.0255,
-      "best_mio": 0.0255,
+      "real_mio": 0.024,
+      "best_mio": 0.024,
       "beleg": "HH2027_T1 S. 375–492",
       "text": "Übrige Kosten mit Schul-IT: Plan 2027 gegen Ist-Trend 2027, zählt nicht"
      },
@@ -1397,30 +1410,30 @@
    "ohne_personal": {
     "real": {
      "2027": 0.2789,
-     "2028": 0.2832,
-     "2029": 0.2862,
-     "2030": 0.3293,
-     "2031": 0.3405,
-     "2032": 0.3517
+     "2028": 0.2837,
+     "2029": 0.2872,
+     "2030": 0.3308,
+     "2031": 0.3425,
+     "2032": 0.3541
     },
     "best": {
      "2027": 0.2789,
-     "2028": 0.282,
-     "2029": 0.2833,
-     "2030": 0.3251,
-     "2031": 0.3361,
-     "2032": 0.3472
+     "2028": 0.2825,
+     "2029": 0.2843,
+     "2030": 0.3265,
+     "2031": 0.3381,
+     "2032": 0.3496
     }
    },
    "abweichung_trend": {
-    "trend_2032": 0.3517,
+    "trend_2032": 0.3541,
     "trend_rechnung": "Plan 2027 der Schulgruppe, danach fünf Jahre linear mit der Ist-Steigung 2020–2025 ohne Sprünge, je Kostengruppe nach dem Anteil am Pfad verteilt; Summe aus trend_teile. Nur als Gruppensumme bewerten, weil Unterhaltung 2027 von den Schulen zu 24321 wechselt",
     "trend_teile": {
      "bau": 0.0,
      "unterhalt": 0.0,
      "energie": 0.0426,
      "abschreibung": 0.1512,
-     "uebrige_mit_schul_it": 0.1579
+     "uebrige_mit_schul_it": 0.1603
     },
     "ist_ohne_personal": {
      "2020": 0.2605,
@@ -1444,8 +1457,8 @@
      },
      {
       "art": "plan_niveau",
-      "real_mio": 0.0169,
-      "best_mio": 0.0169,
+      "real_mio": 0.0159,
+      "best_mio": 0.0159,
       "beleg": "HH2027_T1 S. 375–492",
       "text": "Übrige Kosten mit Schul-IT: Plan 2027 gegen Ist-Trend 2027, zählt nicht"
      },
@@ -1465,30 +1478,30 @@
    "ohne_personal": {
     "real": {
      "2027": 0.3434,
-     "2028": 0.305,
-     "2029": 0.2888,
-     "2030": 0.2908,
-     "2031": 0.3007,
-     "2032": 0.3106
+     "2028": 0.3054,
+     "2029": 0.2897,
+     "2030": 0.2921,
+     "2031": 0.3024,
+     "2032": 0.3127
     },
     "best": {
      "2027": 0.3434,
-     "2028": 0.3033,
-     "2029": 0.2849,
-     "2030": 0.285,
-     "2031": 0.2946,
-     "2032": 0.3043
+     "2028": 0.3038,
+     "2029": 0.2858,
+     "2030": 0.2863,
+     "2031": 0.2964,
+     "2032": 0.3065
     }
    },
    "abweichung_trend": {
-    "trend_2032": 0.3106,
+    "trend_2032": 0.3127,
     "trend_rechnung": "Plan 2027 der Schulgruppe, danach fünf Jahre linear mit der Ist-Steigung 2020–2025 ohne Sprünge, je Kostengruppe nach dem Anteil am Pfad verteilt; Summe aus trend_teile. Nur als Gruppensumme bewerten, weil Unterhaltung 2027 von den Schulen zu 24321 wechselt",
     "trend_teile": {
      "bau": 0.0,
      "unterhalt": 0.0,
      "energie": 0.0587,
      "abschreibung": 0.1117,
-     "uebrige_mit_schul_it": 0.1402
+     "uebrige_mit_schul_it": 0.1423
     },
     "ist_ohne_personal": {
      "2020": 0.3118,
@@ -1512,8 +1525,8 @@
      },
      {
       "art": "plan_niveau",
-      "real_mio": 0.015,
-      "best_mio": 0.015,
+      "real_mio": 0.0141,
+      "best_mio": 0.0141,
       "beleg": "HH2027_T1 S. 375–492",
       "text": "Übrige Kosten mit Schul-IT: Plan 2027 gegen Ist-Trend 2027, zählt nicht"
      },
@@ -1533,30 +1546,30 @@
    "ohne_personal": {
     "real": {
      "2027": 0.2919,
-     "2028": 0.2926,
-     "2029": 0.2961,
-     "2030": 0.294,
-     "2031": 0.3053,
-     "2032": 0.3166
+     "2028": 0.2931,
+     "2029": 0.297,
+     "2030": 0.2954,
+     "2031": 0.3071,
+     "2032": 0.3189
     },
     "best": {
      "2027": 0.2919,
-     "2028": 0.2909,
-     "2029": 0.292,
-     "2030": 0.288,
-     "2031": 0.2991,
-     "2032": 0.3102
+     "2028": 0.2914,
+     "2029": 0.2929,
+     "2030": 0.2894,
+     "2031": 0.3009,
+     "2032": 0.3124
     }
    },
    "abweichung_trend": {
-    "trend_2032": 0.3166,
+    "trend_2032": 0.3189,
     "trend_rechnung": "Plan 2027 der Schulgruppe, danach fünf Jahre linear mit der Ist-Steigung 2020–2025 ohne Sprünge, je Kostengruppe nach dem Anteil am Pfad verteilt; Summe aus trend_teile. Nur als Gruppensumme bewerten, weil Unterhaltung 2027 von den Schulen zu 24321 wechselt",
     "trend_teile": {
      "bau": 0.0,
      "unterhalt": 0.0,
      "energie": 0.0603,
      "abschreibung": 0.1101,
-     "uebrige_mit_schul_it": 0.1462
+     "uebrige_mit_schul_it": 0.1485
     },
     "ist_ohne_personal": {
      "2020": 0.2883,
@@ -1580,8 +1593,8 @@
      },
      {
       "art": "plan_niveau",
-      "real_mio": 0.0156,
-      "best_mio": 0.0156,
+      "real_mio": 0.0147,
+      "best_mio": 0.0147,
       "beleg": "HH2027_T1 S. 375–492",
       "text": "Übrige Kosten mit Schul-IT: Plan 2027 gegen Ist-Trend 2027, zählt nicht"
      },
@@ -1601,30 +1614,30 @@
    "ohne_personal": {
     "real": {
      "2027": 0.394,
-     "2028": 0.3867,
-     "2029": 0.39,
-     "2030": 0.3917,
-     "2031": 0.4055,
-     "2032": 0.4193
+     "2028": 0.3872,
+     "2029": 0.3909,
+     "2030": 0.3931,
+     "2031": 0.4073,
+     "2032": 0.4215
     },
     "best": {
      "2027": 0.394,
-     "2028": 0.3835,
-     "2029": 0.3822,
-     "2030": 0.3802,
-     "2031": 0.3936,
-     "2032": 0.4069
+     "2028": 0.3839,
+     "2029": 0.3831,
+     "2030": 0.3815,
+     "2031": 0.3953,
+     "2032": 0.4091
     }
    },
    "abweichung_trend": {
-    "trend_2032": 0.4193,
+    "trend_2032": 0.4216,
     "trend_rechnung": "Plan 2027 der Schulgruppe, danach fünf Jahre linear mit der Ist-Steigung 2020–2025 ohne Sprünge, je Kostengruppe nach dem Anteil am Pfad verteilt; Summe aus trend_teile. Nur als Gruppensumme bewerten, weil Unterhaltung 2027 von den Schulen zu 24321 wechselt",
     "trend_teile": {
      "bau": 0.0,
      "unterhalt": 0.0,
      "energie": 0.1157,
      "abschreibung": 0.1605,
-     "uebrige_mit_schul_it": 0.1431
+     "uebrige_mit_schul_it": 0.1454
     },
     "ist_ohne_personal": {
      "2020": 0.2914,
@@ -1648,8 +1661,8 @@
      },
      {
       "art": "plan_niveau",
-      "real_mio": 0.0153,
-      "best_mio": 0.0153,
+      "real_mio": 0.0144,
+      "best_mio": 0.0144,
       "beleg": "HH2027_T1 S. 375–492",
       "text": "Übrige Kosten mit Schul-IT: Plan 2027 gegen Ist-Trend 2027, zählt nicht"
      },
@@ -1669,30 +1682,30 @@
    "ohne_personal": {
     "real": {
      "2027": 0.6033,
-     "2028": 0.6037,
-     "2029": 0.6137,
-     "2030": 0.6076,
-     "2031": 0.6279,
-     "2032": 0.6481
+     "2028": 0.6045,
+     "2029": 0.6153,
+     "2030": 0.6101,
+     "2031": 0.6311,
+     "2032": 0.6521
     },
     "best": {
      "2027": 0.6033,
-     "2028": 0.6011,
-     "2029": 0.6076,
-     "2030": 0.5986,
-     "2031": 0.6185,
-     "2032": 0.6384
+     "2028": 0.6019,
+     "2029": 0.6092,
+     "2030": 0.601,
+     "2031": 0.6217,
+     "2032": 0.6424
     }
    },
    "abweichung_trend": {
-    "trend_2032": 0.6481,
+    "trend_2032": 0.6522,
     "trend_rechnung": "Plan 2027 der Schulgruppe, danach fünf Jahre linear mit der Ist-Steigung 2020–2025 ohne Sprünge, je Kostengruppe nach dem Anteil am Pfad verteilt; Summe aus trend_teile. Nur als Gruppensumme bewerten, weil Unterhaltung 2027 von den Schulen zu 24321 wechselt",
     "trend_teile": {
      "bau": 0.0,
      "unterhalt": 0.0,
      "energie": 0.0908,
      "abschreibung": 0.2962,
-     "uebrige_mit_schul_it": 0.2611
+     "uebrige_mit_schul_it": 0.2652
     },
     "ist_ohne_personal": {
      "2020": 0.5546,
@@ -1716,8 +1729,8 @@
      },
      {
       "art": "plan_niveau",
-      "real_mio": 0.0279,
-      "best_mio": 0.0279,
+      "real_mio": 0.0263,
+      "best_mio": 0.0263,
       "beleg": "HH2027_T1 S. 375–492",
       "text": "Übrige Kosten mit Schul-IT: Plan 2027 gegen Ist-Trend 2027, zählt nicht"
      },
@@ -1737,30 +1750,30 @@
    "ohne_personal": {
     "real": {
      "2027": 1.4607,
-     "2028": 0.6482,
-     "2029": 0.6573,
-     "2030": 0.6656,
-     "2031": 0.6877,
-     "2032": 0.7097
+     "2028": 0.649,
+     "2029": 0.6589,
+     "2030": 0.668,
+     "2031": 0.6909,
+     "2032": 0.7137
     },
     "best": {
      "2027": 1.4607,
-     "2028": 0.6439,
-     "2029": 0.647,
-     "2030": 0.6503,
-     "2031": 0.6719,
-     "2032": 0.6934
+     "2028": 0.6447,
+     "2029": 0.6486,
+     "2030": 0.6527,
+     "2031": 0.6751,
+     "2032": 0.6974
     }
    },
    "abweichung_trend": {
-    "trend_2032": 0.7098,
+    "trend_2032": 0.7138,
     "trend_rechnung": "Plan 2027 der Schulgruppe, danach fünf Jahre linear mit der Ist-Steigung 2020–2025 ohne Sprünge, je Kostengruppe nach dem Anteil am Pfad verteilt; Summe aus trend_teile. Nur als Gruppensumme bewerten, weil Unterhaltung 2027 von den Schulen zu 24321 wechselt",
     "trend_teile": {
      "bau": 0.0,
      "unterhalt": 0.0,
      "energie": 0.1533,
      "abschreibung": 0.2976,
-     "uebrige_mit_schul_it": 0.2589
+     "uebrige_mit_schul_it": 0.2629
     },
     "ist_ohne_personal": {
      "2020": 0.6557,
@@ -1784,8 +1797,8 @@
      },
      {
       "art": "plan_niveau",
-      "real_mio": 0.0277,
-      "best_mio": 0.0277,
+      "real_mio": 0.0261,
+      "best_mio": 0.0261,
       "beleg": "HH2027_T1 S. 375–492",
       "text": "Übrige Kosten mit Schul-IT: Plan 2027 gegen Ist-Trend 2027, zählt nicht"
      },
@@ -1805,30 +1818,30 @@
    "ohne_personal": {
     "real": {
      "2027": 0.3749,
-     "2028": 0.3879,
-     "2029": 0.3964,
-     "2030": 0.4032,
-     "2031": 0.4171,
-     "2032": 0.4311
+     "2028": 0.3886,
+     "2029": 0.3979,
+     "2030": 0.4054,
+     "2031": 0.4201,
+     "2032": 0.4348
     },
     "best": {
      "2027": 0.3749,
-     "2028": 0.3853,
-     "2029": 0.3903,
-     "2030": 0.3941,
-     "2031": 0.4077,
-     "2032": 0.4214
+     "2028": 0.3861,
+     "2029": 0.3917,
+     "2030": 0.3963,
+     "2031": 0.4107,
+     "2032": 0.4251
     }
    },
    "abweichung_trend": {
-    "trend_2032": 0.4311,
+    "trend_2032": 0.4349,
     "trend_rechnung": "Plan 2027 der Schulgruppe, danach fünf Jahre linear mit der Ist-Steigung 2020–2025 ohne Sprünge, je Kostengruppe nach dem Anteil am Pfad verteilt; Summe aus trend_teile. Nur als Gruppensumme bewerten, weil Unterhaltung 2027 von den Schulen zu 24321 wechselt",
     "trend_teile": {
      "bau": 0.0,
      "unterhalt": 0.0,
      "energie": 0.0911,
      "abschreibung": 0.0997,
-     "uebrige_mit_schul_it": 0.2403
+     "uebrige_mit_schul_it": 0.2441
     },
     "ist_ohne_personal": {
      "2020": 0.3573,
@@ -1852,8 +1865,8 @@
      },
      {
       "art": "plan_niveau",
-      "real_mio": 0.0257,
-      "best_mio": 0.0257,
+      "real_mio": 0.0242,
+      "best_mio": 0.0242,
       "beleg": "HH2027_T1 S. 375–492",
       "text": "Übrige Kosten mit Schul-IT: Plan 2027 gegen Ist-Trend 2027, zählt nicht"
      },
@@ -1873,30 +1886,30 @@
    "ohne_personal": {
     "real": {
      "2027": 1.7405,
-     "2028": 1.1177,
-     "2029": 1.1858,
-     "2030": 1.1915,
-     "2031": 1.2303,
-     "2032": 1.2692
+     "2028": 1.1187,
+     "2029": 1.1879,
+     "2030": 1.1948,
+     "2031": 1.2347,
+     "2032": 1.2746
     },
     "best": {
      "2027": 1.7405,
-     "2028": 1.1109,
-     "2029": 1.1694,
-     "2030": 1.1674,
-     "2031": 1.2053,
-     "2032": 1.2433
+     "2028": 1.112,
+     "2029": 1.1716,
+     "2030": 1.1707,
+     "2031": 1.2097,
+     "2032": 1.2488
     }
    },
    "abweichung_trend": {
-    "trend_2032": 1.2691,
+    "trend_2032": 1.2746,
     "trend_rechnung": "Plan 2027 der Schulgruppe, danach fünf Jahre linear mit der Ist-Steigung 2020–2025 ohne Sprünge, je Kostengruppe nach dem Anteil am Pfad verteilt; Summe aus trend_teile. Nur als Gruppensumme bewerten, weil Unterhaltung 2027 von den Schulen zu 24321 wechselt",
     "trend_teile": {
      "bau": 0.0,
      "unterhalt": 0.0,
      "energie": 0.242,
      "abschreibung": 0.6733,
-     "uebrige_mit_schul_it": 0.3538
+     "uebrige_mit_schul_it": 0.3593
     },
     "ist_ohne_personal": {
      "2020": 1.2622,
@@ -1920,8 +1933,8 @@
      },
      {
       "art": "plan_niveau",
-      "real_mio": 0.0378,
-      "best_mio": 0.0378,
+      "real_mio": 0.0357,
+      "best_mio": 0.0357,
       "beleg": "HH2027_T1 S. 375–492",
       "text": "Übrige Kosten mit Schul-IT: Plan 2027 gegen Ist-Trend 2027, zählt nicht"
      },
@@ -1941,30 +1954,30 @@
    "ohne_personal": {
     "real": {
      "2027": 0.7809,
-     "2028": 0.5225,
-     "2029": 0.5574,
-     "2030": 0.6161,
-     "2031": 0.6372,
-     "2032": 0.6582
+     "2028": 0.5237,
+     "2029": 0.5598,
+     "2030": 0.6198,
+     "2031": 0.642,
+     "2032": 0.6643
     },
     "best": {
      "2027": 0.7809,
-     "2028": 0.5191,
-     "2029": 0.5491,
-     "2030": 0.6039,
-     "2031": 0.6245,
-     "2032": 0.6451
+     "2028": 0.5203,
+     "2029": 0.5515,
+     "2030": 0.6075,
+     "2031": 0.6294,
+     "2032": 0.6512
     }
    },
    "abweichung_trend": {
-    "trend_2032": 0.6582,
+    "trend_2032": 0.6643,
     "trend_rechnung": "Plan 2027 der Schulgruppe, danach fünf Jahre linear mit der Ist-Steigung 2020–2025 ohne Sprünge, je Kostengruppe nach dem Anteil am Pfad verteilt; Summe aus trend_teile. Nur als Gruppensumme bewerten, weil Unterhaltung 2027 von den Schulen zu 24321 wechselt",
     "trend_teile": {
      "bau": 0.0,
      "unterhalt": 0.0,
      "energie": 0.1228,
      "abschreibung": 0.1435,
-     "uebrige_mit_schul_it": 0.3919
+     "uebrige_mit_schul_it": 0.398
     },
     "ist_ohne_personal": {
      "2020": 0.2822,
@@ -1988,8 +2001,8 @@
      },
      {
       "art": "plan_niveau",
-      "real_mio": 0.0419,
-      "best_mio": 0.0419,
+      "real_mio": 0.0395,
+      "best_mio": 0.0395,
       "beleg": "HH2027_T1 S. 375–492",
       "text": "Übrige Kosten mit Schul-IT: Plan 2027 gegen Ist-Trend 2027, zählt nicht"
      },
@@ -2009,30 +2022,30 @@
    "ohne_personal": {
     "real": {
      "2027": 0.4305,
-     "2028": 0.4294,
-     "2029": 0.4373,
-     "2030": 0.4202,
-     "2031": 0.4347,
-     "2032": 0.4492
+     "2028": 0.43,
+     "2029": 0.4385,
+     "2030": 0.4219,
+     "2031": 0.437,
+     "2032": 0.4521
     },
     "best": {
      "2027": 0.4305,
-     "2028": 0.4275,
-     "2029": 0.4325,
-     "2030": 0.4131,
-     "2031": 0.4274,
-     "2032": 0.4416
+     "2028": 0.428,
+     "2029": 0.4337,
+     "2030": 0.4148,
+     "2031": 0.4297,
+     "2032": 0.4445
     }
    },
    "abweichung_trend": {
-    "trend_2032": 0.4493,
+    "trend_2032": 0.4522,
     "trend_rechnung": "Plan 2027 der Schulgruppe, danach fünf Jahre linear mit der Ist-Steigung 2020–2025 ohne Sprünge, je Kostengruppe nach dem Anteil am Pfad verteilt; Summe aus trend_teile. Nur als Gruppensumme bewerten, weil Unterhaltung 2027 von den Schulen zu 24321 wechselt",
     "trend_teile": {
      "bau": 0.0,
      "unterhalt": 0.0,
      "energie": 0.0711,
      "abschreibung": 0.1914,
-     "uebrige_mit_schul_it": 0.1868
+     "uebrige_mit_schul_it": 0.1897
     },
     "ist_ohne_personal": {
      "2020": 0.3097,
@@ -2056,8 +2069,8 @@
      },
      {
       "art": "plan_niveau",
-      "real_mio": 0.02,
-      "best_mio": 0.02,
+      "real_mio": 0.0188,
+      "best_mio": 0.0188,
       "beleg": "HH2027_T1 S. 375–492",
       "text": "Übrige Kosten mit Schul-IT: Plan 2027 gegen Ist-Trend 2027, zählt nicht"
      },
@@ -2077,30 +2090,30 @@
    "ohne_personal": {
     "real": {
      "2027": 0.3771,
-     "2028": 0.322,
-     "2029": 0.3271,
-     "2030": 0.3324,
-     "2031": 0.3444,
-     "2032": 0.3563
+     "2028": 0.3224,
+     "2029": 0.328,
+     "2030": 0.3338,
+     "2031": 0.3461,
+     "2032": 0.3585
     },
     "best": {
      "2027": 0.3771,
-     "2028": 0.3189,
-     "2029": 0.3197,
-     "2030": 0.3215,
-     "2031": 0.333,
-     "2032": 0.3446
+     "2028": 0.3194,
+     "2029": 0.3206,
+     "2030": 0.3228,
+     "2031": 0.3348,
+     "2032": 0.3468
     }
    },
    "abweichung_trend": {
-    "trend_2032": 0.3564,
+    "trend_2032": 0.3586,
     "trend_rechnung": "Plan 2027 der Schulgruppe, danach fünf Jahre linear mit der Ist-Steigung 2020–2025 ohne Sprünge, je Kostengruppe nach dem Anteil am Pfad verteilt; Summe aus trend_teile. Nur als Gruppensumme bewerten, weil Unterhaltung 2027 von den Schulen zu 24321 wechselt",
     "trend_teile": {
      "bau": 0.0,
      "unterhalt": 0.0,
      "energie": 0.1098,
      "abschreibung": 0.1019,
-     "uebrige_mit_schul_it": 0.1447
+     "uebrige_mit_schul_it": 0.1469
     },
     "ist_ohne_personal": {
      "2020": 0.2344,
@@ -2124,8 +2137,8 @@
      },
      {
       "art": "plan_niveau",
-      "real_mio": 0.0155,
-      "best_mio": 0.0155,
+      "real_mio": 0.0146,
+      "best_mio": 0.0146,
       "beleg": "HH2027_T1 S. 375–492",
       "text": "Übrige Kosten mit Schul-IT: Plan 2027 gegen Ist-Trend 2027, zählt nicht"
      },
@@ -2145,30 +2158,30 @@
    "ohne_personal": {
     "real": {
      "2027": 0.3306,
-     "2028": 0.3267,
-     "2029": 0.3404,
-     "2030": 0.3708,
-     "2031": 0.3832,
-     "2032": 0.3956
+     "2028": 0.327,
+     "2029": 0.3411,
+     "2030": 0.3719,
+     "2031": 0.3847,
+     "2032": 0.3975
     },
     "best": {
      "2027": 0.3306,
-     "2028": 0.3237,
-     "2029": 0.3333,
-     "2030": 0.3603,
-     "2031": 0.3723,
-     "2032": 0.3844
+     "2028": 0.3241,
+     "2029": 0.334,
+     "2030": 0.3614,
+     "2031": 0.3738,
+     "2032": 0.3862
     }
    },
    "abweichung_trend": {
-    "trend_2032": 0.3956,
+    "trend_2032": 0.3974,
     "trend_rechnung": "Plan 2027 der Schulgruppe, danach fünf Jahre linear mit der Ist-Steigung 2020–2025 ohne Sprünge, je Kostengruppe nach dem Anteil am Pfad verteilt; Summe aus trend_teile. Nur als Gruppensumme bewerten, weil Unterhaltung 2027 von den Schulen zu 24321 wechselt",
     "trend_teile": {
      "bau": 0.0,
      "unterhalt": 0.0,
      "energie": 0.1054,
      "abschreibung": 0.1729,
-     "uebrige_mit_schul_it": 0.1173
+     "uebrige_mit_schul_it": 0.1191
     },
     "ist_ohne_personal": {
      "2020": 0.157,
@@ -2192,8 +2205,8 @@
      },
      {
       "art": "plan_niveau",
-      "real_mio": 0.0125,
-      "best_mio": 0.0125,
+      "real_mio": 0.0118,
+      "best_mio": 0.0118,
       "beleg": "HH2027_T1 S. 375–492",
       "text": "Übrige Kosten mit Schul-IT: Plan 2027 gegen Ist-Trend 2027, zählt nicht"
      },
@@ -2214,29 +2227,29 @@
     "real": {
      "2027": 0.2939,
      "2028": 0.2177,
-     "2029": 0.2172,
-     "2030": 0.1729,
-     "2031": 0.1817,
-     "2032": 0.1906
+     "2029": 0.2174,
+     "2030": 0.1731,
+     "2031": 0.1821,
+     "2032": 0.1911
     },
     "best": {
      "2027": 0.2939,
-     "2028": 0.2164,
-     "2029": 0.2142,
-     "2030": 0.1684,
-     "2031": 0.177,
-     "2032": 0.1858
+     "2028": 0.2165,
+     "2029": 0.2143,
+     "2030": 0.1687,
+     "2031": 0.1774,
+     "2032": 0.1864
     }
    },
    "abweichung_trend": {
-    "trend_2032": 0.1906,
+    "trend_2032": 0.1912,
     "trend_rechnung": "Plan 2027 der Schulgruppe, danach fünf Jahre linear mit der Ist-Steigung 2020–2025 ohne Sprünge, je Kostengruppe nach dem Anteil am Pfad verteilt; Summe aus trend_teile. Nur als Gruppensumme bewerten, weil Unterhaltung 2027 von den Schulen zu 24321 wechselt",
     "trend_teile": {
      "bau": 0.0,
      "unterhalt": 0.0,
      "energie": 0.0448,
      "abschreibung": 0.1104,
-     "uebrige_mit_schul_it": 0.0354
+     "uebrige_mit_schul_it": 0.036
     },
     "ist_ohne_personal": {
      "2020": 0.1254,
@@ -2260,8 +2273,8 @@
      },
      {
       "art": "plan_niveau",
-      "real_mio": 0.0038,
-      "best_mio": 0.0038,
+      "real_mio": 0.0036,
+      "best_mio": 0.0036,
       "beleg": "HH2027_T1 S. 375–492",
       "text": "Übrige Kosten mit Schul-IT: Plan 2027 gegen Ist-Trend 2027, zählt nicht"
      },
@@ -2281,30 +2294,30 @@
    "ohne_personal": {
     "real": {
      "2027": 0.4698,
-     "2028": 0.4805,
-     "2029": 0.4924,
-     "2030": 0.5032,
-     "2031": 0.5198,
-     "2032": 0.5363
+     "2028": 0.4814,
+     "2029": 0.4941,
+     "2030": 0.5059,
+     "2031": 0.5233,
+     "2032": 0.5406
     },
     "best": {
      "2027": 0.4698,
-     "2028": 0.4768,
-     "2029": 0.4832,
-     "2030": 0.4897,
-     "2031": 0.5058,
-     "2032": 0.5218
+     "2028": 0.4776,
+     "2029": 0.485,
+     "2030": 0.4924,
+     "2031": 0.5093,
+     "2032": 0.5262
     }
    },
    "abweichung_trend": {
-    "trend_2032": 0.5363,
+    "trend_2032": 0.5407,
     "trend_rechnung": "Plan 2027 der Schulgruppe, danach fünf Jahre linear mit der Ist-Steigung 2020–2025 ohne Sprünge, je Kostengruppe nach dem Anteil am Pfad verteilt; Summe aus trend_teile. Nur als Gruppensumme bewerten, weil Unterhaltung 2027 von den Schulen zu 24321 wechselt",
     "trend_teile": {
      "bau": 0.0,
      "unterhalt": 0.0,
      "energie": 0.1355,
      "abschreibung": 0.1183,
-     "uebrige_mit_schul_it": 0.2825
+     "uebrige_mit_schul_it": 0.2869
     },
     "ist_ohne_personal": {
      "2020": 0.3316,
@@ -2328,8 +2341,8 @@
      },
      {
       "art": "plan_niveau",
-      "real_mio": 0.0302,
-      "best_mio": 0.0302,
+      "real_mio": 0.0285,
+      "best_mio": 0.0285,
       "beleg": "HH2027_T1 S. 375–492",
       "text": "Übrige Kosten mit Schul-IT: Plan 2027 gegen Ist-Trend 2027, zählt nicht"
      },
@@ -2349,30 +2362,30 @@
    "ohne_personal": {
     "real": {
      "2027": 0.3226,
-     "2028": 0.2382,
-     "2029": 0.2426,
-     "2030": 0.2447,
-     "2031": 0.2532,
-     "2032": 0.2618
+     "2028": 0.2386,
+     "2029": 0.2434,
+     "2030": 0.246,
+     "2031": 0.255,
+     "2032": 0.264
     },
     "best": {
      "2027": 0.3226,
-     "2028": 0.2374,
-     "2029": 0.2407,
-     "2030": 0.2419,
-     "2031": 0.2504,
-     "2032": 0.2589
+     "2028": 0.2379,
+     "2029": 0.2416,
+     "2030": 0.2432,
+     "2031": 0.2521,
+     "2032": 0.261
     }
    },
    "abweichung_trend": {
-    "trend_2032": 0.2618,
+    "trend_2032": 0.264,
     "trend_rechnung": "Plan 2027 der Schulgruppe, danach fünf Jahre linear mit der Ist-Steigung 2020–2025 ohne Sprünge, je Kostengruppe nach dem Anteil am Pfad verteilt; Summe aus trend_teile. Nur als Gruppensumme bewerten, weil Unterhaltung 2027 von den Schulen zu 24321 wechselt",
     "trend_teile": {
      "bau": 0.0,
      "unterhalt": 0.0,
      "energie": 0.0276,
      "abschreibung": 0.0939,
-     "uebrige_mit_schul_it": 0.1403
+     "uebrige_mit_schul_it": 0.1425
     },
     "ist_ohne_personal": {
      "2020": 0.5699,
@@ -2396,8 +2409,8 @@
      },
      {
       "art": "plan_niveau",
-      "real_mio": 0.015,
-      "best_mio": 0.015,
+      "real_mio": 0.0141,
+      "best_mio": 0.0141,
       "beleg": "HH2027_T1 S. 375–492",
       "text": "Übrige Kosten mit Schul-IT: Plan 2027 gegen Ist-Trend 2027, zählt nicht"
      },
@@ -2417,30 +2430,30 @@
    "ohne_personal": {
     "real": {
      "2027": 0.3782,
-     "2028": 0.213,
-     "2029": 0.2141,
-     "2030": 0.2826,
-     "2031": 0.2914,
-     "2032": 0.3002
+     "2028": 0.2133,
+     "2029": 0.2147,
+     "2030": 0.2835,
+     "2031": 0.2926,
+     "2032": 0.3017
     },
     "best": {
      "2027": 0.3782,
-     "2028": 0.2104,
-     "2029": 0.2078,
-     "2030": 0.2732,
-     "2031": 0.2817,
-     "2032": 0.2901
+     "2028": 0.2107,
+     "2029": 0.2084,
+     "2030": 0.2741,
+     "2031": 0.2829,
+     "2032": 0.2916
     }
    },
    "abweichung_trend": {
-    "trend_2032": 0.3001,
+    "trend_2032": 0.3017,
     "trend_rechnung": "Plan 2027 der Schulgruppe, danach fünf Jahre linear mit der Ist-Steigung 2020–2025 ohne Sprünge, je Kostengruppe nach dem Anteil am Pfad verteilt; Summe aus trend_teile. Nur als Gruppensumme bewerten, weil Unterhaltung 2027 von den Schulen zu 24321 wechselt",
     "trend_teile": {
      "bau": 0.0,
      "unterhalt": 0.0,
      "energie": 0.0942,
      "abschreibung": 0.1076,
-     "uebrige_mit_schul_it": 0.0983
+     "uebrige_mit_schul_it": 0.0999
     },
     "ist_ohne_personal": {
      "2020": 0.029,
@@ -2464,8 +2477,8 @@
      },
      {
       "art": "plan_niveau",
-      "real_mio": 0.0105,
-      "best_mio": 0.0105,
+      "real_mio": 0.0099,
+      "best_mio": 0.0099,
       "beleg": "HH2027_T1 S. 375–492",
       "text": "Übrige Kosten mit Schul-IT: Plan 2027 gegen Ist-Trend 2027, zählt nicht"
      },
@@ -2485,30 +2498,30 @@
    "ohne_personal": {
     "real": {
      "2027": 2.8069,
-     "2028": 0.9748,
-     "2029": 1.0704,
-     "2030": 1.2855,
-     "2031": 1.3305,
-     "2032": 1.3754
+     "2028": 0.9777,
+     "2029": 1.0762,
+     "2030": 1.2942,
+     "2031": 1.342,
+     "2032": 1.3898
     },
     "best": {
      "2027": 2.8069,
-     "2028": 0.9718,
-     "2029": 1.0631,
-     "2030": 1.2748,
-     "2031": 1.3194,
-     "2032": 1.3639
+     "2028": 0.9748,
+     "2029": 1.069,
+     "2030": 1.2835,
+     "2031": 1.331,
+     "2032": 1.3784
     }
    },
    "abweichung_trend": {
-    "trend_2032": 1.3753,
+    "trend_2032": 1.3898,
     "trend_rechnung": "Plan 2027 der Schulgruppe, danach fünf Jahre linear mit der Ist-Steigung 2020–2025 ohne Sprünge, je Kostengruppe nach dem Anteil am Pfad verteilt; Summe aus trend_teile. Nur als Gruppensumme bewerten, weil Unterhaltung 2027 von den Schulen zu 24321 wechselt",
     "trend_teile": {
      "bau": 0.0,
      "unterhalt": 0.0,
      "energie": 0.1072,
      "abschreibung": 0.334,
-     "uebrige_mit_schul_it": 0.9341
+     "uebrige_mit_schul_it": 0.9486
     },
     "ist_ohne_personal": {
      "2020": 0.0,
@@ -2532,8 +2545,8 @@
      },
      {
       "art": "plan_niveau",
-      "real_mio": 0.0999,
-      "best_mio": 0.0999,
+      "real_mio": 0.0941,
+      "best_mio": 0.0941,
       "beleg": "HH2027_T1 S. 375–492",
       "text": "Übrige Kosten mit Schul-IT: Plan 2027 gegen Ist-Trend 2027, zählt nicht"
      },
@@ -2553,30 +2566,30 @@
    "ohne_personal": {
     "real": {
      "2027": 2.2274,
-     "2028": 1.1703,
-     "2029": 1.2021,
-     "2030": 1.2249,
-     "2031": 1.2682,
-     "2032": 1.3114
+     "2028": 1.1728,
+     "2029": 1.2071,
+     "2030": 1.2324,
+     "2031": 1.2781,
+     "2032": 1.3238
     },
     "best": {
      "2027": 2.2274,
-     "2028": 1.1637,
-     "2029": 1.1863,
-     "2030": 1.2015,
-     "2031": 1.2439,
-     "2032": 1.2863
+     "2028": 1.1662,
+     "2029": 1.1913,
+     "2030": 1.2089,
+     "2031": 1.2539,
+     "2032": 1.2987
     }
    },
    "abweichung_trend": {
-    "trend_2032": 1.3114,
+    "trend_2032": 1.3238,
     "trend_rechnung": "Plan 2027 der Schulgruppe, danach fünf Jahre linear mit der Ist-Steigung 2020–2025 ohne Sprünge, je Kostengruppe nach dem Anteil am Pfad verteilt; Summe aus trend_teile. Nur als Gruppensumme bewerten, weil Unterhaltung 2027 von den Schulen zu 24321 wechselt",
     "trend_teile": {
      "bau": 0.0,
      "unterhalt": 0.0,
      "energie": 0.235,
      "abschreibung": 0.2768,
-     "uebrige_mit_schul_it": 0.7996
+     "uebrige_mit_schul_it": 0.812
     },
     "ist_ohne_personal": {
      "2020": 0.8978,
@@ -2600,8 +2613,8 @@
      },
      {
       "art": "plan_niveau",
-      "real_mio": 0.0855,
-      "best_mio": 0.0855,
+      "real_mio": 0.0806,
+      "best_mio": 0.0806,
       "beleg": "HH2027_T1 S. 375–492",
       "text": "Übrige Kosten mit Schul-IT: Plan 2027 gegen Ist-Trend 2027, zählt nicht"
      },
@@ -2621,30 +2634,30 @@
    "ohne_personal": {
     "real": {
      "2027": 6.6463,
-     "2028": 8.1482,
-     "2029": 8.5391,
-     "2030": 8.9168,
-     "2031": 9.2212,
-     "2032": 9.5271
+     "2028": 8.1564,
+     "2029": 8.5554,
+     "2030": 8.9412,
+     "2031": 9.2538,
+     "2032": 9.5678
     },
     "best": {
      "2027": 6.6463,
-     "2028": 8.1482,
-     "2029": 8.5391,
-     "2030": 8.9168,
-     "2031": 9.2212,
-     "2032": 9.5271
+     "2028": 8.1564,
+     "2029": 8.5554,
+     "2030": 8.9412,
+     "2031": 9.2538,
+     "2032": 9.5678
     }
    },
    "abweichung_trend": {
-    "trend_2032": 16.8265,
+    "trend_2032": 16.8672,
     "trend_rechnung": "Plan 2027 der Schulgruppe, danach fünf Jahre linear mit der Ist-Steigung 2020–2025 ohne Sprünge, je Kostengruppe nach dem Anteil am Pfad verteilt; Summe aus trend_teile. Nur als Gruppensumme bewerten, weil Unterhaltung 2027 von den Schulen zu 24321 wechselt",
     "trend_teile": {
      "bau": 8.5495,
      "unterhalt": 4.1308,
      "energie": 0.0,
      "abschreibung": 0.9965,
-     "uebrige_mit_schul_it": 2.6334,
+     "uebrige_mit_schul_it": 2.6741,
      "gast": 0.5163
     },
     "ist_ohne_personal": {
@@ -2675,10 +2688,10 @@
      },
      {
       "jahr": 2025,
-      "mio": 0.5528,
+      "mio": 0.41,
       "typ": "stufe",
       "beleg": "Kreistag 21.04.2021, BV 092/2020/1, Anlage 5 „Übersicht zu den Folgekosten“, S. 1; HH2027_T1 S. 463",
-      "text": "Schul-IT im Medienzentrum: neue Aufgabe, Sachkosten 2020 noch null"
+      "text": "Schul-IT nach dem DigitalPakt: Sachkosten 0,55 im Medienzentrum (2020 null), abzüglich 0,14 weniger auf den IT-Konten der Schulen und von 24321"
      }
     ],
     "posten": [
@@ -2705,8 +2718,8 @@
      },
      {
       "art": "plan_niveau",
-      "real_mio": 0.2817,
-      "best_mio": 0.2817,
+      "real_mio": 0.2654,
+      "best_mio": 0.2654,
       "beleg": "HH2027_T1 S. 375–492",
       "text": "Übrige Kosten mit Schul-IT: Plan 2027 gegen Ist-Trend 2027, zählt nicht"
      },
@@ -2736,16 +2749,16 @@
      "2028": 0.0418,
      "2029": 0.0254,
      "2030": 0.0122,
-     "2031": 0.0125,
-     "2032": 0.0129
+     "2031": 0.0126,
+     "2032": 0.013
     },
     "best": {
      "2027": 0.0487,
      "2028": 0.0418,
      "2029": 0.0254,
      "2030": 0.0122,
-     "2031": 0.0125,
-     "2032": 0.0129
+     "2031": 0.0126,
+     "2032": 0.013
     }
    },
    "abweichung_trend": {
@@ -2788,29 +2801,29 @@
     "real": {
      "2027": 0.2508,
      "2028": 0.2547,
-     "2029": 0.2591,
-     "2030": 0.2626,
-     "2031": 0.2728,
-     "2032": 0.2831
+     "2029": 0.2592,
+     "2030": 0.2627,
+     "2031": 0.2731,
+     "2032": 0.2835
     },
     "best": {
      "2027": 0.2508,
      "2028": 0.2518,
-     "2029": 0.2521,
-     "2030": 0.2522,
-     "2031": 0.2621,
-     "2032": 0.272
+     "2029": 0.2523,
+     "2030": 0.2524,
+     "2031": 0.2624,
+     "2032": 0.2724
     }
    },
    "abweichung_trend": {
-    "trend_2032": 0.2831,
+    "trend_2032": 0.2835,
     "trend_rechnung": "Plan 2027 der Schulgruppe, danach fünf Jahre linear mit der Ist-Steigung 2020–2025 ohne Sprünge, je Kostengruppe nach dem Anteil am Pfad verteilt; Summe aus trend_teile. Nur als Gruppensumme bewerten, weil Unterhaltung 2027 von den Schulen zu 24321 wechselt",
     "trend_teile": {
      "bau": 0.0,
      "unterhalt": 0.0,
      "energie": 0.1037,
      "abschreibung": 0.1535,
-     "uebrige_mit_schul_it": 0.0259
+     "uebrige_mit_schul_it": 0.0263
     },
     "ist_ohne_personal": {
      "2020": 0.0948,
@@ -2834,8 +2847,8 @@
      },
      {
       "art": "plan_niveau",
-      "real_mio": 0.0028,
-      "best_mio": 0.0028,
+      "real_mio": 0.0026,
+      "best_mio": 0.0026,
       "beleg": "HH2027_T1 S. 375–492",
       "text": "Übrige Kosten mit Schul-IT: Plan 2027 gegen Ist-Trend 2027, zählt nicht"
      },
@@ -2855,30 +2868,30 @@
    "ohne_personal": {
     "real": {
      "2027": 0.1456,
-     "2028": 0.1481,
-     "2029": 0.1512,
-     "2030": 0.1532,
-     "2031": 0.1577,
-     "2032": 0.1621
+     "2028": 0.1482,
+     "2029": 0.1515,
+     "2030": 0.1537,
+     "2031": 0.1583,
+     "2032": 0.1629
     },
     "best": {
      "2027": 0.1456,
-     "2028": 0.1461,
-     "2029": 0.1463,
-     "2030": 0.146,
-     "2031": 0.1502,
-     "2032": 0.1544
+     "2028": 0.1462,
+     "2029": 0.1467,
+     "2030": 0.1465,
+     "2031": 0.1508,
+     "2032": 0.1552
     }
    },
    "abweichung_trend": {
-    "trend_2032": 0.1621,
+    "trend_2032": 0.1629,
     "trend_rechnung": "Plan 2027 der Schulgruppe, danach fünf Jahre linear mit der Ist-Steigung 2020–2025 ohne Sprünge, je Kostengruppe nach dem Anteil am Pfad verteilt; Summe aus trend_teile. Nur als Gruppensumme bewerten, weil Unterhaltung 2027 von den Schulen zu 24321 wechselt",
     "trend_teile": {
      "bau": 0.0,
      "unterhalt": 0.0,
      "energie": 0.0724,
      "abschreibung": 0.0368,
-     "uebrige_mit_schul_it": 0.0529
+     "uebrige_mit_schul_it": 0.0537
     },
     "ist_ohne_personal": {
      "2020": 0.1143,
@@ -2902,8 +2915,8 @@
      },
      {
       "art": "plan_niveau",
-      "real_mio": 0.0057,
-      "best_mio": 0.0057,
+      "real_mio": 0.0053,
+      "best_mio": 0.0053,
       "beleg": "HH2027_T1 S. 375–492",
       "text": "Übrige Kosten mit Schul-IT: Plan 2027 gegen Ist-Trend 2027, zählt nicht"
      },
@@ -2923,30 +2936,30 @@
    "ohne_personal": {
     "real": {
      "2027": 0.0977,
-     "2028": 0.0999,
-     "2029": 0.1021,
-     "2030": 0.1044,
-     "2031": 0.1078,
-     "2032": 0.1112
+     "2028": 0.1,
+     "2029": 0.1023,
+     "2030": 0.1047,
+     "2031": 0.1082,
+     "2032": 0.1118
     },
     "best": {
      "2027": 0.0977,
-     "2028": 0.0984,
-     "2029": 0.0985,
-     "2030": 0.099,
-     "2031": 0.1023,
-     "2032": 0.1055
+     "2028": 0.0985,
+     "2029": 0.0987,
+     "2030": 0.0994,
+     "2031": 0.1027,
+     "2032": 0.106
     }
    },
    "abweichung_trend": {
-    "trend_2032": 0.1112,
+    "trend_2032": 0.1118,
     "trend_rechnung": "Plan 2027 der Schulgruppe, danach fünf Jahre linear mit der Ist-Steigung 2020–2025 ohne Sprünge, je Kostengruppe nach dem Anteil am Pfad verteilt; Summe aus trend_teile. Nur als Gruppensumme bewerten, weil Unterhaltung 2027 von den Schulen zu 24321 wechselt",
     "trend_teile": {
      "bau": 0.0,
      "unterhalt": 0.0,
      "energie": 0.0536,
      "abschreibung": 0.0213,
-     "uebrige_mit_schul_it": 0.0363
+     "uebrige_mit_schul_it": 0.0369
     },
     "ist_ohne_personal": {
      "2020": 0.0774,
@@ -2970,8 +2983,8 @@
      },
      {
       "art": "plan_niveau",
-      "real_mio": 0.0039,
-      "best_mio": 0.0039,
+      "real_mio": 0.0037,
+      "best_mio": 0.0037,
       "beleg": "HH2027_T1 S. 375–492",
       "text": "Übrige Kosten mit Schul-IT: Plan 2027 gegen Ist-Trend 2027, zählt nicht"
      },
@@ -2991,30 +3004,30 @@
    "ohne_personal": {
     "real": {
      "2027": 0.5143,
-     "2028": 0.1733,
-     "2029": 0.1924,
-     "2030": 0.1943,
-     "2031": 0.201,
-     "2032": 0.2077
+     "2028": 0.1734,
+     "2029": 0.1926,
+     "2030": 0.1946,
+     "2031": 0.2014,
+     "2032": 0.2083
     },
     "best": {
      "2027": 0.5143,
-     "2028": 0.1713,
-     "2029": 0.1875,
-     "2030": 0.187,
-     "2031": 0.1935,
-     "2032": 0.1999
+     "2028": 0.1714,
+     "2029": 0.1877,
+     "2030": 0.1874,
+     "2031": 0.1939,
+     "2032": 0.2005
     }
    },
    "abweichung_trend": {
-    "trend_2032": 0.2076,
+    "trend_2032": 0.2082,
     "trend_rechnung": "Plan 2027 der Schulgruppe, danach fünf Jahre linear mit der Ist-Steigung 2020–2025 ohne Sprünge, je Kostengruppe nach dem Anteil am Pfad verteilt; Summe aus trend_teile. Nur als Gruppensumme bewerten, weil Unterhaltung 2027 von den Schulen zu 24321 wechselt",
     "trend_teile": {
      "bau": 0.0,
      "unterhalt": 0.0,
      "energie": 0.0728,
      "abschreibung": 0.0984,
-     "uebrige_mit_schul_it": 0.0364
+     "uebrige_mit_schul_it": 0.037
     },
     "ist_ohne_personal": {
      "2020": 0.1241,
@@ -3038,8 +3051,8 @@
      },
      {
       "art": "plan_niveau",
-      "real_mio": 0.0039,
-      "best_mio": 0.0039,
+      "real_mio": 0.0037,
+      "best_mio": 0.0037,
       "beleg": "HH2027_T1 S. 375–492",
       "text": "Übrige Kosten mit Schul-IT: Plan 2027 gegen Ist-Trend 2027, zählt nicht"
      },
@@ -3059,30 +3072,30 @@
    "ohne_personal": {
     "real": {
      "2027": 0.2247,
-     "2028": 0.21,
-     "2029": 0.2156,
-     "2030": 0.2185,
-     "2031": 0.2252,
-     "2032": 0.2319
+     "2028": 0.2103,
+     "2029": 0.2161,
+     "2030": 0.2192,
+     "2031": 0.2262,
+     "2032": 0.2331
     },
     "best": {
      "2027": 0.2247,
-     "2028": 0.2082,
-     "2029": 0.2112,
-     "2030": 0.212,
-     "2031": 0.2184,
-     "2032": 0.2249
+     "2028": 0.2084,
+     "2029": 0.2117,
+     "2030": 0.2127,
+     "2031": 0.2194,
+     "2032": 0.2261
     }
    },
    "abweichung_trend": {
-    "trend_2032": 0.2319,
+    "trend_2032": 0.2331,
     "trend_rechnung": "Plan 2027 der Schulgruppe, danach fünf Jahre linear mit der Ist-Steigung 2020–2025 ohne Sprünge, je Kostengruppe nach dem Anteil am Pfad verteilt; Summe aus trend_teile. Nur als Gruppensumme bewerten, weil Unterhaltung 2027 von den Schulen zu 24321 wechselt",
     "trend_teile": {
      "bau": 0.0,
      "unterhalt": 0.0,
      "energie": 0.0657,
      "abschreibung": 0.0867,
-     "uebrige_mit_schul_it": 0.0795
+     "uebrige_mit_schul_it": 0.0807
     },
     "ist_ohne_personal": {
      "2020": 0.1399,
@@ -3106,8 +3119,8 @@
      },
      {
       "art": "plan_niveau",
-      "real_mio": 0.0085,
-      "best_mio": 0.0085,
+      "real_mio": 0.008,
+      "best_mio": 0.008,
       "beleg": "HH2027_T1 S. 375–492",
       "text": "Übrige Kosten mit Schul-IT: Plan 2027 gegen Ist-Trend 2027, zählt nicht"
      },
@@ -3127,30 +3140,30 @@
    "ohne_personal": {
     "real": {
      "2027": 0.1143,
-     "2028": 0.1167,
-     "2029": 0.1191,
-     "2030": 0.1213,
-     "2031": 0.126,
-     "2032": 0.1306
+     "2028": 0.1168,
+     "2029": 0.1193,
+     "2030": 0.1217,
+     "2031": 0.1264,
+     "2032": 0.1312
     },
     "best": {
      "2027": 0.1143,
-     "2028": 0.1156,
-     "2029": 0.1165,
-     "2030": 0.1174,
-     "2031": 0.1219,
-     "2032": 0.1265
+     "2028": 0.1157,
+     "2029": 0.1167,
+     "2030": 0.1178,
+     "2031": 0.1224,
+     "2032": 0.1271
     }
    },
    "abweichung_trend": {
-    "trend_2032": 0.1306,
+    "trend_2032": 0.1312,
     "trend_rechnung": "Plan 2027 der Schulgruppe, danach fünf Jahre linear mit der Ist-Steigung 2020–2025 ohne Sprünge, je Kostengruppe nach dem Anteil am Pfad verteilt; Summe aus trend_teile. Nur als Gruppensumme bewerten, weil Unterhaltung 2027 von den Schulen zu 24321 wechselt",
     "trend_teile": {
      "bau": 0.0,
      "unterhalt": 0.0,
      "energie": 0.039,
      "abschreibung": 0.0538,
-     "uebrige_mit_schul_it": 0.0378
+     "uebrige_mit_schul_it": 0.0384
     },
     "ist_ohne_personal": {
      "2020": 0.106,
@@ -3174,8 +3187,8 @@
      },
      {
       "art": "plan_niveau",
-      "real_mio": 0.004,
-      "best_mio": 0.004,
+      "real_mio": 0.0038,
+      "best_mio": 0.0038,
       "beleg": "HH2027_T1 S. 375–492",
       "text": "Übrige Kosten mit Schul-IT: Plan 2027 gegen Ist-Trend 2027, zählt nicht"
      },
@@ -3338,38 +3351,38 @@
  "pfad_summe_mit_weiteren": {
   "real": {
    "2027": 25.558,
-   "2028": 20.403,
-   "2029": 21.154,
-   "2030": 21.907,
-   "2031": 22.662,
-   "2032": 23.418
+   "2028": 20.431,
+   "2029": 21.211,
+   "2030": 21.993,
+   "2031": 22.776,
+   "2032": 23.56
   },
   "best": {
    "2027": 25.558,
-   "2028": 20.325,
-   "2029": 20.965,
-   "2030": 21.628,
-   "2031": 22.372,
-   "2032": 23.119
+   "2028": 20.353,
+   "2029": 21.023,
+   "2030": 21.714,
+   "2031": 22.487,
+   "2032": 23.262
   }
  },
  "pfad_summe": {
   "personal_2027": 5.2922,
   "real": {
    "2027": 25.6938,
-   "2028": 20.544,
-   "2029": 21.3007,
-   "2030": 22.0589,
-   "2031": 22.8185,
-   "2032": 23.5797
+   "2028": 20.5725,
+   "2029": 21.3578,
+   "2030": 22.1446,
+   "2031": 22.9327,
+   "2032": 23.7224
   },
   "best": {
    "2027": 25.6938,
-   "2028": 20.4658,
-   "2029": 21.1119,
-   "2030": 21.7797,
-   "2031": 22.5296,
-   "2032": 23.2806
+   "2028": 20.4943,
+   "2029": 21.169,
+   "2030": 21.8654,
+   "2031": 22.6438,
+   "2032": 23.4234
   },
   "finanzplanung": {
    "2027": 25.6938,
@@ -3386,11 +3399,11 @@
     "2032": 0.7669
    },
    "miete": {
-    "2028": 1.055,
-    "2029": 1.0983,
-    "2030": 1.1414,
-    "2031": 1.1844,
-    "2032": 1.2274
+    "2028": 1.0589,
+    "2029": 1.1059,
+    "2030": 1.1528,
+    "2031": 1.1997,
+    "2032": 1.2464
    },
    "heizung": {
     "2028": 1.8829,
@@ -3407,39 +3420,39 @@
     "2032": 0.752
    },
    "reinigung": {
-    "2028": 3.3771,
-    "2029": 3.5155,
-    "2030": 3.6536,
-    "2031": 3.7913,
-    "2032": 3.9288
+    "2028": 3.3894,
+    "2029": 3.54,
+    "2030": 3.6902,
+    "2031": 3.84,
+    "2032": 3.9895
    },
    "wasser_abfall_wache": {
-    "2028": 0.4639,
-    "2029": 0.4829,
-    "2030": 0.5018,
-    "2031": 0.5207,
-    "2032": 0.5396
+    "2028": 0.4655,
+    "2029": 0.4862,
+    "2030": 0.5069,
+    "2031": 0.5274,
+    "2032": 0.548
    },
    "it": {
-    "2028": 0.5503,
-    "2029": 0.5729,
-    "2030": 0.5954,
-    "2031": 0.6178,
-    "2032": 0.6402
+    "2028": 0.5523,
+    "2029": 0.5768,
+    "2030": 0.6013,
+    "2031": 0.6257,
+    "2032": 0.6501
    },
    "unfallkasse": {
-    "2028": 1.3557,
-    "2029": 1.4112,
-    "2030": 1.4667,
-    "2031": 1.522,
-    "2032": 1.5772
+    "2028": 1.3606,
+    "2029": 1.4211,
+    "2030": 1.4814,
+    "2031": 1.5415,
+    "2032": 1.6015
    },
    "sach_uebrig": {
-    "2028": 1.2357,
-    "2029": 1.2863,
-    "2030": 1.3368,
-    "2031": 1.3872,
-    "2032": 1.4375
+    "2028": 1.2401,
+    "2029": 1.2952,
+    "2030": 1.3502,
+    "2031": 1.405,
+    "2032": 1.4597
    },
    "bau_einzeln": {
     "2028": 1.5695,
@@ -3470,25 +3483,25 @@
     "2032": -2.9875
    },
    "erstattung_gemeinden": {
-    "2028": 0.3362,
-    "2029": 0.35,
-    "2030": 0.3637,
-    "2031": 0.3774,
-    "2032": 0.3911
+    "2028": 0.3374,
+    "2029": 0.3524,
+    "2030": 0.3674,
+    "2031": 0.3823,
+    "2032": 0.3972
    },
    "ertrag_uebrig": {
-    "2028": -0.4279,
-    "2029": -0.4304,
-    "2030": -0.4322,
-    "2031": -0.4333,
-    "2032": -0.4338
+    "2028": -0.4295,
+    "2029": -0.4334,
+    "2030": -0.4365,
+    "2031": -0.4389,
+    "2032": -0.4405
    },
    "verrechnung": {
-    "2028": -0.0724,
-    "2029": -0.0729,
-    "2030": -0.0732,
-    "2031": -0.0734,
-    "2032": -0.0734
+    "2028": -0.0727,
+    "2029": -0.0734,
+    "2030": -0.0739,
+    "2031": -0.0743,
+    "2032": -0.0746
    },
    "rueckstellung": {
     "2028": 0.0,
@@ -3507,11 +3520,11 @@
     "2032": 0.7669
    },
    "miete": {
-    "2028": 1.055,
-    "2029": 1.0983,
-    "2030": 1.1414,
-    "2031": 1.1844,
-    "2032": 1.2274
+    "2028": 1.0589,
+    "2029": 1.1059,
+    "2030": 1.1528,
+    "2031": 1.1997,
+    "2032": 1.2464
    },
    "heizung": {
     "2028": 1.8257,
@@ -3528,39 +3541,39 @@
     "2032": 0.6717
    },
    "reinigung": {
-    "2028": 3.3771,
-    "2029": 3.5155,
-    "2030": 3.6536,
-    "2031": 3.7913,
-    "2032": 3.9288
+    "2028": 3.3894,
+    "2029": 3.54,
+    "2030": 3.6902,
+    "2031": 3.84,
+    "2032": 3.9895
    },
    "wasser_abfall_wache": {
-    "2028": 0.4639,
-    "2029": 0.4829,
-    "2030": 0.5018,
-    "2031": 0.5207,
-    "2032": 0.5396
+    "2028": 0.4655,
+    "2029": 0.4862,
+    "2030": 0.5069,
+    "2031": 0.5274,
+    "2032": 0.548
    },
    "it": {
-    "2028": 0.5503,
-    "2029": 0.5729,
-    "2030": 0.5954,
-    "2031": 0.6178,
-    "2032": 0.6402
+    "2028": 0.5523,
+    "2029": 0.5768,
+    "2030": 0.6013,
+    "2031": 0.6257,
+    "2032": 0.6501
    },
    "unfallkasse": {
-    "2028": 1.3557,
-    "2029": 1.4112,
-    "2030": 1.4667,
-    "2031": 1.522,
-    "2032": 1.5772
+    "2028": 1.3606,
+    "2029": 1.4211,
+    "2030": 1.4814,
+    "2031": 1.5415,
+    "2032": 1.6015
    },
    "sach_uebrig": {
-    "2028": 1.2357,
-    "2029": 1.2863,
-    "2030": 1.3368,
-    "2031": 1.3872,
-    "2032": 1.4375
+    "2028": 1.2401,
+    "2029": 1.2952,
+    "2030": 1.3502,
+    "2031": 1.405,
+    "2032": 1.4597
    },
    "bau_einzeln": {
     "2028": 1.5695,
@@ -3591,25 +3604,25 @@
     "2032": -2.9875
    },
    "erstattung_gemeinden": {
-    "2028": 0.3362,
-    "2029": 0.35,
-    "2030": 0.3637,
-    "2031": 0.3774,
-    "2032": 0.3911
+    "2028": 0.3374,
+    "2029": 0.3524,
+    "2030": 0.3674,
+    "2031": 0.3823,
+    "2032": 0.3972
    },
    "ertrag_uebrig": {
-    "2028": -0.4279,
-    "2029": -0.4304,
-    "2030": -0.4322,
-    "2031": -0.4333,
-    "2032": -0.4338
+    "2028": -0.4295,
+    "2029": -0.4334,
+    "2030": -0.4365,
+    "2031": -0.4389,
+    "2032": -0.4405
    },
    "verrechnung": {
-    "2028": -0.0724,
-    "2029": -0.0729,
-    "2030": -0.0732,
-    "2031": -0.0734,
-    "2032": -0.0734
+    "2028": -0.0727,
+    "2029": -0.0734,
+    "2030": -0.0739,
+    "2031": -0.0743,
+    "2032": -0.0746
    },
    "rueckstellung": {
     "2028": 0.0,
@@ -3619,17 +3632,17 @@
     "2032": 0.0
    }
   },
-  "wachstum_real_ab_plan_2027": -1.7,
-  "wachstum_best_ab_plan_2027": -2.0,
-  "wachstum_real_ab_ist_2025": 2.1,
-  "wachstum_best_ab_ist_2025": 1.9,
-  "wachstum_real_2028_2032": 3.5,
-  "wachstum_best_2028_2032": 3.3,
+  "wachstum_real_ab_plan_2027": -1.6,
+  "wachstum_best_ab_plan_2027": -1.8,
+  "wachstum_real_ab_ist_2025": 2.2,
+  "wachstum_best_ab_ist_2025": 2.0,
+  "wachstum_real_2028_2032": 3.6,
+  "wachstum_best_2028_2032": 3.4,
   "wachstum_ist_2020_2025": 13.3,
   "kosten_ohne_personal_2027": 29.1066
  },
  "trend_gruppe": {
-  "trend_2032": 30.8789,
+  "trend_2032": 31.0217,
   "unbereinigt_2032": 35.1431,
   "methode": "linear",
   "teile": {
@@ -3638,13 +3651,13 @@
    "energie": 2.8002,
    "abschreibung": 5.6477,
    "gast": 0.5163,
-   "uebrige_mit_schul_it": 9.2346
+   "uebrige_mit_schul_it": 9.3773
   },
   "sprung": {
    "bau": 2.16,
    "unterhalt": 0.9234,
    "energie": 0.628,
-   "schul_it": 0.5528
+   "schul_it": 0.41
   },
   "gruppen": {
    "bau": {
@@ -3672,10 +3685,10 @@
     "plan_niveau": 0.2067
    },
    "uebrige_mit_schul_it": {
-    "pfad_2032": 9.2346,
-    "trend_2032": 9.2346,
+    "pfad_2032": 9.3773,
+    "trend_2032": 9.3773,
     "plan_2027": 7.5333,
-    "plan_niveau": 0.9877
+    "plan_niveau": 0.9306
    }
   },
   "jahrespfad": {
@@ -3708,11 +3721,11 @@
     "2032": 5.6477
    },
    "uebrige_mit_schul_it": {
-    "2028": 7.8736,
-    "2029": 8.2138,
-    "2030": 8.5541,
-    "2031": 8.8943,
-    "2032": 9.2346
+    "2028": 7.9021,
+    "2029": 8.2709,
+    "2030": 8.6397,
+    "2031": 9.0085,
+    "2032": 9.3773
    }
   },
   "ueberleitung_2032": [
@@ -3738,11 +3751,11 @@
    ],
    [
     "schul_it",
-    -0.5528
+    -0.41
    ],
    [
     "bereinigter Trend",
-    30.8789
+    31.0217
    ],
    [
     "Gastschulbeiträge entfallen",
@@ -3754,7 +3767,7 @@
    ],
    [
     "Pfad realistisch",
-    23.5797
+    23.7224
    ],
    [
     "Energie",
@@ -3762,7 +3775,7 @@
    ],
    [
     "Pfad Best Case",
-    23.2806
+    23.4234
    ]
   ],
   "bau_trend": {
@@ -3795,24 +3808,24 @@
   "bau_bleibt_wie_2024_bis_2027": {
    "pfad": {
     "2027": 25.6938,
-    "2028": 24.4833,
-    "2029": 25.3858,
-    "2030": 26.295,
-    "2031": 27.2112,
-    "2032": 28.1347
+    "2028": 24.5118,
+    "2029": 25.4429,
+    "2030": 26.3807,
+    "2031": 27.3255,
+    "2032": 28.2775
    },
-   "wachstum_ab_plan_2027": 1.8
+   "wachstum_ab_plan_2027": 1.9
   },
   "gastschulbeitraege_bleiben": {
    "pfad": {
     "2027": 25.6938,
-    "2028": 21.0792,
-    "2029": 21.8312,
-    "2030": 22.5847,
-    "2031": 23.3396,
-    "2032": 24.0959
+    "2028": 21.1078,
+    "2029": 21.8883,
+    "2030": 22.6703,
+    "2031": 23.4538,
+    "2032": 24.2387
    },
-   "wachstum_ab_plan_2027": -1.3
+   "wachstum_ab_plan_2027": -1.2
   },
   "uebrige_kosten_wachsen_wie_2023_bis_2025": {
    "pfad": {
@@ -3839,20 +3852,20 @@
   "bau_folgt_dem_trend": {
    "pfad": {
     "2027": 25.6938,
-    "2028": 26.1956,
-    "2029": 27.2373,
-    "2030": 28.2791,
-    "2031": 29.3209,
-    "2032": 30.3627
+    "2028": 26.2241,
+    "2029": 27.2945,
+    "2030": 28.3648,
+    "2031": 29.4351,
+    "2032": 30.5054
    },
-   "wachstum_ab_plan_2027": 3.4
+   "wachstum_ab_plan_2027": 3.5
   }
  },
  "zielpfad_2032": {
   "rate_prozent": 3.5,
   "wert": 30.5162,
-  "abstand_real": -6.9365,
-  "abstand_best": -7.2355
+  "abstand_real": -6.7937,
+  "abstand_best": -7.0928
  },
  "einzelwirkung": {
   "rahmen_einzelmassnahmen": {
@@ -3884,11 +3897,11 @@
    "2032": 0.2004
   },
   "offen_drei_prozent_uebrige_mit_schul_it": {
-   "2028": 0.1143,
-   "2029": 0.2217,
-   "2030": 0.3222,
-   "2031": 0.4155,
-   "2032": 0.5014
+   "2028": 0.1428,
+   "2029": 0.2788,
+   "2030": 0.4079,
+   "2031": 0.5297,
+   "2032": 0.6442
   },
   "best_energie_10_prozent": {
    "2028": 0.0782,

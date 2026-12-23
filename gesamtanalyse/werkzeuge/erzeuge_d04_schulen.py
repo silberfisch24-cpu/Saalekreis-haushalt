@@ -69,7 +69,7 @@ NAMEN = {"bau_einzeln": "Einzelmaßnahmen am Bau", "bau_laufend": "Laufende Bauu
 
 BAU_BELEG = "Ist 521102: HH2024_T1 PDF S. 366–500, HH2025_T1 S. 375–507, HH2026_T1 S. 383–510, HH2027_T1 S. 375–492; Einzelmaßnahmen 2027: HH2027_T1 S. 98–102"
 # Stufen: Der Betrag bleibt im Niveau, der Sprung gilt nicht als jährliches Wachstum. mio = Nettoänderung gegen das Niveau vor dem Sprung:
-# Bau und Unterhaltung 2022 auf 2024 (2023 war ein Tiefpunkt), Schul-IT 2020 auf 2025, Energie 2021 auf 2024 (Rückgang 2023 abgezogen).
+# Bau und Unterhaltung 2022 auf 2024 (2023 war ein Tiefpunkt), Schul-IT insgesamt 2020 auf 2025, Energie 2021 auf 2024 (Rückgang 2023 abgezogen).
 STUFEN = [("bau", "Einzelmaßnahmen am Bau, netto nach Auflösung von Rückstellungen: Sprung 2024 auf 3,17 gegen 1,01 Mio. EUR 2022 (2023 nur 0,10); Stufe mit weiterem Anstieg "
            "(2025 4,73 = 5,38 − 0,65; Plan 2027 6,89)", BAU_BELEG),
           ("unterhalt", "Laufende Unterhaltung und Wartung: Sprung 2024 auf 2,67 gegen 1,75 Mio. EUR 2022 (2023 nur 1,56); Stufe mit weiterem Anstieg (2025 "
@@ -77,7 +77,7 @@ STUFEN = [("bau", "Einzelmaßnahmen am Bau, netto nach Auflösung von Rückstell
            "Bildungsausschuss 23.02.2026, Unterlage Sanierungsmaßnahmen an Schulen, PDF S. 18; Niederschrift, PDF S. 2; HH2024_T1 PDF S. 366–500; HH2027_T1 S. 375–492"),
           ("energie", "Heizung und Strom: Stufen 2022 (1,57 auf 1,91) und 2024 (1,79 auf 2,20 Mio. EUR), Rückgang 2023 abgezogen, 2025 nur 2 % mehr",
            "Ist der Konten 524101 und 524104: HH2023_HP PDF S. 354–485, HH2024_T1 PDF S. 366–500, HH2025_T1 S. 375–507, HH2026_T1 S. 383–510, HH2027_T1 S. 375–492"),
-          ("schul_it", "Schul-IT im Medienzentrum: neue Aufgabe, Sachkosten 2020 noch null", "Kreistag 21.04.2021, BV 092/2020/1, Anlage 5 „Übersicht zu den Folgekosten“, S. 1; HH2027_T1 S. 463")]
+          ("schul_it", "Schul-IT nach dem DigitalPakt: Sachkosten 0,55 im Medienzentrum (2020 null), abzüglich 0,14 weniger auf den IT-Konten der Schulen und von 24321", "Kreistag 21.04.2021, BV 092/2020/1, Anlage 5 „Übersicht zu den Folgekosten“, S. 1; HH2027_T1 S. 463")]
 ENERGIE_BELEG = "Landesrechnungshof Schleswig-Holstein, Kommunalbericht Gebäude- und Energiemanagement, 30.09.2022, S. 13"
 WEITERE = ("24211", "27111", "36711", "36712")
 PLAN_WEITERE = {"27111": "HH2027_T1 S. 467–468", "36711": "HH2027_T1 S. 471", "36712": "HH2027_T1 S. 474"}
@@ -308,7 +308,9 @@ def main():
     # Sprung = Nettoänderung gegen das Niveau davor; der Tiefpunkt 2023 ist nicht das Niveau vor dem Sprung
     sprung = {"bau": reihe("bau", 2024) - reihe("bau", 2022), "unterhalt": reihe("unterhalt", 2024) - reihe("unterhalt", 2022),
               "energie": reihe("energie", 2024) - reihe("energie", 2021)}      # Stufen 2022 und 2024 abzüglich des Rückgangs 2023
-    sprung["schul_it"] = medien[2025]["sach"] - medien[2020]["sach"]
+    # Schul-IT insgesamt: Medienzentrum und die IT-Konten der Schulen und von 24321, die 2020 schon liefen und seither fast entfallen sind
+    schul_it = {j: medien[j]["sach"] + b["it"][j] - w.get((MEDIEN, "it", j), 0.0) / MIO for j in jahre}
+    sprung["schul_it"] = schul_it[2025] - schul_it[2020]
     in_gruppe = {n: k for k, v in netto.items() for n in v}
     gast_netto = gast_aus - gast_ein
     plan27 = {k: sum(b[n][2027] for n in v) for k, v in netto.items()} | {"gast": gast_netto}
@@ -451,7 +453,7 @@ def main():
                            art_2020="vorläufiges Ist", zuschuss_steigerung_prozent=r((zuschuss[2025] / zuschuss[2020] - 1) * 100, 0),
                            zuschuss_prozent_je_jahr=rate(zuschuss[2020], zuschuss[2025], 5)),
         kosten=rund(kosten), zuschuss=rund(zuschuss), zuschuss_ohne_personal=rund(ohne_personal), bloecke={n: rund(v) for n, v in b.items()},
-        namen=NAMEN, ursachen_2020_2025=rund(ursachen, 2), schul_it=it | dict(laengere_nutzung=it_nutzung),
+        namen=NAMEN, ursachen_2020_2025=rund(ursachen, 2), schul_it=it | dict(laengere_nutzung=it_nutzung, sachkosten_gesamt=rund(schul_it)),
         einzelmassnahmen=dict(niveau_2024_2027=r(einzel_mittel), mittel_2020_2027=r(einzel_lang), mittel_2020_2024=r(bau_mittel), prioplan=prioplan,
                               fruehere_planung=planung),
         schueler=dict(amtlich=amtlich, erwartet={j: round(v) for j, v in schueler.items() if j > 2025}, kohorte_10_bis_15=kohorte,

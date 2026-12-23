@@ -21,7 +21,7 @@ titel: Was die Zahlen zeigen
 | **Summe** (gerundet) | **+11,4** | |
 
 - **Die Kosten steigen stärker als die Schülerzahl.** 2019 bis 2025 kamen 10 % Schüler dazu. Die Reinigung kostet je Quadratmeter 24 % mehr als 2023, der Mindestlohn der Branche stieg nur um 10 %. Der Rest ist nicht erklärt.[^q2]
-- **Die Schul-IT wechselt 2027 den Ort, sie wird nicht billiger.** Das Personal (1,2 Mio. EUR) steht nun bei der zentralen IT, die Sachkosten stehen überwiegend bei den zentralen Schulleistungen. Das ist kein Sparbeitrag.[^2]
+- **Die Schul-IT wechselt 2027 den Ort, sie wird nicht billiger.** Das Personal (1,2 Mio. EUR) steht nun bei der zentralen IT, die Sachkosten stehen überwiegend bei den zentralen Schulleistungen. Das ist kein Sparbeitrag. Weil sie mit dem DigitalPakt neu dazukam, zählt ihr Aufbau nicht zum jährlichen Wachstum.[^2]
 
 ## Der Bau ist der größte Unsicherheitsfaktor
 

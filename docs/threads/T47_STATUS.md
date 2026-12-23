@@ -5,10 +5,10 @@
 ## Ergebnis (vorläufig)
 - Zuschuss der Schulen Ist 2025 26,6 Mio. EUR, +75 % seit 2020 (+11,4). Davon Einzelmaßnahmen am Bau (Konto 521102) 3,8, Schul-IT 1,8, laufende Bauunterhaltung und Wartung 1,5, Energie und Reinigung 1,8, Abschreibung netto 1,0.
 - **Vorgabe vom 23.12.2026: Einzelmaßnahmen am Bau (521102) stehen nicht mehr in der Fortschreibung.** Ab 2028 fester Rahmen, Durchschnitt Ist 2020–2024 (1,31) mit 3 % im Jahr ab 2022: 1,57 (2028) bis 1,77 (2032) statt Trend 8,55. Abweichung von Regel B0, im Anhang benannt; zählt als „massnahme“ mit 6,78 (2032).
-- Pfad ohne Personal: Plan 2027 25,7; 2032 realistisch 23,6 (−1,7 % im Jahr), Best Case 23,3 (−2,0 %), ungünstig 31,6. Zielpfad 30,5, Reserve 6,9 bzw. 7,2. Ohne den Rahmen 30,4 bzw. 30,1.
-- Rechnung: 25,7 + 9,4 − Sprünge 4,3 = 30,9 (Trend nach B0, unverändert); − Gastschulbeiträge 0,5 − Rahmen Bau 6,8 = 23,6. Bleibt der Bau auf dem Durchschnitt 2024 bis 2027, liegt 2032 um 4,6 höher.
+- Pfad ohne Personal: Plan 2027 25,7; 2032 realistisch 23,7 (−1,6 % im Jahr), Best Case 23,4 (−1,8 %), ungünstig 31,6. Zielpfad 30,5, Reserve 6,8 bzw. 7,1. Ohne den Rahmen 30,5 bzw. 30,2.
+- Rechnung: 25,7 + 9,4 − Sprünge 4,1 = 31,0 (Trend nach B0; Schul-IT jetzt netto 0,41 statt 0,55, weil 2020 schon 0,14 IT-Kosten bei den Schulen und 24321 standen); − Gastschulbeiträge 0,5 − Rahmen Bau 6,8 = 23,7. Bleibt der Bau auf dem Durchschnitt 2024 bis 2027, liegt 2032 um 4,6 höher.
 - Rangfolge der 22 benannten Einzelmaßnahmen 2028–2030 in `TH04/eingabe/bau_prioritaet.csv` (Einstufung nach der Bezeichnung, Vorschlag): Rang 1 und 2 passen in jedem Jahr in den Rahmen.
-- Best Case zusätzlich Energie, 0,30 Mio. EUR 2032 (dokumentierte Wirkung aus anderen Kommunen, brutto; Festlegung T20 23.12.2026). Offen mit Frage: Schul-IT sieben statt fünf Jahre (0,2 bis 0,3 weniger Beschaffung im Jahr), Reinigung, 3 % bei übrigen Kosten (0,8), Hallenentgelte.
+- Best Case zusätzlich Energie, 0,30 Mio. EUR 2032 (dokumentierte Wirkung aus anderen Kommunen, brutto; Festlegung T20 23.12.2026). Offen mit Frage: Schul-IT sieben statt fünf Jahre (0,2 bis 0,3 weniger Beschaffung im Jahr), Reinigung, 3 % bei übrigen Kosten (0,9), Hallenentgelte.
 - Schul-IT 2027: Personal zu 11161, Sachkosten überwiegend zu 24321. Kein Sparbeitrag.
 - Volkshochschule, Schülerwohnheime, Ausbildungsförderung (zusammen 1,3 Mio. EUR Zuschuss 2025) als Tabelle im Kapitel und mit eigenen Pfaden; Entgelte der Volkshochschule stehen im Sparbündel T19 und sind hier nicht enthalten.
 

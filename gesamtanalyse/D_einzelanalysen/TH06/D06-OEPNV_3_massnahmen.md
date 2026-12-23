@@ -26,7 +26,7 @@ titel: Spielraum und Maßnahmen
 | Schülerticket: günstigeren Tarif wählen | ab 2028 | offen | Vorlage zur Satzung 2025 |
 | Linie 5: Kilometer und Investitionen | laufend | offen | Vertrag § 6 |
 
-Werte realistisch / Best Case gegen eine Fortschreibung mit 3,5 % Kostenanstieg.[^1] Die Prozentsätze sind Einzelannahmen, für den Saalekreis nicht belegt. Bei den Fahrten lehnen sie sich an ein Ziel (Ostalbkreis) und einen Planwert (Burgenlandkreis) an.
+Werte realistisch / Best Case gegen eine Fortschreibung mit 3,5 % Kostenanstieg.[^1] Prozentsätze sind Einzelannahmen, bei den Fahrten angelehnt an Ziel (Ostalbkreis) und Planwert (Burgenlandkreis).
 
 [^1]: Weitere 0,3 Mio. EUR kommen aus der Finanzplanung der Linie 5, die ab 2030 sinkt; das ist keine Maßnahme. Ohne Maßnahmen: 18,2 Mio. EUR (ÖPNV) und 16,8 Mio. EUR (Schülerbeförderung) im Jahr 2032. Jahrespfade im Anhang D06-OEPNV, Abschnitt 3.
 [^q1]: HH 2023 S. 54; HH 2025 Teil I S. 61–62; Beschlussvorlage 505/2023, Vertragsentwurf § 6 S. 8; Finanzausschuss 21.04.2026

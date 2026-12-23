@@ -1529,9 +1529,16 @@
     "einmaleffekte": [],
     "posten": [
      {
+      "art": "entwicklung",
+      "real_mio": 0.0288,
+      "best_mio": 0.0288,
+      "beleg": "HH2027_T1, Teilergebnisplan des Produkts, Finanzplanung 2030",
+      "text": "Der Kreis plant 2030 selbst höhere Kosten oder niedrigere Erträge als nach dem Trend"
+     },
+     {
       "art": "fortschreibung",
-      "real_mio": 0.0675,
-      "best_mio": 0.0675,
+      "real_mio": 0.0387,
+      "best_mio": 0.0387,
       "beleg": "",
       "text": "Pfad liegt nicht unter dem Trend, keine Entlastung"
      }
@@ -1603,9 +1610,16 @@
     "einmaleffekte": [],
     "posten": [
      {
+      "art": "entwicklung",
+      "real_mio": 0.0229,
+      "best_mio": 0.0229,
+      "beleg": "HH2027_T1, Teilergebnisplan des Produkts, Finanzplanung 2030",
+      "text": "Der Kreis plant 2030 selbst höhere Kosten oder niedrigere Erträge als nach dem Trend"
+     },
+     {
       "art": "fortschreibung",
-      "real_mio": 0.03,
-      "best_mio": 0.03,
+      "real_mio": 0.0071,
+      "best_mio": 0.0071,
       "beleg": "",
       "text": "Pfad liegt nicht unter dem Trend, keine Entlastung"
      }
@@ -1635,8 +1649,8 @@
     }
    },
    "abweichung_trend": {
-    "trend_2032": 0.0956,
-    "trend_rechnung": "Trend ohne Tierfortnahme und ohne die bis 2021 gezahlten Mittel des Funktionalreformgesetzes, dazu Tierfortnahme im Durchschnitt 2020–2025 mit 3,5 % im Jahr",
+    "trend_2032": 0.0274,
+    "trend_rechnung": "Trend ohne Tierfortnahme und ohne die bis 2021 gezahlten Mittel des Funktionalreformgesetzes; die laufenden Fälle stehen nur im Pfad",
     "einmaleffekte": [
      {
       "typ": "einmalig",
@@ -1653,9 +1667,16 @@
     ],
     "posten": [
      {
+      "art": "entwicklung",
+      "real_mio": 0.0953,
+      "best_mio": 0.0953,
+      "beleg": "HH2027_T1, Teilergebnisplan des Produkts, Finanzplanung 2030",
+      "text": "Der Kreis plant 2030 selbst höhere Kosten oder niedrigere Erträge als nach dem Trend"
+     },
+     {
       "art": "fortschreibung",
-      "real_mio": 0.1185,
-      "best_mio": 0.0515,
+      "real_mio": 0.0913,
+      "best_mio": 0.0243,
       "beleg": "",
       "text": "Pfad liegt nicht unter dem Trend, keine Entlastung"
      }
@@ -1801,9 +1822,16 @@
     "einmaleffekte": [],
     "posten": [
      {
+      "art": "entwicklung",
+      "real_mio": 0.0098,
+      "best_mio": 0.0098,
+      "beleg": "HH2027_T1, Teilergebnisplan des Produkts, Finanzplanung 2030",
+      "text": "Der Kreis plant 2030 selbst höhere Kosten oder niedrigere Erträge als nach dem Trend"
+     },
+     {
       "art": "fortschreibung",
-      "real_mio": 0.11,
-      "best_mio": 0.11,
+      "real_mio": 0.1002,
+      "best_mio": 0.1002,
       "beleg": "",
       "text": "Pfad liegt nicht unter dem Trend, keine Entlastung"
      }
@@ -1879,7 +1907,7 @@
       "real_mio": 0.2072,
       "best_mio": 0.2072,
       "beleg": "HH2027_T1 S. 49–50, 361–363; RettDG LSA § 39 Abs. 7",
-      "text": "Zuschuss 0, weil die Kostenträger zahlen; der Wert gleicht nur den Personalaufwand aus"
+      "text": "Zuschuss 0, weil die Kostenträger zahlen; der Wert gleicht nur den Personalaufwand aus und ist keine Ersparnis"
      }
     ]
    },
@@ -1913,9 +1941,16 @@
     "einmaleffekte": [],
     "posten": [
      {
+      "art": "entwicklung",
+      "real_mio": 0.2268,
+      "best_mio": 0.2268,
+      "beleg": "HH2027_T1, Teilergebnisplan des Produkts, Finanzplanung 2030",
+      "text": "Der Kreis plant 2030 selbst höhere Kosten oder niedrigere Erträge als nach dem Trend"
+     },
+     {
       "art": "fortschreibung",
-      "real_mio": 0.3534,
-      "best_mio": 0.3534,
+      "real_mio": 0.1266,
+      "best_mio": 0.1266,
       "beleg": "",
       "text": "Pfad liegt nicht unter dem Trend, keine Entlastung"
      }
@@ -1957,9 +1992,16 @@
     ],
     "posten": [
      {
+      "art": "entwicklung",
+      "real_mio": 0.0238,
+      "best_mio": 0.0238,
+      "beleg": "HH2027_T1, Teilergebnisplan des Produkts, Finanzplanung 2030",
+      "text": "Der Kreis plant 2030 selbst höhere Kosten oder niedrigere Erträge als nach dem Trend"
+     },
+     {
       "art": "fortschreibung",
-      "real_mio": 0.0452,
-      "best_mio": 0.0452,
+      "real_mio": 0.0214,
+      "best_mio": 0.0214,
       "beleg": "",
       "text": "Pfad liegt nicht unter dem Trend, keine Entlastung"
      }
@@ -2056,9 +2098,16 @@
     ],
     "posten": [
      {
+      "art": "entwicklung",
+      "real_mio": 0.0486,
+      "best_mio": 0.0486,
+      "beleg": "HH2027_T1, Teilergebnisplan des Produkts, Finanzplanung 2030",
+      "text": "Der Kreis plant 2030 selbst höhere Kosten oder niedrigere Erträge als nach dem Trend"
+     },
+     {
       "art": "fortschreibung",
-      "real_mio": 0.0879,
-      "best_mio": 0.0879,
+      "real_mio": 0.0394,
+      "best_mio": 0.0394,
       "beleg": "",
       "text": "Pfad liegt nicht unter dem Trend, keine Entlastung"
      }
@@ -2143,7 +2192,7 @@
   "hinweis": "Negativ, weil Gebühren, Entgelte und Erstattungen auch Personal decken. Prozentwerte sind deshalb nicht aussagekräftig."
  },
  "trend_summe": {
-  "trend_2032": -0.9431,
+  "trend_2032": -1.0113,
   "unbereinigt_2032": -2.1675,
   "ende_landesgeld_personal": 0.7989,
   "zuschlag_real": {

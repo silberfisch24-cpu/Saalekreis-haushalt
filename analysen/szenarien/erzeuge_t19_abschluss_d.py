@@ -83,6 +83,9 @@ def belegte_posten(p):
         return {'real': 0.0, 'best': 0.0}, []
     v = (json.load(open(f, encoding='utf-8')).get('pfad_zuschussbedarf') or {}).get(p, {})
     at = (v.get('abweichung_trend') or {}) if isinstance(v, dict) else {}
+    op = v.get('ohne_personal') if isinstance(v, dict) else None
+    if isinstance(op, dict) and 'real' in op:   # Kapitelpfad (Untergrenze) aus der Kapiteldatei selbst, nicht aus einer Kopie
+        KP[p]['real_mio'], KP[p]['best_mio'] = op['real'], op.get('best', op['real'])
     po = at.get('posten', [])
     EINMAL[p] = [dict(x, _korrektur='Korrektur' in str(at.get('vorzeichen', ''))) for x in at.get('einmaleffekte', []) if x.get('beleg')]
     bel = [x for x in po if x.get('art') in BELEGT_ARTEN]
@@ -146,6 +149,18 @@ def szenario(fall, mit_ku, stufe=2):
         for j in J:
             b['pfad'][j] += pf[j]
             b['trend'][j] += tr[j]
+        if p in KP and stufe >= 2:
+            b.setdefault('kp_b0', {j: 0.0 for j in J})
+            b.setdefault('kp_kap', {j: 0.0 for j in J})
+            sch = 'real_mio' if fall == 'realistisch' else 'best_mio'
+            for j in J:
+                b['kp_b0'][j] += pf[j]
+                b['kp_kap'][j] += float(KP[p][sch].get(str(j), 0.0))
+    for b in ber.values():   # Untergrenze (Koordinator 23.12.): kein Bereich günstiger als sein Kapitelpfad
+        if 'kp_b0' in b:
+            b['grenze'] = {j: max(0.0, b['kp_kap'][j] - b['kp_b0'][j]) for j in J}
+            for j in J:
+                b['pfad'][j] += b['grenze'][j]
     pers = {j: M['SZ'][S][j]['PERS'] - M['SZ'][S][j]['P10'] - PERSONAL[fall][j] for j in J}
     alt = M['A']['investitionen']
     M['A']['investitionen'] = PARAMETER['investitionen'][fall]
@@ -187,10 +202,15 @@ w('Erzeugt von `analysen/szenarien/erzeuge_t19_abschluss_d.py`. Mio. EUR des jew
 w('## 0 Stufen 2032 (Ergebnis / EK / KK höchstens)\n')
 w('| Stufe | realistisch ohne KU | realistisch KU gestuft | Best Case ohne KU | Best Case KU gestuft |')
 w('|---|---:|---:|---:|---:|')
-for nst, F in (('1 nur belegte Posten', STUFE1), ('2 zusätzlich belegte Einmaleffekte', FAELLE)):
+for nst, F in (('1 nur belegte Posten', STUFE1), ('2 zusätzlich belegte Einmaleffekte, Untergrenze Kapitelpfad', FAELLE)):
     w(f'| {nst} | ' + ' | '.join(f'{f(F[k]["ergebnis"][2032])} / {f(F[k]["ek"][2032])} / {f(max(F[k]["kk"].values()))}'
                               for k in (('realistisch', False), ('realistisch', True), ('best', False), ('best', True))) + ' |')
-w('| 3 mit Kita und Soziales | offen: Posten von T36 und T37 fehlen noch | | | |')
+w('\nUntergrenze Kapitelpfad greift 2032 (realistisch / Best Case): ' + (', '.join(
+    f"{n} {f(FAELLE[('realistisch', True)]['bereiche'][n]['grenze'][2032])} / {f(FAELLE[('best', True)]['bereiche'][n].get('grenze', {2032: 0})[2032])}"
+    for n, b in sorted(FAELLE[('realistisch', True)]['bereiche'].items()) if 'grenze' in b and (b['grenze'][2032] > 0.005 or FAELLE[('best', True)]['bereiche'][n].get('grenze', {2032: 0})[2032] > 0.005)) or 'nirgends') + '\n')
+_st3 = {n: any(prod[p]['bereich'] == n and (abs(BELEGT[p][0]['real']) > 1e-9 or EINMAL.get(p)) for p in KP) for n in ('Kita', 'Soziales')}
+w('| 3 mit Kita und Soziales | ' + ('= Stufe 2 (Posten beider Kapitel enthalten)' if all(_st3.values())
+    else 'offen: Posten fehlen für ' + ', '.join(n for n, x in _st3.items() if not x)) + ' | | | |')
 w('\nEinmaleffekte senken (oder erhöhen) den Trend des Teilhaushalts genau um ihren Betrag (Vorgabe 23.12.); Beleg je Effekt, P bestätigt.\n')
 w('## 1 Ergebnis, Eigenkapital und Kassenkredit (Stufe 2)\n')
 w('| Fall | Größe | ' + ' | '.join(str(j) for j in J) + ' |')

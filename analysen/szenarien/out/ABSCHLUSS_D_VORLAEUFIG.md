@@ -7,8 +7,11 @@ Erzeugt von `analysen/szenarien/erzeuge_t19_abschluss_d.py`. Mio. EUR des jeweil
 | Stufe | realistisch ohne KU | realistisch KU gestuft | Best Case ohne KU | Best Case KU gestuft |
 |---|---:|---:|---:|---:|
 | 1 nur belegte Posten | −79,6 / −247,6 / 280,1 | −44,5 / −145,2 / 177,7 | −66,5 / −207,0 / 238,6 | −31,3 / −104,7 / 136,3 |
-| 2 zusätzlich belegte Einmaleffekte | −79,6 / −247,6 / 280,1 | −44,5 / −145,2 / 177,7 | −66,5 / −207,0 / 238,6 | −31,3 / −104,7 / 136,3 |
-| 3 mit Kita und Soziales | offen: Posten von T36 und T37 fehlen noch | | | |
+| 2 zusätzlich belegte Einmaleffekte, Untergrenze Kapitelpfad | −79,6 / −247,6 / 280,1 | −44,5 / −145,2 / 177,7 | −66,5 / −207,0 / 238,6 | −31,3 / −104,7 / 136,3 |
+
+Untergrenze Kapitelpfad greift 2032 (realistisch / Best Case): nirgends
+
+| 3 mit Kita und Soziales | offen: Posten fehlen für Kita, Soziales | | | |
 
 Einmaleffekte senken (oder erhöhen) den Trend des Teilhaushalts genau um ihren Betrag (Vorgabe 23.12.); Beleg je Effekt, P bestätigt.
 

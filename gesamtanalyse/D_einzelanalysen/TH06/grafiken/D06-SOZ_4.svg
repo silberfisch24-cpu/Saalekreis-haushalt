@@ -1,55 +1,45 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 168" width="760" height="168" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12" role="img" aria-labelledby="t d">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 150" width="760" height="150" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12" role="img" aria-labelledby="t d">
 <title id="t">Weniger Haushalte, aber deutlich höhere Kosten je Haushalt</title>
-<desc id="d">Links: Bedarfsgemeinschaften, rechts: Kosten der Unterkunft je Bedarfsgemeinschaft und Monat, Ist 2020–2025</desc>
-<rect width="760" height="168" fill="#ffffff"/>
-<text x="20.0" y="18.0" font-size="13" fill="#17211f" text-anchor="start" font-weight="600">Haushalte mit Unterkunftskosten</text>
-<line x1="60.0" y1="145.0" x2="330.0" y2="145.0" stroke="#5b6b67" stroke-width="1"/>
-<text x="52.0" y="149.0" font-size="11" fill="#5b6b67" text-anchor="end">0</text>
-<line x1="60.0" y1="121.2" x2="330.0" y2="121.2" stroke="#d5dedb" stroke-width="1"/>
-<text x="52.0" y="125.2" font-size="11" fill="#5b6b67" text-anchor="end">2.000</text>
-<line x1="60.0" y1="97.5" x2="330.0" y2="97.5" stroke="#d5dedb" stroke-width="1"/>
-<text x="52.0" y="101.5" font-size="11" fill="#5b6b67" text-anchor="end">4.000</text>
-<line x1="60.0" y1="73.8" x2="330.0" y2="73.8" stroke="#d5dedb" stroke-width="1"/>
-<text x="52.0" y="77.8" font-size="11" fill="#5b6b67" text-anchor="end">6.000</text>
-<line x1="60.0" y1="50.0" x2="330.0" y2="50.0" stroke="#d5dedb" stroke-width="1"/>
-<text x="52.0" y="54.0" font-size="11" fill="#5b6b67" text-anchor="end">8.000</text>
-<text x="52.0" y="38.0" font-size="11" fill="#5b6b67" text-anchor="end">Anzahl</text>
-<text x="60.0" y="163.0" font-size="11.5" fill="#17211f" text-anchor="middle">2020</text>
-<text x="114.0" y="163.0" font-size="11.5" fill="#17211f" text-anchor="middle">2021</text>
-<text x="168.0" y="163.0" font-size="11.5" fill="#17211f" text-anchor="middle">2022</text>
-<text x="222.0" y="163.0" font-size="11.5" fill="#17211f" text-anchor="middle">2023</text>
-<text x="276.0" y="163.0" font-size="11.5" fill="#17211f" text-anchor="middle">2024</text>
-<text x="330.0" y="163.0" font-size="11.5" fill="#17211f" text-anchor="middle">2025</text>
-<polyline points="60.0,56.0 114.0,62.8 168.0,67.1 222.0,65.6 276.0,66.2 330.0,67.2" fill="none" stroke="#17211f" stroke-width="2.5"/>
-<circle cx="60.0" cy="56.0" r="3" fill="#17211f"/>
-<circle cx="114.0" cy="62.8" r="3" fill="#17211f"/>
-<circle cx="168.0" cy="67.1" r="3" fill="#17211f"/>
-<circle cx="222.0" cy="65.6" r="3" fill="#17211f"/>
-<circle cx="276.0" cy="66.2" r="3" fill="#17211f"/>
-<circle cx="330.0" cy="67.2" r="3" fill="#17211f"/>
-<text x="400.0" y="18.0" font-size="13" fill="#17211f" text-anchor="start" font-weight="600">Kosten je Haushalt und Monat</text>
-<line x1="440.0" y1="145.0" x2="690.0" y2="145.0" stroke="#5b6b67" stroke-width="1"/>
-<text x="432.0" y="149.0" font-size="11" fill="#5b6b67" text-anchor="end">0</text>
-<line x1="440.0" y1="121.2" x2="690.0" y2="121.2" stroke="#d5dedb" stroke-width="1"/>
-<text x="432.0" y="125.2" font-size="11" fill="#5b6b67" text-anchor="end">100</text>
-<line x1="440.0" y1="97.5" x2="690.0" y2="97.5" stroke="#d5dedb" stroke-width="1"/>
-<text x="432.0" y="101.5" font-size="11" fill="#5b6b67" text-anchor="end">200</text>
-<line x1="440.0" y1="73.8" x2="690.0" y2="73.8" stroke="#d5dedb" stroke-width="1"/>
-<text x="432.0" y="77.8" font-size="11" fill="#5b6b67" text-anchor="end">300</text>
-<line x1="440.0" y1="50.0" x2="690.0" y2="50.0" stroke="#d5dedb" stroke-width="1"/>
-<text x="432.0" y="54.0" font-size="11" fill="#5b6b67" text-anchor="end">400</text>
-<text x="432.0" y="38.0" font-size="11" fill="#5b6b67" text-anchor="end">EUR</text>
-<text x="440.0" y="163.0" font-size="11.5" fill="#17211f" text-anchor="middle">2020</text>
-<text x="490.0" y="163.0" font-size="11.5" fill="#17211f" text-anchor="middle">2021</text>
-<text x="540.0" y="163.0" font-size="11.5" fill="#17211f" text-anchor="middle">2022</text>
-<text x="590.0" y="163.0" font-size="11.5" fill="#17211f" text-anchor="middle">2023</text>
-<text x="640.0" y="163.0" font-size="11.5" fill="#17211f" text-anchor="middle">2024</text>
-<text x="690.0" y="163.0" font-size="11.5" fill="#17211f" text-anchor="middle">2025</text>
-<polyline points="440.0,74.7 490.0,71.8 540.0,68.5 590.0,63.5 640.0,60.2 690.0,55.0" fill="none" stroke="#c84f00" stroke-width="2.5"/>
-<circle cx="440.0" cy="74.7" r="3" fill="#c84f00"/>
-<circle cx="490.0" cy="71.8" r="3" fill="#c84f00"/>
-<circle cx="540.0" cy="68.5" r="3" fill="#c84f00"/>
-<circle cx="590.0" cy="63.5" r="3" fill="#c84f00"/>
-<circle cx="640.0" cy="60.2" r="3" fill="#c84f00"/>
-<circle cx="690.0" cy="55.0" r="3" fill="#c84f00"/>
+<desc id="d">Links: Haushalte mit Leistungen des Jobcenters, rechts: Unterkunftskosten je Haushalt und Monat, Ist 2020–2025</desc>
+<rect width="760" height="150" fill="#ffffff"/>
+<text x="10.0" y="16.0" font-size="13" fill="#17211f" text-anchor="start" font-weight="600">Haushalte beim Jobcenter</text>
+<rect x="10.0" y="46.0" width="40.0" height="76.0" rx="2" fill="#6e7b77"/>
+<text x="30.0" y="41.0" font-size="11" fill="#17211f" text-anchor="middle">7.491</text>
+<text x="30.0" y="137.0" font-size="11" fill="#5b6b67" text-anchor="middle">2020</text>
+<rect x="62.0" y="51.7" width="40.0" height="70.3" rx="2" fill="#6e7b77"/>
+<text x="82.0" y="46.7" font-size="11" fill="#17211f" text-anchor="middle">6.925</text>
+<text x="82.0" y="137.0" font-size="11" fill="#5b6b67" text-anchor="middle">2021</text>
+<rect x="114.0" y="55.4" width="40.0" height="66.6" rx="2" fill="#6e7b77"/>
+<text x="134.0" y="50.4" font-size="11" fill="#17211f" text-anchor="middle">6.564</text>
+<text x="134.0" y="137.0" font-size="11" fill="#5b6b67" text-anchor="middle">2022</text>
+<rect x="166.0" y="54.1" width="40.0" height="67.9" rx="2" fill="#6e7b77"/>
+<text x="186.0" y="49.1" font-size="11" fill="#17211f" text-anchor="middle">6.690</text>
+<text x="186.0" y="137.0" font-size="11" fill="#5b6b67" text-anchor="middle">2023</text>
+<rect x="218.0" y="54.7" width="40.0" height="67.3" rx="2" fill="#6e7b77"/>
+<text x="238.0" y="49.7" font-size="11" fill="#17211f" text-anchor="middle">6.637</text>
+<text x="238.0" y="137.0" font-size="11" fill="#5b6b67" text-anchor="middle">2024</text>
+<rect x="270.0" y="55.6" width="40.0" height="66.4" rx="2" fill="#6e7b77"/>
+<text x="290.0" y="50.6" font-size="11" fill="#17211f" text-anchor="middle">6.549</text>
+<text x="290.0" y="137.0" font-size="11" fill="#5b6b67" text-anchor="middle">2025</text>
+<line x1="10.0" y1="122.0" x2="310.0" y2="122.0" stroke="#5b6b67" stroke-width="1"/>
+<text x="400.0" y="16.0" font-size="13" fill="#17211f" text-anchor="start" font-weight="600">Kosten je Haushalt und Monat, EUR</text>
+<rect x="400.0" y="62.6" width="40.0" height="59.4" rx="2" fill="#c84f00"/>
+<text x="420.0" y="57.6" font-size="11" fill="#17211f" text-anchor="middle">296</text>
+<text x="420.0" y="137.0" font-size="11" fill="#5b6b67" text-anchor="middle">2020</text>
+<rect x="452.0" y="60.2" width="40.0" height="61.8" rx="2" fill="#c84f00"/>
+<text x="472.0" y="55.2" font-size="11" fill="#17211f" text-anchor="middle">308</text>
+<text x="472.0" y="137.0" font-size="11" fill="#5b6b67" text-anchor="middle">2021</text>
+<rect x="504.0" y="57.4" width="40.0" height="64.6" rx="2" fill="#c84f00"/>
+<text x="524.0" y="52.4" font-size="11" fill="#17211f" text-anchor="middle">322</text>
+<text x="524.0" y="137.0" font-size="11" fill="#5b6b67" text-anchor="middle">2022</text>
+<rect x="556.0" y="53.2" width="40.0" height="68.8" rx="2" fill="#c84f00"/>
+<text x="576.0" y="48.2" font-size="11" fill="#17211f" text-anchor="middle">343</text>
+<text x="576.0" y="137.0" font-size="11" fill="#5b6b67" text-anchor="middle">2023</text>
+<rect x="608.0" y="50.4" width="40.0" height="71.6" rx="2" fill="#c84f00"/>
+<text x="628.0" y="45.4" font-size="11" fill="#17211f" text-anchor="middle">357</text>
+<text x="628.0" y="137.0" font-size="11" fill="#5b6b67" text-anchor="middle">2024</text>
+<rect x="660.0" y="46.0" width="40.0" height="76.0" rx="2" fill="#c84f00"/>
+<text x="680.0" y="41.0" font-size="11" fill="#17211f" text-anchor="middle">379</text>
+<text x="680.0" y="137.0" font-size="11" fill="#5b6b67" text-anchor="middle">2025</text>
+<line x1="400.0" y1="122.0" x2="700.0" y2="122.0" stroke="#5b6b67" stroke-width="1"/>
 </svg>

@@ -1,31 +1,41 @@
 ---
 id: D06-SOZ-4
 teil: D
-titel: Kritische Punkte und Fragen an die Verwaltung
+titel: Was bis 2032 erreichbar ist und was zu klären bleibt
 ---
 
-# Kritische Punkte und Fragen an die Verwaltung
+# Was bis 2032 erreichbar ist und was zu klären bleibt
 
-## Kritische Punkte
+## Bis 2032: etwa auf dem Zielpfad, ohne Reserve
 
-1. **Der Sprung liegt vor 2028.** Von 2025 bis zum Plan 2027 wächst der Zuschuss um 5,8 % im Jahr, danach nach Plan nur noch um 1,1 %. Auf diesem höheren Niveau setzt der Zielpfad auf.
-2. **Die Finanzplanung ab 2028 ist knapp.** Bei der Krankenhilfe bleibt der Ansatz drei Jahre lang fast gleich, obwohl die Zahl der Fälle 2025 um 18 % stieg.
-3. **Die Unterkunft entscheidet.** Sie macht im Plan 2027 60 % des Zuschusses aus. Ihr Abstand zum Zielpfad entsteht durch sinkende Haushaltszahlen, nicht durch eine Maßnahme.
-4. **Die Hilfe zum Lebensunterhalt wächst fast unbemerkt mit.** Ihr Zuschuss hat sich seit 2020 verdoppelt. Die Pläne nennen auch hier Geflüchtete aus der Ukraine, das erklärt aber nur einen Teil. Gerechnet wird mit 6,7 % im Jahr; die Höhe der Leistung legt der Bund fest.[^q1]
+Der Zuschuss soll ab 2028 höchstens um 3,5 % im Jahr wachsen. Das ist der **Zielpfad**. Personal zählt hier nicht mit, es hat ein eigenes Kapitel.
 
-## Die wichtigsten Fragen
+![2032 liegt Soziales etwa auf dem Zielpfad, das Risiko geht nach oben](grafiken/D06-SOZ_5.svg)[^1]
 
-Gefragt wird nur, was Haushalt, Ausschussunterlagen und amtliche Statistik nicht beantworten. Je Leistung eine Frage; die Antworten entscheiden, welche Stellschraube einen Betrag bekommt.
+- **Kein Spielraum für andere Bereiche.** Realistisch liegt Soziales 2032 um 0,1 Mio. EUR über dem Zielpfad, im günstigen Fall 0,1 Mio. EUR darunter.
+- **Das größte Risiko.** Wachsen Lebensunterhalt und Krankenhilfe so schnell weiter wie seit 2020, sind es 5,0 Mio. EUR über dem Zielpfad.
+- **Der große Sprung liegt vor 2028.** Von 2025 bis zum Plan 2027 steigt der Zuschuss um 5,8 % im Jahr. Danach plant der Kreis nur noch 1,1 %, ohne eine Maßnahme dafür zu nennen.
 
-1. **Unterkunft:** Warum erkennt das Jobcenter je Mieterhaushalt 10 % mehr an als die anderen Landkreise: Mietniveau, Heizkosten oder Grenzwerte? Und um wie viel steigen die Grenzwerte 2027?
-2. **Krankenhilfe:** Wie verteilen sich die Kosten nach Behandlungsjahr auf ambulant, stationär und Medikamente, und wie viel hat die Rechnungsprüfung des Dienstleisters 2023 bis 2025 gekürzt?
-3. **Wohngeld:** Warum sind 14,45 Dauerstellen geplant, wenn die eigene Berechnung mit gemeinsamen Arbeiten 10,7 ergibt? Wie teilen sich die 5.522 Vorgänge auf Erstanträge, Folgeanträge und Änderungen auf, und wie viele Anträge sind Ende 2026 offen?
-4. **Eingliederungshilfe:** Was ergab die Organisationsuntersuchung im Sozialamt als Fallzahl je Stelle, und erstattet das Land die Verwaltungskosten über den Finanzausgleich?
-5. **Asyl:** Deckt die Landespauschale je Person 2025 die tatsächlichen Kosten ohne Personal, und mit welcher Zahl von Leistungsberechtigten rechnet der Plan 2027 (1.300 oder 1.500)?
-6. **Hilfe zum Lebensunterhalt:** Wie viele Haushalte könnten wegen Erwerbsfähigkeit, Rente oder Wohngeld eine andere, vorrangige Leistung erhalten, und wird das regelmäßig geprüft?
+## Was die Stellschrauben bringen könnten
 
-## Was daraus folgt
+| Stellschraube | Zum Vergleich, für den Kreis im Jahr |
+|---|---|
+| Mietgrenzen und Heizkosten überprüfen | 1 % weniger Wohnkosten = 0,11 Mio. EUR |
+| Menschen schneller in Arbeit bringen | 100 Haushalte weniger = 0,17 Mio. EUR |
+| Zuständigkeit einer Krankenkasse klären | 10 Fälle weniger = 0,06 Mio. EUR |
+| Rechnungen der Krankenhilfe prüfen | 1 % weniger Ausgaben = 0,01 Mio. EUR |
 
-Die Fragen 1 und 2 betreffen den größten und den am schnellsten wachsenden Posten. Lässt sich dort ein Betrag belegen, wird aus der Stellschraube eine Maßnahme für das Konsolidierungskonzept mit dem Haushalt 2028. Die Fragen 3 und 4 gehören zur Personalstrategie.
+Das sind Größenordnungen, **keine Einsparbeträge**: Wie viel davon erreichbar ist, belegt bisher keine Quelle.
 
-[^q1]: HH 2023 S. 46–47; HH 2024 S. 51–52; HH 2025 S. 51; HH 2027 S. 60
+## Die sechs wichtigsten Fragen an die Verwaltung
+
+1. **Unterkunft:** Warum erkennt das Jobcenter 10 % mehr je Mieterhaushalt an als die anderen Landkreise: wegen der Mieten, der Heizkosten oder der Mietgrenzen? Wie stark steigen die Grenzen 2027?
+2. **Krankenhilfe:** Wie verteilen sich die Kosten je Behandlungsjahr auf Arzt, Krankenhaus und Medikamente? Wie viel hat die Rechnungsprüfung gekürzt?
+3. **Wohngeld:** Warum sind 14,45 Dauerstellen geplant, wenn 10,7 berechnet sind? Wie viele Vorgänge sind Erstanträge, Folgeanträge und Änderungen, und wie viele Anträge sind noch offen?
+4. **Eingliederungshilfe:** Was empfahl die Organisationsuntersuchung? Zahlt das Land die Verwaltung mit?
+5. **Asyl:** Deckt die Landespauschale die Kosten ohne Personal? Mit wie vielen Personen rechnet der Plan 2027?
+6. **Hilfe zum Lebensunterhalt:** Wird regelmäßig geprüft, wer stattdessen Rente, Wohngeld oder Geld vom Jobcenter erhalten könnte?
+
+**Wie es weitergeht:** Belegen die Antworten 1 und 2 einen Betrag, wird daraus eine Maßnahme für den Haushalt 2028. Die Antworten 3 und 4 gehen in die Personalplanung ein.
+
+[^1]: Mio. EUR, ohne Personal (Plan 2027: 19,0 von 25,0 Mio. EUR). Rechenweg im Anhang D06-SOZ, Abschnitt 3.

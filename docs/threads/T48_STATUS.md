@@ -27,5 +27,5 @@
 
 ## Offen
 - Nur aus Suchauszügen: Quoten 2025, Achte Änderungsverordnung zum Mindestunterhalt, finanzielle Folgen des Gesetzentwurfs, Stuttgart.
-- Der Vergleich mit Burgenlandkreis und Mansfeld-Südharz ist vorläufig, bis deren Datenbanken geprüft sind.
+- Vergleich Unterhaltsvorschuss je Einwohner nach dem geprüften Kreisvergleich (fünf Landkreise, Ansatz 2026). Warum der Saalekreis über dem Median liegt, ist offen.
 - Ändern sich die Kita-Werte (D07-KITA), Generator neu laufen lassen.

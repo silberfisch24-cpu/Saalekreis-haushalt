@@ -259,7 +259,7 @@ Dieser Abschnitt ordnet den Rückgriff ein. Kein Wert daraus geht in die Rechnun
 
 - **Rückholquote 2025 (amtliche Zahlen, Suchauszug, Vergleich vorbehaltlich Regel B9):** Saalekreis 11,3 %, Sachsen-Anhalt 15,2 %, Bund 17,9 %.[^q10] Der Landeswert enthält die kreisfreien Städte und ist deshalb kein Maßstab für den Kreis. Der Sächsische Rechnungshof empfiehlt den Landkreisen dort mehr Nachdruck beim Rückgriff, eine geprüfte Personalbemessung und einheitliche Kennzahlen.[^q11]
 - **Beispiel:** Stuttgart steigerte die Quote von 2003 bis 2007 von 15 auf 23 %, mit mehr Personal und der Stadtkasse als Vollstrecker.[^q12] Eine Großstadt ist nicht übertragbar; das Beispiel zeigt nur, dass Organisation wirkt.
-- **Zuschuss für den Unterhaltsvorschuss je Einwohner, Ansatz 2026, mit Personal (vorläufig):** Saalekreis 18,5 EUR, Burgenlandkreis 25,3 (Entwurf des Haushalts 2026), Mansfeld-Südharz 16,7 EUR.[^q13] Verglichen werden Planwerte, eine knappe oder großzügige Planung ist daraus nicht erkennbar.
+- **Zuschuss für den Unterhaltsvorschuss je Einwohner, Ansatz 2026, mit Personal:** Saalekreis 18,5 EUR; Burgenlandkreis 25,3 (Entwurf), Mansfeld-Südharz 16,7, Wittenberg 9,7, Anhalt-Bitterfeld 8,3, Harz 7,8 EUR. Der Median der fünf Landkreise beträgt 9,7 EUR.[^q13] Woran der Abstand liegt, ist offen: Zahl der Kinder, Rückgriff, Personal und Buchung können ihn erklären. Er ist kein Sparbetrag. Verglichen werden Planwerte, eine knappe oder großzügige Planung ist daraus nicht erkennbar.
 
 ## Rechtsrahmen und Spielraum
 
@@ -288,7 +288,7 @@ Dieser Abschnitt ordnet den Rückgriff ein. Kein Wert daraus geht in die Rechnun
 [^q10]: jugendaemter.org, Auswertung der Zahlen des Bundesfamilienministeriums 2025 (Suchauszug)
 [^q11]: Sächsischer Rechnungshof, Jahresbericht 2025, Band I, Vollzug des Unterhaltsvorschussgesetzes, S. 152–153
 [^q12]: Landeshauptstadt Stuttgart, Ratsvorlage zur Unterhaltsvorschusskasse (Suchauszug)
-[^q13]: HH 2026 Teil I und Nachtrag, Produkt 34111; Haushalte 2026 Burgenlandkreis und Mansfeld-Südharz (Vergleichsdatenbanken); Einwohner 31.12.2024, StaLA 6A102, PDF-Seite 9
+[^q13]: HH 2026 Teil I und Nachtrag, Produkt 34111; Haushalte 2026: Burgenlandkreis Entwurf S. 501–502, Mansfeld-Südharz S. 610–611, Wittenberg Produktübersicht S. 4, Anhalt-Bitterfeld S. 6921, Harz Teilplan 4 S. 269; Einwohner 31.12.2024, StaLA 6A102, PDF-Seite 9
 [^q14]: Bundesfamilienministerium, Gesetzgebungsvorhaben Unterhaltsrückgriff, Stand 18.11.2026
 [^q15]: HH 2026 S. 647; HH 2027 S. 78–79, 639; HH 2022 Entwurf, Produkt 36332; HH 2023 S. 24, 643
 [^q16]: HH 2024 S. 637 (Einzahlungen, Rückholquote, Leistungen) und S. 638 (Konto 421299)

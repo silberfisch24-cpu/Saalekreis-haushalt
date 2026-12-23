@@ -5,7 +5,7 @@ Finanzplanung ausreichend abgebildet? Wenn nicht, welche Wirkung auf die Haushal
 Wahrscheinlichkeit (niedrig/mittel/hoch)? Plan, Kennung T30 und Pfad `analysen/risiken/` vom Koordinator freigegeben.
 
 **Stand 21.12.2026:** Bericht `analysen/risiken/BERICHT.md`, Generator `erzeuge_t30.py` (in GENERATOREN), Ausgaben `out/`
-(Register 19 Risiken, Fälle 2032: Plan 54,6 / Realszenario 104,3 / + Fortführung politischer Leistungen 111,9 / ungünstig 165,8 Mio. EUR; EK Ende 2032 −311,7 / −343,9 / −537,2, negativ ab 2029). Stand 22.12.: Realszenario mit freien Bundesmitteln 23,9 Mio. statt Kredit (T19 S4d); Förderschule Merseburg als Risiko ohne eigenen Betrag (Teil V, V-06). Stand 23.12.: Nebenziel Kassenkredite – Tabelle R8 Kassenkredit je Fall (Ende 2032 = Höchststand: 184,4 / 344,9 / 377,1 / 570,4) und Zinsrisiko +1/+2 Punkte über die Höhe des Kassenkredits.
+(Register 19 Risiken, Fälle 2032: Plan 54,6 / Realszenario 104,3 / + Fortführung politischer Leistungen 115,9 / ungünstig 169,4 Mio. EUR; EK Ende 2032 −311,7 / −359,1 / −541,5, negativ ab 2029). Stand 22.12.: Realszenario mit freien Bundesmitteln 23,9 Mio. statt Kredit (T19 S4d); Förderschule Merseburg als Risiko ohne eigenen Betrag (Teil V, V-06). Stand 23.12.: Nebenziel Kassenkredite – Tabelle R8 Kassenkredit je Fall (Ende 2032 = Höchststand: 184,4 / 344,9 / 392,4 / 574,7) und Zinsrisiko +1/+2 Punkte über die Höhe des Kassenkredits.
 Abgrenzung Christian 21.12.: A = Realszenario T19 B1-a (Trends, Kassenkreditzins 3 %, Unterhaltsvorschuss nach Ist; Zerlegung B1-a minus B0 = 72,0), E = erhöhte Risiken, P = politische Risiken (mit Entscheidung wann/wer, Fortführung wahrscheinlicher). Register-Spalte „im Realszenario“.
 
 **Befunde an T0/T20:**
@@ -32,3 +32,4 @@ Grafiken und Anhang erzeugt `gesamtanalyse/werkzeuge/erzeuge_c_ris.py` (in GENER
 Lesefassung: `python3 -I gesamtanalyse/werkzeuge/erzeuge_pdf.py --sonder C-RIS`. Volle Risikoliste im Anhang, Schulsozialarbeit politisch,
 Klinikum mit Verweis auf Abschnitt K. Die bisherigen Einzelkapitel C-00 bis C-11 bleiben als Vertiefungen unverändert stehen
 (Zahlenstand vor dem Realszenario); Einordnung bei der Schlussredaktion.
+Korrektur 23.12. (Befund T49): P3 Verlustausgleich Klinikum nach Erfolgsplan HH2027_T2WP S. 82–83 (2028 4,2 bis 2031 5,3, 2032 5,7 [A]) statt S. 87 (aus dem Vorjahresplan übernommen); E7 im Fall ungünstig nicht neben P3.

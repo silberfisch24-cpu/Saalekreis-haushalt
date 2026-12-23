@@ -27,7 +27,7 @@ titel: Was die Zahlen zeigen
 
 ![Für 2027 waren 1,6 Mio. EUR vorgesehen, jetzt sind es 6,9](grafiken/D04-SCHULEN_3.svg)[^q3]
 
-Für 2029 und 2030 stehen wieder nur je 1,1 Mio. EUR im Plan. Dieses Kapitel rechnet deshalb mit dem Niveau der Jahre 2024 bis 2027.
+Für 2029 und 2030 stehen wieder nur je 1,1 Mio. EUR im Plan. Dieses Kapitel übernimmt das nicht, sondern rechnet vom Plan 2027 aus weiter.
 
 ## Die Schülerzahl sinkt erst nach 2030
 

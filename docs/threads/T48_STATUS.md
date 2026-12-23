@@ -10,11 +10,12 @@
 ## Ergebnis (Mio. EUR, ohne Personal, ab Plan 2027, Start Haushalt 2028)
 | | Plan 2027 | 2032 | Wachstum im Jahr | Abstand zum Zielpfad 2032 |
 |---|---|---|---|---|
-| realistisch und Best Case | 4,85 | 6,95 | 7,4 % | −1,18 |
+| realistisch und Best Case | 4,85 | 5,57 | 2,8 % | +0,19 |
 
-- Pfad nach Regel B0 (unter dem Ist-Trend nur mit Beleg), Schlüssel `abweichung_trend` je Produkt. Größter Posten: Inobhutnahme mit der Rate aus Ist 2020 und Ist 2025 (+16,9 % im Jahr, 2032 2,15 Mio. EUR), Trend unsicher, Spanne 0,92 bis 2,92 (Ausgleichsgerade nur noch hier). Jugendarbeit ebenso (+7,1 %, 0,54; Spanne 0,43 bis 0,54).
-- Ausnahme von der Jahresrate: Jugendsozialarbeit und internationale Jugendarbeit linear, weil das Ist 2020 ohne Personal nahe null liegt. Flüchtlinge: Mittel 2022–2025.
-- Gemeinsame Wohnformen liegen über dem fallenden Trend (`entwicklung`, +0,50): Der Kreis plant 2027 bis 2030 selbst 1,18 Mio. EUR im Jahr; der Pfad bleibt 2032 darunter (1,16).
+- Trend nach Regel B0 als eine Rate für die Summe der Gruppe (`trend_gruppe`): 3,42 % im Jahr, Trend 2032 5,78. Belegte Abweichungen: Unterhaltsvorschuss −0,29, Jugendsozialarbeit +0,08. Aufgeteilt nach Ist 2025, nicht nach Plan 2027, damit die Abweichung nicht aus der Aufteilung entsteht.
+- **Das Ergebnis hängt an der Bereinigung:** ohne sie 8,4 % im Jahr und Trend 2032 8,16. Größter Posten: einmaliger Ertrag Flüchtlinge 2020 (0,55).
+- Inobhutnahme 2020 (0,33) ist dem Vergleichswert zugerechnet; das Kapitel Hilfen zur Erziehung rechnet sie dort heraus.
+- Risikoband: Steigt die Inobhutnahme weiter mit 16,9 % im Jahr, liegt die Summe 2032 bei 6,81 (−1,04 zum Zielpfad), obere Grenze 7,57.
 
 - Keine Maßnahme beziffert. Der Landesdurchschnitt der Rückholquote ist nach der Prüfung durch P nicht mehr Zielwert (Regel B9).
 - Zuschuss 2020–2025 +4,26: Personal 2,12, umgebucht oder einmalig 1,77, Unterhaltsvorschuss 0,36.

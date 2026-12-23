@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 200" width="760" height="200" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12" role="img" aria-labelledby="t d">
-<title id="t">Der Zuschuss ohne Personal liegt über dem Zielpfad, vor allem wegen der Inobhutnahme</title>
-<desc id="d">Zuschuss ohne Personal, Ist 2020–2025, Plan 2026–2030, erwarteter Pfad (realistisch und Best Case gleich), Zielpfad 3,5 % ab Plan 2027, Mio. EUR</desc>
+<title id="t">Der Zuschuss ohne Personal bleibt nur dann unter dem Zielpfad, wenn die Inobhutnahme nicht weiter so stark steigt</title>
+<desc id="d">Zuschuss ohne Personal, Ist 2020–2025, Plan 2026–2030, erwarteter Pfad (realistisch und Best Case gleich), Risiko bei weiter steigender Inobhutnahme, Zielpfad 3,5 % ab Plan 2027, Mio. EUR</desc>
 <rect width="760" height="200" fill="#ffffff"/>
 <line x1="50.0" y1="150.0" x2="620.0" y2="150.0" stroke="#5b6b67" stroke-width="1"/>
 <text x="42.0" y="154.0" font-size="11" fill="#5b6b67" text-anchor="end">0</text>
@@ -40,14 +40,22 @@
 <circle cx="430.0" cy="79.3" r="3" fill="#ffffff" stroke="#6e7b77" stroke-width="2"/>
 <circle cx="477.5" cy="77.2" r="3" fill="#ffffff" stroke="#6e7b77" stroke-width="2"/>
 <circle cx="525.0" cy="72.6" r="3" fill="#ffffff" stroke="#6e7b77" stroke-width="2"/>
-<polyline points="382.5,79.6 430.0,70.5 477.5,66.7 525.0,61.6 572.5,55.8 620.0,49.3" fill="none" stroke="#c84f00" stroke-width="2.5"/>
+<polyline points="382.5,79.6 430.0,71.2 477.5,67.7 525.0,62.9 572.5,57.4 620.0,51.3" fill="none" stroke="#c84f00" stroke-width="2.5"/>
 <circle cx="382.5" cy="79.6" r="3" fill="#c84f00"/>
-<circle cx="430.0" cy="70.5" r="3" fill="#c84f00"/>
-<circle cx="477.5" cy="66.7" r="3" fill="#c84f00"/>
-<circle cx="525.0" cy="61.6" r="3" fill="#c84f00"/>
-<circle cx="572.5" cy="55.8" r="3" fill="#c84f00"/>
-<circle cx="620.0" cy="49.3" r="3" fill="#c84f00"/>
-<text x="628.0" y="53.3" font-size="11.5" fill="#c84f00" text-anchor="start" font-weight="600">erwartet 6,9</text>
+<circle cx="430.0" cy="71.2" r="3" fill="#c84f00"/>
+<circle cx="477.5" cy="67.7" r="3" fill="#c84f00"/>
+<circle cx="525.0" cy="62.9" r="3" fill="#c84f00"/>
+<circle cx="572.5" cy="57.4" r="3" fill="#c84f00"/>
+<circle cx="620.0" cy="51.3" r="3" fill="#c84f00"/>
+<text x="628.0" y="55.3" font-size="11.5" fill="#c84f00" text-anchor="start" font-weight="600">Risiko 6,8</text>
+<polyline points="382.5,79.6 430.0,76.4 477.5,75.2 525.0,73.3 572.5,71.3 620.0,69.2" fill="none" stroke="#0072b2" stroke-width="2.5"/>
+<circle cx="382.5" cy="79.6" r="3" fill="#0072b2"/>
+<circle cx="430.0" cy="76.4" r="3" fill="#0072b2"/>
+<circle cx="477.5" cy="75.2" r="3" fill="#0072b2"/>
+<circle cx="525.0" cy="73.3" r="3" fill="#0072b2"/>
+<circle cx="572.5" cy="71.3" r="3" fill="#0072b2"/>
+<circle cx="620.0" cy="69.2" r="3" fill="#0072b2"/>
+<text x="628.0" y="73.2" font-size="11.5" fill="#0072b2" text-anchor="start" font-weight="600">erwartet 5,6</text>
 <polyline points="382.5,79.6 430.0,77.2 477.5,74.6 525.0,72.0 572.5,69.2 620.0,66.4" fill="none" stroke="#5b6b67" stroke-width="2.5"/>
 <circle cx="382.5" cy="79.6" r="3" fill="#5b6b67"/>
 <circle cx="430.0" cy="77.2" r="3" fill="#5b6b67"/>
@@ -55,13 +63,15 @@
 <circle cx="525.0" cy="72.0" r="3" fill="#5b6b67"/>
 <circle cx="572.5" cy="69.2" r="3" fill="#5b6b67"/>
 <circle cx="620.0" cy="66.4" r="3" fill="#5b6b67"/>
-<text x="628.0" y="70.4" font-size="11.5" fill="#5b6b67" text-anchor="start" font-weight="600">Zielpfad 5,8</text>
+<text x="628.0" y="96.4" font-size="11.5" fill="#5b6b67" text-anchor="start" font-weight="600">Zielpfad 5,8</text>
 <line x1="50.0" y1="186.0" x2="72.0" y2="186.0" stroke="#17211f" stroke-width="3"/>
 <text x="78.0" y="190.0" font-size="11.5" fill="#17211f" text-anchor="start">Ist</text>
 <line x1="112.9" y1="186.0" x2="134.9" y2="186.0" stroke="#6e7b77" stroke-width="3" stroke-dasharray="6 4"/>
 <text x="140.9" y="190.0" font-size="11.5" fill="#17211f" text-anchor="start">Plan</text>
 <line x1="182.1" y1="186.0" x2="204.1" y2="186.0" stroke="#5b6b67" stroke-width="3"/>
 <text x="210.1" y="190.0" font-size="11.5" fill="#17211f" text-anchor="start">Zielpfad</text>
-<line x1="276.5" y1="186.0" x2="298.5" y2="186.0" stroke="#c84f00" stroke-width="3"/>
-<text x="304.5" y="190.0" font-size="11.5" fill="#17211f" text-anchor="start">erwartet (realistisch und Best Case)</text>
+<line x1="276.5" y1="186.0" x2="298.5" y2="186.0" stroke="#0072b2" stroke-width="3"/>
+<text x="304.5" y="190.0" font-size="11.5" fill="#17211f" text-anchor="start">erwartet</text>
+<line x1="370.9" y1="186.0" x2="392.9" y2="186.0" stroke="#c84f00" stroke-width="3"/>
+<text x="398.9" y="190.0" font-size="11.5" fill="#17211f" text-anchor="start">Risiko: Inobhutnahme steigt wie bisher</text>
 </svg>

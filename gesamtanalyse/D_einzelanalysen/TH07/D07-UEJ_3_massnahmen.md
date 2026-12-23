@@ -22,7 +22,7 @@ titel: Unterhaltsvorschuss und Stellschrauben
 | Stellschraube | Spielraum | Größenordnung | Stand |
 |---|---|---|---|
 | Rückholquote erhöhen | Ansprüche sind rechtzeitig und vollständig durchzusetzen[^q4] | je Prozentpunkt 0,03 Mio. EUR | offen |
-| Inobhutnahme schneller klären | Hilfe oder Rückkehr sind unverzüglich zu klären[^q4] | 1,2 Mio. EUR 2032, wenn die Dauer nicht weiter steigt | offen |
+| Inobhutnahme schneller klären | Hilfe oder Rückkehr sind unverzüglich zu klären[^q4] | vermeidet bis zu 1,2 Mio. EUR Mehrkosten 2032 | offen |
 | Gemeinsame Wohnformen: Dauer und Entgelt | nur solange der Bedarf besteht[^q4] | nicht beziffert | offen |
 | Hilfen für Flüchtlinge lückenlos abrechnen | Anspruch gegen das Land | bis 0,2 Mio. EUR, einmalig | offen |
 | Eigenanteil Jugendarbeit von 38 auf 30 % | gesetzliche Untergrenze[^q4] | rund 0,1 Mio. EUR | Kürzung, nicht angesetzt |

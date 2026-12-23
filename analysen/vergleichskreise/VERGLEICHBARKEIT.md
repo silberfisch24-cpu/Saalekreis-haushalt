@@ -1,9 +1,9 @@
 # Welche Größen sind vergleichbar?
 
 > Stand 23.12.2026, Ansatz 2026. Dieser Überblick nennt nur, **was** verglichen werden darf. Er enthält keine Vergleichsaussagen.
-> Grundlage sind die Zuordnungen der sieben Kreisdatenbanken, zum Teil noch in offenen PRs. Die Freigaben stammen von den Kreis-Threads, die Prüfung durch P2 steht aus, ausgenommen Burgenlandkreis (PR #405). Maßgeblich bleibt die Tabelle `zuordnung`.
+> Grundlage sind die Zuordnungen der sieben Kreisdatenbanken und die Entscheidungen von P2 vom 23.12.2026. Teile stehen noch in offenen PRs, maßgeblich bleibt die Tabelle `zuordnung`.
 
-**Ergebnis:** Bei mindestens drei Landkreisen und im Saalekreis passen heute ÖPNV mit Schülerbeförderung (nur als Summe) und acht Sozialleistungen. Hilfen zur Erziehung, Kita, Unterkunft und Wohngeld werden vergleichbar, sobald je ein benannter Punkt geklärt ist. Asyl passt nicht. Fallzahlen fehlen fast überall, deshalb sind Kosten je Fall nicht vergleichbar.
+**Ergebnis:** Bei mindestens drei Landkreisen und im Saalekreis vergleichbar sind ÖPNV mit Schülerbeförderung (nur als Summe), Hilfen zur Erziehung (nur als Gesamtsumme), Kita, Unterkunft (nur Leistungsaufwand) und acht Sozialleistungen. Wohngeld, Schulen und Asyl bleiben gesperrt. Fallzahlen fehlen fast überall, deshalb sind Kosten je Fall nicht vergleichbar.
 
 ## 1 Zuschuss vor oder nach Verrechnung
 
@@ -20,35 +20,34 @@
 
 Quellen und Seiten: `gemeinsam/verrechnung.csv`.
 
-## 2 Schon vergleichbar
+## 2 Vergleichbar
 
 Kürzel: `README.md`. Halle steht in Klammern, weil es kein Landkreis ist.
 
 | Thema (Produkt Saalekreis) | Kreise | Größe | Beachten |
 |---|---|---|---|
-| ÖPNV und Schülerbeförderung, Summe (54711, 24111) | blk, msh, hrz | Zuschuss je Einwohner | nur zusammen vergleichbar; Linie 5 im Saalekreis, Schmalspurbahn im Harz |
-| Hilfe zum Lebensunterhalt (31111) | blk, msh, hrz (hal) | Zuschuss je Einwohner | Harz mit Minderjährigen in Pflegefamilien |
-| Hilfe zur Pflege (31121) | blk, msh, hrz (hal) | Verwaltungsaufwand | Leistung zahlt das Land |
-| Krankenhilfe (31141) | blk, msh, hrz (hal) | Leistungsaufwand | ohne Personal |
-| Grundsicherung im Alter (31161) | blk, msh, hrz (hal) | Verwaltungsaufwand | Leistung wird erstattet |
-| Eingliederungshilfe SGB IX (31411) | blk, msh, hrz (hal) | Verwaltungsaufwand | Leistung zahlt das Land |
-| Unterhaltsvorschuss (34111) | blk, msh, hrz (hal) | Zuschuss je Einwohner | Rückgriff und Wertberichtigungen verschieden gebucht |
-| Betreuungsbehörde (34311) | blk, msh, hrz | Zuschuss je Einwohner | fast nur Personal |
-| Bildung und Teilhabe BKGG (34511) | blk, msh, hrz (hal) | Leistungsaufwand | ohne Personal |
+| ÖPNV und Schülerbeförderung (54711, 24111) | blk, msh, hrz, wb | Zuschuss | nur als Summe; Linie 5 im Saalekreis, Schmalspurbahn im Harz |
+| Hilfen zur Erziehung (36331, 36332, 36341, 36342, 36343) | blk, msh, hrz | Zuschuss ohne Personal | nur als Gesamtsumme |
+| Kita (36111) | blk, msh, hrz, wb | Zuschuss | Harz als Summe aus vier Produkten |
+| Unterkunft und Heizung, § 22 SGB II | blk, msh, slk | Leistungsaufwand | Konten gegen Konten, siehe README A6 |
+| Hilfe zum Lebensunterhalt (31111) | blk, msh, hrz, wb (hal) | Zuschuss | Harz mit Minderjährigen in Pflegefamilien |
+| Hilfe zur Pflege (31121) | blk, msh, hrz, wb (hal) | Zuschuss | nur Verwaltung, die Leistung zahlt das Land |
+| Krankenhilfe (31141) | blk, msh, hrz (hal) | Leistungsaufwand | ohne Personal; Wittenberg nur mit Zuschuss, weil Personal dort nicht gedruckt ist |
+| Grundsicherung im Alter (31161) | blk, msh, hrz, wb (hal) | Zuschuss | vor allem Verwaltung, die Leistung wird erstattet |
+| Eingliederungshilfe SGB IX (31411) | blk, msh, hrz, wb (hal) | Zuschuss | nur Verwaltung, die Leistung zahlt das Land |
+| Unterhaltsvorschuss (34111) | blk, msh, hrz, wb (hal) | Zuschuss | Rückgriff und Wertberichtigungen verschieden gebucht |
+| Betreuungsbehörde (34311) | blk, msh, hrz, wb | Zuschuss | fast nur Personal |
+| Bildung und Teilhabe BKGG (34511) | blk, msh, hrz (hal) | Leistungsaufwand | ohne Personal; Wittenberg nur als Summe mit 31261 |
 
-Wittenberg kommt voraussichtlich bei mehreren dieser Themen hinzu, der Vorschlag von T44 liegt bei P2.
+Alle Größen je Einwohner am 31.12.2024. Einmalige Leistungen SGB II (31231) sind bei msh, hrz, wb (hal) freigegeben, beim Salzlandkreis fehlt noch Zeile 22.
 
-Knapp darunter liegt Bildung und Teilhabe SGB II (31261) mit blk, msh, slk (hal): Beim Salzlandkreis ist das Produkt nicht von der Verteilung betroffen, die Zeile 22 fehlt dort aber noch in der Datenbank. Dasselbe gilt für einmalige Leistungen SGB II (31231) mit msh, slk, hrz (hal).
+## 3 Gesperrt, bis ein Punkt geklärt ist
 
-## 3 Vergleichbar, wenn ein Punkt geklärt ist
-
-| Thema | Mögliche Kreise | Größe | Was fehlt |
-|---|---|---|---|
-| Hilfen zur Erziehung, Summe 36331 bis 36343 | blk, msh, abi, slk, hrz (hal) | Leistungsaufwand | P gibt die Summe frei, weil die Kreise die Hilfen verschieden aufteilen. Zuschuss nur ohne slk, bei abi ohne 8.230.600 EUR nach § 9 FAG |
-| Kita (36111) | blk, msh, hrz | Zuschuss je Einwohner | Harz als Summe aus vier Produkten freigeben; abi prüfen |
-| Unterkunft und Heizung | blk, msh, abi, slk | Leistungsaufwand | P gibt den Kontenwert frei. Zuschuss nur zwischen Optionskommunen |
-| Wohngeld (34611) | blk, msh, hrz | Verwaltungsaufwand je zuständigem Einwohner | Eigene Wohngeldstellen amtlich belegen, offen sind Zerbst und Quedlinburg |
-| Schulen, Reinigung, Heizung und Strom | blk, sonst nur Summe Bewirtschaftung bei msh | Sachaufwand | weniger als drei Kreise; abi bucht Gebäude zentral, slk und hrz drucken keine Konten |
+| Thema | Was fehlt |
+|---|---|
+| Wohngeld (34611) | amtlicher Beleg, welche Städte eine eigene Wohngeldstelle haben |
+| Schulen: Reinigung, Heizung, Strom | welche Schulkosten im Gebäudemanagement stehen |
+| Anhalt-Bitterfeld insgesamt | Abgrenzung der Produkte, Zuweisungen im Produkt |
 
 ## 4 Nicht vergleichbar
 

@@ -63,8 +63,10 @@
 - **Gebäudekosten:** Auch vor Verrechnung kann ein Kostenblock fehlen, wenn ein Kreis Gebäude zentral bucht (Anhalt-Bitterfeld). Dann bleibt der Wert gesperrt.
 - **ÖPNV und Schülerbeförderung:** nur als Summe vergleichen (24111 und 54711). Schülererlöse stützen den ÖPNV, und jeder Kreis trennt beides anders.
 - **Nicht einfach summieren:** Hat ein Produkt mehrere Gegenstücke, liefert `v_vergleich` es je Gegenstück einmal. Vor jeder Summe jedes Produkt nur einmal zählen.
-- **Unterkunft und Heizung:** Zuschüsse nur zwischen Optionskommunen vergleichen, sonst nur den Leistungsaufwand.
-- **Wohngeld:** Städte ab 20.000 Einwohnern bearbeiten es selbst (§ 3 Abs. 3 AllgZustVO-Kom). Bezugsgröße sind deshalb die Einwohner außerhalb dieser Städte, `gemeinsam/wohngeld_zustaendigkeit.csv`. Bis zur Freigabe durch P gesperrt.
+- **Unterkunft und Heizung:** Der Leistungsaufwand nach § 22 SGB II hängt nicht von der Organisation des Jobcenters ab und darf verglichen werden, Konten gegen Konten: Saalekreis 546100 + 546110, Burgenlandkreis 546100 + 546110 + 546120, Mansfeld-Südharz 546100, Salzlandkreis Vorbericht S. 49. Der Produktwert bleibt gesperrt, den Zuschuss nur zwischen Optionskommunen vergleichen. Anhalt-Bitterfeld bleibt gesperrt.
+- **Hilfen zur Erziehung:** nur als Gesamtsumme gegen 36331 + 36332 + 36341 + 36342 + 36343, Zeile 22 ohne Zeile 10. Die Kreise teilen die Hilfen verschieden auf.
+- **Schulen:** gesperrt, solange offen ist, welche Schulkosten im Gebäudemanagement stehen.
+- **Wohngeld:** Städte ab 20.000 Einwohnern bearbeiten es selbst (§ 3 Abs. 3 AllgZustVO-Kom). Bezugsgröße sind deshalb die Einwohner außerhalb dieser Städte, `gemeinsam/wohngeld_zustaendigkeit.csv`. Gesperrt, bis die Zuständigkeit der Städte amtlich belegt ist.
 - **Überblick:** Welche Größen bei mindestens drei Kreisen passen, steht in `VERGLEICHBARKEIT.md`.
 
 | | Beispiel (Zahlen durch Platzhalter ersetzt) |

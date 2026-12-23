@@ -15,4 +15,4 @@
 - Asyl: nur als Summe aller Asylprodukte vergleichbar, deshalb je Produkt gesperrt.
 - Schema ist eingefroren. Änderungen nur durch T38.
 
-- Verrechnung je Kreis (`gemeinsam/verrechnung.csv`), Wohngeld-Zuständigkeit (`gemeinsam/wohngeld_zustaendigkeit.csv`) und Überblick (`VERGLEICHBARKEIT.md`) ergänzt. Offen: Freigaben durch P, Belege für Zerbst und Quedlinburg.
+- Verrechnung je Kreis (`gemeinsam/verrechnung.csv`), Wohngeld-Zuständigkeit (`gemeinsam/wohngeld_zustaendigkeit.csv`) und Überblick (`VERGLEICHBARKEIT.md`) ergänzt. Entscheidungen von P2 vom 23.12.2026 eingearbeitet. Offen: Belege für Zerbst und Quedlinburg.

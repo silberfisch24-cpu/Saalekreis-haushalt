@@ -1,6 +1,6 @@
 # Burgenlandkreis: Reinigung, Heizung und Strom der Schulen 2026
 
-> Zuarbeit für T47. **Noch nicht freigegeben**, Prüfung durch P2 offen. Enthält keine Vergleichsaussage. Planwerte, geltende Fassung (Entwurf mit eingearbeiteten Änderungen).
+> Zuarbeit für T47. **Gesperrt für Vergleiche.** P2 hat die Beträge bestätigt, offen ist, welche Schulkosten im Gebäudemanagement stehen. Enthält keine Vergleichsaussage. Planwerte, geltende Fassung (Entwurf mit eingearbeiteten Änderungen).
 
 | Konto | allgemeinbildende Schulen und Förderschulen, EUR | Berufsbildende Schulen (23100), EUR |
 |---|---|---|

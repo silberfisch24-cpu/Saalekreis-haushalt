@@ -32,7 +32,7 @@ Beide Fassungen sind derselbe beschlossene Haushalt. Der Plan druckt Ergebnisse 
 
 ## Eigenheiten der Quelle
 
-- **Produktwerte:** Je Leistung druckt der Plan nur Ertrag, Aufwand, Personalkosten und Ergebnis. Sie stehen in den Zeilen 9, 17, 10 und 25. Zeile 22 bleibt leer, weil das Ergebnis die Verteilung enthält. Ein Produktwert ist die Summe seiner Leistungen (`herkunft = berechnet`). Für 2027–2029 ist nur das Ergebnis gedruckt.
+- **Produktwerte:** Je Leistung druckt der Plan nur Ertrag, Aufwand, Personalkosten und Ergebnis. Sie stehen in den Zeilen 9, 17, 10 und 25. Zeile 22 bleibt leer, weil das Ergebnis die Verteilung enthält. Ausnahme sind die vier freigegebenen Produkte im Teilhaushalt 5: Dort ist Zeile 22 gleich Zeile 25 (`herkunft = berechnet`). Ein Produktwert ist die Summe seiner Leistungen (`herkunft = berechnet`). Für 2027–2029 ist nur das Ergebnis gedruckt.
 - **Teilhaushalt 5** (Jobcenter, allgemeine Finanzwirtschaft) ist vor und nach Verteilung gleich. Dort stören die Gemeinkosten nicht.
 - **Mehrere Teilhaushalte:** Neun Produkte liegen in zwei bis vier Teilhaushalten. Jeder Teil hat eine eigene Zeile mit `th_nr`, die Teile sind zu addieren.
 - **Zuweisungen des Landes:** Die besonderen Ergänzungszuweisungen für Jugendhilfe, Schülerbeförderung und Kreisstraßen (14.733.400 EUR, S. 33) sind zentral in 61100 gebucht, nicht in den Fachprodukten.

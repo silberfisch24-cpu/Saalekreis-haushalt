@@ -156,7 +156,7 @@ def main():
             z["OBS"][j] = z["OBS"][j - 1] * (obs_fp if best else k)
             z["PNVG"][j] = e["pnvg_wp_2028"] / 1e3 if j == 2028 or (best and j <= 2031) else z["PNVG"][j - 1] * k
             z["HAVAG"][j] = havag[j] if j in havag else z["HAVAG"][j - 1] * k
-        a_netz = e["netz_best"] if best else e["netz_real"]
+        a_netz = e["netz_real"]
         schritt = {"netz": {}}
         zuschuss = {}
         for j in WIRK:
@@ -301,7 +301,8 @@ def main():
         pfad_zuschussbedarf=pfade, produkte=produkte, erreichbares_wachstum=erreichbar,
         pnvg_je_km_ist_2025=r(zahl["PNVG", 2025][0] * 1e3 / e["pnvg_km_2025"]),
         kreisvergleich=kreisvergleich,
-        offen_2032=dict(linien_25_prozent=r(linien_2025 * k ** 7 * e["offen_linien"] / 100), linien_gesamt=r(linien_2025 * k ** 7)),
+        offen_2032=dict(netz_10_prozent={nm: r(st["netz"][2032] / e["netz_real"] * e["netz_offen"]) for nm, st in (("real", s_real), ("best", s_best))},
+                        linien_25_prozent=r(linien_2025 * k ** 7 * e["offen_linien"] / 100), linien_gesamt=r(linien_2025 * k ** 7)),
         bindung=bindung, linie5=linie5)
     g.speichere(AUS, PID, daten, erzeugt_von="gesamtanalyse/werkzeuge/erzeuge_d06_oepnv.py")
     grafik_pfade(oe, sb, v_oe, v_sb)

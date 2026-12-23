@@ -5,7 +5,7 @@
 ## Geliefert
 - `gesamtanalyse/D_einzelanalysen/TH06/D06-OEPNV_1`–`_4`, Anhang, Daten, vier Grafiken; Generator `erzeuge_d06_oepnv.py` (in `GENERATOREN`).
 - Eigene Zeilen (54711, 24111) in der Datengrundlage Teil D, `daten/` neu erzeugt.
-- Erreichbares Wachstum 2028–2032 ab Plan 2027 an T19 gemeldet: ÖPNV 3,3 / 0,7 %, Schülerbeförderung 3,1 / 2,6 % im Jahr (Zielpfad 3,5 %).
+- Erreichbares Wachstum 2028–2032 ab Plan 2027 an T19 gemeldet: ÖPNV 3,3 / 1,7 % (Best Case nach Klärung mit P und T20 ohne unbelegte 10 % Buskilometer), Schülerbeförderung 3,1 / 2,6 % im Jahr (Zielpfad 3,5 %).
 - Werkzeuge: Anhang-ID mit zwei Gliedern (AH-D06-OEPNV) in `register.py` und `qa/pruefe_form.py` zugelassen.
 
 ## Offen

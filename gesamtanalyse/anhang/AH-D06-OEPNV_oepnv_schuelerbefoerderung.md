@@ -68,7 +68,7 @@ Ausgangspunkt ist der Plan 2027, alle Schritte beginnen mit dem Haushalt 2028. D
 | ÖPNV ohne Maßnahmen | 14,8 | 15,4 | 16,0 | 16,7 | 17,4 | 18,2 |
 | ÖPNV Zielpfad | 14,8 | 15,3 | 15,8 | 16,4 | 16,9 | 17,5 |
 | **ÖPNV realistisch** | 14,8 | 15,3 | 15,8 | 16,0 | 16,6 | **17,4** |
-| **ÖPNV Best Case** | 14,8 | 15,2 | 14,9 | 14,4 | 14,7 | **15,3** |
+| **ÖPNV Best Case** | 14,8 | 15,2 | 15,4 | 15,2 | 15,4 | **16,1** |
 | Schülerbeförderung Zielpfad | 14,2 | 14,7 | 15,2 | 15,7 | 16,3 | 16,8 |
 | **Schülerbeförderung realistisch** | 14,2 | 14,6 | 15,0 | 15,4 | 15,9 | **16,5** |
 | **Schülerbeförderung Best Case** | 14,2 | 14,5 | 14,8 | 15,1 | 15,6 | **16,2** |
@@ -78,15 +78,16 @@ Ausgangspunkt ist der Plan 2027, alle Schritte beginnen mit dem Haushalt 2028. D
 | Maßnahme | 2028 | 2029 | 2030 | 2031 | 2032 |
 |---|---|---|---|---|---|
 | Zahlungen an geprüften Bedarf binden | 0,3 / 0,3 | 0,3 / 0,7 | 0,3 / 1,1 | 0,3 / 1,5 | 0,3 / 1,6 |
-| Schwach genutzte Fahrten ersetzen | – | 0,1 / 0,6 | 0,2 / 0,9 | 0,2 / 0,9 | 0,2 / 0,9 |
+| Schwach genutzte Fahrten ersetzen | – | 0,1 / 0,1 | 0,2 / 0,2 | 0,2 / 0,2 | 0,2 / 0,2 |
 | Freigestellten Schülerverkehr neu planen | 0,1 / 0,2 | 0,2 / 0,4 | 0,3 / 0,6 | 0,3 / 0,7 | 0,3 / 0,7 |
 | Linie 5 laut Finanzplanung (keine Maßnahme) | −0,2 | −0,2 | 0,3 | 0,3 | 0,3 |
 
 - **Ohne Maßnahmen:** Zahlungen an die Unternehmen +3,5 % im Jahr. Die Landesmittel steigen nur um 0,16 Mio. EUR im Jahr (Finanzplanung ohne durchgeleitete Mittel). Deshalb wächst der Zuschuss um 4,2 % im Jahr.[^q7]
 - **Zahlungen an geprüften Bedarf binden:** Die Allgemeine Vorschrift 2026 begrenzt den Anspruch der OBS auf Landesmittel und den Betrag im Haushaltsplan (§ 5 Abs. 4). Realistisch steigt dieser Betrag um 3,5 %, im Best Case um 3,0 % wie in der Finanzplanung. Die PNVG erhält 2028 9,5 Mio. EUR laut eigenem Wirtschaftsplan, danach realistisch +3,5 % im Jahr, im Best Case bis 2031 gleich bleibend. Der Wirtschaftsplan erwartet dabei noch kleine Überschüsse (131 bis 80 TEUR).[^q8]
-- **Schwach genutzte Fahrten ersetzen (Einzelannahme):** 2 % bzw. im Best Case 10 % der Buskilometer. Beide Sätze sind gesetzt und für den Saalekreis nicht belegt; Werte anderer Kreise gehen nicht in die Rechnung ein. Prüfen lassen sie sich erst mit Fahrgastzahlen je Linie. Davon ist die Hälfte der Kosten vermeidbar, weil Fahrzeuge und Personal für die Schülerspitze bleiben. Ab Mai 2029, also 2029 zu acht Zwölfteln.
+- **Schwach genutzte Fahrten ersetzen (Einzelannahme):** 2 % der Buskilometer in beiden Fällen, so hoch wie das Ziel des Ostalbkreises 2025. Davon ist die Hälfte der Kosten vermeidbar, weil Fahrzeuge und Personal für die Schülerspitze bleiben. Ab Mai 2029, also 2029 zu acht Zwölfteln.
 - **Freigestellten Schülerverkehr neu planen (Einzelannahme):** 5 % bzw. 10 % von geschätzt 5,8 Mio. EUR (2027), je ein Drittel ab 2028, 2029 und 2030, weil die Laufzeit der Verträge nicht bekannt ist.
-- **Nicht angesetzt:** Eine Kürzung der StadtLand+-Linien und Zubringer um 25 % brächte 2032 rund 0,45 Mio. EUR, eine Kürzung der Linie 5 um 10 % der Kilometer rund 0,2 Mio. EUR. Für beides fehlen Fahrgastzahlen je Fahrt; der Nahverkehrsplan sieht die Fortführung vor.
+- **Offen, nicht angesetzt:** Ob sich mehr als 2 % der Buskilometer ersetzen lassen, ist nicht belegt. 10 % brächten 2032 rund 0,9 Mio. EUR statt 0,2; das ist nur eine Größenordnung, keine Erwartung. Frage 4 klärt, wie viele Fahrten schwach genutzt sind.
+- **Ebenfalls nicht angesetzt:** Eine Kürzung der StadtLand+-Linien und Zubringer um 25 % brächte 2032 rund 0,45 Mio. EUR, eine Kürzung der Linie 5 um 10 % der Kilometer rund 0,2 Mio. EUR. Für beides fehlen Fahrgastzahlen je Fahrt; der Nahverkehrsplan sieht die Fortführung vor.
 - **Einmalige Beträge:** Die Überschüsse der PNVG 2023 bis 2025 (3,3 Mio. EUR) und ihr Finanzmittelbestand von 4,3 Mio. EUR (Ende 2025) könnten einmalig Zahlungen senken. Sie ändern das Wachstum nicht und sind nicht eingerechnet.
 
 ## 4 Gegenprobe 2026/2027
@@ -198,7 +199,7 @@ Bei den meisten Festlegungen liegt der Saalekreis im üblichen Bereich, auch bei
 | Wer | Was | Für den Saalekreis |
 |---|---|---|
 | Burgenlandkreis (Beispiel aus dem Konsolidierungskonzept 2026 des Burgenlandkreises) | On-Demand-Verkehr ersetzt nicht ausgelastete Parallellinien; geplant 1,0 Mio. EUR (2027) und 2,0 Mio. EUR (2028) | gleiches Landesrecht, das Vorgehen ist übertragbar; bisher nur Planwert, nicht umgerechnet |
-| Ostalbkreis 2025 | Ziel 2 % der Fahrplankilometer auf schwach genutzten Linien, bis zu 1,15 Mio. EUR | andere Finanzierung in Baden-Württemberg; Ziel, kein Ergebnis |
+| Ostalbkreis 2025 | Ziel 2 % der Fahrplankilometer auf schwach genutzten Linien, bis zu 1,15 Mio. EUR | andere Finanzierung in Baden-Württemberg; Vorbild für die 2 %, Ziel und kein Ergebnis |
 | Landkreis Friesland 2023 | freigestellt rund 5.000 EUR je Kind und Jahr, im Linienbus 500 EUR; Prüfung des Linienbusses vor jeder Vergabe, Verträge über drei Jahre, Ausschreibung schon im März | niedersächsisches Recht; das Verfahren ist übertragbar |
 | Landkreis Bautzen 2026 | 178 Fahrten gestrichen, 0,36 statt 0,5 Mio. EUR | Wirkung kommt später und kleiner (Presse) |
 

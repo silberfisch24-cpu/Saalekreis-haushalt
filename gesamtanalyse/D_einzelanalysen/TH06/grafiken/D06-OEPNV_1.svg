@@ -23,11 +23,11 @@
 <polyline points="58.0,241.9 74.7,240.9 91.4,235.3 108.1,235.6 124.9,218.2 141.6,205.5 158.3,198.3 175.0,166.9" fill="none" stroke="#17211f" stroke-width="2.5"/>
 <polyline points="175.0,166.9 191.7,150.7 208.4,142.4 225.1,135.5 241.9,132.2 258.6,131.6" fill="none" stroke="#6e7b77" stroke-width="2.2" stroke-dasharray="6 4"/>
 <polyline points="208.4,142.4 225.1,137.1 241.9,131.8 258.6,130.4 275.3,123.5 292.0,116.4" fill="none" stroke="#0072b2" stroke-width="2.4"/>
-<polyline points="208.4,142.4 225.1,137.5 241.9,140.6 258.6,145.5 275.3,142.8 292.0,136.8" fill="none" stroke="#0072b2" stroke-width="2.4" stroke-dasharray="2 2"/>
+<polyline points="208.4,142.4 225.1,137.5 241.9,136.0 258.6,138.4 275.3,135.6 292.0,129.4" fill="none" stroke="#0072b2" stroke-width="2.4" stroke-dasharray="2 2"/>
 <text x="296.0" y="75.1" font-size="11" fill="#c84f00" text-anchor="start" font-weight="600">Trend 21,9</text>
 <text x="296.0" y="118.7" font-size="11" fill="#6b4c9a" text-anchor="start" font-weight="600">Ziel 17,5</text>
 <text x="296.0" y="131.7" font-size="11" fill="#0072b2" text-anchor="start" font-weight="600">real. 17,4</text>
-<text x="296.0" y="144.7" font-size="11" fill="#0072b2" text-anchor="start" font-weight="600">Best 15,3</text>
+<text x="296.0" y="144.7" font-size="11" fill="#0072b2" text-anchor="start" font-weight="600">Best 16,1</text>
 <text x="175.0" y="157.9" font-size="11" fill="#17211f" text-anchor="end" font-weight="600">12,3</text>
 <text x="208.4" y="133.4" font-size="11" fill="#6e7b77" text-anchor="end" font-weight="600">14,8</text>
 <text x="58.0" y="306.0" font-size="10.5" fill="#17211f" text-anchor="middle">2018</text>

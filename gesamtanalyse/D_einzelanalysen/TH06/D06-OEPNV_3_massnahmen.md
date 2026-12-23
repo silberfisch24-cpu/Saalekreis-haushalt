@@ -20,13 +20,13 @@ titel: Spielraum und Maßnahmen
 | Maßnahme | wann | Wirkung 2032 (Mio. EUR) | Beleg |
 |---|---|---|---|
 | **Zahlungen an geprüften Bedarf binden:** OBS-Höchstbetrag im Haushalt, PNVG nach Wirtschaftsplan | ab 2028 | 0,3 / 1,6 | Allgemeine Vorschrift 2026; Wirtschaftsplan PNVG |
-| **Schwach genutzte Fahrten ersetzen** beim neuen Zuschnitt ab Mai 2029 (2 / 10 % der Kilometer) | ab 2029 | 0,2 / 0,9 | Burgenlandkreis, Ostalbkreis |
+| **Schwach genutzte Fahrten ersetzen** beim neuen Zuschnitt ab Mai 2029 (2 % der Kilometer) | ab 2029 | 0,2 / 0,2, mehr offen | Ostalbkreis |
 | **Freigestellten Schülerverkehr neu planen:** Touren bündeln, Linienbus prüfen (5 / 10 %) | ab 2028 | 0,3 / 0,7 | Friesland, Ostalbkreis |
 | StadtLand+ und S 11: über Fortführung entscheiden | ab 2028 | offen | Fahrgastzahlen fehlen |
 | Schülerticket: günstigeren Tarif wählen | ab 2028 | offen | Vorlage zur Satzung 2025 |
 | Linie 5: Kilometer und Investitionen | laufend | offen | Vertrag § 6 |
 
-Werte realistisch / Best Case gegen eine Fortschreibung mit 3,5 % Kostenanstieg.[^1] Die Prozentsätze sind eigene Einzelannahmen: Belegt sind Vorbilder, nicht die Höhe im Saalekreis.
+Werte realistisch / Best Case gegen eine Fortschreibung mit 3,5 % Kostenanstieg.[^1] Die Prozentsätze sind Einzelannahmen: Belegt sind Vorbilder, nicht die Höhe im Saalekreis.
 
 [^1]: Weitere 0,3 Mio. EUR kommen aus der Finanzplanung der Linie 5, die ab 2030 sinkt; das ist keine Maßnahme. Ohne Maßnahmen: 18,2 Mio. EUR (ÖPNV) und 16,8 Mio. EUR (Schülerbeförderung) im Jahr 2032. Jahrespfade im Anhang D06-OEPNV, Abschnitt 3.
 [^q1]: HH 2023 S. 54; HH 2025 Teil I S. 61–62; Beschlussvorlage 505/2023, Vertragsentwurf § 6 S. 8; Finanzausschuss 21.04.2026

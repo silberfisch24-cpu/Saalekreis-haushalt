@@ -20,7 +20,7 @@ Gefragt wird nur, was Haushalt, Beschlussvorlagen und Nahverkehrsplan nicht bean
 1. **OBS:** Welche Kosten und Erlöse je Fahrplankilometer hat die OBS 2021 bis 2025 nachgewiesen, und wer im Kreis prüft die jährliche Abrechnung?
 2. **PNVG:** Wie wird die Zahlung jährlich abgerechnet, und warum senken die Überschüsse 2023 bis 2025 nicht die folgenden Zahlungen?
 3. **StadtLand+ und S 11:** Wie viele Fahrgäste nutzen die fünf Linien und die Zubringer je Fahrt, und was kostet eine Fahrt je Fahrgast?
-4. **On-Demand-Verkehr:** Was kostet er im Jahr, wer zahlt ihn, und welche Linienfahrten ersetzt er?
+4. **On-Demand-Verkehr:** Was kostet er im Jahr, und wer zahlt ihn? Welche Linienfahrten mit weniger als fünf Fahrgästen könnte er ersetzen, und wie viele Kilometer sind das?
 5. **Freigestellter Schülerverkehr:** Wie viele Kinder fahren damit, in wie vielen Touren und zu welchen Kosten vor und nach der Neuvergabe 2026/27? Wie lange laufen die Verträge?
 6. **Linie 5:** Stimmt der unterschriebene Vertrag mit dem Entwurf überein, und wer trägt die Mehrkosten der Brückensperrung in welcher Höhe?
 7. **Neuer Zuschnitt 2029:** Bis wann muss der Kreistag Umfang und Vergabeart festlegen, damit der Busverkehr am 01.05.2029 nahtlos weiterläuft?

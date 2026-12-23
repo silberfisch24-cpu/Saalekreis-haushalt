@@ -27,8 +27,8 @@ pnvg_gewinnaufschlag;817.2;TEUR;F;HH2027_T2WP;148;5 % der Kosten nach öDA, real
 schuelerkarten_pnvg_2025;2913.1;TEUR;F;HH2027_T2WP;159;Erlös der PNVG aus Schülerzeitkarten
 landesnetz_2027;2991;TEUR;F;HH2027_T1;71;durchgeleitete Landesmittel für Linien des Landesnetzes
 vermeidbar;50;% der Zahlung je km;A;Einzelannahme;;Fahrzeuge und Personal für die Schülerspitze bleiben (HH2027_T2WP S. 152)
-netz_real;2;% der Buskilometer ab Mai 2029;A;Einzelannahme;;eigene Annahme, vorsichtig angesetzt, Fahrgastzahlen je Linie fehlen
-netz_best;10;% der Buskilometer ab Mai 2029;A;Einzelannahme;;eigene Annahme für den Best Case, Fahrgastzahlen je Linie fehlen
+netz_real;2;% der Buskilometer ab Mai 2029, realistisch und Best Case;A;Einzelannahme;;Höhe wie das Ziel des Ostalbkreises 2025 (Vorlage 042/2025, Abschnitt Sachverhalt)
+netz_offen;10;% der Buskilometer ab Mai 2029, nur Größenordnung;A;Rechenbeispiel;;nicht angesetzt, Höhe nicht belegt, Fahrgastzahlen je Linie fehlen
 frei_real;5;% des freigestellten Schülerverkehrs, voll ab 2030;A;Einzelannahme;;eigene Annahme, Zahl der Kinder und Touren fehlt
 frei_best;10;% des freigestellten Schülerverkehrs, voll ab 2030;A;Einzelannahme;;
 offen_linien;25;% des Betrags StadtLand+ und S 11, nur Größenordnung;A;Rechenbeispiel;;nicht angesetzt, Fahrgastzahlen fehlen

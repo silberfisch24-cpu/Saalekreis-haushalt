@@ -1,6 +1,6 @@
 # Arbeitsweise der Gesamtanalyse
 
-> Seit 21.12.2026 getrennt vom Regelwerk (`DOKUPRAXIS.md`). Betrifft nur die Threads, nicht das Dokument.
+> Seit 21.12.2026 getrennt vom Regelwerk (`DOKUPRAXIS.md`). Betrifft nur die Threads, nicht das Dokument. Vor Beginn gilt `STEUERUNG.md` (Steuerungsseite, freigegeben 23.12.2026).
 
 ## Neue Regeln
 - **Sammeln:** Neue Regeln entstehen aus der Arbeit. Vorschläge kommen in die Liste unten (Anlass, Vorschlag, betroffene Teile) oder gehen an T20; bis zum Beschluss gilt die bisherige Regel.
@@ -9,7 +9,10 @@
 - **Fällt Christian etwas auf**, prüft T20, ob es mit dem Regelwerk zusammenhängt, und schlägt dann eine Regel oder eine Korrektur vor.
 
 ## Steuerung Teil D
-T20 steuert Teil D mit höchstens 2 Paketen gleichzeitig, sortiert nach Größe (zuerst TH 07, dann TH 06 Soziales). Ein neues Paket startet erst nach der Abnahme des vorigen. Abnahmen gehen einmal täglich gebündelt an Christian.
+T20 steuert Teil D. Bis zu drei Analysen laufen gleichzeitig (Christian, 23.12.2026). Einzelabnahmen gibt es nicht (21.12.2026): Weitgehend fertige Kapitel werden auf den Regelstand gebracht und „vorläufig abgeschlossen“ markiert; die Abnahme folgt aus dem Gesamtzusammenhang. Alle Analysen folgen dem Muster Sonderkapitel (`D07-HZE`) mit genau einem Anhang.
+
+## Kopie der Steuerungsdateien
+Wer eine Steuerungsdatei ändert (Liste in `STEUERUNG.md` Abschnitt 7), erneuert nach dem Merge die Kopie in `/mnt/project-files/steuerung/` samt `00_STAND.md` (Commit, Datum). Der Aufräumlauf A gleicht bei jedem Lauf ab und erneuert bei Abweichung. Maßgeblich ist das Repo.
 
 ## Prüfung in der Aufbauphase (leicht, Logik zuerst)
 - Geprüft werden Logik (Widersprüche, ob die Aussage aus dem Befund folgt), Nachvollziehbarkeit (jede Zahl hat eine Herkunft) und Konsistenz (gleiche Zahl, gleicher Begriff).
@@ -29,3 +32,5 @@ T20 steuert Teil D mit höchstens 2 Paketen gleichzeitig, sortiert nach Größe 
 | Nr. | Datum | Anlass | Vorschlag | betrifft |
 |---|---|---|---|---|
 | – | – | – | (keine offenen Vorschläge) | – |
+
+**Beschlossen 22./23.12.2026:** Nebenziel Kassenkredite (Z1, C2); B0 Startjahr 2028 und Zielpfad; B4 Kostendämpfung statt pauschaler Sätze; B8 Früh wirken; Abschnitt K Klinikum nach Teil V; bis zu drei Analysen in Teil D parallel.

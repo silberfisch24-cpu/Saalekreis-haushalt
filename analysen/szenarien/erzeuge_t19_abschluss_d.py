@@ -293,6 +293,78 @@ def bereichstabelle(fall):
 TABELLE = {fl: bereichstabelle(fl) for fl in ('realistisch', 'best')}
 
 
+# Kennzahlen für den Koordinator (23.12. 16:06): Wachstum, Zählweise Teil 1.2, Grenze ohne pauschale 10 %, Überleitung
+Z27 = M['zuschuss_fach'](S, 2027)
+
+
+def zuschuss(fall, j):
+    z = FAELLE[(fall, True)]
+    return sum(b['pfad'][j] for b in z['bereiche'].values()) + z['personal'][j]
+
+
+WACHSTUM = {fl: (zuschuss(fl, 2032) / Z27) ** 0.2 - 1 for fl in ('realistisch', 'best')}
+with contextlib.redirect_stdout(io.StringIO()):
+    ZP = runpy.run_path(os.path.join(ROOT, 'analysen', 'szenarien', 'erzeuge_t19_zielpfad.py'), run_name='abschluss_d_zp')
+_v12 = dict(ZP['G']['BEST_B'], stellen2022=False, regenschirm=0.0)   # Teil 1.2 ohne pauschale 10 % (Regenschirm)
+
+
+def rate_12(fall):
+    """Rate d der Zählweise Teil 1.2 (Personal T25, freiwillige −25 %, Entgelte zusätzlich), bei der 2032 derselbe Zuschussbedarf
+    herauskommt wie in der Hauptrechnung."""
+    ziel = zuschuss(fall, 2032)
+    return ZP['suche'](lambda d: M['best_case_zus'](_v12, d, S, 2032) - PERSONAL[fall][2032] <= ziel)
+
+
+ZAEHLWEISE_12 = {fl: rate_12(fl) for fl in ('realistisch', 'best')}
+_rs = ZP['G']['BEST_B']['regenschirm']
+ZP['G']['BEST_B']['regenschirm'] = 0.0
+try:
+    GRENZE_12 = ZP['gmax'](2028, True, True)['ausgleich']      # Ausgleich 2032, Start 2028, KU gestuft, ohne Regenschirm
+finally:
+    ZP['G']['BEST_B']['regenschirm'] = _rs
+
+
+def ueberleitung(fall):
+    """Ergebnis 2032 vom Realszenario B1-a zur Hauptrechnung (mit KU): Primärwirkungen 2032, Zinsen als Rest."""
+    j = 2032
+    start = M['SZ'][S][j]['ERG']
+    pers = PERSONAL[fall][j]
+    posten = sum(BELEGT[p][0]['real' if fall == 'realistisch' else 'best'] for p in KP if p in prod)
+    einmal = sum(einmal_wirkung(p, j) for p in prod)
+    kultur = sum(_produkt_pfad(p, fall)[2][j] - _produkt_pfad(p, fall)[0][j] for p in prod if p in uebernahme and p not in KP)
+    alt = M['A']['investitionen']
+    M['A']['investitionen'] = PARAMETER['investitionen'][fall]
+    try:
+        inv = M['inv'](j, 0) - M['inv'](j, 0, 'Realszenario (Bundesmittel)')
+    finally:
+        M['A']['investitionen'] = alt
+    ku = PARAMETER['ku_gestuft'][j] * M['punkt'](S, j)
+    ende = FAELLE[(fall, True)]['ergebnis'][j]
+    zeilen = [('Personal-Stopp (T25)', pers), ('belegte Posten der Kapitel', posten), ('belegte Einmaleffekte (Trend bereinigt)', einmal),
+              ('Kultur und freiwillige Leistungen (Übernahme)', kultur), ('Investitionsvariante', inv), ('Kreisumlage gestuft (+10 Punkte 2032)', ku)]
+    zeilen.append(('Zinsen auf den Kassenkredit (Rest)', ende - start - sum(v for _, v in zeilen)))
+    return start, zeilen, ende
+
+
+UEBERLEITUNG = {fl: ueberleitung(fl) for fl in ('realistisch', 'best')}
+
+
+def realszenario_b0():
+    """B1-a nach B0 (Vorschlag, Teil 1–6 unverändert): wie #389, ohne Maßnahmen, KU und Kapitelposten; nur der Blocktrend wird um die
+    belegten Einmaleffekte bereinigt (Sprung, nach Plan-2027-Anteil im Block)."""
+    erg, kk, mehr = {}, {}, 0.0
+    for j in J:
+        o = M['SZ'][S][j]['Z10X'] - M['SZ'][S][j]['P10'] - (M['zuschuss_fach'](S, j) - sum(einmal_wirkung(p, j) for p in prod))
+        e = o - M['zins_kk'](j, mehr, o)
+        mehr += M['erg_b0'](j) - e
+        erg[j], kk[j] = e, max(0.0, mehr - M['inv_kasse_mehr'](j) - M['PLAN_BESTAND'][j])
+    ek = M['ek_pfad']({2026: M['SZ'][S][2026]['ERG'], 2027: M['SZ'][S][2027]['ERG'], **erg})
+    return {'ergebnis': erg, 'ek': {j: ek[j] for j in J}, 'kk': kk, 'einmal': {b: _EWB[b][0][2032] for b in _EWB}}
+
+
+RS_B0 = realszenario_b0()
+
+
 def f(x, nd=1):
     if round(x, nd) == 0:
         x = 0.0
@@ -357,6 +429,26 @@ if _oe:
 _gs = PARAMETER['gebuehren_spanne']
 w(f'\nUngünstige Seite der Spanne (offengelegt, nicht in der Hauptrechnung): steigende Gebühren im Zuschusstrend, 2032 zusammen rund '
   f'{f(sum(x[1] for x in _gs))} Mio. EUR: ' + '; '.join(f'{n} {f(v, 2)}' + (f' ({k})' if k else '') for n, v, k in _gs) + '.')
+w('\n## 3 Wachstum und Überleitung (mit gestufter Kreisumlage)\n')
+w(f'- Wachstum Zuschussbedarf TH 01–09 je Jahr ab Plan 2027 ({f(Z27)}), alles in einer Zahl: realistisch {f(100 * WACHSTUM["realistisch"], 2)} %, '
+  f'Best Case {f(100 * WACHSTUM["best"], 2)} %.')
+w(f'- Dieselbe Prognose in der Zählweise Teil 1.2 (Personal T25, freiwillige Leistungen −25 % und Entgelte zusätzlich zur Rate, ohne pauschale 10 %): '
+  f'realistisch {f(100 * ZAEHLWEISE_12["realistisch"], 2)} %, Best Case {f(100 * ZAEHLWEISE_12["best"], 2)} %.')
+w(f'- Grenze für den Ausgleich 2032 in dieser Zählweise (Start 2028, KU gestuft, ohne pauschale 10 %): {f(100 * GRENZE_12, 2)} % je Jahr. '
+  'Nur Vergleichsrechnung; Teil 1–6 unverändert.\n')
+w('| Überleitung Ergebnis 2032 | realistisch | Best Case |')
+w('|---|---:|---:|')
+_ur, _ub = UEBERLEITUNG['realistisch'], UEBERLEITUNG['best']
+w(f'| Realszenario B1-a | {f(_ur[0])} | {f(_ub[0])} |')
+for (n_, vr), (_, vb) in zip(_ur[1], _ub[1]):
+    w(f'| {n_} | {f(vr)} | {f(vb)} |')
+w(f'| **Hauptrechnung** | **{f(_ur[2])}** | **{f(_ub[2])}** |')
+_e = RS_B0['einmal']
+_d = RS_B0['ergebnis'][2032] - M['SZ'][S][2032]['ERG']
+w(f"\n## 4 Vorschlag: Realszenario B1-a nach B0 (ohne Maßnahmen, ohne KU, ohne Kapitelposten; Teil 1–6 unverändert)\n")
+w(f"- 2032: Ergebnis {f(RS_B0['ergebnis'][2032])}, EK {f(RS_B0['ek'][2032])}, KK {f(RS_B0['kk'][2032])} (B1-a #389: {f(M['SZ'][S][2032]['ERG'])}).")
+w(f"- Differenz {f(_d)}: Einmaleffekte {f(sum(_e.values()))} (TH 01–05, 08, 09 {f(_e.get('NSR', 0))}, TH 06 {f(_e.get('NS06', 0))}, "
+  f"TH 07 {f(_e.get('NS07', 0))}), Zinsen {f(_d - sum(_e.values()))}; Startpunkt und Methode 0, weil B1-a schon Plan 2027 + Blocktrend rechnet.")
 w(f'\n- Abgleich: Blocktrend ohne Posten + Personal ohne Netto-Stopp = Realszenario 2032 (Rest {f(ABGLEICH_2032, 2)}).')
 w('- Substanzerhalt (Bau, Schulen) steckt nur im Blocktrend und zählt einmal. Den Mehrbedarf nach Straßenzustand (V-02) enthält kein Pfad.')
 w('- Kreisumlage gestuft +4/+7/+10 ab 2028; Zins 3 % auf den ganzen Kassenkredit; Investitionsvariante wie Abschlussrechnung.')
@@ -371,7 +463,11 @@ with open(os.path.join(OUT, 't19_abschluss_d.json'), 'w', encoding='utf-8') as f
                           for (fl, k), z in FAELLE.items()},
                'bereiche_2032': [{k: (round(v, 3) if isinstance(v, float) else [round(x, 3) for x in v] if isinstance(v, tuple) else v)
                                   for k, v in r.items()} for r in tab],
-               'abgleich_2032': round(ABGLEICH_2032, 3), 'basis_korrekturen_offen': PARAMETER['basis_korrekturen_offen']},
+               'abgleich_2032': round(ABGLEICH_2032, 3),
+               'wachstum': {k: round(v, 5) for k, v in WACHSTUM.items()}, 'zaehlweise_12': {k: round(v, 5) for k, v in ZAEHLWEISE_12.items()},
+               'realszenario_b0_2032': {g: round(RS_B0[g][2032], 3) for g in ('ergebnis', 'ek', 'kk')},
+               'grenze_12_ohne_regenschirm': round(GRENZE_12, 5),
+               'ueberleitung_2032': {k: {'start': round(v[0], 3), 'zeilen': [[n, round(x, 3)] for n, x in v[1]], 'ende': round(v[2], 3)} for k, v in UEBERLEITUNG.items()}, 'basis_korrekturen_offen': PARAMETER['basis_korrekturen_offen']},
               fh, ensure_ascii=False, indent=1)
 print('Abschluss D (Rahmen):', {f'{fl} {"ku" if k else "ohne"}': round(z['ergebnis'][2032], 1) for (fl, k), z in FAELLE.items()},
       '| Abgleich', round(ABGLEICH_2032, 2))

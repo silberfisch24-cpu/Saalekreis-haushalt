@@ -8,7 +8,7 @@ status: Entwurf
 
 # Anhang D01-VERW – Verwaltung und Digitalisierung
 
-Der Anhang belegt die Zahlen des Sonderkapitels. Abschnitte 1 bis 6 folgen der festen Reihenfolge; danach folgen IT-Kosten, Versorgung der Beamten, digitale Vorhaben, Rechtsrahmen, Rechenzentrum und Vergleich.
+Der Anhang belegt die Zahlen des Sonderkapitels. Abschnitte 1 bis 6 folgen der festen Reihenfolge; danach folgen IT-Kosten, Versorgung der Beamten, digitale Vorhaben, Rechtsrahmen, Rechenzentrum, Erfahrungen mit gemeinsamer IT und Vergleich.
 
 ## 1 Zeitreihe mit Ansatz 2026 und Plan 2027
 
@@ -264,6 +264,10 @@ Die Einordnung ist eine Lesart des Wortlauts, keine Rechtsberatung.[^q13] Das In
 
 Der Kreis hat also in sieben Jahren zweimal die Richtung gewechselt. Eine Gegenüberstellung der Kosten über die Nutzungsdauer steht in keinem Haushalt. Die Investition zählt in Teil V. Zusätzlich plant die IT rund 1,0 Mio. EUR Investitionen im Jahr 2027, davon 0,68 für den Betrieb des Rechenzentrums.[^q11]
 
+## Erfahrungen mit gemeinsamer IT
+
+Der Landesrechnungshof Schleswig-Holstein hat 2013 die Zusammenarbeit von Kreisen geprüft. Meist wurde die Qualität bei gleichen Kosten besser, der Haushalt wurde nur in wenigen Fällen entlastet. Zwei Kreise legten ihre IT zusammen. Die erwarteten Einsparungen waren Anfang 2011 noch nicht eingetreten, weil die Fachanwendungen kaum vereinheitlicht waren.[^q14] Für den Saalekreis folgt daraus kein Betrag. Es stützt aber die Reihenfolge der Fragen: erst weniger und einheitliche Fachverfahren, dann gemeinsamer Betrieb.
+
 ## Vergleich mit anderen Kreisen
 
 Ein Vergleich ist nicht enthalten. Die IT ist in anderen Kreisen anders zugeordnet, und eine geprüfte Summe aus dem Haushalt 2026 liegt noch nicht vor.
@@ -281,3 +285,4 @@ Ein Vergleich ist nicht enthalten. Die IT ist in anderen Kreisen anders zugeordn
 [^q11]: HH 2020 S. 86; HH 2023 S. 40; HH 2025 Teil I S. 27 und 41; Nachtrag 2026 S. 16; HH 2027 Teil I S. 31 und 113; zweiter Standort: S. 31 und 105
 [^q12]: Ausschuss für Wirtschaftsförderung, Bau und Regionalentwicklung 08.04.2026, Präsentation Digitalisierung S. 3–17 und Übersicht der Onlineservices S. 1–3
 [^q13]: EGovG LSA (Stand Gesetz vom 13.05.2026), EGovG Bund und OZG (Stand Gesetz vom 08.12.2026), gelesen 23.12.2026
+[^q14]: Landesrechnungshof Schleswig-Holstein, Kommunalbericht 2013, S. 99 und 105

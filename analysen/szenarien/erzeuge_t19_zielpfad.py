@@ -35,13 +35,13 @@ PARAMETER = {
     'erreichbar': {
         'Hilfen zur Erziehung': (6.1, 'D07-HZE, korridor real_prozent'),        # Best Case: ERREICHBAR_BEST
         'ÖPNV und Schülerbeförderung': (3.2, 'T35 vorläufig: 54711 + 24111 realistisch 28,94 → 33,86'),
-        'Kita': (-0.6, 'T36 vorläufig, PR 400: 17,84 → 17,30, reine Entwicklung'),
+        'Kita': (-0.1, 'T36 vorläufig, PR 400: 17,84 → 17,74, reine Entwicklung'),
         'Soziales': (3.1, 'T37 vorläufig, PR 402: Plan 2027 25,04 → 2032 nach erreichbarem Wachstum'),
         'Kultur und freiwillige Leistungen': ('trend', 'Maßnahmen im Bündel, Abschnitt 2'),
     },
 }
 # Best Case der Bereiche mit Analyse (%/J ab Plan 2027): HzE D07 best_prozent; ÖPNV T35 vorläufig 28,94 → 15,32 + 16,15
-ERREICHBAR_BEST = {'Hilfen zur Erziehung': 4.5, 'ÖPNV und Schülerbeförderung': 1.7, 'Kita': -0.6, 'Soziales': 2.8}   # Kita: T36 ohne eigene Maßnahmen
+ERREICHBAR_BEST = {'Hilfen zur Erziehung': 4.5, 'ÖPNV und Schülerbeförderung': 1.7, 'Kita': -0.1, 'Soziales': 2.8}   # Kita: T36 ohne eigene Maßnahmen
 PERSONAL = {f: {int(j): v for j, v in d.items()} for f, d in json.load(open(os.path.join(
     ROOT, 'analysen', 'szenarien', 'personal_t25.json'), encoding='utf-8')).items() if f != 'quelle'}
 STARTS = (2028, 2029, 2030)
@@ -64,7 +64,8 @@ def lauf(g, start, mit_ku, buendel=False, extra=None):
     erg, mehr = {}, 0.0
     for j in J:
         if buendel:
-            zus = M['best_case_zus'](G['BEST_B'], g, S, j, start=start)
+            zus = (M['best_case_zus'](dict(G['BEST_B'], stellen2022=False), g, S, j, start=start)
+                   - PERSONAL['realistisch'].get(j - (start - 2028), 0.0))   # Personal nach T25 statt Stellen 2022
         elif j >= start:
             zus = min(basis * (1 + g) ** (j - start + 1), M['zuschuss_fach'](S, j))
         else:
@@ -213,7 +214,7 @@ w('| Start (Basis: Zuschussbedarf Vorjahr) | A wie Teil 1.2: Sparbündel + KU ge
 w('|---|---:|---:|---:|')
 for st, z in TAB1.items():
     w(f'| {st} ({f(M["zuschuss_fach"](S, st - 1))}) | ' + ' | '.join(f'{pz(z[k]["ausgleich"])} / {pz(z[k]["mit_ek"])}' for k in 'ABC') + ' |')
-w('\n- A: Wachstum NACH dem Sparbündel (Personal, Regenschirm −10 %, freiwillige Leistungen −25 %, Entgelte; rund 17 → 27 Mio. EUR). '
+w('\n- A: Wachstum NACH dem Sparbündel (Personal nach T25 statt „Stellen wie 2022“, daher höher als Teil 1.2 vom 22.12.; Regenschirm −10 %, freiwillige Leistungen −25 %, Entgelte; rund 17 → 27 Mio. EUR). '
   'Wer A nutzt, zählt Personal, freiwillige Leistungen und Entgelte nicht noch einmal als Dämpfung.')
 w('- B: Grenze, wenn alle Maßnahmen als Dämpfung im Wachstum stecken. Kreisumlage +4/+7/+10 Punkte im 1./3./5. Jahr ab Start.\n')
 w('## 2 Fall 3,5 % ab 2028\n')

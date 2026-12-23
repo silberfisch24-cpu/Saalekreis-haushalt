@@ -4,8 +4,8 @@
  "hoechstes_wachstum": {
   "2028": {
    "A": {
-    "ausgleich": 0.0481,
-    "mit_ek": 0.0481
+    "ausgleich": 0.0516,
+    "mit_ek": 0.0516
    },
    "B": {
     "ausgleich": 0.0259,
@@ -18,8 +18,8 @@
   },
   "2029": {
    "A": {
-    "ausgleich": 0.0288,
-    "mit_ek": 0.0016
+    "ausgleich": 0.0315,
+    "mit_ek": 0.0001
    },
    "B": {
     "ausgleich": 0.0033,
@@ -32,7 +32,7 @@
   },
   "2030": {
    "A": {
-    "ausgleich": 0.0101,
+    "ausgleich": 0.0114,
     "mit_ek": null
    },
    "B": {
@@ -158,10 +158,10 @@
    "trend": "4,1 %",
    "trend_2032": 20.1182,
    "pfad_2032": 19.5289,
-   "erreichbar_proz": -0.6,
-   "quelle": "T36 vorläufig, PR 400: 17,84 → 17,30, reine Entwicklung",
-   "erreichbar_2032": 15.9554,
-   "reserve": 3.5735
+   "erreichbar_proz": -0.1,
+   "quelle": "T36 vorläufig, PR 400: 17,84 → 17,74, reine Entwicklung",
+   "erreichbar_2032": 16.3608,
+   "reserve": 3.1681
   },
   {
    "bereich": "Verwaltung",
@@ -256,12 +256,12 @@
    "ek_2032": -12.5959,
    "ek_min": -12.5959,
    "realistisch": {
-    "offen_2032": 43.011,
-    "offen_wachstum": -0.0109
+    "offen_2032": 42.6057,
+    "offen_wachstum": -0.0128
    },
    "best": {
-    "offen_2032": 56.8654,
-    "offen_wachstum": 0.0459
+    "offen_2032": 56.4601,
+    "offen_wachstum": 0.0444
    }
   },
   "Ausgleich 2032 und EK ≥ 0 (B)": {
@@ -270,12 +270,12 @@
    "ek_2032": 6.7828,
    "ek_min": 0.0,
    "realistisch": {
-    "offen_2032": 36.7008,
-    "offen_wachstum": -0.0418
+    "offen_2032": 36.2954,
+    "offen_wachstum": -0.044
    },
    "best": {
-    "offen_2032": 50.5552,
-    "offen_wachstum": 0.0216
+    "offen_2032": 50.1498,
+    "offen_wachstum": 0.0199
    }
   },
   "Zielpfad 3,5 %": {
@@ -284,19 +284,19 @@
    "ek_2032": -49.5356,
    "ek_min": -49.5356,
    "realistisch": {
-    "offen_2032": 55.1497,
-    "offen_wachstum": 0.0395
+    "offen_2032": 54.7443,
+    "offen_wachstum": 0.038
    },
    "best": {
-    "offen_2032": 69.004,
-    "offen_wachstum": 0.0871
+    "offen_2032": 68.5987,
+    "offen_wachstum": 0.0859
    }
   }
  },
  "uebrige": {
   "basis_2027": 45.4413,
-  "budget_2032": 39.2937,
-  "wachstum": -0.0287,
-  "wachstum_netto_stopp_im_pfad": 0.0339
+  "budget_2032": 38.8883,
+  "wachstum": -0.0307,
+  "wachstum_netto_stopp_im_pfad": 0.0323
  }
 }

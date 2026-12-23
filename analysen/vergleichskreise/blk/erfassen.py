@@ -24,7 +24,7 @@ DOKS = {  # dokument_id: (Datei, Fassung, Art, Titel, Vorlage, Stand, Seiten, vo
 }
 STALA = dict(dokument_id="STALA_6A102_2024_2", haushaltsjahr=HJ, fassung="", art="Statistik", titel="Bevölkerung der Gemeinden, 2. Halbjahr 2024 (Statistischer Bericht A I, A II, A III)",
              vorlage_nr="6A102", stand_datum="2024-12-31", datei="/mnt/project-files/vergleichskreise/gemeinsam/6A102_06_2024_A.pdf",
-             sha256="8360ed1c06ef530c1de485d58d45822d3135e90d9d1a2bbf4b85467d96b6a9df", seiten=42,
+             sha256="8360ed1c06ef530c1de485d58d45822d3135e90d9d1a2bbf4b85467d96b6a9df", seiten=41,
              quelle_url="https://www.statistischebibliothek.de/mir/receive/STHeft_mods_00012012", vorzeichen="", vollstaendig=1, hinweis="Stand 31.12.2024")
 SPALTEN = [(2024, "Ist"), (2025, "Ansatz"), (2026, "Ansatz"), (2027, "Finanzplanung"), (2028, "Finanzplanung"), (2029, "Finanzplanung"), (2026, "VE")]
 ZAHL = r"-?\s?\d{1,3}(?:\.\d{3})*(?:,\d{2})?"

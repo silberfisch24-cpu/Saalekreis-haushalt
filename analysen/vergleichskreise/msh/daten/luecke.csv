@@ -1,0 +1,19 @@
+haushaltsjahr;bereich;bezug;art;text;dokument_id;pdf_seite
+2026;kennzahl;111252 Kennzahl 00111329;nicht lesbar;durchschnittliches Aufnahmevolumen von Kassenfestkrediten: Werte im Druck durch Sternchen ersetzt;MSH_HH2026_T1;132
+2026;produkt;351906;nicht im Dokument;Produkt hat Planwerte, aber kein Produktblatt;MSH_HH2026_T1;635
+2026;wert;122702;nicht im Dokument;Produktblatt ohne Teilergebnis- und Teilfinanzplan;MSH_HH2026_T1;192
+2026;fassung;Neufassung;Dokument fehlt;Ein Planband mit eingearbeiteter Kreisumlage ist nicht veröffentlicht. Die Neufassung ist aus Planband und Tabelle aenderung berechnet und gegen Satzung und Vorbericht geprüft;MSH_HH2026_T1;97
+2026;wert;2027–2029;nicht im Dokument;"Die Finanzplanung 2027–2029 enthält keine Kreisumlage; neue Werte sind nicht gedruckt. Erträge, Einzahlungen und Salden dieser Jahre sind nicht verwendbar";MSH_HH2026_T1;97
+2026;aenderung;216101;nicht im Dokument;Änderungen 2027 bei Investitionen (Erweiterungsbau Sekundarschule Th. Müntzer) nur im Text, nicht als Planwert erfasst;MSH_HH2026_VB_BEITRITT;65
+2026;aenderung;Kredit;nicht im Dokument;Minderung der Kreditermächtigung um 935.700 EUR steht nur im Gesamtfinanzplan, weil Teilfinanzpläne keine Finanzierungstätigkeit drucken;MSH_HH2026_VB_BEITRITT;67
+2026;wert;Finanzplan Konto 785100;nicht im Dokument;Vorbericht druckt für Hochbau weiter 30.293.700 EUR, obwohl die Einzelposten und Zeile 20 die Erhöhung um 950.000 EUR enthalten. Kontowert daher berechnet (31.243.700 EUR);MSH_HH2026_VB_BEITRITT;62
+2026;Haushaltskonsolidierungskonzept;1. Fortschreibung 2026–2034;Dokument fehlt;"Beschluss KT 115-11/2026 vom 11.02.2026, Stand 13.01.2026; in der Verfügung zitiert (S. 5), liegt nicht vor";MSH_HH2026_LVWA;5
+2026;Nachtrag1;Nachtragsplan;Dokument fehlt;Kein Nachtragsplan und kein Vorbericht veröffentlicht. Wofür die 23.514.500 EUR höheren Auszahlungen anfallen, steht nicht in der Satzung;MSH_HH2026_NT1;1
+2026;Beschluss;Planwerte 10.12.2025;Dokument fehlt;"Planband der beanstandeten Fassung liegt nicht vor; für den Vergleich nicht nötig";MSH_HH2026_PM_BEANSTANDUNG;1
+2026;teilhaushalt;Budgets;nicht im Dokument;Der Plan hat keine Teilhaushalte. Die 62 Budgets (S. 15–17) folgen den Ämtern und Kostenstellen und lassen sich nicht auf Produkte verteilen. th_nr ist hier der Produktbereich, ohne eigene Planwerte;MSH_HH2026_T1;15
+2026;wert;Teilfinanzplan B;noch nicht erfasst;"Einzelne Investitionsmaßnahmen mit Verpflichtungsermächtigungen (S. 1067–1223) nicht einzeln erfasst; Summen je Produkt sind enthalten";MSH_HH2026_T1;1067
+2026;stelle;Nachwuchs und befristete Projektstellen;noch nicht erfasst;Anlage zum Stellenplan (Teil II S. 61–64) nicht erfasst;MSH_HH2026_T2;61
+2026;Wirtschaftspläne;Eigenbetriebe und Beteiligungen;noch nicht erfasst;"Teil II ab S. 65 und Beteiligungsbericht nicht erfasst; Fahrplankilometer und Fahrgäste der Verkehrsgesellschaft stehen nur dort";MSH_HH2026_T2;65
+2026;kennzahl;HZE;nicht im Dokument;"Keine Fallzahlen und Kostensätze der Hilfen zur Erziehung; der Plan nennt nur den Anteil stationär betreuter Kinder";MSH_HH2026_T1;281
+2026;kennzahl;OEPNV;nicht im Dokument;Keine Leistungsdaten zum ÖPNV, nur die Zahl der Förderanträge;MSH_HH2026_T1;316
+2026;kennzahl;KITA, ASYL, WOGG, KRH;nicht im Dokument;Keine absoluten Fallzahlen (betreute Kinder, Leistungsberechtigte, Wohngeldhaushalte, Krankenhilfe);MSH_HH2026_T1;273

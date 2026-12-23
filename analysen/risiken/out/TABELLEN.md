@@ -77,6 +77,19 @@ Plan = Finanzplanung HH 2027, 2031/32 fortgeschrieben (T19 B0). Realszenario = T
 
 Start: Eigenkapital Ende 2027 89,7 (T19 S4).
 
+## R8 Kassenkredit je Fall und Zinsrisiko [R]
+
+Höherer Zins trifft nur, wer Kassenkredit hat. Plan und Realszenario aus T19 (B-04, `analysen/szenarien/out/KASSENKREDIT_VORAB.md`); bei Fortführung und ungünstig erhöhen die zusätzlichen Fehlbeträge samt Zins den Kassenkredit des Realszenarios [A]. Mehrzins auf den mittleren Kassenkredit des Jahres.
+
+| Fall | Kassenkredit 2028 | 2030 | Ende 2032 | Höchststand (Jahr) | Mehrzins 2032 bei +1 Punkt | bei +2 Punkten |
+|---|---:|---:|---:|---|---:|---:|
+| Plan (Finanzplanung) | 7,2 | 85,1 | 184,4 | 184,4 (2032) | 1,6 | 3,2 |
+| Realszenario | 26,8 | 158,7 | 344,9 | 344,9 (2032) | 2,9 | 5,9 |
+| Realszenario + Fortführung | 30,7 | 176,0 | 377,1 | 377,1 (2032) | 3,2 | 6,5 |
+| ungünstig | 50,8 | 270,0 | 570,4 | 570,4 (2032) | 4,9 | 9,8 |
+
+Ohne Kassenkredit kein Zinsrisiko: Jeder Euro weniger Kassenkredit senkt das Zinsrisiko mit. Im Register zählt E1 (+1 Punkt) auf den Kassenkredit des Realszenarios; +2 Punkte verdoppeln die Wirkung. Im Fall ungünstig ist +1 Punkt auf den Kassenkredit des Realszenarios schon enthalten.
+
 ## R7 Politische und erhöhte Risiken einzeln: Wirkung auf Lücke 2032 und Eigenkapital Ende 2032 [R]
 
 Je Risiko oben, mit 3 % Kassenkreditzins aufgezinst; Eigenkapital = Minderung gegenüber dem Realszenario.

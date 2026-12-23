@@ -5,7 +5,7 @@ Finanzplanung ausreichend abgebildet? Wenn nicht, welche Wirkung auf die Haushal
 Wahrscheinlichkeit (niedrig/mittel/hoch)? Plan, Kennung T30 und Pfad `analysen/risiken/` vom Koordinator freigegeben.
 
 **Stand 21.12.2026:** Bericht `analysen/risiken/BERICHT.md`, Generator `erzeuge_t30.py` (in GENERATOREN), Ausgaben `out/`
-(Register 19 Risiken, Fälle 2032: Plan 54,6 / Realszenario 104,3 / + Fortführung politischer Leistungen 111,9 / ungünstig 165,8 Mio. EUR; EK Ende 2032 −311,7 / −343,9 / −537,2, negativ ab 2029). Stand 22.12.: Realszenario mit freien Bundesmitteln 23,9 Mio. statt Kredit (T19 S4d); Förderschule Merseburg als Risiko ohne eigenen Betrag (Teil V, V-06).
+(Register 19 Risiken, Fälle 2032: Plan 54,6 / Realszenario 104,3 / + Fortführung politischer Leistungen 111,9 / ungünstig 165,8 Mio. EUR; EK Ende 2032 −311,7 / −343,9 / −537,2, negativ ab 2029). Stand 22.12.: Realszenario mit freien Bundesmitteln 23,9 Mio. statt Kredit (T19 S4d); Förderschule Merseburg als Risiko ohne eigenen Betrag (Teil V, V-06). Stand 23.12.: Nebenziel Kassenkredite – Tabelle R8 Kassenkredit je Fall (Ende 2032 = Höchststand: 184,4 / 344,9 / 377,1 / 570,4) und Zinsrisiko +1/+2 Punkte über die Höhe des Kassenkredits.
 Abgrenzung Christian 21.12.: A = Realszenario T19 B1-a (Trends, Kassenkreditzins 3 %, Unterhaltsvorschuss nach Ist; Zerlegung B1-a minus B0 = 72,0), E = erhöhte Risiken, P = politische Risiken (mit Entscheidung wann/wer, Fortführung wahrscheinlicher). Register-Spalte „im Realszenario“.
 
 **Befunde an T0/T20:**

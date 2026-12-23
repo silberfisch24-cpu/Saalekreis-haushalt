@@ -205,7 +205,7 @@ risiko('A2', 'A', 'Jugendhilfe wächst wie im Ist (mit Unterhaltsvorschuss nach 
        'Ansätze lagen in 5 von 7 Jahren unter dem Ist; Kosten je Fall Hilfen zur Erziehung seit 2017 +8,2 % je Jahr. '
        'Plan 2027 liegt über dem Trend, ab 2028 nur +5,4 % je Jahr. Darin: Rückgriff Unterhaltsvorschuss nach Ist 2025 '
        f'({de(uvg_ist[2025][0], 2)} statt Plan {de(uvg_plan[2027], 2)} Mio. EUR), das Ist lag seit 2024 stets unter dem Ansatz.',
-       f'T19 S1; C-06; T27 (Hilfen zur Erziehung, Trend 8,25 %); HH2027_T1 S. {F["uvg"]["seite"]} (Konto 421299)',
+       f'T19 S1; T3; T27 (Hilfen zur Erziehung, Trend 8,25 %); HH2027_T1 S. {F["uvg"]["seite"]} (Konto 421299)',
        'Finanzplanung +5,4 %/J statt 7,4 %; Rückgriff Unterhaltsvorschuss über dem Ist')
 soz = g('soziales_ohne_personal', 1)
 risiko('A3', 'A', 'Soziales wächst wie im Ist', 'nein', 'hoch', {j: HALB * soz[j] for j in JAHRE}, soz,
@@ -221,7 +221,7 @@ risiko('A5', 'A', 'Deckungsmittel: Kreisumlage und Landeszuweisungen nach Trend'
        'Leunas Rückgang trifft den Kreis 2028 (Verwaltung: −18 Mio. EUR); ab 2030 rechnet das Modell mit Leuna im Mittel '
        '2019–2027 und steigenden Grundlagen der übrigen Gemeinden, dann besser als der Plan. Auftragskostenpauschale und '
        'Ergänzungszuweisungen wachsen wie 2020–2025 um rund 4 Mio. EUR je Jahr (T19 S4c); die Schlüsselzuweisung bleibt beim Plan.',
-       'T19 S2, S3, S4c; C-02', 'Kreisumlage 2028 nach Finanzplanung Leuna; Zuweisungen fast konstant')
+       'T19 S2, S3, S4c; T7', 'Kreisumlage 2028 nach Finanzplanung Leuna; Zuweisungen fast konstant')
 zk = g('zins_kassenkredit', -1)
 # untere Spanne: Zins auf den Kassenkredit des Plans sicher; der Rest im Verhältnis der unteren zur oberen Mehrbelastung
 _kum_lo = _kum_hi = 0.0
@@ -235,13 +235,13 @@ risiko('A6', 'A', 'Zinsen für Kassenkredite (3 %)', 'nein', 'hoch', zk_lo, zk,
        f'Schon nach Plan braucht der Kreis ab 2028 Kassenkredit (Ende 2032 {de(kk_plan[2032])} Mio. EUR, korrigiert '
        f'{de(kk_korr[2032])}); Zinsen dafür sind nicht veranschlagt. Gerechnet mit dem heutigen Satz von 3 % auf den '
        'Kassenkredit im Jahresmittel. Die Verwaltung will Kassenkreditzinsen erst ab dem Haushalt 2028 veranschlagen.',
-       'T19 S3; B-04 (HH2027_T1 S. 121–122); C-09; Antwort Amt für Finanzwesen 07.12.2026', 'keine Kassenkreditzinsen geplant')
+       'T19 S3; B-04 (HH2027_T1 S. 121–122); Antwort Amt für Finanzwesen 07.12.2026', 'keine Kassenkreditzinsen geplant')
 
 # Gruppe E – erhöhte Risiken (nicht im Realszenario)
 zplus = {j: zk[j] / ZINS * 0.01 for j in JAHRE}
 risiko('E1', 'E', 'Zins 1 Prozentpunkt über 3 %', 'nein', 'niedrig', null, zplus,
        'Tritt ein, wenn die Zinsen für Kassenkredite dauerhaft über 4 % steigen; wirkt auf den ganzen Kassenkredit des '
-       'Realszenarios und wächst mit ihm.', 'T19 S3 (Kassenkreditzins); B-04; C-09', 'keine Kassenkreditzinsen geplant')
+       'Realszenarios und wächst mit ihm.', 'T19 S3 (Kassenkreditzins); B-04', 'keine Kassenkreditzinsen geplant')
 TARIF_PLUS = 0.01  # [A] Tarif 1 Prozentpunkt je Jahr über dem Trend ab 2028 (Trend +5,9 % enthält die Tarife 2020–2025)
 tarif = {j: T19[('B1-a', j)]['personal'] * ((1 + TARIF_PLUS) ** (j - 2027) - 1) for j in JAHRE}
 risiko('E2', 'E', 'Tarif 1 Prozentpunkt über dem Trend', 'nein', 'niedrig', null, tarif,
@@ -252,7 +252,7 @@ lb = {j: LUECKE['B1-b'][j] - LUECKE['B1-a'][j] for j in JAHRE}
 risiko('E3', 'E', 'Leuna bleibt ab 2030 schwach', 'nein', 'mittel', {j: lb[j] * 0.2 for j in JAHRE}, lb,
        'Tritt ein, wenn Leunas Gewerbesteuer dauerhaft rund 20 Mio. EUR unter dem Mittel 2019–2027 bleibt. Unten: der '
        'Finanzausgleich gleicht 80 % über höhere Schlüsselzuweisungen aus; oben: kein Ausgleich (Zuweisung bei 0 wie 2025).',
-       'T19 S2/S3 Szenario b; T7 Abschnitt 5; C-02, C-03', 'Kreisumlage 2030 125,0 Mio. EUR')
+       'T19 S2/S3 Szenario b; T7 Abschnitt 5', 'Kreisumlage 2030 125,0 Mio. EUR')
 rest_c = {j: LUECKE['B1-c'][j] - LUECKE['B1-b'][j] for j in JAHRE}
 risiko('E4', 'E', 'Umlagegrundlagen der übrigen Gemeinden −5 %', 'nein', 'niedrig', null, rest_c,
        'Tritt nur bei einer breiten Rezession ein; die Grundlagen wuchsen 2019–2026 um 4,7 % je Jahr.',
@@ -261,12 +261,12 @@ asyl_hi = {j: asyl_luecke27 * (1 + PREIS) ** (j - 2027) for j in JAHRE}
 risiko('E5', 'E', 'Asyl: Landespauschale nicht auskömmlich', 'nein', 'mittel', null, asyl_hi,
        'Tritt ein, wenn das Land bei 13.500 EUR je Person bleibt und keine Spitzabrechnung zulässt; '
        'die Verwaltung nennt die Pauschale selbst nicht auskömmlich und plant keinen Eigenanteil.',
-       'HH2027_T1 S. 64; C-05', 'Erstattung wie Kosten geplant')
+       'HH2027_T1 S. 64', 'Erstattung wie Kosten geplant')
 sz_hi = {j: max(0.0, (sz[min(j, 2030)] - sz[2027])) for j in JAHRE}
 risiko('E6', 'E', 'Schlüsselzuweisung und Übergangs-FAG', 'teilweise', 'mittel', null, sz_hi,
        f'Plan erhöht die Schlüsselzuweisung 2028/29 von {de(sz[2027])} auf {de(sz[2028])} Mio. EUR, ohne die Rechnung zu nennen; '
        'ein FAG für 2027 liegt nicht vor. Tritt ein, wenn das Übergangs-FAG den Leuna-Rückgang nicht oder später ausgleicht.',
-       'HH2027_T1 S. 765 (Konto 411101), S. 27; C-03', 'Anstieg ohne Herleitung')
+       'HH2027_T1 S. 765 (Konto 411101), S. 27', 'Anstieg ohne Herleitung')
 kl_darl = {j: 10.0 if j == 2029 else 0.0 for j in JAHRE}
 risiko('E7', 'E', 'Klinikum zahlt das Liquiditätsdarlehen nicht zurück', 'nein', 'mittel', null, kl_darl,
        f'Das Darlehen des Kreises über 10 Mio. EUR läuft Ende 2029 aus. Der Wirtschaftsplan zeigt Fehlbeträge ab 2027 '

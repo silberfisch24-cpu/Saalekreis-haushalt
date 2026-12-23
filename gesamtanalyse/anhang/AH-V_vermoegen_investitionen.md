@@ -19,7 +19,7 @@ Dieser Anhang belegt Teil V: Zeitreihen, Bilanzwerte, die Rechenwege der Folgela
 | Netto-Belastung aus Anlagen | 5,8 | 5,3 | 5,2 | 5,3 | 5,3 | 5,3 | 5,6 | 6,5 | 7,0 | 7,3 | 7,5 | 7,9 |
 | Zinssaldo (Erträge minus Aufwand) | – | – | – | – | – | – | +1,0 | +0,7 | +0,5 | −1,6 | −2,3 | −2,3 |
 
-2019–2025 Ist, 2026 Ansatz, 2027 Plan, 2028–2030 Finanzplanung HH 2027[^q1]. Zinssaldo vor 2025 nicht erhoben (Kredite und Zinsen der Vorjahre: C-09).
+2019–2025 Ist, 2026 Ansatz, 2027 Plan, 2028–2030 Finanzplanung HH 2027[^q1]. Zinssaldo vor 2025 nicht erhoben (Kredite und Zinsen der Vorjahre: T10 V3).
 
 ## 2. Kennzahlen und Mengen
 
@@ -46,7 +46,7 @@ Ende 2025: Jahresabschluss erstellt, noch nicht geprüft; Werte aus den Bilanzke
 - **Mittelabfluss** = Ist ÷ verfügbar (Ansatz plus Übertrag aus dem Vorjahr), Mittel 2019–2024 als einfacher Durchschnitt der Quoten; 2026 verfügbar 79,5 Mio. EUR laut Satzung, nach dem 1. Nachtrag 73,5 Mio. EUR[^q6].
 - **Sondervermögen** frei = 56,75 minus 32,89 = 23,9 Mio. EUR (Summe je Maßnahme aus Anlage 3)[^q7].
 - **Bilanz Ende 2025:** Sonderposten = (Eigenkapital + Sonderposten) minus Eigenkapital; Investitionskredite = Fremdkapital minus kurzfristige Verbindlichkeiten; kurzfristige Forderungen = (liquide Mittel + kurzfristige Forderungen) minus liquide Mittel[^q2].
-- Maßnahmen in Teil V sind Steuerungsregeln ohne eigenen Einsparbetrag; ihre Wirkung entsteht über den Kredit- und Zinspfad des Modells (C-09, C-11).
+- Maßnahmen in Teil V sind Steuerungsregeln ohne eigenen Einsparbetrag; ihre Wirkung entsteht über den Kredit- und Zinspfad des Modells (B-04; Abschlussrechnung).
 
 ## 4. Gegenprobe 2026/2027
 

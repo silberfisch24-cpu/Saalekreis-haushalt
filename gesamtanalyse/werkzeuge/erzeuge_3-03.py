@@ -32,7 +32,7 @@ ROOT = Path(__file__).resolve().parents[2]
 ZIEL = ROOT / "gesamtanalyse" / "0_einleitung" / "3_handlungsrahmen"
 DB = ROOT / "db" / "haushalt.sqlite"
 T7 = ROOT / "analysen" / "leuna_kreisumlage"
-C01 = ROOT / "gesamtanalyse" / "C_risiken_szenarien" / "daten" / "C-01.json"
+C01 = ROOT / "gesamtanalyse" / "C_risiken_szenarien" / "archiv" / "daten" / "C-01.json"   # archiviert 23.12.2026
 C02 = C01.with_name("C-02.json")
 ZAHLEN_6 = ROOT / "gesamtanalyse" / "0_einleitung" / "6_grundannahmen" / "daten" / "6-ZAHLEN.json"
 # Mio. EUR je Hebesatzpunkt, Szenario a (Einnahmen wie bisher), aus 6-ZAHLEN.json (T19) übernommen

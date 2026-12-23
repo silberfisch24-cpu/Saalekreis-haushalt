@@ -17,10 +17,9 @@ Rechenweg (Mio. EUR des jeweiligen Jahres)
     PNVG   9,5 Mio. in 2028, danach +3,5 % / 9,5 Mio. bis 2031 laut eigenem Wirtschaftsplan, 2032 +3,5 %
     HAVAG  Finanzplanung bis 2030, danach +3,5 %
     Land   Anstieg je Jahr laut Finanzplanung ohne durchgeleitete Landesnetz-Linien
-    Schritt: schwach genutzte Buskilometer im neuen Netz ab Mai 2029, siehe Eingaben
-    Linien aus StadtLand+/S 11 und Kilometer der Linie 5 sind offen und nicht angesetzt (nur Größenordnung).
-  Zielpfad = Plan 2027 mal 3,5 % im Jahr. Alle Schritte beginnen ab dem Haushalt 2028.
-  Zuschuss Schülerbeförderung = Plan 2027, danach +3,5 %, abzüglich Schritt im freigestellten Verkehr.
+    Schwach genutzte Buskilometer ab Mai 2029, Linien aus StadtLand+/S 11 und Kilometer der Linie 5 sind offen und nicht angesetzt (nur Größenordnung).
+  Zielpfad = Plan 2027 mal 3,5 % im Jahr. Alle Maßnahmen beginnen mit dem Haushalt 2028.
+  Zuschuss Schülerbeförderung = Plan 2027, danach +3,5 %; der freigestellte Verkehr ist offen und nicht angesetzt.
   Trend = linear aus Ist 2020 (vorläufig) und Ist 2025.
 """
 import csv, sqlite3, sys
@@ -156,18 +155,9 @@ def main():
             z["OBS"][j] = z["OBS"][j - 1] * (obs_fp if best else k)
             z["PNVG"][j] = e["pnvg_wp_2028"] / 1e3 if j == 2028 or (best and j <= 2031) else z["PNVG"][j - 1] * k
             z["HAVAG"][j] = havag[j] if j in havag else z["HAVAG"][j - 1] * k
-        a_netz = e["netz_real"]
-        schritt = {"netz": {}}
-        zuschuss = {}
-        for j in WIRK:
-            anteil_jahr = 0 if j < 2029 else (8 / 12 if j == 2029 else 1)
-            rest = z["OBS"][j] + z["PNVG"][j] - linien_2025 * k ** (j - 2025)
-            schritt["netz"][j] = rest * a_netz / 100 * v * anteil_jahr
-            zuschuss[j] = (sum(z[u][j] for u in UN) - (land[2027] + land_plus * (j - 2027)) + ur[2027] * k ** (j - 2027)
-                           - sum(s[j] for s in schritt.values()))
-        return z, schritt, zuschuss
-    z_real, s_real, real = pfad(False)
-    z_best, s_best, best = pfad(True)
+        return z, {j: sum(z[u][j] for u in UN) - (land[2027] + land_plus * (j - 2027)) + ur[2027] * k ** (j - 2027) for j in WIRK}
+    z_real, real = pfad(False)
+    z_best, best = pfad(True)
     z_ohne = {(u, j): zahl[u, 2027][0] * k ** (j - 2027) for u in UN for j in WIRK}
     nur_kosten = {j: summe(2027, 0) * k ** (j - 2027) - (land[2027] + land_plus * (j - 2027)) + ur[2027] * k ** (j - 2027) for j in WIRK}
 
@@ -181,13 +171,9 @@ def main():
                                frei_anstieg=r(b - a), frei_anteil_am_anstieg_prozent=r((b - a) / (bk[2027] - bk[2025]) * 100, 0),
                                frei_anstieg_prozent=r((b / a - 1) * 100, 0))
     frei27 = sum(bk[2027] - t27 * m for m in (10, 12)) / 2
-    voll = {2028: 1 / 3, 2029: 2 / 3}
-
-    def pfad_s(anteil):
-        s = {j: frei27 * k ** (j - 2027) * anteil / 100 * voll.get(j, 1) for j in WIRK}
-        return s, {j: sb[25, 2027][0] * k ** (j - 2027) - s[j] for j in WIRK}
-    ss_real, sreal = pfad_s(e["frei_real"])
-    ss_best, sbest = pfad_s(e["frei_best"])
+    # Keine Maßnahme mit belegter Höhe: realistisch und Best Case sind die Fortschreibung mit 3,5 %
+    sreal = {j: sb[25, 2027][0] * k ** (j - 2027) for j in WIRK}
+    sbest = dict(sreal)
 
     # ---- 4 Vergleich mit Zielpfad und Trend
     def vergleich(ist, re, be):
@@ -209,7 +195,7 @@ def main():
     zus = {f"{z}": {j: (oe[z, j][0] + sb[z, j][0], "") for j in (2020, 2025, 2026, 2027, 2028, 2029, 2030)} for z in (17, 25)}
     v_ges = vergleich({(25, j): x for j, x in zus["25"].items()}, {j: real[j] + sreal[j] for j in WIRK}, {j: best[j] + sbest[j] for j in WIRK})
 
-    # ---- 5 Bindung im Verlauf (Zahlung an die Unternehmen, realistischer Pfad vor Schritten)
+    # ---- 5 Bindung im Verlauf (Zahlung an die Unternehmen, realistischer Pfad)
     bindung = {}
     for j in range(2027, 2033):
         lin = linien_2025 * k ** (j - 2025)
@@ -245,8 +231,8 @@ def main():
     # ---- 7 Übergabe an die Abschlussrechnung (Format wie D06-SOZ): Wirkung der Maßnahmen getrennt von der Reserve zum Zielpfad
     bedarf = {nm: {j: sum(z_ohne[u, j] - z[u][j] for u in ("OBS", "PNVG")) for j in WIRK} for nm, z in (("real", z_real), ("best", z_best))}
     produkte = {
-        "54711": {f"wirkung_{nm}": {j: r(bedarf[nm][j] + st["netz"][j], 3) for j in WIRK} for nm, st in (("real", s_real), ("best", s_best))},
-        "24111": {f"wirkung_{nm}": {j: r(st[j], 3) for j in WIRK} for nm, st in (("real", ss_real), ("best", ss_best))}}
+        "54711": {f"wirkung_{nm}": {j: r(bedarf[nm][j], 3) for j in WIRK} for nm in ("real", "best")},
+        "24111": {f"wirkung_{nm}": {j: 0.0 for j in WIRK} for nm in ("real", "best")}}
 
     # Absolute Pfade ab Plan 2027. Das Personal steigt in den Pfaden mit 3,5 % im Jahr und zählt nur im Querschnitt,
     # deshalb gilt für die Abschlussrechnung die Fassung ohne Personal.
@@ -273,8 +259,8 @@ def main():
             zuschuss_2032={nm: r(v[nm][2032], 3) for nm in ("real", "best")}, zielpfad_2032=r(v["zielpfad"][2032], 3),
             reserve_jahr=reserve, reserve_2032={nm: w[2032] for nm, w in reserve.items()})
     erreichbar = {"OEPNV": wachstum("ÖPNV", ["54711"], oe, v_oe), "SCHUELER": wachstum("Schülerbeförderung", ["24111"], sb, v_sb)}
+    bus_ohne_linien = z_real["OBS"][2032] + z_real["PNVG"][2032] - linien_2025 * k ** 7
     bez = bez_fag()
-    aus_s = lambda s: {n: {j: r(x) for j, x in w.items()} for n, w in s.items()}
     daten = dict(
         titel="ÖPNV und Schülerbeförderung", status="vorläufig",
         eingaben=e,
@@ -290,8 +276,6 @@ def main():
         zahlungspfad_real={u: {j: r(x) for j, x in w.items()} for u, w in z_real.items()},
         zahlungspfad_best={u: {j: r(x) for j, x in w.items()} for u, w in z_best.items()},
         obs_finanzplan_prozent=r((obs_fp - 1) * 100, 1),
-        schritte_real=aus_s(s_real) | {"freigestellt": {j: r(x) for j, x in ss_real.items()}},
-        schritte_best=aus_s(s_best) | {"freigestellt": {j: r(x) for j, x in ss_best.items()}},
         zahlung_nach_bedarf={nm: {j: r(sum(z_ohne[u, j] - w[u][j] for u in ("OBS", "PNVG"))) for j in WIRK} for nm, w in (("real", z_real), ("best", z_best))},
         linie5_finanzplanung={j: r(z_ohne["HAVAG", j] - z_real["HAVAG"][j]) for j in WIRK},
         schueler=dict(schaetzung=schaetz, frei_2027_mitte=r(frei27), konten={"542901": {j: r(x) for j, x in bk.items()}, "542902": {j: r(x) for j, x in pf.items()}},
@@ -301,7 +285,8 @@ def main():
         pfad_zuschussbedarf=pfade, produkte=produkte, erreichbares_wachstum=erreichbar,
         pnvg_je_km_ist_2025=r(zahl["PNVG", 2025][0] * 1e3 / e["pnvg_km_2025"]),
         kreisvergleich=kreisvergleich,
-        offen_2032=dict(netz_10_prozent={nm: r(st["netz"][2032] / e["netz_real"] * e["netz_offen"]) for nm, st in (("real", s_real), ("best", s_best))},
+        offen_2032=dict(schwach_genutzte_fahrten=[r(bus_ohne_linien * e[f"netz_offen_{n}"] / 100 * v) for n in ("klein", "gross")],
+                        freigestellter_verkehr=[r(frei27 * k ** 5 * e[f"frei_offen_{n}"] / 100) for n in ("klein", "gross")],
                         linien_25_prozent=r(linien_2025 * k ** 7 * e["offen_linien"] / 100), linien_gesamt=r(linien_2025 * k ** 7)),
         bindung=bindung, linie5=linie5)
     g.speichere(AUS, PID, daten, erzeugt_von="gesamtanalyse/werkzeuge/erzeuge_d06_oepnv.py")
@@ -370,7 +355,7 @@ def grafik_zerlegung(z):
 
 def grafik_bindung(b):
     svg = g.Svg("Bis April 2029 ist wenig frei, danach wird der ganze Busverkehr neu entschieden",
-                "Zahlungen an die drei Unternehmen 2027–2032 nach Bindung, realistischer Pfad vor den Schritten", b=760, h=270)
+                "Zahlungen an die drei Unternehmen 2027–2032 nach Bindung, realistischer Pfad", b=760, h=270)
     y = g.achse_y(svg, 0, 30, 5, 28, 202, 60, 740)
     felder = [("linie5", "Linie 5: Vertrag bis 2039", g.IST), ("bus_sued_vertrag", "Bus Süd: Vertrag bis 04/2029", g.RASTER),
               ("bus_nord_haushaltsplan", "Bus Nord: Höchstbetrag im Haushaltsplan", g.GUT_ZUSATZ), ("linien_entscheidbar", "neue Linien: Beschluss mit Haushalt 2028", "#6b4c9a"),

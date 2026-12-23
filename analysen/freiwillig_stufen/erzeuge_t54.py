@@ -2,7 +2,7 @@
 """T54: freiwillige Leistungen 2028-2032 schrittweise senken (Zuschüsse an Dritte, Sachmittel eigener Kultureinrichtungen).
 Liest DB, D05-*.json und t19_abschluss.json; schreibt out/. Aufruf aus dem Repo-Root:
 python3 -I analysen/freiwillig_stufen/erzeuge_t54.py"""
-import csv, json, os, sqlite3
+import csv, json, os, re, sqlite3
 HIER = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(os.path.dirname(HIER))
 os.chdir(ROOT)
@@ -11,6 +11,8 @@ DB = sqlite3.connect('file:db/haushalt.sqlite?mode=ro', uri=True)
 JAHRE = range(2028, 2033)
 PREIS = 1.035                      # Preisfortschreibung des Modells (Regel B5)
 KUERZ, STUFE = 0.25, 0.05
+# Faktor 2025 -> 2032 aus dem Kapitel TH 05, damit der Best-Case-Rest genau dieselbe Fortschreibung abzieht
+FAKTOR_2032 = float(re.search(r'^FORTSCHREIBUNG = ([\d.]+)', open('gesamtanalyse/werkzeuge/erzeuge_steckbrief_daten.py', encoding='utf-8').read(), re.M).group(1))
 
 def konten(p):
     q = """select sachkonto, zeile_nr, jahr, betrag_eur, seite from wert where produkt_nr=? and dokument_id='HH2027_T1'
@@ -107,12 +109,12 @@ for p in ab:
     h = json.load(open(f'gesamtanalyse/D_einzelanalysen/TH05/daten/D05-{p}.json', encoding='utf-8'))['hebel']
     alt = h['pfad_kuerzung_best']['2032'] - ab[p]['abzug']['2032']
     basis = sum(r['ist_2025'] for r in zus if r['produkt'] == p) + sum(r['sach'] for r in haus if r['produkt'] == p)
-    pfad = {j: h['pfad_kuerzung_best'][str(j)] - ab[p]['abzug'][str(j)] - KUERZ * 1.27 * basis / 1e6 * (j - 2027) / 5 for j in JAHRE}
-    rest[p] = {'pfad_neu': pfad, 'alt': alt, 'neu': alt - KUERZ * 1.27 * basis / 1e6, 'basis': basis}
+    pfad = {j: h['pfad_kuerzung_best'][str(j)] - ab[p]['abzug'][str(j)] - KUERZ * FAKTOR_2032 * basis / 1e6 * (j - 2027) / 5 for j in JAHRE}
+    rest[p] = {'pfad_neu': pfad, 'alt': alt, 'neu': alt - KUERZ * FAKTOR_2032 * basis / 1e6, 'basis': basis}
 
 def s(liste, k): return sum(r[k] for r in liste)
 kern = [r for r in haus if r['produkt'] != '27111']
-erg = {'zuschuesse_ist': s(zus, 'ist_2025'), 'zuschuesse_plan': s(zus, 'plan_2027'), 'sach_ist': s(kern, 'sach'),
+erg = {'zuschuesse_ist': s(zus, 'ist_2025'), 'zuschuesse_plan': s(zus, 'plan_2027'), 'sach_ist': s(kern, 'sach'), 'sach_plan': sum(r['gruppen']['Sachmittel'][1] for r in kern),
        'weg1': {j: s(zus, f'w1_{j}') for j in JAHRE}, 'weg2': {j: s(zus, f'w2_{j}') for j in JAHRE}, 'weg2_heute': {j: s(zus, f'heute_{j}') for j in JAHRE},
        'sach_fest': {j: s(kern, f'fest_{j}') for j in JAHRE}, 'sach_heute': {j: s(kern, f'heute_{j}') for j in JAHRE}, 'sach_netto': {j: s(kern, f'netto_{j}') for j in JAHRE},
        'best_alt': sum(v['alt'] for v in rest.values()), 'best_neu': sum(v['neu'] for v in rest.values()), 'best_rest': rest}
@@ -141,9 +143,10 @@ t += ['', 'Best Case, übrige Kürzung 2032: ' + f"{erg['best_neu']:.2f} statt {
       '## Zuschüsse an Dritte', '', '| Posten | Ort | Konto | Ist 2025 | Plan 2027 | ab | ' + ' | '.join(map(str, JAHRE)) + ' | Seite |', '|---|---|---|---|---|---|' + '---|' * 6]
 for r in zus:
     t.append(f"| {r['posten']} | {r['gemeinde']} | {r['produkt']}.{r['konten']} | {Z(r['ist_2025'])} | {Z(r['plan_2027'])} | {r['ab']} | " + ' | '.join(Z(r[f'w2_{j}']) for j in JAHRE) + f" | {r['seite']} |")
-t += ['', '## Eigene Kultureinrichtungen, Ist 2025', '', '| Einrichtung | Kosten | Personal | Gebäude | Abschreibung | Sachmittel | Zuschuss | Wirkung 2032 |', '|---|---|---|---|---|---|---|---|']
+t += ['', '## Eigene Kultureinrichtungen, Ist 2025', '', '| Einrichtung | Kosten | Personal | Gebäude | Abschreibung | Sachmittel | Sachmittel Plan 2027 | Zuschuss | Wirkung 2032 |', '|---|---|---|---|---|---|---|---|---|']
 for r in haus:
-    t.append(f"| {r['haus']} | {Z(r['kosten'])} | " + ' | '.join(Z(r['gruppen'].get(g, [0])[0]) for g in ('Personal', 'Gebäude', 'Abschreibung', 'Sachmittel')) + f" | {Z(r['zuschuss'])} | {Z(r['netto_2032'])} |")
-t += ['', 'Die Kreisvolkshochschule ist nur zum Vergleich genannt und nicht in den Summen.', '']
+    t.append(f"| {r['haus']} | {Z(r['kosten'])} | " + ' | '.join(Z(r['gruppen'].get(g, [0])[0]) for g in ('Personal', 'Gebäude', 'Abschreibung', 'Sachmittel')) + f" | {Z(r['gruppen']['Sachmittel'][1])} | {Z(r['zuschuss'])} | {Z(r['netto_2032'])} |")
+t += ['', f"Sachmittel ohne Kreisvolkshochschule: Ist 2025 {Z(erg['sach_ist'])}, Plan 2027 {Z(erg['sach_plan'])}, Zielwert ab 2028 {Z(erg['sach_ist'] * (1 - KUERZ))} (gegen Plan 2027 −{100 * (1 - erg['sach_ist'] * (1 - KUERZ) / erg['sach_plan']):.0f} %).",
+      '', 'Die Kreisvolkshochschule ist nur zum Vergleich genannt und nicht in den Summen.', '']
 open(os.path.join(OUT, 'TABELLEN.md'), 'w', encoding='utf-8').write('\n'.join(t))
 print('T54:', ueb['summe_real'])

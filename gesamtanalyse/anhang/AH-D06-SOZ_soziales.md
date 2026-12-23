@@ -89,7 +89,15 @@ Die Statistik zählt alle Haushalte im Kreisgebiet, auch die Fälle von Gemeinde
 | Unbearbeitete Erstanträge | – | 400 | 680 | – |
 | Arbeitsmenge (Zahlfälle und offene Anträge) | 1.544 | – | 2.904 | 3.002 |
 
-Der Ausschuss nennt gerundete Stichtagswerte. Sie liegen deutlich über der Kennzahl im Haushaltsplan; warum, ist offen. Beide Reihen dürfen nicht gemischt werden. Bearbeitungsdauer: 6 bis 7 Monate im September 2024, 9 Monate Anfang 2025, 5 Monate im August 2025 (aus der Grafik abgelesen); Richtwert des Landes vier bis sechs Wochen. Rund 2.500 Fälle werden nach Angabe der Verwaltung vier- bis fünfmal im Jahr neu geprüft; daraus leitet sie einen Bedarf von 19 Stellen ab.[^q9]
+Der Ausschuss nennt gerundete Stichtagswerte. Sie liegen deutlich über der Kennzahl im Haushaltsplan; warum, ist offen. Beide Reihen dürfen nicht gemischt werden.
+
+| Bearbeitungsdauer | Ausschuss | Meldung an das Land[^q22] |
+|---|---|---|
+| Ende 2024 / Anfang 2025 | 9 Monate (Grafik, Januar) | 9 Wochen (31.12.2024) |
+| Juli 2025 | 5 Monate (Grafik) | 30 Wochen, rund 7 Monate (31.07.2025) |
+| Richtwert des Landes | – | 4 bis 6 Wochen |
+
+Beide Reihen widersprechen sich: Im Ausschuss sinkt die Dauer 2025, in der Meldung an das Land steigt sie. Frage: Welche Zählung gilt, und wie lange dauert es heute?
 
 **Befristete Stellen beim Wohngeld laut Stellenplan**
 
@@ -105,13 +113,70 @@ Der Ausschuss nennt gerundete Stichtagswerte. Sie liegen deutlich über der Kenn
 
 Die befristeten Stellen gelten für Wohngeld und Bildung und Teilhabe zusammen und stehen nur nachrichtlich im Stellenplan, also zusätzlich zu den Dauerstellen.[^q18] Eine solche Stelle zum Ausgleich von Teilzeit steht seit 2021 in jedem Plan, jeweils mit neuem Enddatum. Einen Vermerk, dass Dauerstellen später wegfallen, enthält der Stellenplan 2027 beim Wohngeld nicht. Im September 2024 sprach der Ausschuss von sechs befristeten Stellen, von denen vier entfristet werden sollten; das ist im März 2025 geschehen.[^q9]
 
-**Weitere Möglichkeiten beim Wohngeld**
+**Wohngeld: Was Pflicht ist, was Ermessen und was nicht geht**
 
-- **Zwischenprüfung:** Von Amts wegen ist neu zu entscheiden, wenn das Einkommen um mehr als 15 % steigt, die Miete um mehr als 15 % sinkt oder der Haushalt kleiner wird. Mehr Wohngeld gibt es auf Antrag ab 10 % Änderung (§ 27 Abs. 1 und 2 WoGG). Die Verwaltung nennt vier bis fünf Prüfungen je Fall und Jahr wegen Renten-, Miet- und Betriebskostenanpassungen.[^q9] Ob ein Teil davon entbehrlich ist, ist offen.
-- **Neues Recht ab 2027:** Nach dem Entwurf genügen beim Einkommen häufiger Pauschalen, Änderungen zählen erst ab drei Monaten Dauer, und bei Bewilligung für höchstens sechs Monate entfällt die Zwischenprüfung.[^q19]
-- **Online-Antrag:** Nach Angaben des Landes ist der Erstantrag in allen Wohngeldbehörden nutzbar und mit dem Fachverfahren verbunden.[^q20] Wie viele Anträge im Saalekreis so eingehen, ist offen.
-- **Vorläufige Zahlung:** Bei langer Bearbeitung kann Wohngeld vorläufig gezahlt werden (§ 26a WoGG). Das verkürzt das Warten, spart aber keine Arbeit.
-- **Zusammenarbeit:** Gemeinden ab 20.000 Einwohnern haben eine eigene Zuständigkeit (§ 3 Abs. 3 AllgZustVO-Kom). Eine gemeinsame Bearbeitung mit der Stadt Merseburg wäre zu prüfen; Vorteil und Bereitschaft sind nicht bekannt.
+| Frage | Einordnung | Regel |
+|---|---|---|
+| Neu entscheiden, wenn das Einkommen um mehr als 15 % steigt, die Miete um mehr als 15 % sinkt oder der Haushalt kleiner wird | Pflicht | § 27 Abs. 2 WoGG |
+| Erhöhungsantrag bearbeiten (größerer Haushalt, Miete oder Einkommen über 10 % verändert) | Pflicht | § 27 Abs. 1 WoGG |
+| Prüfen, wenn eine erhebliche Änderung möglich erscheint; nach einer Mitteilung des Haushalts auch ohne Änderung einen Bescheid erteilen | Pflicht | VwV Nr. 27.22 Abs. 1 und 4 |
+| Neu entscheiden wegen üblicher jährlicher Rentenerhöhung | nicht vorgesehen, „nicht erheblich“ | VwV Nr. 25.11 Abs. 3, 27.22 Abs. 2 |
+| Prüfen wegen Betriebs- oder Heizkostenguthaben | nicht vorgesehen, „kein Anlass“ | VwV Nr. 27.23 Abs. 2 |
+| Regelmäßiger Datenabgleich | Ermessen („darf“) | § 33 Abs. 2 WoGG |
+| Bewilligungen durch eine zweite Person gegenprüfen | Begrenzen nur bei Überlastung und mit Zustimmung der Fachaufsicht | Hinweise des Bundes 14.07.2023, S. 6 |
+
+| Frage | Einordnung | Regel |
+|---|---|---|
+| Bis 24 Monate bewilligen | Ermessen, nur bei voraussichtlich gleichbleibenden Verhältnissen; zwölf Monate sind die Regel | § 25 Abs. 1 WoGG |
+| Abweichen von zwölf Monaten wegen der Geschäftslage der Behörde | Ermessen, wenn sich Anträge sonst stark häufen | VwV Nr. 25.11 Abs. 2 |
+| Vorläufig zahlen bei langer Bearbeitung | Ermessen; verkürzt das Warten, spart keine Arbeit | § 26a WoGG |
+| Ohne neuen Antrag weiterzahlen | nicht zulässig | § 22 Abs. 1 WoGG |
+| Wegen einer bevorstehenden Rechtsänderung länger oder kürzer bewilligen | nicht zulässig | VwV Nr. 25.11 Abs. 4 |
+
+VwV ist die Verwaltungsvorschrift des Bundes von 2017.[^q19] Sie nennt noch höchstens 18 Monate und bei Erhöhungen 15 %; das Gesetz geht mit 24 Monaten und 10 % vor. Nach Angabe des Bundesrats ist 2017 die letzte Änderung.
+
+**Zuständigkeit und Kosten.** Zuständig sind Landkreise, kreisfreie Städte und Gemeinden ab 20.000 Einwohnern (§ 3 Abs. 3 AllgZustVO-Kom). Das Wohngeld tragen Bund und Land je zur Hälfte (§ 32 WoGG). Die Verwaltungskosten trägt der Kreis; die Pauschale des Landes für übertragene Aufgaben wird nach Einwohnern verteilt (§ 4 FAG), nicht nach Fällen. Mehr Fälle bringen dem Kreis also nicht unmittelbar mehr Geld.
+
+**Wie viele Stellen das Wohngeld braucht**
+
+| Quelle | Wohngeld | Bildung und Teilhabe | gemeinsam | zusammen |
+|---|---|---|---|---|
+| Aussage der Verwaltung, 22.09.2025 | – | – | – | 19 |
+| Berechnung der Verwaltung, 10.11.2025 | 9,1 | 2,0 | 1,9 | **13,1** |
+| Stellenplan 2027, nur Sachbearbeitung | 14,45 | 4,55 | – | 19,0 |
+| davon besetzt am 30.06.2026 | 13,1 | 4,1 | – | 17,2 |
+
+Die 19 Stellen stimmen genau mit der Sachbearbeitung im Stellenplan überein; gemeint ist also vermutlich der heutige Plan und keine weitere Aufstockung. Die Berechnung enthält keinen Posten für Rückstände und keinen für Leitung.[^q22] Im Vorbericht 2026 hält die Verwaltung selbst „mittelfristig ein Abschmelzen“ des Bedarfs für möglich, wenn Abläufe digitaler werden (HH 2026 S. 36, für alle befristet verstärkten Bereiche).
+
+**Was in der Berechnung steckt**
+
+| Arbeit beim Wohngeld | Menge im Jahr | Stunden | Stellen |
+|---|---|---|---|
+| Anträge, Erhöhungen, Änderungen, Aufhebungen | 5.522 | 11.251 | 7,8 |
+| Gegenprüfung aller Fälle durch eine zweite Person | 6.074 | 1.256 | 0,9 |
+| Datenabgleich | 1.930 | 563 | 0,4 |
+| Zurückgezogene Anträge, Vorabrechnungen | 268 | 101 | 0,1 |
+
+**Zwischenprüfungen.** Im September sprach die Verwaltung von rund 2.500 Fällen, die „vier- bis fünfmal jährlich“ zu prüfen und zu bescheiden seien; das wären 10.000 bis 12.500 Vorgänge. Ihre Berechnung enthält 5.522, die Statistik 2025 mit Prognose ab September rund 5.700 (Grafik abgelesen), also gut zwei je Fall einschließlich der Anträge selbst. Mit vier Vorgängen je Fall käme die Berechnung auf rund 19 Stellen (eigene Rechnung, gleiche Zeit je Vorgang). Die offene Frage ist deshalb, welche Menge stimmt.
+
+**Zeit je Vorgang.** Der Kreis rechnet im Mittel mit 122 Minuten je Vorgang (11.251 Stunden für 5.522 Vorgänge), der Bund setzt pauschal 70 Minuten je Wohngeldantrag an.[^q23] Was beide jeweils mitzählen, ist nicht gleich beschrieben; der Unterschied ist deshalb nur ein Anlass zur Nachfrage, kein Beleg für zu viel Aufwand.
+
+**Möglichkeiten und Aussagen der Verwaltung**
+
+| Möglichkeit | Was die Verwaltung sagt | Was Recht und Zahlen zeigen | Ergebnis |
+|---|---|---|---|
+| Stellen an der Bemessung ausrichten | Die Organisation habe den Bedarf „sehr sorgfältig“ geprüft; eine externe Betrachtung „werde ausdrücklich begrüßt“ (22.09.2025, S. 2–3) | 13,1 berechnet, 19 geplant; Rückstände nicht beziffert | zuerst klären |
+| Übliche Rentenerhöhung nicht neu bescheiden | Prüfung „aufgrund von Renten-, Miet- und Betriebskostenanpassungen“ (22.09.2025, S. 2) | keine Pflicht unter 15 % Änderung. Meldet der Haushalt etwas, ist aber ein Bescheid nötig | offen |
+| Rentnern 24 Monate bewilligen | keine Aussage gefunden; Fälle seien schwieriger, „oftmals Mehrpersonenhaushalte“ (23.09.2024, S. 4) | Bund nennt Rentner ausdrücklich. 66 % der Haushalte leben 2025 vor allem von Rente (2022: 68 %); Mehrpersonenhaushalte stiegen von 405 auf 920[^q21] | möglich |
+| Gegenprüfung begrenzen | alle Fälle, davon 30 % vollständig (10.11.2025, S. 9) | nur bei Überlastung und mit Zustimmung der Fachaufsicht | möglich, höchstens 0,9 Stellen |
+| Befristete Stelle auslaufen lassen, freie Stellen nicht besetzen | Erst unbefristete Einstellungen brachten „eine spürbare Entlastung“ (22.09.2025, S. 3) | Rückstände bestehen; Richtwert verfehlt | verworfen |
+| Neues Recht nutzen | 2023: „Es fehlt an (wirksamen) Verfahrenserleichterungen“ (Präsentation, S. 9) | gilt ohnehin ab 2027, Wirkung klein | kein eigener Vorschlag |
+
+- **Wirkung der 24 Monate.** Je 1.000 geeignete Haushalte entfallen rund 500 Folgeanträge im Jahr. Bei 105 Minuten für einen einfachen Fall sind das rund 0,6 Stellen. Zwischenprüfungen fallen dadurch nicht weg. Wie oft der Kreis schon länger als zwölf Monate bewilligt, steht in keiner Unterlage.
+- **Erleichterungen des Bundes.** Seit Dezember 2022 dürfen Behörden bei Überlastung einfacher prüfen: Angaben zu Unterhalt und Vermögen gelten als glaubhaft, Folgeanträge sind ausnahmsweise formlos möglich, und beim Einkommen genügen drei Monate als Nachweis. Rückläufe aus dem Datenabgleich dürfen liegen bleiben, sind aber nachzuholen; das ist Aufschub, keine Ersparnis. Das Land hat den Kreis 2025 ausdrücklich darauf hingewiesen.[^q22] Ob der Kreis sie nutzt, ist offen.
+- **Neues Gesetz ab 2027.** Eine Änderung zählt erst, wenn sie mindestens drei Monate dauert. Die Hinweise des Bundes nannten bisher schon mehr als vier Monate, hier bringt das Gesetz also keine Entlastung. Bei Bewilligung bis sechs Monate entfällt die Prüfung von Amts wegen, und beim Einkommen genügen häufiger Pauschalen. § 25 bleibt unverändert; der geplante Verzicht auf Erstattungsansprüche wurde gestrichen. Die Fortschreibung zum 1. Januar 2027 entfällt, laufende Bescheide müssen also nicht deswegen neu berechnet werden. Die im Gesetz genannte Entlastung der Länder stammt aus gestrichenen Kürzungen und gilt deshalb nicht.[^q19]
+- **Online-Antrag.** Erst- und Folgeantrag auf Mietzuschuss laufen nach Angaben des Landes in allen Wohngeldbehörden online und direkt ins Fachverfahren, für die Kommunen kostenfrei bis mindestens Ende 2027. Für Mai 2027 ist ein Dienst zum Nachreichen von Unterlagen angekündigt.[^q20] Das passt zum Problem, das die Verwaltung nennt: unvollständige Anträge und mehrfaches Nachfordern (24.03.2025, S. 4). Wie viele Anträge im Saalekreis online eingehen, ist offen.
+- **Organisationsuntersuchung.** Eine frühere Untersuchung im Sozial- und im Jugendamt gab es; ihr Ergebnis wurde nicht gefunden (Finanzausschuss 19.08.2025, S. 10). Eine neue für die ganze Verwaltung war 2025 mit 800.000 EUR geplant, hat sich verzögert und ist für 2027 neu eingeplant (HH 2027 S. 47). Einen eigenen Vorschlag braucht es dafür nicht.
 
 **Abgrenzung zum Querschnitt Personal.** In der realistischen Rechnung des Querschnitts ist die befristete Stelle nicht enthalten, weil er nur mit Dauerstellen rechnet. Im Best Case sind befristete Stellen pauschal enthalten. Weniger Dauerstellen beim Wohngeld wären Teil der dort angesetzten Wirkung. Im Kapitel Soziales wird deshalb in keinem Fall ein Betrag gezählt.
 
@@ -303,5 +368,8 @@ Für die Stellschrauben wurde kein übertragbares Beispiel mit geprüfter Einspa
 [^q16]: Sozial- und Gesundheitsausschuss 23.09.2024, Schreiben an den Landkreistag vom 12.08.2024, S. 2, und Niederschrift S. 4; 10.02.2025, Jahresübersicht 2024, S. 2; § 264 Abs. 7 SGB V
 [^q17]: Vergleich der Landkreise, Haushaltspläne 2026 (Saalekreis: HH 2026 S. 555–556); Einwohner am 31.12.2024; Fundstellen je Kreis in der Auswertung der Vergleichskreise
 [^q18]: HH 2024 S. 222, 271; HH 2025 S. 230, 281; HH 2026 S. 234, 287; HH 2027 S. 38, 226, 279; frühere Verlängerungen: HH 2021 S. 256, HH 2022 S. 260, HH 2023 S. 258
-[^q19]: BT-Drs. 21/8284, S. 2 und 13; Zustimmung des Bundesrats am 18.12.2026, BR-Drs. 738/26 (Suchauszug). Der beschlossene Wortlaut lag nicht vor
-[^q20]: Land Sachsen-Anhalt, Online-Dienst Wohngeld, Stand Mai 2026 (Suchauszug)
+[^q19]: BR-Drs. 284/17 (Verwaltungsvorschrift), S. 81–83, 88–89, 98 der Vorlage; BR-Drs. 738/26, Gesetzesbeschluss, S. 6–7 und 1071. Sitzung des Bundesrats; BT-Drs. 21/9694, S. 4 und 90–91; BT-Drs. 21/8284, S. 75
+[^q20]: Land Sachsen-Anhalt, Statusbericht Online-Dienst Wohngeld, Dezember 2026
+[^q21]: StaLa Sachsen-Anhalt, Bericht 6K701 Wohngeld, 2022 und 2025, Tab. 8 (S. 13) und Tab. 9 (S. 14); reine Wohngeldhaushalte im Kreisgebiet einschließlich Gemeinden mit eigener Wohngeldbehörde
+[^q22]: Sozial- und Gesundheitsausschuss 10.11.2025, Stellenplan 2026 und Stellenbemessung, S. 8–13 (S. 12–13: Schreiben des Ministeriums für Infrastruktur und Digitales); Bundesbauministerium, Hinweise zum Wohngeld vom 14.07.2023, S. 3–6; HH 2027 S. 225–226; Stellen = Stunden plus 10 % Rüstzeit, geteilt durch 1.590 Stunden
+[^q23]: BT-Drs. 21/8284, S. 75 (Gesetzentwurf); zur Verwaltungsvorschrift S. 98–99

@@ -25,10 +25,15 @@
 - Neue Abbildung: Fälle (mit Anteil Ukraine), Ausgaben und Ausgaben je Fall mit gleichen Jahren. Pfad und Reserve unverändert.
 - Für 2023 gibt es zwei Zählungen: 204 (Haushaltsplan) und 184 (Schreiben an den Landkreistag).
 
-## Wohngeld: Möglichkeiten und Stellen (23.12.)
-- Befristet laut Stellenplan 2027: eine Stelle bis 31.10.2027 (S. 279). Die vier Reformstellen von 2024 sind nicht mehr befristet geführt; Dauerstellen 7,07 (2024) → 15,17 (2026/2027).
-- Sechs Möglichkeiten mit Grundlage, Zeitpunkt und offener Frage in Kapitel Seite 3. Kein Personalbetrag im Kapitel, Abgrenzung zum Querschnitt mit T25 abgestimmt.
-- Wohngeldgesetz ab 2027: Zustimmung des Bundesrats nur als Suchauszug, Inhalt nach BT-Drs. 21/8284. Beschlossener Wortlaut fehlt.
+## Wohngeld: Aussagen der Verwaltung, Rechtslage, Stellen (23.12.)
+- **Kernbefund:** Die Verwaltung nannte am 22.09.2025 einen Bedarf von 19 Stellen; ihre eigene Berechnung vom 10.11.2025 ergibt 13,1 (Wohngeld 9,1, Bildung und Teilhabe 2,0, gemeinsam 1,9). Stellenplan 2027, nur Sachbearbeitung: 19,0 (14,45 + 4,55), besetzt 17,2. Rückstände sind in der Berechnung nicht enthalten.
+- Prüfhäufigkeit: genannt „vier- bis fünfmal jährlich“, berechnet 5.522 Vorgänge für rund 2.500 Fälle (gut zwei je Fall).
+- Fünf Möglichkeiten in Kapitel Seite 3 mit Rechtslage und Aussage der Verwaltung, Langfassung im Anhang. Verworfen: Stellen sofort streichen. Kein eigener Vorschlag mehr: neues Recht, externe Prüfung (läuft bzw. begrüßt).
+- 24 Monate bei Rentnern: Ermessen, wirkt nur auf Folgeanträge, nicht auf Zwischenprüfungen.
+- Befristet laut Stellenplan 2027: eine Stelle bis 31.10.2027 (S. 279). Dauerstellen 7,07 (2024) → 15,17 (2026/2027).
+- Kein Personalbetrag im Kapitel; zählt nur im Querschnitt Personal.
+- Nicht verwenden: Entlastung der Länder 11,84 Mio. EUR (BT-Drs. 21/9694), sie beruht auf gestrichenen Kürzungen.
+- Nicht gefunden: Landeserlasse 21.12.2022 und 17.07.2023, Verkündung des neuen Gesetzes.
 
 ## Für P besonders zu prüfen
 - Stufen im Ist-Trend (Ukraine): Lebensunterhalt 0,23 (2022), Krankenhilfe 0,45 Mio. EUR (2023), beide aus Personenzahl mal Betrag je Person gerechnet. Ohne sie läge der Trend 2032 um 0,95 Mio. EUR höher.

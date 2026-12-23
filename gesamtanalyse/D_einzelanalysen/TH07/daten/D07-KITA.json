@@ -1,0 +1,598 @@
+{
+ "id": "D07-KITA",
+ "erzeugt_von": "gesamtanalyse/werkzeuge/erzeuge_d07_kita.py",
+ "titel": "Kindertagesbetreuung",
+ "produkte": [
+  "36111"
+ ],
+ "status": "vorläufig",
+ "grundrechnung": {
+  "kosten_2020": 54.0285,
+  "kosten_2025": 66.0378,
+  "zuschuss_2020": 13.5522,
+  "zuschuss_2025": 16.4341,
+  "art_2020": "vorläufiges Ist",
+  "kosten_prozent_je_jahr": 4.1,
+  "zuschuss_steigerung_prozent": 21.3,
+  "zuschuss_prozent_je_jahr": 3.9
+ },
+ "zuschuss": {
+  "2020": 13.55,
+  "2021": 13.93,
+  "2022": 14.18,
+  "2023": 15.13,
+  "2024": 15.89,
+  "2025": 16.43,
+  "2026": 17.51,
+  "2027": 17.84,
+  "2028": 18.35,
+  "2029": 18.89,
+  "2030": 19.45
+ },
+ "kosten": {
+  "2020": 54.03,
+  "2021": 58.99,
+  "2022": 56.47,
+  "2023": 61.09,
+  "2024": 62.07,
+  "2025": 66.04,
+  "2026": 69.44,
+  "2027": 67.89,
+  "2028": 68.62,
+  "2029": 69.21,
+  "2030": 71.06
+ },
+ "belege_zuschuss": {
+  "2025": "HH2027_T1 S. 631",
+  "2026": "HH2027_T1 S. 631",
+  "2027": "HH2027_T1 S. 631",
+  "2028": "HH2027_T1 S. 631",
+  "2029": "HH2027_T1 S. 631",
+  "2030": "HH2027_T1 S. 631",
+  "2018": "HH2020_HP S. 584",
+  "2019": "HH2021_E S. 603",
+  "2020": "HH2022_E S. 597",
+  "2021": "HH2023_HP S. 609",
+  "2022": "HH2024_HP S. 643",
+  "2023": "HH2025_T1 S. 643",
+  "2024": "HH2026_T1 S. 639"
+ },
+ "zusammensetzung_2025": {
+  "pauschale": 13.633,
+  "elternbeitraege": 1.836,
+  "personal_netto": 1.02,
+  "gastkinder_netto": 0.264,
+  "landeszuweisung_13a": -0.326,
+  "uebriges": 0.007,
+  "anteil_pauschale_prozent": 83.0,
+  "anteil_elternbeitraege_prozent": 11.0,
+  "rueckzahlung_land_2025": 0.768
+ },
+ "ursachen_2020_2025": {
+  "pauschale_satz": 2.13,
+  "pauschale_kinder": -0.17,
+  "elternbeitraege": 0.56,
+  "landeszuweisung_13a": 0.32,
+  "personal_netto": -0.04,
+  "gastkinder_netto": 0.08,
+  "uebriges": -0.01
+ },
+ "pauschale_zahlung": {
+  "2020": 11.67,
+  "2021": 12.0,
+  "2022": 12.0,
+  "2023": 12.86,
+  "2024": 13.42,
+  "2025": 13.63
+ },
+ "elternbeitraege": {
+  "2020": 1.27,
+  "2021": 1.14,
+  "2022": 1.41,
+  "2023": 1.45,
+  "2024": 1.67,
+  "2025": 1.84
+ },
+ "elternbeitrag_je_kind": {
+  "2020": 915.0,
+  "2022": 1109.0,
+  "2023": 1134.0,
+  "2024": 1278.0,
+  "2025": 1339.0
+ },
+ "elternbeitrag_kinder": {
+  "2020": 1392,
+  "2022": 1269,
+  "2023": 1280,
+  "2024": 1310,
+  "2025": 1371
+ },
+ "pauschalsaetze": {
+  "2020": [
+   129.17,
+   76.4,
+   35.1
+  ],
+  "2021": [
+   137.28,
+   81.19,
+   37.31
+  ],
+  "2022": [
+   138.42,
+   81.86,
+   37.62
+  ],
+  "2023": [
+   145.94,
+   86.31,
+   39.66
+  ],
+  "2024": [
+   152.58,
+   90.24,
+   41.46
+  ],
+  "2025": [
+   156.99,
+   92.85,
+   42.66
+  ],
+  "2026": [
+   163.4,
+   96.64,
+   44.4
+  ]
+ },
+ "satz_wachstum_2020_2025_prozent": 3.4,
+ "satz_wachstum_2022_2026_prozent": 4.2,
+ "modell": {
+  "anteil_noch_nicht_schule": {
+   "2021": 0.222,
+   "2022": 0.23,
+   "2023": 0.236,
+   "2024": 0.256,
+   "2025": 0.258
+  },
+  "angesetzt": 0.25,
+  "gegenprobe": {
+   "2021": 12.07,
+   "2022": 12.05,
+   "2023": 12.89,
+   "2024": 13.41,
+   "2025": 13.61
+  },
+  "abweichung_prozent": {
+   "2021": 0.6,
+   "2022": 0.4,
+   "2023": 0.3,
+   "2024": -0.1,
+   "2025": -0.1
+  },
+  "anteil_mit_zahlen_des_laufenden_jahres": {
+   "2021": 0.272,
+   "2022": 0.156,
+   "2023": 0.263,
+   "2024": 0.325,
+   "2025": 0.444
+  },
+  "abstand_geburten": 0.919,
+  "elternbeitrag_wachstum_2022_2025": 6.5,
+  "elternbeitrag_real": 5.0,
+  "elternbeitrag_best": 4.5,
+  "hortquote_je_jahr": 1.5
+ },
+ "kinder": {
+  "2018": [
+   2695,
+   4285,
+   5874,
+   12854
+  ],
+  "2019": [
+   2763,
+   4384,
+   5947,
+   13094
+  ],
+  "2020": [
+   2650,
+   4554,
+   5954,
+   13158
+  ],
+  "2021": [
+   2501,
+   4633,
+   6040,
+   13174
+  ],
+  "2022": [
+   2563,
+   4603,
+   6283,
+   13449
+  ],
+  "2023": [
+   2532,
+   4497,
+   6515,
+   13544
+  ],
+  "2024": [
+   2434,
+   4410,
+   6737,
+   13581
+  ],
+  "2025": [
+   2174,
+   4383,
+   6802,
+   13359
+  ],
+  "2026": [
+   1931,
+   4230,
+   6870,
+   13031
+  ],
+  "2027": [
+   1895,
+   3950,
+   6717,
+   12563
+  ],
+  "2028": [
+   1888,
+   3643,
+   6475,
+   12005
+  ],
+  "2029": [
+   1870,
+   3416,
+   6292,
+   11578
+  ],
+  "2030": [
+   1840,
+   3359,
+   5946,
+   11145
+  ],
+  "2031": [
+   1814,
+   3352,
+   5565,
+   10732
+  ],
+  "2032": [
+   1793,
+   3327,
+   5243,
+   10362
+  ]
+ },
+ "kinder_rueckgang_2026_2031_prozent": -18.0,
+ "pfade": {
+  "trend": {
+   "2025": 16.43,
+   "2026": 17.08,
+   "2027": 17.75,
+   "2028": 18.45,
+   "2029": 19.18,
+   "2030": 19.93,
+   "2031": 20.71,
+   "2032": 21.53
+  },
+  "ohne_massnahme": {
+   "2026": 16.6,
+   "2027": 16.81,
+   "2028": 16.81,
+   "2029": 16.78,
+   "2030": 16.85,
+   "2031": 17.04,
+   "2032": 17.3
+  },
+  "realistisch": {
+   "2026": 16.6,
+   "2027": 16.81,
+   "2028": 16.78,
+   "2029": 16.72,
+   "2030": 16.76,
+   "2031": 16.92,
+   "2032": 17.15
+  },
+  "best": {
+   "2026": 16.6,
+   "2027": 16.81,
+   "2028": 16.19,
+   "2029": 16.22,
+   "2030": 16.37,
+   "2031": 16.57,
+   "2032": 16.8
+  },
+  "teile_realistisch": {
+   "2026": {
+    "pauschale": 13.66,
+    "elternbeitraege": 1.91,
+    "uebriges": 1.04,
+    "zuschuss": 16.6
+   },
+   "2027": {
+    "pauschale": 13.47,
+    "elternbeitraege": 1.96,
+    "uebriges": 1.38,
+    "zuschuss": 16.81
+   },
+   "2028": {
+    "pauschale": 13.39,
+    "elternbeitraege": 1.97,
+    "uebriges": 1.43,
+    "zuschuss": 16.78
+   },
+   "2029": {
+    "pauschale": 13.25,
+    "elternbeitraege": 1.99,
+    "uebriges": 1.48,
+    "zuschuss": 16.72
+   },
+   "2030": {
+    "pauschale": 13.22,
+    "elternbeitraege": 2.01,
+    "uebriges": 1.53,
+    "zuschuss": 16.76
+   },
+   "2031": {
+    "pauschale": 13.3,
+    "elternbeitraege": 2.03,
+    "uebriges": 1.59,
+    "zuschuss": 16.92
+   },
+   "2032": {
+    "pauschale": 13.44,
+    "elternbeitraege": 2.06,
+    "uebriges": 1.64,
+    "zuschuss": 17.15
+   }
+  },
+  "teile_best": {
+   "2026": {
+    "pauschale": 13.66,
+    "elternbeitraege": 1.91,
+    "uebriges": 1.04,
+    "zuschuss": 16.6
+   },
+   "2027": {
+    "pauschale": 13.47,
+    "elternbeitraege": 1.96,
+    "uebriges": 1.38,
+    "zuschuss": 16.81
+   },
+   "2028": {
+    "pauschale": 12.8,
+    "elternbeitraege": 1.96,
+    "uebriges": 1.43,
+    "zuschuss": 16.19
+   },
+   "2029": {
+    "pauschale": 12.77,
+    "elternbeitraege": 1.97,
+    "uebriges": 1.48,
+    "zuschuss": 16.22
+   },
+   "2030": {
+    "pauschale": 12.85,
+    "elternbeitraege": 1.98,
+    "uebriges": 1.53,
+    "zuschuss": 16.37
+   },
+   "2031": {
+    "pauschale": 12.99,
+    "elternbeitraege": 2.0,
+    "uebriges": 1.59,
+    "zuschuss": 16.57
+   },
+   "2032": {
+    "pauschale": 13.14,
+    "elternbeitraege": 2.01,
+    "uebriges": 1.64,
+    "zuschuss": 16.8
+   }
+  }
+ },
+ "zielpfad": {
+  "vorgabe_prozent": [
+   3.2,
+   4.2
+  ],
+  "trend": {
+   "zuschuss_2032": 21.53,
+   "wachstum_ab_ist_2025": 3.9,
+   "wachstum_ab_plan_2027": 3.8,
+   "reserve_2032_ab_ist_2025": [
+    -1.04,
+    0.39
+   ],
+   "reserve_2032_ab_plan_2027": [
+    -0.65,
+    0.38
+   ]
+  },
+  "ohne_massnahme": {
+   "zuschuss_2032": 17.3,
+   "wachstum_ab_ist_2025": 0.7,
+   "wachstum_ab_plan_2027": -0.6,
+   "reserve_2032_ab_ist_2025": [
+    3.19,
+    4.62
+   ],
+   "reserve_2032_ab_plan_2027": [
+    3.58,
+    4.61
+   ]
+  },
+  "realistisch": {
+   "zuschuss_2032": 17.15,
+   "wachstum_ab_ist_2025": 0.6,
+   "wachstum_ab_plan_2027": -0.8,
+   "reserve_2032_ab_ist_2025": [
+    3.34,
+    4.77
+   ],
+   "reserve_2032_ab_plan_2027": [
+    3.73,
+    4.76
+   ]
+  },
+  "best": {
+   "zuschuss_2032": 16.8,
+   "wachstum_ab_ist_2025": 0.3,
+   "wachstum_ab_plan_2027": -1.2,
+   "reserve_2032_ab_ist_2025": [
+    3.69,
+    5.12
+   ],
+   "reserve_2032_ab_plan_2027": [
+    4.08,
+    5.11
+   ]
+  }
+ },
+ "gegenprobe_unguenstig": {
+  "satz_4_prozent": {
+   "zuschuss_2032": 17.54,
+   "wachstum_ab_ist_2025": 0.9,
+   "wachstum_ab_plan_2027": -0.3,
+   "reserve_2032_ab_ist_2025": [
+    2.94,
+    4.38
+   ],
+   "reserve_2032_ab_plan_2027": [
+    3.33,
+    4.37
+   ]
+  },
+  "hortquote_steigt": {
+   "zuschuss_2032": 17.52,
+   "wachstum_ab_ist_2025": 0.9,
+   "wachstum_ab_plan_2027": -0.4,
+   "reserve_2032_ab_ist_2025": [
+    2.97,
+    4.4
+   ],
+   "reserve_2032_ab_plan_2027": [
+    3.36,
+    4.39
+   ]
+  },
+  "geburten_erholen_sich": {
+   "zuschuss_2032": 17.56,
+   "wachstum_ab_ist_2025": 1.0,
+   "wachstum_ab_plan_2027": -0.3,
+   "reserve_2032_ab_ist_2025": [
+    2.92,
+    4.35
+   ],
+   "reserve_2032_ab_plan_2027": [
+    3.31,
+    4.35
+   ]
+  },
+  "kinderzahl_bleibt": {
+   "zuschuss_2032": 20.24,
+   "wachstum_ab_ist_2025": 3.0,
+   "wachstum_ab_plan_2027": 2.6,
+   "reserve_2032_ab_ist_2025": [
+    0.25,
+    1.68
+   ],
+   "reserve_2032_ab_plan_2027": [
+    0.64,
+    1.67
+   ]
+  },
+  "alle_drei": {
+   "zuschuss_2032": 18.34,
+   "wachstum_ab_ist_2025": 1.6,
+   "wachstum_ab_plan_2027": 0.6,
+   "reserve_2032_ab_ist_2025": [
+    2.14,
+    3.58
+   ],
+   "reserve_2032_ab_plan_2027": [
+    2.54,
+    3.57
+   ]
+  }
+ },
+ "hebel": {
+  "pfad_real": {
+   "2028": 0.028,
+   "2029": 0.057,
+   "2030": 0.088,
+   "2031": 0.119,
+   "2032": 0.152
+  },
+  "pfad_best": {
+   "2028": 0.625,
+   "2029": 0.554,
+   "2030": 0.482,
+   "2031": 0.469,
+   "2032": 0.506
+  },
+  "satzung_best": {
+   "2028": 0.587,
+   "2029": 0.478,
+   "2030": 0.365,
+   "2031": 0.311,
+   "2032": 0.305
+  },
+  "elternbeitraege_best": {
+   "2028": 0.038,
+   "2029": 0.077,
+   "2030": 0.117,
+   "2031": 0.158,
+   "2032": 0.201
+  },
+  "zahlungswirksam": true
+ },
+ "gegenprobe_plan": {
+  "2026": {
+   "plan": 17.51,
+   "erwartet": 16.6,
+   "differenz": 0.9,
+   "pauschale_plan": 14.45,
+   "pauschale_erwartet": 13.66
+  },
+  "2027": {
+   "plan": 17.84,
+   "erwartet": 16.81,
+   "differenz": 1.02,
+   "pauschale_plan": 14.1,
+   "pauschale_erwartet": 13.47
+  },
+  "2028": {
+   "plan": 18.35,
+   "erwartet": 16.81,
+   "differenz": 1.54,
+   "pauschale_plan": 14.6,
+   "pauschale_erwartet": 13.39
+  },
+  "2029": {
+   "plan": 18.89,
+   "erwartet": 16.78,
+   "differenz": 2.12,
+   "pauschale_plan": 15.11,
+   "pauschale_erwartet": 13.25
+  },
+  "2030": {
+   "plan": 19.45,
+   "erwartet": 16.85,
+   "differenz": 2.6,
+   "pauschale_plan": 15.64,
+   "pauschale_erwartet": 13.22
+  }
+ }
+}

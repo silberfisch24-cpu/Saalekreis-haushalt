@@ -533,8 +533,16 @@ def main():
                        "erlaeuterung": zusatz, "dokument_id": DOK["TP"][0], "pdf_seite": p["seite"], "pdf_seite_bis": p["bis"]})
         e = eingabe[nr]
         for sk in e["sk_produkte"].split(","):
+            # Eigener Vorschlag je Produkt. Eine Ausnahme gilt erst mit Prüfvermerk von P2, bis dahin bleibt sie gesperrt.
+            status, grund = "gesperrt", e["begruendung"]
+            if e["vorschlag"] == "verwendbar":
+                status = "verwendbar"
+            elif e["vorschlag"] == "ausnahme":
+                status, grund = ("Ausnahme geprüft", grund) if e["pruefvermerk"] else ("gesperrt", "Ausnahme vorgeschlagen, Prüfung durch P2 offen. " + grund)
+            elif not e["vorschlag"]:
+                grund += " Nachrangiges Thema, Abgrenzung nicht abschließend geprüft."
             zuordnung.append({"haushaltsjahr": HJ, "produkt_nr": nr, "sk_produkt_nr": sk, "abgrenzung": e["abgrenzung"], "kommunale_ebene": "Kreis", "bezugsgroesse": "Einwohner gesamt",
-                              "bezug_stichtag": "2024-12-31", "vergleichsstatus": "gesperrt", "begruendung": e["begruendung"] + " Freigabe durch P offen."})
+                              "bezug_stichtag": "2024-12-31", "vergleichsstatus": status, "begruendung": grund, "ausnahme_pruefung": e["pruefvermerk"]})
 
     def belegt(dok, seite, text, was):
         pruefe(text in flach(s[dok][int(seite) - 1]), f"{was}: „{text}“ nicht auf {dok} S. {seite}")

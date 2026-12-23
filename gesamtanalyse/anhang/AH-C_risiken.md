@@ -16,8 +16,8 @@ Der Anhang belegt die Zahlen von Teil C. Abschnitte 1 bis 6 folgen der festen Re
 |---|---:|---:|---:|---:|---:|---:|---:|---:|
 | Finanzplanung | 38,1 | 35,0 | 40,5 | 44,7 | 48,0 | 51,2 | 54,6 | 239,0 |
 | Realszenario | 38,1 | 35,0 | 60,2 | 71,4 | 76,0 | 89,5 | 104,3 | 401,4 |
-| mit Fortführung politischer Leistungen | 38,1 | 35,0 | 64,1 | 77,9 | 82,9 | 96,7 | 111,9 | 433,6 |
-| zusätzlich alle erhöhten Risiken | 38,1 | 35,0 | 84,2 | 114,3 | 120,4 | 142,2 | 165,8 | 626,9 |
+| mit Fortführung politischer Leistungen | 38,1 | 35,0 | 66,3 | 80,5 | 85,9 | 100,2 | 115,9 | 448,8 |
+| zusätzlich alle erhöhten Risiken | 38,1 | 35,0 | 86,4 | 106,9 | 123,2 | 145,3 | 169,4 | 631,2 |
 
 Bis 2027 sind alle Fälle gleich: Das Realszenario setzt erst ab 2028 vom Plan ab.[^q1]
 
@@ -25,15 +25,15 @@ Bis 2027 sind alle Fälle gleich: Das Realszenario setzt erst ab 2028 vom Plan a
 |---|---:|---:|---:|---:|---:|---:|---|
 | Finanzplanung | 89,7 | 49,2 | 4,5 | −43,5 | −94,7 | −149,3 | 2030 |
 | Realszenario | 89,7 | 29,5 | −41,9 | −117,9 | −207,4 | −311,7 | 2029 |
-| mit Fortführung politischer Leistungen | 89,7 | 25,6 | −52,3 | −135,2 | −232,0 | −343,9 | 2029 |
-| zusätzlich alle erhöhten Risiken | 89,7 | 5,5 | −108,8 | −229,2 | −371,4 | −537,2 | 2029 |
+| mit Fortführung politischer Leistungen | 89,7 | 23,4 | −57,1 | −143,0 | −243,2 | −359,1 | 2029 |
+| zusätzlich alle erhöhten Risiken | 89,7 | 3,3 | −103,5 | −226,7 | −372,0 | −541,5 | 2029 |
 
 | Kassenkredit 31.12. | 2028 | 2029 | 2030 | 2031 | 2032 | Höchststand | Mehrzins 2032 +1 / +2 Punkte |
 |---|---:|---:|---:|---:|---:|---:|---:|
 | Finanzplanung | 7,2 | 40,4 | 85,1 | 133,1 | 184,4 | 184,4 (2032) | 1,6 / 3,2 |
 | Realszenario | 26,8 | 86,4 | 158,7 | 244,4 | 344,9 | 344,9 (2032) | 2,9 / 5,9 |
-| mit Fortführung politischer Leistungen | 30,7 | 96,8 | 176,0 | 269,0 | 377,1 | 377,1 (2032) | 3,2 / 6,5 |
-| zusätzlich alle erhöhten Risiken | 50,8 | 153,3 | 270,0 | 408,4 | 570,4 | 570,4 (2032) | 4,9 / 9,8 |
+| mit Fortführung politischer Leistungen | 32,9 | 101,6 | 183,8 | 280,2 | 392,4 | 392,4 (2032) | 3,4 / 6,7 |
+| zusätzlich alle erhöhten Risiken | 52,9 | 148,0 | 267,5 | 409,1 | 574,7 | 574,7 (2032) | 4,9 / 9,8 |
 
 Höherer Zins trifft nur, wer Kassenkredit hat. Plan und Realszenario aus dem Modell (Kassenkredit je Szenario); bei Fortführung und im ungünstigen Fall erhöhen die zusätzlichen Fehlbeträge samt Zins den Kassenkredit des Realszenarios [A]. Mehrzins auf den mittleren Kassenkredit des Jahres; im ungünstigen Fall ist +1 Punkt schon enthalten.[^q1]
 
@@ -85,7 +85,7 @@ Kämen die Erhöhungen in Sprüngen statt gleichmäßig, bliebe der Fehlbetrag 2
 | | **Politische Risiken** | | | | | |
 | P1 | Schulsozialarbeit nach Ende ESF+ weiterführen | nein | hoch | 0,0–3,3 | 0,0–13,9 | Kreistag mit dem Haushalt 2028, spätestens vor dem Schuljahr 2028/29 |
 | P2 | Übrige Förderprojekte nach Förderende weiterführen | nein | mittel | 0,0–1,5 | 0,0–6,2 | Kreistag mit den Haushalten 2028 und 2029, je Projekt vor Förderende |
-| P3 | Klinikum stützen: Verlustausgleich | nein | hoch | 0,0–2,1 | 0,0–10,4 | Kreistag als Gesellschafter, jährlich mit dem Wirtschaftsplan; Investitionen bei Antrag des Klinikums |
+| P3 | Klinikum stützen: Verlustausgleich | nein | hoch | 0,0–5,7 | 0,0–24,9 | Kreistag als Gesellschafter, jährlich mit dem Wirtschaftsplan; Investitionen bei Antrag des Klinikums |
 | P4 | Neue freiwillige Leistungen | nein | offen | ohne Betrag | – | Kreistag mit jedem Haushalt |
 
 Untere Werte: belegte Mindestwirkung bzw. Beendigung der Leistung; obere Werte: voller Eintritt bzw. Fortführung. Die Gruppe „im Realszenario“ zerlegt den Abstand Realszenario minus Plan 2032 von 49,7 Mio. EUR (104,3 − 54,6). Die Deckungsmittel (A5) sind 2028 eine Belastung, ab 2029 eine Entlastung (Leuna ab 2030, Landeszuweisungen nach Trend).
@@ -111,7 +111,7 @@ Untere Werte: belegte Mindestwirkung bzw. Beendigung der Leistung; obere Werte: 
 | E9 | 3,9 | 7,7 | 11,5 | 15,5 | 19,5 |
 | P1 | 1,3 | 3,0 | 3,1 | 3,2 | 3,3 |
 | P2 | 0,5 | 1,4 | 1,4 | 1,5 | 1,5 |
-| P3 | 2,1 | 2,1 | 2,1 | 2,1 | 2,1 |
+| P3 | 4,2 | 4,6 | 5,0 | 5,3 | 5,7 |
 
 Jahrespfad oben, ohne Zinsen. Umstände und Rechenweg je Risiko:
 
@@ -127,12 +127,12 @@ Jahrespfad oben, ohne Zinsen. Umstände und Rechenweg je Risiko:
 - **E4 Umlagegrundlagen der übrigen Gemeinden −5 %** (niedrig): Tritt nur bei einer breiten Rezession ein; die Grundlagen wuchsen 2019–2026 um 4,7 % je Jahr.
 - **E5 Asyl: Landespauschale nicht auskömmlich** (mittel): Tritt ein, wenn das Land bei 13.500 EUR je Person bleibt und keine Spitzabrechnung zulässt; die Verwaltung nennt die Pauschale selbst nicht auskömmlich und plant keinen Eigenanteil.
 - **E6 Schlüsselzuweisung und Übergangs-FAG** (mittel): Plan erhöht die Schlüsselzuweisung 2028/29 von 21,0 auf 26,0 Mio. EUR, ohne die Rechnung zu nennen; ein FAG für 2027 liegt nicht vor. Tritt ein, wenn das Übergangs-FAG den Leuna-Rückgang nicht oder später ausgleicht.
-- **E7 Klinikum zahlt das Liquiditätsdarlehen nicht zurück** (mittel): Das Darlehen des Kreises über 10 Mio. EUR läuft Ende 2029 aus. Der Wirtschaftsplan zeigt Fehlbeträge 2026–2028 und 31,75 Mio. EUR Investitionen ohne gesicherte Finanzierung; ohne Rückzahlung ist das Darlehen 2029 abzuschreiben (einmalig).
+- **E7 Klinikum zahlt das Liquiditätsdarlehen nicht zurück** (mittel): Das Darlehen des Kreises über 10 Mio. EUR läuft Ende 2029 aus. Der Wirtschaftsplan zeigt Fehlbeträge ab 2027 und 31,75 Mio. EUR Investitionen ohne gesicherte Finanzierung; ohne Rückzahlung ist das Darlehen 2029 abzuschreiben (einmalig). Der Finanzplan rechnet 2029 mit der Rückzahlung: Zeile 25 liegt 2029 genau 10,0 Mio. EUR über der Kreditaufnahme. Im Fall ungünstig nicht neben P3 (voller Verlustausgleich).
 - **E8 Land kürzt die Leistungen aus dem Finanzausgleich** (niedrig): Der Plan setzt die Leistungen nach FAG bis 2030 fast konstant an (75,3 Mio. EUR 2028: Schlüsselzuweisung, Auftragskostenpauschale, Ergänzungszuweisungen); das Realszenario übernimmt sie, die Kosten wachsen. Tritt ein, wenn das Land die Finanzausgleichsmasse kürzt; gerechnet mit 5 % ab 2028. Auftragskostenpauschale und Ergänzungszuweisungen wurden 2018–2025 nie gekürzt, nur in Stufen erhöht (2022, 2024); 2021 hielt die Aufsicht die FAG-Ansätze aber für rund 12,5 Mio. EUR zu hoch. Unabhängig von E3 und E6 (Steuerkraft).
 - **E9 Land erhöht Pauschale und Ergänzungszuweisungen nicht weiter** (mittel): Das Realszenario schreibt Auftragskostenpauschale und Ergänzungszuweisungen wie 2020–2025 fort (28,0 auf 47,9 Mio. EUR, rund 4,0 Mio. EUR je Jahr, gleichmäßig verteilt). Tritt ein, wenn das Land nicht weiter erhöht und die Zuweisungen auf dem Stand des Plans bleiben. Die Erhöhungen 2022 und 2024 kamen mit FAG-Revisionen, nicht automatisch. E8 (Kürzung) rechnet auf den Planstand und kommt hinzu.
 - **P1 Schulsozialarbeit nach Ende ESF+ weiterführen** (hoch): Förderanteil 2,78 Mio. EUR (2027); ESF+ endet am 31.07.2028, Schulsozialarbeit I am 31.12.2027; der Plan setzt danach nichts mehr an. Der Kreistag hat Schulsozialarbeit 2022 und 2024 nach Wegfall der Förderung aus eigenen Mitteln weitergeführt; seit 2021 Aufgabe nach § 13a SGB VIII.
 - **P2 Übrige Förderprojekte nach Förderende weiterführen** (mittel): 1,27 Mio. EUR Förderanteil (2027) in Soziales, Jugend und Gesundheit (u. a. Koordinatoren, Teilhabemanagement); Förderende 2027/2028 oder offen (offen ab 2029 gerechnet [A]). Die Psychiatriekoordination erhält 2027 schon eine Dauerstelle.
-- **P3 Klinikum stützen: Verlustausgleich** (hoch): Wirtschaftsplan: Fehlbeträge 1,5, 3,2, 2,1 Mio. EUR (2026–2028); der Kreis zahlte 2025 zusätzlich 2,5 Mio. EUR (Nachtrag). Oben: Fehlbetrag 2028 jährlich ausgeglichen. Nicht beziffert: Anteil an 31,75 Mio. EUR ungedeckten Investitionen 2026–2031.
+- **P3 Klinikum stützen: Verlustausgleich** (hoch): Erfolgsplan des Wirtschaftsplans: Fehlbeträge 4,3 (2027) bis 5,3 Mio. EUR (2031), 2032 fortgeschrieben 5,7 [A]; der Kreis zahlte 2025 zusätzlich 2,5 Mio. EUR (Nachtrag). Oben: Fehlbetrag jedes Jahres voll ausgeglichen. Nicht addiert mit E7: Wer die Verluste ausgleicht, rechnet nicht zugleich mit dem Ausfall des Darlehens. Nicht beziffert: Anteil an 31,75 Mio. EUR ungedeckten Investitionen 2026–2031. Einzelheiten: Abschnitt K (K-00, AH-K).
 - **P4 Neue freiwillige Leistungen** (offen): Kein Betrag: Jede neue oder erweiterte freiwillige Leistung erhöht die Lücke um ihren vollen Betrag, solange keine Deckung beschlossen wird.
 
 Zusätzliche Fehlbeträge der Gruppen „erhöht“ und „politisch“ werden als Kassenkredit mit 3 % verzinst. Wirkung auf Lücke 2032 und Eigenkapital je Risiko:
@@ -150,7 +150,7 @@ Zusätzliche Fehlbeträge der Gruppen „erhöht“ und „politisch“ werden a
 | E9 | 20,7 | −60,6 |
 | P1 | 3,6 | −14,6 |
 | P2 | 1,7 | −6,6 |
-| P3 | 2,3 | −11,0 |
+| P3 | 6,3 | −26,3 |
 | P4 | ohne Betrag | ohne Betrag |
 
 ## 4 Gegenprobe 2026/2027
@@ -185,12 +185,12 @@ Der Abschnitt belegt, warum der mögliche Zuwachs an Dauerstellen im Realszenari
 |---|---:|---|---:|---:|
 | befristet, aus dem Haushalt | 37,5 | 27,0 Stellen 2027, Rest bis 2030 | 4,0 | – |
 | Musikschullehrkräfte (seit 2025 statt Honoraren) | 15,5 | 31.12.2027 | 1,4 | keine (Landesförderung rund 0,59 läuft weiter) |
-| Projektstellen | 15,8 | 14,5 Stellen 2027/2028 | 1,7 | 1,2 (Förderanteil, im politischen Risiko P2) |
-| **zusammen** | **68,8** | | **7,1** | **1,2** |
+| Projektstellen | 15,8 | 14,5 Stellen 2027/2028 | 1,7 | 1,3 (Förderanteil, im politischen Risiko P2) |
+| **zusammen** | **68,8** | | **7,1** | **1,3** |
 
 Kosten je besetzter Stelle 83,9 TEUR (Ist 2025) × 1,035 je Jahr = 106,7 TEUR 2032; Musikschule nach dem Querschnitt Personal (1,15 Mio. EUR 2027). Nach Abzug beider Förderungen bleiben 5,2 Mio. EUR.[^q4]
 
-**Bisherige Praxis [F]:** Die befristeten, aus dem Haushalt bezahlten Stellen stiegen von 27,5 (2022) auf 53,0 (2027, mit Musikschule), die Projektstellen sanken von 24,2 auf 15,8. Entfristet wurden 2022 14,55, 2024 12, 2025 11 und 2026 7 Stellen. Von den Stellen, deren Frist 2024 bis 2026 endete (57,8), standen 38,8 im Folgeplan wieder, also zwei von drei.[^q4] Nach Förderende weitergeführt wurden die Schulsozialarbeit (Kreistag 2022 und 2024) und die Psychiatriekoordination (Dauerstelle ab 2027).
+**Bisherige Praxis [F]:** Die befristeten, aus dem Haushalt bezahlten Stellen stiegen von 27,5 (2022) auf 53,0 (2027, mit Musikschule), die Projektstellen sanken von 24,1 auf 15,8. Entfristet wurden 2022 14,55, 2024 12, 2025 11 und 2026 7 Stellen. Von den Stellen, deren Frist 2024 bis 2026 endete (57,8), standen 38,8 im Folgeplan wieder, also zwei von drei.[^q4] Nach Förderende weitergeführt wurden die Schulsozialarbeit (Kreistag 2022 und 2024) und die Psychiatriekoordination (Dauerstelle ab 2027).
 
 **Abgrenzung ohne Doppelzählung [R]:** Alle weichen Stellen stehen im Plan 2027, von dem das Realszenario ausgeht; ihr Fortbestand und weiterer Stellenaufbau wie 2020–2025 sind im Personaltrend (A1) enthalten. Zusätzlich zählt nur, was an Förderung wegfällt, wenn die Aufgabe bleibt: die Projektstellen des Kreises im politischen Risiko P2, die Schulsozialarbeit der Träger in P1. Läuft keine weiche Stelle aus, entfällt allerdings ein Teil der Personalmaßnahme in Teil D (Querschnitt Personal: Hälfte der weichen Stellen auslaufen lassen, 26 Stellen, rund 2,8 Mio. EUR 2032). Das ist ein Risiko für die Maßnahme, nicht für die Lücke.
 
@@ -221,10 +221,10 @@ Der Abschnitt prüft, welche Risiken die Verwaltung in den Vorberichten der Haus
 | 2020 → 2022 | 360,2 / 374,7 | 105,8 / 106,9 | −1,7 / 5,4 | +6,0 |
 | 2020 → 2023 | 363,2 / 395,7 | 107,6 / 108,5 | 0,0 / −1,2 | −2,1 |
 | 2023 → 2024 | 419,5 / 433,9 | 117,0 / 129,8 | −12,4 / 5,5 | +5,1 |
-| 2023 → 2025 | 423,1 / 470,8 | 113,0 / 177,6 | −18,4 / 28,7 | −17,5 |
-| 2024 → 2025 | 442,2 / 470,8 | 138,7 / 177,6 | 0,0 / 28,7 | −10,2 |
+| 2023 → 2025 | 423,1 / 470,8 | 113,0 / 177,5 | −18,4 / 28,7 | −17,4 |
+| 2024 → 2025 | 442,2 / 470,8 | 138,7 / 177,5 | 0,0 / 28,7 | −10,1 |
 
-Ohne Kreisumlage und Schlüsselzuweisung lagen die Ergebnisse bis zu 17,5 Mio. EUR schlechter als geplant, zuletzt mit wachsendem Abstand. Das Realszenario setzt ohne Kreisumlage und Schlüsselzuweisung 2028 bis 2030 14, 25 und 33 Mio. EUR schlechter an als der Plan.[^q7] Es ist damit vorsichtiger als die bisherigen Abweichungen. Es enthält aber Kassenkreditzinsen, die es früher nicht gab, und keine Einnahmen aus Leuna über der Planung der Stadt.
+Ohne Kreisumlage und Schlüsselzuweisung lagen die Ergebnisse bis zu 17,4 Mio. EUR schlechter als geplant, zuletzt mit wachsendem Abstand. Das Realszenario setzt ohne Kreisumlage und Schlüsselzuweisung 2028 bis 2030 14, 25 und 33 Mio. EUR schlechter an als der Plan.[^q7] Es ist damit vorsichtiger als die bisherigen Abweichungen. Es enthält aber Kassenkreditzinsen, die es früher nicht gab, und keine Einnahmen aus Leuna über der Planung der Stadt.
 
 **Folgerung für das Register [R]:** Alle wiederkehrenden Risiken der Vorberichte stehen schon im Realszenario oder im Register. Bestätigt werden die Einstufungen Tarif, Jugend und Kassenkredit (Realszenario) sowie Klinikum (P3 hoch: Stützung 2024, 2025 und 2027). Neu, aber ohne eigenen Betrag: Straßenbaumittel des Landes nach 2027 und die Genehmigung der Investitionskredite; beides wirkt auf Kredite und Zinsen, nicht direkt auf die Lücke. Das größte Gegenrisiko zeigt die Rückschau ebenfalls: Ein neuer Gewerbesteuersprung in Leuna hat 2024 und 2025 jede Planung übertroffen. Er ist nicht planbar und deshalb nicht eingerechnet.
 

@@ -1,0 +1,416 @@
+haushaltsjahr;fassung;ebene;schluessel;gruppe;funktion;bewertung;jahr;stellenart;stichtag;anzahl;zeilentyp;hinweis;dokument_id;pdf_seite
+2026;Beschluss;bereich;00 Landrat;Beamte;;;2025;Soll;;1.0;Detail;;HRZ_HH2026_14_STELLENPLAN;9
+2026;Beschluss;bereich;00 Landrat;Arbeitnehmer;;;2025;Soll;;2.0;Detail;;HRZ_HH2026_14_STELLENPLAN;9
+2026;Beschluss;bereich;00 Landrat;Beamte;;;2026;Soll;;1.0;Detail;;HRZ_HH2026_14_STELLENPLAN;9
+2026;Beschluss;bereich;00 Landrat;Arbeitnehmer;;;2026;Soll;;2.0;Detail;;HRZ_HH2026_14_STELLENPLAN;9
+2026;Beschluss;bereich;Stabsstelle Energiewende/ Klimaschutz;Beamte;;;2025;Soll;;1.0;Detail;;HRZ_HH2026_14_STELLENPLAN;9
+2026;Beschluss;bereich;Stabsstelle Energiewende/ Klimaschutz;Beamte;;;2026;Soll;;1.0;Detail;;HRZ_HH2026_14_STELLENPLAN;9
+2026;Beschluss;bereich;Stabstelle Digitalisierung;Arbeitnehmer;;;2025;Soll;;7.0;Detail;;HRZ_HH2026_14_STELLENPLAN;9
+2026;Beschluss;bereich;Stabstelle Digitalisierung;Arbeitnehmer;;;2026;Soll;;7.0;Detail;;HRZ_HH2026_14_STELLENPLAN;9
+2026;Beschluss;bereich;00 Freigestellter Personalrat;Arbeitnehmer;;;2025;Soll;;3.0;Detail;;HRZ_HH2026_14_STELLENPLAN;9
+2026;Beschluss;bereich;00 Freigestellter Personalrat;Arbeitnehmer;;;2026;Soll;;3.0;Detail;;HRZ_HH2026_14_STELLENPLAN;9
+2026;Beschluss;bereich;00 Veranstaltungsmanagement;Arbeitnehmer;;;2025;Soll;;1.0;Detail;;HRZ_HH2026_14_STELLENPLAN;9
+2026;Beschluss;bereich;00 Veranstaltungsmanagement;Arbeitnehmer;;;2026;Soll;;1.0;Detail;;HRZ_HH2026_14_STELLENPLAN;9
+2026;Beschluss;bereich;00 Kreisverwaltungsoberrat;Beamte;;;2025;Soll;;1.0;Detail;;HRZ_HH2026_14_STELLENPLAN;9
+2026;Beschluss;bereich;00 Kreisverwaltungsoberrat;Beamte;;;2026;Soll;;1.0;Detail;;HRZ_HH2026_14_STELLENPLAN;9
+2026;Beschluss;bereich;00 Sachbearbeiter;Arbeitnehmer;;;2025;Soll;;1.0;Detail;;HRZ_HH2026_14_STELLENPLAN;9
+2026;Beschluss;bereich;00 Sachbearbeiter;Beamte;;;2026;Soll;;1.0;Detail;;HRZ_HH2026_14_STELLENPLAN;9
+2026;Beschluss;bereich;00 Sachbearbeiter;Arbeitnehmer;;;2026;Soll;;1.0;Detail;;HRZ_HH2026_14_STELLENPLAN;9
+2026;Beschluss;bereich;00 Fachbereich Landrat;Beamte;;;2025;Soll;;11.0;Detail;;HRZ_HH2026_14_STELLENPLAN;9
+2026;Beschluss;bereich;00 Fachbereich Landrat;Arbeitnehmer;;;2025;Soll;;15.75;Detail;;HRZ_HH2026_14_STELLENPLAN;9
+2026;Beschluss;bereich;00 Fachbereich Landrat;Beamte;;;2026;Soll;;11.0;Detail;;HRZ_HH2026_14_STELLENPLAN;9
+2026;Beschluss;bereich;00 Fachbereich Landrat;Arbeitnehmer;;;2026;Soll;;14.75;Detail;;HRZ_HH2026_14_STELLENPLAN;9
+2026;Beschluss;bereich;00 Fachbereich Landrat, davon: Vergabestelle;Beamte;;;2025;Soll;;2.0;Detail;;HRZ_HH2026_14_STELLENPLAN;9
+2026;Beschluss;bereich;00 Fachbereich Landrat, davon: Vergabestelle;Arbeitnehmer;;;2025;Soll;;3.0;Detail;;HRZ_HH2026_14_STELLENPLAN;9
+2026;Beschluss;bereich;00 Fachbereich Landrat, davon: Vergabestelle;Beamte;;;2026;Soll;;2.0;Detail;;HRZ_HH2026_14_STELLENPLAN;9
+2026;Beschluss;bereich;00 Fachbereich Landrat, davon: Vergabestelle;Arbeitnehmer;;;2026;Soll;;3.0;Detail;;HRZ_HH2026_14_STELLENPLAN;9
+2026;Beschluss;bereich;00 Fachbereich Landrat, davon: Kommunalaufsicht/Wahlen;Beamte;;;2025;Soll;;6.0;Detail;;HRZ_HH2026_14_STELLENPLAN;9
+2026;Beschluss;bereich;00 Fachbereich Landrat, davon: Kommunalaufsicht/Wahlen;Arbeitnehmer;;;2025;Soll;;1.0;Detail;;HRZ_HH2026_14_STELLENPLAN;9
+2026;Beschluss;bereich;00 Fachbereich Landrat, davon: Kommunalaufsicht/Wahlen;Beamte;;;2026;Soll;;6.0;Detail;;HRZ_HH2026_14_STELLENPLAN;9
+2026;Beschluss;bereich;00 Fachbereich Landrat, davon: Kommunalaufsicht/Wahlen;Arbeitnehmer;;;2026;Soll;;1.0;Detail;;HRZ_HH2026_14_STELLENPLAN;9
+2026;Beschluss;bereich;00 Fachbereich Landrat, davon: Regelg. offener Verm.-fragen;Arbeitnehmer;;;2025;Soll;;5.0;Detail;;HRZ_HH2026_14_STELLENPLAN;9
+2026;Beschluss;bereich;00 Fachbereich Landrat, davon: Regelg. offener Verm.-fragen;Arbeitnehmer;;;2026;Soll;;4.0;Detail;;HRZ_HH2026_14_STELLENPLAN;9
+2026;Beschluss;bereich;00 Fachbereich Landrat, davon: Beteiligungsmanagement;Beamte;;;2025;Soll;;2.0;Detail;;HRZ_HH2026_14_STELLENPLAN;9
+2026;Beschluss;bereich;00 Fachbereich Landrat, davon: Beteiligungsmanagement;Arbeitnehmer;;;2025;Soll;;1.75;Detail;;HRZ_HH2026_14_STELLENPLAN;9
+2026;Beschluss;bereich;00 Fachbereich Landrat, davon: Beteiligungsmanagement;Beamte;;;2026;Soll;;2.0;Detail;;HRZ_HH2026_14_STELLENPLAN;9
+2026;Beschluss;bereich;00 Fachbereich Landrat, davon: Beteiligungsmanagement;Arbeitnehmer;;;2026;Soll;;1.75;Detail;;HRZ_HH2026_14_STELLENPLAN;9
+2026;Beschluss;bereich;00 Dezernat I;Beamte;;;2025;Soll;;4.0;Detail;;HRZ_HH2026_14_STELLENPLAN;9
+2026;Beschluss;bereich;00 Dezernat I;Arbeitnehmer;;;2025;Soll;;6.7;Detail;;HRZ_HH2026_14_STELLENPLAN;9
+2026;Beschluss;bereich;00 Dezernat I;Beamte;;;2026;Soll;;4.0;Detail;;HRZ_HH2026_14_STELLENPLAN;9
+2026;Beschluss;bereich;00 Dezernat I;Arbeitnehmer;;;2026;Soll;;5.7;Detail;;HRZ_HH2026_14_STELLENPLAN;9
+2026;Beschluss;bereich;00 Dezernat I, davon Jurist;Beamte;;;2025;Soll;;1.0;Detail;;HRZ_HH2026_14_STELLENPLAN;9
+2026;Beschluss;bereich;00 Dezernat I, davon Jurist;Beamte;;;2026;Soll;;1.0;Detail;;HRZ_HH2026_14_STELLENPLAN;9
+2026;Beschluss;bereich;00 Dezernat I, davon: Datenschutz/FK ASiG;Beamte;;;2025;Soll;;2.0;Detail;;HRZ_HH2026_14_STELLENPLAN;9
+2026;Beschluss;bereich;00 Dezernat I, davon: Datenschutz/FK ASiG;Arbeitnehmer;;;2025;Soll;;1.0;Detail;;HRZ_HH2026_14_STELLENPLAN;9
+2026;Beschluss;bereich;00 Dezernat I, davon: Datenschutz/FK ASiG;Beamte;;;2026;Soll;;2.0;Detail;;HRZ_HH2026_14_STELLENPLAN;9
+2026;Beschluss;bereich;00 Dezernat I, davon: Finanzcontroller;Arbeitnehmer;;;2026;Soll;;1.0;Detail;;HRZ_HH2026_14_STELLENPLAN;9
+2026;Beschluss;bereich;00 Dezernat I, davon: Stabstelle Kommunikation;Arbeitnehmer;;;2025;Soll;;3.7;Detail;;HRZ_HH2026_14_STELLENPLAN;9
+2026;Beschluss;bereich;00 Dezernat I, davon: Stabstelle Kommunikation;Arbeitnehmer;;;2026;Soll;;3.7;Detail;;HRZ_HH2026_14_STELLENPLAN;9
+2026;Beschluss;bereich;00 Dezernat II;Beamte;;;2025;Soll;;1.0;Detail;;HRZ_HH2026_14_STELLENPLAN;9
+2026;Beschluss;bereich;00 Dezernat II;Arbeitnehmer;;;2025;Soll;;2.0;Detail;;HRZ_HH2026_14_STELLENPLAN;9
+2026;Beschluss;bereich;00 Dezernat II;Beamte;;;2026;Soll;;1.0;Detail;;HRZ_HH2026_14_STELLENPLAN;9
+2026;Beschluss;bereich;00 Dezernat II;Arbeitnehmer;;;2026;Soll;;6.0;Detail;;HRZ_HH2026_14_STELLENPLAN;9
+2026;Beschluss;bereich;00 Dezernat II, davon: Jurist;Beamte;;;2025;Soll;;1.0;Detail;;HRZ_HH2026_14_STELLENPLAN;9
+2026;Beschluss;bereich;00 Dezernat II, davon: Jurist;Beamte;;;2026;Soll;;1.0;Detail;;HRZ_HH2026_14_STELLENPLAN;9
+2026;Beschluss;bereich;00 Dezernat II, davon: Haushalt und Controlling;Arbeitnehmer;;;2026;Soll;;4.0;Detail;;HRZ_HH2026_14_STELLENPLAN;9
+2026;Beschluss;bereich;00 Dezernat III;Beamte;;;2025;Soll;;3.0;Detail;;HRZ_HH2026_14_STELLENPLAN;9
+2026;Beschluss;bereich;00 Dezernat III;Arbeitnehmer;;;2025;Soll;;8.5;Detail;;HRZ_HH2026_14_STELLENPLAN;9
+2026;Beschluss;bereich;00 Dezernat III;Beamte;;;2026;Soll;;2.0;Detail;;HRZ_HH2026_14_STELLENPLAN;9
+2026;Beschluss;bereich;00 Dezernat III;Arbeitnehmer;;;2026;Soll;;13.141;Detail;;HRZ_HH2026_14_STELLENPLAN;9
+2026;Beschluss;bereich;00 Dezernat III, davon: Jurist;Beamte;;;2025;Soll;;1.0;Detail;;HRZ_HH2026_14_STELLENPLAN;9
+2026;Beschluss;bereich;00 Dezernat III, davon: Jurist;Beamte;;;2026;Soll;;1.0;Detail;;HRZ_HH2026_14_STELLENPLAN;9
+2026;Beschluss;bereich;00 Dezernat III, davon: Sozialfachplanung;Beamte;;;2025;Soll;;1.0;Detail;;HRZ_HH2026_14_STELLENPLAN;9
+2026;Beschluss;bereich;00 Dezernat III, davon: Sozialfachplanung;Arbeitnehmer;;;2026;Soll;;1.0;Detail;;HRZ_HH2026_14_STELLENPLAN;9
+2026;Beschluss;bereich;00 Dezernat III, davon: Gleichstellungs- und Behindertenbeauftragte;Arbeitnehmer;;;2025;Soll;;1.0;Detail;;HRZ_HH2026_14_STELLENPLAN;9
+2026;Beschluss;bereich;00 Dezernat III, davon: Gleichstellungs- und Behindertenbeauftragte;Arbeitnehmer;;;2026;Soll;;1.0;Detail;;HRZ_HH2026_14_STELLENPLAN;9
+2026;Beschluss;bereich;00 Dezernat III, davon: Planungs-/Controlling Managament;Arbeitnehmer;;;2025;Soll;;5.5;Detail;;HRZ_HH2026_14_STELLENPLAN;9
+2026;Beschluss;bereich;00 Dezernat III, davon: Planungs-/Controlling Managament;Arbeitnehmer;;;2026;Soll;;10.141;Detail;;HRZ_HH2026_14_STELLENPLAN;9
+2026;Beschluss;bereich;Dezernat IV;Beamte;;;2025;Soll;;1.0;Detail;;HRZ_HH2026_14_STELLENPLAN;9
+2026;Beschluss;bereich;Dezernat IV;Arbeitnehmer;;;2025;Soll;;16.0;Detail;;HRZ_HH2026_14_STELLENPLAN;9
+2026;Beschluss;bereich;Dezernat IV;Beamte;;;2026;Soll;;1.0;Detail;;HRZ_HH2026_14_STELLENPLAN;9
+2026;Beschluss;bereich;Dezernat IV;Arbeitnehmer;;;2026;Soll;;15.0;Detail;;HRZ_HH2026_14_STELLENPLAN;9
+2026;Beschluss;bereich;Dezernat IV, davon: Jurist;Beamte;;;2025;Soll;;1.0;Detail;;HRZ_HH2026_14_STELLENPLAN;9
+2026;Beschluss;bereich;Dezernat IV, davon: Jurist;Beamte;;;2026;Soll;;1.0;Detail;;HRZ_HH2026_14_STELLENPLAN;9
+2026;Beschluss;bereich;Dezernat IV, davon: Haushalt/Controlling;Arbeitnehmer;;;2025;Soll;;4.0;Detail;;HRZ_HH2026_14_STELLENPLAN;9
+2026;Beschluss;bereich;Dezernat IV, davon: Haushalt/Controlling;Arbeitnehmer;;;2026;Soll;;4.0;Detail;;HRZ_HH2026_14_STELLENPLAN;9
+2026;Beschluss;bereich;Dezernat IV, davon Planung;Arbeitnehmer;;;2025;Soll;;10.0;Detail;;HRZ_HH2026_14_STELLENPLAN;9
+2026;Beschluss;bereich;Dezernat IV, davon Planung;Arbeitnehmer;;;2026;Soll;;9.0;Detail;;HRZ_HH2026_14_STELLENPLAN;9
+2026;Beschluss;bereich;10 Amt für Organisation und Personal;Beamte;;;2025;Soll;;11.0;Detail;;HRZ_HH2026_14_STELLENPLAN;9
+2026;Beschluss;bereich;10 Amt für Organisation und Personal;Arbeitnehmer;;;2025;Soll;;29.0;Detail;;HRZ_HH2026_14_STELLENPLAN;9
+2026;Beschluss;bereich;10 Amt für Organisation und Personal;Beamte;;;2026;Soll;;9.0;Detail;;HRZ_HH2026_14_STELLENPLAN;9
+2026;Beschluss;bereich;10 Amt für Organisation und Personal;Arbeitnehmer;;;2026;Soll;;31.0;Detail;;HRZ_HH2026_14_STELLENPLAN;9
+2026;Beschluss;bereich;14 Rechnungsprüfungsamt;Beamte;;;2025;Soll;;7.0;Detail;;HRZ_HH2026_14_STELLENPLAN;9
+2026;Beschluss;bereich;14 Rechnungsprüfungsamt;Arbeitnehmer;;;2025;Soll;;4.5;Detail;;HRZ_HH2026_14_STELLENPLAN;9
+2026;Beschluss;bereich;14 Rechnungsprüfungsamt;Beamte;;;2026;Soll;;7.0;Detail;;HRZ_HH2026_14_STELLENPLAN;9
+2026;Beschluss;bereich;14 Rechnungsprüfungsamt;Arbeitnehmer;;;2026;Soll;;4.5;Detail;;HRZ_HH2026_14_STELLENPLAN;9
+2026;Beschluss;bereich;20 Amt für Finanzwesen;Beamte;;;2025;Soll;;8.0;Detail;;HRZ_HH2026_14_STELLENPLAN;10
+2026;Beschluss;bereich;20 Amt für Finanzwesen;Arbeitnehmer;;;2025;Soll;;26.647;Detail;;HRZ_HH2026_14_STELLENPLAN;10
+2026;Beschluss;bereich;20 Amt für Finanzwesen;Beamte;;;2026;Soll;;8.0;Detail;;HRZ_HH2026_14_STELLENPLAN;10
+2026;Beschluss;bereich;20 Amt für Finanzwesen;Arbeitnehmer;;;2026;Soll;;26.0;Detail;;HRZ_HH2026_14_STELLENPLAN;10
+2026;Beschluss;bereich;23 Amt für Gebäudemanagement und Zentrale Dienste;Beamte;;;2025;Soll;;3.0;Detail;;HRZ_HH2026_14_STELLENPLAN;10
+2026;Beschluss;bereich;23 Amt für Gebäudemanagement und Zentrale Dienste;Arbeitnehmer;;;2025;Soll;;35.148;Detail;;HRZ_HH2026_14_STELLENPLAN;10
+2026;Beschluss;bereich;23 Amt für Gebäudemanagement und Zentrale Dienste;Beamte;;;2026;Soll;;3.0;Detail;;HRZ_HH2026_14_STELLENPLAN;10
+2026;Beschluss;bereich;23 Amt für Gebäudemanagement und Zentrale Dienste;Arbeitnehmer;;;2026;Soll;;35.148;Detail;;HRZ_HH2026_14_STELLENPLAN;10
+2026;Beschluss;bereich;32 Ordnungsamt;Beamte;;;2025;Soll;;19.0;Detail;;HRZ_HH2026_14_STELLENPLAN;10
+2026;Beschluss;bereich;32 Ordnungsamt;Arbeitnehmer;;;2025;Soll;;94.31;Detail;;HRZ_HH2026_14_STELLENPLAN;10
+2026;Beschluss;bereich;32 Ordnungsamt;Beamte;;;2026;Soll;;19.0;Detail;;HRZ_HH2026_14_STELLENPLAN;10
+2026;Beschluss;bereich;32 Ordnungsamt;Arbeitnehmer;;;2026;Soll;;88.31;Detail;;HRZ_HH2026_14_STELLENPLAN;10
+2026;Beschluss;bereich;39 Amt f. Veteriärw. u. Lebensmittelk.;Beamte;;;2025;Soll;;8.0;Detail;;HRZ_HH2026_14_STELLENPLAN;10
+2026;Beschluss;bereich;39 Amt f. Veteriärw. u. Lebensmittelk.;Arbeitnehmer;;;2025;Soll;;30.069;Detail;;HRZ_HH2026_14_STELLENPLAN;10
+2026;Beschluss;bereich;39 Amt f. Veteriärw. u. Lebensmittelk.;Beamte;;;2026;Soll;;8.0;Detail;;HRZ_HH2026_14_STELLENPLAN;10
+2026;Beschluss;bereich;39 Amt f. Veteriärw. u. Lebensmittelk.;Arbeitnehmer;;;2026;Soll;;29.069;Detail;;HRZ_HH2026_14_STELLENPLAN;10
+2026;Beschluss;bereich;40 Schulverwaltungsamt;Beamte;;;2025;Soll;;1.0;Detail;;HRZ_HH2026_14_STELLENPLAN;10
+2026;Beschluss;bereich;40 Schulverwaltungsamt;Arbeitnehmer;;;2025;Soll;;53.511;Detail;;HRZ_HH2026_14_STELLENPLAN;10
+2026;Beschluss;bereich;40 Schulverwaltungsamt;Beamte;;;2026;Soll;;1.0;Detail;;HRZ_HH2026_14_STELLENPLAN;10
+2026;Beschluss;bereich;40 Schulverwaltungsamt;Arbeitnehmer;;;2026;Soll;;48.979;Detail;;HRZ_HH2026_14_STELLENPLAN;10
+2026;Beschluss;bereich;50 Sozialamt;Beamte;;;2025;Soll;;7.0;Detail;;HRZ_HH2026_14_STELLENPLAN;10
+2026;Beschluss;bereich;50 Sozialamt;Arbeitnehmer;;;2025;Soll;;83.332;Detail;;HRZ_HH2026_14_STELLENPLAN;10
+2026;Beschluss;bereich;50 Sozialamt;Beamte;;;2026;Soll;;9.0;Detail;;HRZ_HH2026_14_STELLENPLAN;10
+2026;Beschluss;bereich;50 Sozialamt;Arbeitnehmer;;;2026;Soll;;85.332;Detail;;HRZ_HH2026_14_STELLENPLAN;10
+2026;Beschluss;bereich;51 Jugendamt;Beamte;;;2025;Soll;;9.0;Detail;;HRZ_HH2026_14_STELLENPLAN;10
+2026;Beschluss;bereich;51 Jugendamt;Arbeitnehmer;;;2025;Soll;;80.932;Detail;;HRZ_HH2026_14_STELLENPLAN;10
+2026;Beschluss;bereich;51 Jugendamt;Beamte;;;2026;Soll;;9.0;Detail;;HRZ_HH2026_14_STELLENPLAN;10
+2026;Beschluss;bereich;51 Jugendamt;Arbeitnehmer;;;2026;Soll;;80.932;Detail;;HRZ_HH2026_14_STELLENPLAN;10
+2026;Beschluss;bereich;52 Amt für Beratungen und ergänzende Jugend-/Sozialleistungen;Beamte;;;2025;Soll;;6.0;Detail;;HRZ_HH2026_14_STELLENPLAN;10
+2026;Beschluss;bereich;52 Amt für Beratungen und ergänzende Jugend-/Sozialleistungen;Arbeitnehmer;;;2025;Soll;;52.147;Detail;;HRZ_HH2026_14_STELLENPLAN;10
+2026;Beschluss;bereich;52 Amt für Beratungen und ergänzende Jugend-/Sozialleistungen;Beamte;;;2026;Soll;;6.0;Detail;;HRZ_HH2026_14_STELLENPLAN;10
+2026;Beschluss;bereich;52 Amt für Beratungen und ergänzende Jugend-/Sozialleistungen;Arbeitnehmer;;;2026;Soll;;52.147;Detail;;HRZ_HH2026_14_STELLENPLAN;10
+2026;Beschluss;bereich;53 Gesundheitsamt;Beamte;;;2025;Soll;;2.0;Detail;;HRZ_HH2026_14_STELLENPLAN;10
+2026;Beschluss;bereich;53 Gesundheitsamt;Arbeitnehmer;;;2025;Soll;;63.562;Detail;;HRZ_HH2026_14_STELLENPLAN;10
+2026;Beschluss;bereich;53 Gesundheitsamt;Beamte;;;2026;Soll;;2.0;Detail;;HRZ_HH2026_14_STELLENPLAN;10
+2026;Beschluss;bereich;53 Gesundheitsamt;Arbeitnehmer;;;2026;Soll;;61.835;Detail;;HRZ_HH2026_14_STELLENPLAN;10
+2026;Beschluss;bereich;63 Bauordnungsamt;Beamte;;;2025;Soll;;6.0;Detail;;HRZ_HH2026_14_STELLENPLAN;10
+2026;Beschluss;bereich;63 Bauordnungsamt;Arbeitnehmer;;;2025;Soll;;47.0;Detail;;HRZ_HH2026_14_STELLENPLAN;10
+2026;Beschluss;bereich;63 Bauordnungsamt;Beamte;;;2026;Soll;;8.0;Detail;;HRZ_HH2026_14_STELLENPLAN;10
+2026;Beschluss;bereich;63 Bauordnungsamt;Arbeitnehmer;;;2026;Soll;;45.0;Detail;;HRZ_HH2026_14_STELLENPLAN;10
+2026;Beschluss;bereich;66 Amt für Kreisstraßen;Beamte;;;2025;Soll;;2.0;Detail;;HRZ_HH2026_14_STELLENPLAN;10
+2026;Beschluss;bereich;66 Amt für Kreisstraßen;Arbeitnehmer;;;2025;Soll;;47.0;Detail;;HRZ_HH2026_14_STELLENPLAN;10
+2026;Beschluss;bereich;66 Amt für Kreisstraßen;Beamte;;;2026;Soll;;2.0;Detail;;HRZ_HH2026_14_STELLENPLAN;10
+2026;Beschluss;bereich;66 Amt für Kreisstraßen;Arbeitnehmer;;;2026;Soll;;47.0;Detail;;HRZ_HH2026_14_STELLENPLAN;10
+2026;Beschluss;bereich;67 Umweltamt;Beamte;;;2025;Soll;;17.0;Detail;;HRZ_HH2026_14_STELLENPLAN;10
+2026;Beschluss;bereich;67 Umweltamt;Arbeitnehmer;;;2025;Soll;;40.0;Detail;;HRZ_HH2026_14_STELLENPLAN;10
+2026;Beschluss;bereich;67 Umweltamt;Beamte;;;2026;Soll;;15.0;Detail;;HRZ_HH2026_14_STELLENPLAN;10
+2026;Beschluss;bereich;67 Umweltamt;Arbeitnehmer;;;2026;Soll;;39.0;Detail;;HRZ_HH2026_14_STELLENPLAN;10
+2026;Beschluss;bereich;Verwaltung gesamt;Beamte;;;2025;Soll;;129.0;Summe gedruckt;;HRZ_HH2026_14_STELLENPLAN;10
+2026;Beschluss;bereich;Verwaltung gesamt;Arbeitnehmer;;;2025;Soll;;750.108;Summe gedruckt;;HRZ_HH2026_14_STELLENPLAN;10
+2026;Beschluss;bereich;Verwaltung gesamt;Beamte;;;2026;Soll;;129.0;Summe gedruckt;;HRZ_HH2026_14_STELLENPLAN;10
+2026;Beschluss;bereich;Verwaltung gesamt;Arbeitnehmer;;;2026;Soll;;742.843;Summe gedruckt;;HRZ_HH2026_14_STELLENPLAN;10
+2026;Beschluss;bereich;E3.01 Berufsbildende Schulen;Arbeitnehmer;;;2025;Soll;;9.269;Summe gedruckt;;HRZ_HH2026_14_STELLENPLAN;10
+2026;Beschluss;bereich;E3.01 Berufsbildende Schulen;Arbeitnehmer;;;2026;Soll;;9.519;Summe gedruckt;;HRZ_HH2026_14_STELLENPLAN;10
+2026;Beschluss;bereich;"""Geschwister Scholl"" HBS";Arbeitnehmer;;;2025;Soll;;3.0;Detail;;HRZ_HH2026_14_STELLENPLAN;10
+2026;Beschluss;bereich;"""Geschwister Scholl"" HBS";Arbeitnehmer;;;2026;Soll;;3.0;Detail;;HRZ_HH2026_14_STELLENPLAN;10
+2026;Beschluss;bereich;BBS WR;Arbeitnehmer;;;2025;Soll;;3.269;Detail;;HRZ_HH2026_14_STELLENPLAN;10
+2026;Beschluss;bereich;BBS WR;Arbeitnehmer;;;2026;Soll;;3.519;Detail;;HRZ_HH2026_14_STELLENPLAN;10
+2026;Beschluss;bereich;"""J. P. C. Mette"" QLB";Arbeitnehmer;;;2025;Soll;;3.0;Detail;;HRZ_HH2026_14_STELLENPLAN;10
+2026;Beschluss;bereich;"""J. P. C. Mette"" QLB";Arbeitnehmer;;;2026;Soll;;3.0;Detail;;HRZ_HH2026_14_STELLENPLAN;10
+2026;Beschluss;bereich;E3.02 Förderschulen;Arbeitnehmer;;;2025;Soll;;6.35;Summe gedruckt;;HRZ_HH2026_14_STELLENPLAN;10
+2026;Beschluss;bereich;E3.02 Förderschulen;Arbeitnehmer;;;2026;Soll;;6.35;Summe gedruckt;;HRZ_HH2026_14_STELLENPLAN;10
+2026;Beschluss;bereich;"""Albert Schweitzer"" HBS";Arbeitnehmer;;;2025;Soll;;0.8;Detail;;HRZ_HH2026_14_STELLENPLAN;10
+2026;Beschluss;bereich;"""Albert Schweitzer"" HBS";Arbeitnehmer;;;2026;Soll;;0.8;Detail;;HRZ_HH2026_14_STELLENPLAN;10
+2026;Beschluss;bereich;"""Reinhard Lakomy"" HBS";Arbeitnehmer;;;2025;Soll;;0.75;Detail;;HRZ_HH2026_14_STELLENPLAN;10
+2026;Beschluss;bereich;"""Reinhard Lakomy"" HBS";Arbeitnehmer;;;2026;Soll;;0.75;Detail;;HRZ_HH2026_14_STELLENPLAN;10
+2026;Beschluss;bereich;"""Sine Cura"" QLB";Arbeitnehmer;;;2025;Soll;;0.75;Detail;;HRZ_HH2026_14_STELLENPLAN;10
+2026;Beschluss;bereich;"""Sine Cura"" QLB";Arbeitnehmer;;;2026;Soll;;0.75;Detail;;HRZ_HH2026_14_STELLENPLAN;10
+2026;Beschluss;bereich;David Sachs QLB;Arbeitnehmer;;;2025;Soll;;1.0;Detail;;HRZ_HH2026_14_STELLENPLAN;10
+2026;Beschluss;bereich;David Sachs QLB;Arbeitnehmer;;;2026;Soll;;1.0;Detail;;HRZ_HH2026_14_STELLENPLAN;10
+2026;Beschluss;bereich;"""Wilhelm Busch"" Wienrode";Arbeitnehmer;;;2025;Soll;;0.75;Detail;;HRZ_HH2026_14_STELLENPLAN;10
+2026;Beschluss;bereich;"""Wilhelm Busch"" Wienrode";Arbeitnehmer;;;2026;Soll;;0.75;Detail;;HRZ_HH2026_14_STELLENPLAN;10
+2026;Beschluss;bereich;"""Pestalozzi"" WR";Arbeitnehmer;;;2025;Soll;;0.8;Detail;;HRZ_HH2026_14_STELLENPLAN;10
+2026;Beschluss;bereich;"""Pestalozzi"" WR";Arbeitnehmer;;;2026;Soll;;0.8;Detail;;HRZ_HH2026_14_STELLENPLAN;10
+2026;Beschluss;bereich;"""Buggenhagen"" WR";Arbeitnehmer;;;2025;Soll;;0.75;Detail;;HRZ_HH2026_14_STELLENPLAN;10
+2026;Beschluss;bereich;"""Buggenhagen"" WR";Arbeitnehmer;;;2026;Soll;;0.75;Detail;;HRZ_HH2026_14_STELLENPLAN;10
+2026;Beschluss;bereich;"""Liv Ullmann"" WR";Arbeitnehmer;;;2025;Soll;;0.75;Detail;;HRZ_HH2026_14_STELLENPLAN;10
+2026;Beschluss;bereich;"""Liv Ullmann"" WR";Arbeitnehmer;;;2026;Soll;;0.75;Detail;;HRZ_HH2026_14_STELLENPLAN;10
+2026;Beschluss;bereich;E3.03 Gymnasien;Arbeitnehmer;;;2025;Soll;;11.244;Summe gedruckt;;HRZ_HH2026_14_STELLENPLAN;10
+2026;Beschluss;bereich;E3.03 Gymnasien;Arbeitnehmer;;;2026;Soll;;11.244;Summe gedruckt;;HRZ_HH2026_14_STELLENPLAN;10
+2026;Beschluss;bereich;Gymnasium Martineum Halberstadt;Arbeitnehmer;;;2025;Soll;;2.925;Detail;;HRZ_HH2026_14_STELLENPLAN;10
+2026;Beschluss;bereich;Gymnasium Martineum Halberstadt;Arbeitnehmer;;;2026;Soll;;2.925;Detail;;HRZ_HH2026_14_STELLENPLAN;10
+2026;Beschluss;bereich;"""Fallstein"" Osterwieck";Arbeitnehmer;;;2025;Soll;;1.0;Detail;;HRZ_HH2026_14_STELLENPLAN;10
+2026;Beschluss;bereich;"""Fallstein"" Osterwieck";Arbeitnehmer;;;2026;Soll;;1.0;Detail;;HRZ_HH2026_14_STELLENPLAN;10
+2026;Beschluss;bereich;"""GutsMuths"" QLB";Arbeitnehmer;;;2025;Soll;;1.622;Detail;;HRZ_HH2026_14_STELLENPLAN;10
+2026;Beschluss;bereich;"""GutsMuths"" QLB";Arbeitnehmer;;;2026;Soll;;1.622;Detail;;HRZ_HH2026_14_STELLENPLAN;10
+2026;Beschluss;bereich;"""Wolterstorff"" Ballenstedt";Arbeitnehmer;;;2025;Soll;;1.0;Detail;;HRZ_HH2026_14_STELLENPLAN;11
+2026;Beschluss;bereich;"""Wolterstorff"" Ballenstedt";Arbeitnehmer;;;2026;Soll;;1.0;Detail;;HRZ_HH2026_14_STELLENPLAN;11
+2026;Beschluss;bereich;Gymnasium Wernigerode;Arbeitnehmer;;;2025;Soll;;3.05;Detail;;HRZ_HH2026_14_STELLENPLAN;11
+2026;Beschluss;bereich;Gymnasium Wernigerode;Arbeitnehmer;;;2026;Soll;;3.05;Detail;;HRZ_HH2026_14_STELLENPLAN;11
+2026;Beschluss;bereich;"""Am Thie"" Blankenburg";Arbeitnehmer;;;2025;Soll;;1.647;Detail;;HRZ_HH2026_14_STELLENPLAN;11
+2026;Beschluss;bereich;"""Am Thie"" Blankenburg";Arbeitnehmer;;;2026;Soll;;1.647;Detail;;HRZ_HH2026_14_STELLENPLAN;11
+2026;Beschluss;bereich;E3.04 Sekundarschulen;Arbeitnehmer;;;2025;Soll;;11.333;Summe gedruckt;;HRZ_HH2026_14_STELLENPLAN;11
+2026;Beschluss;bereich;E3.04 Sekundarschulen;Arbeitnehmer;;;2026;Soll;;11.333;Summe gedruckt;;HRZ_HH2026_14_STELLENPLAN;11
+2026;Beschluss;bereich;"""Petri"" Schwanebeck";Arbeitnehmer;;;2025;Soll;;0.75;Detail;;HRZ_HH2026_14_STELLENPLAN;11
+2026;Beschluss;bereich;"""Petri"" Schwanebeck";Arbeitnehmer;;;2026;Soll;;0.75;Detail;;HRZ_HH2026_14_STELLENPLAN;11
+2026;Beschluss;bereich;"""Am Gröpertor"" HBS";Arbeitnehmer;;;2025;Soll;;0.8;Detail;;HRZ_HH2026_14_STELLENPLAN;11
+2026;Beschluss;bereich;"""Am Gröpertor"" HBS";Arbeitnehmer;;;2026;Soll;;0.8;Detail;;HRZ_HH2026_14_STELLENPLAN;11
+2026;Beschluss;bereich;"""Walter Gemm"" HBS";Arbeitnehmer;;;2025;Soll;;0.769;Detail;;HRZ_HH2026_14_STELLENPLAN;11
+2026;Beschluss;bereich;"""Walter Gemm"" HBS";Arbeitnehmer;;;2026;Soll;;0.769;Detail;;HRZ_HH2026_14_STELLENPLAN;11
+2026;Beschluss;bereich;"""Freiherr Spiegel"" HBS";Arbeitnehmer;;;2025;Soll;;0.8;Detail;;HRZ_HH2026_14_STELLENPLAN;11
+2026;Beschluss;bereich;"""Freiherr Spiegel"" HBS";Arbeitnehmer;;;2026;Soll;;0.8;Detail;;HRZ_HH2026_14_STELLENPLAN;11
+2026;Beschluss;bereich;"""Bosse"" QLB";Arbeitnehmer;;;2025;Soll;;0.75;Detail;;HRZ_HH2026_14_STELLENPLAN;11
+2026;Beschluss;bereich;"""Bosse"" QLB";Arbeitnehmer;;;2026;Soll;;0.75;Detail;;HRZ_HH2026_14_STELLENPLAN;11
+2026;Beschluss;bereich;"""Ernst Bansi"" QLB";Arbeitnehmer;;;2025;Soll;;0.821;Detail;;HRZ_HH2026_14_STELLENPLAN;11
+2026;Beschluss;bereich;"""Ernst Bansi"" QLB";Arbeitnehmer;;;2026;Soll;;0.821;Detail;;HRZ_HH2026_14_STELLENPLAN;11
+2026;Beschluss;bereich;"""Thale Nord""";Arbeitnehmer;;;2025;Soll;;0.8;Detail;;HRZ_HH2026_14_STELLENPLAN;11
+2026;Beschluss;bereich;"""Thale Nord""";Arbeitnehmer;;;2026;Soll;;0.8;Detail;;HRZ_HH2026_14_STELLENPLAN;11
+2026;Beschluss;bereich;Sekundarschule Ermsleben LGLeim;Arbeitnehmer;;;2025;Soll;;0.75;Detail;;HRZ_HH2026_14_STELLENPLAN;11
+2026;Beschluss;bereich;Sekundarschule Ermsleben LGLeim;Arbeitnehmer;;;2026;Soll;;0.75;Detail;;HRZ_HH2026_14_STELLENPLAN;11
+2026;Beschluss;bereich;"""Thomas Müntzer"" WR";Arbeitnehmer;;;2025;Soll;;0.75;Detail;;HRZ_HH2026_14_STELLENPLAN;11
+2026;Beschluss;bereich;"""Thomas Müntzer"" WR";Arbeitnehmer;;;2026;Soll;;0.75;Detail;;HRZ_HH2026_14_STELLENPLAN;11
+2026;Beschluss;bereich;"""Burgbreite"" WR";Arbeitnehmer;;;2025;Soll;;1.0;Detail;;HRZ_HH2026_14_STELLENPLAN;11
+2026;Beschluss;bereich;"""Burgbreite"" WR";Arbeitnehmer;;;2026;Soll;;1.0;Detail;;HRZ_HH2026_14_STELLENPLAN;11
+2026;Beschluss;bereich;"""J.W.v.Goethe"" Ilsenburg";Arbeitnehmer;;;2025;Soll;;0.949;Detail;;HRZ_HH2026_14_STELLENPLAN;11
+2026;Beschluss;bereich;"""J.W.v.Goethe"" Ilsenburg";Arbeitnehmer;;;2026;Soll;;0.949;Detail;;HRZ_HH2026_14_STELLENPLAN;11
+2026;Beschluss;bereich;"""Bodfeld"" Elbingerode";Arbeitnehmer;;;2025;Soll;;0.769;Detail;;HRZ_HH2026_14_STELLENPLAN;11
+2026;Beschluss;bereich;"""Bodfeld"" Elbingerode";Arbeitnehmer;;;2026;Soll;;0.769;Detail;;HRZ_HH2026_14_STELLENPLAN;11
+2026;Beschluss;bereich;"""August Bebel"" Blankenburg";Arbeitnehmer;;;2025;Soll;;0.875;Detail;;HRZ_HH2026_14_STELLENPLAN;11
+2026;Beschluss;bereich;"""August Bebel"" Blankenburg";Arbeitnehmer;;;2026;Soll;;0.875;Detail;;HRZ_HH2026_14_STELLENPLAN;11
+2026;Beschluss;bereich;"""Thomas Mann"" Dardesheim";Arbeitnehmer;;;2025;Soll;;0.75;Detail;;HRZ_HH2026_14_STELLENPLAN;11
+2026;Beschluss;bereich;"""Thomas Mann"" Dardesheim";Arbeitnehmer;;;2026;Soll;;0.75;Detail;;HRZ_HH2026_14_STELLENPLAN;11
+2026;Beschluss;bereich;Gemeinschaftsschulen;Arbeitnehmer;;;2025;Soll;;1.65;Detail;;HRZ_HH2026_14_STELLENPLAN;11
+2026;Beschluss;bereich;Gemeinschaftsschulen;Arbeitnehmer;;;2026;Soll;;1.65;Detail;;HRZ_HH2026_14_STELLENPLAN;11
+2026;Beschluss;bereich;"""Am Hagenberg"" Gernrode";Arbeitnehmer;;;2025;Soll;;0.85;Detail;;HRZ_HH2026_14_STELLENPLAN;11
+2026;Beschluss;bereich;"""Am Hagenberg"" Gernrode";Arbeitnehmer;;;2026;Soll;;0.85;Detail;;HRZ_HH2026_14_STELLENPLAN;11
+2026;Beschluss;bereich;Gemeinschaftsschule Harzgerode;Arbeitnehmer;;;2025;Soll;;0.8;Detail;;HRZ_HH2026_14_STELLENPLAN;11
+2026;Beschluss;bereich;Gemeinschaftsschule Harzgerode;Arbeitnehmer;;;2026;Soll;;0.8;Detail;;HRZ_HH2026_14_STELLENPLAN;11
+2026;Beschluss;bereich;Schulen gesamt;Arbeitnehmer;;;2025;Soll;;39.846;Summe gedruckt;;HRZ_HH2026_14_STELLENPLAN;11
+2026;Beschluss;bereich;Schulen gesamt;Arbeitnehmer;;;2026;Soll;;40.096;Summe gedruckt;;HRZ_HH2026_14_STELLENPLAN;11
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;;;2025;Soll;;789.954;Summe gedruckt;;HRZ_HH2026_14_STELLENPLAN;11
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;;;2026;Soll;;782.939;Summe gedruckt;;HRZ_HH2026_14_STELLENPLAN;11
+2026;Beschluss;gesamt;gesamt;zusammen;;;2025;Soll;;918.954;Summe gedruckt;;HRZ_HH2026_14_STELLENPLAN;11
+2026;Beschluss;gesamt;gesamt;zusammen;;;2026;Soll;;911.939;Summe gedruckt;;HRZ_HH2026_14_STELLENPLAN;11
+2026;Beschluss;gesamt;gesamt;Beamte;Landrat;B6;2026;Soll;;1.0;Detail;;HRZ_HH2026_14_STELLENPLAN;12
+2026;Beschluss;gesamt;gesamt;Beamte;Landrat;B6;2025;Soll;;1.0;Detail;;HRZ_HH2026_14_STELLENPLAN;12
+2026;Beschluss;gesamt;gesamt;Beamte;Landrat;B6;2025;Ist besetzt;2025-06-30;1.0;Detail;;HRZ_HH2026_14_STELLENPLAN;12
+2026;Beschluss;gesamt;gesamt;Beamte;Leitender Kreisverwaltungsdirektor;A16;2026;Soll;;1.0;Detail;;HRZ_HH2026_14_STELLENPLAN;12
+2026;Beschluss;gesamt;gesamt;Beamte;Leitender Kreisverwaltungsdirektor;A16;2025;Soll;;1.0;Detail;;HRZ_HH2026_14_STELLENPLAN;12
+2026;Beschluss;gesamt;gesamt;Beamte;Leitender Kreisverwaltungsdirektor;A16;2025;Ist besetzt;2025-06-30;1.0;Detail;;HRZ_HH2026_14_STELLENPLAN;12
+2026;Beschluss;gesamt;gesamt;Beamte;Kreisverwaltungsdirektor;A15;2026;Soll;;3.0;Detail;;HRZ_HH2026_14_STELLENPLAN;12
+2026;Beschluss;gesamt;gesamt;Beamte;Kreisverwaltungsdirektor;A15;2025;Soll;;3.0;Detail;;HRZ_HH2026_14_STELLENPLAN;12
+2026;Beschluss;gesamt;gesamt;Beamte;Kreisverwaltungsdirektor;A15;2025;Ist besetzt;2025-06-30;3.0;Detail;;HRZ_HH2026_14_STELLENPLAN;12
+2026;Beschluss;gesamt;gesamt;Beamte;Medizinaloberrat;A14;2026;Soll;;1.0;Detail;;HRZ_HH2026_14_STELLENPLAN;12
+2026;Beschluss;gesamt;gesamt;Beamte;Medizinaloberrat;A14;2025;Soll;;1.0;Detail;;HRZ_HH2026_14_STELLENPLAN;12
+2026;Beschluss;gesamt;gesamt;Beamte;Medizinaloberrat;A14;2025;Ist besetzt;2025-06-30;0.821;Detail;;HRZ_HH2026_14_STELLENPLAN;12
+2026;Beschluss;gesamt;gesamt;Beamte;Kreisverwaltungsoberrat;A14;2026;Soll;;16.0;Detail;;HRZ_HH2026_14_STELLENPLAN;12
+2026;Beschluss;gesamt;gesamt;Beamte;Kreisverwaltungsoberrat;A14;2025;Soll;;16.0;Detail;;HRZ_HH2026_14_STELLENPLAN;12
+2026;Beschluss;gesamt;gesamt;Beamte;Kreisverwaltungsoberrat;A14;2025;Ist besetzt;2025-06-30;14.925;Detail;;HRZ_HH2026_14_STELLENPLAN;12
+2026;Beschluss;gesamt;gesamt;Beamte;Veterinäroberrätin;A14;2026;Soll;;3.0;Detail;;HRZ_HH2026_14_STELLENPLAN;12
+2026;Beschluss;gesamt;gesamt;Beamte;Veterinäroberrätin;A14;2025;Soll;;3.0;Detail;;HRZ_HH2026_14_STELLENPLAN;12
+2026;Beschluss;gesamt;gesamt;Beamte;Veterinäroberrätin;A14;2025;Ist besetzt;2025-06-30;2.75;Detail;;HRZ_HH2026_14_STELLENPLAN;12
+2026;Beschluss;gesamt;gesamt;Beamte;Kreisverwaltungsrat;A13;2026;Soll;;1.0;Detail;;HRZ_HH2026_14_STELLENPLAN;12
+2026;Beschluss;gesamt;gesamt;Beamte;Kreisverwaltungsrat;A13;2025;Soll;;1.0;Detail;;HRZ_HH2026_14_STELLENPLAN;12
+2026;Beschluss;gesamt;gesamt;Beamte;Kreisverwaltungsrat;A13;2025;Ist besetzt;2025-06-30;1.0;Detail;;HRZ_HH2026_14_STELLENPLAN;12
+2026;Beschluss;gesamt;gesamt;Beamte;Bauamtsrat;A12;2026;Soll;;1.0;Detail;;HRZ_HH2026_14_STELLENPLAN;12
+2026;Beschluss;gesamt;gesamt;Beamte;Bauamtsrat;A12;2025;Soll;;1.0;Detail;;HRZ_HH2026_14_STELLENPLAN;12
+2026;Beschluss;gesamt;gesamt;Beamte;Bauamtsrat;A12;2025;Ist besetzt;2025-06-30;0.0;Detail;;HRZ_HH2026_14_STELLENPLAN;12
+2026;Beschluss;gesamt;gesamt;Beamte;Kreisamtsrat;A12;2026;Soll;;8.0;Detail;;HRZ_HH2026_14_STELLENPLAN;12
+2026;Beschluss;gesamt;gesamt;Beamte;Kreisamtsrat;A12;2025;Soll;;8.0;Detail;;HRZ_HH2026_14_STELLENPLAN;12
+2026;Beschluss;gesamt;gesamt;Beamte;Kreisamtsrat;A12;2025;Ist besetzt;2025-06-30;7.0;Detail;;HRZ_HH2026_14_STELLENPLAN;12
+2026;Beschluss;gesamt;gesamt;Beamte;Gewerbeamtsrat;A12;2026;Soll;;1.0;Detail;;HRZ_HH2026_14_STELLENPLAN;12
+2026;Beschluss;gesamt;gesamt;Beamte;Gewerbeamtsrat;A12;2025;Soll;;1.0;Detail;;HRZ_HH2026_14_STELLENPLAN;12
+2026;Beschluss;gesamt;gesamt;Beamte;Gewerbeamtsrat;A12;2025;Ist besetzt;2025-06-30;1.0;Detail;;HRZ_HH2026_14_STELLENPLAN;12
+2026;Beschluss;gesamt;gesamt;Beamte;Bauamtmann;A11;2026;Soll;;1.0;Detail;;HRZ_HH2026_14_STELLENPLAN;12
+2026;Beschluss;gesamt;gesamt;Beamte;Bauamtmann;A11;2025;Soll;;1.0;Detail;;HRZ_HH2026_14_STELLENPLAN;12
+2026;Beschluss;gesamt;gesamt;Beamte;Bauamtmann;A11;2025;Ist besetzt;2025-06-30;1.0;Detail;;HRZ_HH2026_14_STELLENPLAN;12
+2026;Beschluss;gesamt;gesamt;Beamte;Brandamtmann;A11;2026;Soll;;1.0;Detail;;HRZ_HH2026_14_STELLENPLAN;12
+2026;Beschluss;gesamt;gesamt;Beamte;Brandamtmann;A11;2025;Soll;;1.0;Detail;;HRZ_HH2026_14_STELLENPLAN;12
+2026;Beschluss;gesamt;gesamt;Beamte;Brandamtmann;A11;2025;Ist besetzt;2025-06-30;1.0;Detail;;HRZ_HH2026_14_STELLENPLAN;12
+2026;Beschluss;gesamt;gesamt;Beamte;Kreisamtmann;A11;2026;Soll;;27.0;Detail;;HRZ_HH2026_14_STELLENPLAN;12
+2026;Beschluss;gesamt;gesamt;Beamte;Kreisamtmann;A11;2025;Soll;;27.0;Detail;;HRZ_HH2026_14_STELLENPLAN;12
+2026;Beschluss;gesamt;gesamt;Beamte;Kreisamtmann;A11;2025;Ist besetzt;2025-06-30;24.463;Detail;;HRZ_HH2026_14_STELLENPLAN;12
+2026;Beschluss;gesamt;gesamt;Beamte;Forstamtmann;A11;2026;Soll;;2.0;Detail;;HRZ_HH2026_14_STELLENPLAN;12
+2026;Beschluss;gesamt;gesamt;Beamte;Forstamtmann;A11;2025;Soll;;2.0;Detail;;HRZ_HH2026_14_STELLENPLAN;12
+2026;Beschluss;gesamt;gesamt;Beamte;Forstamtmann;A11;2025;Ist besetzt;2025-06-30;2.0;Detail;;HRZ_HH2026_14_STELLENPLAN;12
+2026;Beschluss;gesamt;gesamt;Beamte;Kreisoberinspektor;A10;2026;Soll;;26.0;Detail;;HRZ_HH2026_14_STELLENPLAN;12
+2026;Beschluss;gesamt;gesamt;Beamte;Kreisoberinspektor;A10;2025;Soll;;26.0;Detail;;HRZ_HH2026_14_STELLENPLAN;12
+2026;Beschluss;gesamt;gesamt;Beamte;Kreisoberinspektor;A10;2025;Ist besetzt;2025-06-30;22.625;Detail;;HRZ_HH2026_14_STELLENPLAN;12
+2026;Beschluss;gesamt;gesamt;Beamte;Kreisinspektor;A9;2026;Soll;;16.0;Detail;;HRZ_HH2026_14_STELLENPLAN;12
+2026;Beschluss;gesamt;gesamt;Beamte;Kreisinspektor;A9;2025;Soll;;16.0;Detail;;HRZ_HH2026_14_STELLENPLAN;12
+2026;Beschluss;gesamt;gesamt;Beamte;Kreisinspektor;A9;2025;Ist besetzt;2025-06-30;14.55;Detail;;HRZ_HH2026_14_STELLENPLAN;12
+2026;Beschluss;gesamt;gesamt;Beamte;Lebensmitelkontrollamtsinspektorin;A9;2026;Soll;;1.0;Detail;;HRZ_HH2026_14_STELLENPLAN;12
+2026;Beschluss;gesamt;gesamt;Beamte;Lebensmitelkontrollamtsinspektorin;A9;2025;Soll;;1.0;Detail;;HRZ_HH2026_14_STELLENPLAN;12
+2026;Beschluss;gesamt;gesamt;Beamte;Lebensmitelkontrollamtsinspektorin;A9;2025;Ist besetzt;2025-06-30;2.0;Detail;;HRZ_HH2026_14_STELLENPLAN;12
+2026;Beschluss;gesamt;gesamt;Beamte;Kreishauptsekretär;A8;2026;Soll;;19.0;Detail;;HRZ_HH2026_14_STELLENPLAN;12
+2026;Beschluss;gesamt;gesamt;Beamte;Kreishauptsekretär;A8;2025;Soll;;19.0;Detail;;HRZ_HH2026_14_STELLENPLAN;12
+2026;Beschluss;gesamt;gesamt;Beamte;Kreishauptsekretär;A8;2025;Ist besetzt;2025-06-30;16.275;Detail;;HRZ_HH2026_14_STELLENPLAN;12
+2026;Beschluss;gesamt;gesamt;Beamte;;;2026;Soll;;129.0;Summe gedruckt;;HRZ_HH2026_14_STELLENPLAN;12
+2026;Beschluss;gesamt;gesamt;Beamte;;;2025;Soll;;129.0;Summe gedruckt;;HRZ_HH2026_14_STELLENPLAN;12
+2026;Beschluss;gesamt;gesamt;Beamte;;;2025;Ist besetzt;2025-06-30;116.409;Summe gedruckt;;HRZ_HH2026_14_STELLENPLAN;12
+2026;Beschluss;bereich;Eigenbetriebe;Beamte;Kreisoberamtsrat;A13;2026;Soll;;1.0;Detail;Beamte bei Eigenbetrieben, nicht in der Gesamtzahl des Stellenplans enthalten;HRZ_HH2026_14_STELLENPLAN;13
+2026;Beschluss;bereich;Eigenbetriebe;Beamte;Kreisoberamtsrat;A13;2025;Soll;;1.0;Detail;Beamte bei Eigenbetrieben, nicht in der Gesamtzahl des Stellenplans enthalten;HRZ_HH2026_14_STELLENPLAN;13
+2026;Beschluss;bereich;Eigenbetriebe;Beamte;Kreisoberamtsrat;A13;2025;Ist besetzt;2025-06-30;0.7;Detail;Beamte bei Eigenbetrieben, nicht in der Gesamtzahl des Stellenplans enthalten;HRZ_HH2026_14_STELLENPLAN;13
+2026;Beschluss;bereich;Eigenbetriebe;Beamte;Kreisamtsrat;A12;2026;Soll;;1.0;Detail;Beamte bei Eigenbetrieben, nicht in der Gesamtzahl des Stellenplans enthalten;HRZ_HH2026_14_STELLENPLAN;13
+2026;Beschluss;bereich;Eigenbetriebe;Beamte;Kreisamtsrat;A12;2025;Soll;;1.0;Detail;Beamte bei Eigenbetrieben, nicht in der Gesamtzahl des Stellenplans enthalten;HRZ_HH2026_14_STELLENPLAN;13
+2026;Beschluss;bereich;Eigenbetriebe;Beamte;Kreisamtsrat;A12;2025;Ist besetzt;2025-06-30;1.0;Detail;Beamte bei Eigenbetrieben, nicht in der Gesamtzahl des Stellenplans enthalten;HRZ_HH2026_14_STELLENPLAN;13
+2026;Beschluss;bereich;Eigenbetriebe;Beamte;Kreisamtmann;A11;2026;Soll;;1.0;Detail;Beamte bei Eigenbetrieben, nicht in der Gesamtzahl des Stellenplans enthalten;HRZ_HH2026_14_STELLENPLAN;13
+2026;Beschluss;bereich;Eigenbetriebe;Beamte;Kreisamtmann;A11;2025;Soll;;1.0;Detail;Beamte bei Eigenbetrieben, nicht in der Gesamtzahl des Stellenplans enthalten;HRZ_HH2026_14_STELLENPLAN;13
+2026;Beschluss;bereich;Eigenbetriebe;Beamte;Kreisamtmann;A11;2025;Ist besetzt;2025-06-30;1.0;Detail;Beamte bei Eigenbetrieben, nicht in der Gesamtzahl des Stellenplans enthalten;HRZ_HH2026_14_STELLENPLAN;13
+2026;Beschluss;bereich;Eigenbetriebe;Beamte;Kreisoberinspektor;A10;2026;Soll;;2.0;Detail;Beamte bei Eigenbetrieben, nicht in der Gesamtzahl des Stellenplans enthalten;HRZ_HH2026_14_STELLENPLAN;13
+2026;Beschluss;bereich;Eigenbetriebe;Beamte;Kreisoberinspektor;A10;2025;Soll;;2.0;Detail;Beamte bei Eigenbetrieben, nicht in der Gesamtzahl des Stellenplans enthalten;HRZ_HH2026_14_STELLENPLAN;13
+2026;Beschluss;bereich;Eigenbetriebe;Beamte;Kreisoberinspektor;A10;2025;Ist besetzt;2025-06-30;4.0;Detail;Beamte bei Eigenbetrieben, nicht in der Gesamtzahl des Stellenplans enthalten;HRZ_HH2026_14_STELLENPLAN;13
+2026;Beschluss;bereich;Eigenbetriebe;Beamte;Kreishauptsekretär;A8;2026;Soll;;1.0;Detail;Beamte bei Eigenbetrieben, nicht in der Gesamtzahl des Stellenplans enthalten;HRZ_HH2026_14_STELLENPLAN;13
+2026;Beschluss;bereich;Eigenbetriebe;Beamte;Kreishauptsekretär;A8;2025;Soll;;1.0;Detail;Beamte bei Eigenbetrieben, nicht in der Gesamtzahl des Stellenplans enthalten;HRZ_HH2026_14_STELLENPLAN;13
+2026;Beschluss;bereich;Eigenbetriebe;Beamte;Kreishauptsekretär;A8;2025;Ist besetzt;2025-06-30;1.0;Detail;Beamte bei Eigenbetrieben, nicht in der Gesamtzahl des Stellenplans enthalten;HRZ_HH2026_14_STELLENPLAN;13
+2026;Beschluss;bereich;Eigenbetriebe;Beamte;;;2026;Soll;;6.0;Summe gedruckt;Beamte bei Eigenbetrieben, nicht in der Gesamtzahl des Stellenplans enthalten;HRZ_HH2026_14_STELLENPLAN;13
+2026;Beschluss;bereich;Eigenbetriebe;Beamte;;;2025;Soll;;6.0;Summe gedruckt;Beamte bei Eigenbetrieben, nicht in der Gesamtzahl des Stellenplans enthalten;HRZ_HH2026_14_STELLENPLAN;13
+2026;Beschluss;bereich;Eigenbetriebe;Beamte;;;2025;Ist besetzt;2025-06-30;7.7;Summe gedruckt;Beamte bei Eigenbetrieben, nicht in der Gesamtzahl des Stellenplans enthalten;HRZ_HH2026_14_STELLENPLAN;13
+2026;Beschluss;gesamt;gesamt;Arbeitnehmer;;;2025;Ist besetzt;2025-06-30;735.591;Summe gedruckt;Scan, am Bild gelesen;HRZ_HH2026_14_STELLENPLAN;23
+2026;Beschluss;produkt;111100;zusammen;;;2026;Soll;;19.05;Summe gedruckt;;HRZ_HH2026_14_STELLENPLAN;24
+2026;Beschluss;produkt;111104;zusammen;;;2026;Soll;;3.0;Summe gedruckt;;HRZ_HH2026_14_STELLENPLAN;24
+2026;Beschluss;produkt;111101;zusammen;;;2026;Soll;;2.1;Summe gedruckt;;HRZ_HH2026_14_STELLENPLAN;24
+2026;Beschluss;produkt;111203;zusammen;;;2026;Soll;;3.12;Summe gedruckt;;HRZ_HH2026_14_STELLENPLAN;24
+2026;Beschluss;produkt;111204;zusammen;;;2026;Soll;;4.1;Summe gedruckt;;HRZ_HH2026_14_STELLENPLAN;24
+2026;Beschluss;produkt;111307;zusammen;;;2026;Soll;;5.3;Summe gedruckt;;HRZ_HH2026_14_STELLENPLAN;24
+2026;Beschluss;produkt;111401;zusammen;;;2026;Soll;;4.73;Summe gedruckt;;HRZ_HH2026_14_STELLENPLAN;24
+2026;Beschluss;produkt;111500;zusammen;;;2026;Soll;;6.4;Summe gedruckt;;HRZ_HH2026_14_STELLENPLAN;24
+2026;Beschluss;produkt;121200;zusammen;;;2026;Soll;;0.8;Summe gedruckt;;HRZ_HH2026_14_STELLENPLAN;24
+2026;Beschluss;produkt;271100;zusammen;;;2026;Soll;;0.0;Summe gedruckt;;HRZ_HH2026_14_STELLENPLAN;24
+2026;Beschluss;produkt;252100;zusammen;;;2026;Soll;;0.9;Summe gedruckt;;HRZ_HH2026_14_STELLENPLAN;24
+2026;Beschluss;produkt;261100;zusammen;;;2026;Soll;;0.05;Summe gedruckt;;HRZ_HH2026_14_STELLENPLAN;24
+2026;Beschluss;produkt;262200;zusammen;;;2026;Soll;;0.05;Summe gedruckt;;HRZ_HH2026_14_STELLENPLAN;24
+2026;Beschluss;produkt;281100;zusammen;;;2026;Soll;;1.1;Summe gedruckt;;HRZ_HH2026_14_STELLENPLAN;24
+2026;Beschluss;produkt;111403;zusammen;;;2026;Soll;;0.0;Summe gedruckt;;HRZ_HH2026_14_STELLENPLAN;24
+2026;Beschluss;produkt;111602;zusammen;;;2026;Soll;;2.0;Summe gedruckt;;HRZ_HH2026_14_STELLENPLAN;24
+2026;Beschluss;produkt;111800;zusammen;;;2026;Soll;;4.75;Summe gedruckt;;HRZ_HH2026_14_STELLENPLAN;24
+2026;Beschluss;produkt;111200;zusammen;;;2026;Soll;;11.5;Summe gedruckt;;HRZ_HH2026_14_STELLENPLAN;24
+2026;Beschluss;produkt;111400;zusammen;;;2026;Soll;;21.25;Summe gedruckt;;HRZ_HH2026_14_STELLENPLAN;24
+2026;Beschluss;produkt;111600;zusammen;;;2026;Soll;;6.2;Summe gedruckt;;HRZ_HH2026_14_STELLENPLAN;24
+2026;Beschluss;produkt;111601;zusammen;;;2026;Soll;;19.55;Summe gedruckt;;HRZ_HH2026_14_STELLENPLAN;24
+2026;Beschluss;produkt;111201;zusammen;;;2026;Soll;;10.6;Summe gedruckt;;HRZ_HH2026_14_STELLENPLAN;24
+2026;Beschluss;produkt;111202;zusammen;;;2026;Soll;;23.4;Summe gedruckt;;HRZ_HH2026_14_STELLENPLAN;24
+2026;Beschluss;produkt;111300;zusammen;;;2026;Soll;;13.265;Summe gedruckt;;HRZ_HH2026_14_STELLENPLAN;24
+2026;Beschluss;produkt;111700;zusammen;;;2026;Soll;;28.813;Summe gedruckt;;HRZ_HH2026_14_STELLENPLAN;24
+2026;Beschluss;produkt;122100;zusammen;;;2026;Soll;;12.85;Summe gedruckt;;HRZ_HH2026_14_STELLENPLAN;24
+2026;Beschluss;produkt;122101;zusammen;;;2026;Soll;;8.5;Summe gedruckt;;HRZ_HH2026_14_STELLENPLAN;24
+2026;Beschluss;produkt;122501;zusammen;;;2026;Soll;;9.3;Summe gedruckt;;HRZ_HH2026_14_STELLENPLAN;24
+2026;Beschluss;produkt;122600;zusammen;;;2026;Soll;;20.51;Summe gedruckt;;HRZ_HH2026_14_STELLENPLAN;24
+2026;Beschluss;produkt;122601;zusammen;;;2026;Soll;;8.25;Summe gedruckt;;HRZ_HH2026_14_STELLENPLAN;24
+2026;Beschluss;produkt;126100;zusammen;;;2026;Soll;;10.3;Summe gedruckt;;HRZ_HH2026_14_STELLENPLAN;24
+2026;Beschluss;produkt;122700;zusammen;;;2026;Soll;;7.25;Summe gedruckt;;HRZ_HH2026_14_STELLENPLAN;24
+2026;Beschluss;produkt;127100;zusammen;;;2026;Soll;;0.4;Summe gedruckt;;HRZ_HH2026_14_STELLENPLAN;24
+2026;Beschluss;produkt;122800;zusammen;;;2026;Soll;;27.4;Summe gedruckt;;HRZ_HH2026_14_STELLENPLAN;24
+2026;Beschluss;produkt;128100;zusammen;;;2026;Soll;;4.3;Summe gedruckt;;HRZ_HH2026_14_STELLENPLAN;24
+2026;Beschluss;produkt;122300;zusammen;;;2026;Soll;;24.661;Summe gedruckt;;HRZ_HH2026_14_STELLENPLAN;24
+2026;Beschluss;produkt;122400;zusammen;;;2026;Soll;;12.758;Summe gedruckt;;HRZ_HH2026_14_STELLENPLAN;24
+2026;Beschluss;produkt;122102;zusammen;;;2026;Soll;;15.933;Summe gedruckt;;HRZ_HH2026_14_STELLENPLAN;25
+2026;Beschluss;produkt;122900;zusammen;;;2026;Soll;;5.65;Summe gedruckt;;HRZ_HH2026_14_STELLENPLAN;25
+2026;Beschluss;produkt;414000;zusammen;;;2026;Soll;;42.853;Summe gedruckt;;HRZ_HH2026_14_STELLENPLAN;25
+2026;Beschluss;produkt;414400;zusammen;;;2026;Soll;;0.3;Summe gedruckt;;HRZ_HH2026_14_STELLENPLAN;25
+2026;Beschluss;produkt;111102;zusammen;;;2026;Soll;;0.6;Summe gedruckt;;HRZ_HH2026_14_STELLENPLAN;25
+2026;Beschluss;produkt;111103;zusammen;;;2026;Soll;;0.4;Summe gedruckt;;HRZ_HH2026_14_STELLENPLAN;25
+2026;Beschluss;produkt;511110;zusammen;;;2026;Soll;;1.0;Summe gedruckt;;HRZ_HH2026_14_STELLENPLAN;25
+2026;Beschluss;produkt;216100;zusammen;;;2026;Soll;;17.538;Summe gedruckt;;HRZ_HH2026_14_STELLENPLAN;25
+2026;Beschluss;produkt;217100;zusammen;;;2026;Soll;;15.796;Summe gedruckt;;HRZ_HH2026_14_STELLENPLAN;25
+2026;Beschluss;produkt;219100;zusammen;;;2026;Soll;;4.156;Summe gedruckt;;HRZ_HH2026_14_STELLENPLAN;25
+2026;Beschluss;produkt;221100;zusammen;;;2026;Soll;;15.139;Summe gedruckt;;HRZ_HH2026_14_STELLENPLAN;25
+2026;Beschluss;produkt;231100;zusammen;;;2026;Soll;;17.521;Summe gedruckt;;HRZ_HH2026_14_STELLENPLAN;25
+2026;Beschluss;produkt;241100;zusammen;;;2026;Soll;;4.05;Summe gedruckt;;HRZ_HH2026_14_STELLENPLAN;25
+2026;Beschluss;produkt;243100;zusammen;;;2026;Soll;;16.291;Summe gedruckt;;HRZ_HH2026_14_STELLENPLAN;25
+2026;Beschluss;produkt;263100;zusammen;;;2026;Soll;;0.0;Summe gedruckt;;HRZ_HH2026_14_STELLENPLAN;25
+2026;Beschluss;produkt;367100;zusammen;;;2026;Soll;;3.375;Summe gedruckt;;HRZ_HH2026_14_STELLENPLAN;25
+2026;Beschluss;produkt;421100;zusammen;;;2026;Soll;;0.25;Summe gedruckt;;HRZ_HH2026_14_STELLENPLAN;25
+2026;Beschluss;produkt;111107;zusammen;;;2026;Soll;;5.9;Summe gedruckt;;HRZ_HH2026_14_STELLENPLAN;25
+2026;Beschluss;produkt;311100;zusammen;;;2026;Soll;;7.05;Summe gedruckt;;HRZ_HH2026_14_STELLENPLAN;25
+2026;Beschluss;produkt;311200;zusammen;;;2026;Soll;;11.0;Summe gedruckt;;HRZ_HH2026_14_STELLENPLAN;25
+2026;Beschluss;produkt;311400;zusammen;;;2026;Soll;;0.15;Summe gedruckt;;HRZ_HH2026_14_STELLENPLAN;25
+2026;Beschluss;produkt;311500;zusammen;;;2026;Soll;;0.49;Summe gedruckt;;HRZ_HH2026_14_STELLENPLAN;25
+2026;Beschluss;produkt;311600;zusammen;;;2026;Soll;;12.51;Summe gedruckt;;HRZ_HH2026_14_STELLENPLAN;25
+2026;Beschluss;produkt;312100;zusammen;;;2026;Soll;;0.6;Summe gedruckt;;HRZ_HH2026_14_STELLENPLAN;25
+2026;Beschluss;produkt;312600;zusammen;;;2026;Soll;;0.2;Summe gedruckt;;HRZ_HH2026_14_STELLENPLAN;25
+2026;Beschluss;produkt;313100;zusammen;;;2026;Soll;;0.3;Summe gedruckt;;HRZ_HH2026_14_STELLENPLAN;25
+2026;Beschluss;produkt;313200;zusammen;;;2026;Soll;;4.615;Summe gedruckt;;HRZ_HH2026_14_STELLENPLAN;25
+2026;Beschluss;produkt;313300;zusammen;;;2026;Soll;;3.025;Summe gedruckt;;HRZ_HH2026_14_STELLENPLAN;25
+2026;Beschluss;produkt;313400;zusammen;;;2026;Soll;;1.375;Summe gedruckt;;HRZ_HH2026_14_STELLENPLAN;25
+2026;Beschluss;produkt;313500;zusammen;;;2026;Soll;;1.775;Summe gedruckt;;HRZ_HH2026_14_STELLENPLAN;25
+2026;Beschluss;produkt;314100;zusammen;;;2026;Soll;;42.592;Summe gedruckt;;HRZ_HH2026_14_STELLENPLAN;25
+2026;Beschluss;produkt;315500;zusammen;;;2026;Soll;;0.9;Summe gedruckt;;HRZ_HH2026_14_STELLENPLAN;25
+2026;Beschluss;produkt;315510;zusammen;;;2026;Soll;;5.3;Summe gedruckt;;HRZ_HH2026_14_STELLENPLAN;25
+2026;Beschluss;produkt;315600;zusammen;;;2026;Soll;;0.3;Summe gedruckt;;HRZ_HH2026_14_STELLENPLAN;25
+2026;Beschluss;produkt;331100;zusammen;;;2026;Soll;;0.3;Summe gedruckt;;HRZ_HH2026_14_STELLENPLAN;25
+2026;Beschluss;produkt;344100;zusammen;;;2026;Soll;;0.25;Summe gedruckt;;HRZ_HH2026_14_STELLENPLAN;25
+2026;Beschluss;produkt;345100;zusammen;;;2026;Soll;;0.0;Summe gedruckt;;HRZ_HH2026_14_STELLENPLAN;25
+2026;Beschluss;produkt;351040;zusammen;;;2026;Soll;;0.5;Summe gedruckt;;HRZ_HH2026_14_STELLENPLAN;25
+2026;Beschluss;produkt;361100;zusammen;;;2026;Soll;;0.928;Summe gedruckt;;HRZ_HH2026_14_STELLENPLAN;25
+2026;Beschluss;produkt;362100;zusammen;;;2026;Soll;;0.135;Summe gedruckt;;HRZ_HH2026_14_STELLENPLAN;25
+2026;Beschluss;produkt;362200;zusammen;;;2026;Soll;;0.388;Summe gedruckt;;HRZ_HH2026_14_STELLENPLAN;25
+2026;Beschluss;produkt;362300;zusammen;;;2026;Soll;;0.135;Summe gedruckt;;HRZ_HH2026_14_STELLENPLAN;25
+2026;Beschluss;produkt;362400;zusammen;;;2026;Soll;;0.05;Summe gedruckt;;HRZ_HH2026_14_STELLENPLAN;25
+2026;Beschluss;produkt;362500;zusammen;;;2026;Soll;;1.958;Summe gedruckt;;HRZ_HH2026_14_STELLENPLAN;25
+2026;Beschluss;produkt;362600;zusammen;;;2026;Soll;;0.05;Summe gedruckt;;HRZ_HH2026_14_STELLENPLAN;25
+2026;Beschluss;produkt;363100;zusammen;;;2026;Soll;;2.8;Summe gedruckt;;HRZ_HH2026_14_STELLENPLAN;25
+2026;Beschluss;produkt;363200;zusammen;;;2026;Soll;;7.224;Summe gedruckt;;HRZ_HH2026_14_STELLENPLAN;25
+2026;Beschluss;produkt;363300;zusammen;;;2026;Soll;;32.629;Summe gedruckt;;HRZ_HH2026_14_STELLENPLAN;25
+2026;Beschluss;produkt;363400;zusammen;;;2026;Soll;;12.318;Summe gedruckt;;HRZ_HH2026_14_STELLENPLAN;26
+2026;Beschluss;produkt;363500;zusammen;;;2026;Soll;;24.386;Summe gedruckt;;HRZ_HH2026_14_STELLENPLAN;26
+2026;Beschluss;produkt;365100;zusammen;;;2026;Soll;;7.297;Summe gedruckt;;HRZ_HH2026_14_STELLENPLAN;26
+2026;Beschluss;produkt;366100;zusammen;;;2026;Soll;;0.54;Summe gedruckt;;HRZ_HH2026_14_STELLENPLAN;26
+2026;Beschluss;produkt;367500;zusammen;;;2026;Soll;;0.075;Summe gedruckt;;HRZ_HH2026_14_STELLENPLAN;26
+2026;Beschluss;produkt;242100;zusammen;;;2026;Soll;;5.6;Summe gedruckt;;HRZ_HH2026_14_STELLENPLAN;26
+2026;Beschluss;produkt;341100;zusammen;;;2026;Soll;;18.645;Summe gedruckt;;HRZ_HH2026_14_STELLENPLAN;26
+2026;Beschluss;produkt;343100;zusammen;;;2026;Soll;;14.497;Summe gedruckt;;HRZ_HH2026_14_STELLENPLAN;26
+2026;Beschluss;produkt;346100;zusammen;;;2026;Soll;;8.375;Summe gedruckt;;HRZ_HH2026_14_STELLENPLAN;26
+2026;Beschluss;produkt;361101;zusammen;;;2026;Soll;;5.525;Summe gedruckt;;HRZ_HH2026_14_STELLENPLAN;26
+2026;Beschluss;produkt;363700;zusammen;;;2026;Soll;;4.9;Summe gedruckt;;HRZ_HH2026_14_STELLENPLAN;26
+2026;Beschluss;produkt;522300;zusammen;;;2026;Soll;;1.325;Summe gedruckt;;HRZ_HH2026_14_STELLENPLAN;26
+2026;Beschluss;produkt;536100;zusammen;;;2026;Soll;;0.5;Summe gedruckt;;HRZ_HH2026_14_STELLENPLAN;26
+2026;Beschluss;produkt;547100;zusammen;;;2026;Soll;;2.0;Summe gedruckt;;HRZ_HH2026_14_STELLENPLAN;26
+2026;Beschluss;produkt;521101;zusammen;;;2026;Soll;;0.0;Summe gedruckt;;HRZ_HH2026_14_STELLENPLAN;26
+2026;Beschluss;produkt;126201;zusammen;;;2026;Soll;;0.7;Summe gedruckt;;HRZ_HH2026_14_STELLENPLAN;26
+2026;Beschluss;produkt;571100;zusammen;;;2026;Soll;;1.5;Summe gedruckt;;HRZ_HH2026_14_STELLENPLAN;26
+2026;Beschluss;produkt;126200;zusammen;;;2026;Soll;;7.2;Summe gedruckt;;HRZ_HH2026_14_STELLENPLAN;26
+2026;Beschluss;produkt;511100;zusammen;;;2026;Soll;;3.0;Summe gedruckt;;HRZ_HH2026_14_STELLENPLAN;26
+2026;Beschluss;produkt;511101;zusammen;;;2026;Soll;;2.85;Summe gedruckt;;HRZ_HH2026_14_STELLENPLAN;26
+2026;Beschluss;produkt;521100;zusammen;;;2026;Soll;;31.35;Summe gedruckt;;HRZ_HH2026_14_STELLENPLAN;26
+2026;Beschluss;produkt;523100;zusammen;;;2026;Soll;;8.6;Summe gedruckt;;HRZ_HH2026_14_STELLENPLAN;26
+2026;Beschluss;produkt;216101;zusammen;;;2026;Soll;;5.75;Summe gedruckt;;HRZ_HH2026_14_STELLENPLAN;26
+2026;Beschluss;produkt;217101;zusammen;;;2026;Soll;;3.25;Summe gedruckt;;HRZ_HH2026_14_STELLENPLAN;26
+2026;Beschluss;produkt;219101;zusammen;;;2026;Soll;;0.96;Summe gedruckt;;HRZ_HH2026_14_STELLENPLAN;26
+2026;Beschluss;produkt;221101;zusammen;;;2026;Soll;;3.73;Summe gedruckt;;HRZ_HH2026_14_STELLENPLAN;26
+2026;Beschluss;produkt;231101;zusammen;;;2026;Soll;;1.23;Summe gedruckt;;HRZ_HH2026_14_STELLENPLAN;26
+2026;Beschluss;produkt;367101;zusammen;;;2026;Soll;;0.05;Summe gedruckt;;HRZ_HH2026_14_STELLENPLAN;26
+2026;Beschluss;produkt;542100;zusammen;;;2026;Soll;;13.0;Summe gedruckt;;HRZ_HH2026_14_STELLENPLAN;26
+2026;Beschluss;produkt;542101;zusammen;;;2026;Soll;;17.9;Summe gedruckt;;HRZ_HH2026_14_STELLENPLAN;26
+2026;Beschluss;produkt;545100;zusammen;;;2026;Soll;;6.1;Summe gedruckt;;HRZ_HH2026_14_STELLENPLAN;26
+2026;Beschluss;produkt;537100;zusammen;;;2026;Soll;;10.4;Summe gedruckt;;HRZ_HH2026_14_STELLENPLAN;26
+2026;Beschluss;produkt;538100;zusammen;;;2026;Soll;;20.4;Summe gedruckt;;HRZ_HH2026_14_STELLENPLAN;26
+2026;Beschluss;produkt;554100;zusammen;;;2026;Soll;;14.4;Summe gedruckt;;HRZ_HH2026_14_STELLENPLAN;26
+2026;Beschluss;produkt;555100;zusammen;;;2026;Soll;;2.4;Summe gedruckt;;HRZ_HH2026_14_STELLENPLAN;26
+2026;Beschluss;produkt;561000;zusammen;;;2026;Soll;;6.4;Summe gedruckt;;HRZ_HH2026_14_STELLENPLAN;26

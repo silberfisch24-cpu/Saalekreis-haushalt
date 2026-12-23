@@ -1,0 +1,42 @@
+{
+ "einheit": "Mio. EUR",
+ "status": "Vorschlag, nicht im Modell",
+ "energie": {
+  "ist_2020": 1.3147,
+  "ist_2023": 1.7934,
+  "ist_2025": 2.2527,
+  "plan_2027": 2.5178
+ },
+ "reinigung": {
+  "ist_2020": 1.8125,
+  "ist_2023": 2.2024,
+  "ist_2025": 2.6938,
+  "plan_2027": 3.2384
+ },
+ "energie_2032": 2.9904,
+ "reinigung_2032": 3.8462,
+ "pfad_energie": {
+  "2028": 0.0782,
+  "2029": 0.1888,
+  "2030": 0.2792,
+  "2031": 0.2889,
+  "2032": 0.299
+ },
+ "pfad_reinigung": {
+  "2028": 0.0,
+  "2029": 0.3469,
+  "2030": 0.359,
+  "2031": 0.3716,
+  "2032": 0.3846
+ },
+ "ungeklaert_m2": 0.1145,
+ "ino_konstant": 0.9186,
+ "kdu_kreis": 11.026,
+ "strassen_abstand": 0.0823,
+ "ino_rechengroesse": 1.3014,
+ "kdu_1_prozent": 0.1103,
+ "strassen_rechengroesse": 0.2902,
+ "best_2032": 0.6837,
+ "best_kumuliert": 2.5963,
+ "anteil_fehlbetrag": 0.0066
+}

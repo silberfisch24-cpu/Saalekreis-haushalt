@@ -26,7 +26,7 @@ Gefragt wird nur, was Haushalt und Ausschussunterlagen nicht beantworten.
 
 ## Was daraus folgt
 
-Der Bereich lässt sich ohne Personal kaum dämpfen, und mit steigenden Preisen wächst der Zuschuss um rund 0,2 Mio. EUR im Jahr. Die größte Unsicherheit ist die gemeinsame Leitstelle: Zwischen beiden Rechnungen liegen 0,5 Mio. EUR im Jahr. Alles Weitere entscheidet sich beim Personal, das für alle Bereiche gemeinsam gerechnet wird.
+Der Bereich lässt sich ohne Personal kaum dämpfen, und nach dem bisherigen Trend wächst der Zuschuss um rund 0,1 Mio. EUR im Jahr. Die größte Unsicherheit ist die gemeinsame Leitstelle: Zwischen beiden Rechnungen liegen 0,5 Mio. EUR im Jahr. Alles Weitere entscheidet sich beim Personal, das für alle Bereiche gemeinsam gerechnet wird.
 
 [^q1]: Fahrerlaubnis-Verordnung, Anlage 8e (letzte Frist 19. Januar 2033); HH 2027 Teil I S. 355
 [^q2]: HH 2027 Teil I S. 113–115, 359–366

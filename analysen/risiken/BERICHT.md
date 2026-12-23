@@ -184,24 +184,24 @@ Für die Haushaltsplanung 2028 [E]:
 [^1]: T19 `analysen/szenarien/out/TABELLEN.md` S1, S3; Plan HH2027_T1 S. 120.
 [^2]: T30 `out/TABELLEN.md` R3, R4; Eigenkapital Ende 2027 nach T19 S4 (HH2027_T1 S. 22, 92).
 [^3]: HH2027_T1 S. 765, 767 (Konten 411104–411106, 551701); ÖGD S. 691, 697, 702 (V-02).
-[^4]: HH2027_T1 S. 767; Antwort des Amts für Finanzwesen vom 07.12.2026; C-02, C-09.
-[^5]: C-06; T3 Abschnitt 1.1; T27 (Hilfen zur Erziehung, Jahreszerlegung 2017–2025).
-[^6]: HH2027_T1 S. 765; T19 S2; C-02.
+[^4]: HH2027_T1 S. 767; Antwort des Amts für Finanzwesen vom 07.12.2026; T7 (Leuna); B-04.
+[^5]: T3 Abschnitt 1.1; T27 (Hilfen zur Erziehung, Jahreszerlegung 2017–2025).
+[^6]: HH2027_T1 S. 765; T19 S2; T7 (Leuna).
 [^7]: Konto 34111.421299: HH2027_T1 S. 626; Ist HH2020_HP S. 579, HH2023_HP S. 604, HH2025_T1 S. 638, HH2026_T1 S. 634.
-[^8]: HH2027_T1 S. 64; Zuschussbedarf Produkte 313xx S. 577–593; C-05.
-[^9]: T19 S2/S3 Szenario b; T7 Abschnitt 5; C-02, C-03.
-[^10]: HH2027_T1 S. 27, 765 (Konto 411101); C-03.
+[^8]: HH2027_T1 S. 64; Zuschussbedarf Produkte 313xx S. 577–593.
+[^9]: T19 S2/S3 Szenario b; T7 Abschnitt 5.
+[^10]: HH2027_T1 S. 27, 765 (Konto 411101).
 [^11]: HH2027_T2WP S. 79, 80, 82–83 (Erfolgsplan; S. 87 veraltet); HH2027_T1 S. 19, 121, 301, 766; Abschnitt K (K-00, AH-K).
 [^12]: Projektliste geförderter Projekte (HH2027_T1 S. 65–68, 79–86, 95–96, 278–279), Anhang AH-V mit Kreistagsbeschlüssen 07/2022 und 05/2024; Förderende ab Monat danach, „offen“ ab 2029 [A].
 [^13]: § 99 Abs. 3 KVG LSA; T24 (Kreisumlage, Neunjahrestest), Einleitung 3-02 mit Anhang AH-02.
-[^14]: HH2027_T1 S. 122; Antwort des Amts für Finanzwesen vom 07.12.2026; C-09.
+[^14]: HH2027_T1 S. 122; Antwort des Amts für Finanzwesen vom 07.12.2026; B-04.
 [^15]: Stufenmodell des Kinder- und Jugendstärkungsgesetzes im SGB VIII; Gesetzentwurf BT-Drs. 20/14343 (Stand der Gesetzgebung nicht abschließend geprüft).
 [^16]: HH2027_T1 S. 51.
 [^17]: T19 S1 (Preis/Struktur Personal +4,9 % je Jahr); TVöD-Abschluss 2025 laut HH2027_T2WP S. 25, 74.
 [^19]: T30 `out/TABELLEN.md` R6; Werterhaltung V-02 (HH2027_T1 Anl. 2, S. 97–102, 743); Mehrbedarf Teil V als Einschätzung (V-02).
 [^20]: Genehmigungsverfügungen des Landesverwaltungsamts zu den Haushalten 2021 (S. 2–3), 2022–2025 und 2026 (S. 2–4); Übersicht der Fundstellen T29.
 [^21]: B-04 (Kassenkredit und Zinsen je Jahr aus der Saldoanalyse zum Realszenario; HH2027_T1 S. 9, 35, 121–122).
-[^18]: T15 `analysen/langfristlinien/` (Abweichung Ist gegen Plan); C-10.
+[^18]: T15 `analysen/langfristlinien/` (Abweichung Ist gegen Plan); T19 B1.
 [^22]: HH2027_T1 S. 37 (Tarif und Fluktuation), S. 92 (Deckungsreserve), S. 93 (Tarif Finanzplanung), S. 767 (Konto 501999 Personaldeckungsreserve, 551701, 461700).
 [^23]: T19 `out/t19_szenarien.csv`: Anstieg 2027–2032 je Block in B0 (Plan) und B1-a (Realszenario).
 [^24]: T30 `out/TABELLEN.md` R7 (je Risiko oben, mit 3 % aufgezinst); Entscheidungstermine nach Förderende laut Projektliste T26 und Wirtschaftsplan Klinikum (HH2027_T2WP S. 79–80).

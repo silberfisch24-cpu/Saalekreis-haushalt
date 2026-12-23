@@ -18,7 +18,7 @@ Der Kreis erhält 56,7 Mio. EUR aus dem Infrastruktur-Sondervermögen des Bundes
 
 ## Maßnahmen
 
-- Die freien Mittel für bereits geplante, kreditfinanzierte Vorhaben einsetzen; das senkt Kredite und Zinsen (C-09; GG3 in Teil 0) [KI]. Die Wirkung rechnet das Modell über den Kreditpfad.
+- Die freien Mittel für bereits geplante, kreditfinanzierte Vorhaben einsetzen; das senkt Kredite und Zinsen (B-04; GG3 in Teil 0) [KI]. Die Wirkung rechnet das Modell über den Kreditpfad.
 
 ## Fragen an die Verwaltung
 

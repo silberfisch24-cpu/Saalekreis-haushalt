@@ -42,7 +42,12 @@
    "aufwand_mindestens_eur": 200000,
    "frage_allgemein": "Welche Aufgabe kam hinzu, und welchen Umfang verlangt das Gesetz?"
   },
-  "rangliste_oben": 20
+  "rangliste_oben": 20,
+  "kapitelpfade": [
+   "TH06/daten/D06-OEPNV.json",
+   "TH06/daten/D06-SOZ.json",
+   "TH07/daten/D07-KITA.json"
+  ]
  },
  "gesamt": {
   "real_mio": {
@@ -676,6 +681,7 @@
    "produkte_eur": 236772700.0
   }
  },
+ "kapitelpfade": {},
  "ohne_nachfolger_2027": [
   {
    "produkt": "22114",

@@ -32,6 +32,7 @@ Die Arbeitsweise (Prüfung, Merge, Sparregeln, Regelvorschläge, Rückwirkung ne
   - Basis-Startjahr ist der Haushalt 2028. Maßnahmen wirken über das Konsolidierungskonzept und die Haushalte ab 2028. 2027 sind nur eng begrenzte Ausnahmen durch den Landrat möglich (Besetzung von Stellen, direkte Auszahlungen bei freiwilligen Leistungen); im Jahrespfad steht für 2027 die Wirkung 0.
   - Zielpfad: Der Zuschussbedarf der Teilhaushalte 01–09 zusammen (Zeile 25) wächst ab dem Plan 2027 höchstens um 3,5 % im Jahr. Maßnahmen werden vom Ist 2025 aus gerechnet (B1).
   - Jedes Kapitel in Teil D nennt das erreichbare Wachstum seines Bereichs ab 2028 und den Abstand zum Zielpfad als Betrag 2032. Ein Bereich über dem Pfad verbraucht Reserve der übrigen, einer darunter gibt Reserve ab. Kultur und Hilfen zur Erziehung bekommen nur diese Kennzeile, ihre Texte werden nicht neu geschrieben.
+  - Jedes Kapitel liefert nur seinen absoluten Jahrespfad (Zuschussbedarf ohne Personal, Start Plan 2027, real und Best Case); die Abstände zum Zielpfad und zum Trend rechnen die Szenarien zentral. Bezüge werden nicht gemischt, und jede Differenz nennt ihren Bezug.
   - Keine Doppelzählung mit dem Sparbündel der Szenarien (Stellen, freiwillige Leistungen, Entgelte, Dämpfung): Jede Wirkung geht nur einmal in die Abschlussrechnung.
 - **B1 Basis Ist 2025 mit Gegenprobe.** Ist 2025 aus dem HH 2027 ist der Ausgangspunkt für Niveau und Trend. Auffälligkeiten kommen in die Mastertabelle. Jeder Vorschlag wird gegen den Plan 2027, den Ansatz 2026 und den Vorbericht 2027 geprüft:
   - bestätigt

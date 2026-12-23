@@ -23,3 +23,8 @@ Stand 20.12.2026. Pfad `analysen/personalkosten/` (Freigabe Koordinator 20.12.).
 - 23.12.2026 VORGEMERKT (nach Abschluss Teil D): Personalkapitel verbessern, mit Potenzialen aus Kennzahlen (Fälle je Stelle) und nicht erklärbaren Personalsteigerungen je Bereich aus Teil D.
   Bis dahin bleiben die Beträge der Personalstrategie unverändert (realistisch rund 14 Mio. EUR, Best Case rund 20 Mio. EUR 2032, Jahrespfad bei T19).
   Potenziale je Bereich zählen später NICHT zusätzlich, sondern nur innerhalb dieser Beträge.
+- 23.12.2026 (QA P): Jahrespfad der Personalstrategie jetzt als Generator `analysen/personalkosten/strategie_pfad.py` (in GENERATOREN vor den T19-Abschlussrechnungen),
+  schreibt `analysen/szenarien/personal_t25.json`; bisher von Hand übertragen. Werte gleich bis auf Rundung (2031 10,56 statt 10,55; 2032 14,40 statt 14,39).
+  Bezugstrend: Gesamtrate wie B1-a (5,92 %/J); Menge 1,72 %/J bleibt, weil sie zeitgleich mit dem Aufwand gemessen ist (30.06.2020 → 30.06.2025).
+  B1-a liest die Vorberichtszeile „zum 30.06. des Vorjahres“ unter dem Planjahr und misst damit 30.06.2019 → 30.06.2024 (0,95 %/J).
+  Empfindlichkeit 2032: Menge 0,95 % → realistisch 13,0 / Best 18,2; zusätzlich Preis 4,92 % → 10,3 / 16,0 Mio. EUR.

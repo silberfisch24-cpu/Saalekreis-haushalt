@@ -20,6 +20,11 @@ Kernzahlen: frei 23,9; Stufe 1 zum Planpreis 23,7; Merseburg 8,65 (HH 2027) gege
 soll in Braunsbedra gebaut werden (12.10.2026); Bad Lauchstädt ist entfallen. Kosten nennen die Protokolle nicht. Die Verwaltung kündigt in beiden
 Vorlagen an, die Schule später aus dem Sondervermögen anzumelden. Fundstellen (getfile-Nummern) in den Fußnoten des Berichts.
 
+**Quelldatei Kreditwirkung (23.12.2026, Befund P aus der tiefen QA):** Neuer Generator `erzeuge_t31c.py`, Ausgabe `out/t31c_kreditwirkung.json` und
+`out/TABELLEN_KREDITWIRKUNG.md` (K1–K4). Belegt die Investitionswerte (`INV`) in `analysen/szenarien/erzeuge_t19.py`, die bisher auf eine Datei außerhalb
+des Repos verwiesen. Abweichung zu den dort eingetragenen Werten höchstens 0,005 Mio. EUR (Rundung der Kredite je Jahr). Abgrenzung: Die Variante „realistisch“
+zählt die 23,9 Mio. EUR Bundesmittel nicht doppelt, ist aber eine Obergrenze. Kapitel V-06 bleibt Entwurf und ist nicht im Repo.
+
 **Lesefassung:** https://claude.ai/artifact/RQRWqcsDrFAj2AFKdaHpPD
 
 **Offen**

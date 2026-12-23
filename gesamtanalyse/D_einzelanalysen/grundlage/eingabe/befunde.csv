@@ -38,6 +38,7 @@ produkt;art;befund;dokument;seite
 36251;F;Eigenanteil an der Jugendförderung 38 %, verlangt sind mindestens 30 %;HH2027_T1;77
 36342;E;Inobhutnahmen in Einrichtungen stiegen von 49 (2024) auf 89 Fälle (2025).;daten/mengen.csv;36342
 11161;F;Mehrkosten für IT-Sicherheit und Verträge;HH2027_T1;46–47
+11161;E;Miete und Wartung der Fachverfahren sind hier geplant, aber in den Ämtern gebucht (Ist 2025: 1,08 Mio. EUR). Plan und Ist sind nur mit diesen Beträgen vergleichbar.;daten/konten_zeitreihe.csv;11161
 11162;F;Organisationsuntersuchung: 2025 im Nachtrag von 100 auf 900 TEUR erhöht, einmalig;HH2025_NT1;18
 11141;E;Hier ist 2027 Personalaufwand zentral veranschlagt (Konto 502100: 0,19 → 2,94 Mio. EUR). Kein echter Anstieg des Produkts.;daten/konten_zeitreihe.csv;11141
 57311;E;Siehe Faktenliste Klinikum. Ist 2025 enthält 2,0 Mio. EUR Zuschuss, der sich nicht jedes Jahr wiederholt.;eingabe/klinikum_fakten.csv;alle

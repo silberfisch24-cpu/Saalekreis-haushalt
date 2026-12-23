@@ -100,10 +100,10 @@ Die Kinderzahl 2022 ist aus den gedruckten Kosten je Zahlfall abgeleitet. Die R�
 
 2025 kamen 179 Beistandschaften auf eine besetzte Stelle der Beistandschaft und 39 Vormundschaften auf eine der Vormundschaft. Das ist ein Rechenvergleich, kein Urteil über den Bedarf. Die Grenze von 50 Vormundschaften je Vollzeitkraft ist eine Obergrenze zum Schutz der Kinder, kein Ziel.
 
-| Inobhutnahme in Einrichtungen[^q5] | 2020 | 2024 | 2025 (bis 30.09.) |
-|---|---|---|---|
-| Kinder und Jugendliche | 117 | 48 | 68 |
-| Tage im Durchschnitt | 14 | 23 | 41 |
+| Inobhutnahme in Einrichtungen[^q5] | 2020 | 2021 | 2022 | 2024 | 2025 (bis 30.09.) |
+|---|---|---|---|---|---|
+| Kinder und Jugendliche | 117 | 63 | 47 | 48 | 68 |
+| Tage im Durchschnitt | 14 | 12 | 11 | 23 | 41 |
 
 Im ganzen Jahr 2025 waren es 89 Unterbringungen in Einrichtungen (0,73 Mio. EUR) und 15 in Pflegefamilien. Zählt man Fälle mal Tage, wuchs der Umfang seit 2020 durch die Dauer, nicht durch die Zahl der Fälle.
 
@@ -121,10 +121,11 @@ Im ganzen Jahr 2025 waren es 89 Unterbringungen in Einrichtungen (0,73 Mio. EUR)
 | Leistung | realistisch | Best Case |
 |---|---|---|
 | Unterhaltsvorschuss | Kinder je Altersstufe laut Prognose des Landes mal gesetzlicher Betrag mal 30 %; Rückholquote 11,3 % wie 2025; Beträge ab 2029 +3,5 % im Jahr | Rückholquote steigt auf 12,5 % (2028), 13,8 % (2029) und 15,2 % (ab 2030) |
-| Gemeinsame Wohnformen, Inobhutnahme | Ist 2025 mit 6,1 % im Jahr, wie bei den Hilfen zur Erziehung; gleiche Fallzahl und Dauer | 4,5 % im Jahr |
+| Gemeinsame Wohnformen | 16 Fälle wie 2025, Entgelt +3,5 % im Jahr | wie realistisch |
+| Inobhutnahme | bisheriger Trend, +16,9 % im Jahr ab Ist 2025 | wie realistisch |
 | Jugendsozialarbeit | Finanzplanung bis 2030 (Schulsozialarbeit endet 2028), danach 3,5 % | wie realistisch |
-| Flüchtlinge | wie Plan 2027; im Schnitt 2022–2025 blieb ohne Personal nichts beim Kreis | wie realistisch |
-| Übrige | Plan 2027 mit 3,5 % im Jahr | wie realistisch |
+| Flüchtlinge | Mittel 2022–2025: ohne Personal blieb nichts beim Kreis | wie realistisch |
+| Jugendarbeit, Sonderdienste | bisheriger Trend ab Ist 2025 | wie realistisch |
 
 **Jahrespfad ohne Personal (Mio. EUR, laufende Preise)**
 
@@ -132,25 +133,39 @@ Im ganzen Jahr 2025 waren es 89 Unterbringungen in Einrichtungen (0,73 Mio. EUR)
 |---|---|---|---|---|---|---|
 | Unterhaltsvorschuss, realistisch | 2,00 | 2,54 | 2,60 | 2,65 | 2,70 | 2,75 |
 | Unterhaltsvorschuss, Best Case | 2,00 | 2,51 | 2,53 | 2,53 | 2,58 | 2,63 |
-| Gemeinsame Wohnformen für Eltern und Kind, realistisch | 1,18 | 1,09 | 1,16 | 1,23 | 1,31 | 1,39 |
-| Gemeinsame Wohnformen für Eltern und Kind, Best Case | 1,18 | 1,04 | 1,09 | 1,14 | 1,19 | 1,25 |
-| Jugendsozialarbeit, realistisch | 0,27 | 0,30 | 0,24 | 0,24 | 0,25 | 0,26 |
-| Jugendsozialarbeit, Best Case | 0,27 | 0,30 | 0,24 | 0,24 | 0,25 | 0,26 |
-| Inobhutnahme, realistisch | 0,93 | 0,86 | 0,92 | 0,97 | 1,03 | 1,09 |
-| Inobhutnahme, Best Case | 0,93 | 0,82 | 0,86 | 0,90 | 0,94 | 0,98 |
-| Jugendarbeit, realistisch | 0,44 | 0,46 | 0,47 | 0,49 | 0,51 | 0,53 |
-| Jugendarbeit, Best Case | 0,44 | 0,46 | 0,47 | 0,49 | 0,51 | 0,53 |
-| Sonderdienste, Flüchtlinge, Elterngeld | 0,04 | 0,04 | 0,05 | 0,05 | 0,05 | 0,05 |
-| **Zusammen, realistisch** | 4,85 | 5,30 | 5,44 | 5,64 | 5,85 | 6,07 |
-| **Zusammen, Best Case** | 4,85 | 5,18 | 5,24 | 5,35 | 5,52 | 5,69 |
+| Gemeinsame Wohnformen für Eltern und Kind | 1,18 | 1,01 | 1,05 | 1,09 | 1,12 | 1,17 |
+| Jugendsozialarbeit | 0,27 | 0,30 | 0,24 | 0,24 | 0,25 | 0,26 |
+| Inobhutnahme | 0,93 | 1,15 | 1,35 | 1,57 | 1,84 | 2,15 |
+| Jugendarbeit | 0,44 | 0,44 | 0,47 | 0,51 | 0,54 | 0,58 |
+| Sonderdienste, Flüchtlinge, Elterngeld | 0,04 | 0,03 | 0,03 | 0,03 | 0,04 | 0,04 |
+| **Zusammen, realistisch** | 4,85 | 5,48 | 5,75 | 6,10 | 6,50 | 6,95 |
+| **Zusammen, Best Case** | 4,85 | 5,45 | 5,67 | 5,98 | 6,38 | 6,82 |
 | Zielpfad 3,5 % | 4,85 | 5,02 | 5,20 | 5,38 | 5,57 | 5,76 |
 
 | Abstand zum Zielpfad (Mio. EUR) | 2028 | 2029 | 2030 | 2031 | 2032 |
 |---|---|---|---|---|---|
-| realistisch | −0,28 | −0,24 | −0,26 | −0,28 | −0,31 |
-| Best Case | −0,16 | −0,04 | 0,03 | 0,05 | 0,07 |
+| realistisch | −0,46 | −0,55 | −0,72 | −0,93 | −1,18 |
+| Best Case | −0,42 | −0,47 | −0,60 | −0,81 | −1,06 |
 
 Ein negativer Abstand verbraucht Reserve anderer Bereiche. Personal kostet 2027 5,87 Mio. EUR und ist im Pfad nicht enthalten.
+
+**Pfad 2032 gegen den bisherigen Trend (Mio. EUR)**
+
+Ohne Beleg gilt der Trend ab Ist 2025, bereinigt um Einmaleffekte. Die Finanzplanung allein ist kein Beleg.
+
+| Leistung | Trend im Jahr | Trend 2032 | Pfad 2032 | Warum der Pfad abweicht |
+|---|---|---|---|---|
+| Unterhaltsvorschuss | +3,3 % | 3,02 | 2,75 | belegt: weniger Kinder, gesetzliche Beträge; Best Case zusätzlich 0,13 durch die Rückholquote |
+| Gemeinsame Wohnformen | −4,5 % | 0,66 | 1,17 | über dem Trend: Fallzahl bleibt bei 16 statt weiter zu sinken (Vorsicht, nicht belegt) |
+| Jugendsozialarbeit | linear | 0,31 | 0,26 | belegt: Förderung der Schulsozialarbeit endet im Juli 2028 |
+| Inobhutnahme | +16,9 % | 2,15 | 2,15 | keine Abweichung |
+| Jugendarbeit | +7,1 % | 0,58 | 0,58 | keine Abweichung |
+| Sonderdienste, Flüchtlinge, Elterngeld | – | 0,04 | 0,04 | keine Abweichung |
+| **Zusammen** | | **6,76** | **6,95** | |
+
+**Einmaleffekte, die im Trend nicht mitzählen:** Jugendsozialarbeit: Auflösung einer Rückstellung für Schulsozialarbeit 2024 (0,21) und 2025 (0,12), die 2027 ausläuft. Flüchtlinge: einmaliger Ertrag 2020 (0,55) und noch offene Erstattung 2025 (0,20). Elterngeld: Erstattung 2020 (0,23), seit 2022 in der allgemeinen Zuweisung.[^q15]
+
+**Inobhutnahme, was der Trend bedeutet.** Die Rate stammt aus den Kosten in Einrichtungen: 0,33 Mio. EUR (2020) und 0,73 Mio. EUR (2025). Dazwischen schwankten sie stark, 2022 waren es 0,15 Mio. EUR. Der Trend ist deshalb unsicher. Bliebe die Dauer auf dem Stand von 2025 und stiegen nur die Entgelte um 3,5 % im Jahr, wären es 2032 0,92 statt 2,15 Mio. EUR.
 
 **Einzige bezifferte Maßnahme: Rückholquote auf den Landesdurchschnitt.** Wirkung beim Kreis: 2028 0,04, 2029 0,08, 2030 0,12, 2031 0,12, 2032 0,13 Mio. EUR; zusammen 0,48 Mio. EUR, zahlungswirksam. Ein Prozentpunkt bringt 0,094 Mio. EUR, davon bleiben 0,028 beim Kreis.
 
@@ -189,7 +204,7 @@ Der Betrag ist der Mindestunterhalt minus Kindergeld für ein erstes Kind. Für 
 
 - **Unterhaltsvorschuss:** Der Plan 2027 senkt den Zuschuss, obwohl die Beträge steigen. Ursache ist der Rückgriff: Beim Kreis bleiben laut Plan 0,90 statt 0,33 Mio. EUR (2025), also 0,57 Mio. EUR mehr.
 - **Gegenläufig:** Die Ansätze für Leistungen 2028 bis 2030 (10,9 bis 12,3 Mio. EUR) liegen über der eigenen Erwartung (9,9 bis 10,3). Der Plan gleicht sich dadurch bis 2030 teilweise aus.
-- **Gemeinsame Wohnformen und Inobhutnahme:** Der Plan 2027 liegt über dem fortgeschriebenen Ist. Das ist ein Befund ohne Betrag.
+- **Inobhutnahme:** Der Plan bleibt von 2027 bis 2030 gleich, obwohl die Kosten bisher um 17 % im Jahr stiegen. Einen Grund nennt der Plan nicht.
 - **Jugendsozialarbeit:** Der Rückgang ab 2028 ist das Ende der Förderung, keine Einsparung.
 
 ## 5 Fragen an die Verwaltung
@@ -259,7 +274,7 @@ Dieser Abschnitt ordnet den Rückgriff ein. Er fließt nur als Zielwert in den B
 [^q2]: HH 2022 Entwurf S. 591; HH 2023 S. 603; HH 2024 S. 637; HH 2027 Teil I S. 74, 625
 [^q3]: HH 2022 Entwurf S. 622, 625; HH 2023 S. 637, 640, 642; HH 2024 S. 679, 682; HH 2025 S. 680, 683; HH 2026 S. 669, 676, 681; HH 2027 S. 661, 669, 674
 [^q4]: Stellenpläne HH 2021 S. 207–225 bis HH 2027 S. 222–248
-[^q5]: HH 2022 S. 66; HH 2026 Teil I S. 78; HH 2027 Teil I S. 655
+[^q5]: HH 2022 S. 66; HH 2024 Kurzfassung S. 71; HH 2026 Teil I S. 78; HH 2027 Teil I S. 655
 [^q6]: HH 2022 Entwurf S. 606; HH 2023 S. 618; HH 2024 S. 653; HH 2025 S. 654; HH 2026 S. 649; HH 2027 S. 641
 [^q7]: Mindestunterhaltsverordnung und Achte Änderungsverordnung für 2027 und 2028 (Suchauszug); § 2 UhVorschG; Kinderprognose: StaLA Sachsen-Anhalt, 6A111, PDF-Seiten 118–119
 [^q8]: HH-Pläne 2022–2027, Teilergebnisplan Unterhaltsvorschuss (HH 2027 S. 626–627); HH 2025 Nachtrag S. 13; HH 2026 Teil I S. 70–71
@@ -269,3 +284,4 @@ Dieser Abschnitt ordnet den Rückgriff ein. Er fließt nur als Zielwert in den B
 [^q12]: Landeshauptstadt Stuttgart, Ratsvorlage zur Unterhaltsvorschusskasse (Suchauszug)
 [^q13]: HH 2026 Teil I und Nachtrag, Produkt 34111; Haushalte 2026 Burgenlandkreis und Mansfeld-Südharz (Vergleichsdatenbanken); Einwohner 31.12.2024, StaLA 6A102, PDF-Seite 9
 [^q14]: Bundesfamilienministerium, Gesetzgebungsvorhaben Unterhaltsrückgriff, Stand 18.11.2026
+[^q15]: HH 2026 S. 647; HH 2027 S. 78–79, 639; HH 2022 Entwurf, Produkt 36332; HH 2023 S. 24, 643

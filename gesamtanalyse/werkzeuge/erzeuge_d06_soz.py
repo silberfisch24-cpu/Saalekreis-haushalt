@@ -16,7 +16,11 @@ Rechenregeln (Steuerungsseite 23.12.2026)
   - Zielpfad: Zuschuss wächst ab dem Haushalt 2028 höchstens 3,5 % im Jahr, gemessen ab Plan 2027.
     Reserve 2032 = Plan 2027 auf dem Zielpfad minus erreichbarer Zuschuss; positiv = frei, negativ = verbraucht.
   - Alle Raten und Reserven ab 2027 ohne Personal (Regel B4); der Zuschuss der Zeitreihe enthält es.
-  - Erreichbar ab Plan 2027: gleiche Menge, 3,5 % Preis im Jahr (Tarif). Abweichungen sind Einzelannahmen (ANNAHMEN).
+  - Ist-Trend (Regel B0): Jahresrate aus Ist 2020 und Ist 2025 ohne Personal, belegte Stufen vom Ist 2025 abgezogen, fortgeschrieben
+    ab dem vollen Ist 2025. Gerechnet für die Summe der sechs Leistungen, wie das Realszenario auf Blockebene; bewertet wird nur die Summe.
+    Raten je Leistung stehen als Spanne daneben (spanne_rate_je_leistung): kleine Startwerte 2020 machen sie unbrauchbar.
+  - Kein Pfad liegt 2032 ohne Beleg unter diesem Trend. Unterkunft: eigene Rate; Lebensunterhalt und Krankenhilfe tragen den Rest des
+    Trends mit gleicher Rate; Eingliederungshilfe, Wohngeld und Asyl: 3,5 % Preis im Jahr. Einzelannahmen: einzelannahmen.
   - Es gibt keine bezifferte Maßnahme: Für keine Stellschraube sind Spielraum UND Höhe belegt. Stückwerte (100 Haushalte,
     1 % Unterkunftskosten, 10 Fälle Krankenhilfe) zeigen nur die Größenordnung in Preisen des Ist 2025.
   - Eingliederungshilfe, Wohngeld und Asyl belasten den Kreis fast nur mit Personal: Dämpfung zählt allein im Querschnitt Personal.
@@ -42,11 +46,12 @@ LEISTUNGEN = {  # Reihenfolge der Darstellung: Anstieg des Zuschusses 2020–202
 NUR_PERSONAL = ("EGH", "WG", "ASYL")  # Zuschuss besteht fast nur aus Personal → Wirkung zählt im Querschnitt Personal
 ZIEL = 0.035                          # Zielpfad: höchstes Wachstum des Zuschusses pro Jahr ab Plan 2027
 PREIS = 0.035                         # DOKUPRAXIS B5
-KH_PREIS, BG_RUECKGANG = 0.05, -0.015
+BG_RUECKGANG = -0.015
 ANNAHMEN = {
     "E1_unterkunft_real": "ab Plan 2027 Trend des Zuschusses 2020–2025",
-    "E2_unterkunft_best": "Kosten je Haushalt +3,5 %, Zahl der Haushalte −1,5 % im Jahr (Plan 2025–2027: −1,5 %)",
-    "E3_krankenhilfe_real": "+5 % im Jahr je Fall bei gleicher Fallzahl; die Krankenkassen meldeten für 2025 +7,9 %",
+    "E2_unterkunft_best": "Kosten je Haushalt +3,5 %, Zahl der Haushalte −1,5 % im Jahr (Plan 2025–2027: −1,5 %), mindestens aber der Ist-Trend",
+    "E3_lebensunterhalt_krankenhilfe": "beide wachsen ab Plan 2027 mit derselben Rate, sodass die Summe der sechs Leistungen 2032 den Ist-Trend erreicht",
+    "E4_uebrige": "Eingliederungshilfe, Wohngeld und Asyl ohne Personal: +3,5 % im Jahr (Beträge nahe null)",
 }
 START, ZIELJAHR = 2028, 2032
 
@@ -82,6 +87,8 @@ KDU_JOBCENTER = {  # BT-Drs. 21/8477 (Datenstand August 2026), Jahresdurchschnit
 AUSSCHUSS = dict(  # Sozial- und Gesundheitsausschuss, Angaben der Verwaltung (Datum der Sitzung, Seite)
     krankenhilfe_ukraine={"2023-08": dict(faelle=180, davon_ukraine=154, beleg="Niederschrift 25.09.2023 S. 4"),
                           "2024-09": dict(personen_rund=200, anteil_ukraine_prozent_rund=90, beleg="Niederschrift 23.09.2024 S. 3")},
+    krankenhilfe_meldung=dict(personen={"2022-06 bis 12": 130, "2023": 184, "2024-01 bis 06": 195}, beleg="Schreiben an den Landkreistag 12.08.2024 S. 2"),
+    krankenhilfe_abrechnung_2024=dict(januar=210513.57, maerz=474881.65, jahr=1170086.17, beleg="Jahresübersicht 2024, 10.02.2025 S. 2"),
     wohngeld=dict(arbeitsmenge={"2022-07": 1544, "2023-07": 2904, "2024-07": 3002, "beleg": "Wohngeldbearbeitung 23.09.2024 S. 1"},
                   zahlfaelle_gerundet={"2022-12": 1100, "2023-08": 1965, "beleg": "Fallzahlen 25.09.2023 S. 1"},
                   offene_erstantraege={"2022-12": 400, "2023-08": 680, "beleg": "Fallzahlen 25.09.2023 S. 1"},
@@ -216,6 +223,11 @@ def main():
                                  kosten_je_fall=r(faelle[2023] * (je_fall[2023] - je_fall[2021]) / 1e6)),
         zerlegung_2023_2025=dict(gesamt=r(leist[2025] - leist[2023]), faelle=r((faelle[2025] - faelle[2023]) * je_fall[2023] / 1e6),
                                  kosten_je_fall=r(preis_seit_23), anteil_kosten_je_fall=r(preis_seit_23 / (leist[2025] - leist[2023]) * 100, 0)),
+        faelle_ohne_ukraine_geschaetzt={2020: r(faelle[2020], 0), 2021: r(faelle[2021], 0), 2023: r(faelle[2023] * (1 - 154 / 180), 0),
+                                        2024: r(faelle[2024] * (1 - 0.9), 0)},  # Anteile aus AUSSCHUSS["krankenhilfe_ukraine"]
+        je_fall_mittel_2023_2025=r(sum(leist[j] for j in (2023, 2024, 2025)) * 1e6 / sum(faelle[j] for j in (2023, 2024, 2025)), 0),
+        zerlegung_je_jahr={j: dict(gesamt=r(leist[j] - leist[j - 1]), faelle=r((faelle[j] - faelle[j - 1]) * je_fall[j - 1] / 1e6),
+                                   kosten_je_fall=r(faelle[j] * (je_fall[j] - je_fall[j - 1]) / 1e6)) for j in (2024, 2025)},
         zuwachs_faelle_zu_kosten_2025=r(mehr * je_fall[2025] / 1e6, 2), kosten_je_10_faelle=r(10 * je_fall[2025] / 1e6),
         kreisvergleich_status="ungeprüft: Bezugsgröße ist eine eigene Rechnung (Empfänger am 31.12. plus Grundsicherung im 4. Quartal)",
         kreisvergleich=kreise, andere_kreise=dict(eur_2025=sum(andere), eur_je_empfaenger=r(sum(andere) / sum(v["empfaenger"] for n, v in kreise.items() if n != "Saalekreis"), 0)))
@@ -241,14 +253,40 @@ def main():
     trend_kdu = rate(zus["KdU"][2020], zus["KdU"][2025], 5)
     rest27 = zus["KdU"][2027] - netto[2027]
 
-    def pfad(kurz, fall, j):
+    # Ist-Trend ohne Personal (Regel B0): Jahresrate 2020–2025, bereinigt um belegte Stufen, fortgeschrieben ab dem vollen Ist 2025.
+    # Stufe = Betrag im Ist des Jahres, in dem sie auftritt; sie bleibt im Niveau, wird aber nicht als Anstieg fortgeschrieben.
+    ohne = {x: {j: zus[x][j] - reihe[x]["personal"][j] for j in jahre} for x in LEISTUNGEN}
+    hlu_neu = (STALA_6K101[2022][2] - STALA_6K101[2022][3]) - (STALA_6K101[2021][2] - STALA_6K101[2021][3])
+    stufen = {
+        "HLU": [dict(jahr=2022, typ="stufe", mio=r(hlu_neu * ohne["HLU"][2022] / STALA_6K101[2022][2], 3), beleg="HH2023_HP S. 46; StaLA 6K101 2021 S. 10, 2022 S. 11",
+                     text=f"Wechsel Geflüchteter aus der Ukraine in die Sozialhilfe: {hlu_neu} ausländische Empfänger mehr als 2021, mal Zuschuss je Empfänger 2022; Annahme: Zuwachs Nichtdeutsche = Ukraine")],
+        "KH": [dict(jahr=2023, typ="stufe", mio=r(AUSSCHUSS["krankenhilfe_ukraine"]["2023-08"]["davon_ukraine"] * je_fall[2023] / 1e6, 3),
+                    beleg="Sozial- und Gesundheitsausschuss 25.09.2023, Niederschrift S. 4; HH2025_T1 S. 555",
+                    text="154 Fälle aus der Ukraine (Stichtag August 2023) mal Ausgaben je Fall 2023 (brutto, Jahresdurchschnitt)")]}
+    stufe = {x: sum(s["mio"] for s in stufen.get(x, [])) for x in LEISTUNGEN}
+    ist = {j: sum(ohne[x][j] for x in LEISTUNGEN) for j in (2020, 2025)}
+    trend_rate = rate(ist[2020], ist[2025] - sum(stufe.values()), 5)
+    trend_gesamt = ist[2025] * (1 + trend_rate) ** 7
+    raten_je = {x: rate(ohne[x][2020], ohne[x][2025] - stufe[x], 5) for x in ("KdU", "HLU", "KH")}
+    trend_je = {x: ohne[x][2025] * (1 + q) ** 7 for x, q in raten_je.items()}
+    kleine_2032 = sum(ohne[x][2027] for x in NUR_PERSONAL) * (1 + PREIS) ** 5
+    rate_rest = rate(ohne["HLU"][2027] + ohne["KH"][2027], trend_gesamt - trend_je["KdU"] - kleine_2032, 5)
+
+    def pfad_roh(kurz, fall, j):
         z27, n = zus[kurz][2027], j - 2027
         if kurz == "KdU":
             return z27 * (1 + trend_kdu) ** n if fall == "real" else \
                 netto[2027] * ((1 + PREIS) * (1 + BG_RUECKGANG)) ** n + rest27 * (1 + PREIS) ** n
-        if kurz == "KH" and fall == "real":
-            return z27 * (1 + KH_PREIS) ** n
         return z27 * (1 + PREIS) ** n
+
+    def pfad(kurz, fall, j):
+        """Pfad mit Personal; Untergrenze der Summe ist der Ist-Trend (Regel B0)."""
+        personal = lambda t: reihe[kurz]["personal"][2027] * (1 + PREIS) ** (t - 2027)
+        if kurz in ("HLU", "KH"):
+            return ohne[kurz][2027] * (1 + rate_rest) ** (j - 2027) + personal(j)
+        if kurz == "KdU" and pfad_roh(kurz, fall, ZIELJAHR) - personal(ZIELJAHR) < trend_je[kurz]:
+            return ohne[kurz][2027] * (trend_je[kurz] / ohne[kurz][2027]) ** ((j - 2027) / (ZIELJAHR - 2027)) + personal(j)
+        return pfad_roh(kurz, fall, j)
 
     # Gegenprobe Unterkunft: Haushalte bleiben gleich, Kosten je Haushalt steigen weiter wie 2020–2025
     teuer = rate(je_bg[2020], je_bg[2025], 5)
@@ -271,7 +309,7 @@ def main():
             anstieg_2020_2025=r(s_(2025) - s_(2020)),
             wachstum_2020_2025=r(rate(s_(2020), s_(2025), 5) * 100, 1), wachstum_2025_2027=r(rate(s_(2025), s_(2027), 2) * 100, 1),
             finanzplan_2027_2030=r(rate(s_(2027), s_(2030), 3) * 100, 1), personal_2027=r(ps(2027)),
-            plan_2027_ohne_personal=r(start), erreichbar_ab_2027={f: r(rate(start, w[f][ZIELJAHR], 5) * 100, 1) for f in w},
+            plan_2027_ohne_personal=r(start), erreichbar_ab_2027={f: r(rate(start, w[f][ZIELJAHR], 5) * 100, 1) if start > 0.05 else None for f in w},  # Rate nahe null sinnlos
             ohne_personal_2032={f: r(w[f][ZIELJAHR]) for f in w}, zielpfad_2032=r(ziel[ZIELJAHR]),
             reserve_jahr={f: {j: r(ziel[j] - w[f][j], 2) for j in range(START, ZIELJAHR + 1)} for f in w},
             reserve_2032={f: r(ziel[ZIELJAHR] - w[f][ZIELJAHR], 2) for f in w})
@@ -289,6 +327,35 @@ def main():
                  mit_personal={f: jahrespfad(nr, kurz, f, False) for f in ("real", "best")})
         for kurz, (_, ks) in LEISTUNGEN.items() for nr in ks}
 
+    # Schlüssel abweichung_trend (Regel B0): Der Trend gilt für die Summe der sechs Leistungen. Je Produkt steht der Anteil am Trend;
+    # der ganze Abstand steht bei 31211 und ist als höhere Kosten im Plan 2027 belegt.
+    ende = {f: sum(p["ohne_personal"][f][ZIELJAHR] for p in pfad_zuschussbedarf.values()) for f in ("real", "best")}
+    abstand = {f: ende[f] - trend_gesamt for f in ende}
+    sprung = ohne["KdU"][2027] - ohne["KdU"][2025] * (1 + raten_je["KdU"]) ** 2
+    belegt = {f: max(0.0, min(sprung, abstand[f])) for f in abstand}
+    rechnung = (f"Trend nur für die Summe der sechs Leistungen: {g.de(trend_gesamt, 3)} = Ist 2025 {g.de(ist[2025], 3)} × (1 + {g.de(trend_rate * 100, 2)} %)^7; "
+                f"Rate aus Ist 2020 (vorläufig) {g.de(ist[2020], 3)} und Ist 2025 − Stufen {g.de(sum(stufe.values()), 3)}, Mio. EUR ohne Personal. "
+                "Je Produkt nur der Anteil; bewertet wird die Summe, der Abstand steht bei 31211")
+    for kurz, (_, ks) in LEISTUNGEN.items():
+        for nr in ks:
+            pf = pfad_zuschussbedarf[nr]["ohne_personal"]["real"][ZIELJAHR]
+            haupt = nr == "31211"
+            pfad_zuschussbedarf[nr]["abweichung_trend"] = dict(
+                trend_2032=r(pf - abstand["real"] if haupt else pf), trend_rechnung=rechnung, einmaleffekte=stufen.get(kurz, []),
+                posten=[dict(art="entwicklung", real_mio=r(belegt["real"]), best_mio=r(belegt["best"]), beleg="HH2027_T1 S. 72–73",
+                             text="Plan 2027 über dem Trend: höhere Angemessenheitswerte ab 01.01.2027 und steigende Heizkosten"),
+                        dict(art="fortschreibung", real_mio=r(abstand["real"] - belegt["real"]), best_mio=r(abstand["best"] - belegt["best"]), beleg="",
+                             text="Pfad entspricht sonst dem Trend")] if haupt else [])
+    ist_trend = dict(
+        methode="Jahresrate Ist 2020–2025 ohne Personal für die Summe der sechs Leistungen, Stufen abgezogen, ab vollem Ist 2025 (Regel B0)",
+        ist_2020=r(ist[2020]), ist_2025=r(ist[2025]), stufen=r(sum(stufe.values())), rate_prozent=r(trend_rate * 100, 2), trend_2032=r(trend_gesamt),
+        rate_lebensunterhalt_krankenhilfe_ab_2027=r(rate_rest * 100, 1),
+        ohne_stufen_2032=r(ist[2025] * (ist[2025] / ist[2020]) ** (7 / 5)),
+        spanne_rate_je_leistung=dict(
+            rate_prozent={x: r(q * 100, 1) for x, q in raten_je.items()}, trend_2032={x: r(v) for x, v in trend_je.items()},
+            uebrige_2032=r(kleine_2032), summe_2032=r(sum(trend_je.values()) + kleine_2032),
+            reserve_2032=r(sum(ohne[x][2027] for x in LEISTUNGEN) * (1 + ZIEL) ** 5 - sum(trend_je.values()) - kleine_2032, 2)))
+
     alle = list(LEISTUNGEN)
     wachstum = {x: dict(name=LEISTUNGEN[x][0], produkte=list(LEISTUNGEN[x][1]),
                         zaehlt_im_querschnitt_personal=x in NUR_PERSONAL, **ergebnis([x])) for x in alle}
@@ -298,7 +365,7 @@ def main():
         zielpfad_prozent=3.5, preis_prozent=3.5, einzelannahmen=ANNAHMEN, massnahmen_beziffert=0,
         grundrechnung=dict(kosten_2020=r(sum(reihe[x]["kosten"][2020] for x in alle), 4), kosten_2025=r(sum(reihe[x]["kosten"][2025] for x in alle), 4),
                            zuschuss_2020=r(ges[2020], 4), zuschuss_2025=r(ges[2025], 4)),
-        pfad_zuschussbedarf=pfad_zuschussbedarf,
+        ist_trend=ist_trend, pfad_zuschussbedarf=pfad_zuschussbedarf,
         wirkung_bezug="Wirkung bezifferter Maßnahmen (keine beziffert, deshalb 0); reserve_jahr und reserve_2032 dagegen: "
                       "Abstand zum Zielpfad 3,5 % im Jahr ab Plan 2027, ohne Personal",
         # Wirkung bezifferter Maßnahmen, Mio. EUR des Jahres. Die Reserve gegenüber dem
@@ -325,14 +392,14 @@ def main():
 # ------------------------------------------------------------------ Grafiken
 def grafik_1(d):
     """Spanne erreichbares Wachstum je Leistung gegen den Zielpfad."""
-    svg = g.Svg("Zusammen bleibt Soziales unter dem Zielpfad, nur die Krankenhilfe liegt darüber",
+    svg = g.Svg("Zusammen liegt Soziales etwa auf dem Zielpfad, Lebensunterhalt und Krankenhilfe darüber",
                 "Erreichbares Wachstum des Zuschusses ohne Personal je Jahr ab Plan 2027 bis 2032, Best Case bis realistisch, je Leistung; "
                 "senkrechte Linie = Zielpfad 3,5 %", b=760, h=174)
     zeilen = [(w["name"], w) for w in d["erreichbares_wachstum"].values() if not w["zaehlt_im_querschnitt_personal"]] + [("Zusammen", d["summe"])]
     links, rechts, oben, dy = 190, 640, 34, 24
-    x = lambda v: links + v / 6 * (rechts - links)
+    x = lambda v: links + v / 8 * (rechts - links)
     unten = oben + dy * len(zeilen)
-    for t in range(0, 7):
+    for t in range(0, 9):
         svg.linie(x(t), oben - 8, x(t), unten, g.RASTER)
         svg.text(x(t), unten + 16, f"{t} %", 11, g.GEDAEMPFT, "middle")
     svg.linie(x(3.5), oben - 8, x(3.5), unten, g.TEXT, 2)
@@ -365,17 +432,36 @@ def zwei_felder(svg, links_, rechts_):
 
 
 def grafik_2(kh):
-    svg = g.Svg("Die Fälle sprangen 2022/2023, seither verdoppelten sich die Kosten je Fall",
-                "Links: Fälle der Krankenhilfe und ausländische Empfänger von Sozialhilfe und Grundsicherung, rechts: Kosten je Fall und Jahr, "
-                "Ist 2020–2025", b=760, h=192)
-    js = list(range(2020, 2026))
-    zwei_felder(svg, ("Fälle und Empfänger", "Personen", [
-        dict(name="", werte={j: kh["empfaenger_nichtdeutsch"][j] for j in js}, farbe=g.IST),
-        dict(name="", werte={j: kh["faelle"][j] for j in js}, farbe=g.SCHLECHT)], js),
-        ("Kosten je Fall und Jahr", "EUR", [dict(name="", werte={j: kh["je_fall_jahr"][j] for j in js if j > 2020}, farbe=g.SCHLECHT)], js[1:]))
-    svg.text(338, 70, str(kh["empfaenger_nichtdeutsch"][2025]), 11.5, g.IST, w=600)
-    g.legende(svg, 20, 184, [("Fälle Krankenhilfe", g.SCHLECHT, "linie"),
-                             ("ausländische Empfänger von Sozialhilfe und Grundsicherung", g.IST, "linie")])
+    """Fälle × Kosten je Fall = Ausgaben: drei Felder mit denselben Jahren und Werten an jeder Säule."""
+    svg = g.Svg("2024 stiegen die Kosten je Fall, 2025 die Zahl der Fälle",
+                "Drei Felder, Ist 2020–2025: Fälle im Jahr (2023 und 2024 mit Anteil Ukraine nach Angabe der Verwaltung), Ausgaben in Mio. EUR, "
+                "Ausgaben je Fall in EUR; helle Säulen 2022–2024: durch verspätete Abrechnung verzerrt", b=760, h=196)
+    js, unten, hoch = list(range(2020, 2026)), 128, 78
+    for nr, (titel, werte, nk) in enumerate((("Fälle", kh["faelle"], 0), ("Ausgaben, Mio. EUR", kh["leistung"], 2),
+                                             ("Ausgaben je Fall, EUR", kh["je_fall_jahr"], 0))):
+        links, breite = 10 + nr * 254, 38
+        svg.text(links, 16, titel, 13, g.TEXT, w=600)
+        for i, j in enumerate(js):
+            h = werte[j] / max(werte[x] for x in js) * hoch
+            hell = nr > 0 and j in (2022, 2023, 2024)
+            x0, b = links + i * breite, breite - 8
+            if nr == 0 and j in kh["faelle_ohne_ukraine_geschaetzt"]:  # 2020/2021 vor dem Krieg: alle Fälle ohne Ukraine
+                ohne_ukr = kh["faelle_ohne_ukraine_geschaetzt"][j] / werte[j] * h
+                svg.rect(x0, unten - h, b, h - ohne_ukr, g.SCHLECHT)
+                svg.rect(x0, unten - ohne_ukr, b, ohne_ukr, g.IST)
+            elif nr == 0:
+                svg.rect(x0, unten - h, b, h, g.WEISS, g.SCHLECHT)
+            else:
+                svg.rect(x0, unten - h, b, h, g.SCHLECHT_HELL if hell else g.SCHLECHT)
+            svg.text(links + i * breite + 15, unten - h - 5, g.de(werte[j], nk), 10.5, g.TEXT, "middle")
+            svg.text(links + i * breite + 15, unten + 15, str(j), 11, g.GEDAEMPFT, "middle")
+        svg.linie(links, unten, links + 6 * breite - 8, unten, g.GEDAEMPFT)
+    for x0, text, fuell, rand in ((10, "Fälle ohne Ukraine", g.IST, None), (150, "Fälle Ukraine (geschätzt)", g.SCHLECHT, None),
+                                  (322, "Fälle, Anteil Ukraine nicht bekannt", g.WEISS, g.SCHLECHT)):
+        svg.rect(x0, 156, 11, 11, fuell, rand)
+        svg.text(x0 + 17, 166, text, 11.5)
+    svg.rect(10, 176, 11, 11, g.SCHLECHT_HELL)
+    svg.text(27, 186, "Ausgaben vermutlich durch verspätete Rechnungen verzerrt: 2022 und 2023 zu niedrig, 2024 zu hoch", 11.5)
     svg.schreibe(AUS / "grafiken" / "D06-SOZ_2.svg")
 
 

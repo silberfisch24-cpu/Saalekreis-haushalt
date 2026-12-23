@@ -88,17 +88,18 @@ def konten():
     return aus
 
 
-def ist_trend(p, ohne, einmal, stufe=None):
+def ist_trend(p, ohne, einmal):
     """Linearer Ist-Trend 2020–2025 ohne Personal, um belegte Einmaleffekte bereinigt; Werte bis 2032 und Rechnung.
     mio der Einmaleffekte = Betrag, um den das Ist des Jahres dadurch höher (+) oder niedriger (−) liegt. typ „stufe“ zählt nicht in die
-    Steigung, sondern bleibt als Niveau (stufe = {Jahr: Mio.} im Preisstand des Jahres) im Trend."""
+    Steigung, bleibt aber im Niveau: fortgeschrieben wird ab dem Ist 2025 einschließlich Stufe."""
     liste = [dict(typ=x["typ"], jahr=int(x["jahr"]), mio=r(float(x["mio"]), 4), beleg=f"{x['dokument']} S. {x['seite']}", text=x["text"]) for x in einmal if x["produkt"] == p]
     rein = {j: ohne[j] - sum(x["mio"] for x in liste if x["jahr"] == j) for j in range(2020, 2026)}
     a, b = rein[2020], rein[2025]
-    werte = {j: linear(a, b, j) + (stufe or {}).get(j, 0.0) for j in WIRK}
+    stufe = sum(x["mio"] for x in liste if x["typ"] == "stufe")
+    werte = {j: linear(a, b, j) + stufe for j in WIRK}
     rechnung = f"linear 2020–2025 ohne Personal, bereinigt: {g.de(b, 2)} + 7 × ({g.de(b, 2)} − {g.de(a, 2)}) / 5".replace("− −", "+ ")
-    rechnung += (f" + {g.de(stufe[2032], 2)} (Stufe im Preisstand 2032)" if stufe else "") + f" = {g.de(werte[2032], 2)}"
-    aus = dict(ist_2020=a, ist_2025=b, werte=werte, rechnung=rechnung, einmal=liste)
+    rechnung += (f" + {g.de(stufe, 2)} (Stufe, bleibt im Niveau)" if stufe else "") + f" = {g.de(werte[2032], 2)}"
+    aus = dict(ist_2020=a, ist_2025=b, stufe=stufe, werte=werte, rechnung=rechnung, einmal=liste)
     if not stufe and min(rein.values()) > 0.5:                                      # zur Unsicherheit: Ausgleichsgerade (logarithmisch) derselben Reihe
         lg = {j: math.log(x) for j, x in rein.items()}
         m = sum(lg.values()) / 6
@@ -171,10 +172,11 @@ def main():
 
     # Regel B0: ohne Beleg nicht unter dem bereinigten Ist-Trend. Jedes Jahr gilt der höhere Wert aus Finanzplanung und Trend samt belegter Entwicklung.
     einmal = lies(AUS / "daten" / f"{PID}_einmaleffekte.csv")
-    # Gebäudeerhalt 521102: einmaliger Sprung 2024 (Stufe), bleibt auf dem Niveau des Pfads
-    trend = {p: ist_trend(p, ohne[p], einmal, {j: gebaeude[j] for j in WIRK} if p == "11171" else None) for p in PRODUKTE}
+    # Gebäudeerhalt 521102: einmaliger Sprung 2024 (Stufe). Der Trend hält ihn auf dem Betrag von 2025, der Pfad führt ihn mit Preisanstieg fort.
+    trend = {p: ist_trend(p, ohne[p], einmal) for p in PRODUKTE}
     afa_mehr = {j: afa_g[min(j, 2030)] - linear(zr["11171"][16, 2020][0], zr["11171"][16, 2025][0], j) for j in WIRK}
-    zuschlag = {p: {j: max(0.0, trend[p]["werte"][j] + (afa_mehr[j] if p == "11171" else 0.0) - pf[p][j]) for j in WIRK} for p in PRODUKTE}
+    erhalt_mehr = {j: gebaeude[j] - trend["11171"]["stufe"] for j in WIRK}
+    zuschlag = {p: {j: max(0.0, trend[p]["werte"][j] + (afa_mehr[j] + erhalt_mehr[j] if p == "11171" else 0.0) - pf[p][j]) for j in WIRK} for p in PRODUKTE}
     for p in PRODUKTE:
         for j in WIRK:
             pf[p][j] += zuschlag[p][j]
@@ -205,6 +207,8 @@ def main():
         "54211": [massnahme("umstufung", "HH2027_T1 S. 103", "Umstufungen abschließen, Kosten der Vorbereitung enden")],
         "11171": [massnahme("energie", "Landesrechnungshof Schleswig-Holstein, Gebäude- und Energiemanagement in den Kommunen, 30.09.2022 S. 5, 13", "Energie steuern"),
                   massnahme("miete", "Landkreis Harz, Konsolidierungskonzept 2026–2034 S. 16–18", "Gemietete Büros zurückgeben"),
+                  entw(erhalt_mehr, "Mittel 2024–2028: HH2026_T1 S. 722, HH2027_T1 S. 716; Preisanstieg 3,5 % nach DOKUPRAXIS B5",
+                       "Preisanstieg des erhöhten Gebäudeerhalts, damit die Substanz erhalten bleibt; der Trend hält die Stufe auf dem Betrag von 2025"),
                   entw(afa_mehr, "HH2027_T1 S. 106, 113, 717",
                        "Höhere Abschreibungen aus dem Investitionsprogramm der Verwaltungsgebäude (Amtsvorschloss, Domstraße 4, Domplatz 2, Blösien); erhöht den Pfad. "
                        "Brutto: höhere Auflösung von Sonderposten ist nicht gegengerechnet")]}

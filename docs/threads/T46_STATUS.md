@@ -12,7 +12,7 @@
 ## Festlegungen
 - Kein Betrag kürzt den Erhalt. Der zusätzliche Gebäudeerhalt (521102) läuft im Pfad nach 2028 weiter und steht je Jahr in `erhalt_ueber_plan`. Der Pfad ersetzt bei T19 den Trend dieser Produkte (mit T20 abgestimmt). Mehrbedarf nach Straßenzustand (V-02) ist nicht enthalten.
 - Schulgebäude gehören zu T47, neue Investitionen und ihre Abschreibungen zu T31.
-- Regel B0: Kein Produkt liegt ohne Beleg unter dem bereinigten Trend 2020–2025 (`trendzuschlag`, `abweichung_trend`, Einmaleffekte in `D09-BAU_einmaleffekte.csv`). Straßen 2032 +1,28 Mio. EUR gegenüber der fortgeschriebenen Finanzplanung; dieser Betrag ist bei V-02 abzuziehen. Gebäudeerhalt 521102 als Stufe (Sprung 2024, bleibt im Niveau), höhere Abschreibungen (+0,47) mit Investitionsprogramm belegt (Vorgabe T20). Straßentrend unsicher: Ausgleichsgerade 9,1 statt 9,6 Mio. EUR.
+- Regel B0: Kein Produkt liegt ohne Beleg unter dem bereinigten Trend 2020–2025 (`trendzuschlag`, `abweichung_trend`, Einmaleffekte in `D09-BAU_einmaleffekte.csv`). Straßen 2032 +1,28 Mio. EUR gegenüber der fortgeschriebenen Finanzplanung; dieser Betrag ist bei V-02 abzuziehen. Gebäudeerhalt 521102 als Stufe nur in Höhe des Sprungs 2024 (0,95, davon 2025 noch 0,85 Mio. EUR netto), Preisanstieg +0,28 als Entwicklung, höhere Abschreibungen (+0,47) mit Investitionsprogramm belegt (Vorgabe T20). Straßentrend unsicher: Ausgleichsgerade 9,1 statt 9,6 Mio. EUR.
 
 ## Offen
 - Eintrag in `kapitelpfade` und Kennung durch T20 in PR #407.

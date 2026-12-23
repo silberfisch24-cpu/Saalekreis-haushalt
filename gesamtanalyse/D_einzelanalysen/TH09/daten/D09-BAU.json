@@ -1572,10 +1572,10 @@
     "best": 1.9
    },
    "abweichung_trend": {
-    "trend_2032": 6.054,
+    "trend_2032": 5.772,
     "ist_2020_bereinigt": 2.549,
     "ist_2025_bereinigt": 3.536,
-    "trend_rechnung": "linear 2020–2025 ohne Personal, bereinigt: 3,54 + 7 × (3,54 − 2,55) / 5 + 1,13 (Stufe im Preisstand 2032) = 6,05",
+    "trend_rechnung": "linear 2020–2025 ohne Personal, bereinigt: 3,54 + 7 × (3,54 − 2,55) / 5 + 0,85 (Stufe, bleibt im Niveau) = 5,77",
     "vorzeichen": "einmaleffekte: Betrag im Ist des Jahres (+ erhöht den Zuschuss); posten: Pfad 2032 minus Trend 2032 (− Pfad liegt niedriger)",
     "einmaleffekte": [
      {
@@ -1601,8 +1601,8 @@
      }
     ],
     "abstand": {
-     "real": 0.471,
-     "best": 0.222
+     "real": 0.752,
+     "best": 0.503
     },
     "posten": [
      {
@@ -1618,6 +1618,13 @@
       "best_mio": -0.164,
       "beleg": "Landkreis Harz, Konsolidierungskonzept 2026–2034 S. 16–18",
       "text": "Gemietete Büros zurückgeben"
+     },
+     {
+      "art": "entwicklung",
+      "real_mio": 0.281,
+      "best_mio": 0.281,
+      "beleg": "Mittel 2024–2028: HH2026_T1 S. 722, HH2027_T1 S. 716; Preisanstieg 3,5 % nach DOKUPRAXIS B5",
+      "text": "Preisanstieg des erhöhten Gebäudeerhalts, damit die Substanz erhalten bleibt; der Trend hält die Stufe auf dem Betrag von 2025"
      },
      {
       "art": "entwicklung",

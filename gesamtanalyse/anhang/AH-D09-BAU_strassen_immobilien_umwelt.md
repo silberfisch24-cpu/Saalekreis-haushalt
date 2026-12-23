@@ -114,14 +114,15 @@ Hochbau bleibt ohne Personal bei null (−0,01). Straßen, Immobilien und Hochba
 |---|---|---|
 | Ist 2020, bereinigt | 5,28 | 2,55 |
 | Ist 2025, bereinigt | 7,06 | 3,54 |
-| dazu Erhalt der Gebäude: Sprung 2024, im Preisstand 2032 | – | 1,13 |
-| **Trend 2032** | **9,57** | **6,05** |
+| dazu Erhalt der Gebäude: Sprung 2024, bleibt im Niveau | – | 0,85 |
+| **Trend 2032** | **9,57** | **5,77** |
 | Maßnahmen | 0 / −0,28 | 0 / −0,25 |
+| Preisanstieg des Gebäudeerhalts (3,5 % im Jahr) | – | +0,28 |
 | höhere Abschreibungen aus geplanten Bauten | im Trend | +0,47 |
 | **Pfad 2032** | **9,57 / 9,29** | **6,52 / 6,28** |
 
 - **Herausgerechnet, Kreisstraßen:** die Spitze 2025 (5,10 Mio. EUR, Unterhaltung auf den Stand 2024 gesetzt), aufgelöste Rückstellungen (0,43 Mio. EUR 2020, 0,05 Mio. EUR 2025) und Zuweisungen für Radwege (0,24 Mio. EUR 2020).
-- **Herausgerechnet, Immobilien:** aufgelöste Rückstellungen (0,33 Mio. EUR 2020, 0,49 Mio. EUR 2025). Der zusätzliche Erhalt der Gebäude (2025 0,85 Mio. EUR nach Abzug der Landesmittel) besteht aus einzeln benannten Bauvorhaben. Er sprang 2024 einmal nach oben und blieb seither etwa gleich; deshalb bleibt er im Niveau, erhöht aber nicht die Steigung.
+- **Herausgerechnet, Immobilien:** aufgelöste Rückstellungen (0,33 Mio. EUR 2020, 0,49 Mio. EUR 2025). Der zusätzliche Erhalt der Gebäude (2025 0,85 Mio. EUR nach Abzug der Landesmittel) besteht aus einzeln benannten Bauvorhaben. Er sprang 2024 einmal nach oben und blieb seither etwa gleich; deshalb bleibt er im Niveau, erhöht aber nicht die Steigung. Den Preisanstieg rechnet der Pfad hinzu, damit die Substanz erhalten bleibt.
 - **Abschreibungen, Immobilien:** Geplant sind bis 2029 unter anderem Amtsvorschloss, Domstraße 4, Domplatz 2 und die Feuerwehrtechnische Zentrale Blösien. Höhere Auflösungen von Fördermitteln sind nicht gegengerechnet.
 - **Warum bei den Straßen kein niedrigerer Wert gilt:** Die Finanzplanung ergibt 2032 1,28 Mio. EUR weniger. Seit 2026 laufen Erneuerungen teils als Investition, was den Unterhalt senkt und die Abschreibungen erhöht. Wie viel das 2032 ausmacht, ist nicht belegt.
 - **Wie sicher der Trend ist:** Eine Ausgleichsgerade über alle sechs Jahre ergibt 9,1 statt 9,6 Mio. EUR. Von 2018 bis 2023 stieg der Zuschuss ohne Personal nicht (5,6 auf 4,6 Mio. EUR), der Anstieg kam 2024. Bleibt er aus, ist der Pfad zu hoch.

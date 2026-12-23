@@ -91,6 +91,7 @@ gesamtanalyse/werkzeuge/pruefe_ist2025_t19.py
 gesamtanalyse/werkzeuge/erzeuge_ab.py
 gesamtanalyse/werkzeuge/erzeuge_c.py
 gesamtanalyse/werkzeuge/erzeuge_v.py
+gesamtanalyse/werkzeuge/erzeuge_e_ertr_bet.py
 gesamtanalyse/werkzeuge/erzeuge_3-03.py
 gesamtanalyse/werkzeuge/erzeuge_einleitung_raster.py
 gesamtanalyse/werkzeuge/erzeuge_einleitung_12.py

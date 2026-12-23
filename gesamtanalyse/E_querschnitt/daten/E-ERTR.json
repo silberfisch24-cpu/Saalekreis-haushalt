@@ -1,0 +1,481 @@
+{
+ "id": "E-ERTR",
+ "erzeugt_von": "gesamtanalyse/werkzeuge/erzeuge_e_ertr_bet.py",
+ "einheit": "EUR",
+ "hinweis": "Befund mit Spanne, kein Ziel; im Modell bleiben diese Gebühren konstant. 2019 und 2020 vorläufig.",
+ "produkte": {
+  "12232": {
+   "name": "Schlachttier- und Fleischuntersuchung",
+   "beleg": {
+    "2018": "HH2020_HP S. 625; HH2020_HP S. 626",
+    "2019": "HH2021_E S. 644; HH2021_E S. 645",
+    "2020": "HH2022_E S. 638; HH2022_E S. 639",
+    "2021": "HH2023_HP S. 652; HH2023_HP S. 653",
+    "2022": "HH2024_HP S. 692; HH2024_HP S. 693",
+    "2023": "HH2025_T1 S. 694; HH2025_T1 S. 695",
+    "2024": "HH2026_T1 S. 692; HH2026_T1 S. 693",
+    "2025": "HH2027_T1 S. 684; HH2027_T1 S. 685",
+    "2026": "HH2027_T1 S. 684; HH2027_T1 S. 685",
+    "2027": "HH2027_T1 S. 684; HH2027_T1 S. 685",
+    "2028": "HH2027_T1 S. 684; HH2027_T1 S. 685",
+    "2029": "HH2027_T1 S. 684; HH2027_T1 S. 685",
+    "2030": "HH2027_T1 S. 684; HH2027_T1 S. 685"
+   },
+   "jahre": {
+    "2018": {
+     "kosten": 91979.17,
+     "entgelt": 52679.6,
+     "zuschuss": 39299.57,
+     "deckung_prozent": 57.3
+    },
+    "2019": {
+     "kosten": 113635.05,
+     "entgelt": 83115.58,
+     "zuschuss": 30519.47,
+     "deckung_prozent": 73.1
+    },
+    "2020": {
+     "kosten": 106679.39,
+     "entgelt": 98027.43,
+     "zuschuss": 8651.96,
+     "deckung_prozent": 91.9
+    },
+    "2021": {
+     "kosten": 114269.41,
+     "entgelt": 117597.59,
+     "zuschuss": -3328.18,
+     "deckung_prozent": 102.9
+    },
+    "2022": {
+     "kosten": 116316.88,
+     "entgelt": 82068.69,
+     "zuschuss": 34248.19,
+     "deckung_prozent": 70.6
+    },
+    "2023": {
+     "kosten": 119227.43,
+     "entgelt": 102380.03,
+     "zuschuss": 16847.4,
+     "deckung_prozent": 85.9
+    },
+    "2024": {
+     "kosten": 122331.84,
+     "entgelt": 92712.81,
+     "zuschuss": 29169.37,
+     "deckung_prozent": 75.8
+    },
+    "2025": {
+     "kosten": 105790.32,
+     "entgelt": 107960.8,
+     "zuschuss": -4906.97,
+     "deckung_prozent": 102.1
+    },
+    "2026": {
+     "kosten": 130600.0,
+     "entgelt": 95000.0,
+     "zuschuss": 35600.0,
+     "deckung_prozent": 72.7
+    },
+    "2027": {
+     "kosten": 119200.0,
+     "entgelt": 108000.0,
+     "zuschuss": 11200.0,
+     "deckung_prozent": 90.6
+    },
+    "2028": {
+     "kosten": 121600.0,
+     "entgelt": 108000.0,
+     "zuschuss": 13600.0,
+     "deckung_prozent": 88.8
+    },
+    "2029": {
+     "kosten": 122700.0,
+     "entgelt": 108000.0,
+     "zuschuss": 14700.0,
+     "deckung_prozent": 88.0
+    },
+    "2030": {
+     "kosten": 125200.0,
+     "entgelt": 108000.0,
+     "zuschuss": 17200.0,
+     "deckung_prozent": 86.3
+    }
+   }
+  },
+  "55411": {
+   "name": "Naturschutz",
+   "beleg": {
+    "2018": "HH2020_HP S. 674; HH2020_HP S. 675",
+    "2019": "HH2021_E S. 693; HH2021_E S. 694",
+    "2020": "HH2022_E S. 691; HH2022_E S. 692",
+    "2021": "HH2023_HP S. 712; HH2023_HP S. 713",
+    "2022": "HH2024_HP S. 752; HH2024_HP S. 753",
+    "2023": "HH2025_T1 S. 758; HH2025_T1 S. 759",
+    "2024": "HH2026_T1 S. 754; HH2026_T1 S. 755",
+    "2025": "HH2027_T1 S. 749; HH2027_T1 S. 750",
+    "2026": "HH2027_T1 S. 749; HH2027_T1 S. 750",
+    "2027": "HH2027_T1 S. 749; HH2027_T1 S. 750",
+    "2028": "HH2027_T1 S. 749; HH2027_T1 S. 750",
+    "2029": "HH2027_T1 S. 749; HH2027_T1 S. 750",
+    "2030": "HH2027_T1 S. 749; HH2027_T1 S. 750"
+   },
+   "jahre": {
+    "2018": {
+     "kosten": 671184.65,
+     "entgelt": 34802.95,
+     "zuschuss": 537130.33,
+     "deckung_prozent": 5.2
+    },
+    "2019": {
+     "kosten": 713119.64,
+     "entgelt": 83579.05,
+     "zuschuss": 545237.43,
+     "deckung_prozent": 11.7
+    },
+    "2020": {
+     "kosten": 748045.51,
+     "entgelt": 92560.95,
+     "zuschuss": 547396.35,
+     "deckung_prozent": 12.4
+    },
+    "2021": {
+     "kosten": 787058.94,
+     "entgelt": 75804.13,
+     "zuschuss": 531661.85,
+     "deckung_prozent": 9.6
+    },
+    "2022": {
+     "kosten": 896395.47,
+     "entgelt": 67379.89,
+     "zuschuss": 747165.57,
+     "deckung_prozent": 7.5
+    },
+    "2023": {
+     "kosten": 991930.55,
+     "entgelt": 64280.29,
+     "zuschuss": 845175.77,
+     "deckung_prozent": 6.5
+    },
+    "2024": {
+     "kosten": 875669.33,
+     "entgelt": 65360.57,
+     "zuschuss": 778751.54,
+     "deckung_prozent": 7.5
+    },
+    "2025": {
+     "kosten": 907737.43,
+     "entgelt": 80461.05,
+     "zuschuss": 717210.64,
+     "deckung_prozent": 8.9
+    },
+    "2026": {
+     "kosten": 1124300.0,
+     "entgelt": 60000.0,
+     "zuschuss": 1035900.0,
+     "deckung_prozent": 5.3
+    },
+    "2027": {
+     "kosten": 1145400.0,
+     "entgelt": 70000.0,
+     "zuschuss": 1036700.0,
+     "deckung_prozent": 6.1
+    },
+    "2028": {
+     "kosten": 1164600.0,
+     "entgelt": 70000.0,
+     "zuschuss": 1055900.0,
+     "deckung_prozent": 6.0
+    },
+    "2029": {
+     "kosten": 1190100.0,
+     "entgelt": 70000.0,
+     "zuschuss": 1081400.0,
+     "deckung_prozent": 5.9
+    },
+    "2030": {
+     "kosten": 1209700.0,
+     "entgelt": 70000.0,
+     "zuschuss": 1101000.0,
+     "deckung_prozent": 5.8
+    }
+   }
+  },
+  "55511": {
+   "name": "Forstaufsicht",
+   "beleg": {
+    "2018": "HH2020_HP S. 677; HH2020_HP S. 678",
+    "2019": "HH2021_E S. 696; HH2021_E S. 697",
+    "2020": "HH2022_E S. 694; HH2022_E S. 695",
+    "2021": "HH2023_HP S. 715; HH2023_HP S. 716",
+    "2022": "HH2024_HP S. 755; HH2024_HP S. 756",
+    "2023": "HH2025_T1 S. 761; HH2025_T1 S. 762",
+    "2024": "HH2026_T1 S. 757; HH2026_T1 S. 758",
+    "2025": "HH2027_T1 S. 752; HH2027_T1 S. 753",
+    "2026": "HH2027_T1 S. 752; HH2027_T1 S. 753",
+    "2027": "HH2027_T1 S. 752; HH2027_T1 S. 753",
+    "2028": "HH2027_T1 S. 752; HH2027_T1 S. 753",
+    "2029": "HH2027_T1 S. 752; HH2027_T1 S. 753",
+    "2030": "HH2027_T1 S. 752; HH2027_T1 S. 753"
+   },
+   "jahre": {
+    "2018": {
+     "kosten": 61536.05,
+     "entgelt": 3145.2,
+     "zuschuss": 58330.85,
+     "deckung_prozent": 5.1
+    },
+    "2019": {
+     "kosten": 62721.64,
+     "entgelt": 3992.3,
+     "zuschuss": 58249.34,
+     "deckung_prozent": 6.4
+    },
+    "2020": {
+     "kosten": 69531.77,
+     "entgelt": 2405.4,
+     "zuschuss": 66616.37,
+     "deckung_prozent": 3.5
+    },
+    "2021": {
+     "kosten": 72619.16,
+     "entgelt": 2507.9,
+     "zuschuss": 69856.26,
+     "deckung_prozent": 3.5
+    },
+    "2022": {
+     "kosten": 88178.73,
+     "entgelt": 2581.55,
+     "zuschuss": 85451.46,
+     "deckung_prozent": 2.9
+    },
+    "2023": {
+     "kosten": 75408.51,
+     "entgelt": 1769.3,
+     "zuschuss": 73477.31,
+     "deckung_prozent": 2.3
+    },
+    "2024": {
+     "kosten": 79962.1,
+     "entgelt": 1399.2,
+     "zuschuss": 78012.9,
+     "deckung_prozent": 1.7
+    },
+    "2025": {
+     "kosten": 83364.1,
+     "entgelt": 1416.0,
+     "zuschuss": 81398.1,
+     "deckung_prozent": 1.7
+    },
+    "2026": {
+     "kosten": 84600.0,
+     "entgelt": 2500.0,
+     "zuschuss": 81700.0,
+     "deckung_prozent": 3.0
+    },
+    "2027": {
+     "kosten": 86900.0,
+     "entgelt": 2500.0,
+     "zuschuss": 84000.0,
+     "deckung_prozent": 2.9
+    },
+    "2028": {
+     "kosten": 88600.0,
+     "entgelt": 2500.0,
+     "zuschuss": 85700.0,
+     "deckung_prozent": 2.8
+    },
+    "2029": {
+     "kosten": 91000.0,
+     "entgelt": 2500.0,
+     "zuschuss": 88100.0,
+     "deckung_prozent": 2.7
+    },
+    "2030": {
+     "kosten": 92700.0,
+     "entgelt": 2500.0,
+     "zuschuss": 89800.0,
+     "deckung_prozent": 2.7
+    }
+   }
+  },
+  "11122": {
+   "name": "Rechnungsprüfung für Gemeinden und Verbände",
+   "beleg": {
+    "2018": "HH2020_HP S. 264; HH2020_HP S. 265",
+    "2019": "HH2021_E S. 275; HH2021_E S. 276",
+    "2020": "HH2022_E S. 271; HH2022_E S. 272",
+    "2021": "HH2023_HP S. 275; HH2023_HP S. 276",
+    "2022": "HH2024_HP S. 287; HH2024_HP S. 288",
+    "2023": "HH2025_T1 S. 297; HH2025_T1 S. 298",
+    "2024": "HH2026_T1 S. 303; HH2026_T1 S. 304",
+    "2025": "HH2027_T1 S. 295; HH2027_T1 S. 296",
+    "2026": "HH2027_T1 S. 295; HH2027_T1 S. 296",
+    "2027": "HH2027_T1 S. 295; HH2027_T1 S. 296",
+    "2028": "HH2027_T1 S. 295; HH2027_T1 S. 296",
+    "2029": "HH2027_T1 S. 295; HH2027_T1 S. 296",
+    "2030": "HH2027_T1 S. 295; HH2027_T1 S. 296"
+   },
+   "jahre": {
+    "2018": {
+     "kosten": 862343.01,
+     "entgelt": 135535.33,
+     "zuschuss": 692419.28,
+     "deckung_prozent": 15.7
+    },
+    "2019": {
+     "kosten": 940862.71,
+     "entgelt": 99506.74,
+     "zuschuss": 803193.97,
+     "deckung_prozent": 10.6
+    },
+    "2020": {
+     "kosten": 1066967.11,
+     "entgelt": 149974.13,
+     "zuschuss": 875711.63,
+     "deckung_prozent": 14.1
+    },
+    "2021": {
+     "kosten": 1155805.0,
+     "entgelt": 136758.07,
+     "zuschuss": 974741.03,
+     "deckung_prozent": 11.8
+    },
+    "2022": {
+     "kosten": 1187611.8,
+     "entgelt": 188277.41,
+     "zuschuss": 952197.66,
+     "deckung_prozent": 15.9
+    },
+    "2023": {
+     "kosten": 1127684.38,
+     "entgelt": 172081.1,
+     "zuschuss": 911443.14,
+     "deckung_prozent": 15.3
+    },
+    "2024": {
+     "kosten": 1238591.59,
+     "entgelt": 99263.84,
+     "zuschuss": 1089102.15,
+     "deckung_prozent": 8.0
+    },
+    "2025": {
+     "kosten": 1274243.26,
+     "entgelt": 140202.25,
+     "zuschuss": 1087389.49,
+     "deckung_prozent": 11.0
+    },
+    "2026": {
+     "kosten": 1323000.0,
+     "entgelt": 250000.0,
+     "zuschuss": 1026900.0,
+     "deckung_prozent": 18.9
+    },
+    "2027": {
+     "kosten": 1226200.0,
+     "entgelt": 250000.0,
+     "zuschuss": 935700.0,
+     "deckung_prozent": 20.4
+    },
+    "2028": {
+     "kosten": 1248200.0,
+     "entgelt": 250000.0,
+     "zuschuss": 957700.0,
+     "deckung_prozent": 20.0
+    },
+    "2029": {
+     "kosten": 1277800.0,
+     "entgelt": 250000.0,
+     "zuschuss": 987300.0,
+     "deckung_prozent": 19.6
+    },
+    "2030": {
+     "kosten": 1300800.0,
+     "entgelt": 250000.0,
+     "zuschuss": 1010300.0,
+     "deckung_prozent": 19.2
+    }
+   }
+  }
+ },
+ "summe": {
+  "2018": {
+   "kosten": 1687042.88,
+   "entgelt": 226163.08,
+   "zuschuss": 1327180.03
+  },
+  "2019": {
+   "kosten": 1830339.04,
+   "entgelt": 270193.67,
+   "zuschuss": 1437200.21
+  },
+  "2020": {
+   "kosten": 1991223.78,
+   "entgelt": 342967.91,
+   "zuschuss": 1498376.31
+  },
+  "2021": {
+   "kosten": 2129752.51,
+   "entgelt": 332667.69,
+   "zuschuss": 1572930.96
+  },
+  "2022": {
+   "kosten": 2288502.88,
+   "entgelt": 340307.54,
+   "zuschuss": 1819062.88
+  },
+  "2023": {
+   "kosten": 2314250.87,
+   "entgelt": 340510.72,
+   "zuschuss": 1846943.62
+  },
+  "2024": {
+   "kosten": 2316554.86,
+   "entgelt": 258736.42,
+   "zuschuss": 1975035.96
+  },
+  "2025": {
+   "kosten": 2371135.11,
+   "entgelt": 330040.1,
+   "zuschuss": 1881091.26
+  },
+  "2026": {
+   "kosten": 2662500.0,
+   "entgelt": 407500.0,
+   "zuschuss": 2180100.0
+  },
+  "2027": {
+   "kosten": 2577700.0,
+   "entgelt": 430500.0,
+   "zuschuss": 2067600.0
+  },
+  "2028": {
+   "kosten": 2623000.0,
+   "entgelt": 430500.0,
+   "zuschuss": 2112900.0
+  },
+  "2029": {
+   "kosten": 2681600.0,
+   "entgelt": 430500.0,
+   "zuschuss": 2171500.0
+  },
+  "2030": {
+   "kosten": 2728400.0,
+   "entgelt": 430500.0,
+   "zuschuss": 2218300.0
+  }
+ },
+ "spanne_mehrertrag": {
+  "unveraendert": 0.0,
+  "ab_2028_mit_den_kosten": {
+   "2028": 11551.4,
+   "2029": 23507.11,
+   "2030": 35881.26,
+   "2031": 48688.51,
+   "2032": 61944.01
+  },
+  "seit_2025_mit_den_kosten_2032": 89863.08,
+  "rechengrenze_uebrige_verdoppelt_2032": 372409.96,
+  "anteil_rechengrenze_am_fehlbetrag_2032_prozent": 0.36
+ },
+ "fehlbetrag_2032_realszenario_mio": 104.29
+}

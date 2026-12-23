@@ -2762,10 +2762,10 @@
     }
    },
    "abweichung_trend": {
-    "trend_2032": 12.0041,
+    "trend_2032": 13.0585,
     "trend_rechnung": "Linear aus Ist 2020 und 2025 der Schulgruppe ab Ist 2025, Sprünge abgezogen, je Kostengruppe nach dem Anteil am Pfad verteilt; Summe aus trend_teile. Nur als Gruppensumme bewerten, weil Unterhaltung 2027 von den Schulen zu 24321 wechselt",
     "trend_teile": {
-     "bau": 4.7262,
+     "bau": 5.7806,
      "unterhalt": 3.5049,
      "energie": 0.0,
      "abschreibung": 0.96,
@@ -2779,10 +2779,10 @@
     "einmaleffekte": [
      {
       "jahr": 2025,
-      "mio": 3.8205,
+      "mio": 3.0673,
       "typ": "stufe",
       "beleg": "Ist 521102: HH2025_T1 S. 375–507, HH2026_T1 S. 383–510, HH2027_T1 S. 375–492; Einzelmaßnahmen 2027: HH2027_T1 S. 98–102",
-      "text": "Einzelmaßnahmen am Bau, netto nach Auflösung von Rückstellungen: 0,91 (2020) auf 4,73 Mio. EUR (2025: 5,38 − 0,65); Stufe mit weiterem Anstieg, Plan 2027 6,89"
+      "text": "Einzelmaßnahmen am Bau, netto nach Auflösung von Rückstellungen: Sprung 2024 von 0,10 auf 3,17 Mio. EUR; Stufe mit weiterem Anstieg (2025 4,73 = 5,38 − 0,65; Plan 2027 6,89)"
      },
      {
       "jahr": 2025,
@@ -2808,16 +2808,9 @@
     ],
     "posten": [
      {
-      "art": "entwicklung",
-      "real_mio": 0.5963,
-      "best_mio": 0.5963,
-      "beleg": "HH2026_T1 S. 383–510; HH2027_T1 S. 55, 98–102, 375–492",
-      "text": "Einzelmaßnahmen am Bau: Niveau 2024–2027 liegt über dem Trend"
-     },
-     {
       "art": "fortschreibung",
-      "real_mio": 0.999,
-      "best_mio": 0.999,
+      "real_mio": 0.5409,
+      "best_mio": 0.5409,
       "beleg": "",
       "text": "Einzelmaßnahmen am Bau: Preise mit 3,5 % im Jahr ab Plan 2027, kein eigener Beleg"
      },
@@ -3823,11 +3816,11 @@
   "kosten_ohne_personal_2027": 29.1066
  },
  "trend_gruppe": {
-  "trend_2032": 24.8612,
+  "trend_2032": 25.9156,
   "unbereinigt_2032": 33.5847,
   "methode": "linear",
   "teile": {
-   "bau": 4.7262,
+   "bau": 5.7806,
    "unterhalt": 3.5049,
    "energie": 2.481,
    "abschreibung": 5.441,
@@ -3835,7 +3828,7 @@
    "uebrige_mit_schul_it": 8.2469
   },
   "sprung": {
-   "bau": 3.8205,
+   "bau": 3.0673,
    "unterhalt": 1.1105,
    "energie": 0.7472,
    "schul_it": 0.5528
@@ -3843,10 +3836,10 @@
   "abstand_pfad": {
    "bau": {
     "pfad": 6.3215,
-    "trend": 4.7262,
+    "trend": 5.7806,
     "plan": 5.3225,
-    "entwicklung": 0.5963,
-    "fortschreibung": 0.999
+    "entwicklung": 0.0,
+    "fortschreibung": 0.5409
    },
    "unterhalt": {
     "pfad": 4.1745,
@@ -3884,7 +3877,7 @@
    ],
    [
     "bau",
-    -5.3487
+    -4.2943
    ],
    [
     "unterhalt",
@@ -3900,11 +3893,11 @@
    ],
    [
     "bereinigter Trend",
-    24.8612
+    25.9156
    ],
    [
     "bau",
-    1.5953
+    0.5409
    ],
    [
     "unterhalt",
@@ -3931,7 +3924,7 @@
     28.3755
    ]
   ],
-  "untergrenze_2032": 25.043,
+  "untergrenze_2032": 25.5011,
   "uebrige_kosten_ist": {
    "2020": 6.7774,
    "2021": 6.9124,

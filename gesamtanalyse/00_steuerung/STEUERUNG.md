@@ -12,7 +12,7 @@
   Im Jahrespfad steht für 2027 die Wirkung 0.
 - **Zielpfad:** Der Zuschussbedarf der Teilhaushalte 01–09 zusammen wächst ab dem Plan 2027 höchstens um 3,5 % im Jahr. Die Maßnahmen rechnen vom Ist 2025. Was der Plan 2027 schon enthält, zählt nicht doppelt.
 - **Vergleich, vorläufig (Szenarien):** höchstes Wachstum für den Ausgleich 2032 bei Start 2028
-  - 4,8 % mit Sparbündel und gestufter Kreisumlage
+  - 5,2 % mit Sparbündel (Personal nach dem Querschnitt) und gestufter Kreisumlage
   - 2,6 % ohne Sparbündel
   - 0 % ohne beides
 - **Jedes Kapitel in Teil D** zeigt das erreichbare Wachstum seines Bereichs und den Abstand zum Pfad. Ein Bereich über dem Pfad verbraucht Reserve der übrigen.

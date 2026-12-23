@@ -207,5 +207,5 @@ Für die Haushaltsplanung 2028 [E]:
 [^24]: T30 `out/TABELLEN.md` R7 (je Risiko oben, mit 3 % aufgezinst); Entscheidungstermine nach Förderende laut Projektliste T26 und Wirtschaftsplan Klinikum (HH2027_T2WP S. 79–80).
 [^25]: T19 `out/TABELLEN.md` S4c; HH2027_T1 S. 765 (Konten 411101, 411104–411106, 413101); Ist 2018–2024: HH2020_HP S. 690, HH2021_E S. 709, HH2022_E S. 707, HH2023_HP S. 727, HH2024_HP S. 767, HH2025_T1 S. 773, HH2026_T1 S. 769; Leuna-Modell T19 (PR #377).
 [^26]: T19 `out/TABELLEN.md` S4d; HH2027_T1 S. 121–124 (Finanzplan Z. 23, 25, Investitionskredite); Teil V V-06 (T31).
-[^27]: Teil V V-06, Abschnitt 4 (T31); HH2027_T1 S. 447; Standortentscheidung: Auskunft aus dem Kreistag im Dezember 2026, eine Niederschrift lag noch nicht vor.
+[^27]: Anhang V, Abschnitt V-06 (T31); HH2027_T1 S. 447; Standortentscheidung: Auskunft aus dem Kreistag im Dezember 2026, eine Niederschrift lag noch nicht vor.
 [^28]: T30 `out/TABELLEN.md` R8; Plan und Realszenario aus T19 `out/KASSENKREDIT_VORAB.md` (B-04); Fortführung und ungünstig: Realszenario plus die zusätzlichen Fehlbeträge samt Zins.

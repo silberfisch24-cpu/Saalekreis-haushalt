@@ -12,6 +12,7 @@
 ## Festlegungen
 - Kein Betrag kürzt den Erhalt. Der zusätzliche Gebäudeerhalt (521102) läuft im Pfad nach 2028 weiter und steht je Jahr in `erhalt_ueber_plan`. Der Pfad ersetzt bei T19 den Trend dieser Produkte (mit T20 abgestimmt). Mehrbedarf nach Straßenzustand (V-02) ist nicht enthalten.
 - Schulgebäude gehören zu T47, neue Investitionen und ihre Abschreibungen zu T31.
+- `abweichung_trend` je Produkt (Regel B0): Trend 2020–2025 linear, um belegte Einmaleffekte bereinigt (`D09-BAU_einmaleffekte.csv`). Straßen 2032 1,28 Mio. EUR unter Trend, realistisch ganz unbelegt; Immobilien 0,57 darunter, fast ganz belegt. Zu prüfen (P/T20): Gebäudeerhalt 521102 (−0,91) als belegte Entwicklung, weil einzelne Bauvorhaben; höhere Abschreibungen (+0,47) vorsichtshalber mitgezählt. Die Pfade selbst sind unverändert.
 
 ## Offen
 - Eintrag in `kapitelpfade` und Kennung durch T20 in PR #407.

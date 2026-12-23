@@ -20,6 +20,8 @@ Rechenweg (Mio. EUR des jeweiligen Jahres, ohne Personal, Start Plan 2027)
   Hochbau und kleinere Produkte (KLEIN): Finanzplanung; 2031 und 2032 Kosten ohne Personal und Abschreibungen +3,5 % im Jahr,
   Erträge und Abschreibungen wie 2030. Abfallwirtschaft und duale Systeme (53710, 53711) gelten als haushaltsneutral.
   Erhalt wird in keinem Fall gekürzt. erhalt_ueber_plan weist den Betrag aus, den der Pfad über der Finanzplanung führt.
+  abweichung_trend (DOKUPRAXIS B0): Abstand des Pfads 2032 zum linearen Ist-Trend 2020–2025 ohne Personal; beide Eckjahre sind um
+  die Einmaleffekte aus D09-BAU_einmaleffekte.csv bereinigt. Unbelegtes steht als „fortschreibung“.
 """
 import csv, sqlite3, sys
 from pathlib import Path
@@ -40,6 +42,12 @@ STR = ("522100", "522110", "522120")  # Straßenunterhalt 54211: Unterhaltung, B
 SONDERPOSTEN = ("453100", "453400")
 BETRIEB = {"mieten": "523100", "leasing": "523101", "waerme": "524101", "reinigung": "524102", "strom": "524104",
            "versicherungen": "524107", "fahrzeuge": "525100"}  # Konten 11171
+
+
+REST_TEXT = {
+    "54211": "Straßenunterhalt auf dem Mittel der Finanzplanung statt weiter steigend, abzüglich höherer Abschreibungen. Seit 2026 laufen Erneuerungen "
+             "teils als Investition (1. Nachtrag 2026 S. 22–23); wie viel das 2032 ausmacht, ist nicht belegt",
+    "11171": "Saldo aus Betriebskosten, allgemeinem Erhalt und Erträgen laut Finanzplanung"}
 
 
 def r(x, n=2):
@@ -83,6 +91,21 @@ def konten():
         for j, v in w.items():
             ziel[j] = ziel.get(j, 0.0) + v
     return aus
+
+
+def abweichung_trend(p, ohne, einmal, pfad, posten):
+    """Bereinigter linearer Ist-Trend 2032 und die Posten, die den Abstand des Pfads dazu erklären (Mio. EUR, minus = Pfad liegt darunter)."""
+    liste = [dict(jahr=int(x["jahr"]), mio=r(float(x["mio"]), 4), beleg=f"{x['dokument']} S. {x['seite']}", text=x["text"]) for x in einmal if x["produkt"] == p]
+    a, b = (ohne[j] + sum(x["mio"] for x in liste if x["jahr"] == j) for j in (2020, 2025))
+    trend = b + (b - a) / 5 * 7
+    rest = {nm: pfad[nm][p][2032] - trend - sum(x[f"{nm}_mio"] for x in posten) for nm in ("real", "best")}
+    return dict(
+        trend_2032=r(trend, 3), ist_2020_bereinigt=r(a, 3), ist_2025_bereinigt=r(b, 3),
+        trend_rechnung=f"linear 2020–2025 ohne Personal, bereinigt: {g.de(b, 2)} + 7 × ({g.de(b, 2)} − {g.de(a, 2)}) / 5 = {g.de(trend, 2)}".replace("− −", "+ "),
+        vorzeichen="einmaleffekte: Korrektur des Zuschusses im Jahr (+ erhöht); posten: Pfad 2032 minus Trend 2032 (− Pfad liegt niedriger)",
+        einmaleffekte=liste, abstand={nm: r(pfad[nm][p][2032] - trend, 3) for nm in rest},
+        posten=[x | {k: r(x[k], 3) for k in ("real_mio", "best_mio")} for x in posten]
+        + [dict(art="fortschreibung", real_mio=r(rest["real"], 3), best_mio=r(rest["best"], 3), beleg="", text=REST_TEXT.get(p, "Finanzplanung HH 2027, ab 2031 fortgeschrieben; nicht einzeln belegt"))])
 
 
 def main():
@@ -148,6 +171,24 @@ def main():
             pfad[nm]["11171"][j] -= s["energie"][j] + s["miete"][j]
             pfad[nm]["54211"][j] -= s["umstufung"][j]
 
+    # ---- 3 Abstand zum bereinigten Ist-Trend (B0): nur Maßnahmen und belegte Entwicklungen zählen
+    einmal = lies(AUS / "daten" / f"{PID}_einmaleffekte.csv")
+    linear = lambda a, b: b + (b - a) / 5 * 7
+    # Programm Verwaltungsgebäude abzüglich der Landesmittel, die 2025 einen Teil davon bezahlten (414107)
+    programm = {j: kw("11171", ("521102",), j) - kw("11171", ("414107",), j) for j in (2020, 2025)}
+    massnahme = lambda s, beleg, text: dict(art="massnahme", real_mio=-schritte["real"][s][2032], best_mio=-schritte["best"][s][2032], beleg=beleg, text=text)
+    erhalt = gebaeude[2032] - linear(programm[2020], programm[2025])
+    afa_mehr = afa_g[2030] - linear(zr["11171"][16, 2020][0], zr["11171"][16, 2025][0])
+    posten = {
+        "54211": [massnahme("umstufung", "HH2027_T1 S. 103", "Umstufungen abschließen, Kosten der Vorbereitung enden")],
+        "11171": [massnahme("energie", "Landesenergieagentur Sachsen-Anhalt, Pressemitteilung 14.09.2018 S. 1", "Energie steuern"),
+                  massnahme("miete", "Landkreis Harz, Konsolidierungskonzept 2026–2034 S. 16–18", "Gemietete Büros zurückgeben"),
+                  dict(art="entwicklung", real_mio=erhalt, best_mio=erhalt, beleg="HH2027_T1 S. 97–98, 716; HH2026_T1 S. 93–95, 722",
+                       text="Erhöhter Erhalt der Verwaltungsgebäude: einzeln benannte Bauvorhaben, 2024 einmal auf rund 1 Mio. EUR gestiegen und seither etwa gleich; "
+                            "der Pfad führt dieses Niveau mit Preisanstieg fort, der Trend würde den Sprung wiederholen"),
+                  dict(art="entwicklung", real_mio=afa_mehr, best_mio=afa_mehr, beleg="HH2027_T1 S. 717",
+                       text="Höhere Abschreibungen laut Finanzplanung; erhöht den Pfad und wird deshalb vorsichtshalber mitgezählt")]}
+
     pfade = {}
     for p in PRODUKTE:
         pers, beleg = zr[p][10, 2027]
@@ -156,7 +197,8 @@ def main():
             personal_2027=r(pers, 4), personal_beleg=beleg,
             ohne_personal={nm: {j: r(y, 4) for j, y in w.items()} for nm, w in o.items()},
             mit_personal={nm: {j: r(y + pers * k ** (j - 2027), 4) for j, y in w.items()} for nm, w in o.items()},
-            wachstum_ohne_personal={nm: r(rate(w[2027], w[2032], 5), 1) if w[2027] > 0.1 else None for nm, w in o.items()})
+            wachstum_ohne_personal={nm: r(rate(w[2027], w[2032], 5), 1) if w[2027] > 0.1 else None for nm, w in o.items()},
+            abweichung_trend=abweichung_trend(p, ohne[p], einmal, pfad, posten.get(p, [])))
 
     def wachstum(name, nummern):
         s = {nm: {j: sum(pfad[nm][p][j] for p in nummern) for j in range(2027, 2033)} for nm in ("real", "best")}

@@ -11,8 +11,7 @@ titel: Spielraum und Maßnahmen
 - **Was Pflicht ist.** Der Kreis muss seine Straßen so unterhalten, dass sie dem üblichen Verkehr genügen, und zwar „nach ihrer Leistungsfähigkeit“ (§ 9 Abs. 1 StrG LSA). Verkehrssicherheit ist nicht verhandelbar. Räumen und Streuen ist eine Soll-Aufgabe im Rahmen der Leistungsfähigkeit.[^q1]
 - **Welche Straßen dem Kreis gehören, ist prüfbar.** Dient eine Kreisstraße nur noch dem örtlichen Verkehr, ist sie umzustufen (§ 7 Abs. 2). Der Kreis bereitet das vor: 0,5 Mio. EUR 2026, danach 0,25 Mio. EUR im Jahr. Mehrere Gemeinden sind laut Verwaltung bereit, Strecken als Wirtschafts- und Radwege zu übernehmen. Welche das sind, steht nicht im Haushalt.[^q2]
 - **Wer die Straßen betreut, ist frei.** Der Vertrag mit der kreiseigenen Gesellschaft lief zunächst bis Ende 2026 und verlängert sich ohne Kündigung um je zwei Jahre. Wurde nicht gekündigt, gilt er bis Ende 2028; **die nächste Kündigung muss bis Ende 2027 erklärt sein.** Einen niedrigeren Preis kann der Kreis jedes Jahr bis 31. Mai für das Folgejahr verlangen, wenn er die Kosten nachweist. Alternativen sind Ausschreibung, eigenes Personal oder das Land (§ 52).[^q3]
-- **Bei Gebäuden** bestimmt der Kreis Fläche, Mieten, Reinigung und Energieverbrauch selbst.
-- **Bei Bau und Umwelt** liegt der Spielraum fast nur beim Personal (Querschnitt) und bei Gebühren, soweit der Kreis sie festlegt.
+- **Bei Gebäuden** bestimmt der Kreis Fläche, Mieten, Reinigung und Energie selbst, **bei Bau und Umwelt** fast nur Personal und eigene Gebühren.
 
 ## Maßnahmen
 
@@ -29,10 +28,10 @@ Werte realistisch / Best Case gegen die Finanzplanung, in der der Erhalt der Geb
 
 ## Warum das Wachstum trotzdem hoch bleibt
 
-- **Der Startwert 2027 ist niedrig.** Der geplante Wiederanstieg des Straßenunterhalts bis 2030 macht den größten Teil des Wachstums aus. Ihn zu streichen wäre keine Einsparung, sondern Verzicht auf Erhalt.
-- **Der Plan lässt den Gebäudeerhalt auslaufen.** Die zusätzlichen Mittel fallen von 0,8 Mio. EUR (2028) auf null (2029). Dieses Kapitel führt sie mit rund 1,0 bis 1,1 Mio. EUR im Jahr fort und ist deshalb vorsichtiger als der Haushaltsplan.[^2]
+- **Der Startwert 2027 ist niedrig.** Das Wachstum ist vor allem der geplante Wiederanstieg des Straßenunterhalts. Ihn zu streichen wäre Verzicht auf Erhalt. Trotzdem liegt der Straßenpfad 2032 noch 1,3 Mio. EUR unter dem bereinigten Trend; belegt ist dieser Abstand nicht.[^1]
+- **Der Plan lässt den Gebäudeerhalt auslaufen.** Die zusätzlichen Mittel fallen von 0,8 Mio. EUR (2028) auf null (2029). Dieses Kapitel führt sie mit 1,0 bis 1,1 Mio. EUR im Jahr fort.[^2]
 
-[^1]: Prozentsätze und Zeitpunkte sind Einzelannahmen. Jahrespfade im Anhang D09-BAU, Abschnitt 3.
+[^1]: Prozentsätze und Zeitpunkte sind Einzelannahmen. Jahrespfade und Abstand zum Trend im Anhang D09-BAU, Abschnitte 3 und 4.
 [^2]: Mittel der Jahre 2024–2028, danach 3,5 % Preisanstieg im Jahr. Den Bedarf aller Kreisgebäude behandelt Teil V; die Beträge dürfen nicht doppelt gezählt werden.
 [^q1]: Straßengesetz Sachsen-Anhalt §§ 9, 10, 42, Fassung vom 25.02.2026
 [^q2]: HH 2027 Teil I S. 103; 1. Nachtrag 2025 S. 15

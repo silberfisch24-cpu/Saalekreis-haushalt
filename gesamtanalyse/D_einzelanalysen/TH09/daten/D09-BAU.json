@@ -1409,6 +1409,59 @@
    "wachstum_ohne_personal": {
     "real": 5.0,
     "best": 4.3
+   },
+   "abweichung_trend": {
+    "trend_2032": 9.567,
+    "ist_2020_bereinigt": 5.276,
+    "ist_2025_bereinigt": 7.064,
+    "trend_rechnung": "linear 2020–2025 ohne Personal, bereinigt: 7,06 + 7 × (7,06 − 5,28) / 5 = 9,57",
+    "vorzeichen": "einmaleffekte: Korrektur des Zuschusses im Jahr (+ erhöht); posten: Pfad 2032 minus Trend 2032 (− Pfad liegt niedriger)",
+    "einmaleffekte": [
+     {
+      "jahr": 2025,
+      "mio": -5.0977,
+      "beleg": "HH2027_T1 S. 743",
+      "text": "Spitze Straßenunterhaltung (Konto 522100) auf Ist 2024 gesetzt: 16 Fahrbahnerneuerungen und mehr Verkehrssicherung in einem Jahr (HH2025_T1 S. 105–107"
+     },
+     {
+      "jahr": 2020,
+      "mio": 0.4336,
+      "beleg": "HH2022_E S. 685",
+      "text": "Ertrag aus aufgelösten Rückstellungen (Konto 458200)"
+     },
+     {
+      "jahr": 2025,
+      "mio": 0.0546,
+      "beleg": "HH2027_T1 S. 743",
+      "text": "Ertrag aus aufgelösten Rückstellungen (Konto 458200)"
+     },
+     {
+      "jahr": 2020,
+      "mio": -0.2441,
+      "beleg": "HH2022_E S. 686",
+      "text": "Zuweisung an Gemeinden für Lücken im Radwegenetz (Konto 531213), seit 2022 entfallen"
+     }
+    ],
+    "abstand": {
+     "real": -1.276,
+     "best": -1.554
+    },
+    "posten": [
+     {
+      "art": "massnahme",
+      "real_mio": 0.0,
+      "best_mio": -0.277,
+      "beleg": "HH2027_T1 S. 103",
+      "text": "Umstufungen abschließen, Kosten der Vorbereitung enden"
+     },
+     {
+      "art": "fortschreibung",
+      "real_mio": -1.276,
+      "best_mio": -1.276,
+      "beleg": "",
+      "text": "Straßenunterhalt auf dem Mittel der Finanzplanung statt weiter steigend, abzüglich höherer Abschreibungen. Seit 2026 laufen Erneuerungen teils als Investition (1. Nachtrag 2026 S. 22–23); wie viel das 2032 ausmacht, ist nicht belegt"
+     }
+    ]
    }
   },
   "11171": {
@@ -1453,6 +1506,68 @@
    "wachstum_ohne_personal": {
     "real": 2.3,
     "best": 1.5
+   },
+   "abweichung_trend": {
+    "trend_2032": 6.967,
+    "ist_2020_bereinigt": 2.549,
+    "ist_2025_bereinigt": 4.39,
+    "trend_rechnung": "linear 2020–2025 ohne Personal, bereinigt: 4,39 + 7 × (4,39 − 2,55) / 5 = 6,97",
+    "vorzeichen": "einmaleffekte: Korrektur des Zuschusses im Jahr (+ erhöht); posten: Pfad 2032 minus Trend 2032 (− Pfad liegt niedriger)",
+    "einmaleffekte": [
+     {
+      "jahr": 2020,
+      "mio": 0.3313,
+      "beleg": "HH2022_E S. 664",
+      "text": "Ertrag aus aufgelösten Rückstellungen (Konto 458200)"
+     },
+     {
+      "jahr": 2025,
+      "mio": 0.4933,
+      "beleg": "HH2027_T1 S. 715",
+      "text": "Ertrag aus aufgelösten Rückstellungen (Konto 458200)"
+     }
+    ],
+    "abstand": {
+     "real": -0.574,
+     "best": -0.824
+    },
+    "posten": [
+     {
+      "art": "massnahme",
+      "real_mio": -0.086,
+      "best_mio": -0.171,
+      "beleg": "Landesenergieagentur Sachsen-Anhalt, Pressemitteilung 14.09.2018 S. 1",
+      "text": "Energie steuern"
+     },
+     {
+      "art": "massnahme",
+      "real_mio": 0.0,
+      "best_mio": -0.164,
+      "beleg": "Landkreis Harz, Konsolidierungskonzept 2026–2034 S. 16–18",
+      "text": "Gemietete Büros zurückgeben"
+     },
+     {
+      "art": "entwicklung",
+      "real_mio": -0.909,
+      "best_mio": -0.909,
+      "beleg": "HH2027_T1 S. 97–98, 716; HH2026_T1 S. 93–95, 722",
+      "text": "Erhöhter Erhalt der Verwaltungsgebäude: einzeln benannte Bauvorhaben, 2024 einmal auf rund 1 Mio. EUR gestiegen und seither etwa gleich; der Pfad führt dieses Niveau mit Preisanstieg fort, der Trend würde den Sprung wiederholen"
+     },
+     {
+      "art": "entwicklung",
+      "real_mio": 0.471,
+      "best_mio": 0.471,
+      "beleg": "HH2027_T1 S. 717",
+      "text": "Höhere Abschreibungen laut Finanzplanung; erhöht den Pfad und wird deshalb vorsichtshalber mitgezählt"
+     },
+     {
+      "art": "fortschreibung",
+      "real_mio": -0.051,
+      "best_mio": -0.051,
+      "beleg": "",
+      "text": "Saldo aus Betriebskosten, allgemeinem Erhalt und Erträgen laut Finanzplanung"
+     }
+    ]
    }
   },
   "11172": {
@@ -1497,6 +1612,27 @@
    "wachstum_ohne_personal": {
     "real": null,
     "best": null
+   },
+   "abweichung_trend": {
+    "trend_2032": -0.017,
+    "ist_2020_bereinigt": 0.009,
+    "ist_2025_bereinigt": -0.002,
+    "trend_rechnung": "linear 2020–2025 ohne Personal, bereinigt: −0,00 + 7 × (−0,00 − 0,01) / 5 = −0,02",
+    "vorzeichen": "einmaleffekte: Korrektur des Zuschusses im Jahr (+ erhöht); posten: Pfad 2032 minus Trend 2032 (− Pfad liegt niedriger)",
+    "einmaleffekte": [],
+    "abstand": {
+     "real": 0.01,
+     "best": 0.01
+    },
+    "posten": [
+     {
+      "art": "fortschreibung",
+      "real_mio": 0.01,
+      "best_mio": 0.01,
+      "beleg": "",
+      "text": "Finanzplanung HH 2027, ab 2031 fortgeschrieben; nicht einzeln belegt"
+     }
+    ]
    }
   },
   "55211": {
@@ -1541,6 +1677,27 @@
    "wachstum_ohne_personal": {
     "real": null,
     "best": null
+   },
+   "abweichung_trend": {
+    "trend_2032": -0.099,
+    "ist_2020_bereinigt": -0.163,
+    "ist_2025_bereinigt": -0.136,
+    "trend_rechnung": "linear 2020–2025 ohne Personal, bereinigt: −0,14 + 7 × (−0,14 + 0,16) / 5 = −0,10",
+    "vorzeichen": "einmaleffekte: Korrektur des Zuschusses im Jahr (+ erhöht); posten: Pfad 2032 minus Trend 2032 (− Pfad liegt niedriger)",
+    "einmaleffekte": [],
+    "abstand": {
+     "real": -0.081,
+     "best": -0.081
+    },
+    "posten": [
+     {
+      "art": "fortschreibung",
+      "real_mio": -0.081,
+      "best_mio": -0.081,
+      "beleg": "",
+      "text": "Finanzplanung HH 2027, ab 2031 fortgeschrieben; nicht einzeln belegt"
+     }
+    ]
    }
   },
   "55411": {
@@ -1585,6 +1742,40 @@
    "wachstum_ohne_personal": {
     "real": null,
     "best": null
+   },
+   "abweichung_trend": {
+    "trend_2032": -0.134,
+    "ist_2020_bereinigt": 0.002,
+    "ist_2025_bereinigt": -0.055,
+    "trend_rechnung": "linear 2020–2025 ohne Personal, bereinigt: −0,05 + 7 × (−0,05 − 0,00) / 5 = −0,13",
+    "vorzeichen": "einmaleffekte: Korrektur des Zuschusses im Jahr (+ erhöht); posten: Pfad 2032 minus Trend 2032 (− Pfad liegt niedriger)",
+    "einmaleffekte": [
+     {
+      "jahr": 2020,
+      "mio": 0.0985,
+      "beleg": "HH2022_E S. 691",
+      "text": "Umbuchung: Landeserstattung (Konto 448100) kommt seit 2022 über die Auftragskostenpauschale"
+     },
+     {
+      "jahr": 2025,
+      "mio": 0.08,
+      "beleg": "HH2027_T1 S. 749",
+      "text": "Ertrag aus aufgelösten Rückstellungen (Konto 458200)"
+     }
+    ],
+    "abstand": {
+     "real": 0.215,
+     "best": 0.215
+    },
+    "posten": [
+     {
+      "art": "fortschreibung",
+      "real_mio": 0.215,
+      "best_mio": 0.215,
+      "beleg": "",
+      "text": "Finanzplanung HH 2027, ab 2031 fortgeschrieben; nicht einzeln belegt"
+     }
+    ]
    }
   },
   "56151": {
@@ -1629,6 +1820,40 @@
    "wachstum_ohne_personal": {
     "real": null,
     "best": null
+   },
+   "abweichung_trend": {
+    "trend_2032": 0.006,
+    "ist_2020_bereinigt": 0.023,
+    "ist_2025_bereinigt": 0.016,
+    "trend_rechnung": "linear 2020–2025 ohne Personal, bereinigt: 0,02 + 7 × (0,02 − 0,02) / 5 = 0,01",
+    "vorzeichen": "einmaleffekte: Korrektur des Zuschusses im Jahr (+ erhöht); posten: Pfad 2032 minus Trend 2032 (− Pfad liegt niedriger)",
+    "einmaleffekte": [
+     {
+      "jahr": 2020,
+      "mio": 0.3389,
+      "beleg": "HH2022_E S. 700",
+      "text": "Umbuchung: Landeserstattung (Konto 448100) kommt seit 2022 über die Auftragskostenpauschale"
+     },
+     {
+      "jahr": 2020,
+      "mio": 0.202,
+      "beleg": "HH2022_E S. 700",
+      "text": "Zwangsgelder (Konto 456101), nicht wiederkehrend"
+     }
+    ],
+    "abstand": {
+     "real": -0.0,
+     "best": -0.0
+    },
+    "posten": [
+     {
+      "art": "fortschreibung",
+      "real_mio": -0.0,
+      "best_mio": -0.0,
+      "beleg": "",
+      "text": "Finanzplanung HH 2027, ab 2031 fortgeschrieben; nicht einzeln belegt"
+     }
+    ]
    }
   },
   "56141": {
@@ -1673,6 +1898,34 @@
    "wachstum_ohne_personal": {
     "real": null,
     "best": null
+   },
+   "abweichung_trend": {
+    "trend_2032": -0.327,
+    "ist_2020_bereinigt": -0.132,
+    "ist_2025_bereinigt": -0.213,
+    "trend_rechnung": "linear 2020–2025 ohne Personal, bereinigt: −0,21 + 7 × (−0,21 + 0,13) / 5 = −0,33",
+    "vorzeichen": "einmaleffekte: Korrektur des Zuschusses im Jahr (+ erhöht); posten: Pfad 2032 minus Trend 2032 (− Pfad liegt niedriger)",
+    "einmaleffekte": [
+     {
+      "jahr": 2020,
+      "mio": 0.0594,
+      "beleg": "HH2022_E S. 697",
+      "text": "Umbuchung: Landeserstattung (Konto 448103) kommt seit 2022 über die Auftragskostenpauschale"
+     }
+    ],
+    "abstand": {
+     "real": 0.088,
+     "best": 0.088
+    },
+    "posten": [
+     {
+      "art": "fortschreibung",
+      "real_mio": 0.088,
+      "best_mio": 0.088,
+      "beleg": "",
+      "text": "Finanzplanung HH 2027, ab 2031 fortgeschrieben; nicht einzeln belegt"
+     }
+    ]
    }
   },
   "51111": {
@@ -1717,6 +1970,27 @@
    "wachstum_ohne_personal": {
     "real": 1.4,
     "best": 1.4
+   },
+   "abweichung_trend": {
+    "trend_2032": 0.156,
+    "ist_2020_bereinigt": 0.13,
+    "ist_2025_bereinigt": 0.141,
+    "trend_rechnung": "linear 2020–2025 ohne Personal, bereinigt: 0,14 + 7 × (0,14 − 0,13) / 5 = 0,16",
+    "vorzeichen": "einmaleffekte: Korrektur des Zuschusses im Jahr (+ erhöht); posten: Pfad 2032 minus Trend 2032 (− Pfad liegt niedriger)",
+    "einmaleffekte": [],
+    "abstand": {
+     "real": -0.013,
+     "best": -0.013
+    },
+    "posten": [
+     {
+      "art": "fortschreibung",
+      "real_mio": -0.013,
+      "best_mio": -0.013,
+      "beleg": "",
+      "text": "Finanzplanung HH 2027, ab 2031 fortgeschrieben; nicht einzeln belegt"
+     }
+    ]
    }
   },
   "52311": {
@@ -1761,6 +2035,27 @@
    "wachstum_ohne_personal": {
     "real": null,
     "best": null
+   },
+   "abweichung_trend": {
+    "trend_2032": 0.107,
+    "ist_2020_bereinigt": 0.054,
+    "ist_2025_bereinigt": 0.076,
+    "trend_rechnung": "linear 2020–2025 ohne Personal, bereinigt: 0,08 + 7 × (0,08 − 0,05) / 5 = 0,11",
+    "vorzeichen": "einmaleffekte: Korrektur des Zuschusses im Jahr (+ erhöht); posten: Pfad 2032 minus Trend 2032 (− Pfad liegt niedriger)",
+    "einmaleffekte": [],
+    "abstand": {
+     "real": -0.063,
+     "best": -0.063
+    },
+    "posten": [
+     {
+      "art": "fortschreibung",
+      "real_mio": -0.063,
+      "best_mio": -0.063,
+      "beleg": "",
+      "text": "Finanzplanung HH 2027, ab 2031 fortgeschrieben; nicht einzeln belegt"
+     }
+    ]
    }
   },
   "51151": {
@@ -1805,6 +2100,27 @@
    "wachstum_ohne_personal": {
     "real": null,
     "best": null
+   },
+   "abweichung_trend": {
+    "trend_2032": 0.004,
+    "ist_2020_bereinigt": 0.002,
+    "ist_2025_bereinigt": 0.003,
+    "trend_rechnung": "linear 2020–2025 ohne Personal, bereinigt: 0,00 + 7 × (0,00 − 0,00) / 5 = 0,00",
+    "vorzeichen": "einmaleffekte: Korrektur des Zuschusses im Jahr (+ erhöht); posten: Pfad 2032 minus Trend 2032 (− Pfad liegt niedriger)",
+    "einmaleffekte": [],
+    "abstand": {
+     "real": -0.004,
+     "best": -0.004
+    },
+    "posten": [
+     {
+      "art": "fortschreibung",
+      "real_mio": -0.004,
+      "best_mio": -0.004,
+      "beleg": "",
+      "text": "Finanzplanung HH 2027, ab 2031 fortgeschrieben; nicht einzeln belegt"
+     }
+    ]
    }
   },
   "55511": {
@@ -1849,6 +2165,27 @@
    "wachstum_ohne_personal": {
     "real": null,
     "best": null
+   },
+   "abweichung_trend": {
+    "trend_2032": -0.004,
+    "ist_2020_bereinigt": 0.0,
+    "ist_2025_bereinigt": -0.002,
+    "trend_rechnung": "linear 2020–2025 ohne Personal, bereinigt: −0,00 + 7 × (−0,00 − 0,00) / 5 = −0,00",
+    "vorzeichen": "einmaleffekte: Korrektur des Zuschusses im Jahr (+ erhöht); posten: Pfad 2032 minus Trend 2032 (− Pfad liegt niedriger)",
+    "einmaleffekte": [],
+    "abstand": {
+     "real": 0.002,
+     "best": 0.002
+    },
+    "posten": [
+     {
+      "art": "fortschreibung",
+      "real_mio": 0.002,
+      "best_mio": 0.002,
+      "beleg": "",
+      "text": "Finanzplanung HH 2027, ab 2031 fortgeschrieben; nicht einzeln belegt"
+     }
+    ]
    }
   },
   "52211": {
@@ -1893,6 +2230,27 @@
    "wachstum_ohne_personal": {
     "real": null,
     "best": null
+   },
+   "abweichung_trend": {
+    "trend_2032": 0.0,
+    "ist_2020_bereinigt": -0.0,
+    "ist_2025_bereinigt": -0.0,
+    "trend_rechnung": "linear 2020–2025 ohne Personal, bereinigt: −0,00 + 7 × (−0,00 + 0,00) / 5 = 0,00",
+    "vorzeichen": "einmaleffekte: Korrektur des Zuschusses im Jahr (+ erhöht); posten: Pfad 2032 minus Trend 2032 (− Pfad liegt niedriger)",
+    "einmaleffekte": [],
+    "abstand": {
+     "real": -0.0,
+     "best": -0.0
+    },
+    "posten": [
+     {
+      "art": "fortschreibung",
+      "real_mio": -0.0,
+      "best_mio": -0.0,
+      "beleg": "",
+      "text": "Finanzplanung HH 2027, ab 2031 fortgeschrieben; nicht einzeln belegt"
+     }
+    ]
    }
   },
   "52111": {
@@ -1937,6 +2295,27 @@
    "wachstum_ohne_personal": {
     "real": null,
     "best": null
+   },
+   "abweichung_trend": {
+    "trend_2032": -2.903,
+    "ist_2020_bereinigt": -2.216,
+    "ist_2025_bereinigt": -2.502,
+    "trend_rechnung": "linear 2020–2025 ohne Personal, bereinigt: −2,50 + 7 × (−2,50 + 2,22) / 5 = −2,90",
+    "vorzeichen": "einmaleffekte: Korrektur des Zuschusses im Jahr (+ erhöht); posten: Pfad 2032 minus Trend 2032 (− Pfad liegt niedriger)",
+    "einmaleffekte": [],
+    "abstand": {
+     "real": 0.004,
+     "best": 0.004
+    },
+    "posten": [
+     {
+      "art": "fortschreibung",
+      "real_mio": 0.004,
+      "best_mio": 0.004,
+      "beleg": "",
+      "text": "Finanzplanung HH 2027, ab 2031 fortgeschrieben; nicht einzeln belegt"
+     }
+    ]
    }
   }
  },

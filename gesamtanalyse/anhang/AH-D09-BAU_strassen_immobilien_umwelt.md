@@ -106,6 +106,24 @@ Hochbau bleibt ohne Personal bei null (−0,01). Straßen, Immobilien und Hochba
 - **Kreisstraßen: Trend überholt.** Er endet in der Spitze 2025 und taugt nicht als Vorhersage. Deshalb beruht der Pfad auf dem mehrjährigen Mittel.
 - **Immobilien: Plan 2026 und 2027 über Trend.** Das Ist 2025 enthält einmalige Erträge (0,49 Mio. EUR aufgelöste Rückstellungen, 0,16 Mio. EUR Landeszuweisung). 2029 liegt der Plan unter dem Trend, weil der zusätzliche Erhalt endet.
 
+**Abstand zum bereinigten Trend.** Der Trend 2020–2025 ohne Personal, um Einmaleffekte bereinigt und bis 2032 linear fortgeschrieben, liegt höher als der Pfad. Als Abweichung zählt nur, was belegt ist; den unbelegten Rest rechnen die Szenarien nicht als Entlastung.
+
+| Zuschuss ohne Personal, Mio. EUR, realistisch / Best Case | Kreisstraßen | Immobilien |
+|---|---|---|
+| Ist 2020, bereinigt | 5,28 | 2,55 |
+| Ist 2025, bereinigt | 7,06 | 4,39 |
+| **Trend 2032** | **9,57** | **6,97** |
+| Maßnahmen | 0 / −0,28 | −0,09 / −0,34 |
+| Erhalt der Gebäude: einzelne Bauvorhaben, kein Anstieg jedes Jahr | – | −0,91 |
+| höhere Abschreibungen laut Finanzplanung | im Rest | +0,47 |
+| Rest, nicht belegt | −1,28 | −0,05 |
+| **Pfad 2032** | **8,29 / 8,01** | **6,39 / 6,14** |
+
+- **Herausgerechnet, Kreisstraßen:** die Spitze 2025 (5,10 Mio. EUR, Unterhaltung auf den Stand 2024 gesetzt), aufgelöste Rückstellungen (0,43 Mio. EUR 2020, 0,05 Mio. EUR 2025) und Zuweisungen für Radwege (0,24 Mio. EUR 2020).
+- **Herausgerechnet, Immobilien:** aufgelöste Rückstellungen (0,33 Mio. EUR 2020, 0,49 Mio. EUR 2025). Die Landeszuweisung 2025 bezahlte Arbeiten an den Gebäuden und ist dort abgezogen.
+- **Warum der Rest bei den Straßen offen ist:** Seit 2026 laufen Erneuerungen teils als Investition. Das senkt den Unterhalt und erhöht die Abschreibungen, der Betrag für 2032 steht aber nirgends.
+- **Bau und Umwelt:** Die zehn Produkte liegen zusammen 0,15 Mio. EUR über dem bereinigten Trend. Herausgerechnet sind die Umbuchungen der Landesmittel, Zwangsgelder 2020 und eine aufgelöste Rückstellung.[^q14]
+
 | Immobilien, Zuschuss in Mio. EUR | 2022 | 2023 | 2024 | 2025 |
 |---|---|---|---|---|
 | Plan | 4,4 | 5,5 | 6,3 | 6,6 |
@@ -221,3 +239,4 @@ Ein Vergleich der Zuschüsse je Einwohner oder Kilometer folgt, sobald die Vergl
 [^q11]: HH 2022 Entwurf S. 322, 671, 674, 676, 679, 689, 692, 695, 698, 701; HH 2027 Teil I S. 347, 726, 729, 731, 734, 747, 750, 753, 756, 759; Abfallwirtschaft HH 2027 Teil I, Produkte 53710 und 53711
 [^q12]: Leistungsvertrag Straßenbetriebsdienst, Entwurf 27.01.2017 (Beschlussvorlage 418/2017) S. 2–4; Niederschrift Kreistag 12.04.2017 S. 16–17
 [^q13]: Leistungsbeschreibung, Anlage 1 zum Leistungsvertrag, S. 8, 22, 29
+[^q14]: HH 2022 Entwurf S. 664, 685, 686, 691, 697, 700; HH 2025 Teil I S. 105–107; HH 2026 Teil I S. 93–95, 722, 748; HH 2027 Teil I S. 97–98, 715–717, 743, 749

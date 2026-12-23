@@ -1,9 +1,9 @@
 produkt;hebelart;hebel;offene_frage
 31211;Trend;Unterkunftskosten: Trend dämpfen;Warum liegen die anerkannten Kosten je Mieterhaushalt 10 % über den anderen Landkreisen, und wie viel des Anstiegs 2027 entfällt auf höhere Grenzwerte?
 31211;Prüfauftrag;Verwaltungskostenanteil Jobcenter;Warum steigt der kommunale Anteil an den Verwaltungskosten, obwohl die Zahl der Bedarfsgemeinschaften sinkt?
-54711;Trend;Bestellte Verkehrsleistung und Vertragspreise: Trend dämpfen;Welche Fahrplankilometer und welcher Zuschuss je Kilometer gelten je Verkehrsunternehmen und Linie 2023 bis 2027?
+54711;Trend;Zahlungen an geprüften Bedarf binden: PNVG nach eigenem Wirtschaftsplan, OBS-Höchstbetrag im Haushalt (Höhe offen);Welche Kosten und Erlöse je Fahrplankilometer haben OBS und PNVG 2021 bis 2025 nachgewiesen?
 54711;Prüfauftrag;Fahrplan und Schülerverkehr gemeinsam planen;Welche Fahrten im freigestellten Schülerverkehr ließen sich in den Linienverkehr überführen?
-24111;Trend;Beförderungsverträge und Touren: Trend dämpfen;Wie viele Kinder fahren im freigestellten Verkehr, wie viele mit Ticket, zu welchen Kosten je Kind (die gedruckten Schülerzahlen sind in mehreren Jahren gleich)?
+24111;Trend;Freigestellten Schülerverkehr neu planen: Touren bündeln, vor jeder Vergabe Linienbus prüfen;Wie viele Kinder fahren im freigestellten Verkehr, in wie vielen Touren und zu welchen Kosten vor und nach der Neuvergabe 2026/27?
 24111;Prüfauftrag;Satzung: Mindestentfernung und Eigenanteil;Welche Leistungen der Satzung gehen über die Pflicht nach § 71 SchulG LSA hinaus?
 36321;Trend;Gemeinsame Wohnformen: Trend dämpfen;Warum steigt der geplante Monatssatz von 4.872 auf 6.250 EUR?
 36342;Trend;Inobhutnahme: Trend dämpfen;Vor 2023 bei den Hilfen für junge Volljährige gebucht. Welche Fallzahlen und Tage lagen 2020 bis 2022 vor?
@@ -30,11 +30,10 @@ produkt;hebelart;hebel;offene_frage
 52111;Prüfauftrag;Gebühren der Bauaufsicht;Das Produkt erwirtschaftet einen Überschuss. Welche Gebühren setzt das Land fest, welche der Kreis?
 34611;Prüfauftrag;Personaleinsatz am Bedarf ausrichten;Wie viele Anträge sind Ende 2026 offen, und wie viele Stellen sind nach dem Abbau der Rückstände dauerhaft nötig?
 31141;Prüfauftrag;Krankenhilfe: Zuständigkeit und Kostenerstattung je Fall prüfen;Wie verteilen sich die Kosten nach Behandlungsjahr auf ambulant, stationär und Medikamente, und was hat die Rechnungsprüfung des Dienstleisters gekürzt?
-54711;Prüfauftrag;StadtLand+-Linien: Fortführung ab 2027 entscheiden;Wie viele Fahrgäste nutzen die fünf Linien, und was kostet die Fahrt je Fahrgast?
+54711;Prüfauftrag;StadtLand+-Linien und Zubringer S 11: Fortführung mit dem Haushalt 2028 entscheiden;Wie viele Fahrgäste nutzen die fünf Linien je Fahrt, und was kostet die Fahrt je Fahrgast?
 54711;Prüfauftrag;On-Demand-Verkehr: Kosten vor dem Start offenlegen;Was kostet der On-Demand-Verkehr pro Jahr, und welche schwach genutzten Linienfahrten ersetzt er?
 54711;Prüfauftrag;PNVG: Zahlung am tatsächlichen Bedarf abrechnen;Wie wird die Zahlung jährlich abgerechnet, und warum bleibt der Überschuss bei der PNVG statt die nächste Zahlung zu senken?
 54711;Prüfauftrag;OBS: Kostenrechnung einsehen;Welche Kosten je Kilometer weist die OBS nach, und wie prüft der Kreis sie? Im Haushalt gibt es dazu keine Angaben.
-54711;Prüfauftrag;Neuer Zuschnitt des Busverkehrs ab Mai 2029;Welche Leistung will der Kreis ab 2029 bestellen, und bis wann muss sie dafür festgelegt sein?
-54711;Prüfauftrag;Linie 5: Kilometer und Kosten im Vertrag prüfen;Welche Leistung darf der Kreis nach dem Vertrag bis 2039 ändern, und wer trägt die Kosten der Brückensperrung?
-54711;Prüfauftrag;Fehlende Vorlagen beschaffen (Ratsinformationssystem);Kreistag 03.11.2021 (StadtLand+), 15.05.2024 (Linie 5), BV 927/2026 (Allgemeine Vorschrift), BV 957/2026 (Nahverkehrsplan)
+54711;Prüfauftrag;Neuer Zuschnitt des Busverkehrs ab Mai 2029: schwach genutzte Fahrten ersetzen;Bis wann muss der Kreistag Umfang und Vergabeart festlegen, damit der Busverkehr am 01.05.2029 weiterläuft?
+54711;Prüfauftrag;Linie 5: Kilometer und Investitionen im Rahmen des Vertrags prüfen;Stimmt der unterschriebene Vertrag mit dem Entwurf überein, und wer trägt die Mehrkosten der Brückensperrung in welcher Höhe?
 36111;Prüfauftrag;Übernommene Elternbeiträge;Wie hoch sind die Beiträge je Gemeinde, prüft der Kreis ihre Kalkulation, und wie viel wird zurückgefordert?

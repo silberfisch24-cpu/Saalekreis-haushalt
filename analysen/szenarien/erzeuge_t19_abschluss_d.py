@@ -84,7 +84,7 @@ def belegte_posten(p):
     v = (json.load(open(f, encoding='utf-8')).get('pfad_zuschussbedarf') or {}).get(p, {})
     at = (v.get('abweichung_trend') or {}) if isinstance(v, dict) else {}
     po = at.get('posten', [])
-    EINMAL[p] = [dict(x, _korrektur='vorzeichen' in at) for x in at.get('einmaleffekte', []) if x.get('beleg')]
+    EINMAL[p] = [dict(x, _korrektur='Korrektur' in str(at.get('vorzeichen', ''))) for x in at.get('einmaleffekte', []) if x.get('beleg')]
     bel = [x for x in po if x.get('art') in BELEGT_ARTEN]
     return {'real': -sum(float(x.get('real_mio') or 0) for x in bel), 'best': -sum(float(x.get('best_mio') or 0) for x in bel)}, po
 
@@ -97,7 +97,7 @@ def einmal_wirkung(p, j):
     """Senkung (+) oder Erhöhung (−) des Blocktrends im Jahr j durch belegte Einmaleffekte des Produkts (Vorgabe 23.12.):
     der Trend des Teilhaushalts wird um genau diesen Effekt bereinigt. Wirkung über die Trendrate (Effekt 2020 oder 2025)
     oder über die Basis (Effekt 2027); Effekte 2021–2024 ändern die Endpunkte nicht. Vorzeichen: mit Schlüssel „vorzeichen“
-    ist mio die Korrektur (bereinigt = Ist + mio), sonst der Betrag im Ist (bereinigt = Ist − mio)."""
+    „Korrektur“ ist mio die Korrektur (bereinigt = Ist + mio), sonst der Betrag im Ist (bereinigt = Ist − mio, wie D09)."""
     b = BLOCK.get(prod[p]['th'], 'NSR')
     z20, z25 = -M['B'][2020][b], -M['B'][2025][b]
     z27 = -M['SZ'][S][2027][b]

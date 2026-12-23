@@ -50,13 +50,43 @@ BEZ = {}
 THEMA = [("3.6.3.3", "HZE"), ("3.6.3.4", "HZE"), ("3.6.1", "KITA"), ("5.4.7", "OEPNV"), ("1.2.2.6.03", "OEPNV"), ("2.4.1", "SBEF"), ("3.1.1.3", "EGH"), ("3.1.4", "EGH"),
          ("3.1.1.4", "KRH"), ("3.1.3.3", "KRH"), ("3.1.3", "ASYL"), ("3.1.5.5", "ASYL"), ("3.1.2", "KDU"), ("3.4.6", "WOGG"), ("3.4.1", "UVG"), ("3.4", "SOZ"), ("3.1", "SOZ"), ("3.3", "SOZ"),
          ("3.5", "SOZ"), ("2.1", "SCHULE"), ("2.2", "SCHULE"), ("2.3", "SCHULE"), ("2.4", "SCHULE"), ("2.", "KULTUR"), ("4.2", "KULTUR"), ("5.7.5", "KULTUR"), ("6.1.1", "KU"), ("1.1.1.4.01", "PERS")]
-# Mögliche Gegenstücke im Saalekreis nur für die Vorrangthemen. Abgrenzung überall noch ungeprüft, deshalb gesperrt.
+# Gegenstücke im Saalekreis für die Vorrangthemen. Einstufung und Begründung stehen in EINSTUFUNG, ohne Eintrag bleibt das Produkt ungeprüft und gesperrt.
 GEGENSTUECK = {"3.6.3.3.01": ["36331"], "3.6.3.3.02": ["36332"], "3.6.3.4.01": ["36341", "36342", "36343"], "3.6.1.0.01": ["36111"], "5.4.7.0.01": ["54711"], "2.4.1.1.01": ["24111"],
                "3.1.1.1.01": ["31111"], "3.1.1.2.01": ["31121"], "3.1.1.4.01": ["31141"], "3.1.1.5.01": ["31151"], "3.1.1.6.01": ["31161"], "3.1.2.1.01": ["31211"], "3.1.2.2.01": ["31221"],
                "3.1.2.3.01": ["31231"], "3.1.2.4.01": ["31241"], "3.1.2.5.01": ["31251"], "3.1.2.6.01": ["31261"], "3.1.3.1.01": ["31311"], "3.1.3.2.01": ["31321"], "3.1.3.3.01": ["31331"],
-               "3.1.3.4.01": ["31341"], "3.1.3.5.01": ["31351"], "3.1.4.1.01": ["31411"], "3.4.1.1.01": ["34111"], "3.4.6.1.01": ["34611"], "3.4.5.1.01": ["34511"]}
-FAG = {"3.6.3.3.01": "8.230.600 EUR nach § 9 FAG", "2.4.1.1.01": "1.915.200 EUR nach § 10 FAG", "5.4.2.1.01": "3.141.300 EUR nach § 11 FAG",
-       "3.1.2.1.01": "Landesmittel zum SGB II (Konten 405200 mit 3.641.000 EUR und 405300 mit 362.400 EUR)"}
+               "3.1.3.4.01": ["31341"], "3.1.3.5.01": ["31351"], "3.1.4.1.01": ["31411"], "3.4.1.1.01": ["34111"], "3.4.3.1.01": ["34311"], "3.4.6.1.01": ["34611"], "3.4.5.1.01": ["34511"]}
+_HZE = ("Nur als Gesamtsumme 363301 + 363302 + 363401 gegen 36331 + 36332 + 36341 + 36342 + 36343, Zeile 22 ohne Zeile 10 (README A6). Gesperrt, weil 363301 im Ertrag 8.230.600 EUR nach § 9 FAG enthält (S. 6947), "
+        "die der Saalekreis zentral bucht. Freigabe nach Abzug dieses Betrags nur durch P.")
+_JOB = "Nur Leistungsaufwand vergleichen (Zeile 17 ohne Zeile 10): Anhalt-Bitterfeld bucht hier Personal des Jobcenters ({}), "
+_ASYL = "Unterkunft, Personal und Landeserstattung sind anders verteilt: Anhalt-Bitterfeld bucht die Unterbringung in 315501 (S. 6612), der Saalekreis in 31321 (HH2026_T1 S. 582 bis 584)."
+_LINIE = ("Nur die Summe aus 241101 und 547001 mit 24111 und 54711 vergleichen, weil Schülerverkehr und ÖPNV je Kreis verschieden getrennt sind (README A6). Gesperrt, weil 241101 im Ertrag 1.915.200 EUR nach § 10 FAG enthält (S. 6591), "
+          "die der Saalekreis zentral bucht. Freigabe nach Abzug dieses Betrags nur durch P.")
+# Einstufung je Produkt: Abgrenzung, Status, Begründung. Seiten ohne Zusatz: Gesamtplan Anhalt-Bitterfeld.
+EINSTUFUNG = {
+    "3.6.3.3.01": ("überwiegend gleich", "gesperrt", "Beide: Hilfen nach §§ 27 bis 35 SGB VIII einschließlich Beratung nach § 28 (S. 6946, HH2026_T1 S. 652). " + _HZE),
+    "3.6.3.3.02": ("gleich", "gesperrt", "Beide: unbegleitete minderjährige Ausländer, Kosten überwiegend vom Land erstattet (S. 6953 f., HH2026_T1 S. 657). " + _HZE),
+    "3.6.3.4.01": ("überwiegend gleich", "gesperrt", "Ein Produkt, im Saalekreis drei: junge Volljährige, Inobhutnahme, Eingliederungshilfe § 35a (S. 6958, HH2026_T1 S. 660, 663, 666). Anhalt-Bitterfeld bucht hier auch Einzelbetreuung nach § 35 (270.000 EUR, S. 6961). " + _HZE),
+    "3.6.1.0.01": ("überwiegend gleich", "verwendbar", "Beide: Zuweisungen nach KiFöG und Übernahme von Elternbeiträgen (S. 6930 bis 6934, HH2026_T1 S. 636 bis 638). Nur Zuschuss vergleichen, beide buchen investive Weiterleitungen im Ergebnis. "
+                   "In Anhalt-Bitterfeld übersteigt deren Aufwand (2.885.900 EUR, S. 6933) den Ertrag (2.278.600 EUR, S. 6931) um 607.300 EUR, im Saalekreis gleichen sie sich aus (2.417.000 EUR)."),
+    "3.1.1.1.01": ("gleich", "verwendbar", "Beide: Hilfe zum Lebensunterhalt, 3. Kap. SGB XII (S. 6866, HH2026_T1 S. 548)."),
+    "3.1.1.2.01": ("gleich", "verwendbar", "Beide: Hilfe zur Pflege, 7. Kap. SGB XII. Nur Verwaltung, die Leistung zahlt das Land (S. 6874, HH2026_T1 S. 551)."),
+    "3.1.1.4.01": ("gleich", "verwendbar", "Beide: Hilfen zur Gesundheit, 5. Kap. SGB XII (S. 6878, HH2026_T1 S. 554). Leistungsaufwand vergleichen (Zeile 17 ohne Zeile 10)."),
+    "3.1.1.5.01": ("überwiegend gleich", "verwendbar", "Beide: Hilfen nach 8. und 9. Kap. SGB XII (S. 6881, HH2026_T1 S. 557). Der Saalekreis nennt hier auch die Verwaltung der Blindenhilfe, Anhalt-Bitterfeld nicht."),
+    "3.1.1.6.01": ("gleich", "verwendbar", "Beide: Grundsicherung im Alter und bei Erwerbsminderung, 4. Kap. SGB XII, Leistungen erstattet (S. 6885, HH2026_T1 S. 560). Nur Zuschuss vergleichen."),
+    "3.1.2.1.01": ("teilweise", "gesperrt", "Ansatz enthält Landesmittel zum SGB II (405200 mit 3.641.000 EUR, 405300 mit 362.400 EUR, S. 7024), der Saalekreis bucht sie zentral in 61111 (HH2026_T1 S. 769). Zuschuss nicht vergleichbar. "
+                   "In Frage kommt nur der Leistungsaufwand nach § 22 SGB II, Konto 533300 (S. 7025) gegen 546100 + 546110 (HH2026_T1 S. 566). Freigabe nur durch P."),
+    "3.1.2.3.01": ("überwiegend gleich", "verwendbar", "Beide: einmalige Leistungen nach § 24 Abs. 3 SGB II (S. 7029, HH2026_T1 S. 570). " + _JOB.format("1.613.700 EUR, S. 7030") + "der Saalekreis im Eigenbetrieb."),
+    "3.1.2.6.01": ("überwiegend gleich", "verwendbar", "Beide: Bildung und Teilhabe nach § 28 SGB II (S. 7040, HH2026_T1 S. 576). " + _JOB.format("1.605.200 EUR, S. 7041") + "der Saalekreis im Eigenbetrieb."),
+    "3.4.5.1.01": ("überwiegend gleich", "verwendbar", "Beide: Bildung und Teilhabe nach § 6b BKGG (S. 7043, HH2026_T1 S. 613). " + _JOB.format("1.605.200 EUR, S. 7044") + "der Saalekreis nur Personal des Sozialamts."),
+    **{p: ("teilweise", "gesperrt", _ASYL) for p in ("3.1.3.1.01", "3.1.3.2.01", "3.1.3.3.01", "3.1.3.4.01", "3.1.3.5.01")},
+    "3.1.4.1.01": ("gleich", "verwendbar", "Beide: Eingliederungshilfe nach SGB IX. Nur Verwaltung, die Leistung zahlt das Land (S. 6900, HH2026_T1 S. 602)."),
+    "3.4.1.1.01": ("überwiegend gleich", "verwendbar", "Beide: Unterhaltsvorschuss (S. 6920, HH2026_T1 S. 633). Nur Zuschuss vergleichen: Rückgriff, Wertberichtigungen und Auflösungen sind verschieden gebucht (S. 6921 bis 6923)."),
+    "3.4.3.1.01": ("gleich", "verwendbar", "Beide: Betreuungsbehörde, vor allem Personal (S. 6925, HH2026_T1 S. 608)."),
+    "3.4.6.1.01": ("überwiegend gleich", "gesperrt", "Beide: nur Verwaltungskosten der Wohngeldstelle. Nicht je Einwohner des ganzen Kreises vergleichen, weil Städte ab 20.000 Einwohnern Wohngeld selbst bearbeiten. "
+                   "Für die Stadt Zerbst arbeitet der Landkreis gegen Erstattung (153.000 EUR, Konto 448219, S. 6913). Freigabe durch P offen."),
+    "2.4.1.1.01": ("überwiegend gleich", "gesperrt", _LINIE), "5.4.7.0.01": ("überwiegend gleich", "gesperrt", _LINIE)}
+_GEBAEUDE = "Gebäudekosten stehen zentral in 111701 und kommen erst durch interne Verrechnung zum Produkt, soweit es Gebäude nutzt. Buchung im Saalekreis und Abgrenzung noch nicht geprüft."
+FAG = {"5.4.2.1.01": "3.141.300 EUR nach § 11 FAG"}
 
 
 def zahl(t):
@@ -279,10 +309,17 @@ def produkte(T, konten, summen, texte, budgets, uebersicht, freiwillig):
             gedruckt = [uebersicht[(b, p)][0][i] for b in budgets if (b, p) in uebersicht]
             if gedruckt and abs(sum(gedruckt) - m[22]) > 0.01:
                 ergebnis[(p, jahr)] = (sum(gedruckt), m[22], [uebersicht[(b, p)][2] for b in budgets if (b, p) in uebersicht][0])
-        abgr = "Ansatz enthält " + FAG[p] + "; der Saalekreis bucht diese Mittel zentral in 61111 (HH2026_T1 S. 769). Zuschuss nicht vergleichbar. " if p in FAG else ""
+        thema = next((c for v, c in THEMA if p.startswith(v)), "SONST")
+        if p in EINSTUFUNG:
+            abgrenzung, status, grund = EINSTUFUNG[p]
+        else:
+            abgrenzung, status = "ungeprüft", "gesperrt"
+            grund = ("Ansatz enthält " + FAG[p] + "; der Saalekreis bucht diese Mittel zentral in 61111 (HH2026_T1 S. 769). Zuschuss nicht vergleichbar." if p in FAG else
+                     _GEBAEUDE if thema in ("SCHULE", "KULTUR") else
+                     "Mögliches Gegenstück nach Bezeichnung, Abgrenzung noch nicht geprüft." if p in GEGENSTUECK else "Gegenstück im Saalekreis noch nicht geprüft.")
         for sk in GEGENSTUECK.get(p, [""]):
-            T.neu("zuordnung", haushaltsjahr=JAHR, produkt_nr=nr(p), sk_produkt_nr=sk, abgrenzung="ungeprüft", kommunale_ebene="Kreis", bezugsgroesse="Einwohner gesamt", bezug_stichtag="2024-12-31",
-                  vergleichsstatus="gesperrt", begruendung=abgr + ("Mögliches Gegenstück nach Bezeichnung, Abgrenzung noch nicht geprüft." if sk else "Gegenstück im Saalekreis noch nicht geprüft."))
+            T.neu("zuordnung", haushaltsjahr=JAHR, produkt_nr=nr(p), sk_produkt_nr=sk, abgrenzung=abgrenzung, kommunale_ebene="Kreis", bezugsgroesse="Einwohner gesamt", bezug_stichtag="2024-12-31",
+                  vergleichsstatus=status, begruendung=grund)
     return ergebnis
 
 

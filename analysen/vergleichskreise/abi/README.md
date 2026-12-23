@@ -15,9 +15,16 @@
 - Die Teilung der Jugendpauschale (102.000 EUR) auf zwei Konten steht nicht im Antrag, sondern im 1. Nachtrag (S. 217, Spalte „bisher“).
 
 ## Was beim Lesen zu beachten ist
-- **Zuschuss gesperrt:** Hilfen zur Erziehung (3.6.3.3.01), Schülerbeförderung (2.4.1.1.01) und Kreisstraßen (5.4.2.1.01) enthalten Zuweisungen nach §§ 9 bis 11 FAG, die der Saalekreis zentral bucht.
-- **Zuschuss gesperrt, Unterkunft (3.1.2.1.01):** Das Produkt enthält die Landesmittel zum SGB II, Konten 405200 (3.641.000 EUR) und 405300 (362.400 EUR; Gesamtplan S. 7024). Der Saalekreis bucht sie zentral in 61111 (HH2026_T1, S. 769).
-- **Alle Produkte sind gesperrt**, bis die Abgrenzung zum Saalekreis geprüft ist.
+- **Verwendbar sind zwölf Produkte**, Begründung mit Seiten je Produkt in der Tabelle `zuordnung`:
+  - Zuschuss: Kita (361001), Hilfe zum Lebensunterhalt (311101), Hilfe zur Pflege (311201), Hilfe in besonderen Lebenslagen (311501), Grundsicherung (311601), Eingliederungshilfe SGB IX (314101), Unterhaltsvorschuss (341101), Betreuungsbehörde (343101).
+  - Nur Leistungsaufwand (Zeile 17 ohne Zeile 10): Hilfe zur Gesundheit (311401), einmalige Leistungen SGB II (312301), Bildung und Teilhabe (312601, 345101). In den letzten drei steht Personal des Jobcenters.
+- **Gesperrt, Freigabe nur durch P:**
+  - Hilfen zur Erziehung (363301, 363302, 363401), nur als Gesamtsumme. 363301 enthält 8.230.600 EUR nach § 9 FAG (S. 6947).
+  - Schülerbeförderung und ÖPNV (241101, 547001), nur als Summe. 241101 enthält 1.915.200 EUR nach § 10 FAG (S. 6591).
+  - Unterkunft (312101). Das Produkt enthält die Landesmittel zum SGB II, Konten 405200 (3.641.000 EUR) und 405300 (362.400 EUR; S. 7024).
+  - Wohngeld (346101). Der Landkreis bearbeitet es auch für die Stadt Zerbst, gegen Erstattung von 153.000 EUR (S. 6913).
+  - Der Saalekreis bucht FAG-Zuweisungen und Landesmittel zum SGB II zentral in 61111 (HH2026_T1, S. 769).
+- **Gesperrt:** Asyl (Unterkunft steht in 315501), Kreisstraßen (3.141.300 EUR nach § 11 FAG), Schulen und Kultur (Gebäudekosten stehen zentral in 111701). Alle übrigen Produkte sind noch nicht geprüft.
 - **Geteilte Produkte:** Einige Produktblätter stehen vollständig in mehreren Budgets. Sie sind einmal erfasst, im Hauptbudget. Daraus folgen Abweichungen zwischen Budget und Produktsumme, jede ist im Prüfbericht genannt.
 - **Musterzeilen je Produkt** sind aus den Konten berechnet (`herkunft = 'berechnet'`), der Plan druckt sie nicht. Summe der Erträge und der Aufwendungen je Produktblatt ist gedruckt und stimmt.
 - **Unterkonten** geänderter Konten zeigen den Entwurf. Maßgeblich ist die Zeile ohne Unterkonto.

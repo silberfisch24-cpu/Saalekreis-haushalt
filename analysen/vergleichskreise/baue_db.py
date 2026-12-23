@@ -169,7 +169,14 @@ def summenpruefung(con, hj, kette, pruef):
     for k, r in zeile.items():
         if k[1] in ("gesamt", "teilhaushalt", "produkt"):
             gruppen[(k[0], k[1], k[2], k[3], k[7], k[8])][k[4]] = r
+    # Druckt der Ergebnisplan je Produkt nur Ertrag, Aufwand, Personal und Ergebnis (9, 17, 10, 25), gibt es dort keine Zeilen zu summieren
+    knapp = not {z for g, zz in gruppen.items() if g[:2] == ("Ergebnisplan", "produkt") for z in zz} & {*range(1, 9), *range(11, 17)}
     for g, zz in gruppen.items():
+        if knapp and g[:2] == ("Ergebnisplan", "produkt"):
+            if {9, 17, 25} <= set(zz):
+                r = zz[25]
+                pruef("Zeilen → Summe/Saldo", f"{name} {g[0]} {g[2]} Z. 25 {g[4]}", r["betrag_eur"], zz[9]["betrag_eur"] - zz[17]["betrag_eur"], r["dokument_id"], r["pdf_seite"], 2)
+            continue
         for ziel in {z for e in ELTERN[g[0]].values() for z in e} & set(zz):
             teile = [(v[ziel], zz[z]["betrag_eur"]) for z, v in ELTERN[g[0]].items() if ziel in v and z in zz]
             r = zz[ziel]
@@ -189,7 +196,7 @@ def summenpruefung(con, hj, kette, pruef):
         plaene = {s[0] for s in summe}
         unten_gedruckt = {(s[0], s[4]) for s in summe}
         for k, r in zeile.items():
-            if k[0] == "Finanzplan" and (k[0], k[4]) not in unten_gedruckt:
+            if (k[0] == "Finanzplan" or knapp and k[0] == "Ergebnisplan" and unten == "produkt") and (k[0], k[4]) not in unten_gedruckt:
                 continue                             # Teilfinanzpläne drucken oft nur die laufende Verwaltungstätigkeit (Zeilen 1–16)
             if k[1] == oben and k[0] in plaene and k[8] != "VE":
                 pruef(f"{unten.capitalize()}e → {oben.capitalize()}", f"{name} {k[0]} {k[2]} Z. {k[4]} {k[7]}", r["betrag_eur"], summe.get(k, 0.0), r["dokument_id"], r["pdf_seite"], max(n[k], 1))

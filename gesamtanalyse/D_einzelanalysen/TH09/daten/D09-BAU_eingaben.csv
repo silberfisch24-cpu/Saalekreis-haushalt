@@ -1,0 +1,20 @@
+schluessel;wert;einheit;art;dokument;seite;hinweis
+landesmittel_2020;2616.3;TEUR;F;HH2022_E;707;Ergänzungszuweisung Kreisstraßen § 11 FAG (Konto 411106, Produkt 61111)
+landesmittel_2025;2614.9;TEUR;F;HH2027_T1;765;Ergänzungszuweisung Kreisstraßen § 11 FAG
+decken_2027;250.0;TEUR;F;HH2027_T1;104;einzige Deckensanierung im Plan 2027 (K 2150)
+sicherung_2025;1449.0;TEUR;F;HH2025_T1;105;Verkehrssicherung im Plan 2025
+sicherung_2024;230.0;TEUR;F;HH2025_T1;105;Verkehrssicherung im Plan 2024
+zielpfad;3.5;% pro Jahr;A;Steuerungsseite Gesamtanalyse;2;Höchstwert für alle Teilhaushalte zusammen ab Plan 2027
+kosten_steigerung;3.5;% pro Jahr;A;DOKUPRAXIS B5;;Kostenanstieg nach dem Ende der Finanzplanung (ab 2031)
+netz_km;348.81;km;F;HH2027_T1;742;Länge der Kreisstraßen
+bgf_qm;44485.43;m²;F;HH2027_T1;714;Bruttogrundfläche der Verwaltungsgebäude
+vertrag_2022;2450.0;TEUR;F;HH2022_HP;95;Leistungsvertrag Straßenmeisterei, Plan
+vertrag_2025;2770.1;TEUR;F;HH2025_T1;105;Leistungsvertrag Straßenmeisterei, Plan
+vertrag_2026;3100.0;TEUR;F;HH2027_T1;103;Leistungsvertrag Straßenmeisterei, Ansatz 2026 mit Nachtrag
+vertrag_2027;2970.0;TEUR;F;HH2027_T1;103;Leistungsvertrag Straßenmeisterei, Plan
+vertrag_2030;3210.0;TEUR;F;HH2027_T1;103;Leistungsvertrag Straßenmeisterei, Finanzplanung
+decken_2025;7569.0;TEUR;F;HH2025_T1;105–107;Summe der 16 Deckensanierungen und Fahrbahnerneuerungen im Plan 2025 (ohne laufende Wartung)
+energie_real;10;%;A;Landesenergieagentur Sachsen-Anhalt, Pressemitteilung 14.09.2018;1;unteres Ende der Spanne 10 bis 20 % ohne große Investitionen
+energie_best;20;%;A;Landesenergieagentur Sachsen-Anhalt, Pressemitteilung 14.09.2018;1;oberes Ende der Spanne
+miete_ab;2030;Jahr;A;;;Rückgabe zusätzlich gemieteter Büros, nur Best Case
+umstufung_ende;2030;Jahr;A;;;letztes Jahr mit Kosten für Umstufungsverfahren im Best Case (Ende der Finanzplanung)

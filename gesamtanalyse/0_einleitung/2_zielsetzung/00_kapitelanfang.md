@@ -9,7 +9,7 @@ status: Entwurf
 
 ## Kernaussage
 
-Das Konzept verfolgt drei Ziele: Der Haushalt 2032 ist ausgeglichen, das Eigenkapital ist Ende 2032 nicht negativ, und die Kreisumlage steigt so wenig und so spät wie möglich, nie mehr als 10 Hebesatzpunkte über 2027. Jedes Ziel hat eine Prüfgröße, die der Kreistag in jedem Plan und Jahresabschluss ablesen kann. Heute sind alle drei Ziele weit verfehlt [M].
+Das Konzept verfolgt drei Ziele: Der Haushalt 2032 ist ausgeglichen, das Eigenkapital ist Ende 2032 nicht negativ, und die Kreisumlage steigt so wenig und so spät wie möglich, nie mehr als 10 Hebesatzpunkte über 2027. Dabei soll der Kreis Kassenkredite vermeiden, mindestens aber so niedrig wie möglich halten. Jedes Ziel hat eine Prüfgröße, die der Kreistag in jedem Plan und Jahresabschluss ablesen kann. Heute sind alle drei Ziele weit verfehlt [M].
 
 ![Bei allen drei Zielen ist der Abstand heute groß](grafiken/2-00_1.svg)[^1]
 

@@ -14,7 +14,7 @@ Bisher steigen die Kosten der Fachbereiche um 8 % im Jahr; Ziel des Konzepts ist
 ## Befund
 
 - **Pflicht zum Handeln:** Das Defizit 2027 (35,0 Mio. EUR) übersteigt die Rücklage (19,7 Mio. EUR), ab 2028 zehren Fehlbeträge am Eigenkapital. Das Gesetz verlangt deshalb ein Konsolidierungskonzept, die Aufsicht schon mit dem Haushalt 2027 [R].[^1]
-- **Kassenkredite und Zinsen [M]:** Ab 2028 bezahlt der Kreis Fehlbeträge und Tilgung mit Kassenkrediten: Ende 2032 nach Plan 184, nach der korrigierten Planung 345 Mio. EUR, mehr als das Siebzehnfache des Höchstbetrags von 20 Mio. EUR. Die Zinsen (2032 rund 10 Mio. EUR) fehlen für Aufgaben. Mit Dämpfung ab 2028 braucht der Kreis bis 2032 keinen Kassenkredit (Jahreswerte: Teil B).[^q2]
+- **Kassenkredite und Zinsen [M]:** Ab 2028 bezahlt der Kreis Fehlbeträge und Tilgung mit Kassenkrediten: Ende 2032 nach Plan 184, nach der korrigierten Planung 345 Mio. EUR, mehr als das Siebzehnfache des Höchstbetrags von 20 Mio. EUR. Die Zinsen (2032 rund 10 Mio. EUR) fehlen für Aufgaben. Mit Dämpfung ab 2028 braucht der Kreis bis 2032 keinen Kassenkredit; beginnt er 2029, sind es Ende 2032 rund 72, beginnt er 2030, rund 160 Mio. EUR. Jedes Jahr Warten kostet vor allem Liquidität (Jahreswerte: Teil B).[^q2]
 - **Das Bündel:** Einsparungen, die bis 2032 auf rund 27 Mio. EUR im Jahr anwachsen, und höchstens 10 Hebesatzpunkte Kreisumlage, die mit Rücksicht auf die Gemeinden nur in Stufen kommen dürfen (Teil 3). [M].[^2]
 
 | Beginn der Konsolidierung | höchste Kostensteigerung für Ausgleich 2032 | Summe der Fehlbeträge bis zum Beginn | Ergebnis 2032 bei 3,5 % | Eigenkapital Ende 2032 bei 3,5 % |

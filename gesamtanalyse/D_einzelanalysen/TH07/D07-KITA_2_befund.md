@@ -24,14 +24,14 @@ titel: Was die Zahlen zeigen
 
 ## Weniger Kinder bis 2032
 
-![Bis 2026 glich der Hort den Rückgang bei den Jüngsten aus, danach sinken alle Altersgruppen](grafiken/D07-KITA_2.svg)[^2][^q3]
+![Bei den Jüngsten ist der Rückgang schon da, Kindergarten und Hort folgen](grafiken/D07-KITA_2.svg)[^2][^q3]
 
-- **Der Rückgang hat schon begonnen.** Seit 2020 ist die Zahl der betreuten Kinder unter 3 Jahren um 27 % gefallen. Bisher glich der Hort das aus. Bis 2031 sinkt die Gesamtzahl rechnerisch um 18 %.
-- **Die Finanzplanung enthält das nicht.** Ab 2028 plant der Kreis die Pauschale mit 3,5 % mehr im Jahr, also mit gleich vielen Kindern. 2030 liegt der Plan 2,6 Mio. EUR über dem erwarteten Wert.[^3]
+- **Der Rückgang hat schon begonnen.** Seit 2020 ist die Zahl der betreuten Kinder unter 3 Jahren um 27 % gefallen. Bisher glich der Hort das aus. Bis 2031 sinkt die Gesamtzahl nach der Prognose des Kreises um 15 %.
+- **Die Finanzplanung enthält das nicht.** Ab 2028 plant der Kreis die Pauschale mit 3,5 % mehr im Jahr, also mit gleich vielen Kindern. 2030 liegt der Plan 2,4 Mio. EUR über dem erwarteten Wert.[^3]
 
 [^1]: Rechnung aus den gezahlten Beträgen und den Kinderzahlen des Vorjahres (Anhang D07-KITA, Abschnitt 2).
-[^2]: Kinder am 1. März. Ab 2027 Stand 2026, fortgeschrieben mit der Bevölkerungsprognose; der Anteil betreuter Kinder bleibt gleich.
-[^3]: Plan 2030 19,4 Mio. EUR, erwartet 16,8 Mio. EUR; ein Befund, keine Einsparung (Anhang D07-KITA, Abschnitt 4).
+[^2]: Kinder am 1. März. Ab 2027 Stand 2026, fortgeschrieben mit der Prognose aus dem Kita-Bedarfsplan des Kreises; der Anteil betreuter Kinder bleibt gleich.
+[^3]: Plan 2030 19,4 Mio. EUR, erwartet 17,1 Mio. EUR; ein Befund, keine Einsparung (Anhang D07-KITA, Abschnitt 4).
 [^q1]: SGB VIII § 24; KiFöG LSA §§ 3, 12, 12a, 12b; HH 2027 Teil I S. 628–631
 [^q2]: HH 2027 Teil I S. 75–76; HH 2025 Teil I S. 68
-[^q3]: Statistisches Landesamt Sachsen-Anhalt, 6K504 (2018–2026) und 6A111
+[^q3]: Statistisches Landesamt Sachsen-Anhalt, 6K504 (2018–2026); Kita-Bedarfsplan 2027+ S. 25–26

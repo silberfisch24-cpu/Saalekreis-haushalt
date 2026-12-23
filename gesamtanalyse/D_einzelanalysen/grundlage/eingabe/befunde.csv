@@ -48,5 +48,6 @@ produkt;art;befund;dokument;seite
 12241;F;Abschussprämie 35 TEUR;HH2027_T1;86
 31331;E;Der Anstieg von 0 (2020) auf 1,50 Mio. EUR (2025) ist vor allem eine Umbuchung. Für alle Asylprodukte zusammen blieb der Zuschuss bei rund 1,1 Mio. EUR, weil das Land die Mehrkosten von 8,8 Mio. EUR trägt.;daten/rangliste.csv;G-ASYL
 36111;R;Zuschuss 2020 bis 2025 +2,9 Mio. EUR: höhere Sätze der Pauschale +2,1, Elternbeiträge +0,6, geringere Landeszuweisung § 13a +0,3, Kinderzahl −0,2.;HH2022_E, HH2027_T1;595–597, 628–631
-36111;R;Betreute Kinder 13.031 (März 2026), bis 2031 rechnerisch −18 %. Erwarteter Zuschuss 2032 17,3 Mio. EUR, 0,6 % weniger im Jahr ab Plan 2027. Keine Maßnahme, sondern Entwicklung.;StaLA_6K504_2026-A, StaLA_6A111_2022-2040-A;24–25, 118–119
-36111;R;Finanzplanung 2030 liegt 2,6 Mio. EUR über dem erwarteten Wert, weil sie mit gleich vielen Kindern rechnet. Befund ohne Betrag.;HH2027_T1;629–631
+36111;R;Betreute Kinder 13.031 (März 2026), bis 2031 nach der Prognose des Kreises −15 %. Erwarteter Zuschuss 2032 17,7 Mio. EUR, 0,1 % weniger im Jahr ab Plan 2027. Keine Maßnahme, sondern Entwicklung.;StaLA_6K504_2026-A, KT_2026-10-28_BV015-2026_Anl_Kita-Bedarfsplan-2027plus;24–25, 25–26
+36111;R;Finanzplanung 2030 liegt 2,4 Mio. EUR über dem erwarteten Wert, weil sie mit gleich vielen Kindern rechnet. Befund ohne Betrag.;HH2027_T1;629–631
+36111;F;Entgeltverträge mit den Trägern sind nach dem Bedarfsplan in 9 von 15 Kommunen veraltet, fehlend oder strittig.;KT_2026-10-28_BV015-2026_Anl_Kita-Bedarfsplan-2027plus;47, 83, 127, 167, 197, 201, 259, 296, 389

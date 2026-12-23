@@ -8,7 +8,7 @@ status: Entwurf
 
 # Anhang D07-KITA – Kindertagesbetreuung
 
-Der Anhang belegt die Zahlen des Sonderkapitels. Abschnitte 1 bis 6 folgen der festen Reihenfolge; danach folgen Rechtsrahmen und Vergleich.
+Der Anhang belegt die Zahlen des Sonderkapitels. Abschnitte 1 bis 6 folgen der festen Reihenfolge; danach folgen Rechtsrahmen, Lage in den Gemeinden und Vergleich.
 
 ## 1 Zeitreihe mit Ansatz 2026 und Plan 2027
 
@@ -27,10 +27,10 @@ Der Anhang belegt die Zahlen des Sonderkapitels. Abschnitte 1 bis 6 folgen der f
 
 |  | 2020 | 2022 | 2024 | 2025 | 2026 | 2028 | 2030 | 2032 |
 |---|---|---|---|---|---|---|---|---|
-| unter 3 Jahre | 2.650 | 2.563 | 2.434 | 2.174 | 1.931 | 1.888 | 1.840 | 1.793 |
-| 3 bis 6 Jahre | 4.554 | 4.603 | 4.410 | 4.383 | 4.230 | 3.643 | 3.359 | 3.327 |
-| Schulkinder bis 14 Jahre | 5.954 | 6.283 | 6.737 | 6.802 | 6.870 | 6.475 | 5.946 | 5.243 |
-| **Summe** | 13.158 | 13.449 | 13.581 | 13.359 | 13.031 | 12.005 | 11.145 | 10.362 |
+| unter 3 Jahre | 2.650 | 2.563 | 2.434 | 2.174 | 1.931 | 1.915 | 1.908 | 1.893 |
+| 3 bis 6 Jahre | 4.554 | 4.603 | 4.410 | 4.383 | 4.230 | 3.612 | 3.242 | 3.330 |
+| Schulkinder bis 14 Jahre | 5.954 | 6.283 | 6.737 | 6.802 | 6.870 | 6.723 | 6.259 | 5.546 |
+| **Summe** | 13.158 | 13.449 | 13.581 | 13.359 | 13.031 | 12.251 | 11.408 | 10.770 |
 
 Anteil betreuter Kinder 2026: unter 3 Jahren 59,5 %, 3 bis 6 Jahre 96,2 %, 6 bis 11 Jahre 78,7 % (2020: 60,2 / 94,6 / 72,0 %). Ab 2025 nutzt die Statistik den Zensus 2022; der Vergleich mit früheren Jahren ist deshalb eingeschränkt.
 
@@ -59,52 +59,52 @@ Anteil betreuter Kinder 2026: unter 3 Jahren 59,5 %, 3 bis 6 Jahre 96,2 %, 6 bis
 
 **Kreispauschale** = 12 × Satz × Kinder am 1. März des Vorjahres. Sechsjährige, die noch nicht zur Schule gehen, zählen zum höheren Satz; ihr Anteil (25 % der 3- bis 6-Jährigen) folgt aus den Zahlungen 2023 bis 2025. So gerechnet weichen die Jahre 2021 bis 2025 höchstens 0,6 % von den Zahlungen ab.
 
-**Kinder ab 2027:** Stand 2026 mal Entwicklung der Altersgruppe in der Bevölkerungsprognose, gleicher Anteil betreuter Kinder. Ende 2025 lebten nach der Statistik rund 8 % weniger Kinder unter 3 Jahren im Kreis, als die Prognose erwartete. Dieser Abstand wandert mit den Jahrgängen in die höheren Altersgruppen.
+**Kinder ab 2027:** Stand 2026 mal Entwicklung der Altersgruppe nach der Prognose des Kreises (Kita-Bedarfsplan, Stand April 2026), gleicher Anteil betreuter Kinder.[^q8] Der Bedarfsplan zählt am 1. März 2026 13.003 Kinder, die amtliche Statistik 13.031. Auch die Aufteilung passt: Der Plan nennt 5.343 Kinder im Kindergarten, die Rechnung ergibt 5.288.
 
 **Preise:** Satz 3,5 % im Jahr; Elternbeiträge je Kind wie 2022 bis 2025; Personal und Übriges 3,5 %; die Zuweisung nach § 13a entfällt ab 2027 wie im Plan.
 
 | Mio. EUR | 2028 | 2029 | 2030 | 2031 | 2032 |
 |---|---|---|---|---|---|
-| Kreispauschale | 13,4 | 13,2 | 13,2 | 13,3 | 13,4 |
-| Übernommene Elternbeiträge | 2,0 | 2,0 | 2,1 | 2,2 | 2,2 |
+| Kreispauschale | 13,5 | 13,4 | 13,4 | 13,5 | 13,8 |
+| Übernommene Elternbeiträge | 2,0 | 2,1 | 2,1 | 2,2 | 2,3 |
 | Personal, andere Kreise, Übriges | 1,4 | 1,5 | 1,5 | 1,6 | 1,6 |
-| **Erwarteter Zuschuss** | **16,8** | **16,8** | **16,8** | **17,0** | **17,3** |
+| **Erwarteter Zuschuss** | **16,9** | **17,0** | **17,1** | **17,3** | **17,7** |
 | Zielpfad (Plan 2027 und 3,5 % im Jahr) | 18,5 | 19,1 | 19,8 | 20,5 | 21,2 |
-| Reserve | 1,6 | 2,3 | 2,9 | 3,4 | 3,9 |
-| Satzung mit aktuelleren Kinderzahlen (nicht eingerechnet) | 0,59 | 0,48 | 0,37 | 0,31 | 0,31 |
+| Reserve | 1,5 | 2,1 | 2,7 | 3,2 | 3,4 |
+| Satzung mit aktuelleren Kinderzahlen (nicht eingerechnet) | 0,52 | 0,48 | 0,37 | 0,14 | 0,21 |
 
 **Maßnahmen:** angesetzt 0, weil keine belegt ist, die den Kreis entlastet, ohne die Gemeinden zu belasten. Die Satzung ist als Möglichkeit gezeigt; zahlungswirksam ab dem ersten Jahr. Personal steht nur im Querschnitt.
 
-**Abgleich mit dem Realszenario.** Dort wächst die Jugend ohne Personal ab Plan 2027 als ein Block mit 7,4 % im Jahr. Darin steckt die Kita rechnerisch mit 23,5 Mio. EUR 2032, erwartet sind 15,8. Trennt man sie heraus, wächst der Rest der Jugend mit 9,0 % statt 7,4 %. Unter dem Strich wäre das Realszenario 2032 um **2,7 Mio. EUR** besser. Dieser Betrag und die Reserve gegenüber dem Zielpfad beschreiben dieselbe Entwicklung und dürfen nicht addiert werden.
+**Abgleich mit dem Realszenario.** Dort wächst die Jugend ohne Personal ab Plan 2027 als ein Block mit 7,4 % im Jahr. Darin steckt die Kita rechnerisch mit 23,5 Mio. EUR 2032, erwartet sind 16,3. Trennt man sie heraus, wächst der Rest der Jugend mit 9,0 % statt 7,4 %. Unter dem Strich wäre das Realszenario 2032 um **2,2 Mio. EUR** besser. Dieser Betrag und die Reserve gegenüber dem Zielpfad beschreiben dieselbe Entwicklung und dürfen nicht addiert werden.
 
 ## 4 Gegenprobe
 
 | Mio. EUR | 2026 | 2027 | 2028 | 2029 | 2030 |
 |---|---|---|---|---|---|
 | Plan HH 2027, Zuschuss | 17,5 | 17,8 | 18,4 | 18,9 | 19,4 |
-| Erwartet | 16,6 | 16,8 | 16,8 | 16,8 | 16,8 |
-| Plan minus erwartet | 0,9 | 1,0 | 1,5 | 2,1 | 2,6 |
+| Erwartet | 16,6 | 16,8 | 16,9 | 17,0 | 17,1 |
+| Plan minus erwartet | 0,9 | 1,0 | 1,4 | 1,9 | 2,4 |
 
 - **Der Plan liegt über dem erwarteten Wert.** Das ist ein Befund ohne Betrag. 2027 legt die Verwaltung die 2026 gezahlten Beträge plus 3,5 % zugrunde. Daraus folgt für 2026 eine Zahlung von 13,6 Mio. EUR, fast genau der hier gerechnete Wert (13,7).
 - **Was die Rechnung kippen könnte** (Zuschuss 2032, Reserve gegenüber dem Zielpfad):
 
 | Annahme | Zuschuss 2032 | Reserve |
 |---|---|---|
-| Sätze steigen 4 statt 3,5 % im Jahr | 17,7 | 3,5 |
-| Anteil der Hortkinder steigt weiter wie seit 2020 | 17,7 | 3,5 |
-| Geburten ab 2026 wieder wie vorausberechnet | 17,7 | 3,5 |
-| alle drei zugleich („ungünstig“) | 18,5 | 2,7 |
+| Sätze steigen 4 statt 3,5 % im Jahr | 18,1 | 3,0 |
+| Hortanteil steigt wie im Bedarfsplan von 42 auf 46 % bis 2031 | 18,2 | 3,0 |
+| Neue Entgeltverträge heben die Elternbeiträge 2028 einmalig um 10 % (Annahme) | 18,0 | 3,2 |
+| alle drei zugleich („ungünstig“) | 18,9 | 2,3 |
+| Prognose des Landes statt des Kreises | 17,3 | 3,9 |
 | Kinderzahl bleibt auf dem Stand 2026 | 20,4 | 0,8 |
 
-**Gegenprobe mit der Prognose des Kreises.** Der Kita-Bedarfsplan 2027+ rechnet mit einer eigenen, neueren Bevölkerungsprognose (Stand April 2026). Setzt man sie ein, bei gleichem Anteil betreuter Kinder, ergibt sich:[^q8]
+**Zwei Prognosen.** Das Land hat seine Prognose auf den Stand 2022 gestützt. Ende 2025 lebten rund 8 % weniger Kinder unter 3 Jahren im Kreis als dort erwartet; das ist in der Vergleichsrechnung berichtigt. Der Kreis nutzt eine eigene, neuere Prognose.
 
-| | 2028 | 2029 | 2030 | 2031 | 2032 |
+| Betreute Kinder | 2028 | 2029 | 2030 | 2031 | 2032 |
 |---|---|---|---|---|---|
-| Betreute Kinder, Prognose des Landes | 12.005 | 11.578 | 11.145 | 10.732 | 10.362 |
-| Betreute Kinder, Prognose des Kreises | 12.251 | 11.787 | 11.408 | 11.124 | 10.770 |
-| Zuschuss, Prognose des Kreises (Mio. EUR) | 16,9 | 17,0 | 17,1 | 17,3 | 17,7 |
+| Prognose des Kreises (angesetzt) | 12.251 | 11.787 | 11.408 | 11.124 | 10.770 |
+| Prognose des Landes | 12.005 | 11.578 | 11.145 | 10.732 | 10.362 |
 
-2032 sind es 0,4 Mio. EUR mehr als erwartet; die Reserve beträgt dann 3,4 Mio. EUR. Der Unterschied liegt bei den Jüngsten und im Hort, dort sinken die Zahlen nach der Prognose des Kreises langsamer. Der Platzbedarf im Bedarfsplan sinkt nur um 6,4 % (2027 bis 2031), weil er einen Zuschlag und einen steigenden Hortanteil enthält; er ist deshalb kein Maß für die Zahlungen.
+Der Platzbedarf im Bedarfsplan sinkt nur um 6,4 % (2027 bis 2031), weil er einen Zuschlag und einen steigenden Hortanteil enthält. Er sagt, wie viele Plätze vorzuhalten sind, nicht, für wie viele Kinder gezahlt wird. Kabelsketal erwartet wegen Zuzugs mehr Kinder als die Prognose des Kreises.
 
 Auch ohne jeden Rückgang bliebe der Bereich unter dem Zielpfad.
 
@@ -112,7 +112,7 @@ Auch ohne jeden Rückgang bliebe der Bereich unter dem Zielpfad.
 
 Die Fragen stehen im Hauptteil. Ergänzend:
 
-- Wie wurden Demografie- und Bildungspauschale (§§ 12d, 12e KiFöG) 2026 gebucht und verteilt? Im Haushalt 2027 sind sie nicht erkennbar.
+- Wo ist die Demografiepauschale des Landes (§ 12d KiFöG, 2026 bis 2028) gebucht? 2026 erhielt der Kreis 869.275 EUR und gab sie an 12 von 31 Bewerbern weiter.[^q10] Im Haushalt 2027 ist sie nicht erkennbar.
 - Wie viele Kinder aus dem Saalekreis besuchen Einrichtungen in anderen Kreisen und in Halle, und wie viele kommen von dort?
 - Der Bedarfsplan nennt für 2031 rechnerisch 4.150 freie Plätze. Welche Schließungen planen die Gemeinden, und ab wann?
 
@@ -132,6 +132,36 @@ Siehe Fußnoten. Daten und Rechenweg: Datendatei D07-KITA, erzeugt aus der Haush
 | § 13 | Gemeinden setzen Elternbeiträge fest, Zustimmung des Kreises; Ermäßigung für Geschwister erstattet das Land | mittelbarer Einfluss |
 
 Den Anspruch auf Übernahme der Elternbeiträge regelt § 90 SGB VIII: Wer Bürgergeld, Kinderzuschlag oder Wohngeld bezieht, zahlt auf Antrag nichts; bei anderen Familien zählt das Einkommen.[^q5]
+
+## Lage in den Gemeinden
+
+| Gemeinde | Plätze | Kinder 1.3.2026 | Auslastung | freie Plätze 2031 | Entgeltverträge | geplante Schließung |
+|---|---|---|---|---|---|---|
+| Bad Dürrenberg | 774 | 685 | 89 % | 87 | alle von 2020 (S. 47) | – |
+| Bad Lauchstädt | 755 | 686 | 91 % | 150 | alle veraltet (S. 83) | – |
+| Braunsbedra | 859 | 724 | 84 % | 282 | keine Gesamtaussage | – |
+| Kabelsketal | 913 | 659 | 72 % | 305 | 7 von 8 veraltet (S. 127) | – |
+| Landsberg | 1.389 | 1.216 | 88 % | 409 | alle von 2021 (S. 167) | Hort Klepzig (S. 158) |
+| Leuna | 1.294 | 1.107 | 86 % | 358 | fast alle veraltet (S. 197) | – |
+| Merseburg | 2.661 | 2.469 | 93 % | −164 | Schiedsverfahren (S. 201, 242) | – |
+| Mücheln (Geiseltal) | 754 | 556 | 74 % | 280 | 5 Jahre oder älter, Verhandlung läuft (S. 259, 270) | – |
+| Petersberg | 893 | 594 | 67 % | 404 | mehrere von 2014 (S. 296) | – |
+| Querfurt | 889 | 604 | 68 % | 355 | keine Gesamtaussage | Zusammenlegung August 2027 (S. 320) |
+| Salzatal | 1.035 | 795 | 77 % | 441 | fast alle aktuell (S. 350) | – |
+| Schkopau | 1.247 | 998 | 80 % | 639 | keine Gesamtaussage | – |
+| Teutschenthal | 873 | 752 | 86 % | 157 | fehlen (S. 389) | Zscherben, Angersdorf; Neubau 2027 (S. 393–395) |
+| Wettin-Löbejün | 883 | 662 | 75 % | 319 | keine Gesamtaussage | – |
+| Weida-Land | 581 | 496 | 85 % | 143 | keine Gesamtaussage | – |
+| **Kreis** | 15.800 | 13.003 | 82 % | 4.165 | | |
+
+Freie Plätze 2031: Plätze laut Betriebserlaubnis minus Platzbedarf des Bedarfsplans. Die Summe der Gemeinden weicht durch Rundung leicht vom Kreiswert ab (4.150). In Merseburg fehlen rechnerisch Plätze. Der Kreistag hat den Plan am 28. Oktober 2026 beschlossen; im August lagen dem Jugendhilfeausschuss Entwürfe für sechs Kommunen vor, ihre Kinder- und Platzzahlen stimmen mit der Endfassung überein. Die Auswertung der Verträge stützt sich auf die zusammenfassenden Aussagen des Plans.[^q9]
+
+**Was davon für den Haushalt des Kreises zählt:**
+
+- **Kinderzahl und Hortanteil** bestimmen die Kreispauschale. Beides ist in der Rechnung enthalten.
+- **Entgeltverträge** verhandelt der Kreis mit den Trägern, die Gemeinde muss zustimmen. Neue Verträge können die Elternbeiträge und damit die Übernahmen des Kreises erhöhen; 10 % entsprechen 2032 rund 0,2 Mio. EUR. Vorausschauende Verträge mit einheitlicher Kalkulation sind zugleich die Stelle, an der der Kreis den Anstieg beeinflussen kann. Ein Betrag dafür ist nicht belegt.
+- **Auslastung, Schließungen und Neubauten** treffen den Haushalt der Gemeinden. Die Pauschale folgt dem Kind, nicht dem Platz.
+- **Kita-Index** (Bewertung jeder Einrichtung) ist eine Grundlage für Beratung und Förderung. Eine Wirkung auf den Zuschuss lässt sich daraus nicht ableiten.
 
 ## Vergleich mit Nachbarkreisen
 
@@ -153,4 +183,6 @@ Verglichen werden nur Planwerte 2026 von Landkreisen; Bezug sind die Kinder am 1
 [^q5]: KiFöG LSA, Landesrecht Sachsen-Anhalt (gelesen 23.12.2026); SGB VIII § 90
 [^q6]: Burgenlandkreis, Planentwurf 2026 S. 505–506; Mansfeld-Südharz, Haushalt 2026 Teil I S. 642–645; HH 2027 Teil I S. 629–630 (Ansatz 2026); 6K504 (2026) S. 24–25; Landesrechnungshof Sachsen-Anhalt, Sonderbericht 2020 zum KiFöG, S. 44–45
 [^q7]: Landkreis Jerichower Land, Satzung zur Ermittlung der Belegungszahlen für die Auszahlung der Zuweisungen nach §§ 12, 12a KiFöG, S. 1–2
-[^q8]: Kita-Bedarfsplan 2027+ (Anlage zu BV 015/2026) S. 25–32
+[^q8]: Kita-Bedarfsplan 2027+ (Anlage zu BV 015/2026) S. 25–32; Kabelsketal S. 109
+[^q9]: Kita-Bedarfsplan 2027+, Platzbilanz und Auslastung je Gemeinde S. 42–433; Stellen in der Tabelle; Entwürfe: Jugendhilfeausschuss 17.08.2026, Anlage 3, S. 8–20; Beschluss: Niederschrift Jugendhilfeausschuss 02.11.2026, TOP 10
+[^q10]: Jugendhilfeausschuss 15.06.2026, Niederschrift, Anlagen 4–6, S. 25–26

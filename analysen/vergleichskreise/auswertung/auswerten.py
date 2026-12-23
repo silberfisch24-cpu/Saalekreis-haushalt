@@ -66,24 +66,39 @@ SQL_KREIS = """SELECT zeile_nr, betrag_eur, dokument_id, pdf_seite FROM v_wert W
   AND sachkonto='' AND jahr=2026 AND wertart='Ansatz' AND zeile_nr IN (10,17,22)"""
 
 
-def kreiswert(con, sk, art):
+def kreiswert(con, sk, art, sonder):
+    """(Betrag, Quelle) aus freigegebenen Produkten; Zuweisungen nach §§ 9–11 FAG (411*) nur mit belegtem Abzug."""
     frei = con.execute("SELECT produkt_nr, sk_produkt_nr FROM zuordnung WHERE vergleichsstatus <> 'gesperrt' AND sk_produkt_nr <> ''").fetchall()
     produkte = {p for p, s in frei if s in sk}
     if not produkte or {s for p, s in frei if p in produkte} != sk:
         return None, ""
     personal = con.execute("SELECT 1 FROM v_wert WHERE plan='Ergebnisplan' AND ebene='produkt' AND zeile_nr=10 AND jahr=2026 LIMIT 1").fetchone()
-    return summe(con, produkte, art, SQL_KREIS, personal)
+    ohne = {q["produkt_nr"] for q in sonder if q["art"] == "ohne_personal"}
+    b, q = summe(con, produkte, art, SQL_KREIS, personal or produkte <= ohne)
+    if b is None or not art.startswith("zuschuss"):
+        return b, q
+    gebucht = sum(x or 0 for p in produkte for (x,) in con.execute("SELECT SUM(betrag_eur) FROM v_wert WHERE plan='Ergebnisplan' AND ebene='produkt' AND schluessel=? AND sachkonto LIKE '411%' AND unterkonto='' AND jahr=2026 AND wertart='Ansatz'", (p,)))
+    abzug = 0
+    for s in sonder:
+        if s["art"] == "abzug":
+            konto, unterkonto = s["schluessel"].split("/")
+            (x, dok, seite), = con.execute("SELECT betrag_eur, dokument_id, pdf_seite FROM v_wert WHERE plan='Ergebnisplan' AND ebene='produkt' AND schluessel=? AND sachkonto=? AND unterkonto=? AND jahr=2026 AND wertart='Ansatz'", (s["produkt_nr"], konto, unterkonto)).fetchall()
+            abzug += x
+            q += f"; abgezogen {x:.2f} EUR {s['begruendung']}, Konto {s['schluessel']}, {dok} S. {seite}"
+    if gebucht != abzug:
+        raise SystemExit(f"Zuweisungen 411* ohne belegten Abzug: Produkte {sorted(produkte)}, gebucht {gebucht}, abgezogen {abzug}")
+    return b + abzug, q
 
 
-def kdu(con, q):
-    """Leistungsaufwand nach § 22 SGB II aus Konten oder aus der freigegebenen Kennzahl."""
-    if q["kennzahl"]:
-        r = con.execute("SELECT wert, dokument_id, pdf_seite FROM kennzahl WHERE jahr=2026 AND name_druck=? AND produkt_nr=? AND vergleichsstatus <> 'gesperrt'", (q["kennzahl"], q["produkt_nr"])).fetchall()
+def sonderwert(con, q):
+    """Leistungsaufwand aus einzelnen Konten oder aus einer freigegebenen Kennzahl."""
+    if q["art"] == "kennzahl":
+        r = con.execute("SELECT wert, dokument_id, pdf_seite FROM kennzahl WHERE jahr=2026 AND name_druck=? AND produkt_nr=? AND vergleichsstatus <> 'gesperrt'", (q["schluessel"], q["produkt_nr"])).fetchall()
         if len(r) != 1:
             raise SystemExit(f"Kennzahl nicht eindeutig: {q}")
         return r[0][0], f"{r[0][1]} S. {r[0][2]}"
     gesamt, seiten = 0, {}
-    for konto in q["konten"].split(","):
+    for konto in q["schluessel"].split(","):
         if q["kreis"] == "sk":
             r = con.execute("SELECT betrag_eur, dokument_id, seite FROM wert WHERE plan='Ergebnisplan' AND ebene='konto' AND produkt_nr=? AND sachkonto=? AND jahr=2026 AND art='Ansatz' AND planstand='Beschluss'", (q["produkt_nr"], konto)).fetchall()
         else:
@@ -95,6 +110,20 @@ def kdu(con, q):
     return gesamt, quelle(seiten)
 
 
+def nachtrag(con, sk, art, sonder):
+    """Änderung durch den 1. Nachtrag 2026 des Saalekreises in derselben Größe, EUR."""
+    konten = {k for q in sonder if q["kreis"] == "sk" for k in q["schluessel"].split(",")}
+    summe_eur = 0
+    for p, konto, teil, d in con.execute("SELECT produkt_nr, sachkonto, teil, aenderung_nachtrag FROM v_nachtrag_konto WHERE planjahr=2026"):
+        if p not in sk or (konten and konto not in konten) or (art != "zuschuss" and konto.startswith("50")):
+            continue
+        if teil == "Aufwendungen":
+            summe_eur += d
+        elif art.startswith("zuschuss"):
+            summe_eur -= d
+    return summe_eur
+
+
 def rechne(ordner):
     con = {}
     for k in KREISE:
@@ -104,24 +133,28 @@ def rechne(ordner):
     eigen = sqlite3.connect(f"file:{REPO / 'db/haushalt_2026.sqlite'}?mode=ro", uri=True)
     einwohner = {k: c.execute("SELECT DISTINCT anzahl FROM einwohner WHERE stichtag='2024-12-31' AND altersgruppe='gesamt'").fetchone()[0] for k, c in con.items()}
     einwohner["sk"] = SK_EINWOHNER
-    kduq = {q["kreis"]: q for q in lies(HIER / "kdu_quellen.csv")}
+    alle_sonder = lies(HIER / "sonderwerte.csv")
     ergebnis = []
     for g in lies(HIER / "groessen.csv"):
-        sk = set(g["sk_produkte"].split(","))
-        if g["groesse"] == "kdu":
-            werte = {"sk": kdu(eigen, kduq["sk"])}
-            werte.update({k: kdu(con[k], q) for k, q in kduq.items() if k in con})
-        else:
-            werte = {"sk": summe(eigen, sk, g["groesse"], SQL_SK, True)}
-            ziel = con if g["gruppe"] == "landkreise" else {g["gruppe"]: con[g["gruppe"]]} if g["gruppe"] in con else {}
-            werte.update({k: kreiswert(c, sk, g["groesse"]) for k, c in ziel.items() if k not in g["ausser"].split(",")})
+        sk, art = set(g["sk_produkte"].split(",")), g["groesse"]
+        sonder = [q for q in alle_sonder if q["code"] == g["code"]]
+        direkt = {q["kreis"]: q for q in sonder if q["art"] in ("konten", "kennzahl")}
+        werte = {"sk": sonderwert(eigen, direkt["sk"]) if "sk" in direkt else summe(eigen, sk, art, SQL_SK, True)}
+        for k, c in con.items():
+            if k in g["ausser"].split(",") or g["gruppe"] not in ("landkreise", k):
+                continue
+            if k in direkt:
+                werte[k] = sonderwert(c, direkt[k])
+            elif art != "kdu":
+                werte[k] = kreiswert(c, sk, art, [q for q in sonder if q["kreis"] == k])
         g["werte"] = {k: dict(eur=b, quelle=q, einwohner=einwohner[k], je=b / einwohner[k]) for k, (b, q) in werte.items() if b is not None}
+        g["nachtrag"] = nachtrag(eigen, sk, art, sonder)
         lk = [w["je"] for k, w in g["werte"].items() if k in KREISE and k != "hal"]
         g["n"] = len(lk)
         if g["gruppe"] == "landkreise" and g["n"] >= 3:
             g.update(min=min(lk), max=max(lk), median=statistics.median(lk))
         ergebnis.append(g)
-    return ergebnis, sorted(con)
+    return ergebnis, [k for k in KREISE if k in con]
 
 
 def eur(x, st=2):
@@ -131,17 +164,25 @@ def eur(x, st=2):
 def befunde(ergebnis):
     """Auffällig: Saalekreis liegt außerhalb der Spanne; geordnet nach dem Abstand zum Median in EUR je Einwohner."""
     a = [g for g in ergebnis if "median" in g and not g["min"] <= g["werte"]["sk"]["je"] <= g["max"]]
-    return sorted(a, key=lambda g: -abs(g["werte"]["sk"]["je"] - g["median"]))[:MAX_BEFUNDE]
+    return sorted(a, key=lambda g: -abs(g["werte"]["sk"]["je"] - g["median"]))
 
 
 def lesefassung(ergebnis, vorhanden):
     t = ["# Saalekreis im Vergleich mit den Nachbarkreisen, Haushalt 2026", "",
-         f"**{PLANWERTE}** Alle Werte sind Ansätze 2026 in EUR je Einwohner (Stand 31.12.2024).", "", "## Die auffälligsten Abweichungen", ""]
-    b = befunde(ergebnis)
+         f"**{PLANWERTE}** Alle Werte sind Ansätze 2026 in EUR je Einwohner (Stand 31.12.2024).", "", "## Die größten Abweichungen", ""]
+    alle = befunde(ergebnis)
+    b = alle[:MAX_BEFUNDE]
     for i, g in enumerate(b, 1):
         s = g["werte"]["sk"]["je"]
         lage = "über" if s > g["max"] else "unter"
-        t += [f"{i}. **{g['bezeichnung']}: {eur(s)} EUR, das liegt {lage} allen {g['n']} Landkreisen mit freigegebenem Wert.** Median {eur(g['median'])} EUR, Spanne {eur(g['min'])} bis {eur(g['max'])} EUR ({KURZ[g['groesse']]}, {g['hinweis']}). Frage: {g['frage']}"]
+        t += [f"{i}. **{g['bezeichnung']}: {eur(s)} EUR, das liegt {lage} allen {g['n']} Landkreisen, deren Wert in dieser Größe vorliegt.** Median {eur(g['median'])} EUR, Spanne {eur(g['min'])} bis {eur(g['max'])} EUR ({KURZ[g['groesse']]}, {g['hinweis']}). Frage: {g['frage']}"]
+    if alle[MAX_BEFUNDE:]:
+        t += ["", "Ebenfalls außerhalb der Spanne, mit kleinerem Abstand: " + ", ".join(g["bezeichnung"] for g in alle[MAX_BEFUNDE:]) + "."]
+    neu = [(g, (g["werte"]["sk"]["eur"] + g["nachtrag"]) / SK_EINWOHNER) for g in b if g["nachtrag"]]
+    t += ["", "**Verglichen wird bei allen Kreisen der Hauptplan ohne Nachtrag.** Der 1. Nachtrag 2026 des Saalekreises ändert davon: "
+          + "; ".join(f"{g['bezeichnung']} {eur(g['werte']['sk']['je'])} auf {eur(w)} EUR" for g, w in neu)
+          + " (HH2026_NT1 S. 20). " + ("Die Lage zur Spanne bleibt gleich." if all((w > g["max"]) == (g["werte"]["sk"]["je"] > g["max"]) and (w < g["min"]) == (g["werte"]["sk"]["je"] < g["min"]) for g, w in neu)
+          else "Die Lage zur Spanne ändert sich dadurch bei: " + ", ".join(g["bezeichnung"] for g, w in neu if g["min"] <= w <= g["max"]) + ".")]
     t += ["", "Eine Abweichung ist ein Befund mit einer Frage. Sie ist kein Sparbetrag und sagt nicht, ob eine Leistung zu hoch oder zu niedrig ist. "
           "Fallzahlen liegen für die anderen Kreise kaum vor, deshalb bleiben die Ursachen offen.", "",
           "## Übersicht", "", "| Leistung | Größe | Saalekreis | niedrigster | Median | höchster | Landkreise | Halle* |", "|---|---|---:|---:|---:|---:|---:|---:|"]
@@ -233,7 +274,7 @@ def main():
     (a.ziel / "LESEFASSUNG.md").write_text(md, encoding="utf-8")
     if a.html:
         a.html.write_text(als_html(md), encoding="utf-8")
-    print(f"{len(ergebnis)} Größen, {sum('median' in g for g in ergebnis)} mit Spanne und Median, {len(befunde(ergebnis))} Befunde, Kreise: {', '.join(vorhanden)}")
+    print(f"{len(ergebnis)} Größen, {sum('median' in g for g in ergebnis)} mit Spanne und Median, {len(befunde(ergebnis))} außerhalb der Spanne, Kreise: {', '.join(vorhanden)}")
 
 
 if __name__ == "__main__":

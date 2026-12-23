@@ -8,7 +8,8 @@ HLU;landkreise;Hilfe zum Lebensunterhalt;31111;zuschuss;;Liegt es an der Zahl de
 EGH;landkreise;Eingliederungshilfe SGB IX;31411;zuschuss;;Wie viele Fälle bearbeitet eine Stelle?;nur Verwaltung, die Leistung zahlt das Land
 KRH;landkreise;Krankenhilfe SGB XII;31141;aufwand_ohne_personal;;Welche Personengruppen und welche Erstattungen an die Krankenkassen stehen dahinter?;Erstattungen an Krankenkassen
 GRUSI;landkreise;Grundsicherung im Alter;31161;zuschuss;;Wie viele Fälle bearbeitet eine Stelle?;vor allem Verwaltung
-BUT_BKGG;landkreise;Bildung und Teilhabe BKGG;34511;aufwand_ohne_personal;;Wie viele Kinder nutzen die Leistung?;nach § 6b BKGG
+BUT_SGB2;landkreise;Bildung und Teilhabe SGB II;31261;aufwand_ohne_personal;wb;Wie viele Kinder nutzen die Leistung?;nach § 28 SGB II
+BUT_BKGG;landkreise;Bildung und Teilhabe BKGG;34511;aufwand_ohne_personal;wb;Wie viele Kinder nutzen die Leistung?;nach § 6b BKGG
 BETREUUNG;landkreise;Betreuungsbehörde;34311;zuschuss;;Wie viele Fälle bearbeitet eine Stelle?;fast nur Personal
 KDU_EINMALIG;landkreise;Einmalige Leistungen SGB II;31231;aufwand_ohne_personal;;Wie viele Erstausstattungen werden bewilligt?;nur Leistung
 HZP;landkreise;Hilfe zur Pflege;31121;zuschuss;;Wie viele Fälle bearbeitet eine Stelle?;nur Verwaltung, die Leistung zahlt das Land

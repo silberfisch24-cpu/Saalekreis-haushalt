@@ -16,6 +16,7 @@ KITA;Kindertagesbetreuung;Zuschuss;36111;wb;10213600.00;121694;83.93;WB_HH2026_P
 KDU;Unterkunft und Heizung;Leistungsaufwand;31211;sk;32025000.00;182451;175.53;HH2026_T1 S. 566
 KDU;Unterkunft und Heizung;Leistungsaufwand;31211;blk;31378000.00;173684;180.66;BLK_HH2026_ENTWURF S. 480
 KDU;Unterkunft und Heizung;Leistungsaufwand;31211;msh;32550000.00;129029;252.27;MSH_HH2026_T1 S. 581
+KDU;Unterkunft und Heizung;Leistungsaufwand;31211;abi;28596000.00;153035;186.86;ABI_HH2026_GESAMTPLAN S. 7025
 KDU;Unterkunft und Heizung;Leistungsaufwand;31211;slk;41170000.00;180771;227.75;SLK_HH2026_PLAN S. 49
 UVG;Unterhaltsvorschuss;Zuschuss;34111;sk;3374300.00;182451;18.49;HH2026_T1 S. 634/635
 UVG;Unterhaltsvorschuss;Zuschuss;34111;blk;4395100.00;173684;25.31;BLK_HH2026_ENTWURF S. 501/502
@@ -38,6 +39,7 @@ EGH;Eingliederungshilfe SGB IX;Zuschuss;31411;hal;4028366.00;226767;17.76;HAL_HH
 KRH;Krankenhilfe SGB XII;Aufwand ohne Personal;31141;sk;2416200.00;182451;13.24;HH2026_T1 S. 555/556
 KRH;Krankenhilfe SGB XII;Aufwand ohne Personal;31141;blk;1800200.00;173684;10.36;BLK_HH2026_ENTWURF S. 469
 KRH;Krankenhilfe SGB XII;Aufwand ohne Personal;31141;msh;1219300.00;129029;9.45;MSH_HH2026_T1 S. 571/572
+KRH;Krankenhilfe SGB XII;Aufwand ohne Personal;31141;slk;1300000.00;180771;7.19;SLK_HH2026_PLAN S. 49
 KRH;Krankenhilfe SGB XII;Aufwand ohne Personal;31141;hrz;840100.00;205484;4.09;HRZ_HH2026_09_TEILPLAN4 S. 95
 KRH;Krankenhilfe SGB XII;Aufwand ohne Personal;31141;hal;6031800.00;226767;26.60;HAL_HH2026_BAND1 S. 855
 GRUSI;Grundsicherung im Alter;Zuschuss;31161;sk;1113700.00;182451;6.10;HH2026_T1 S. 561/563/564
@@ -46,9 +48,15 @@ GRUSI;Grundsicherung im Alter;Zuschuss;31161;msh;265800.00;129029;2.06;MSH_HH202
 GRUSI;Grundsicherung im Alter;Zuschuss;31161;hrz;914600.00;205484;4.45;HRZ_HH2026_09_TEILPLAN4 S. 103
 GRUSI;Grundsicherung im Alter;Zuschuss;31161;wb;474400.00;121694;3.90;WB_HH2026_PRODUKTUEBERSICHT S. 3
 GRUSI;Grundsicherung im Alter;Zuschuss;31161;hal;2369574.00;226767;10.45;HAL_HH2026_BAND1 S. 859
+BUT_SGB2;Bildung und Teilhabe SGB II;Aufwand ohne Personal;31261;sk;1820000.00;182451;9.98;HH2026_T1 S. 577
+BUT_SGB2;Bildung und Teilhabe SGB II;Aufwand ohne Personal;31261;blk;1514800.00;173684;8.72;BLK_HH2026_ENTWURF S. 484
+BUT_SGB2;Bildung und Teilhabe SGB II;Aufwand ohne Personal;31261;msh;1800000.00;129029;13.95;MSH_HH2026_T1 S. 587
+BUT_SGB2;Bildung und Teilhabe SGB II;Aufwand ohne Personal;31261;slk;2500000.00;180771;13.83;SLK_HH2026_PLAN S. 87
+BUT_SGB2;Bildung und Teilhabe SGB II;Aufwand ohne Personal;31261;hal;5781550.00;226767;25.50;HAL_HH2026_BAND1 S. 867
 BUT_BKGG;Bildung und Teilhabe BKGG;Aufwand ohne Personal;34511;sk;928000.00;182451;5.09;HH2026_T1 S. 614/615
 BUT_BKGG;Bildung und Teilhabe BKGG;Aufwand ohne Personal;34511;blk;933700.00;173684;5.38;BLK_HH2026_ENTWURF S. 490
 BUT_BKGG;Bildung und Teilhabe BKGG;Aufwand ohne Personal;34511;msh;453700.00;129029;3.52;MSH_HH2026_T1 S. 618/619
+BUT_BKGG;Bildung und Teilhabe BKGG;Aufwand ohne Personal;34511;slk;1050000.00;180771;5.81;SLK_HH2026_PLAN S. 47
 BUT_BKGG;Bildung und Teilhabe BKGG;Aufwand ohne Personal;34511;hrz;1390000.00;205484;6.76;HRZ_HH2026_09_TEILPLAN4 S. 175
 BUT_BKGG;Bildung und Teilhabe BKGG;Aufwand ohne Personal;34511;hal;2230237.00;226767;9.83;HAL_HH2026_BAND1 S. 886
 BETREUUNG;Betreuungsbehörde;Zuschuss;34311;sk;778500.00;182451;4.27;HH2026_T1 S. 609/610
@@ -60,6 +68,7 @@ KDU_EINMALIG;Einmalige Leistungen SGB II;Aufwand ohne Personal;31231;sk;850000.0
 KDU_EINMALIG;Einmalige Leistungen SGB II;Aufwand ohne Personal;31231;msh;580000.00;129029;4.50;MSH_HH2026_T1 S. 585
 KDU_EINMALIG;Einmalige Leistungen SGB II;Aufwand ohne Personal;31231;slk;650000.00;180771;3.60;SLK_HH2026_PLAN S. 87
 KDU_EINMALIG;Einmalige Leistungen SGB II;Aufwand ohne Personal;31231;hrz;375000.00;205484;1.82;HRZ_HH2026_09_TEILPLAN4 S. 115
+KDU_EINMALIG;Einmalige Leistungen SGB II;Aufwand ohne Personal;31231;wb;400000.00;121694;3.29;WB_HH2026_PRODUKTUEBERSICHT S. 3
 KDU_EINMALIG;Einmalige Leistungen SGB II;Aufwand ohne Personal;31231;hal;1623200.00;226767;7.16;HAL_HH2026_BAND1 S. 865
 HZP;Hilfe zur Pflege;Zuschuss;31121;sk;664400.00;182451;3.64;HH2026_T1 S. 552
 HZP;Hilfe zur Pflege;Zuschuss;31121;blk;1103300.00;173684;6.35;BLK_HH2026_ENTWURF S. 467

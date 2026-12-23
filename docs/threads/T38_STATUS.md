@@ -16,4 +16,4 @@
 - Schema ist eingefroren. Änderungen nur durch T38.
 
 - Verrechnung je Kreis (`gemeinsam/verrechnung.csv`), Wohngeld-Zuständigkeit (`gemeinsam/wohngeld_zustaendigkeit.csv`) und Überblick (`VERGLEICHBARKEIT.md`) ergänzt. Entscheidungen von P2 vom 23.12.2026 eingearbeitet. Zerbst belegt, offen: Beleg für Quedlinburg.
-- Vergleichsauswertung `auswertung/` (Ergebnis je Wert mit Quelle, Lesefassung). Anhalt-Bitterfeld erscheint erst nach seinen Einstufungen; danach `auswerten.py` neu laufen lassen.
+- Vergleichsauswertung `auswertung/` (Ergebnis je Wert mit Quelle, Lesefassung). Alle sieben Kreise enthalten; Abzüge nach §§ 9 und 10 FAG bei Anhalt-Bitterfeld in `auswertung/sonderwerte.csv`.

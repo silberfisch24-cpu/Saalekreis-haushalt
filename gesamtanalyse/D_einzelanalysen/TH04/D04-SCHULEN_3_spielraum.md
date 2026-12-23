@@ -22,7 +22,7 @@ Besucht ein Kind die Schule eines anderen Kreises, zahlte der Heimatkreis bisher
 
 ## Was offene Punkte wert wären
 
-- **Einzelmaßnahmen am Bau:** Lägen sie wieder so niedrig wie im Durchschnitt 2020 bis 2027, wären es 2032 2,1 Mio. EUR weniger im Jahr.
+- **Einzelmaßnahmen am Bau:** Lägen sie wieder so niedrig wie im Durchschnitt 2020 bis 2027, wären es 2032 2,7 Mio. EUR weniger im Jahr.
 - **Energie:** 10 % weniger Verbrauch wären 2032 0,3 Mio. EUR im Jahr. Ein Leitfaden für Kommunen nennt 10 bis 20 % ohne größere Investition.[^1]
 - **Reinigung:** 10 % weniger Kosten wären 2032 0,4 Mio. EUR im Jahr.
 - **Container oder Dauerbau:** Weil die Schülerzahl nach 2030 sinkt, passt befristeter Raum besser als ein neues Gebäude. Er muss dann auch wieder abgebaut werden, sonst laufen Mieten von 1,0 Mio. EUR im Jahr weiter.

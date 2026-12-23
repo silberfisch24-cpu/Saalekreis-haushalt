@@ -685,7 +685,7 @@
   "personal_zentrale_it_plus_2026_2027": 1.3683
  },
  "einzelmassnahmen": {
-  "niveau_2024_2027_ohne_container": 4.86,
+  "niveau_2024_2027": 5.3225,
   "mittel_2020_2027": 3.0676,
   "fruehere_planung": {
    "2023": {
@@ -873,7 +873,17 @@
    },
    "abweichung_trend": {
     "trend_2032": 0.3826,
-    "trend_rechnung": "Trend der Schulgruppe (Zuschuss ohne Personal 2020–2025 ab Ist 2025, bereinigt), verteilt wie der Pfad, weil Unterhaltung und Wartung 2027 von den Schulen zu 24321 wechseln; Rechnung in trend_gruppe",
+    "trend_rechnung": "Summe aus trend_teile. Trend der Schulgruppe, verteilt wie der Pfad: Anteil am Plan 2027 je Kostenart, Bau und laufende Unterhaltung bei 24321, weil sie 2027 dorthin wechseln. Nur als Gruppensumme bewerten",
+    "trend_teile": {
+     "bau": 0.0,
+     "unterhalt": 0.0,
+     "energie": 0.0949,
+     "uebrige_kosten_und_schul_it": 0.2877
+    },
+    "ist_ohne_personal": {
+     "2020": 0.2831,
+     "2025": 0.4946
+    },
     "einmaleffekte": [],
     "posten": []
    }
@@ -901,7 +911,17 @@
    },
    "abweichung_trend": {
     "trend_2032": 0.62,
-    "trend_rechnung": "Trend der Schulgruppe (Zuschuss ohne Personal 2020–2025 ab Ist 2025, bereinigt), verteilt wie der Pfad, weil Unterhaltung und Wartung 2027 von den Schulen zu 24321 wechseln; Rechnung in trend_gruppe",
+    "trend_rechnung": "Summe aus trend_teile. Trend der Schulgruppe, verteilt wie der Pfad: Anteil am Plan 2027 je Kostenart, Bau und laufende Unterhaltung bei 24321, weil sie 2027 dorthin wechseln. Nur als Gruppensumme bewerten",
+    "trend_teile": {
+     "bau": 0.0,
+     "unterhalt": 0.0,
+     "energie": 0.0702,
+     "uebrige_kosten_und_schul_it": 0.5498
+    },
+    "ist_ohne_personal": {
+     "2020": 0.3095,
+     "2025": 0.6294
+    },
     "einmaleffekte": [],
     "posten": []
    }
@@ -929,7 +949,17 @@
    },
    "abweichung_trend": {
     "trend_2032": 0.2107,
-    "trend_rechnung": "Trend der Schulgruppe (Zuschuss ohne Personal 2020–2025 ab Ist 2025, bereinigt), verteilt wie der Pfad, weil Unterhaltung und Wartung 2027 von den Schulen zu 24321 wechseln; Rechnung in trend_gruppe",
+    "trend_rechnung": "Summe aus trend_teile. Trend der Schulgruppe, verteilt wie der Pfad: Anteil am Plan 2027 je Kostenart, Bau und laufende Unterhaltung bei 24321, weil sie 2027 dorthin wechseln. Nur als Gruppensumme bewerten",
+    "trend_teile": {
+     "bau": 0.0,
+     "unterhalt": 0.0,
+     "energie": 0.0412,
+     "uebrige_kosten_und_schul_it": 0.1695
+    },
+    "ist_ohne_personal": {
+     "2020": 0.1161,
+     "2025": 0.1452
+    },
     "einmaleffekte": [],
     "posten": []
    }
@@ -957,7 +987,17 @@
    },
    "abweichung_trend": {
     "trend_2032": 0.4446,
-    "trend_rechnung": "Trend der Schulgruppe (Zuschuss ohne Personal 2020–2025 ab Ist 2025, bereinigt), verteilt wie der Pfad, weil Unterhaltung und Wartung 2027 von den Schulen zu 24321 wechseln; Rechnung in trend_gruppe",
+    "trend_rechnung": "Summe aus trend_teile. Trend der Schulgruppe, verteilt wie der Pfad: Anteil am Plan 2027 je Kostenart, Bau und laufende Unterhaltung bei 24321, weil sie 2027 dorthin wechseln. Nur als Gruppensumme bewerten",
+    "trend_teile": {
+     "bau": 0.0,
+     "unterhalt": 0.0,
+     "energie": 0.107,
+     "uebrige_kosten_und_schul_it": 0.3375
+    },
+    "ist_ohne_personal": {
+     "2020": 0.1332,
+     "2025": 0.2537
+    },
     "einmaleffekte": [],
     "posten": []
    }
@@ -985,7 +1025,17 @@
    },
    "abweichung_trend": {
     "trend_2032": 0.2656,
-    "trend_rechnung": "Trend der Schulgruppe (Zuschuss ohne Personal 2020–2025 ab Ist 2025, bereinigt), verteilt wie der Pfad, weil Unterhaltung und Wartung 2027 von den Schulen zu 24321 wechseln; Rechnung in trend_gruppe",
+    "trend_rechnung": "Summe aus trend_teile. Trend der Schulgruppe, verteilt wie der Pfad: Anteil am Plan 2027 je Kostenart, Bau und laufende Unterhaltung bei 24321, weil sie 2027 dorthin wechseln. Nur als Gruppensumme bewerten",
+    "trend_teile": {
+     "bau": 0.0,
+     "unterhalt": 0.0,
+     "energie": 0.0696,
+     "uebrige_kosten_und_schul_it": 0.196
+    },
+    "ist_ohne_personal": {
+     "2020": 0.1891,
+     "2025": 0.5017
+    },
     "einmaleffekte": [],
     "posten": []
    }
@@ -1013,7 +1063,17 @@
    },
    "abweichung_trend": {
     "trend_2032": 0.4564,
-    "trend_rechnung": "Trend der Schulgruppe (Zuschuss ohne Personal 2020–2025 ab Ist 2025, bereinigt), verteilt wie der Pfad, weil Unterhaltung und Wartung 2027 von den Schulen zu 24321 wechseln; Rechnung in trend_gruppe",
+    "trend_rechnung": "Summe aus trend_teile. Trend der Schulgruppe, verteilt wie der Pfad: Anteil am Plan 2027 je Kostenart, Bau und laufende Unterhaltung bei 24321, weil sie 2027 dorthin wechseln. Nur als Gruppensumme bewerten",
+    "trend_teile": {
+     "bau": 0.0,
+     "unterhalt": 0.0,
+     "energie": 0.1235,
+     "uebrige_kosten_und_schul_it": 0.3329
+    },
+    "ist_ohne_personal": {
+     "2020": 0.3771,
+     "2025": 1.0487
+    },
     "einmaleffekte": [],
     "posten": []
    }
@@ -1041,7 +1101,17 @@
    },
    "abweichung_trend": {
     "trend_2032": 0.2663,
-    "trend_rechnung": "Trend der Schulgruppe (Zuschuss ohne Personal 2020–2025 ab Ist 2025, bereinigt), verteilt wie der Pfad, weil Unterhaltung und Wartung 2027 von den Schulen zu 24321 wechseln; Rechnung in trend_gruppe",
+    "trend_rechnung": "Summe aus trend_teile. Trend der Schulgruppe, verteilt wie der Pfad: Anteil am Plan 2027 je Kostenart, Bau und laufende Unterhaltung bei 24321, weil sie 2027 dorthin wechseln. Nur als Gruppensumme bewerten",
+    "trend_teile": {
+     "bau": 0.0,
+     "unterhalt": 0.0,
+     "energie": 0.0118,
+     "uebrige_kosten_und_schul_it": 0.2545
+    },
+    "ist_ohne_personal": {
+     "2020": 0.1583,
+     "2025": 0.2478
+    },
     "einmaleffekte": [],
     "posten": []
    }
@@ -1069,7 +1139,17 @@
    },
    "abweichung_trend": {
     "trend_2032": 0.3567,
-    "trend_rechnung": "Trend der Schulgruppe (Zuschuss ohne Personal 2020–2025 ab Ist 2025, bereinigt), verteilt wie der Pfad, weil Unterhaltung und Wartung 2027 von den Schulen zu 24321 wechseln; Rechnung in trend_gruppe",
+    "trend_rechnung": "Summe aus trend_teile. Trend der Schulgruppe, verteilt wie der Pfad: Anteil am Plan 2027 je Kostenart, Bau und laufende Unterhaltung bei 24321, weil sie 2027 dorthin wechseln. Nur als Gruppensumme bewerten",
+    "trend_teile": {
+     "bau": 0.0,
+     "unterhalt": 0.0,
+     "energie": 0.0455,
+     "uebrige_kosten_und_schul_it": 0.3112
+    },
+    "ist_ohne_personal": {
+     "2020": 0.2605,
+     "2025": 0.3353
+    },
     "einmaleffekte": [],
     "posten": []
    }
@@ -1097,7 +1177,17 @@
    },
    "abweichung_trend": {
     "trend_2032": 0.3156,
-    "trend_rechnung": "Trend der Schulgruppe (Zuschuss ohne Personal 2020–2025 ab Ist 2025, bereinigt), verteilt wie der Pfad, weil Unterhaltung und Wartung 2027 von den Schulen zu 24321 wechseln; Rechnung in trend_gruppe",
+    "trend_rechnung": "Summe aus trend_teile. Trend der Schulgruppe, verteilt wie der Pfad: Anteil am Plan 2027 je Kostenart, Bau und laufende Unterhaltung bei 24321, weil sie 2027 dorthin wechseln. Nur als Gruppensumme bewerten",
+    "trend_teile": {
+     "bau": 0.0,
+     "unterhalt": 0.0,
+     "energie": 0.0627,
+     "uebrige_kosten_und_schul_it": 0.2529
+    },
+    "ist_ohne_personal": {
+     "2020": 0.3118,
+     "2025": 0.4698
+    },
     "einmaleffekte": [],
     "posten": []
    }
@@ -1125,7 +1215,17 @@
    },
    "abweichung_trend": {
     "trend_2032": 0.3215,
-    "trend_rechnung": "Trend der Schulgruppe (Zuschuss ohne Personal 2020–2025 ab Ist 2025, bereinigt), verteilt wie der Pfad, weil Unterhaltung und Wartung 2027 von den Schulen zu 24321 wechseln; Rechnung in trend_gruppe",
+    "trend_rechnung": "Summe aus trend_teile. Trend der Schulgruppe, verteilt wie der Pfad: Anteil am Plan 2027 je Kostenart, Bau und laufende Unterhaltung bei 24321, weil sie 2027 dorthin wechseln. Nur als Gruppensumme bewerten",
+    "trend_teile": {
+     "bau": 0.0,
+     "unterhalt": 0.0,
+     "energie": 0.0644,
+     "uebrige_kosten_und_schul_it": 0.2572
+    },
+    "ist_ohne_personal": {
+     "2020": 0.2883,
+     "2025": 0.381
+    },
     "einmaleffekte": [],
     "posten": []
    }
@@ -1153,7 +1253,17 @@
    },
    "abweichung_trend": {
     "trend_2032": 0.4298,
-    "trend_rechnung": "Trend der Schulgruppe (Zuschuss ohne Personal 2020–2025 ab Ist 2025, bereinigt), verteilt wie der Pfad, weil Unterhaltung und Wartung 2027 von den Schulen zu 24321 wechseln; Rechnung in trend_gruppe",
+    "trend_rechnung": "Summe aus trend_teile. Trend der Schulgruppe, verteilt wie der Pfad: Anteil am Plan 2027 je Kostenart, Bau und laufende Unterhaltung bei 24321, weil sie 2027 dorthin wechseln. Nur als Gruppensumme bewerten",
+    "trend_teile": {
+     "bau": 0.0,
+     "unterhalt": 0.0,
+     "energie": 0.1235,
+     "uebrige_kosten_und_schul_it": 0.3063
+    },
+    "ist_ohne_personal": {
+     "2020": 0.2914,
+     "2025": 0.3922
+    },
     "einmaleffekte": [],
     "posten": []
    }
@@ -1181,7 +1291,17 @@
    },
    "abweichung_trend": {
     "trend_2032": 0.6593,
-    "trend_rechnung": "Trend der Schulgruppe (Zuschuss ohne Personal 2020–2025 ab Ist 2025, bereinigt), verteilt wie der Pfad, weil Unterhaltung und Wartung 2027 von den Schulen zu 24321 wechseln; Rechnung in trend_gruppe",
+    "trend_rechnung": "Summe aus trend_teile. Trend der Schulgruppe, verteilt wie der Pfad: Anteil am Plan 2027 je Kostenart, Bau und laufende Unterhaltung bei 24321, weil sie 2027 dorthin wechseln. Nur als Gruppensumme bewerten",
+    "trend_teile": {
+     "bau": 0.0,
+     "unterhalt": 0.0,
+     "energie": 0.0969,
+     "uebrige_kosten_und_schul_it": 0.5624
+    },
+    "ist_ohne_personal": {
+     "2020": 0.5546,
+     "2025": 0.6482
+    },
     "einmaleffekte": [],
     "posten": []
    }
@@ -1209,7 +1329,17 @@
    },
    "abweichung_trend": {
     "trend_2032": 0.7253,
-    "trend_rechnung": "Trend der Schulgruppe (Zuschuss ohne Personal 2020–2025 ab Ist 2025, bereinigt), verteilt wie der Pfad, weil Unterhaltung und Wartung 2027 von den Schulen zu 24321 wechseln; Rechnung in trend_gruppe",
+    "trend_rechnung": "Summe aus trend_teile. Trend der Schulgruppe, verteilt wie der Pfad: Anteil am Plan 2027 je Kostenart, Bau und laufende Unterhaltung bei 24321, weil sie 2027 dorthin wechseln. Nur als Gruppensumme bewerten",
+    "trend_teile": {
+     "bau": 0.0,
+     "unterhalt": 0.0,
+     "energie": 0.1637,
+     "uebrige_kosten_und_schul_it": 0.5616
+    },
+    "ist_ohne_personal": {
+     "2020": 0.6557,
+     "2025": 1.2083
+    },
     "einmaleffekte": [],
     "posten": []
    }
@@ -1237,7 +1367,17 @@
    },
    "abweichung_trend": {
     "trend_2032": 0.4358,
-    "trend_rechnung": "Trend der Schulgruppe (Zuschuss ohne Personal 2020–2025 ab Ist 2025, bereinigt), verteilt wie der Pfad, weil Unterhaltung und Wartung 2027 von den Schulen zu 24321 wechseln; Rechnung in trend_gruppe",
+    "trend_rechnung": "Summe aus trend_teile. Trend der Schulgruppe, verteilt wie der Pfad: Anteil am Plan 2027 je Kostenart, Bau und laufende Unterhaltung bei 24321, weil sie 2027 dorthin wechseln. Nur als Gruppensumme bewerten",
+    "trend_teile": {
+     "bau": 0.0,
+     "unterhalt": 0.0,
+     "energie": 0.0973,
+     "uebrige_kosten_und_schul_it": 0.3385
+    },
+    "ist_ohne_personal": {
+     "2020": 0.3573,
+     "2025": 0.4511
+    },
     "einmaleffekte": [],
     "posten": []
    }
@@ -1265,7 +1405,17 @@
    },
    "abweichung_trend": {
     "trend_2032": 1.3021,
-    "trend_rechnung": "Trend der Schulgruppe (Zuschuss ohne Personal 2020–2025 ab Ist 2025, bereinigt), verteilt wie der Pfad, weil Unterhaltung und Wartung 2027 von den Schulen zu 24321 wechseln; Rechnung in trend_gruppe",
+    "trend_rechnung": "Summe aus trend_teile. Trend der Schulgruppe, verteilt wie der Pfad: Anteil am Plan 2027 je Kostenart, Bau und laufende Unterhaltung bei 24321, weil sie 2027 dorthin wechseln. Nur als Gruppensumme bewerten",
+    "trend_teile": {
+     "bau": 0.0,
+     "unterhalt": 0.0,
+     "energie": 0.2584,
+     "uebrige_kosten_und_schul_it": 1.0437
+    },
+    "ist_ohne_personal": {
+     "2020": 1.2622,
+     "2025": 1.9235
+    },
     "einmaleffekte": [],
     "posten": []
    }
@@ -1293,7 +1443,17 @@
    },
    "abweichung_trend": {
     "trend_2032": 0.6634,
-    "trend_rechnung": "Trend der Schulgruppe (Zuschuss ohne Personal 2020–2025 ab Ist 2025, bereinigt), verteilt wie der Pfad, weil Unterhaltung und Wartung 2027 von den Schulen zu 24321 wechseln; Rechnung in trend_gruppe",
+    "trend_rechnung": "Summe aus trend_teile. Trend der Schulgruppe, verteilt wie der Pfad: Anteil am Plan 2027 je Kostenart, Bau und laufende Unterhaltung bei 24321, weil sie 2027 dorthin wechseln. Nur als Gruppensumme bewerten",
+    "trend_teile": {
+     "bau": 0.0,
+     "unterhalt": 0.0,
+     "energie": 0.1311,
+     "uebrige_kosten_und_schul_it": 0.5323
+    },
+    "ist_ohne_personal": {
+     "2020": 0.2822,
+     "2025": 1.066
+    },
     "einmaleffekte": [],
     "posten": []
    }
@@ -1321,7 +1481,17 @@
    },
    "abweichung_trend": {
     "trend_2032": 0.4569,
-    "trend_rechnung": "Trend der Schulgruppe (Zuschuss ohne Personal 2020–2025 ab Ist 2025, bereinigt), verteilt wie der Pfad, weil Unterhaltung und Wartung 2027 von den Schulen zu 24321 wechseln; Rechnung in trend_gruppe",
+    "trend_rechnung": "Summe aus trend_teile. Trend der Schulgruppe, verteilt wie der Pfad: Anteil am Plan 2027 je Kostenart, Bau und laufende Unterhaltung bei 24321, weil sie 2027 dorthin wechseln. Nur als Gruppensumme bewerten",
+    "trend_teile": {
+     "bau": 0.0,
+     "unterhalt": 0.0,
+     "energie": 0.0759,
+     "uebrige_kosten_und_schul_it": 0.381
+    },
+    "ist_ohne_personal": {
+     "2020": 0.3097,
+     "2025": 0.4625
+    },
     "einmaleffekte": [],
     "posten": []
    }
@@ -1349,7 +1519,17 @@
    },
    "abweichung_trend": {
     "trend_2032": 0.3643,
-    "trend_rechnung": "Trend der Schulgruppe (Zuschuss ohne Personal 2020–2025 ab Ist 2025, bereinigt), verteilt wie der Pfad, weil Unterhaltung und Wartung 2027 von den Schulen zu 24321 wechseln; Rechnung in trend_gruppe",
+    "trend_rechnung": "Summe aus trend_teile. Trend der Schulgruppe, verteilt wie der Pfad: Anteil am Plan 2027 je Kostenart, Bau und laufende Unterhaltung bei 24321, weil sie 2027 dorthin wechseln. Nur als Gruppensumme bewerten",
+    "trend_teile": {
+     "bau": 0.0,
+     "unterhalt": 0.0,
+     "energie": 0.1172,
+     "uebrige_kosten_und_schul_it": 0.2471
+    },
+    "ist_ohne_personal": {
+     "2020": 0.2344,
+     "2025": 0.375
+    },
     "einmaleffekte": [],
     "posten": []
    }
@@ -1377,7 +1557,17 @@
    },
    "abweichung_trend": {
     "trend_2032": 0.4065,
-    "trend_rechnung": "Trend der Schulgruppe (Zuschuss ohne Personal 2020–2025 ab Ist 2025, bereinigt), verteilt wie der Pfad, weil Unterhaltung und Wartung 2027 von den Schulen zu 24321 wechseln; Rechnung in trend_gruppe",
+    "trend_rechnung": "Summe aus trend_teile. Trend der Schulgruppe, verteilt wie der Pfad: Anteil am Plan 2027 je Kostenart, Bau und laufende Unterhaltung bei 24321, weil sie 2027 dorthin wechseln. Nur als Gruppensumme bewerten",
+    "trend_teile": {
+     "bau": 0.0,
+     "unterhalt": 0.0,
+     "energie": 0.1126,
+     "uebrige_kosten_und_schul_it": 0.2939
+    },
+    "ist_ohne_personal": {
+     "2020": 0.157,
+     "2025": 1.0162
+    },
     "einmaleffekte": [],
     "posten": []
    }
@@ -1405,7 +1595,17 @@
    },
    "abweichung_trend": {
     "trend_2032": 0.1968,
-    "trend_rechnung": "Trend der Schulgruppe (Zuschuss ohne Personal 2020–2025 ab Ist 2025, bereinigt), verteilt wie der Pfad, weil Unterhaltung und Wartung 2027 von den Schulen zu 24321 wechseln; Rechnung in trend_gruppe",
+    "trend_rechnung": "Summe aus trend_teile. Trend der Schulgruppe, verteilt wie der Pfad: Anteil am Plan 2027 je Kostenart, Bau und laufende Unterhaltung bei 24321, weil sie 2027 dorthin wechseln. Nur als Gruppensumme bewerten",
+    "trend_teile": {
+     "bau": 0.0,
+     "unterhalt": 0.0,
+     "energie": 0.0479,
+     "uebrige_kosten_und_schul_it": 0.149
+    },
+    "ist_ohne_personal": {
+     "2020": 0.1254,
+     "2025": 0.3126
+    },
     "einmaleffekte": [],
     "posten": []
    }
@@ -1433,7 +1633,17 @@
    },
    "abweichung_trend": {
     "trend_2032": 0.5437,
-    "trend_rechnung": "Trend der Schulgruppe (Zuschuss ohne Personal 2020–2025 ab Ist 2025, bereinigt), verteilt wie der Pfad, weil Unterhaltung und Wartung 2027 von den Schulen zu 24321 wechseln; Rechnung in trend_gruppe",
+    "trend_rechnung": "Summe aus trend_teile. Trend der Schulgruppe, verteilt wie der Pfad: Anteil am Plan 2027 je Kostenart, Bau und laufende Unterhaltung bei 24321, weil sie 2027 dorthin wechseln. Nur als Gruppensumme bewerten",
+    "trend_teile": {
+     "bau": 0.0,
+     "unterhalt": 0.0,
+     "energie": 0.1447,
+     "uebrige_kosten_und_schul_it": 0.3991
+    },
+    "ist_ohne_personal": {
+     "2020": 0.3316,
+     "2025": 0.5115
+    },
     "einmaleffekte": [],
     "posten": []
    }
@@ -1461,7 +1671,17 @@
    },
    "abweichung_trend": {
     "trend_2032": 0.2641,
-    "trend_rechnung": "Trend der Schulgruppe (Zuschuss ohne Personal 2020–2025 ab Ist 2025, bereinigt), verteilt wie der Pfad, weil Unterhaltung und Wartung 2027 von den Schulen zu 24321 wechseln; Rechnung in trend_gruppe",
+    "trend_rechnung": "Summe aus trend_teile. Trend der Schulgruppe, verteilt wie der Pfad: Anteil am Plan 2027 je Kostenart, Bau und laufende Unterhaltung bei 24321, weil sie 2027 dorthin wechseln. Nur als Gruppensumme bewerten",
+    "trend_teile": {
+     "bau": 0.0,
+     "unterhalt": 0.0,
+     "energie": 0.0295,
+     "uebrige_kosten_und_schul_it": 0.2346
+    },
+    "ist_ohne_personal": {
+     "2020": 0.5699,
+     "2025": 0.2875
+    },
     "einmaleffekte": [],
     "posten": []
    }
@@ -1489,7 +1709,17 @@
    },
    "abweichung_trend": {
     "trend_2032": 0.3083,
-    "trend_rechnung": "Trend der Schulgruppe (Zuschuss ohne Personal 2020–2025 ab Ist 2025, bereinigt), verteilt wie der Pfad, weil Unterhaltung und Wartung 2027 von den Schulen zu 24321 wechseln; Rechnung in trend_gruppe",
+    "trend_rechnung": "Summe aus trend_teile. Trend der Schulgruppe, verteilt wie der Pfad: Anteil am Plan 2027 je Kostenart, Bau und laufende Unterhaltung bei 24321, weil sie 2027 dorthin wechseln. Nur als Gruppensumme bewerten",
+    "trend_teile": {
+     "bau": 0.0,
+     "unterhalt": 0.0,
+     "energie": 0.1006,
+     "uebrige_kosten_und_schul_it": 0.2077
+    },
+    "ist_ohne_personal": {
+     "2020": 0.029,
+     "2025": 0.7486
+    },
     "einmaleffekte": [],
     "posten": []
    }
@@ -1517,7 +1747,17 @@
    },
    "abweichung_trend": {
     "trend_2032": 1.3749,
-    "trend_rechnung": "Trend der Schulgruppe (Zuschuss ohne Personal 2020–2025 ab Ist 2025, bereinigt), verteilt wie der Pfad, weil Unterhaltung und Wartung 2027 von den Schulen zu 24321 wechseln; Rechnung in trend_gruppe",
+    "trend_rechnung": "Summe aus trend_teile. Trend der Schulgruppe, verteilt wie der Pfad: Anteil am Plan 2027 je Kostenart, Bau und laufende Unterhaltung bei 24321, weil sie 2027 dorthin wechseln. Nur als Gruppensumme bewerten",
+    "trend_teile": {
+     "bau": 0.0,
+     "unterhalt": 0.0,
+     "energie": 0.1145,
+     "uebrige_kosten_und_schul_it": 1.2604
+    },
+    "ist_ohne_personal": {
+     "2020": 0.0,
+     "2025": 0.7124
+    },
     "einmaleffekte": [],
     "posten": []
    }
@@ -1545,7 +1785,17 @@
    },
    "abweichung_trend": {
     "trend_2032": 1.3204,
-    "trend_rechnung": "Trend der Schulgruppe (Zuschuss ohne Personal 2020–2025 ab Ist 2025, bereinigt), verteilt wie der Pfad, weil Unterhaltung und Wartung 2027 von den Schulen zu 24321 wechseln; Rechnung in trend_gruppe",
+    "trend_rechnung": "Summe aus trend_teile. Trend der Schulgruppe, verteilt wie der Pfad: Anteil am Plan 2027 je Kostenart, Bau und laufende Unterhaltung bei 24321, weil sie 2027 dorthin wechseln. Nur als Gruppensumme bewerten",
+    "trend_teile": {
+     "bau": 0.0,
+     "unterhalt": 0.0,
+     "energie": 0.251,
+     "uebrige_kosten_und_schul_it": 1.0695
+    },
+    "ist_ohne_personal": {
+     "2020": 0.8978,
+     "2025": 1.6671
+    },
     "einmaleffekte": [],
     "posten": []
    }
@@ -1556,45 +1806,56 @@
    "ohne_personal": {
     "real": {
      "2027": 6.6463,
-     "2028": 11.752,
-     "2029": 12.4204,
-     "2030": 13.0969,
-     "2031": 13.7072,
-     "2032": 14.332
+     "2028": 12.2307,
+     "2029": 12.9158,
+     "2030": 13.6097,
+     "2031": 14.2379,
+     "2032": 14.8813
     },
     "best": {
      "2027": 6.6463,
-     "2028": 11.752,
-     "2029": 12.4204,
-     "2030": 13.0969,
-     "2031": 13.7072,
-     "2032": 14.332
+     "2028": 12.2307,
+     "2029": 12.9158,
+     "2030": 13.6097,
+     "2031": 14.2379,
+     "2032": 14.8813
     }
    },
    "abweichung_trend": {
-    "trend_2032": 14.872,
-    "trend_rechnung": "Trend der Schulgruppe (Zuschuss ohne Personal 2020–2025 ab Ist 2025, bereinigt), verteilt wie der Pfad, weil Unterhaltung und Wartung 2027 von den Schulen zu 24321 wechseln; Rechnung in trend_gruppe",
+    "trend_2032": 15.4213,
+    "trend_rechnung": "Summe aus trend_teile. Trend der Schulgruppe, verteilt wie der Pfad: Anteil am Plan 2027 je Kostenart, Bau und laufende Unterhaltung bei 24321, weil sie 2027 dorthin wechseln. Nur als Gruppensumme bewerten",
+    "trend_teile": {
+     "bau": 6.3215,
+     "unterhalt": 4.1745,
+     "energie": 0.0,
+     "uebrige_kosten_und_schul_it": 4.3853,
+     "gast": 0.54
+    },
+    "ist_ohne_personal": {
+     "2020": 1.5966,
+     "2025": 1.776
+    },
     "einmaleffekte": [
      {
       "jahr": 2025,
       "mio": 4.7262,
       "typ": "stufe",
-      "beleg": "Ist 521102: HH2025_T1 S. 375–507, HH2026_T1 S. 383–510, HH2027_T1 S. 375–492; Container: HH2027_T1 S. 101 (22118-521102-01.0163); Bildungsausschuss 12.10.2026, Niederschrift (letzte Erweiterung in Mücheln)",
-      "text": "Einzelmaßnahmen am Bau: Anlauf von 0,2 (2023) auf 5,4 (2025) ist kein Dauerwachstum; angesetzt ist das Niveau 2024–2027 ohne den Container Mücheln 2027 (1,85), Auflösung von Rückstellungen entfällt (HH2027_T1 S. 55)"
+      "beleg": "Ist 521102: HH2025_T1 S. 375–507, HH2026_T1 S. 383–510, HH2027_T1 S. 375–492; Einzelmaßnahmen 2027: HH2027_T1 S. 98–102",
+      "text": "Einzelmaßnahmen am Bau: Anlauf von 0,2 (2023) auf 5,4 (2025) ist kein Dauerwachstum; angesetzt ist das Niveau 2024–2027, Auflösung von Rückstellungen entfällt (HH2027_T1 S. 55)"
      },
      {
       "jahr": 2025,
       "mio": 2.9045,
       "typ": "stufe",
-      "beleg": "Bildungsausschuss 23.02.2026, Unterlage Sanierungsmaßnahmen an Schulen",
-      "text": "Laufende Unterhaltung und Wartung: einmaliger Sprung 2024 auf ein neues Niveau; fortgeschrieben wird der höhere Plan 2027 (Verwaltung: rund 2,60 Mio. EUR fortlaufend)"
+      "beleg": "Bildungsausschuss 23.02.2026, Unterlage Sanierungsmaßnahmen an Schulen, PDF S. 18; Niederschrift, PDF S. 2",
+      "text": "Laufende Unterhaltung und Wartung: Stufe 2024 (1,6 auf 2,7 Mio. EUR), laut Verwaltung rund 2,60 Mio. EUR fortlaufend"
      },
      {
       "jahr": 2025,
       "mio": 2.2527,
       "typ": "stufe",
       "beleg": "HH2023_HP S. 43; HH2025_T1 S. 44",
-      "text": "Heizung und Strom: Preissprung 2022/2023, seither fast gleich"
+      "text": "Heizung und Strom: Stufen 2022 und 2024 (2023 auf 2024: 1,8 auf 2,2 Mio. EUR), 2025 nur 2 % mehr"
      },
      {
       "jahr": 2025,
@@ -1611,6 +1872,13 @@
       "best_mio": -0.54,
       "beleg": "SchulG LSA §§ 70, 86a (Änderung in Kraft seit 15.07.2025)",
       "text": "Gastschulbeiträge zwischen Kreisen entfallen"
+     },
+     {
+      "art": "fortschreibung",
+      "real_mio": 0.0,
+      "best_mio": 0.0,
+      "beleg": "",
+      "text": "Unterhaltung (4.17) und Energie der Gruppe (2.99 Mio. EUR 2032) sind Plan 2027 mit 3,5 % im Jahr, eine Annahme ohne eigenen Beleg; sie steckt im Trend und im Pfad, daher kein Abstand"
      }
     ]
    }
@@ -1638,7 +1906,17 @@
    },
    "abweichung_trend": {
     "trend_2032": 0.0133,
-    "trend_rechnung": "Trend der Schulgruppe (Zuschuss ohne Personal 2020–2025 ab Ist 2025, bereinigt), verteilt wie der Pfad, weil Unterhaltung und Wartung 2027 von den Schulen zu 24321 wechseln; Rechnung in trend_gruppe",
+    "trend_rechnung": "Summe aus trend_teile. Trend der Schulgruppe, verteilt wie der Pfad: Anteil am Plan 2027 je Kostenart, Bau und laufende Unterhaltung bei 24321, weil sie 2027 dorthin wechseln. Nur als Gruppensumme bewerten",
+    "trend_teile": {
+     "bau": 0.0,
+     "unterhalt": 0.0,
+     "energie": 0.0,
+     "uebrige_kosten_und_schul_it": 0.0133
+    },
+    "ist_ohne_personal": {
+     "2020": -0.0025,
+     "2025": 0.5504
+    },
     "einmaleffekte": [],
     "posten": []
    }
@@ -1666,7 +1944,17 @@
    },
    "abweichung_trend": {
     "trend_2032": 0.295,
-    "trend_rechnung": "Trend der Schulgruppe (Zuschuss ohne Personal 2020–2025 ab Ist 2025, bereinigt), verteilt wie der Pfad, weil Unterhaltung und Wartung 2027 von den Schulen zu 24321 wechseln; Rechnung in trend_gruppe",
+    "trend_rechnung": "Summe aus trend_teile. Trend der Schulgruppe, verteilt wie der Pfad: Anteil am Plan 2027 je Kostenart, Bau und laufende Unterhaltung bei 24321, weil sie 2027 dorthin wechseln. Nur als Gruppensumme bewerten",
+    "trend_teile": {
+     "bau": 0.0,
+     "unterhalt": 0.0,
+     "energie": 0.1107,
+     "uebrige_kosten_und_schul_it": 0.1843
+    },
+    "ist_ohne_personal": {
+     "2020": 0.0948,
+     "2025": 0.5464
+    },
     "einmaleffekte": [],
     "posten": []
    }
@@ -1694,7 +1982,17 @@
    },
    "abweichung_trend": {
     "trend_2032": 0.1672,
-    "trend_rechnung": "Trend der Schulgruppe (Zuschuss ohne Personal 2020–2025 ab Ist 2025, bereinigt), verteilt wie der Pfad, weil Unterhaltung und Wartung 2027 von den Schulen zu 24321 wechseln; Rechnung in trend_gruppe",
+    "trend_rechnung": "Summe aus trend_teile. Trend der Schulgruppe, verteilt wie der Pfad: Anteil am Plan 2027 je Kostenart, Bau und laufende Unterhaltung bei 24321, weil sie 2027 dorthin wechseln. Nur als Gruppensumme bewerten",
+    "trend_teile": {
+     "bau": 0.0,
+     "unterhalt": 0.0,
+     "energie": 0.0773,
+     "uebrige_kosten_und_schul_it": 0.0899
+    },
+    "ist_ohne_personal": {
+     "2020": 0.1143,
+     "2025": 0.6009
+    },
     "einmaleffekte": [],
     "posten": []
    }
@@ -1722,7 +2020,17 @@
    },
    "abweichung_trend": {
     "trend_2032": 0.1148,
-    "trend_rechnung": "Trend der Schulgruppe (Zuschuss ohne Personal 2020–2025 ab Ist 2025, bereinigt), verteilt wie der Pfad, weil Unterhaltung und Wartung 2027 von den Schulen zu 24321 wechseln; Rechnung in trend_gruppe",
+    "trend_rechnung": "Summe aus trend_teile. Trend der Schulgruppe, verteilt wie der Pfad: Anteil am Plan 2027 je Kostenart, Bau und laufende Unterhaltung bei 24321, weil sie 2027 dorthin wechseln. Nur als Gruppensumme bewerten",
+    "trend_teile": {
+     "bau": 0.0,
+     "unterhalt": 0.0,
+     "energie": 0.0572,
+     "uebrige_kosten_und_schul_it": 0.0576
+    },
+    "ist_ohne_personal": {
+     "2020": 0.0774,
+     "2025": 0.111
+    },
     "einmaleffekte": [],
     "posten": []
    }
@@ -1750,7 +2058,17 @@
    },
    "abweichung_trend": {
     "trend_2032": 0.2154,
-    "trend_rechnung": "Trend der Schulgruppe (Zuschuss ohne Personal 2020–2025 ab Ist 2025, bereinigt), verteilt wie der Pfad, weil Unterhaltung und Wartung 2027 von den Schulen zu 24321 wechseln; Rechnung in trend_gruppe",
+    "trend_rechnung": "Summe aus trend_teile. Trend der Schulgruppe, verteilt wie der Pfad: Anteil am Plan 2027 je Kostenart, Bau und laufende Unterhaltung bei 24321, weil sie 2027 dorthin wechseln. Nur als Gruppensumme bewerten",
+    "trend_teile": {
+     "bau": 0.0,
+     "unterhalt": 0.0,
+     "energie": 0.0778,
+     "uebrige_kosten_und_schul_it": 0.1376
+    },
+    "ist_ohne_personal": {
+     "2020": 0.1241,
+     "2025": 0.1445
+    },
     "einmaleffekte": [],
     "posten": []
    }
@@ -1778,7 +2096,17 @@
    },
    "abweichung_trend": {
     "trend_2032": 0.2378,
-    "trend_rechnung": "Trend der Schulgruppe (Zuschuss ohne Personal 2020–2025 ab Ist 2025, bereinigt), verteilt wie der Pfad, weil Unterhaltung und Wartung 2027 von den Schulen zu 24321 wechseln; Rechnung in trend_gruppe",
+    "trend_rechnung": "Summe aus trend_teile. Trend der Schulgruppe, verteilt wie der Pfad: Anteil am Plan 2027 je Kostenart, Bau und laufende Unterhaltung bei 24321, weil sie 2027 dorthin wechseln. Nur als Gruppensumme bewerten",
+    "trend_teile": {
+     "bau": 0.0,
+     "unterhalt": 0.0,
+     "energie": 0.0702,
+     "uebrige_kosten_und_schul_it": 0.1676
+    },
+    "ist_ohne_personal": {
+     "2020": 0.1399,
+     "2025": 0.2051
+    },
     "einmaleffekte": [],
     "posten": []
    }
@@ -1806,7 +2134,17 @@
    },
    "abweichung_trend": {
     "trend_2032": 0.1344,
-    "trend_rechnung": "Trend der Schulgruppe (Zuschuss ohne Personal 2020–2025 ab Ist 2025, bereinigt), verteilt wie der Pfad, weil Unterhaltung und Wartung 2027 von den Schulen zu 24321 wechseln; Rechnung in trend_gruppe",
+    "trend_rechnung": "Summe aus trend_teile. Trend der Schulgruppe, verteilt wie der Pfad: Anteil am Plan 2027 je Kostenart, Bau und laufende Unterhaltung bei 24321, weil sie 2027 dorthin wechseln. Nur als Gruppensumme bewerten",
+    "trend_teile": {
+     "bau": 0.0,
+     "unterhalt": 0.0,
+     "energie": 0.0417,
+     "uebrige_kosten_und_schul_it": 0.0927
+    },
+    "ist_ohne_personal": {
+     "2020": 0.106,
+     "2025": 0.1315
+    },
     "einmaleffekte": [],
     "posten": []
    }
@@ -1951,38 +2289,38 @@
  "pfad_summe_mit_weiteren": {
   "real": {
    "2027": 25.558,
-   "2028": 24.137,
-   "2029": 25.138,
-   "2030": 26.288,
-   "2031": 27.449,
-   "2032": 28.635
+   "2028": 24.616,
+   "2029": 25.633,
+   "2030": 26.801,
+   "2031": 27.979,
+   "2032": 29.185
   },
   "best": {
    "2027": 25.558,
-   "2028": 24.137,
-   "2029": 25.138,
-   "2030": 26.288,
-   "2031": 27.449,
-   "2032": 28.635
+   "2028": 24.616,
+   "2029": 25.633,
+   "2030": 26.801,
+   "2031": 27.979,
+   "2032": 29.185
   }
  },
  "pfad_summe": {
   "personal_2027": 5.2922,
   "real": {
    "2027": 25.6938,
-   "2028": 24.1681,
-   "2029": 25.2154,
-   "2030": 26.3372,
-   "2031": 27.4565,
-   "2032": 28.6015
+   "2028": 24.6468,
+   "2029": 25.7109,
+   "2030": 26.8499,
+   "2031": 27.9872,
+   "2032": 29.1508
   },
   "best": {
    "2027": 25.6938,
-   "2028": 24.1681,
-   "2029": 25.2154,
-   "2030": 26.3372,
-   "2031": 27.4565,
-   "2032": 28.6015
+   "2028": 24.6468,
+   "2029": 25.7109,
+   "2030": 26.8499,
+   "2031": 27.9872,
+   "2032": 29.1508
   },
   "finanzplanung": {
    "2027": 25.6938,
@@ -2055,11 +2393,11 @@
     "2032": 1.4073
    },
    "bau_einzeln": {
-    "2028": 5.0301,
-    "2029": 5.2062,
-    "2030": 5.3884,
-    "2031": 5.577,
-    "2032": 5.7722
+    "2028": 5.5088,
+    "2029": 5.7016,
+    "2030": 5.9012,
+    "2031": 6.1077,
+    "2032": 6.3215
    },
    "bau_laufend": {
     "2028": 2.9625,
@@ -2183,11 +2521,11 @@
     "2032": 1.4073
    },
    "bau_einzeln": {
-    "2028": 5.0301,
-    "2029": 5.2062,
-    "2030": 5.3884,
-    "2031": 5.577,
-    "2032": 5.7722
+    "2028": 5.5088,
+    "2029": 5.7016,
+    "2030": 5.9012,
+    "2031": 6.1077,
+    "2032": 6.3215
    },
    "bau_laufend": {
     "2028": 2.9625,
@@ -2246,20 +2584,20 @@
     "2032": 0.7754
    }
   },
-  "wachstum_real_ab_plan_2027": 2.2,
-  "wachstum_best_ab_plan_2027": 2.2,
-  "wachstum_real_ab_ist_2025": 5.0,
-  "wachstum_best_ab_ist_2025": 5.0,
+  "wachstum_real_ab_plan_2027": 2.6,
+  "wachstum_best_ab_plan_2027": 2.6,
+  "wachstum_real_ab_ist_2025": 5.3,
+  "wachstum_best_ab_ist_2025": 5.3,
   "wachstum_real_2028_2032": 4.3,
   "wachstum_best_2028_2032": 4.3,
   "wachstum_ist_2020_2025": 13.3,
   "kosten_ohne_personal_2027": 29.1066
  },
  "trend_gruppe": {
-  "trend_2032": 29.1415,
+  "trend_2032": 29.6908,
   "teile": {
    "uebrige_kosten": 14.9643,
-   "bau": 5.7722,
+   "bau": 6.3215,
    "unterhalt": 4.1745,
    "energie": 2.9904,
    "schul_it": 0.7002,
@@ -2291,7 +2629,7 @@
    ],
    [
     "bau",
-    -13.7882
+    -13.2389
    ],
    [
     "unterhalt",
@@ -2311,7 +2649,7 @@
    ],
    [
     "bereinigter Trend",
-    29.1415
+    29.6908
    ],
    [
     "Gastschulbeiträge entfallen",
@@ -2319,7 +2657,11 @@
    ]
   ],
   "unbereinigt_2032": 48.7633,
-  "zuschlag_2032": 0.7754
+  "zuschlag_2032": 0.7754,
+  "unterhalt_mit_rate_2024_2025": {
+   "rate": 8.6,
+   "mehr_2032": 1.143
+  }
  },
  "gegenprobe_unguenstig": {
   "einzelmassnahmen_wie_plan_2027": {
@@ -2336,24 +2678,24 @@
   "gastschulbeitraege_bleiben": {
    "pfad": {
     "2027": 25.6938,
-    "2028": 24.7081,
-    "2029": 25.7554,
-    "2030": 26.8772,
-    "2031": 27.9965,
-    "2032": 29.1415
+    "2028": 25.1868,
+    "2029": 26.2509,
+    "2030": 27.3899,
+    "2031": 28.5272,
+    "2032": 29.6908
    },
-   "wachstum_ab_plan_2027": 2.6
+   "wachstum_ab_plan_2027": 2.9
   },
   "uebrige_kosten_wachsen_wie_2023_bis_2025": {
    "pfad": {
     "2027": 25.6938,
-    "2028": 24.6056,
-    "2029": 26.0905,
-    "2030": 27.6498,
-    "2031": 29.2067,
-    "2032": 30.7893
+    "2028": 25.0843,
+    "2029": 26.586,
+    "2030": 28.1626,
+    "2031": 29.7374,
+    "2032": 31.3386
    },
-   "wachstum_ab_plan_2027": 3.7
+   "wachstum_ab_plan_2027": 4.1
   },
   "alle_drei": {
    "pfad": {
@@ -2369,11 +2711,11 @@
  },
  "einzelwirkung": {
   "offen_einzelmassnahmen_wie_2020_bis_2027": {
-   "2028": 1.8551,
-   "2029": 1.9201,
-   "2030": 1.9873,
-   "2031": 2.0568,
-   "2032": 2.1288
+   "2028": 2.3338,
+   "2029": 2.4155,
+   "2030": 2.5001,
+   "2031": 2.5876,
+   "2032": 2.6781
   },
   "offen_energie_10_prozent": {
    "2028": 0.0782,

@@ -18,7 +18,7 @@ Gefragt wird nur, was Haushalt, Ausschussunterlagen und amtliche Statistik nicht
 
 ## Kritische Punkte
 
-1. **Der Bau entscheidet über das Ergebnis.** Bleiben die Einzelmaßnahmen so hoch wie im Plan 2027, liegt der Zuschuss 2032 um 2,4 Mio. EUR höher als erwartet.
+1. **Der Bau entscheidet über das Ergebnis.** Bleiben die Einzelmaßnahmen so hoch wie im Plan 2027, liegt der Zuschuss 2032 um 1,9 Mio. EUR höher als erwartet.
 2. **Aufschieben spart nicht.** Wer Dächer oder Leitungen nicht erneuert, zahlt später meist mehr. Ein niedrigeres Bauprogramm ist deshalb nur dann ein Gewinn, wenn der größte Nachholbedarf 2027 abgearbeitet ist. Das ist nicht belegt.
 3. **Der neue Schulentwicklungsplan kommt spät.** Nach Auskunft der Verwaltung entsteht er erst bis zum Schuljahr 2029. Bis dahin fehlt eine aktuelle Grundlage für Raumbedarf und Container.[^q1]
 4. **Der Neubau der Förderschule Merseburg/Mücheln ist nicht eingerechnet.** Kosten und Beschluss stehen aus; er steht auf der Risikoliste (Teil C, Teil V).

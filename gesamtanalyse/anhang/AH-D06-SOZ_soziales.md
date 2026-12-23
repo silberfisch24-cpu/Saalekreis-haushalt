@@ -143,7 +143,6 @@ VwV ist die Verwaltungsvorschrift des Bundes von 2017.[^q19] Sie nennt noch höc
 |---|---|---|---|---|
 | Aussage der Verwaltung, 22.09.2025 | – | – | – | 19 |
 | Berechnung der Verwaltung, 10.11.2025 | 9,1 | 2,0 | 1,9 | **13,1** |
-| dieselbe Berechnung mit 7.352 Vorgängen (eigene Rechnung) | 12,0 | 2,0 | 1,9 | 15,9 |
 | Stellenplan 2027, nur Sachbearbeitung | 14,45 | 4,55 | – | 19,0 |
 | davon besetzt am 30.06.2026 | 13,1 | 4,1 | – | 17,2 |
 
@@ -153,14 +152,12 @@ Die 19 Stellen stimmen genau mit der Sachbearbeitung im Stellenplan überein; ge
 
 **Übliche Fehlzeiten sind schon eingerechnet.** Der Kreis teilt die Stunden durch 1.590 Stunden je Kraft und Jahr und schlägt vorher 10 % Rüstzeit auf. Die 1.590 Stunden sind die Normalarbeitszeit der KGSt; Urlaub, Feiertage und durchschnittliche Krankheit sind darin abgezogen.[^q26] Ob auch Fortbildung abgezogen ist und welche Wochenarbeitszeit zugrunde liegt, ist nicht belegt. Ein weiterer Zuschlag für gewöhnliche Ausfälle wäre also doppelt gerechnet.
 
-**Zwei Mengen auf derselben Folie.** Die Berechnung rechnet mit 5.522 Vorgängen. Bei der Gegenprüfung steht als Erläuterung aber „7352 + 10% = 8087“, gerechnet wird dort mit 6.074 (5.522 plus 10 %). Ob 7.352 ein älterer oder ein richtigerer Wert ist, sagt die Folie nicht (10.11.2025, S. 9). Das Ergebnis von 13,1 hängt also an der Menge.
-
 **Was in der Berechnung steckt**
 
 | Arbeit beim Wohngeld | Menge im Jahr | Stunden | Stellen |
 |---|---|---|---|
 | Anträge, Erhöhungen, Änderungen, Aufhebungen | 5.522 | 11.251 | 7,8 |
-| Gegenprüfung aller Fälle durch eine zweite Person | 6.074 | 1.256 | 0,9 |
+| Gegenprüfung aller Fälle durch eine zweite Person[^1] | 6.074 | 1.256 | 0,9 |
 | Datenabgleich | 1.930 | 563 | 0,4 |
 | Zurückgezogene Anträge, Vorabrechnungen | 268 | 101 | 0,1 |
 
@@ -182,8 +179,7 @@ Für Änderungen bleibt damit rund **ein Vorgang je Fall und Jahr**, nicht vier 
 
 | Weg | Stellen Wohngeld | Einordnung |
 |---|---|---|
-| Berechnung des Kreises mit Anteil an gemeinsamen Arbeiten | 10,7 | Hauptwert, mit 5.522 Vorgängen |
-| Dieselbe Berechnung mit 7.352 Vorgängen | 13,6 | entspräche etwa der heutigen Besetzung |
+| Berechnung des Kreises mit Anteil an gemeinsamen Arbeiten | 10,7 | Hauptwert; ohne gemeinsame Arbeiten 9,1 |
 | Tatsächliche Leistung 2025: rund 600 Vorgänge je anwesender Kraft, 5.700 Vorgänge | 9,4 | nicht direkt vergleichbar: zählt nur Anwesende, längere Krankheit und Einarbeitung sind schon abgezogen; in Stellen gerechnet etwas höher. Grafik abgelesen, ab September Prognose |
 | Vier Vorgänge je Fall, wie im Ausschuss genannt | 17 bis 18 | nur wenn die Menge belegt wird |
 | **Sachbearbeitung im Plan 2027 / besetzt am 30.06.2026** | **14,45 / 13,1** | |
@@ -196,7 +192,7 @@ Einschließlich Bildung und Teilhabe stehen 13,1 berechnete Stellen 19,0 geplant
 
 - **Rückstand.** Die letzte veröffentlichte Zahl offener Anträge ist 680 (August 2023). Ende 2025 rechnete die Verwaltung mit vier Monaten Bearbeitungsdauer. Bei rund 575 Vorgängen im Monat wären das höchstens 2.300 offene Vorgänge; rund 700 wären beim Richtwert des Landes normal. Abzubauen wären also höchstens rund 1.600.
 - **Abbau.** Beim Wohngeld sind 2,4 Stellen mehr besetzt als dauerhaft berechnet. Sie schaffen rechnerisch rund 1.300 bis 1.500 Vorgänge im Jahr. Der Rückstand wäre damit nach gut einem Jahr abgebaut, spätestens im Lauf des Jahres 2027.
-- **Folge für die Frage.** Gilt die Menge von 5.522, war das zusätzliche Personal für den Rückstand nötig, aber nicht auf Dauer. Dann passen unbefristete Stellen nicht zum vorübergehenden Zweck. Gilt 7.352, passt die heutige Besetzung etwa zum Dauerbedarf, der Plan liegt noch leicht darüber. Bei vier Vorgängen je Fall ist auch der Plan nicht zu hoch.
+- **Folge für die Frage.** Stimmt die Berechnung des Kreises, war das zusätzliche Personal für den Rückstand nötig, aber nicht auf Dauer. Dann passen unbefristete Stellen nicht zum vorübergehenden Zweck. Fallen vier Vorgänge je Fall an, ist der Plan nicht zu hoch.
 
 **Wie aus befristeten Stellen dauerhafte wurden**
 
@@ -213,7 +209,6 @@ Quellen: Folie des Sozialamts vom 10.11.2025, S. 8; Arbeitsmenge aus der Anlage 
 
 **Was gegen „zu viele Stellen“ spricht**
 
-- Auf der Folie steht auch die höhere Menge von 7.352 Vorgängen.
 - Rückstände, Leitung und Einarbeitung sind in der Berechnung nicht enthalten. Von rund 12,9 geführten Stellen arbeiteten 2025 im Schnitt nur 8,2 wirklich mit (Grafik abgelesen); längere Krankheit und Einarbeitung zählt die Verwaltung dabei ab. Übliche Krankheit deckt die Berechnung ab, eine so große Lücke nicht.
 - Einarbeitung dauert rund sechs Monate, eine Neubesetzung insgesamt elf (Kreisausschuss 19.02.2025, S. 4). Befristet Beschäftigte wechselten häufig auf Dauerstellen.
 - Das Ministerium hat 2025 die lange Bearbeitungsdauer angesprochen. Lange Wartezeiten treffen Haushalte mit wenig Geld.
@@ -235,7 +230,7 @@ Die Folien wurden nach der Sitzung bereitgestellt. Die Niederschrift erwähnt we
 
 **Angaben, die zur Klärung nötig sind**
 
-1. Welche Menge gilt, 5.522 oder 7.352? Dazu die Vorgänge 2024, 2025 und 2026 je Monat, getrennt nach Erstantrag, Folgeantrag, Erhöhungsantrag, Änderung von Amts wegen, Ablehnung und Rückforderung.
+1. Vorgänge 2024, 2025 und 2026 je Monat, getrennt nach Erstantrag, Folgeantrag, Erhöhungsantrag, Änderung von Amts wegen, Ablehnung und Rückforderung.
 2. Offene Anträge am 31.12.2025 und 31.12.2026, dazu das Alter der ältesten Anträge.
 3. Anlass der Zwischenprüfungen, und wie oft sich dadurch der Bescheid änderte.
 4. Herleitung der Zeiten (105, 120 und 180 Minuten): gemessen, geschätzt oder übernommen?
@@ -243,6 +238,7 @@ Die Folien wurden nach der Sitzung bereitgestellt. Die Niederschrift erwähnt we
 6. Tatsächlich anwesende Kräfte je Monat seit Januar 2025.
 7. Anteil der Bewilligungen über mehr als zwölf Monate.
 8. Zeitpunkt, zu dem der Rückstand abgebaut sein soll, und Verwendung der Stellen danach.
+9. Bedeutung der Zahl 7.352 in der Zeile zur Gegenprüfung.
 
 **Mögliche Folgen, falls sich der niedrigere Dauerbedarf bestätigt und der Rückstand abgebaut ist:** Abgänge nicht nachbesetzen, die befristete Stelle Ende Oktober 2027 auslaufen lassen oder Beschäftigte in Bereiche mit offenem Bedarf umsetzen. Beträge stehen allein im Querschnitt Personal.
 
@@ -250,7 +246,7 @@ Die Folien wurden nach der Sitzung bereitgestellt. Die Niederschrift erwähnt we
 
 | Möglichkeit | Was die Verwaltung sagt | Was Recht und Zahlen zeigen | Ergebnis |
 |---|---|---|---|
-| Stellen an der Bemessung ausrichten | Die Organisation habe den Bedarf „sehr sorgfältig“ geprüft; eine externe Betrachtung „werde ausdrücklich begrüßt“ (22.09.2025, S. 2–3) | 13,1 berechnet (15,9 mit der höheren Menge), 19 geplant; Rückstände nicht beziffert | zuerst klären |
+| Stellen an der Bemessung ausrichten | Die Organisation habe den Bedarf „sehr sorgfältig“ geprüft; eine externe Betrachtung „werde ausdrücklich begrüßt“ (22.09.2025, S. 2–3) | 13,1 berechnet, 19 geplant; Rückstände nicht beziffert | zuerst klären |
 | Übliche Rentenerhöhung nicht neu bescheiden | Prüfung „aufgrund von Renten-, Miet- und Betriebskostenanpassungen“ (22.09.2025, S. 2) | keine Pflicht unter 15 % Änderung. Meldet der Haushalt etwas, ist aber ein Bescheid nötig | offen |
 | Rentnern 24 Monate bewilligen | keine Aussage gefunden; Fälle seien schwieriger, „oftmals Mehrpersonenhaushalte“ (23.09.2024, S. 4) | Bund nennt Rentner ausdrücklich. 66 % der Haushalte im Kreisgebiet mit Merseburg leben 2025 vor allem von Rente (2022: 68 %); Mehrpersonenhaushalte stiegen von 405 auf 920[^q21] | möglich |
 | Gegenprüfung begrenzen | alle Fälle, davon 30 % vollständig (10.11.2025, S. 9) | nur bei Überlastung und mit Zustimmung der Fachaufsicht | möglich, höchstens 0,9 Stellen |
@@ -433,6 +429,7 @@ Beides ist ein Befund, kein Sparbetrag, und fließt nicht in die Rechnung ein.
 
 Für die Stellschrauben wurde kein übertragbares Beispiel mit geprüfter Einsparung gefunden. Der hessische Rechnungshof fand 2011 bei der Krankenhilfe für Asylbewerber Korrekturen von 4,8 % der geprüften Kosten;[^q13] das betrifft ein anderes Gesetz und eine andere Abrechnung und wird deshalb nicht angesetzt. Auch die Reform der Grundsicherung 2026 entlastet die Kommunen bundesweit bei der Unterkunft nur um 16 Mio. EUR im Jahr;[^q14] ein Betrag für den Kreis ist daraus nicht ableitbar.
 
+[^1]: Die Textzeile der Folie nennt „7352 + 10% = 8087“, gerechnet ist mit 6.074 (5.522 plus 10 %). Woher 7.352 stammt, sagt die Folie nicht. In der Gegenprüfung eingesetzt, ergäben sich 9,4 statt 9,1 Stellen.
 [^q1]: HH 2022 Entwurf S. 522–580; HH 2023 S. 528–588; HH 2024 S. 544–622; HH 2025 S. 551–622; HH 2026 S. 550–618; HH 2027 S. 546–610 (je Produkt in der Datengrundlage Teil D)
 [^q2]: HH 2027 Teil I S. 60
 [^q3]: HH-Pläne 2022–2027, Kennzahlen Produkte 31211 und 31141; StaLa Sachsen-Anhalt, Bericht 6K101, Ausgaben S. 6 (2020, 2021) und S. 7 (ab 2022), Lebensunterhalt S. 10 (2020, 2021) und S. 11 (ab 2022), Grundsicherung S. 22

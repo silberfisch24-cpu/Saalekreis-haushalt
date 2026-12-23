@@ -37,7 +37,7 @@
 - Dauerbedarf Wohngeld (eigene Rechnung): 10,7 Stellen nach der Berechnung des Kreises einschließlich gemeinsamer Arbeiten, 9,4 nach der Leistung 2025, 17 bis 18 nur bei vier Vorgängen je Fall. Rückstand höchstens rund 1.600 Vorgänge über dem Normalmaß, rechnerisch in gut einem Jahr abzubauen.
 - Aufteilung Erst-/Folgeantrag/Änderung ist Annahme (Bundeswert 20 % Erstanträge); Ist-Zahlen je Art fehlen.
 - Zuständigkeit: Das Land legt sie fest (§ 3 Abs. 3 AllgZustVO-Kom); im Kreis bearbeitet nur Merseburg selbst. Kreiszahlen ohne, StaLa-Zahlen mit Merseburg; der „Zahlfall“ im Haushaltsplan ist nicht erklärt.
-- Menge unklar (Prüfbefund P2): Die Folie nennt 5.522 und 7.352 Vorgänge. Mit 7.352 wären es 15,9 statt 13,1 Stellen, beim Wohngeld 13,6 statt 10,7.
+- Maßgeblich ist die Tabelle auf Folie 9 (9,1 Stellen, 5.522 Vorgänge). Die Textzeile zur Gegenprüfung nennt 7.352; dort eingesetzt wären es 9,4. Herkunft nicht erklärt, nur Fußnote im Anhang.
 - Vorgemerkt: Niederschrift des Sozialausschusses vom 09.11.2026 nachtragen, sobald sie online ist. Veröffentlichte Unterlagen enthalten keine Personaldarstellung (Abruf 23.12.2026).
 - Nicht verwenden: Entlastung der Länder 11,84 Mio. EUR (BT-Drs. 21/9694), sie beruht auf gestrichenen Kürzungen.
 - Nicht gefunden: Landeserlasse 21.12.2022 und 17.07.2023, Verkündung des neuen Gesetzes.

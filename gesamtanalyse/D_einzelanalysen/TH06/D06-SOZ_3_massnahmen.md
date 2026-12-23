@@ -11,7 +11,7 @@ titel: Personal bei Wohngeld, Eingliederungshilfe und Asyl; Stellschrauben
 ![Bis 2025 folgte das Personal den Fällen; der Sprung 2026 soll Rückstände abbauen](grafiken/D06-SOZ_3.svg)[^q1]
 
 - **Aus befristet wurde dauerhaft.** 2024 waren vier befristete Stellen für die Wohngeldreform eingeplant. Heute ist nur noch **eine Stelle befristet, bis 31. Oktober 2027**. Die Dauerstellen stiegen von 7,1 (2024) auf 15,2 (2027, mit Leitung).[^q7]
-- **Mehr Dauerstellen als berechnet.** Nur Wohngeld: berechnet **9,1** Stellen, mit Anteil an gemeinsamen Arbeiten **10,7**; besetzt 13,1, geplant 14,45. Übliche Fehlzeiten sind enthalten, die Zahl der Vorgänge ist unklar.[^q6]
+- **Mehr Dauerstellen als berechnet.** Nur Wohngeld: berechnet **9,1** Stellen, mit Anteil an gemeinsamen Arbeiten 10,7; besetzt 13,1, geplant 14,45. Übliche Fehlzeiten sind enthalten, Rückstände nicht.[^q6]
 - **Mit Bildung und Teilhabe:** berechnet 13,1, besetzt 17,2, geplant 19,0.
 
 | Möglichkeit | Rechtslage | Angabe der Verwaltung | Ergebnis |

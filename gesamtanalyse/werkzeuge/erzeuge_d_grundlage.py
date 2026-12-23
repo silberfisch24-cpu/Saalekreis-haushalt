@@ -203,7 +203,7 @@ def kapitelpfade(annahmen):
     Fehlt eine Datei oder der Schlüssel, wird sie übersprungen (Kapitel noch nicht auf main)."""
     out = {}
     for name in annahmen.get("kapitelpfade", []):
-        f = TEIL_D / name
+        f = TEIL_D / name if name.startswith("TH") else REPO / "gesamtanalyse" / name   # Teil D relativ, sonst ab gesamtanalyse/
         if not f.exists():
             continue
         d = json.loads(f.read_text(encoding="utf-8")).get("pfad_zuschussbedarf") or {}

@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 350" width="760" height="350" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12" role="img" aria-labelledby="t d">
-<title id="t">Beide Bereiche starten 2027 niedrig; wer die Substanz erhält, liegt bei den Straßen über dem Zielpfad</title>
+<title id="t">Beide Bereiche starten 2027 niedrig; danach wachsen sie schneller als der Zielpfad</title>
 <desc id="d">Zuschuss ohne Personal, Ist 2018–2025, Plan 2026–2030, erreichbarer Pfad 2028–2032 und Zielpfad 3,5 % ab Plan 2027</desc>
 <rect width="760" height="350" fill="#ffffff"/>
 <line x1="50.0" y1="290.0" x2="300.0" y2="290.0" stroke="#5b6b67" stroke-width="1"/>
@@ -23,11 +23,11 @@
 <polyline points="208.4,178.7 225.1,174.9 241.9,170.8 258.6,166.7 275.3,162.3 292.0,157.9" fill="none" stroke="#6b4c9a" stroke-width="2" stroke-dasharray="6 3"/>
 <polyline points="58.0,194.3 74.7,163.0 91.4,202.8 108.1,188.1 124.9,204.9 141.6,211.9 158.3,174.7 175.0,82.5" fill="none" stroke="#17211f" stroke-width="2.5"/>
 <polyline points="175.0,82.5 191.7,150.0 208.4,178.7 225.1,166.0 241.9,161.8 258.6,148.0" fill="none" stroke="#6e7b77" stroke-width="2.2" stroke-dasharray="6 4"/>
-<polyline points="208.4,178.7 225.1,150.5 241.9,144.4 258.6,138.3 275.3,132.1 292.0,126.0" fill="none" stroke="#0072b2" stroke-width="2.4"/>
-<polyline points="208.4,178.7 225.1,150.5 241.9,144.4 258.6,138.3 275.3,136.7 292.0,130.7" fill="none" stroke="#0072b2" stroke-width="2.4" stroke-dasharray="2 2"/>
-<text x="296.0" y="130.0" font-size="11" fill="#0072b2" text-anchor="start" font-weight="600">real. 9,6</text>
-<text x="296.0" y="143.0" font-size="11" fill="#0072b2" text-anchor="start" font-weight="600">Best 9,3</text>
-<text x="296.0" y="161.9" font-size="11" fill="#6b4c9a" text-anchor="start" font-weight="600">Ziel 7,7</text>
+<polyline points="208.4,178.7 225.1,169.4 241.9,162.1 258.6,154.3 275.3,148.2 292.0,142.1" fill="none" stroke="#0072b2" stroke-width="2.4"/>
+<polyline points="208.4,178.7 225.1,169.4 241.9,162.1 258.6,154.3 275.3,152.8 292.0,146.8" fill="none" stroke="#0072b2" stroke-width="2.4" stroke-dasharray="2 2"/>
+<text x="296.0" y="146.1" font-size="11" fill="#0072b2" text-anchor="start" font-weight="600">real. 8,6</text>
+<text x="296.0" y="159.1" font-size="11" fill="#0072b2" text-anchor="start" font-weight="600">Best 8,4</text>
+<text x="296.0" y="172.1" font-size="11" fill="#6b4c9a" text-anchor="start" font-weight="600">Ziel 7,7</text>
 <text x="175.0" y="73.5" font-size="11" fill="#17211f" text-anchor="end" font-weight="600">12,1</text>
 <text x="208.4" y="196.7" font-size="11" fill="#6e7b77" text-anchor="middle" font-weight="600">6,5</text>
 <text x="58.0" y="306.0" font-size="10.5" fill="#17211f" text-anchor="middle">2018</text>
@@ -57,11 +57,11 @@
 <polyline points="583.4,192.4 600.1,189.0 616.9,185.5 633.6,181.8 650.3,178.0 667.0,174.1" fill="none" stroke="#6b4c9a" stroke-width="2" stroke-dasharray="6 3"/>
 <polyline points="433.0,252.2 449.7,234.4 466.4,251.8 483.1,246.9 499.9,232.1 516.6,234.3 533.3,205.8 550.0,223.2" fill="none" stroke="#17211f" stroke-width="2.5"/>
 <polyline points="550.0,223.2 566.7,197.0 583.4,192.4 600.1,188.2 616.9,206.3 633.6,198.9" fill="none" stroke="#6e7b77" stroke-width="2.2" stroke-dasharray="6 4"/>
-<polyline points="583.4,192.4 600.1,188.2 616.9,188.7 633.6,185.0 650.3,182.1 667.0,179.1" fill="none" stroke="#0072b2" stroke-width="2.4"/>
-<polyline points="583.4,192.4 600.1,188.7 616.9,189.6 633.6,189.0 650.3,186.2 667.0,183.3" fill="none" stroke="#0072b2" stroke-width="2.4" stroke-dasharray="2 2"/>
-<text x="671.0" y="178.1" font-size="11" fill="#6b4c9a" text-anchor="start" font-weight="600">Ziel 6,8</text>
-<text x="671.0" y="191.1" font-size="11" fill="#0072b2" text-anchor="start" font-weight="600">real. 6,5</text>
-<text x="671.0" y="204.1" font-size="11" fill="#0072b2" text-anchor="start" font-weight="600">Best 6,2</text>
+<polyline points="583.4,192.4 600.1,188.4 616.9,183.1 633.6,176.4 650.3,173.1 667.0,169.9" fill="none" stroke="#0072b2" stroke-width="2.4"/>
+<polyline points="583.4,192.4 600.1,188.8 616.9,184.0 633.6,180.3 650.3,177.3 667.0,174.2" fill="none" stroke="#0072b2" stroke-width="2.4" stroke-dasharray="2 2"/>
+<text x="671.0" y="173.9" font-size="11" fill="#0072b2" text-anchor="start" font-weight="600">real. 7,0</text>
+<text x="671.0" y="186.9" font-size="11" fill="#6b4c9a" text-anchor="start" font-weight="600">Ziel 6,8</text>
+<text x="671.0" y="199.9" font-size="11" fill="#0072b2" text-anchor="start" font-weight="600">Best 6,8</text>
 <text x="550.0" y="241.2" font-size="11" fill="#17211f" text-anchor="end" font-weight="600">3,9</text>
 <text x="583.4" y="210.4" font-size="11" fill="#6e7b77" text-anchor="middle" font-weight="600">5,7</text>
 <text x="433.0" y="306.0" font-size="10.5" fill="#17211f" text-anchor="middle">2018</text>

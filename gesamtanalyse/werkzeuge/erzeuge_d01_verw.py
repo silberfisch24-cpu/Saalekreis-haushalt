@@ -19,10 +19,10 @@ Rechenregeln
   - Best Case = realistisch: Für keine Dämpfung ist eine Höhe belegt (B4). Die 25 % auf die freiwilligen Produkte 11114 und 11183 zählen im
     Sparbündel der Szenarien und stehen nur nachrichtlich hier.
   - Plan über Ist (Minderausgabe der IT) ist ein Befund, keine Maßnahme (B4); gezeigt als Gegenprobe.
-  - Abstand zum Ist-Trend (abweichung_trend, DOKUPRAXIS B0): Ist ohne Personal, Fachverfahren aller Ämter bei 11161 gezählt, linear aus Ist 2020 und
-    Ist 2025, fortgeschrieben ab Ist 2025. Einmaleffekte im Ist sind nicht belegt.
-    Posten „plan_niveau“: Plan 2027 minus Trend 2027; erklärt nur das Ausgangsniveau und zählt nicht als Abweichung.
-    Posten „fortschreibung“: der Rest bis 2032 (Preise 3,5 % im Jahr, Abschreibung, wegfallende Ausgaben 2027), zählt ebenfalls nicht.
+  - Abstand zum Trend (abweichung_trend, DOKUPRAXIS B0): Niveau Plan 2027, dann fünf Jahre linear mit der Ist-Steigung 2020–2025, ohne Personal,
+    Fachverfahren aller Ämter im Ist bei 11161 gezählt. Einmaleffekte im Ist sind nicht belegt.
+    Posten „fortschreibung“: Pfad 2032 minus Trend 2032 (Preise 3,5 % im Jahr, Abschreibung, wegfallende Ausgaben 2027), zählt nicht.
+    Posten „plan_niveau“: Plan 2027 minus Ist-Trend 2027, nur Hinweis, geht nicht in die Summe ein und zählt nicht.
     Bei den 16 Produkten neben 11161 gilt nur die Summe, weil sie neu zugeschnitten sind.
   - Personal steht nur im Querschnitt Personal, der Pfad enthält es nicht.
 """
@@ -185,30 +185,30 @@ def main():
     basis = {p: {j: it[j] if p == IT else op_p[p][j] - sum(d[j] for (q, z, k), d in konten.items() if q == p and fach(q, z, k)) for j in (2020, 2025)}
              for p in PRODUKTE}
     steig = {p: (b[2025] - b[2020]) / 5 for p, b in basis.items()}
-    trend = {p: {j: basis[p][2025] + steig[p] * (j - 2025) for j in (2027, ZIEL)} for p in PRODUKTE}
-    niveau = {p: op_p[p][2027] - trend[p][2027] for p in PRODUKTE}
+    trend = {p: op_p[p][2027] + steig[p] * (ZIEL - 2027) for p in PRODUKTE}
+    niveau = {p: op_p[p][2027] - basis[p][2025] - 2 * steig[p] for p in PRODUKTE}
     for p in PRODUKTE:
-        t32, niv = r(trend[p][ZIEL]), r(niveau[p])
-        rest = r(r(je_produkt[p][ZIEL]) - t32 - niv)
+        t32, niv = r(trend[p]), r(niveau[p])
+        rest = r(r(je_produkt[p][ZIEL]) - t32)
         woher = ("einschließlich Miete und Wartung der Fachverfahren, die im Ist bei den Fachämtern gebucht sind" if p == IT else
                  "ohne Fachverfahren, die ab Plan 2026 bei 11161 stehen; bewertet wird nur die Summe der 16 übrigen Produkte")
         pfade[p]["abweichung_trend"] = dict(
-            trend_2032=t32, trend_rechnung=f"Ist 2025 {g.de(basis[p][2025], 3)} + 7 × {g.de(steig[p], 4)} Mio. EUR ohne Personal, linear aus Ist 2020 und Ist 2025; {woher}",
+            trend_2032=t32, trend_rechnung=f"Plan 2027 {g.de(op_p[p][2027], 3)} + 5 × {g.de(steig[p], 4)} Mio. EUR ohne Personal, Steigung aus Ist 2020 und Ist 2025; {woher}",
             einmaleffekte=[],
             posten=[dict(art="plan_niveau", real_mio=niv, best_mio=niv, beleg=f"HH2027_T1 S. {PLANSEITE[p]}",
-                         text="Plan 2027 gegenüber dem Trend 2027 (positiv: Plan höher)"),
+                         text="Plan 2027 gegen Ist-Trend 2027, nur Hinweis, zählt nicht und geht nicht in die Summe ein"),
                     dict(art="fortschreibung", real_mio=rest, best_mio=rest, beleg="Rechenregeln des Kapitels (3,5 % im Jahr, Finanzplanung für Abschreibung)",
                          text="Verlauf 2027 bis 2032 gegenüber dem Trend, einschließlich der Ausgaben 2027, die ab 2028 wegfallen")])
-    abstand = {n: dict(trend_2032=r(sum(trend[p][ZIEL] for p in ps)), pfad_2032=r(sum(je_produkt[p][ZIEL] for p in ps)),
+    abstand = {n: dict(trend_2032=r(sum(trend[p] for p in ps)), pfad_2032=r(sum(je_produkt[p][ZIEL] for p in ps)),
                        steigung_je_jahr=r(sum(steig[p] for p in ps)), plan_niveau=r(sum(niveau[p] for p in ps)),
-                       fortschreibung=r(sum(je_produkt[p][ZIEL] - trend[p][ZIEL] - niveau[p] for p in ps)),
-                       trend_ab_plan_2027=r(sum(op_p[p][2027] + steig[p] * (ZIEL - 2027) for p in ps)))
+                       fortschreibung=r(sum(je_produkt[p][ZIEL] - trend[p] for p in ps)))
                for n, ps in (("it", [IT]), ("uebrige", [p for p in PRODUKTE if p != IT]), ("zusammen", PRODUKTE))}
     # Nur Unsicherheit (B0): Das Ist 2025 der IT fällt gegen 2024. Ausgleichsgerade der Logarithmen über alle sechs Jahre statt nur Anfang und Ende.
     log = {j: math.log(it[j]) for j in IST}
     steigung = sum((j - 2022.5) * v for j, v in log.items()) / sum((j - 2022.5) ** 2 for j in IST)
     gerade = lambda j: math.exp(sum(log.values()) / len(log) + steigung * (j - 2022.5))
-    abstand["it"]["ausgleichsgerade"] = dict(wachstum_prozent=r((math.exp(steigung) - 1) * 100, 1), wert_2025=r(gerade(2025)), trend_2032=r(gerade(ZIEL)))
+    abstand["it"]["ausgleichsgerade"] = dict(wachstum_prozent=r((math.exp(steigung) - 1) * 100, 1), wert_2025=r(gerade(2025)),
+                                             trend_2032=r(op_p[IT][2027] * math.exp(steigung) ** (ZIEL - 2027)))
     ziel_2032 = real[2027] * (1 + ZIELPFAD) ** (ZIEL - 2027)
     ohne_wahl = lambda konto_liste: summe_konten(lambda p, z, k: k in konto_liste and p != WAHLEN)
     porto, papier = ohne_wahl(PORTO), ohne_wahl(PAPIER)

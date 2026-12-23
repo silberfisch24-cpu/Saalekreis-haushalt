@@ -133,20 +133,20 @@ Negative Werte bedeuten: Erträge und Verrechnungen sind höher als die Kosten o
 
 Die erste Zeile zeigt, was der Befund „Plan über Ist“ wert wäre. Sie ist keine Maßnahme und nicht eingerechnet: Wenn die liegen gebliebenen Vorhaben 2027 nachgeholt werden, wird der Ansatz gebraucht. Die 8 % sind eine Rechengröße.
 
-**Gegen den Ist-Trend.** Der Trend verlängert das vergleichbare Ist 2025 in gleichen Jahresschritten, gerechnet aus Ist 2020 und Ist 2025. Der Pfad liegt 2032 höher, vor allem weil schon der Plan 2027 höher liegt:
+**Gegen den Ist-Trend.** Der Trend beginnt beim Plan 2027 und wächst fünf Jahre lang um den gleichen Betrag wie im Schnitt der Jahre 2020 bis 2025. Der Pfad liegt 2032 leicht darüber:
 
-| Mio. EUR, ohne Personal | Anstieg je Jahr 2020–2025 | Trend 2032 | Plan 2027 über dem Trend | Verlauf bis 2032 | Pfad 2032 |
+| Mio. EUR, ohne Personal | Plan 2027 | Anstieg je Jahr 2020–2025 | Trend 2032 | Pfad 2032 | Abstand |
 |---|---|---|---|---|---|
-| IT einschließlich Fachverfahren der Ämter | 0,15 | 4,65 | +1,89 | +0,57 | 7,11 |
-| Übrige 16 Produkte | 0,04 | 1,00 | +1,00 | −0,25 | 1,76 |
-| **zusammen** | **0,19** | **5,65** | **+2,89** | **+0,33** | **8,87** |
+| IT einschließlich Fachverfahren der Ämter | 5,78 | 0,15 | 6,53 | 7,11 | +0,57 |
+| Übrige 16 Produkte | 1,83 | 0,04 | 2,01 | 1,76 | −0,25 |
+| **zusammen** | **7,61** | **0,19** | **8,54** | **8,87** | **+0,33** |
 
-- **Plan 2027 über dem Trend** beschreibt nur das Ausgangsniveau.[^q17] Es ist keine zusätzliche Entwicklung nach 2027.
-- **Verlauf bis 2032:** 3,5 % im Jahr und die Abschreibung, abzüglich der Ausgaben, die nach 2027 wegfallen. Vom Plan 2027 aus mit den bisherigen Jahresschritten ergäben sich 2032 8,54 Mio. EUR, der Pfad liegt 0,33 darüber.
+- **Abstand:** Der Pfad rechnet mit 3,5 % im Jahr und der Abschreibung, abzüglich der Ausgaben, die nach 2027 wegfallen. Er ist eine Fortschreibung, keine belegte Entwicklung.
+- **Ausgangsniveau:** Der Plan 2027 liegt 2,89 Mio. EUR über dem Wert, den das Ist bis 2027 erwarten ließe (IT 1,89, übrige 1,00).[^q17] Das ist nur ein Hinweis und kein Teil des Abstands.
 - **Fachverfahren anderer Bereiche:** Das Ist der IT enthält 0,66 Mio. EUR (2025), die bei Ämtern außerhalb dieses Kapitels gebucht sind. In deren Trend dürfen sie nicht noch einmal zählen.
 - Bei den 16 übrigen Produkten zählt nur die Summe. Sie sind einzeln klein und teils neu zugeschnitten.
 
-**Unsicherheit bei der IT.** Die Kosten fielen 2025 von 4,21 auf 3,59 Mio. EUR. Einen belegten einmaligen Betrag dafür gibt es nicht, deshalb ist nichts bereinigt. Eine Ausgleichskurve über alle sechs Jahre ergäbe 2032 6,36 statt 4,65 Mio. EUR. Auch das bleibt unter dem Pfad (7,11).
+**Unsicherheit bei der IT.** Die Kosten fielen 2025 von 4,21 auf 3,59 Mio. EUR. Einen belegten einmaligen Betrag dafür gibt es nicht, deshalb ist nichts bereinigt. Eine Ausgleichskurve über alle sechs Jahre ergibt 6,8 % Wachstum im Jahr. Vom Plan 2027 aus wären das 2032 8,02 statt 6,53 Mio. EUR, also mehr als im Pfad (7,11).
 
 **Gegen die Finanzplanung.** Sie nennt für 2030 7,42 Mio. EUR, der Pfad 8,10. Die Finanzplanung schreibt viele Sachkosten ohne Preissteigerung fort.
 

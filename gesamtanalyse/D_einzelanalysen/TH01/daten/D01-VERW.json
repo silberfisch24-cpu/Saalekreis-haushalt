@@ -985,8 +985,8 @@
     }
    },
    "abweichung_trend": {
-    "trend_2032": 0.5037,
-    "trend_rechnung": "Ist 2025 0,457 + 7 × 0,0067 Mio. EUR ohne Personal, linear aus Ist 2020 und Ist 2025; ohne Fachverfahren, die ab Plan 2026 bei 11161 stehen; bewertet wird nur die Summe der 16 übrigen Produkte",
+    "trend_2032": 0.5295,
+    "trend_rechnung": "Plan 2027 0,496 + 5 × 0,0067 Mio. EUR ohne Personal, Steigung aus Ist 2020 und Ist 2025; ohne Fachverfahren, die ab Plan 2026 bei 11161 stehen; bewertet wird nur die Summe der 16 übrigen Produkte",
     "einmaleffekte": [],
     "posten": [
      {
@@ -994,7 +994,7 @@
       "real_mio": 0.0258,
       "best_mio": 0.0258,
       "beleg": "HH2027_T1 S. 286",
-      "text": "Plan 2027 gegenüber dem Trend 2027 (positiv: Plan höher)"
+      "text": "Plan 2027 gegen Ist-Trend 2027, nur Hinweis, zählt nicht und geht nicht in die Summe ein"
      },
      {
       "art": "fortschreibung",
@@ -1028,8 +1028,8 @@
     }
    },
    "abweichung_trend": {
-    "trend_2032": 0.04,
-    "trend_rechnung": "Ist 2025 0,018 + 7 × 0,0031 Mio. EUR ohne Personal, linear aus Ist 2020 und Ist 2025; ohne Fachverfahren, die ab Plan 2026 bei 11161 stehen; bewertet wird nur die Summe der 16 übrigen Produkte",
+    "trend_2032": 0.0283,
+    "trend_rechnung": "Plan 2027 0,013 + 5 × 0,0031 Mio. EUR ohne Personal, Steigung aus Ist 2020 und Ist 2025; ohne Fachverfahren, die ab Plan 2026 bei 11161 stehen; bewertet wird nur die Summe der 16 übrigen Produkte",
     "einmaleffekte": [],
     "posten": [
      {
@@ -1037,7 +1037,7 @@
       "real_mio": -0.0117,
       "best_mio": -0.0117,
       "beleg": "HH2027_T1 S. 289",
-      "text": "Plan 2027 gegenüber dem Trend 2027 (positiv: Plan höher)"
+      "text": "Plan 2027 gegen Ist-Trend 2027, nur Hinweis, zählt nicht und geht nicht in die Summe ein"
      },
      {
       "art": "fortschreibung",
@@ -1072,8 +1072,8 @@
    },
    "wirkung_bezug": "25 % weniger freiwillige Leistungen im Sparbündel der Szenarien, hier nicht enthalten",
    "abweichung_trend": {
-    "trend_2032": 0.0438,
-    "trend_rechnung": "Ist 2025 0,032 + 7 × 0,0017 Mio. EUR ohne Personal, linear aus Ist 2020 und Ist 2025; ohne Fachverfahren, die ab Plan 2026 bei 11161 stehen; bewertet wird nur die Summe der 16 übrigen Produkte",
+    "trend_2032": 0.0606,
+    "trend_rechnung": "Plan 2027 0,052 + 5 × 0,0017 Mio. EUR ohne Personal, Steigung aus Ist 2020 und Ist 2025; ohne Fachverfahren, die ab Plan 2026 bei 11161 stehen; bewertet wird nur die Summe der 16 übrigen Produkte",
     "einmaleffekte": [],
     "posten": [
      {
@@ -1081,7 +1081,7 @@
       "real_mio": 0.0168,
       "best_mio": 0.0168,
       "beleg": "HH2027_T1 S. 292",
-      "text": "Plan 2027 gegenüber dem Trend 2027 (positiv: Plan höher)"
+      "text": "Plan 2027 gegen Ist-Trend 2027, nur Hinweis, zählt nicht und geht nicht in die Summe ein"
      },
      {
       "art": "fortschreibung",
@@ -1115,8 +1115,8 @@
     }
    },
    "abweichung_trend": {
-    "trend_2032": 0.0,
-    "trend_rechnung": "Ist 2025 0,000 + 7 × 0,0000 Mio. EUR ohne Personal, linear aus Ist 2020 und Ist 2025; ohne Fachverfahren, die ab Plan 2026 bei 11161 stehen; bewertet wird nur die Summe der 16 übrigen Produkte",
+    "trend_2032": 0.0083,
+    "trend_rechnung": "Plan 2027 0,008 + 5 × 0,0000 Mio. EUR ohne Personal, Steigung aus Ist 2020 und Ist 2025; ohne Fachverfahren, die ab Plan 2026 bei 11161 stehen; bewertet wird nur die Summe der 16 übrigen Produkte",
     "einmaleffekte": [],
     "posten": [
      {
@@ -1124,7 +1124,7 @@
       "real_mio": 0.0083,
       "best_mio": 0.0083,
       "beleg": "HH2027_T1 S. 307",
-      "text": "Plan 2027 gegenüber dem Trend 2027 (positiv: Plan höher)"
+      "text": "Plan 2027 gegen Ist-Trend 2027, nur Hinweis, zählt nicht und geht nicht in die Summe ein"
      },
      {
       "art": "fortschreibung",
@@ -1158,8 +1158,8 @@
     }
    },
    "abweichung_trend": {
-    "trend_2032": -0.6547,
-    "trend_rechnung": "Ist 2025 −0,482 + 7 × −0,0247 Mio. EUR ohne Personal, linear aus Ist 2020 und Ist 2025; ohne Fachverfahren, die ab Plan 2026 bei 11161 stehen; bewertet wird nur die Summe der 16 übrigen Produkte",
+    "trend_2032": -0.5912,
+    "trend_rechnung": "Plan 2027 −0,468 + 5 × −0,0247 Mio. EUR ohne Personal, Steigung aus Ist 2020 und Ist 2025; ohne Fachverfahren, die ab Plan 2026 bei 11161 stehen; bewertet wird nur die Summe der 16 übrigen Produkte",
     "einmaleffekte": [],
     "posten": [
      {
@@ -1167,7 +1167,7 @@
       "real_mio": 0.0635,
       "best_mio": 0.0635,
       "beleg": "HH2027_T1 S. 310",
-      "text": "Plan 2027 gegenüber dem Trend 2027 (positiv: Plan höher)"
+      "text": "Plan 2027 gegen Ist-Trend 2027, nur Hinweis, zählt nicht und geht nicht in die Summe ein"
      },
      {
       "art": "fortschreibung",
@@ -1201,8 +1201,8 @@
     }
    },
    "abweichung_trend": {
-    "trend_2032": -0.0669,
-    "trend_rechnung": "Ist 2025 −0,120 + 7 × 0,0076 Mio. EUR ohne Personal, linear aus Ist 2020 und Ist 2025; ohne Fachverfahren, die ab Plan 2026 bei 11161 stehen; bewertet wird nur die Summe der 16 übrigen Produkte",
+    "trend_2032": -0.125,
+    "trend_rechnung": "Plan 2027 −0,163 + 5 × 0,0076 Mio. EUR ohne Personal, Steigung aus Ist 2020 und Ist 2025; ohne Fachverfahren, die ab Plan 2026 bei 11161 stehen; bewertet wird nur die Summe der 16 übrigen Produkte",
     "einmaleffekte": [],
     "posten": [
      {
@@ -1210,7 +1210,7 @@
       "real_mio": -0.0581,
       "best_mio": -0.0581,
       "beleg": "HH2027_T1 S. 296",
-      "text": "Plan 2027 gegenüber dem Trend 2027 (positiv: Plan höher)"
+      "text": "Plan 2027 gegen Ist-Trend 2027, nur Hinweis, zählt nicht und geht nicht in die Summe ein"
      },
      {
       "art": "fortschreibung",
@@ -1244,8 +1244,8 @@
     }
    },
    "abweichung_trend": {
-    "trend_2032": 0.4834,
-    "trend_rechnung": "Ist 2025 0,375 + 7 × 0,0155 Mio. EUR ohne Personal, linear aus Ist 2020 und Ist 2025; ohne Fachverfahren, die ab Plan 2026 bei 11161 stehen; bewertet wird nur die Summe der 16 übrigen Produkte",
+    "trend_2032": 0.4336,
+    "trend_rechnung": "Plan 2027 0,356 + 5 × 0,0155 Mio. EUR ohne Personal, Steigung aus Ist 2020 und Ist 2025; ohne Fachverfahren, die ab Plan 2026 bei 11161 stehen; bewertet wird nur die Summe der 16 übrigen Produkte",
     "einmaleffekte": [],
     "posten": [
      {
@@ -1253,12 +1253,12 @@
       "real_mio": -0.0497,
       "best_mio": -0.0497,
       "beleg": "HH2027_T1 S. 713",
-      "text": "Plan 2027 gegenüber dem Trend 2027 (positiv: Plan höher)"
+      "text": "Plan 2027 gegen Ist-Trend 2027, nur Hinweis, zählt nicht und geht nicht in die Summe ein"
      },
      {
       "art": "fortschreibung",
-      "real_mio": -0.0049,
-      "best_mio": -0.0049,
+      "real_mio": -0.0048,
+      "best_mio": -0.0048,
       "beleg": "Rechenregeln des Kapitels (3,5 % im Jahr, Finanzplanung für Abschreibung)",
       "text": "Verlauf 2027 bis 2032 gegenüber dem Trend, einschließlich der Ausgaben 2027, die ab 2028 wegfallen"
      }
@@ -1287,8 +1287,8 @@
     }
    },
    "abweichung_trend": {
-    "trend_2032": -0.0487,
-    "trend_rechnung": "Ist 2025 −0,038 + 7 × −0,0016 Mio. EUR ohne Personal, linear aus Ist 2020 und Ist 2025; ohne Fachverfahren, die ab Plan 2026 bei 11161 stehen; bewertet wird nur die Summe der 16 übrigen Produkte",
+    "trend_2032": -0.0438,
+    "trend_rechnung": "Plan 2027 −0,036 + 5 × −0,0016 Mio. EUR ohne Personal, Steigung aus Ist 2020 und Ist 2025; ohne Fachverfahren, die ab Plan 2026 bei 11161 stehen; bewertet wird nur die Summe der 16 übrigen Produkte",
     "einmaleffekte": [],
     "posten": [
      {
@@ -1296,7 +1296,7 @@
       "real_mio": 0.0049,
       "best_mio": 0.0049,
       "beleg": "HH2027_T1 S. 313",
-      "text": "Plan 2027 gegenüber dem Trend 2027 (positiv: Plan höher)"
+      "text": "Plan 2027 gegen Ist-Trend 2027, nur Hinweis, zählt nicht und geht nicht in die Summe ein"
      },
      {
       "art": "fortschreibung",
@@ -1330,8 +1330,8 @@
     }
    },
    "abweichung_trend": {
-    "trend_2032": 0.588,
-    "trend_rechnung": "Ist 2025 0,437 + 7 × 0,0216 Mio. EUR ohne Personal, linear aus Ist 2020 und Ist 2025; ohne Fachverfahren, die ab Plan 2026 bei 11161 stehen; bewertet wird nur die Summe der 16 übrigen Produkte",
+    "trend_2032": 1.1876,
+    "trend_rechnung": "Plan 2027 1,080 + 5 × 0,0216 Mio. EUR ohne Personal, Steigung aus Ist 2020 und Ist 2025; ohne Fachverfahren, die ab Plan 2026 bei 11161 stehen; bewertet wird nur die Summe der 16 übrigen Produkte",
     "einmaleffekte": [],
     "posten": [
      {
@@ -1339,7 +1339,7 @@
       "real_mio": 0.5996,
       "best_mio": 0.5996,
       "beleg": "HH2027_T1 S. 316",
-      "text": "Plan 2027 gegenüber dem Trend 2027 (positiv: Plan höher)"
+      "text": "Plan 2027 gegen Ist-Trend 2027, nur Hinweis, zählt nicht und geht nicht in die Summe ein"
      },
      {
       "art": "fortschreibung",
@@ -1373,8 +1373,8 @@
     }
    },
    "abweichung_trend": {
-    "trend_2032": -0.0422,
-    "trend_rechnung": "Ist 2025 −0,001 + 7 × −0,0059 Mio. EUR ohne Personal, linear aus Ist 2020 und Ist 2025; ohne Fachverfahren, die ab Plan 2026 bei 11161 stehen; bewertet wird nur die Summe der 16 übrigen Produkte",
+    "trend_2032": 0.0476,
+    "trend_rechnung": "Plan 2027 0,077 + 5 × −0,0059 Mio. EUR ohne Personal, Steigung aus Ist 2020 und Ist 2025; ohne Fachverfahren, die ab Plan 2026 bei 11161 stehen; bewertet wird nur die Summe der 16 übrigen Produkte",
     "einmaleffekte": [],
     "posten": [
      {
@@ -1382,7 +1382,7 @@
       "real_mio": 0.0898,
       "best_mio": 0.0898,
       "beleg": "HH2027_T1 S. 319",
-      "text": "Plan 2027 gegenüber dem Trend 2027 (positiv: Plan höher)"
+      "text": "Plan 2027 gegen Ist-Trend 2027, nur Hinweis, zählt nicht und geht nicht in die Summe ein"
      },
      {
       "art": "fortschreibung",
@@ -1416,8 +1416,8 @@
     }
    },
    "abweichung_trend": {
-    "trend_2032": 0.042,
-    "trend_rechnung": "Ist 2025 0,026 + 7 × 0,0023 Mio. EUR ohne Personal, linear aus Ist 2020 und Ist 2025; ohne Fachverfahren, die ab Plan 2026 bei 11161 stehen; bewertet wird nur die Summe der 16 übrigen Produkte",
+    "trend_2032": 0.0128,
+    "trend_rechnung": "Plan 2027 0,001 + 5 × 0,0023 Mio. EUR ohne Personal, Steigung aus Ist 2020 und Ist 2025; ohne Fachverfahren, die ab Plan 2026 bei 11161 stehen; bewertet wird nur die Summe der 16 übrigen Produkte",
     "einmaleffekte": [],
     "posten": [
      {
@@ -1425,7 +1425,7 @@
       "real_mio": -0.0292,
       "best_mio": -0.0292,
       "beleg": "HH2027_T1 S. 322",
-      "text": "Plan 2027 gegenüber dem Trend 2027 (positiv: Plan höher)"
+      "text": "Plan 2027 gegen Ist-Trend 2027, nur Hinweis, zählt nicht und geht nicht in die Summe ein"
      },
      {
       "art": "fortschreibung",
@@ -1459,8 +1459,8 @@
     }
    },
    "abweichung_trend": {
-    "trend_2032": 4.6462,
-    "trend_rechnung": "Ist 2025 3,588 + 7 × 0,1512 Mio. EUR ohne Personal, linear aus Ist 2020 und Ist 2025; einschließlich Miete und Wartung der Fachverfahren, die im Ist bei den Fachämtern gebucht sind",
+    "trend_2032": 6.5336,
+    "trend_rechnung": "Plan 2027 5,778 + 5 × 0,1512 Mio. EUR ohne Personal, Steigung aus Ist 2020 und Ist 2025; einschließlich Miete und Wartung der Fachverfahren, die im Ist bei den Fachämtern gebucht sind",
     "einmaleffekte": [],
     "posten": [
      {
@@ -1468,7 +1468,7 @@
       "real_mio": 1.8874,
       "best_mio": 1.8874,
       "beleg": "HH2027_T1 S. 325",
-      "text": "Plan 2027 gegenüber dem Trend 2027 (positiv: Plan höher)"
+      "text": "Plan 2027 gegen Ist-Trend 2027, nur Hinweis, zählt nicht und geht nicht in die Summe ein"
      },
      {
       "art": "fortschreibung",
@@ -1502,8 +1502,8 @@
     }
    },
    "abweichung_trend": {
-    "trend_2032": -0.0753,
-    "trend_rechnung": "Ist 2025 −0,026 + 7 × −0,0070 Mio. EUR ohne Personal, linear aus Ist 2020 und Ist 2025; ohne Fachverfahren, die ab Plan 2026 bei 11161 stehen; bewertet wird nur die Summe der 16 übrigen Produkte",
+    "trend_2032": 0.2779,
+    "trend_rechnung": "Plan 2027 0,313 + 5 × −0,0070 Mio. EUR ohne Personal, Steigung aus Ist 2020 und Ist 2025; ohne Fachverfahren, die ab Plan 2026 bei 11161 stehen; bewertet wird nur die Summe der 16 übrigen Produkte",
     "einmaleffekte": [],
     "posten": [
      {
@@ -1511,7 +1511,7 @@
       "real_mio": 0.3532,
       "best_mio": 0.3532,
       "beleg": "HH2027_T1 S. 328",
-      "text": "Plan 2027 gegenüber dem Trend 2027 (positiv: Plan höher)"
+      "text": "Plan 2027 gegen Ist-Trend 2027, nur Hinweis, zählt nicht und geht nicht in die Summe ein"
      },
      {
       "art": "fortschreibung",
@@ -1545,8 +1545,8 @@
     }
    },
    "abweichung_trend": {
-    "trend_2032": 0.0087,
-    "trend_rechnung": "Ist 2025 0,004 + 7 × 0,0007 Mio. EUR ohne Personal, linear aus Ist 2020 und Ist 2025; ohne Fachverfahren, die ab Plan 2026 bei 11161 stehen; bewertet wird nur die Summe der 16 übrigen Produkte",
+    "trend_2032": -0.0013,
+    "trend_rechnung": "Plan 2027 −0,005 + 5 × 0,0007 Mio. EUR ohne Personal, Steigung aus Ist 2020 und Ist 2025; ohne Fachverfahren, die ab Plan 2026 bei 11161 stehen; bewertet wird nur die Summe der 16 übrigen Produkte",
     "einmaleffekte": [],
     "posten": [
      {
@@ -1554,7 +1554,7 @@
       "real_mio": -0.01,
       "best_mio": -0.01,
       "beleg": "HH2027_T1 S. 330",
-      "text": "Plan 2027 gegenüber dem Trend 2027 (positiv: Plan höher)"
+      "text": "Plan 2027 gegen Ist-Trend 2027, nur Hinweis, zählt nicht und geht nicht in die Summe ein"
      },
      {
       "art": "fortschreibung",
@@ -1588,8 +1588,8 @@
     }
    },
    "abweichung_trend": {
-    "trend_2032": 0.0035,
-    "trend_rechnung": "Ist 2025 0,001 + 7 × 0,0003 Mio. EUR ohne Personal, linear aus Ist 2020 und Ist 2025; ohne Fachverfahren, die ab Plan 2026 bei 11161 stehen; bewertet wird nur die Summe der 16 übrigen Produkte",
+    "trend_2032": -0.0104,
+    "trend_rechnung": "Plan 2027 −0,012 + 5 × 0,0003 Mio. EUR ohne Personal, Steigung aus Ist 2020 und Ist 2025; ohne Fachverfahren, die ab Plan 2026 bei 11161 stehen; bewertet wird nur die Summe der 16 übrigen Produkte",
     "einmaleffekte": [],
     "posten": [
      {
@@ -1597,7 +1597,7 @@
       "real_mio": -0.0139,
       "best_mio": -0.0139,
       "beleg": "HH2027_T1 S. 332",
-      "text": "Plan 2027 gegenüber dem Trend 2027 (positiv: Plan höher)"
+      "text": "Plan 2027 gegen Ist-Trend 2027, nur Hinweis, zählt nicht und geht nicht in die Summe ein"
      },
      {
       "art": "fortschreibung",
@@ -1631,8 +1631,8 @@
     }
    },
    "abweichung_trend": {
-    "trend_2032": 0.024,
-    "trend_rechnung": "Ist 2025 0,004 + 7 × 0,0029 Mio. EUR ohne Personal, linear aus Ist 2020 und Ist 2025; ohne Fachverfahren, die ab Plan 2026 bei 11161 stehen; bewertet wird nur die Summe der 16 übrigen Produkte",
+    "trend_2032": -0.0023,
+    "trend_rechnung": "Plan 2027 −0,017 + 5 × 0,0029 Mio. EUR ohne Personal, Steigung aus Ist 2020 und Ist 2025; ohne Fachverfahren, die ab Plan 2026 bei 11161 stehen; bewertet wird nur die Summe der 16 übrigen Produkte",
     "einmaleffekte": [],
     "posten": [
      {
@@ -1640,7 +1640,7 @@
       "real_mio": -0.0263,
       "best_mio": -0.0263,
       "beleg": "HH2027_T1 S. 721",
-      "text": "Plan 2027 gegenüber dem Trend 2027 (positiv: Plan höher)"
+      "text": "Plan 2027 gegen Ist-Trend 2027, nur Hinweis, zählt nicht und geht nicht in die Summe ein"
      },
      {
       "art": "fortschreibung",
@@ -1675,8 +1675,8 @@
    },
    "wirkung_bezug": "25 % weniger freiwillige Leistungen im Sparbündel der Szenarien, hier nicht enthalten",
    "abweichung_trend": {
-    "trend_2032": 0.1554,
-    "trend_rechnung": "Ist 2025 0,069 + 7 × 0,0124 Mio. EUR ohne Personal, linear aus Ist 2020 und Ist 2025; ohne Fachverfahren, die ab Plan 2026 bei 11161 stehen; bewertet wird nur die Summe der 16 übrigen Produkte",
+    "trend_2032": 0.1952,
+    "trend_rechnung": "Plan 2027 0,133 + 5 × 0,0124 Mio. EUR ohne Personal, Steigung aus Ist 2020 und Ist 2025; ohne Fachverfahren, die ab Plan 2026 bei 11161 stehen; bewertet wird nur die Summe der 16 übrigen Produkte",
     "einmaleffekte": [],
     "posten": [
      {
@@ -1684,12 +1684,12 @@
       "real_mio": 0.0397,
       "best_mio": 0.0397,
       "beleg": "HH2027_T1 S. 299",
-      "text": "Plan 2027 gegenüber dem Trend 2027 (positiv: Plan höher)"
+      "text": "Plan 2027 gegen Ist-Trend 2027, nur Hinweis, zählt nicht und geht nicht in die Summe ein"
      },
      {
       "art": "fortschreibung",
-      "real_mio": -0.0657,
-      "best_mio": -0.0657,
+      "real_mio": -0.0658,
+      "best_mio": -0.0658,
       "beleg": "Rechenregeln des Kapitels (3,5 % im Jahr, Finanzplanung für Abschreibung)",
       "text": "Verlauf 2027 bis 2032 gegenüber dem Trend, einschließlich der Ausgaben 2027, die ab 2028 wegfallen"
      }
@@ -1766,33 +1766,30 @@
  },
  "abstand_ist_trend": {
   "it": {
-   "trend_2032": 4.6462,
+   "trend_2032": 6.5336,
    "pfad_2032": 7.1082,
    "steigung_je_jahr": 0.1512,
    "plan_niveau": 1.8874,
    "fortschreibung": 0.5746,
-   "trend_ab_plan_2027": 6.5336,
    "ausgleichsgerade": {
     "wachstum_prozent": 6.8,
     "wert_2025": 4.0138,
-    "trend_2032": 6.3576
+    "trend_2032": 8.0248
    }
   },
   "uebrige": {
-   "trend_2032": 1.0049,
+   "trend_2032": 2.0075,
    "pfad_2032": 1.7597,
    "steigung_je_jahr": 0.0356,
    "plan_niveau": 1.0027,
-   "fortschreibung": -0.2478,
-   "trend_ab_plan_2027": 2.0075
+   "fortschreibung": -0.2478
   },
   "zusammen": {
-   "trend_2032": 5.6511,
+   "trend_2032": 8.5411,
    "pfad_2032": 8.8679,
    "steigung_je_jahr": 0.1868,
    "plan_niveau": 2.89,
-   "fortschreibung": 0.3268,
-   "trend_ab_plan_2027": 8.5411
+   "fortschreibung": 0.3268
   }
  },
  "gegenprobe": {

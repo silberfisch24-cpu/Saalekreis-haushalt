@@ -2,7 +2,7 @@
 
 Automatisch erzeugt von `baue_db.py`, nicht von Hand ändern.
 
-**Ohne offene Abweichung:** 55351 Summenprüfungen, 0 offene Abweichungen, 0 Formfehler.
+**Ohne offene Abweichung:** 55352 Summenprüfungen, 0 offene Abweichungen, 0 Formfehler.
 
 ## Umfang
 
@@ -32,7 +32,7 @@ Automatisch erzeugt von `baue_db.py`, nicht von Hand ändern.
 | Gesamtplan → Satzung | 15 | 0 | 1 | 0 |
 | Konten → Zeile | 26607 | 0 | 0 | 0 |
 | Zeilen → Summe/Saldo | 28710 | 0 | 0 | 0 |
-| Änderung: alter Ansatz | 8 | 0 | 0 | 0 |
+| Änderung: alter Ansatz | 9 | 0 | 0 | 0 |
 | Änderung: gedruckter neuer Wert | 9 | 0 | 1 | 0 |
 
 ## Vergleichsstatus der Produkte

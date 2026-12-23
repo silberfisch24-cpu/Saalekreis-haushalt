@@ -18,7 +18,7 @@ Die Neufassung ist nicht als Planband veröffentlicht. Sie entsteht aus dem Plan
 - **Jugendhilfe:** Das Personal des Sozialen Dienstes steht in Produkt 363002, nicht bei den Hilfen. Mit dem Saalekreis nur ohne Zeile 10 vergleichen. Produkt 363401 fasst §§ 35a, 41 und 42 SGB VIII zusammen.
 - **SGB II:** gemeinsame Einrichtung mit eigenem Kreispersonal; der Saalekreis ist Optionskommune.
 - **Asyl:** Unterkünfte stehen in 315501, im Saalekreis in den Leistungsprodukten.
-- **Ergänzungszuweisungen** §§ 9–11 FAG stehen in Konto 411100, nur in Produkt 611101.
+- **Ergänzungszuweisungen** §§ 9–11 FAG (zusammen 10.006.500 EUR, Vorbericht S. 22) weist der Plan nicht einzeln aus. Konto 411* gibt es nur in Produkt 611101, und die Hilfeprodukte und die Schülerbeförderung enthalten keine Landeszuweisung.
 - **Ergebnis 2024** ist im Vorbericht zweimal verschieden gedruckt: −54.934.023 EUR (S. 74) und −45.579.950 EUR (S. 69).
 - **Nullen:** Zeilen, die in allen Jahren 0 drucken, sind weggelassen, Summen und Salden nicht.
 - **Lücken** stehen in der Tabelle `luecke`, vor allem Haushaltskonsolidierungskonzept, Nachtragsplan und Fallzahlen.

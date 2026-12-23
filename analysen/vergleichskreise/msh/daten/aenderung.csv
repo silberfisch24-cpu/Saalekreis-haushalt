@@ -1,6 +1,6 @@
 haushaltsjahr;fassung;plan;produkt_nr;zeile_nr;sachkonto;bezeichnung;massnahme_nr;jahr;wertart;alt_eur;differenz_eur;neu_eur;begruendung;dokument_id;pdf_seite
 2026;Neufassung;Ergebnisplan;611101;2;418200;Allgemeine Umlagen von Gemeinden und Gemeindeverbänden;;2026;Ansatz;0;62844000;62844000;"Kreisumlage 40 v. H. auf 157.110.021 EUR Umlagegrundlagen; im Planband mit 0 gedruckt";MSH_HH2026_VB_BEITRITT;24
-2026;Neufassung;Finanzplan;611101;2;618200;Allgemeine Umlagen von Gemeinden und Gemeindeverbänden;;2026;Ansatz;;62844000;62844000;"Kreisumlage 40 v. H., Planband 0 (S. 1058); Einzahlung wie Ertrag (Zeile 2 in beiden Plänen 200.380.800 EUR, S. 20 und 56)";MSH_HH2026_VB_BEITRITT;24
+2026;Neufassung;Finanzplan;611101;2;618200;Allgemeine Umlagen von Gemeinden und Gemeindeverbänden;;2026;Ansatz;0;62844000;62844000;"Kreisumlage 40 v. H.; im Planband mit 0 gedruckt (S. 1058); Einzahlung wie Ertrag (Zeile 2 in beiden Plänen 200.380.800 EUR, S. 20 und 56)";MSH_HH2026_VB_BEITRITT;24
 2026;Neufassung;Investition;111611;1;681100;Investitionszuweisungen vom Land;;2026;Ansatz;500000;314600;814600;Zuweisungen für Investitionen der digitalen Verwaltungsarbeit gem. LuKIFG;MSH_HH2026_VB_BEITRITT;59
 2026;Neufassung;Investition;216101;1;681100;Investitionszuweisungen vom Land;;2026;Ansatz;3184400;548000;3732400;Zuweisungen für Sekundarschulen;MSH_HH2026_VB_BEITRITT;59
 2026;Neufassung;Investition;221101;1;681100;Investitionszuweisungen vom Land;;2026;Ansatz;2613600;950000;3563600;Zuweisungen für Förderschulen;MSH_HH2026_VB_BEITRITT;59

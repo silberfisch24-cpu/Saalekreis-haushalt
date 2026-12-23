@@ -15,5 +15,4 @@ Stand 23.12.2026. Auftrag: genehmigten Haushalt 2026 beschaffen und als eigene D
 | Teilfinanzplan B, Anlage zum Stellenplan (S. 61–64), Wirtschaftspläne nicht erfasst | T39 bei Bedarf |
 
 ## Befunde für andere
-- `baue_db.py`: Hat ein Produkt im Finanzplan keine gedruckten Zeilen 24, 28 und 30, legt eine Änderung mit `alt_eur = 0` dort Werte an, die nur die Änderung enthalten. Hier umgangen, indem `alt_eur` leer bleibt (T38).
 - FA-7-2026 (Blitzumfrage Landkreistag) im Ratsinfo Mansfeld-Südharz enthält Haushaltsdaten 2026 aller Landkreise (T38, T40).

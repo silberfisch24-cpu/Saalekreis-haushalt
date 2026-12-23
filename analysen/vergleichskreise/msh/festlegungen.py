@@ -74,7 +74,7 @@ AUFSICHT = [
 # Planband → Neufassung: (Plan, Produkt, Zeile, Konto, Bezeichnung, alt, neu, Begründung, Seite Vorbericht)
 AENDERUNGEN = [
     ("Ergebnisplan", "611101", 2, "418200", "Allgemeine Umlagen von Gemeinden und Gemeindeverbänden", 0, 62844000, "Kreisumlage 40 v. H. auf 157.110.021 EUR Umlagegrundlagen; im Planband mit 0 gedruckt", 24),
-    ("Finanzplan", "611101", 2, "618200", "Allgemeine Umlagen von Gemeinden und Gemeindeverbänden", None, 62844000, "Kreisumlage 40 v. H., Planband 0 (S. 1058); Einzahlung wie Ertrag (Zeile 2 in beiden Plänen 200.380.800 EUR, S. 20 und 56)", 24),
+    ("Finanzplan", "611101", 2, "618200", "Allgemeine Umlagen von Gemeinden und Gemeindeverbänden", 0, 62844000, "Kreisumlage 40 v. H.; im Planband mit 0 gedruckt (S. 1058); Einzahlung wie Ertrag (Zeile 2 in beiden Plänen 200.380.800 EUR, S. 20 und 56)", 24),
     ("Investition", "111611", 1, "681100", "Investitionszuweisungen vom Land", 500000, 814600, "Zuweisungen für Investitionen der digitalen Verwaltungsarbeit gem. LuKIFG", 59),
     ("Investition", "216101", 1, "681100", "Investitionszuweisungen vom Land", 3184400, 3732400, "Zuweisungen für Sekundarschulen", 59),
     ("Investition", "221101", 1, "681100", "Investitionszuweisungen vom Land", 2613600, 3563600, "Zuweisungen für Förderschulen", 59),

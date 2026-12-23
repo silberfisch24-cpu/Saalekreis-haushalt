@@ -29,7 +29,7 @@ Beträge in Mio. EUR, Preise von 2032. „Offen“ heißt: Erst eine Antwort der
 
 **Schulreinigung.** Eine Stadt in Rheinland-Pfalz schrieb neu aus, passte die Anforderungen an und ließ seltener reinigen. Nach eigener Rechnung spart sie 330.000 EUR im Jahr, 39 % ihrer Reinigungskosten.[^q2] Dieser eine Fall ist nicht übertragbar. Angesetzt sind deshalb 10 %, ab 2029. **Das ist eine Annahme.** Sie passt zu einem eigenen Befund: Die Kosten je Quadratmeter stiegen von 2023 bis 2025 um 24 %, der Mindestlohn nur um 10 %. Der nicht erklärte Teil entspricht {{ungeklaert}} % der heutigen Kosten.[^q8]
 
-**Energie in Schulen.** Kommunen, die ihren Verbrauch laufend überwachen und die Anlagen nachstellen, sparen 10 bis 16 % der Energiekosten. Der Landesrechnungshof Schleswig-Holstein bestätigt das aus eigenen Prüfungen. Dauerhaft gelang es dort aber nur 4 von 33 Kommunen, meist weil die zuständige Person ging.[^q3] Der Saalekreis hat bereits eine solche Stelle; ihre Ergebnisse sind nicht veröffentlicht. Angesetzt ist der untere Wert, 10 %, voll ab 2030. Ist er schon erreicht, bleibt nichts mehr übrig.
+**Energie in Schulen.** Kommunen, die ihren Verbrauch laufend überwachen und die Anlagen nachstellen, können 10 bis 16 % der Energiekosten sparen. Die Kosten für Personal und Technik des Energiemanagements sind davon noch nicht abgezogen. Der Landesrechnungshof Schleswig-Holstein bestätigt das aus eigenen Prüfungen. Dauerhaft gelang es dort aber nur 4 von 33 Kommunen, meist weil die zuständige Person ging.[^q3] Der Saalekreis hat bereits eine solche Stelle; ihre Ergebnisse sind nicht veröffentlicht. Angesetzt ist der untere Wert, 10 %, voll ab 2030. Ist er schon erreicht, bleibt nichts mehr übrig.
 
 ## Die größte offene Frage
 

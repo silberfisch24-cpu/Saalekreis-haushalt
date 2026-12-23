@@ -93,7 +93,7 @@ def uebergabe(w):
          "Rechnungshof Rheinland-Pfalz, Kommunalbericht 2026, S. 95, 98",
          "Wann enden die Reinigungsverträge, und wie oft wird welche Fläche gereinigt?"],
         [2, "Energiemanagement mit festem Personal und jährlichem Bericht", "D04-SCHULEN", schul, 2, "offen", de(w["pfad_energie"][2032]),
-         *[de(v) for v in w["pfad_energie"].values()], 2028, 2030, "ja", "Erhebungen des Städtetags, durch Prüfungen bestätigt",
+         *[de(v) for v in w["pfad_energie"].values()], 2028, 2030, "ja", "Kosten-Nutzen-Analysen, durch Prüfungen bestätigt; ohne Abzug der Kosten des Energiemanagements",
          "Landesrechnungshof Schleswig-Holstein, Kommunalbericht 2022, S. 5, 13, 36-39",
          "Wie hat sich der Verbrauch je Schule seit 2020 entwickelt, und was hat das Energiemanagement erreicht?"],
         [3, "Inobhutnahme schneller klären", "D07-UEJ", "36341", 3, "offen", "offen", *leer, "", "", "ja", "keine Messung vorher/nachher",

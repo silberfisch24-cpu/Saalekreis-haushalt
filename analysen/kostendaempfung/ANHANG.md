@@ -48,7 +48,7 @@ Zusammen 2032 0,68 Mio. EUR, über fünf Jahre 2,6 Mio. EUR, zahlungswirksam. 20
 ## 4 Energie in Schulen
 
 - **Was gemacht wurde:** Verbrauch laufend erfassen, Heizung und Lüftung nachstellen, Nutzer schulen, jährlich berichten.
-- **Wie belastbar:** 10 bis 16 % beruhen auf Erhebungen des Städtetags; der Landesrechnungshof bestätigt sie aus seinen Prüfungen.[^q6]
+- **Wie belastbar:** 10 bis 16 % stammen aus Kosten-Nutzen-Analysen; der Landesrechnungshof bestätigt sie aus seinen Prüfungen. Personal und Technik sind nicht abgezogen. Laut Städtetag liegt die Ersparnis dauerhaft über diesen Kosten.[^q6] Im Saalekreis zählt Personal nur im Querschnitt.
 - **Gegenprobe mit drei Energieberichten:** Der um das Wetter bereinigte Wärmeverbrauch änderte sich sehr unterschiedlich. Die Werte enthalten auch Sanierungen, Neubauten und Flächenwachstum und messen deshalb nicht die Steuerung allein.
 
 | Landkreis | Zeitraum | Wärme | Strom |

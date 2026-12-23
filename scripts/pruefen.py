@@ -102,6 +102,7 @@ gesamtanalyse/werkzeuge/erzeuge_3-03.py
 gesamtanalyse/werkzeuge/erzeuge_einleitung_raster.py
 gesamtanalyse/werkzeuge/erzeuge_einleitung_12.py
 gesamtanalyse/werkzeuge/erzeuge_steckbrief_daten.py
+gesamtanalyse/werkzeuge/erzeuge_d06_oepnv.py
 gesamtanalyse/werkzeuge/erzeuge_d07_hze.py
 gesamtanalyse/werkzeuge/erzeuge_d09_bau.py
 gesamtanalyse/werkzeuge/erzeuge_d07_kita.py

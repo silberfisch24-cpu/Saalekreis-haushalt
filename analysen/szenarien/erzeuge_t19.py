@@ -54,6 +54,7 @@ A = {
 # "Echte Pflicht" nach Christians Definition (17.12.2026, Antwort 6): nur Leistungen, die 1:1 in EUR
 # festgeschrieben oder durchgereicht werden. Einstufung T19 [E] auf Produktebene, Grundlage T5-Katalog.
 ECHTE_PFLICHT = {
+    '24211': 'Ausbildungsförderung: übertragene Pflicht (BAföG), Zuschuss nur Personal (HH2027_T1 S. 457; Hinweis T47)',
     '36111': 'Kita-Finanzierung: gesetzlicher Finanzierungsanteil nach KiFöG LSA an die Gemeinden',
     '34111': 'Unterhaltsvorschuss: Beträge nach UVG, Kreisanteil gesetzlich (FamBeFöG LSA)',
     '31111': 'Hilfe zum Lebensunterhalt: Regelsätze SGB XII',

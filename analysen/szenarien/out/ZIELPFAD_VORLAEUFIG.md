@@ -12,7 +12,7 @@ Je Zelle: Ausgleich 2032 / zusätzlich Eigenkapital jedes Jahr ≥ 0.
 | 2029 (254,9) | 3,1 % / 0,0 % | 0,3 % / −4,9 % | −2,0 % / −9,1 % |
 | 2030 (273,0) | 1,1 % / nicht erreichbar | −2,0 % / nicht erreichbar | −5,0 % / nicht erreichbar |
 
-- A: Wachstum NACH dem Sparbündel (Personal nach T25 statt „Stellen wie 2022“, daher höher als Teil 1.2 vom 22.12.; Regenschirm −10 %, freiwillige Leistungen −25 %, Entgelte; rund 17 → 27 Mio. EUR). Wer A nutzt, zählt Personal, freiwillige Leistungen und Entgelte nicht noch einmal als Dämpfung.
+- A: Wachstum NACH dem Sparbündel (Personal nach T25 statt „Stellen wie 2022“, daher höher als Teil 1.2 vom 22.12.; Regenschirm −10 %, freiwillige Leistungen −25 %, Entgelte; rund 16 → 33 Mio. EUR 2028 → 2032). Wer A nutzt, zählt Personal, freiwillige Leistungen und Entgelte nicht noch einmal als Dämpfung.
 - B: Grenze, wenn alle Maßnahmen als Dämpfung im Wachstum stecken. Kreisumlage +4/+7/+10 Punkte im 1./3./5. Jahr ab Start.
 
 ## 2 Fall 3,5 % ab 2028

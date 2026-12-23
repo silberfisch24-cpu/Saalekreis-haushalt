@@ -138,6 +138,10 @@ def rechne_aenderungen(con, hj, kette, fehler, pruef):
             continue
         if not alt and (k[1] != "produkt" or k in unbekannt):
             continue                                 # Ausgangswert ist im Plan nicht gedruckt: nichts erfinden
+        if not alt and not k[5]:                     # Summenzeile fehlt, obwohl das Produkt Einzelzeilen druckt: ebenso
+            einzel = sum(v[k[4]] * basis[e]["betrag_eur"] for z, v in ELTERN[k[0]].items() if k[4] in v and (e := (*k[:4], z, *k[5:])) in basis)
+            if abs(einzel) >= 0.005:
+                continue
         con.execute("INSERT INTO wert (haushaltsjahr, fassung, " + ",".join(SCHLUESSEL) + ", bezeichnung, betrag_eur, betrag_druck, herkunft, "
                     "dokument_id, pdf_seite) VALUES (" + ",".join("?" * 17) + ")",
                     (hj, name, *k, alt["bezeichnung"] if alt else bez.get(k) or pos[(k[0], k[4])], neu, "", "berechnet",
@@ -198,7 +202,10 @@ def summenpruefung(con, hj, kette, pruef):
         for p in {(k[0], *k[2:4], *k[7:9]) for k in zeile if k[1] == unten == "produkt"}:
             je_ziel[(p[0], p[2] or (next(iter(th[p[1]])) if len(th[p[1]]) == 1 else "?"), *p[3:])] += 1
         unten_gedruckt = {(s[0], s[4]) for s in summe}
+        spalten_unten = {(s[0], s[7], s[8]) for s in summe}
         for k, r in zeile.items():
+            if (k[0], k[7], k[8]) not in spalten_unten:
+                continue                             # Jahresspalte ist auf der unteren Ebene gar nicht gedruckt
             if k[0] == "Finanzplan" and (k[0], k[4]) not in unten_gedruckt:
                 continue                             # Teilfinanzpläne drucken oft nur die laufende Verwaltungstätigkeit (Zeilen 1–16)
             if knapp and k[0] == "Ergebnisplan" and unten == "produkt" and n[k] < je_ziel[(k[0], k[2], *k[7:9])]:

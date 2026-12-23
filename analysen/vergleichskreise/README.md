@@ -54,10 +54,20 @@
 - Die Datenbank enthält Fakten und Zuordnungen, keine Bewertung. Aussagen zum Vergleich machen die Analysen.
 
 ### 6 Was die Daten hergeben
-- **Landeszuweisungen prüfen:** Besondere Ergänzungszuweisungen nach §§ 9–11 FAG (Jugendhilfe, Schülerbeförderung, Kreisstraßen) buchen Saalekreis und Burgenlandkreis zentral bei den allgemeinen Zuweisungen (Produktgruppe 611), Anhalt-Bitterfeld im jeweiligen Produkt. Steht Konto 411* außerhalb von 611, bleibt der Zuschuss gesperrt.
+- **Landeszuweisungen prüfen:** Besondere Ergänzungszuweisungen nach §§ 9–11 FAG (Jugendhilfe, Schülerbeförderung, Kreisstraßen) buchen Saalekreis und Burgenlandkreis zentral bei den allgemeinen Zuweisungen (Produktgruppe 611), Anhalt-Bitterfeld im jeweiligen Produkt. Steht Konto 411* außerhalb von 611, bleibt der Zuschuss gesperrt. Dasselbe gilt für die Landesmittel zum SGB II (Konten 405200 und 405300): Anhalt-Bitterfeld bucht sie im Produkt 312101, Saalekreis und Burgenlandkreis in 611.
 - **Geeignet:** Zuschuss, Aufwand und Ertrag je Aufgabe, je Einwohner oder je Fall, soweit freigegeben; Begründungen der Kreise aus dem Vorbericht.
 - **Nicht geeignet:** Aussagen, dass ein Kreis eine Pflicht über- oder untererfüllt. Dafür fehlen Fallstruktur und Qualität.
-- **Vorsicht:** Die Kreise verrechnen interne Leistungen und Personal unterschiedlich. Vor einem Vergleich nach interner Leistungsverrechnung (Zeile 25) prüfen, ob beide sie buchen; sonst Zeile 22 ohne Personalaufwand (Zeile 10) verwenden.
+- **Zuschuss nur vor gegen vor Verrechnung:** Verglichen wird Zeile 22 (`ergebnis_vor_ilv`) mit Zeile 22 des Saalekreises, nie Zeile 25. Ob ein Kreis sie hat und wie viel er verrechnet, steht in `gemeinsam/verrechnung.csv`.
+- **Leistungsaufwand als Ersatz:** Fehlt der Zuschuss vor Verrechnung, gilt der Leistungsaufwand: Aufwand ohne Personal (Zeile 17 − Zeile 10), beim Salzlandkreis der im Vorbericht gedruckte Leistungsaufwand. Er wird nur mit derselben Größe des Saalekreises verglichen, nie mit einem Zuschuss.
+- **Personal:** Steht es bei einem Kreis zentral statt im Produkt, bei beiden ohne Zeile 10 vergleichen.
+- **Gebäudekosten:** Auch vor Verrechnung kann ein Kostenblock fehlen, wenn ein Kreis Gebäude zentral bucht (Anhalt-Bitterfeld). Dann bleibt der Wert gesperrt.
+- **ÖPNV und Schülerbeförderung:** nur als Summe vergleichen (24111 und 54711). Schülererlöse stützen den ÖPNV, und jeder Kreis trennt beides anders.
+- **Nicht einfach summieren:** Hat ein Produkt mehrere Gegenstücke, liefert `v_vergleich` es je Gegenstück einmal. Vor jeder Summe jedes Produkt nur einmal zählen.
+- **Unterkunft und Heizung:** Der Leistungsaufwand nach § 22 SGB II hängt nicht von der Organisation des Jobcenters ab und darf verglichen werden, Konten gegen Konten: Saalekreis 546100 + 546110, Burgenlandkreis 546100 + 546110 + 546120, Mansfeld-Südharz 546100, Salzlandkreis Vorbericht S. 49. Der Produktwert bleibt gesperrt, den Zuschuss nur zwischen Optionskommunen vergleichen. Anhalt-Bitterfeld bleibt gesperrt.
+- **Hilfen zur Erziehung:** nur als Gesamtsumme gegen 36331 + 36332 + 36341 + 36342 + 36343, Zeile 22 ohne Zeile 10. Die Kreise teilen die Hilfen verschieden auf. Genehmigte Ausnahmen sind Teilsummen: Wittenberg 363300 gegen 36331 + 36341 + 36343 (Zeile 22 mit Personal, weil es dort nicht getrennt gedruckt ist), Halle nach seiner Tabelle `zuordnung`. Sie nur einzeln gegen dieselbe Teilsumme des Saalekreises stellen, nie neben die Gesamtsummen der anderen Kreise.
+- **Schulen:** gesperrt, solange offen ist, welche Schulkosten im Gebäudemanagement stehen.
+- **Wohngeld:** Städte ab 20.000 Einwohnern bearbeiten es selbst (§ 3 Abs. 3 AllgZustVO-Kom). Bezugsgröße sind deshalb die Einwohner außerhalb dieser Städte, `gemeinsam/wohngeld_zustaendigkeit.csv`. Gesperrt, bis die Zuständigkeit der Städte amtlich belegt ist.
+- **Überblick:** Welche Größen bei mindestens drei Kreisen passen, steht in `VERGLEICHBARKEIT.md`.
 
 | | Beispiel (Zahlen durch Platzhalter ersetzt) |
 |---|---|

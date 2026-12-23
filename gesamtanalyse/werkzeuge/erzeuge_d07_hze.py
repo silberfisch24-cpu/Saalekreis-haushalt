@@ -24,7 +24,7 @@ Rechenregeln (DOKUPRAXIS B1–B5):
     Vorgänger 36751 in 36331 eingerechnet (Zuschnitt 2027). Die frühere übertragene Rechnung (Hilfen laut Vorbericht ×
     Verhältnis Produkt/Hilfen, 2018–2021 interpoliert) bleibt als Gegenprobe und für die Grafikpunkte 2016/2017.
 """
-import csv, json, re, sqlite3, sys
+import csv, json, math, re, sqlite3, sys
 from pathlib import Path
 
 REPO = Path(__file__).resolve().parents[2]
@@ -52,6 +52,15 @@ TARIF = 0.035          # B5: künftiger Tarif 3,5 % pro Jahr
 F32 = 1.035 ** 7       # B5: Preisstand 2032
 JAHRE_IST = range(2016, 2026)
 HEBEL_AB = 2028
+ZIELJAHR = 2032
+GRUNDLAGE = REPO / "gesamtanalyse" / "D_einzelanalysen" / "grundlage" / "daten" / "produkte_zeitreihe.csv"
+# Inobhutnahme in Einrichtungen, bis 2022 bei 36341 gebucht, seit 2023 bei 36342 (zählt im Kapitel Übrige Jugendleistungen):
+# Aufwand Mio. EUR laut HH2025_T1 S. 72. Wird aus 36341 herausgerechnet (Verschiebung bereinigt, B2).
+INOBHUTNAHME_36341 = {2020: 0.3334, 2021: 0.2294, 2022: 0.1500}
+# Belegte Werkzeuge nach B4 (Spielraum und Kennzahl oder Beispiel mit Höhe): M8 eigene Pflegequote 2016, M9 Revisionsteam
+# Berlin Steglitz-Zehlendorf. M3 (nur Annahme), M7 (Satz ohne Beleg), M11 (Pool laut Northeim teurer) bleiben unbelegt.
+BELEGT = {"M8": "M8 eigene Kennzahl: Pflegeanteil Minderjährige 2016 56 %, 2025 48 % (Vorberichte HH 2018–2027, Fälle je Hilfeart; Anhang D07 Abschnitt 2)",
+          "M9": "M9 Beispiel: Berlin Steglitz-Zehlendorf prüfte alle 197 jungen Volljährigen im Heim, 49 Hilfen beendet, 1,15 Mio. EUR (Abgeordnetenhaus Berlin, Vorlage 19/2418 B)"}
 
 
 def r(x, n=3):
@@ -275,6 +284,7 @@ def main():
         plan_zuschuss={j: r(-pw[(j, 25)][0], 2) for j in range(2026, 2031)},
         eigenanteil_plus10=r(0.1 * kosten25 / (zuschuss25 - fag[2025][0]) * 100, 1),
     )
+    daten["pfad_zuschussbedarf"] = kapitelpfad(k_real, k_best, mass)
     g.speichere(AUS, "D07-HZE", daten, erzeugt_von="gesamtanalyse/werkzeuge/erzeuge_d07_hze.py")
     grafik_1(pw, hilfen, trend, kor_real, kor_best, plan, ue)
     grafik_2(ha)
@@ -288,6 +298,55 @@ def main():
 
 
 # ------------------------------------------------------------------ Grafiken
+def kapitelpfad(k_real, k_best, mass):
+    """Regel B0: Zuschussbedarf ohne Personal je Produkt, Start Plan 2027, real und Best Case, mit abweichung_trend.
+    Trend = Endpunkt-Rate 2020–2025 der Gruppe (drei Produkte zusammen, Absprache mit dem Szenariomodell); Pfad ab Plan 2027
+    mit der Korridorrate. Belegte Werkzeuge stehen als Maßnahme, der Rest des Abstands ist unbelegte Fortschreibung."""
+    reihe = {}
+    with GRUNDLAGE.open(encoding="utf-8") as f:
+        for z in csv.DictReader(f, delimiter=";"):
+            if z["produkt"] in PRODUKTE and z["groesse"] in ("zuschuss", "personal"):
+                reihe[(z["produkt"], z["groesse"])] = {int(k[-4:]): float(v) / 1e6 for k, v in z.items()
+                                                       if k[:4] in ("ist_", "plan") and v}
+    netto = lambda p, j: (reihe[(p, "zuschuss")][j] - reihe[(p, "personal")][j]
+                          - (INOBHUTNAHME_36341.get(j, 0.0) if p == "36341" else 0.0))
+    gruppe = lambda j: sum(netto(p, j) for p in PRODUKTE)
+    rate = (gruppe(2025) / gruppe(2020)) ** 0.2 - 1
+    gerade_x = list(range(2020, 2026))
+    ys = [math.log(gruppe(x)) for x in gerade_x]
+    mx, my = sum(gerade_x) / 6, sum(ys) / 6
+    b = sum((x - mx) * (y - my) for x, y in zip(gerade_x, ys)) / sum((x - mx) ** 2 for x in gerade_x)
+    belegt = {f: -sum(mass[m][f] for m in BELEGT) for f in ("real", "best")}
+    aus, jahre = {}, range(2027, ZIELJAHR + 1)
+    for p in PRODUKTE:
+        pfad = {f: {j: netto(p, 2027) * (1 + k) ** (j - 2027) for j in jahre} for f, k in (("real", k_real), ("best", k_best))}
+        t32 = netto(p, 2025) * (1 + rate) ** 7
+        abst = {f: pfad[f][ZIELJAHR] - t32 for f in pfad}
+        posten = []
+        if p == "36331":                       # Gruppenwerkzeuge hier gebucht; bewertet wird nur die Summe der Gruppe
+            posten.append(dict(art="massnahme", real_mio=r(belegt["real"], 4), best_mio=r(belegt["best"], 4),
+                               text="Pflegefamilie statt Heim (M8) und unabhängige Revision der Heimfälle (M9), für alle drei Produkte",
+                               beleg="; ".join(BELEGT.values())))
+        rest = {f: abst[f] - (belegt[f] if p == "36331" else 0.0) for f in abst}
+        posten.append(dict(art="fortschreibung", real_mio=r(rest["real"], 4), best_mio=r(rest["best"], 4),
+                           beleg="ohne Beleg nach B4: Zielkorridor als Steuerungsziel, Entgelte (M3), ambulante Richtwerte (M7), Schulbegleitung (M11)",
+                           text="Start Plan 2027, danach Kosten je Fall Tarif plus 2,6 (Best Case 1) Punkte; unbelegter Rest des Abstands"))
+        pers27 = reihe[(p, "personal")][2027]
+        aus[p] = dict(
+            personal_2027=r(pers27, 4),
+            ohne_personal={f: {j: r(v, 4) for j, v in pfad[f].items()} for f in pfad},
+            mit_personal={f: {j: r(v + pers27 * (1 + TARIF) ** (j - 2027), 4) for j, v in pfad[f].items()} for f in pfad},
+            abweichung_trend=dict(
+                trend_2032=r(t32, 4),
+                trend_2032_ab_plan2027=r(netto(p, 2027) * (1 + rate) ** 5, 4),
+                trend_rechnung=(f"Ist 2025 × (1 + {rate * 100:.2f} %)^7; Rate: Zuschuss ohne Personal der Gruppe 36331, 36343, 36341, "
+                                f"Endpunkte 2020 (vorläufig) und 2025; Inobhutnahme bis 2022 aus 36341 herausgerechnet; "
+                                f"Hinweis: Ausgleichsgerade 2020–2025 {(math.exp(b) - 1) * 100:.1f} % im Jahr").replace(".", ","),
+                einmaleffekte=[], posten=posten))
+        assert abs(sum(x["real_mio"] for x in posten) - abst["real"]) < 1e-3 and abs(sum(x["best_mio"] for x in posten) - abst["best"]) < 1e-3
+    return aus
+
+
 def grafik_1(pw, hilfen, trend, kor_real, kor_best, plan, ue):
     svg = g.Svg("Ohne Steuerung steigen die Kosten bis 2032 auf das Doppelte; der Zielkorridor halbiert den Anstieg",
                 "Aufwand der drei Produkte 2016–2025 (Ist; nicht belegte Jahre übertragen), Plan 2026–2030, "

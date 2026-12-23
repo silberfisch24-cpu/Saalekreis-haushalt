@@ -4,9 +4,9 @@
 
 ## Ergebnis (vorläufig)
 - Zuschuss der Schulen Ist 2025 26,6 Mio. EUR, +75 % seit 2020 (+11,4). Davon Einzelmaßnahmen am Bau (Konto 521102) 3,8, Schul-IT 1,8, laufende Bauunterhaltung und Wartung 1,5, Energie und Reinigung 1,8, Abschreibung netto 1,0.
-- Pfad ohne Personal: Plan 2027 25,7; 2032 realistisch und Best Case 29,2 (+2,6 % im Jahr), ungünstig 33,7 (+5,6 %). Best Case gleich, weil nichts belegt ist (B4).
-- Überleitung 2032: Trend unbereinigt 48,8; Bau −13,2, Unterhaltung −3,1, Energie −1,5, Schul-IT −1,4, Gastschulbeiträge getrennt +0,2; bereinigt 29,7; Gastschulbeiträge entfallen −0,5. Einzelmaßnahmen auf dem vollen Niveau 2024–2027 (5,32), nichts als einmalig herausgerechnet (Befund P).
-- Angesetzte Maßnahmen: 0. Energie, Reinigung, Bauprogramm und Hallenentgelte sind offen, mit je einer Frage.
+- Pfad ohne Personal: Plan 2027 25,7; 2032 realistisch 28,4 (+2,0 % im Jahr), Best Case 28,1 (+1,8 %), ungünstig 33,7 (+5,6 %).
+- Überleitung 2032 nach Regel B0 (linear, Stufen nur als Sprung): Trend unbereinigt 33,6; Sprünge Bau −5,3, Unterhaltung −2,2, Energie −1,3, Schul-IT −0,8; bereinigt 24,0; darüber belegt durch den Plan 2,5, Preise ohne Beleg 2,3; Gastschulbeiträge entfallen −0,5. Untergrenze (Trend plus belegte Posten) 26,0.
+- Maßnahmen: realistisch 0; Best Case nur Energie, 0,30 Mio. EUR 2032 (Einzelannahme, brutto; Entscheidung P2 zu PR #431). Reinigung, Bauprogramm und Hallenentgelte offen, mit je einer Frage.
 - Schul-IT 2027: Personal zu 11161, Sachkosten überwiegend zu 24321. Kein Sparbeitrag.
 - Volkshochschule, Schülerwohnheime, Ausbildungsförderung (zusammen 1,3 Mio. EUR Zuschuss 2025) als Tabelle im Kapitel und mit eigenen Pfaden; Entgelte der Volkshochschule stehen im Sparbündel T19 und sind hier nicht enthalten.
 
@@ -36,5 +36,5 @@ Projektordner `t47/quellen/` (Statistisches Landesamt) und `t34/schulen/` (Schul
 - T46: Laufende Unterhaltung und Wartung wandern 2027 von den einzelnen Schulen zu 24321, nicht vom Immobilienmanagement. Der Befund zu 24321 ist entsprechend berichtigt.
 
 ## Offen
-- Vergleich nur mit dem Burgenlandkreis möglich (Reinigung, Heizung, Strom), Summe noch nicht freigegeben.
+- Kreisvergleich gesperrt (T38): Reinigung, Heizung und Strom sind je Kreis verschieden zugeordnet.
 - Zählweise der Schülerzahl der Berufsbildenden Schulen; Grundlage der Gastschulbeiträge ab 2028; Reinigungsverträge; Ergebnisse des Energiemanagements.

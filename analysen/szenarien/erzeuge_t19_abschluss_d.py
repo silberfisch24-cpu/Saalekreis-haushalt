@@ -383,7 +383,8 @@ w('|---|---:|---:|---:|---:|')
 for nst, F in (('1 nur belegte Posten', STUFE1), ('2 Hauptrechnung: zusätzlich belegte Einmaleffekte', FAELLE)):
     w(f'| {nst} | ' + ' | '.join(f'{f(F[k]["ergebnis"][2032])} / {f(F[k]["ek"][2032])} / {f(max(F[k]["kk"].values()))}'
                               for k in (('realistisch', False), ('realistisch', True), ('best', False), ('best', True))) + ' |')
-w('\nEinmaleffekte senken (oder erhöhen) den Trend des Teilhaushalts genau um ihren Betrag (Vorgabe 23.12.); Beleg je Effekt, P bestätigt.\n')
+w('\nEinmaleffekte bereinigen nur den Sprung: im linearen Block senken (oder erhöhen) sie den Trend 2032 genau um ihren Betrag, in TH 06/07 wirken '
+  'sie über die Jahresrate (z. B. ÖPNV 2,18 Sprung → 3,8 im Jahr 2032). Beleg je Effekt, P bestätigt.\n')
 w('## 1 Ergebnis, Eigenkapital und Kassenkredit (Stufe 2)\n')
 w('| Fall | Größe | ' + ' | '.join(str(j) for j in J) + ' |')
 w('|---|---|' + '---:|' * len(J))

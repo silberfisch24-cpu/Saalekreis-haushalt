@@ -9,7 +9,7 @@ Erzeugt von `analysen/szenarien/erzeuge_t19_abschluss_d.py`. Mio. EUR des jeweil
 | 1 nur belegte Posten | −81,0 / −250,0 / 282,5 | −45,9 / −147,7 / 180,1 | −67,7 / −208,1 / 239,7 | −32,6 / −105,8 / 137,4 |
 | 2 Hauptrechnung: zusätzlich belegte Einmaleffekte | −59,1 / −187,7 / 220,1 | −24,0 / −85,3 / 117,8 | −45,8 / −145,8 / 177,3 | −10,7 / −43,4 / 75,0 |
 
-Einmaleffekte senken (oder erhöhen) den Trend des Teilhaushalts genau um ihren Betrag (Vorgabe 23.12.); Beleg je Effekt, P bestätigt.
+Einmaleffekte bereinigen nur den Sprung: im linearen Block senken (oder erhöhen) sie den Trend 2032 genau um ihren Betrag, in TH 06/07 wirken sie über die Jahresrate (z. B. ÖPNV 2,18 Sprung → 3,8 im Jahr 2032). Beleg je Effekt, P bestätigt.
 
 ## 1 Ergebnis, Eigenkapital und Kassenkredit (Stufe 2)
 

@@ -146,12 +146,12 @@ Für die Fahrzeuge sind 0,65 Mio. EUR und eine Nutzung von zehn Jahren angesetzt
 | Tierfortnahme 2025, Funktionalreform, Wahlen und Impfzentrum bereinigt | −0,89 |
 | Landesgeld für Personal im Gesundheitsamt bereinigt (0,89 in 2025, ab 2027 noch 0,09) | +2,04 |
 | **Bereinigter Ist-Trend** | −1,01 |
-| Rettungsdienst: gleicht nur den Personalaufwand aus, keine Ersparnis | +0,21 |
-| Höhere Kosten, die der Kreis für 2030 selbst plant, vor allem Katastrophenschutz | +0,46 |
-| Übrige Fortschreibung mit Preisen, ohne eigenen Beleg | +0,42 |
+| Der Plan 2027 liegt schon über dem Trend 2027 | +0,26 |
+| Rettungsdienst nach 2027: gleicht nur den Personalaufwand aus, keine Ersparnis | +0,07 |
+| Übriger Verlauf nach 2027, vor allem Preise, ohne eigenen Beleg | +0,75 |
 | **Pfad realistisch** | 0,08 |
 
-Der Pfad liegt also über dem Trend. Die +2,04 sind höher als das Landesgeld selbst, weil der unbereinigte Trend dessen Anstieg seit 2020 bis 2032 fortgesetzt hätte.
+Der Pfad liegt also über dem Trend, er rechnet vorsichtig. Die +2,04 sind höher als das Landesgeld selbst, weil der unbereinigte Trend dessen Anstieg seit 2020 bis 2032 fortgesetzt hätte.
 
 **Unsicherheit des Trends.** Drei Produkte schwanken stark. Mit einer Ausgleichsgeraden durch alle Jahre statt nur Anfang und Ende läge der Trend 2032 bei Gesundheitsschutz zwischen −0,27 und −0,09, bei Gesundheitsförderung zwischen −0,03 und −0,01 und bei Wahlen zwischen 0,00 und 0,18 Mio. EUR. Bei den Wahlen gilt 0, weil 2032 keine Wahl ansteht, die der Kreis bezahlt. Der Pfad wird nicht geändert.
 

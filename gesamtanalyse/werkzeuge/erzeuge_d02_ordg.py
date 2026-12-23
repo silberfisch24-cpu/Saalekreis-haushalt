@@ -94,11 +94,11 @@ def trend_basis(p, ist, tier, ende_pakt):
     return ist[2025] - (tier[2025] if p == "12241" else 0.0) + (ende_pakt or 0.0)
 
 
-def trendabstand(p, ist, trend, real, best, ende_pakt, tier, reform, gerade, pakt_rest, plan_2030):
+def trendabstand(p, ist, trend, real, best, ende_pakt, tier, reform, gerade, pakt_rest, plan_2027):
     """Schlüssel abweichung_trend nach Regel B0: bereinigter Ist-Trend 2032 ohne Personal und Posten bis zum Pfad 2032."""
     posten, einmal = [], []
     rechnung = f"Ist 2025 {g.de(ist[2025], 3)} + 7 × ({g.de(ist[2025], 3)} − {g.de(ist[2020], 3)}) / 5 Mio. EUR, ohne Personal; 2020 vorläufig"
-    text = "Pfad liegt nicht unter dem Trend, keine Entlastung"
+    text = "Verlauf nach 2027 gegenüber dem Trend, ohne eigenen Beleg, zählt nicht"
     if p == "12121":
         rechnung, text = "Kosten nur in Wahljahren; 2032 ist keine Wahl, für die der Kreis zahlt", "wie Trend"
     if p == "41442":
@@ -114,20 +114,17 @@ def trendabstand(p, ist, trend, real, best, ende_pakt, tier, reform, gerade, pak
         einmal = [dict(typ="einmalig", jahr=2025, mio=r(-ende_pakt), beleg=quelle + ": Teil, der nach 2026 wegfällt")]
         if pakt_rest > 1e-6:
             einmal.append(dict(typ="stufe", jahr=2025, mio=r(-pakt_rest), beleg=quelle + ": Teil, der laut Plan 2027 bleibt"))
+    # Der Plan 2027 ist das Niveau: Sein Abstand zum Trend 2027 erklärt nur und zählt nicht. Es zählt, was nach 2027 belegt anders verläuft.
+    basis = trend_basis(p, ist, tier, ende_pakt)
+    niveau = plan_2027 - (basis + (trend - basis) * 2 / 7)
+    danach = [x - trend - niveau for x in (real, best)]
+    posten.append(dict(art="plan_niveau", real_mio=r(niveau), best_mio=r(niveau), beleg="HH2027_T1, Teilergebnisplan des Produkts, Plan 2027",
+                       text="Plan 2027 gegenüber dem bereinigten Trend 2027, zählt nicht"))
     if p == "12711":
-        posten.append(dict(art="entwicklung", real_mio=r(real - trend), best_mio=r(best - trend), beleg="HH2027_T1 S. 49–50, 361–363; RettDG LSA § 39 Abs. 7",
+        posten.append(dict(art="entwicklung", real_mio=r(danach[0]), best_mio=r(danach[1]), beleg="HH2027_T1 S. 49–50, 361–363; RettDG LSA § 39 Abs. 7",
                            text="Zuschuss 0, weil die Kostenträger zahlen; der Wert gleicht nur den Personalaufwand aus und ist keine Ersparnis"))
     else:
-        rest = [x - trend for x in (real, best)]
-        assert min(rest) > -1e-6, p
-        # Belegt ist, was der Kreis selbst über dem Trend plant: Finanzplanung 2030 minus Trend 2030, höchstens der Abstand 2032
-        basis = trend_basis(p, ist, tier, ende_pakt)
-        trend_2030 = basis + (trend - basis) * 5 / 7
-        plan = [0.0 if p in ("12121", "41442") else min(max(plan_2030 - trend_2030, 0.0), x) for x in rest]
-        if max(plan) > 5e-5:
-            posten.append(dict(art="entwicklung", real_mio=r(plan[0]), best_mio=r(plan[1]), beleg="HH2027_T1, Teilergebnisplan des Produkts, Finanzplanung 2030",
-                               text="Der Kreis plant 2030 selbst höhere Kosten oder niedrigere Erträge als nach dem Trend"))
-        posten.append(dict(art="fortschreibung", real_mio=r(rest[0] - plan[0]), best_mio=r(rest[1] - plan[1]), beleg="", text=text))
+        posten.append(dict(art="fortschreibung", real_mio=r(danach[0]), best_mio=r(danach[1]), beleg="", text=text))
     aus = dict(trend_2032=r(trend), trend_rechnung=rechnung, einmaleffekte=einmal, posten=posten)
     if p in STARK_SCHWANKEND:
         aus["trend_spanne_2032"] = sorted([r(trend), r(gerade)])
@@ -213,7 +210,7 @@ def main():
     mit_zuschlag = lambda p, werte, b=False: {j: v + zuschlag[b][p] * (j - 2027) / (ZIEL - 2027) for j, v in werte.items()}
     real, best = ({p: mit_zuschlag(p, roh[b][p], b) for p in PRODUKTE} for b in (False, True))
     abweichung = {p: trendabstand(p, ist[p], trend[p], real[p][ZIEL], best[p][ZIEL], ende_pakt.get(p), tier, reform, ausgleichsgerade(p), pakt_je.get(p, null)[2027],
-                                    w(p, "zuschuss")[2030] - w(p, "personal")[2030]) for p in PRODUKTE}
+                                    w(p, "zuschuss")[2027] - w(p, "personal")[2027]) for p in PRODUKTE}
     ges = lambda t, ps=PRODUKTE: {j: sum(t[p][j] for p in ps) for j in range(2027, ZIEL + 1)}
     manv = 0.65 / 10                                           # drei Fahrzeuge 2029/2030, HH2027_T1 S. 114; Nutzung 10 Jahre = Annahme
     ung_l = {p: mit_zuschlag(p, pfad(p, leitstelle_plus=0.10)) for p in PRODUKTE}

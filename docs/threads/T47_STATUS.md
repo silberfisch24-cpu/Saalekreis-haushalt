@@ -26,7 +26,7 @@ Projektordner `t47/quellen/` (Statistisches Landesamt) und `t34/schulen/` (Schul
 - `6B101_2025_26_A.pdf`: e9a03ba349f34da5494baace093da328885284a084af7478a1f3ada0247e92c7
 
 ## Befunde für andere Threads
-- T0/T20: Gastschulbeiträge zwischen Kreisen sind seit 15.07.2025 entfallen (SchulG LSA §§ 70, 86a; Übergang bis Schuljahr 2026/27). Die Rechtsgrundlagen in `docs/06` sind an dieser Stelle veraltet.
+- T0/T20: Gastschulbeiträge zwischen Kreisen sind seit 15.07.2025 entfallen (SchulG LSA §§ 70, 86a; Übergang bis Schuljahr 2026/27). In `docs/06` berichtigt (R-Q39, R-Q19, PR #419).
 - T19: Jahrespfad je Produkt in `pfad_zuschussbedarf` (Regel B0). Der Bauunterhalt der Schulen ist darin enthalten, nicht zusätzlich aus Teil V ansetzen.
 - T46: Laufende Unterhaltung und Wartung wandern 2027 von den einzelnen Schulen zu 24321, nicht vom Immobilienmanagement. Der Befund zu 24321 ist entsprechend berichtigt.
 

@@ -72,17 +72,6 @@ TEIL_D = os.path.join(ROOT, 'gesamtanalyse', 'D_einzelanalysen')
 BELEGT_ARTEN = ('massnahme', 'entwicklung')     # DOKUPRAXIS B0: nur diese zählen; fortschreibung ist unbelegt
 
 
-def planniveau(p, x):
-    """Posten erklärt nur „Plan 2027 über Ist-Trend 2027“ und steckt damit schon im Niveau Plan 2027 (Empfehlung P Punkt 2).
-    Schlüssel „planniveau“, sonst vorläufig nach Text bzw. von P benannten Posten."""
-    if 'planniveau' in x:
-        return bool(x['planniveau'])
-    t = x.get('text', '')
-    return (('Plan 2027' in t and 'Trend' in t) or t.startswith('Höhere Kosten laut Plan 2027')
-            or (p == '24321' and (t.startswith('Einzelmaßnahmen am Bau: Niveau') or t.startswith('Gastschulbeiträge')))
-            or (p == '36111' and '§ 13a' in t))
-
-
 def belegte_posten(p):
     """Belegte Abweichung 2032 vom bereinigten Kapiteltrend (positiv = Entlastung), aus der Kapiteldatei laut wirkung.json.
     Fehlt abweichung_trend, gilt alles als Fortschreibung (0)."""
@@ -95,19 +84,21 @@ def belegte_posten(p):
     v = (json.load(open(f, encoding='utf-8')).get('pfad_zuschussbedarf') or {}).get(p, {})
     at = (v.get('abweichung_trend') or {}) if isinstance(v, dict) else {}
     op = v.get('ohne_personal') if isinstance(v, dict) else None
-    if isinstance(op, dict) and 'real' in op:   # Kapitelpfad (Untergrenze) aus der Kapiteldatei selbst, nicht aus einer Kopie
+    if isinstance(op, dict) and 'real' in op:   # Kapitelpfad aus der Kapiteldatei selbst (nur Vergleich, keine Untergrenze)
         unb = {k: sum(float(x.get(k) or 0) for x in at.get('posten', []) if x.get('art') not in BELEGT_ARTEN)
                for k in ('real_mio', 'best_mio')}
-        for k, q in (('real_mio', 'real'), ('best_mio', 'best')):   # Untergrenze = Kapiteltrend + belegte Posten (B0, #407)
+        for k, q in (('real_mio', 'real'), ('best_mio', 'best')):   # Kapiteltrend + belegte Posten (B0, #407)
             reihe = op.get(q, op['real'])
             KP[p][k] = {str(j): float(reihe[str(j)]) - unb[k] * (j - 2027) / 5 for j in range(2027, 2033) if str(j) in reihe}
     po = at.get('posten', [])
+    if at.get('trend_2032') is not None:
+        TREND_KAP[p] = float(at['trend_2032'])   # Kontrollwert des Kapitels (DOKUPRAXIS B0)
     EINMAL[p] = [dict(x, _korrektur='Korrektur' in str(at.get('vorzeichen', ''))) for x in at.get('einmaleffekte', []) if x.get('beleg')]
-    bel = [x for x in po if x.get('art') in BELEGT_ARTEN and not planniveau(p, x)]
+    bel = [x for x in po if x.get('art') in BELEGT_ARTEN]   # nur art zählt (T20 23.12., Schlüssel planniveau entfällt)
     return {'real': -sum(float(x.get('real_mio') or 0) for x in bel), 'best': -sum(float(x.get('best_mio') or 0) for x in bel)}, po
 
 
-EINMAL = {}
+EINMAL, TREND_KAP = {}, {}
 BELEGT = {p: belegte_posten(p) for p in KP}
 assert W.get('ohne_personal') is True, 'wirkung.json muss ohne Personal sein (Personal zählt nur über T25)'
 
@@ -190,17 +181,6 @@ def szenario(fall, mit_ku, stufe=2):
         for j in J:
             b['pfad'][j] += pf[j]
             b['trend'][j] += tr[j]
-        if p in KP and stufe >= 2:
-            b.setdefault('kp_b0', {j: 0.0 for j in J})
-            b.setdefault('kp_kap', {j: 0.0 for j in J})
-            sch = 'real_mio' if fall == 'realistisch' else 'best_mio'
-            for j in J:
-                b['kp_b0'][j] += pf[j]
-                b['kp_kap'][j] += float(KP[p][sch].get(str(j), 0.0))
-    for b in ber.values():   # Untergrenze (Koordinator 23.12.): kein Bereich günstiger als sein Kapitelpfad
-        if 'kp_b0' in b:
-            b['grenze'] = {j: max(0.0, b['kp_kap'][j] - b['kp_b0'][j]) for j in J}
-            # Untergrenze entfällt (Empfehlung P 23.12., vorläufig festgelegt); Abstand wird nur ausgewiesen
     pers = {j: M['SZ'][S][j]['PERS'] - M['SZ'][S][j]['P10'] - PERSONAL[fall][j] for j in J}
     alt = M['A']['investitionen']
     M['A']['investitionen'] = PARAMETER['investitionen'][fall]
@@ -227,6 +207,89 @@ _t = sum(sum(b['trend'][2032] for b in FAELLE[('realistisch', False)]['bereiche'
 ABGLEICH_2032 = M['zuschuss_fach'](S, 2032) - (_t + M['SZ'][S][2032]['PERS'] - M['SZ'][S][2032]['P10'])
 
 
+# Darstellung nach B0 (DOKUPRAXIS, #407): eigener Gruppentrend je Kapitelbereich, Rest des Blocks als eigene Zeile, Prüfstein.
+# Die Hauptrechnung (Blocksumme, FAELLE) ändert sich dadurch nicht.
+IST = defaultdict(lambda: defaultdict(dict))
+with open(os.path.join(GD, 'produkte_zeitreihe.csv'), encoding='utf-8') as fh:
+    for r in csv.DictReader(fh, delimiter=';'):
+        if r['groesse'] in ('zuschuss', 'personal'):
+            for j in (2020, 2025):
+                IST[r['produkt']][r['groesse']][j] = float(r[f'ist_{j}'] or 0) / 1e6
+GRUPPE_UEBER_TH = {'ÖPNV und Schülerbeförderung': '06'}   # Ausnahme B0: Deutschlandticket, gemeinsame Rate (Block TH 06)
+
+
+def ist_ohne(p, j):
+    return IST[p]['zuschuss'].get(j, 0.0) - IST[p]['personal'].get(j, 0.0)
+
+
+def blockname(th):
+    return {'06': 'TH 06', '07': 'TH 07'}.get(th, 'TH 01–05, 08, 09')
+
+
+def eigener_trend(ps, j):
+    """Gruppentrend ab Plan 2027 aus Ist 2020/2025 der Gruppe, um belegte Einmaleffekte bereinigt (Sprung 2021–2025 vom Ist 2025);
+    TH 06/07 Jahresrate, übrige linear. Ergebnis: Zuschuss ohne Personal im Jahr j (ohne Posten)."""
+    th = GRUPPE_UEBER_TH.get(prod[ps[0]]['bereich'], prod[ps[0]]['th'])
+    s27 = sum(prod[p]['ohne'] for p in ps)
+    a = sum(ist_ohne(p, 2020) for p in ps)
+    b = sum(ist_ohne(p, 2025) for p in ps)
+    for p in ps:
+        for e in EINMAL.get(p, []):
+            k = float(e['mio']) * (-1 if e['_korrektur'] else 1)
+            y = int(e['jahr'])
+            if y == 2020:
+                a -= k
+            elif y == 2025 or (e.get('typ') == 'stufe' and 2020 < y < 2025):
+                b -= k
+    n = j - 2027
+    if th in BLOCK:
+        return s27 * (b / a) ** (n / 5), ('Rate', ((b / a) ** 0.2 - 1) * 100)
+    return s27 + (b - a) / 5 * n, ('Steigung', (b - a) / 5)
+
+
+GRUPPEN = defaultdict(list)
+for p in KP:
+    if p in prod:
+        GRUPPEN[prod[p]['bereich'] if prod[p]['bereich'] in GRUPPE_UEBER_TH else (prod[p]['th'], prod[p]['bereich'])].append(p)
+
+
+def bereichstabelle(fall):
+    """Zeilen 2032 ohne Personal: Kapitelbereiche mit eigenem Gruppentrend − belegte Posten, Übernahmen, Blockreste, Prüfstein."""
+    z = FAELLE[(fall, True)]
+    hr = {p: produkt_pfad(p, fall)[0][2032] for p in prod}
+    zeilen, info = defaultdict(lambda: {'plan_2027': 0.0, 'wert': 0.0}), {}
+    blockhr, blockeigen = defaultdict(float), defaultdict(float)
+    for p, d in prod.items():
+        blockhr[blockname(d['th'])] += hr[p]
+    for g, ps in GRUPPEN.items():
+        tr, kenn = eigener_trend(ps, 2032)
+        bel = sum(BELEGT[p][0]['real' if fall == 'realistisch' else 'best'] for p in ps)
+        name = prod[ps[0]]['bereich']
+        zeilen[name]['plan_2027'] += sum(prod[p]['ohne'] for p in ps)
+        zeilen[name]['wert'] += tr - bel
+        zeilen[name]['kontrolle'] = zeilen[name].get('kontrolle', 0.0) + sum(TREND_KAP.get(p, float('nan')) - BELEGT[p][0]['real' if fall == 'realistisch' else 'best'] for p in ps)
+        info[name] = kenn
+        for p in ps:   # Anteil am Plan 2027 je Block (Gruppe über zwei Teilhaushalte)
+            blockeigen[blockname(prod[p]['th'])] += (tr - bel) * prod[p]['ohne'] / sum(prod[q]['ohne'] for q in ps)
+    for p, d in prod.items():
+        if p in uebernahme and p not in KP:
+            zeilen[d['bereich'] + ' (Übernahme)']['plan_2027'] += d['ohne']
+            zeilen[d['bereich'] + ' (Übernahme)']['wert'] += hr[p]
+            blockeigen[blockname(d['th'])] += hr[p]
+    pruef = {}
+    for bl in blockhr:
+        rest = [p for p, d in prod.items() if blockname(d['th']) == bl and p not in KP and p not in uebernahme]
+        n = f'übrige Produkte des Blocks {bl}'
+        zeilen[n]['plan_2027'] = sum(prod[p]['ohne'] for p in rest)
+        zeilen[n]['wert'] = blockhr[bl] - blockeigen[bl]
+        pruef[bl] = (zeilen[n]['wert'], eigener_trend(rest, 2032)[0] if rest else 0.0)
+    assert abs(sum(v['wert'] for v in zeilen.values()) - sum(b['pfad'][2032] for b in z['bereiche'].values())) < 1e-6
+    return dict(zeilen), info, pruef
+
+
+TABELLE = {fl: bereichstabelle(fl) for fl in ('realistisch', 'best')}
+
+
 def f(x, nd=1):
     if round(x, nd) == 0:
         x = 0.0
@@ -235,22 +298,16 @@ def f(x, nd=1):
 
 L = []
 w = L.append
-w('# Abschlussrechnung Teil D mit Kapitelpfaden – RAHMEN, VORLÄUFIG\n')
+w('# Abschlussrechnung Teil D nach Regel B0 – VORLÄUFIG\n')
 w('Erzeugt von `analysen/szenarien/erzeuge_t19_abschluss_d.py`. Mio. EUR des jeweiligen Jahres. [M] Modell T19, Realszenario B1-a. '
-  f'Kapitelpfade in wirkung.json: {len(KP)} Produkte. Alles ohne Kapitel rechnet sichtbar mit dem Platzhalter „Trend“. '
-  'Die Lücke bleibt offen; keine unbelegten Maßnahmen.\n')
+  f'Kapitelprodukte in wirkung.json: {len(KP)}. Hauptrechnung = Blocksumme (Niveau Plan 2027 + 5 Jahre Blocktrend) − belegte Posten '
+  '− belegte Einmaleffekte (nach Plan-2027-Anteil im Block); keine Untergrenze. Die Lücke bleibt offen; keine unbelegten Maßnahmen.\n')
 w('## 0 Stufen 2032 (Ergebnis / EK / KK höchstens)\n')
 w('| Stufe | realistisch ohne KU | realistisch KU gestuft | Best Case ohne KU | Best Case KU gestuft |')
 w('|---|---:|---:|---:|---:|')
-for nst, F in (('1 nur belegte Posten', STUFE1), ('2 zusätzlich belegte Einmaleffekte (nach Plan-2027-Anteil im Block verteilt)', FAELLE)):
+for nst, F in (('1 nur belegte Posten', STUFE1), ('2 Hauptrechnung: zusätzlich belegte Einmaleffekte', FAELLE)):
     w(f'| {nst} | ' + ' | '.join(f'{f(F[k]["ergebnis"][2032])} / {f(F[k]["ek"][2032])} / {f(max(F[k]["kk"].values()))}'
                               for k in (('realistisch', False), ('realistisch', True), ('best', False), ('best', True))) + ' |')
-w('\nAbstand unter Kapiteltrend + belegte Posten (nur ausgewiesen, keine Untergrenze) 2032 (realistisch / Best Case): ' + (', '.join(
-    f"{n} {f(FAELLE[('realistisch', True)]['bereiche'][n]['grenze'][2032])} / {f(FAELLE[('best', True)]['bereiche'][n].get('grenze', {2032: 0})[2032])}"
-    for n, b in sorted(FAELLE[('realistisch', True)]['bereiche'].items()) if 'grenze' in b and (b['grenze'][2032] > 0.005 or FAELLE[('best', True)]['bereiche'][n].get('grenze', {2032: 0})[2032] > 0.005)) or 'nirgends') + '\n')
-_st3 = {n: any(prod[p]['bereich'] == n and (abs(BELEGT[p][0]['real']) > 1e-9 or EINMAL.get(p)) for p in KP) for n in ('Kita', 'Soziales')}
-w('| 3 mit Kita und Soziales | ' + ('= Stufe 2 (Posten beider Kapitel enthalten)' if all(_st3.values())
-    else 'offen: Posten fehlen für ' + ', '.join(n for n, x in _st3.items() if not x)) + ' | | | |')
 w('\nEinmaleffekte senken (oder erhöhen) den Trend des Teilhaushalts genau um ihren Betrag (Vorgabe 23.12.); Beleg je Effekt, P bestätigt.\n')
 w('## 1 Ergebnis, Eigenkapital und Kassenkredit (Stufe 2)\n')
 w('| Fall | Größe | ' + ' | '.join(str(j) for j in J) + ' |')
@@ -259,46 +316,43 @@ for (fl, k), z in FAELLE.items():
     n = f'{"realistisch" if fl == "realistisch" else "Best Case"}, {"KU gestuft" if k else "ohne KU"}'
     for g, lab in (('ergebnis', 'Ergebnis'), ('ek', 'Eigenkapital 31.12.'), ('kk', 'Kassenkredit 31.12.')):
         w(f'| {n} | {lab} | ' + ' | '.join(f(z[g][j]) for j in J) + ' |')
-w('\n## 2 Bereiche 2032 (ohne Personal): Quelle und Abstände\n')
-w('Regel B0 (DOKUPRAXIS): Ein Teilhaushalt folgt dem Trend des Realszenarios; davon ab gehen nur belegte Posten der Kapitel '
-  '(Maßnahme, Entwicklung). Unbelegte Teile eines Kapitelpfads (Fortschreibung) bleiben im Block (Mischeffekt ausgeschlossen).\n')
+w('\n## 2 Bereiche 2032 (ohne Personal, mit KU-Fall gleich): eigener Gruppentrend und Blockrest\n')
+w('Regel B0 (DOKUPRAXIS, #407): Hauptrechnung = Summe je Block wie im Realszenario (Abschnitt 1). Bereiche mit Kapitel zeigen den eigenen '
+  'Gruppentrend (Plan 2027 + 5 Jahre, Ist 2020–2025 um belegte Einmaleffekte bereinigt; TH 06/07 Jahresrate, übrige linear) minus '
+  'belegte Posten (massnahme, entwicklung). Der Rest jedes Blocks steht als eigene Zeile. Die Zeilen ergeben zusammen genau die Hauptrechnung.\n')
 r1, r2 = PARAMETER['raten']
-w(f'Abstand = Vergleichswert − Szenario (+ frei / − verbraucht). Vergleich: Pfad {f(100 * r1)} % bzw. {f(100 * r2)} % je Jahr ab Plan 2027; '
-  'Realszenario = Trend des Blocks.\n')
-w(f'| Bereich | Quelle | Plan 2027 | 2032 realistisch | 2032 Best Case | zu {f(100 * r1)} % real / best | zu {f(100 * r2)} % real / best | '
-  'zum Realszenario real / best |')
-w('|---|---|---:|---:|---:|---:|---:|---:|')
-zr, zb = FAELLE[('realistisch', True)], FAELLE[('best', True)]
+w(f'Abstand = Zielpfad {f(100 * r2)} % je Jahr ab Plan 2027 − Wert 2032 (+ frei / − verbraucht). Kontrollwert = Summe `trend_2032` des '
+  'Kapitels − belegte Posten (Kapitel rechnen teils ab Ist 2025 oder mit Umbuchungen zwischen Gruppen; nur Hinweis).\n')
+w('| Bereich | Trend der Gruppe | Plan 2027 | 2032 realistisch | 2032 Best Case | Abstand real / best | Kontrollwert Kapitel real |')
+w('|---|---|---:|---:|---:|---:|---:|')
+(zr_, info, pr_r), (zb_, _, pr_b) = TABELLE['realistisch'], TABELLE['best']
 tab = []
-for name in sorted(zr['bereiche'], key=lambda x: -zr['bereiche'][x]['plan_2027']):
-    a, b = zr['bereiche'][name], zb['bereiche'][name]
-    p26, p35 = a['plan_2027'] + abs(a['plan_2027']) * ((1 + r1) ** 5 - 1), a['plan_2027'] + abs(a['plan_2027']) * ((1 + r2) ** 5 - 1)
-    row = {'bereich': name, 'quelle': ', '.join(sorted(a['quellen'])), 'plan_2027': a['plan_2027'], 'real': a['pfad'][2032],
-           'best': b['pfad'][2032], 'r1': (p26 - a['pfad'][2032], p26 - b['pfad'][2032]),
-           'r2': (p35 - a['pfad'][2032], p35 - b['pfad'][2032]), 'trend': (a['trend'][2032] - a['pfad'][2032], b['trend'][2032] - b['pfad'][2032])}
+for name in sorted(zr_, key=lambda x: -zr_[x]['plan_2027']):
+    a_, b_ = zr_[name], zb_[name]
+    zp = a_['plan_2027'] + abs(a_['plan_2027']) * ((1 + r2) ** 5 - 1)
+    kn = info.get(name)
+    kt = (f'{f(kn[1], 2)} %/J' if kn[0] == 'Rate' else f'{f(kn[1], 2)} Mio./J') if kn else ('Wirkung gegen Blocktrend' if 'Übernahme' in name else 'Rest')
+    row = {'bereich': name, 'trend': kt, 'plan_2027': a_['plan_2027'], 'real': a_['wert'], 'best': b_['wert'],
+           'abstand': (zp - a_['wert'], zp - b_['wert']), 'kontrolle': a_.get('kontrolle')}
     tab.append(row)
-    w(f'| {name} | {row["quelle"]} | {f(row["plan_2027"])} | {f(row["real"])} | {f(row["best"])} | {f(row["r1"][0])} / {f(row["r1"][1])} | '
-      f'{f(row["r2"][0])} / {f(row["r2"][1])} | {f(row["trend"][0])} / {f(row["trend"][1])} |')
+    w(f'| {name} | {kt} | {f(row["plan_2027"])} | {f(row["real"])} | {f(row["best"])} | {f(row["abstand"][0])} / {f(row["abstand"][1])} | '
+      + (f(row['kontrolle']) if row['kontrolle'] is not None else '') + ' |')
+zr, zb = FAELLE[('realistisch', True)], FAELLE[('best', True)]
 pr, pb = zr['personal'][2032], zb['personal'][2032]
 p27 = M['SZ'][S][2027]['PERS'] - M['SZ'][S][2027]['P10']
-q26, q35 = p27 * (1 + r1) ** 5, p27 * (1 + r2) ** 5
-w(f'| Personal (Querschnitt) | B1-a − Netto-Stopp T25 | {f(p27)} | {f(pr)} | {f(pb)} | {f(q26 - pr)} / {f(q26 - pb)} | {f(q35 - pr)} / {f(q35 - pb)} | '
-  f'{f(PERSONAL["realistisch"][2032])} / {f(PERSONAL["best"][2032])} |')
-bz = defaultdict(lambda: [0.0, 0.0, 0.0, 0.0])
-for p, k in KP.items():
-    if p in prod:
-        q = bz[prod[p]['bereich']]
-        q[0] += float(k['real_mio']['2032']); q[1] += float(k['best_mio']['2032'])
-        q[2] += BELEGT[p][0]['real']; q[3] += BELEGT[p][0]['best']
-if bz:
-    w('\nKapitelpfade 2032 zum Vergleich (roh, mit Fortschreibung) und belegte Posten:\n')
-    w('| Bereich | Kapitelpfad 2032 real / best | davon belegt (Entlastung) real / best |')
-    w('|---|---:|---:|')
-    for n_, q in sorted(bz.items()):
-        w(f'| {n_} | {f(q[0])} / {f(q[1])} | {f(q[2])} / {f(q[3])} |')
-w(f'\n- Abgleich: Platzhalter + Personal ohne Netto-Stopp = Realszenario 2032 (Rest {f(ABGLEICH_2032, 2)}).')
-w('- Ein Kapitelpfad ersetzt den Trend seines Produkts; Substanzerhalt (Bau, Schulen) zählt deshalb nur einmal. Den Mehrbedarf nach '
-  'Straßenzustand (V-02) enthält kein Pfad.')
+q35 = p27 * (1 + r2) ** 5
+w(f'| Personal (Querschnitt) | B1-a − Netto-Stopp T25 | {f(p27)} | {f(pr)} | {f(pb)} | {f(q35 - pr)} / {f(q35 - pb)} | |')
+w('\nPrüfstein (B0): Blockrest gegen den eigenen Ist-Trend der übrigen Produkte des Blocks, 2032 realistisch:\n')
+for bl, (rest, eig) in sorted(pr_r.items()):
+    w(f'- {bl}: Rest {f(rest)}, eigener Trend der übrigen Produkte {f(eig)}, Unterschied {f(rest - eig)}'
+      + (' (Blocksumme bleibt, Festlegung Koordinator 23.12.)' if bl == 'TH 06' else '') + '.')
+_d = sum(r - e for r, e in pr_r.values())
+w(f'- Zusammen {f(_d)}: so viel ungünstiger (+) bzw. günstiger (−) ist die Blocksumme als die Summe der eigenen Trends.')
+_oe = json.load(open(os.path.join(TEIL_D, 'TH06', 'daten', 'D06-OEPNV.json'), encoding='utf-8')).get('risiko_einzelraten', {})
+if _oe:
+    w(f"- Risiko ÖPNV (nur Risikoband, B0): Einzelrate 54711 {f(_oe['rate_prozent']['54711'])} %/J statt gemeinsamer Rate.")
+w(f'\n- Abgleich: Blocktrend ohne Posten + Personal ohne Netto-Stopp = Realszenario 2032 (Rest {f(ABGLEICH_2032, 2)}).')
+w('- Substanzerhalt (Bau, Schulen) steckt nur im Blocktrend und zählt einmal. Den Mehrbedarf nach Straßenzustand (V-02) enthält kein Pfad.')
 w('- Kreisumlage gestuft +4/+7/+10 ab 2028; Zins 3 % auf den ganzen Kassenkredit; Investitionsvariante wie Abschlussrechnung.')
 w('\n## Bekannte Basisabweichungen (Korrektur mit dem gesammelten Basisstand)\n')
 for t in PARAMETER['basis_korrekturen_offen']:

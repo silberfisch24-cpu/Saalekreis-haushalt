@@ -369,16 +369,16 @@
      "2028": 0.3025,
      "2029": 0.2435,
      "2030": 0.2435,
-     "2031": 0.252,
-     "2032": 0.2608
+     "2031": 0.257,
+     "2032": 0.2712
     },
     "best": {
      "2027": 0.272,
      "2028": 0.3025,
      "2029": 0.2435,
      "2030": 0.2435,
-     "2031": 0.252,
-     "2032": 0.2608
+     "2031": 0.257,
+     "2032": 0.2712
     }
    },
    "mit_personal": {
@@ -387,16 +387,16 @@
      "2028": 1.4758,
      "2029": 1.4578,
      "2030": 1.5003,
-     "2031": 1.5529,
-     "2032": 1.6072
+     "2031": 1.5579,
+     "2032": 1.6175
     },
     "best": {
      "2027": 1.4056,
      "2028": 1.4758,
      "2029": 1.4578,
      "2030": 1.5003,
-     "2031": 1.5529,
-     "2032": 1.6072
+     "2031": 1.5579,
+     "2032": 1.6175
     }
    },
    "abweichung_trend": {
@@ -419,8 +419,8 @@
     "posten": [
      {
       "art": "entwicklung",
-      "real_mio": -0.0761,
-      "best_mio": -0.0761,
+      "real_mio": -0.0658,
+      "best_mio": -0.0658,
       "beleg": "HH2027_T1 S. 78–79, 639",
       "text": "Eigenanteil für die Schulsozialarbeit entfällt mit dem Ende der Förderung im Juli 2028; eine Weiterführung ist Risiko in Teil C"
      }
@@ -478,7 +478,15 @@
     },
     "spanne_text": "Nur für das Risikoband, jeweils Plan 2027 mit fünf Jahren Wachstum. Eigene Rate: Ist 2020 und Ist 2025 des Produkts; hoch und niedrig: kleinster und größter Wert aus Gruppentrend, 3,5 % im Jahr, eigener Rate und Ausgleichsgerade 2020–2025",
     "trend_rechnung": "Plan 2027 × (1 +4,38 %)^5; Rate der Gruppe, siehe trend_gruppe. Kontrollwert, nur als Gruppensumme bewerten",
-    "einmaleffekte": [],
+    "einmaleffekte": [
+     {
+      "jahr": 2020,
+      "mio": -0.3334,
+      "typ": "einmalig",
+      "beleg": "HH2025_T1 S. 72: Aufwand für Inobhutnahmen in Einrichtungen 2020",
+      "text": "Umbuchung: bis 2022 bei 36341 gebucht, fehlt hier im Ist 2020; gegengleich bei 36341, im Teilhaushalt neutral"
+     }
+    ],
     "posten": []
    }
   },
@@ -697,7 +705,7 @@
   "ist_2020": 2.7777,
   "ist_2025": 4.6491,
   "inobhutnahme_2020_bei_36341": 0.3334,
-  "abgrenzung": "Inobhutnahme 2020 zugerechnet, weil sie bis 2022 bei 36341 stand; das Kapitel Hilfen zur Erziehung rechnet sie dort heraus. Kein Einmaleffekt des Teilhaushalts",
+  "abgrenzung": "Inobhutnahme 2020 zugerechnet, weil sie bis 2022 bei 36341 stand; das Kapitel Hilfen zur Erziehung rechnet sie dort heraus. In einmaleffekte bei 36342 geführt, im Teilhaushalt neutral",
   "unbereinigt": {
    "rate_prozent": 8.37,
    "trend_2032": 7.253
@@ -706,13 +714,13 @@
    "2028": 5.659,
    "2029": 5.918,
    "2030": 6.261,
-   "2031": 6.652,
-   "2032": 7.087
+   "2031": 6.657,
+   "2032": 7.097
   },
-  "pfad_2032": 6.216,
+  "pfad_2032": 6.227,
   "pfad_2032_mit_inobhutnahme": {
-   "eigene_rate": 7.087,
-   "hoch": 7.577
+   "eigene_rate": 7.098,
+   "hoch": 7.588
   }
  },
  "wirkung_bezug": "Keine Maßnahme beziffert, alle offen; realistisch und Best Case sind deshalb gleich. Der Abstand zum Zielpfad ist keine Wirkung.",
@@ -1298,16 +1306,16 @@
      "2028": 0.303,
      "2029": 0.243,
      "2030": 0.243,
-     "2031": 0.252,
-     "2032": 0.261
+     "2031": 0.257,
+     "2032": 0.271
     },
     "best": {
      "2027": 0.272,
      "2028": 0.303,
      "2029": 0.243,
      "2030": 0.243,
-     "2031": 0.252,
-     "2032": 0.261
+     "2031": 0.257,
+     "2032": 0.271
     }
    },
    "zielpfad": {
@@ -1319,8 +1327,8 @@
     "2032": 0.323
    },
    "wachstum_ab_plan_2027": {
-    "real": -0.8,
-    "best": -0.8
+    "real": -0.1,
+    "best": -0.1
    },
    "wachstum_ab_ist_2025": {
     "real": null,
@@ -1332,14 +1340,14 @@
      "2029": 0.05,
      "2030": 0.06,
      "2031": 0.06,
-     "2032": 0.06
+     "2032": 0.05
     },
     "best": {
      "2028": -0.02,
      "2029": 0.05,
      "2030": 0.06,
      "2031": 0.06,
-     "2032": 0.06
+     "2032": 0.05
     }
    }
   },
@@ -1613,16 +1621,16 @@
     "2028": 5.543,
     "2029": 5.662,
     "2030": 5.837,
-    "2031": 6.024,
-    "2032": 6.216
+    "2031": 6.029,
+    "2032": 6.227
    },
    "best": {
     "2027": 4.853,
     "2028": 5.543,
     "2029": 5.662,
     "2030": 5.837,
-    "2031": 6.024,
-    "2032": 6.216
+    "2031": 6.029,
+    "2032": 6.227
    }
   },
   "zielpfad": {
@@ -1638,23 +1646,23 @@
    "best": 5.1
   },
   "wachstum_ab_ist_2025": {
-   "real": 4.2,
-   "best": 4.2
+   "real": 4.3,
+   "best": 4.3
   },
   "abstand": {
    "real": {
     "2028": -0.52,
     "2029": -0.46,
     "2030": -0.46,
-    "2031": -0.45,
-    "2032": -0.45
+    "2031": -0.46,
+    "2032": -0.46
    },
    "best": {
     "2028": -0.52,
     "2029": -0.46,
     "2030": -0.46,
-    "2031": -0.45,
-    "2032": -0.45
+    "2031": -0.46,
+    "2032": -0.46
    }
   }
  },

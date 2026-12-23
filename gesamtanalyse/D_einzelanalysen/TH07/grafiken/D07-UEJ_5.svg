@@ -40,22 +40,22 @@
 <circle cx="430.0" cy="79.3" r="3" fill="#ffffff" stroke="#17211f" stroke-width="2"/>
 <circle cx="477.5" cy="77.2" r="3" fill="#ffffff" stroke="#17211f" stroke-width="2"/>
 <circle cx="525.0" cy="72.6" r="3" fill="#ffffff" stroke="#17211f" stroke-width="2"/>
-<polyline points="382.5,79.6 430.0,67.9 477.5,64.2 525.0,59.2 572.5,53.5 620.0,47.2" fill="none" stroke="#c84f00" stroke-width="2.5"/>
+<polyline points="382.5,79.6 430.0,67.9 477.5,64.2 525.0,59.2 572.5,53.5 620.0,47.1" fill="none" stroke="#c84f00" stroke-width="2.5"/>
 <circle cx="382.5" cy="79.6" r="3" fill="#c84f00"/>
 <circle cx="430.0" cy="67.9" r="3" fill="#c84f00"/>
 <circle cx="477.5" cy="64.2" r="3" fill="#c84f00"/>
 <circle cx="525.0" cy="59.2" r="3" fill="#c84f00"/>
 <circle cx="572.5" cy="53.5" r="3" fill="#c84f00"/>
-<circle cx="620.0" cy="47.2" r="3" fill="#c84f00"/>
-<text x="628.0" y="51.2" font-size="11.5" fill="#c84f00" text-anchor="start" font-weight="600">Risiko 7,1</text>
-<polyline points="382.5,79.6 430.0,69.6 477.5,67.9 525.0,65.4 572.5,62.7 620.0,59.9" fill="none" stroke="#6e7b77" stroke-width="2.5"/>
+<circle cx="620.0" cy="47.1" r="3" fill="#c84f00"/>
+<text x="628.0" y="51.1" font-size="11.5" fill="#c84f00" text-anchor="start" font-weight="600">Risiko 7,1</text>
+<polyline points="382.5,79.6 430.0,69.6 477.5,67.9 525.0,65.4 572.5,62.6 620.0,59.7" fill="none" stroke="#6e7b77" stroke-width="2.5"/>
 <circle cx="382.5" cy="79.6" r="3" fill="#6e7b77"/>
 <circle cx="430.0" cy="69.6" r="3" fill="#6e7b77"/>
 <circle cx="477.5" cy="67.9" r="3" fill="#6e7b77"/>
 <circle cx="525.0" cy="65.4" r="3" fill="#6e7b77"/>
-<circle cx="572.5" cy="62.7" r="3" fill="#6e7b77"/>
-<circle cx="620.0" cy="59.9" r="3" fill="#6e7b77"/>
-<text x="628.0" y="76.9" font-size="11.5" fill="#6e7b77" text-anchor="start" font-weight="600">erwartet 6,2</text>
+<circle cx="572.5" cy="62.6" r="3" fill="#6e7b77"/>
+<circle cx="620.0" cy="59.7" r="3" fill="#6e7b77"/>
+<text x="628.0" y="76.7" font-size="11.5" fill="#6e7b77" text-anchor="start" font-weight="600">erwartet 6,2</text>
 <polyline points="382.5,79.6 430.0,77.2 477.5,74.6 525.0,72.0 572.5,69.2 620.0,66.4" fill="none" stroke="#0072b2" stroke-width="2.5"/>
 <circle cx="382.5" cy="79.6" r="3" fill="#0072b2"/>
 <circle cx="430.0" cy="77.2" r="3" fill="#0072b2"/>

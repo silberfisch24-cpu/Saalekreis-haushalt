@@ -15,7 +15,7 @@ Automatisch erzeugt von `baue_db.py`, nicht von Hand ändern.
 | einwohner | 6 |
 | teilhaushalt | 5 |
 | produkt | 107 |
-| wert | 5694 |
+| wert | 5714 |
 | aenderung | 0 |
 | erlaeuterung | 62 |
 | kennzahl | 1139 |

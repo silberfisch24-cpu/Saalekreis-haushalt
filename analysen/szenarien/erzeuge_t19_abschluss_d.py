@@ -411,7 +411,7 @@ def _pruef_hinweis():
 TABELLE = {fl: bereichstabelle(fl) for fl in ('realistisch', 'best')}
 
 
-# Kennzahlen für den Koordinator (23.12. 16:06): Wachstum, Zählweise Teil 1.2, Grenze ohne pauschale 10 %, Überleitung
+# Kennzahlen: eine Zählweise (Regel „Einsparung ist die Bremse“, #466) – Wachstum Zuschussbedarf TH 01–09 mit allen Maßnahmen; Überleitung
 Z27 = M['zuschuss_fach'](S, 2027)
 
 
@@ -424,23 +424,8 @@ def zuschuss(fall, j):
 WACHSTUM = {fl: (zuschuss(fl, 2032) / Z27) ** 0.2 - 1 for fl in ('realistisch', 'best')}
 with contextlib.redirect_stdout(io.StringIO()):
     ZP = runpy.run_path(os.path.join(ROOT, 'analysen', 'szenarien', 'erzeuge_t19_zielpfad.py'), run_name='abschluss_d_zp')
-_v12 = dict(ZP['G']['BEST_B'], stellen2022=False, regenschirm=0.0)   # Teil 1.2 ohne pauschale 10 % (Regenschirm)
-
-
-def rate_12(fall):
-    """Rate d der Zählweise Teil 1.2 (Personal T25, freiwillige −25 %, Entgelte zusätzlich), bei der 2032 derselbe Zuschussbedarf
-    herauskommt wie in der Hauptrechnung."""
-    ziel = zuschuss(fall, 2032)
-    return ZP['suche'](lambda d: M['best_case_zus'](_v12, d, S, 2032) - PERSONAL[fall][2032] <= ziel)
-
-
-ZAEHLWEISE_12 = {fl: rate_12(fl) for fl in ('realistisch', 'best')}
-_rs = ZP['G']['BEST_B']['regenschirm']
-ZP['G']['BEST_B']['regenschirm'] = 0.0
-try:
-    GRENZE_12 = ZP['gmax'](2028, True, True)['ausgleich']      # Ausgleich 2032, Start 2028, KU gestuft, ohne Regenschirm
-finally:
-    ZP['G']['BEST_B']['regenschirm'] = _rs
+with open(os.path.join(OUT, 't19_zielpfad.json'), encoding='utf-8') as _fh:
+    EZ = json.load(_fh)['eine_zaehlweise']    # gerade von erzeuge_t19_zielpfad.py geschrieben (läuft davor)
 
 
 _rb = PARAMETER['rahmen_bau']
@@ -708,10 +693,17 @@ w('\n' + SP_HINWEIS)
 w('\n## 3 Wachstum und Überleitung (mit gestufter Kreisumlage)\n')
 w(f'- Wachstum Zuschussbedarf TH 01–09 je Jahr ab Plan 2027 ({f(Z27)}), alles in einer Zahl: realistisch {f(100 * WACHSTUM["realistisch"], 2)} %, '
   f'Best Case {f(100 * WACHSTUM["best"], 2)} %.')
-w(f'- Dieselbe Prognose in der Zählweise Teil 1.2 (Personal T25, freiwillige Leistungen −25 % und Entgelte zusätzlich zur Rate, ohne pauschale 10 %): '
-  f'realistisch {f(100 * ZAEHLWEISE_12["realistisch"], 2)} %, Best Case {f(100 * ZAEHLWEISE_12["best"], 2)} %.')
-w(f'- Grenze für den Ausgleich 2032 in dieser Zählweise (Start 2028, KU gestuft, ohne pauschale 10 %): {f(100 * GRENZE_12, 2)} % je Jahr. '
-  'Nur Vergleichsrechnung; Teil 1–6 unverändert.\n')
+w(f"- Realszenario B1-a ohne Maßnahmen und ohne KU: {f(100 * EZ['realszenario_ohne_massnahmen']['wachstum'], 2)} % je Jahr "
+  f"(Ergebnis 2032 {f(EZ['realszenario_ohne_massnahmen']['ergebnis_2032'])}).")
+w('- Eine Zählweise (Regel „Einsparung ist die Bremse“): alle Maßnahmen stecken in der Rate, kein Sparbündel zusätzlich. '
+  'Nötig je Beginn (Rate ab Beginn auf den Zuschussbedarf des Vorjahres nach B1-a, KU gestuft ab Beginn; erzeuge_t19_zielpfad.py):\n')
+w('| Beginn | nötig für Ausgleich 2032 | nötig für EK nie negativ | bei 3,5 %: Ergebnis 2032 | EK 2032 | Kassenkredit Ende 2032 |')
+w('|---|---:|---:|---:|---:|---:|')
+for _st, _v in EZ['beginn'].items():
+    _e = _v['noetig_ek_nie_negativ']
+    w(f"| {_st} | {f(100 * _v['noetig_ausgleich_2032'], 2)} % | {'nicht erreichbar' if _e is None else f(100 * _e, 2) + ' %'} | "
+      f"{f(_v['bei_3_5']['ergebnis_2032'])} | {f(_v['bei_3_5']['ek_2032'])} | {f(_v['bei_3_5']['kassenkredit_jahresende']['2032'])} |")
+w('')
 w('| Überleitung Ergebnis 2032 | realistisch | Best Case |')
 w('|---|---:|---:|')
 _ur, _ub = UEBERLEITUNG['realistisch'], UEBERLEITUNG['best']
@@ -781,9 +773,16 @@ with open(os.path.join(OUT, 't19_abschluss_d.json'), 'w', encoding='utf-8') as f
                'bereiche_2032': [{k: (round(v, 3) if isinstance(v, float) else [round(x, 3) for x in v] if isinstance(v, tuple) else v)
                                   for k, v in r.items()} for r in tab],
                'abgleich_2032': round(ABGLEICH_2032, 3),
-               'wachstum': {k: round(v, 5) for k, v in WACHSTUM.items()}, 'zaehlweise_12': {k: round(v, 5) for k, v in ZAEHLWEISE_12.items()},
+               'wachstum': {k: round(v, 5) for k, v in WACHSTUM.items()},
+               'eine_zaehlweise': {
+                   'bezug': EZ['bezug'],
+                   'realszenario_ohne_massnahmen': EZ['realszenario_ohne_massnahmen'],
+                   'hauptrechnung': {'inhalt': 'mit allen belegten Maßnahmen (Kapitelposten, Einmaleffekte, Personal-Stopp T25, Übernahmen), '
+                                               'mit gestufter Kreisumlage ab 2028; Wachstum Plan 2027 → 2032',
+                                     **{fl: {'wachstum': round(WACHSTUM[fl], 5), 'ergebnis_2032': round(FAELLE[(fl, True)]['ergebnis'][2032], 3),
+                                             'ek_2032': round(FAELLE[(fl, True)]['ek'][2032], 3)} for fl in ('realistisch', 'best')}},
+                   'noetig_je_beginn': EZ['beginn']},
                'realszenario_b0_2032': {g: round(RS_B0[g][2032], 3) for g in ('ergebnis', 'ek', 'kk')},
-               'grenze_12_ohne_regenschirm': round(GRENZE_12, 5),
                'ueberleitung_2032': {k: {'start': round(v[0], 3), 'zeilen': [[n, round(x, 3)] for n, x in v[1]], 'ende': round(v[2], 3)} for k, v in UEBERLEITUNG.items()}, 'basis_korrekturen_offen': PARAMETER['basis_korrekturen_offen']},
               fh, ensure_ascii=False, indent=1)
 print('Abschluss D (Rahmen):', {f'{fl} {"ku" if k else "ohne"}': round(z['ergebnis'][2032], 1) for (fl, k), z in FAELLE.items()},

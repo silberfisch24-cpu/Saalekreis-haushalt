@@ -990,18 +990,18 @@
     "einmaleffekte": [],
     "posten": [
      {
-      "art": "entwicklung",
+      "art": "plan_niveau",
       "real_mio": 0.0258,
       "best_mio": 0.0258,
       "beleg": "HH2027_T1 S. 286",
-      "text": "Höhere Kosten laut Plan 2027 gegenüber dem Trend 2027, ohne die Ausgaben, die ab 2028 wegfallen"
+      "text": "Plan 2027 gegenüber dem Trend 2027 (positiv: Plan höher)"
      },
      {
       "art": "fortschreibung",
       "real_mio": 0.0573,
       "best_mio": 0.0573,
       "beleg": "Rechenregeln des Kapitels (3,5 % im Jahr, Finanzplanung für Abschreibung)",
-      "text": "Verlauf 2027 bis 2032 gegenüber dem Trend"
+      "text": "Verlauf 2027 bis 2032 gegenüber dem Trend, einschließlich der Ausgaben 2027, die ab 2028 wegfallen"
      }
     ]
    }
@@ -1033,18 +1033,18 @@
     "einmaleffekte": [],
     "posten": [
      {
-      "art": "entwicklung",
+      "art": "plan_niveau",
       "real_mio": -0.0117,
       "best_mio": -0.0117,
       "beleg": "HH2027_T1 S. 289",
-      "text": "Höhere Kosten laut Plan 2027 gegenüber dem Trend 2027, ohne die Ausgaben, die ab 2028 wegfallen"
+      "text": "Plan 2027 gegenüber dem Trend 2027 (positiv: Plan höher)"
      },
      {
       "art": "fortschreibung",
       "real_mio": -0.0107,
       "best_mio": -0.0107,
       "beleg": "Rechenregeln des Kapitels (3,5 % im Jahr, Finanzplanung für Abschreibung)",
-      "text": "Verlauf 2027 bis 2032 gegenüber dem Trend"
+      "text": "Verlauf 2027 bis 2032 gegenüber dem Trend, einschließlich der Ausgaben 2027, die ab 2028 wegfallen"
      }
     ]
    }
@@ -1077,18 +1077,18 @@
     "einmaleffekte": [],
     "posten": [
      {
-      "art": "entwicklung",
+      "art": "plan_niveau",
       "real_mio": 0.0168,
       "best_mio": 0.0168,
       "beleg": "HH2027_T1 S. 292",
-      "text": "Höhere Kosten laut Plan 2027 gegenüber dem Trend 2027, ohne die Ausgaben, die ab 2028 wegfallen"
+      "text": "Plan 2027 gegenüber dem Trend 2027 (positiv: Plan höher)"
      },
      {
       "art": "fortschreibung",
       "real_mio": 0.0161,
       "best_mio": 0.0161,
       "beleg": "Rechenregeln des Kapitels (3,5 % im Jahr, Finanzplanung für Abschreibung)",
-      "text": "Verlauf 2027 bis 2032 gegenüber dem Trend"
+      "text": "Verlauf 2027 bis 2032 gegenüber dem Trend, einschließlich der Ausgaben 2027, die ab 2028 wegfallen"
      }
     ]
    }
@@ -1120,18 +1120,18 @@
     "einmaleffekte": [],
     "posten": [
      {
-      "art": "entwicklung",
+      "art": "plan_niveau",
       "real_mio": 0.0083,
       "best_mio": 0.0083,
       "beleg": "HH2027_T1 S. 307",
-      "text": "Höhere Kosten laut Plan 2027 gegenüber dem Trend 2027, ohne die Ausgaben, die ab 2028 wegfallen"
+      "text": "Plan 2027 gegenüber dem Trend 2027 (positiv: Plan höher)"
      },
      {
       "art": "fortschreibung",
       "real_mio": 0.0013,
       "best_mio": 0.0013,
       "beleg": "Rechenregeln des Kapitels (3,5 % im Jahr, Finanzplanung für Abschreibung)",
-      "text": "Verlauf 2027 bis 2032 gegenüber dem Trend"
+      "text": "Verlauf 2027 bis 2032 gegenüber dem Trend, einschließlich der Ausgaben 2027, die ab 2028 wegfallen"
      }
     ]
    }
@@ -1163,18 +1163,18 @@
     "einmaleffekte": [],
     "posten": [
      {
-      "art": "entwicklung",
+      "art": "plan_niveau",
       "real_mio": 0.0635,
       "best_mio": 0.0635,
       "beleg": "HH2027_T1 S. 310",
-      "text": "Höhere Kosten laut Plan 2027 gegenüber dem Trend 2027, ohne die Ausgaben, die ab 2028 wegfallen"
+      "text": "Plan 2027 gegenüber dem Trend 2027 (positiv: Plan höher)"
      },
      {
       "art": "fortschreibung",
       "real_mio": 0.1428,
       "best_mio": 0.1428,
       "beleg": "Rechenregeln des Kapitels (3,5 % im Jahr, Finanzplanung für Abschreibung)",
-      "text": "Verlauf 2027 bis 2032 gegenüber dem Trend"
+      "text": "Verlauf 2027 bis 2032 gegenüber dem Trend, einschließlich der Ausgaben 2027, die ab 2028 wegfallen"
      }
     ]
    }
@@ -1206,18 +1206,18 @@
     "einmaleffekte": [],
     "posten": [
      {
-      "art": "entwicklung",
+      "art": "plan_niveau",
       "real_mio": -0.0581,
       "best_mio": -0.0581,
       "beleg": "HH2027_T1 S. 296",
-      "text": "Höhere Kosten laut Plan 2027 gegenüber dem Trend 2027, ohne die Ausgaben, die ab 2028 wegfallen"
+      "text": "Plan 2027 gegenüber dem Trend 2027 (positiv: Plan höher)"
      },
      {
       "art": "fortschreibung",
       "real_mio": -0.0141,
       "best_mio": -0.0141,
       "beleg": "Rechenregeln des Kapitels (3,5 % im Jahr, Finanzplanung für Abschreibung)",
-      "text": "Verlauf 2027 bis 2032 gegenüber dem Trend"
+      "text": "Verlauf 2027 bis 2032 gegenüber dem Trend, einschließlich der Ausgaben 2027, die ab 2028 wegfallen"
      }
     ]
    }
@@ -1249,18 +1249,18 @@
     "einmaleffekte": [],
     "posten": [
      {
-      "art": "entwicklung",
+      "art": "plan_niveau",
       "real_mio": -0.0497,
       "best_mio": -0.0497,
       "beleg": "HH2027_T1 S. 713",
-      "text": "Höhere Kosten laut Plan 2027 gegenüber dem Trend 2027, ohne die Ausgaben, die ab 2028 wegfallen"
+      "text": "Plan 2027 gegenüber dem Trend 2027 (positiv: Plan höher)"
      },
      {
       "art": "fortschreibung",
       "real_mio": -0.0049,
       "best_mio": -0.0049,
       "beleg": "Rechenregeln des Kapitels (3,5 % im Jahr, Finanzplanung für Abschreibung)",
-      "text": "Verlauf 2027 bis 2032 gegenüber dem Trend"
+      "text": "Verlauf 2027 bis 2032 gegenüber dem Trend, einschließlich der Ausgaben 2027, die ab 2028 wegfallen"
      }
     ]
    }
@@ -1292,18 +1292,18 @@
     "einmaleffekte": [],
     "posten": [
      {
-      "art": "entwicklung",
+      "art": "plan_niveau",
       "real_mio": 0.0049,
       "best_mio": 0.0049,
       "beleg": "HH2027_T1 S. 313",
-      "text": "Höhere Kosten laut Plan 2027 gegenüber dem Trend 2027, ohne die Ausgaben, die ab 2028 wegfallen"
+      "text": "Plan 2027 gegenüber dem Trend 2027 (positiv: Plan höher)"
      },
      {
       "art": "fortschreibung",
       "real_mio": 0.0071,
       "best_mio": 0.0071,
       "beleg": "Rechenregeln des Kapitels (3,5 % im Jahr, Finanzplanung für Abschreibung)",
-      "text": "Verlauf 2027 bis 2032 gegenüber dem Trend"
+      "text": "Verlauf 2027 bis 2032 gegenüber dem Trend, einschließlich der Ausgaben 2027, die ab 2028 wegfallen"
      }
     ]
    }
@@ -1335,18 +1335,18 @@
     "einmaleffekte": [],
     "posten": [
      {
-      "art": "entwicklung",
-      "real_mio": 0.4278,
-      "best_mio": 0.4278,
+      "art": "plan_niveau",
+      "real_mio": 0.5996,
+      "best_mio": 0.5996,
       "beleg": "HH2027_T1 S. 316",
-      "text": "Höhere Kosten laut Plan 2027 gegenüber dem Trend 2027, ohne die Ausgaben, die ab 2028 wegfallen"
+      "text": "Plan 2027 gegenüber dem Trend 2027 (positiv: Plan höher)"
      },
      {
       "art": "fortschreibung",
-      "real_mio": 0.1014,
-      "best_mio": 0.1014,
+      "real_mio": -0.0704,
+      "best_mio": -0.0704,
       "beleg": "Rechenregeln des Kapitels (3,5 % im Jahr, Finanzplanung für Abschreibung)",
-      "text": "Verlauf 2027 bis 2032 gegenüber dem Trend"
+      "text": "Verlauf 2027 bis 2032 gegenüber dem Trend, einschließlich der Ausgaben 2027, die ab 2028 wegfallen"
      }
     ]
    }
@@ -1378,18 +1378,18 @@
     "einmaleffekte": [],
     "posten": [
      {
-      "art": "entwicklung",
-      "real_mio": 0.0348,
-      "best_mio": 0.0348,
+      "art": "plan_niveau",
+      "real_mio": 0.0898,
+      "best_mio": 0.0898,
       "beleg": "HH2027_T1 S. 319",
-      "text": "Höhere Kosten laut Plan 2027 gegenüber dem Trend 2027, ohne die Ausgaben, die ab 2028 wegfallen"
+      "text": "Plan 2027 gegenüber dem Trend 2027 (positiv: Plan höher)"
      },
      {
       "art": "fortschreibung",
-      "real_mio": 0.0392,
-      "best_mio": 0.0392,
+      "real_mio": -0.0158,
+      "best_mio": -0.0158,
       "beleg": "Rechenregeln des Kapitels (3,5 % im Jahr, Finanzplanung für Abschreibung)",
-      "text": "Verlauf 2027 bis 2032 gegenüber dem Trend"
+      "text": "Verlauf 2027 bis 2032 gegenüber dem Trend, einschließlich der Ausgaben 2027, die ab 2028 wegfallen"
      }
     ]
    }
@@ -1421,18 +1421,18 @@
     "einmaleffekte": [],
     "posten": [
      {
-      "art": "entwicklung",
+      "art": "plan_niveau",
       "real_mio": -0.0292,
       "best_mio": -0.0292,
       "beleg": "HH2027_T1 S. 322",
-      "text": "Höhere Kosten laut Plan 2027 gegenüber dem Trend 2027, ohne die Ausgaben, die ab 2028 wegfallen"
+      "text": "Plan 2027 gegenüber dem Trend 2027 (positiv: Plan höher)"
      },
      {
       "art": "fortschreibung",
       "real_mio": -0.0117,
       "best_mio": -0.0117,
       "beleg": "Rechenregeln des Kapitels (3,5 % im Jahr, Finanzplanung für Abschreibung)",
-      "text": "Verlauf 2027 bis 2032 gegenüber dem Trend"
+      "text": "Verlauf 2027 bis 2032 gegenüber dem Trend, einschließlich der Ausgaben 2027, die ab 2028 wegfallen"
      }
     ]
    }
@@ -1464,18 +1464,18 @@
     "einmaleffekte": [],
     "posten": [
      {
-      "art": "entwicklung",
-      "real_mio": 1.8524,
-      "best_mio": 1.8524,
+      "art": "plan_niveau",
+      "real_mio": 1.8874,
+      "best_mio": 1.8874,
       "beleg": "HH2027_T1 S. 325",
-      "text": "Höhere Kosten laut Plan 2027 gegenüber dem Trend 2027, ohne die Ausgaben, die ab 2028 wegfallen"
+      "text": "Plan 2027 gegenüber dem Trend 2027 (positiv: Plan höher)"
      },
      {
       "art": "fortschreibung",
-      "real_mio": 0.6096,
-      "best_mio": 0.6096,
+      "real_mio": 0.5746,
+      "best_mio": 0.5746,
       "beleg": "Rechenregeln des Kapitels (3,5 % im Jahr, Finanzplanung für Abschreibung)",
-      "text": "Verlauf 2027 bis 2032 gegenüber dem Trend"
+      "text": "Verlauf 2027 bis 2032 gegenüber dem Trend, einschließlich der Ausgaben 2027, die ab 2028 wegfallen"
      }
     ]
    }
@@ -1507,18 +1507,18 @@
     "einmaleffekte": [],
     "posten": [
      {
-      "art": "entwicklung",
-      "real_mio": 0.0532,
-      "best_mio": 0.0532,
+      "art": "plan_niveau",
+      "real_mio": 0.3532,
+      "best_mio": 0.3532,
       "beleg": "HH2027_T1 S. 328",
-      "text": "Höhere Kosten laut Plan 2027 gegenüber dem Trend 2027, ohne die Ausgaben, die ab 2028 wegfallen"
+      "text": "Plan 2027 gegenüber dem Trend 2027 (positiv: Plan höher)"
      },
      {
       "art": "fortschreibung",
-      "real_mio": 0.0358,
-      "best_mio": 0.0358,
+      "real_mio": -0.2642,
+      "best_mio": -0.2642,
       "beleg": "Rechenregeln des Kapitels (3,5 % im Jahr, Finanzplanung für Abschreibung)",
-      "text": "Verlauf 2027 bis 2032 gegenüber dem Trend"
+      "text": "Verlauf 2027 bis 2032 gegenüber dem Trend, einschließlich der Ausgaben 2027, die ab 2028 wegfallen"
      }
     ]
    }
@@ -1550,18 +1550,18 @@
     "einmaleffekte": [],
     "posten": [
      {
-      "art": "entwicklung",
+      "art": "plan_niveau",
       "real_mio": -0.01,
       "best_mio": -0.01,
       "beleg": "HH2027_T1 S. 330",
-      "text": "Höhere Kosten laut Plan 2027 gegenüber dem Trend 2027, ohne die Ausgaben, die ab 2028 wegfallen"
+      "text": "Plan 2027 gegenüber dem Trend 2027 (positiv: Plan höher)"
      },
      {
       "art": "fortschreibung",
       "real_mio": -0.0017,
       "best_mio": -0.0017,
       "beleg": "Rechenregeln des Kapitels (3,5 % im Jahr, Finanzplanung für Abschreibung)",
-      "text": "Verlauf 2027 bis 2032 gegenüber dem Trend"
+      "text": "Verlauf 2027 bis 2032 gegenüber dem Trend, einschließlich der Ausgaben 2027, die ab 2028 wegfallen"
      }
     ]
    }
@@ -1593,18 +1593,18 @@
     "einmaleffekte": [],
     "posten": [
      {
-      "art": "entwicklung",
+      "art": "plan_niveau",
       "real_mio": -0.0139,
       "best_mio": -0.0139,
       "beleg": "HH2027_T1 S. 332",
-      "text": "Höhere Kosten laut Plan 2027 gegenüber dem Trend 2027, ohne die Ausgaben, die ab 2028 wegfallen"
+      "text": "Plan 2027 gegenüber dem Trend 2027 (positiv: Plan höher)"
      },
      {
       "art": "fortschreibung",
       "real_mio": 0.0005,
       "best_mio": 0.0005,
       "beleg": "Rechenregeln des Kapitels (3,5 % im Jahr, Finanzplanung für Abschreibung)",
-      "text": "Verlauf 2027 bis 2032 gegenüber dem Trend"
+      "text": "Verlauf 2027 bis 2032 gegenüber dem Trend, einschließlich der Ausgaben 2027, die ab 2028 wegfallen"
      }
     ]
    }
@@ -1636,18 +1636,18 @@
     "einmaleffekte": [],
     "posten": [
      {
-      "art": "entwicklung",
+      "art": "plan_niveau",
       "real_mio": -0.0263,
       "best_mio": -0.0263,
       "beleg": "HH2027_T1 S. 721",
-      "text": "Höhere Kosten laut Plan 2027 gegenüber dem Trend 2027, ohne die Ausgaben, die ab 2028 wegfallen"
+      "text": "Plan 2027 gegenüber dem Trend 2027 (positiv: Plan höher)"
      },
      {
       "art": "fortschreibung",
       "real_mio": -0.0136,
       "best_mio": -0.0136,
       "beleg": "Rechenregeln des Kapitels (3,5 % im Jahr, Finanzplanung für Abschreibung)",
-      "text": "Verlauf 2027 bis 2032 gegenüber dem Trend"
+      "text": "Verlauf 2027 bis 2032 gegenüber dem Trend, einschließlich der Ausgaben 2027, die ab 2028 wegfallen"
      }
     ]
    }
@@ -1680,18 +1680,18 @@
     "einmaleffekte": [],
     "posten": [
      {
-      "art": "entwicklung",
-      "real_mio": 0.0127,
-      "best_mio": 0.0127,
+      "art": "plan_niveau",
+      "real_mio": 0.0397,
+      "best_mio": 0.0397,
       "beleg": "HH2027_T1 S. 299",
-      "text": "Höhere Kosten laut Plan 2027 gegenüber dem Trend 2027, ohne die Ausgaben, die ab 2028 wegfallen"
+      "text": "Plan 2027 gegenüber dem Trend 2027 (positiv: Plan höher)"
      },
      {
       "art": "fortschreibung",
-      "real_mio": -0.0387,
-      "best_mio": -0.0387,
+      "real_mio": -0.0657,
+      "best_mio": -0.0657,
       "beleg": "Rechenregeln des Kapitels (3,5 % im Jahr, Finanzplanung für Abschreibung)",
-      "text": "Verlauf 2027 bis 2032 gegenüber dem Trend"
+      "text": "Verlauf 2027 bis 2032 gegenüber dem Trend, einschließlich der Ausgaben 2027, die ab 2028 wegfallen"
      }
     ]
    }
@@ -1769,10 +1769,9 @@
    "trend_2032": 4.6462,
    "pfad_2032": 7.1082,
    "steigung_je_jahr": 0.1512,
-   "sprung_plan_2027": 1.8874,
-   "einmalig_2027": 0.035,
-   "entwicklung": 1.8524,
-   "fortschreibung": 0.6096,
+   "plan_niveau": 1.8874,
+   "fortschreibung": 0.5746,
+   "trend_ab_plan_2027": 6.5336,
    "ausgleichsgerade": {
     "wachstum_prozent": 6.8,
     "wert_2025": 4.0138,
@@ -1783,19 +1782,17 @@
    "trend_2032": 1.0049,
    "pfad_2032": 1.7597,
    "steigung_je_jahr": 0.0356,
-   "sprung_plan_2027": 1.0027,
-   "einmalig_2027": 0.5538,
-   "entwicklung": 0.4489,
-   "fortschreibung": 0.306
+   "plan_niveau": 1.0027,
+   "fortschreibung": -0.2478,
+   "trend_ab_plan_2027": 2.0075
   },
   "zusammen": {
    "trend_2032": 5.6511,
    "pfad_2032": 8.8679,
    "steigung_je_jahr": 0.1868,
-   "sprung_plan_2027": 2.89,
-   "einmalig_2027": 0.5888,
-   "entwicklung": 2.3012,
-   "fortschreibung": 0.9156
+   "plan_niveau": 2.89,
+   "fortschreibung": 0.3268,
+   "trend_ab_plan_2027": 8.5411
   }
  },
  "gegenprobe": {

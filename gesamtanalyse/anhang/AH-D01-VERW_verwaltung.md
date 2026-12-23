@@ -61,7 +61,7 @@ Der Anhang belegt die Zahlen des Sonderkapitels. Abschnitte 1 bis 6 folgen der f
 
 - **Start:** Plan 2027 ohne Personal.
 - **Laufende Kosten:** 3,5 % im Jahr.
-- **Einmalige Ausgaben 2027:** Was die Finanzplanung 2028 gegenüber 2027 zurücknimmt, fällt weg: Organisationsuntersuchung 0,300; Aus- und Fortbildung 0,151; Gerichts- und Sachverständigenkosten 0,055; Dienstleistungen IT 0,035; Öffentlichkeitsarbeit 0,048 Mio. EUR. Im Haushalt eigens erläutert ist nur die Organisationsuntersuchung.[^q15] Die übrigen Beträge stützen sich allein auf die Finanzplanung. Bleiben sie dauerhaft, liegt der Pfad 2032 um 0,34 Mio. EUR höher und damit 0,18 Mio. EUR über dem Zielpfad.
+- **Einmalige Ausgaben 2027:** Was die Finanzplanung 2028 gegenüber 2027 zurücknimmt, fällt weg: Organisationsuntersuchung 0,300; Aus- und Fortbildung 0,151; Gerichts- und Sachverständigenkosten 0,055; Dienstleistungen IT 0,035; Öffentlichkeitsarbeit 0,048 Mio. EUR. Im Haushalt erläutert sind die Organisationsuntersuchung[^q15] und zusätzliche 0,150 Mio. EUR für Schulungen zur digitalen Akte.[^q16] Die drei übrigen Beträge stützen sich allein auf die Finanzplanung. Bleiben sie dauerhaft, liegt der Pfad 2032 um 0,16 Mio. EUR höher; die Reserve zum Zielpfad ist dann aufgebraucht.
 - **Abschreibung und Sonderposten:** Finanzplanung bis 2030, danach mit dem mittleren Zuwachs 2027 bis 2030.
 - **Erträge und interne Verrechnung:** bleiben auf dem Stand 2027. Der Plan schreibt sie ebenfalls gleich fort.
 - **Personal** steht nur im Querschnitt Personal (2027: 18,87 Mio. EUR).
@@ -133,16 +133,17 @@ Negative Werte bedeuten: Erträge und Verrechnungen sind höher als die Kosten o
 
 Die erste Zeile zeigt, was der Befund „Plan über Ist“ wert wäre. Sie ist keine Maßnahme und nicht eingerechnet: Wenn die liegen gebliebenen Vorhaben 2027 nachgeholt werden, wird der Ansatz gebraucht. Die 8 % sind eine Rechengröße.
 
-**Gegen den Ist-Trend.** Der Trend verlängert das vergleichbare Ist 2025 in gleichen Jahresschritten, gerechnet aus Ist 2020 und Ist 2025. Der Pfad liegt 2032 höher:
+**Gegen den Ist-Trend.** Der Trend verlängert das vergleichbare Ist 2025 in gleichen Jahresschritten, gerechnet aus Ist 2020 und Ist 2025. Der Pfad liegt 2032 höher, vor allem weil schon der Plan 2027 höher liegt:
 
-| Mio. EUR, ohne Personal | Anstieg je Jahr 2020–2025 | Trend 2032 | Höhere Kosten laut Plan 2027 | Verlauf bis 2032 | Pfad 2032 |
+| Mio. EUR, ohne Personal | Anstieg je Jahr 2020–2025 | Trend 2032 | Plan 2027 über dem Trend | Verlauf bis 2032 | Pfad 2032 |
 |---|---|---|---|---|---|
-| IT einschließlich Fachverfahren der Ämter | 0,15 | 4,65 | +1,85 | +0,61 | 7,11 |
-| Übrige 16 Produkte | 0,04 | 1,00 | +0,45 | +0,31 | 1,76 |
-| **zusammen** | **0,19** | **5,65** | **+2,30** | **+0,92** | **8,87** |
+| IT einschließlich Fachverfahren der Ämter | 0,15 | 4,65 | +1,89 | +0,57 | 7,11 |
+| Übrige 16 Produkte | 0,04 | 1,00 | +1,00 | −0,25 | 1,76 |
+| **zusammen** | **0,19** | **5,65** | **+2,89** | **+0,33** | **8,87** |
 
-- **Höhere Kosten laut Plan 2027** sind belegt, weil der Kreis sie selbst plant.[^q17] Der Plan 2027 liegt 2,89 Mio. EUR über dem Trend; davon fallen 0,59 Mio. EUR nach 2027 weg und zählen hier nicht mit.
-- **Verlauf bis 2032** ist die Fortschreibung mit 3,5 % im Jahr und der Abschreibung. Dieser Teil ist nicht einzeln belegt.
+- **Plan 2027 über dem Trend** beschreibt nur das Ausgangsniveau.[^q17] Es ist keine zusätzliche Entwicklung nach 2027.
+- **Verlauf bis 2032:** 3,5 % im Jahr und die Abschreibung, abzüglich der Ausgaben, die nach 2027 wegfallen. Vom Plan 2027 aus mit den bisherigen Jahresschritten ergäben sich 2032 8,54 Mio. EUR, der Pfad liegt 0,33 darüber.
+- **Fachverfahren anderer Bereiche:** Das Ist der IT enthält 0,66 Mio. EUR (2025), die bei Ämtern außerhalb dieses Kapitels gebucht sind. In deren Trend dürfen sie nicht noch einmal zählen.
 - Bei den 16 übrigen Produkten zählt nur die Summe. Sie sind einzeln klein und teils neu zugeschnitten.
 
 **Unsicherheit bei der IT.** Die Kosten fielen 2025 von 4,21 auf 3,59 Mio. EUR. Einen belegten einmaligen Betrag dafür gibt es nicht, deshalb ist nichts bereinigt. Eine Ausgleichskurve über alle sechs Jahre ergäbe 2032 6,36 statt 4,65 Mio. EUR. Auch das bleibt unter dem Pfad (7,11).

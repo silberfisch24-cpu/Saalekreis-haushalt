@@ -35,13 +35,4 @@ offen_linien;25;% des Betrags StadtLand+ und S 11, nur Größenordnung;A;Rechenb
 offen_linie5;10;% der Kilometer Linie 5, nur Größenordnung;A;Rechenbeispiel;;nicht angesetzt, Mindestangebot steht im Nahverkehrsplan
 pnvg_km_2025;5044;Tausend Fahrplankilometer;F;HH2027_T2WP;147;
 ew_saalekreis;182451;Einwohner 31.12.2024;F;Statistisches Landesamt Sachsen-Anhalt, Bevölkerung der Gemeinden, 2. Halbjahr 2024 (6A102);9;PDF-Seite, Basis Zensus 2022, der Nahverkehrsplan 2026 S. 36 nennt 188.414
-msh_ew;129029;Einwohner 31.12.2024;F;Statistisches Landesamt Sachsen-Anhalt, Bevölkerung der Gemeinden, 2. Halbjahr 2024 (6A102);9;PDF-Seite, ebenso Haushaltsplan 2026 Mansfeld-Südharz Teil I PDF-S. 30
-msh_oepnv_2026;9593.1;TEUR Zuschuss Ansatz;F;Mansfeld-Südharz, Haushaltsplan 2026 Teil I (Beschluss);722;PDF-Seite, Produkt 54.7
-msh_schueler_2026;6702.4;TEUR Zuschuss Ansatz;F;Mansfeld-Südharz, Haushaltsplan 2026 Teil I (Beschluss);535;PDF-Seite, Produkt 24.1.1.01
-sk_oepnv_2026;12574.8;TEUR Zuschuss Ansatz;F;HH2026_T1;627;Beschluss ohne Nachtrag
-sk_schueler_2026;13227.3;TEUR Zuschuss Ansatz;F;HH2026_T1;463;Beschluss ohne Nachtrag
-msh_oepnv_personal_2026;188.8;TEUR Personalaufwand Ansatz;F;Mansfeld-Südharz, Haushaltsplan 2026 Teil I (Beschluss);721;PDF-Seite
-msh_schueler_personal_2026;289.8;TEUR Personalaufwand Ansatz;F;Mansfeld-Südharz, Haushaltsplan 2026 Teil I (Beschluss);534;PDF-Seite
-sk_oepnv_personal_2026;202.3;TEUR Personalaufwand Ansatz;F;HH2026_T1;626;Beschluss ohne Nachtrag
-sk_schueler_personal_2026;295;TEUR Personalaufwand Ansatz;F;HH2026_T1;462;Beschluss ohne Nachtrag
-sk_oepnv_2026_nachtrag;13926.8;TEUR Zuschuss Ansatz;F;HH2027_T1;619;Ansatz 2026 einschließlich 1. Nachtrag
+sk_linie5_kreis_2026;2592.8;TEUR Eigenanteil des Kreises an der Zahlung für die Linie 5;F;HH2026_T1;66;Beschluss ohne Nachtrag, nur für den Kreisvergleich

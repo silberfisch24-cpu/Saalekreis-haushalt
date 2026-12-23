@@ -169,15 +169,15 @@ Eine Verschärfung der Satzung ist nicht angesetzt. Offen ist, ob der günstiger
 
 | Zuschuss ohne Personal je Einwohner, Ansatz 2026 | Saalekreis | Mansfeld-Südharz |
 |---|---|---|
-| ÖPNV | 68 EUR (mit 1. Nachtrag 75 EUR) | 73 EUR |
+| ÖPNV | 68 EUR | 73 EUR |
 | Schülerbeförderung | 71 EUR | 50 EUR |
 | zusammen | 139 EUR | 123 EUR |
 
-- **ÖPNV:** Beide Kreise liegen nah beieinander, obwohl der Saalekreis zusätzlich eine Straßenbahn bezahlt. Wer mehr ausgibt, hängt davon ab, ob der Nachtrag zählt.
+- **ÖPNV:** Beide Kreise liegen nah beieinander, obwohl der Saalekreis zusätzlich eine Straßenbahn bezahlt.
 - **Schülerbeförderung:** Je Einwohner gut 40 % mehr als Mansfeld-Südharz. Weil Schülerverkehr auch im ÖPNV stecken kann, zählt vor allem die Summe: 13 % mehr. Ob mehr Kinder, längere Wege oder höhere Preise der Grund sind, zeigen die Haushalte nicht (Frage 5).
-- **Grenzen:** Verglichen werden Planwerte, eine knappe oder großzügige Planung ist daraus nicht erkennbar. Grundlage sind die beschlossenen Haushalte 2026 ohne Nachtrag und die Einwohner am 31.12.2024. Das Personal beider Kreise ist abgezogen. Weitere Kreise folgen, sobald ihre Vergleichsdaten geprüft sind.[^q14]
+- **Grenzen:** Verglichen werden Planwerte, eine knappe oder großzügige Planung ist daraus nicht erkennbar. Grundlage sind die beschlossenen Haushalte 2026 beider Kreise ohne Nachträge (der Nachtrag des Saalekreises erhöht den ÖPNV-Zuschuss um 1,4 Mio. EUR) und die Einwohner am 31.12.2024. Das Personal beider Kreise ist abgezogen. Weitere Kreise folgen, sobald ihre Vergleichsdaten geprüft sind.[^q14]
 
-**Satzungen und Nahverkehrspläne der elf Landkreise**
+**Satzungen und Nahverkehrspläne der elf Landkreise (vorläufig, Prüfung der Vergleichsdaten steht aus)**
 
 Bei den meisten Festlegungen liegt der Saalekreis im üblichen Bereich, auch bei der Mindestentfernung. An zwei Stellen legt er mehr fest als die meisten anderen:
 

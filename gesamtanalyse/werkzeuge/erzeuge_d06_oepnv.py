@@ -227,7 +227,7 @@ def main():
     kreisvergleich = dict(
         zuschuss_ohne_personal_je_einwohner_ansatz_2026={n: dict(saalekreis=r(ohne_pers["sk", n], 1), mansfeld_suedharz=r(ohne_pers["msh", n], 1)) for n in ("oepnv", "schueler")}
         | {"zusammen": {name: r(ohne_pers[kr, "oepnv"] + ohne_pers[kr, "schueler"], 1) for kr, name in (("sk", "saalekreis"), ("msh", "mansfeld_suedharz"))}},
-        saalekreis_oepnv_mit_nachtrag=r((e["sk_oepnv_2026_nachtrag"] - e["sk_oepnv_personal_2026"]) * 1e3 / e["ew_saalekreis"], 1))
+        saalekreis_oepnv_nachtrag_plus_mio=r((e["sk_oepnv_2026_nachtrag"] - e["sk_oepnv_2026"]) / 1e3))
     # ---- 7 Übergabe an die Abschlussrechnung (Format wie D06-SOZ): Wirkung der Maßnahmen getrennt von der Reserve zum Zielpfad
     bedarf = {nm: {j: sum(z_ohne[u, j] - z[u][j] for u in ("OBS", "PNVG")) for j in WIRK} for nm, z in (("real", z_real), ("best", z_best))}
     produkte = {

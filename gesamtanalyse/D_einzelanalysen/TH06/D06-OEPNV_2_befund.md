@@ -14,7 +14,7 @@ titel: Was die Zahlen zeigen
 
 - **Weitergereichte Kosten der Betriebe:** +6,1 Mio. EUR von 2021 bis 2025. Bei der PNVG ist es fast nur Personal: Je Beschäftigten kostet es 41 % mehr, die Fahrleistung stieg um 3,6 %. Bei der OBS ist der Anstieg mit 3,1 Mio. EUR am größten, ihre Kosten stehen aber in keiner öffentlichen Unterlage.[^q2]
 - **Eigene Entscheidungen:** +1,7 Mio. EUR. Der Kreis führt fünf Buslinien aus dem Förderprojekt StadtLand+ auf eigene Kosten weiter (1,3 Mio. EUR), hat Zubringer zur S 11 bestellt (0,1 Mio. EUR) und die Linie 5 mit mehr Vertragskilometern neu vergeben (0,3 Mio. EUR; ob dafür mehr gefahren wird, ist offen).[^q3]
-- **Höhe unauffällig, Anstieg auffällig:** Ohne Personal plant der Kreis für 2026 68 EUR je Einwohner (mit Nachtrag 75), Mansfeld-Südharz 73 EUR (Planwerte).[^q5]
+- **Höhe unauffällig, Anstieg auffällig:** Ohne Personal plant der Kreis für 2026 68 EUR je Einwohner, Mansfeld-Südharz 73 EUR (Planwerte ohne Nachträge).[^q5]
 - **Bedingungen von außen:** Das Land zahlt nur 1,0 Mio. EUR mehr. Sein Anteil fiel von 57 % auf 40 %. Bei gleichem Anteil hätte der Kreis 2025 8,5 statt 11,9 Mio. EUR gezahlt. Steigen die Kosten um 3,5 %, wächst der Zuschuss deshalb um 4,2 %.
 
 ## Befund Schülerbeförderung
@@ -28,4 +28,4 @@ titel: Was die Zahlen zeigen
 [^q2]: HH 2027 Teil II S. 147–152; HH 2024 Teil II Wirtschaftspläne S. 11–17
 [^q3]: HH 2025 Teil I S. 61–62; 1. Nachtrag 2025 S. 12
 [^q4]: Jahresabschluss 2024 S. 65, 74
-[^q5]: HH 2026 Teil I S. 462–463, 626–627; HH 2027 Teil I S. 619; HH 2026 Mansfeld-Südharz Teil I, PDF-S. 534–535, 721–722 (Anhang D06-OEPNV, Vergleich)
+[^q5]: HH 2026 Teil I S. 462–463, 626–627; HH 2026 Mansfeld-Südharz Teil I, PDF-S. 534–535, 721–722 (Anhang D06-OEPNV, Vergleich)

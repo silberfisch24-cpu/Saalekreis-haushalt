@@ -26,7 +26,7 @@ notiz: (v) vorläufiges Ist laut Entwurf HH 2022.
 
 ![Beide Zuschüsse springen bis 2027, danach lässt sich der Anstieg auf den Zielpfad bremsen](grafiken/D06-OEPNV_1.svg)[^1][^q2]
 
-**Erreichbares Wachstum 2028–2032 im Jahr:** ÖPNV 3,5 % (realistisch) bzw. 1,9 % (Best Case), Schülerbeförderung 3,5 % in beiden Fällen. **Abstand zum Zielpfad 2032:** realistisch keiner, im Best Case 1,3 Mio. EUR darunter · ab 2028 · zahlungswirksam[^2]
+**Erreichbares Wachstum 2028–2032 im Jahr:** ÖPNV 3,5 % (realistisch) bzw. 1,9 % (Best Case), Schülerbeförderung 3,5 % in beiden Fällen. **Abstand zum Zielpfad 2032:** realistisch rund auf dem Zielpfad, im Best Case 1,3 Mio. EUR darunter · ab 2028 · zahlungswirksam[^2]
 
 [^1]: Trend: gleicher Betrag je Jahr wie 2020–2025. Bei der Schülerbeförderung liegt schon der Plan 2027 weit über dem Trend, weil die Verträge ab Schuljahr 2026/27 teurer sind.
 [^2]: Zielpfad: Plan 2027, danach 3,5 % im Jahr. Rechenweg und Jahreswerte im Anhang D06-OEPNV, Abschnitt 3.

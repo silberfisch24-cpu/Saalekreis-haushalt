@@ -20,7 +20,7 @@ titel: Spielraum und Maßnahmen
 | Maßnahme | wann | Wirkung 2032 (Mio. EUR) | Beleg |
 |---|---|---|---|
 | **Zahlungen an geprüften Bedarf binden:** OBS-Höchstbetrag im Haushalt, PNVG nach Wirtschaftsplan | ab 2028 | 0,3 / 1,6 | Allgemeine Vorschrift 2026; Wirtschaftsplan PNVG |
-| **Schwach genutzte Fahrten ersetzen** beim neuen Zuschnitt ab Mai 2029 (2 / 10 % der Kilometer) | ab 2029 | 0,2 / 0,9 | Ostalbkreis, Burgenlandkreis |
+| **Schwach genutzte Fahrten ersetzen** beim neuen Zuschnitt ab Mai 2029 (2 / 10 % der Kilometer) | ab 2029 | 0,2 / 0,9 | 2 %: Ziel im Ostalbkreis; 10 %: angelehnt an Planwert im Burgenlandkreis |
 | **Freigestellten Schülerverkehr neu planen:** Touren bündeln, Linienbus prüfen (5 / 10 %) | ab 2028 | 0,3 / 0,7 | Friesland, Ostalbkreis |
 | StadtLand+ und S 11: über Fortführung entscheiden | ab 2028 | offen | Fahrgastzahlen fehlen |
 | Schülerticket: günstigeren Tarif wählen | ab 2028 | offen | Vorlage zur Satzung 2025 |

@@ -65,6 +65,15 @@ def zeitreihe(produkt):
     return aus
 
 
+def personal_plan_2027(produkt):
+    """(Mio., Beleg) Personalaufwendungen (Zeile 10), Plan 2027 aus HH 2027."""
+    c = sqlite3.connect(REPO / "db" / "haushalt.sqlite")
+    (b, d, s), = c.execute("select betrag_eur, dokument_id, seite from wert where dokument_id='HH2027_T1' and ebene='produkt' "
+                           "and plan='Ergebnisplan' and zeile_nr=10 and jahr=2027 and produkt_nr=?", (produkt,)).fetchall()
+    c.close()
+    return b / 1e6, f"{d} S. {s}"
+
+
 def konto(produkt, nr):
     """{jahr: Mio.} 2025–2030 aus HH 2027."""
     c = sqlite3.connect(REPO / "db" / "haushalt.sqlite")
@@ -237,6 +246,19 @@ def main():
         "54711": {f"wirkung_{nm}": {j: r(bedarf[nm][j] + st["netz"][j], 3) for j in WIRK} for nm, st in (("real", s_real), ("best", s_best))},
         "24111": {f"wirkung_{nm}": {j: r(st[j], 3) for j in WIRK} for nm, st in (("real", ss_real), ("best", ss_best))}}
 
+    # Absolute Pfade ab Plan 2027. Das Personal steigt in den Pfaden mit 3,5 % im Jahr und zählt nur im Querschnitt,
+    # deshalb gilt für die Abschlussrechnung die Fassung ohne Personal.
+    pfade = {}
+    for p, x, re, be in (("54711", oe, real, best), ("24111", sb, sreal, sbest)):
+        pers, beleg = personal_plan_2027(p)
+        ab = {nm: {2027: x[25, 2027][0]} | w for nm, w in (("real", re), ("best", be))}
+        ohne = {nm: {j: y - pers * k ** (j - 2027) for j, y in w.items()} for nm, w in ab.items()}
+        pfade[p] = dict(
+            personal_2027=r(pers, 4), personal_beleg=beleg,
+            ohne_personal={nm: {j: r(y, 4) for j, y in w.items()} for nm, w in ohne.items()},
+            mit_personal={nm: {j: r(y, 4) for j, y in w.items()} for nm, w in ab.items()},
+            wachstum_ohne_personal={nm: r(rate(w[2027], w[2032], 5), 1) for nm, w in ohne.items()})
+
     def wachstum(name, nummern, x, v):
         reserve = {nm: {j: r(v["zielpfad"][j] - v[nm][j]) for j in WIRK} for nm in ("real", "best")}
         return dict(
@@ -244,6 +266,7 @@ def main():
             zuschuss_2020=r(x[25, 2020][0], 3), zuschuss_2025=r(x[25, 2025][0], 3), plan_2027=r(x[25, 2027][0], 3), plan_2030=r(x[25, 2030][0], 3),
             anstieg_2020_2025=r(x[25, 2025][0] - x[25, 2020][0], 3), wachstum_2020_2025=v["trend_2020_2025_prozent"],
             wachstum_2025_2027=v["plan_2025_2027_prozent"], finanzplan_2027_2030=r(rate(x[25, 2027][0], x[25, 2030][0], 3), 1),
+            personal_2027=r(sum(pfade[p]["personal_2027"] for p in nummern), 3),
             erreichbar_ab_2027={nm: v[f"wachstum_{nm}_ab_plan_2027"] for nm in ("real", "best")},
             zuschuss_2032={nm: r(v[nm][2032], 3) for nm in ("real", "best")}, zielpfad_2032=r(v["zielpfad"][2032], 3),
             reserve_jahr=reserve, reserve_2032={nm: w[2032] for nm, w in reserve.items()})
@@ -273,7 +296,7 @@ def main():
                       bez_fag={j: r(x) for j, x in bez.items()}, eigenlast_2025=r(sb[25, 2025][0] - bez[2025]), eigenlast_2027=r(sb[25, 2027][0] - bez[2027]),
                       anteil_ticket_prozent=r(e["schueler_ticket"] / e["schueler_gesamt"] * 100, 0)),
         wirkung_bezug="Mio. EUR des jeweiligen Jahres gegen die Fortschreibung ohne Maßnahmen (Plan 2027, Kosten +3,5 % im Jahr), nicht gegen den Trend 2020–2025",
-        produkte=produkte, erreichbares_wachstum=erreichbar,
+        pfad_zuschussbedarf=pfade, produkte=produkte, erreichbares_wachstum=erreichbar,
         pnvg_je_km_ist_2025=r(zahl["PNVG", 2025][0] * 1e3 / e["pnvg_km_2025"]),
         kreisvergleich=kreisvergleich,
         offen_2032=dict(linien_25_prozent=r(linien_2025 * k ** 7 * e["offen_linien"] / 100), linien_gesamt=r(linien_2025 * k ** 7)),

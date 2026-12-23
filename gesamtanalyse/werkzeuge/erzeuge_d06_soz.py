@@ -272,6 +272,19 @@ def main():
             reserve_jahr={f: {j: r(ziel[j] - w[f][j], 2) for j in range(START, ZIELJAHR + 1)} for f in w},
             reserve_2032={f: r(ziel[ZIELJAHR] - w[f][ZIELJAHR], 2) for f in w})
 
+    # Übergabe an Datengrundlage und Szenarien (Regel B0): absoluter Jahrespfad je Produkt, Personal herausgerechnet.
+    # Personal wächst hier mit PREIS; seine Dämpfung zählt allein im Querschnitt. Asyl: die Produkte der Gruppe wachsen gleich.
+    def jahrespfad(nr, kurz, fall, ohne_personal):
+        anteil = summe((nr,), "zuschuss", 2027)
+        faktor = {j: pfad(kurz, fall, j) / zus[kurz][2027] for j in range(2027, ZIELJAHR + 1)}
+        personal = summe((nr,), "personal", 2027) if ohne_personal else 0.0
+        return {j: r(anteil * faktor[j] - personal * (1 + PREIS) ** (j - 2027), 4) for j in faktor}
+    pfad_zuschussbedarf = {
+        nr: dict(personal_2027=r(summe((nr,), "personal", 2027), 4),
+                 ohne_personal={f: jahrespfad(nr, kurz, f, True) for f in ("real", "best")},
+                 mit_personal={f: jahrespfad(nr, kurz, f, False) for f in ("real", "best")})
+        for kurz, (_, ks) in LEISTUNGEN.items() for nr in ks}
+
     alle = list(LEISTUNGEN)
     wachstum = {x: dict(name=LEISTUNGEN[x][0], produkte=list(LEISTUNGEN[x][1]),
                         zaehlt_im_querschnitt_personal=x in NUR_PERSONAL, **ergebnis([x])) for x in alle}
@@ -281,7 +294,10 @@ def main():
         zielpfad_prozent=3.5, preis_prozent=3.5, einzelannahmen=ANNAHMEN, massnahmen_beziffert=0,
         grundrechnung=dict(kosten_2020=r(sum(reihe[x]["kosten"][2020] for x in alle), 4), kosten_2025=r(sum(reihe[x]["kosten"][2025] for x in alle), 4),
                            zuschuss_2020=r(ges[2020], 4), zuschuss_2025=r(ges[2025], 4)),
-        # Übernahme in die Datengrundlage Teil D: Wirkung bezifferter Maßnahmen, Mio. EUR des Jahres. Die Reserve gegenüber dem
+        pfad_zuschussbedarf=pfad_zuschussbedarf,
+        wirkung_bezug="Wirkung bezifferter Maßnahmen (keine beziffert, deshalb 0); reserve_jahr und reserve_2032 dagegen: "
+                      "Abstand zum Zielpfad 3,5 % im Jahr ab Plan 2027, mit Personal",
+        # Wirkung bezifferter Maßnahmen, Mio. EUR des Jahres. Die Reserve gegenüber dem
         # Zielpfad (reserve_jahr) ist keine Wirkung; Maßnahmen sind nicht beziffert, deshalb überall 0.
         produkte={x: {f"wirkung_{f}": {j: 0.0 for j in range(START, ZIELJAHR + 1)} for f in ("real", "best")}
                   for _, ks in LEISTUNGEN.values() for x in ks},

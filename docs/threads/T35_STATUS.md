@@ -5,7 +5,7 @@
 ## Geliefert
 - `gesamtanalyse/D_einzelanalysen/TH06/D06-OEPNV_1`–`_4`, Anhang, Daten, vier Grafiken; Generator `erzeuge_d06_oepnv.py` (in `GENERATOREN`).
 - Eigene Zeilen (54711, 24111) in der Datengrundlage Teil D, `daten/` neu erzeugt.
-- Erreichbares Wachstum 2028–2032 ab Plan 2027 an T19 gemeldet: ÖPNV 5,7 / 3,7 % (Regel B0: Ist-Trend, nur mit Beleg darunter), Schülerbeförderung 3,5 / 3,5 % im Jahr (Zielpfad 3,5 %). Buskilometer und freigestellter Verkehr sind offen, weil ihre Höhe nicht belegt ist (Klärung mit P und T20).
+- Erreichbares Wachstum 2028–2032 ab Plan 2027 an T19 gemeldet: beide zusammen ohne Personal 7,0 / 5,5 % im Jahr (Zielpfad 3,5 %). Buskilometer und freigestellter Verkehr sind offen, weil ihre Höhe nicht belegt ist (Klärung mit P und T20).
 - Werkzeuge: Anhang-ID mit zwei Gliedern (AH-D06-OEPNV) in `register.py` und `qa/pruefe_form.py` zugelassen.
 
 ## Offen
@@ -27,3 +27,8 @@
 ## Nachtrag 23.12.2026: Geprüfter Kreisvergleich
 - Zuschuss je Einwohner, Ansatz 2026: Saalekreis 141, fünf Landkreise 61 bis 137 EUR; ohne Linie 5 127 EUR. Nur Befund mit Frage, kein Sparbetrag, nicht in den Pfaden.
 - Der frühere Einzelvergleich mit Mansfeld-Südharz je Produkt ist entfallen, weil beide Produkte nur als Summe vergleichbar sind.
+
+## Nachtrag 23.12.2026: Trend als Jahresrate der Produktgruppe (Regel B0, neue Fassung)
+- Ersetzt die lineare Rechnung je Produkt. Rate aus Ist 2020 und Ist 2025 minus Stufen, beide Produkte zusammen ohne Personal: 8,11 %, Trend 2032 38,91 Mio. EUR. Auslegung mit T20 abgestimmt (Gruppe, Aufteilung nach Plan 2027 nur zur Darstellung).
+- Pfad 2032: 39,87 / 37,16 Mio. EUR, Zielpfad 33,81. Posten: Neuvergabe Schülerbeförderung +1,80 (Plan 2027 gegen den Wert, den der Gruppentrend enthält, ohne weiteres Wachstum), Zahlung an die PNVG −0,83 / −3,54 (gegen die Gruppenrate).
+- Die Einzelraten, die lineare Rechnung und die Ausgleichsgerade stehen als Unsicherheit in `ist_trend.unsicherheit`.

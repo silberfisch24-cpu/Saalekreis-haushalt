@@ -120,7 +120,7 @@ Im ganzen Jahr 2025 waren es 89 Unterbringungen in Einrichtungen (0,73 Mio. EUR)
 
 | Leistung | realistisch | Best Case |
 |---|---|---|
-| Unterhaltsvorschuss | Kinder je Altersstufe laut Prognose des Landes mal gesetzlicher Betrag mal 30 %; Rückholquote 11,3 % wie 2025; Beträge ab 2029 +3,5 % im Jahr | Rückholquote steigt auf 12,5 % (2028), 13,8 % (2029) und 15,2 % (ab 2030) |
+| Unterhaltsvorschuss | Kinder je Altersstufe laut Prognose des Landes mal gesetzlicher Betrag mal 30 %; Rückholquote 11,3 % wie 2025; Beträge ab 2029 +3,5 % im Jahr | wie realistisch |
 | Gemeinsame Wohnformen | 16 Fälle wie 2025, Entgelt +3,5 % im Jahr | wie realistisch |
 | Inobhutnahme | bisheriger Trend, +22,1 % im Jahr (Ausgleichsgerade 2020–2025) | wie realistisch |
 | Jugendsozialarbeit | Finanzplanung bis 2030 (Schulsozialarbeit endet 2028), danach 3,5 % | wie realistisch |
@@ -131,21 +131,18 @@ Im ganzen Jahr 2025 waren es 89 Unterbringungen in Einrichtungen (0,73 Mio. EUR)
 
 | | Plan 2027 | 2028 | 2029 | 2030 | 2031 | 2032 |
 |---|---|---|---|---|---|---|
-| Unterhaltsvorschuss, realistisch | 2,00 | 2,54 | 2,60 | 2,65 | 2,70 | 2,75 |
-| Unterhaltsvorschuss, Best Case | 2,00 | 2,51 | 2,53 | 2,53 | 2,58 | 2,63 |
+| Unterhaltsvorschuss | 2,00 | 2,54 | 2,60 | 2,65 | 2,70 | 2,75 |
 | Gemeinsame Wohnformen für Eltern und Kind | 1,18 | 1,01 | 1,05 | 1,09 | 1,12 | 1,17 |
 | Jugendsozialarbeit | 0,27 | 0,30 | 0,24 | 0,24 | 0,25 | 0,26 |
 | Inobhutnahme | 0,93 | 1,00 | 1,22 | 1,49 | 1,82 | 2,22 |
 | Jugendarbeit | 0,44 | 0,43 | 0,46 | 0,48 | 0,51 | 0,54 |
 | Sonderdienste, Flüchtlinge, Elterngeld | 0,04 | 0,03 | 0,03 | 0,03 | 0,04 | 0,04 |
-| **Zusammen, realistisch** | 4,85 | 5,33 | 5,61 | 6,00 | 6,45 | 6,97 |
-| **Zusammen, Best Case** | 4,85 | 5,29 | 5,54 | 5,87 | 6,32 | 6,85 |
+| **Zusammen** | 4,85 | 5,33 | 5,61 | 6,00 | 6,45 | 6,97 |
 | Zielpfad 3,5 % | 4,85 | 5,02 | 5,20 | 5,38 | 5,57 | 5,76 |
 
 | Abstand zum Zielpfad (Mio. EUR) | 2028 | 2029 | 2030 | 2031 | 2032 |
 |---|---|---|---|---|---|
-| realistisch | −0,31 | −0,41 | −0,61 | −0,88 | −1,21 |
-| Best Case | −0,27 | −0,34 | −0,49 | −0,75 | −1,08 |
+| realistisch und Best Case | −0,31 | −0,41 | −0,61 | −0,88 | −1,21 |
 
 Ein negativer Abstand verbraucht Reserve anderer Bereiche. Personal kostet 2027 5,87 Mio. EUR und ist im Pfad nicht enthalten.
 
@@ -155,7 +152,7 @@ Ohne Beleg gilt der Trend ab Ist 2025, bereinigt um Einmaleffekte. Die Finanzpla
 
 | Leistung | Trend im Jahr | Trend 2032 | Pfad 2032 | Warum der Pfad abweicht |
 |---|---|---|---|---|
-| Unterhaltsvorschuss | +3,3 % | 3,02 | 2,75 | belegt: weniger Kinder, gesetzliche Beträge; Best Case zusätzlich 0,13 durch die Rückholquote |
+| Unterhaltsvorschuss | +3,3 % | 3,02 | 2,75 | belegt: weniger Kinder, gesetzliche Beträge |
 | Gemeinsame Wohnformen | −4,5 % | 0,66 | 1,17 | über dem Trend: Fallzahl bleibt bei 16 statt weiter zu sinken (Vorsicht, nicht belegt) |
 | Jugendsozialarbeit | linear | 0,31 | 0,26 | belegt: Förderung der Schulsozialarbeit endet im Juli 2028 |
 | Inobhutnahme | +22,1 %, unsicher | 2,22 | 2,22 | keine Abweichung |
@@ -163,17 +160,17 @@ Ohne Beleg gilt der Trend ab Ist 2025, bereinigt um Einmaleffekte. Die Finanzpla
 | Sonderdienste, Flüchtlinge, Elterngeld | – | 0,04 | 0,04 | keine Abweichung |
 | **Zusammen** | | **6,79** | **6,97** | |
 
-**Einmaleffekte, die im Trend nicht mitzählen:** Jugendsozialarbeit: Auflösung einer Rückstellung für Schulsozialarbeit 2024 (0,21) und 2025 (0,12), die 2027 ausläuft. Flüchtlinge: einmaliger Ertrag 2020 (0,55) und noch offene Erstattung 2025 (0,20). Elterngeld: Erstattung 2020 (0,23), seit 2022 in der allgemeinen Zuweisung.[^q15]
+**Einmaleffekte, die im Trend nicht mitzählen:** Jugendsozialarbeit: Auflösung einer Rückstellung für Schulsozialarbeit 2024 (0,21) und 2025 (0,12), die 2027 ausläuft. Flüchtlinge: einmaliger Ertrag 2020 (0,55) und Abstand der Erstattung 2025 zum Mittel 2022–2025 (0,20; ob das Land den Rest noch zahlt, druckt der Plan nicht). Elterngeld: Erstattung 2020 (0,23), seit 2022 in der allgemeinen Zuweisung.[^q15]
 
 **Inobhutnahme: Der Trend ist unsicher.**[^q5]
 
-| Mio. EUR | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 |
+| Mio. EUR | 2020 (v) | 2021 | 2022 | 2023 | 2024 | 2025 |
 |---|---|---|---|---|---|---|
 | Kosten in Einrichtungen | 0,33 | 0,23 | 0,15 | 0,37 | 0,48 | 0,73 |
 
 Weil die Reihe stark schwankt, gilt die Ausgleichsgerade über alle sechs Jahre statt der Endpunkte. Sie steigt um 22,1 % im Jahr; ihr Wert für 2032 beträgt 2,22 Mio. EUR. Die Spanne für das Risikoband reicht von 0,92 Mio. EUR (Ist 2025 mit nur 3,5 % im Jahr) über 2,15 (Endpunkte 2020 und 2025) bis 2,92 Mio. EUR (Ist 2025 mit 22,1 % im Jahr). Bei der Jugendarbeit wird wegen der Schwankungen 2021 und 2022 ebenso gerechnet; die Spanne ist dort klein (0,43 bis 0,49 Mio. EUR ohne internationale Jugendarbeit).
 
-**Einzige bezifferte Maßnahme: Rückholquote auf den Landesdurchschnitt.** Wirkung beim Kreis: 2028 0,04, 2029 0,08, 2030 0,12, 2031 0,12, 2032 0,13 Mio. EUR; zusammen 0,48 Mio. EUR, zahlungswirksam. Ein Prozentpunkt bringt 0,094 Mio. EUR, davon bleiben 0,028 beim Kreis.
+**Keine Maßnahme ist beziffert.** Deshalb sind realistisch und Best Case gleich. Für den Rückgriff gilt: Ein Prozentpunkt mehr bringt 0,094 Mio. EUR, davon bleiben 0,028 beim Kreis. Wie viele Punkte erreichbar sind, ist offen (Frage 2).
 
 **Beträge des Unterhaltsvorschusses (EUR im Monat)**[^q7]
 
@@ -237,6 +234,9 @@ Diese Tabelle belegt, dass der Rückgriff nicht eingebrochen ist.[^q8]
 | Abführung an das Land | 0,51 | 0,59 | 0,58 | 0,68 | 0,71 | 0,73 | 0,80 |
 | Bleibt beim Kreis | 0,00 | 0,23 | 0,21 | 0,26 | 0,31 | 0,33 | 0,90 |
 | Tatsächlicher Eingang (Abführung geteilt durch 70 %) | 0,72 | 0,84 | 0,83 | 0,96 | 1,02 | 1,04 | – |
+| Gegenprobe: Rückholquote mal Leistungen | 0,71 | 0,86 | 0,84 | 0,98 | 1,04 | 1,05 | – |
+
+**Zwei Angaben für 2022.** Der Haushaltsplan 2024 nennt unter „Einzahlungen § 7 UVG“ 3.913.209,53 EUR. Das ist auf den Cent der gebuchte Ertrag des Kontos, also die Forderung und nicht das eingegangene Geld. Dieselbe Seite nennt eine Rückholquote von 11,1 %; bei 7,56 Mio. EUR Leistungen sind das 0,84 Mio. EUR. Wären 3,9 Mio. EUR eingegangen, läge die Quote bei 52 %. Auch die Abführung an das Land (0,58 Mio. EUR, 70 % des Eingangs) passt nur zu rund 0,83 Mio. EUR.[^q16]
 
 Der Kreis bucht Forderungen in voller Höhe als Ertrag und berichtigt den unsicheren Teil sofort wieder. Von Juli 2017 bis Ende 2024 durften Ansprüche nicht verfolgt werden, solange der Unterhaltspflichtige Grundsicherung für Arbeitsuchende bezog und kein Einkommen hatte. Nach einem Urteil des Bundesgerichtshofs von 2023 bereinigte der Kreis 2024 und 2025 diese Fälle. Deshalb fielen Ertrag und Abschreibung zugleich. Die Vorschrift ist seit 2025 abgeschafft; der gebuchte Ertrag dürfte wieder steigen, der tatsächliche Eingang nicht im selben Maß.
 
@@ -255,11 +255,11 @@ Zusammen fehlen 0,56 Mio. EUR oder 3,4 % der Kosten. Die Pauschale von 2.500 EUR
 
 ## Vergleich: Rückholquote und Zuschuss
 
-Dieser Abschnitt ordnet den Rückgriff ein. Er fließt nur als Zielwert in den Best Case ein.
+Dieser Abschnitt ordnet den Rückgriff ein. Kein Wert daraus geht in die Rechnung ein.
 
-- **Rückholquote 2025 (amtliche Zahlen, Suchauszug, Vergleich vorbehaltlich Regel B9):** Saalekreis 11,3 %, Sachsen-Anhalt 15,2 %, Bund 17,9 %.[^q10] Das Land enthält die kreisfreien Städte. Der Sächsische Rechnungshof empfiehlt den Landkreisen dort mehr Nachdruck beim Rückgriff, eine geprüfte Personalbemessung und einheitliche Kennzahlen.[^q11]
+- **Rückholquote 2025 (amtliche Zahlen, Suchauszug, Vergleich vorbehaltlich Regel B9):** Saalekreis 11,3 %, Sachsen-Anhalt 15,2 %, Bund 17,9 %.[^q10] Der Landeswert enthält die kreisfreien Städte und ist deshalb kein Maßstab für den Kreis. Der Sächsische Rechnungshof empfiehlt den Landkreisen dort mehr Nachdruck beim Rückgriff, eine geprüfte Personalbemessung und einheitliche Kennzahlen.[^q11]
 - **Beispiel:** Stuttgart steigerte die Quote von 2003 bis 2007 von 15 auf 23 %, mit mehr Personal und der Stadtkasse als Vollstrecker.[^q12] Eine Großstadt ist nicht übertragbar; das Beispiel zeigt nur, dass Organisation wirkt.
-- **Zuschuss für den Unterhaltsvorschuss je Einwohner, Ansatz 2026, mit Personal (vorläufig):** Saalekreis 18,5 EUR, Burgenlandkreis 25,3, Mansfeld-Südharz 16,7 EUR.[^q13] Verglichen werden Planwerte, eine knappe oder großzügige Planung ist daraus nicht erkennbar.
+- **Zuschuss für den Unterhaltsvorschuss je Einwohner, Ansatz 2026, mit Personal (vorläufig):** Saalekreis 18,5 EUR, Burgenlandkreis 25,3 (Entwurf des Haushalts 2026), Mansfeld-Südharz 16,7 EUR.[^q13] Verglichen werden Planwerte, eine knappe oder großzügige Planung ist daraus nicht erkennbar.
 
 ## Rechtsrahmen und Spielraum
 
@@ -291,3 +291,4 @@ Dieser Abschnitt ordnet den Rückgriff ein. Er fließt nur als Zielwert in den B
 [^q13]: HH 2026 Teil I und Nachtrag, Produkt 34111; Haushalte 2026 Burgenlandkreis und Mansfeld-Südharz (Vergleichsdatenbanken); Einwohner 31.12.2024, StaLA 6A102, PDF-Seite 9
 [^q14]: Bundesfamilienministerium, Gesetzgebungsvorhaben Unterhaltsrückgriff, Stand 18.11.2026
 [^q15]: HH 2026 S. 647; HH 2027 S. 78–79, 639; HH 2022 Entwurf, Produkt 36332; HH 2023 S. 24, 643
+[^q16]: HH 2024 S. 637 (Einzahlungen, Rückholquote, Leistungen) und S. 638 (Konto 421299)

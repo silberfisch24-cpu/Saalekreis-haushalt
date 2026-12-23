@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 215" width="760" height="215" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12" role="img" aria-labelledby="t d">
+<title id="t">Je nach Entscheidung braucht der Kreis bis 2032 zusätzlich 0 bis rund 71 Mio. EUR Kassenkredit</title>
+<desc id="d">Linien zusätzlicher Kassenkredit des Kreises 2028–2032 je Fall Quelle: eigene Rechnung nach HH2027_T2WP S. 79, 83; HH2027_T1 S. 121, 766</desc>
+<rect width="760" height="215" fill="#ffffff"/>
+<line x1="70.0" y1="188.0" x2="570.0" y2="188.0" stroke="#5b6b67" stroke-width="1"/>
+<text x="62.0" y="192.0" font-size="11" fill="#5b6b67" text-anchor="end">0</text>
+<line x1="70.0" y1="148.0" x2="570.0" y2="148.0" stroke="#d5dedb" stroke-width="1"/>
+<text x="62.0" y="152.0" font-size="11" fill="#5b6b67" text-anchor="end">20</text>
+<line x1="70.0" y1="108.0" x2="570.0" y2="108.0" stroke="#d5dedb" stroke-width="1"/>
+<text x="62.0" y="112.0" font-size="11" fill="#5b6b67" text-anchor="end">40</text>
+<line x1="70.0" y1="68.0" x2="570.0" y2="68.0" stroke="#d5dedb" stroke-width="1"/>
+<text x="62.0" y="72.0" font-size="11" fill="#5b6b67" text-anchor="end">60</text>
+<line x1="70.0" y1="28.0" x2="570.0" y2="28.0" stroke="#d5dedb" stroke-width="1"/>
+<text x="62.0" y="32.0" font-size="11" fill="#5b6b67" text-anchor="end">80</text>
+<text x="62.0" y="16.0" font-size="11" fill="#5b6b67" text-anchor="end">Mio. EUR</text>
+<text x="70.0" y="206.0" font-size="11.5" fill="#17211f" text-anchor="middle">2028</text>
+<text x="195.0" y="206.0" font-size="11.5" fill="#17211f" text-anchor="middle">2029</text>
+<text x="320.0" y="206.0" font-size="11.5" fill="#17211f" text-anchor="middle">2030</text>
+<text x="445.0" y="206.0" font-size="11.5" fill="#17211f" text-anchor="middle">2031</text>
+<text x="570.0" y="206.0" font-size="11.5" fill="#17211f" text-anchor="middle">2032</text>
+<polyline points="70.0,163.7 195.0,117.9 320.0,90.0 445.0,60.5 570.0,45.2" fill="none" stroke="#c84f00" stroke-width="2.5" stroke-dasharray="6 4"/>
+<circle cx="70.0" cy="163.7" r="3" fill="#c84f00"/>
+<circle cx="195.0" cy="117.9" r="3" fill="#c84f00"/>
+<circle cx="320.0" cy="90.0" r="3" fill="#c84f00"/>
+<circle cx="445.0" cy="60.5" r="3" fill="#c84f00"/>
+<circle cx="570.0" cy="45.2" r="3" fill="#c84f00"/>
+<text x="578.0" y="49.2" font-size="11.5" fill="#c84f00" text-anchor="start" font-weight="600">alles zusammen 71,4</text>
+<polyline points="70.0,179.5 195.0,170.1 320.0,159.6 445.0,148.1 570.0,135.4" fill="none" stroke="#c84f00" stroke-width="2.5"/>
+<circle cx="70.0" cy="179.5" r="3" fill="#c84f00"/>
+<circle cx="195.0" cy="170.1" r="3" fill="#c84f00"/>
+<circle cx="320.0" cy="159.6" r="3" fill="#c84f00"/>
+<circle cx="445.0" cy="148.1" r="3" fill="#c84f00"/>
+<circle cx="570.0" cy="135.4" r="3" fill="#c84f00"/>
+<text x="578.0" y="139.4" font-size="11.5" fill="#c84f00" text-anchor="start" font-weight="600">Fehlbeträge 26,3</text>
+<polyline points="70.0,188.0 195.0,168.0 320.0,167.4 445.0,166.8 570.0,166.1" fill="none" stroke="#6e7b77" stroke-width="2.5"/>
+<circle cx="70.0" cy="188.0" r="3" fill="#6e7b77"/>
+<circle cx="195.0" cy="168.0" r="3" fill="#6e7b77"/>
+<circle cx="320.0" cy="167.4" r="3" fill="#6e7b77"/>
+<circle cx="445.0" cy="166.8" r="3" fill="#6e7b77"/>
+<circle cx="570.0" cy="166.1" r="3" fill="#6e7b77"/>
+<text x="578.0" y="170.1" font-size="11.5" fill="#6e7b77" text-anchor="start" font-weight="600">Darlehen bleibt 10,9</text>
+<polyline points="70.0,188.0 195.0,188.0 320.0,188.0 445.0,188.0 570.0,188.0" fill="none" stroke="#0072b2" stroke-width="2.5"/>
+<circle cx="70.0" cy="188.0" r="3" fill="#0072b2"/>
+<circle cx="195.0" cy="188.0" r="3" fill="#0072b2"/>
+<circle cx="320.0" cy="188.0" r="3" fill="#0072b2"/>
+<circle cx="445.0" cy="188.0" r="3" fill="#0072b2"/>
+<circle cx="570.0" cy="188.0" r="3" fill="#0072b2"/>
+<text x="578.0" y="192.0" font-size="11.5" fill="#0072b2" text-anchor="start" font-weight="600">Planung geht auf 0,0</text>
+</svg>

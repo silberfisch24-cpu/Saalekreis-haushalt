@@ -55,7 +55,6 @@ KINDERGELD_ENTWURF = {**KINDERGELD, 2027: 267, 2028: 272}      # Entwurf Einkomm
 PROGNOSE = {2025: (7944, 6888, 10370, 5213), 2026: (7699, 6735, 10488, 5249), 2027: (7468, 6492, 10643, 5193),
             2028: (7296, 6308, 10640, 5137), 2029: (7175, 6084, 10656, 5047), 2030: (7122, 5814, 10495, 5118),
             2031: (7052, 5595, 10328, 5136), 2032: (6967, 5466, 10008, 5268)}
-QUOTE_BEST = {2028: 12.5, 2029: 13.8, 2030: 15.2, 2031: 15.2, 2032: 15.2}   # Landeswert 2025: 15,2 %
 REFORM_ANTEIL = 265 / 3270                    # Gesetzentwurf 18.11.2026: 265 Mio. EUR weniger bei 3,27 Mrd. EUR Ausgaben, ab 2029
 # Aufwand für Inobhutnahmen in Einrichtungen (Mio. EUR), bis 2022 bei 36341 gebucht: HH2025_T1 S. 72 (2020–2023), HH2026_T1 S. 663, HH2027_T1 S. 655
 INOBHUTNAHME_KOSTEN = {2020: 0.3334, 2021: 0.2294, 2022: 0.1500, 2023: 0.3658, 2024: 0.4760, 2025: 0.7266}
@@ -138,12 +137,13 @@ def main():
                          ("Kindertagesbetreuung", lambda j: s(("36111",), "kosten", j), lambda j: s(("36111",), "zuschuss", j)),
                          ("Übrige Jugendleistungen", lambda j: s(PRODUKTE, "kosten", j), lambda j: s(PRODUKTE, "zuschuss", j))):
         bereich[name] = dict(kosten={j: r(ko(j)) for j in jahre}, zuschuss={j: r(zu(j)) for j in jahre})
+    kita = json.loads((AUS / "daten" / "D07-KITA.json").read_text(encoding="utf-8"))["pfad_zuschussbedarf"]["36111"]["mit_personal"]["real"]["2032"]
     ges = {f: {j: r(sum(b[f][j] for b in bereich.values())) for j in jahre} for f in ("kosten", "zuschuss")}
     ueberblick = dict(bereiche=bereich, gesamt=ges, wachstum={
         n: {f: r(rate(b[f][2020], b[f][2025], 5) * 100, 1) for f in ("kosten", "zuschuss")} for n, b in {**bereich, "gesamt": ges}.items()},
         anteil_am_anstieg={n: r((b["zuschuss"][2025] - b["zuschuss"][2020]) / (ges["zuschuss"][2025] - ges["zuschuss"][2020]) * 100, 0)
                            for n, b in bereich.items()},
-        nicht_enthalten="36711/36712 (Einrichtungen, 2025 zusammen unter 0,6 Mio. EUR)",
+        kita_zuschuss_2032=r(kita), nicht_enthalten="36711/36712 (Einrichtungen, 2025 zusammen unter 0,6 Mio. EUR)",
         hinweis="Inobhutnahme bis 2022 bei den Hilfen zur Erziehung (36341), ab 2023 bei den übrigen Leistungen")
 
     # ---- Woher der Anstieg 2020–2025 kommt
@@ -169,7 +169,7 @@ def main():
     leist, land = u("533900"), u("545100")
     zf = {j: v[0] for j, v in kz[("34111", "Zahlfälle")].items()}
     zf[2023] = sum(ZAHLFAELLE[2023])
-    zf[2022] = round(leist[2022] * 1e6 / 234.59)      # HH2024 S. 637 druckt nur die Kosten je Zahlfall
+    zf[2022] = round(leist[2022] * 1e6 / 234.59)      # HH2024 S. 637 druckt für 2022 keine Zahlfälle, nur Leistung, Einzahlungen und Kosten je Zahlfall
     assert all(sum(ZAHLFAELLE[j]) == zf[j] for j in (2024, 2025))
     quote = {j: v[0] for j, v in kz[("34111", "Rückholquote")].items()}
     konten_rueck = (("421299", 1), ("459101", 1), ("458300", 1), ("458200", 1), ("547300", -1), ("547301", -1), ("547305", -1))
@@ -189,9 +189,8 @@ def main():
     kreis_lt = lambda l, q: KREISANTEIL * l * (1 - q / 100)
     rest_uvg = netto(("34111",), 2025) - kreis_lt(leist[2025], quote[2025])     # Rückzahlungen, andere Jugendämter, Sachkosten
 
-    def uvg(j, fall="real", **kw):
-        q = QUOTE_BEST[j] if fall == "best" else quote[2025]
-        return kreis_lt(leistung(j, **kw), q) + rest_uvg
+    def uvg(j, **kw):                                                            # Quote wie 2025: keine Dämpfung belegt
+        return kreis_lt(leistung(j, **kw), quote[2025]) + rest_uvg
     pj = range(START, ZIELJAHR + 1)
     uvg_real = {j: uvg(j) for j in pj}
     st_uvg = st["34111"]
@@ -202,7 +201,7 @@ def main():
         kosten_je_kind_jahr={j: r(leist[j] * 1e6 / zf[j] * 12, 0) for j in range(2020, 2026)},
         zerlegung_2020_2025=dict(kinder=r((zf[2025] - zf[2020]) * leist[2020] / zf[2020], 2),
                                  betrag=r(leist[2025] - leist[2020] - (zf[2025] - zf[2020]) * leist[2020] / zf[2020], 2)),
-        rueckholquote=quote, gebucht_konto_421299={j: r(u("421299")[j]) for j in jahre},
+        rueckholquote=quote, eingang_laut_quote={j: r(quote[j] / 100 * leist[j]) for j in range(2020, 2026)}, gebucht_konto_421299={j: r(u("421299")[j]) for j in jahre},
         pauschale_wertberichtigung_547305={j: r(u("547305")[j]) for j in jahre},
         nach_wertberichtigung={j: r(brutto[j]) for j in jahre}, abgefuehrt_an_land={j: r(land[j]) for j in jahre},
         eingang_abgeleitet={j: r(eingang[j]) for j in eingang}, bleibt_beim_kreis={j: r(bleibt[j]) for j in jahre},
@@ -211,8 +210,6 @@ def main():
         satz_gewichtet_2025=r(sum(z * x for z, x in zip(ZAHLFAELLE[2025], basis_satz)) / zf[2025], 1),
         leistung_erwartet={j: r(leistung(j)) for j in range(2026, ZIELJAHR + 1)}, restposten=r(rest_uvg),
         ein_punkt_quote=dict(brutto=r(leist[2025] / 100), kreis=r(leist[2025] / 100 * KREISANTEIL)),
-        luecke_zum_land_2025=dict(quote_land=15.2, brutto=r((15.2 - quote[2025]) / 100 * leist[2025], 2),
-                                  kreis=r((15.2 - quote[2025]) / 100 * leist[2025] * KREISANTEIL, 2)),
         kinder_je_stelle={j: r(zf[j] / 12 / st_uvg[j]["besetzt"], 0) for j in range(2020, 2026)},
         personal_je_stelle_2025=r(je_stelle, 4), eine_stelle_braucht_rueckgriff=r(je_stelle / KREISANTEIL, 2),
         eine_stelle_braucht_punkte=r(je_stelle / KREISANTEIL / leist[2025] * 100, 1),
@@ -264,8 +261,8 @@ def main():
     uma_mittel = sum(netto(("36332",), j) for j in range(2022, 2026)) / 4
     einmal = {
         "36311": [dict(jahr=j, mio=r(-v), typ="einmalig", beleg="HH2027_T1 S. 639, HH2026_T1 S. 647, Konto 458202: Auflösung einer Rückstellung, läuft 2027 aus") for j, v in rueckst.items()],
-        "36332": [dict(jahr=2020, mio=r(-uma_einmal), typ="einmalig", beleg="Konto 458300: Auflösung zweifelhafter Forderungen"),
-                  dict(jahr=2025, mio=r(netto(("36332",), 2025) - uma_mittel), typ="einmalig", beleg="Erstattung des Landes noch offen; § 89d SGB VIII, Mittel 2022–2025")],
+        "36332": [dict(jahr=2020, mio=r(-uma_einmal), typ="einmalig", beleg="HH2022_E S. 614, Konto 458300: Auflösung zweifelhafter Forderungen (vorläufiges Ist)"),
+                  dict(jahr=2025, mio=r(netto(("36332",), 2025) - uma_mittel), typ="einmalig", beleg="rechnerisch: Abstand zum Mittel 2022–2025; HH2027_T1 S. 650–651: Hilfen 5,04, Erstattung 4,81 Mio. EUR, Anspruch nach § 89d SGB VIII; ob der Rest offen ist, druckt der Plan nicht")],
         "36371": [dict(jahr=2022, mio=r(elg), typ="stufe", beleg="HH2023_HP S. 24, 643: Erstattung seit 2022 in der allgemeinen Zuweisung")]}
 
     def trend(nr, j):
@@ -286,7 +283,7 @@ def main():
         if j == 2027:
             return netto((nr,), 2027)
         if nr == "34111":
-            return uvg(j, fall)
+            return uvg(j)
         if nr == "36321":                                                        # Fallzahl 2025, Tarif; weiterer Rückgang nicht unterstellt
             return netto((nr,), 2025) * (1 + PREIS) ** (j - 2025)
         if nr == "36311":
@@ -306,9 +303,7 @@ def main():
                 nr, "linear ab Ist 2025 mit dem mittleren Zuwachs 2020–2025, da der Startwert nahe null liegt")
         posten = {
             "34111": [dict(art="entwicklung", real_mio=real - t32, best_mio=real - t32, text="Weniger Kinder je Altersstufe und gesetzlich festgelegte Beträge bis 2028",
-                           beleg="StaLA 6A111 PDF S. 118–119; Mindestunterhaltsverordnung, Achte Änderungsverordnung; HH2027_T1 S. 74"),
-                      dict(art="massnahme", real_mio=0.0, best_mio=best - real, text="Rückholquote auf den Landesdurchschnitt 15,2 %",
-                           beleg="§ 7 Abs. 3 UhVorschG; amtliche Quote 2025 (Suchauszug)")],
+                           beleg="StaLA 6A111 PDF S. 118–119; Mindestunterhaltsverordnung, Achte Änderungsverordnung; HH2027_T1 S. 74")],
             "36321": [dict(art="fortschreibung", real_mio=real - t32, best_mio=best - t32, beleg="ohne Beleg, Vorsichtsannahme",
                            text="Fallzahl bleibt bei 16 statt weiter zu sinken, Entgelt steigt mit 3,5 % im Jahr; Pfad liegt über dem Trend")],
             "36311": [dict(art="entwicklung", real_mio=real - t32, best_mio=best - t32, beleg="HH2027_T1 S. 78–79: Förderung der Schulsozialarbeit endet im Juli 2028",
@@ -346,10 +341,10 @@ def main():
         grundrechnung=dict(kosten_2020=r(gesamt["kosten"][2020], 4), kosten_2025=r(gesamt["kosten"][2025], 4),
                            zuschuss_2020=r(gesamt["zuschuss"][2020], 4), zuschuss_2025=r(gesamt["zuschuss"][2025], 4), art_2020="vorläufiges Ist"),
         pfad_zuschussbedarf=pfad_zuschussbedarf,
-        wirkung_bezug="Unterschied zwischen realistisch und Best Case beim Unterhaltsvorschuss = Rückholquote auf Landeswert (einzige bezifferte Maßnahme); "
-                      "alle übrigen Maßnahmen offen. Der Abstand zum Zielpfad ist keine Wirkung.",
+        wirkung_bezug="Keine Maßnahme beziffert, alle offen; realistisch und Best Case sind deshalb gleich. "
+                      "Der Abstand zum Zielpfad ist keine Wirkung.",
         produkte={nr: {"wirkung_real": {j: 0.0 for j in pj},
-                       "wirkung_best": {j: r(uvg_real[j] - uvg(j, "best"), 4) if nr == "34111" else 0.0 for j in pj}} for nr in PRODUKTE},
+                       "wirkung_best": {j: 0.0 for j in pj}} for nr in PRODUKTE},
         ueberblick_jugend=ueberblick, zerlegung=zerlegung, ergebnis={x: dict(name=GRUPPEN[x][0], **ergebnis(GRUPPEN[x][1])) for x in GRUPPEN},
         summe=ergebnis(PRODUKTE), zeitreihe={x: {f: {j: r(v) for j, v in reihe[x][f].items()} for f in reihe[x]} for x in reihe},
         zeitreihe_gesamt={f: {j: r(v) for j, v in gesamt[f].items()} for f in gesamt},
@@ -429,15 +424,13 @@ def grafik_4(u):
     x, y = feld(svg, "Rückholquote", "%", [dict(name="", werte=q, farbe=g.GUT),
                                           dict(name="", werte={2025: q[2025], 2026: 12.5, 2027: 12.5}, farbe=g.GUT, strich=g.STRICH_PLAN, hohl=True)],
                 jq, 440, 720, 20, 5)
-    svg.linie(440, y(15.2), 720, y(15.2), g.TEXT, 1.5)
-    svg.text(440, y(15.2) - 6, "Landesdurchschnitt 2025: 15,2 %", 11.5, g.TEXT, w=600)
     g.legende(svg, 20, 200, [("gebuchter Ertrag", g.IST, "linie"), ("tatsächlicher Eingang / Quote", g.GUT, "linie"), ("Plan", g.GUT, "linie_plan")])
     svg.schreibe(AUS / "grafiken" / f"{ID}_4.svg")
 
 
 def grafik_5(d):
     svg = g.Svg("Der Zuschuss ohne Personal liegt über dem Zielpfad, vor allem wegen der Inobhutnahme",
-                "Zuschuss ohne Personal, Ist 2020–2025, Plan 2026–2030, erwarteter Pfad realistisch und Best Case, Zielpfad 3,5 % ab Plan 2027, Mio. EUR", b=760, h=200)
+                "Zuschuss ohne Personal, Ist 2020–2025, Plan 2026–2030, erwarteter Pfad (realistisch und Best Case gleich), Zielpfad 3,5 % ab Plan 2027, Mio. EUR", b=760, h=200)
     e, js = d["summe"], list(range(2020, 2033))
     z = d["zeitreihe_gesamt"]
     ohne = {j: z["zuschuss"][j] - z["personal"][j] for j in range(2020, 2031)}
@@ -445,12 +438,11 @@ def grafik_5(d):
     g.linien(svg, [
         dict(name="", werte={j: ohne[j] for j in range(2020, 2026)}, farbe=g.TEXT),
         dict(name="Plan", werte={j: ohne[j] for j in range(2025, 2031)}, farbe=g.IST, strich=g.STRICH_PLAN, hohl=True),
-        dict(name="realistisch", werte={j: e["pfad"]["real"][j] for j in ab}, farbe=g.SCHLECHT, beschriftung="letzter"),
-        dict(name="Best Case", werte={j: e["pfad"]["best"][j] for j in ab}, farbe=g.GUT, beschriftung="letzter"),
+        dict(name="erwartet", werte={j: e["pfad"]["real"][j] for j in ab}, farbe=g.SCHLECHT, beschriftung="letzter"),
         dict(name="Zielpfad", werte={j: e["zielpfad"][j] for j in ab}, farbe=g.GEDAEMPFT, beschriftung="letzter")],
         js, vmin=0, vmax=8, schritt=2, oben=34, unten=150, links=50, rechts=620)
     g.legende(svg, 50, 190, [("Ist", g.TEXT, "linie"), ("Plan", g.IST, "linie_plan"), ("Zielpfad", g.GEDAEMPFT, "linie"),
-                             ("realistisch", g.SCHLECHT, "linie"), ("Best Case", g.GUT, "linie")])
+                             ("erwartet (realistisch und Best Case)", g.SCHLECHT, "linie")])
     svg.schreibe(AUS / "grafiken" / f"{ID}_5.svg")
 
 

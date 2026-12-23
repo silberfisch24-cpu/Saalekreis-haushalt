@@ -1,0 +1,32 @@
+haushaltsjahr;fassung;merkmal;wert;einheit;wert_text;dokument_id;pdf_seite
+2026;Neufassung;Gesamtbetrag der Erträge;255139800;EUR;;MSH_HH2026_SATZUNG;1
+2026;Neufassung;Gesamtbetrag der Aufwendungen;298219700;EUR;;MSH_HH2026_SATZUNG;1
+2026;Neufassung;Einzahlungen aus laufender Verwaltungstätigkeit;250094800;EUR;;MSH_HH2026_SATZUNG;1
+2026;Neufassung;Auszahlungen aus laufender Verwaltungstätigkeit;288060200;EUR;;MSH_HH2026_SATZUNG;1
+2026;Neufassung;Einzahlungen aus Investitionstätigkeit;54232600;EUR;;MSH_HH2026_SATZUNG;1
+2026;Neufassung;Auszahlungen aus Investitionstätigkeit;55203900;EUR;;MSH_HH2026_SATZUNG;1
+2026;Neufassung;Einzahlungen aus Finanzierungstätigkeit;7724000;EUR;;MSH_HH2026_SATZUNG;1
+2026;Neufassung;Auszahlungen aus Finanzierungstätigkeit;2700000;EUR;;MSH_HH2026_SATZUNG;1
+2026;Neufassung;Kreditermächtigung;7724000;EUR;;MSH_HH2026_SATZUNG;2
+2026;Neufassung;Verpflichtungsermächtigungen;70121200;EUR;;MSH_HH2026_SATZUNG;2
+2026;Neufassung;Höchstbetrag Liquiditätskredite;250000000;EUR;;MSH_HH2026_SATZUNG;2
+2026;Neufassung;Kreisumlage Grundsteuer A;40;%;;MSH_HH2026_SATZUNG;2
+2026;Neufassung;Kreisumlage Grundsteuer B;40;%;;MSH_HH2026_SATZUNG;2
+2026;Neufassung;Kreisumlage Gewerbesteuer;40;%;;MSH_HH2026_SATZUNG;2
+2026;Neufassung;Kreisumlage Einkommensteuer;40;%;;MSH_HH2026_SATZUNG;2
+2026;Neufassung;Kreisumlage Gemeindeanteil aus der Umsatzsteuer;40;%;;MSH_HH2026_SATZUNG;2
+2026;Neufassung;Kreisumlage Schlüsselzuweisungen;40;%;;MSH_HH2026_SATZUNG;2
+2026;Neufassung;Kreditermächtigung vor dem Beitrittsbeschluss;8659700;EUR;Festsetzung vom 11.02.2026, durch Beitritt ersetzt;MSH_HH2026_LVWA;7
+2026;Beschluss;Kreisumlage (alle Umlagegrundlagen);35;%;Umlagesätze für die Kreisumlage i. H. v. jeweils 35 v. H.;MSH_HH2026_LVWA;2
+2026;Beschluss;Fehlbetrag Ergebnishaushalt;52400000;EUR;gerundet: 52,4 Mio. Euro;MSH_HH2026_PM_BEANSTANDUNG;2
+2026;Nachtrag1;Gesamtbetrag der Erträge;255139800;EUR;;MSH_HH2026_NT1;1
+2026;Nachtrag1;Gesamtbetrag der Aufwendungen;298219700;EUR;;MSH_HH2026_NT1;1
+2026;Nachtrag1;Einzahlungen aus laufender Verwaltungstätigkeit;250094800;EUR;;MSH_HH2026_NT1;1
+2026;Nachtrag1;Auszahlungen aus laufender Verwaltungstätigkeit;311574700;EUR;;MSH_HH2026_NT1;1
+2026;Nachtrag1;Erhöhung der Auszahlungen aus laufender Verwaltungstätigkeit;23514500;EUR;;MSH_HH2026_NT1;1
+2026;Nachtrag1;Einzahlungen aus Investitionstätigkeit;54232600;EUR;;MSH_HH2026_NT1;1
+2026;Nachtrag1;Auszahlungen aus Investitionstätigkeit;55203900;EUR;;MSH_HH2026_NT1;1
+2026;Nachtrag1;Einzahlungen aus Finanzierungstätigkeit;7724000;EUR;;MSH_HH2026_NT1;1
+2026;Nachtrag1;Auszahlungen aus Finanzierungstätigkeit;2700000;EUR;;MSH_HH2026_NT1;1
+2026;Nachtrag1;Höchstbetrag Liquiditätskredite;275000000;EUR;;MSH_HH2026_NT1;2
+2026;Nachtrag1;Kreditermächtigung, Verpflichtungsermächtigungen, Kreisumlage;;;werden nicht geändert (§§ 2, 3 und 5);MSH_HH2026_NT1;2

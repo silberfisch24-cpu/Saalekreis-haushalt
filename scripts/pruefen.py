@@ -78,6 +78,8 @@ analysen/personalkosten/bericht.py
 analysen/kennzahlen/erzeuge_inventar.py
 analysen/kennzahlen/erzeuge_produktrecherche.py
 analysen/kennzahlen/erzeuge_bewertung.py
+analysen/vergleichskreise/msh/erfassen.py
+analysen/vergleichskreise/abi/erfassen.py
 analysen/vergleichskreise/hal/erfassen.py
 analysen/vergleichskreise/blk/erfassen.py
 analysen/vergleichskreise/hrz/erfassen.py
@@ -95,11 +97,13 @@ gesamtanalyse/werkzeuge/pruefe_ist2025_t19.py
 gesamtanalyse/werkzeuge/erzeuge_ab.py
 gesamtanalyse/werkzeuge/erzeuge_c.py
 gesamtanalyse/werkzeuge/erzeuge_v.py
+gesamtanalyse/werkzeuge/erzeuge_k.py
 gesamtanalyse/werkzeuge/erzeuge_3-03.py
 gesamtanalyse/werkzeuge/erzeuge_einleitung_raster.py
 gesamtanalyse/werkzeuge/erzeuge_einleitung_12.py
 gesamtanalyse/werkzeuge/erzeuge_steckbrief_daten.py
 gesamtanalyse/werkzeuge/erzeuge_d07_hze.py
+gesamtanalyse/werkzeuge/erzeuge_d07_kita.py
 gesamtanalyse/werkzeuge/erzeuge_c_ris.py
 gesamtanalyse/werkzeuge/erzeuge_d_grundlage.py
 gesamtanalyse/werkzeuge/erzeuge_d07_uej.py

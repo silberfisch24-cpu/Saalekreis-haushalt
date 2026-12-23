@@ -122,7 +122,7 @@ Im ganzen Jahr 2025 waren es 89 Unterbringungen in Einrichtungen (0,73 Mio. EUR)
 |---|---|---|
 | Unterhaltsvorschuss | Kinder je Altersstufe laut Prognose des Landes mal gesetzlicher Betrag mal 30 %; Rückholquote 11,3 % wie 2025; Beträge ab 2029 +3,5 % im Jahr | wie realistisch |
 | Gemeinsame Wohnformen | 16 Fälle wie 2025, Entgelt +3,5 % im Jahr | wie realistisch |
-| Inobhutnahme | bisheriger Trend, +22,1 % im Jahr (Ausgleichsgerade 2020–2025) | wie realistisch |
+| Inobhutnahme | bisheriger Trend, +16,9 % im Jahr (Ist 2020 und Ist 2025) | wie realistisch |
 | Jugendsozialarbeit | Finanzplanung bis 2030 (Schulsozialarbeit endet 2028), danach 3,5 % | wie realistisch |
 | Flüchtlinge | Mittel 2022–2025: ohne Personal blieb nichts beim Kreis | wie realistisch |
 | Jugendarbeit, Sonderdienste | bisheriger Trend | wie realistisch |
@@ -132,33 +132,33 @@ Im ganzen Jahr 2025 waren es 89 Unterbringungen in Einrichtungen (0,73 Mio. EUR)
 | | Plan 2027 | 2028 | 2029 | 2030 | 2031 | 2032 |
 |---|---|---|---|---|---|---|
 | Unterhaltsvorschuss | 2,00 | 2,54 | 2,60 | 2,65 | 2,70 | 2,75 |
-| Gemeinsame Wohnformen für Eltern und Kind | 1,18 | 1,01 | 1,05 | 1,09 | 1,12 | 1,17 |
+| Gemeinsame Wohnformen für Eltern und Kind | 1,18 | 1,01 | 1,05 | 1,09 | 1,13 | 1,16 |
 | Jugendsozialarbeit | 0,27 | 0,30 | 0,24 | 0,24 | 0,25 | 0,26 |
-| Inobhutnahme | 0,93 | 1,00 | 1,22 | 1,49 | 1,82 | 2,22 |
-| Jugendarbeit | 0,44 | 0,43 | 0,46 | 0,48 | 0,51 | 0,54 |
+| Inobhutnahme | 0,93 | 1,15 | 1,35 | 1,57 | 1,84 | 2,15 |
+| Jugendarbeit | 0,44 | 0,44 | 0,47 | 0,51 | 0,54 | 0,58 |
 | Sonderdienste, Flüchtlinge, Elterngeld | 0,04 | 0,03 | 0,03 | 0,03 | 0,04 | 0,04 |
-| **Zusammen** | 4,85 | 5,33 | 5,61 | 6,00 | 6,45 | 6,97 |
+| **Zusammen** | 4,85 | 5,48 | 5,75 | 6,10 | 6,50 | 6,95 |
 | Zielpfad 3,5 % | 4,85 | 5,02 | 5,20 | 5,38 | 5,57 | 5,76 |
 
 | Abstand zum Zielpfad (Mio. EUR) | 2028 | 2029 | 2030 | 2031 | 2032 |
 |---|---|---|---|---|---|
-| realistisch und Best Case | −0,31 | −0,41 | −0,61 | −0,88 | −1,21 |
+| realistisch und Best Case | −0,46 | −0,55 | −0,72 | −0,93 | −1,18 |
 
 Ein negativer Abstand verbraucht Reserve anderer Bereiche. Personal kostet 2027 5,87 Mio. EUR und ist im Pfad nicht enthalten.
 
 **Pfad 2032 gegen den bisherigen Trend (Mio. EUR)**
 
-Ohne Beleg gilt der Trend ab Ist 2025, bereinigt um Einmaleffekte. Die Finanzplanung allein ist kein Beleg.
+Ohne Beleg gilt der Trend: die Jahresrate aus Ist 2020 und Ist 2025, fortgeschrieben ab Ist 2025 und bereinigt um Einmaleffekte. Die Finanzplanung allein belegt keinen Pfad unter dem Trend. Bei der Jugendsozialarbeit und der internationalen Jugendarbeit liegt der Wert 2020 nahe null, deshalb wird dort linear gerechnet.
 
 | Leistung | Trend im Jahr | Trend 2032 | Pfad 2032 | Warum der Pfad abweicht |
 |---|---|---|---|---|
 | Unterhaltsvorschuss | +3,3 % | 3,02 | 2,75 | belegt: weniger Kinder, gesetzliche Beträge |
-| Gemeinsame Wohnformen | −4,5 % | 0,66 | 1,17 | über dem Trend: Fallzahl bleibt bei 16 statt weiter zu sinken (Vorsicht, nicht belegt) |
+| Gemeinsame Wohnformen | −4,5 % | 0,66 | 1,16 | belegt: Der Kreis plant 2027 bis 2030 selbst 1,18 Mio. EUR im Jahr, weil der Monatssatz steigt |
 | Jugendsozialarbeit | linear | 0,31 | 0,26 | belegt: Förderung der Schulsozialarbeit endet im Juli 2028 |
-| Inobhutnahme | +22,1 %, unsicher | 2,22 | 2,22 | keine Abweichung |
-| Jugendarbeit | +4,9 %, unsicher | 0,54 | 0,54 | keine Abweichung |
+| Inobhutnahme | +16,9 %, unsicher | 2,15 | 2,15 | keine Abweichung |
+| Jugendarbeit | +7,1 %, unsicher | 0,58 | 0,58 | keine Abweichung |
 | Sonderdienste, Flüchtlinge, Elterngeld | – | 0,04 | 0,04 | keine Abweichung |
-| **Zusammen** | | **6,79** | **6,97** | |
+| **Zusammen** | | **6,76** | **6,95** | |
 
 **Einmaleffekte, die im Trend nicht mitzählen:** Jugendsozialarbeit: Auflösung einer Rückstellung für Schulsozialarbeit 2024 (0,21) und 2025 (0,12), die 2027 ausläuft. Flüchtlinge: einmaliger Ertrag 2020 (0,55) und Abstand der Erstattung 2025 zum Mittel 2022–2025 (0,20; ob das Land den Rest noch zahlt, druckt der Plan nicht). Elterngeld: Erstattung 2020 (0,23), seit 2022 in der allgemeinen Zuweisung.[^q15]
 
@@ -168,7 +168,7 @@ Ohne Beleg gilt der Trend ab Ist 2025, bereinigt um Einmaleffekte. Die Finanzpla
 |---|---|---|---|---|---|---|
 | Kosten in Einrichtungen | 0,33 | 0,23 | 0,15 | 0,37 | 0,48 | 0,73 |
 
-Weil die Reihe stark schwankt, gilt die Ausgleichsgerade über alle sechs Jahre statt der Endpunkte. Sie steigt um 22,1 % im Jahr; ihr Wert für 2032 beträgt 2,22 Mio. EUR. Die Spanne für das Risikoband reicht von 0,92 Mio. EUR (Ist 2025 mit nur 3,5 % im Jahr) über 2,15 (Endpunkte 2020 und 2025) bis 2,92 Mio. EUR (Ist 2025 mit 22,1 % im Jahr). Bei der Jugendarbeit wird wegen der Schwankungen 2021 und 2022 ebenso gerechnet; die Spanne ist dort klein (0,43 bis 0,49 Mio. EUR ohne internationale Jugendarbeit).
+Der Trend folgt wie im ganzen Teilhaushalt aus Ist 2020 und Ist 2025: 16,9 % im Jahr, 2032 2,15 Mio. EUR. Weil die Reihe stark schwankt, steht daneben eine Spanne für das Risikoband. Sie reicht von 0,92 Mio. EUR (Ist 2025 mit nur 3,5 % im Jahr) bis 2,92 Mio. EUR (Ist 2025 mit 22,1 % im Jahr, der Rate der Ausgleichsgeraden über alle sechs Jahre). Der Wert auf der Ausgleichsgeraden beträgt 2032 2,22 Mio. EUR. Bei der Jugendarbeit ist die Spanne klein: 0,43 bis 0,54 Mio. EUR ohne internationale Jugendarbeit.
 
 **Keine Maßnahme ist beziffert.** Deshalb sind realistisch und Best Case gleich. Für den Rückgriff gilt: Ein Prozentpunkt mehr bringt 0,094 Mio. EUR, davon bleiben 0,028 beim Kreis. Wie viele Punkte erreichbar sind, ist offen (Frage 2).
 
@@ -207,7 +207,7 @@ Der Betrag ist der Mindestunterhalt minus Kindergeld für ein erstes Kind. Für 
 
 - **Unterhaltsvorschuss:** Der Plan 2027 senkt den Zuschuss, obwohl die Beträge steigen. Ursache ist der Rückgriff: Beim Kreis bleiben laut Plan 0,90 statt 0,33 Mio. EUR (2025), also 0,57 Mio. EUR mehr.
 - **Gegenläufig:** Die Ansätze für Leistungen 2028 bis 2030 (10,9 bis 12,3 Mio. EUR) liegen über der eigenen Erwartung (9,9 bis 10,3). Der Plan gleicht sich dadurch bis 2030 teilweise aus.
-- **Inobhutnahme:** Der Plan bleibt von 2027 bis 2030 gleich, obwohl die Kosten im Trend um 22 % im Jahr stiegen. Einen Grund nennt der Plan nicht.
+- **Inobhutnahme:** Der Plan bleibt von 2027 bis 2030 gleich, obwohl die Kosten im Trend um 17 % im Jahr stiegen. Einen Grund nennt der Plan nicht.
 - **Jugendsozialarbeit:** Der Rückgang ab 2028 ist das Ende der Förderung, keine Einsparung.
 
 ## 5 Fragen an die Verwaltung

@@ -40,14 +40,14 @@
 <circle cx="430.0" cy="79.3" r="3" fill="#ffffff" stroke="#6e7b77" stroke-width="2"/>
 <circle cx="477.5" cy="77.2" r="3" fill="#ffffff" stroke="#6e7b77" stroke-width="2"/>
 <circle cx="525.0" cy="72.6" r="3" fill="#ffffff" stroke="#6e7b77" stroke-width="2"/>
-<polyline points="382.5,79.6 430.0,72.7 477.5,68.6 525.0,63.1 572.5,56.5 620.0,48.9" fill="none" stroke="#c84f00" stroke-width="2.5"/>
+<polyline points="382.5,79.6 430.0,70.5 477.5,66.7 525.0,61.6 572.5,55.8 620.0,49.3" fill="none" stroke="#c84f00" stroke-width="2.5"/>
 <circle cx="382.5" cy="79.6" r="3" fill="#c84f00"/>
-<circle cx="430.0" cy="72.7" r="3" fill="#c84f00"/>
-<circle cx="477.5" cy="68.6" r="3" fill="#c84f00"/>
-<circle cx="525.0" cy="63.1" r="3" fill="#c84f00"/>
-<circle cx="572.5" cy="56.5" r="3" fill="#c84f00"/>
-<circle cx="620.0" cy="48.9" r="3" fill="#c84f00"/>
-<text x="628.0" y="52.9" font-size="11.5" fill="#c84f00" text-anchor="start" font-weight="600">erwartet 7,0</text>
+<circle cx="430.0" cy="70.5" r="3" fill="#c84f00"/>
+<circle cx="477.5" cy="66.7" r="3" fill="#c84f00"/>
+<circle cx="525.0" cy="61.6" r="3" fill="#c84f00"/>
+<circle cx="572.5" cy="55.8" r="3" fill="#c84f00"/>
+<circle cx="620.0" cy="49.3" r="3" fill="#c84f00"/>
+<text x="628.0" y="53.3" font-size="11.5" fill="#c84f00" text-anchor="start" font-weight="600">erwartet 6,9</text>
 <polyline points="382.5,79.6 430.0,77.2 477.5,74.6 525.0,72.0 572.5,69.2 620.0,66.4" fill="none" stroke="#5b6b67" stroke-width="2.5"/>
 <circle cx="382.5" cy="79.6" r="3" fill="#5b6b67"/>
 <circle cx="430.0" cy="77.2" r="3" fill="#5b6b67"/>

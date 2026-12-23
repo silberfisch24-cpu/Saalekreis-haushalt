@@ -14,6 +14,9 @@ Eine Fassung: **Beschluss** KT IV/1402 vom 08.04.2026, genehmigt mit Auflagen am
 - **Kita:** vier Produkte gegen eines im Saalekreis, ebenfalls nur zusammen und nur Zeile 22. Ausnahme von P geprüft (PR #412).
 - **Kreisumlagesatz:** Harz einheitlich 40,5 %, der Saalekreis staffelt. Nur je Umlagegrundlage vergleichen.
 - **Finanzwirtschaft** (612100): gesperrt, weil der Saalekreis dort auch Finanzerträge bucht.
+- **ÖPNV und Schülerbeförderung:** 547100 und 241100 nur zusammen gegen 54711 und 24111 vergleichen.
+- **Unterkunft und Heizung** (312100): Die Ausgleichsleistung des Landes nach SGB II steht wie im Saalekreis in Produktgruppe 611 (Teilplan II S. 52), nicht im Produkt.
+- **Wohngeld:** gesperrt. Halberstadt und Wernigerode bearbeiten es selbst, Quedlinburg ist offen.
 - **Asyl:** Der Kreis zahlt für die Zentrale Anlaufstelle des Landes in Halberstadt mit aus. Gesperrt.
 - **Sondereffekt 2026:** 13.666.000 EUR Verlustausgleich für das Harzklinikum in Produkt 111203.
 - **Investitionen:** Ebene `massnahme`, `schluessel` = Produkt/Maßnahmennummer. Von 304 Maßnahmen haben 164 Werte in den Jahren 2024–2029; die übrigen haben in diesen Jahren keinen Betrag. Leer gedruckte Felder fehlen.

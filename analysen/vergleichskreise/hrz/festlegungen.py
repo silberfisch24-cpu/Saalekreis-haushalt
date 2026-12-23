@@ -79,15 +79,17 @@ _hze = ("Harz teilt die Hilfen auf zwei Produkte (363300, 363400) auf, der Saale
         "Nur beide Produkte zusammen gegen 36331, 36332, 36341, 36342 und 36343 zusammen vergleichen, nur Zuschuss Zeile 22. Einzelprodukte nie vergleichen")
 _kita = ("Harz führt Zuweisungen nach KiFöG (361100), übernommene Elternbeiträge (361101), Tagespflege (361200) und Fachberatung (365100) getrennt, der Saalekreis in 36111. "
          "Nur alle vier Produkte zusammen gegen 36111 vergleichen, nur Zuschuss Zeile 22. Einzelprodukte nie vergleichen")
+_oepnv = "Nur zusammen vergleichen: 241100 und 547100 gegen 24111 und 54711. Schülererlöse stützen den ÖPNV, und jeder Kreis trennt beides anders. "
 _zast = "Harz zahlt für die Zentrale Anlaufstelle des Landes in Halberstadt mit aus und bekommt das vom Land erstattet (Vorbericht S. 50). Der Anteil ist im Plan nicht getrennt, daher kein Vergleich"
 ZUORDNUNG = {
     "363300": [("36331", _u, _ausn, _hze), ("36332", _t, _ausn, _hze)],
     "363400": [("36341", _t, _ausn, _hze), ("36342", _t, _ausn, _hze), ("36343", _t, _ausn, _hze), ("36332", _t, _ausn, _hze)],
-    "547100": [("54711", _u, _ja, "Aufgabenträger des ÖPNV nach ÖPNVG LSA, Landesmittel nach §§ 8 und 9 ÖPNVG in beiden Plänen im Produkt. Unterschiede: Harz mit Zuschuss an die Harzer Schmalspurbahnen "
+    "547100": [("54711", _u, _ja, _oepnv + "Aufgabenträger des ÖPNV nach ÖPNVG LSA, Landesmittel nach §§ 8 und 9 ÖPNVG in beiden Plänen im Produkt. Unterschiede: Harz mit Zuschuss an die Harzer Schmalspurbahnen "
                                   "und Modellprojekt harzbewegt, Saalekreis mit Straßenbahnlinie 5")],
-    "241100": [("24111", _u, _ja, "Träger der Schülerbeförderung nach § 71 SchulG LSA. Die Zuweisung nach § 10 FAG steht in beiden Kreisen zentral in Produktgruppe 611 (Vorbericht S. 34)")],
+    "241100": [("24111", _u, _ja, _oepnv + "Träger der Schülerbeförderung nach § 71 SchulG LSA. Die Zuweisung nach § 10 FAG steht in beiden Kreisen zentral in Produktgruppe 611 (Vorbericht S. 34)")],
     "361100": [("36111", _t, _ausn, _kita)], "361101": [("36111", _t, _ausn, _kita)], "361200": [("36111", _t, _ausn, _kita)], "365100": [("36111", _t, _ausn, _kita)],
-    "312100": [("31211", _u, _ja, "Beide Landkreise sind Optionskommunen mit Eigenbetrieb. Nur den Zuschuss vergleichen: Verwaltungskosten des Jobcenters und Bundeserstattung stehen in verschiedenen Zeilen")],
+    "312100": [("31211", _u, _ja, "Beide Landkreise sind Optionskommunen mit Eigenbetrieb. Nur den Zuschuss vergleichen: Verwaltungskosten des Jobcenters und Bundeserstattung stehen in verschiedenen Zeilen. "
+                              "Die Ausgleichsleistung des Landes nach SGB II (5.366.200 EUR) steht wie im Saalekreis in Produktgruppe 611, nicht hier")],
     "312200": [("31221", _n, _nein, "Harz mit Sozial- und Familienpass, Umfang der Beratungsleistungen nicht verglichen")],
     "312300": [("31231", _g, _ja, "Einmalige Leistungen nach § 24 Abs. 3 SGB II, nur Leistungsaufwand")],
     "312400": [("31241", _g, _ja, "Bürgergeld ohne Kosten der Unterkunft, vom Bund voll erstattet")],
@@ -98,7 +100,8 @@ ZUORDNUNG = {
     "315500": [("", _k, _nein, "Eigenes Produkt für Unterkünfte; im Saalekreis in den Leistungsprodukten 31311 und 31321")],
     "315510": [("", _k, _nein, "Eigenes Produkt für Unterkünfte; im Saalekreis in den Leistungsprodukten 31311 und 31321")],
     "122900": [("", _k, _nein, "Gesundheitsamt in der Zentralen Anlaufstelle des Landes, Sonderaufgabe des Landkreises Harz")],
-    "346100": [("34611", _g, _nein, "In beiden Plänen nur Verwaltungsaufwand. Offen: ob kreisangehörige Städte eigene Wohngeldstellen haben")],
+    "346100": [("34611", _g, _nein, "In beiden Plänen nur Verwaltungsaufwand. Halberstadt und Wernigerode haben eigene Wohngeldstellen, für Quedlinburg fehlt ein amtlicher Beleg. "
+                              "Alle Einwohner des Kreises sind deshalb die falsche Bezugsgröße")],
     "311400": [("31141", _g, _ja, "Hilfen zur Gesundheit nach 5. Kapitel SGB XII. " + _ohne10)],
     "311100": [("31111", _u, _ja, "Hilfe zum Lebensunterhalt nach 3. Kapitel SGB XII. Harz hier auch mit Leistungen für Minderjährige in Pflegefamilien (Vorbericht S. 48)")],
     "311200": [("31121", _g, _ja, "Leistung zahlt das Land; in beiden Plänen nur Verwaltungsaufwand")],

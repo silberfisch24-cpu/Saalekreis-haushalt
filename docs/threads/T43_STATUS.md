@@ -10,7 +10,7 @@ Stand 23.12.2026. Auftrag: beschlossenen Haushalt 2026 als eigene Datenbank aufb
 ## Offen
 | Punkt | Wer |
 |---|---|
-| Wohngeld: ob kreisangehörige Städte eigene Wohngeldstellen haben | offen |
+| Wohngeld: amtlicher Beleg, ob Quedlinburg eine eigene Wohngeldstelle hat | T38 |
 | Beteiligungsbericht (Leistungsdaten ÖPNV) und Abwägung zur Kreisumlage liegen vor, sind nicht erfasst | T43 bei Bedarf |
 
 ## Befunde für T38 (Schema, kein Änderungswunsch)

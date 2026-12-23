@@ -1,0 +1,25 @@
+haushaltsjahr;fassung;merkmal;wert;einheit;wert_text;dokument_id;pdf_seite
+2026;Neufassung;Gesamtbetrag der Erträge;980604493;EUR;;HAL_HH2026_BAND1;3
+2026;Neufassung;Gesamtbetrag der Aufwendungen;1118790829;EUR;;HAL_HH2026_BAND1;3
+2026;Neufassung;Einzahlungen aus laufender Verwaltungstätigkeit;951378667;EUR;;HAL_HH2026_BAND1;3
+2026;Neufassung;Auszahlungen aus laufender Verwaltungstätigkeit;1062477597;EUR;;HAL_HH2026_BAND1;3
+2026;Neufassung;Einzahlungen aus Investitionstätigkeit;79945200;EUR;;HAL_HH2026_BAND1;3
+2026;Neufassung;Auszahlungen aus Investitionstätigkeit;157388400;EUR;;HAL_HH2026_BAND1;3
+2026;Neufassung;Einzahlungen aus Finanzierungstätigkeit;77513200;EUR;;HAL_HH2026_BAND1;3
+2026;Neufassung;Auszahlungen aus Finanzierungstätigkeit;39947545;EUR;;HAL_HH2026_BAND1;3
+2026;Neufassung;Kreditermächtigung Investitionen;68443200;EUR;Kita- und Schulerweiterung, Brand- und Katastrophenschutz, Brandschutz in Verwaltungsgebäuden, ausgewählte Tiefbaumaßnahmen;HAL_HH2026_BAND1;3
+2026;Neufassung;Kreditermächtigung Energiewende;9000000;EUR;Die Kreditermächtigung bleibt bis zur Freigabe durch die Kommunalaufsicht gesperrt.;HAL_HH2026_BAND1;4
+2026;Neufassung;Verpflichtungsermächtigungen;270478800;EUR;;HAL_HH2026_BAND1;4
+2026;Neufassung;Höchstbetrag Liquiditätskredite;600000000;EUR;;HAL_HH2026_BAND1;4
+2026;Neufassung;Beitritt: Kreditermächtigung insgesamt;76576200;EUR;von 77.443.200 um 867.000 reduziert;HAL_HH2026_BEITRITT;1
+2026;Neufassung;Beitritt: genehmigungspflichtige Verpflichtungsermächtigungen;183041100;EUR;von 200.403.100 um 17.362.000 reduziert;HAL_HH2026_BEITRITT;1
+2026;Neufassung;Beitritt: Verpflichtungsermächtigungen insgesamt;253116800;EUR;;HAL_HH2026_BEITRITT;4
+2026;Nachtrag1;Gesamtbetrag der Erträge;980604493;EUR;;HAL_NT2026;5
+2026;Nachtrag1;Gesamtbetrag der Aufwendungen;1118790829;EUR;;HAL_NT2026;5
+2026;Nachtrag1;Einzahlungen aus laufender Verwaltungstätigkeit;951378667;EUR;;HAL_NT2026;5
+2026;Nachtrag1;Auszahlungen aus laufender Verwaltungstätigkeit;1062477597;EUR;;HAL_NT2026;5
+2026;Nachtrag1;Einzahlungen aus Investitionstätigkeit;82966200;EUR;;HAL_NT2026;5
+2026;Nachtrag1;Auszahlungen aus Investitionstätigkeit;160409400;EUR;;HAL_NT2026;5
+2026;Nachtrag1;Einzahlungen aus Finanzierungstätigkeit;77513200;EUR;;HAL_NT2026;5
+2026;Nachtrag1;Auszahlungen aus Finanzierungstätigkeit;39947545;EUR;;HAL_NT2026;5
+2026;Nachtrag1;Verpflichtungsermächtigungen;277116800;EUR;"von 253.116.800 um 24.000.000 erhöht; Kreditermächtigung und Liquiditätskredite unverändert";HAL_NT2026;6

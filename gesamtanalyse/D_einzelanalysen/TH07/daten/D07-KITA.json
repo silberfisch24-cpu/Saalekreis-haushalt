@@ -63,6 +63,42 @@
      "2031": 17.2923,
      "2032": 17.7426
     }
+   },
+   "abweichung_trend": {
+    "trend_2032": 19.5651,
+    "trend_rechnung": "Ist 2025 ohne Personal 15,2885 × (1 + 3,59 %)^7; Rate aus Ist 2020 12,4954 + doppelt gezahlte Zuweisung 0,3235 bis Ist 2025",
+    "einmaleffekte": [
+     {
+      "jahr": 2020,
+      "mio": -0.3235,
+      "typ": "einmalig",
+      "beleg": "HH2021_T1 S. 62; HH2022_E S. 595; HH2023_HP S. 607",
+      "text": "Zuweisung § 13a für zwei Jahre (2019 und 2020) in einem Jahr; minderte den Zuschuss 2020"
+     }
+    ],
+    "posten": [
+     {
+      "art": "entwicklung",
+      "real_mio": -3.5442,
+      "best_mio": -3.5442,
+      "beleg": "StaLA_6K504_2026-A S. 24–25; KT_2026-10-28_BV015-2026_Anl_Kita-Bedarfsplan-2027plus S. 25–26",
+      "text": "Weniger betreute Kinder als am 1. März 2025: Stand 2026 amtlich gezählt, danach eigene Rechnung mit der Bevölkerungsprognose des Kreises bei gleichem Anteil betreuter Kinder. Steigt der Hortanteil wie im Bedarfsplan geplant, liegt der Pfad 2032 um 0,47 Mio. EUR höher."
+     },
+     {
+      "art": "entwicklung",
+      "real_mio": 0.3265,
+      "best_mio": 0.3265,
+      "beleg": "HH2027_T1 S. 629; KiFöG LSA § 13a",
+      "text": "Die Zuweisung des Landes nach § 13a endet 2026, Betrag des Jahres 2025."
+     },
+     {
+      "art": "fortschreibung",
+      "real_mio": -0.0624,
+      "best_mio": -0.0624,
+      "beleg": "",
+      "text": "Rest: Sätze und Übriges mit 3,5 % im Jahr, Elternbeiträge je Kind wie 2022 bis 2025, statt des Trends aller Teile zusammen."
+     }
+    ]
    }
   }
  },

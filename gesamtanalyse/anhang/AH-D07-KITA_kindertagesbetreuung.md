@@ -77,6 +77,16 @@ Anteil betreuter Kinder 2026: unter 3 Jahren 59,5 %, 3 bis 6 Jahre 96,2 %, 6 bis
 
 **Abgleich mit dem Realszenario.** Dort wächst die Jugend ohne Personal ab Plan 2027 als ein Block mit 7,4 % im Jahr. Darin steckt die Kita rechnerisch mit 23,5 Mio. EUR 2032, erwartet sind ohne Personal 16,3. Trennt man sie heraus, wächst der Rest der Jugend mit 9,0 % statt 7,4 %. Unter dem Strich wäre das Realszenario 2032 um **2,2 Mio. EUR** besser. Dieser Betrag und die Reserve gegenüber dem Zielpfad beschreiben dieselbe Entwicklung und dürfen nicht addiert werden.
 
+**Abstand zum Trend 2020 bis 2025 (ohne Personal, 2032).** Der Trend ist um eine doppelte Zahlung bereinigt: 2020 überwies das Land die Zuweisung nach § 13a für 2019 und 2020.[^q11]
+
+| Mio. EUR | 2032 | Beleg |
+|---|---|---|
+| Trend, 3,6 % im Jahr ab Ist 2025 | 19,6 | Ist 2020 und 2025 |
+| Weniger betreute Kinder als 2025 | −3,5 | Statistik 2026, Prognose des Kreises |
+| Ende der Zuweisung nach § 13a | +0,3 | Gesetz, HH 2027 |
+| Nicht belegter Rest | −0,1 | – |
+| **Erwarteter Zuschuss ohne Personal** | **16,3** | |
+
 ## 4 Gegenprobe
 
 | Mio. EUR | 2026 | 2027 | 2028 | 2029 | 2030 |
@@ -185,4 +195,5 @@ Verglichen werden nur Planwerte 2026 von Landkreisen; Bezug sind die Kinder am 1
 [^q7]: Landkreis Jerichower Land, Satzung zur Ermittlung der Belegungszahlen für die Auszahlung der Zuweisungen nach §§ 12, 12a KiFöG, S. 1–2
 [^q8]: Kita-Bedarfsplan 2027+ (Anlage zu BV 015/2026) S. 25–32; Kabelsketal S. 109
 [^q9]: Kita-Bedarfsplan 2027+, Platzbilanz und Auslastung je Gemeinde S. 42–433; Stellen in der Tabelle; Entwürfe: Jugendhilfeausschuss 17.08.2026, Anlage 3, S. 8–20; Beschluss: Niederschrift Jugendhilfeausschuss 02.11.2026, TOP 10
+[^q11]: HH 2021 Teil I S. 62; HH 2022 Entwurf S. 595 (650.341 EUR); HH 2023 S. 607 (2021: 326.858 EUR)
 [^q10]: Jugendhilfeausschuss 15.06.2026, Niederschrift, Anlagen 4–6, S. 25–26

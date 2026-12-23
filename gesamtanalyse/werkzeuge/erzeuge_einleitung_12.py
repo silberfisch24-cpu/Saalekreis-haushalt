@@ -315,7 +315,7 @@ def main():
         kosten_des_abwartens={str(s): dict(hoechste_steigerung_prozent=v[0], fehlbetraege_bis_start=fehl[s],
                                           ergebnis_2032_bei_3_5=v[1], eigenkapital_2032_bei_3_5=v[2]) for s, v in ABWARTEN.items()},
         ziel_steigerung_prozent=ZIEL_STEIGERUNG, ist_steigerung_prozent=round(wachstum * 100, 1),
-        herkunft="Szenarienrechnung T19 (B1-a, Best Case B, Kreisumlage gestuft +4/+7/+10 relativ zum Start, Zins 3 % auf Fehlbetrag über Plan; Hebelbasis Ist 2025, Regel B4), Stand 21.12.2026 [M]",
+        herkunft="Szenarienrechnung T19 (B1-a, Best Case B, Kreisumlage gestuft +4/+7/+10 relativ zum Start, Zins 3 % auf Fehlbetrag über Plan; Hebelbasis Ist 2025, Regel B4; Personal nach T25 wie #399), Stand 23.12.2026 [M]",
         kennzeichnung="[M]"), g_abwarten(round(wachstum * 100, 1)), VON)
     d2 = dict(ergebnis_plan={str(j): round(v, 2) for j, v in sz["B0"].items()},
               ergebnis_korrigiert={str(j): round(v, 2) for j, v in sz["B1-a"].items()},

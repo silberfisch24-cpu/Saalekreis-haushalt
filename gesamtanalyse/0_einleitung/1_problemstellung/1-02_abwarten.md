@@ -29,7 +29,7 @@ Bisher steigt der Zuschussbedarf der Teilhaushalte 01–09 um 8 % im Jahr; Ziel 
 - **Bewertung [E]:** Nur ein Beginn 2028 lässt mit realistischer Dämpfung eine Chance auf den Ausgleich 2032. Jedes Wartejahr hinterlässt einen Fehlbetrag und hebt den Sockel.
 
 [^1]: § 100 Abs. 3–5 KVG LSA; Genehmigungsverfügung des Landesverwaltungsamts zum Haushalt 2026, S. 3–4.
-[^2]: Ab Beginn Einsparungen 16 → 33 Mio. EUR (nominal; 2032: Personal 14,4 nach Personalkostenanalyse, Kürzung 10 % des gestaltbaren Rests 14,5, freiwillige Leistungen −25 % 2,8, Entgelte 2,0, Überschneidung unter 0,6), Kreisumlage +4/+7/+10 Punkte im 1./3./5. Jahr; Zins 3 %; Mio. EUR.
+[^2]: Ab Beginn Einsparungen 16 → 33 Mio. EUR (nominal; 2032: Personal 14,4 nach Personalkostenanalyse, Kürzung 10 % des gestaltbaren Rests 14,5, freiwillige Leistungen −25 % 2,8, Entgelte 2,0 brutto, davon wirksam rund 1,5, weil sie auf den Rest nach der Kürzung wirken), Kreisumlage +4/+7/+10 Punkte im 1./3./5. Jahr; Zins 3 %; Mio. EUR.
 
 [^q1]: HH2027_T1 S. 92, 94, 122; eigene Modellrechnung (Teil 6).
-[^q2]: HH2027_T1 S. 9 und 122; eigene Modellrechnung.
+[^q2]: HH2027_T1 S. 9 und 122; eigene Modellrechnung. Kassenkredite je Beginn aus der Kassenkreditrechnung; sie rechnet Zinsen und Investitionen etwas anders als die Tabelle (Ergebnis 2032 bei Beginn 2028/2029/2030: +23,0/−3,3/−19,2 statt +22,4/−3,9/−19,9).

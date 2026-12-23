@@ -29,6 +29,6 @@
  },
  "ziel_steigerung_prozent": 3.5,
  "ist_steigerung_prozent": 8.2,
- "herkunft": "Szenarienrechnung T19 (B1-a, Best Case B, Kreisumlage gestuft +4/+7/+10 relativ zum Start, Zins 3 % auf Fehlbetrag über Plan; Hebelbasis Ist 2025, Regel B4), Stand 21.12.2026 [M]",
+ "herkunft": "Szenarienrechnung T19 (B1-a, Best Case B, Kreisumlage gestuft +4/+7/+10 relativ zum Start, Zins 3 % auf Fehlbetrag über Plan; Hebelbasis Ist 2025, Regel B4; Personal nach T25 wie #399), Stand 23.12.2026 [M]",
  "kennzeichnung": "[M]"
 }

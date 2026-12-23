@@ -138,6 +138,7 @@ W, MASSN, BEREINIGUNG = massnahmen_d()
 L = []
 w = L.append
 w('# Abschlussrechnung – VORLÄUFIG (nur Logik, Werte noch nicht abgenommen)\n')
+w('\n> **Überholt, Zahlen nicht verwenden.** Maßgeblich ist die Hauptrechnung Abschluss D nach DOKUPRAXIS B0 (Kapitelpfade).\n')
 w('Erzeugt von `analysen/szenarien/erzeuge_t19_abschluss.py`, Auftrag 22.12.2026. Mio. EUR des jeweiligen Jahres. [M] Modell; '
   'Eingänge: Teil D `grundlage/daten/wirkung.json` (T33, vorläufig), Personal T25 (Netto-Stopp ab 04/2027), Investitionen T19 S4d, '
   'Realszenario B1-a (T19). Ein Lauf erneuert alles.\n')

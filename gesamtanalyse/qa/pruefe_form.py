@@ -854,7 +854,7 @@ def inhaltsdateien(wurzel):
     for teil in INHALT:
         d = wurzel / teil
         if d.exists():
-            aus += sorted(p for p in d.rglob("*.md") if "qa" not in p.relative_to(wurzel).parts
+            aus += sorted(p for p in d.rglob("*.md") if "qa" not in p.relative_to(wurzel).parts and "archiv" not in p.relative_to(wurzel).parts
                           and not (teil == "0_einleitung" and p.name == "README.md"))  # Platzhalter/Wegweiser
     return aus
 

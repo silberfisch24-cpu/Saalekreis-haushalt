@@ -22,8 +22,13 @@
 | T34 | Kreistagsvorlagen ÖPNV und Linie 5 (Quellenbeschaffung) | `raw/`, Projektordner |
 | T35 / T36 / T37 | Teil D: ÖPNV und Schülerbeförderung / Kita / Soziales | `gesamtanalyse/D_einzelanalysen/TH06/` (D06-OEPNV, D06-SOZ), `…/TH07/` (D07-KITA), eigene Zeilen in `…/grundlage/eingabe/` |
 | T28 / T30 / T31 | Kennzahlen der Produkte / Risiken bis 2032 / Tragbarkeit Investitionen | `analysen/kennzahlen/`, `risiken/`, `investitionen_tragbarkeit/` |
+| T46 / T47 / T48 | Teil D: Kreisstraßen, Immobilien und Umwelt, ganzer Bereich Bau, Straßen, Umwelt plus 11171/11172 (D09-BAU) / Schulen, ganzer Bereich Schulen ohne Schülerbeförderung (TH 04, D04-SCHULEN, `werkzeuge/erzeuge_d04_schulen.py`) / übrige Jugend mit Abschnitt Jugend-Gesamtkosten (TH 07, D07-UEJ) | `gesamtanalyse/D_einzelanalysen/TH09/`, `…/TH04/`, `…/TH07/`, Anhänge `anhang/AH-<Kapitel-ID>_…`, eigene Zeilen in `…/grundlage/eingabe/` |
+| T49 | Abschnitt K Klinikum | `gesamtanalyse/K_klinikum/`, `anhang/AH-K_klinikum.md`, `werkzeuge/erzeuge_k.py`; Zeilen in `…/grundlage/eingabe/klinikum_fakten.csv` |
+| T53 | Belegte Kostendämpfung für Pflichtleistungen (dokumentierte Wirkungen anderswo, kein Eingriff ins Modell) | `analysen/kostendaempfung/`, `docs/threads/T53_STATUS.md` |
+| T50 | Teil E: eigene Gebühren (E-ERTR) und übrige Beteiligungen (E-BET) | `gesamtanalyse/E_querschnitt/`, `anhang/AH-E-ERTR…`, `anhang/AH-E-BET…` |
 | T38–T44 | Vergleichsdaten HH 2026: Burgenlandkreis (T38, Schema und Regeln), Mansfeld-Südharz (T39), Anhalt-Bitterfeld (T40), Halle (T41), Salzlandkreis (T42), Harz (T43), Wittenberg (T44) | `analysen/vergleichskreise/` (je Kreis eigener Unterordner, getrennt von der eigenen DB) |
 | T45 | Nahverkehrspläne und Schülerbeförderungssatzungen der elf Landkreise (nur Ist-Stand, Ergebnis für T35) | `analysen/satzungsvergleich_oepnv/` (getrennt von `vergleichskreise/`, eigene Fassungsdaten) |
+| P2 | Unabhängige Prüfung der Vergleichsdatenbanken (T38–T44) | `analysen/vergleichskreise/` (Prüfvermerke), `docs/pruefung/` |
 | P | Unabhängige Prüfung (prüft und merged PRs) | `docs/pruefung/` |
 | R | Rechtsgrundlagen LSA | `docs/06_RECHTSGRUNDLAGEN.md`, `docs/recht/` |
 | A | Aufräumlauf alle 2 Nächte (Struktur, keine Inhalte) | `docs/` (Struktur), `docs/archiv/` |

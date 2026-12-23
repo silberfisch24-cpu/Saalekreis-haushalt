@@ -228,11 +228,12 @@ def main():
 
     ew_s, ew_m = e["ew_saalekreis"], e["msh_ew"]
     kreisvergleich = dict(
-        je_km_2025=dict(pnvg=r(zahl["PNVG", 2025][0] * 1e3 / e["pnvg_km_2025"]), jerichower_land=r(e["jl_ausgleich_2025"] / e["jl_km_2025"]),
-                        mansfeld_suedharz=r(e["msh_ausgleich_2025"] / e["msh_km_2025"])),
         zuschuss_je_einwohner_ansatz_2026={n: dict(saalekreis=r(e[f"sk_{n}_2026"] * 1e3 / ew_s, 0), mansfeld_suedharz=r(e[f"msh_{n}_2026"] * 1e3 / ew_m, 0))
                                            for n in ("oepnv", "schueler")},
         blk_ondemand_anteil_prozent=r(e["blk_ondemand_2028"] / e["blk_pvg_2028"] * 100, 0))
+    wirkung = {nm: {"54711": {j: r(sum(z_ohne[u, j] - z[u][j] for u in ("OBS", "PNVG")) + st["netz"][j], 3) for j in WIRK},
+                    "24111": {j: r(fr[j], 3) for j in WIRK}}
+               for nm, z, st, fr in (("real", z_real, s_real, ss_real), ("best", z_best, s_best, ss_best))}
     bez = bez_fag()
     aus_s = lambda s: {n: {j: r(x) for j, x in w.items()} for n, w in s.items()}
     daten = dict(
@@ -257,6 +258,9 @@ def main():
         schueler=dict(schaetzung=schaetz, frei_2027_mitte=r(frei27), konten={"542901": {j: r(x) for j, x in bk.items()}, "542902": {j: r(x) for j, x in pf.items()}},
                       bez_fag={j: r(x) for j, x in bez.items()}, eigenlast_2025=r(sb[25, 2025][0] - bez[2025]), eigenlast_2027=r(sb[25, 2027][0] - bez[2027]),
                       anteil_ticket_prozent=r(e["schueler_ticket"] / e["schueler_gesamt"] * 100, 0)),
+        wirkung_bezug="Mio. EUR des jeweiligen Jahres gegen die Fortschreibung ohne Maßnahmen (Plan 2027, Kosten +3,5 % im Jahr), nicht gegen den Trend 2020–2025",
+        wirkung_real=wirkung["real"], wirkung_best=wirkung["best"],
+        pnvg_je_km_ist_2025=r(zahl["PNVG", 2025][0] * 1e3 / e["pnvg_km_2025"]),
         kreisvergleich=kreisvergleich,
         offen_2032=dict(linien_25_prozent=r(linien_2025 * k ** 7 * e["offen_linien"] / 100), linien_gesamt=r(linien_2025 * k ** 7)),
         bindung=bindung, linie5=linie5)

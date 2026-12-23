@@ -40,10 +40,6 @@
   "offen_linie5": 10.0,
   "pnvg_km_2025": 5044.0,
   "ew_saalekreis": 188414.0,
-  "msh_ausgleich_2025": 12802.3,
-  "msh_km_2025": 4700.0,
-  "jl_ausgleich_2025": 6755.7,
-  "jl_km_2025": 4124.716,
   "blk_pvg_2026": 19318.1,
   "blk_pvg_2028": 20252.6,
   "blk_ondemand_2028": 1971.2,
@@ -740,12 +736,41 @@
   "eigenlast_2027": 12.06,
   "anteil_ticket_prozent": 54.0
  },
- "kreisvergleich": {
-  "je_km_2025": {
-   "pnvg": 1.59,
-   "jerichower_land": 1.64,
-   "mansfeld_suedharz": 2.72
+ "wirkung_bezug": "Mio. EUR des jeweiligen Jahres gegen die Fortschreibung ohne Maßnahmen (Plan 2027, Kosten +3,5 % im Jahr), nicht gegen den Trend 2020–2025",
+ "wirkung_real": {
+  "54711": {
+   "2028": 0.286,
+   "2029": 0.416,
+   "2030": 0.492,
+   "2031": 0.51,
+   "2032": 0.527
   },
+  "24111": {
+   "2028": 0.1,
+   "2029": 0.207,
+   "2030": 0.322,
+   "2031": 0.333,
+   "2032": 0.345
+  }
+ },
+ "wirkung_best": {
+  "54711": {
+   "2028": 0.329,
+   "2029": 1.302,
+   "2030": 2.009,
+   "2031": 2.439,
+   "2032": 2.57
+  },
+  "24111": {
+   "2028": 0.2,
+   "2029": 0.415,
+   "2030": 0.644,
+   "2031": 0.666,
+   "2032": 0.689
+  }
+ },
+ "pnvg_je_km_ist_2025": 1.59,
+ "kreisvergleich": {
   "zuschuss_je_einwohner_ansatz_2026": {
    "oepnv": {
     "saalekreis": 67.0,

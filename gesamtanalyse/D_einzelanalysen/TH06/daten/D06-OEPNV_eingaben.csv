@@ -35,10 +35,6 @@ offen_linien;25;% des Betrags StadtLand+ und S 11, nur Größenordnung;A;Rechenb
 offen_linie5;10;% der Kilometer Linie 5, nur Größenordnung;A;Rechenbeispiel;;nicht angesetzt, Mindestangebot steht im Nahverkehrsplan
 pnvg_km_2025;5044;Tausend Fahrplankilometer;F;HH2027_T2WP;147;
 ew_saalekreis;188414;Einwohner 2024;F;Nahverkehrsplan 2026 (BV 957/2026), Tabelle Strukturdaten;;
-msh_ausgleich_2025;12802.3;TEUR;F;Mansfeld-Südharz, Gesamtbericht Art. 7 VO 1370/2007 für 2025;1;Verkehrsgesellschaft Südharz
-msh_km_2025;4700;Tausend Nutzwagenkilometer;F;Mansfeld-Südharz, Gesamtbericht Art. 7 VO 1370/2007 für 2025;1;
-jl_ausgleich_2025;6755.7;TEUR;F;Jerichower Land, Gesamtbericht ÖPNV 2025;5;ohne 1.551,4 TEUR Deutschlandticket
-jl_km_2025;4124.716;Tausend Fahrplankilometer;F;Jerichower Land, Gesamtbericht ÖPNV 2025;4;
 blk_pvg_2026;19318.1;TEUR;F;Burgenlandkreis, Planentwurf HH 2026;240;Zuschuss an die PVG
 blk_pvg_2028;20252.6;TEUR;F;Burgenlandkreis, Planentwurf HH 2026;240;
 blk_ondemand_2028;1971.2;TEUR;F;Burgenlandkreis, Konsolidierungskonzept 2026, Maßnahme 02/2026;11;Planwert, noch kein Ergebnis

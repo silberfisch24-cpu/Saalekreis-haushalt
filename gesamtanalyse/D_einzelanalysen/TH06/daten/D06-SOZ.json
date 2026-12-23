@@ -10,6 +10,7 @@
  "einzelannahmen": {
   "E1_unterkunft_real": "ab Plan 2027 Trend des Zuschusses 2020–2025",
   "E2_unterkunft_best": "Kosten je Haushalt +3,5 %, Zahl der Haushalte −1,5 % im Jahr (Plan 2025–2027: −1,5 %)",
+  "E4_ist_trend": "Läge ein Pfad 2032 ohne Beleg unter dem bereinigten Ist-Trend, gilt der Trend (Lebensunterhalt, Wohngeld, Eingliederungshilfe, Krankenhilfe Best Case)",
   "E3_krankenhilfe_real": "+5 % im Jahr je Fall bei gleicher Fallzahl; die Krankenkassen meldeten für 2025 +7,9 %"
  },
  "massnahmen_beziffert": 0,
@@ -57,6 +58,27 @@
      "2031": 16.5054,
      "2032": 16.8888
     }
+   },
+   "abweichung_trend": {
+    "trend_2032": 15.868,
+    "trend_rechnung": "Ist 2025 13,358 + 7 × 0,359; Anstieg je Jahr = (Ist 2025 − Ist 2020 (vorläufig) 11,564) / 5, Mio. EUR ohne Personal",
+    "einmaleffekte": [],
+    "posten": [
+     {
+      "art": "entwicklung",
+      "real_mio": 0.517,
+      "best_mio": 0.461,
+      "beleg": "HH2027_T1 S. 72–73",
+      "text": "Plan 2027 über dem Trend: höhere Angemessenheitswerte ab 01.01.2027 und steigende Heizkosten"
+     },
+     {
+      "art": "fortschreibung",
+      "real_mio": 0.238,
+      "best_mio": 0.0,
+      "beleg": "",
+      "text": "Pfad liegt über dem Trend, keine Entlastung"
+     }
+    ]
    }
   },
   "31111": {
@@ -64,38 +86,60 @@
    "ohne_personal": {
     "real": {
      "2027": 2.5378,
-     "2028": 2.6266,
-     "2029": 2.7186,
-     "2030": 2.8137,
-     "2031": 2.9122,
-     "2032": 3.0141
+     "2028": 2.6572,
+     "2029": 2.7821,
+     "2030": 2.913,
+     "2031": 3.05,
+     "2032": 3.1934
     },
     "best": {
      "2027": 2.5378,
-     "2028": 2.6266,
-     "2029": 2.7186,
-     "2030": 2.8137,
-     "2031": 2.9122,
-     "2032": 3.0141
+     "2028": 2.6572,
+     "2029": 2.7821,
+     "2030": 2.913,
+     "2031": 3.05,
+     "2032": 3.1934
     }
    },
    "mit_personal": {
     "real": {
      "2027": 3.0651,
-     "2028": 3.1724,
-     "2029": 3.2834,
-     "2030": 3.3983,
-     "2031": 3.5173,
-     "2032": 3.6404
+     "2028": 3.2029,
+     "2029": 3.347,
+     "2030": 3.4976,
+     "2031": 3.6551,
+     "2032": 3.8197
     },
     "best": {
      "2027": 3.0651,
-     "2028": 3.1724,
-     "2029": 3.2834,
-     "2030": 3.3983,
-     "2031": 3.5173,
-     "2032": 3.6404
+     "2028": 3.2029,
+     "2029": 3.347,
+     "2030": 3.4976,
+     "2031": 3.6551,
+     "2032": 3.8197
     }
+   },
+   "abweichung_trend": {
+    "trend_2032": 3.193,
+    "trend_rechnung": "Ist 2025 2,005 + 7 × 0,170; Anstieg je Jahr = (Ist 2025 − Ist 2020 (vorläufig) 0,929 − Stufe 0,227) / 5, Mio. EUR ohne Personal",
+    "einmaleffekte": [
+     {
+      "jahr": 2022,
+      "typ": "stufe",
+      "mio": 0.227,
+      "beleg": "HH2023_HP S. 46; StaLA 6K101 2021 S. 10, 2022 S. 11",
+      "text": "Wechsel Geflüchteter aus der Ukraine in die Sozialhilfe: 65 ausländische Empfänger mehr als 2021, mal Zuschuss je Empfänger 2022"
+     }
+    ],
+    "posten": [
+     {
+      "art": "fortschreibung",
+      "real_mio": 0.0,
+      "best_mio": 0.0,
+      "beleg": "",
+      "text": "Pfad entspricht dem Trend"
+     }
+    ]
    }
   },
   "31141": {
@@ -111,11 +155,11 @@
     },
     "best": {
      "2027": 1.8167,
-     "2028": 1.8803,
-     "2029": 1.9461,
-     "2030": 2.0142,
-     "2031": 2.0847,
-     "2032": 2.1577
+     "2028": 1.8972,
+     "2029": 1.9814,
+     "2030": 2.0692,
+     "2031": 2.161,
+     "2032": 2.2568
     }
    },
    "mit_personal": {
@@ -129,12 +173,34 @@
     },
     "best": {
      "2027": 1.8659,
-     "2028": 1.9312,
-     "2029": 1.9988,
-     "2030": 2.0688,
-     "2031": 2.1412,
-     "2032": 2.2161
+     "2028": 1.9482,
+     "2029": 2.0341,
+     "2030": 2.1238,
+     "2031": 2.2174,
+     "2032": 2.3152
     }
+   },
+   "abweichung_trend": {
+    "trend_2032": 2.257,
+    "trend_rechnung": "Ist 2025 1,391 + 7 × 0,124; Anstieg je Jahr = (Ist 2025 − Ist 2020 (vorläufig) 0,323 − Stufe 0,450) / 5, Mio. EUR ohne Personal",
+    "einmaleffekte": [
+     {
+      "jahr": 2023,
+      "typ": "stufe",
+      "mio": 0.45,
+      "beleg": "Sozial- und Gesundheitsausschuss 25.09.2023, Niederschrift S. 4; HH2025_T1 S. 555",
+      "text": "154 Fälle aus der Ukraine (August 2023) mal Kosten je Fall 2023"
+     }
+    ],
+    "posten": [
+     {
+      "art": "fortschreibung",
+      "real_mio": 0.066,
+      "best_mio": 0.0,
+      "beleg": "",
+      "text": "Pfad liegt über dem Trend, keine Entlastung"
+     }
+    ]
    }
   },
   "31411": {
@@ -142,38 +208,52 @@
    "ohne_personal": {
     "real": {
      "2027": -0.0688,
-     "2028": -0.0712,
-     "2029": -0.0737,
-     "2030": -0.0763,
-     "2031": -0.0789,
-     "2032": -0.0817
+     "2028": -0.0633,
+     "2029": -0.0582,
+     "2030": -0.0536,
+     "2031": -0.0493,
+     "2032": -0.0453
     },
     "best": {
      "2027": -0.0688,
-     "2028": -0.0712,
-     "2029": -0.0737,
-     "2030": -0.0763,
-     "2031": -0.0789,
-     "2032": -0.0817
+     "2028": -0.0633,
+     "2029": -0.0582,
+     "2030": -0.0536,
+     "2031": -0.0493,
+     "2032": -0.0453
     }
    },
    "mit_personal": {
     "real": {
      "2027": 2.8894,
-     "2028": 2.9905,
-     "2029": 3.0952,
-     "2030": 3.2035,
-     "2031": 3.3157,
-     "2032": 3.4317
+     "2028": 2.9984,
+     "2029": 3.1107,
+     "2030": 3.2262,
+     "2031": 3.3453,
+     "2032": 3.4681
     },
     "best": {
      "2027": 2.8894,
-     "2028": 2.9905,
-     "2029": 3.0952,
-     "2030": 3.2035,
-     "2031": 3.3157,
-     "2032": 3.4317
+     "2028": 2.9984,
+     "2029": 3.1107,
+     "2030": 3.2262,
+     "2031": 3.3453,
+     "2032": 3.4681
     }
+   },
+   "abweichung_trend": {
+    "trend_2032": -0.045,
+    "trend_rechnung": "Ist 2025 −0,062 + 7 × 0,002; Anstieg je Jahr = (Ist 2025 − Ist 2020 (vorläufig) −0,074) / 5, Mio. EUR ohne Personal",
+    "einmaleffekte": [],
+    "posten": [
+     {
+      "art": "fortschreibung",
+      "real_mio": 0.0,
+      "best_mio": 0.0,
+      "beleg": "",
+      "text": "Pfad entspricht dem Trend"
+     }
+    ]
    }
   },
   "34611": {
@@ -181,38 +261,52 @@
    "ohne_personal": {
     "real": {
      "2027": 0.0022,
-     "2028": 0.0023,
-     "2029": 0.0024,
-     "2030": 0.0024,
-     "2031": 0.0025,
-     "2032": 0.0026
+     "2028": 0.005,
+     "2029": 0.0112,
+     "2030": 0.0251,
+     "2031": 0.0566,
+     "2032": 0.1273
     },
     "best": {
      "2027": 0.0022,
-     "2028": 0.0023,
-     "2029": 0.0024,
-     "2030": 0.0024,
-     "2031": 0.0025,
-     "2032": 0.0026
+     "2028": 0.005,
+     "2029": 0.0112,
+     "2030": 0.0251,
+     "2031": 0.0566,
+     "2032": 0.1273
     }
    },
    "mit_personal": {
     "real": {
      "2027": 1.0577,
-     "2028": 1.0947,
-     "2029": 1.133,
-     "2030": 1.1727,
-     "2031": 1.2137,
-     "2032": 1.2562
+     "2028": 1.0974,
+     "2029": 1.1418,
+     "2030": 1.1954,
+     "2031": 1.2678,
+     "2032": 1.381
     },
     "best": {
      "2027": 1.0577,
-     "2028": 1.0947,
-     "2029": 1.133,
-     "2030": 1.1727,
-     "2031": 1.2137,
-     "2032": 1.2562
+     "2028": 1.0974,
+     "2029": 1.1418,
+     "2030": 1.1954,
+     "2031": 1.2678,
+     "2032": 1.381
     }
+   },
+   "abweichung_trend": {
+    "trend_2032": 0.127,
+    "trend_rechnung": "Ist 2025 0,055 + 7 × 0,010; Anstieg je Jahr = (Ist 2025 − Ist 2020 (vorläufig) 0,003) / 5, Mio. EUR ohne Personal",
+    "einmaleffekte": [],
+    "posten": [
+     {
+      "art": "fortschreibung",
+      "real_mio": 0.0,
+      "best_mio": 0.0,
+      "beleg": "",
+      "text": "Pfad entspricht dem Trend"
+     }
+    ]
    }
   },
   "31311": {
@@ -252,6 +346,12 @@
      "2031": -1.6757,
      "2032": -1.7344
     }
+   },
+   "abweichung_trend": {
+    "trend_2032": -2.031,
+    "trend_rechnung": "Trend nur für die Gruppe Asyl (31311, 31321, 31322, 31331, 31341, 31342, 31351): −0,355 = Ist 2025 0,192 + 7 × −0,078; Anstieg je Jahr = (Ist 2025 − Ist 2020 (vorläufig) 0,582) / 5, Mio. EUR ohne Personal. Der Abstand steht bei 31331; nur die Summe bewerten",
+    "einmaleffekte": [],
+    "posten": []
    }
   },
   "31321": {
@@ -291,6 +391,12 @@
      "2031": -0.9516,
      "2032": -0.9849
     }
+   },
+   "abweichung_trend": {
+    "trend_2032": -1.461,
+    "trend_rechnung": "Trend nur für die Gruppe Asyl (31311, 31321, 31322, 31331, 31341, 31342, 31351): −0,355 = Ist 2025 0,192 + 7 × −0,078; Anstieg je Jahr = (Ist 2025 − Ist 2020 (vorläufig) 0,582) / 5, Mio. EUR ohne Personal. Der Abstand steht bei 31331; nur die Summe bewerten",
+    "einmaleffekte": [],
+    "posten": []
    }
   },
   "31322": {
@@ -330,6 +436,12 @@
      "2031": 0.0,
      "2032": 0.0
     }
+   },
+   "abweichung_trend": {
+    "trend_2032": 0.0,
+    "trend_rechnung": "Trend nur für die Gruppe Asyl (31311, 31321, 31322, 31331, 31341, 31342, 31351): −0,355 = Ist 2025 0,192 + 7 × −0,078; Anstieg je Jahr = (Ist 2025 − Ist 2020 (vorläufig) 0,582) / 5, Mio. EUR ohne Personal. Der Abstand steht bei 31331; nur die Summe bewerten",
+    "einmaleffekte": [],
+    "posten": []
    }
   },
   "31331": {
@@ -369,6 +481,20 @@
      "2031": 3.2854,
      "2032": 3.4003
     }
+   },
+   "abweichung_trend": {
+    "trend_2032": 2.729,
+    "trend_rechnung": "Trend nur für die Gruppe Asyl (31311, 31321, 31322, 31331, 31341, 31342, 31351): −0,355 = Ist 2025 0,192 + 7 × −0,078; Anstieg je Jahr = (Ist 2025 − Ist 2020 (vorläufig) 0,582) / 5, Mio. EUR ohne Personal. Der Abstand steht bei 31331; nur die Summe bewerten",
+    "einmaleffekte": [],
+    "posten": [
+     {
+      "art": "fortschreibung",
+      "real_mio": 0.454,
+      "best_mio": 0.454,
+      "beleg": "",
+      "text": "Pfad liegt über dem Trend, keine Entlastung"
+     }
+    ]
    }
   },
   "31341": {
@@ -408,6 +534,12 @@
      "2031": 0.1216,
      "2032": 0.1259
     }
+   },
+   "abweichung_trend": {
+    "trend_2032": 0.126,
+    "trend_rechnung": "Trend nur für die Gruppe Asyl (31311, 31321, 31322, 31331, 31341, 31342, 31351): −0,355 = Ist 2025 0,192 + 7 × −0,078; Anstieg je Jahr = (Ist 2025 − Ist 2020 (vorläufig) 0,582) / 5, Mio. EUR ohne Personal. Der Abstand steht bei 31331; nur die Summe bewerten",
+    "einmaleffekte": [],
+    "posten": []
    }
   },
   "31342": {
@@ -447,6 +579,12 @@
      "2031": 0.0,
      "2032": 0.0
     }
+   },
+   "abweichung_trend": {
+    "trend_2032": 0.0,
+    "trend_rechnung": "Trend nur für die Gruppe Asyl (31311, 31321, 31322, 31331, 31341, 31342, 31351): −0,355 = Ist 2025 0,192 + 7 × −0,078; Anstieg je Jahr = (Ist 2025 − Ist 2020 (vorläufig) 0,582) / 5, Mio. EUR ohne Personal. Der Abstand steht bei 31331; nur die Summe bewerten",
+    "einmaleffekte": [],
+    "posten": []
    }
   },
   "31351": {
@@ -486,6 +624,12 @@
      "2031": 0.4831,
      "2032": 0.5
     }
+   },
+   "abweichung_trend": {
+    "trend_2032": 0.283,
+    "trend_rechnung": "Trend nur für die Gruppe Asyl (31311, 31321, 31322, 31331, 31341, 31342, 31351): −0,355 = Ist 2025 0,192 + 7 × −0,078; Anstieg je Jahr = (Ist 2025 − Ist 2020 (vorläufig) 0,582) / 5, Mio. EUR ohne Personal. Der Abstand steht bei 31331; nur die Summe bewerten",
+    "einmaleffekte": [],
+    "posten": []
    }
   }
  },
@@ -748,33 +892,33 @@
    "personal_2027": 0.527,
    "plan_2027_ohne_personal": 2.538,
    "erreichbar_ab_2027": {
-    "real": 3.5,
-    "best": 3.5
+    "real": 4.7,
+    "best": 4.7
    },
    "ohne_personal_2032": {
-    "real": 3.014,
-    "best": 3.014
+    "real": 3.193,
+    "best": 3.193
    },
    "zielpfad_2032": 3.014,
    "reserve_jahr": {
     "real": {
-     "2028": 0.0,
-     "2029": 0.0,
-     "2030": 0.0,
-     "2031": 0.0,
-     "2032": 0.0
+     "2028": -0.03,
+     "2029": -0.06,
+     "2030": -0.1,
+     "2031": -0.14,
+     "2032": -0.18
     },
     "best": {
-     "2028": 0.0,
-     "2029": 0.0,
-     "2030": 0.0,
-     "2031": 0.0,
-     "2032": 0.0
+     "2028": -0.03,
+     "2029": -0.06,
+     "2030": -0.1,
+     "2031": -0.14,
+     "2032": -0.18
     }
    },
    "reserve_2032": {
-    "real": 0.0,
-    "best": 0.0
+    "real": -0.18,
+    "best": -0.18
    }
   },
   "KH": {
@@ -795,11 +939,11 @@
    "plan_2027_ohne_personal": 1.817,
    "erreichbar_ab_2027": {
     "real": 5.0,
-    "best": 3.5
+    "best": 4.4
    },
    "ohne_personal_2032": {
     "real": 2.323,
-    "best": 2.158
+    "best": 2.257
    },
    "zielpfad_2032": 2.158,
    "reserve_jahr": {
@@ -811,16 +955,16 @@
      "2032": -0.17
     },
     "best": {
-     "2028": 0.0,
-     "2029": 0.0,
-     "2030": 0.0,
-     "2031": 0.0,
-     "2032": 0.0
+     "2028": -0.02,
+     "2029": -0.04,
+     "2030": -0.06,
+     "2031": -0.08,
+     "2032": -0.1
     }
    },
    "reserve_2032": {
     "real": -0.17,
-    "best": 0.0
+    "best": -0.1
    }
   },
   "EGH": {
@@ -840,33 +984,33 @@
    "personal_2027": 2.958,
    "plan_2027_ohne_personal": -0.069,
    "erreichbar_ab_2027": {
-    "real": 3.5,
-    "best": 3.5
+    "real": null,
+    "best": null
    },
    "ohne_personal_2032": {
-    "real": -0.082,
-    "best": -0.082
+    "real": -0.045,
+    "best": -0.045
    },
    "zielpfad_2032": -0.082,
    "reserve_jahr": {
     "real": {
-     "2028": 0.0,
-     "2029": 0.0,
-     "2030": 0.0,
-     "2031": 0.0,
-     "2032": 0.0
+     "2028": -0.01,
+     "2029": -0.02,
+     "2030": -0.02,
+     "2031": -0.03,
+     "2032": -0.04
     },
     "best": {
-     "2028": 0.0,
-     "2029": 0.0,
-     "2030": 0.0,
-     "2031": 0.0,
-     "2032": 0.0
+     "2028": -0.01,
+     "2029": -0.02,
+     "2030": -0.02,
+     "2031": -0.03,
+     "2032": -0.04
     }
    },
    "reserve_2032": {
-    "real": 0.0,
-    "best": 0.0
+    "real": -0.04,
+    "best": -0.04
    }
   },
   "WG": {
@@ -886,33 +1030,33 @@
    "personal_2027": 1.056,
    "plan_2027_ohne_personal": 0.002,
    "erreichbar_ab_2027": {
-    "real": 3.5,
-    "best": 3.5
+    "real": null,
+    "best": null
    },
    "ohne_personal_2032": {
-    "real": 0.003,
-    "best": 0.003
+    "real": 0.127,
+    "best": 0.127
    },
    "zielpfad_2032": 0.003,
    "reserve_jahr": {
     "real": {
      "2028": 0.0,
-     "2029": 0.0,
-     "2030": 0.0,
-     "2031": 0.0,
-     "2032": 0.0
+     "2029": -0.01,
+     "2030": -0.02,
+     "2031": -0.05,
+     "2032": -0.12
     },
     "best": {
      "2028": 0.0,
-     "2029": 0.0,
-     "2030": 0.0,
-     "2031": 0.0,
-     "2032": 0.0
+     "2029": -0.01,
+     "2030": -0.02,
+     "2031": -0.05,
+     "2032": -0.12
     }
    },
    "reserve_2032": {
-    "real": 0.0,
-    "best": 0.0
+    "real": -0.12,
+    "best": -0.12
    }
   },
   "ASYL": {
@@ -980,33 +1124,33 @@
   "personal_2027": 6.078,
   "plan_2027_ohne_personal": 18.964,
   "erreichbar_ab_2027": {
-   "real": 3.0,
-   "best": 2.6
+   "real": 3.3,
+   "best": 3.0
   },
   "ohne_personal_2032": {
-   "real": 21.981,
-   "best": 21.521
+   "real": 22.321,
+   "best": 21.961
   },
   "zielpfad_2032": 22.523,
   "reserve_jahr": {
    "real": {
-    "2028": 0.1,
-    "2029": 0.2,
-    "2030": 0.31,
-    "2031": 0.42,
-    "2032": 0.54
+    "2028": 0.06,
+    "2029": 0.11,
+    "2030": 0.16,
+    "2031": 0.2,
+    "2032": 0.2
    },
    "best": {
-    "2028": 0.18,
-    "2029": 0.37,
-    "2030": 0.57,
-    "2031": 0.78,
-    "2032": 1.0
+    "2028": 0.12,
+    "2029": 0.25,
+    "2030": 0.37,
+    "2031": 0.48,
+    "2032": 0.56
    }
   },
   "reserve_2032": {
-   "real": 0.54,
-   "best": 1.0
+   "real": 0.2,
+   "best": 0.56
   }
  },
  "summe_ohne_personalprodukte": {
@@ -1021,33 +1165,33 @@
   "personal_2027": 1.048,
   "plan_2027_ohne_personal": 18.947,
   "erreichbar_ab_2027": {
-   "real": 3.0,
-   "best": 2.6
+   "real": 3.2,
+   "best": 2.8
   },
   "ohne_personal_2032": {
-   "real": 21.96,
-   "best": 21.501
+   "real": 22.14,
+   "best": 21.779
   },
   "zielpfad_2032": 22.503,
   "reserve_jahr": {
    "real": {
-    "2028": 0.1,
-    "2029": 0.2,
-    "2030": 0.31,
-    "2031": 0.42,
-    "2032": 0.54
+    "2028": 0.07,
+    "2029": 0.14,
+    "2030": 0.21,
+    "2031": 0.28,
+    "2032": 0.36
    },
    "best": {
-    "2028": 0.18,
-    "2029": 0.37,
-    "2030": 0.57,
-    "2031": 0.78,
-    "2032": 1.0
+    "2028": 0.13,
+    "2029": 0.27,
+    "2030": 0.42,
+    "2031": 0.57,
+    "2032": 0.72
    }
   },
   "reserve_2032": {
-   "real": 0.54,
-   "best": 1.0
+   "real": 0.36,
+   "best": 0.72
   }
  },
  "zeitreihe": {

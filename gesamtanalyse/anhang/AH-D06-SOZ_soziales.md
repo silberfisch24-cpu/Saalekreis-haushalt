@@ -97,27 +97,46 @@ Am 30.06.2026 waren 33,4 Stellen besetzt, der Stellenplan 2027 sieht 37,4 vor.
 | Leistung | realistisch | Best Case |
 |---|---|---|
 | Unterkunft | Trend des Zuschusses 2020–2025: 2,7 % im Jahr (ohne Personal 2,6 %) | Kosten je Haushalt +3,5 %, Haushalte −1,5 % im Jahr (Plan 2025–2027: −1,5 %) |
-| Krankenhilfe | 250 Fälle, Kosten je Fall +5 % im Jahr; die Krankenkassen meldeten für 2025 +7,9 %[^q5] | +3,5 % im Jahr |
-| Übrige vier | gleiche Menge, +3,5 % im Jahr | wie realistisch |
+| Krankenhilfe | 250 Fälle, Kosten je Fall +5 % im Jahr; die Krankenkassen meldeten für 2025 +7,9 %[^q5] | Ist-Trend: 4,4 % im Jahr (3,5 % lägen darunter) |
+| Lebensunterhalt | Ist-Trend: 4,7 % im Jahr | wie realistisch |
+| Eingliederungshilfe, Wohngeld | Ist-Trend (sehr kleine Beträge) | wie realistisch |
+| Asyl | gleiche Menge, +3,5 % im Jahr | wie realistisch |
+
+**Untergrenze Ist-Trend.** Ein Pfad liegt 2032 nur dann unter dem bisherigen Anstieg, wenn ein Beleg das trägt. Trend 2032 = Ist 2025 plus siebenmal der mittlere Anstieg 2020–2025, jeweils ohne Personal. Belegte Stufen bleiben im Niveau, werden aber nicht als Anstieg fortgeschrieben.
+
+| Mio. EUR ohne Personal | Ist 2020 (v) | Ist 2025 | davon Stufe Ukraine | Trend 2032 | Pfad 2032 realistisch / Best Case |
+|---|---|---|---|---|---|
+| Unterkunft und Heizung | 11,56 | 13,36 | – | 15,87 | 16,62 / 16,33 |
+| Hilfe zum Lebensunterhalt | 0,93 | 2,00 | 0,23 | 3,19 | 3,19 / 3,19 |
+| Krankenhilfe | 0,32 | 1,39 | 0,45 | 2,26 | 2,32 / 2,26 |
+| Eingliederungshilfe | −0,07 | −0,06 | – | −0,05 | −0,05 / −0,05 |
+| Wohngeld | 0,00 | 0,06 | – | 0,13 | 0,13 / 0,13 |
+| Asyl (nur als Gruppe) | 0,58 | 0,19 | – | −0,36 | 0,10 / 0,10 |
+
+- **Stufe Krankenhilfe 2023:** 154 Fälle aus der Ukraine mal 2.925 EUR je Fall.[^q8] Die später höheren Kosten je Fall sind nicht herausgerechnet.
+- **Stufe Lebensunterhalt 2022:** 65 ausländische Empfänger mehr als 2021 mal rund 3.500 EUR Zuschuss je Empfänger. Der Haushaltsplan nennt Geflüchtete aus der Ukraine als Grund; der weitere Anstieg nach 2022 ist nicht als einmalig belegt und bleibt im Trend.[^q15]
+- **Unsicher bleibt beides.** Ohne die Stufen läge der Trend 2032 beim Lebensunterhalt bei 3,51, bei der Krankenhilfe bei 2,89 Mio. EUR, zusammen 0,95 Mio. EUR höher. Dann wäre die Reserve aufgebraucht.
+- **Unterkunft:** Der Plan 2027 liegt 0,52 Mio. EUR über dem Trend.
+- **Wohngeld:** Der kleine Betrag 2025 ist eine Personalerstattung an das Jobcenter, die der Plan 2027 nicht mehr enthält. Bis das Ist es bestätigt, bleibt der Trend stehen.
 
 **Ergebnis ohne Personal (Mio. EUR, laufende Preise)**
 
 | | Plan 2027 | davon ohne Personal | Zielpfad 2032 | realistisch 2032 | Best Case 2032 | Wachstum im Jahr | Reserve |
 |---|---|---|---|---|---|---|---|
 | Unterkunft und Heizung | 15,06 | 14,59 | 17,33 | 16,62 | 16,33 | 2,6 / 2,3 % | 0,71 / 1,00 |
-| Hilfe zum Lebensunterhalt | 3,06 | 2,54 | 3,01 | 3,01 | 3,01 | 3,5 / 3,5 % | 0,00 / 0,00 |
-| Krankenhilfe | 1,87 | 1,82 | 2,16 | 2,32 | 2,16 | 5,0 / 3,5 % | −0,17 / 0,00 |
-| Eingliederungshilfe | 2,89 | −0,07 | −0,08 | −0,08 | −0,08 | nur Personal | 0,00 / 0,00 |
-| Wohngeld | 1,06 | 0,00 | 0,00 | 0,00 | 0,00 | nur Personal | 0,00 / 0,00 |
+| Hilfe zum Lebensunterhalt | 3,06 | 2,54 | 3,01 | 3,19 | 3,19 | 4,7 / 4,7 % | −0,18 / −0,18 |
+| Krankenhilfe | 1,87 | 1,82 | 2,16 | 2,32 | 2,26 | 5,0 / 4,4 % | −0,17 / −0,10 |
+| Eingliederungshilfe | 2,89 | −0,07 | −0,08 | −0,05 | −0,05 | nur Personal | −0,04 / −0,04 |
+| Wohngeld | 1,06 | 0,00 | 0,00 | 0,13 | 0,13 | nur Personal | −0,12 / −0,12 |
 | Asyl | 1,10 | 0,08 | 0,10 | 0,10 | 0,10 | nur Personal | 0,00 / 0,00 |
-| **Zusammen** | 25,04 | 18,96 | 22,52 | 21,98 | 21,52 | **3,0 / 2,6 %** | 0,54 / 1,00 |
+| **Zusammen** | 25,04 | 18,96 | 22,52 | 22,32 | 21,96 | **3,3 / 3,0 %** | 0,20 / 0,56 |
 
 | Reserve zusammen (Mio. EUR) | 2028 | 2029 | 2030 | 2031 | 2032 |
 |---|---|---|---|---|---|
-| realistisch | 0,10 | 0,20 | 0,31 | 0,42 | 0,54 |
-| Best Case | 0,18 | 0,37 | 0,57 | 0,78 | 1,00 |
+| realistisch | 0,06 | 0,11 | 0,16 | 0,20 | 0,20 |
+| Best Case | 0,12 | 0,25 | 0,37 | 0,48 | 0,56 |
 
-Die Reserve ist **keine Einsparung**, sondern der Abstand der erwarteten Entwicklung zum Zielpfad. Sie ist zahlungswirksam. Eingliederungshilfe, Wohngeld und Asyl tragen nichts bei: Ihr Zuschuss ist fast nur Personal, und eine Dämpfung zählt allein im Querschnitt Personal.
+Die Reserve ist **keine Einsparung**, sondern der Abstand der erwarteten Entwicklung zum Zielpfad. Sie ist zahlungswirksam. Eingliederungshilfe, Wohngeld und Asyl tragen kaum etwas bei: Ihr Zuschuss ist fast nur Personal, und eine Dämpfung zählt allein im Querschnitt Personal.
 
 **Risiko Unterkunft.** Bleibt die Zahl der Haushalte gleich und steigen die Kosten je Haushalt weiter um 5,0 % im Jahr, wächst der Zuschuss um 4,7 % im Jahr und liegt 2032 1,05 Mio. EUR über dem Pfad. Das ist mehr als die gesamte Reserve der sechs Leistungen.
 
@@ -231,3 +250,4 @@ Für die Stellschrauben wurde kein übertragbares Beispiel mit geprüfter Einspa
 [^q12]: Sozial- und Gesundheitsausschuss 10.02.2025, Unterlage zur Klageoption, S. 1–2
 [^q13]: Hessischer Landtag, Drs. 18/7663, S. 142
 [^q14]: BT-Drs. 21/3541, S. 44
+[^q15]: HH 2023 S. 46; StaLa Sachsen-Anhalt, Bericht 6K101, 2021 S. 10 und 2022 S. 11; eigene Rechnung

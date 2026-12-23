@@ -113,7 +113,7 @@ def main():
     menge = ((pauschale(s0, K[2024], noch_kita) - pauschale(s0, K[2019], noch_kita))
              + (pauschale(s1, K[2024], noch_kita) - pauschale(s1, K[2019], noch_kita))) / 2
     d_pausch = zahlung[2025] - zahlung[2020]
-    personal = {j: (zeilen[j, 10] + zeilen.get((j, 11), 0.0)) / MIO for j in (2020, 2025, 2027)}
+    personal = {j: (zeilen[j, 10] + zeilen.get((j, 11), 0.0)) / MIO for j in range(2020, 2031)}
     gast = {j: k(j, "545205") - k(j, "448203") for j in (2020, 2025, 2027)}
     p_netto = {j: personal[j] - k(j, "414105") for j in (2020, 2025, 2027)}
     zerl = {"pauschale_satz": d_pausch - menge, "pauschale_kinder": menge, "elternbeitraege": eltern[2025] - eltern[2020],
@@ -189,15 +189,19 @@ def main():
     }
     z = lambda p: {j: v["zuschuss"] for j, v in p.items()}
     trend_rate = wachstum(zuschuss[2020], zuschuss[2025], 5)
+    zuschuss_op = {j: zuschuss[j] - personal[j] for j in personal}         # Ist und Plan ohne Personal
+    personal_pfad = {j: personal[2025] * (1 + TARIF) ** (j - 2025) for j in range(2025, ZIEL + 1)}
+    ohne_p = lambda p: {j: v - personal_pfad[j] for j, v in p.items()}   # gerechnete Pfade ohne Personal
     trend = {j: zuschuss[2025] * (1 + trend_rate) ** (j - 2025) for j in range(2025, ZIEL + 1)}
 
-    ziel = {j: zuschuss[2027] * (1 + ZIELPFAD) ** (j - 2027) for j in range(2027, ZIEL + 1)}
+    # Reserve und Abstände ohne Personal (Regel B0); Personal zählt nur im Querschnitt
+    ziel = {j: zuschuss_op[2027] * (1 + ZIELPFAD) ** (j - 2027) for j in range(2027, ZIEL + 1)}
 
     def einordnung(p):
-        """Wachstum je Jahr und Reserve 2032 gegenüber dem Zielpfad (ab Plan 2027)."""
+        """Zuschuss 2032 ohne Personal, Wachstum je Jahr und Reserve gegenüber dem Zielpfad (ab Plan 2027 ohne Personal)."""
         w = p[ZIEL]
         return {"zuschuss_2032": r(w, 4),
-                "wachstum_ab_ist_2025": r(wachstum(zuschuss[2025], w, 7) * 100, 1), "wachstum_ab_plan_2027": r(wachstum(zuschuss[2027], w, 5) * 100, 1),
+                "wachstum_ab_ist_2025": r(wachstum(zuschuss_op[2025], w, 7) * 100, 1), "wachstum_ab_plan_2027": r(wachstum(zuschuss_op[2027], w, 5) * 100, 1),
                 "reserve_2032": r(ziel[ZIEL] - w, 4)}
 
     # Abgleich mit dem Realszenario: dort wächst der Block „Jugend ohne Personal“ ab Plan 2027 mit einer gemeinsamen Rate
@@ -274,7 +278,7 @@ def main():
     daten = dict(
         titel="Kindertagesbetreuung", status="vorläufig", basis="Plan 2027", start="Haushalt 2028",
         produkte={"36111": {w: {j: 0.0 for j in range(START, ZIEL + 1)} for w in ("wirkung_real", "wirkung_best")}},   # keine Maßnahme angesetzt
-        wirkung_bezug="Eigene Maßnahmen gegenüber dem erwarteten Zuschuss (mit Personal), nicht gegenüber Trend oder Zielpfad; erreichbares_wachstum: Zuschuss mit Personal",
+        wirkung_bezug="Eigene Maßnahmen gegenüber dem erwarteten Zuschuss, nicht gegenüber Trend oder Zielpfad; Reserven und Abstände ohne Personal",
         pfad_zuschussbedarf={"36111": dict(                     # Regel B0: Start Plan 2027, ab 2028 Erwartung; Best Case gleich, weil keine Maßnahme belegt ist
             personal_2027=r(personal[2027], 4), personal_beleg=belege[2027],
             ohne_personal={f: rund(ohne_personal) for f in ("real", "best")}, mit_personal={f: rund(mit_personal) for f in ("real", "best")},
@@ -309,21 +313,22 @@ def main():
             plan_2027=r(zuschuss[2027]), plan_2030=r(zuschuss[2030]), anstieg_2020_2025=r(zuschuss[2025] - zuschuss[2020]),
             wachstum_2020_2025=r(trend_rate * 100, 1), wachstum_2025_2027=r(wachstum(zuschuss[2025], zuschuss[2027], 2) * 100, 1),
             finanzplan_2027_2030=r(wachstum(zuschuss[2027], zuschuss[2030], 3) * 100, 1), personal_2027=r(personal[2027]),
-            erreichbar_ab_2027={f: einordnung(z(ohne))["wachstum_ab_plan_2027"] for f in ("real", "best")},
-            zuschuss_2032={f: r(ohne[ZIEL]["zuschuss"]) for f in ("real", "best")}, zielpfad_2032=r(ziel[ZIEL]),
-            reserve_jahr={f: {j: r(ziel[j] - ohne[j]["zuschuss"], 2) for j in range(START, ZIEL + 1)} for f in ("real", "best")},
-            reserve_2032={f: einordnung(z(ohne))["reserve_2032"] for f in ("real", "best")})},
-        zielpfad=dict(vorgabe_prozent=r(ZIELPFAD * 100, 1), pfad=rund(ziel), trend=einordnung(trend),
-                      realistisch=einordnung(z(real)), best=einordnung(z(best))),
-        gegenprobe_unguenstig={n: einordnung(z(p)) for n, p in ungunst.items()},
+            erreichbar_ab_2027={f: einordnung(ohne_p(z(ohne)))["wachstum_ab_plan_2027"] for f in ("real", "best")},
+            bezug="zuschuss_2032, zielpfad_2032 und Reserve ohne Personal", zuschuss_2032={f: r(ohne_personal[ZIEL]) for f in ("real", "best")}, zielpfad_2032=r(ziel[ZIEL]),
+            reserve_jahr={f: {j: r(ziel[j] - ohne_personal[j], 2) for j in range(START, ZIEL + 1)} for f in ("real", "best")},
+            reserve_2032={f: einordnung(ohne_p(z(ohne)))["reserve_2032"] for f in ("real", "best")})},
+        zielpfad=dict(bezug="Zuschuss ohne Personal, Start Plan 2027; Trend bereinigt um den Einmaleffekt 2020", vorgabe_prozent=r(ZIELPFAD * 100, 1), pfad=rund(ziel), trend=einordnung({ZIEL: trend_op}),
+                      realistisch=einordnung(ohne_p(z(real))), best=einordnung(ohne_p(z(best)))),
+        gegenprobe_unguenstig={n: einordnung(ohne_p(z(p))) for n, p in ungunst.items()},
         hebel=dict(satzung_nicht_angesetzt=wirk(best), elternbeitraege_je_punkt=wirk(ein_punkt),
                    zahlungswirksam=True),
         realszenario=szenario, vergleich=vergleich, vergleich_zuschuss=vergleich_zuschuss,
-        gegenprobe_plan={j: dict(plan=r(zuschuss[j], 4), erwartet=r(ohne[j]["zuschuss"], 4), differenz=r(zuschuss[j] - ohne[j]["zuschuss"], 4),
+        gegenprobe_plan={j: dict(plan=r(zuschuss_op[j], 4), erwartet=r(ohne_p(z(ohne))[j], 4), differenz=r(zuschuss_op[j] - ohne_p(z(ohne))[j], 4),
                                  pauschale_plan=r(eigen(j), 4), pauschale_erwartet=r(ohne[j]["pauschale"], 4)) for j in range(2026, 2031)},
+        gegenprobe_plan_bezug="plan, erwartet und differenz ohne Personal",
     )
     g.speichere(AUS, "D07-KITA", daten, erzeugt_von="gesamtanalyse/werkzeuge/erzeuge_d07_kita.py")
-    grafik_1(zuschuss, ziel, z(real), z(ungunst["alle_drei"]))
+    grafik_1(zuschuss_op, ziel, ohne_p(z(real)), ohne_p(z(ungunst["alle_drei"])))
     grafik_2(ki, ohne, zahlung)
     print(json.dumps({n: daten[n] for n in ("zusammensetzung_2025", "ursachen_2020_2025", "modell", "kinder", "pfade", "zielpfad", "gegenprobe_unguenstig",
                                             "hebel", "realszenario", "vergleich", "gegenprobe_plan", "satz_wachstum_2020_2025_prozent", "elternbeitrag_je_kind")}, ensure_ascii=False))
@@ -331,8 +336,8 @@ def main():
 
 # ------------------------------------------------------------------ Grafiken
 def grafik_1(zuschuss, ziel, real, ungunst):
-    svg = g.Svg("Der Kita-Zuschuss bleibt bis 2032 fast gleich, weil weniger Kinder kommen",
-                "Zuschussbedarf Ist 2020–2025, Plan 2026–2030, Zielpfad und erreichbarer Pfad bis 2032", b=760, h=330)
+    svg = g.Svg("Der Kita-Zuschuss ohne Personal bleibt bis 2032 fast gleich, weil weniger Kinder kommen",
+                "Zuschussbedarf ohne Personal: Ist 2020–2025, Plan 2026–2030, Zielpfad und erreichbarer Pfad bis 2032", b=760, h=330)
     jahre = list(range(2020, ZIEL + 1))
     ist = {j: zuschuss[j] for j in range(2020, 2026)}
     x, y = g.linien(svg, [dict(name="", werte=ist, farbe=g.TEXT)], jahre, vmin=0, vmax=ziel[ZIEL] * 1.08, oben=30, unten=280, links=60, rechts=610)
@@ -343,7 +348,7 @@ def grafik_1(zuschuss, ziel, real, ungunst):
     svg.text(x(ZIEL) + 6, y(ungunst[ZIEL]) - 3, f"ungünstig {g.de(ungunst[ZIEL])}", 11.5, g.SCHLECHT, w=600)
     svg.text(x(ZIEL) + 6, y(ziel[ZIEL]) + 4, f"Zielpfad {g.de(ziel[ZIEL])}", 11.5, "#0c6466", w=600)
     svg.text(x(ZIEL) + 6, y(real[ZIEL]) + 5, f"erwartet {g.de(real[ZIEL])}", 11.5, g.GUT, w=600)
-    svg.text(x(2029), y(zuschuss[2030]) - 16, f"Plan 2030: {g.de(zuschuss[2030])}", 11.5, g.IST, "end")
+    svg.text(x(2029), y(zuschuss[2030]) - 7, f"Plan 2030: {g.de(zuschuss[2030])}", 11.5, g.IST, "end")
     svg.text(x(2020) + 6, y(ist[2020]) + 20, g.de(ist[2020]), 11.5, g.TEXT)
     svg.text(x(2025), y(ist[2025]) + 22, f"Ist 2025: {g.de(ist[2025])}", 11.5, g.TEXT, "middle", 600)
     g.legende(svg, 60, 322, [("Ist", g.TEXT, "linie"), ("Plan HH 2027", g.IST, "linie_plan"), ("Zielpfad 3,5 % ab Plan 2027", "#0c6466", "linie"),

@@ -4,94 +4,94 @@
  "faelle": {
   "realistisch|ohne_ku": {
    "ergebnis": {
-    "2028": -54.348,
-    "2029": -57.637,
-    "2030": -52.627,
-    "2031": -56.156,
-    "2032": -60.418
+    "2028": -53.211,
+    "2029": -56.758,
+    "2030": -51.954,
+    "2031": -55.72,
+    "2032": -60.266
    },
    "ek": {
-    "2028": 35.359,
-    "2029": -22.278,
-    "2030": -74.905,
-    "2031": -131.061,
-    "2032": -191.479
+    "2028": 36.496,
+    "2029": -20.262,
+    "2030": -72.216,
+    "2031": -127.936,
+    "2032": -188.202
    },
    "kk": {
-    "2028": 20.867,
-    "2029": 66.687,
-    "2030": 115.339,
-    "2031": 167.505,
-    "2032": 223.942
+    "2028": 25.394,
+    "2029": 70.341,
+    "2030": 118.325,
+    "2031": 170.063,
+    "2032": 226.346
    }
   },
   "realistisch|ku": {
    "ergebnis": {
-    "2028": -43.966,
-    "2029": -46.536,
-    "2030": -30.499,
-    "2031": -32.538,
-    "2032": -25.293
+    "2028": -42.829,
+    "2029": -45.657,
+    "2030": -29.826,
+    "2031": -32.102,
+    "2032": -25.141
    },
    "ek": {
-    "2028": 45.741,
-    "2029": -0.795,
-    "2030": -31.294,
-    "2031": -63.832,
-    "2032": -89.125
+    "2028": 46.878,
+    "2029": 1.221,
+    "2030": -28.605,
+    "2031": -60.707,
+    "2032": -85.847
    },
    "kk": {
-    "2028": 10.485,
-    "2029": 45.204,
-    "2030": 71.728,
-    "2031": 100.276,
-    "2032": 121.587
+    "2028": 15.012,
+    "2029": 48.858,
+    "2030": 74.714,
+    "2031": 102.834,
+    "2032": 123.992
    }
   },
   "best|ohne_ku": {
    "ergebnis": {
-    "2028": -51.262,
-    "2029": -51.53,
-    "2030": -44.23,
-    "2031": -45.514,
-    "2032": -47.289
+    "2028": -50.126,
+    "2029": -50.656,
+    "2030": -43.564,
+    "2031": -45.076,
+    "2032": -47.137
    },
    "ek": {
-    "2028": 38.445,
-    "2029": -13.085,
-    "2030": -57.316,
-    "2031": -102.829,
-    "2032": -150.118
+    "2028": 39.58,
+    "2029": -11.075,
+    "2030": -54.64,
+    "2031": -99.715,
+    "2032": -146.852
    },
    "kk": {
-    "2028": 17.691,
-    "2029": 57.213,
-    "2030": 97.28,
-    "2031": 138.603,
-    "2032": 181.71
+    "2028": 22.21,
+    "2029": 60.853,
+    "2030": 100.248,
+    "2031": 141.141,
+    "2032": 184.096
    }
   },
   "best|ku": {
    "ergebnis": {
-    "2028": -40.88,
-    "2029": -40.43,
-    "2030": -22.103,
-    "2031": -21.895,
-    "2032": -12.164
+    "2028": -39.744,
+    "2029": -39.555,
+    "2030": -21.436,
+    "2031": -21.457,
+    "2032": -12.012
    },
    "ek": {
-    "2028": 48.827,
-    "2029": 8.398,
-    "2030": -13.705,
-    "2031": -35.6,
-    "2032": -47.764
+    "2028": 49.963,
+    "2029": 10.407,
+    "2030": -11.029,
+    "2031": -32.486,
+    "2032": -44.498
    },
    "kk": {
-    "2028": 7.308,
-    "2029": 35.731,
-    "2030": 53.669,
-    "2031": 71.374,
-    "2032": 79.356
+    "2028": 11.827,
+    "2029": 39.37,
+    "2030": 56.637,
+    "2031": 73.912,
+    "2032": 81.742
    }
   }
  },
@@ -208,11 +208,11 @@
    "bereich": "übrige Produkte des Blocks TH 06",
    "trend": "Rest",
    "plan_2027": 1.29,
-   "real": 3.87,
-   "best": 3.869,
+   "real": 5.183,
+   "best": 5.183,
    "abstand": [
-    -2.338,
-    -2.338
+    -3.651,
+    -3.651
    ],
    "kontrolle": null
   },
@@ -232,11 +232,11 @@
    "bereich": "übrige Produkte des Blocks TH 07",
    "trend": "Rest",
    "plan_2027": 0,
-   "real": 0.161,
-   "best": 0.161,
+   "real": -2.205,
+   "best": -2.205,
    "abstand": [
-    -0.161,
-    -0.161
+    2.205,
+    2.205
    ],
    "kontrolle": null
   },
@@ -267,17 +267,17 @@
  ],
  "abgleich_2032": -0.003,
  "wachstum": {
-  "realistisch": 0.04358,
-  "best": 0.03518
+  "realistisch": 0.04283,
+  "best": 0.0344
  },
  "zaehlweise_12": {
-  "realistisch": 0.05676,
-  "best": 0.05273
+  "realistisch": 0.05604,
+  "best": 0.052
  },
  "realszenario_b0_2032": {
-  "ergebnis": -83.685,
-  "ek": -253.119,
-  "kk": 286.411
+  "ergebnis": -85.088,
+  "ek": -256.837,
+  "kk": 290.128
  },
  "grenze_12_ohne_regenschirm": 0.03981,
  "ueberleitung_2032": {
@@ -294,7 +294,7 @@
     ],
     [
      "belegte Einmaleffekte (Trend bereinigt)",
-     19.176
+     17.862
     ],
     [
      "Kultur und freiwillige Leistungen (Übernahme)",
@@ -309,11 +309,19 @@
      32.619
     ],
     [
-     "Zinsen auf den Kassenkredit (Rest)",
-     5.428
+     "Unterhaltsvorschuss nur über den Kapitelposten (Korrektur der Prüfung)",
+     2.367
+    ],
+    [
+     "Umbuchung Landeserstattung → Auftragskostenpauschale auch im Ist 2020 der Landeszuweisungen (Korrektur der Prüfung)",
+     -0.828
+    ],
+    [
+     "Zinsen auf den Kassenkredit (Rest; mit Haushaltsresten 2025 im Kassenkredit)",
+     5.355
     ]
    ],
-   "ende": -25.293
+   "ende": -25.141
   },
   "best": {
    "start": -104.287,
@@ -328,7 +336,7 @@
     ],
     [
      "belegte Einmaleffekte (Trend bereinigt)",
-     19.176
+     17.862
     ],
     [
      "Kultur und freiwillige Leistungen (Übernahme)",
@@ -336,21 +344,29 @@
     ],
     [
      "Investitionsvariante",
-     1.03
+     1.029
     ],
     [
      "Kreisumlage gestuft (+10 Punkte 2032)",
      32.619
     ],
     [
-     "Zinsen auf den Kassenkredit (Rest)",
-     6.479
+     "Unterhaltsvorschuss nur über den Kapitelposten (Korrektur der Prüfung)",
+     2.367
+    ],
+    [
+     "Umbuchung Landeserstattung → Auftragskostenpauschale auch im Ist 2020 der Landeszuweisungen (Korrektur der Prüfung)",
+     -0.828
+    ],
+    [
+     "Zinsen auf den Kassenkredit (Rest; mit Haushaltsresten 2025 im Kassenkredit)",
+     6.406
     ]
    ],
-   "ende": -12.164
+   "ende": -12.012
   }
  },
  "basis_korrekturen_offen": [
-  "UVG 34111: Modell ersetzt nur den Rückgriff (Plan 2,3 → Ist 0,92); Wertberichtigung und Abführung ans Land sinken mit. Realszenario rund 0,8 Mio. EUR je Jahr zu ungünstig (2032 rund 1). Befund T48 (PR #420), Korrektur nach P-Bestätigung; dann nicht zusätzlich über den Kapitelpfad Jugend zählen."
+  "UVG 34111: Modell ersetzt nur den Rückgriff (Plan 2,3 → Ist 0,92); Wertberichtigung und Abführung ans Land sinken mit. Realszenario rund 0,8 Mio. EUR je Jahr zu ungünstig (2032 rund 1). Befund T48 (PR #420): in der Abschlussrechnung korrigiert (nur Kapitelposten); im Realszenario B1-a unverändert bis zur Entscheidung des Auftraggebers."
  ]
 }

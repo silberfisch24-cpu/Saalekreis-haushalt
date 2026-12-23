@@ -161,7 +161,7 @@ Auf dem Pfad bleibt das Eigenkapital positiv (Tiefpunkt Ende 2031: 19,7). Die au
 | → Hebesatzpunkte bis zum Pfad (B1-a) | 8,9 | 14,0 | 14,9 | 19,7 | 24,3 |
 | → Ergebnis B1-b mit Paket 1 „Dämpfen“ | −50,7 | −58,3 | −67,4 | −77,2 | −88,1 |
 | → Hebesatzpunkte bis zum Pfad (B1-b) | 8,9 | 14,0 | 18,8 | 23,8 | 28,6 |
-| → Ergebnis B1-c mit Paket 1 „Dämpfen“ | −55,6 | −63,6 | −73,1 | −83,4 | −94,7 |
+| → Ergebnis B1-c mit Paket 1 „Dämpfen“ | −55,6 | −63,7 | −73,1 | −83,4 | −94,7 |
 | → Hebesatzpunkte bis zum Pfad (B1-c) | 11,3 | 16,8 | 21,8 | 27,1 | 32,2 |
 | Paket 2 „Konsequent“: H8-3 + H4 −10 % + H1 −50 % + H2 Zieldeckung: Wirkung | 17,7 | 21,9 | 26,4 | 31,2 | 36,4 |
 | → Ergebnis B1-a mit Paket 2 „Konsequent“ | −42,6 | −49,5 | −49,6 | −58,3 | −67,9 |

@@ -30,7 +30,7 @@
    "annahme": 4,
    "variante": "Jugendhilfe (TH 07) wächst 1 Prozentpunkt schneller",
    "erg_2032": -109.0,
-   "ek_2032": -324.3,
+   "ek_2032": -324.31,
    "ek_negativ_ab": 2029,
    "delta_erg_2032": -4.72,
    "delta_ek_2032": -12.65
@@ -66,7 +66,7 @@
    "annahme": 4,
    "variante": "alle drei Blöcke 1 Prozentpunkt langsamer",
    "erg_2032": -91.77,
-   "ek_2032": -277.58,
+   "ek_2032": -277.59,
    "ek_negativ_ab": 2029,
    "delta_erg_2032": 12.51,
    "delta_ek_2032": 34.07
@@ -75,7 +75,7 @@
    "annahme": 4,
    "variante": "Trendbasis 2021–2025 statt 2020–2025",
    "erg_2032": -123.07,
-   "ek_2032": -362.08,
+   "ek_2032": -362.09,
    "ek_negativ_ab": 2029,
    "delta_erg_2032": -18.79,
    "delta_ek_2032": -50.43
@@ -120,7 +120,7 @@
    "annahme": 6,
    "variante": "Kreisumlage Leuna ab 2030 5 Mio. niedriger",
    "erg_2032": -109.67,
-   "ek_2032": -327.34,
+   "ek_2032": -327.35,
    "ek_negativ_ab": 2029,
    "delta_erg_2032": -5.38,
    "delta_ek_2032": -15.69
@@ -138,7 +138,7 @@
    "annahme": 7,
    "variante": "Gebühren steigen jährlich um 2 % statt konstant",
    "erg_2032": -103.44,
-   "ek_2032": -309.15,
+   "ek_2032": -309.16,
    "ek_negativ_ab": 2029,
    "delta_erg_2032": 0.85,
    "delta_ek_2032": 2.5

@@ -62,18 +62,14 @@ analysen/gesamtbericht/erzeuge_bericht.py
 analysen/langfristlinien/sammle_ketten.py
 analysen/langfristlinien/erzeuge_t15.py
 analysen/langfristlinien/pruefe_zitate.py
+analysen/investitionen_tragbarkeit/erzeuge_t31c.py
 analysen/szenarien/erzeuge_t19.py
 analysen/szenarien/erzeuge_t19_saldo.py
 analysen/szenarien/erzeuge_t19_leuna_t7.py
 analysen/personalkosten/strategie_pfad.py
-analysen/szenarien/erzeuge_t19_kassenkredit.py
-analysen/szenarien/erzeuge_t19_abschluss.py
-analysen/szenarien/erzeuge_t19_zielpfad.py
-analysen/szenarien/erzeuge_t19_abschluss_d.py
 analysen/risiken/erzeuge_t30.py
 analysen/investitionen_tragbarkeit/erzeuge_t31.py
 analysen/investitionen_tragbarkeit/erzeuge_t31b.py
-analysen/investitionen_tragbarkeit/erzeuge_t31c.py
 analysen/personalkosten/modell.py
 analysen/personalkosten/erweiterung.py
 analysen/personalkosten/stellenentwicklung.py
@@ -118,6 +114,10 @@ gesamtanalyse/werkzeuge/erzeuge_d_grundlage.py
 gesamtanalyse/werkzeuge/erzeuge_d01_verw.py
 gesamtanalyse/werkzeuge/erzeuge_d04_schulen.py
 gesamtanalyse/werkzeuge/erzeuge_d06_soz.py
+analysen/szenarien/erzeuge_t19_kassenkredit.py
+analysen/szenarien/erzeuge_t19_abschluss.py
+analysen/szenarien/erzeuge_t19_zielpfad.py
+analysen/szenarien/erzeuge_t19_abschluss_d.py
 analysen/kostendaempfung/erzeuge_t53.py
 """.split()
 # Gesamtanalyse: Generatoren nur in werkzeuge/ (DOKUPRAXIS §5).

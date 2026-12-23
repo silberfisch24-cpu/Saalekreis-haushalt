@@ -121,10 +121,10 @@
    "trend": "9,8 %",
    "trend_2032": 45.3965,
    "pfad_2032": 33.8147,
-   "erreichbar_proz": 3.2,
-   "quelle": "nur Rate, T35 vorläufig, Kapitelbasis mit Personal 28,94 → 33,86",
-   "erreichbar_2032": 33.3275,
-   "reserve": 0.4872
+   "erreichbar_proz": 3.5,
+   "quelle": "T35 PR 401, ohne Personal 28,47 → 33,85",
+   "erreichbar_2032": 33.8147,
+   "reserve": 0.0
   },
   {
    "teil": 25.558,
@@ -267,12 +267,12 @@
    "ek_2032": -12.5959,
    "ek_min": -12.5959,
    "realistisch": {
-    "offen_2032": 44.2195,
-    "offen_wachstum": -0.011
+    "offen_2032": 43.7323,
+    "offen_wachstum": -0.0132
    },
    "best": {
-    "offen_2032": 58.1561,
-    "offen_wachstum": 0.0447
+    "offen_2032": 56.603,
+    "offen_wachstum": 0.0391
    }
   },
   "Ausgleich 2032 und EK ≥ 0 (B)": {
@@ -281,12 +281,12 @@
    "ek_2032": 6.7828,
    "ek_min": 0.0,
    "realistisch": {
-    "offen_2032": 37.9093,
-    "offen_wachstum": -0.041
+    "offen_2032": 37.422,
+    "offen_wachstum": -0.0435
    },
    "best": {
-    "offen_2032": 51.8459,
-    "offen_wachstum": 0.021
+    "offen_2032": 50.2928,
+    "offen_wachstum": 0.0148
    }
   },
   "Zielpfad 3,5 %": {
@@ -295,19 +295,19 @@
    "ek_2032": -49.5356,
    "ek_min": -49.5356,
    "realistisch": {
-    "offen_2032": 56.3582,
-    "offen_wachstum": 0.0382
+    "offen_2032": 55.8709,
+    "offen_wachstum": 0.0364
    },
    "best": {
-    "offen_2032": 70.2947,
-    "offen_wachstum": 0.0851
+    "offen_2032": 68.7416,
+    "offen_wachstum": 0.0802
    }
   }
  },
  "uebrige": {
   "basis_2027": 46.7349,
-  "budget_2032": 40.5022,
-  "wachstum": -0.0282,
-  "wachstum_netto_stopp_im_pfad": 0.0327
+  "budget_2032": 40.0149,
+  "wachstum": -0.0306,
+  "wachstum_netto_stopp_im_pfad": 0.0309
  }
 }

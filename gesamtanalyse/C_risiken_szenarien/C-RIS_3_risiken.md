@@ -7,7 +7,7 @@ status: vorläufig abgeschlossen
 
 # Risiken im Überblick
 
-**Die großen Risiken sind wahrscheinlich und stecken schon im Realszenario. Außerhalb liegen 2032 bis zu rund 54 Mio. EUR erhöhte Risiken, vor allem bei den Einnahmen, und knapp 8 Mio. EUR, über die der Kreistag selbst entscheidet.**
+**Die großen Risiken sind wahrscheinlich und stecken schon im Realszenario. Außerhalb liegen 2032 bis zu rund 54 Mio. EUR erhöhte Risiken, vor allem bei den Einnahmen, und knapp 12 Mio. EUR, über die der Kreistag selbst entscheidet.**
 
 | Risiko | im Realszenario | Wahrscheinlichkeit | Wirkung 2032 | Wer entscheidet wann? |
 |---|---|---|---:|---|
@@ -16,7 +16,7 @@ status: vorläufig abgeschlossen
 | Steuerkraft und Asyl: Leuna ab 2030, Gemeinden, Landespauschale | nein | mittel bis niedrig | 1,7–17,1 | – |
 | Finanzausgleich: Land erhöht nicht weiter, Schlüsselzuweisung steigt nicht, Kürzung um 5 % | nein | mittel bzw. niedrig | 0–24,1 | Land |
 | Klinikum zahlt Darlehen nicht zurück | nein | mittel | 2029: 10 einmalig | – |
-| Förderprojekte weiterführen, Klinikum stützen, neue freiwillige Leistungen | nein | hoch bzw. mittel | 0–6,9 und offen | Kreistag, ab Haushalt 2028 |
+| Förderprojekte weiterführen, Klinikum stützen, neue freiwillige Leistungen | nein | hoch bzw. mittel | 0–10,5 und offen | Kreistag, ab Haushalt 2028 |
 
 19 Einzelrisiken mit Spanne, Jahrespfad und Umständen: Register in Anhang C.[^1][^q1]
 
@@ -30,16 +30,16 @@ Das Realszenario unterstellt, dass diese Leistungen enden. Bisher hat der Kreist
 |---|---:|---:|---|
 | Schulsozialarbeit nach Ende der ESF+-Förderung | 3,6 | −14,6 | Haushalt 2028, spätestens vor dem Schuljahr 2028/29 |
 | übrige Förderprojekte | 1,7 | −6,6 | Haushalte 2028 und 2029, je Projekt vor Förderende |
-| Verlustausgleich Klinikum | 2,3 | −11,1 | jährlich mit dem Wirtschaftsplan |
+| Verlustausgleich Klinikum | 6,3 | −26,3 | jährlich mit dem Wirtschaftsplan |
 | neue freiwillige Leistungen | offen | offen | mit jedem Haushalt |
-| **zusammen** | **7,6** | **−32,2** | |
+| **zusammen** | **11,6** | **−47,5** | |
 
 - **Schulsozialarbeit:** 2,78 Mio. EUR Förderung im Jahr enden am 31.07.2028. Der Kreistag hat 2022 und 2024 nach Förderende aus eigenen Mitteln weitergeführt.[^q2]
 - **Übrige Förderprojekte:** zehn Projekte, 1,27 Mio. EUR Förderung, rund 14 Projektstellen des Kreises.[^q2]
-- **Klinikum:** Fehlbeträge 2026–2028 je 1,5 bis 3,2 Mio. EUR; 31,75 Mio. EUR Investitionen ohne Finanzierung (Abschnitt K).[^q3]
+- **Klinikum:** Fehlbeträge 2027–2031 von 4,3 bis 5,3 Mio. EUR im Jahr; 31,75 Mio. EUR Investitionen ohne Finanzierung (Abschnitt K).[^q3]
 
 [^1]: Wirkung 2032 ohne Zinsen. Untere Werte: belegte Mindestwirkung bzw. Beendigung der Leistung; obere Werte: voller Eintritt bzw. Fortführung. Eigenkapital in der zweiten Tabelle mit 3 % Zins auf den zusätzlichen Kassenkredit.
 [^q1]: Anhang C Abschnitte 2 und 3
 [^q2]: Haushalt 2027 Teil I S. 65–68, 79–86, 95–96; Anhang V
-[^q3]: Haushalt 2027 Teil II, Wirtschaftsplan Klinikum S. 79, 80, 87; Teil I S. 19
+[^q3]: Haushalt 2027 Teil II, Wirtschaftsplan Klinikum S. 79, 80, 82–83; Teil I S. 19
 [^q4]: Haushalt 2027 Teil I S. 765; Haushalte 2020–2026, Konten 411101, 411104–411106, 413101; Anhang C Register E6, E8 und E9

@@ -163,13 +163,13 @@ _uml = "Unterkünfte und Personal sind im Saalekreis in den Leistungsprodukten, 
 ZUORDNUNG = {
     "363301": [("36331", _u3, "verwendbar", "Hilfen nach §§ 27 ff. SGB VIII. " + _pers)],
     "363302": [("36332", _u3, "verwendbar", "Unbegleitete minderjährige Ausländer. " + _pers)],
-    "363401": [(sk, _t3, "Ausnahme geprüft", f"Ein Produkt für {was}: nur gegen die Summe aus 36341, 36342 und 36343 vergleichen. " + _pers, "P2, PR #414, 23.12.2026")
+    "363401": [(sk, _t3, "Ausnahme geprüft", f"Ein Produkt für {was}: nur gegen die Summe aus 36341, 36342 und 36343 vergleichen, oder als Hilfen zur Erziehung gesamt: 363301, 363302 und 363401 gegen 36331, 36332, 36341, 36342 und 36343. " + _pers, "P2, PR #414, 23.12.2026")
                for sk, was in (("36341", "§ 41"), ("36342", "§ 42"), ("36343", "§ 35a SGB VIII"))],
     "363002": [("", "kein Gegenstück", "gesperrt", "Jugendamt allgemein mit dem Personal des Sozialen Dienstes; im Saalekreis auf die Hilfeprodukte verteilt")],
     "547101": [("54711", _u3, "verwendbar", "Aufgabenträger des Straßenpersonennahverkehrs. Unterschied: Saalekreis mit Straßenbahnlinie 5. Nur den Zuschuss (Zeile 22) und nur die Summe aus 241101 und 547101 mit der Summe aus 24111 und 54711 vergleichen, weil jeder Kreis Schülerverkehr und ÖPNV anders trennt")],
     "241101": [("24111", _u3, "verwendbar", "Träger der Schülerbeförderung nach § 71 SchulG LSA. Nur den Zuschuss (Zeile 22) und nur die Summe aus 241101 und 547101 mit der Summe aus 24111 und 54711 vergleichen, weil jeder Kreis Schülerverkehr und ÖPNV anders trennt")],
     "361001": [("36111", _u3, "verwendbar", "Finanzierung nach KiFöG LSA auf Kreisebene, einschließlich übernommener Elternbeiträge und durchgereichter Landesmittel. Nur den Zuschuss vergleichen: Saalekreis bucht in 36111 auch investive Weiterleitungen (2.417.000 EUR, HH2026_T1 S. 637)")],
-    "312101": [("31211", _t3, "gesperrt", "Mansfeld-Südharz: gemeinsame Einrichtung mit eigenem Personal (3,12 Mio. EUR kommunaler Finanzierungsanteil). Saalekreis: Optionskommune mit Eigenbetrieb. Eine Ausnahme für Konto 546100 (Unterkunft) hat P nicht genehmigt (PR #414)")],
+    "312101": [("31211", _t3, "gesperrt", "Mansfeld-Südharz: gemeinsame Einrichtung mit eigenem Personal (3,12 Mio. EUR kommunaler Finanzierungsanteil). Saalekreis: Optionskommune mit Eigenbetrieb. Der Zuschuss bleibt gesperrt. Freigegeben von P2 (PR #414, 23.12.2026) ist nur der Leistungsaufwand für Unterkunft und Heizung: Konto 546100 (32.550.000 EUR, S. 581) gegen die Saalekreis-Konten 546100 und 546110 zusammen (HH2026_T1 S. 566)")],
     "312201": [("31221", "ungeprüft", "gesperrt", "Eingliederungsleistungen bei gemeinsamer Einrichtung und Optionskommune verschieden organisiert")],
     "312301": [("31231", _g3, "verwendbar", "Einmalige Leistungen nach § 24 Abs. 3 SGB II, nur Leistungsaufwand")],
     "312601": [("31261", _g3, "verwendbar", "Bildung und Teilhabe nach § 28 SGB II, nur Leistungsaufwand und Bundeserstattung")],

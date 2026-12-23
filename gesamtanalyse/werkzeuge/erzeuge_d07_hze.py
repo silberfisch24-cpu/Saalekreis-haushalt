@@ -321,7 +321,7 @@ def kapitelpfad(k_real, k_best, mass):
     aus, jahre = {}, range(2027, ZIELJAHR + 1)
     for p in PRODUKTE:
         pfad = {f: {j: netto(p, 2027) * (1 + k) ** (j - 2027) for j in jahre} for f, k in (("real", k_real), ("best", k_best))}
-        t32 = netto(p, 2025) * (1 + rate) ** 7
+        t32 = netto(p, 2027) * (1 + rate) ** 5          # B0-Konvention: Niveau Plan 2027, fünf Jahre Ist-Rate
         abst = {f: pfad[f][ZIELJAHR] - t32 for f in pfad}
         posten = []
         if p == "36331":                       # Gruppenwerkzeuge hier gebucht; bewertet wird nur die Summe der Gruppe
@@ -339,11 +339,14 @@ def kapitelpfad(k_real, k_best, mass):
             mit_personal={f: {j: r(v + pers27 * (1 + TARIF) ** (j - 2027), 4) for j, v in pfad[f].items()} for f in pfad},
             abweichung_trend=dict(
                 trend_2032=r(t32, 4),
-                trend_2032_ab_plan2027=r(netto(p, 2027) * (1 + rate) ** 5, 4),
-                trend_rechnung=(f"Ist 2025 × (1 + {rate * 100:.2f} %)^7; Rate: Zuschuss ohne Personal der Gruppe 36331, 36343, 36341, "
+                trend_2032_ab_ist2025=r(netto(p, 2025) * (1 + rate) ** 7, 4),
+                trend_rechnung=(f"Plan 2027 × (1 + {rate * 100:.2f} %)^5; Rate: Zuschuss ohne Personal der Gruppe 36331, 36343, 36341, "
                                 f"Endpunkte 2020 (vorläufig) und 2025; Inobhutnahme bis 2022 aus 36341 herausgerechnet; "
                                 f"Hinweis: Ausgleichsgerade 2020–2025 {(math.exp(b) - 1) * 100:.1f} % im Jahr").replace(".", ","),
-                einmaleffekte=[], posten=posten))
+                einmaleffekte=([dict(jahr=j, mio=r(v, 4), typ="einmalig",
+                                     beleg="Buchung: Inobhutnahme in Einrichtungen bis 2022 bei 36341, seit 2023 bei 36342 (HH2025_T1 S. 72)")
+                                for j, v in INOBHUTNAHME_36341.items() if j == 2020] if p == "36341" else []),
+                posten=posten))
         assert abs(sum(x["real_mio"] for x in posten) - abst["real"]) < 1e-3 and abs(sum(x["best_mio"] for x in posten) - abst["best"]) < 1e-3
     return aus
 

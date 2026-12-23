@@ -1604,9 +1604,9 @@
     }
    },
    "abweichung_trend": {
-    "trend_2032": 46.0185,
-    "trend_2032_ab_plan2027": 49.3516,
-    "trend_rechnung": "Ist 2025 × (1 + 9,05 %)^7; Rate: Zuschuss ohne Personal der Gruppe 36331, 36343, 36341, Endpunkte 2020 (vorläufig) und 2025; Inobhutnahme bis 2022 aus 36341 herausgerechnet; Hinweis: Ausgleichsgerade 2020–2025 8,0 % im Jahr",
+    "trend_2032": 49.3516,
+    "trend_2032_ab_ist2025": 46.0185,
+    "trend_rechnung": "Plan 2027 × (1 + 9,05 %)^5; Rate: Zuschuss ohne Personal der Gruppe 36331, 36343, 36341, Endpunkte 2020 (vorläufig) und 2025; Inobhutnahme bis 2022 aus 36341 herausgerechnet; Hinweis: Ausgleichsgerade 2020–2025 8,0 % im Jahr",
     "einmaleffekte": [],
     "posten": [
      {
@@ -1618,8 +1618,8 @@
      },
      {
       "art": "fortschreibung",
-      "real_mio": -1.5652,
-      "best_mio": -3.2948,
+      "real_mio": -4.8984,
+      "best_mio": -6.628,
       "beleg": "ohne Beleg nach B4: Zielkorridor als Steuerungsziel, Entgelte (M3), ambulante Richtwerte (M7), Revision der Heimfälle (M9), Schulbegleitung (M11)",
       "text": "Start Plan 2027, danach Kosten je Fall Tarif plus 2,6 (Best Case 1) Punkte; unbelegter Rest des Abstands"
      }
@@ -1665,15 +1665,15 @@
     }
    },
    "abweichung_trend": {
-    "trend_2032": 10.4924,
-    "trend_2032_ab_plan2027": 11.7858,
-    "trend_rechnung": "Ist 2025 × (1 + 9,05 %)^7; Rate: Zuschuss ohne Personal der Gruppe 36331, 36343, 36341, Endpunkte 2020 (vorläufig) und 2025; Inobhutnahme bis 2022 aus 36341 herausgerechnet; Hinweis: Ausgleichsgerade 2020–2025 8,0 % im Jahr",
+    "trend_2032": 11.7858,
+    "trend_2032_ab_ist2025": 10.4924,
+    "trend_rechnung": "Plan 2027 × (1 + 9,05 %)^5; Rate: Zuschuss ohne Personal der Gruppe 36331, 36343, 36341, Endpunkte 2020 (vorläufig) und 2025; Inobhutnahme bis 2022 aus 36341 herausgerechnet; Hinweis: Ausgleichsgerade 2020–2025 8,0 % im Jahr",
     "einmaleffekte": [],
     "posten": [
      {
       "art": "fortschreibung",
-      "real_mio": -0.2156,
-      "best_mio": -0.9677,
+      "real_mio": -1.5089,
+      "best_mio": -2.2611,
       "beleg": "ohne Beleg nach B4: Zielkorridor als Steuerungsziel, Entgelte (M3), ambulante Richtwerte (M7), Revision der Heimfälle (M9), Schulbegleitung (M11)",
       "text": "Start Plan 2027, danach Kosten je Fall Tarif plus 2,6 (Best Case 1) Punkte; unbelegter Rest des Abstands"
      }
@@ -1719,15 +1719,22 @@
     }
    },
    "abweichung_trend": {
-    "trend_2032": 2.3595,
-    "trend_2032_ab_plan2027": 2.8587,
-    "trend_rechnung": "Ist 2025 × (1 + 9,05 %)^7; Rate: Zuschuss ohne Personal der Gruppe 36331, 36343, 36341, Endpunkte 2020 (vorläufig) und 2025; Inobhutnahme bis 2022 aus 36341 herausgerechnet; Hinweis: Ausgleichsgerade 2020–2025 8,0 % im Jahr",
-    "einmaleffekte": [],
+    "trend_2032": 2.8587,
+    "trend_2032_ab_ist2025": 2.3595,
+    "trend_rechnung": "Plan 2027 × (1 + 9,05 %)^5; Rate: Zuschuss ohne Personal der Gruppe 36331, 36343, 36341, Endpunkte 2020 (vorläufig) und 2025; Inobhutnahme bis 2022 aus 36341 herausgerechnet; Hinweis: Ausgleichsgerade 2020–2025 8,0 % im Jahr",
+    "einmaleffekte": [
+     {
+      "jahr": 2020,
+      "mio": 0.3334,
+      "typ": "einmalig",
+      "beleg": "Buchung: Inobhutnahme in Einrichtungen bis 2022 bei 36341, seit 2023 bei 36342 (HH2025_T1 S. 72)"
+     }
+    ],
     "posten": [
      {
       "art": "fortschreibung",
-      "real_mio": 0.1333,
-      "best_mio": -0.0492,
+      "real_mio": -0.366,
+      "best_mio": -0.5484,
       "beleg": "ohne Beleg nach B4: Zielkorridor als Steuerungsziel, Entgelte (M3), ambulante Richtwerte (M7), Revision der Heimfälle (M9), Schulbegleitung (M11)",
       "text": "Start Plan 2027, danach Kosten je Fall Tarif plus 2,6 (Best Case 1) Punkte; unbelegter Rest des Abstands"
      }

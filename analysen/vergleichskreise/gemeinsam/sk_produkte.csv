@@ -1,0 +1,148 @@
+sk_produkt_nr;bezeichnung;th_nr;thema
+11111;Verwaltungssteuerung, Kreistag;01;SONST
+11112;Beschäftigtenvertretung;01;SONST
+11114;Demografiebeauftragter;01;SONST
+11115;Controlling;02;SONST
+11121;Finanzmanagement;02;SONST
+11122;Rechnungsprüfung;01;SONST
+11131;Zentrale Dienste;09;SONST
+11132;Vergabestelle;02;SONST
+11141;Personalmanagement;02;SONST
+11142;Rechtsangelegenheiten;02;SONST
+11151;Kommunalaufsicht;02;SONST
+11161;Informationsverarbeitung;02;SONST
+11162;Stabsstelle Organisation;02;SONST
+11163;Datenschutz;02;SONST
+11164;Stabsstelle für Informationssicherheit und Informationsfreiheit;02;SONST
+11171;Immobilienmanagement;09;SONST
+11172;Hochbaumanagement;09;SONST
+11182;Bürgerinformationsdienste;09;SONST
+11183;Kommunikation/Öffentlichkeitsarbeit;01;SONST
+12121;Wahlen;02;SONST
+12211;Öffentliche Ordnungsangelegenheiten und Gewerbewesen;02;SONST
+12212;Jagd- und Fischereiwesen, Waffen;02;SONST
+12231;Lebensmittelüberwachung;08;SONST
+12232;Schlachttier- und Fleischuntersuchung;08;SONST
+12241;Tierseuchenbekämpfung und Tierschutz;08;SONST
+12251;Angelegenheiten des Straßenverkehrs;03;SONST
+12261;Fahrerlaubnisse, Kfz-Angelegenheiten;03;SONST
+12271;Personenstand;02;SONST
+12272;Staatsangehörigkeitsangelegenheiten;06;SONST
+12281;Aufenthalt von Ausländern;06;SONST
+12621;Brandschutz;03;SONST
+12622;Brandsicherheitsschauen/-schutzprüfung;09;SONST
+12711;Rettungsdienst;03;SONST
+12811;Katastrophenschutz;03;SONST
+21611;"Sekundarschule ""Quer-Bunt"" - teilweise gebundene";04;SCHULE
+21612;"Sekundarschule ""Adolf Holst"" - offene Ganztagsschule";04;SCHULE
+21613;"Sekundarschule ""Saale-Elster-Auen"" Schkopau";04;SCHULE
+21615;"Sekundarschule ""August Bebel""";04;SCHULE
+21616;Sekundarschule Unteres Geiseltal;04;SCHULE
+21619;"Sekundarschule ""Johann Wolfgang von Goethe"" - offene";04;SCHULE
+21620;"Sekundarschule ""Albrecht Dürer"" - offene Ganztagsschule";04;SCHULE
+21621;"Sekundarschule ""Prof. Otto Schmeil"" - offene Ganztagsschule";04;SCHULE
+21622;"Sekundarschule ""An der Doppelkapelle"" - teilgebundene";04;SCHULE
+21624;"Sekundarschule ""An der Weinstraße"" - teilweise gebundene";04;SCHULE
+21625;"Sekundarschule ""Am Petersberg"" - vollständig gebundene";04;SCHULE
+21711;"Gymnasium ""J. G. Herder""";04;SCHULE
+21712;Domgymnasium - offene Ganztagsschule;04;SCHULE
+21713;Burgstadt Gymnasium Querfurt;04;SCHULE
+21714;Burg-Gymnasium Wettin;04;SCHULE
+21715;Gymnasium Landsberg - teilweise gebundene Ganztagsschule;04;SCHULE
+21911;Gemeinschaftsschule J. G. Borlach - offene Ganztagsschule -;04;SCHULE
+21912;"Gemeinschaftsschule ""Goethe-Schule Bad Lauchstädt"" -";04;SCHULE
+21913;"Gemeinschaftsschule ""Bertolt Brecht"" - Ganztagsschule";04;SCHULE
+21914;"Gemeinschaftsschule ""Würdetal"" Teutschenthal";04;SCHULE
+22111;Schule am Südpark Förderschule (L);04;SCHULE
+22116;"Förderschule ""Heinrich Kielhorn"" Großkayna";04;SCHULE
+22117;Regenbogenschule Landsberg;04;SCHULE
+22118;GB Schule Merseburg/ Mücheln;04;SCHULE
+23111;Berufsbildende Schulen des Landkreises Saalekreis;04;SCHULE
+24111;Schülerbeförderung;04;SBEF
+24211;Ausbildungsförderung;04;SCHULE
+24321;Zentrale schulbezogene Leistungen;04;SCHULE
+24322;Medienzentrum;04;SCHULE
+25211;Kulturhistorisches Museum Schloss Merseburg;05;KULTUR
+25212;Burg Querfurt;05;KULTUR
+25213;Kreisbauernmuseum;05;KULTUR
+26311;"Kreismusikschule ""J. J. Quantz"" Merseburg";05;KULTUR
+26312;"Kreismusikschule ""J. J. Quantz"" Außenstelle Querfurt";05;KULTUR
+26313;"Kreismusikschule ""Carl Loewe"" Halle";05;KULTUR
+27111;Kreisvolkshochschule Saalekreis;04;KULTUR
+28121;Kulturförderung;05;KULTUR
+31111;Hilfe zum Lebensunterhalt (3. Kap. SGB XII);06;SOZ
+31121;Hilfe zur Pflege (7. Kap. SGB XII);06;SOZ
+31141;Hilfe zur Gesundheit (5. Kap. SGB XII);06;KRH
+31151;Hilfe zur Überwindung besonderer sozialer Schwierigkeiten und;06;SOZ
+31161;Grundsicherung im Alter und bei Erwerbsminderung (4. Kap.;06;SOZ
+31211;Leistungen für Unterkunft und Heizung;06;KDU
+31221;Eingliederungsleistungen;06;KDU
+31231;Einmalige Leistungen;06;KDU
+31241;Arbeitslosengeld II (ohne KdU)/Optionsgemeinde;06;KDU
+31251;Eingliederungsleistungen/Optionsgemeinde;06;KDU
+31261;Leistungen für Bildung und Teilhabe nach § 28 SGB II;06;KDU
+31311;Leistungen in besonderen Fällen nach § 2 AsylbLG;06;ASYL
+31321;Grundleistungen nach § 3 AsylbLG;06;ASYL
+31322;ZAST Grundleistungen nach § 3 AsylbLG - notwendiger;06;ASYL
+31331;Leistungen bei Krankheit, Schwangerschaft und Geburt nach § 4;06;ASYL
+31341;Arbeitsangelegenheiten nach § 5 AsylbLG;06;ASYL
+31342;ZAST Arbeitsangelegenheiten nach § 5 AsylbLG;06;ASYL
+31351;Sonstige Leistungen nach § 6 AsylbLG;06;ASYL
+31411;Eingliederungshilfe nach SGB IX;06;EGH
+33111;Förderung von Trägern der Wohlfahrtspflege: laufende;06;SOZ
+34111;Unterhaltsvorschussleistungen;07;UVG
+34311;Betreuungsleistungen;06;SOZ
+34411;Hilfen für politische Häftlinge;06;SOZ
+34511;Leistungen für Bildung und Teilhabe nach BKGG;06;SOZ
+34611;Wohngeld;06;WOGG
+35171;Sonstige soziale Angelegenheiten - Schuldnerberatung;06;SOZ
+35172;Sonstige soziale Angelegenheiten - Stabstelle Soziale Steuerung;06;SOZ
+36111;Förderung von Kindern in Tageseinrichtungen/Tagespflege §§;07;KITA
+36231;Internationale Jugendarbeit;07;SONST
+36251;Sonstige Jugendarbeit;07;SONST
+36311;Jugendsozialarbeit, erzieherischer Kinder- und Jugendschutz;07;SONST
+36321;Weitere Maßnahmen der Kinder-, Jugend- und Familienhilfe;07;SONST
+36331;Hilfen zur Erziehung;07;HZE
+36332;Hilfen für unbegleitete minderjährige Flüchtlinge;07;HZE
+36341;Hilfen für junge Volljährige, Inobhutnahme;07;HZE
+36342;Vorläufige Maßnahmen zum Schutz von Kindern und Jugendlichen,;07;HZE
+36343;Eingliederungshilfe für seelisch behinderte Kinder und;07;HZE
+36351;Beistandschaft;07;SONST
+36352;Adoptionsvermittlung;07;SONST
+36353;Jugendgerichtshilfen;07;SONST
+36354;Amtspflegschaft, Amtsvormundschaft;07;SONST
+36363;Ausgaben für sonstige Maßnahmen;07;SONST
+36371;Bundeselterngeld;07;SONST
+36711;Schülerwohnheim Leuna;04;SONST
+36712;Schülerwohnheim Burg Wettin;04;SONST
+41411;Gesundheitsförderung;08;SONST
+41431;Gesundheitshilfe;08;SONST
+41441;Gesundheitsschutz;08;SONST
+41442;Impfzentrum;08;SONST
+42111;Förderung des Sports;05;KULTUR
+42411;Merseburger Rischmühlen-Halle;04;KULTUR
+42412;Mehrzweckhalle Querfurt;04;KULTUR
+42413;Turnhalle Dürerstraße Merseburg;04;KULTUR
+42414;Sporthalle Wettin;04;KULTUR
+42415;Sporthalle Landsberg;04;KULTUR
+42416;Zweifeldsporthalle Bad Dürrenberg;04;KULTUR
+51111;Räumliche Planung;09;SONST
+51151;Grundstücksneuordnung und grundstücksbezogene;02;SONST
+52111;Aufgaben der Bauordnung und Bauaufsicht;09;SONST
+52211;Wohnungsbauförderung;09;SONST
+52311;Denkmalschutz und Denkmalpflege;09;SONST
+53611;Breitband;05;SONST
+53710;Abfallwirtschaft;09;SONST
+53711;BgA duale Systeme;09;SONST
+54211;Bau und Unterhaltung der Kreisstraßen;09;SONST
+54711;ÖPNV;06;OEPNV
+55211;Öffentliche Gewässer / Wasserbauliche Anlagen;09;SONST
+55411;Naturschutz und Landschaftspflege;09;SONST
+55511;Land- und Forstwirtschaft;09;SONST
+56141;Immissionsschutz;09;SONST
+56151;Altlastbedingte Gefahren, Bodenschutz und Abfall;09;SONST
+57111;Wirtschaftsförderung;05;SONST
+57311;Wirtschaftliche Unternehmen;01;SONST
+57511;Tourismus;05;KULTUR
+61111;Steuern, allgemeine Zuweisungen, allgemeine Umlagen;10;KU
+61211;Sonstige allgemeine Finanzwirtschaft;10;SONST

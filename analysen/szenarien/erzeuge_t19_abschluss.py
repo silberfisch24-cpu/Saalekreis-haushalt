@@ -41,9 +41,9 @@ PARAMETER = {
     # Nur 2032 liegt vor (/mnt/project-files/t25/varianten/Personalstrategie_2027_2026-12-22.md): realistisch 12,5 + 1,9,
     # Best Case 20,2. Bis T25 Jahreswerte liefert: gleichmäßiger Anstieg 2028→2032 [A].
     'personal_2032': {'realistisch': 12.5 + 1.9, 'best': 20.2},
-    # Jahrespfad T25 (Personalstrategie_2027_Jahrespfad.csv, 22.12.2026; Netto-Stopp + kleinere Schritte, Einsparung positiv)
-    'personal_jahre': {'realistisch': {2028: 0.90, 2029: 3.31, 2030: 6.78, 2031: 10.55, 2032: 14.39},
-                       'best': {2028: 2.52, 2029: 6.39, 2030: 10.77, 2031: 15.36, 2032: 20.17}},
+    # Jahrespfad T25 aus analysen/szenarien/personal_t25.json (gemeinsam mit Kassenkredit und Zielpfad)
+    'personal_jahre': {f: {int(j): v for j, v in d.items()} for f, d in json.load(open(os.path.join(
+        ROOT, 'analysen', 'szenarien', 'personal_t25.json'), encoding='utf-8')).items() if f != 'quelle'},
     # Kreisumlage: Punkte je Jahr (1 Punkt = 1 % der Umlagegrundlagen, wächst mit der Umlage; T19 punkt()).
     'kreisumlage_punkte': {'realistisch': {2028: 4, 2029: 4, 2030: 7, 2031: 7, 2032: 10},   # gestuft wie Teil 1.2
                            'realistisch ohne Kreisumlage': {2028: 0, 2029: 0, 2030: 0, 2031: 0, 2032: 0},

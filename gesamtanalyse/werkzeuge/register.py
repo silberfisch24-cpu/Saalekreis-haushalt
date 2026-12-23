@@ -39,14 +39,14 @@ PFLICHT_STECKBRIEF = ["id", "teil", "titel", "rechtsbindung", "status"]
 PFLICHT_SONDERKAPITEL = PFLICHT_STECKBRIEF + ["produkte"]
 PFLICHT_TEILSEITE = ["id", "teil", "titel"]                   # Status und Rechtsbindung führt das Sonderkapitel   # DOKUPRAXIS A5: Bereich über mehrere Produkte
 SONDERKAPITEL_ID = re.compile(r"D(\d\d)-([A-Z][A-Z0-9]*)")     # z. B. D07-HZE
-ANHANG_ID = re.compile(r"AH-(?:\d\d|[A-Z][A-Z0-9]*)")             # DOKUPRAXIS D: AH-<Kapitel-ID>, alt AH-01…03
+ANHANG_ID = re.compile(r"AH-(?:\d\d|[A-Z][A-Z0-9]*(?:-[A-Z][A-Z0-9]*)?)")   # auch AH-D07-KITA; DOKUPRAXIS D: AH-<Kapitel-ID>, alt AH-01…03
 TEILSEITE_ID = re.compile(r"(D\d\d-[A-Z][A-Z0-9]*)-(\d+)")     # weitere Seite eines Sonderkapitels, z. B. D07-HZE-2
 PFLICHT_KAPITEL = ["id", "teil", "titel", "status"]
 PFLICHT_ANHANG = PFLICHT_KAPITEL + ["dient"]        # DOKUPRAXIS §8
 BILDER = {".svg", ".png", ".jpg", ".jpeg", ".webp"}
 
 ERLAUBT = {
-    "teil": ["1", "2", "3", "4", "5", "6", "0", "A", "B", "C", "V", "D", "E", "F", "AH"],
+    "teil": ["1", "2", "3", "4", "5", "6", "0", "A", "B", "C", "V", "K", "D", "E", "F", "AH"],
     "rechtsbindung": ["echte Pflicht", "Pflicht mit Spielraum", "freiwillig"],
     "status": ["Entwurf", "QA", "P", "vorläufig abgeschlossen", "gemergt", "abgenommen"],
     "stufe": ["voll", "kurz", "Sammelzeile", "Sonderkapitel"],
@@ -59,8 +59,8 @@ UEBERSICHT = ("0_einleitung/00_uebersicht.md", "0-00")   # Wegweiser vor Teil 1 
 HORIZONT = 2032                            # Zielhorizont der Konsolidierung
 EINLEITUNG = {"1": "1_problemstellung", "2": "2_zielsetzung", "3": "3_handlungsrahmen", "4": "4_leitlinien",
               "5": "5_grundprinzipien", "6": "6_grundannahmen"}         # Einleitungsteil 1–6 (Christian 17.12.; 3/4 getauscht 18.12.)
-REIHENFOLGE = "1234560ABCVDEF"                       # V = Vermögen, Investitionen, Förderung (Christian 20.12.2026)
-TEILE_ORDNER = {**{n: f"0_einleitung/{o}" for n, o in EINLEITUNG.items()}, "0": "0_massstab", "AH": "anhang", "A": "A_datenlage", "B": "B_gesamtlage", "C": "C_risiken_szenarien", "V": "V_vermoegen",
+REIHENFOLGE = "1234560ABCVKDEF"                      # V = Vermögen, Investitionen, Förderung (Christian 20.12.2026); K = Klinikum (Christian 22.12.2026)
+TEILE_ORDNER = {**{n: f"0_einleitung/{o}" for n, o in EINLEITUNG.items()}, "0": "0_massstab", "AH": "anhang", "A": "A_datenlage", "B": "B_gesamtlage", "C": "C_risiken_szenarien", "V": "V_vermoegen", "K": "K_klinikum",
                 "D": "D_einzelanalysen", "E": "E_querschnitt", "F": "F_gesamtdokument"}
 
 

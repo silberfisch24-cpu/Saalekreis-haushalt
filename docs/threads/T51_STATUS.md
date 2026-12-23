@@ -5,6 +5,7 @@
 ## Ergebnis (vorläufig)
 - 17 Produkte (ohne 11171, 11172, 57311). Zuschuss Ist 2025 17,3 Mio. EUR, +30 % seit 2020; 80 % des Anstiegs sind Personal.
 - Pfad ohne Personal: Plan 2027 7,61; 2032 8,87 (3,1 % im Jahr), realistisch = Best Case; ungünstig 10,6 (7,0 %). Angesetzte Maßnahmen: 0.
+- Ist-Trend (linear, B0) 2032 5,65; Pfad 8,87 = Trend +2,30 belegt durch Plan 2027 (`entwicklung`) +0,92 `fortschreibung`.
 - Zielpfad 2032 9,04: Reserve 0,17. Bleiben die vier Posten, die nur die Finanzplanung 2028 senkt, dauerhaft, liegt der Pfad 0,18 darüber.
 - Sprung Ist 2025 → Plan 2027 (+9,1): 4,1 sind Verlagerungen (Versorgung der Beamten 2,2; Personal Schul-IT 1,2; Fachverfahren 0,6). IT ohne Personal +2,2, übriges Personal +1,8, übrige Sachkosten +1,1.
 - 11141: kein echter Anstieg. Konto 502100 ist 2027 gesammelt veranschlagt (+2,7), die übrigen Produkte sinken um 2,4.

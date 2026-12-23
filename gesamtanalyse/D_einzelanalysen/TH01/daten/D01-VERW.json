@@ -985,23 +985,23 @@
     }
    },
    "abweichung_trend": {
-    "trend_2032": 0.6658,
-    "trend_rechnung": "Ist 2025 0,457 Mio. EUR ohne Personal × (1 + 5,5 %)^7, Wachstum 2020–2025; gemeinsames Wachstum der 16 übrigen Produkte; ohne Fachverfahren, die ab Plan 2026 bei 11161 stehen",
+    "trend_2032": 0.5037,
+    "trend_rechnung": "Ist 2025 0,457 + 7 × 0,0067 Mio. EUR ohne Personal, linear aus Ist 2020 und Ist 2025; ohne Fachverfahren, die ab Plan 2026 bei 11161 stehen; bewertet wird nur die Summe der 16 übrigen Produkte",
     "einmaleffekte": [],
     "posten": [
      {
-      "art": "fortschreibung",
-      "real_mio": -0.0127,
-      "best_mio": -0.0127,
-      "beleg": "HH2027_T1, Teilergebnisplan des Produkts",
-      "text": "Abstand des Plans 2027 zum Trend 2027 (Sprung im Plan); Gründe genannt, Beträge nicht belegt"
+      "art": "entwicklung",
+      "real_mio": 0.0258,
+      "best_mio": 0.0258,
+      "beleg": "HH2027_T1 S. 286",
+      "text": "Höhere Kosten laut Plan 2027 gegenüber dem Trend 2027, ohne die Ausgaben, die ab 2028 wegfallen"
      },
      {
       "art": "fortschreibung",
-      "real_mio": -0.0663,
-      "best_mio": -0.0663,
+      "real_mio": 0.0573,
+      "best_mio": 0.0573,
       "beleg": "Rechenregeln des Kapitels (3,5 % im Jahr, Finanzplanung für Abschreibung)",
-      "text": "Verlauf 2027 bis 2032 gegenüber dem Trend, einschließlich wegfallender einmaliger Ausgaben 2027"
+      "text": "Verlauf 2027 bis 2032 gegenüber dem Trend"
      }
     ]
    }
@@ -1028,23 +1028,23 @@
     }
    },
    "abweichung_trend": {
-    "trend_2032": 0.0263,
-    "trend_rechnung": "Ist 2025 0,018 Mio. EUR ohne Personal × (1 + 5,5 %)^7, Wachstum 2020–2025; gemeinsames Wachstum der 16 übrigen Produkte; ohne Fachverfahren, die ab Plan 2026 bei 11161 stehen",
+    "trend_2032": 0.04,
+    "trend_rechnung": "Ist 2025 0,018 + 7 × 0,0031 Mio. EUR ohne Personal, linear aus Ist 2020 und Ist 2025; ohne Fachverfahren, die ab Plan 2026 bei 11161 stehen; bewertet wird nur die Summe der 16 übrigen Produkte",
     "einmaleffekte": [],
     "posten": [
      {
-      "art": "fortschreibung",
-      "real_mio": -0.0075,
-      "best_mio": -0.0075,
-      "beleg": "HH2027_T1, Teilergebnisplan des Produkts",
-      "text": "Abstand des Plans 2027 zum Trend 2027 (Sprung im Plan); Gründe genannt, Beträge nicht belegt"
+      "art": "entwicklung",
+      "real_mio": -0.0117,
+      "best_mio": -0.0117,
+      "beleg": "HH2027_T1 S. 289",
+      "text": "Höhere Kosten laut Plan 2027 gegenüber dem Trend 2027, ohne die Ausgaben, die ab 2028 wegfallen"
      },
      {
       "art": "fortschreibung",
-      "real_mio": -0.0012,
-      "best_mio": -0.0012,
+      "real_mio": -0.0107,
+      "best_mio": -0.0107,
       "beleg": "Rechenregeln des Kapitels (3,5 % im Jahr, Finanzplanung für Abschreibung)",
-      "text": "Verlauf 2027 bis 2032 gegenüber dem Trend, einschließlich wegfallender einmaliger Ausgaben 2027"
+      "text": "Verlauf 2027 bis 2032 gegenüber dem Trend"
      }
     ]
    }
@@ -1072,23 +1072,23 @@
    },
    "wirkung_bezug": "25 % weniger freiwillige Leistungen im Sparbündel der Szenarien, hier nicht enthalten",
    "abweichung_trend": {
-    "trend_2032": 0.0464,
-    "trend_rechnung": "Ist 2025 0,032 Mio. EUR ohne Personal × (1 + 5,5 %)^7, Wachstum 2020–2025; gemeinsames Wachstum der 16 übrigen Produkte; ohne Fachverfahren, die ab Plan 2026 bei 11161 stehen",
+    "trend_2032": 0.0438,
+    "trend_rechnung": "Ist 2025 0,032 + 7 × 0,0017 Mio. EUR ohne Personal, linear aus Ist 2020 und Ist 2025; ohne Fachverfahren, die ab Plan 2026 bei 11161 stehen; bewertet wird nur die Summe der 16 übrigen Produkte",
     "einmaleffekte": [],
     "posten": [
      {
-      "art": "fortschreibung",
-      "real_mio": 0.0166,
-      "best_mio": 0.0166,
-      "beleg": "HH2027_T1, Teilergebnisplan des Produkts",
-      "text": "Abstand des Plans 2027 zum Trend 2027 (Sprung im Plan); Gründe genannt, Beträge nicht belegt"
+      "art": "entwicklung",
+      "real_mio": 0.0168,
+      "best_mio": 0.0168,
+      "beleg": "HH2027_T1 S. 292",
+      "text": "Höhere Kosten laut Plan 2027 gegenüber dem Trend 2027, ohne die Ausgaben, die ab 2028 wegfallen"
      },
      {
       "art": "fortschreibung",
-      "real_mio": 0.0137,
-      "best_mio": 0.0137,
+      "real_mio": 0.0161,
+      "best_mio": 0.0161,
       "beleg": "Rechenregeln des Kapitels (3,5 % im Jahr, Finanzplanung für Abschreibung)",
-      "text": "Verlauf 2027 bis 2032 gegenüber dem Trend, einschließlich wegfallender einmaliger Ausgaben 2027"
+      "text": "Verlauf 2027 bis 2032 gegenüber dem Trend"
      }
     ]
    }
@@ -1116,22 +1116,22 @@
    },
    "abweichung_trend": {
     "trend_2032": 0.0,
-    "trend_rechnung": "Ist 2025 0,000 Mio. EUR ohne Personal × (1 + 5,5 %)^7, Wachstum 2020–2025; gemeinsames Wachstum der 16 übrigen Produkte; ohne Fachverfahren, die ab Plan 2026 bei 11161 stehen",
+    "trend_rechnung": "Ist 2025 0,000 + 7 × 0,0000 Mio. EUR ohne Personal, linear aus Ist 2020 und Ist 2025; ohne Fachverfahren, die ab Plan 2026 bei 11161 stehen; bewertet wird nur die Summe der 16 übrigen Produkte",
     "einmaleffekte": [],
     "posten": [
      {
-      "art": "fortschreibung",
+      "art": "entwicklung",
       "real_mio": 0.0083,
       "best_mio": 0.0083,
-      "beleg": "HH2027_T1, Teilergebnisplan des Produkts",
-      "text": "Abstand des Plans 2027 zum Trend 2027 (Sprung im Plan); Gründe genannt, Beträge nicht belegt"
+      "beleg": "HH2027_T1 S. 307",
+      "text": "Höhere Kosten laut Plan 2027 gegenüber dem Trend 2027, ohne die Ausgaben, die ab 2028 wegfallen"
      },
      {
       "art": "fortschreibung",
       "real_mio": 0.0013,
       "best_mio": 0.0013,
       "beleg": "Rechenregeln des Kapitels (3,5 % im Jahr, Finanzplanung für Abschreibung)",
-      "text": "Verlauf 2027 bis 2032 gegenüber dem Trend, einschließlich wegfallender einmaliger Ausgaben 2027"
+      "text": "Verlauf 2027 bis 2032 gegenüber dem Trend"
      }
     ]
    }
@@ -1158,23 +1158,23 @@
     }
    },
    "abweichung_trend": {
-    "trend_2032": -0.7014,
-    "trend_rechnung": "Ist 2025 −0,482 Mio. EUR ohne Personal × (1 + 5,5 %)^7, Wachstum 2020–2025; gemeinsames Wachstum der 16 übrigen Produkte; ohne Fachverfahren, die ab Plan 2026 bei 11161 stehen",
+    "trend_2032": -0.6547,
+    "trend_rechnung": "Ist 2025 −0,482 + 7 × −0,0247 Mio. EUR ohne Personal, linear aus Ist 2020 und Ist 2025; ohne Fachverfahren, die ab Plan 2026 bei 11161 stehen; bewertet wird nur die Summe der 16 übrigen Produkte",
     "einmaleffekte": [],
     "posten": [
      {
-      "art": "fortschreibung",
-      "real_mio": 0.0687,
-      "best_mio": 0.0687,
-      "beleg": "HH2027_T1, Teilergebnisplan des Produkts",
-      "text": "Abstand des Plans 2027 zum Trend 2027 (Sprung im Plan); Gründe genannt, Beträge nicht belegt"
+      "art": "entwicklung",
+      "real_mio": 0.0635,
+      "best_mio": 0.0635,
+      "beleg": "HH2027_T1 S. 310",
+      "text": "Höhere Kosten laut Plan 2027 gegenüber dem Trend 2027, ohne die Ausgaben, die ab 2028 wegfallen"
      },
      {
       "art": "fortschreibung",
-      "real_mio": 0.1843,
-      "best_mio": 0.1843,
+      "real_mio": 0.1428,
+      "best_mio": 0.1428,
       "beleg": "Rechenregeln des Kapitels (3,5 % im Jahr, Finanzplanung für Abschreibung)",
-      "text": "Verlauf 2027 bis 2032 gegenüber dem Trend, einschließlich wegfallender einmaliger Ausgaben 2027"
+      "text": "Verlauf 2027 bis 2032 gegenüber dem Trend"
      }
     ]
    }
@@ -1201,23 +1201,23 @@
     }
    },
    "abweichung_trend": {
-    "trend_2032": -0.1749,
-    "trend_rechnung": "Ist 2025 −0,120 Mio. EUR ohne Personal × (1 + 5,5 %)^7, Wachstum 2020–2025; gemeinsames Wachstum der 16 übrigen Produkte; ohne Fachverfahren, die ab Plan 2026 bei 11161 stehen",
+    "trend_2032": -0.0669,
+    "trend_rechnung": "Ist 2025 −0,120 + 7 × 0,0076 Mio. EUR ohne Personal, linear aus Ist 2020 und Ist 2025; ohne Fachverfahren, die ab Plan 2026 bei 11161 stehen; bewertet wird nur die Summe der 16 übrigen Produkte",
     "einmaleffekte": [],
     "posten": [
      {
-      "art": "fortschreibung",
-      "real_mio": -0.0293,
-      "best_mio": -0.0293,
-      "beleg": "HH2027_T1, Teilergebnisplan des Produkts",
-      "text": "Abstand des Plans 2027 zum Trend 2027 (Sprung im Plan); Gründe genannt, Beträge nicht belegt"
+      "art": "entwicklung",
+      "real_mio": -0.0581,
+      "best_mio": -0.0581,
+      "beleg": "HH2027_T1 S. 296",
+      "text": "Höhere Kosten laut Plan 2027 gegenüber dem Trend 2027, ohne die Ausgaben, die ab 2028 wegfallen"
      },
      {
       "art": "fortschreibung",
-      "real_mio": 0.0651,
-      "best_mio": 0.0651,
+      "real_mio": -0.0141,
+      "best_mio": -0.0141,
       "beleg": "Rechenregeln des Kapitels (3,5 % im Jahr, Finanzplanung für Abschreibung)",
-      "text": "Verlauf 2027 bis 2032 gegenüber dem Trend, einschließlich wegfallender einmaliger Ausgaben 2027"
+      "text": "Verlauf 2027 bis 2032 gegenüber dem Trend"
      }
     ]
    }
@@ -1244,23 +1244,23 @@
     }
    },
    "abweichung_trend": {
-    "trend_2032": 0.5458,
-    "trend_rechnung": "Ist 2025 0,375 Mio. EUR ohne Personal × (1 + 5,5 %)^7, Wachstum 2020–2025; gemeinsames Wachstum der 16 übrigen Produkte; ohne Fachverfahren, die ab Plan 2026 bei 11161 stehen",
+    "trend_2032": 0.4834,
+    "trend_rechnung": "Ist 2025 0,375 + 7 × 0,0155 Mio. EUR ohne Personal, linear aus Ist 2020 und Ist 2025; ohne Fachverfahren, die ab Plan 2026 bei 11161 stehen; bewertet wird nur die Summe der 16 übrigen Produkte",
     "einmaleffekte": [],
     "posten": [
      {
-      "art": "fortschreibung",
-      "real_mio": -0.0612,
-      "best_mio": -0.0612,
-      "beleg": "HH2027_T1, Teilergebnisplan des Produkts",
-      "text": "Abstand des Plans 2027 zum Trend 2027 (Sprung im Plan); Gründe genannt, Beträge nicht belegt"
+      "art": "entwicklung",
+      "real_mio": -0.0497,
+      "best_mio": -0.0497,
+      "beleg": "HH2027_T1 S. 713",
+      "text": "Höhere Kosten laut Plan 2027 gegenüber dem Trend 2027, ohne die Ausgaben, die ab 2028 wegfallen"
      },
      {
       "art": "fortschreibung",
-      "real_mio": -0.0558,
-      "best_mio": -0.0558,
+      "real_mio": -0.0049,
+      "best_mio": -0.0049,
       "beleg": "Rechenregeln des Kapitels (3,5 % im Jahr, Finanzplanung für Abschreibung)",
-      "text": "Verlauf 2027 bis 2032 gegenüber dem Trend, einschließlich wegfallender einmaliger Ausgaben 2027"
+      "text": "Verlauf 2027 bis 2032 gegenüber dem Trend"
      }
     ]
    }
@@ -1287,23 +1287,23 @@
     }
    },
    "abweichung_trend": {
-    "trend_2032": -0.0549,
-    "trend_rechnung": "Ist 2025 −0,038 Mio. EUR ohne Personal × (1 + 5,5 %)^7, Wachstum 2020–2025; gemeinsames Wachstum der 16 übrigen Produkte; ohne Fachverfahren, die ab Plan 2026 bei 11161 stehen",
+    "trend_2032": -0.0487,
+    "trend_rechnung": "Ist 2025 −0,038 + 7 × −0,0016 Mio. EUR ohne Personal, linear aus Ist 2020 und Ist 2025; ohne Fachverfahren, die ab Plan 2026 bei 11161 stehen; bewertet wird nur die Summe der 16 übrigen Produkte",
     "einmaleffekte": [],
     "posten": [
      {
-      "art": "fortschreibung",
-      "real_mio": 0.006,
-      "best_mio": 0.006,
-      "beleg": "HH2027_T1, Teilergebnisplan des Produkts",
-      "text": "Abstand des Plans 2027 zum Trend 2027 (Sprung im Plan); Gründe genannt, Beträge nicht belegt"
+      "art": "entwicklung",
+      "real_mio": 0.0049,
+      "best_mio": 0.0049,
+      "beleg": "HH2027_T1 S. 313",
+      "text": "Höhere Kosten laut Plan 2027 gegenüber dem Trend 2027, ohne die Ausgaben, die ab 2028 wegfallen"
      },
      {
       "art": "fortschreibung",
-      "real_mio": 0.0122,
-      "best_mio": 0.0122,
+      "real_mio": 0.0071,
+      "best_mio": 0.0071,
       "beleg": "Rechenregeln des Kapitels (3,5 % im Jahr, Finanzplanung für Abschreibung)",
-      "text": "Verlauf 2027 bis 2032 gegenüber dem Trend, einschließlich wegfallender einmaliger Ausgaben 2027"
+      "text": "Verlauf 2027 bis 2032 gegenüber dem Trend"
      }
     ]
    }
@@ -1330,23 +1330,23 @@
     }
    },
    "abweichung_trend": {
-    "trend_2032": 0.6366,
-    "trend_rechnung": "Ist 2025 0,437 Mio. EUR ohne Personal × (1 + 5,5 %)^7, Wachstum 2020–2025; gemeinsames Wachstum der 16 übrigen Produkte; ohne Fachverfahren, die ab Plan 2026 bei 11161 stehen",
+    "trend_2032": 0.588,
+    "trend_rechnung": "Ist 2025 0,437 + 7 × 0,0216 Mio. EUR ohne Personal, linear aus Ist 2020 und Ist 2025; ohne Fachverfahren, die ab Plan 2026 bei 11161 stehen; bewertet wird nur die Summe der 16 übrigen Produkte",
     "einmaleffekte": [],
     "posten": [
      {
-      "art": "fortschreibung",
-      "real_mio": 0.5932,
-      "best_mio": 0.5932,
-      "beleg": "HH2027_T1, Teilergebnisplan des Produkts",
-      "text": "Abstand des Plans 2027 zum Trend 2027 (Sprung im Plan); Gründe genannt, Beträge nicht belegt"
+      "art": "entwicklung",
+      "real_mio": 0.4278,
+      "best_mio": 0.4278,
+      "beleg": "HH2027_T1 S. 316",
+      "text": "Höhere Kosten laut Plan 2027 gegenüber dem Trend 2027, ohne die Ausgaben, die ab 2028 wegfallen"
      },
      {
       "art": "fortschreibung",
-      "real_mio": -0.1126,
-      "best_mio": -0.1126,
+      "real_mio": 0.1014,
+      "best_mio": 0.1014,
       "beleg": "Rechenregeln des Kapitels (3,5 % im Jahr, Finanzplanung für Abschreibung)",
-      "text": "Verlauf 2027 bis 2032 gegenüber dem Trend, einschließlich wegfallender einmaliger Ausgaben 2027"
+      "text": "Verlauf 2027 bis 2032 gegenüber dem Trend"
      }
     ]
    }
@@ -1373,23 +1373,23 @@
     }
    },
    "abweichung_trend": {
-    "trend_2032": -0.0017,
-    "trend_rechnung": "Ist 2025 −0,001 Mio. EUR ohne Personal × (1 + 5,5 %)^7, Wachstum 2020–2025; gemeinsames Wachstum der 16 übrigen Produkte; ohne Fachverfahren, die ab Plan 2026 bei 11161 stehen",
+    "trend_2032": -0.0422,
+    "trend_rechnung": "Ist 2025 −0,001 + 7 × −0,0059 Mio. EUR ohne Personal, linear aus Ist 2020 und Ist 2025; ohne Fachverfahren, die ab Plan 2026 bei 11161 stehen; bewertet wird nur die Summe der 16 übrigen Produkte",
     "einmaleffekte": [],
     "posten": [
      {
-      "art": "fortschreibung",
-      "real_mio": 0.0782,
-      "best_mio": 0.0782,
-      "beleg": "HH2027_T1, Teilergebnisplan des Produkts",
-      "text": "Abstand des Plans 2027 zum Trend 2027 (Sprung im Plan); Gründe genannt, Beträge nicht belegt"
+      "art": "entwicklung",
+      "real_mio": 0.0348,
+      "best_mio": 0.0348,
+      "beleg": "HH2027_T1 S. 319",
+      "text": "Höhere Kosten laut Plan 2027 gegenüber dem Trend 2027, ohne die Ausgaben, die ab 2028 wegfallen"
      },
      {
       "art": "fortschreibung",
-      "real_mio": -0.0447,
-      "best_mio": -0.0447,
+      "real_mio": 0.0392,
+      "best_mio": 0.0392,
       "beleg": "Rechenregeln des Kapitels (3,5 % im Jahr, Finanzplanung für Abschreibung)",
-      "text": "Verlauf 2027 bis 2032 gegenüber dem Trend, einschließlich wegfallender einmaliger Ausgaben 2027"
+      "text": "Verlauf 2027 bis 2032 gegenüber dem Trend"
      }
     ]
    }
@@ -1416,23 +1416,23 @@
     }
    },
    "abweichung_trend": {
-    "trend_2032": 0.038,
-    "trend_rechnung": "Ist 2025 0,026 Mio. EUR ohne Personal × (1 + 5,5 %)^7, Wachstum 2020–2025; gemeinsames Wachstum der 16 übrigen Produkte; ohne Fachverfahren, die ab Plan 2026 bei 11161 stehen",
+    "trend_2032": 0.042,
+    "trend_rechnung": "Ist 2025 0,026 + 7 × 0,0023 Mio. EUR ohne Personal, linear aus Ist 2020 und Ist 2025; ohne Fachverfahren, die ab Plan 2026 bei 11161 stehen; bewertet wird nur die Summe der 16 übrigen Produkte",
     "einmaleffekte": [],
     "posten": [
      {
-      "art": "fortschreibung",
-      "real_mio": -0.0276,
-      "best_mio": -0.0276,
-      "beleg": "HH2027_T1, Teilergebnisplan des Produkts",
-      "text": "Abstand des Plans 2027 zum Trend 2027 (Sprung im Plan); Gründe genannt, Beträge nicht belegt"
+      "art": "entwicklung",
+      "real_mio": -0.0292,
+      "best_mio": -0.0292,
+      "beleg": "HH2027_T1 S. 322",
+      "text": "Höhere Kosten laut Plan 2027 gegenüber dem Trend 2027, ohne die Ausgaben, die ab 2028 wegfallen"
      },
      {
       "art": "fortschreibung",
-      "real_mio": -0.0093,
-      "best_mio": -0.0093,
+      "real_mio": -0.0117,
+      "best_mio": -0.0117,
       "beleg": "Rechenregeln des Kapitels (3,5 % im Jahr, Finanzplanung für Abschreibung)",
-      "text": "Verlauf 2027 bis 2032 gegenüber dem Trend, einschließlich wegfallender einmaliger Ausgaben 2027"
+      "text": "Verlauf 2027 bis 2032 gegenüber dem Trend"
      }
     ]
    }
@@ -1459,23 +1459,23 @@
     }
    },
    "abweichung_trend": {
-    "trend_2032": 4.9967,
-    "trend_rechnung": "Ist 2025 3,588 Mio. EUR ohne Personal × (1 + 4,8 %)^7, Wachstum 2020–2025; eigenes Wachstum; einschließlich Miete und Wartung der Fachverfahren, die im Ist bei den Fachämtern gebucht sind",
+    "trend_2032": 4.6462,
+    "trend_rechnung": "Ist 2025 3,588 + 7 × 0,1512 Mio. EUR ohne Personal, linear aus Ist 2020 und Ist 2025; einschließlich Miete und Wartung der Fachverfahren, die im Ist bei den Fachämtern gebucht sind",
     "einmaleffekte": [],
     "posten": [
      {
-      "art": "fortschreibung",
-      "real_mio": 1.8336,
-      "best_mio": 1.8336,
-      "beleg": "HH2027_T1, Teilergebnisplan des Produkts",
-      "text": "Abstand des Plans 2027 zum Trend 2027 (Sprung im Plan); Gründe genannt, Beträge nicht belegt"
+      "art": "entwicklung",
+      "real_mio": 1.8524,
+      "best_mio": 1.8524,
+      "beleg": "HH2027_T1 S. 325",
+      "text": "Höhere Kosten laut Plan 2027 gegenüber dem Trend 2027, ohne die Ausgaben, die ab 2028 wegfallen"
      },
      {
       "art": "fortschreibung",
-      "real_mio": 0.2779,
-      "best_mio": 0.2779,
+      "real_mio": 0.6096,
+      "best_mio": 0.6096,
       "beleg": "Rechenregeln des Kapitels (3,5 % im Jahr, Finanzplanung für Abschreibung)",
-      "text": "Verlauf 2027 bis 2032 gegenüber dem Trend, einschließlich wegfallender einmaliger Ausgaben 2027"
+      "text": "Verlauf 2027 bis 2032 gegenüber dem Trend"
      }
     ]
    }
@@ -1502,23 +1502,23 @@
     }
    },
    "abweichung_trend": {
-    "trend_2032": -0.0384,
-    "trend_rechnung": "Ist 2025 −0,026 Mio. EUR ohne Personal × (1 + 5,5 %)^7, Wachstum 2020–2025; gemeinsames Wachstum der 16 übrigen Produkte; ohne Fachverfahren, die ab Plan 2026 bei 11161 stehen",
+    "trend_2032": -0.0753,
+    "trend_rechnung": "Ist 2025 −0,026 + 7 × −0,0070 Mio. EUR ohne Personal, linear aus Ist 2020 und Ist 2025; ohne Fachverfahren, die ab Plan 2026 bei 11161 stehen; bewertet wird nur die Summe der 16 übrigen Produkte",
     "einmaleffekte": [],
     "posten": [
      {
-      "art": "fortschreibung",
-      "real_mio": 0.3422,
-      "best_mio": 0.3422,
-      "beleg": "HH2027_T1, Teilergebnisplan des Produkts",
-      "text": "Abstand des Plans 2027 zum Trend 2027 (Sprung im Plan); Gründe genannt, Beträge nicht belegt"
+      "art": "entwicklung",
+      "real_mio": 0.0532,
+      "best_mio": 0.0532,
+      "beleg": "HH2027_T1 S. 328",
+      "text": "Höhere Kosten laut Plan 2027 gegenüber dem Trend 2027, ohne die Ausgaben, die ab 2028 wegfallen"
      },
      {
       "art": "fortschreibung",
-      "real_mio": -0.2901,
-      "best_mio": -0.2901,
+      "real_mio": 0.0358,
+      "best_mio": 0.0358,
       "beleg": "Rechenregeln des Kapitels (3,5 % im Jahr, Finanzplanung für Abschreibung)",
-      "text": "Verlauf 2027 bis 2032 gegenüber dem Trend, einschließlich wegfallender einmaliger Ausgaben 2027"
+      "text": "Verlauf 2027 bis 2032 gegenüber dem Trend"
      }
     ]
    }
@@ -1545,23 +1545,23 @@
     }
    },
    "abweichung_trend": {
-    "trend_2032": 0.0053,
-    "trend_rechnung": "Ist 2025 0,004 Mio. EUR ohne Personal × (1 + 5,5 %)^7, Wachstum 2020–2025; gemeinsames Wachstum der 16 übrigen Produkte; ohne Fachverfahren, die ab Plan 2026 bei 11161 stehen",
+    "trend_2032": 0.0087,
+    "trend_rechnung": "Ist 2025 0,004 + 7 × 0,0007 Mio. EUR ohne Personal, linear aus Ist 2020 und Ist 2025; ohne Fachverfahren, die ab Plan 2026 bei 11161 stehen; bewertet wird nur die Summe der 16 übrigen Produkte",
     "einmaleffekte": [],
     "posten": [
      {
-      "art": "fortschreibung",
-      "real_mio": -0.0089,
-      "best_mio": -0.0089,
-      "beleg": "HH2027_T1, Teilergebnisplan des Produkts",
-      "text": "Abstand des Plans 2027 zum Trend 2027 (Sprung im Plan); Gründe genannt, Beträge nicht belegt"
+      "art": "entwicklung",
+      "real_mio": -0.01,
+      "best_mio": -0.01,
+      "beleg": "HH2027_T1 S. 330",
+      "text": "Höhere Kosten laut Plan 2027 gegenüber dem Trend 2027, ohne die Ausgaben, die ab 2028 wegfallen"
      },
      {
       "art": "fortschreibung",
-      "real_mio": 0.0006,
-      "best_mio": 0.0006,
+      "real_mio": -0.0017,
+      "best_mio": -0.0017,
       "beleg": "Rechenregeln des Kapitels (3,5 % im Jahr, Finanzplanung für Abschreibung)",
-      "text": "Verlauf 2027 bis 2032 gegenüber dem Trend, einschließlich wegfallender einmaliger Ausgaben 2027"
+      "text": "Verlauf 2027 bis 2032 gegenüber dem Trend"
      }
     ]
    }
@@ -1588,23 +1588,23 @@
     }
    },
    "abweichung_trend": {
-    "trend_2032": 0.0021,
-    "trend_rechnung": "Ist 2025 0,001 Mio. EUR ohne Personal × (1 + 5,5 %)^7, Wachstum 2020–2025; gemeinsames Wachstum der 16 übrigen Produkte; ohne Fachverfahren, die ab Plan 2026 bei 11161 stehen",
+    "trend_2032": 0.0035,
+    "trend_rechnung": "Ist 2025 0,001 + 7 × 0,0003 Mio. EUR ohne Personal, linear aus Ist 2020 und Ist 2025; ohne Fachverfahren, die ab Plan 2026 bei 11161 stehen; bewertet wird nur die Summe der 16 übrigen Produkte",
     "einmaleffekte": [],
     "posten": [
      {
-      "art": "fortschreibung",
-      "real_mio": -0.0135,
-      "best_mio": -0.0135,
-      "beleg": "HH2027_T1, Teilergebnisplan des Produkts",
-      "text": "Abstand des Plans 2027 zum Trend 2027 (Sprung im Plan); Gründe genannt, Beträge nicht belegt"
+      "art": "entwicklung",
+      "real_mio": -0.0139,
+      "best_mio": -0.0139,
+      "beleg": "HH2027_T1 S. 332",
+      "text": "Höhere Kosten laut Plan 2027 gegenüber dem Trend 2027, ohne die Ausgaben, die ab 2028 wegfallen"
      },
      {
       "art": "fortschreibung",
-      "real_mio": 0.0015,
-      "best_mio": 0.0015,
+      "real_mio": 0.0005,
+      "best_mio": 0.0005,
       "beleg": "Rechenregeln des Kapitels (3,5 % im Jahr, Finanzplanung für Abschreibung)",
-      "text": "Verlauf 2027 bis 2032 gegenüber dem Trend, einschließlich wegfallender einmaliger Ausgaben 2027"
+      "text": "Verlauf 2027 bis 2032 gegenüber dem Trend"
      }
     ]
    }
@@ -1631,23 +1631,23 @@
     }
    },
    "abweichung_trend": {
-    "trend_2032": 0.0056,
-    "trend_rechnung": "Ist 2025 0,004 Mio. EUR ohne Personal × (1 + 5,5 %)^7, Wachstum 2020–2025; gemeinsames Wachstum der 16 übrigen Produkte; ohne Fachverfahren, die ab Plan 2026 bei 11161 stehen",
+    "trend_2032": 0.024,
+    "trend_rechnung": "Ist 2025 0,004 + 7 × 0,0029 Mio. EUR ohne Personal, linear aus Ist 2020 und Ist 2025; ohne Fachverfahren, die ab Plan 2026 bei 11161 stehen; bewertet wird nur die Summe der 16 übrigen Produkte",
     "einmaleffekte": [],
     "posten": [
      {
-      "art": "fortschreibung",
-      "real_mio": -0.021,
-      "best_mio": -0.021,
-      "beleg": "HH2027_T1, Teilergebnisplan des Produkts",
-      "text": "Abstand des Plans 2027 zum Trend 2027 (Sprung im Plan); Gründe genannt, Beträge nicht belegt"
+      "art": "entwicklung",
+      "real_mio": -0.0263,
+      "best_mio": -0.0263,
+      "beleg": "HH2027_T1 S. 721",
+      "text": "Höhere Kosten laut Plan 2027 gegenüber dem Trend 2027, ohne die Ausgaben, die ab 2028 wegfallen"
      },
      {
       "art": "fortschreibung",
-      "real_mio": -0.0005,
-      "best_mio": -0.0005,
+      "real_mio": -0.0136,
+      "best_mio": -0.0136,
       "beleg": "Rechenregeln des Kapitels (3,5 % im Jahr, Finanzplanung für Abschreibung)",
-      "text": "Verlauf 2027 bis 2032 gegenüber dem Trend, einschließlich wegfallender einmaliger Ausgaben 2027"
+      "text": "Verlauf 2027 bis 2032 gegenüber dem Trend"
      }
     ]
    }
@@ -1675,23 +1675,23 @@
    },
    "wirkung_bezug": "25 % weniger freiwillige Leistungen im Sparbündel der Szenarien, hier nicht enthalten",
    "abweichung_trend": {
-    "trend_2032": 0.1002,
-    "trend_rechnung": "Ist 2025 0,069 Mio. EUR ohne Personal × (1 + 5,5 %)^7, Wachstum 2020–2025; gemeinsames Wachstum der 16 übrigen Produkte; ohne Fachverfahren, die ab Plan 2026 bei 11161 stehen",
+    "trend_2032": 0.1554,
+    "trend_rechnung": "Ist 2025 0,069 + 7 × 0,0124 Mio. EUR ohne Personal, linear aus Ist 2020 und Ist 2025; ohne Fachverfahren, die ab Plan 2026 bei 11161 stehen; bewertet wird nur die Summe der 16 übrigen Produkte",
     "einmaleffekte": [],
     "posten": [
      {
-      "art": "fortschreibung",
-      "real_mio": 0.0567,
-      "best_mio": 0.0567,
-      "beleg": "HH2027_T1, Teilergebnisplan des Produkts",
-      "text": "Abstand des Plans 2027 zum Trend 2027 (Sprung im Plan); Gründe genannt, Beträge nicht belegt"
+      "art": "entwicklung",
+      "real_mio": 0.0127,
+      "best_mio": 0.0127,
+      "beleg": "HH2027_T1 S. 299",
+      "text": "Höhere Kosten laut Plan 2027 gegenüber dem Trend 2027, ohne die Ausgaben, die ab 2028 wegfallen"
      },
      {
       "art": "fortschreibung",
-      "real_mio": -0.0275,
-      "best_mio": -0.0275,
+      "real_mio": -0.0387,
+      "best_mio": -0.0387,
       "beleg": "Rechenregeln des Kapitels (3,5 % im Jahr, Finanzplanung für Abschreibung)",
-      "text": "Verlauf 2027 bis 2032 gegenüber dem Trend, einschließlich wegfallender einmaliger Ausgaben 2027"
+      "text": "Verlauf 2027 bis 2032 gegenüber dem Trend"
      }
     ]
    }
@@ -1766,10 +1766,13 @@
  },
  "abstand_ist_trend": {
   "it": {
-   "trend_2032": 4.9967,
+   "trend_2032": 4.6462,
    "pfad_2032": 7.1082,
-   "sprung_plan_2027": 1.8336,
-   "wachstum_prozent": 4.8,
+   "steigung_je_jahr": 0.1512,
+   "sprung_plan_2027": 1.8874,
+   "einmalig_2027": 0.035,
+   "entwicklung": 1.8524,
+   "fortschreibung": 0.6096,
    "ausgleichsgerade": {
     "wachstum_prozent": 6.8,
     "wert_2025": 4.0138,
@@ -1777,10 +1780,22 @@
    }
   },
   "uebrige": {
-   "trend_2032": 1.1007,
+   "trend_2032": 1.0049,
    "pfad_2032": 1.7597,
-   "sprung_plan_2027": 0.9881,
-   "wachstum_prozent": 5.5
+   "steigung_je_jahr": 0.0356,
+   "sprung_plan_2027": 1.0027,
+   "einmalig_2027": 0.5538,
+   "entwicklung": 0.4489,
+   "fortschreibung": 0.306
+  },
+  "zusammen": {
+   "trend_2032": 5.6511,
+   "pfad_2032": 8.8679,
+   "steigung_je_jahr": 0.1868,
+   "sprung_plan_2027": 2.89,
+   "einmalig_2027": 0.5888,
+   "entwicklung": 2.3012,
+   "fortschreibung": 0.9156
   }
  },
  "gegenprobe": {

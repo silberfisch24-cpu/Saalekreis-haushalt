@@ -19,9 +19,11 @@ Rechenregeln
   - Best Case = realistisch: Für keine Dämpfung ist eine Höhe belegt (B4). Die 25 % auf die freiwilligen Produkte 11114 und 11183 zählen im
     Sparbündel der Szenarien und stehen nur nachrichtlich hier.
   - Plan über Ist (Minderausgabe der IT) ist ein Befund, keine Maßnahme (B4); gezeigt als Gegenprobe.
-  - Abstand zum Ist-Trend (abweichung_trend, DOKUPRAXIS B0): Ist 2025 ohne Personal, Fachverfahren aller Ämter bei 11161 gezählt, fortgeschrieben mit
-    dem Wachstum 2020–2025. 11161 hat eine eigene Rate. Die übrigen 16 Produkte nutzen eine gemeinsame, weil sie einzeln klein, teils negativ und
-    neu zugeschnitten sind. Einmaleffekte im Ist sind nicht belegt.
+  - Abstand zum Ist-Trend (abweichung_trend, DOKUPRAXIS B0): Ist ohne Personal, Fachverfahren aller Ämter bei 11161 gezählt, linear aus Ist 2020 und
+    Ist 2025, fortgeschrieben ab Ist 2025. Einmaleffekte im Ist sind nicht belegt.
+    Posten „entwicklung“: Plan 2027 minus Trend 2027, ohne die Ausgaben, die der Pfad ab 2028 weglässt (EINMALIG); Beleg ist der Plan 2027.
+    Posten „fortschreibung“: der Rest bis 2032 (Preise 3,5 % im Jahr, Abschreibung). Bei den 16 Produkten neben 11161 zählt nur die Summe, weil
+    sie neu zugeschnitten sind und einzelne deshalb unter ihrem Trend liegen.
   - Personal steht nur im Querschnitt Personal, der Pfad enthält es nicht.
 """
 import csv, math, sqlite3, sys
@@ -44,6 +46,8 @@ FACHVERFAHREN = ("523107", "523108", "525507", "525508")
 PORTO, PAPIER = ("543103", "543116"), ("543101", "543114")
 VERSORGUNG = "502100"
 EINMALIG = (("11162", "529100"), ("11141", "526101"), ("11141", "527123"), ("11142", "543105"), ("11183", "527100"), ("11161", "529100"))
+PLANSEITE = {"11111": 286, "11112": 289, "11114": 292, "11115": 307, "11121": 310, "11122": 296, "11131": 713, "11132": 313, "11141": 316,
+             "11142": 319, "11151": 322, "11161": 325, "11162": 328, "11163": 330, "11164": 332, "11182": 721, "11183": 299}   # HH2027_T1, Zeile 25
 STELLEN = {2025: 1002.497, 2026: 1021.599, 2027: 1021.599}      # Dauerstellen der Kreisverwaltung, HH2027_T1 S. 314
 DB = {2023: "haushalt_2023", 2024: "haushalt_2024", 2025: "haushalt_2025", 2026: "haushalt_2026", 2027: "haushalt"}
 IT_FARBE = "#0c6466"
@@ -180,25 +184,28 @@ def main():
     online = {x["merkmal"]: int(x["wert"]) for x in lies(AUS / "eingabe" / "onlinedienste.csv")}
     basis = {p: {j: it[j] if p == IT else op_p[p][j] - sum(d[j] for (q, z, k), d in konten.items() if q == p and fach(q, z, k)) for j in (2020, 2025)}
              for p in PRODUKTE}
-    gruppe = {j: sum(b[j] for p, b in basis.items() if p != IT) for j in (2020, 2025)}
-    faktor = lambda p: ((it[2025] / it[2020]) if p == IT else gruppe[2025] / gruppe[2020]) ** (1 / 5)
-    trend = {p: {j: basis[p][2025] * faktor(p) ** (j - 2025) for j in (2027, ZIEL)} for p in PRODUKTE}
+    steig = {p: (b[2025] - b[2020]) / 5 for p, b in basis.items()}
+    trend = {p: {j: basis[p][2025] + steig[p] * (j - 2025) for j in (2027, ZIEL)} for p in PRODUKTE}
+    einmal = {p: sum(d[2027] - d[2028] for (q, z, k), d in konten.items() if q == p and (q, k) in EINMALIG) for p in PRODUKTE}
+    entwicklung = {p: op_p[p][2027] - trend[p][2027] - einmal[p] for p in PRODUKTE}
     for p in PRODUKTE:
-        niveau, t32 = r(op_p[p][2027] - trend[p][2027]), r(trend[p][ZIEL])
-        verlauf = r(r(je_produkt[p][ZIEL]) - t32 - niveau)
-        woher = ("eigenes Wachstum; einschließlich Miete und Wartung der Fachverfahren, die im Ist bei den Fachämtern gebucht sind" if p == IT else
-                 "gemeinsames Wachstum der 16 übrigen Produkte; ohne Fachverfahren, die ab Plan 2026 bei 11161 stehen")
+        t32, entw = r(trend[p][ZIEL]), r(entwicklung[p])
+        rest = r(r(je_produkt[p][ZIEL]) - t32 - entw)
+        woher = ("einschließlich Miete und Wartung der Fachverfahren, die im Ist bei den Fachämtern gebucht sind" if p == IT else
+                 "ohne Fachverfahren, die ab Plan 2026 bei 11161 stehen; bewertet wird nur die Summe der 16 übrigen Produkte")
         pfade[p]["abweichung_trend"] = dict(
-            trend_2032=t32, trend_rechnung=f"Ist 2025 {g.de(basis[p][2025], 3)} Mio. EUR ohne Personal × (1 + {g.de((faktor(p) - 1) * 100)} %)^7, Wachstum 2020–2025; {woher}",
+            trend_2032=t32, trend_rechnung=f"Ist 2025 {g.de(basis[p][2025], 3)} + 7 × {g.de(steig[p], 4)} Mio. EUR ohne Personal, linear aus Ist 2020 und Ist 2025; {woher}",
             einmaleffekte=[],
-            posten=[dict(art="fortschreibung", real_mio=niveau, best_mio=niveau, beleg="HH2027_T1, Teilergebnisplan des Produkts",
-                         text="Abstand des Plans 2027 zum Trend 2027 (Sprung im Plan); Gründe genannt, Beträge nicht belegt"),
-                    dict(art="fortschreibung", real_mio=verlauf, best_mio=verlauf, beleg="Rechenregeln des Kapitels (3,5 % im Jahr, Finanzplanung für Abschreibung)",
-                         text="Verlauf 2027 bis 2032 gegenüber dem Trend, einschließlich wegfallender einmaliger Ausgaben 2027")])
+            posten=[dict(art="entwicklung", real_mio=entw, best_mio=entw, beleg=f"HH2027_T1 S. {PLANSEITE[p]}",
+                         text="Höhere Kosten laut Plan 2027 gegenüber dem Trend 2027, ohne die Ausgaben, die ab 2028 wegfallen"),
+                    dict(art="fortschreibung", real_mio=rest, best_mio=rest, beleg="Rechenregeln des Kapitels (3,5 % im Jahr, Finanzplanung für Abschreibung)",
+                         text="Verlauf 2027 bis 2032 gegenüber dem Trend")])
     abstand = {n: dict(trend_2032=r(sum(trend[p][ZIEL] for p in ps)), pfad_2032=r(sum(je_produkt[p][ZIEL] for p in ps)),
-                       sprung_plan_2027=r(sum(op_p[p][2027] - trend[p][2027] for p in ps)),
-                       wachstum_prozent=r((faktor(ps[0]) - 1) * 100, 1)) for n, ps in (("it", [IT]), ("uebrige", [p for p in PRODUKTE if p != IT]))}
-    # Gegenprobe zum IT-Trend: Das Ist 2025 fällt gegen 2024. Ausgleichsgerade der Logarithmen über alle sechs Jahre statt nur Anfang und Ende.
+                       steigung_je_jahr=r(sum(steig[p] for p in ps)), sprung_plan_2027=r(sum(op_p[p][2027] - trend[p][2027] for p in ps)),
+                       einmalig_2027=r(sum(einmal[p] for p in ps)), entwicklung=r(sum(entwicklung[p] for p in ps)),
+                       fortschreibung=r(sum(je_produkt[p][ZIEL] - trend[p][ZIEL] - entwicklung[p] for p in ps)))
+               for n, ps in (("it", [IT]), ("uebrige", [p for p in PRODUKTE if p != IT]), ("zusammen", PRODUKTE))}
+    # Nur Unsicherheit (B0): Das Ist 2025 der IT fällt gegen 2024. Ausgleichsgerade der Logarithmen über alle sechs Jahre statt nur Anfang und Ende.
     log = {j: math.log(it[j]) for j in IST}
     steigung = sum((j - 2022.5) * v for j, v in log.items()) / sum((j - 2022.5) ** 2 for j in IST)
     gerade = lambda j: math.exp(sum(log.values()) / len(log) + steigung * (j - 2022.5))

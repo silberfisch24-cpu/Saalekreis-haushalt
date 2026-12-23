@@ -133,17 +133,19 @@ Negative Werte bedeuten: Erträge und Verrechnungen sind höher als die Kosten o
 
 Die erste Zeile zeigt, was der Befund „Plan über Ist“ wert wäre. Sie ist keine Maßnahme und nicht eingerechnet: Wenn die liegen gebliebenen Vorhaben 2027 nachgeholt werden, wird der Ansatz gebraucht. Die 8 % sind eine Rechengröße.
 
-**Gegen den Ist-Trend.** Schreibt man das vergleichbare Ist 2025 mit dem Wachstum der Jahre 2020 bis 2025 fort, ergibt sich 2032 ein niedrigerer Wert als im Pfad:
+**Gegen den Ist-Trend.** Der Trend verlängert das vergleichbare Ist 2025 in gleichen Jahresschritten, gerechnet aus Ist 2020 und Ist 2025. Der Pfad liegt 2032 höher:
 
-| Mio. EUR, ohne Personal | Wachstum 2020–2025 | Trend 2032 | Pfad 2032 | Abstand | davon Sprung im Plan 2027 |
+| Mio. EUR, ohne Personal | Anstieg je Jahr 2020–2025 | Trend 2032 | Höhere Kosten laut Plan 2027 | Verlauf bis 2032 | Pfad 2032 |
 |---|---|---|---|---|---|
-| IT einschließlich Fachverfahren der Ämter | 4,8 % | 5,00 | 7,11 | +2,11 | +1,83 |
-| Übrige 16 Produkte | 5,5 % | 1,10 | 1,76 | +0,66 | +0,99 |
-| **zusammen** |  | **6,10** | **8,87** | **+2,77** | **+2,82** |
+| IT einschließlich Fachverfahren der Ämter | 0,15 | 4,65 | +1,85 | +0,61 | 7,11 |
+| Übrige 16 Produkte | 0,04 | 1,00 | +0,45 | +0,31 | 1,76 |
+| **zusammen** | **0,19** | **5,65** | **+2,30** | **+0,92** | **8,87** |
 
-Der Abstand ist also der Sprung im Plan 2027. Die Verwaltung nennt dafür Gründe, aber keine Beträge. Er gilt deshalb als unbelegte Fortschreibung des Plans. Die 16 übrigen Produkte haben eine gemeinsame Wachstumsrate, weil sie einzeln klein sind und teils neu zugeschnitten wurden.
+- **Höhere Kosten laut Plan 2027** sind belegt, weil der Kreis sie selbst plant.[^q17] Der Plan 2027 liegt 2,89 Mio. EUR über dem Trend; davon fallen 0,59 Mio. EUR nach 2027 weg und zählen hier nicht mit.
+- **Verlauf bis 2032** ist die Fortschreibung mit 3,5 % im Jahr und der Abschreibung. Dieser Teil ist nicht einzeln belegt.
+- Bei den 16 übrigen Produkten zählt nur die Summe. Sie sind einzeln klein und teils neu zugeschnitten.
 
-**Der Rückgang der IT-Kosten 2025** (4,21 auf 3,59 Mio. EUR) drückt den Trend. Einen belegten einmaligen Betrag dafür gibt es nicht, deshalb ist nichts bereinigt. Gegenprobe mit einer Ausgleichsgerade über alle sechs Jahre: Die IT wüchse dann um 6,8 % im Jahr und läge 2032 bei 6,36 Mio. EUR. Auch das bleibt unter dem Pfad (7,11).
+**Unsicherheit bei der IT.** Die Kosten fielen 2025 von 4,21 auf 3,59 Mio. EUR. Einen belegten einmaligen Betrag dafür gibt es nicht, deshalb ist nichts bereinigt. Eine Ausgleichskurve über alle sechs Jahre ergäbe 2032 6,36 statt 4,65 Mio. EUR. Auch das bleibt unter dem Pfad (7,11).
 
 **Gegen die Finanzplanung.** Sie nennt für 2030 7,42 Mio. EUR, der Pfad 8,10. Die Finanzplanung schreibt viele Sachkosten ohne Preissteigerung fort.
 
@@ -292,3 +294,4 @@ Ein Vergleich ist nicht enthalten. Die IT ist in anderen Kreisen anders zugeordn
 [^q14]: Landesrechnungshof Schleswig-Holstein, Kommunalbericht 2013, S. 99 und 105
 [^q15]: HH 2027 Teil I S. 47
 [^q16]: HH 2027 Teil I S. 43
+[^q17]: HH 2027 Teil I S. 286–332, 713 und 721; IT S. 325

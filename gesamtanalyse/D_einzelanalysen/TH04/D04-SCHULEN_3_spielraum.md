@@ -6,30 +6,41 @@ titel: Spielraum und Maßnahmen
 
 # Spielraum und Maßnahmen
 
-Ob der Kreis Schulen unterhält, steht nicht zur Wahl. Das Gesetz verlangt Gebäude und Ausstattung „im erforderlichen Umfang“. Was erforderlich ist, legt es nicht genau fest; das Land darf nur Empfehlungen geben.[^q1] Angesetzt wird nur, was belegt ist.
+Das Gesetz verlangt Gebäude und Ausstattung „im erforderlichen Umfang“. Was erforderlich ist, legt es nicht genau fest; das Land darf nur Empfehlungen geben.[^q1] Angesetzt wird nur, was belegt ist.
 
 | Bereich (Plan 2027, Mio. EUR) | Was das Gesetz zulässt | Was belegt ist | Ergebnis |
 |---|---|---|---|
-| **Einzelmaßnahmen am Bau** (6,9) | Zeitpunkt und Umfang frei, Sicherheit und Brandschutz gehen vor | Plan und Ist weichen jedes Jahr weit ab | offen, Frage 1 |
-| **Gastschulbeiträge** (Ausgaben 0,8, Einnahmen 0,3) | Seit Juli 2025 entfallen; Übergang bis zum Schuljahr 2026/27 | Der Plan führt sie bis 2030 fort | ab 2028 nicht mehr gerechnet, Frage 2 |
-| **Reinigung** (3,2) | Häufigkeit und Vergabe frei, Hygiene ist Pflicht | Kosten je m² steigen schneller als der Mindestlohn, Grund nicht veröffentlicht | offen, Frage 3 |
-| **Energie** (2,5) | Betrieb und Technik frei | Eine Stelle für Energiemanagement gibt es, Ergebnisse sind nicht veröffentlicht. In anderen Kommunen waren 10 bis 16 % Einsparung erreichbar[^1] | realistisch offen, Best Case −10 %, Frage 4 |
+| **Einzelmaßnahmen am Bau** (6,9) | Zeitpunkt und Umfang frei, Sicherheit geht vor | Von 2020 bis 2024 reichten im Schnitt 1,3 Mio. EUR im Jahr | fester Rahmen ab 2028, Frage 1 |
+| **Gastschulbeiträge** (netto 0,5) | Seit Juli 2025 entfallen, Übergang bis Schuljahr 2026/27[^q2] | Der Plan führt sie bis 2030 fort | ab 2028 −0,5 im Jahr, eingerechnet, Frage 2 |
+| **Reinigung** (3,2) | Häufigkeit und Vergabe frei, Hygiene ist Pflicht | Kosten je m² steigen schneller als der Mindestlohn | offen, Frage 3 |
+| **Energie** (2,5) | Betrieb und Technik frei | Andere Kommunen sparten 10 bis 16 %[^1] | nur Best Case: −0,3 (10 %) 2032, Frage 4 |
 | **Sporthallen für Vereine** | Vereinssport ist freiwillig | Vereine im Kreissportbund zahlen seit 2008 nichts | offen, Frage 5 |
+| **Schul-IT** (Ersatz rund 0,9 im Jahr)[^2] | Nutzungsdauer frei | Der Kreis plant mit fünf Jahren[^q3] | offen, Frage 8 |
 
-## Gastschulbeiträge: eine Rechtsänderung, die im Plan fehlt
+## Ein fester Rahmen und eine Rangfolge für den Bau
 
-Besucht ein Kind die Schule eines anderen Kreises, zahlte der Heimatkreis bisher einen festen Betrag. Diese Pflicht ist im Juli 2025 entfallen. Für Kinder, die damals schon dort waren, gilt sie höchstens zwei weitere Schuljahre.[^q2] Entfallen Ausgaben und Einnahmen, sinkt der Zuschuss ab 2028 um **0,5 Mio. EUR im Jahr**. Das ist im realistischen Wert enthalten. Es ist die Folge eines Gesetzes, keine Maßnahme des Kreises. Bestehen freiwillige Vereinbarungen mit Nachbarn weiter, bleibt der Betrag.
+Der Rahmen ist der Durchschnitt der Jahre 2020 bis 2024 (1,3 Mio. EUR), ab 2022 mit 3 % im Jahr: **1,6 Mio. EUR 2028 bis 1,8 Mio. EUR 2032.** Gegenüber der bisherigen Fortschreibung (8,5) sind das 2032 **6,8 Mio. EUR weniger**. Das ist eine Selbstbindung des Kreises; der Bedarf verschwindet dadurch nicht.
+
+| Rang, Mio. EUR | Im Plan benannt, zum Beispiel[^q4] | 2028 | 2029 | 2030 |
+|---|---|---|---|---|
+| 1 Sicherheit | defekter Aufzug (Brandschutz steht nur bis 2027 im Plan) | 0,1 | 0,0 | 0,0 |
+| 2 Substanz | Dächer, Leitungen, feuchter Keller, Fenster, Toiletten | 1,4 | 0,8 | 0,6 |
+| 3 Kann warten | Schulhöfe, Malerarbeiten, Schallschutz, Kegelbahn | 0,6 | 0,3 | 0,5 |
+| **Rahmen** | | **1,6** | **1,6** | **1,7** |
+
+Rang 1 und 2 passen in jedem Jahr in den Rahmen, Rang 3 folgt ab 2029. Bis 2032 bleiben 4,0 Mio. EUR für Arbeiten, die noch nicht im Plan stehen. Der Rang ist ein Vorschlag nach der Bezeichnung im Haushalt. Den Zustand der Gebäude muss die Verwaltung ergänzen.
 
 ## Was offene Punkte wert wären
 
-- **Einzelmaßnahmen am Bau:** Der Plan 2027 ist besonders hoch. Lägen sie im Durchschnitt der Jahre 2024 bis 2027, wären es 2032 2,2 Mio. EUR weniger im Jahr, im Durchschnitt 2020 bis 2027 sogar 4,9 Mio. EUR weniger.
-- **Energie:** 10 % weniger Kosten bis 2030 sind 2032 0,3 Mio. EUR im Jahr. Nur dieser Betrag zählt im Best Case. Es ist eine dokumentierte Wirkung aus anderen Kommunen, kein Wert des Kreises, und ohne Abzug eigener Kosten. Der Kreis stellt die Beleuchtung schon auf LED um, die Ersparnis nennt er nicht.[^q3] Ein Teil kann schon erreicht sein, und nur wenige Kommunen hielten das Energiemanagement durch.[^1]
+- **Schul-IT:** Sieben statt fünf Jahre Nutzung senken die Beschaffung um 0,2 bis 0,3 Mio. EUR im Jahr. Das entlastet zuerst die Kasse, das Ergebnis erst nach und nach.
 - **Reinigung:** 10 % weniger Kosten wären 2032 0,4 Mio. EUR im Jahr.
-- **Container oder Dauerbau:** Weil die Schülerzahl nach 2030 sinkt, passt befristeter Raum besser als ein neues Gebäude. Er muss dann auch wieder abgebaut werden, sonst laufen Mieten von 1,0 Mio. EUR im Jahr weiter.
+- **Übrige Kosten:** Stiegen auch Unterhaltung, Abschreibung und übrige Kosten nur um 3 % im Jahr, wären es 2032 0,9 Mio. EUR weniger. Das ist ein Ziel ohne belegte Maßnahme.
 
-**Die übrigen Beträge sind nicht eingerechnet.** Erst die Antworten der Verwaltung zeigen, was davon im Saalekreis noch möglich ist.
+**Davon ist nichts eingerechnet.**
 
 [^1]: Landesrechnungshof Schleswig-Holstein, Kommunalbericht Gebäude- und Energiemanagement, 30.09.2022, S. 13 und 36
+[^2]: Planung 2028 bis 2030 im Schnitt 0,5 Mio. EUR im Jahr, dazu 0,4 für Geräte, die 2026 und 2027 zu 80 % gefördert beschafft werden und danach ohne Förderung zu ersetzen wären.
 [^q1]: SchulG LSA § 64 Abs. 1 und 4
 [^q2]: SchulG LSA §§ 66 Abs. 2, 70, 86a (Änderung in Kraft seit 15.07.2025); HH 2027 Teil I S. 458–461
-[^q3]: HH 2026 Teil I S. 107
+[^q3]: Kreistag 21.04.2021, BV 092/2020/1, S. 2; Beschaffung: HH 2027 Teil I S. 116
+[^q4]: HH 2027 Teil I S. 98–102

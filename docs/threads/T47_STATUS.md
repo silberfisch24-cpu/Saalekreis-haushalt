@@ -4,9 +4,11 @@
 
 ## Ergebnis (vorläufig)
 - Zuschuss der Schulen Ist 2025 26,6 Mio. EUR, +75 % seit 2020 (+11,4). Davon Einzelmaßnahmen am Bau (Konto 521102) 3,8, Schul-IT 1,8, laufende Bauunterhaltung und Wartung 1,5, Energie und Reinigung 1,8, Abschreibung netto 1,0.
-- Pfad ohne Personal: Plan 2027 25,7; 2032 realistisch 30,4 (+3,4 % im Jahr), Best Case 30,1 (+3,2 %), ungünstig 33,8 (+5,7 %). Zielpfad 30,5, Reserve 0,2 bzw. 0,5.
-- Rechnung nach Regel B0 (Plan 2027, danach fünf Jahre lineare Ist-Steigung): 25,7 + 9,4 − Sprünge 4,3 gegen das Niveau davor (Bau 2,2, Unterhaltung 0,9, Energie 0,6, Schul-IT 0,6) = 30,9; abzüglich Gastschulbeiträge 0,5 = 30,4 realistisch, 30,1 Best Case. Kapitelpfad und Szenarien rechnen gleich (vorläufige Regel, Trendbasis entscheidet Christian). Offen: Bau 2027 als Spitze, 2,2 weniger beim Durchschnitt 2024 bis 2027.
-- Maßnahmen: realistisch 0; Best Case nur Energie, 0,30 Mio. EUR 2032 (dokumentierte Wirkung aus anderen Kommunen, brutto; Festlegung T20 23.12.2026). Reinigung, Bauprogramm und Hallenentgelte offen, mit je einer Frage.
+- **Vorgabe vom 23.12.2026: Einzelmaßnahmen am Bau (521102) stehen nicht mehr in der Fortschreibung.** Ab 2028 fester Rahmen, Durchschnitt Ist 2020–2024 (1,31) mit 3 % im Jahr ab 2022: 1,57 (2028) bis 1,77 (2032) statt Trend 8,55. Abweichung von Regel B0, im Anhang benannt; zählt als „massnahme“ mit 6,78 (2032).
+- Pfad ohne Personal: Plan 2027 25,7; 2032 realistisch 23,7 (−1,6 % im Jahr), Best Case 23,4 (−1,8 %), ungünstig 31,6. Zielpfad 30,5, Reserve 6,8 bzw. 7,1. Ohne den Rahmen 30,5 bzw. 30,2.
+- Rechnung: 25,7 + 9,4 − Sprünge 4,1 = 31,0 (Trend nach B0; Schul-IT jetzt netto 0,41 statt 0,55, weil 2020 schon 0,14 IT-Kosten bei den Schulen und 24321 standen); − Gastschulbeiträge 0,5 − Rahmen Bau 6,8 = 23,7. Bleibt der Bau auf dem Durchschnitt 2024 bis 2027, liegt 2032 um 4,6 höher.
+- Rangfolge der 22 benannten Einzelmaßnahmen 2028–2030 in `TH04/eingabe/bau_prioritaet.csv` (Einstufung nach der Bezeichnung, Vorschlag): Rang 1 und 2 passen in jedem Jahr in den Rahmen.
+- Best Case zusätzlich Energie, 0,30 Mio. EUR 2032 (dokumentierte Wirkung aus anderen Kommunen, brutto; Festlegung T20 23.12.2026). Offen mit Frage: Schul-IT sieben statt fünf Jahre (0,2 bis 0,3 weniger Beschaffung im Jahr), Reinigung, 3 % bei übrigen Kosten (0,9), Hallenentgelte.
 - Schul-IT 2027: Personal zu 11161, Sachkosten überwiegend zu 24321. Kein Sparbeitrag.
 - Volkshochschule, Schülerwohnheime, Ausbildungsförderung (zusammen 1,3 Mio. EUR Zuschuss 2025) als Tabelle im Kapitel und mit eigenen Pfaden; Entgelte der Volkshochschule stehen im Sparbündel T19 und sind hier nicht enthalten.
 
@@ -33,6 +35,8 @@ Projektordner `t47/quellen/` (Statistisches Landesamt) und `t34/schulen/` (Schul
 ## Befunde für andere Threads
 - T0/T20: Gastschulbeiträge zwischen Kreisen sind seit 15.07.2025 entfallen (SchulG LSA §§ 70, 86a; Übergang bis Schuljahr 2026/27). In `docs/06` berichtigt (R-Q39, R-Q19, PR #419).
 - T19: Jahrespfad je Produkt in `pfad_zuschussbedarf` (Regel B0) mit `abweichung_trend`; Trendrechnung der Gruppe in `trend_gruppe`. Der Bauunterhalt der Schulen ist darin enthalten, nicht zusätzlich aus Teil V ansetzen.
+- T31/T20: V-02 sagt, der Trend decke die Werterhaltung ab 2029 ab. Für Einzelmaßnahmen an Schulen gilt das mit dem Rahmen nicht mehr.
+- T19: Bandzeilen „Stufen streng“ enthalten den Bausprung der Schulen (2,16); mit dem Rahmen entfällt diese Wirkung.
 - T46: Laufende Unterhaltung und Wartung wandern 2027 von den einzelnen Schulen zu 24321, nicht vom Immobilienmanagement. Der Befund zu 24321 ist entsprechend berichtigt.
 
 ## Offen

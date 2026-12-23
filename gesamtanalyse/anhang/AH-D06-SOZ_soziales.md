@@ -354,7 +354,7 @@ Siehe Fußnoten. Daten und Rechenweg: Datendatei D06-SOZ, erzeugt aus der Dateng
 
 *Amtliche Statistik, Ist 2025.* Diese Tabelle belegt den höheren Wert im Saalekreis. Verglichen werden nur Landkreise; Halle, Magdeburg und Dessau-Roßlau sind als kreisfreie Städte nicht vergleichbar.[^q10]
 
-| Jobcenter | Anerkannte Kosten je Mieterhaushalt und Monat (EUR) | Alleinstehende | Familien | Haushalte mit ungedeckter Miete |
+| Jobcenter | Anerkannte Kosten je Mieterhaushalt und Monat (EUR) | Alleinstehende | Familien | Haushalte, die einen Teil der Miete selbst zahlen |
 |---|---|---|---|---|
 | **Saalekreis** | **485** | 395 | 636 | 6,6 % |
 | Mansfeld-Südharz | 483 | 394 | 647 | 11,0 % |
@@ -369,7 +369,7 @@ Siehe Fußnoten. Daten und Rechenweg: Datendatei D06-SOZ, erzeugt aus der Dateng
 | Altmarkkreis Salzwedel | 421 | 348 | 557 | 17,3 % |
 | **Übrige zehn Landkreise** | **442** | 368 | 585 | 16,8 % |
 
-Kosten der Unterkunft einschließlich Heizung, Jahresdurchschnitt 2025. Der Durchschnitt ist nach Mieterhaushalten gewichtet.
+Kosten der Unterkunft einschließlich Neben- und Heizkosten, Jahresdurchschnitt 2025. Einen Teil selbst zahlen Mieterhaushalte, bei denen das Jobcenter nicht die vollen Kosten anerkennt. Der Durchschnitt ist nach Mieterhaushalten gewichtet.
 
 **Größenordnung, kein Einsparbetrag.** Der Abstand von 43 EUR entspricht bei 5.793 Mieterhaushalten 3,0 Mio. EUR im Jahr, davon trägt der Kreis 37 %, also rund 1,1 Mio. EUR. Er kann ganz am Mietmarkt liegen. Auffällig ist, dass im Saalekreis nur 6,6 % der Haushalte einen Teil der Miete selbst tragen, in den anderen Landkreisen 16,8 %. Das kann für passende Wohnungen oder für großzügige Grenzwerte sprechen; beides ist nicht belegt.
 

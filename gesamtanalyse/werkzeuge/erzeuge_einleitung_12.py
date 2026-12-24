@@ -138,10 +138,10 @@ def g1(bedarf, deckung, plan_z, korr_z, korr_d):
     ist_z = {j: bedarf[j] for j in range(2020, 2026)}
     ist_d = {j: deckung.get(j) for j in range(2020, 2026)}
     svg = g.Svg("Die Kosten laufen den Deckungsmitteln davon, der Plan schreibt zu flach fort",
-                "Linien 2020–2032: Zuschussbedarf der Teilhaushalte 01–09 (Ist, Plan HH 2027, korrigierte Planung) und "
+                "Linien 2020–2032: Zuschussbedarf der Teilhaushalte 01–09 (Ist, Plan HH 2027, Realszenario) und "
                 "Deckungsmittel Teilhaushalt 10; Deckungsmittel 2022 nicht erfasst.", h=440)
     reihen = [
-        dict(name="Bedarf korrigiert", werte={2025: bedarf[2025], 2026: plan_z[2026], **{j: korr_z[j] for j in range(2027, 2033)}},
+        dict(name="Realszenario", werte={2025: bedarf[2025], 2026: plan_z[2026], **{j: korr_z[j] for j in range(2027, 2033)}},
              farbe=g.SCHLECHT, strich=g.STRICH_PLAN, hohl=True, beschriftung="letzter"),
         dict(name="Bedarf laut Plan", werte={2025: bedarf[2025], **{j: plan_z[j] for j in range(2026, 2033)}},
              farbe=g.IST, strich=g.STRICH_PLAN, hohl=True, beschriftung="letzter"),
@@ -157,9 +157,9 @@ def g1(bedarf, deckung, plan_z, korr_z, korr_d):
     luecke = korr_z[2032] - korr_d[2032]  # Bedarf minus Deckungsmittel; Zinsen Kassenkredit kommen im Fehlbetrag hinzu
     svg.text(x(2032) + 10, y((korr_z[2032] + plan_z[2032]) / 2) + 4, f"Lücke {luecke:.0f} vor Zinsen", 12, g.SCHLECHT, "start", 600)
     g.legende(svg, 70, 418, [("Ist", g.TEXT, "linie"), ("Plan", g.IST, "linie_plan"),
-                             ("korrigierte Planung", g.SCHLECHT, "linie_plan"), ("Deckungsmittel", g.GUT, "linie")])
+                             ("Realszenario (ohne Maßnahmen)", g.SCHLECHT, "linie_plan"), ("Deckungsmittel", g.GUT, "linie")])
     svg.quelle("Teilergebnispläne Zeile 18 (in der Summe der Teilhaushalte gleich Zeile 25); Plan HH 2027, ab 2031 fortgeschrieben;",
-               "korrigierte Planung Modell T19 (B1-a) [M].")
+               "Realszenario nach Methode B0, Modell T19 [M].")
     return svg
 
 
@@ -201,29 +201,29 @@ def prognose_2025():
 def g2(ek_plan, ek_korr, ek_pfad_ziel):
     jahre = list(range(2025, 2033))
     svg = g.Svg("Ohne Gegensteuern ist das Eigenkapital 2029 oder 2030 aufgezehrt",
-                "Linien Eigenkapital Ende 2025–2032: Plan HH 2027 (ab 2031 fortgeschrieben), korrigiert nach Ist-Trend, "
+                "Linien Eigenkapital Ende 2025–2032: Plan HH 2027 (ab 2031 fortgeschrieben), Realszenario nach Ist-Trend, "
                 "Orientierungspfad bis 2032; Nulllinie = Überschuldung.", 760, 400)
     x, y = g.linien(svg, [
         dict(name="Orientierungspfad", werte=ek_pfad_ziel, farbe=g.GUT, strich=g.STRICH_PLAN, beschriftung="letzter"),
         dict(name="Plan", werte=ek_plan, farbe=g.IST, strich=g.STRICH_PLAN, hohl=True, beschriftung="letzter"),
-        dict(name="korrigiert", werte=ek_korr, farbe=g.SCHLECHT, strich=g.STRICH_PLAN, beschriftung="letzter"),
+        dict(name="Realszenario", werte=ek_korr, farbe=g.SCHLECHT, strich=g.STRICH_PLAN, beschriftung="letzter"),
     ], jahre, vmin=-360, vmax=200, schritt=80, oben=40, unten=320, links=70, rechts=640)
     svg.linie(70, y(0), 640, y(0), g.TEXT, 1.5)
     svg.text(76, y(0) + 15, "Überschuldung unter 0", 11, g.TEXT)
     svg.text(x(2025), y(ek_plan[2025]) - 10, g.de(ek_plan[2025]), 11.5, g.TEXT, "middle", 600)
     g.legende(svg, 70, 352, [("Orientierungspfad (Fehlbetrag bis 2032 auf 0)", g.GUT, "linie_plan"),
-                             ("Plan HH 2027", g.IST, "linie_plan"), ("korrigiert (Kosten wie 2020–2025)", g.SCHLECHT, "linie_plan")])
+                             ("Plan HH 2027", g.IST, "linie_plan"), ("Realszenario (ohne Maßnahmen)", g.SCHLECHT, "linie_plan")])
     svg.quelle("Quelle: Eigenkapital Ende 2025 HH2027_T1 S. 22 abzüglich Haushaltsreste S. 92; Ergebnisse Plan S. 120,",
-               "ab 2031 und korrigiert Modell T19 [M].")
+               "ab 2031 und Realszenario Modell T19 [M].")
     return svg
 
 
 # ------------------------------------------------------------------ Teil 2
 def g4(ziele):
     svg = g.Svg("Bei allen drei Zielen ist der Abstand heute groß",
-                "Tafel: je Ziel Prüfgröße, Wert heute, Plan und korrigiert 2032, Zielwert 2032; "
+                "Tafel: je Ziel Prüfgröße, Wert heute, Plan und Realszenario 2032, Zielwert 2032; "
                 "vierte Zeile schwächer: Nebenziel Kassenkredite.", 760, 260)
-    kopf = ["Ziel", "Ausgangswert", "Plan 2032", "korrigiert 2032", "Ziel 2032"]
+    kopf = ["Ziel", "Ausgangswert", "Plan 2032", "Realszenario 2032", "Ziel 2032"]
     xs = [20, 330, 440, 560, 680]
     for xx, k in zip(xs, kopf):
         svg.text(xx, 34, k, 12, g.GEDAEMPFT, "start" if xx == 20 else "middle", 600)
@@ -241,7 +241,7 @@ def g4(ziele):
             t = z["ziel_text"] if (k == "ziel" and "ziel_text" in z) else z["fmt"](v)
             svg.text(xx, yy + 6, t, 12 if neben else 13, farbe, "middle", None if neben else 600)
     svg.quelle("Ausgangswert: Ergebnis Plan 2027, Eigenkapital Ende 2025 nach Haushaltsresten, Hebesätze 2027, Kassenkredit Ende 2027.",
-               "Quelle: HH2027_T1 S. 22, 92, 120; HH2027_VORLAGE S. 2; 2032 Fortschreibung und Korrektur Modell T19 [M].")
+               "Quelle: HH2027_T1 S. 22, 92, 120; HH2027_VORLAGE S. 2; 2032 Fortschreibung und Realszenario Modell T19 [M].")
     return svg
 
 

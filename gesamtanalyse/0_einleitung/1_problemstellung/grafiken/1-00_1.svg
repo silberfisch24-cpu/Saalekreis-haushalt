@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" width="760" height="400" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12" role="img" aria-labelledby="t d">
 <title id="t">Ohne Gegensteuern ist das Eigenkapital 2029 oder 2030 aufgezehrt</title>
-<desc id="d">Linien Eigenkapital Ende 2025–2032: Plan HH 2027 (ab 2031 fortgeschrieben), korrigiert nach Ist-Trend, Orientierungspfad bis 2032; Nulllinie = Überschuldung. Quelle: Eigenkapital Ende 2025 HH2027_T1 S. 22 abzüglich Haushaltsreste S. 92; Ergebnisse Plan S. 120, ab 2031 und korrigiert Modell T19 [M].</desc>
+<desc id="d">Linien Eigenkapital Ende 2025–2032: Plan HH 2027 (ab 2031 fortgeschrieben), Realszenario nach Ist-Trend, Orientierungspfad bis 2032; Nulllinie = Überschuldung. Quelle: Eigenkapital Ende 2025 HH2027_T1 S. 22 abzüglich Haushaltsreste S. 92; Ergebnisse Plan S. 120, ab 2031 und Realszenario Modell T19 [M].</desc>
 <rect width="760" height="400" fill="#ffffff"/>
 <line x1="70.0" y1="320.0" x2="640.0" y2="320.0" stroke="#d5dedb" stroke-width="1"/>
 <text x="62.0" y="324.0" font-size="11" fill="#5b6b67" text-anchor="end">−400</text>
@@ -58,7 +58,7 @@
 <circle cx="477.1" cy="185.8" r="3" fill="#c84f00"/>
 <circle cx="558.6" cy="217.9" r="3" fill="#c84f00"/>
 <circle cx="640.0" cy="254.5" r="3" fill="#c84f00"/>
-<text x="648.0" y="258.5" font-size="11.5" fill="#c84f00" text-anchor="start" font-weight="600">korrigiert −250,3</text>
+<text x="648.0" y="258.5" font-size="11.5" fill="#c84f00" text-anchor="start" font-weight="600">Realszenario −250,3</text>
 <line x1="70.0" y1="145.0" x2="640.0" y2="145.0" stroke="#17211f" stroke-width="1.5"/>
 <text x="76.0" y="160.0" font-size="11" fill="#17211f" text-anchor="start">Überschuldung unter 0</text>
 <text x="70.0" y="63.8" font-size="11.5" fill="#17211f" text-anchor="middle" font-weight="600">162,8</text>
@@ -67,5 +67,5 @@
 <line x1="397.5" y1="348.0" x2="419.5" y2="348.0" stroke="#6e7b77" stroke-width="3" stroke-dasharray="6 4"/>
 <text x="425.5" y="352.0" font-size="11.5" fill="#17211f" text-anchor="start">Plan HH 2027</text>
 <line x1="517.1" y1="348.0" x2="539.1" y2="348.0" stroke="#c84f00" stroke-width="3" stroke-dasharray="6 4"/>
-<text x="545.1" y="352.0" font-size="11.5" fill="#17211f" text-anchor="start">korrigiert (Kosten wie 2020–2025)</text>
+<text x="545.1" y="352.0" font-size="11.5" fill="#17211f" text-anchor="start">Realszenario (ohne Maßnahmen)</text>
 </svg>

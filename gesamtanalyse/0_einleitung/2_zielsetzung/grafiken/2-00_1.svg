@@ -1,11 +1,11 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 260" width="760" height="260" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12" role="img" aria-labelledby="t d">
 <title id="t">Bei allen drei Zielen ist der Abstand heute groß</title>
-<desc id="d">Tafel: je Ziel Prüfgröße, Wert heute, Plan und korrigiert 2032, Zielwert 2032; vierte Zeile schwächer: Nebenziel Kassenkredite. Ausgangswert: Ergebnis Plan 2027, Eigenkapital Ende 2025 nach Haushaltsresten, Hebesätze 2027, Kassenkredit Ende 2027. Quelle: HH2027_T1 S. 22, 92, 120; HH2027_VORLAGE S. 2; 2032 Fortschreibung und Korrektur Modell T19 [M].</desc>
+<desc id="d">Tafel: je Ziel Prüfgröße, Wert heute, Plan und Realszenario 2032, Zielwert 2032; vierte Zeile schwächer: Nebenziel Kassenkredite. Ausgangswert: Ergebnis Plan 2027, Eigenkapital Ende 2025 nach Haushaltsresten, Hebesätze 2027, Kassenkredit Ende 2027. Quelle: HH2027_T1 S. 22, 92, 120; HH2027_VORLAGE S. 2; 2032 Fortschreibung und Realszenario Modell T19 [M].</desc>
 <rect width="760" height="260" fill="#ffffff"/>
 <text x="20.0" y="34.0" font-size="12" fill="#5b6b67" text-anchor="start" font-weight="600">Ziel</text>
 <text x="330.0" y="34.0" font-size="12" fill="#5b6b67" text-anchor="middle" font-weight="600">Ausgangswert</text>
 <text x="440.0" y="34.0" font-size="12" fill="#5b6b67" text-anchor="middle" font-weight="600">Plan 2032</text>
-<text x="560.0" y="34.0" font-size="12" fill="#5b6b67" text-anchor="middle" font-weight="600">korrigiert 2032</text>
+<text x="560.0" y="34.0" font-size="12" fill="#5b6b67" text-anchor="middle" font-weight="600">Realszenario 2032</text>
 <text x="680.0" y="34.0" font-size="12" fill="#5b6b67" text-anchor="middle" font-weight="600">Ziel 2032</text>
 <line x1="20.0" y1="44.0" x2="740.0" y2="44.0" stroke="#d5dedb" stroke-width="1"/>
 <text x="20.0" y="70.0" font-size="12.5" fill="#17211f" text-anchor="start" font-weight="600">1 Haushalt 2032 ausgeglichen</text>

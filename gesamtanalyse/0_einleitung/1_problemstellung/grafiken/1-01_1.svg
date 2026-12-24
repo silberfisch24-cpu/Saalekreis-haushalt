@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 440" width="760" height="440" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12" role="img" aria-labelledby="t d">
 <title id="t">Die Kosten laufen den Deckungsmitteln davon, der Plan schreibt zu flach fort</title>
-<desc id="d">Linien 2020–2032: Zuschussbedarf der Teilhaushalte 01–09 (Ist, Plan HH 2027, korrigierte Planung) und Deckungsmittel Teilhaushalt 10; Deckungsmittel 2022 nicht erfasst. Teilergebnispläne Zeile 18 (in der Summe der Teilhaushalte gleich Zeile 25); Plan HH 2027, ab 2031 fortgeschrieben; korrigierte Planung Modell T19 (B1-a) [M].</desc>
+<desc id="d">Linien 2020–2032: Zuschussbedarf der Teilhaushalte 01–09 (Ist, Plan HH 2027, Realszenario) und Deckungsmittel Teilhaushalt 10; Deckungsmittel 2022 nicht erfasst. Teilergebnispläne Zeile 18 (in der Summe der Teilhaushalte gleich Zeile 25); Plan HH 2027, ab 2031 fortgeschrieben; Realszenario nach Methode B0, Modell T19 [M].</desc>
 <rect width="760" height="440" fill="#ffffff"/>
 <line x1="70.0" y1="330.0" x2="610.0" y2="330.0" stroke="#d5dedb" stroke-width="1"/>
 <text x="62.0" y="334.0" font-size="11" fill="#5b6b67" text-anchor="end">100</text>
@@ -37,7 +37,7 @@
 <circle cx="520.0" cy="142.8" r="3" fill="#ffffff" stroke="#c84f00" stroke-width="2"/>
 <circle cx="565.0" cy="125.9" r="3" fill="#ffffff" stroke="#c84f00" stroke-width="2"/>
 <circle cx="610.0" cy="108.1" r="3" fill="#ffffff" stroke="#c84f00" stroke-width="2"/>
-<text x="618.0" y="112.1" font-size="11.5" fill="#c84f00" text-anchor="start" font-weight="600">Bedarf korrigiert 313</text>
+<text x="618.0" y="112.1" font-size="11.5" fill="#c84f00" text-anchor="start" font-weight="600">Realszenario 313</text>
 <polyline points="295.0,221.1 340.0,199.8 385.0,188.3 430.0,187.2 475.0,183.2 520.0,174.2 565.0,164.7 610.0,154.8" fill="none" stroke="#6e7b77" stroke-width="2.5" stroke-dasharray="6 4"/>
 <circle cx="295.0" cy="221.1" r="3" fill="#ffffff" stroke="#6e7b77" stroke-width="2"/>
 <circle cx="340.0" cy="199.8" r="3" fill="#ffffff" stroke="#6e7b77" stroke-width="2"/>
@@ -79,7 +79,7 @@
 <line x1="132.9" y1="414.0" x2="154.9" y2="414.0" stroke="#6e7b77" stroke-width="3" stroke-dasharray="6 4"/>
 <text x="160.9" y="418.0" font-size="11.5" fill="#17211f" text-anchor="start">Plan</text>
 <line x1="202.1" y1="414.0" x2="224.1" y2="414.0" stroke="#c84f00" stroke-width="3" stroke-dasharray="6 4"/>
-<text x="230.1" y="418.0" font-size="11.5" fill="#17211f" text-anchor="start">korrigierte Planung</text>
-<line x1="365.8" y1="414.0" x2="387.8" y2="414.0" stroke="#0072b2" stroke-width="3"/>
-<text x="393.8" y="418.0" font-size="11.5" fill="#17211f" text-anchor="start">Deckungsmittel</text>
+<text x="230.1" y="418.0" font-size="11.5" fill="#17211f" text-anchor="start">Realszenario (ohne Maßnahmen)</text>
+<line x1="428.8" y1="414.0" x2="450.8" y2="414.0" stroke="#0072b2" stroke-width="3"/>
+<text x="456.8" y="418.0" font-size="11.5" fill="#17211f" text-anchor="start">Deckungsmittel</text>
 </svg>

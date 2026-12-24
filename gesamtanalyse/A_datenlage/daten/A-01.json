@@ -20,8 +20,8 @@
     "3759 Werte"
    ],
    "2023": [
-    "teil",
-    "Teilfinanzpläne per Texterkennung geprüft, Gesamtfinanzplan 177/180 Zellen (data/hh2023)"
+    "voll",
+    "Bilddruck per Texterkennung erfasst und geprüft (data/hh2023)"
    ],
    "2024": [
     "voll",
@@ -50,11 +50,11 @@
     "19950 Produktwerte"
    ],
    "2021": [
-    "teil",
+    "abgeleitet",
     "Ansatz 2021 aus dem Entwurf HH 2022 (Σ je Teilhaushalt = Beschluss), vorläufiges Ist 2019 aus dem Entwurf HH 2021"
    ],
    "2022": [
-    "teil",
+    "abgeleitet",
     "Ansatz 2022 nur als Vorjahresspalte HH 2023, vorläufiges Ist 2020 aus dem Entwurf HH 2022"
    ],
    "2023": [
@@ -126,11 +126,11 @@
     "2599 Werte (nicht unabhängig geprüft)"
    ],
    "2021": [
-    "teil",
+    "abgeleitet",
     "Kennzahlen aus dem Entwurf HH 2021 (HH2021_E)"
    ],
    "2022": [
-    "teil",
+    "abgeleitet",
     "Kennzahlen aus dem Entwurf HH 2022 (HH2022_E)"
    ],
    "2023": [
@@ -198,8 +198,8 @@
     "data/ja"
    ],
    "2020": [
-    "voll",
-    "data/ja"
+    "luecke",
+    "kein eigener Abschluss: Bilanz 2020 und Rechenschaftsbericht, Anlagen 3–5 nur für 2021 (data/ja/README.md)"
    ],
    "2021": [
     "voll",
@@ -214,8 +214,8 @@
     "data/ja"
    ],
    "2024": [
-    "voll",
-    "data/ja"
+    "luecke",
+    "Anlage 5 (übertragene Ermächtigungen) nur unscharf gedruckt, nicht erfasst (data/ja/README.md)"
    ],
    "2025": [
     "fehlt",
@@ -236,32 +236,32 @@
     "nicht beschafft"
    ],
    "2020": [
-    "teil",
-    "nur als Text zitiert"
+    "voll",
+    "Verfügung liegt vor, als Text ausgewertet"
    ],
    "2021": [
-    "teil",
-    "nur als Text zitiert"
+    "voll",
+    "Verfügung liegt vor, als Text ausgewertet"
    ],
    "2022": [
-    "teil",
-    "nur als Text zitiert"
+    "voll",
+    "Verfügung liegt vor, als Text ausgewertet"
    ],
    "2023": [
-    "teil",
-    "nur als Text zitiert"
+    "voll",
+    "Verfügung liegt vor, als Text ausgewertet"
    ],
    "2024": [
-    "teil",
-    "nur als Text zitiert"
+    "voll",
+    "Verfügung liegt vor, als Text ausgewertet"
    ],
    "2025": [
-    "teil",
-    "nur als Text zitiert"
+    "voll",
+    "Verfügung liegt vor, als Text ausgewertet"
    ],
    "2026": [
-    "teil",
-    "nur als Text zitiert"
+    "voll",
+    "Verfügung liegt vor, als Text ausgewertet"
    ],
    "2027": [
     "keiner",
@@ -290,7 +290,7 @@
     "data/texte"
    ],
    "2024": [
-    "teil",
+    "luecke",
     "nur Vorbericht-Erläuterungen (data/texte/README_2024.md)"
    ],
    "2025": [

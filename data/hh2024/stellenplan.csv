@@ -461,16 +461,16 @@ HH2024_HP,131,Kernverwaltung,Arbeitnehmer,,,,SB Zentrale Dienste,03,2.0,2.0,1.89
 HH2024_HP,131,Kernverwaltung,Arbeitnehmer,,,,Fachkraft für haushaltsnahe Dienstleistungen,03,1.0,1.0,1.0,30.06.2023,,,Detail
 HH2024_HP,131,Kernverwaltung,Arbeitnehmer,,,,Museumsaufsicht,02,3.231,3.231,3.231,30.06.2023,,,Detail
 HH2024_HP,131,Kernverwaltung,Arbeitnehmer,,,,Technische/ -r Mitarbeiter/ -in,02,1.0,1.0,1.0,30.06.2023,,,Detail
-HH2024_HP,131,Kernverwaltung,Arbeitnehmer,,,,insgesamt Beschäftigte: Stellenplan Teil A: Beamte Sondervermögen Anzahl der Anzahl der Anzahl der Wahlbeamte/ Besoldungs- Stellen des Stellen tatsächlich Laufbahngruppe/ gruppe Haushaltsjahres des Vorjahres besetzten Amtsbezeichnung 2024 2023 Stellen am 30.6 des Vorjahres,,823.996,798.146,720.993,30.06.2023,,Erläuterungen,Summe
-HH2024_HP,132,Kernverwaltung,Arbeitnehmer,,,Laufbahngruppe 2 - 2. Einstiegsamt,Leitende/-r Kreisverwaltungsdirektor/- in,A16,0.0,1.0,0.0,30.06.2023,,,Detail
-HH2024_HP,132,Kernverwaltung,Arbeitnehmer,,,Laufbahngruppe 2 - 2. Einstiegsamt,Leitende/-r Kreisverwaltungsdirektor/- in,A15,1.0,0.0,0.0,30.06.2023,,,Detail
-HH2024_HP,132,Kernverwaltung,Arbeitnehmer,,,Laufbahngruppe 2 - 1. Einstiegsamt,Kreisamtsrat/-rätin,A12,1.0,1.0,1.0,30.06.2023,,,Detail
-HH2024_HP,132,Kernverwaltung,Arbeitnehmer,,,Laufbahngruppe 2 - 1. Einstiegsamt,Kreisamtmann/-frau,A11,1.0,1.0,1.0,30.06.2023,,,Detail
-HH2024_HP,132,Kernverwaltung,Arbeitnehmer,,,Laufbahngruppe 2 - 1. Einstiegsamt,Kreisoberinspektor/-in,A10,3.0,3.0,2.75,30.06.2023,,,Detail
-HH2024_HP,132,Kernverwaltung,Arbeitnehmer,,,,Summe,,6.0,6.0,4.75,30.06.2023,,,Summe
-HH2024_HP,132,Kernverwaltung,Arbeitnehmer,,,,insgesamt Stellenplan,,6.0,6.0,4.75,30.06.2023,,,Summe
-HH2024_HP,133,Sondervermögen,Beamte,,,,insgesamt Stellenplan Teil B: Arbeitnehmer Sondervermögen Anzahl der Anzahl der Anzahl der tatsächlich Stellen Stellen besetzten Funktionsbezeichnung Entgeltgruppe des des Vorjahres Stellen am Haushaltsjahres 2023 30.6 des 2024 Vorjahres,,0.0,0.0,0.0,30.06.2023,,Erläuterungen,Summe
-HH2024_HP,134,Sondervermögen,Beamte,,,,insgesamt Beschäftigte:,,0.0,0.0,0.0,30.06.2023,,,Summe
+HH2024_HP,131,Kernverwaltung,Arbeitnehmer,,,,insgesamt Beschäftigte: Stellenplan,,823.996,798.146,720.993,30.06.2023,,,Summe
+HH2024_HP,132,Sondervermögen,Beamte,,,Laufbahngruppe 2 - 2. Einstiegsamt,Leitende/-r Kreisverwaltungsdirektor/- in,A16,0.0,1.0,0.0,30.06.2023,,,Detail
+HH2024_HP,132,Sondervermögen,Beamte,,,Laufbahngruppe 2 - 2. Einstiegsamt,Leitende/-r Kreisverwaltungsdirektor/- in,A15,1.0,0.0,0.0,30.06.2023,,,Detail
+HH2024_HP,132,Sondervermögen,Beamte,,,Laufbahngruppe 2 - 1. Einstiegsamt,Kreisamtsrat/-rätin,A12,1.0,1.0,1.0,30.06.2023,,,Detail
+HH2024_HP,132,Sondervermögen,Beamte,,,Laufbahngruppe 2 - 1. Einstiegsamt,Kreisamtmann/-frau,A11,1.0,1.0,1.0,30.06.2023,,,Detail
+HH2024_HP,132,Sondervermögen,Beamte,,,Laufbahngruppe 2 - 1. Einstiegsamt,Kreisoberinspektor/-in,A10,3.0,3.0,2.75,30.06.2023,,,Detail
+HH2024_HP,132,Sondervermögen,Beamte,,,,Summe,,6.0,6.0,4.75,30.06.2023,,,Summe
+HH2024_HP,132,Sondervermögen,Beamte,,,,insgesamt Stellenplan,,6.0,6.0,4.75,30.06.2023,,,Summe
+HH2024_HP,133,Sondervermögen,Arbeitnehmer,,,,insgesamt Stellenplan,,0.0,0.0,0.0,30.06.2023,,,Summe
+HH2024_HP,134,Sondervermögen,Arbeitnehmer,,,,insgesamt Beschäftigte:,,0.0,0.0,0.0,30.06.2023,,,Summe
 HH2024_HP,136,Teilplan,Beamte,11111,"Verwaltungssteuerung, Kreistag",Beamte auf Zeit,Landrat,B6,1.0,1.0,1.0,30.06.2023,,,Detail
 HH2024_HP,136,Teilplan,Beamte,11111,"Verwaltungssteuerung, Kreistag",Laufbahngruppe 2 - 2. Einstiegsamt,Leitende/-r Kreisverwaltungsdirektor/-in,A16,3.0,3.0,3.0,30.06.2023,,,Detail
 HH2024_HP,136,Teilplan,Beamte,11111,"Verwaltungssteuerung, Kreistag",,Insgesamt,,4.0,4.0,4.0,30.06.2023,,,Summe
@@ -1912,12 +1912,12 @@ HH2024_HP,269,Nachwuchs,Projektstellen,,,Projektstellen,Koordinator/in Regionale
 HH2024_HP,269,Nachwuchs,Projektstellen,,,Projektstellen,Koordinator/in Regionaler Arbeitsmarkt,11,0.3,,0.3,01.10.2023,31.12.2029,Projekt: Regionaler Arbeitskreis (RAK),Detail
 HH2024_HP,269,Nachwuchs,Projektstellen,,,Projektstellen,Koordinator/in f. Zugewanderte u. Flüchtlinge,09c,1.0,,1.0,01.10.2023,31.12.2024,Projekt zur Integrationskoordination,Detail
 HH2024_HP,269,Nachwuchs,Projektstellen,,,Projektstellen,"Projektmitarbeiter/ -in ""STADTLand+""",09b,1.0,,1.0,01.10.2023,31.12.2024,"Projekt: ""STADTLand+"" Projekt: ""STADTLand+""",Detail
-HH2024_HP,269,Nachwuchs,Projektstellen,,,Projektstellen,Summe Summe Einarbeitungsstellen,,17.6,,14.421,01.10.2023,,,Summe
-HH2024_HP,269,Nachwuchs,Projektstellen,,,Projektstellen,Sekretär/in,05,1.0,,0.0,01.10.2023,31.12.2024,Einarbeitungsstelle ATZ 1862 Einarbeitungsstelle ATZ 1862,Detail
-HH2024_HP,269,Nachwuchs,Projektstellen,,,Projektstellen,Bildungsmanager/in,09c,1.0,,0.0,01.10.2023,31.10.2026,Einarbeitungsstelle ATZ 2249 Einarbeitungsstelle ATZ 2249,Detail
-HH2024_HP,269,Nachwuchs,Projektstellen,,,Projektstellen,SB Fördermittel,05,0.5,,0.5,01.10.2023,31.10.2025,Einarbeitungsstelle ATZ 3247 Einarbeitungsstelle ATZ 3247,Detail
-HH2024_HP,270,Nachwuchs,Projektstellen,,,Projektstellen,Lebensmittelkontrolleur/in,09a,1.0,,1.0,01.10.2023,31.12.2024,Einarbeitungs-/ Ausbildungsstelle für 2019,Detail
-HH2024_HP,270,Nachwuchs,Projektstellen,,,Projektstellen,Summe,,3.5,,1.5,01.10.2023,,,Summe
+HH2024_HP,269,Nachwuchs,Projektstellen,,,Projektstellen,Summe,,17.6,,14.421,01.10.2023,,,Summe
+HH2024_HP,269,Nachwuchs,Einarbeitungsstellen,,,Einarbeitungsstellen,Sekretär/in,05,1.0,,0.0,01.10.2023,31.12.2024,Einarbeitungsstelle ATZ 1862 Einarbeitungsstelle ATZ 1862,Detail
+HH2024_HP,269,Nachwuchs,Einarbeitungsstellen,,,Einarbeitungsstellen,Bildungsmanager/in,09c,1.0,,0.0,01.10.2023,31.10.2026,Einarbeitungsstelle ATZ 2249 Einarbeitungsstelle ATZ 2249,Detail
+HH2024_HP,269,Nachwuchs,Einarbeitungsstellen,,,Einarbeitungsstellen,SB Fördermittel,05,0.5,,0.5,01.10.2023,31.10.2025,Einarbeitungsstelle ATZ 3247 Einarbeitungsstelle ATZ 3247,Detail
+HH2024_HP,270,Nachwuchs,Einarbeitungsstellen,,,Einarbeitungsstellen,Lebensmittelkontrolleur/in,09a,1.0,,1.0,01.10.2023,31.12.2024,Einarbeitungs-/ Ausbildungsstelle für 2019,Detail
+HH2024_HP,270,Nachwuchs,Einarbeitungsstellen,,,Einarbeitungsstellen,Summe,,3.5,,1.5,01.10.2023,,,Summe
 HH2024_HP,270,Nachwuchs,Befristete Stellen,,,Befristete Stellen,SB Inventarisierung,05,1.0,,1.0,01.10.2023,31.12.2024,Mehrbedarf Inventarisierung Museum Burg Querfurt,Detail
 HH2024_HP,270,Nachwuchs,Befristete Stellen,,,Befristete Stellen,Mitarbeiter/ -in Personal,05,0.5,,0.5,01.10.2023,30.06.2026,Mehrbedarf im Rahmen der Digitalisierung,Detail
 HH2024_HP,270,Nachwuchs,Befristete Stellen,,,Befristete Stellen,SB IT-Systemadministration,11,1.0,,0.0,01.10.2023,31.08.2025,Mehrbedarf durch Qualifizierungsmaßnahme,Detail

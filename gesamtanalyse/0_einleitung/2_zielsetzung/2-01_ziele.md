@@ -19,11 +19,11 @@ Jedes der drei Ziele hat eine Prüfgröße, die in jedem Haushaltsplan und Jahre
 
 Was der Kreis auf diesem Weg muss und was er darf, zeigt Teil 3.
 
-[^1]: Werte 2031/2032 nur als Fortschreibung des Plans bzw. korrigierte Planung (Annahmen in Teil 6) [M].
+[^1]: Werte 2031/2032 nur als Fortschreibung des Plans bzw. Realszenario (Annahmen in Teil 6) [M].
 [^2]: Orientierungspfad (Modellwahl): Fehlbetrag 2027 in fünf gleichen Schritten auf 0 bis 2032 [M]; Werte unten.
 [^3]: § 98 Abs. 5 KVG LSA; HH2027_T1 S. 22, 92 [R].
 [^4]: 1 Hebesatzpunkt 2032 rund 3,26 Mio. EUR [M]; Rechenweg unten.
-[^5]: Kassenkredit = negativer Finanzmittelbestand zum Jahresende; Plan HH2027_T1 S. 122, korrigiert Modellrechnung (Teil 6). Jahreswerte und Grenzen: Teil B, Liquidität und Kassenkredite.
+[^5]: Kassenkredit = negativer Finanzmittelbestand zum Jahresende; Plan HH2027_T1 S. 122, Realszenario Modellrechnung (Teil 6). Jahreswerte und Grenzen: Teil B, Liquidität und Kassenkredite.
 
 [^q1]: HH2027_T1 S. 120.
 [^q2]: HH2027_VORLAGE S. 2.

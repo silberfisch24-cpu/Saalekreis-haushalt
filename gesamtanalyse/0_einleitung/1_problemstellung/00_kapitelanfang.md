@@ -25,7 +25,7 @@ Teil 1 zeigt, warum der Kreis jetzt handeln muss: wie die Kosten seit Jahren wac
 
 - Plan 2027–2030: −35,0, −40,5, −44,7, −48,0 Mio. EUR, zusammen 168,2 Mio. EUR; 2026 nach Nachtrag −38,1 Mio. EUR (S. 120, 92).
 - Eigenkapital Ende 2025 168,5 Mio. EUR (S. 22) minus Haushaltsreste 5,7 Mio. EUR (S. 92) = 162,8 Mio. EUR; plus Planergebnisse: Ende 2029 4,5, Ende 2030 −43,5 Mio. EUR [R]. Überschuldung: § 98 Abs. 5 KVG LSA.
-- Realszenario (ohne Maßnahmen): ab 2028 wachsen Personal, Jugend, Soziales und übrige Bereiche wie im Ist 2020–2025, ohne belegte Einmaleffekte, Landeszuweisungen wie bisher um 4,0 Mio. EUR im Jahr, Kreisumlage mit den bekannten Leunaer Effekten, 3 % Zins auf den Kassenkredit; Ergebnis 2028 −55,6, 2032 −83,7 Mio. EUR, Eigenkapital Ende 2029 −29,2 Mio. EUR [M]. Werte ab 2031 auch für den Plan nur Fortschreibung [M]. Annahmen in Teil 6.
+- Realszenario (ohne Maßnahmen): ab 2028 wachsen Personal, Jugend, Soziales und übrige Bereiche wie im Ist 2020–2025, ohne belegte Einmaleffekte, Landeszuweisungen nach Trend um 3,8 Mio. EUR im Jahr, Kreisumlage mit den bekannten Leunaer Effekten, 3 % Zins auf den Kassenkredit; Ergebnis 2028 −55,6, 2032 −83,7 Mio. EUR, Eigenkapital Ende 2029 −29,2 Mio. EUR [M]. Werte ab 2031 auch für den Plan nur Fortschreibung [M]. Annahmen in Teil 6.
 - Orientierungspfad (Modellwahl): Fehlbetrag 2027 in fünf gleichen Schritten auf 0 bis 2032; Eigenkapital bleibt dann positiv (Tiefpunkt Ende 2031 19,7 Mio. EUR) [M].
 
 </details>

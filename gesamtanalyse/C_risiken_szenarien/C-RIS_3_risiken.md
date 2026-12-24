@@ -11,7 +11,7 @@ status: vorläufig abgeschlossen
 
 | Risiko | im Realszenario | Wahrscheinlichkeit | Wirkung 2032 | Wer entscheidet wann? |
 |---|---|---|---:|---|
-| Kosten und Landeszuweisungen wie im Ist, Kassenkreditzins, Leuna 2028 | ja | hoch | 49,7 | – |
+| Kosten und Landeszuweisungen wie im Ist, Kassenkreditzins, Leuna 2028 | ja | hoch | 29,1 | – |
 | Tarif oder Zins auf Kassenkredit 1 Punkt höher | nein | niedrig | 0–8,5 | – |
 | Steuerkraft und Asyl: Leuna ab 2030, Gemeinden, Landespauschale | nein | mittel bis niedrig | 1,7–17,1 | – |
 | Finanzausgleich: Land erhöht nicht weiter, Schlüsselzuweisung steigt nicht, Kürzung um 5 % | nein | mittel bzw. niedrig | 0–24,1 | Land |

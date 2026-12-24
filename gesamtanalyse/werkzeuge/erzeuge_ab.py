@@ -180,8 +180,7 @@ def a01(con):
     links, oben, zb, zh = 220, 70, 58, 38
     for i, j in enumerate(jahre):
         svg.text(links + i * zb + zb / 2, oben - 10, str(j), 12, INK, "middle", 600)
-    farbe = {"voll": (BLAU, "#ffffff", "✓"), "abgeleitet": (BLAU_H, INK, "abg."), "luecke": (ORANGE_H, ORANGE, "Lücke"),
-             "fehlt": (ORANGE, "#ffffff", "✗"), "keiner": ("#ffffff", MUTED, "–")}
+    farbe = FARBE_STUFE
     for r, (name, werte) in enumerate(zeilen):
         yy = oben + r * zh
         svg.text(links - 10, yy + zh / 2 + 4, name, 12, INK, "end")
@@ -202,52 +201,65 @@ def a01(con):
                "Erfassungsberichte data/hh2020–hh2023, data/ja/README.md. Stand 21.12.2026.")
     speichere("A_datenlage", "A-01", {"matrix": {n: {str(j): list(w[j]) for j in jahre} for n, w in zeilen},
                                       "werte_je_ebene": {str(j): ebenen[j] for j in ebenen}}, svg)
+    return {n: w for n, w in zeilen}
 
 
-def a00(con):
-    """Kapitelanfang Teil A: für welche Jahre das Ist je Ebene vorliegt (Ist X steht im Plan X+2, Spalte Ergebnis)."""
-    jahre = list(range(2018, 2026))
-    ebenen = [("gesamt", "Gesamtergebnisplan"), ("budget", "Teilhaushalte (Budgets)"), ("produkt", "Produkte")]
-    werte, quelle = {}, {}
-    for j in jahre:
+FARBE_STUFE = {"voll": (BLAU, "#ffffff", "✓"), "abgeleitet": (BLAU_H, INK, "abg."), "vorl": (BLAU_H, INK, "vorl."),
+               "luecke": (ORANGE_H, ORANGE, "Lücke"), "fehlt": (ORANGE, "#ffffff", "✗"), "keiner": ("#ffffff", MUTED, "–")}
+
+
+def a00(con, matrix):
+    """Kapitelanfang Teil A: vereinfachte Übersicht für den Leser (Plan je Teilhaushalt und Produkt, Ist je Produkt,
+    Jahresabschluss), abgeleitet aus der Bestandsmatrix A-01 (Anhang) und dem Ist je Produkt (Ist X im Plan X+2)."""
+    jahre = list(range(2019, 2028))
+    ist = {}
+    for j in range(2018, 2026):
         pj = j + 2
         c = con if pj == 2027 else sqlite3.connect(ROOT / "db" / f"haushalt_{pj}.sqlite")
         zus = " and planjahr=2027" if pj == 2027 else ""
-        n = dict(c.execute(f"select ebene, count(*) from wert where art='Ergebnis' and jahr=?{zus} group by ebene",
-                           (j,)).fetchall())
-        werte[j] = {e: n.get(e, 0) for e, _ in ebenen}
-        quelle[j] = c.execute(f"select min(dokument_id) from wert where art='Ergebnis' and jahr=?{zus}", (j,)).fetchone()[0]
-    ohne = [j for j in jahre if not werte[j]["produkt"]]
-    pruefe("A-00 Ist je Produkt lückenlos", ohne == [], ohne)
-    pruefe("A-00 Ist gesamt alle Jahre", all(werte[j]["gesamt"] for j in jahre), "")
+        ist[j] = c.execute(f"select count(*) from wert where art='Ergebnis' and ebene='produkt' and jahr=?{zus}",
+                           (j,)).fetchone()[0]
+    ohne = [j for j in ist if not ist[j]]
+    pruefe("A-00 Ist je Produkt lückenlos 2018–2025", ohne == [], ohne)
 
-    svg = Svg("Ist je Produkt lückenlos 2018–2025, 2019 und 2020 aus Entwürfen abgeleitet",
-              "Matrix: Ist-Werte 2018–2025 je Ebene (gesamt, Teilhaushalte, Produkte) aus dem Plan zwei Jahre später; "
-              "lückenlos; je Produkt 2019 und 2020 vorläufig aus den Entwürfen HH 2021 und HH 2022.", 760, 300)
-    links, oben, zb, zh = 230, 76, 62, 42
+    def ist_stufe(j):
+        if j >= 2026:
+            return ("keiner", "Jahr läuft bzw. noch nicht begonnen")
+        if j in (2019, 2020):
+            return ("abgeleitet", f"aus dem Entwurf HH {j + 2}")
+        if j == 2025:
+            return ("vorl", "Ergebnis 2025 im HH 2027, Jahresabschluss 2025 steht aus")
+        return ("voll", f"Spalte Ergebnis im HH {j + 2}")
+
+    zeilen = [("Plan je Teilhaushalt", matrix["Plan Gesamt + Teilhaushalte"]),
+              ("Plan je Produkt", matrix["Plan Produkte + Konten"]),
+              ("Ist je Produkt", {j: ist_stufe(j) for j in jahre}),
+              ("Jahresabschluss", matrix["Jahresabschluss (Gesamtzahlen)"])]
+    svg = Svg("Haushalte 2020–2027 und Abschlüsse 2019–2024 liegen vor, der Abschluss 2025 fehlt",
+              "Übersicht 2019–2027: Plan je Teilhaushalt und je Produkt, Ist je Produkt, Jahresabschluss; "
+              "direkt aus dem beschlossenen Dokument, abgeleitet, vorläufig, lückenhaft, fehlt.", 760, 268)
+    links, oben, zb, zh = 220, 40, 58, 40
     for i, j in enumerate(jahre):
-        svg.text(links + i * zb + zb / 2, oben - 22, str(j), 12, INK, "middle", 600)
-        svg.text(links + i * zb + zb / 2, oben - 8, f"aus HH {j + 2}", 9.5, MUTED, "middle")
-    for r, (e, name) in enumerate(ebenen):
+        svg.text(links + i * zb + zb / 2, oben - 10, str(j), 12, INK, "middle", 600)
+    for r, (name, werte) in enumerate(zeilen):
         yy = oben + r * zh
         svg.text(links - 10, yy + zh / 2 + 4, name, 12, INK, "end")
         for i, j in enumerate(jahre):
-            da = werte[j][e] > 0
-            vorl = da and e == "produkt" and j in (2019, 2020)
-            svg.rect(links + i * zb + 2, yy + 2, zb - 4, zh - 4, BLAU_H if vorl else BLAU if da else ORANGE_H)
-            svg.text(links + i * zb + zb / 2, yy + zh / 2 + 5, "abg." if vorl else "✓" if da else "✗", 11 if vorl else 14,
-                     INK if vorl else "#ffffff" if da else ORANGE, "middle", 600)
-    ly = oben + len(ebenen) * zh + 26
-    svg.rect(20, ly - 11, 16, 14, BLAU)
-    svg.text(28, ly, "✓", 11, "#ffffff", "middle", 600)
-    svg.text(42, ly, "direkt aus dem beschlossenen Plan", 11.5, INK)
-    svg.rect(270, ly - 11, 16, 14, BLAU_H)
-    svg.text(292, ly, "abgeleitet: aus dem Entwurf HH 2021 bzw. HH 2022", 11.5, INK)
-    svg.quelle("Quelle: db/haushalt_2020–2026.sqlite und db/haushalt.sqlite, Spalte Ergebnis; Ist 2025 vorläufig.",
-               "Erläuterung und Dokumente je Jahr: A-02. Stand 21.12.2026.")
-    speichere("A_datenlage", "A-00", {"ist_je_ebene": {str(j): werte[j] for j in jahre},
-                                      "quelle_dokument": {str(j): quelle[j] for j in jahre},
-                                      "ist_produkt_fehlt": ohne}, svg)
+            f, tf, zeichen = FARBE_STUFE[werte[j][0]]
+            svg.rect(links + i * zb + 2, yy + 2, zb - 4, zh - 4, f, GRID if f == "#ffffff" else None)
+            svg.text(links + i * zb + zb / 2, yy + zh / 2 + 5, zeichen, 11 if len(zeichen) > 1 else 14, tf, "middle", 600)
+    ly = oben + len(zeilen) * zh + 26
+    x = 20
+    for k, lab in [("voll", "direkt"), ("abgeleitet", "abgeleitet"), ("vorl", "vorläufig"), ("luecke", "lückenhaft"),
+                   ("fehlt", "fehlt"), ("keiner", "gibt es noch nicht")]:
+        f, tf, z = FARBE_STUFE[k]
+        svg.rect(x, ly - 11, 16, 14, f, GRID if f == "#ffffff" else None)
+        svg.text(x + 8, ly, "" if len(z) > 1 else z, 11, tf, "middle", 600)
+        svg.text(x + 22, ly, lab, 11.5, INK)
+        x += 40 + 6.6 * len(lab)
+    svg.quelle("Quelle: Bestandsmatrix A-01 (Anhang A); Ist je Produkt aus der Spalte Ergebnis des Plans zwei Jahre später.")
+    speichere("A_datenlage", "A-00", {"uebersicht": {n: {str(j): list(w[j]) for j in jahre} for n, w in zeilen},
+                                      "ist_produkt_werte": {str(j): ist[j] for j in ist}}, svg)
 
 
 # ------------------------------------------------------------------ Teil B
@@ -626,8 +638,7 @@ def b11():
 
 def main():
     con = db()
-    a00(con)
-    a01(con)
+    a00(con, a01(con))
     ep = b01(con)
     b02(con, ep)
     b03()

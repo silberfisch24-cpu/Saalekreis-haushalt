@@ -1,57 +1,168 @@
 {
  "id": "A-00",
  "erzeugt_von": "gesamtanalyse/werkzeuge/erzeuge_ab.py",
- "ist_je_ebene": {
-  "2018": {
-   "gesamt": 52,
-   "budget": 570,
-   "produkt": 3325
+ "uebersicht": {
+  "Plan je Teilhaushalt": {
+   "2019": [
+    "fehlt",
+    "nur Ist über JA 2019"
+   ],
+   "2020": [
+    "voll",
+    "3762 Werte"
+   ],
+   "2021": [
+    "voll",
+    "4012 Werte"
+   ],
+   "2022": [
+    "voll",
+    "3759 Werte"
+   ],
+   "2023": [
+    "voll",
+    "Bilddruck per Texterkennung erfasst und geprüft (data/hh2023)"
+   ],
+   "2024": [
+    "voll",
+    "1662 Werte"
+   ],
+   "2025": [
+    "voll",
+    "3777 Werte"
+   ],
+   "2026": [
+    "voll",
+    "3771 Werte"
+   ],
+   "2027": [
+    "voll",
+    "3768 Werte"
+   ]
   },
-  "2019": {
-   "gesamt": 52,
-   "budget": 820,
-   "produkt": 3375
+  "Plan je Produkt": {
+   "2019": [
+    "fehlt",
+    "Teil I ohne Produktpläne bzw. nur Kurzfassung"
+   ],
+   "2020": [
+    "voll",
+    "19950 Produktwerte"
+   ],
+   "2021": [
+    "abgeleitet",
+    "Ansatz 2021 aus dem Entwurf HH 2022 (Σ je Teilhaushalt = Beschluss), vorläufiges Ist 2019 aus dem Entwurf HH 2021"
+   ],
+   "2022": [
+    "abgeleitet",
+    "Ansatz 2022 nur als Vorjahresspalte HH 2023, vorläufiges Ist 2020 aus dem Entwurf HH 2022"
+   ],
+   "2023": [
+    "voll",
+    "20850 Produktwerte"
+   ],
+   "2024": [
+    "voll",
+    "22800 Produktwerte"
+   ],
+   "2025": [
+    "voll",
+    "22500 Produktwerte"
+   ],
+   "2026": [
+    "voll",
+    "22350 Produktwerte"
+   ],
+   "2027": [
+    "voll",
+    "22050 Produktwerte"
+   ]
   },
-  "2020": {
-   "gesamt": 52,
-   "budget": 570,
-   "produkt": 3425
+  "Ist je Produkt": {
+   "2019": [
+    "abgeleitet",
+    "aus dem Entwurf HH 2021"
+   ],
+   "2020": [
+    "abgeleitet",
+    "aus dem Entwurf HH 2022"
+   ],
+   "2021": [
+    "voll",
+    "Spalte Ergebnis im HH 2023"
+   ],
+   "2022": [
+    "voll",
+    "Spalte Ergebnis im HH 2024"
+   ],
+   "2023": [
+    "voll",
+    "Spalte Ergebnis im HH 2025"
+   ],
+   "2024": [
+    "voll",
+    "Spalte Ergebnis im HH 2026"
+   ],
+   "2025": [
+    "vorl",
+    "Ergebnis 2025 im HH 2027, Jahresabschluss 2025 steht aus"
+   ],
+   "2026": [
+    "keiner",
+    "Jahr läuft bzw. noch nicht begonnen"
+   ],
+   "2027": [
+    "keiner",
+    "Jahr läuft bzw. noch nicht begonnen"
+   ]
   },
-  "2021": {
-   "gesamt": 55,
-   "budget": 570,
-   "produkt": 3475
-  },
-  "2022": {
-   "gesamt": 52,
-   "budget": 225,
-   "produkt": 3800
-  },
-  "2023": {
-   "gesamt": 52,
-   "budget": 570,
-   "produkt": 3750
-  },
-  "2024": {
-   "gesamt": 52,
-   "budget": 570,
-   "produkt": 3725
-  },
-  "2025": {
-   "gesamt": 52,
-   "budget": 570,
-   "produkt": 3675
+  "Jahresabschluss": {
+   "2019": [
+    "voll",
+    "data/ja"
+   ],
+   "2020": [
+    "luecke",
+    "kein eigener Abschluss: Bilanz 2020 und Rechenschaftsbericht, Anlagen 3–5 nur für 2021 (data/ja/README.md)"
+   ],
+   "2021": [
+    "voll",
+    "data/ja"
+   ],
+   "2022": [
+    "voll",
+    "data/ja"
+   ],
+   "2023": [
+    "voll",
+    "data/ja"
+   ],
+   "2024": [
+    "luecke",
+    "Anlage 5 (übertragene Ermächtigungen) nur unscharf gedruckt, nicht erfasst (data/ja/README.md)"
+   ],
+   "2025": [
+    "fehlt",
+    "JA 2025 beim RPA, unveröffentlicht"
+   ],
+   "2026": [
+    "keiner",
+    "Jahr läuft"
+   ],
+   "2027": [
+    "keiner",
+    "–"
+   ]
   }
  },
- "quelle_dokument": {
-  "2018": "HH2020_HP",
-  "2019": "HH2021_E",
-  "2020": "HH2022_E",
-  "2021": "HH2023_HP",
-  "2022": "HH2024_HP",
-  "2023": "HH2025_T1",
-  "2024": "HH2026_T1",
-  "2025": "HH2027_T1"
- },
- "ist_produkt_fehlt": []
+ "ist_produkt_werte": {
+  "2018": 3325,
+  "2019": 3375,
+  "2020": 3425,
+  "2021": 3475,
+  "2022": 3800,
+  "2023": 3750,
+  "2024": 3725,
+  "2025": 3675
+ }
 }

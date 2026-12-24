@@ -443,7 +443,7 @@ def seiten_teil(buchstabe):
     if ordner is None:
         raise SystemExit(f"Teil {buchstabe}: kein Ordner gefunden")
     dateien = ([ordner / "00_kapitelanfang.md"] if (ordner / "00_kapitelanfang.md").exists() else []) + \
-        sorted(ordner.glob(f"{buchstabe}-*.md"))
+        sorted(ordner.glob(f"{buchstabe}-*.md")) + sorted(ANHANG.glob(f"AH-{buchstabe}_*.md"))   # Spiegelanhang (A6)
     inhalt, seiten, name = [], [], f"Teil {buchstabe}"
     for i, f in enumerate(dateien):
         t, h = dokument_lesen(f, band=f"Teil {buchstabe}" if i == 0 else None)

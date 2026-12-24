@@ -14,15 +14,15 @@ status: vorläufig abgeschlossen
 | Fall | Fehlbetrag 2028 | 2030 | 2032 | Eigenkapital Ende 2032 | Kassenkredit 2032 (Höchststand) |
 |---|---:|---:|---:|---:|---:|
 | Finanzplanung | 40,5 | 48,0 | 54,6 | −149,3 | 184,4 |
-| Realszenario | 60,2 | 76,0 | 104,3 | −311,7 | 344,9 |
-| mit Fortführung politischer Leistungen | 66,3 | 85,9 | 115,9 | −359,1 | 392,4 |
-| zusätzlich alle erhöhten Risiken | 86,4 | 123,2 | 169,4 | −541,5 | 574,7 |
+| Realszenario | 55,6 | 64,1 | 83,7 | −250,3 | 289,3 |
+| mit Fortführung politischer Leistungen | 61,7 | 74,0 | 95,3 | −297,8 | 336,7 |
+| zusätzlich alle erhöhten Risiken | 81,6 | 110,6 | 147,5 | −476,6 | 515,6 |
 
 ## Risiken ohne eigenen Betrag
 
 Sie vergrößern die Lücke nicht, gefährden aber den Weg aus ihr:
 
-- **Kredite:** Erlaubt sind 20 Mio. EUR Kassenkredit; im Realszenario 2028 überschritten, ab 2030 (rund 159 über 94,7 Mio. EUR) muss die Aufsicht zustimmen.[^q2] Für Investitionskredite gilt: Kredite sind nicht verboten, aber ab 2028 voraussichtlich kaum noch genehmigungsfähig (Teil V, V-06).
+- **Kredite:** Erlaubt sind 20 Mio. EUR Kassenkredit; im Realszenario 2028 überschritten, ab 2030 (rund 140 über 94,7 Mio. EUR) muss die Aufsicht zustimmen.[^q2] Für Investitionskredite gilt: Kredite sind nicht verboten, aber ab 2028 voraussichtlich kaum noch genehmigungsfähig (Teil V, V-06).
 - **Genehmigung:** Die Aufsicht genehmigte bisher, weil die Abschlüsse besser ausfielen als geplant, im Mittel um 11,7 Mio. EUR. Das lag vor allem an der Kreisumlage. Ohne dieses Polster drohen Auflagen oder eine Haushaltssperre.[^q3]
 - **Förderschule Merseburg, vorgesehen in Braunsbedra:** Im Plan 2027 stehen 8,65 Mio. EUR, im Haushalt 2026 waren es 31,1. Beschluss zum Standort und geprüfte Kosten fehlen; der Kreistag entscheidet frühestens im März 2027. Wird es teurer, steigen Kredit, Zinsen und Abschreibungen, bei 22,45 Mio. EUR mehr um rund 1,1 Mio. EUR im Jahr (Teil V, V-06).
 - **Kreisumlage:** Bei 10 Punkten mehr ab 2028 wären 2030 rechnerisch 7 Gemeinden überfordert; das Gesetz duldet höchstens 5.[^q4]

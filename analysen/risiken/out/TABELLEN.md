@@ -84,9 +84,9 @@ Höherer Zins trifft nur, wer Kassenkredit hat. Plan und Realszenario aus T19 (B
 | Fall | Kassenkredit 2028 | 2030 | Ende 2032 | Höchststand (Jahr) | Mehrzins 2032 bei +1 Punkt | bei +2 Punkten |
 |---|---:|---:|---:|---|---:|---:|
 | Plan (Finanzplanung) | 7,2 | 85,1 | 184,4 | 184,4 (2032) | 1,6 | 3,2 |
-| Realszenario | 27,8 | 139,7 | 289,3 | 289,3 (2032) | 2,5 | 5,0 |
-| Realszenario + Fortführung | 33,9 | 164,8 | 336,8 | 336,8 (2032) | 2,9 | 5,8 |
-| ungünstig | 53,9 | 248,5 | 519,1 | 519,1 (2032) | 4,5 | 8,9 |
+| Realszenario | 26,8 | 158,7 | 344,9 | 344,9 (2032) | 2,9 | 5,9 |
+| Realszenario + Fortführung | 32,9 | 183,8 | 392,4 | 392,4 (2032) | 3,4 | 6,7 |
+| ungünstig | 52,9 | 267,5 | 574,7 | 574,7 (2032) | 4,9 | 9,8 |
 
 Ohne Kassenkredit kein Zinsrisiko: Jeder Euro weniger Kassenkredit senkt das Zinsrisiko mit. Im Register zählt E1 (+1 Punkt) auf den Kassenkredit des Realszenarios; +2 Punkte verdoppeln die Wirkung. Im Fall ungünstig ist +1 Punkt auf den Kassenkredit des Realszenarios schon enthalten.
 
@@ -130,7 +130,7 @@ Lesart: Ab 2029 liegt die Werterhaltung im Trendpfad über dem oberen Mehrbedarf
 |---|---|---|
 | Rückgriff Unterhaltsvorschuss, Ist | 2018: 3,56, 2021: 1,96, 2023: 3,33, 2024: 1,44, 2025: 0,92 | HH2020_HP S. 579; HH2023_HP S. 604; HH2025_T1 S. 638; HH2026_T1 S. 634; HH2027_T1 S. 626 |
 | Rückgriff Unterhaltsvorschuss, Plan | 2027: 2,30, 2028: 2,80, 2029: 2,80, 2030: 2,80 | HH2027_T1 S. 626 |
-| Kassenkredit Ende Jahr Plan / korrigiert | 2028: 7,2/27,8, 2029: 40,4/79,4, 2030: 85,1/139,7, 2031: 133,1/209,3, 2032: 184,4/289,3 | B-04 (HH2027_T1 S. 9, 121–122; T19 Saldoanalyse) |
+| Kassenkredit Ende Jahr Plan / korrigiert | 2028: 7,2/26,8, 2029: 40,4/86,4, 2030: 85,1/158,7, 2031: 133,1/244,4, 2032: 184,4/344,9 | B-04 (HH2027_T1 S. 9, 121–122; T19 Saldoanalyse) |
 | Asyl: Lücke Pauschale 2027 (1.300 × (14.652,85 − 13.500)) | 1,50 | HH2027_T1 S. 64 |
 | Asyl: Zuschussbedarf Produkte 313xx | 2025: 1,09, 2027: 1,10, 2030: 1,17 | HH2027_T1 S. 577–593 |
 | Schlüsselzuweisung | 2025: 0,0, 2026: 20,8, 2027: 21,0, 2028: 26,0, 2029: 26,0, 2030: 22,0 | HH2027_T1 S. 765 |

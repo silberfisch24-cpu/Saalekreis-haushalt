@@ -95,41 +95,46 @@ Jede Zeile einzeln gegen die Hauptrechnung (Ergebnis 2032 mit KU; Zeilen mit Fes
 ## 3 Wachstum und Überleitung (mit gestufter Kreisumlage)
 
 - Wachstum Zuschussbedarf TH 01–09 je Jahr ab Plan 2027 (236,8), alles in einer Zahl: realistisch 3,73 %, Best Case 2,90 %.
-- Realszenario B1-a ohne Maßnahmen und ohne KU: 7,09 % je Jahr (Ergebnis 2032 −104,3).
-- Eine Zählweise (Regel „Einsparung ist die Bremse“): alle Maßnahmen stecken in der Rate, kein Sparbündel zusätzlich. Nötig je Beginn (Rate ab Beginn auf den Zuschussbedarf des Vorjahres nach B1-a, KU gestuft ab Beginn; erzeuge_t19_zielpfad.py):
+- Realszenario ohne Maßnahmen und ohne KU (Methode B0): 5,76 % je Jahr (Ergebnis 2032 −83,7).
+- Eine Zählweise (Regel „Einsparung ist die Bremse“): alle Maßnahmen stecken in der Rate, kein Sparbündel zusätzlich. Nötig je Beginn (Rate ab Beginn auf den Zuschussbedarf des Vorjahres nach dem Realszenario, KU gestuft ab Beginn):
 
 | Beginn | nötig für Ausgleich 2032 | nötig für EK nie negativ | bei 3,5 %: Ergebnis 2032 | EK 2032 | Kassenkredit Ende 2032 |
 |---|---:|---:|---:|---:|---:|
-| 2028 | 2,59 % | 2,10 % | −13,0 | −49,5 | 82,8 |
-| 2029 | 0,33 % | −4,91 % | −36,3 | −137,4 | 170,7 |
-| 2030 | −2,05 % | nicht erreichbar | −48,2 | −200,1 | 233,4 |
-| 2031 | −8,32 % | nicht erreichbar | −69,5 | −254,0 | 287,3 |
+| 2028 | 2,51 % | 2,01 % | −14,1 | −53,0 | 91,9 |
+| 2029 | 0,74 % | −3,19 % | −31,2 | −113,3 | 152,2 |
+| 2030 | −1,08 % | nicht erreichbar | −38,9 | −160,8 | 199,8 |
+| 2031 | −6,39 % | nicht erreichbar | −56,2 | −203,6 | 242,5 |
 
 | Überleitung Ergebnis 2032 | realistisch | Best Case |
 |---|---:|---:|
-| Realszenario B1-a | −104,3 | −104,3 |
+| Realszenario (Methode B0) | −83,7 | −83,7 |
 | Personal-Stopp (T25) | 14,4 | 20,2 |
 | Fester Rahmen Einzelmaßnahmen am Bau, Schulen (Vorgabe des Kreises) | 6,8 | 6,8 |
 | Fester Rahmen Einzelmaßnahmen am Bau, Verwaltungsgebäude (Vorgabe des Kreises) | 0,5 | 0,5 |
 | übrige belegte Posten der Kapitel | 5,3 | 9,9 |
-| belegte Einmaleffekte (Trend bereinigt) | 17,7 | 17,7 |
 | Freiwillige Zuschüsse und Sachmittel stufenweise abbauen (ab Ist 2025) | 0,5 | 0,5 |
 | Kultur und freiwillige Leistungen (Übernahme) | 1,5 | 2,4 |
 | Investitionsvariante | 0,6 | 1,0 |
 | Kreisumlage gestuft (+10 Punkte 2032) | 32,6 | 32,6 |
-| Unterhaltsvorschuss nur über den Kapitelposten (Korrektur der Prüfung) | 2,4 | 2,4 |
-| Umbuchung Landeserstattung → Auftragskostenpauschale auch im Ist 2020 der Landeszuweisungen (Korrektur der Prüfung) | −0,8 | −0,8 |
-| Zinsen auf den Kassenkredit (Rest; mit Haushaltsresten 2025 im Kassenkredit) | 6,0 | 7,0 |
+| Zinsen auf den Kassenkredit (Rest) | 4,7 | 5,7 |
 | **Hauptrechnung** | **−16,9** | **−4,1** |
 
-## 4 Vorschlag: Realszenario B1-a nach B0 (ohne Maßnahmen, ohne KU, ohne Kapitelposten; Teil 1–6 unverändert)
+## 4 Realszenario nach Methode B0 (ohne Maßnahmen, ohne KU; Entscheidung des Auftraggebers 24.12.2026)
 
-- 2032: Ergebnis −85,2, EK −257,3, KK 290,6 (B1-a #389: −104,3).
-- Differenz 19,0: Einmaleffekte 17,7 (TH 01–05, 08, 09 11,7, TH 06 3,7, TH 07 2,3), Zinsen 1,3; Startpunkt und Methode 0, weil B1-a schon Plan 2027 + Blocktrend rechnet.
+- 2032: Ergebnis −83,7, EK −250,3, Kassenkredit 289,3; Wachstum des Zuschussbedarfs TH 01–09 5,76 % je Jahr ab Plan 2027.
+- Herleitung: B1-a #389 −104,3 → ohne die belegten Einmaleffekte −85,2 (Einmaleffekte 17,7: TH 01–05, 08, 09 11,7, TH 06 3,7, TH 07 2,3; Zinsen 1,3) → mit den Prüfungskorrekturen wie in der Hauptrechnung −83,7 (Unterhaltsvorschuss, Umbuchung Ist 2020, Haushaltsreste 2025 im Kassenkredit; Zinsen eingerechnet). Startpunkt und Methode 0, weil B1-a schon Plan 2027 + Blocktrend rechnet. Die Hauptrechnung hängt nicht am Ergebnis des Realszenarios; nur der Startwert der Überleitung ändert sich.
 
 - Abgleich: Blocktrend ohne Posten + Personal ohne Netto-Stopp = Realszenario 2032 (Rest 0,00).
 - Substanzerhalt: Die Erhaltungsschritte bei Straßen und Schulen (Unterhaltung, IT) sind als Einmaleffekte aus dem Trend bereinigt; der Anstieg steckt also nicht mehr im Trend. Die Einzelmaßnahmen am Bau hält der Kreis mit festen Rahmen (Vorgabe des Kreises, getrennt vom Trend; Posten 2032: Schulen 6,8, Verwaltungsgebäude 0,5). Den Bedarf nach V-02 (nicht im Plan, daher kein Posten) und das Risiko, dass ein Rahmen nicht gehalten wird, zeigt die Spanne als ungünstige Seite.
 - Kreisumlage gestuft +4/+7/+10 ab 2028; Zins 3 % auf den ganzen Kassenkredit; Investitionsvariante wie Abschlussrechnung.
+
+## Landeszuweisungen nach Trend (Auftragskostenpauschale und Ergänzungszuweisungen, Produkt 61111)
+
+- Ist: 2020 28,0 (HH2022_E S. 707), 2021 28,0 (HH2023_HP S. 727), 2022 35,7 (HH2024_HP S. 767), 2023 37,1 (HH2025_T1 S. 773), 2024 46,8 (HH2026_T1 S. 769), 2025 47,9 (HH2027_T1 S. 765).
+- Sprünge: 2022 +7,7 (netto +6,9 ohne die Umbuchung der Landeserstattung); 2024 +9,7; dazwischen je rund +1.
+- Trend (linear 2020–2025, mit Korrektur Ist 2020): +3,8 je Jahr ab Plan 2027 (49,2), 2032 68,3; Anstieg ab Plan 2027 19,1, ab Ist 2025 20,4. Das entspricht rund 2,3 Sprüngen der Größe 2022/2024.
+- Risiko „ein Sprung bleibt aus“ (Ergebnis 2032): kleiner Sprung −6,9 ohne, −7,4 mit Zins; großer Sprung −9,7 ohne, −10,5 mit Zins.
+- Finanzplan zum Vergleich: Plan 2027 49,2, 2030 49,6 (+0,14 je Jahr; HH2027_T1 S. 765).
 
 ## Belegte Einmaleffekte mit Belegstärke
 

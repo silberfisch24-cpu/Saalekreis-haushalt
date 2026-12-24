@@ -99,7 +99,7 @@ def main():
                    for r in reste])
     summen["reste_nach_2026"] = round(sum(z(r["rest_teur"]) for r in reste), 1)
 
-    md += ["", "## 6 Veranstaltungsreihe 2027/2028 (EUR, Zuordnung der Konten ist eine Einstufung)", ""]
+    md += ["", "## 6 Veranstaltungsreihe 2027/2028 (EUR, Summen stimmen mit BV 991/2026 S. 2 überein)", ""]
     md += tabelle(["Konto", "Art", "2027", "2028", "Beleg"],
                   [[r["konto"], r["art"], de(z(r["plan2027_eur"]), 0), de(z(r["plan2028_eur"]), 0),
                     f'{r["dokument_id"]} S. {r["seite"]}'] for r in reihe])

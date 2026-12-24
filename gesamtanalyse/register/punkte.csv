@@ -5,8 +5,8 @@ id,teil,th,produkt,titel,stufe,paket,fundstellen,rechtsbindung,zuschussbedarf_20
 2-01,2,,,"Ziele, Prüfgrößen und Abstand heute",,,,,,,,,,,Entwurf,,0,0_einleitung/2_zielsetzung/2-01_ziele.md
 3-01,3,,,Konzeptpflicht und Mindestanforderungen,,,,,,,,,,GG3; GG4; GG5; GG8; GG9; K1; K4; K5; S1,Entwurf,original,0,0_einleitung/3_handlungsrahmen/3-01_konzeptpflicht.md
 3-02,3,,,Kreisumlage – was das Recht erlaubt und wie belastbar „nie über 10 Punkte“ ist,,,,,,,,,,K2; K4,Entwurf,original,0,0_einleitung/3_handlungsrahmen/3-02_kreisumlage.md
-4-01,4,,,Leitlinien und gute Steuerung,,,,,,,,,,GG1; GG2; GG3; GG5; GG6; GG7; GG8; GG9; GG10; K2; K3; K4; K5; K6; L1; L2; L3; L4; L5; L6; S1; S2; S3; S4; S5,Entwurf,teilweise,0,0_einleitung/4_leitlinien/4-01_leitlinien.md
-5-01,5,,,Die sechs Grundprinzipien,,,,,,,,,,,Entwurf,teilweise,0,0_einleitung/5_grundprinzipien/5-01_grundprinzipien.md
+4-01,4,,,Was anderen Kommunen geholfen hat,,,,,,,,,,GG1; GG2; GG3; GG5; GG6; GG7; GG8; GG9; GG10; K2; K3; K4; K5; K6; L1; L2; L3; L4; L5; L6; S1; S2; S3; S4; S5,Entwurf,teilweise,0,0_einleitung/4_leitlinien/4-01_leitlinien.md
+5-01,5,,,Die sechs Regeln,,,,,,,,,,,Entwurf,teilweise,0,0_einleitung/5_grundprinzipien/5-01_grundprinzipien.md
 6-01,6,,,"Die fünf Annahmen, die das Ergebnis bewegen",,,,,,,,,,,Entwurf,original,0,0_einleitung/6_grundannahmen/6-01_fuenf_annahmen.md
 0-01,0,,,Maßstab Konsolidierung,voll,0,G3 6; G3 7; G3 8; G6 2.4; G6 2.9; G5 übergreifend 10; ROH 28,,,,,,,,Entwurf,teilweise,0,0_massstab/MASSSTAB.md
 0-02,0,,,Drei Rechtsbindungsstufen,kurz,0,G0 K (E-010 E-012); G2 1.1; G2 5.2; G6 3; KONZEPT 2,,,,,,,,Entwurf,original,0,0_massstab/RECHTSBINDUNG.md
@@ -14,7 +14,7 @@ id,teil,th,produkt,titel,stufe,paket,fundstellen,rechtsbindung,zuschussbedarf_20
 A-01,A,,,Datenbestand Haushalte und Jahresabschlüsse,kurz,AB,G4 T1 2; G4 Vorjahre; G4 HH 2020/2021; G4 HH 2022/2023; G4 T2 2,,,,,,,,Entwurf,original,1,A_datenlage/A-01_datenbestand.md
 A-02,A,,,Datenlücken und gesperrte Quellen,kurz,AB,G4 T1 4; G4 Vorjahre 4; G1 Querschnitt; G3 9 Nr. 9; G6 4 (Daten); G5 1.4,,,,,,,,Entwurf,original,1,A_datenlage/A-02_luecken_quellen.md
 A-03,A,,,Fehler und Widersprüche im Planwerk,voll,AB,G5 1.2 (Quellbefunde); G4 T0 3; G1 Querschnitt; G1 T3 2; G1 T4 2; G3 1.2; G1 T7 2 (BEF-T7-08/09),,,,,,,GG1; GG9,Entwurf,original,2,A_datenlage/A-03_fehler_planwerk.md
-A-04,A,,,Begriffe Abgrenzungen vorläufige Ist-Werte,kurz,AB,G1 T3 2 (Abgrenzung TH/Teilbudget); G3 1.2 (Querbudgets); G4 HH 2020/2021 3; G4 HH 2022/2023 3; G3 2.2 A5,,,,,,,,Entwurf,original,1,A_datenlage/A-04_begriffe_abgrenzungen.md
+A-04,A,,,"Begriffe, Abgrenzungen, vorläufige Ist-Werte",kurz,AB,G1 T3 2 (Abgrenzung TH/Teilbudget); G3 1.2 (Querbudgets); G4 HH 2020/2021 3; G4 HH 2022/2023 3; G3 2.2 A5,,,,,,,,Entwurf,original,1,A_datenlage/A-04_begriffe_abgrenzungen.md
 A-05,A,,,Vergleichsdaten anderer Landkreise,kurz,AB,G3 2.1/2.3; G1 T3 2-3 (Nachbarkreise); G4 T1 3 (Vergleichskreise),,,,,,,,Entwurf,teilweise,1,A_datenlage/A-05_vergleichsdaten.md
 B-01,B,,,Strukturelles Defizit 2027 bis 2030,voll,AB,G3 2.2 (A1); G3 1.2; G6 2.1; ROH 1,,,,,,,GG1; GG2; K5,Entwurf,original,2,B_gesamtlage/B-01_strukturelles_defizit.md
 B-02,B,,,Haushaltsausgleich 2027 und Rücklage,voll,AB,G3 2.2 (A1); G3 4.2 (KV-Antwort 1 und 3); G1 T10 V1; G2 5.2; G6 2.1,,,,,,,GG2; K3,Entwurf,original,2,B_gesamtlage/B-02_haushaltsausgleich_2027.md

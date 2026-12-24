@@ -1,7 +1,7 @@
 ---
 id: 5-01
 teil: "5"
-titel: Die sechs Grundprinzipien
+titel: Die sechs Regeln
 status: Entwurf
 quellenstand: teilweise
 ---

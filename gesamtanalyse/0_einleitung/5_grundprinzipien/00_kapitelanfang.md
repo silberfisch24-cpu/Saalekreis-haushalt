@@ -1,7 +1,7 @@
 ---
 id: 5-00
 teil: "5"
-titel: Teil 5 – Grundprinzipien
+titel: "Teil 5 – Regeln für Maßnahmen: Was zählt als Einsparung?"
 status: Entwurf
 ---
 

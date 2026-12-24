@@ -1,7 +1,7 @@
 ---
 id: 6-00
 teil: 6
-titel: Teil 6 – Grundannahmen
+titel: "Teil 6 – Annahmen bis 2032: Womit rechnen wir?"
 status: Entwurf
 quellenstand: original
 ---

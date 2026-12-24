@@ -1,7 +1,7 @@
 ---
 id: 4-00
 teil: "4"
-titel: Teil 4 – Leitlinien und Good Governance
+titel: "Teil 4 – Bewährte Praxis: Was hat anderen Kommunen geholfen?"
 status: Entwurf
 quellenstand: teilweise
 ---

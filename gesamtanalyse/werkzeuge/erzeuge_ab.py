@@ -173,7 +173,7 @@ def a01(con):
     pruefe("A-01 Stellen und Kennzahlen 2020–2027", all(stellen[j] and kennz[j] for j in range(2020, 2028)),
            {j: (stellen[j], kennz[j]) for j in stellen})
 
-    svg = Svg("Haushalte 2020–2027 erfasst, 2021/2022 je Produkt aus Entwürfen abgeleitet",
+    svg = Svg("Haushalte 2020–2027 erfasst, 2021/2022 je Produkt abgeleitet",
               "Matrix Datenbestand je Haushaltsjahr 2019–2027 und Unterlage: direkt aus dem beschlossenen Dokument, "
               "abgeleitet, lückenhaft, fehlt.",
               760, 466)
@@ -190,13 +190,13 @@ def a01(con):
             svg.text(links + i * zb + zb / 2, yy + zh / 2 + 5, zeichen, 11 if len(zeichen) > 1 else 14, tf, "middle", 600)
     ly = oben + len(zeilen) * zh + 24
     x = 20
-    for k, lab in [("voll", "direkt entnommen"), ("abgeleitet", "abgeleitet"), ("luecke", "lückenhaft"), ("fehlt", "fehlt"),
-                   ("keiner", "gibt es nicht / noch nicht")]:
+    for k, lab in [("voll", "direkt"), ("abgeleitet", "abgeleitet"), ("vorl", "vorläufig"), ("luecke", "lückenhaft"),
+                   ("fehlt", "fehlt"), ("keiner", "gibt es nicht / noch nicht")]:
         f, tf, z = farbe[k]
         svg.rect(x, ly - 11, 16, 14, f, GRID if f == "#ffffff" else None)
         svg.text(x + 8, ly, "" if len(z) > 1 else z, 11, tf, "middle", 600)
         svg.text(x + 22, ly, lab, 11.5, INK)
-        x += 40 + 6.4 * len(lab)
+        x += 40 + 6.6 * len(lab)
     svg.quelle("Quelle: db/haushalt_2020–2026.sqlite, db/haushalt.sqlite (2027), data/ja/ja_eckwerte.csv, raw/pdf, data/texte;",
                "Erfassungsberichte data/hh2020–hh2023, data/ja/README.md. Stand 21.12.2026.")
     speichere("A_datenlage", "A-01", {"matrix": {n: {str(j): list(w[j]) for j in jahre} for n, w in zeilen},

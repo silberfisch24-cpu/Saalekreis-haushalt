@@ -12,11 +12,13 @@ Der Anhang belegt Teil A: welche Unterlage für welches Jahr in welcher Güte vo
 
 ## 1. Datenbestand je Unterlage und Jahr
 
-![Haushalte 2020–2027 erfasst, 2021/2022 je Produkt aus Entwürfen abgeleitet](../A_datenlage/grafiken/A-01_1.svg)[^q1]
+![Haushalte 2020–2027 erfasst, 2021/2022 je Produkt abgeleitet](../A_datenlage/grafiken/A-01_1.svg)[^q1]
 
 - **Direkt:** Wert steht im beschlossenen Dokument und ist von dort übernommen.
 - **Abgeleitet:** Wert liegt vor, stammt aber nicht aus dem beschlossenen Dokument des Jahres. Werte je Produkt 2021 kommen aus dem Entwurf des Haushalts 2022, die Werte 2022 aus der Vorjahresspalte des Haushalts 2023; Kennzahlen 2021 und 2022 aus den Entwürfen 2021 und 2022. Die Summen je Teilhaushalt stimmen mit den Beschlüssen überein.[^q2]
 - **Lückenhaft:** Ein Teil fehlt. Für 2020 gibt es keinen eigenen Jahresabschluss; der Abschluss 2020/2021 enthält Bilanz und Rechenschaftsbericht 2020, die Anlagen 3 bis 5 nur für 2021. Im Abschluss 2024 ist Anlage 5 (übertragene Ermächtigungen) zu unscharf gedruckt, um sie zu übernehmen. Die Verwaltungstexte 2024 umfassen nur den Vorbericht.[^q3]
+- **Vorläufig:** Das Ist 2025 steht vor dem Jahresabschluss.
+- **Haushalt 2027:** Erfasst ist die Vorlage BV 062/2026. Der Kreistag hat sie am 09.12.2026 laut Presse mit denselben Summen beschlossen; Beschluss und Niederschrift sind noch nicht veröffentlicht, Verschiebungen innerhalb des Plans deshalb nicht ausgeschlossen.
 - **Fehlt:** 2019 liegt nur der Jahresabschluss vor; der Jahresabschluss 2025 ist aufgestellt, aber noch nicht festgestellt.[^q4]
 
 Das Ist je Produkt steht in der Spalte „Ergebnis“ des Plans zwei Jahre später: 2018 im Plan 2020, 2021 bis 2025 in den Plänen 2023 bis 2027. Für 2019 und 2020 stammt es aus den Entwürfen der Pläne 2021 und 2022, weil die Beschlüsse keine Produktpläne enthalten. Im Entwurf 2022 steht der ÖPNV noch im Teilhaushalt 04, im Beschluss in 06; Vergleiche der Teilhaushalte 04 und 06 beginnen deshalb mit dem Ist 2020 in der Zuordnung des Beschlusses.[^q5]
@@ -47,11 +49,13 @@ Keine Verfügung enthält eine förmliche Auflage oder Bedingung; jedes Jahr wur
 ## 5. Fragen an die Verwaltung
 
 1. Kann die Verwaltung den Jahresabschluss 2025 bereitstellen, sobald er festgestellt ist?
-2. Kann die Verwaltung die beschlossene Fassung des Haushalts 2027 oder die Liste der Änderungen aus der Sitzung vom 09.12.2026 bereitstellen?
+2. Kann die Verwaltung die beschlossene Fassung des Haushalts 2027 bereitstellen und mitteilen, ob sich gegenüber der Vorlage etwas verschoben hat?
 3. Welcher Stand zur Steuerkraft der Stadt Leuna ist der Verwaltung bekannt?
-4. Nutzt die Verwaltung Vergleichsringe oder Kennzahlen des Landkreistags, und kann sie diese dem Kreistag vorlegen?
-5. Wie erklärt sich der Unterschied von 4,9 Mio. EUR beim Finanzmittelbestand Ende 2023 zwischen Plan 2025 und Jahresabschluss?
-6. Werden die Kennzahlen der Produktblätter künftig aus den Grundzahlen automatisch berechnet?
+4. Welche Änderungen des Finanzausgleichs, vor allem bei Auftragskostenpauschale und Ergänzungszuweisungen, sind der Verwaltung bekannt?
+5. Kann die Verwaltung die Verträge und Kostenaufstellungen großer Leistungserbringer bereitstellen, etwa der PNVG und der OBS?
+6. Nutzt die Verwaltung Vergleichsringe oder Kennzahlen des Landkreistags, und kann sie diese dem Kreistag vorlegen?
+7. Wie erklärt sich der Unterschied von 4,9 Mio. EUR beim Finanzmittelbestand Ende 2023 zwischen Plan 2025 und Jahresabschluss?
+8. Werden die Kennzahlen der Produktblätter künftig aus den Grundzahlen automatisch berechnet?
 
 ## 6. Quellen
 

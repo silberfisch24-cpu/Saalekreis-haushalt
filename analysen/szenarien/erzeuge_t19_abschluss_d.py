@@ -840,6 +840,61 @@ with open(os.path.join(OUT, 't19_realszenario_b0.csv'), 'w', encoding='utf-8', n
     _cw.writerow(['szenario', 'jahr', 'personal', 'jugend_ohne_personal', 'soziales_ohne_personal', 'uebrige_ohne_personal',
                   'deckungsmittel_th10', 'kreisumlage', 'zins_kassenkredit', 'ergebnis', 'kennzeichnung'])
     _cw.writerows(_rs_csv())
+
+
+def _regeln_b0():
+    """Regel je Block ab Plan 2027 nach B0 (aus den Zeilen B0-real) und die größten belegten Einmaleffekte je Block 2032."""
+    z = {r[1]: r for r in _rs_csv()}
+    regel = {'personal': {'art': 'Rate', 'wert': round((z[2032][2] / z[2027][2]) ** 0.2 - 1, 5)}}
+    for i, k in ((3, 'jugend_ohne_personal'), (4, 'soziales_ohne_personal')):
+        regel[k] = {'art': 'Rate', 'wert': round((z[2032][i] / z[2027][i]) ** 0.2 - 1, 5)}
+    regel['uebrige_ohne_personal'] = {'art': 'Betrag je Jahr', 'wert': round((z[2032][5] - z[2027][5]) / 5, 4)}
+    regel['jugend_ohne_personal']['hinweis'] = 'mit Korrektur Unterhaltsvorschuss (Rückgriff nach Ist, keine Modellersetzung)'
+    top = {}
+    for p_ in EINMAL:
+        b = BLOCK.get(prod[p_]['th'], 'NSR')
+        for e in EINMAL[p_]:
+            top.setdefault(b, []).append([p_, int(e['jahr']), str(e.get('text') or e.get('beleg', ''))[:90], round(einmal_roh(p_, 2032, lambda x, e=e: x is e), 3)])
+    return {'regel_ab_2027': regel,
+            'einmaleffekte_2032_je_block': {b: round(_EWB[b][0][2032], 3) for b in _EWB},
+            'groesste_einmaleffekte_2032': {b: sorted(v, key=lambda x: -abs(x[3]))[:3] for b, v in top.items()}}
+
+
+def _empfindlichkeit_b0():
+    """Dieselben Varianten wie Teil 6 (erzeuge_6.py, je Variante genau eine Annahme), gerechnet auf dem Realszenario nach B0:
+    Abstand des Ergebnisses und des EK 2032 zum Realszenario nach B0. Variante mit Mehreinnahme (Gebühren) entfällt."""
+    global S
+    s_alt, ewb_alt = S, dict(_EWB)
+    basis = (RS_B0['ergebnis'][2032], RS_B0['ek'][2032])
+    zeilen = []
+    try:
+        for nr, name, aend, s_, extra, leuna in G['VARIANTEN']:
+            if extra is not None:
+                continue
+            G['zuruecksetzen']()
+            if leuna is not None:
+                M['A']['leuna_ku_ab2030_a'] = G['SICHER']['A']['leuna_ku_ab2030_a'] + leuna
+            if aend:
+                aend()
+            M['SZ'] = {x: M['b1'](x, nsr_plan=M.get('_NSR_PLAN', False)) for x in 'abc'}
+            S = s_
+            _EWB.clear()
+            x = lauf_real()
+            zeilen.append({'annahme': nr, 'variante': name, 'delta_erg_2032': round(x['ergebnis'][2032] - basis[0], 2),
+                           'delta_ek_2032': round(x['ek'][2032] - basis[1], 2)})
+    finally:
+        S = s_alt
+        G['zuruecksetzen']()
+        M['SZ'] = {x: M['b1'](x) for x in 'abc'}
+        _EWB.clear()
+        _EWB.update(ewb_alt)
+    assert abs(lauf_real()['ergebnis'][2032] - basis[0]) < 1e-9
+    return {'inhalt': 'Abstand zum Realszenario nach B0 2032 (Ergebnis −83,7) je Variante, ohne Maßnahmen und ohne KU, Mio. EUR; '
+                      'Varianten wie Teil 6', 'zeilen': zeilen}
+
+
+REGELN_B0 = _regeln_b0()
+EMPF_B0 = _empfindlichkeit_b0()
 _sub = {fl: _diff(SUBSTANZ, fl) for fl in ('realistisch', 'best')}
 _rn = {k_: _diff(d_, 'realistisch') for k_, d_ in RAHMEN_NICHT.items()}
 SP_FEST = [(n_, lo, hi, v) for n_, lo, hi, v in PARAMETER['spanne_qa']] + [
@@ -994,6 +1049,7 @@ with open(os.path.join(OUT, 't19_abschluss_d.json'), 'w', encoding='utf-8') as f
                    'noetig_je_beginn': EINE_BEGINN},
                'landeszuweisungen_spruenge': LZ,
                'realszenario_b0_jahre': RS_JAHRE,
+               'realszenario_b0_regeln': REGELN_B0, 'empfindlichkeit_b0': EMPF_B0,
                'realszenario_b0_2032': {g: round(RS_B0[g][2032], 3) for g in ('ergebnis', 'ek', 'kk')},
                'ueberleitung_2032': {k: {'start': round(v[0], 3), 'zeilen': [[n, round(x, 3)] for n, x in v[1]], 'ende': round(v[2], 3)} for k, v in UEBERLEITUNG.items()}, 'basis_korrekturen_offen': PARAMETER['basis_korrekturen_offen']},
               fh, ensure_ascii=False, indent=1)

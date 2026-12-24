@@ -6,13 +6,18 @@
   "ek_2032": -311.66,
   "ek_negativ_ab": 2029
  },
- "kennzeichnung": "[M] Modellrechnung B1-a ohne Maßnahmen; je Variante genau eine Annahme verändert",
+ "bezug_b0": {
+  "erg_2032": -83.69,
+  "ek_2032": -250.31,
+  "kk_2032": 289.26
+ },
+ "kennzeichnung": "[M] Realszenario nach Methode B0 ohne Maßnahmen (T19 empfindlichkeit_b0); je Variante genau eine Annahme verändert",
  "fuenf_annahmen": [
   {
    "name": "Kostenwachstum insgesamt",
    "spanne": "Personal, Jugend, Soziales je ±1 Prozentpunkt",
-   "schlecht": -12.98,
-   "gut": 12.51
+   "schlecht": -12.81,
+   "gut": 12.35
   },
   {
    "name": "Einnahmeentwicklung",
@@ -29,14 +34,14 @@
   {
    "name": "Jugendhilfe",
    "spanne": "1 Prozentpunkt mehr / weniger Wachstum",
-   "schlecht": -4.72,
-   "gut": 4.55
+   "schlecht": -4.55,
+   "gut": 4.39
   },
   {
    "name": "Zins für Kassenkredite",
    "spanne": "5 % / 2 % statt 3 %",
-   "schlecht": -6.21,
-   "gut": 2.98
+   "schlecht": -5.27,
+   "gut": 2.53
   }
  ],
  "trend_pct": {
@@ -47,6 +52,31 @@
  "leuna_ku_ab2030": 23.32,
  "zins_kassenkredit_pct": 3.0,
  "zins_b1_a_2032": 8.71,
+ "regeln_realszenario_b0": {
+  "personal": {
+   "art": "Rate",
+   "wert": 0.05923
+  },
+  "jugend_ohne_personal": {
+   "art": "Rate",
+   "wert": 0.06838,
+   "hinweis": "mit Korrektur Unterhaltsvorschuss (Rückgriff nach Ist, keine Modellersetzung)"
+  },
+  "soziales_ohne_personal": {
+   "art": "Rate",
+   "wert": 0.07199
+  },
+  "uebrige_ohne_personal": {
+   "art": "Betrag je Jahr",
+   "wert": -2.1466
+  }
+ },
+ "einmaleffekte_2032_b0": {
+  "NS06": 3.665,
+  "NSR": 11.75,
+  "NS07": 2.305
+ },
+ "zins_b0_2032": 7.37,
  "einnahmen_b": -8.72,
  "rueckrechnung_trend_2020_2023_auf_2025": {
   "Personal": {

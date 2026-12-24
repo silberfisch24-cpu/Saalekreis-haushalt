@@ -5,7 +5,8 @@ Rechnet nichts neu, was das Szenariomodell schon rechnet: lädt analysen/szenari
 einmal, verändert je Annahme genau einen Wert und rechnet das Modell nach. So entsteht die Empfindlichkeit jeder
 Annahme: Wie verschiebt sich das Ergebnis 2032 und das Eigenkapital Ende 2032, wenn die Annahme anders ausfällt?
 
-Bezugsrechnung ist B1-a: korrigierte Planung ohne Maßnahmen (Kosten nach Ist-Trend 2020–2025, Einnahmen „wie bisher“).
+Bezugsrechnung ist seit 24.12.2026 das Realszenario nach Methode B0 (T19 t19_abschluss_d.json, Tabelle Plan/real aus
+t19_realszenario_b0.csv); die Variantenrechnung auf B1-a bleibt Gegenprobe. Früher: B1-a, korrigierte Planung ohne Maßnahmen (Kosten nach Ist-Trend 2020–2025, Einnahmen „wie bisher“).
 Teil 6 enthält keine Maßnahmen (Vorgabe T20, 17.12.2026 20:23); Hebelregeln stehen in Teil 5.
 
 Außerdem: daten/6-ZAHLEN.json mit den Modellzahlen für Teil 1 und 2 (B0, B1 a/b/c, Eigenkapitalpfad,
@@ -366,6 +367,14 @@ def main():
     zuruecksetzen()
     A = M["A"]
     d = {z["variante"]: z["delta_erg_2032"] for z in zeilen}
+    # Seit 24.12.2026 gilt das Realszenario nach Methode B0: dieselben Varianten auf B0 aus T19 (t19_abschluss_d.json,
+    # empfindlichkeit_b0); die eigene Rechnung auf B1-a bleibt nur Gegenprobe der Variantenlogik.
+    b0 = json.loads((ROOT / "analysen" / "szenarien" / "out" / "t19_abschluss_d.json").read_text(encoding="utf-8"))
+    d_b0 = {z["variante"]: z["delta_erg_2032"] for z in b0["empfindlichkeit_b0"]["zeilen"]}
+    fehlt = [k for k in d if k not in d_b0 and not k.startswith("Gebühren")]
+    pruefe("Varianten B0 vollständig", not [k for k in fehlt if "Kassenkredit" in k or "Blöcke" in k or "Einnahmen" in k
+                                            or "Leuna ab 2030" in k or "Jugendhilfe" in k], fehlt)
+    d.update(d_b0)
     spannen = [
         {"name": "Kostenwachstum insgesamt", "spanne": "Personal, Jugend, Soziales je ±1 Prozentpunkt",
          "schlecht": d["alle drei Blöcke 1 Prozentpunkt schneller"], "gut": d["alle drei Blöcke 1 Prozentpunkt langsamer"]},
@@ -381,8 +390,11 @@ def main():
     ]
     grafik_spannen(spannen, "Mehr Kostenwachstum und schwächere Einnahmen verschieben das Ergebnis 2032 am stärksten",
                    "Spanne der Wirkung auf das Ergebnis 2032 je Annahme, ohne Maßnahmen", "6-00", 1)
+    rb0 = b0["realszenario_b0_2032"]
     gemeinsam = {"bezug_b1_a": {k: r(v) if isinstance(v, float) else v for k, v in basis.items()},
-                 "kennzeichnung": "[M] Modellrechnung B1-a ohne Maßnahmen; je Variante genau eine Annahme verändert"}
+                 "bezug_b0": {"erg_2032": r(rb0["ergebnis"]), "ek_2032": r(rb0["ek"]), "kk_2032": r(rb0["kk"])},
+                 "kennzeichnung": "[M] Realszenario nach Methode B0 ohne Maßnahmen (T19 empfindlichkeit_b0); "
+                                  "je Variante genau eine Annahme verändert"}
     g.speichere(ZIEL, "6-00", {**gemeinsam, "fuenf_annahmen": spannen,
                                "ek_negativ_ab_in_allen_varianten": sorted({z["ek_negativ_ab"] for z in zeilen}),
                                "uebrige_bereiche_nach_plan": d["übrige Bereiche wie Plan statt Trend"],
@@ -395,6 +407,9 @@ def main():
                                "leuna_ku_ab2030": r(A["leuna_ku_ab2030_a"]),
                                "zins_kassenkredit_pct": A["zins_kassenkredit"] * 100,
                                "zins_b1_a_2032": r(M["SZ"]["a"][2032]["ZINS"]),
+                               "regeln_realszenario_b0": b0["realszenario_b0_regeln"]["regel_ab_2027"],
+                               "einmaleffekte_2032_b0": b0["realszenario_b0_regeln"]["einmaleffekte_2032_je_block"],
+                               "zins_b0_2032": r(b0["realszenario_b0_jahre"]["jahre"]["2032"]["zinsen_kk_jahresmittel"]),
                                "einnahmen_b": d["Einnahmen b: Leuna dauerhaft −20 Mio. Gewerbesteuer"],
                                "rueckrechnung_trend_2020_2023_auf_2025": rueckrechnung(),
                                "vergleich_plan_real": vergleich_plan_real()},

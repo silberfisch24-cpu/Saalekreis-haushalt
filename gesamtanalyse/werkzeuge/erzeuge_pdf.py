@@ -35,7 +35,7 @@ REPO = Path(__file__).resolve().parents[2]
 GA = REPO / "gesamtanalyse"
 WZ = Path(__file__).resolve().parent
 AUSGABE = GA / "F_gesamtdokument" / "muster"
-STAND = "Datenstand HH 2027 (beschlossen 09.12.2026, Zahlen der Vorlage BV 062/2026)"
+STAND = "Datenstand HH 2027 (beschlossen 09.12.2026, laut Presse mit den Zahlen der Vorlage BV 062/2026)"
 
 sys.path.insert(0, str(WZ))
 import grafik  # noqa: E402  gemeinsame Farben (Atlas hell, T20.V)

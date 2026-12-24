@@ -74,8 +74,8 @@ Dieser Teil sammelt Begriffe und Lücken, die die Aussage zur Konsolidierung nic
 [^q3]: REG_2020_2021_JA_Jahresabschluss; REG_2024_JA_Jahresabschluss S. 46–48.
 [^q4]: HH2027_T1 S. 22.
 [^q5]: HH2020_HP, HH2021_E, HH2022_E, HH2023_HP, HH2024_HP S. 116, HH2025_T1, HH2026_T1, HH2027_T1 S. 120; HH2022_HP S. 45.
-[^q6]: Prüfbericht zum Haushalt 2027.
-[^q7]: Erfassungsberichte zu den Haushalten 2020 bis 2026.
+[^q6]: Eigene Auswertung der Haushaltsdaten.
+[^q7]: Eigene Auswertung der Haushaltsdaten 2020 bis 2026.
 [^q8]: REG_2020_2021_JA_Jahresabschluss S. 13; REG_2023_JA_Jahresabschluss S. 12.
 [^q9]: Genehmigungsverfügungen LVwA: HH 2021 S. 2–3, HH 2022 S. 3, HH 2023 S. 4, HH 2024 S. 2, HH 2025 S. 3, HH 2026 S. 3–4.
 [^q10]: HH2027_T1 S. 19, 92, 120; REG_2024_JA_Jahresabschluss S. 26.

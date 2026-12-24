@@ -34,12 +34,12 @@ Für 2021 und 2022 enthalten die beschlossenen Pläne keine Werte je Produkt. Di
 | Verträge und Kosten der Verkehrsunternehmen Personennahverkehrsgesellschaft Merseburg-Querfurt (PNVG) und Omnibusbetrieb Saalekreis (OBS) | Einsparungen dort lassen sich nicht belegen und bleiben in Teil D offen. | Verträge und Kostenaufstellungen bereitstellen. |
 | Jahresrechnungsstatistik des Landes | Kein Vergleich mit allen Landkreisen je Einwohner. Vergleiche mit sechs Landkreisen und der Stadt Halle stützen sich nur auf deren Pläne 2026. | Mitteilen, ob Vergleichsringe oder Kennzahlen des Landkreistags vorliegen. |
 
-Nachweise, die vollständige Übersicht je Unterlage und Jahr sowie die Fehler im Planwerk stehen in Anhang A (AH-A).
+Nachweise, die vollständige Übersicht je Unterlage und Jahr sowie die Fehler im Planwerk stehen in Anhang A.
 
 [^q1]: HH2020_HP bis HH2027_T1; Jahresabschlüsse 2019–2024; Genehmigungsverfügungen des Landesverwaltungsamts 2020–2026.
 [^q2]: Spalte Ergebnis des Plans zwei Jahre später für das Ist; Jahresabschlüsse 2019–2024.
 [^q3]: Ordentliches Ergebnis 2019: Entwurf 3,70, Jahresabschluss 2,90 Mio. EUR (HH2021_E; REG_2019_JA_Jahresabschluss S. 53); 2020: 10,73 und 10,45 Mio. EUR, Aufwendungen 347,8 und 349,2 Mio. EUR (HH2022_E, HH2022_HP S. 112; REG_2020_2021_JA_Jahresabschluss S. 55).
-[^q4]: Prüfbericht zum Haushalt 2027 (Vollvergleich, 50.022 Werte); HH2027_T1 S. 92, 769; Antwort Amt für Finanzwesen vom 07.12.2026.
+[^q4]: Eigene Auswertung der Haushaltsdaten (Vollvergleich, 50.022 Werte); HH2027_T1 S. 92, 769; Antwort Amt für Finanzwesen vom 07.12.2026.
 [^q5]: HH2027_T1 S. 22, 120; Teil 6.
 [^q6]: Ergebnisplan Zeile 25 nach interner Leistungsverrechnung, Teilhaushalte 01–09.
 [^q7]: Teil 6, Annahme 3.

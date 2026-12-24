@@ -1,6 +1,6 @@
 # Steuerungsseite der Gesamtanalyse
 
-> **Jeder Arbeitsthread liest diese Seite vor Beginn.** Freigegeben von Christian am 23.12.2026. Sie ist kein zweites Regelwerk: Im Einzelnen gelten `DOKUPRAXIS.md` (Regeln A–D) und `ARBEITSWEISE.md`.
+> **Jeder Arbeitsthread liest diese Seite vor Beginn.** Freigegeben von Christian am 23.12.2026, ergänzt 24.12.2026 (Abschnitt 8 und Entscheidungen 23./24.12.). Sie ist kein zweites Regelwerk: Im Einzelnen gelten `DOKUPRAXIS.md` (Regeln A–D) und `ARBEITSWEISE.md`.
 
 **1 Ziele.** Haushalt 2032 ausgeglichen; Eigenkapital in keinem Jahr negativ; Kreisumlage so gering und so spät wie möglich, höchstens 10 Punkte über 2027. **Nebenziel:** Kassenkredite vermeiden, mindestens so niedrig wie möglich halten. Gemessen werden der Höchststand und der Stand Ende 2032. Das Nebenziel ist nachrangig und rechtfertigt keine frühere oder höhere Kreisumlage.
 
@@ -13,6 +13,8 @@
 - **EINE ZÄHLWEISE (Entscheidung 23.12.2026): Die Einsparung ist die Bremse.** Im ganzen Dokument gibt es nur eine Kennzahl für das Wachstum: das **Wachstum des Zuschussbedarfs** der Teilhaushalte 01–09 zusammen (nach ILV, Zeile 25), **pro Jahr ab Plan 2027, mit allen Maßnahmen**. Ein Wachstum und eine Einsparsumme werden nie nebeneinander als getrennte Wirkungen genannt. Kein „Sparbündel“ als zusätzliche Wirkung, keine pauschalen Sätze (die früheren 5,2 % und 10 % entfallen).
   - Zulässige Begriffe: „Realszenario (ohne Maßnahmen)“, „Hauptrechnung (mit allen Maßnahmen)“, „nötig für den Ausgleich 2032“, „nötig für ein nie negatives Eigenkapital“. Jede Prozentzahl nennt ihren Bezug und sagt, was enthalten ist (mit oder ohne Maßnahmen, mit oder ohne Kreisumlage).
   - Die Werte liefern die Szenarien (T19) aus einer Datendatei; sie stehen nicht fest in diesem Text.
+- **Realszenario als Basis (Entscheidung 24.12.2026):** Das Realszenario (ohne Maßnahmen, ohne Kreisumlage) rechnet nach derselben Methode wie die Hauptrechnung (B0, belegte Einmaleffekte und Prüfungskorrekturen heraus). Teil 1–6, Teil C und die Hauptrechnung starten am selben Punkt. Werte: `analysen/szenarien/out/t19_abschluss_d.json` und `t19_zielpfad.json`, Block `eine_zaehlweise`.
+- **Landeszuweisungen nach Trend (Entscheidung 24.12.2026):** Allgemeine Landeszuweisungen (ohne Schlüsselzuweisung) wachsen im Realszenario nach dem Ist-Trend. Begründung: Das Land erhöht in Sprüngen alle zwei bis drei Jahre, nicht jährlich; der Trend bis 2032 entspricht etwa zwei weiteren Sprüngen. Der Finanzplan erwartet fast keinen Anstieg; der Unterschied steht sichtbar daneben, ein ausbleibender Sprung als Risiko (Teil C). Kein Anspruch auf vollen Ausgleich behaupten. Belege: Schlüssel `landeszuweisungen_spruenge`.
 - **Zielpfad 3,5 %:** Das Wachstum des Zuschussbedarfs (mit allen Maßnahmen) soll ab Plan 2027 höchstens 3,5 % im Jahr betragen. Das ist eine Zwischenstufe: 3,5 % reichen allein nicht für den Ausgleich 2032. Die Maßnahmen rechnen vom Ist 2025; was der Plan 2027 schon enthält, zählt nicht doppelt.
 - **Jedes Kapitel in Teil D** zeigt das erreichbare Wachstum seines Bereichs und den Abstand zum Pfad. Ein Bereich über dem Pfad verbraucht Reserve der übrigen.
 
@@ -22,12 +24,14 @@
   - Eine Dämpfung zählt nur, wenn sie belegt ist. Sonst steht „offen“ mit einer Frage.
   - Was schon erarbeitet ist, wird zuerst genutzt: Kennzahlen, Konsolidierungsvergleich, Jugendhilfe-Konzepte, Controlling und Rahmenverträge.
 - **GRUNDSATZ: Personal nie doppelt zählen.** Personal zählt nur einmal, im Querschnitt. Die Personalersparnis aus Fallbearbeitung, Digitalisierung, auslaufenden Befristungen oder Fallsteuerung gehört ebenfalls dorthin. Teil D, Hilfen zur Erziehung, belegte Kostendämpfung und Sparbündel zählen nur Leistungs- und Sachkosten; Leistungen, die nur aus Personal bestehen, haben dort die Wirkung 0 (DOKUPRAXIS, Grundsatz vor B0).
+- **Freiwillige Leistungen (Entscheidungen 23./24.12.2026):** Zuschüsse an Dritte bleiben als Leistung erhalten, sinken aber ab 2028 jährlich um 5 Prozentpunkte bis −25 % 2032, auch im Realfall. Sachmittel eigener Kultureinrichtungen (ohne Personal und Gebäude) sinken 2028 um 25 % und bleiben dann eingefroren, nur auf erkennbar steuerbaren Konten. Goethe-Theater: 2030 −15 %, 2032 −25 %. **Burg Querfurt ohne Sachmittelkürzung.** Werte: T54 (`analysen/freiwillig_stufen/`).
+- **Keine Einzeldiskussionen um Kleinbeträge** (24.12.2026): Kleine Posten laufen in Sammelzeilen; Arbeit und Text gehören den großen Hebeln.
 - **Keine Doppelzählung:** Jede Maßnahme (Stellen, freiwillige Leistungen, Entgelte, Dämpfung, Prioritätenplan Bau) steckt genau einmal im Wachstum des Zuschussbedarfs.
 - **Eigene Einsparung und Kreisumlage** werden nie in einer Zahl zusammengefasst (B6).
 - **Vergleiche (B9):** Werte anderer Kreise nur nach `analysen/vergleichskreise/README.md` verwenden: gleiche kommunale Ebene und Bezugsgröße, nur Ansatz 2026 gegen Ansatz 2026, keine Trends, nie in Modell oder Szenarien. Halle und andere nicht sauber trennbare Werte nur nach Prüfung durch P.
-- **Jede Zahl** kommt aus einer Datendatei mit Dokument und Seite (B7). Werte zu Teil D sind vorläufig und stehen deshalb nicht fest im Fließtext.
+- **Jede Zahl** kommt aus einer Datendatei mit Dokument und Seite (B7). Werte zu Teil D sind vorläufig und stehen deshalb nicht fest im Fließtext. Ein Wert aus einer Bildseite (Texterkennung), der geprüft ist (Summe oder Gegenwert stimmt), gilt als direkt entnommen (24.12.2026).
 
-**4 Zahlenstand.** Es gilt main. Werte aus offenen PRs bleiben bis zur Prüfung durch P vorläufig. Teil C ist vorläufig abgeschlossen (bestätigt 23.12.; Einzelheiten erst im Gesamtbild). V-06 bleibt Entwurf, bis Christian ihn bestätigt.
+**4 Zahlenstand.** Es gilt main. Titel der Einleitung seit 24.12.2026: Teil 4 „Bewährte Praxis: Was hat anderen Kommunen geholfen?“, Teil 5 „Regeln für Maßnahmen: Was zählt als Einsparung?“, Teil 6 „Annahmen bis 2032: Womit rechnen wir?“. Werte aus offenen PRs bleiben bis zur Prüfung durch P vorläufig. Teil C ist vorläufig abgeschlossen (bestätigt 23.12.; Einzelheiten erst im Gesamtbild). V-06 bleibt Entwurf, bis Christian ihn bestätigt.
 
 **5 Wer was darf.**
 - **Entscheidungen:** Grundsatzfragen entscheidet nur Christian. Zweifelsfälle in ausführenden Threads darf der Koordinator entscheiden. T20 steuert die Gesamtanalyse und Teil D.
@@ -42,3 +46,12 @@
 - **Steuerungsdateien sind:** diese Seite, `CLAUDE.md`, `DOKUPRAXIS.md`, `ARBEITSWEISE.md`, `AUFTRAEGE.md`, `docs/threads/01_KENNUNGEN.md`, `docs/01_PHASENPLAN.md`, `D_einzelanalysen/grundlage/eingabe/annahmen.json` und `analysen/vergleichskreise/README.md`.
 - **Abgleich:** Der Aufräumlauf A gleicht die Kopie bei jedem Lauf ab.
 - **Vorrang:** Maßgeblich ist das Repo.
+
+**8 Lesefassungen (Entscheidung 24.12.2026).** Leser sind Landrat, Dezernentinnen und Kreistag. Maßstab: Hilft der Absatz, die Konsolidierung zu beurteilen? Allgemeine Teile: Hauptteil KISS, Zusatzinformation knapp und prägnant im Anhang.
+- **Wann:** Nur wenn ein Teil neu erstellt wird oder nach Zwischenbearbeitung eine neue Version an Christian geht. Ziel ist „weitgehend aktuell“, nicht perfekt. Kein Feinschliff für jede kleine Änderung: Kleines wird gesammelt und kommt mit der nächsten Version, ohne eigene Meldung.
+- **Checkliste (ein Durchgang, keine Schleifen):**
+  1. Aussagen aktuell (main von heute, Entscheidungen in Abschnitt 2 und 3)?
+  2. Gleiche Zahlen und Begriffe wie die übrigen Teile?
+  3. Hauptteil KISS, Anhang etwas ausführlicher, aber prägnant?
+  4. Keine internen Begriffe (Pfade, Kürzel, Thread-, PR- und Regelnummern, Arbeitsvermerke)? Das prüft `erzeuge_pdf.py` bei jedem Druck mit; `--freigabe` bricht bei Treffern ab.
+- **Wer:** Der Autor prüft, Q liest einmal gegen. Die Meldung nennt den Commit-Stand.

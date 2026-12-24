@@ -52,7 +52,7 @@ Keine Verfügung enthält eine förmliche Auflage oder Bedingung; jedes Jahr wur
 2. Kann die Verwaltung die beschlossene Fassung des Haushalts 2027 bereitstellen und mitteilen, ob sich gegenüber der Vorlage etwas verschoben hat?
 3. Welcher Stand zur Steuerkraft der Stadt Leuna ist der Verwaltung bekannt?
 4. Welche Änderungen des Finanzausgleichs, vor allem bei Auftragskostenpauschale und Ergänzungszuweisungen, sind der Verwaltung bekannt?
-5. Kann die Verwaltung die Verträge und Kostenaufstellungen großer Leistungserbringer bereitstellen, etwa der PNVG und der OBS?
+5. Kann die Verwaltung die Verträge und Kostenaufstellungen der Verkehrsunternehmen PNVG und OBS bereitstellen?
 6. Nutzt die Verwaltung Vergleichsringe oder Kennzahlen des Landkreistags, und kann sie diese dem Kreistag vorlegen?
 7. Wie erklärt sich der Unterschied von 4,9 Mio. EUR beim Finanzmittelbestand Ende 2023 zwischen Plan 2025 und Jahresabschluss?
 8. Werden die Kennzahlen der Produktblätter künftig aus den Grundzahlen automatisch berechnet?
@@ -66,8 +66,8 @@ Haushaltspläne HH2020_HP, HH2021_T1, HH2022_HP, HH2023_HP, HH2024_HP, HH2025_T1
 Dieser Teil sammelt Begriffe und Lücken, die die Aussage zur Konsolidierung nicht berühren.
 
 - **Begriffe.** Ist: Jahresabschluss (2019–2024), 2025 das vorläufige „Ergebnis“ im Plan 2027. Rücklage: frei verfügbarer Teil der Rücklage aus Überschüssen, wie in den Vorberichten, nicht die Bilanzposition (Bilanz Ende 2024 73,0 Mio. EUR, davon für den Ausgleich verfügbar 31,2 Mio. EUR). Plan: Satzung; „Plan mit Nachtrag“ nur, wo genannt. Der Vorbericht rechnet je Amt ohne Personal, Abschreibungen und interne Leistungen; Aussagen „weniger Zuschuss“ gelten dort oft nur ohne Personal.[^q10]
-- **Vergleichsdaten.** Werte anderer Kreise stammen aus deren genehmigten Haushalten 2026, werden getrennt geführt und nur Ansatz 2026 gegen Ansatz 2026 verglichen; sie gehen nie in das Modell des Saalekreises ein.
-- **Weitere fehlende Unterlagen.** Niederschriften des Finanzausschusses ab August 2026; Volltext der Bedarfserhebung zur Jugendhilfe der Stadt Halle. Im Haushalt 2024 sind die Zeitreihen des Vorberichts und die Jugendhilfe-Tabellen S. 74, 76 und 81 nur als Bild gedruckt und noch nicht übernommen.
+- **Vergleichsdaten.** Werte anderer Kreise stammen aus deren Haushalten 2026 (beschlossene Pläne; beim Burgenlandkreis und bei Anhalt-Bitterfeld der Entwurf mit eingearbeiteten Änderungen, abgeglichen mit der beschlossenen Satzung), werden getrennt geführt und nur Ansatz 2026 gegen Ansatz 2026 verglichen; sie gehen nie in das Modell des Saalekreises ein.
+- **Weitere fehlende Unterlagen.** Niederschriften des Finanzausschusses ab August 2026. Im Haushalt 2024 sind die Zeitreihen des Vorberichts und die Jugendhilfe-Tabellen S. 74, 76 und 81 nur als Bild gedruckt und noch nicht übernommen.
 
 [^q1]: Haushaltspläne 2020–2027, Jahresabschlüsse 2019–2024, Genehmigungsverfügungen 2020–2026, Verwaltungstexte der Pläne.
 [^q2]: HH2022_E S. 261–709; HH2023_HP; HH2021_E; HH2021_T1; HH2022_HP S. 112.

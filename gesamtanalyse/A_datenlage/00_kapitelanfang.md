@@ -8,7 +8,7 @@ anhang: AH-A
 
 ## Kernaussage
 
-Die Analyse stützt sich auf die beschlossenen Haushalte 2020 bis 2027 und die Jahresabschlüsse 2019 bis 2024. Der Plan 2027 ist rechnerisch richtig, aber nicht unbedingt realistisch; Entwicklungen misst die Analyse deshalb am Ist. Für die Aussage zur Konsolidierung fehlen vor allem der Jahresabschluss 2025, der Kenntnisstand zu den Zuweisungen des Landes und zur Steuerkraft Leunas sowie Verträge großer Leistungserbringer.
+Die Analyse stützt sich auf die beschlossenen Haushalte 2020 bis 2027 und die Jahresabschlüsse 2019 bis 2024. Der Plan 2027 ist rechnerisch richtig, aber nicht unbedingt realistisch; Entwicklungen misst die Analyse deshalb am Ist. Für die Aussage zur Konsolidierung fehlen vor allem verlässliche Angaben, wie stark das Land seine Zuweisungen erhöht, Angaben zur Steuerkraft Leunas, der Jahresabschluss 2025 und die Verträge mit den Verkehrsunternehmen.
 
 ## 1. Worauf stützt sich die Analyse?
 
@@ -28,10 +28,10 @@ Für 2021 und 2022 enthalten die beschlossenen Pläne keine Werte je Produkt. Di
 
 | Was fehlt | Folge für die Aussage zur Konsolidierung | Bitte an die Verwaltung |
 |---|---|---|
-| Jahresabschluss 2025 | Das Ist 2025 ist der letzte Punkt jedes Trends. Weicht der Abschluss vom vorläufigen Ist ab, verschieben sich die Trends und damit die Lücke 2032. | Den Abschluss bereitstellen, sobald er festgestellt ist (erwartet Anfang 2027). |
-| Kenntnisstand zu den Zuweisungen des Landes | Die Analyse schreibt Auftragskostenpauschale und Ergänzungszuweisungen nach dem Trend fort (+3,8 Mio. EUR im Jahr); der Finanzplan rechnet fast ohne Anstieg. Ein ausbleibender Sprung kostet 2032 rund 7 bis 10 Mio. EUR.[^q8] | Mitteilen, welche Änderungen des Finanzausgleichs bekannt sind. |
+| Angaben, wie stark das Land seine Zuweisungen erhöht | Die Analyse schreibt Auftragskostenpauschale und Ergänzungszuweisungen nach dem Trend fort (+3,8 Mio. EUR im Jahr); der Finanzplan rechnet fast ohne Anstieg. Ein ausbleibender Sprung kostet 2032 rund 7 bis 10 Mio. EUR.[^q8] | Mitteilen, welche Änderungen des Finanzausgleichs bekannt sind. |
 | Unterlagen der Stadt Leuna (Abschlüsse, aktueller Plan) | Die Analyse nimmt an, dass Leuna ab 2030 wieder rund 23 Mio. EUR Kreisumlage im Jahr zahlt. 5 Mio. EUR mehr oder weniger ändern das Ergebnis 2032 um gut 5 Mio. EUR.[^q7] | Den Stand zur Steuerkraft Leunas mitteilen, soweit bekannt. |
-| Verträge und Kosten großer Leistungserbringer, etwa der PNVG und der OBS | Einsparungen dort lassen sich nicht belegen und bleiben in Teil D offen. | Verträge und Kostenaufstellungen bereitstellen. |
+| Jahresabschluss 2025 | Das Ist 2025 ist der letzte Punkt jedes Trends. Weicht der Abschluss vom vorläufigen Ist ab, verschieben sich die Trends und damit die Lücke 2032. | Den Abschluss bereitstellen, sobald er festgestellt ist (erwartet Anfang 2027). |
+| Verträge und Kosten der Verkehrsunternehmen Personennahverkehrsgesellschaft Merseburg-Querfurt (PNVG) und Omnibusbetrieb Saalekreis (OBS) | Einsparungen dort lassen sich nicht belegen und bleiben in Teil D offen. | Verträge und Kostenaufstellungen bereitstellen. |
 | Jahresrechnungsstatistik des Landes | Kein Vergleich mit allen Landkreisen je Einwohner. Vergleiche mit sechs Landkreisen und der Stadt Halle stützen sich nur auf deren Pläne 2026. | Mitteilen, ob Vergleichsringe oder Kennzahlen des Landkreistags vorliegen. |
 
 Nachweise, die vollständige Übersicht je Unterlage und Jahr sowie die Fehler im Planwerk stehen in Anhang A (AH-A).

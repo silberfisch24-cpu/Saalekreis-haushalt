@@ -234,10 +234,13 @@ def a00(con, matrix):
     zeilen = [("Plan je Teilhaushalt", matrix["Plan Gesamt + Teilhaushalte"]),
               ("Plan je Produkt", matrix["Plan Produkte + Konten"]),
               ("Ist je Produkt", {j: ist_stufe(j) for j in jahre}),
-              ("Jahresabschluss", matrix["Jahresabschluss (Gesamtzahlen)"])]
+              # Hauptteil: Gesamtzahlen 2020/2024 vollständig → Haken; „lückenhaft“ nur im Anhang (A-01)
+              ("Jahresabschluss", {j: ("voll", "Gesamtzahlen vollständig, einzelne Anlagen fehlen (A-01)")
+                                   if w[0] == "luecke" else w
+                                   for j, w in matrix["Jahresabschluss (Gesamtzahlen)"].items()})]
     svg = Svg("Haushalte 2020–2027 und Abschlüsse 2019–2024 liegen vor, der Abschluss 2025 fehlt",
               "Übersicht 2019–2027: Plan je Teilhaushalt und je Produkt, Ist je Produkt, Jahresabschluss; "
-              "direkt aus dem beschlossenen Dokument, abgeleitet, vorläufig, lückenhaft, fehlt.", 760, 268)
+              "direkt aus dem beschlossenen Dokument, abgeleitet, vorläufig, fehlt.", 760, 268)
     links, oben, zb, zh = 220, 40, 58, 40
     for i, j in enumerate(jahre):
         svg.text(links + i * zb + zb / 2, oben - 10, str(j), 12, INK, "middle", 600)
@@ -250,7 +253,7 @@ def a00(con, matrix):
             svg.text(links + i * zb + zb / 2, yy + zh / 2 + 5, zeichen, 11 if len(zeichen) > 1 else 14, tf, "middle", 600)
     ly = oben + len(zeilen) * zh + 26
     x = 20
-    for k, lab in [("voll", "direkt"), ("abgeleitet", "abgeleitet"), ("vorl", "vorläufig"), ("luecke", "lückenhaft"),
+    for k, lab in [("voll", "direkt"), ("abgeleitet", "abgeleitet"), ("vorl", "vorläufig"),
                    ("fehlt", "fehlt"), ("keiner", "gibt es noch nicht")]:
         f, tf, z = FARBE_STUFE[k]
         svg.rect(x, ly - 11, 16, 14, f, GRID if f == "#ffffff" else None)

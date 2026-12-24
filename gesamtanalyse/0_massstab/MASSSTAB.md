@@ -80,7 +80,7 @@ Wie die drei Rechtsbindungsstufen gemeint sind: Rechtsbindung (0-02). Was am Ori
 
 **Umstellung J → L (17.12.2026).** Die frühere Gruppe J (nur Jugendhilfe) ist in L aufgegangen: J1 → L1, J2 und J4 → L2, J3 → L3, J5 → L5, J6 → L6; L4 ist neu.
 
-**Nachprüfung durch T23 (17.12.2026).** Weitere Quellen am Original geprüft (Fundstellen in Teil 4, Leitlinien): K2, K3, K4, GG5, GG10, L1, L2, L5, L6. Weiter nur Suchauszug: K1 (drei Abschlüsse), GG7 (LRH MV), gpaNRW, SRH 2017, LK Lüneburg, LK Leipzig. Korrekturen: Nordfriesland belegt eine Strategie, keine gesenkten Kosten; sechs von 14 hessischen Schutzschirm-Kreisen stiegen vorzeitig aus; Vorpommern-Greifswald ist ein Gegenbeispiel.
+**Nachprüfung durch T23 (17.12.2026).** Weitere Quellen am Original geprüft (Fundstellen in Teil 4, Bewährte Praxis): K2, K3, K4, GG5, GG10, L1, L2, L5, L6. Weiter nur Suchauszug: K1 (drei Abschlüsse), GG7 (LRH MV), gpaNRW, SRH 2017, LK Lüneburg, LK Leipzig. Korrekturen: Nordfriesland belegt eine Strategie, keine gesenkten Kosten; sechs von 14 hessischen Schutzschirm-Kreisen stiegen vorzeitig aus; Vorpommern-Greifswald ist ein Gegenbeispiel.
 
 **Grenze.** T16–T18 konnten aus der Cloud keinen Volltext öffnen. Am 17.12.2026 wurden sieben der zehn Volltexte und die KomHVO am Original gelesen (`VERTIEFUNG.md`); wo ein Maßstab nur noch ◇-Quellen hat, gilt er als Prüfrichtung, nicht als Zitat. Korrekturen dabei: Der LK Stendal hat sein Jugendhilfe-Konzept 2023 beschlossen, eine Wirkung ist noch nicht belegt (die „stabilen Kosten“ betreffen die Zeit vor 2017). Die Bayern-Anforderungen sind Bedingung für Landeshilfen, kein allgemeiner Standard. Die Zahlen des Sächsischen Rechnungshofs betreffen Sachsen.
 

@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""T19 – Daten und Grafiken für Teil 6 „Grundannahmen der Modellzahlen“ der Gesamtanalyse.
+"""T19 – Daten und Grafiken für Teil 6 „Annahmen bis 2032“ der Gesamtanalyse.
 
 Rechnet nichts neu, was das Szenariomodell schon rechnet: lädt analysen/szenarien/erzeuge_t19.py (gemergt, PR #258)
 einmal, verändert je Annahme genau einen Wert und rechnet das Modell nach. So entsteht die Empfindlichkeit jeder

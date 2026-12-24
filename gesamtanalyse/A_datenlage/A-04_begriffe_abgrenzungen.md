@@ -1,7 +1,7 @@
 ---
 id: A-04
 teil: A
-titel: Begriffe Abgrenzungen vorläufige Ist-Werte
+titel: Begriffe, Abgrenzungen, vorläufige Ist-Werte
 status: Entwurf
 quellenstand: original
 ---

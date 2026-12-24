@@ -13,8 +13,8 @@ produkt;haus;konto;bezeichnung;gruppe;ist_2025;plan_2027;seite
 25212;Burg Querfurt;521100;Unterhaltung Grundstücke, bauliche Anlagen;Gebäude;114868.56;0.0;503
 25212;Burg Querfurt;521101;Wartung baulicher Anlagen;Gebäude;43593.24;0.0;503
 25212;Burg Querfurt;521102;Unterhaltung Grundstücke, bauliche Anlagen ohne wesentliche Wertsteigerung;Gebäude;303986.2;50000.0;503
-25212;Burg Querfurt;523101;Mieten und Pachten - bewegliches Vermögen;Sachmittel;44.98;0.0;503
-25212;Burg Querfurt;523110;Mieten und Pachten - stpfl.;Sachmittel;0.0;3000.0;503
+25212;Burg Querfurt;523101;Mieten und Pachten - bewegliches Vermögen;Sachmittel nicht erkennbar;44.98;0.0;503
+25212;Burg Querfurt;523110;Mieten und Pachten - stpfl.;Sachmittel nicht erkennbar;0.0;3000.0;503
 25212;Burg Querfurt;524101;Beheizung und Warmwasserbereitung;Gebäude;68557.57;58000.0;503
 25212;Burg Querfurt;524102;Reinigung;Gebäude;28734.53;41000.0;503
 25212;Burg Querfurt;524103;Wasser/Abwasser;Gebäude;2797.63;5000.0;503
@@ -24,32 +24,32 @@ produkt;haus;konto;bezeichnung;gruppe;ist_2025;plan_2027;seite
 25212;Burg Querfurt;524107;Versicherungen;Gebäude;44987.34;52500.0;503
 25212;Burg Querfurt;524108;Grundsteuer;Gebäude;163.15;1200.0;503
 25212;Burg Querfurt;524109;Sonstige Betriebskosten;Gebäude;13521.44;34000.0;503
-25212;Burg Querfurt;525100;Haltung von Fahrzeugen;Sachmittel;0.0;1000.0;503
-25212;Burg Querfurt;525200;Erwerb geringwertiger Vermögensgegenstände;Sachmittel;12305.61;2100.0;503
-25212;Burg Querfurt;525500;Unterhaltung des sonst. bewegl. Vermögens;Sachmittel;28590.72;15300.0;503
-25212;Burg Querfurt;525503;Unterhaltung des sonst. bewegl. Vermögens;Sachmittel;6810.87;7000.0;503
+25212;Burg Querfurt;525100;Haltung von Fahrzeugen;Sachmittel nicht erkennbar;0.0;1000.0;503
+25212;Burg Querfurt;525200;Erwerb geringwertiger Vermögensgegenstände;Sachmittel nicht erkennbar;12305.61;2100.0;503
+25212;Burg Querfurt;525500;Unterhaltung des sonst. bewegl. Vermögens;Sachmittel gebunden;28590.72;15300.0;503
+25212;Burg Querfurt;525503;Unterhaltung des sonst. bewegl. Vermögens;Sachmittel nicht erkennbar;6810.87;7000.0;503
 25212;Burg Querfurt;525507;Unterhaltung des sonst. bewegl. Vermögens - IT;nicht gekürzt: ab 2027 zentral geplant;1321.76;0.0;503
 25212;Burg Querfurt;526100;Dienst- und Schutzkleidung;nicht gekürzt: gebunden;3383.45;4000.0;503
 25212;Burg Querfurt;526101;Aus- und Fortbildung;nicht gekürzt: ab 2027 zentral geplant;407.7;0.0;503
 25212;Burg Querfurt;526105;Aufwendungen für Aus- und Weiterbildung - BFD;nicht gekürzt: gefördert;0.0;1000.0;503
-25212;Burg Querfurt;527100;Besondere Verwaltungs- und Betriebsaufwendg.;Sachmittel;69794.75;118000.0;503
-25212;Burg Querfurt;527102;Besondere Verwaltungs- und Betriebsaufwendungen - Dauerausstellung;Sachmittel;7524.11;7000.0;503
-25212;Burg Querfurt;527103;"Besondere Verwaltungs- und Betriebsaufwendungen - ""Sachausgaben für museale Zwecke""";Sachmittel;3881.91;12000.0;503
+25212;Burg Querfurt;527100;Besondere Verwaltungs- und Betriebsaufwendg.;Sachmittel steuerbar;69794.75;118000.0;503
+25212;Burg Querfurt;527102;Besondere Verwaltungs- und Betriebsaufwendungen - Dauerausstellung;Sachmittel steuerbar;7524.11;7000.0;503
+25212;Burg Querfurt;527103;"Besondere Verwaltungs- und Betriebsaufwendungen - ""Sachausgaben für museale Zwecke""";Sachmittel steuerbar;3881.91;12000.0;503
 25212;Burg Querfurt;527104;Besondere Verwaltungs- und Betriebsausgaben - Sachkosten Ein-Euro-Jobs;nicht gekürzt: gefördert;0.0;4800.0;503
 25212;Burg Querfurt;527113;Besondere Verwaltungs- und Betriebsaufwendg.;nicht gekürzt: gefördert;575.41;3500.0;503
-25212;Burg Querfurt;527117;Besondere Verwaltungs- und Betriebsaufwendungen - Öffentlichkeitsarbeit;Sachmittel;0.0;56500.0;503
-25212;Burg Querfurt;527123;Besondere Verwaltungs- und Betriebsaufwendungen - Öffentlichkeitsarbeit;Sachmittel;0.0;2000.0;503
+25212;Burg Querfurt;527117;Besondere Verwaltungs- und Betriebsaufwendungen - Öffentlichkeitsarbeit;Sachmittel steuerbar;0.0;56500.0;503
+25212;Burg Querfurt;527123;Besondere Verwaltungs- und Betriebsaufwendungen - Öffentlichkeitsarbeit;Sachmittel steuerbar;0.0;2000.0;503
 25212;Burg Querfurt;528100;Erwerb von Vorräten;nicht gekürzt: durch Verkauf gedeckt;17321.3;20000.0;503
-25212;Burg Querfurt;529100;Sonstige Dienstleistungen;Sachmittel;233004.02;270000.0;503
+25212;Burg Querfurt;529100;Sonstige Dienstleistungen;Sachmittel gebunden;233004.02;270000.0;503
 25212;Burg Querfurt;541100;Reisekosten;nicht gekürzt: gebunden;710.63;700.0;503
 25212;Burg Querfurt;541101;Reisekosten;nicht gekürzt: gebunden;0.0;300.0;504
-25212;Burg Querfurt;542900;Inanspruchnahme von Rechten und Diensten;Sachmittel;5136.0;1000.0;504
-25212;Burg Querfurt;543101;Bürobedarf/Vordrucke;Sachmittel;191.73;300.0;504
-25212;Burg Querfurt;543102;Fachliteratur;Sachmittel;15.0;0.0;504
-25212;Burg Querfurt;543103;Postgebühren;Sachmittel;822.18;600.0;504
-25212;Burg Querfurt;543106;Öffentl. Bekanntmachungen;Sachmittel;23983.63;0.0;504
-25212;Burg Querfurt;543107;Umzugs- und Transportkosten;Sachmittel;3531.35;6500.0;504
-25212;Burg Querfurt;543112;Öffentliche Bekanntmachungen;Sachmittel;5883.2;0.0;504
+25212;Burg Querfurt;542900;Inanspruchnahme von Rechten und Diensten;Sachmittel nicht erkennbar;5136.0;1000.0;504
+25212;Burg Querfurt;543101;Bürobedarf/Vordrucke;Sachmittel nicht erkennbar;191.73;300.0;504
+25212;Burg Querfurt;543102;Fachliteratur;Sachmittel nicht erkennbar;15.0;0.0;504
+25212;Burg Querfurt;543103;Postgebühren;Sachmittel nicht erkennbar;822.18;600.0;504
+25212;Burg Querfurt;543106;Öffentl. Bekanntmachungen;Sachmittel steuerbar;23983.63;0.0;504
+25212;Burg Querfurt;543107;Umzugs- und Transportkosten;Sachmittel nicht erkennbar;3531.35;6500.0;504
+25212;Burg Querfurt;543112;Öffentliche Bekanntmachungen;Sachmittel steuerbar;5883.2;0.0;504
 25212;Burg Querfurt;544100;Steuern,Versicherungen, Schadensfälle;nicht gekürzt: gebunden;13660.85;15000.0;504
 25212;Burg Querfurt;544102;Sonderabgaben - GEMA- Gebühren;nicht gekürzt: gebunden;597.05;1000.0;504
 25212;Burg Querfurt;545501;Erstattungen an Eigenbetrieb für Arbeit (Personal);Personal;59639.79;59400.0;504
@@ -71,7 +71,7 @@ produkt;haus;konto;bezeichnung;gruppe;ist_2025;plan_2027;seite
 25211;Museum Schloss Merseburg;504101;Beihilfe u. Unterstützungsleistungen für Beamte;Personal;2600.0;0.0;499
 25211;Museum Schloss Merseburg;521100;Unterhaltung Grundstücke, bauliche Anlagen;Gebäude;70378.12;0.0;499
 25211;Museum Schloss Merseburg;521101;Wartung baulicher Anlagen;Gebäude;7776.95;0.0;499
-25211;Museum Schloss Merseburg;523107;Mieten und Pachten - bewegliches Vermögen IT;Sachmittel;452.0;0.0;499
+25211;Museum Schloss Merseburg;523107;Mieten und Pachten - bewegliches Vermögen IT;Sachmittel nicht erkennbar;452.0;0.0;499
 25211;Museum Schloss Merseburg;524101;Beheizung und Warmwasserbereitung;Gebäude;7201.66;10000.0;499
 25211;Museum Schloss Merseburg;524102;Reinigung;Gebäude;58047.36;71000.0;499
 25211;Museum Schloss Merseburg;524103;Wasser/Abwasser;Gebäude;1677.81;1700.0;499
@@ -80,23 +80,23 @@ produkt;haus;konto;bezeichnung;gruppe;ist_2025;plan_2027;seite
 25211;Museum Schloss Merseburg;524106;Bewachung;Gebäude;13093.65;10500.0;499
 25211;Museum Schloss Merseburg;524107;Versicherungen;Gebäude;13036.16;15100.0;499
 25211;Museum Schloss Merseburg;524109;Sonstige Betriebskosten;Gebäude;1790.8;300.0;499
-25211;Museum Schloss Merseburg;525200;Erwerb geringwertiger Vermögensgegenstände;Sachmittel;629.32;1000.0;499
-25211;Museum Schloss Merseburg;525500;Unterhaltung des sonst. bewegl. Vermögens;Sachmittel;3356.88;4000.0;499
-25211;Museum Schloss Merseburg;525503;Unterhaltung des sonst. bewegl. Vermögens;Sachmittel;157.78;200.0;499
+25211;Museum Schloss Merseburg;525200;Erwerb geringwertiger Vermögensgegenstände;Sachmittel nicht erkennbar;629.32;1000.0;499
+25211;Museum Schloss Merseburg;525500;Unterhaltung des sonst. bewegl. Vermögens;Sachmittel gebunden;3356.88;4000.0;499
+25211;Museum Schloss Merseburg;525503;Unterhaltung des sonst. bewegl. Vermögens;Sachmittel nicht erkennbar;157.78;200.0;499
 25211;Museum Schloss Merseburg;525507;Unterhaltung des sonst. bewegl. Vermögens - IT;nicht gekürzt: ab 2027 zentral geplant;4014.3;0.0;499
 25211;Museum Schloss Merseburg;526100;Dienst- und Schutzkleidung;nicht gekürzt: gebunden;0.0;100.0;499
 25211;Museum Schloss Merseburg;526101;Aus- und Fortbildung;nicht gekürzt: ab 2027 zentral geplant;3.0;0.0;499
-25211;Museum Schloss Merseburg;527100;Besondere Verwaltungs- und Betriebsaufwendg.;Sachmittel;16091.89;14400.0;499
-25211;Museum Schloss Merseburg;527117;Besondere Verwaltungs- und Betriebsaufwendungen - Öffentlichkeitsarbeit;Sachmittel;0.0;13700.0;499
+25211;Museum Schloss Merseburg;527100;Besondere Verwaltungs- und Betriebsaufwendg.;Sachmittel steuerbar;16091.89;14400.0;499
+25211;Museum Schloss Merseburg;527117;Besondere Verwaltungs- und Betriebsaufwendungen - Öffentlichkeitsarbeit;Sachmittel steuerbar;0.0;13700.0;499
 25211;Museum Schloss Merseburg;528100;Erwerb von Vorräten;nicht gekürzt: durch Verkauf gedeckt;17988.3;20100.0;499
-25211;Museum Schloss Merseburg;529100;Sonstige Dienstleistungen;Sachmittel;11045.2;30700.0;499
+25211;Museum Schloss Merseburg;529100;Sonstige Dienstleistungen;Sachmittel nicht erkennbar;11045.2;30700.0;499
 25211;Museum Schloss Merseburg;531809;Zuschüsse für lfd. Zwecke an übrige Bereiche;Zuschüsse an Dritte;0.0;5700.0;499
 25211;Museum Schloss Merseburg;541100;Reisekosten;nicht gekürzt: gebunden;188.75;500.0;499
-25211;Museum Schloss Merseburg;542900;Inanspruchnahme von Rechten und Diensten;Sachmittel;550.0;600.0;499
-25211;Museum Schloss Merseburg;543101;Bürobedarf/Vordrucke;Sachmittel;187.83;500.0;499
-25211;Museum Schloss Merseburg;543102;Fachliteratur;Sachmittel;103.3;0.0;499
-25211;Museum Schloss Merseburg;543106;Öffentl. Bekanntmachungen;Sachmittel;3691.07;0.0;499
-25211;Museum Schloss Merseburg;543107;Umzugs- und Transportkosten;Sachmittel;2086.76;6000.0;499
+25211;Museum Schloss Merseburg;542900;Inanspruchnahme von Rechten und Diensten;Sachmittel nicht erkennbar;550.0;600.0;499
+25211;Museum Schloss Merseburg;543101;Bürobedarf/Vordrucke;Sachmittel nicht erkennbar;187.83;500.0;499
+25211;Museum Schloss Merseburg;543102;Fachliteratur;Sachmittel nicht erkennbar;103.3;0.0;499
+25211;Museum Schloss Merseburg;543106;Öffentl. Bekanntmachungen;Sachmittel steuerbar;3691.07;0.0;499
+25211;Museum Schloss Merseburg;543107;Umzugs- und Transportkosten;Sachmittel nicht erkennbar;2086.76;6000.0;499
 25211;Museum Schloss Merseburg;544100;Steuern,Versicherungen, Schadensfälle;nicht gekürzt: gebunden;11107.79;12000.0;499
 25211;Museum Schloss Merseburg;545700;Erstattungen an private Unternehmen;nicht gekürzt: gebunden;1762.87;3500.0;499
 25211;Museum Schloss Merseburg;547100;Wertveränderungen bei Sachanlagen und Grundstücken des Anlagevermögens;nicht gekürzt: gebunden;791.43;0.0;499
@@ -124,23 +124,23 @@ produkt;haus;konto;bezeichnung;gruppe;ist_2025;plan_2027;seite
 25213;Kreisbauernmuseum;524106;Bewachung;Gebäude;1762.17;1200.0;507
 25213;Kreisbauernmuseum;524107;Versicherungen;Gebäude;3274.5;3800.0;507
 25213;Kreisbauernmuseum;524109;Sonstige Betriebskosten;Gebäude;547.73;900.0;507
-25213;Kreisbauernmuseum;525200;Erwerb geringwertiger Vermögensgegenstände;Sachmittel;1784.67;1600.0;507
-25213;Kreisbauernmuseum;525500;Unterhaltung des sonst. bewegl. Vermögens;Sachmittel;6731.27;15000.0;507
-25213;Kreisbauernmuseum;525503;Unterhaltung des sonst. bewegl. Vermögens;Sachmittel;0.0;1200.0;507
+25213;Kreisbauernmuseum;525200;Erwerb geringwertiger Vermögensgegenstände;Sachmittel nicht erkennbar;1784.67;1600.0;507
+25213;Kreisbauernmuseum;525500;Unterhaltung des sonst. bewegl. Vermögens;Sachmittel gebunden;6731.27;15000.0;507
+25213;Kreisbauernmuseum;525503;Unterhaltung des sonst. bewegl. Vermögens;Sachmittel nicht erkennbar;0.0;1200.0;507
 25213;Kreisbauernmuseum;526100;Dienst- und Schutzkleidung;nicht gekürzt: gebunden;1740.04;3000.0;507
 25213;Kreisbauernmuseum;526101;Aus- und Fortbildung;nicht gekürzt: ab 2027 zentral geplant;270.4;0.0;507
 25213;Kreisbauernmuseum;526105;Aufwendungen für Aus- und Weiterbildung - BFD;nicht gekürzt: gefördert;1036.4;1000.0;507
-25213;Kreisbauernmuseum;527100;Besondere Verwaltungs- und Betriebsaufwendg.;Sachmittel;18706.92;32300.0;507
+25213;Kreisbauernmuseum;527100;Besondere Verwaltungs- und Betriebsaufwendg.;Sachmittel steuerbar;18706.92;32300.0;507
 25213;Kreisbauernmuseum;527104;Besondere Verwaltungs- und Betriebsausgaben - Sachkosten Ein-Euro-Jobs;nicht gekürzt: gefördert;0.0;4800.0;507
-25213;Kreisbauernmuseum;527117;Besondere Verwaltungs- und Betriebsaufwendungen - Öffentlichkeitsarbeit;Sachmittel;0.0;5000.0;507
+25213;Kreisbauernmuseum;527117;Besondere Verwaltungs- und Betriebsaufwendungen - Öffentlichkeitsarbeit;Sachmittel steuerbar;0.0;5000.0;507
 25213;Kreisbauernmuseum;528100;Erwerb von Vorräten;nicht gekürzt: durch Verkauf gedeckt;2639.31;1500.0;507
-25213;Kreisbauernmuseum;529100;Sonstige Dienstleistungen;Sachmittel;88013.53;82000.0;507
+25213;Kreisbauernmuseum;529100;Sonstige Dienstleistungen;Sachmittel gebunden;88013.53;82000.0;507
 25213;Kreisbauernmuseum;541100;Reisekosten;nicht gekürzt: gebunden;242.45;300.0;507
 25213;Kreisbauernmuseum;541101;Reisekosten;nicht gekürzt: gebunden;0.0;300.0;507
-25213;Kreisbauernmuseum;542900;Inanspruchnahme von Rechten und Diensten;Sachmittel;30.0;0.0;507
-25213;Kreisbauernmuseum;543103;Postgebühren;Sachmittel;93.19;100.0;507
-25213;Kreisbauernmuseum;543106;Öffentl. Bekanntmachungen;Sachmittel;1486.0;0.0;507
-25213;Kreisbauernmuseum;543107;Umzugs- und Transportkosten;Sachmittel;728.21;500.0;507
+25213;Kreisbauernmuseum;542900;Inanspruchnahme von Rechten und Diensten;Sachmittel nicht erkennbar;30.0;0.0;507
+25213;Kreisbauernmuseum;543103;Postgebühren;Sachmittel nicht erkennbar;93.19;100.0;507
+25213;Kreisbauernmuseum;543106;Öffentl. Bekanntmachungen;Sachmittel steuerbar;1486.0;0.0;507
+25213;Kreisbauernmuseum;543107;Umzugs- und Transportkosten;Sachmittel nicht erkennbar;728.21;500.0;507
 25213;Kreisbauernmuseum;544100;Steuern,Versicherungen, Schadensfälle;nicht gekürzt: gebunden;0.0;1100.0;507
 25213;Kreisbauernmuseum;544102;Sonderabgaben - GEMA- Gebühren;nicht gekürzt: gebunden;1447.5;1500.0;507
 25213;Kreisbauernmuseum;545000;Erstattungen an den Bund;nicht gekürzt: gebunden;735.15;0.0;507
@@ -166,18 +166,18 @@ produkt;haus;konto;bezeichnung;gruppe;ist_2025;plan_2027;seite
 26311;Musikschule Merseburg;524106;Bewachung;Gebäude;2620.71;1600.0;511
 26311;Musikschule Merseburg;524107;Versicherungen;Gebäude;1904.71;2300.0;511
 26311;Musikschule Merseburg;524109;Sonstige Betriebskosten;Gebäude;350.22;100.0;511
-26311;Musikschule Merseburg;525200;Erwerb geringwertiger Vermögensgegenstände;Sachmittel;2378.07;3000.0;511
-26311;Musikschule Merseburg;525500;Unterhaltung des sonst. bewegl. Vermögens;Sachmittel;9580.19;6000.0;511
-26311;Musikschule Merseburg;525503;Unterhaltung des sonst. bewegl. Vermögens;Sachmittel;0.0;100.0;511
+26311;Musikschule Merseburg;525200;Erwerb geringwertiger Vermögensgegenstände;Sachmittel nicht erkennbar;2378.07;3000.0;511
+26311;Musikschule Merseburg;525500;Unterhaltung des sonst. bewegl. Vermögens;Sachmittel gebunden;9580.19;6000.0;511
+26311;Musikschule Merseburg;525503;Unterhaltung des sonst. bewegl. Vermögens;Sachmittel nicht erkennbar;0.0;100.0;511
 26311;Musikschule Merseburg;525507;Unterhaltung des sonst. bewegl. Vermögens - IT;nicht gekürzt: ab 2027 zentral geplant;1862.4;0.0;511
 26311;Musikschule Merseburg;526101;Aus- und Fortbildung;nicht gekürzt: ab 2027 zentral geplant;599.93;0.0;511
-26311;Musikschule Merseburg;527100;Besondere Verwaltungs- und Betriebsaufwendg.;Sachmittel;520.23;1000.0;511
-26311;Musikschule Merseburg;527101;Weitere besondere Sachausgaben-Projekte;Sachmittel;6079.61;6000.0;511
-26311;Musikschule Merseburg;527117;Besondere Verwaltungs- und Betriebsaufwendungen - Öffentlichkeitsarbeit;Sachmittel;0.0;300.0;511
+26311;Musikschule Merseburg;527100;Besondere Verwaltungs- und Betriebsaufwendg.;Sachmittel steuerbar;520.23;1000.0;511
+26311;Musikschule Merseburg;527101;Weitere besondere Sachausgaben-Projekte;Sachmittel steuerbar;6079.61;6000.0;511
+26311;Musikschule Merseburg;527117;Besondere Verwaltungs- und Betriebsaufwendungen - Öffentlichkeitsarbeit;Sachmittel steuerbar;0.0;300.0;511
 26311;Musikschule Merseburg;541100;Reisekosten;nicht gekürzt: gebunden;2920.58;4000.0;511
-26311;Musikschule Merseburg;542900;Inanspruchnahme von Rechten und Diensten;Sachmittel;1613.57;1800.0;511
-26311;Musikschule Merseburg;543101;Bürobedarf/Vordrucke;Sachmittel;458.0;500.0;511
-26311;Musikschule Merseburg;543103;Postgebühren;Sachmittel;540.8;600.0;511
+26311;Musikschule Merseburg;542900;Inanspruchnahme von Rechten und Diensten;Sachmittel nicht erkennbar;1613.57;1800.0;511
+26311;Musikschule Merseburg;543101;Bürobedarf/Vordrucke;Sachmittel nicht erkennbar;458.0;500.0;511
+26311;Musikschule Merseburg;543103;Postgebühren;Sachmittel nicht erkennbar;540.8;600.0;511
 26311;Musikschule Merseburg;544100;Steuern,Versicherungen, Schadensfälle;nicht gekürzt: gebunden;2513.34;3200.0;511
 26311;Musikschule Merseburg;544102;Sonderabgaben - GEMA- Gebühren;nicht gekürzt: gebunden;231.62;300.0;511
 26311;Musikschule Merseburg;547100;Wertveränderungen bei Sachanlagen und Grundstücken des Anlagevermögens;nicht gekürzt: gebunden;1.0;0.0;511
@@ -211,19 +211,19 @@ produkt;haus;konto;bezeichnung;gruppe;ist_2025;plan_2027;seite
 26312;Musikschule Querfurt;524106;Bewachung;Gebäude;7497.6;10200.0;514
 26312;Musikschule Querfurt;524107;Versicherungen;Gebäude;7145.57;8200.0;514
 26312;Musikschule Querfurt;524109;Sonstige Betriebskosten;Gebäude;41.98;300.0;514
-26312;Musikschule Querfurt;525200;Erwerb geringwertiger Vermögensgegenstände;Sachmittel;970.36;1000.0;514
-26312;Musikschule Querfurt;525500;Unterhaltung des sonst. bewegl. Vermögens;Sachmittel;2716.59;3000.0;514
-26312;Musikschule Querfurt;525503;Unterhaltung des sonst. bewegl. Vermögens;Sachmittel;0.0;100.0;514
+26312;Musikschule Querfurt;525200;Erwerb geringwertiger Vermögensgegenstände;Sachmittel nicht erkennbar;970.36;1000.0;514
+26312;Musikschule Querfurt;525500;Unterhaltung des sonst. bewegl. Vermögens;Sachmittel gebunden;2716.59;3000.0;514
+26312;Musikschule Querfurt;525503;Unterhaltung des sonst. bewegl. Vermögens;Sachmittel nicht erkennbar;0.0;100.0;514
 26312;Musikschule Querfurt;525507;Unterhaltung des sonst. bewegl. Vermögens - IT;nicht gekürzt: ab 2027 zentral geplant;2026.62;0.0;514
 26312;Musikschule Querfurt;526101;Aus- und Fortbildung;nicht gekürzt: ab 2027 zentral geplant;545.35;0.0;514
-26312;Musikschule Querfurt;527100;Besondere Verwaltungs- und Betriebsaufwendg.;Sachmittel;5680.73;8500.0;514
-26312;Musikschule Querfurt;527101;Weitere besondere Sachausgaben-Projekte;Sachmittel;2590.81;3000.0;514
-26312;Musikschule Querfurt;527117;Besondere Verwaltungs- und Betriebsaufwendungen - Öffentlichkeitsarbeit;Sachmittel;0.0;1100.0;514
+26312;Musikschule Querfurt;527100;Besondere Verwaltungs- und Betriebsaufwendg.;Sachmittel steuerbar;5680.73;8500.0;514
+26312;Musikschule Querfurt;527101;Weitere besondere Sachausgaben-Projekte;Sachmittel steuerbar;2590.81;3000.0;514
+26312;Musikschule Querfurt;527117;Besondere Verwaltungs- und Betriebsaufwendungen - Öffentlichkeitsarbeit;Sachmittel steuerbar;0.0;1100.0;514
 26312;Musikschule Querfurt;541100;Reisekosten;nicht gekürzt: gebunden;4636.77;4700.0;514
-26312;Musikschule Querfurt;542900;Inanspruchnahme von Rechten und Diensten;Sachmittel;1022.7;1100.0;514
-26312;Musikschule Querfurt;543101;Bürobedarf/Vordrucke;Sachmittel;441.11;500.0;514
-26312;Musikschule Querfurt;543103;Postgebühren;Sachmittel;313.35;400.0;514
-26312;Musikschule Querfurt;543106;Öffentl. Bekanntmachungen;Sachmittel;178.54;0.0;514
+26312;Musikschule Querfurt;542900;Inanspruchnahme von Rechten und Diensten;Sachmittel nicht erkennbar;1022.7;1100.0;514
+26312;Musikschule Querfurt;543101;Bürobedarf/Vordrucke;Sachmittel nicht erkennbar;441.11;500.0;514
+26312;Musikschule Querfurt;543103;Postgebühren;Sachmittel nicht erkennbar;313.35;400.0;514
+26312;Musikschule Querfurt;543106;Öffentl. Bekanntmachungen;Sachmittel steuerbar;178.54;0.0;514
 26312;Musikschule Querfurt;544100;Steuern,Versicherungen, Schadensfälle;nicht gekürzt: gebunden;2913.99;3000.0;514
 26312;Musikschule Querfurt;544102;Sonderabgaben - GEMA- Gebühren;nicht gekürzt: gebunden;970.3;1500.0;514
 26312;Musikschule Querfurt;547100;Wertveränderungen bei Sachanlagen und Grundstücken des Anlagevermögens;nicht gekürzt: gebunden;1.0;0.0;514
@@ -247,20 +247,20 @@ produkt;haus;konto;bezeichnung;gruppe;ist_2025;plan_2027;seite
 26313;Musikschule Halle;524105;Müllgebühren;Gebäude;305.32;300.0;517
 26313;Musikschule Halle;524107;Versicherungen;Gebäude;68.56;100.0;517
 26313;Musikschule Halle;524109;Sonstige Betriebskosten;Gebäude;0.0;200.0;517
-26313;Musikschule Halle;525200;Erwerb geringwertiger Vermögensgegenstände;Sachmittel;2754.42;3000.0;517
-26313;Musikschule Halle;525500;Unterhaltung des sonst. bewegl. Vermögens;Sachmittel;4449.81;5500.0;517
-26313;Musikschule Halle;525503;Unterhaltung des sonst. bewegl. Vermögens;Sachmittel;0.0;100.0;518
+26313;Musikschule Halle;525200;Erwerb geringwertiger Vermögensgegenstände;Sachmittel nicht erkennbar;2754.42;3000.0;517
+26313;Musikschule Halle;525500;Unterhaltung des sonst. bewegl. Vermögens;Sachmittel gebunden;4449.81;5500.0;517
+26313;Musikschule Halle;525503;Unterhaltung des sonst. bewegl. Vermögens;Sachmittel nicht erkennbar;0.0;100.0;518
 26313;Musikschule Halle;525507;Unterhaltung des sonst. bewegl. Vermögens - IT;nicht gekürzt: ab 2027 zentral geplant;2416.86;0.0;518
 26313;Musikschule Halle;526101;Aus- und Fortbildung;nicht gekürzt: ab 2027 zentral geplant;1026.0;0.0;518
-26313;Musikschule Halle;527100;Besondere Verwaltungs- und Betriebsaufwendg.;Sachmittel;658.27;700.0;518
-26313;Musikschule Halle;527101;Weitere besondere Sachausgaben-Projekte;Sachmittel;544.04;3000.0;518
-26313;Musikschule Halle;527117;Besondere Verwaltungs- und Betriebsaufwendungen - Öffentlichkeitsarbeit;Sachmittel;0.0;1000.0;518
+26313;Musikschule Halle;527100;Besondere Verwaltungs- und Betriebsaufwendg.;Sachmittel steuerbar;658.27;700.0;518
+26313;Musikschule Halle;527101;Weitere besondere Sachausgaben-Projekte;Sachmittel steuerbar;544.04;3000.0;518
+26313;Musikschule Halle;527117;Besondere Verwaltungs- und Betriebsaufwendungen - Öffentlichkeitsarbeit;Sachmittel steuerbar;0.0;1000.0;518
 26313;Musikschule Halle;541100;Reisekosten;nicht gekürzt: gebunden;16786.36;16800.0;518
-26313;Musikschule Halle;542900;Inanspruchnahme von Rechten und Diensten;Sachmittel;1477.44;3000.0;518
-26313;Musikschule Halle;543101;Bürobedarf/Vordrucke;Sachmittel;18.82;300.0;518
-26313;Musikschule Halle;543103;Postgebühren;Sachmittel;557.24;500.0;518
-26313;Musikschule Halle;543106;Öffentl. Bekanntmachungen;Sachmittel;500.01;0.0;518
-26313;Musikschule Halle;543107;Umzugs- und Transportkosten;Sachmittel;255.85;1000.0;518
+26313;Musikschule Halle;542900;Inanspruchnahme von Rechten und Diensten;Sachmittel nicht erkennbar;1477.44;3000.0;518
+26313;Musikschule Halle;543101;Bürobedarf/Vordrucke;Sachmittel nicht erkennbar;18.82;300.0;518
+26313;Musikschule Halle;543103;Postgebühren;Sachmittel nicht erkennbar;557.24;500.0;518
+26313;Musikschule Halle;543106;Öffentl. Bekanntmachungen;Sachmittel steuerbar;500.01;0.0;518
+26313;Musikschule Halle;543107;Umzugs- und Transportkosten;Sachmittel nicht erkennbar;255.85;1000.0;518
 26313;Musikschule Halle;544100;Steuern,Versicherungen, Schadensfälle;nicht gekürzt: gebunden;2765.05;3000.0;518
 26313;Musikschule Halle;544102;Sonderabgaben - GEMA- Gebühren;nicht gekürzt: gebunden;16.86;300.0;518
 26313;Musikschule Halle;547100;Wertveränderungen bei Sachanlagen und Grundstücken des Anlagevermögens;nicht gekürzt: gebunden;3.0;0.0;518
@@ -272,16 +272,16 @@ produkt;haus;konto;bezeichnung;gruppe;ist_2025;plan_2027;seite
 28121;Kulturförderung (eigene Veranstaltungen);502200;Beiträge zu Versorgungskassen für tariflich Beschäftigte -ZVK-;Personal;4870.69;4800.0;520
 28121;Kulturförderung (eigene Veranstaltungen);503200;Beiträge zur gesetzlichen Sozialversicherung - tariflich Beschäftigte;Personal;26565.49;38500.0;520
 28121;Kulturförderung (eigene Veranstaltungen);503903;Sozialversicherungsbeiträge - Künstlersozialkasse in Budgetverantwortung;Personal;718.73;1300.0;520
-28121;Kulturförderung (eigene Veranstaltungen);525200;Erwerb geringwertiger Vermögensgegenstände;Sachmittel;0.0;100.0;520
+28121;Kulturförderung (eigene Veranstaltungen);525200;Erwerb geringwertiger Vermögensgegenstände;Sachmittel nicht erkennbar;0.0;100.0;520
 28121;Kulturförderung (eigene Veranstaltungen);526101;Aus- und Fortbildung;nicht gekürzt: ab 2027 zentral geplant;69.6;0.0;520
-28121;Kulturförderung (eigene Veranstaltungen);527100;Besondere Verwaltungs- und Betriebsaufwendg.;Sachmittel;23424.89;30000.0;520
+28121;Kulturförderung (eigene Veranstaltungen);527100;Besondere Verwaltungs- und Betriebsaufwendg.;Sachmittel steuerbar;23424.89;30000.0;520
 28121;Kulturförderung (eigene Veranstaltungen);531200;Zuweisungen für lfd. Zwecke an Gemeinden/Gemeindeverbände;Zuschüsse an Dritte;2000.0;2500.0;520
 28121;Kulturförderung (eigene Veranstaltungen);531703;Zuschüsse für laufende Zwecke an private Unternehmen;Zuschüsse an Dritte;410000.0;410000.0;520
 28121;Kulturförderung (eigene Veranstaltungen);531800;Zuschüsse für lfd. Zwecke an übrige Bereiche;Zuschüsse an Dritte;16945.0;25000.0;520
 28121;Kulturförderung (eigene Veranstaltungen);531801;Zuschüsse;Zuschüsse an Dritte;184000.0;184000.0;520
 28121;Kulturförderung (eigene Veranstaltungen);541100;Reisekosten;nicht gekürzt: gebunden;1106.92;2000.0;520
 28121;Kulturförderung (eigene Veranstaltungen);542900;Inanspruchnahme von Rechten und Diensten;Mitgliedsbeiträge;56804.5;57000.0;520
-28121;Kulturförderung (eigene Veranstaltungen);543101;Bürobedarf/Vordrucke;Sachmittel;0.0;100.0;520
+28121;Kulturförderung (eigene Veranstaltungen);543101;Bürobedarf/Vordrucke;Sachmittel nicht erkennbar;0.0;100.0;520
 28121;Kulturförderung (eigene Veranstaltungen);544102;Sonderabgaben - GEMA- Gebühren;nicht gekürzt: gebunden;338.66;300.0;520
 28121;Kulturförderung (eigene Veranstaltungen);547100;Wertveränderungen bei Sachanlagen und Grundstücken des Anlagevermögens;nicht gekürzt: gebunden;1.0;0.0;520
 28121;Kulturförderung (eigene Veranstaltungen);571100;Abschreibungen;Abschreibung;908.7;300.0;521
@@ -305,25 +305,25 @@ produkt;haus;konto;bezeichnung;gruppe;ist_2025;plan_2027;seite
 27111;Kreisvolkshochschule;524105;Müllgebühren;Gebäude;132.55;200.0;467
 27111;Kreisvolkshochschule;524106;Bewachung;Gebäude;1245.96;1300.0;467
 27111;Kreisvolkshochschule;524107;Versicherungen;Gebäude;572.61;700.0;467
-27111;Kreisvolkshochschule;525200;Erwerb geringwertiger Vermögensgegenstände;Sachmittel;498.02;6500.0;467
-27111;Kreisvolkshochschule;525500;Unterhaltung des sonst. bewegl. Vermögens;Sachmittel;623.01;2000.0;467
+27111;Kreisvolkshochschule;525200;Erwerb geringwertiger Vermögensgegenstände;Sachmittel nicht erkennbar;498.02;6500.0;467
+27111;Kreisvolkshochschule;525500;Unterhaltung des sonst. bewegl. Vermögens;Sachmittel gebunden;623.01;2000.0;467
 27111;Kreisvolkshochschule;525507;Unterhaltung des sonst. bewegl. Vermögens - IT;nicht gekürzt: ab 2027 zentral geplant;4098.56;0.0;467
 27111;Kreisvolkshochschule;526101;Aus- und Fortbildung;nicht gekürzt: ab 2027 zentral geplant;1489.57;0.0;467
-27111;Kreisvolkshochschule;527100;Besondere Verwaltungs- und Betriebsaufwendg.;Sachmittel;6747.44;9000.0;467
+27111;Kreisvolkshochschule;527100;Besondere Verwaltungs- und Betriebsaufwendg.;Sachmittel steuerbar;6747.44;9000.0;467
 27111;Kreisvolkshochschule;527113;Besondere Verwaltungs- und Betriebsaufwendg.;nicht gekürzt: gefördert;1955.7;11900.0;467
-27111;Kreisvolkshochschule;529100;Sonstige Dienstleistungen;Sachmittel;60.0;6000.0;467
-27111;Kreisvolkshochschule;529125;Aufwendungen für sonstige Dienstleistungen;Sachmittel;5459.39;5000.0;467
+27111;Kreisvolkshochschule;529100;Sonstige Dienstleistungen;Sachmittel nicht erkennbar;60.0;6000.0;467
+27111;Kreisvolkshochschule;529125;Aufwendungen für sonstige Dienstleistungen;Sachmittel nicht erkennbar;5459.39;5000.0;467
 27111;Kreisvolkshochschule;531207;Zuweisungen für laufende Zwecke an Gemeinden und Gemeindeverbände;Zuschüsse an Dritte;20900.0;37000.0;467
 27111;Kreisvolkshochschule;541100;Reisekosten;nicht gekürzt: gebunden;2085.67;3000.0;467
 27111;Kreisvolkshochschule;541101;Reisekosten;nicht gekürzt: gebunden;698.0;2500.0;467
 27111;Kreisvolkshochschule;541104;Reisekosten;nicht gekürzt: gebunden;10038.7;8000.0;467
 27111;Kreisvolkshochschule;542100;Aufwendungen für ehrenamtl. und sonst. Tätigkeit;nicht gekürzt: gebunden;4666.0;9000.0;467
-27111;Kreisvolkshochschule;542900;Inanspruchnahme von Rechten und Diensten;Sachmittel;9721.9;9800.0;467
-27111;Kreisvolkshochschule;543100;Geschäftsaufwendungen - Sonstiges;Sachmittel;1270.63;1600.0;467
-27111;Kreisvolkshochschule;543101;Bürobedarf/Vordrucke;Sachmittel;295.28;1400.0;467
-27111;Kreisvolkshochschule;543103;Postgebühren;Sachmittel;2002.55;2000.0;467
-27111;Kreisvolkshochschule;543106;Öffentl. Bekanntmachungen;Sachmittel;15000.0;15000.0;467
-27111;Kreisvolkshochschule;543110;Software bis 150 Euro;Sachmittel;100.5;0.0;467
+27111;Kreisvolkshochschule;542900;Inanspruchnahme von Rechten und Diensten;Sachmittel nicht erkennbar;9721.9;9800.0;467
+27111;Kreisvolkshochschule;543100;Geschäftsaufwendungen - Sonstiges;Sachmittel nicht erkennbar;1270.63;1600.0;467
+27111;Kreisvolkshochschule;543101;Bürobedarf/Vordrucke;Sachmittel nicht erkennbar;295.28;1400.0;467
+27111;Kreisvolkshochschule;543103;Postgebühren;Sachmittel nicht erkennbar;2002.55;2000.0;467
+27111;Kreisvolkshochschule;543106;Öffentl. Bekanntmachungen;Sachmittel steuerbar;15000.0;15000.0;467
+27111;Kreisvolkshochschule;543110;Software bis 150 Euro;Sachmittel nicht erkennbar;100.5;0.0;467
 27111;Kreisvolkshochschule;547100;Wertveränderungen bei Sachanlagen und Grundstücken des Anlagevermögens;nicht gekürzt: gebunden;9.0;0.0;467
 27111;Kreisvolkshochschule;547301;Wertberichtigung - zweifelhafte Forderungen;nicht gekürzt: gebunden;13226.13;0.0;467
 27111;Kreisvolkshochschule;571100;Abschreibungen;Abschreibung;15186.24;24700.0;467

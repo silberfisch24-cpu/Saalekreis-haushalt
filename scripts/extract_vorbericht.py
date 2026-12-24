@@ -6,6 +6,10 @@ Jugendhilfe (Anfrage T3): Tabellen 2023–2030 auf S. 74 (Unterhaltsvorschuss), 
 (Hilfen zur Erziehung, junge Volljährige, Eingliederungshilfe, Inobhutnahme je Hilfeart mit Erträgen, Aufwendungen
 und Fallbestand) als Tabelle „Vorbericht Jugendhilfe“. 2023–2025 sind Ist-Werte, 2026–2030 Planansätze (Druck).
 
+Bildtabellen: Liegt in <outdir> eine Abschrift `vorbericht_abschrift.csv` (gleiche Spalten + spalte, pruefung; von Hand
+abgeschrieben, Prüfung mit tests/pruefe_abschrift_hh2024.py), werden ihre Werte angehängt. Derzeit nur HH 2024
+(Stellenübersichten S. 33/35, Jugendhilfe S. 65/67/71 nur als Bild gedruckt).
+
 Ausgabe: <outdir>/vorbericht_zeitreihen.csv
   dokument_id, seite, tabelle, kennzahl, jahr, wert, einheit, roh
 
@@ -120,6 +124,11 @@ def main(pdf, dok, outdir):
             else:
                 prev_label = line_text(l)
     out += jugendhilfe(W, dok)
+    abschrift = pathlib.Path(outdir) / "vorbericht_abschrift.csv"
+    if abschrift.exists():
+        with open(abschrift, encoding="utf-8") as fh:
+            out += [{k: r[k] for k in ("dokument_id", "seite", "tabelle", "kennzahl", "jahr", "wert", "einheit", "roh")}
+                    for r in csv.DictReader(fh)]
     outp = pathlib.Path(outdir) / "vorbericht_zeitreihen.csv"
     with open(outp, "w", newline="") as fh:
         wr = csv.DictWriter(fh, fieldnames=["dokument_id", "seite", "tabelle", "kennzahl", "jahr", "wert", "einheit", "roh"])

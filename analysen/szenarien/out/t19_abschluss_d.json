@@ -461,6 +461,62 @@
    "beleg": "HH2027_T1 S. 765"
   }
  },
+ "realszenario_b0_jahre": {
+  "inhalt": "Realszenario nach Methode B0, ohne Maßnahmen und ohne Kreisumlage, Mio. EUR; Zins 3,0 % auf den ganzen Kassenkredit",
+  "jahre": {
+   "2027": {
+    "ergebnis": -35.02,
+    "ek_jahresende": 89.707,
+    "kk_jahresende": 0.0,
+    "hinweis": "Plan 2027 (Startjahr der Rechnung); Zinsen und Punkte erst ab 2028"
+   },
+   "2028": {
+    "ergebnis": -55.611,
+    "ek_jahresende": 34.096,
+    "kk_jahresende": 27.807,
+    "zinsen_kk_jahresmittel": 0.411,
+    "zinsen_kk_jahresende": 0.834,
+    "kreisumlage_punkte_fuer_ausgleich": 21.7,
+    "punktwert": 2.557
+   },
+   "2029": {
+    "ergebnis": -63.282,
+    "ek_jahresende": -29.187,
+    "kk_jahresende": 79.351,
+    "zinsen_kk_jahresmittel": 1.584,
+    "zinsen_kk_jahresende": 2.381,
+    "kreisumlage_punkte_fuer_ausgleich": 23.8,
+    "punktwert": 2.657
+   },
+   "2030": {
+    "ergebnis": -64.057,
+    "ek_jahresende": -93.244,
+    "kk_jahresende": 139.674,
+    "zinsen_kk_jahresmittel": 3.237,
+    "zinsen_kk_jahresende": 4.19,
+    "kreisumlage_punkte_fuer_ausgleich": 21.2,
+    "punktwert": 3.024
+   },
+   "2031": {
+    "ergebnis": -73.377,
+    "ek_jahresende": -166.621,
+    "kk_jahresende": 209.311,
+    "zinsen_kk_jahresmittel": 5.157,
+    "zinsen_kk_jahresende": 6.279,
+    "kreisumlage_punkte_fuer_ausgleich": 23.4,
+    "punktwert": 3.14
+   },
+   "2032": {
+    "ergebnis": -83.687,
+    "ek_jahresende": -250.308,
+    "kk_jahresende": 289.256,
+    "zinsen_kk_jahresmittel": 7.368,
+    "zinsen_kk_jahresende": 8.678,
+    "kreisumlage_punkte_fuer_ausgleich": 25.7,
+    "punktwert": 3.262
+   }
+  }
+ },
  "realszenario_b0_2032": {
   "ergebnis": -83.687,
   "ek": -250.308,

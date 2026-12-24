@@ -790,6 +790,29 @@ def landeszuweisungen():
 
 
 LZ = landeszuweisungen()
+
+
+def _rs_jahre():
+    """Jahresreihe des Realszenarios nach B0 (ohne Maßnahmen, ohne KU): Ergebnis, EK und Kassenkredit zum Jahresende,
+    Zinsen (Jahresmittel = im Ergebnis; Jahresende = Satz × Kassenkredit Ende), Kreisumlagepunkte für den Ausgleich des Jahres
+    (Fehlbetrag mit Zins / Punktwert des Jahres)."""
+    ek = M['ek_pfad']({2026: M['SZ'][S][2026]['ERG'], 2027: M['SZ'][S][2027]['ERG'], **RS_B0['ergebnis']})
+    satz = M['A']['zins_kassenkredit']
+    kk27 = max(0.0, (M['HH_RESTE_2025'] if PARAMETER['qa_korrektur']['K4_haushaltsreste_kk'] else 0.0)
+               - M['inv_kasse_mehr'](2027) - M['PLAN_BESTAND'][2027])
+    out = {'2027': {'ergebnis': round(M['SZ'][S][2027]['ERG'], 3), 'ek_jahresende': round(ek[2027], 3), 'kk_jahresende': round(kk27, 3),
+                    'hinweis': 'Plan 2027 (Startjahr der Rechnung); Zinsen und Punkte erst ab 2028'}}
+    for j in J:
+        e = RS_B0['ergebnis'][j]
+        out[str(j)] = {'ergebnis': round(e, 3), 'ek_jahresende': round(ek[j], 3), 'kk_jahresende': round(RS_B0['kk'][j], 3),
+                       'zinsen_kk_jahresmittel': round(RS_B0['zins'][j], 3), 'zinsen_kk_jahresende': round(satz * RS_B0['kk'][j], 3),
+                       'kreisumlage_punkte_fuer_ausgleich': round(max(0.0, -e) / M['punkt'](S, j), 1),
+                       'punktwert': round(M['punkt'](S, j), 3)}
+    return {'inhalt': 'Realszenario nach Methode B0, ohne Maßnahmen und ohne Kreisumlage, Mio. EUR; Zins '
+                      f'{f(100 * satz)} % auf den ganzen Kassenkredit', 'jahre': out}
+
+
+RS_JAHRE = _rs_jahre()
 _sub = {fl: _diff(SUBSTANZ, fl) for fl in ('realistisch', 'best')}
 _rn = {k_: _diff(d_, 'realistisch') for k_, d_ in RAHMEN_NICHT.items()}
 SP_FEST = [(n_, lo, hi, v) for n_, lo, hi, v in PARAMETER['spanne_qa']] + [
@@ -943,6 +966,7 @@ with open(os.path.join(OUT, 't19_abschluss_d.json'), 'w', encoding='utf-8') as f
                                              'ek_2032': round(FAELLE[(fl, True)]['ek'][2032], 3)} for fl in ('realistisch', 'best')}},
                    'noetig_je_beginn': EINE_BEGINN},
                'landeszuweisungen_spruenge': LZ,
+               'realszenario_b0_jahre': RS_JAHRE,
                'realszenario_b0_2032': {g: round(RS_B0[g][2032], 3) for g in ('ergebnis', 'ek', 'kk')},
                'ueberleitung_2032': {k: {'start': round(v[0], 3), 'zeilen': [[n, round(x, 3)] for n, x in v[1]], 'ende': round(v[2], 3)} for k, v in UEBERLEITUNG.items()}, 'basis_korrekturen_offen': PARAMETER['basis_korrekturen_offen']},
               fh, ensure_ascii=False, indent=1)

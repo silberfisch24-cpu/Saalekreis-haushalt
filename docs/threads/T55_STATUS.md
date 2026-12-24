@@ -4,4 +4,6 @@
 
 **Einordnung:** Reine Auswertung von Ist und Plan. Kein Eingriff in Hauptrechnung oder Kapitel; keine zusätzliche Entlastung zu zählen.
 
-**Offen:** Förderbescheide, Beschlussvorlagen BV 989/2026/1 und BV 991/2026, Aufhebung der Sperrvermerke 2025 (Anfrage bei T34).
+**Stand:** Beschlüsse und Vorlagen aus dem Ratsinfo eingearbeitet (24.12.2026).
+
+**Offen:** Nur über die Verwaltung zu klären, siehe BERICHT, Abschnitt „Offen“.

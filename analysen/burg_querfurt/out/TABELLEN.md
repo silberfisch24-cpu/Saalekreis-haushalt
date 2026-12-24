@@ -93,7 +93,7 @@ Das Ergebnis im Jahresabschluss weicht in einzelnen Jahren von der Zahlung in Ta
 | Wege und Plätze | 476,0 | Städtebauförderung | HH2026_NT1 S. 41 |
 | Eigenanteil an Stadt Querfurt (Wege und Plätze) | 87,0 |  | HH2026_NT1 S. 41 |
 
-## 6 Veranstaltungsreihe 2027/2028 (EUR, Zuordnung der Konten ist eine Einstufung)
+## 6 Veranstaltungsreihe 2027/2028 (EUR, Summen stimmen mit BV 991/2026 S. 2 überein)
 
 | Konto | Art | 2027 | 2028 | Beleg |
 |---|---|---|---|---|
@@ -102,6 +102,5 @@ Das Ergebnis im Jahresabschluss weicht in einzelnen Jahren von der Zahlung in Ta
 | 501907 | Aufwand | 0 | 10.000 | HH2027_T1 S. 502 |
 | 527113 | Aufwand | 3.500 | 40.500 | HH2027_T1 S. 503 |
 | 527123 | Aufwand | 2.000 | 14.000 | HH2027_T1 S. 503 |
-| 531800 | Aufwand | 0 | 2.500 | HH2027_T1 S. 503 |
 | 543119 | Aufwand | 0 | 2.000 | HH2027_T1 S. 504 |
 | 544105 | Aufwand | 0 | 3.000 | HH2027_T1 S. 504 |

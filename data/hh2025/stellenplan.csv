@@ -470,14 +470,14 @@ HH2025_T1,137,Kernverwaltung,Arbeitnehmer,,,,SB Zentrale Dienste,03,2.0,2.0,1.0,
 HH2025_T1,137,Kernverwaltung,Arbeitnehmer,,,,Fachkraft für haushaltsnahe Dienstleistungen,03,1.0,1.0,0.846,30.06.2024,,,Detail
 HH2025_T1,137,Kernverwaltung,Arbeitnehmer,,,,Museumsaufsicht,02,4.308,3.231,3.231,30.06.2024,,,Detail
 HH2025_T1,137,Kernverwaltung,Arbeitnehmer,,,,Technische/ -r Mitarbeiter/ -in,02,1.0,1.0,1.0,30.06.2024,,,Detail
-HH2025_T1,137,Kernverwaltung,Arbeitnehmer,,,,insgesamt Beschäftigte: Stellenplan Teil A: Sondervermögen Beamte Anzahl der Anzahl der Anzahl der Wahlbeamte/ Besoldungs- Stellen des Stellen tatsächlich Laufbahngruppe/ gruppe Haushaltsjahres des Vorjahres besetzten Amtsbezeichnung 2025 2024 Stellen am 30.6 des Vorjahres,,863.497,823.996,730.112,30.06.2024,,Erläuterungen,Summe
-HH2025_T1,138,Kernverwaltung,Arbeitnehmer,,,Laufbahngruppe 2 - 2. Einstiegsamt,Leitende/-r Kreisverwaltungsdirektor/- in,A15,1.0,1.0,0.0,30.06.2024,,,Detail
-HH2025_T1,138,Kernverwaltung,Arbeitnehmer,,,Laufbahngruppe 2 - 1. Einstiegsamt,Kreisamtsrat/-rätin,A12,1.0,1.0,1.0,30.06.2024,,,Detail
-HH2025_T1,138,Kernverwaltung,Arbeitnehmer,,,Laufbahngruppe 2 - 1. Einstiegsamt,Kreisamtmann/-frau,A11,1.0,1.0,1.0,30.06.2024,,,Detail
-HH2025_T1,138,Kernverwaltung,Arbeitnehmer,,,Laufbahngruppe 2 - 1. Einstiegsamt,Kreisoberinspektor/-in,A10,3.0,3.0,2.75,30.06.2024,,,Detail
-HH2025_T1,138,Kernverwaltung,Arbeitnehmer,,,,Summe,,6.0,6.0,4.75,30.06.2024,,,Summe
-HH2025_T1,138,Kernverwaltung,Arbeitnehmer,,,,insgesamt Teil B: Sondervermögen Arbeitnehmer Anzahl der Anzahl der Anzahl der tatsächlich Stellen Stellen besetzten Funktionsbezeichnung Entgeltgruppe des des Vorjahres Stellen am Haushaltsjahres 2024 30.6 des 2025 Vorjahres,,6.0,6.0,4.75,30.06.2024,,Erläuterungen,Summe
-HH2025_T1,139,Kernverwaltung,Arbeitnehmer,,,,insgesamt Beschäftigte:,,0.0,0.0,0.0,30.06.2024,,,Summe
+HH2025_T1,137,Kernverwaltung,Arbeitnehmer,,,,insgesamt Beschäftigte:,,863.497,823.996,730.112,30.06.2024,,,Summe
+HH2025_T1,138,Sondervermögen,Beamte,,,Laufbahngruppe 2 - 2. Einstiegsamt,Leitende/-r Kreisverwaltungsdirektor/- in,A15,1.0,1.0,0.0,30.06.2024,,,Detail
+HH2025_T1,138,Sondervermögen,Beamte,,,Laufbahngruppe 2 - 1. Einstiegsamt,Kreisamtsrat/-rätin,A12,1.0,1.0,1.0,30.06.2024,,,Detail
+HH2025_T1,138,Sondervermögen,Beamte,,,Laufbahngruppe 2 - 1. Einstiegsamt,Kreisamtmann/-frau,A11,1.0,1.0,1.0,30.06.2024,,,Detail
+HH2025_T1,138,Sondervermögen,Beamte,,,Laufbahngruppe 2 - 1. Einstiegsamt,Kreisoberinspektor/-in,A10,3.0,3.0,2.75,30.06.2024,,,Detail
+HH2025_T1,138,Sondervermögen,Beamte,,,,Summe,,6.0,6.0,4.75,30.06.2024,,,Summe
+HH2025_T1,138,Sondervermögen,Beamte,,,,insgesamt,,6.0,6.0,4.75,30.06.2024,,,Summe
+HH2025_T1,139,Sondervermögen,Arbeitnehmer,,,,insgesamt Beschäftigte:,,0.0,0.0,0.0,30.06.2024,,,Summe
 HH2025_T1,140,Teilplan,Beamte,11111,"Verwaltungssteuerung,(cid:3)(cid:46)(cid:85)(cid:72)(cid:76)(cid:86)(cid:87)(cid:68)(cid:74)",Beamte auf Zeit,Landrat,B6,1.0,1.0,1.0,30.06.2024,,,Detail
 HH2025_T1,140,Teilplan,Beamte,11111,"Verwaltungssteuerung,(cid:3)(cid:46)(cid:85)(cid:72)(cid:76)(cid:86)(cid:87)(cid:68)(cid:74)",Laufbahngruppe 2 - 2. Einstiegsamt,Leitende/-r Kreisverwaltungsdirektor/-in,A16,3.0,3.0,3.0,30.06.2024,,,Detail
 HH2025_T1,140,Teilplan,Beamte,11111,"Verwaltungssteuerung,(cid:3)(cid:46)(cid:85)(cid:72)(cid:76)(cid:86)(cid:87)(cid:68)(cid:74)",,Insgesamt,,4.0,4.0,4.0,30.06.2024,,,Summe
@@ -1932,15 +1932,15 @@ HH2025_T1,279,Nachwuchs,Projektstellen,,,Projektstellen,Koordinator/in Regionale
 HH2025_T1,279,Nachwuchs,Projektstellen,,,Projektstellen,Koordinator/in f. Zugewanderte u. Flüchtlinge,09c,1.0,,1.0,01.10.2024,,Projekt zur 31.12.2025 31.12.2025 Integrationskoordination,Detail
 HH2025_T1,279,Nachwuchs,Projektstellen,,,Projektstellen,Koordinator/in f. Zugewanderte u. Flüchtlinge,09c,1.0,,0.0,01.10.2024,,Projekt zur 31.12.2025 31.12.2025 Integrationskoordination,Detail
 HH2025_T1,279,Nachwuchs,Projektstellen,,,Projektstellen,"Projektmitarbeiter/ -in ""STADTLand+""",09b,1.0,,1.0,01.10.2024,31.12.2025,"Projekt: ""STADTLand+""",Detail
-HH2025_T1,279,Nachwuchs,Projektstellen,,,Projektstellen,Summe Summe Einarbeitungsstellen,,19.8,,17.21,01.10.2024,,,Summe
-HH2025_T1,279,Nachwuchs,Projektstellen,,,Projektstellen,Hausmeister/ -in und Fuhrparkservice,05,1.0,,0.0,01.10.2024,30.06.2027,Einarbeitungsstelle 1597,Detail
-HH2025_T1,280,Nachwuchs,Projektstellen,,,Projektstellen,Bildungsmanager/in,09c,1.0,,1.0,01.10.2024,31.10.2026,Einarbeitungsstelle ATZ 2249,Detail
-HH2025_T1,280,Nachwuchs,Projektstellen,,,Projektstellen,Schulhausmeister/ -in,05,1.0,,0.0,01.10.2024,31.01.2026,Einarbeitungsstelle ATZ 2324,Detail
-HH2025_T1,280,Nachwuchs,Projektstellen,,,Projektstellen,SB Fördermittel,05,1.0,,1.0,01.10.2024,31.10.2025,Einarbeitungsstelle ATZ 3247,Detail
-HH2025_T1,280,Nachwuchs,Projektstellen,,,Projektstellen,SB Kfz-Zulassung,06,1.0,,0.0,01.10.2024,30.06.2028,Einarbeitungsstelle 1996,Detail
-HH2025_T1,280,Nachwuchs,Projektstellen,,,Projektstellen,SB Fahrerlaubniswesen/Gutachten,09c,1.0,,0.0,01.10.2024,31.07.2025,Einarbeitungsstelle 1962,Detail
-HH2025_T1,280,Nachwuchs,Projektstellen,,,Projektstellen,SB Fahrerlaubniswesen,06,1.0,,1.0,01.10.2024,30.06.2027,Einarbeitungsstelle 1982,Detail
-HH2025_T1,280,Nachwuchs,Projektstellen,,,Projektstellen,Summe,,7.0,,3.0,01.10.2024,,,Summe
+HH2025_T1,279,Nachwuchs,Projektstellen,,,Projektstellen,Summe,,19.8,,17.21,01.10.2024,,,Summe
+HH2025_T1,279,Nachwuchs,Einarbeitungsstellen,,,Einarbeitungsstellen,Hausmeister/ -in und Fuhrparkservice,05,1.0,,0.0,01.10.2024,30.06.2027,Einarbeitungsstelle 1597,Detail
+HH2025_T1,280,Nachwuchs,Einarbeitungsstellen,,,Einarbeitungsstellen,Bildungsmanager/in,09c,1.0,,1.0,01.10.2024,31.10.2026,Einarbeitungsstelle ATZ 2249,Detail
+HH2025_T1,280,Nachwuchs,Einarbeitungsstellen,,,Einarbeitungsstellen,Schulhausmeister/ -in,05,1.0,,0.0,01.10.2024,31.01.2026,Einarbeitungsstelle ATZ 2324,Detail
+HH2025_T1,280,Nachwuchs,Einarbeitungsstellen,,,Einarbeitungsstellen,SB Fördermittel,05,1.0,,1.0,01.10.2024,31.10.2025,Einarbeitungsstelle ATZ 3247,Detail
+HH2025_T1,280,Nachwuchs,Einarbeitungsstellen,,,Einarbeitungsstellen,SB Kfz-Zulassung,06,1.0,,0.0,01.10.2024,30.06.2028,Einarbeitungsstelle 1996,Detail
+HH2025_T1,280,Nachwuchs,Einarbeitungsstellen,,,Einarbeitungsstellen,SB Fahrerlaubniswesen/Gutachten,09c,1.0,,0.0,01.10.2024,31.07.2025,Einarbeitungsstelle 1962,Detail
+HH2025_T1,280,Nachwuchs,Einarbeitungsstellen,,,Einarbeitungsstellen,SB Fahrerlaubniswesen,06,1.0,,1.0,01.10.2024,30.06.2027,Einarbeitungsstelle 1982,Detail
+HH2025_T1,280,Nachwuchs,Einarbeitungsstellen,,,Einarbeitungsstellen,Summe,,7.0,,3.0,01.10.2024,,,Summe
 HH2025_T1,280,Nachwuchs,Befristete Stellen,,,Befristete Stellen,SB IT-Fachadministration,10,1.0,,0.0,01.10.2024,30.06.2027,Übernahme Auszubildende,Detail
 HH2025_T1,280,Nachwuchs,Befristete Stellen,,,Befristete Stellen,SB IT-Fachadministration,10,1.0,,0.0,01.10.2024,30.06.2027,Übernahme Auszubildende,Detail
 HH2025_T1,280,Nachwuchs,Befristete Stellen,,,Befristete Stellen,SB IT-Systemadministration,11,1.0,,0.0,01.10.2024,31.08.2025,Mehrbedarf durch Qualifizierungsmaßnahme,Detail

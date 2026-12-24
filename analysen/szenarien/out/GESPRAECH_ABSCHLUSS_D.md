@@ -45,7 +45,7 @@ Jede Zeile einzeln gegen die Hauptrechnung (Ergebnis 2032 mit KU; Zeilen mit Fes
 ## Wachstum des Zuschussbedarfs TH 01–09 je Jahr ab Plan 2027 (eine Zählweise: alles in einer Zahl, mit KU)
 
 - Hauptrechnung: 3,7 % realistisch, 2,9 % Best Case.
-- Nötig für den Ausgleich 2032: 2,6 %; damit auch das EK nie negativ wird: 2,1 % (erzeuge_t19_zielpfad.py).
+- Nötig für den Ausgleich 2032: 2,5 %; damit auch das EK nie negativ wird: 2,0 % (Beginn 2028, Basis Realszenario nach B0).
 - Zielpfad 3,5 % ergibt 2032 rund 281,2 (Plan 2027 236,8).
 
 ## Abstand zum Zielpfad 3,5 % im Jahr 2032 (ohne Personal; + frei / − verbraucht; realistisch / Best Case)
@@ -68,7 +68,7 @@ Jede Zeile einzeln gegen die Hauptrechnung (Ergebnis 2032 mit KU; Zeilen mit Fes
 | Schulen | 6,6 | 6,9 |
 | Personal (Querschnitt) | 3,1 | 8,8 |
 
-## Überleitung vom Realszenario B1-a (−104,3)
+## Überleitung vom Realszenario nach B0 (−83,7)
 
 | Schritt | realistisch | Best Case |
 |---|---:|---:|
@@ -76,14 +76,11 @@ Jede Zeile einzeln gegen die Hauptrechnung (Ergebnis 2032 mit KU; Zeilen mit Fes
 | Fester Rahmen Einzelmaßnahmen am Bau, Schulen (Vorgabe des Kreises) | 6,8 | 6,8 |
 | Fester Rahmen Einzelmaßnahmen am Bau, Verwaltungsgebäude (Vorgabe des Kreises) | 0,5 | 0,5 |
 | übrige belegte Posten der Kapitel | 5,3 | 9,9 |
-| belegte Einmaleffekte (Trend bereinigt) | 17,7 | 17,7 |
 | Freiwillige Zuschüsse und Sachmittel stufenweise abbauen (ab Ist 2025) | 0,5 | 0,5 |
 | Kultur und freiwillige Leistungen (Übernahme) | 1,5 | 2,4 |
 | Investitionsvariante | 0,6 | 1,0 |
 | Kreisumlage gestuft (+10 Punkte 2032) | 32,6 | 32,6 |
-| Unterhaltsvorschuss nur über den Kapitelposten (Korrektur der Prüfung) | 2,4 | 2,4 |
-| Umbuchung Landeserstattung → Auftragskostenpauschale auch im Ist 2020 der Landeszuweisungen (Korrektur der Prüfung) | −0,8 | −0,8 |
-| Zinsen auf den Kassenkredit (Rest; mit Haushaltsresten 2025 im Kassenkredit) | 6,0 | 7,0 |
+| Zinsen auf den Kassenkredit (Rest) | 4,7 | 5,7 |
 | **Ergebnis** | **−16,9** | **−4,1** |
 
 - 1 Hebesatzpunkt KU: 2028 2,6 · 2029 2,7 · 2030 3,0 · 2031 3,1 · 2032 3,3.

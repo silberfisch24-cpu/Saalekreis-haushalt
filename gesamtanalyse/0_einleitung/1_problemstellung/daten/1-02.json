@@ -3,32 +3,70 @@
  "erzeugt_von": "gesamtanalyse/werkzeuge/erzeuge_einleitung_12.py",
  "kosten_des_abwartens": {
   "2028": {
-   "hoechste_steigerung_prozent": 5.2,
+   "noetig_fuer_ausgleich_2032_prozent": 2.6,
    "fehlbetraege_bis_start": 0,
-   "ergebnis_2032_bei_3_5": 22.4,
-   "eigenkapital_2032_bei_3_5": 78.0
+   "ergebnis_2032_bei_3_5": -13.0,
+   "eigenkapital_2032_bei_3_5": -49.5
   },
   "2029": {
-   "hoechste_steigerung_prozent": 3.1,
+   "noetig_fuer_ausgleich_2032_prozent": 0.3,
    "fehlbetraege_bis_start": -60.2,
-   "ergebnis_2032_bei_3_5": -3.9,
-   "eigenkapital_2032_bei_3_5": -38.5
+   "ergebnis_2032_bei_3_5": -36.3,
+   "eigenkapital_2032_bei_3_5": -137.4
   },
   "2030": {
-   "hoechste_steigerung_prozent": 1.1,
+   "noetig_fuer_ausgleich_2032_prozent": -2.1,
    "fehlbetraege_bis_start": -131.6,
-   "ergebnis_2032_bei_3_5": -19.9,
-   "eigenkapital_2032_bei_3_5": -129.6
+   "ergebnis_2032_bei_3_5": -48.2,
+   "eigenkapital_2032_bei_3_5": -200.1
   },
   "2031": {
-   "hoechste_steigerung_prozent": -4.5,
+   "noetig_fuer_ausgleich_2032_prozent": -8.3,
    "fehlbetraege_bis_start": -207.6,
-   "ergebnis_2032_bei_3_5": -44.9,
-   "eigenkapital_2032_bei_3_5": -209.0
+   "ergebnis_2032_bei_3_5": -69.5,
+   "eigenkapital_2032_bei_3_5": -254.0
   }
  },
  "ziel_steigerung_prozent": 3.5,
  "ist_steigerung_prozent": 8.2,
- "herkunft": "Szenarienrechnung T19 (B1-a, Best Case B, Kreisumlage gestuft +4/+7/+10 relativ zum Start, Zins 3 % auf Fehlbetrag über Plan; Hebelbasis Ist 2025, Regel B4; Personal nach T25 wie #399), Stand 23.12.2026 [M]",
+ "bezug": "Wachstum des Zuschussbedarfs TH 01–09 nach ILV je Jahr; Rate ab Beginn auf den Zuschussbedarf des Vorjahres nach Realszenario B1-a (vor Beginn B1-a); alle Maßnahmen innerhalb der Rate, kein Sparbündel zusätzlich; Kreisumlage gestuft +4/+4/+7/+7/+10 Punkte ab Beginn; Zins 3 % auf den ganzen Kassenkredit (Regel #466)",
+ "kassenkredit_bei_3_5": {
+  "2028": {
+   "2028": 6.4,
+   "2029": 35.1,
+   "2030": 54.3,
+   "2031": 73.5,
+   "2032": 82.8
+  },
+  "2029": {
+   "2028": 26.8,
+   "2029": 66.3,
+   "2030": 106.3,
+   "2031": 138.1,
+   "2032": 170.7
+  },
+  "2030": {
+   "2028": 26.8,
+   "2029": 86.4,
+   "2030": 136.7,
+   "2031": 189.0,
+   "2032": 233.4
+  },
+  "2031": {
+   "2028": 26.8,
+   "2029": 86.4,
+   "2030": 158.7,
+   "2031": 221.6,
+   "2032": 287.3
+  }
+ },
+ "zinsen_bei_3_5_beginn_2028": {
+  "2028": 0.1,
+  "2029": 0.6,
+  "2030": 1.3,
+  "2031": 1.9,
+  "2032": 2.3
+ },
+ "herkunft": "Szenarienrechnung T19, analysen/szenarien/out/t19_zielpfad.json, Block eine_zaehlweise (Regel #466) [M]",
  "kennzeichnung": "[M]"
 }

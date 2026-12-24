@@ -1,7 +1,7 @@
 ---
 id: 4-01
 teil: "4"
-titel: Leitlinien und gute Steuerung
+titel: Was anderen Kommunen geholfen hat
 status: Entwurf
 quellenstand: teilweise
 massstab: [GG1, GG2, GG3, GG5, GG6, GG7, GG8, GG9, GG10, K2, K3, K4, K5, K6, L1, L2, L3, L4, L5, L6, S1, S2, S3, S4, S5]

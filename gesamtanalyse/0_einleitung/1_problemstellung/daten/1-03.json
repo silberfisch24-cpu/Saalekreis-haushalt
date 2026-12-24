@@ -1,7 +1,7 @@
 {
  "id": "1-03",
  "erzeugt_von": "gesamtanalyse/werkzeuge/erzeuge_einleitung_12.py",
- "luecke_2030_korrigiert": 76.0,
+ "luecke_2030_korrigiert": 64.1,
  "einwaende": [
   {
    "label": "Konnexität übertragene Aufgaben (max.)",
@@ -20,10 +20,10 @@
   }
  ],
  "punkt_mio_2032": 3.26,
- "punkte_fuer_luecke_2032": 32.0,
+ "punkte_fuer_luecke_2032": 26.0,
  "daempfung": {
   "pauschal_10_prozent": 23.6,
   "zuwachs_je_jahr_bei_ist": 19.5,
-  "differenz_2032_bei_3_5": 52.8
+  "differenz_2032_bei_3_5": 32.7
  }
 }

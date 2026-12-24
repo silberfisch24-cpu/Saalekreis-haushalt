@@ -7,7 +7,7 @@ dient: "4"
 quellenstand: teilweise
 ---
 
-Dieser Anhang zeigt, worauf Handlungsrahmen und Leitlinien in Teil 3 und 4 beruhen: was Gesetz und Land in Sachsen-Anhalt verlangen, was Rechnungshöfe anderer Länder festgestellt haben und was Kreise und Städte tatsächlich erreicht haben. Er belegt die Leitlinien, sagt offen, wo die Belege dünn sind, und beantwortet die häufigsten Einwände gegen ein Konzept. Wer nur Teil 3 und 4 liest, versteht alles Wesentliche; hier steht die Begründung.
+Dieser Anhang zeigt, worauf Handlungsrahmen und bewährte Praxis in Teil 3 und 4 beruhen: was Gesetz und Land in Sachsen-Anhalt verlangen, was Rechnungshöfe anderer Länder festgestellt haben und was Kreise und Städte tatsächlich erreicht haben. Er belegt die Leitlinien, sagt offen, wo die Belege dünn sind, und beantwortet die häufigsten Einwände gegen ein Konzept. Wer nur Teil 3 und 4 liest, versteht alles Wesentliche; hier steht die Begründung.
 
 ## 1. Wie die Quellen ausgewählt sind
 

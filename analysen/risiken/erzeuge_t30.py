@@ -7,7 +7,7 @@ Frage (Christian, 21.12.2026): Welche Risiken bildet die mittelfristige Finanzpl
 nicht oder nicht ausreichend ab, welchen Einfluss hätten sie auf die Haushalte bis 2032, und wie wahrscheinlich sind sie?
 
 Aufbau ohne Doppelzählung (Abgrenzung Christian 21.12.2026):
-  Gruppe A  im Realszenario (T19 B1-a: Trends, Kassenkreditzins 3 %, Unterhaltsvorschuss nach Ist) → Zerlegung B1-a minus B0
+  Gruppe A  im Realszenario (T19 B0-real: Trends nach Methode B0, Kassenkreditzins 3 %, Unterhaltsvorschuss nach Ist) → Zerlegung B0-real minus Plan B0
   Gruppe E  erhöhte Risiken: schlechter als Trend oder heutiger Zins (nicht im Realszenario)
   Gruppe P  politische Risiken: Mehrbelastung nur durch Beschluss, Fortführung wahrscheinlicher (nicht im Realszenario)
 Wirkung je Jahr 2028–2032 als Spanne (unten/oben), nominal = Preisstand des jeweiligen Jahres (Regel B5).
@@ -71,6 +71,12 @@ T19 = {}
 with open(os.path.join(ROOT, 'analysen', 'szenarien', 'out', 't19_szenarien.csv'), encoding='utf-8') as f:
     for r in csv.DictReader(f, delimiter=';'):
         T19[(r['szenario'], int(r['jahr']))] = {k: float(v) for k, v in r.items() if k not in ('szenario', 'jahr', 'kennzeichnung')}
+# Realszenario nach Methode B0 (Entscheidung 24.12.2026): eigene Datei von T19, gleiche Spalten wie B1-a.
+# Gegenüber B1-a ohne belegte Einmaleffekte, mit Korrektur Unterhaltsvorschuss und ohne Umbuchung Ist 2020.
+with open(os.path.join(ROOT, 'analysen', 'szenarien', 'out', 't19_realszenario_b0.csv'), encoding='utf-8') as f:
+    for r in csv.DictReader(f, delimiter=';'):
+        T19[(r['szenario'], int(r['jahr']))] = {k: float(v) for k, v in r.items() if k not in ('szenario', 'jahr', 'kennzeichnung')}
+REAL = 'B0-real'
 
 BLOECKE = [  # (Feld, Name, Vorzeichen: Ergebnisbeitrag)
     ('personal', 'Personal', -1), ('jugend_ohne_personal', 'Jugend ohne Personal', 1),
@@ -78,17 +84,17 @@ BLOECKE = [  # (Feld, Name, Vorzeichen: Ergebnisbeitrag)
     ('deckungsmittel_th10', 'Deckungsmittel (darin Kreisumlage)', 1), ('zins_kassenkredit', 'Kassenkreditzins', -1)]
 
 
-def abstand(feld, vz, j, s='B1-a', basis='B0'):
+def abstand(feld, vz, j, s=REAL, basis='B0'):
     """Verschlechterung gegenüber Basis (positiv = Risiko), Mio. EUR."""
     return -vz * (T19[(s, j)][feld] - T19[(basis, j)][feld])
 
 
-LUECKE = {s: {j: -T19[(s, j)]['ergebnis'] for j in range(2026, 2033)} for s in ('B0', 'B1-a', 'B1-b', 'B1-c')}
-pruefe(abs(LUECKE['B1-a'][2032] - 104.287) < 0.01, 'Lücke 2032 B1-a weicht von T19 ab')
+LUECKE = {s: {j: -T19[(s, j)]['ergebnis'] for j in range(2026, 2033)} for s in ('B0', REAL, 'B1-a', 'B1-b', 'B1-c')}
+pruefe(abs(LUECKE[REAL][2032] - 83.687) < 0.01, 'Lücke 2032 Realszenario (B0) weicht von T19 ab')
 pruefe(abs(LUECKE['B0'][2032] - 54.613) < 0.01, 'Plan 2032 weicht von T19 ab')
 for j in JAHRE:  # Gegenprobe: Blockzerlegung = Ergebnisunterschied
     summe = sum(abstand(f, vz, j) for f, _, vz in BLOECKE)
-    pruefe(abs(summe - (LUECKE['B1-a'][j] - LUECKE['B0'][j])) < 0.01, f'Zerlegung {j} geht nicht auf')
+    pruefe(abs(summe - (LUECKE[REAL][j] - LUECKE['B0'][j])) < 0.01, f'Zerlegung {j} geht nicht auf')
 
 # ---------------------------------------------------------------------------
 # 2 Fakten aus der DB [F]
@@ -175,21 +181,23 @@ g = lambda feld, vz: {j: abstand(feld, vz, j) for j in JAHRE}
 null = {j: 0.0 for j in JAHRE}
 
 # Abgrenzung (Christian 21.12.2026):
-#   A  Realszenario (T19 B1-a): Fortschreibung der Trends und automatische Folgen (Kassenkreditzins zum heutigen Satz,
-#      Unterhaltsvorschuss nach Ist) – Zerlegung B1-a minus Plan B0
+#   A  Realszenario (T19 B0-real, Methode B0): Fortschreibung der Trends und automatische Folgen (Kassenkreditzins zum heutigen Satz,
+#      Unterhaltsvorschuss nach Ist) – Zerlegung B0-real minus Plan B0
 #   E  erhöhte Risiken: Entwicklung schlechter als Trend oder heutiger Satz (nicht im Realszenario)
 #   P  politische Risiken: Mehrbelastung nur durch Entscheidung von Kreistag/Landrat (nicht im Realszenario);
 #      die Fortführung ist heute wahrscheinlicher als die Beendigung
-# Kassenkredit (B-04, T19 Saldoanalyse): Bestand Ende Jahr Plan und korrigiert, Zins 3 % auf den Plan-Kassenkredit
+# Kassenkredit: Plan aus B-04, Realszenario aus T19 (realszenario_b0_jahre), Zins 3 % auf den Plan-Kassenkredit
 B04 = json.load(open(os.path.join(ROOT, 'gesamtanalyse', 'B_gesamtlage', 'daten', 'B-04.json'), encoding='utf-8'))
 kk_plan = {j: B04['kassenkredit_ende_jahr_mio']['plan'][str(j)] for j in JAHRE}
-kk_korr = {j: B04['kassenkredit_ende_jahr_mio']['korrigiert'][str(j)] for j in JAHRE}
+# Kassenkredit des Realszenarios nach B0: T19 Abschlussrechnung, Block realszenario_b0_jahre (mit Haushaltsresten 2025)
+T19AD = json.load(open(os.path.join(ROOT, 'analysen', 'szenarien', 'out', 't19_abschluss_d.json'), encoding='utf-8'))
+kk_korr = {j: T19AD['realszenario_b0_jahre']['jahre'][str(j)]['kk_jahresende'] for j in JAHRE}
 kk_zins_plan = {j: B04['zins_3_prozent_mio']['plan'][str(j)] for j in JAHRE}
-pruefe(abs(kk_plan[2032] - 184.4) < 0.05 and abs(kk_korr[2032] - 344.9) < 0.05, 'B-04 Kassenkredit 2032 geändert')
+pruefe(abs(kk_plan[2032] - 184.4) < 0.05 and abs(kk_korr[2032] - 289.256) < 0.01, 'Kassenkredit 2032 geändert')
 F['kassenkredit'] = {'plan': kk_plan, 'korrigiert': kk_korr, 'zins_plan_3_prozent': kk_zins_plan,
                      'hoechstbetrag_satzung_2027': 20.0, 'grenze_110': B04['grenze_110_mio']}
 
-# Gruppe A – Realszenario (Spanne: unten = belegte Untergrenze, oben = T19 B1-a)
+# Gruppe A – Realszenario (Spanne: unten = belegte Untergrenze, oben = T19 B0-real)
 pers = g('personal', -1)
 pers_lo = {j: pers[j] * (107.5 - 90.655) / (109.121 - 90.655) for j in JAHRE}   # T25-Modell Tarif 3 %: 107,5 statt 109,1
 risiko('A1', 'A', 'Personalaufwand wächst wie im Ist', 'nein', 'hoch', pers_lo, pers,
@@ -197,6 +205,7 @@ risiko('A1', 'A', 'Personalaufwand wächst wie im Ist', 'nein', 'hoch', pers_lo,
        '(Tarif rund die Hälfte, Stellen rund ein Drittel).',
        'T19 S1, S3; T25 Gegenprobe (Trend 109,1, Plan fortgeschrieben 90,7, Modell mit Tarif 3 % 107,5)',
        'Finanzplanung +2,1 %/J')
+rate_real = lambda feld: ((T19[(REAL, 2032)][feld] / T19[(REAL, 2028)][feld]) ** 0.25 - 1) * 100  # %/J 2028–2032 [R]
 HALB = 0.5  # [A] untere Spanne Jugend/Soziales: nur der halbe Abstand zwischen Plan und Ist-Trend tritt ein
 jug = g('jugend_ohne_personal', 1)
 uvg_diff = uvg_plan[2027] - uvg_ist[2025][0]
@@ -206,11 +215,11 @@ risiko('A2', 'A', 'Jugendhilfe wächst wie im Ist (mit Unterhaltsvorschuss nach 
        'Plan 2027 liegt über dem Trend, ab 2028 nur +5,4 % je Jahr. Darin: Rückgriff Unterhaltsvorschuss nach Ist 2025 '
        f'({de(uvg_ist[2025][0], 2)} statt Plan {de(uvg_plan[2027], 2)} Mio. EUR), das Ist lag seit 2024 stets unter dem Ansatz.',
        f'T19 S1; T3; T27 (Hilfen zur Erziehung, Trend 8,25 %); HH2027_T1 S. {F["uvg"]["seite"]} (Konto 421299)',
-       'Finanzplanung +5,4 %/J statt 7,4 %; Rückgriff Unterhaltsvorschuss über dem Ist')
+       f'Finanzplanung +5,4 %/J statt {de(rate_real("jugend_ohne_personal"))} %; Rückgriff Unterhaltsvorschuss über dem Ist')
 soz = g('soziales_ohne_personal', 1)
 risiko('A3', 'A', 'Soziales wächst wie im Ist', 'nein', 'hoch', {j: HALB * soz[j] for j in JAHRE}, soz,
        'Bedarf ohne Personal 2021–2025 in jedem Jahr gestiegen (18,5 auf 30,4 Mio. EUR); Plan ab 2028 nur +1,6 % je Jahr, '
-       'unter der Preissteigerung.', 'T19 S1, t19_bloecke.csv', 'Finanzplanung +1,6 %/J statt 8,8 %')
+       'unter der Preissteigerung.', 'T19 S1, t19_bloecke.csv', f'Finanzplanung +1,6 %/J statt {de(rate_real("soziales_ohne_personal"))} %')
 ueb = g('uebrige_ohne_personal', 1)
 risiko('A4', 'A', 'Übrige Bereiche: Werterhaltung und Sachkosten', 'nein', 'mittel', null, ueb,
        'Plan senkt den Bedarf ab 2028, vor allem durch weniger Werterhaltung bei Gebäuden und Kreisstraßen (Teil V). '
@@ -220,8 +229,8 @@ dm = g('deckungsmittel_th10', 1)
 risiko('A5', 'A', 'Deckungsmittel: Kreisumlage und Landeszuweisungen nach Trend', 'teilweise', 'hoch', dm, dm,
        'Leunas Rückgang trifft den Kreis 2028 (Verwaltung: −18 Mio. EUR); ab 2030 rechnet das Modell mit Leuna im Mittel '
        '2019–2027 und steigenden Grundlagen der übrigen Gemeinden, dann besser als der Plan. Auftragskostenpauschale und '
-       'Ergänzungszuweisungen wachsen wie 2020–2025 um rund 4 Mio. EUR je Jahr (T19 S4c); die Schlüsselzuweisung bleibt beim Plan.',
-       'T19 S2, S3, S4c; T7', 'Kreisumlage 2028 nach Finanzplanung Leuna; Zuweisungen fast konstant')
+       'Ergänzungszuweisungen wachsen wie 2020–2025 um rund 3,8 Mio. EUR je Jahr (bisher in Sprüngen alle zwei bis drei Jahre); die Schlüsselzuweisung bleibt beim Plan.',
+       'T19 S2, S3; T19 Abschlussrechnung (Landeszuweisungen); T7', 'Kreisumlage 2028 nach Finanzplanung Leuna; Zuweisungen fast konstant')
 zk = g('zins_kassenkredit', -1)
 # untere Spanne: Zins auf den Kassenkredit des Plans sicher; der Rest im Verhältnis der unteren zur oberen Mehrbelastung
 _kum_lo = _kum_hi = 0.0
@@ -232,7 +241,7 @@ for j in JAHRE:
     _kum_lo += pers_lo[j] + HALB * (jug[j] + soz[j])
     _kum_hi += pers[j] + jug[j] + soz[j] + ueb[j]
 risiko('A6', 'A', 'Zinsen für Kassenkredite (3 %)', 'nein', 'hoch', zk_lo, zk,
-       f'Schon nach Plan braucht der Kreis ab 2028 Kassenkredit (Ende 2032 {de(kk_plan[2032])} Mio. EUR, korrigiert '
+       f'Schon nach Plan braucht der Kreis ab 2028 Kassenkredit (Ende 2032 {de(kk_plan[2032])} Mio. EUR, im Realszenario '
        f'{de(kk_korr[2032])}); Zinsen dafür sind nicht veranschlagt. Gerechnet mit dem heutigen Satz von 3 % auf den '
        'Kassenkredit im Jahresmittel. Die Verwaltung will Kassenkreditzinsen erst ab dem Haushalt 2028 veranschlagen.',
        'T19 S3; B-04 (HH2027_T1 S. 121–122); Antwort Amt für Finanzwesen 07.12.2026', 'keine Kassenkreditzinsen geplant')
@@ -243,11 +252,12 @@ risiko('E1', 'E', 'Zins 1 Prozentpunkt über 3 %', 'nein', 'niedrig', null, zplu
        'Tritt ein, wenn die Zinsen für Kassenkredite dauerhaft über 4 % steigen; wirkt auf den ganzen Kassenkredit des '
        'Realszenarios und wächst mit ihm.', 'T19 S3 (Kassenkreditzins); B-04', 'keine Kassenkreditzinsen geplant')
 TARIF_PLUS = 0.01  # [A] Tarif 1 Prozentpunkt je Jahr über dem Trend ab 2028 (Trend +5,9 % enthält die Tarife 2020–2025)
-tarif = {j: T19[('B1-a', j)]['personal'] * ((1 + TARIF_PLUS) ** (j - 2027) - 1) for j in JAHRE}
+tarif = {j: T19[(REAL, j)]['personal'] * ((1 + TARIF_PLUS) ** (j - 2027) - 1) for j in JAHRE}
 risiko('E2', 'E', 'Tarif 1 Prozentpunkt über dem Trend', 'nein', 'niedrig', null, tarif,
        'Der Personaltrend enthält die Tarifabschlüsse 2020–2025 schon. Zusätzlich wirkt nur ein Abschluss, der dauerhaft '
        'über dieser Linie liegt; gerechnet ab 2028 mit +1 Prozentpunkt je Jahr auf das Personal des Realszenarios.',
-       'T19 S1 (Personal B1-a); T25', 'Finanzplanung +2,1 %/J')
+       'T19 t19_realszenario_b0.csv (Personal); T25', 'Finanzplanung +2,1 %/J')
+# E3/E4: Abstände der T19-Varianten b/c zu B1-a; sie hängen nur an den Deckungsmitteln, nicht an der Trendmethode [A]
 lb = {j: LUECKE['B1-b'][j] - LUECKE['B1-a'][j] for j in JAHRE}
 risiko('E3', 'E', 'Leuna bleibt ab 2030 schwach', 'nein', 'mittel', {j: lb[j] * 0.2 for j in JAHRE}, lb,
        'Tritt ein, wenn Leunas Gewerbesteuer dauerhaft rund 20 Mio. EUR unter dem Mittel 2019–2027 bleibt. Unten: der '
@@ -305,16 +315,27 @@ def zuw_summe(dbname, jahr, art):
 
 zuw_ist20, zuw_ist25 = zuw_summe('haushalt_2022.sqlite', 2020, 'Ergebnis'), zuw_summe('haushalt.sqlite', 2025, 'Ergebnis')
 zuw_plan = {j: zuw_summe('haushalt.sqlite', min(j, 2030), 'Ansatz' if j <= 2027 else 'Finanzplanung') for j in [2027] + JAHRE}
-zuw_schritt = (zuw_ist25 - zuw_ist20) / 5
+# Steigung wie im Realszenario nach B0: T19 rechnet die Umbuchung Landeserstattung → Pauschale auch im Ist 2020 ein (K2)
+zuw_schritt = T19AD['landeszuweisungen_spruenge']['trend']['steigung_je_jahr']
+pruefe(abs(zuw_schritt - (zuw_ist25 - zuw_ist20) / 5 + (T19[('B1-a', 2032)]['deckungsmittel_th10']
+       - T19[(REAL, 2032)]['deckungsmittel_th10']) / 5) < 0.01, 'Steigung Landeszuweisungen passt nicht zum Realszenario B0')
 zuw_mehr = {j: zuw_plan[2027] + zuw_schritt * (j - 2027) - zuw_plan[j] for j in JAHRE}
-pruefe(abs(zuw_mehr[2032] - 19.5) < 0.05, 'Landeszuweisungen nach Trend 2032 weichen von T19 S4c ab')
+pruefe(abs(zuw_mehr[2032] - 18.7) < 0.05, 'Landeszuweisungen nach Trend 2032 weichen vom Realszenario B0 ab')
 F['fag']['zuweisungen_trend'] = {'ist_2020': zuw_ist20, 'ist_2025': zuw_ist25, 'schritt': zuw_schritt, 'mehrertrag': zuw_mehr}
-risiko('E9', 'E', 'Land erhöht Pauschale und Ergänzungszuweisungen nicht weiter', 'nein', 'mittel', null, zuw_mehr,
+# Unten: ein Sprung bleibt aus (der kleinere, 2022 netto) – Wirkung wächst mit dem Trend bis zur Höhe des Sprungs [A];
+# oben: das Land erhöht gar nicht weiter (Zuweisungen auf dem Stand des Plans)
+LZS = T19AD['landeszuweisungen_spruenge']
+sprung_klein = LZS['spruenge']['2022']['netto']
+pruefe(abs(sprung_klein - 6.89) < 0.01 and abs(LZS['spruenge']['2024']['netto'] - 9.745) < 0.01, 'Sprünge Landeszuweisungen geändert')
+risiko('E9', 'E', 'Land erhöht Pauschale und Ergänzungszuweisungen nicht wie bisher', 'nein', 'mittel',
+       {j: min(zuw_mehr[j], sprung_klein) for j in JAHRE}, zuw_mehr,
        f'Das Realszenario schreibt Auftragskostenpauschale und Ergänzungszuweisungen wie 2020–2025 fort ({de(zuw_ist20)} auf '
-       f'{de(zuw_ist25)} Mio. EUR, rund {de(zuw_schritt)} Mio. EUR je Jahr, gleichmäßig verteilt). Tritt ein, wenn das Land '
-       'nicht weiter erhöht und die Zuweisungen auf dem Stand des Plans bleiben. Die Erhöhungen 2022 und 2024 kamen mit '
-       'FAG-Revisionen, nicht automatisch. E8 (Kürzung) rechnet auf den Planstand und kommt hinzu.',
-       'T19 S4c; HH2022_E S. 707; HH2027_T1 S. 765', 'Plan fast konstant')
+       f'{de(zuw_ist25)} Mio. EUR, mit der Umbuchung der Landeserstattung im Ist 2020 rund {de(zuw_schritt)} Mio. EUR je Jahr). '
+       f'Das Land erhöhte in Sprüngen alle zwei bis drei Jahre (2022 {de(sprung_klein)} netto, 2024 {de(LZS["spruenge"]["2024"]["netto"])}), '
+       'jeweils mit einer FAG-Revision, nicht automatisch. Unten: ein Sprung bleibt bis 2032 aus; oben: das Land erhöht gar nicht '
+       'weiter, die Zuweisungen bleiben auf dem Stand des Plans. E8 (Kürzung) rechnet auf den Planstand und kommt hinzu.',
+       'T19 Abschlussrechnung (landeszuweisungen_spruenge); HH2022_E S. 707; HH2023_HP S. 727; HH2024_HP S. 767; '
+       'HH2025_T1 S. 773; HH2026_T1 S. 769; HH2027_T1 S. 765', 'Plan fast konstant')
 
 # Gruppe P – politische Risiken (nicht im Realszenario; Fortführung wahrscheinlicher als Beendigung)
 FP = os.path.join(ROOT, 'gesamtanalyse', 'V_vermoegen', 'eingabe', 'foerderprojekte_2027.csv')
@@ -377,7 +398,7 @@ def summe(gruppe, seite, wkt=None):
 
 
 A_hi, A_lo = summe('A', 'hi'), summe('A', 'lo')
-pruefe(abs(A_hi[2032] - (LUECKE['B1-a'][2032] - LUECKE['B0'][2032])) < 0.01, 'Gruppe A ≠ Lücke B1-a minus Plan')
+pruefe(abs(A_hi[2032] - (LUECKE[REAL][2032] - LUECKE['B0'][2032])) < 0.01, 'Gruppe A ≠ Lücke Realszenario minus Plan')
 P_fort = summe('P', 'hi', ('hoch', 'mittel'))
 E_hi = summe('E', 'hi')
 # E7 (Darlehensausfall) nicht zusätzlich zu P3 (voller Verlustausgleich), siehe P3; P3 ist über 2028–2032 das Höhere
@@ -399,11 +420,11 @@ def mit_zins(zusatz):
 FAELLE = {}
 plan = {j: LUECKE['B0'][j] for j in JAHRE}
 FAELLE['Plan (Finanzplanung)'] = plan
-FAELLE['Realszenario'] = {j: LUECKE['B1-a'][j] for j in JAHRE}
+FAELLE['Realszenario'] = {j: LUECKE[REAL][j] for j in JAHRE}
 z_pol = mit_zins(P_fort)
-FAELLE['Realszenario + Fortführung'] = {j: LUECKE['B1-a'][j] + z_pol[j] for j in JAHRE}
+FAELLE['Realszenario + Fortführung'] = {j: LUECKE[REAL][j] + z_pol[j] for j in JAHRE}
 z_ung = mit_zins({j: P_fort[j] + E_ung[j] for j in JAHRE})
-FAELLE['ungünstig'] = {j: LUECKE['B1-a'][j] + z_ung[j] for j in JAHRE}
+FAELLE['ungünstig'] = {j: LUECKE[REAL][j] + z_ung[j] for j in JAHRE}
 EK0 = 89.7  # Eigenkapital Ende 2027 (T19 S4)
 EK = {}
 for k, v in FAELLE.items():
@@ -412,7 +433,7 @@ for k, v in FAELLE.items():
         e -= v[j]
         EK[k][j] = e
 pruefe(abs(EK['Plan (Finanzplanung)'][2032] + 149.3) < 0.2, 'EK Plan 2032 weicht von T19 S4 ab')
-pruefe(abs(EK['Realszenario'][2032] + 311.7) < 0.2, 'EK Realszenario 2032 weicht von T19 ab')
+pruefe(abs(EK['Realszenario'][2032] + 250.3) < 0.2, 'EK Realszenario 2032 weicht von T19 ab')
 EK_NULL = {k: next((j for j in [2027] + JAHRE if (EK0 if j == 2027 else EK[k][j]) < 0), '> 2032') for k in EK}
 
 # Nebenziel Kassenkredite (Christian 22.12.): Kassenkredit je Fall und Zinsrisiko über seine Höhe
@@ -437,7 +458,7 @@ def zins_plus(kk, pp):
 
 ZINS_PLUS = {k: {pp: zins_plus(v, pp) for pp in (1, 2)} for k, v in KK_FALL.items()}
 pruefe(abs(ZINS_PLUS['Realszenario'][1][2032] - zplus[2032]) < 0.1, 'Zins +1 Realszenario weicht von E1 ab')
-pruefe(abs(KK_FALL['Realszenario'][2032] - 344.9) < 0.05, 'Kassenkredit Realszenario 2032 weicht von T19 KASSENKREDIT_VORAB ab')
+pruefe(abs(T19AD['realszenario_b0_jahre']['jahre']['2032']['ek_jahresende'] - EK['Realszenario'][2032]) < 0.2, 'EK Realszenario weicht von T19 realszenario_b0_jahre ab')
 
 # ---------------------------------------------------------------------------
 # 4a Gegenprobe T20: Werterhaltung (Teil V) und Förderende – im Trend oder zusätzlich?
@@ -449,7 +470,7 @@ uebr = {2020: 26.0, 2025: 48.5}          # Bedarf übrige ohne Personal (T19 S1)
 pruefe(abs(T19[('B0', 2027)]['uebrige_ohne_personal'] + 56.869) < 0.01, 'übrige Plan 2027 weicht von T19 ab')
 we_anteil = (WE[2025] - we_2020) / (uebr[2025] - uebr[2020])      # Anteil der WE am Ist-Anstieg 2020–2025 [R]
 we_plan = {j: WE[min(j, 2030)] for j in JAHRE}                   # Plan 2031/32: wie 2030 fortgeschrieben [A]
-b1_zuwachs = {j: -(T19[('B1-a', j)]['uebrige_ohne_personal'] - T19[('B1-a', 2027)]['uebrige_ohne_personal']) for j in JAHRE}
+b1_zuwachs = {j: -(T19[(REAL, j)]['uebrige_ohne_personal'] - T19[(REAL, 2027)]['uebrige_ohne_personal']) for j in JAHRE}
 we_b1 = {j: WE[2027] + we_anteil * b1_zuwachs[j] for j in JAHRE}  # WE im Trendpfad B1 [R]
 we_im_trend = {j: we_b1[j] - we_plan[j] for j in JAHRE}           # WE-Teil des Abstands A4
 T26_V02 = (3.0, 12.0)   # V-02 [E]: Gebäude 3–6, Kreisstraßen bis 5, Schul-IT ~1 Mio. EUR je Jahr über Plan (ohne Förderende)
@@ -495,7 +516,7 @@ L = ['# T30 – Tabellen Risiken der Finanzplanung bis 2032', '',
      '| Nr. | Risiko | im Realszenario | in der Finanzplanung? | Wahrscheinlichkeit | Wirkung 2032 | Summe 2028–2032 '
      '| Entscheidung (wann, wer) |',
      '|---|---|---|---|---|---:|---:|---|']
-GRN = {'A': f'A – im Realszenario enthalten (Lücke 2032 {de(LUECKE["B1-a"][2032])})',
+GRN = {'A': f'A – im Realszenario enthalten (Lücke 2032 {de(LUECKE[REAL][2032])})',
        'E': 'E – erhöhte Risiken (schlechter als Trend oder heutiger Zins)',
        'P': 'P – politische Risiken (Mehrbelastung nur durch Beschluss; Fortführung wahrscheinlicher als Beendigung)'}
 for gr in ('A', 'E', 'P'):
@@ -509,8 +530,8 @@ for gr in ('A', 'E', 'P'):
                (f'{einmal[0]}: {de(r["hi"][einmal[0]])} einmalig' if len(einmal) == 1 else 'ohne Betrag'))
         L.append(f'| {r["id"]} | {r["titel"]} | {r["real"]} | {r["abbildung"]} ({r["mfp"]}) | {r["wkt"]} | {w32} '
                  f'| {sp(slo, shi)} | {r["entscheidung"] or "–"} |')
-L += ['', 'Gruppe A oben = Realszenario T19 B1-a minus Plan B0; Summe 2032 = '
-      f'{de(A_hi[2032])} = {de(LUECKE["B1-a"][2032])} − {de(LUECKE["B0"][2032])} [R]. '
+L += ['', 'Gruppe A oben = Realszenario T19 B0-real minus Plan B0; Summe 2032 = '
+      f'{de(A_hi[2032])} = {de(LUECKE[REAL][2032])} − {de(LUECKE["B0"][2032])} [R]. '
       'A5 ist bis 2029 eine Belastung, ab 2030 eine Entlastung (Leuna im Mittel, Grundlagen +4,7 %).', '',
       '## R2 Jahrespfad je Risiko (oben) [R]', '', '| Nr. | ' + ' | '.join(map(str, JAHRE)) + ' |',
       '|---|' + '---:|' * len(JAHRE)]
@@ -520,7 +541,7 @@ L += ['', '## R3 Fehlbetrag je Fall [R]', '', '| Fall | ' + ' | '.join(map(str, 
       '|---|' + '---:|' * (len(JAHRE) + 1)]
 for k, v in FAELLE.items():
     L.append(f'| {k} | ' + ' | '.join(de(v[j]) for j in JAHRE) + f' | {de(sum(v.values()))} |')
-L += ['', 'Plan = Finanzplanung HH 2027, 2031/32 fortgeschrieben (T19 B0). Realszenario = T19 B1-a (Trends fortgeschrieben, '
+L += ['', 'Plan = Finanzplanung HH 2027, 2031/32 fortgeschrieben (T19 B0). Realszenario = T19 B0-real (Trends nach Methode B0 fortgeschrieben, '
       'Kassenkreditzins 3 %, Unterhaltsvorschuss nach Ist). Realszenario + Fortführung = zusätzlich die politischen Risiken '
       '„hoch“ und „mittel“ (P1–P3) oben. Ungünstig = zusätzlich alle erhöhten Risiken (E1–E9) oben, E7 nicht neben P3. '
       'Zusätze mit 3 % Kassenkreditzins aufgezinst.', '',
@@ -553,19 +574,20 @@ L += ['',
       '## R6 Gegenprobe: Werterhaltung und Förderende – im Trend oder zusätzlich? [R/E]', '',
       f'Werterhaltung (Gebäude + Kreisstraßen) stieg 2020 (ü) bis 2025 von {de(we_2020)} auf {de(WE[2025])} Mio. EUR; '
       f'das sind {de(100 * we_anteil, 0)} % des Anstiegs der übrigen Bereiche ({de(uebr[2020])} → {de(uebr[2025])}). '
-      'Mit diesem Anteil enthält der Trendpfad B1 die Werterhaltung; Plan 2031/32 wie 2030 [A].', '',
-      '| Jahr | Abstand übrige B1 zu Plan (A4) | Werterhaltung Plan | Werterhaltung im Trend B1 | davon über Plan (im Trend enthalten) '
+      'Mit diesem Anteil enthält der Trendpfad des Realszenarios die Werterhaltung; Plan 2031/32 wie 2030 [A].', '',
+      '| Jahr | Abstand übrige Realszenario zu Plan (A4) | Werterhaltung Plan | Werterhaltung im Trend | davon über Plan (im Trend enthalten) '
       '| Mehrbedarf V-02 [E] | V-02 zusätzlich über Trend | Förderende zusätzlich belegt (B6) | Förderende zusätzlich Spanne (B7) |',
       '|---|---:|---:|---:|---:|---:|---:|---:|---:|'] + [
       f'| {g["jahr"]} | {de(g["a4"])} | {de(g["we_plan"])} | {de(g["we_b1"])} | {de(g["we_im_trend"])} '
       f'| {de(g["v02_lo"])}–{de(g["v02_hi"])} | {de(g["v02_zusaetzlich_lo"])}–{de(g["v02_zusaetzlich_hi"])} '
       f'| {de(g["foerder_zusaetzlich_belegt"])} | 0–{de(g["foerder_zusaetzlich_spanne"])} |' for g in GEGENPROBE] + [
-      '', 'Lesart: Ab 2029 liegt die Werterhaltung im Trendpfad über dem oberen Mehrbedarf aus V-02; der Mehrbedarf ist '
-      'dann vollständig in der Lücke (A4) enthalten und darf nicht zusätzlich gezählt werden. Nur 2028 bleibt ein Rest. '
+      '', 'Lesart: Der obere Mehrbedarf aus V-02 steckt größtenteils schon im Trendpfad (Spalte „davon über Plan“) und darf '
+      'insoweit nicht zusätzlich gezählt werden. Zusätzlich bleibt nur der Rest in der Spalte „V-02 zusätzlich über Trend“ '
+      f'(2028 bis {de(GEGENPROBE[0]["v02_zusaetzlich_hi"])}, 2029–2032 bis {de(max(g["v02_zusaetzlich_hi"] for g in GEGENPROBE[1:]))} Mio. EUR). '
       'Fällt die Werterhaltung im Trend kleiner aus (A4 unten = 0, Ist 2024/25 nur Nachholbedarf), ist der Mehrbedarf V-02 '
       'nicht in der Lücke und käme ganz hinzu [E]. Förderende: Die ESF+-Mittel der Schulsozialarbeit fließen direkt an die '
       'Träger; im Ist 2020–2025 stand nur der Eigenanteil im Haushalt, im Trend steckt also nur er. Bei Projekten mit Förderung '
-      'an den Kreis setzt B1 auf dem Plan 2027 auf, der die Förderung noch enthält; beide Förderanteile sind deshalb zusätzlich.', '',
+      'an den Kreis setzt das Realszenario auf dem Plan 2027 auf, der die Förderung noch enthält; beide Förderanteile sind deshalb zusätzlich.', '',
       '## R5 Fakten aus der DB [F]', '',
       '| Größe | Werte | Beleg |', '|---|---|---|',
       '| Rückgriff Unterhaltsvorschuss, Ist | ' + ', '.join(f'{j}: {de(v[0], 2)}' for j, v in uvg_ist.items())
@@ -573,7 +595,7 @@ L += ['',
       '| Rückgriff Unterhaltsvorschuss, Plan | ' + ', '.join(f'{j}: {de(v, 2)}' for j, v in uvg_plan.items())
       + f' | HH2027_T1 S. {F["uvg"]["seite"]} |',
       '| Kassenkredit Ende Jahr Plan / korrigiert | ' + ', '.join(f'{j}: {de(kk_plan[j])}/{de(kk_korr[j])}' for j in JAHRE)
-      + ' | B-04 (HH2027_T1 S. 9, 121–122; T19 Saldoanalyse) |',
+      + ' | Plan: B-04 (HH2027_T1 S. 9, 121–122); Realszenario: T19 t19_abschluss_d.json, realszenario_b0_jahre |',
       f'| Asyl: Lücke Pauschale 2027 (1.300 × (14.652,85 − 13.500)) | {de(asyl_luecke27, 2)} | HH2027_T1 S. 64 |',
       '| Asyl: Zuschussbedarf Produkte 313xx | ' + ', '.join(f'{j}: {de(v, 2)}' for j, v in asyl_zb.items())
       + ' | HH2027_T1 S. 577–593 |',
@@ -609,7 +631,7 @@ def svg_matrix():
          '<text x="16" y="24" font-size="15" font-weight="600" fill="#191919">Die großen Risiken sind wahrscheinlich '
          'und stecken schon im Realszenario</text>',
          f'<text x="16" y="44" fill="#666666">Wirkung 2032 in Mio. EUR (obere Spanne); rot = im Realszenario '
-         f'({LUECKE["B1-a"][2032]:.0f} Mio. EUR), gelb = erhöhtes Risiko, blau = politisch; ohne A5 (2032 Entlastung)</text>']
+         f'({LUECKE[REAL][2032]:.0f} Mio. EUR), gelb = erhöhtes Risiko, blau = politisch; ohne A5 (2032 Entlastung)</text>']
     for k in range(3):
         s.append(f'<rect x="{x0(k):.1f}" y="{O}" width="{(W-Lr-Rr)/3:.1f}" height="{H-O-U}" fill="{["#fafafa", "#f4f4f4", "#eeeeee"][k]}" stroke="#dddddd"/>')
         s.append(f'<text x="{x0(k)+(W-Lr-Rr)/6:.1f}" y="{H-U+20}" text-anchor="middle" fill="#444444">{stufen[k]}</text>')

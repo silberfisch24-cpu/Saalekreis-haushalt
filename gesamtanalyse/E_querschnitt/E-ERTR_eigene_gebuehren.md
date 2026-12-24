@@ -57,7 +57,7 @@ Das ist ein Befund, kein Vorschlag: Ob und wie stark Gebühren steigen, entschei
 [^q2]: Haushalt 2020 S. 624; Haushalt 2027 Teil I S. 683
 [^q3]: Haushalt 2026 Teil I S. 303; Haushalt 2027 Teil I S. 295; Verwaltungsgebührensatzung vom 25. November 2025, § 5 Nr. 7 und Gebührentarif
 [^q4]: Haushalt 2027 Teil I S. 748
-[^q5]: § 99 Abs. 2 Kommunalverfassungsgesetz Sachsen-Anhalt; Fehlbetrag 2032 im Realszenario 104,3 Mio. EUR (Teil C)
+[^q5]: § 99 Abs. 2 Kommunalverfassungsgesetz Sachsen-Anhalt; Fehlbetrag 2032 im Realszenario 83,7 Mio. EUR (Teil C)
 [^q6]: 1. Änderung der Verwaltungskostensatzung vom 23. Juni 2011, Tarif Nummer 10
 [^q7]: Haushalt 2027 Teil I S. 748, 751; Allgemeine Gebührenordnung Sachsen-Anhalt, Tarif Nummern 29, 31 und 162
 [^q8]: Kreistag 2. Juli 2025, Niederschrift S. 6, Vorlage BV 815/2025; Haushalt 2027 Teil I S. 284

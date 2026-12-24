@@ -67,7 +67,6 @@ analysen/szenarien/erzeuge_t19.py
 analysen/szenarien/erzeuge_t19_saldo.py
 analysen/szenarien/erzeuge_t19_leuna_t7.py
 analysen/personalkosten/strategie_pfad.py
-analysen/risiken/erzeuge_t30.py
 analysen/investitionen_tragbarkeit/erzeuge_t31.py
 analysen/investitionen_tragbarkeit/erzeuge_t31b.py
 analysen/personalkosten/modell.py
@@ -109,7 +108,6 @@ gesamtanalyse/werkzeuge/erzeuge_d07_uej.py
 gesamtanalyse/werkzeuge/erzeuge_d09_bau.py
 gesamtanalyse/werkzeuge/erzeuge_d02_ordg.py
 gesamtanalyse/werkzeuge/erzeuge_d07_kita.py
-gesamtanalyse/werkzeuge/erzeuge_c_ris.py
 gesamtanalyse/werkzeuge/erzeuge_d_grundlage.py
 gesamtanalyse/werkzeuge/erzeuge_d01_verw.py
 gesamtanalyse/werkzeuge/erzeuge_d04_schulen.py
@@ -118,6 +116,8 @@ analysen/szenarien/erzeuge_t19_kassenkredit.py
 analysen/szenarien/erzeuge_t19_abschluss.py
 analysen/szenarien/erzeuge_t19_abschluss_d.py
 analysen/szenarien/erzeuge_t19_zielpfad.py
+analysen/risiken/erzeuge_t30.py
+gesamtanalyse/werkzeuge/erzeuge_c_ris.py
 analysen/kostendaempfung/erzeuge_t53.py
 analysen/freiwillig_stufen/erzeuge_t54.py
 analysen/burg_querfurt/erzeuge_t55.py

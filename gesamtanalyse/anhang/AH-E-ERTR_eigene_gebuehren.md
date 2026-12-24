@@ -88,7 +88,7 @@ Grundlage sind die Entgelte 2025 aller vier Aufgaben: 107.961 + 80.461 + 1.416 +
 
 - **2026 und 2027 nachgeholt:** 330 × (1,035⁷ − 1) = 90 TEUR 2032.
 - **Rechengrenze:** zusätzlich die Entgelte ohne Fleischuntersuchung (222 TEUR) verdoppelt, in Preisen von 2032: + 283, zusammen 372 TEUR. Die Fleischuntersuchung ist ausgenommen, weil sie 2025 ihre Kosten schon deckte. Ob eine Verdopplung rechtlich zulässig wäre, ist nicht geprüft.
-- **Anteil am Fehlbetrag 2032** (104,3 Mio. EUR im Realszenario): 0,4 %.
+- **Anteil am Fehlbetrag 2032** (83,7 Mio. EUR im Realszenario): 0,5 %.
 - **Im Modell:** Die Gebühren bleiben gleich. Die Spanne ist keine Maßnahme und zählt in keiner Summe.
 
 ## 4. Gegenprobe 2026/2027

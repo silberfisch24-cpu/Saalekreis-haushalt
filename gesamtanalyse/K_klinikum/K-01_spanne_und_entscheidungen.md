@@ -20,7 +20,7 @@ status: vorläufig abgeschlossen
 
 Die letzte Zeile ist eine Rechengrenze, keine Erwartung: Krankenhausinvestitionen fördert das Land; wie viel kommt, ist offen.
 
-**Zum Vergleich:** Ohne diese Beträge steht der Kassenkredit Ende 2032 nach Plan bei 184, im Realszenario bei 345 Mio. EUR; erlaubt sind heute 20.[^q2] Teil C führt das Klinikum als Risiko. Beides meint dasselbe und wird nicht addiert.
+**Zum Vergleich:** Ohne diese Beträge steht der Kassenkredit Ende 2032 nach Plan bei 184, im Realszenario bei 289 Mio. EUR; erlaubt sind heute 20.[^q2] Teil C führt das Klinikum als Risiko. Beides meint dasselbe und wird nicht addiert.
 
 ## Wer entscheidet
 

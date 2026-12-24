@@ -9,7 +9,7 @@ Freigegeben von Christian am 17.12.2026, ersetzt Teil 0. `0_massstab/` bleibt vo
 | `1_problemstellung/` | 1 Problemstellung |
 | `2_zielsetzung/` | 2 Zielsetzung |
 | `3_handlungsrahmen/` | 3 Handlungsrahmen |
-| `4_leitlinien/` | 4 Leitlinien und gute Steuerung |
+| `4_leitlinien/` | 4 Bewährte Praxis: Was hat anderen Kommunen geholfen? |
 | `5_grundprinzipien/` | 5 Grundprinzipien |
 | `6_grundannahmen/` | 6 Grundannahmen |
 

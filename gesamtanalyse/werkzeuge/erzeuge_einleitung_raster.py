@@ -2,8 +2,8 @@
 
 Aufbau (T20, 18.12.2026):
   Zeile 1 Fundament:   1 Problemstellung → 2 Zielsetzung
-  Zeile 2 Maßstab:     3 Handlungsrahmen → 4 Leitlinien und Good Governance   ┐
-  Zeile 3 Unser Modell: 5 Grundprinzipien → 6 Grundannahmen                   ┘→ Teil D
+  Zeile 2 Maßstab:     3 Handlungsrahmen → 4 Bewährte Praxis                  ┐
+  Zeile 3 Unser Modell: 5 Regeln für Maßnahmen → 6 Annahmen bis 2032     ┘→ Teil D
   Pfeil von Zeile 2 nach Zeile 3 („daraus abgeleitet“).
 
 Ausgaben:
@@ -27,9 +27,9 @@ TEILE = {
     1: ("Problemstellung", []),
     2: ("Zielsetzung", []),
     3: ("Handlungsrahmen", ["Was dürfen und müssen wir?", "Gesetz, Aufsicht, Kreisumlage"]),
-    4: ("Leitlinien und Good Governance", ["Was hat sich bewährt?", "Was tun und wie steuern"]),
-    5: ("Grundprinzipien", ["Nach welchen Regeln", "rechnen wir?"]),
-    6: ("Grundannahmen", ["Mit welchen Zahlen?"]),
+    4: ("Bewährte Praxis", ["Was hat anderen", "Kommunen geholfen?"]),
+    5: ("Regeln für Maßnahmen", ["Was zählt als", "Einsparung?"]),
+    6: ("Annahmen bis 2032", ["Womit rechnen wir?"]),
 }
 ZEILE = {1: "fundament", 2: "fundament", 3: "massstab", 4: "massstab", 5: "modell", 6: "modell"}
 FARBE = {"fundament": (gr.IST_HELL, gr.IST), "massstab": (gr.GUT_HELL, gr.GUT), "modell": (gr.SCHLECHT_HELL, gr.SCHLECHT)}
@@ -54,8 +54,8 @@ def raster(ziel, aktiv=None):
              if aktiv is None else f"Wegweiser: Teil {aktiv} {TEILE[aktiv][0]} im Aufbau der Einleitung")
     svg = gr.Svg(titel,
                  "Raster der Teile 1 bis 6: Fundament (1 Problemstellung, 2 Zielsetzung); Maßstab von außen "
-                 "(3 Handlungsrahmen, 4 Leitlinien und Good Governance); daraus abgeleitet unser Modell "
-                 "(5 Grundprinzipien, 6 Grundannahmen); Maßstab und Modell führen zu Teil D, Maßnahmen je Aufgabe.",
+                 "(3 Handlungsrahmen, 4 Bewährte Praxis); daraus abgeleitet unser Modell "
+                 "(5 Regeln für Maßnahmen, 6 Annahmen bis 2032); Maßstab und Modell führen zu Teil D, Maßnahmen je Aufgabe.",
                  b=b, h=h)
     L, BW, GAP, DX, DW = 20, 228, 38, 560, 180     # linker Rand, Kastenbreite, Abstand, Teil D x und Breite
     # Zeile 1: Fundament

@@ -8,7 +8,7 @@ quellenstand: original
 
 ## Kernaussage
 
-Die Haushalte 2020 bis 2027 sind auf Gesamt- und Teilhaushaltsebene erfasst und gegen Satzung und Jahresabschluss geprüft, die Jahresabschlüsse 2019 bis 2024 als Eckwerte. Je Produkt liegen Ansatz 2020 bis 2027, Ist 2018 bis 2025, Stellen und Kennzahlen 2020 bis 2027 vor, alle Jahre übergeleitet auf die 147 Produkte 2027; für 2021 und 2022 stammen Produktwerte aus den Entwürfen bzw. Vorjahresspalten, weil Teil I dieser Jahre keine Produktpläne enthält[^q1].
+Die Haushalte 2020 bis 2027 sind auf Gesamt- und Teilhaushaltsebene erfasst und gegen Satzung und Jahresabschluss geprüft, aus den Jahresabschlüssen 2019 bis 2024 die Gesamtzahlen des Kreises (Bilanz, Ergebnis- und Finanzrechnung, Verbindlichkeiten, Kredite, übertragene Ermächtigungen), aber keine Werte je Teilhaushalt und Produkt. Je Produkt liegen Ansatz 2020 bis 2027, Ist 2018 bis 2025, Stellen und Kennzahlen 2020 bis 2027 vor, alle Jahre übergeleitet auf die 147 Produkte 2027; für 2021 und 2022 stammen Produktwerte aus den Entwürfen bzw. Vorjahresspalten, weil Teil I dieser Jahre keine Produktpläne enthält[^q1].
 
 ![Haushalte 2020–2027 gleich tief erfasst, 2021/2022 je Produkt aus den Entwürfen](grafiken/A-01_1.svg)[^q2]
 

@@ -142,7 +142,7 @@ def a01(con):
         ("Kennzahlen und Mengen",
          {j: ("voll", f"{kennz[j]} Werte (nicht unabhängig geprüft)") if kennz.get(j) else ("fehlt", "–") for j in jahre}),
         ("Nachtrag", {j: nt(j) for j in jahre}),
-        ("Jahresabschluss (Eckwerte)",
+        ("Jahresabschluss (Gesamtzahlen)",
          {j: ("voll", "data/ja") if j in ja else ("fehlt", "JA 2025 beim RPA, unveröffentlicht" if j == 2025
                                                     else "Jahr läuft / noch nicht fällig") for j in jahre}),
         ("Genehmigung Kommunalaufsicht",

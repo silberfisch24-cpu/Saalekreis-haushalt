@@ -16,4 +16,4 @@ Sechs der elf Befunde zur Gesamtlage zeigen deutlichen Handlungsbedarf: Defizit,
 Teil B betrachtet den Kreishaushalt als Ganzes, bevor Teil D die einzelnen Produkte prüft. Zuerst steht die Lage (B-01 bis B-05), dann die Frage, wie belastbar die Planung ist (B-06 bis B-10), und zuletzt der Abgleich früherer Ankündigungen mit den Zahlen (B-11). Jeder Punkt nennt Befund, Fragen an die Verwaltung und Chancen.
 
 [^q1]: Ampel in den Kapiteldokumenten B-01 bis B-11.
-[^q2]: Korrigierte Planung, Einleitung Abschnitt 1.1 und Teil 6.
+[^q2]: Realszenario (ohne Maßnahmen), Einleitung Abschnitt 1.1 und Teil 6.

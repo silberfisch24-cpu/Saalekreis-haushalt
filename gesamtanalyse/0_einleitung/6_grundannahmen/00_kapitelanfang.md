@@ -6,8 +6,6 @@ status: Entwurf
 quellenstand: original
 ---
 
-*Mit welchen Zahlen rechnen wir?*
-
 ## Kernaussage
 
 Die Zahlen dieses Konzepts beruhen auf wenigen Annahmen. Am stärksten wirken zwei Annahmen: wie schnell die Kosten steigen (ein Prozentpunkt macht 2032 rund 13 Mio. EUR aus) und ob die Einnahmen schwächer ausfallen (bis zu 15 Mio. EUR) [M]. Keine dieser Annahmen ändert das Bild: Ohne Gegensteuern ist das Eigenkapital Ende 2029 aufgebraucht.

@@ -27,7 +27,7 @@ Der Kreis plant ab 2026 in jedem Jahr ein Defizit, 2027 von 35,0 und 2030 von 48
 
 ## Chancen (Best Case)
 
-- Teil C zeigt die realistische Rechnung bis 2032 und ihre Risiken; Teil D zeigt je Produkt, wo Aufwand gestaltbar ist. Maßstab: eine Maßnahmenliste über den ganzen Zeitraum (K5 in [Teil 0](../0_massstab/MASSSTAB.md)).
+- Teil C zeigt das Realszenario bis 2032 und ihre Risiken; Teil D zeigt je Produkt, wo Aufwand gestaltbar ist. Maßstab: eine Maßnahmenliste über den ganzen Zeitraum (K5 in [Teil 0](../0_massstab/MASSSTAB.md)).
 
 [^q1]: HH2027_T1 S. 120.
 [^q2]: HH2027_T1 S. 120, T9 A1.

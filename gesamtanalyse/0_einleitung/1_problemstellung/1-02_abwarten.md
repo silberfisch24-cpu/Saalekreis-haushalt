@@ -7,7 +7,7 @@ status: Entwurf
 
 ## Kernaussage
 
-Ohne Maßnahmen wächst der Zuschussbedarf der Teilhaushalte 01–09 im Realszenario um 5,8 % im Jahr ab Plan 2027 (Ist 2020–2025: 8 %). Ziel des Konzepts ist ein Wachstum von höchstens 3,5 % im Jahr ab Plan 2027, mit allen Maßnahmen; das ist eine Zwischenstufe und reicht allein nicht für den Ausgleich 2032 [M]. Nötig für den Ausgleich wären bei einem Beginn 2028 höchstens 2,5 % im Jahr, mit allen Maßnahmen und gestufter Kreisumlage; jedes Wartejahr senkt diesen Wert [M]. Damit das Eigenkapital nie negativ wird, sind bei Beginn 2028 höchstens 2,0 % nötig; bei 3,5 % wird es auch dann negativ, bei einem Beginn 2029 schon Ende 2029 [M].
+Ohne Maßnahmen wächst der Zuschussbedarf der Teilhaushalte 01–09 im Realszenario um 5,8 % im Jahr ab Plan 2027 (Ist 2020–2025: 8 %). Ziel des Konzepts ist ein Wachstum von höchstens 3,5 % im Jahr ab Plan 2027, mit allen Maßnahmen; das ist eine Zwischenstufe und reicht allein nicht für den Ausgleich 2032 [M]. Nötig für den Ausgleich wären bei einem Beginn 2028 höchstens 2,5 % im Jahr, mit allen Maßnahmen und gestufter Kreisumlage; jedes Wartejahr senkt diesen Wert [M]. Damit das Eigenkapital nie negativ wird, sind bei Beginn 2028 höchstens 2,0 % zulässig; bei 3,5 % wird es auch dann negativ, bei einem Beginn 2029 schon Ende 2029 [M].
 
 ![Je später der Kreis beginnt, desto weniger darf der Zuschussbedarf danach noch wachsen](grafiken/1-02_1.svg)[^q1]
 

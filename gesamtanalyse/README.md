@@ -9,7 +9,7 @@
 |---|---|---|
 | `00_steuerung/` | Konzept, Dokupraxis, Vorlagen, Aufträge, Rohliste | T20 |
 | `01_inventar/` | Punkteliste, Abgleich (Inventar G0–G6 nur im Projektordner) | T20.I |
-| `0_einleitung/1_…` – `6_…` | Teile 1–6: Problemstellung bis Grundannahmen (ersetzt Teil 0) | T20 |
+| `0_einleitung/1_…` – `6_…` | Teile 1–6: Problemstellung bis Annahmen bis 2032 (ersetzt Teil 0) | T20 |
 | `0_massstab/` | Teil 0 (bis Umzug nach 3 und 5) | T20.0 |
 | `A_datenlage/` `B_gesamtlage/` | Teile A, B | T20.AB |
 | `C_risiken_szenarien/` | Teil C | T20.C |

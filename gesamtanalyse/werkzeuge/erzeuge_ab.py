@@ -359,18 +359,26 @@ def b04(con):
     svg.quelle("Quelle: Ist T9 A5 (Jahresabschlüsse 2021–2024, HH2027_T1 S. 122); Plan HH2027_T1 S. 122 (Z. 30);",
                "Grenze = ein Fünftel der laufenden Einzahlungen (S. 121, Z. 8) [R], wie T9 A2.")
     # Kassenkredit und Zins je Jahr 2026–2032 aus der Saldoanalyse T19 [M] (Zins 3 % auf den ganzen Kassenkredit, Größenordnung)
-    saldo = json.loads((ROOT / "analysen" / "szenarien" / "out" / "t19_saldo_lfd.json").read_text(encoding="utf-8"))["modell"]
-    namen = {"plan": "Plan (HH 2027)", "korrigiert": "korrigiert, ohne Maßnahmen", "daempfung": "Dämpfung realistisch (3,5 %)"}
-    kk = {k: {j: round(saldo[n]["kassenkredit"][j], 1) for j in saldo[n]["kassenkredit"]} for k, n in namen.items()}
-    zins = {k: {j: round(0.03 * saldo[n]["kassenkredit"][j], 1) for j in saldo[n]["kassenkredit"]} for k, n in namen.items()}
-    zins_summe = {k: round(sum(0.03 * v for v in saldo[n]["kassenkredit"].values()), 1) for k, n in namen.items()}
-    pruefe("B-04 Kassenkredit 2032 korrigiert (344,9)", kk["korrigiert"]["2032"] == 344.9, kk["korrigiert"]["2032"])
+    # Realszenario nach Methode B0 (Entscheidung 24.12.2026): t19_abschluss_d.json realszenario_b0_jahre; Wachstum 3,5 % mit allen
+    # Maßnahmen und gestufter Kreisumlage ab 2028: t19_zielpfad.json eine_zaehlweise (dieselbe Rechnung wie Teil 1, Abschnitt 1.2)
+    out_ = ROOT / "analysen" / "szenarien" / "out"
+    saldo = json.loads((out_ / "t19_saldo_lfd.json").read_text(encoding="utf-8"))["modell"]
+    b0j = json.loads((out_ / "t19_abschluss_d.json").read_text(encoding="utf-8"))["realszenario_b0_jahre"]["jahre"]
+    z35 = json.loads((out_ / "t19_zielpfad.json").read_text(encoding="utf-8"))["eine_zaehlweise"]["beginn"]["2028"]["bei_3_5"]
+    roh = {"plan": {j: v for j, v in saldo["Plan (HH 2027)"]["kassenkredit"].items()},
+           "korrigiert": {j: b0j[j]["kk_jahresende"] if j in b0j else 0.0 for j in saldo["Plan (HH 2027)"]["kassenkredit"]},
+           "daempfung": {j: z35["kassenkredit_jahresende"].get(j, 0.0) for j in saldo["Plan (HH 2027)"]["kassenkredit"]}}
+    kk = {k: {j: round(v, 1) for j, v in r.items()} for k, r in roh.items()}
+    zins = {k: {j: round(0.03 * v, 1) for j, v in r.items()} for k, r in roh.items()}
+    zins_summe = {k: round(sum(0.03 * v for v in r.values()), 1) for k, r in roh.items()}
+    pruefe("B-04 Kassenkredit 2032 Realszenario B0 (289,3)", kk["korrigiert"]["2032"] == 289.3, kk["korrigiert"]["2032"])
     pruefe("B-04 Kassenkredit Plan 2028 = −Finanzmittelbestand", round(-fp[2028][0], 1) == kk["plan"]["2028"], (fp[2028][0], kk["plan"]["2028"]))
     pruefe("B-04 korrigiert erst 2030 über Grenze § 110 Abs. 3", kk["korrigiert"]["2029"] < -grenze[2029] and kk["korrigiert"]["2030"] > -grenze[2030],
            (kk["korrigiert"]["2029"], grenze[2029], kk["korrigiert"]["2030"], grenze[2030]))
     speichere("B_gesamtlage", "B-04", {"finanzmittelbestand_mio": [dict(jahr=int(a), wert=round(b, 1), art=c) for a, b, c in reihe],
                                        "kassenkredit_ende_jahr_mio": kk, "zins_3_prozent_mio": zins, "zins_summe_2026_2032_mio": zins_summe,
-                                       "kassenkredit_herkunft": "analysen/szenarien/out/t19_saldo_lfd.json (T19 Saldoanalyse) [M]",
+                                       "kassenkredit_herkunft": "Plan: t19_saldo_lfd.json; korrigiert = Realszenario nach B0: t19_abschluss_d.json "
+                                                               "realszenario_b0_jahre; daempfung = 3,5 % ab 2028: t19_zielpfad.json eine_zaehlweise [M]",
                                        "grenze_110_mio": {str(j): round(v, 1) for j, v in grenze.items()},
                                        "abstand_2030_mio": round(fp[2030][0] - grenze[2030], 1),
                                        "belege": {"ist": "analysen/hauptbefunde/out/a5_reihen.csv", "plan": f"{DOK} S. 122",

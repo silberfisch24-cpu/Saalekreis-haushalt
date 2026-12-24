@@ -1,11 +1,12 @@
 #!/usr/bin/env python3
-"""T19 – Daten und Grafiken für Teil 6 „Grundannahmen der Modellzahlen“ der Gesamtanalyse.
+"""T19 – Daten und Grafiken für Teil 6 „Annahmen bis 2032“ der Gesamtanalyse.
 
 Rechnet nichts neu, was das Szenariomodell schon rechnet: lädt analysen/szenarien/erzeuge_t19.py (gemergt, PR #258)
 einmal, verändert je Annahme genau einen Wert und rechnet das Modell nach. So entsteht die Empfindlichkeit jeder
 Annahme: Wie verschiebt sich das Ergebnis 2032 und das Eigenkapital Ende 2032, wenn die Annahme anders ausfällt?
 
-Bezugsrechnung ist B1-a: korrigierte Planung ohne Maßnahmen (Kosten nach Ist-Trend 2020–2025, Einnahmen „wie bisher“).
+Bezugsrechnung ist seit 24.12.2026 das Realszenario nach Methode B0 (T19 t19_abschluss_d.json, Tabelle Plan/real aus
+t19_realszenario_b0.csv); die Variantenrechnung auf B1-a bleibt Gegenprobe. Früher: B1-a, korrigierte Planung ohne Maßnahmen (Kosten nach Ist-Trend 2020–2025, Einnahmen „wie bisher“).
 Teil 6 enthält keine Maßnahmen (Vorgabe T20, 17.12.2026 20:23); Hebelregeln stehen in Teil 5.
 
 Außerdem: daten/6-ZAHLEN.json mit den Modellzahlen für Teil 1 und 2 (B0, B1 a/b/c, Eigenkapitalpfad,
@@ -21,6 +22,7 @@ import copy
 import csv
 import io
 import runpy
+import json
 import sys
 from pathlib import Path
 
@@ -168,12 +170,15 @@ def rechne_varianten(basis):
 
 # ------------------------------------------------------------------ Prognosefehler der Trendmethode (Rückrechnung)
 def vergleich_plan_real():
-    """Plan fortgeschrieben (B0) gegen Realszenario (B1-a) je Kostenblock, 2027 und 2032, aus t19_szenarien.csv.
+    """Plan fortgeschrieben (B0) gegen Realszenario nach Methode B0 (B0-real, Entscheidung 24.12.2026) je Kostenblock,
+    2027 und 2032, aus t19_szenarien.csv und t19_realszenario_b0.csv.
 
     Kosten positiv in Mio. EUR, Zins Kassenkredit separat, Fehlbetrag negativ. Gegenprobe: Abstand der Ergebnisse
     2032 = Summe der Blockabstände (Kosten, Zins) minus Abstand der Deckungsmittel (allgemeine Deckungsmittel TH 10)."""
-    datei = ROOT / "analysen" / "szenarien" / "out" / "t19_szenarien.csv"
-    zeilen = {(z["szenario"], int(z["jahr"])): z for z in csv.DictReader(datei.open(encoding="utf-8"), delimiter=";")}
+    out_ = ROOT / "analysen" / "szenarien" / "out"
+    zeilen = {(z["szenario"], int(z["jahr"])): z for datei in (out_ / "t19_szenarien.csv", out_ / "t19_realszenario_b0.csv")
+              for z in csv.DictReader(datei.open(encoding="utf-8"), delimiter=";")}
+    lz = json.loads((out_ / "t19_abschluss_d.json").read_text(encoding="utf-8"))["landeszuweisungen_spruenge"]["trend"]
     bloecke = {"personal": "personal", "jugend": "jugend_ohne_personal", "soziales": "soziales_ohne_personal",
                "uebrige": "uebrige_ohne_personal"}
     def wert(sz, j, spalte):
@@ -182,35 +187,36 @@ def vergleich_plan_real():
     aus = {}
     for name, spalte in bloecke.items():
         aus[name] = {"plan_2027": r(wert("B0", 2027, spalte), 1), "plan_2032": r(wert("B0", 2032, spalte), 1),
-                     "real_2032": r(wert("B1-a", 2032, spalte), 1)}
+                     "real_2032": r(wert("B0-real", 2032, spalte), 1)}
     aus["zins_kassenkredit"] = {"plan_2027": 0.0, "plan_2032": r(wert("B0", 2032, "zins_kassenkredit"), 1),
-                                "real_2032": r(wert("B1-a", 2032, "zins_kassenkredit"), 1)}
+                                "real_2032": r(wert("B0-real", 2032, "zins_kassenkredit"), 1)}
     aus["deckungsmittel_th10"] = {"plan_2027": r(wert("B0", 2027, "deckungsmittel_th10"), 1),
                                   "plan_2032": r(wert("B0", 2032, "deckungsmittel_th10"), 1),
-                                  "real_2032": r(wert("B1-a", 2032, "deckungsmittel_th10"), 1)}
+                                  "real_2032": r(wert("B0-real", 2032, "deckungsmittel_th10"), 1)}
     aus["darin_kreisumlage"] = {"plan_2027": r(wert("B0", 2027, "kreisumlage"), 1), "plan_2032": r(wert("B0", 2032, "kreisumlage"), 1),
-                                "real_2032": r(wert("B1-a", 2032, "kreisumlage"), 1)}
+                                "real_2032": r(wert("B0-real", 2032, "kreisumlage"), 1)}
     aus["darin_landeszuweisungen"] = {"plan_2027": r(M["ZUW_PLAN"][2027], 1), "plan_2032": r(M["ZUW_PLAN"][2032], 1),
-                                      "real_2032": r(M["ZUW_PLAN"][2032] + M["zuw_zusatz"](2032), 1),
+                                      "real_2032": r(lz["wert_2032"] + 1e-9, 1),
                                       "hinweis": "Auftragskostenpauschale und Ergänzungszuweisungen (61111.413101, 411104–411106; "
-                                                 "HH2027_T1 S. 765); real: Plan 2027 + linearer Ist-Trend 2020–2025 [M]"}
+                                                 "HH2027_T1 S. 765); real: Plan 2027 + linearer Ist-Trend 2020–2025, "
+                                                 "Ist 2020 korrigiert (T19 landeszuweisungen_spruenge) [M]"}
     aus["darin_entlastung_bundesmittel"] = {"plan_2027": 0.0, "plan_2032": 0.0, "real_2032": r(M["inv"](2032), 1),
                                             "hinweis": "freie Bundesmittel 23,9 statt Investitionskredite: Zins und Abschreibung "
                                                        "(T31 V-06, T19 S4d) [M]"}
     aus["fehlbetrag"] = {"plan_2027": r(-wert("B0", 2027, "ergebnis"), 1), "plan_2032": r(-wert("B0", 2032, "ergebnis"), 1),
-                         "real_2032": r(-wert("B1-a", 2032, "ergebnis"), 1)}
-    kosten = sum(wert("B1-a", 2032, s) - wert("B0", 2032, s) for s in bloecke.values())
-    kosten += wert("B1-a", 2032, "zins_kassenkredit") - wert("B0", 2032, "zins_kassenkredit")
-    deckung = wert("B1-a", 2032, "deckungsmittel_th10") - wert("B0", 2032, "deckungsmittel_th10")
-    abstand = wert("B0", 2032, "ergebnis") - wert("B1-a", 2032, "ergebnis")
+                         "real_2032": r(-wert("B0-real", 2032, "ergebnis"), 1)}
+    kosten = sum(wert("B0-real", 2032, s) - wert("B0", 2032, s) for s in bloecke.values())
+    kosten += wert("B0-real", 2032, "zins_kassenkredit") - wert("B0", 2032, "zins_kassenkredit")
+    deckung = wert("B0-real", 2032, "deckungsmittel_th10") - wert("B0", 2032, "deckungsmittel_th10")
+    abstand = wert("B0", 2032, "ergebnis") - wert("B0-real", 2032, "ergebnis")
     pruefe("Vergleich Plan/Real 2032: Abstand = Kosten − Deckungsmittel", abs(abstand - (kosten - deckung)) < 0.05,
            f"{abstand:.3f} gegen {kosten - deckung:.3f}")
     # ohne Deckungsmittel: Mehrkosten des Realszenarios 2028–2030 (Vergleich mit früheren Planabweichungen, Anhang 3 D)
-    aus["mehrkosten_ohne_deckung"] = {j: r(sum(wert("B1-a", j, s) - wert("B0", j, s) for s in bloecke.values())
-                                          + wert("B1-a", j, "zins_kassenkredit") - wert("B0", j, "zins_kassenkredit"), 1)
+    aus["mehrkosten_ohne_deckung"] = {j: r(sum(wert("B0-real", j, s) - wert("B0", j, s) for s in bloecke.values())
+                                          + wert("B0-real", j, "zins_kassenkredit") - wert("B0", j, "zins_kassenkredit"), 1)
                                       for j in (2028, 2029, 2030)}
     aus["abstand_2032"] = r(abstand, 1)
-    aus["quelle"] = "analysen/szenarien/out/t19_szenarien.csv (B0 Plan fortgeschrieben, B1-a Realszenario)"
+    aus["quelle"] = "analysen/szenarien/out/t19_szenarien.csv (B0 Plan fortgeschrieben) und t19_realszenario_b0.csv (B0-real Realszenario)"
     return aus
 
 
@@ -361,6 +367,14 @@ def main():
     zuruecksetzen()
     A = M["A"]
     d = {z["variante"]: z["delta_erg_2032"] for z in zeilen}
+    # Seit 24.12.2026 gilt das Realszenario nach Methode B0: dieselben Varianten auf B0 aus T19 (t19_abschluss_d.json,
+    # empfindlichkeit_b0); die eigene Rechnung auf B1-a bleibt nur Gegenprobe der Variantenlogik.
+    b0 = json.loads((ROOT / "analysen" / "szenarien" / "out" / "t19_abschluss_d.json").read_text(encoding="utf-8"))
+    d_b0 = {z["variante"]: z["delta_erg_2032"] for z in b0["empfindlichkeit_b0"]["zeilen"]}
+    fehlt = [k for k in d if k not in d_b0 and not k.startswith("Gebühren")]
+    pruefe("Varianten B0 vollständig", not [k for k in fehlt if "Kassenkredit" in k or "Blöcke" in k or "Einnahmen" in k
+                                            or "Leuna ab 2030" in k or "Jugendhilfe" in k], fehlt)
+    d.update(d_b0)
     spannen = [
         {"name": "Kostenwachstum insgesamt", "spanne": "Personal, Jugend, Soziales je ±1 Prozentpunkt",
          "schlecht": d["alle drei Blöcke 1 Prozentpunkt schneller"], "gut": d["alle drei Blöcke 1 Prozentpunkt langsamer"]},
@@ -376,8 +390,11 @@ def main():
     ]
     grafik_spannen(spannen, "Mehr Kostenwachstum und schwächere Einnahmen verschieben das Ergebnis 2032 am stärksten",
                    "Spanne der Wirkung auf das Ergebnis 2032 je Annahme, ohne Maßnahmen", "6-00", 1)
+    rb0 = b0["realszenario_b0_2032"]
     gemeinsam = {"bezug_b1_a": {k: r(v) if isinstance(v, float) else v for k, v in basis.items()},
-                 "kennzeichnung": "[M] Modellrechnung B1-a ohne Maßnahmen; je Variante genau eine Annahme verändert"}
+                 "bezug_b0": {"erg_2032": r(rb0["ergebnis"]), "ek_2032": r(rb0["ek"]), "kk_2032": r(rb0["kk"])},
+                 "kennzeichnung": "[M] Realszenario nach Methode B0 ohne Maßnahmen (T19 empfindlichkeit_b0); "
+                                  "je Variante genau eine Annahme verändert"}
     g.speichere(ZIEL, "6-00", {**gemeinsam, "fuenf_annahmen": spannen,
                                "ek_negativ_ab_in_allen_varianten": sorted({z["ek_negativ_ab"] for z in zeilen}),
                                "uebrige_bereiche_nach_plan": d["übrige Bereiche wie Plan statt Trend"],
@@ -390,6 +407,9 @@ def main():
                                "leuna_ku_ab2030": r(A["leuna_ku_ab2030_a"]),
                                "zins_kassenkredit_pct": A["zins_kassenkredit"] * 100,
                                "zins_b1_a_2032": r(M["SZ"]["a"][2032]["ZINS"]),
+                               "regeln_realszenario_b0": b0["realszenario_b0_regeln"]["regel_ab_2027"],
+                               "einmaleffekte_2032_b0": b0["realszenario_b0_regeln"]["einmaleffekte_2032_je_block"],
+                               "zins_b0_2032": r(b0["realszenario_b0_jahre"]["jahre"]["2032"]["zinsen_kk_jahresmittel"]),
                                "einnahmen_b": d["Einnahmen b: Leuna dauerhaft −20 Mio. Gewerbesteuer"],
                                "rueckrechnung_trend_2020_2023_auf_2025": rueckrechnung(),
                                "vergleich_plan_real": vergleich_plan_real()},

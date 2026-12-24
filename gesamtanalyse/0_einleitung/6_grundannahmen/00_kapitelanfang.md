@@ -1,7 +1,7 @@
 ---
 id: 6-00
 teil: 6
-titel: Teil 6 – Grundannahmen
+titel: "Teil 6 – Annahmen bis 2032: Womit rechnen wir?"
 status: Entwurf
 quellenstand: original
 ---
@@ -18,6 +18,6 @@ Die Zahlen dieses Konzepts beruhen auf wenigen Annahmen. Am stärksten wirken zw
 
 Teil 6 legt offen, worauf die Zahlen der Teile 1 und 2 stehen, und zeigt, wie empfindlich sie sind. Abschnitt 6.1 erklärt die fünf Annahmen, die zählen. Alle Annahmen und Rechenregeln mit Belegen stehen in Anhang 3. Was der Kreis tun kann, zeigt Teil D.
 
-> **Beispiel Musikschulen.** Gerechnet wird realistisch mit 40 % Kostendeckung durch Entgelte, im besten Fall mit 50 %, erreicht in fünf Stufen bis 2032. Das ist eine Maßnahme; die korrigierte Planung ohne Maßnahmen enthält sie nicht.
+> **Beispiel Musikschulen.** Gerechnet wird realistisch mit 40 % Kostendeckung durch Entgelte, im besten Fall mit 50 %, erreicht in fünf Stufen bis 2032. Das ist eine Maßnahme; das Realszenario (ohne Maßnahmen) enthält sie nicht.
 
-[^1]: Modellrechnung [M] auf Basis HH 2027 (HH2027_T1) und Ist 2020–2025 der Teilergebnispläne; je Balken wird genau eine Annahme verändert, Bezug ist die korrigierte Planung ohne Maßnahmen (Ergebnis 2032 −104,3 Mio. EUR).
+[^1]: Modellrechnung [M] auf Basis HH 2027 (HH2027_T1) und Ist 2020–2025 der Teilergebnispläne; je Balken wird genau eine Annahme verändert, Bezug ist das Realszenario ohne Maßnahmen (Ergebnis 2032 −83,7 Mio. EUR).

@@ -6,13 +6,18 @@
   "ek_2032": -311.66,
   "ek_negativ_ab": 2029
  },
- "kennzeichnung": "[M] Modellrechnung B1-a ohne Maßnahmen; je Variante genau eine Annahme verändert",
+ "bezug_b0": {
+  "erg_2032": -83.69,
+  "ek_2032": -250.31,
+  "kk_2032": 289.26
+ },
+ "kennzeichnung": "[M] Realszenario nach Methode B0 ohne Maßnahmen (T19 empfindlichkeit_b0); je Variante genau eine Annahme verändert",
  "fuenf_annahmen": [
   {
    "name": "Kostenwachstum insgesamt",
    "spanne": "Personal, Jugend, Soziales je ±1 Prozentpunkt",
-   "schlecht": -12.98,
-   "gut": 12.51
+   "schlecht": -12.81,
+   "gut": 12.35
   },
   {
    "name": "Einnahmeentwicklung",
@@ -29,20 +34,20 @@
   {
    "name": "Jugendhilfe",
    "spanne": "1 Prozentpunkt mehr / weniger Wachstum",
-   "schlecht": -4.72,
-   "gut": 4.55
+   "schlecht": -4.55,
+   "gut": 4.39
   },
   {
    "name": "Zins für Kassenkredite",
    "spanne": "5 % / 2 % statt 3 %",
-   "schlecht": -6.21,
-   "gut": 2.98
+   "schlecht": -5.27,
+   "gut": 2.53
   }
  ],
  "ek_negativ_ab_in_allen_varianten": [
   2029
  ],
  "uebrige_bereiche_nach_plan": 22.75,
- "trendbasis_2021_2025": -18.79,
+ "trendbasis_2021_2025": -18.81,
  "einnahmen_b": -8.72
 }

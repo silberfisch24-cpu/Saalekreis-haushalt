@@ -18,7 +18,7 @@ Der Kreis plant ab 2026 in jedem Jahr ein Defizit, 2027 von 35,0 und 2030 von 48
 
 - Vom Überschuss 2025 (28,7 Mio. EUR) zum Defizit 2027 (−35,0) kommt die Hälfte aus den allgemeinen Deckungsmitteln: Die Kreisumlage fällt von 177,1 auf 123,7 Mio. EUR, die Schlüsselzuweisungen steigen von 0,0 auf 21,0 Mio. EUR[^q4] [R]. Die andere Hälfte, 32,1 Mio. EUR, ist höherer Zuschussbedarf der Fachbereiche, vor allem Jugend (−11,8)[^q5], Interner Service mit IT (−9,0)[^q6] und Schulen (−8,3)[^q7] [R].
 - Nach 2027 wachsen vor allem Transferaufwand (+14,4), Abschreibungen (+6,0) und Personal (+5,3 Mio. EUR) bis 2030[^q2] [R]; nach Teilhaushalten die Jugend mit −11,0 Mio. EUR[^q5].
-- [KI] Selbst mit dem durchschnittlichen Polster der Vorjahre von 11,7 Mio. EUR je Jahr (B-06) blieben 2027 rund 23 und 2030 rund 36 Mio. EUR Defizit [R]. Wächst der Aufwand weiter wie im Ist, fehlen 2032 rund 104 Mio. EUR [M][^q8] (Teil C).
+- [KI] Selbst mit dem durchschnittlichen Polster der Vorjahre von 11,7 Mio. EUR je Jahr (B-06) blieben 2027 rund 23 und 2030 rund 36 Mio. EUR Defizit [R]. Wächst der Aufwand weiter wie im Ist, fehlen 2032 rund 84 Mio. EUR [M][^q8] (Teil C).
 
 ## Fragen an die Verwaltung
 
@@ -36,7 +36,7 @@ Der Kreis plant ab 2026 in jedem Jahr ein Defizit, 2027 von 35,0 und 2030 von 48
 [^q5]: HH2027_T1 S. 623.
 [^q6]: HH2027_T1 S. 304.
 [^q7]: HH2027_T1 S. 370.
-[^q8]: Korrigierte Planung, Einleitung Abschnitt 1.1 und Teil 6.
+[^q8]: Realszenario (ohne Maßnahmen), Einleitung Abschnitt 1.1 und Teil 6.
 
 <details><summary>Weitere Details</summary>
 

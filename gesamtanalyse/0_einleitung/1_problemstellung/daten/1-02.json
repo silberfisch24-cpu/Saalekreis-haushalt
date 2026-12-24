@@ -10,25 +10,26 @@
   },
   "2029": {
    "noetig_fuer_ausgleich_2032_prozent": 0.7,
-   "fehlbetraege_bis_start": -60.2,
+   "fehlbetraege_bis_start": -55.6,
    "ergebnis_2032_bei_3_5": -31.2,
    "eigenkapital_2032_bei_3_5": -113.3
   },
   "2030": {
    "noetig_fuer_ausgleich_2032_prozent": -1.1,
-   "fehlbetraege_bis_start": -131.6,
+   "fehlbetraege_bis_start": -118.9,
    "ergebnis_2032_bei_3_5": -38.9,
    "eigenkapital_2032_bei_3_5": -160.8
   },
   "2031": {
    "noetig_fuer_ausgleich_2032_prozent": -6.4,
-   "fehlbetraege_bis_start": -207.6,
+   "fehlbetraege_bis_start": -182.9,
    "ergebnis_2032_bei_3_5": -56.2,
    "eigenkapital_2032_bei_3_5": -203.6
   }
  },
  "ziel_steigerung_prozent": 3.5,
  "ist_steigerung_prozent": 8.2,
+ "realszenario_wachstum_prozent": 5.8,
  "bezug": "Wachstum des Zuschussbedarfs TH 01–09 nach ILV je Jahr; Rate ab Beginn auf den Zuschussbedarf des Vorjahres nach dem Realszenario (Methode B0: B1-a ohne die belegten Einmaleffekte, mit den Prüfungskorrekturen; Entscheidung 24.12.2026); alle Maßnahmen innerhalb der Rate, kein Sparbündel zusätzlich; Kreisumlage gestuft +4/+4/+7/+7/+10 Punkte ab Beginn; Zins 3 % auf den ganzen Kassenkredit (Regel #466)",
  "kassenkredit_bei_3_5": {
   "2028": {

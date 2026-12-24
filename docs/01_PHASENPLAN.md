@@ -3,12 +3,14 @@
 > **Leitdokument (≤ 3 KB).** Nur aktueller Stand und nächster Schritt; Historie in `docs/archiv/01_PHASENPLAN_bis_2026-12-16.md`
 > und `CHANGELOG.md`. Versionierung: 0.x nicht durchgängig nutzbar · x.0 nutzbare Stufe · x.y abgenommene Etappe.
 
-## Stand (23.12.2026)
+## Stand (24.12.2026)
 - **Version:** 0.1 im Repo (keine Tags). Neue Versionsnummer für den nutzbaren Stand HH 2027 vergibt der Koordinator mit Christian.
 - **HH 2027** (BV 062/2026, Planstand „Vorlage“): voll in der DB, Haushaltsatlas online (Datenversion unten auf jeder Seite),
   Auswertungen in 5 Kategorien, Prüfung durch P.
 - **Vorjahre** (E-021): 2024–2026 voll in der DB (2024 seit PR #364), 2020–2023 auf Gesamt- und Budgetebene
-  (`db/haushalt_JAHR.sqlite`); Jahresabschlüsse 2019–2024 als Eckwerte; Verwaltungstexte 2020–2027 in `data/texte/`.
+  (`db/haushalt_JAHR.sqlite`); dazu seit 21.12.2026 je Produkt im Zuschnitt 2027 Ist 2018–2025 und Ansatz 2020–2027
+  (`data/zeitreihe/`, Ist 2019/2020 vorläufig aus Entwürfen, Bericht `BERICHT_VERGLEICHBARKEIT.md`);
+  Jahresabschlüsse 2019–2024 als Eckwerte; Verwaltungstexte 2020–2027 in `data/texte/`.
 - **Gesamtanalyse Haushaltskonsolidierung** (E-022, T20 mit Teil-Threads): läuft in `gesamtanalyse/`, Steuerung
   `gesamtanalyse/00_steuerung/`.
 
@@ -29,6 +31,12 @@ Ausführliche Abnahmekriterien je Phase: Archivfassung (gelten weiter).
 
 ## Nächste Schritte
 1. QA-Gate für Code und Daten (Vorschlag `/mnt/project-files/qa/QA_ANALYSE_2026-12-16.md`) – wartet auf Christian.
-2. Gesamtanalyse Haushaltskonsolidierung (T20, E-022; Steuerung `gesamtanalyse/00_steuerung/STEUERUNG.md`): Teil 1–6, A, B, C, V vorläufig abgeschlossen; V-06 Entwurf; Personal (T25) fertig. **Nächster Schritt Teil D:** ÖPNV (T35), Kita (T36), Soziales (T37) parallel, Maßstab Zielpfad 3,5 % ab Plan 2027, Startjahr HH 2028; danach Abschlussrechnung und Fahrplan.
+2. Gesamtanalyse Haushaltskonsolidierung (T20, E-022; Steuerung `gesamtanalyse/00_steuerung/STEUERUNG.md`):
+   Reihenfolge Einleitung 1–6, A, B, C, V, K, D, E, Abschlussrechnung, Fahrplan, Anhänge.
+   Teil D: alle Kapitel auf B0 und eine Zählweise (vorläufig abgeschlossen bzw. Entwurf); Hauptrechnung und Realszenario
+   von T19 (Werte nur aus `analysen/szenarien/out/`). C, V-01–05, K, E vorläufig abgeschlossen; V-06 Entwurf.
+   **Nächste Schritte:** neue Lesefassungen weitgehend aktuell (STEUERUNG Abschnitt 8):
+   Teil 1–6 (v19), Teil A neu (höchstens zwei Seiten), Teil B; danach Seite Abschlussrechnung, Fahrplan,
+   Personalkapitel im Querschnitt, Gesamtdokument.
 3. Offene Punkte und Fragen an die Kämmerei: `05_OFFENE_PUNKTE.md`.
 4. Aufräumlauf alle 2 Nächte (Thread A), Berichte in `/mnt/project-files/a/`.

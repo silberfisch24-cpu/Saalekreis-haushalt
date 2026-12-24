@@ -116,7 +116,7 @@ Jahrespfad oben, ohne Zinsen. Umstände und Rechenweg je Risiko:
 - **A3 Soziales wächst wie im Ist** (hoch): Bedarf ohne Personal 2021–2025 in jedem Jahr gestiegen (18,5 auf 30,4 Mio. EUR); Plan ab 2028 nur +1,6 % je Jahr, unter der Preissteigerung.
 - **A4 Übrige Bereiche: Werterhaltung und Sachkosten** (mittel): Plan senkt den Bedarf ab 2028, vor allem durch weniger Werterhaltung bei Gebäuden und Kreisstraßen (Teil V). Ob der Bedarf wie 2020–2025 weiter steigt, hängt davon ab, ob die hohe Werterhaltung 2024/25 Nachholbedarf war.
 - **A5 Deckungsmittel: Kreisumlage und Landeszuweisungen nach Trend** (hoch): Leunas Rückgang trifft den Kreis 2028 (Verwaltung: −18 Mio. EUR); ab 2030 rechnet das Modell mit Leuna im Mittel 2019–2027 und steigenden Grundlagen der übrigen Gemeinden, dann besser als der Plan. Auftragskostenpauschale und Ergänzungszuweisungen wachsen wie 2020–2025 um rund 3,8 Mio. EUR je Jahr (bisher in Sprüngen alle zwei bis drei Jahre); die Schlüsselzuweisung bleibt beim Plan.
-- **A6 Zinsen für Kassenkredite (3 %)** (hoch): Schon nach Plan braucht der Kreis ab 2028 Kassenkredit (Ende 2032 184,4 Mio. EUR, korrigiert 289,3); Zinsen dafür sind nicht veranschlagt. Gerechnet mit dem heutigen Satz von 3 % auf den Kassenkredit im Jahresmittel. Die Verwaltung will Kassenkreditzinsen erst ab dem Haushalt 2028 veranschlagen.
+- **A6 Zinsen für Kassenkredite (3 %)** (hoch): Schon nach Plan braucht der Kreis ab 2028 Kassenkredit (Ende 2032 184,4 Mio. EUR, im Realszenario 289,3); Zinsen dafür sind nicht veranschlagt. Gerechnet mit dem heutigen Satz von 3 % auf den Kassenkredit im Jahresmittel. Die Verwaltung will Kassenkreditzinsen erst ab dem Haushalt 2028 veranschlagen.
 - **E1 Zins 1 Prozentpunkt über 3 %** (niedrig): Tritt ein, wenn die Zinsen für Kassenkredite dauerhaft über 4 % steigen; wirkt auf den ganzen Kassenkredit des Realszenarios und wächst mit ihm.
 - **E2 Tarif 1 Prozentpunkt über dem Trend** (niedrig): Der Personaltrend enthält die Tarifabschlüsse 2020–2025 schon. Zusätzlich wirkt nur ein Abschluss, der dauerhaft über dieser Linie liegt; gerechnet ab 2028 mit +1 Prozentpunkt je Jahr auf das Personal des Realszenarios.
 - **E3 Leuna bleibt ab 2030 schwach** (mittel): Tritt ein, wenn Leunas Gewerbesteuer dauerhaft rund 20 Mio. EUR unter dem Mittel 2019–2027 bleibt. Unten: der Finanzausgleich gleicht 80 % über höhere Schlüsselzuweisungen aus; oben: kein Ausgleich (Zuweisung bei 0 wie 2025).
@@ -233,7 +233,7 @@ Die bisherigen Einzelkapitel von Teil C bleiben als Vertiefung erhalten und werd
 - Konnexität Bund und Land: kein eigener Betrag, Forderung an das Land (Einleitung 1.3).
 - Kostenrisiko Jugendhilfe: zu A2; Tiefe in Teil D, Hilfen zur Erziehung.
 - Kredite, Zinsen, Verpflichtungsermächtigungen: zu A6 und E1; die Jahrestabelle Kassenkredit steht in Teil B.
-- Korrigierte Planung und Ausgleichspfad: Grundlage des Realszenarios (Abschnitt 1); was ein Ausgleich verlangt, zeigt Teil D mit der Abschlussrechnung.
+- Realszenario und Ausgleichspfad: Grundlage ist Abschnitt 1; was ein Ausgleich verlangt, zeigt Teil D mit der Abschlussrechnung.
 
 [^q1]: Haushalt 2027 Teil I S. 120; Modellrechnung der Haushaltsszenarien
 [^q2]: Haushalt 2027 Teil I S. 37, 92, 93, 767

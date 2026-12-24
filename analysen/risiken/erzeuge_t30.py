@@ -241,7 +241,7 @@ for j in JAHRE:
     _kum_lo += pers_lo[j] + HALB * (jug[j] + soz[j])
     _kum_hi += pers[j] + jug[j] + soz[j] + ueb[j]
 risiko('A6', 'A', 'Zinsen für Kassenkredite (3 %)', 'nein', 'hoch', zk_lo, zk,
-       f'Schon nach Plan braucht der Kreis ab 2028 Kassenkredit (Ende 2032 {de(kk_plan[2032])} Mio. EUR, korrigiert '
+       f'Schon nach Plan braucht der Kreis ab 2028 Kassenkredit (Ende 2032 {de(kk_plan[2032])} Mio. EUR, im Realszenario '
        f'{de(kk_korr[2032])}); Zinsen dafür sind nicht veranschlagt. Gerechnet mit dem heutigen Satz von 3 % auf den '
        'Kassenkredit im Jahresmittel. Die Verwaltung will Kassenkreditzinsen erst ab dem Haushalt 2028 veranschlagen.',
        'T19 S3; B-04 (HH2027_T1 S. 121–122); Antwort Amt für Finanzwesen 07.12.2026', 'keine Kassenkreditzinsen geplant')

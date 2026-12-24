@@ -106,7 +106,7 @@
 <text x="655.0" y="246.0" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="600">✓</text>
 <rect x="686.0" y="224.0" width="54.0" height="34.0" rx="2" fill="#ffffff" stroke="#d5dedb" stroke-width="1.5"/>
 <text x="713.0" y="246.0" font-size="14" fill="#5b6b67" text-anchor="middle" font-weight="600">–</text>
-<text x="210.0" y="283.0" font-size="12" fill="#17211f" text-anchor="end">Jahresabschluss (Gesamtzahlen)</text>
+<text x="210.0" y="283.0" font-size="12" fill="#17211f" text-anchor="end">Jahresabschluss mit Anlagen</text>
 <rect x="222.0" y="262.0" width="54.0" height="34.0" rx="2" fill="#0072b2"/>
 <text x="249.0" y="284.0" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="600">✓</text>
 <rect x="280.0" y="262.0" width="54.0" height="34.0" rx="2" fill="#f6dcc9"/>

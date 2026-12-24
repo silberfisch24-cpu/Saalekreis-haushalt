@@ -143,7 +143,7 @@ def a01(con):
         ("Kennzahlen und Mengen",
          {j: ("voll", f"{kennz[j]} Werte (nicht unabhängig geprüft)") if kennz.get(j) else ("fehlt", "–") for j in jahre}),
         ("Nachtrag", {j: nt(j) for j in jahre}),
-        ("Jahresabschluss (Gesamtzahlen)",
+        ("Jahresabschluss mit Anlagen",
          {j: ("voll", "data/ja") if j in ja else ("fehlt", "JA 2025 beim RPA, unveröffentlicht" if j == 2025
                                                     else "Jahr läuft / noch nicht fällig") for j in jahre}),
         ("Genehmigung Kommunalaufsicht",
@@ -237,7 +237,7 @@ def a00(con, matrix):
               # Hauptteil: Gesamtzahlen 2020/2024 vollständig → Haken; „lückenhaft“ nur im Anhang (A-01)
               ("Jahresabschluss", {j: ("voll", "Gesamtzahlen vollständig, einzelne Anlagen fehlen (A-01)")
                                    if w[0] == "luecke" else w
-                                   for j, w in matrix["Jahresabschluss (Gesamtzahlen)"].items()})]
+                                   for j, w in matrix["Jahresabschluss mit Anlagen"].items()})]
     svg = Svg("Haushalte 2020–2027 und Abschlüsse 2019–2024 liegen vor, der Abschluss 2025 fehlt",
               "Übersicht 2019–2027: Plan je Teilhaushalt und je Produkt, Ist je Produkt, Jahresabschluss; "
               "direkt aus dem beschlossenen Dokument, abgeleitet, vorläufig, fehlt.", 760, 268)

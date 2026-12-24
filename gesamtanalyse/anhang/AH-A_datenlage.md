@@ -34,7 +34,7 @@ Das Ist je Produkt steht in der Spalte „Ergebnis“ des Plans zwei Jahre spät
 | Befund | Fundstelle |
 |---|---|
 | Rücklage zu Beginn 2027: S. 92 nennt 19,7, S. 769 24,6 Mio. EUR; die Verwaltung bestätigt S. 769 als fehlerhaft. Die Vorlage nennt 19,6 Mio. EUR „gemäß Jahresabschluss 2025“. | HH2027_T1 S. 92, 769; HH2027_VORLAGE S. 1 |
-| Finanzmittelbestand Ende 2023: Plan 2025 35,9, Jahresabschluss 40,8 Mio. EUR (Unterschied 4,9 Mio. EUR [R]). | REG_2025_Beschluss_HH_Plan_Teil_I S. 30; REG_2023_JA_Jahresabschluss S. 86 |
+| Finanzmittelbestand Ende 2023: Plan 2025 35,9, Jahresabschluss 40,8 Mio. EUR (Unterschied 4,9 Mio. EUR). | REG_2025_Beschluss_HH_Plan_Teil_I S. 30; REG_2023_JA_Jahresabschluss S. 86 |
 | Klinikum-Zuschuss 2025: Plan 2026 „4,5 Mio. gewährt“, Ist-Konto 2,0 Mio. EUR. | HH2026_T1 S. 39; HH2027_T1 S. 301 |
 | Kennzahlen mit Druckfehlern: Unterhaltung je Straßenkilometer 163.224,96 statt 13.224,96 EUR; Klassenstärke 36,34 statt 24,05; Bestand 2030 im Text 85.098,6 statt 85.128,6 TEUR; Kinder mit Erstattung von Elternbeiträgen 2029/2030 1.400 gegen 1.350. | REG_2025_Beschluss_HH_Plan_Teil_I S. 742, 399, 35/122, 628/76 |
 | HH 2027: Zuschüsse in Anlage 1 doppelt gezählt (7.276.600 statt 3.590.950 EUR), ÖGD 27.300 EUR doppelt, UMA gerechnet 5.704 statt gedruckt 4.704 EUR. | HH2027_T1 S. 96, 97, 649 |

@@ -1,0 +1,39 @@
+{
+ "ist_2018_2025": {
+  "bau": 5128.5,
+  "an_dritte": 815.2
+ },
+ "ist_2018_2020": {
+  "auszahlungen": 2735.7,
+  "zuwendungen": 2036.0,
+  "anteil": 0.744
+ },
+ "erhaltung_2018_2025": 2845.1,
+ "plan_2026_2030_investiv": {
+  "kosten": 7515.4,
+  "foerderung": 5691.9,
+  "eigen": 1823.5
+ },
+ "plan_2026_2030_Erhaltung": {
+  "kosten": 1480.0,
+  "foerderung": 0.0,
+  "eigen": 1480.0
+ },
+ "plan_2027_2030_investiv": {
+  "kosten": 6138.9,
+  "foerderung": 4841.9,
+  "eigen": 1297.0
+ },
+ "plan_2027_2030_Erhaltung": {
+  "kosten": 1480.0,
+  "foerderung": 0.0,
+  "eigen": 1480.0
+ },
+ "reste_nach_2026": 1929.4,
+ "veranstaltungsreihe_eur": {
+  "Förderung Land": 37500.0,
+  "Eintritt": 30000.0,
+  "Aufwand": 77500.0,
+  "Eigenanteil": 10000.0
+ }
+}

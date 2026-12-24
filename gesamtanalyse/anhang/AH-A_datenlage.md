@@ -12,7 +12,7 @@ Der Anhang belegt Teil A: welche Unterlage für welches Jahr in welcher Güte vo
 
 ## 1. Datenbestand je Unterlage und Jahr
 
-![Haushalte 2020–2027 erfasst, 2021/2022 je Produkt abgeleitet](../A_datenlage/grafiken/A-01_1.svg)[^q1]
+![Haushalte 2020–2027 erfasst, 2021/2022 je Produkt abgeleitet](../A_datenlage/grafiken/AH-A_1.svg)[^q1]
 
 - **Direkt:** Wert steht im beschlossenen Dokument und ist von dort übernommen.
 - **Abgeleitet:** Wert liegt vor, stammt aber nicht aus dem beschlossenen Dokument des Jahres. Werte je Produkt 2021 kommen aus dem Entwurf des Haushalts 2022, die Werte 2022 aus der Vorjahresspalte des Haushalts 2023; Kennzahlen 2021 und 2022 aus den Entwürfen 2021 und 2022. Die Summen je Teilhaushalt stimmen mit den Beschlüssen überein.[^q2]

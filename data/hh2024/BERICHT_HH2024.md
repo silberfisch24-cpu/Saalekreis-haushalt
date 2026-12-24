@@ -14,10 +14,10 @@ bleibt als Dokument mit Seitentext in der DB (Volltextsuche, alte Belege).
 | Stellenplan | 5.799 Stellenwerte (wie 2025: Sondervermögen, Summenzeile Arbeitnehmer, Projektstellen nicht sicher → Tabelle gesperrt) |
 | Anlagen 1–4 des Vorberichts | 844 Zeilen, 3.954 Werte (Summenprüfungen offen → Tabelle gesperrt) |
 | Ämter/Budgets | S. 15: 24 Berechtigungsbudgets, 6 Querbudgets, 146 Zuordnungen Amt → Produkt |
-| Vorbericht-Zeitreihen | 0 Werte: Druckbild 2024 vom Extraktor nicht erkannt (wie Jugendhilfe-Tabellen S. 74/76/81) |
+| Vorbericht-Zeitreihen | 301 Werte aus 7 Bildtabellen (S. 33, 35, 65, 67, 71), von Hand abgeschrieben, 220 davon geprüft (s. u.) |
 
 Aufbau: Extraktoren wie 2025 (`extract_plaene.py`, `extract_produkte.py`, `extract_stellenplan.py`, `extract_anlagen.py`,
-`extract_aemter.py`, `extract_vorbericht.py`) mit dokument_id `HH2024_HP` nach `data/hh2024/`, dann `python3 -I scripts/build_db.py 2024`.
+`extract_aemter.py`, `extract_vorbericht.py` mit Abschrift der Bildtabellen) mit dokument_id `HH2024_HP` nach `data/hh2024/`, dann `python3 -I scripts/build_db.py 2024`.
 
 ## Prüfungen
 
@@ -27,6 +27,38 @@ Aufbau: Extraktoren wie 2025 (`extract_plaene.py`, `extract_produkte.py`, `extra
 - Zeilenidentitäten 5.826, Sachkonten → Produktzeile 5.886, Finanzplan 60 Identitäten: 0 Abweichungen.
 - Gesamt- und Budgetwerte sind dieselben wie aus der Kurzfassung (1.662 Werte, 0 Abweichungen); nur die Seiten der Budgets ändern sich.
 - `tests/plausi_vorjahre.py 2024`: 49 Prüfungen, 47 ok, 2 bekannte Befunde (Budget 10, s. u.).
+
+## Bildtabellen des Vorberichts (Abschrift, 24.12.2026)
+
+Der Vorbericht druckt sieben Tabellen nur als Bild (keine Textebene). Sie sind in `data/hh2024/vorbericht_abschrift.csv`
+abgeschrieben (Spalte `roh` = Druckbild, `spalte` = Spaltenkopf, `pruefung` = Probe je Wert) und werden von
+`extract_vorbericht.py` an `vorbericht_zeitreihen.csv` angehängt.
+
+| Seite | Tabelle | Jahre | Werte | geprüft |
+|---|---|---|---:|---:|
+| 33 | Stellenübersicht (Planstellen, Stellen, Dauerstellen, Ist-Besetzung) | 2019–2024 | 60 | 60 |
+| 35 | befristete Stellen, Einarbeitungsstellen, Projektstellen | 2019–2024 | 24 | 24 |
+| 65 | 36111 Landkreispauschalen § 12a KiFöG je Kind; Landkreis- und Landeszuweisung § 12 KiFöG | 2020–2027 | 49 | 40 |
+| 67 | 36231 geförderte Projekte und Ausgaben; 36311 Jugendschutz, Berufsvorbereitung, Schulsozialarbeit | 2020–2027 | 88 | 77 |
+| 71 | 36332 Hilfen für UMA: Inobhutnahmen und Fallzahlen je Hilfeart | 2020–2027 | 80 | 19 |
+
+Verfahren: Abschrift am Seitenbild (400 dpi), Zweitlesung mit Texterkennung (tesseract 5.3.4, deu): 289 von 301 Werten
+gleich, die übrigen 12 durch Summe, Rechnung oder Gegenwert bestätigt. Prüfung `python3 -I tests/pruefe_abschrift_hh2024.py`:
+Summenzeilen S. 33/35; Durchschnitt = Mittel / Anzahl (S. 67); Steigerung und Mittelwert aus den Beträgen (S. 65, mit 2018/2019
+aus HH 2023 S. 60); Gegenwerte in HH 2022 (S. 35–37), HH 2023 (S. 60–62, 66), HH 2025 (S. 33, 35, 68, 70), HH 2026 (S. 73, 79).
+Ohne Probe (81 Werte, nur abgeschrieben und zweitgelesen): UMA 2021, Stand 31.05.2023 und Plan 2024–2027; Landkreispauschalen
+2020 und 2020/2; Plan- und Stichtagsspalten ohne Gegenwert.
+
+Spätere Haushalte drucken teils andere Werte (kein Abschreibfehler, Stichtag oder Korrektur):
+- KiFöG-Zuweisungen 2023: HH 2024 Stand 15.04.2023 (12.855.400 / 37.749.500 EUR), HH 2025 S. 68 Ergebnis (12.855.217,56 / 38.567.607,86 EUR).
+- Landkreispauschalen 2023: HH 2025 S. 68 druckt 145,94 / 86,31 / 39,66 EUR statt 144,13 / 85,23 / 39,17 EUR.
+- 36231 Ausgaben 2022: HH 2025 S. 69 und HH 2026 S. 73 drucken 27.048,00 EUR statt 27.170 EUR.
+- Die Zeile „Inobhutnahmen §42 kumuliert“ heißt in HH 2026 S. 79 „§42 i.V.m. §34 kumuliert“ (Wert 2022 gleich).
+- „anteilige Besetzung“ S. 33 bezieht sich nicht in allen Jahren auf dieselbe Basis (2023/2024: Dauerstellen des Vorjahres);
+  übernommen wie gedruckt.
+
+Die Kennzahl-Tabelle 2024 bleibt insgesamt gesperrt (Produktblätter nicht unabhängig geprüft); die Abschrift ist über die
+CSV und die Prüfspalte nutzbar.
 
 ## Grenzen
 

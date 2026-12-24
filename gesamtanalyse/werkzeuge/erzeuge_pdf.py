@@ -36,6 +36,31 @@ GA = REPO / "gesamtanalyse"
 WZ = Path(__file__).resolve().parent
 AUSGABE = GA / "F_gesamtdokument" / "muster"
 STAND = "Datenstand HH 2027 (beschlossen 09.12.2026, laut Presse mit den Zahlen der Vorlage BV 062/2026)"
+LESER = "Entwurf für Landrat, Dezernentinnen und Kreistag"   # Leserkreis jeder Lesefassung (STEUERUNG Abschnitt 8)
+
+# Prüfung interner Begriffe (STEUERUNG Abschnitt 8 Punkt 4, DOKUPRAXIS A3): was der Leser nicht sehen darf, maschinell erkennbar.
+FREIGABE_MUSTER = [
+    ("Dateipfad oder Dateiname", r"[\w./-]+\.(?:md|py|json|csv|sqlite|svg|html)\b|\b(?:gesamtanalyse|analysen|scripts|docs|raw|data|werkzeuge)/"),
+    ("Regelwerk oder Steuerung", r"\b(?:DOKUPRAXIS|STEUERUNG|ARBEITSWEISE|Dokupraxis|Steuerungsseite|Regelwerk)\b|\bRegel [A-D]\d\b"),
+    ("Thread, PR, Branch, Commit", r"(?<![\w_])T\d{1,2}(?:\.[A-Z0-9]+)?(?![\w])|\bPR ?#?\d+|#\d{3}\b|\b(?:Thread|Branch|Commit|Koordinator|Prüfthread|Gate)\b"),
+    ("Arbeitsvermerk", r"wird noch ausgewertet|noch auszuwerten|folgt später|\bTODO\b|\bFIXME\b|noch in Arbeit|Platzhalter|\?\?\?"),
+    ("Name", r"\bChristian\b"),
+]
+
+
+def sichtbarer_text(h):
+    h = re.sub(r"(?s)<(style|script)[^>]*>.*?</\1>", " ", h)
+    return html.unescape(re.sub(r"<[^>]+>", " ", h))
+
+
+def freigabe_pruefung(h):
+    """Treffer (Art, Fundstelle mit Umfeld) für die Freigabe einer Lesefassung."""
+    text = re.sub(r"\s+", " ", sichtbarer_text(h))
+    treffer = []
+    for art, muster in FREIGABE_MUSTER:
+        for m in re.finditer(muster, text):
+            treffer.append((art, text[max(0, m.start() - 40):m.end() + 40].strip()))
+    return treffer
 
 sys.path.insert(0, str(WZ))
 import grafik  # noqa: E402  gemeinsame Farben (Atlas hell, T20.V)
@@ -431,7 +456,7 @@ def seiten_einleitung():
 <h1 class="gross">Gesamtanalyse – Einleitung</h1>
 <div class="untertitel">Lesefassung, Entwurf, Stand {stand} Uhr · Teile 1–6 und Anhänge · {STAND}</div>
 <h2>Inhalt</h2><ol class="inhalt">{verz}</ol>
-<div class="muster-hinweis">Lesefassung – Weitere Details und Rechenwege stehen in den Quelldateien</div>
+<div class="muster-hinweis">{LESER}</div>
 </section>"""
     return [titelseite] + seiten
 
@@ -460,7 +485,7 @@ def seiten_teil(buchstabe):
 <h1 class="gross">Gesamtanalyse – {html.escape(name)}</h1>
 <div class="untertitel">Lesefassung, Entwurf, Stand {stand} Uhr · {STAND}</div>
 <h2>Inhalt</h2><ol class="inhalt">{verz}</ol>
-<div class="muster-hinweis">Lesefassung – Weitere Details und Rechenwege stehen in den Quelldateien</div>
+<div class="muster-hinweis">{LESER}</div>
 </section>"""
     return [titelseite] + seiten, name
 
@@ -549,6 +574,8 @@ def main():
     ap.add_argument("--th")
     ap.add_argument("--einleitung", action="store_true", help="Lese-PDF Einleitung Teil 1–6 und Anhänge")
     ap.add_argument("--nur-html", action="store_true")
+    ap.add_argument("--freigabe", action="store_true",
+                    help="Lesefassung für die Freigabe: bei Treffern der Freigabeprüfung Abbruch ohne PDF (Exit 1)")
     ap.add_argument("--sonder", help="Sonderkapitel Teil C/D/E nach id der ersten Seite, z. B. D07-HZE oder C-RIS")
     ap.add_argument("--teil", help="Lese-PDF eines Buchstabenteils, z. B. A oder B")
     a = ap.parse_args()
@@ -583,8 +610,15 @@ def main():
         ap.error("--muster, --einleitung oder --th angeben")
     AUSGABE.mkdir(parents=True, exist_ok=True)
     h = AUSGABE / f"{name}.html"
-    h.write_text(dokument(seiten, titel), encoding="utf-8")
+    inhalt_html = dokument(seiten, titel)
+    h.write_text(inhalt_html, encoding="utf-8")
     print(f"HTML: {h.relative_to(REPO)} ({len(seiten)} Seiten vorgesehen)")
+    treffer = freigabe_pruefung(inhalt_html)
+    for art, stelle in treffer:
+        print(f"FREIGABE {art}: …{stelle}…")
+    print(f"Freigabeprüfung: {len(treffer)} Treffer" + (" – nicht freigabefähig" if treffer else " – ohne Befund"))
+    if treffer and a.freigabe:
+        raise SystemExit(1)
     if not a.nur_html:
         p = AUSGABE / f"{name}.pdf"
         drucke(h, p)

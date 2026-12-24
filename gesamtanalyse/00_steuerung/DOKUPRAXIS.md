@@ -10,7 +10,7 @@ Die Arbeitsweise (Prüfung, Merge, Sparregeln, Regelvorschläge, Rückwirkung ne
 
 - **A1 Kernaussage zuerst.** Sie hat höchstens 3 Sätze. Wer nur sie liest, hat das Wichtigste.
 - **A2 Roter Faden.** Jedes Kapitel sagt, welchem Ziel es dient und was es zur Abschlussrechnung beiträgt.
-- **A3 Leserfassung.** Keine Projekt- und Korrekturbegriffe, keine Kürzel im Fließtext, kein Status- oder Prüfvermerk. Fachbegriffe werden beim ersten Auftreten erklärt.
+- **A3 Leserfassung.** Leser sind Landrat, Dezernentinnen und Kreistag; jeder Absatz muss helfen, die Konsolidierung zu beurteilen. Keine Projekt- und Korrekturbegriffe, keine Kürzel im Fließtext, kein Status- oder Prüfvermerk, keine Dateipfade, Thread- oder Regelkürzel (auch nicht in Fußnoten und Grafikquellen). Fachbegriffe werden beim ersten Auftreten erklärt.
 - **A4 Grafik vor Tabelle.** Der Grafiktitel ist die Aussage. Je Seite höchstens 2 Grafiken. Tabellen im Hauptteil haben höchstens 6 Zeilen.
 - **A5 Länge und Seitentypen.** Teil D und die Querschnittsthemen werden thematisch unterteilt:
   - Kapitelanfang bis 2 Seiten
@@ -25,6 +25,7 @@ Die Arbeitsweise (Prüfung, Merge, Sparregeln, Regelvorschläge, Rückwirkung ne
 - **A7 Fußnoten.** Es gibt zwei Arten, auch bei Grafiken. Erklärungen stehen untereinander, nur wo sie nach KISS nötig sind (Sondereffekt, Rechenweg). Quellen stehen kurz und nebeneinander in einer Zeile.
 - **A8 Fakt, Annahme, Bewertung getrennt.** Jede Annahme, die von den Rechenregeln abweicht, ist als Einzelannahme in Tabelle und Grafik sichtbar.
 - **A9 Fragen an die Verwaltung.** Gefragt wird nur, was Daten, Atlas und Haushaltstexte nicht beantworten. Die Fragen sind wenige, nummeriert und gesammelt.
+- **A10 Neue Version einer Lesefassung** (24.12.2026): Wird ein Teil neu erstellt oder geht nach Zwischenbearbeitung eine neue Version an Christian, ist sie weitgehend aktuell und folgt A1–A9. Vorher ein Durchgang der Checkliste in `STEUERUNG.md` Abschnitt 8. Kleine Änderungen werden gesammelt und kommen mit der nächsten Version.
 
 ## B Wie wir rechnen
 
@@ -35,7 +36,7 @@ Die Arbeitsweise (Prüfung, Merge, Sparregeln, Regelvorschläge, Rückwirkung ne
   - Zielpfad: Der Zuschussbedarf der Teilhaushalte 01–09 zusammen (Zeile 25) wächst ab dem Plan 2027 höchstens um 3,5 % im Jahr. Maßnahmen werden vom Ist 2025 aus gerechnet (B1).
   - Jedes Kapitel in Teil D nennt das erreichbare Wachstum seines Bereichs ab 2028 und den Abstand zum Zielpfad als Betrag 2032. Ein Bereich über dem Pfad verbraucht Reserve der übrigen, einer darunter gibt Reserve ab. Kultur und Hilfen zur Erziehung bekommen nur diese Kennzeile, ihre Texte werden nicht neu geschrieben.
   - Jedes Kapitel liefert nur seinen absoluten Jahrespfad (Zuschussbedarf ohne Personal, Start Plan 2027, real und Best Case); die Abstände zum Zielpfad und zum Trend rechnen die Szenarien zentral. Bezüge werden nicht gemischt, und jede Differenz nennt ihren Bezug.
-  - **Trend und Beleg** (Festlegungen 23.12.2026, „nicht schönrechnen“, gilt ab sofort vorläufig für alle Kapitel; offen ist nur, ob Teil 1–6 später angepasst wird, das hält kein Kapitel auf):
+  - **Trend und Beleg** (Festlegungen 23.12.2026, „nicht schönrechnen“, gilt für alle Kapitel und seit 24.12.2026 auch für das Realszenario in Teil 1–6 und Teil C, Entscheidung zur Basis):
     - Eine Konvention für alle wie im Realszenario: Niveau Plan 2027, dann fünf Jahre Wachstum mit der bereinigten Ist-Entwicklung 2020–2025. TH 06 und TH 07 mit der Jahresrate, übrige Teilhaushalte linear. Niemand wählt die Methode nach dem Ergebnis.
     - Hauptrechnung ist die Summe je Block wie im Realszenario. Bereiche mit Kapitel zeigen den eigenen Gruppentrend des Kapitels (Rate oder Steigung der Produktgruppe des Kapitels); der Rest des Blocks steht als eigene Zeile „übrige Produkte des Blocks“. Prüfstein: Der Rest muss zum eigenen Ist-Trend der übrigen Produkte passen. Ist er unmöglich (z. B. negativ), steht das als Hinweis in der Rechnung; über die Blocksumme entscheidet der Koordinator (TH 06: Blocksumme bleibt, Festlegung 23.12.2026).
     - Stufen und Einmaleffekte werden nur in Höhe des Sprungs aus der Ist-Entwicklung herausgerechnet, nie mit dem ganzen Niveau (Sprung aus 2021–2025 vom Ist 2025 abziehen, Effekt 2020 korrigiert das Ist 2020). Jeder Effekt braucht einen Beleg und die Bestätigung durch P. Belegte Einmaleffekte bereinigen den Trend, zu dem sie gehören (Kapitelgruppe, sonst Blockrest), und nur dort.
@@ -56,7 +57,7 @@ Die Arbeitsweise (Prüfung, Merge, Sparregeln, Regelvorschläge, Rückwirkung ne
 - **B4 Hebel je Rechtsbindung und Kostenart.**
   - Echte Pflicht: 0.
   - Pflicht mit Spielraum (mit oder ohne Rechtsanspruch): Die Pflicht wird gesetzeskonform und kostensparend erfüllt – Kostendämpfung, nicht Kürzung; keine pauschalen Sätze. Geprüft werden: gesetzlicher Spielraum mit Fundstelle, Vergleichskennzahlen anderer Kreise, Fallbearbeitung, Digitalisierung, günstigere Leistungsform, kürzere Dauer. Eine Dämpfung gegenüber dem Trendpfad wird nur angesetzt, wo Spielraum und Kennzahl oder Beispiel belegt sind; sonst „offen“ mit einer klärenden Frage. Vorhandene Kennzahlen und Belege (Kennzahlen, Konsolidierungsvergleich, Jugendhilfe-Konzepte, Controlling, Rahmenverträge) zuerst nutzen. Ein Plan über dem erwartbaren Ist ist nur ein Befund ohne Betrag.
-  - Freiwillig: Entgelt-Zieldeckung, im Best Case zusätzlich 25 % des Rests.
+  - Freiwillig: Entgelt-Zieldeckung, im Best Case zusätzlich 25 % des Rests. Für Zuschüsse an Dritte und Sachmittel eigener Kultureinrichtungen gelten seit 23./24.12.2026 die Stufen in `STEUERUNG.md` Abschnitt 3, realistisch und Best Case gleich (Burg Querfurt ohne Kürzung).
   - Sachkosten sind ab 2028 kürzbar. Personal zählt nur im Querschnitt und sinkt nur über Abgänge (Netto-Stopp ab April 2027 als zulässige Ausnahme, Wirkung 2027 = 0): Altersabgänge laut Plan plus sonstige Abgänge als gekennzeichnete Annahme (2 %), höchstens bis zum Stand 2022, ohne Fallsteuerung/ASD. Spart Fallbearbeitung oder Digitalisierung Personal, gehört das in den Querschnitt; in Teil D zählt nur die Wirkung auf die Leistungskosten.
 - **B5 Wirkung 2032 und Zeitverlauf.**
   - Jede Maßnahme hat eine Zahl, die Wirkung 2032 in Euro von 2032. Mengenhebel werden mit 1,27 gerechnet (Tarif 3,5 % pro Jahr), Trendhebel als Differenz der Pfade, Prozenthebel als Prozent des Blockwerts 2032.
@@ -75,6 +76,7 @@ Die Arbeitsweise (Prüfung, Merge, Sparregeln, Regelvorschläge, Rückwirkung ne
   - Fußnoten kommen in die Fußzeile.
   - Schrift, Farben und Grafikarten sind einheitlich.
   - Es gibt keine Ampel und keinen Prüfstand im Druck.
+  - Die Titelseite nennt Datum, Datenstand und „Entwurf für Landrat, Dezernentinnen und Kreistag“. Jeder Druck meldet interne Begriffe (A3, A10); mit `--freigabe` bricht er bei Treffern ohne PDF ab.
 - **C2 Abschlussrechnung:**
   - Wasserfall 2032
   - Eigenkapital 2025–2032 mit und ohne Maßnahmen

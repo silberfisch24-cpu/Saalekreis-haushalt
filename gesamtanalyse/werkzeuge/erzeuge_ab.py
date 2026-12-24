@@ -199,7 +199,7 @@ def a01(con):
         x += 40 + 6.6 * len(lab)
     svg.quelle("Quelle: db/haushalt_2020–2026.sqlite, db/haushalt.sqlite (2027), data/ja/ja_eckwerte.csv, raw/pdf, data/texte;",
                "Erfassungsberichte data/hh2020–hh2023, data/ja/README.md. Stand 21.12.2026.")
-    speichere("A_datenlage", "A-01", {"matrix": {n: {str(j): list(w[j]) for j in jahre} for n, w in zeilen},
+    speichere("A_datenlage", "AH-A", {"matrix": {n: {str(j): list(w[j]) for j in jahre} for n, w in zeilen},
                                       "werte_je_ebene": {str(j): ebenen[j] for j in ebenen}}, svg)
     return {n: w for n, w in zeilen}
 
@@ -235,7 +235,7 @@ def a00(con, matrix):
               ("Plan je Produkt", matrix["Plan Produkte + Konten"]),
               ("Ist je Produkt", {j: ist_stufe(j) for j in jahre}),
               # Hauptteil: Gesamtzahlen 2020/2024 vollständig → Haken; „lückenhaft“ nur im Anhang (A-01)
-              ("Jahresabschluss", {j: ("voll", "Gesamtzahlen vollständig, einzelne Anlagen fehlen (A-01)")
+              ("Jahresabschluss", {j: ("voll", "Gesamtzahlen vollständig, einzelne Anlagen fehlen (Anhang A)")
                                    if w[0] == "luecke" else w
                                    for j, w in matrix["Jahresabschluss mit Anlagen"].items()})]
     svg = Svg("Haushalte 2020–2027 und Abschlüsse 2019–2024 liegen vor, der Abschluss 2025 fehlt",
@@ -260,7 +260,7 @@ def a00(con, matrix):
         svg.text(x + 8, ly, "" if len(z) > 1 else z, 11, tf, "middle", 600)
         svg.text(x + 22, ly, lab, 11.5, INK)
         x += 40 + 6.6 * len(lab)
-    svg.quelle("Quelle: Bestandsmatrix A-01 (Anhang A); Ist je Produkt aus der Spalte Ergebnis des Plans zwei Jahre später.")
+    svg.quelle("Quelle: Bestandsmatrix im Anhang A; Ist je Produkt aus der Spalte Ergebnis des Plans zwei Jahre später.")
     speichere("A_datenlage", "A-00", {"uebersicht": {n: {str(j): list(w[j]) for j in jahre} for n, w in zeilen},
                                       "ist_produkt_werte": {str(j): ist[j] for j in ist}}, svg)
 
@@ -657,7 +657,7 @@ def main():
     if FEHLER:
         print("Gegenproben gescheitert:\n  " + "\n  ".join(FEHLER))
         sys.exit(1)
-    print("T20.AB: Daten und Grafiken A-00, A-01, B-00, B-01 … B-11 erzeugt, alle Gegenproben bestanden.")
+    print("T20.AB: Daten und Grafiken A-00, AH-A, B-00, B-01 … B-11 erzeugt, alle Gegenproben bestanden.")
 
 
 if __name__ == "__main__":

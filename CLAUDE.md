@@ -17,6 +17,7 @@ Bei Bedarf: `docs/02_DATENMODELL.md`, `docs/03_ENTSCHEIDUNGEN.md`, `docs/04_QUEL
 - **Vor jedem PR:** `python3 -I scripts/pruefen.py` muss GRÜN sein; Prüfklasse `[A]`–`[D]` in den PR-Titel; neue Generatoren in `GENERATOREN` (`scripts/pruefen.py`) eintragen (`docs/pruefung/QA_SYSTEM.md`).
 - **Steuerungsdateien** (Liste in `STEUERUNG.md` Abschnitt 7): Wer eine ändert, erneuert nach dem Merge die Kopie in `/mnt/project-files/steuerung/` samt `00_STAND.md`.
 - **Gesamtanalyse:** Basis-Startjahr HH 2028 (2027 nur enge Ausnahmen), Zielpfad und Regeln laut `STEUERUNG.md`. Passt ein Auftrag nicht dazu: erst nachfragen, dann arbeiten.
+- **Lesefassungen** (Leser Landrat, Dezernentinnen, Kreistag): neue Teile und neue Versionen an Christian weitgehend aktuell, ein Durchgang der Checkliste in `STEUERUNG.md` Abschnitt 8; Kleines sammeln, kein Feinschliff.
 - **Werte anderer Kreise** nur nach `analysen/vergleichskreise/README.md` verwenden (getrennt von der eigenen DB, nur HH 2026, nie in Modell oder Szenarien). Der Umfang E-007 ist damit durch Christian erweitert (23.12.2026).
 - Ratsinfo (`ratsinfo.saalekreis.de`) nur einzeln und gezielt abrufen, keine ID-Scans.
 - Rollen: Koordinator (Master) vergibt Aufträge; ausführende Threads liefern auf eigenem Branch per PR (E-006).

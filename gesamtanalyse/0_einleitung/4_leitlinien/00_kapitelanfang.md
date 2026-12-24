@@ -6,8 +6,6 @@ status: Entwurf
 quellenstand: teilweise
 ---
 
-*Was hat sich anderswo bewährt?*
-
 ## Kernaussage
 
 Wo Kreise und Städte ihren Haushalt verbessert haben, folgten sie wenigen Leitlinien: erst den Aufwand senken, dann Entgelte anpassen, zuletzt die Umlage; Leistungen mit Rechtsanspruch über Preis, Leistungsform und Dauer steuern; gute Jahre für den Schuldenabbau nutzen. Getragen hat das gute Steuerung: ein beschlossenes Ziel, eine Maßnahmentabelle mit Betrag und Verantwortlichem und regelmäßige Berichte auf vier Ebenen. Hoffen auf Einnahmen, Warten auf das Land und pauschale Sperren tragen nicht.

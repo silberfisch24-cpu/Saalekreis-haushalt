@@ -120,6 +120,7 @@ analysen/risiken/erzeuge_t30.py
 gesamtanalyse/werkzeuge/erzeuge_c_ris.py
 analysen/kostendaempfung/erzeuge_t53.py
 analysen/freiwillig_stufen/erzeuge_t54.py
+analysen/burg_querfurt/erzeuge_t55.py
 """.split()
 # Gesamtanalyse: Generatoren nur in werkzeuge/ (DOKUPRAXIS §5).
 GA_WERKZEUGE = "gesamtanalyse/werkzeuge"

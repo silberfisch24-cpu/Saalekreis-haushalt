@@ -7,7 +7,7 @@ status: Entwurf
 
 ## Kernaussage
 
-Die Kosten der Fachbereiche sind von 2020 bis 2025 um 8,2 % im Jahr gewachsen, von 137,7 auf 204,7 Mio. EUR; der Haushaltsplan nimmt für 2027 bis 2030 nur noch 1,9 % im Jahr an [R].[^q1] Bis 2025 hat die Gewerbesteuer aus Leuna diese Dynamik verdeckt, seit 2026 liegt sie offen. Wachsen die Kosten weiter wie bisher, fehlen 2032 nicht 55, sondern 84 Mio. EUR [M].
+Der Zuschussbedarf der Fachbereiche ist von 2020 bis 2025 um 8,2 % im Jahr gewachsen, von 137,7 auf 204,7 Mio. EUR; der Haushaltsplan nimmt für 2027 bis 2030 nur noch 1,9 % im Jahr an [R].[^q1] Bis 2025 hat die Gewerbesteuer aus Leuna diese Dynamik verdeckt, seit 2026 liegt sie offen. Wachsen die Kosten weiter wie bisher, fehlen 2032 nicht 55, sondern 84 Mio. EUR [M].
 
 ![Die Kosten laufen den Deckungsmitteln davon, der Plan schreibt zu flach fort](grafiken/1-01_1.svg)[^q2]
 

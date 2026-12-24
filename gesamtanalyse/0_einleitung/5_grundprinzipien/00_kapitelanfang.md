@@ -5,8 +5,6 @@ titel: "Teil 5 – Regeln für Maßnahmen: Was zählt als Einsparung?"
 status: Entwurf
 ---
 
-*Nach welchen Regeln rechnen wir?*
-
 ## Kernaussage
 
 Wie stark ein Posten sinken kann, hängt an zwei Dingen: wie fest das Recht ihn bindet und welche Kostenart ihn trägt. Sachkosten freiwilliger Leistungen lassen sich ab 2028 senken, Personal nur langsam über Abgänge, Abschreibungen kurzfristig gar nicht. Alle Steckbriefe in Teil D rechnen nach denselben sechs Regeln, damit sich ihre Ergebnisse addieren lassen.

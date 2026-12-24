@@ -26,6 +26,7 @@
 | T49 | Abschnitt K Klinikum | `gesamtanalyse/K_klinikum/`, `anhang/AH-K_klinikum.md`, `werkzeuge/erzeuge_k.py`; Zeilen in `…/grundlage/eingabe/klinikum_fakten.csv` |
 | T53 | Belegte Kostendämpfung für Pflichtleistungen (dokumentierte Wirkungen anderswo, kein Eingriff ins Modell) | `analysen/kostendaempfung/`, `docs/threads/T53_STATUS.md` |
 | T54 | Freiwillige Leistungen ab 2028 schrittweise senken (Zuschüsse an Dritte, Sachmittel eigener Kultureinrichtungen) | `analysen/freiwillig_stufen/`, `docs/threads/T54_STATUS.md` |
+| T55 | Baumittel und Förderung der Burg Querfurt (Ist und Plan, kein Eingriff ins Modell) | `analysen/burg_querfurt/`, `docs/threads/T55_STATUS.md` |
 | T50 | Teil E: eigene Gebühren (E-ERTR) und übrige Beteiligungen (E-BET) | `gesamtanalyse/E_querschnitt/`, `anhang/AH-E-ERTR…`, `anhang/AH-E-BET…` |
 | T38–T44 | Vergleichsdaten HH 2026: Burgenlandkreis (T38, Schema und Regeln), Mansfeld-Südharz (T39), Anhalt-Bitterfeld (T40), Halle (T41), Salzlandkreis (T42), Harz (T43), Wittenberg (T44) | `analysen/vergleichskreise/` (je Kreis eigener Unterordner, getrennt von der eigenen DB) |
 | T45 | Nahverkehrspläne und Schülerbeförderungssatzungen der elf Landkreise (nur Ist-Stand, Ergebnis für T35) | `analysen/satzungsvergleich_oepnv/` (getrennt von `vergleichskreise/`, eigene Fassungsdaten) |

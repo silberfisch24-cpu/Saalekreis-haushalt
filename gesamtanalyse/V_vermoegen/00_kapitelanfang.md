@@ -8,7 +8,7 @@ quellenstand: original
 
 ## Kernaussage
 
-Der Kreis hat seine Investitionen 2019–2025 zu rund drei Vierteln aus Fördermitteln und Landespauschalen bezahlt; die Netto-Belastung des Ergebnishaushalts blieb deshalb fast gleich [R][^q1]. Ab 2027 steigt die feste Folgelast aus Anlagen und Zinsen bis 2030 um 5,6 Mio. EUR im Jahr (V-01). Schwerer wiegt, was nicht im Plan steht: Der Substanzerhalt ab 2028 fehlt in der Finanzplanung, steckt aber ab 2029 im korrigierten Trend; zusätzlich kommt das Ende der Schulsozialarbeit nach ESF+ mit rund 3 Mio. EUR im Jahr (V-02).
+Der Kreis hat seine Investitionen 2019–2025 zu rund drei Vierteln aus Fördermitteln und Landespauschalen bezahlt; die Netto-Belastung des Ergebnishaushalts blieb deshalb fast gleich [R][^q1]. Ab 2027 steigt die feste Folgelast aus Anlagen und Zinsen bis 2030 um 5,6 Mio. EUR im Jahr (V-01). Schwerer wiegt, was nicht im Plan steht: Der Substanzerhalt ab 2028 fehlt in der Finanzplanung, steckt aber ab 2029 im Trend des Realszenarios; zusätzlich kommt das Ende der Schulsozialarbeit nach ESF+ mit rund 3 Mio. EUR im Jahr (V-02).
 
 ::: grundrechnung Anlagen [^q2]
 kosten: 10,54 | 15,42
@@ -24,7 +24,7 @@ Rechtsbindung: Unterhalt der Kreisstraßen ist Pflicht mit Spielraum; die Gebäu
 
 ## Was das für die Konsolidierung heißt
 
-1. Die korrigierte Planung muss Werterhaltung und Ersatz ab 2028 höher ansetzen als die Finanzplanung (V-02).
+1. Das Realszenario muss Werterhaltung und Ersatz ab 2028 höher ansetzen als die Finanzplanung (V-02).
 2. Die Förderquote ist ein Leistungsziel: Mehr projektbezogene Förderung senkt Kredit, Zins und Netto-Abschreibung zugleich (V-05).
 3. Jede Investition ab 2027 braucht feste Pflichtangaben zu ihren Folgen für Ergebnis, Bilanz und Liquidität (V-05).
 

@@ -13,7 +13,7 @@ Das Konzept beantwortet vier Fragen in fester Reihenfolge: Warum muss der Kreis 
 
 ## Der Weg durch das Dokument
 
-1. **Warum handeln, und mit welchem Ziel?** Teil 1 zeigt die Lücke und die realistische Rechnung, Teil 2 die drei Ziele bis 2032.
+1. **Warum handeln, und mit welchem Ziel?** Teil 1 zeigt die Lücke und das Realszenario, Teil 2 die drei Ziele bis 2032.
 2. **Woran messen wir uns?** Teil 3 enthält, was das Gesetz verlangt und was Aufsicht und Rechnungshof erwarten. Teil 4 enthält, was sich in anderen Kommunen bewährt hat. Über Teil 3 lässt sich nicht verhandeln, von Teil 4 weicht nur ab, wer gute Gründe hat.
 3. **Wie rechnen wir?** Teil 5 nennt die Regeln für Maßnahmen, die wir aus diesem Maßstab ableiten, Teil 6 die Annahmen, mit denen wir rechnen.
 4. **Was ist zu tun?** Teil D prüft jeden Bereich mit Befund, Fragen und Chancen. Am Ende stehen eine Abschlussrechnung, realistisch und im besten Fall, und eine Empfehlung für den Fahrplan auf einer Seite.

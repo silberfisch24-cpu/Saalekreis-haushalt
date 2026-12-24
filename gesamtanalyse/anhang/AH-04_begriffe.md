@@ -8,7 +8,7 @@ status: Entwurf
 
 ## Die wichtigsten Begriffe
 
-- **Korrigierte Planung.** Der Haushaltsplan 2027, aber ab 2028 mit Kosten und Landeszuweisungen, die so wachsen wie 2020 bis 2025, mit den bekannten Leunaer Effekten bei der Kreisumlage und mit Zinsen auf den ganzen Kassenkredit. Sie ist die Rechnung ohne Maßnahmen, an der sich das Konzept misst (Teil 1, Teil 6).
+- **Realszenario (ohne Maßnahmen).** Früher „korrigierte Planung“. Der Haushaltsplan 2027, aber ab 2028 mit Kosten und Landeszuweisungen, die so wachsen wie 2020 bis 2025, ohne belegte Einmaleffekte, mit den bekannten Leunaer Effekten bei der Kreisumlage und mit Zinsen auf den ganzen Kassenkredit. Sie ist die Rechnung ohne Maßnahmen, an der sich das Konzept misst (Teil 1, Teil 6).
 - **Zuschussbedarf.** Was ein Bereich mehr ausgibt, als er selbst einnimmt. Er wird aus den allgemeinen Mitteln bezahlt, vor allem aus Kreisumlage und Schlüsselzuweisungen.
 - **Hebesatzpunkt.** Ein Prozentpunkt mehr Kreisumlage. Er bringt 2028 rund 2,6 Mio. EUR und 2032 rund 3,3 Mio. EUR (Teil 3).
 - **Rechtsbindung.** Wie fest das Recht einen Posten bindet, in drei Stufen: echte Pflicht (ob und wie viel stehen fest), Pflicht mit Spielraum (die Aufgabe steht fest, das Wie gestaltet der Kreis) und freiwillig (Teil 5).

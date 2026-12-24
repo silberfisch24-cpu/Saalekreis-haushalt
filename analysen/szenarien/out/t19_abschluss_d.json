@@ -271,11 +271,18 @@
   "best": 0.02928
  },
  "eine_zaehlweise": {
-  "bezug": "Wachstum des Zuschussbedarfs TH 01–09 nach ILV je Jahr; Rate ab Beginn auf den Zuschussbedarf des Vorjahres nach Realszenario B1-a (vor Beginn B1-a); alle Maßnahmen innerhalb der Rate, kein Sparbündel zusätzlich; Kreisumlage gestuft +4/+4/+7/+7/+10 Punkte ab Beginn; Zins 3 % auf den ganzen Kassenkredit (Regel #466)",
+  "bezug": "Wachstum des Zuschussbedarfs TH 01–09 nach ILV je Jahr; Rate ab Beginn auf den Zuschussbedarf des Vorjahres nach dem Realszenario (Methode B0: B1-a ohne die belegten Einmaleffekte, mit den Prüfungskorrekturen; Entscheidung 24.12.2026); alle Maßnahmen innerhalb der Rate, kein Sparbündel zusätzlich; Kreisumlage gestuft +4/+4/+7/+7/+10 Punkte ab Beginn; Zins 3 % auf den ganzen Kassenkredit (Regel #466)",
   "realszenario_ohne_massnahmen": {
-   "inhalt": "B1-a, ohne Maßnahmen, ohne Kreisumlage; Wachstum Plan 2027 → 2032",
-   "wachstum": 0.0709,
-   "ergebnis_2032": -104.2867
+   "inhalt": "Realszenario nach Methode B0 (Entscheidung 24.12.2026): B1-a ohne Maßnahmen und KU, ohne die belegten Einmaleffekte, mit den Prüfungskorrekturen; Wachstum Plan 2027 → 2032",
+   "wachstum": 0.0576,
+   "ergebnis_2032": -83.6868,
+   "ek_2032": -250.3077,
+   "kk_2032": 289.2564,
+   "herleitung_2032": {
+    "b1a": -104.2867,
+    "ohne_einmaleffekte": -85.2416,
+    "mit_korrekturen": -83.6868
+   }
   },
   "hauptrechnung": {
    "inhalt": "mit allen belegten Maßnahmen (Kapitelposten, Einmaleffekte, Personal-Stopp T25, Übernahmen), mit gestufter Kreisumlage ab 2028; Wachstum Plan 2027 → 2032",
@@ -292,107 +299,463 @@
   },
   "noetig_je_beginn": {
    "2028": {
-    "noetig_ausgleich_2032": 0.0259,
-    "noetig_ek_nie_negativ": 0.021,
+    "noetig_ausgleich_2032": 0.0251,
+    "noetig_ek_nie_negativ": 0.0201,
     "bei_3_5": {
-     "ergebnis_2032": -13.0378,
-     "ek_2032": -49.5376,
-     "ek_min": -49.5376,
+     "ergebnis_2032": -14.1184,
+     "ek_2032": -52.9676,
+     "ek_min": -52.9676,
      "kassenkredit_jahresende": {
-      "2028": 6.4288,
-      "2029": 35.0518,
-      "2030": 54.3196,
-      "2031": 73.5324,
-      "2032": 82.8289
+      "2028": 12.3391,
+      "2029": 41.4756,
+      "2030": 61.4404,
+      "2031": 81.5392,
+      "2032": 91.9163
      },
      "zinsen_kk": {
-      "2028": 0.095,
-      "2029": 0.613,
-      "2030": 1.3208,
-      "2031": 1.8894,
-      "2032": 2.3108
+      "2028": 0.1824,
+      "2029": 0.7953,
+      "2030": 1.5209,
+      "2031": 2.113,
+      "2032": 2.5634
      }
     }
    },
    "2029": {
-    "noetig_ausgleich_2032": 0.0033,
-    "noetig_ek_nie_negativ": -0.0491,
+    "noetig_ausgleich_2032": 0.0074,
+    "noetig_ek_nie_negativ": -0.0319,
     "bei_3_5": {
-     "ergebnis_2032": -36.3161,
-     "ek_2032": -137.4143,
-     "ek_min": -137.4143,
+     "ergebnis_2032": -31.1834,
+     "ek_2032": -113.2527,
+     "ek_min": -113.2527,
      "kassenkredit_jahresende": {
-      "2028": 26.7525,
-      "2029": 66.2745,
-      "2030": 106.3354,
-      "2031": 138.1309,
-      "2032": 170.7056
+      "2028": 27.8073,
+      "2029": 62.6715,
+      "2030": 97.9272,
+      "2031": 124.7592,
+      "2032": 152.2014
      },
      "zinsen_kk": {
-      "2028": 0.3954,
-      "2029": 1.3748,
-      "2030": 2.5509,
-      "2031": 3.6128,
-      "2032": 4.5641
+      "2028": 0.4109,
+      "2029": 1.3371,
+      "2030": 2.3734,
+      "2031": 3.2909,
+      "2032": 4.093
      }
     }
    },
    "2030": {
-    "noetig_ausgleich_2032": -0.0205,
+    "noetig_ausgleich_2032": -0.0108,
     "noetig_ek_nie_negativ": null,
     "bei_3_5": {
-     "ergebnis_2032": -48.1835,
-     "ek_2032": -200.1222,
-     "ek_min": -200.1222,
+     "ergebnis_2032": -38.91,
+     "ek_2032": -160.8264,
+     "ek_min": -160.8264,
      "kassenkredit_jahresende": {
-      "2028": 26.7525,
-      "2029": 86.3916,
-      "2030": 136.7106,
-      "2031": 188.9713,
-      "2032": 233.4135
+      "2028": 27.8073,
+      "2029": 79.3512,
+      "2030": 121.2042,
+      "2031": 164.6064,
+      "2032": 199.7751
      },
      "zinsen_kk": {
-      "2028": 0.3954,
-      "2029": 1.6721,
-      "2030": 3.2971,
-      "2031": 4.813,
-      "2032": 6.2421
+      "2028": 0.4109,
+      "2029": 1.5836,
+      "2030": 2.9639,
+      "2031": 4.2238,
+      "2032": 5.3849
      }
     }
    },
    "2031": {
-    "noetig_ausgleich_2032": -0.0832,
+    "noetig_ausgleich_2032": -0.0639,
     "noetig_ek_nie_negativ": null,
     "bei_3_5": {
-     "ergebnis_2032": -69.4592,
-     "ek_2032": -254.0221,
-     "ek_min": -254.0221,
+     "ergebnis_2032": -56.2404,
+     "ek_2032": -203.5913,
+     "ek_min": -203.5913,
      "kassenkredit_jahresende": {
-      "2028": 26.7525,
-      "2029": 86.3916,
-      "2030": 158.6622,
-      "2031": 221.5955,
-      "2032": 287.3134
+      "2028": 27.8073,
+      "2029": 79.3512,
+      "2030": 139.6742,
+      "2031": 190.0409,
+      "2032": 242.54
      },
      "zinsen_kk": {
-      "2028": 0.3954,
-      "2029": 1.6721,
-      "2030": 3.6215,
-      "2031": 5.6196,
-      "2032": 7.5208
+      "2028": 0.4109,
+      "2029": 1.5836,
+      "2030": 3.2368,
+      "2031": 4.8726,
+      "2032": 6.3928
      }
     }
    }
   }
  },
+ "landeszuweisungen_spruenge": {
+  "inhalt": "Auftragskostenpauschale 413101 und Ergänzungszuweisungen 411104–411106 (Produkt 61111, TH 10), Mio. EUR",
+  "ist": {
+   "2020": {
+    "wert": 27.959,
+    "beleg": "HH2022_E S. 707"
+   },
+   "2021": {
+    "wert": 28.028,
+    "beleg": "HH2023_HP S. 727"
+   },
+   "2022": {
+    "wert": 35.746,
+    "beleg": "HH2024_HP S. 767"
+   },
+   "2023": {
+    "wert": 37.056,
+    "beleg": "HH2025_T1 S. 773"
+   },
+   "2024": {
+    "wert": 46.801,
+    "beleg": "HH2026_T1 S. 769"
+   },
+   "2025": {
+    "wert": 47.928,
+    "beleg": "HH2027_T1 S. 765"
+   }
+  },
+  "spruenge": {
+   "2022": {
+    "brutto": 7.718,
+    "netto": 6.89,
+    "beleg": "HH2023_HP S. 727; HH2024_HP S. 767"
+   },
+   "2024": {
+    "brutto": 9.745,
+    "netto": 9.745,
+    "beleg": "HH2025_T1 S. 773; HH2026_T1 S. 769"
+   }
+  },
+  "trend": {
+   "steigung_je_jahr": 3.828,
+   "plan_2027": 49.209,
+   "wert_2032": 68.35,
+   "anstieg_ist_2025_bis_2032": 20.422,
+   "anstieg_ab_plan_2027": 19.142,
+   "entspricht_spruengen": 2.3,
+   "beleg_plan_2027": "HH2027_T1 S. 765"
+  },
+  "risiko_ein_sprung_bleibt_aus": {
+   "kleiner Sprung": {
+    "sprung": 6.89,
+    "ohne_zins_2032": -6.89,
+    "mit_zins_2032": -7.426
+   },
+   "großer Sprung": {
+    "sprung": 9.745,
+    "ohne_zins_2032": -9.745,
+    "mit_zins_2032": -10.503
+   }
+  },
+  "finanzplan": {
+   "plan_2027": 49.209,
+   "plan_2030": 49.643,
+   "anstieg_2027_bis_2030": 0.434,
+   "je_jahr": 0.145,
+   "beleg": "HH2027_T1 S. 765"
+  }
+ },
+ "realszenario_b0_jahre": {
+  "inhalt": "Realszenario nach Methode B0, ohne Maßnahmen und ohne Kreisumlage, Mio. EUR; Zins 3,0 % auf den ganzen Kassenkredit",
+  "jahre": {
+   "2027": {
+    "ergebnis": -35.02,
+    "ek_jahresende": 89.707,
+    "kk_jahresende": 0.0,
+    "hinweis": "Plan 2027 (Startjahr der Rechnung); Zinsen und Punkte erst ab 2028"
+   },
+   "2028": {
+    "ergebnis": -55.611,
+    "ek_jahresende": 34.096,
+    "kk_jahresende": 27.807,
+    "zinsen_kk_jahresmittel": 0.411,
+    "zinsen_kk_jahresende": 0.834,
+    "kreisumlage_punkte_fuer_ausgleich": 21.7,
+    "punktwert": 2.557
+   },
+   "2029": {
+    "ergebnis": -63.282,
+    "ek_jahresende": -29.187,
+    "kk_jahresende": 79.351,
+    "zinsen_kk_jahresmittel": 1.584,
+    "zinsen_kk_jahresende": 2.381,
+    "kreisumlage_punkte_fuer_ausgleich": 23.8,
+    "punktwert": 2.657
+   },
+   "2030": {
+    "ergebnis": -64.057,
+    "ek_jahresende": -93.244,
+    "kk_jahresende": 139.674,
+    "zinsen_kk_jahresmittel": 3.237,
+    "zinsen_kk_jahresende": 4.19,
+    "kreisumlage_punkte_fuer_ausgleich": 21.2,
+    "punktwert": 3.024
+   },
+   "2031": {
+    "ergebnis": -73.377,
+    "ek_jahresende": -166.621,
+    "kk_jahresende": 209.311,
+    "zinsen_kk_jahresmittel": 5.157,
+    "zinsen_kk_jahresende": 6.279,
+    "kreisumlage_punkte_fuer_ausgleich": 23.4,
+    "punktwert": 3.14
+   },
+   "2032": {
+    "ergebnis": -83.687,
+    "ek_jahresende": -250.308,
+    "kk_jahresende": 289.256,
+    "zinsen_kk_jahresmittel": 7.368,
+    "zinsen_kk_jahresende": 8.678,
+    "kreisumlage_punkte_fuer_ausgleich": 25.7,
+    "punktwert": 3.262
+   }
+  }
+ },
+ "realszenario_b0_regeln": {
+  "regel_ab_2027": {
+   "personal": {
+    "art": "Rate",
+    "wert": 0.05923
+   },
+   "jugend_ohne_personal": {
+    "art": "Rate",
+    "wert": 0.06838,
+    "hinweis": "mit Korrektur Unterhaltsvorschuss (Rückgriff nach Ist, keine Modellersetzung)"
+   },
+   "soziales_ohne_personal": {
+    "art": "Rate",
+    "wert": 0.07199
+   },
+   "uebrige_ohne_personal": {
+    "art": "Betrag je Jahr",
+    "wert": -2.1466
+   }
+  },
+  "einmaleffekte_2032_je_block": {
+   "NS06": 3.665,
+   "NSR": 11.75,
+   "NS07": 2.305
+  },
+  "groesste_einmaleffekte_2032": {
+   "NS06": [
+    [
+     "54711",
+     2025,
+     "Übernahme der StadtLand+-Linien und der Zubringer S 11",
+     2.437
+    ],
+    [
+     "31161",
+     2020,
+     "Grundsicherung im Alter: ungedeckter Betrag nur im Ist 2020",
+     -1.313
+    ],
+    [
+     "31141",
+     2023,
+     "154 Fälle aus der Ukraine (Stichtag August 2023) mal Ausgaben je Fall 2023 (brutto, Jahres",
+     0.783
+    ]
+   ],
+   "NS07": [
+    [
+     "36332",
+     2020,
+     "HH2022_E S. 614, Konto 458300: Auflösung zweifelhafter Forderungen (vorläufiges Ist)",
+     1.333
+    ],
+    [
+     "36341",
+     2020,
+     "Buchung: Inobhutnahme in Einrichtungen bis 2022 bei 36341, seit 2023 bei 36342 (HH2025_T1 ",
+     -0.829
+    ],
+    [
+     "36342",
+     2020,
+     "Umbuchung: bis 2022 bei 36341 gebucht, fehlt hier im Ist 2020; gegengleich bei 36341, im T",
+     0.814
+    ]
+   ],
+   "NSR": [
+    [
+     "54211",
+     2025,
+     "Spitze Straßenunterhaltung (Konto 522100) auf Ist 2024 gesetzt: 16 Fahrbahnerneuerungen un",
+     5.098
+    ],
+    [
+     "24321",
+     2025,
+     "Einzelmaßnahmen am Bau, netto nach Auflösung von Rückstellungen: Sprung 2024 auf 3,17 gege",
+     2.16
+    ],
+    [
+     "57311",
+     2025,
+     "Zuschuss Klinikum (eigenes Kapitel)",
+     2.0
+    ]
+   ]
+  }
+ },
+ "empfindlichkeit_b0": {
+  "inhalt": "Abstand zum Realszenario nach B0 2032 (Ergebnis −83,7) je Variante, ohne Maßnahmen und ohne KU, Mio. EUR; Varianten wie Teil 6",
+  "zeilen": [
+   {
+    "annahme": 4,
+    "variante": "Personal wächst 1 Prozentpunkt schneller",
+    "delta_erg_2032": -5.62,
+    "delta_ek_2032": -15.31
+   },
+   {
+    "annahme": 4,
+    "variante": "Personal wächst 1 Prozentpunkt langsamer",
+    "delta_erg_2032": 5.42,
+    "delta_ek_2032": 14.93
+   },
+   {
+    "annahme": 4,
+    "variante": "Jugendhilfe (TH 07) wächst 1 Prozentpunkt schneller",
+    "delta_erg_2032": -4.55,
+    "delta_ek_2032": -12.2
+   },
+   {
+    "annahme": 4,
+    "variante": "Jugendhilfe (TH 07) wächst 1 Prozentpunkt langsamer",
+    "delta_erg_2032": 4.39,
+    "delta_ek_2032": 11.89
+   },
+   {
+    "annahme": 4,
+    "variante": "Soziales (TH 06) wächst 1 Prozentpunkt schneller",
+    "delta_erg_2032": -2.64,
+    "delta_ek_2032": -6.99
+   },
+   {
+    "annahme": 4,
+    "variante": "alle drei Blöcke 1 Prozentpunkt schneller",
+    "delta_erg_2032": -12.81,
+    "delta_ek_2032": -34.5
+   },
+   {
+    "annahme": 4,
+    "variante": "alle drei Blöcke 1 Prozentpunkt langsamer",
+    "delta_erg_2032": 12.35,
+    "delta_ek_2032": 33.64
+   },
+   {
+    "annahme": 4,
+    "variante": "Trendbasis 2021–2025 statt 2020–2025",
+    "delta_erg_2032": -18.81,
+    "delta_ek_2032": -50.49
+   },
+   {
+    "annahme": 4,
+    "variante": "übrige Bereiche wie Plan statt Trend",
+    "delta_erg_2032": 22.75,
+    "delta_ek_2032": 88.02
+   },
+   {
+    "annahme": 5,
+    "variante": "Einnahmen b: Leuna dauerhaft −20 Mio. Gewerbesteuer",
+    "delta_erg_2032": -8.72,
+    "delta_ek_2032": -25.41
+   },
+   {
+    "annahme": 5,
+    "variante": "Einnahmen c: wie b, übrige Gemeinden −5 %",
+    "delta_erg_2032": -15.33,
+    "delta_ek_2032": -54.17
+   },
+   {
+    "annahme": 6,
+    "variante": "Kreisumlage Leuna ab 2030 5 Mio. höher",
+    "delta_erg_2032": 5.38,
+    "delta_ek_2032": 15.69
+   },
+   {
+    "annahme": 6,
+    "variante": "Kreisumlage Leuna ab 2030 5 Mio. niedriger",
+    "delta_erg_2032": -5.38,
+    "delta_ek_2032": -15.69
+   },
+   {
+    "annahme": 6,
+    "variante": "Kreisumlage Leuna 2028 nach Leunas eigenem Plan",
+    "delta_erg_2032": -0.25,
+    "delta_ek_2032": -8.51
+   },
+   {
+    "annahme": 7,
+    "variante": "Gebühren steigen jährlich um 2 % statt konstant",
+    "delta_erg_2032": 0.91,
+    "delta_ek_2032": 2.64
+   },
+   {
+    "annahme": 11,
+    "variante": "Kassenkreditzins 5 % statt 3 %",
+    "delta_erg_2032": -5.27,
+    "delta_ek_2032": -12.46
+   },
+   {
+    "annahme": 11,
+    "variante": "Kassenkreditzins 2 % statt 3 %",
+    "delta_erg_2032": 2.53,
+    "delta_ek_2032": 6.04
+   },
+   {
+    "annahme": 5,
+    "variante": "Landeszuweisungen wie Plan",
+    "delta_erg_2032": -20.15,
+    "delta_ek_2032": -58.84
+   },
+   {
+    "annahme": 5,
+    "variante": "Landeszuweisungen linear 2020–2025",
+    "delta_erg_2032": 0.0,
+    "delta_ek_2032": 0.0
+   },
+   {
+    "annahme": 5,
+    "variante": "Landeszuweisungen prozentual 2020–2025",
+    "delta_erg_2032": 14.42,
+    "delta_ek_2032": 35.79
+   },
+   {
+    "annahme": 5,
+    "variante": "Landeszuweisungen linear 2018–2025",
+    "delta_erg_2032": -5.64,
+    "delta_ek_2032": -16.58
+   },
+   {
+    "annahme": 5,
+    "variante": "Landeszuweisungen prozentual 2018–2025",
+    "delta_erg_2032": 3.2,
+    "delta_ek_2032": 6.11
+   },
+   {
+    "annahme": 8,
+    "variante": "Investitionen wie im Plan (ohne Bundesmittel statt Krediten)",
+    "delta_erg_2032": -1.28,
+    "delta_ek_2032": -4.84
+   }
+  ]
+ },
  "realszenario_b0_2032": {
-  "ergebnis": -85.242,
-  "ek": -257.29,
-  "kk": 290.581
+  "ergebnis": -83.687,
+  "ek": -250.308,
+  "kk": 289.256
  },
  "ueberleitung_2032": {
   "realistisch": {
-   "start": -104.287,
+   "start": -83.687,
    "zeilen": [
     [
      "Personal-Stopp (T25)",
@@ -411,10 +774,6 @@
      5.336
     ],
     [
-     "belegte Einmaleffekte (Trend bereinigt)",
-     17.72
-    ],
-    [
      "Freiwillige Zuschüsse und Sachmittel stufenweise abbauen (ab Ist 2025)",
      0.264
     ],
@@ -431,22 +790,14 @@
      32.619
     ],
     [
-     "Unterhaltsvorschuss nur über den Kapitelposten (Korrektur der Prüfung)",
-     2.367
-    ],
-    [
-     "Umbuchung Landeserstattung → Auftragskostenpauschale auch im Ist 2020 der Landeszuweisungen (Korrektur der Prüfung)",
-     -0.828
-    ],
-    [
-     "Zinsen auf den Kassenkredit (Rest; mit Haushaltsresten 2025 im Kassenkredit)",
-     5.964
+     "Zinsen auf den Kassenkredit (Rest)",
+     4.622
     ]
    ],
    "ende": -17.125
   },
   "best": {
-   "start": -104.287,
+   "start": -83.687,
    "zeilen": [
     [
      "Personal-Stopp (T25)",
@@ -465,10 +816,6 @@
      9.918
     ],
     [
-     "belegte Einmaleffekte (Trend bereinigt)",
-     17.72
-    ],
-    [
      "Freiwillige Zuschüsse und Sachmittel stufenweise abbauen (ab Ist 2025)",
      0.264
     ],
@@ -485,16 +832,8 @@
      32.619
     ],
     [
-     "Unterhaltsvorschuss nur über den Kapitelposten (Korrektur der Prüfung)",
-     2.367
-    ],
-    [
-     "Umbuchung Landeserstattung → Auftragskostenpauschale auch im Ist 2020 der Landeszuweisungen (Korrektur der Prüfung)",
-     -0.828
-    ],
-    [
-     "Zinsen auf den Kassenkredit (Rest; mit Haushaltsresten 2025 im Kassenkredit)",
-     6.974
+     "Zinsen auf den Kassenkredit (Rest)",
+     5.632
     ]
    ],
    "ende": -4.576

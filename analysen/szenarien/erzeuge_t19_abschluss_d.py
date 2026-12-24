@@ -483,7 +483,7 @@ def zus_extra(j, korr=True):
     return (sum(qa_delta(j).values()) - k1_uvg(j)) if korr and j >= 2028 else 0.0
 
 
-def lauf_real(korr=True, g=None, start=2028, ku=False):
+def lauf_real(korr=True, g=None, start=2028, ku=False, extra=None):
     """Ergebnis, EK, KK, Zinsen je Jahr auf Basis des Realszenarios nach B0. g: Zuschussbedarf ab start höchstens +g je Jahr
     (Basis Vorjahr des Realszenarios, nie über dem Realszenario); ku: Kreisumlage gestuft ab start. Mit korr auch K4 im Kassenkredit."""
     basis = zus_real(start - 1, korr)
@@ -494,7 +494,7 @@ def lauf_real(korr=True, g=None, start=2028, ku=False):
         if g is not None and j >= start:
             z = min(basis * (1 + g) ** (j - start + 1), z)
         pkt = PARAMETER['ku_stufen'][min(j - start, 4)] if ku and j >= start else 0
-        o = M['SZ'][S][j]['Z10X'] - M['SZ'][S][j]['P10'] + pkt * M['punkt'](S, j) - z - zus_extra(j, korr)
+        o = M['SZ'][S][j]['Z10X'] - M['SZ'][S][j]['P10'] + pkt * M['punkt'](S, j) - z - zus_extra(j, korr) + (extra or {}).get(j, 0.0)
         zins[j] = M['zins_kk'](j, mehr, o)
         erg[j] = o - zins[j]
         mehr += M['erg_b0'](j) - erg[j]
@@ -862,16 +862,32 @@ def _regeln_b0():
 
 def _empfindlichkeit_b0():
     """Dieselben Varianten wie Teil 6 (erzeuge_6.py, je Variante genau eine Annahme), gerechnet auf dem Realszenario nach B0:
-    Abstand des Ergebnisses und des EK 2032 zum Realszenario nach B0. Variante mit Mehreinnahme (Gebühren) entfällt."""
+    Abstand des Ergebnisses und des EK 2032 zum Realszenario nach B0. Dazu Landeszuweisungen (Varianten des Modells; die Umbuchung
+    Ist 2020 (K2) gilt für alle Ist-Jahre vor 2022 und geht deshalb in den Ausgangswert jedes Trends ein) und Investitionen wie im Plan."""
     global S
     s_alt, ewb_alt = S, dict(_EWB)
     basis = (RS_B0['ergebnis'][2032], RS_B0['ek'][2032])
     zeilen = []
+    k2 = PARAMETER['qa_korrektur']['K2_umbuchung_ist2020']
+    zuw_ist = dict(M['ZUW_IST'])
     try:
-        for nr, name, aend, s_, extra, leuna in G['VARIANTEN']:
-            if extra is not None:
-                continue
+
+        def zuw(v):
+            def f():
+                M['A']['zuweisung_trend'] = v
+                PARAMETER['qa_korrektur']['K2_umbuchung_ist2020'] = 0.0
+                M['ZUW_IST'].update({a: zuw_ist[a] + (k2 if a < 2022 else 0.0) for a in zuw_ist})
+            return f
+
+        def inv_plan():
+            M['A']['investitionen'] = 'Plan'
+        varianten = list(G['VARIANTEN']) + [(5, f'Landeszuweisungen {v}', zuw(v), 'a', None, None)
+                                            for v in ('wie Plan', *M['ZUW_VARIANTEN'])] + [
+            (8, 'Investitionen wie im Plan (ohne Bundesmittel statt Krediten)', inv_plan, 'a', None, None)]
+        for nr, name, aend, s_, extra, leuna in varianten:
             G['zuruecksetzen']()
+            PARAMETER['qa_korrektur']['K2_umbuchung_ist2020'] = k2
+            M['ZUW_IST'].update(zuw_ist)
             if leuna is not None:
                 M['A']['leuna_ku_ab2030_a'] = G['SICHER']['A']['leuna_ku_ab2030_a'] + leuna
             if aend:
@@ -879,11 +895,13 @@ def _empfindlichkeit_b0():
             M['SZ'] = {x: M['b1'](x, nsr_plan=M.get('_NSR_PLAN', False)) for x in 'abc'}
             S = s_
             _EWB.clear()
-            x = lauf_real()
+            x = lauf_real(extra=extra)
             zeilen.append({'annahme': nr, 'variante': name, 'delta_erg_2032': round(x['ergebnis'][2032] - basis[0], 2),
                            'delta_ek_2032': round(x['ek'][2032] - basis[1], 2)})
     finally:
         S = s_alt
+        PARAMETER['qa_korrektur']['K2_umbuchung_ist2020'] = k2
+        M['ZUW_IST'].update(zuw_ist)
         G['zuruecksetzen']()
         M['SZ'] = {x: M['b1'](x) for x in 'abc'}
         _EWB.clear()

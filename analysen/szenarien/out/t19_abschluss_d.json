@@ -693,6 +693,12 @@
     "delta_ek_2032": -8.51
    },
    {
+    "annahme": 7,
+    "variante": "Gebühren steigen jährlich um 2 % statt konstant",
+    "delta_erg_2032": 0.91,
+    "delta_ek_2032": 2.64
+   },
+   {
     "annahme": 11,
     "variante": "Kassenkreditzins 5 % statt 3 %",
     "delta_erg_2032": -5.27,
@@ -703,6 +709,42 @@
     "variante": "Kassenkreditzins 2 % statt 3 %",
     "delta_erg_2032": 2.53,
     "delta_ek_2032": 6.04
+   },
+   {
+    "annahme": 5,
+    "variante": "Landeszuweisungen wie Plan",
+    "delta_erg_2032": -20.15,
+    "delta_ek_2032": -58.84
+   },
+   {
+    "annahme": 5,
+    "variante": "Landeszuweisungen linear 2020–2025",
+    "delta_erg_2032": 0.0,
+    "delta_ek_2032": 0.0
+   },
+   {
+    "annahme": 5,
+    "variante": "Landeszuweisungen prozentual 2020–2025",
+    "delta_erg_2032": 14.42,
+    "delta_ek_2032": 35.79
+   },
+   {
+    "annahme": 5,
+    "variante": "Landeszuweisungen linear 2018–2025",
+    "delta_erg_2032": -5.64,
+    "delta_ek_2032": -16.58
+   },
+   {
+    "annahme": 5,
+    "variante": "Landeszuweisungen prozentual 2018–2025",
+    "delta_erg_2032": 3.2,
+    "delta_ek_2032": 6.11
+   },
+   {
+    "annahme": 8,
+    "variante": "Investitionen wie im Plan (ohne Bundesmittel statt Krediten)",
+    "delta_erg_2032": -1.28,
+    "delta_ek_2032": -4.84
    }
   ]
  },

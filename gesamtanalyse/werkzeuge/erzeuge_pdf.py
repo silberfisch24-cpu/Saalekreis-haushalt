@@ -436,6 +436,35 @@ def seiten_einleitung():
     return [titelseite] + seiten
 
 
+def seiten_teil(buchstabe):
+    """Lese-PDF eines Buchstabenteils (A, B, …) im Layout der Einleitung: Titelseite mit Inhalt, Kapitelanfang
+    mit Kapitelband, danach jedes Dokument <X>-nn auf neuer Seite (T20.AB, 24.12.2026)."""
+    ordner = next((o for o in GA.glob(f"{buchstabe}_*") if o.is_dir()), None)
+    if ordner is None:
+        raise SystemExit(f"Teil {buchstabe}: kein Ordner gefunden")
+    dateien = ([ordner / "00_kapitelanfang.md"] if (ordner / "00_kapitelanfang.md").exists() else []) + \
+        sorted(ordner.glob(f"{buchstabe}-*.md"))
+    inhalt, seiten, name = [], [], f"Teil {buchstabe}"
+    for i, f in enumerate(dateien):
+        t, h = dokument_lesen(f, band=f"Teil {buchstabe}" if i == 0 else None)
+        if i == 0 and f.name == "00_kapitelanfang.md":
+            name = t
+        else:
+            inhalt.append(t)
+        seiten.append(f'<section class="seite lesen">{h}</section>')
+    from zoneinfo import ZoneInfo
+    stand = datetime.datetime.now(ZoneInfo("Europe/Berlin")).strftime("%d.%m.%Y %H:%M")
+    verz = f"<li><b>{html.escape(name)}</b><ul>" + "".join(f"<li>{html.escape(t)}</li>" for t in inhalt) + "</ul></li>"
+    titelseite = f"""<section class="seite titelseite">
+<div class="eyebrow">Landkreis Saalekreis · Haushaltskonsolidierung 2028–2032</div>
+<h1 class="gross">Gesamtanalyse – {html.escape(name)}</h1>
+<div class="untertitel">Lesefassung, Entwurf, Stand {stand} Uhr · {STAND}</div>
+<h2>Inhalt</h2><ol class="inhalt">{verz}</ol>
+<div class="muster-hinweis">Lesefassung – Weitere Details und Rechenwege stehen in den Quelldateien</div>
+</section>"""
+    return [titelseite] + seiten, name
+
+
 def sonder_dateien(kid):
     """Seiten eines Sonderkapitels (Kopf `id` = kid oder kid-<n>) in D_einzelanalysen/, C_risiken_szenarien/
     oder E_querschnitt/,
@@ -521,6 +550,7 @@ def main():
     ap.add_argument("--einleitung", action="store_true", help="Lese-PDF Einleitung Teil 1–6 und Anhänge")
     ap.add_argument("--nur-html", action="store_true")
     ap.add_argument("--sonder", help="Sonderkapitel Teil C/D/E nach id der ersten Seite, z. B. D07-HZE oder C-RIS")
+    ap.add_argument("--teil", help="Lese-PDF eines Buchstabenteils, z. B. A oder B")
     a = ap.parse_args()
     if a.muster:
         d = GA / "D_einzelanalysen" / "TH05"
@@ -532,6 +562,9 @@ def main():
     elif a.einleitung:
         seiten = seiten_einleitung()
         name, titel = "EINLEITUNG_Teile_1-6_Lesefassung", "Gesamtanalyse – Einleitung Teil 1–6 und Anhänge"
+    elif a.teil:
+        seiten, tname = seiten_teil(a.teil.upper())
+        name, titel = f"TEIL_{a.teil.upper()}_Lesefassung", f"Gesamtanalyse – {tname}"
     elif a.sonder:
         seiten, kopf = seiten_sonder(a.sonder)
         name, titel = f"Sonderkapitel_{a.sonder}", f"Gesamtanalyse – Teil {kopf.get('teil', 'D')}, {kopf.get('titel', a.sonder)}"

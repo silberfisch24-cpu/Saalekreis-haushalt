@@ -21,6 +21,7 @@ import copy
 import csv
 import io
 import runpy
+import json
 import sys
 from pathlib import Path
 
@@ -168,12 +169,15 @@ def rechne_varianten(basis):
 
 # ------------------------------------------------------------------ Prognosefehler der Trendmethode (Rückrechnung)
 def vergleich_plan_real():
-    """Plan fortgeschrieben (B0) gegen Realszenario (B1-a) je Kostenblock, 2027 und 2032, aus t19_szenarien.csv.
+    """Plan fortgeschrieben (B0) gegen Realszenario nach Methode B0 (B0-real, Entscheidung 24.12.2026) je Kostenblock,
+    2027 und 2032, aus t19_szenarien.csv und t19_realszenario_b0.csv.
 
     Kosten positiv in Mio. EUR, Zins Kassenkredit separat, Fehlbetrag negativ. Gegenprobe: Abstand der Ergebnisse
     2032 = Summe der Blockabstände (Kosten, Zins) minus Abstand der Deckungsmittel (allgemeine Deckungsmittel TH 10)."""
-    datei = ROOT / "analysen" / "szenarien" / "out" / "t19_szenarien.csv"
-    zeilen = {(z["szenario"], int(z["jahr"])): z for z in csv.DictReader(datei.open(encoding="utf-8"), delimiter=";")}
+    out_ = ROOT / "analysen" / "szenarien" / "out"
+    zeilen = {(z["szenario"], int(z["jahr"])): z for datei in (out_ / "t19_szenarien.csv", out_ / "t19_realszenario_b0.csv")
+              for z in csv.DictReader(datei.open(encoding="utf-8"), delimiter=";")}
+    lz = json.loads((out_ / "t19_abschluss_d.json").read_text(encoding="utf-8"))["landeszuweisungen_spruenge"]["trend"]
     bloecke = {"personal": "personal", "jugend": "jugend_ohne_personal", "soziales": "soziales_ohne_personal",
                "uebrige": "uebrige_ohne_personal"}
     def wert(sz, j, spalte):
@@ -182,35 +186,36 @@ def vergleich_plan_real():
     aus = {}
     for name, spalte in bloecke.items():
         aus[name] = {"plan_2027": r(wert("B0", 2027, spalte), 1), "plan_2032": r(wert("B0", 2032, spalte), 1),
-                     "real_2032": r(wert("B1-a", 2032, spalte), 1)}
+                     "real_2032": r(wert("B0-real", 2032, spalte), 1)}
     aus["zins_kassenkredit"] = {"plan_2027": 0.0, "plan_2032": r(wert("B0", 2032, "zins_kassenkredit"), 1),
-                                "real_2032": r(wert("B1-a", 2032, "zins_kassenkredit"), 1)}
+                                "real_2032": r(wert("B0-real", 2032, "zins_kassenkredit"), 1)}
     aus["deckungsmittel_th10"] = {"plan_2027": r(wert("B0", 2027, "deckungsmittel_th10"), 1),
                                   "plan_2032": r(wert("B0", 2032, "deckungsmittel_th10"), 1),
-                                  "real_2032": r(wert("B1-a", 2032, "deckungsmittel_th10"), 1)}
+                                  "real_2032": r(wert("B0-real", 2032, "deckungsmittel_th10"), 1)}
     aus["darin_kreisumlage"] = {"plan_2027": r(wert("B0", 2027, "kreisumlage"), 1), "plan_2032": r(wert("B0", 2032, "kreisumlage"), 1),
-                                "real_2032": r(wert("B1-a", 2032, "kreisumlage"), 1)}
+                                "real_2032": r(wert("B0-real", 2032, "kreisumlage"), 1)}
     aus["darin_landeszuweisungen"] = {"plan_2027": r(M["ZUW_PLAN"][2027], 1), "plan_2032": r(M["ZUW_PLAN"][2032], 1),
-                                      "real_2032": r(M["ZUW_PLAN"][2032] + M["zuw_zusatz"](2032), 1),
+                                      "real_2032": r(lz["wert_2032"] + 1e-9, 1),
                                       "hinweis": "Auftragskostenpauschale und Ergänzungszuweisungen (61111.413101, 411104–411106; "
-                                                 "HH2027_T1 S. 765); real: Plan 2027 + linearer Ist-Trend 2020–2025 [M]"}
+                                                 "HH2027_T1 S. 765); real: Plan 2027 + linearer Ist-Trend 2020–2025, "
+                                                 "Ist 2020 korrigiert (T19 landeszuweisungen_spruenge) [M]"}
     aus["darin_entlastung_bundesmittel"] = {"plan_2027": 0.0, "plan_2032": 0.0, "real_2032": r(M["inv"](2032), 1),
                                             "hinweis": "freie Bundesmittel 23,9 statt Investitionskredite: Zins und Abschreibung "
                                                        "(T31 V-06, T19 S4d) [M]"}
     aus["fehlbetrag"] = {"plan_2027": r(-wert("B0", 2027, "ergebnis"), 1), "plan_2032": r(-wert("B0", 2032, "ergebnis"), 1),
-                         "real_2032": r(-wert("B1-a", 2032, "ergebnis"), 1)}
-    kosten = sum(wert("B1-a", 2032, s) - wert("B0", 2032, s) for s in bloecke.values())
-    kosten += wert("B1-a", 2032, "zins_kassenkredit") - wert("B0", 2032, "zins_kassenkredit")
-    deckung = wert("B1-a", 2032, "deckungsmittel_th10") - wert("B0", 2032, "deckungsmittel_th10")
-    abstand = wert("B0", 2032, "ergebnis") - wert("B1-a", 2032, "ergebnis")
+                         "real_2032": r(-wert("B0-real", 2032, "ergebnis"), 1)}
+    kosten = sum(wert("B0-real", 2032, s) - wert("B0", 2032, s) for s in bloecke.values())
+    kosten += wert("B0-real", 2032, "zins_kassenkredit") - wert("B0", 2032, "zins_kassenkredit")
+    deckung = wert("B0-real", 2032, "deckungsmittel_th10") - wert("B0", 2032, "deckungsmittel_th10")
+    abstand = wert("B0", 2032, "ergebnis") - wert("B0-real", 2032, "ergebnis")
     pruefe("Vergleich Plan/Real 2032: Abstand = Kosten − Deckungsmittel", abs(abstand - (kosten - deckung)) < 0.05,
            f"{abstand:.3f} gegen {kosten - deckung:.3f}")
     # ohne Deckungsmittel: Mehrkosten des Realszenarios 2028–2030 (Vergleich mit früheren Planabweichungen, Anhang 3 D)
-    aus["mehrkosten_ohne_deckung"] = {j: r(sum(wert("B1-a", j, s) - wert("B0", j, s) for s in bloecke.values())
-                                          + wert("B1-a", j, "zins_kassenkredit") - wert("B0", j, "zins_kassenkredit"), 1)
+    aus["mehrkosten_ohne_deckung"] = {j: r(sum(wert("B0-real", j, s) - wert("B0", j, s) for s in bloecke.values())
+                                          + wert("B0-real", j, "zins_kassenkredit") - wert("B0", j, "zins_kassenkredit"), 1)
                                       for j in (2028, 2029, 2030)}
     aus["abstand_2032"] = r(abstand, 1)
-    aus["quelle"] = "analysen/szenarien/out/t19_szenarien.csv (B0 Plan fortgeschrieben, B1-a Realszenario)"
+    aus["quelle"] = "analysen/szenarien/out/t19_szenarien.csv (B0 Plan fortgeschrieben) und t19_realszenario_b0.csv (B0-real Realszenario)"
     return aus
 
 

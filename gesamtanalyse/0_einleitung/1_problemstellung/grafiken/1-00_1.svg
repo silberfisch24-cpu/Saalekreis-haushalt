@@ -49,16 +49,16 @@
 <circle cx="558.6" cy="186.4" r="3" fill="#ffffff" stroke="#6e7b77" stroke-width="2"/>
 <circle cx="640.0" cy="210.3" r="3" fill="#ffffff" stroke="#6e7b77" stroke-width="2"/>
 <text x="648.0" y="214.3" font-size="11.5" fill="#6e7b77" text-anchor="start" font-weight="600">Plan −149,3</text>
-<polyline points="70.0,73.8 151.4,90.4 232.9,105.8 314.3,132.1 395.7,163.3 477.1,196.6 558.6,235.7 640.0,281.4" fill="none" stroke="#c84f00" stroke-width="2.5" stroke-dasharray="6 4"/>
+<polyline points="70.0,73.8 151.4,90.4 232.9,105.8 314.3,130.1 395.7,157.8 477.1,185.8 558.6,217.9 640.0,254.5" fill="none" stroke="#c84f00" stroke-width="2.5" stroke-dasharray="6 4"/>
 <circle cx="70.0" cy="73.8" r="3" fill="#c84f00"/>
 <circle cx="151.4" cy="90.4" r="3" fill="#c84f00"/>
 <circle cx="232.9" cy="105.8" r="3" fill="#c84f00"/>
-<circle cx="314.3" cy="132.1" r="3" fill="#c84f00"/>
-<circle cx="395.7" cy="163.3" r="3" fill="#c84f00"/>
-<circle cx="477.1" cy="196.6" r="3" fill="#c84f00"/>
-<circle cx="558.6" cy="235.7" r="3" fill="#c84f00"/>
-<circle cx="640.0" cy="281.4" r="3" fill="#c84f00"/>
-<text x="648.0" y="285.4" font-size="11.5" fill="#c84f00" text-anchor="start" font-weight="600">korrigiert −311,7</text>
+<circle cx="314.3" cy="130.1" r="3" fill="#c84f00"/>
+<circle cx="395.7" cy="157.8" r="3" fill="#c84f00"/>
+<circle cx="477.1" cy="185.8" r="3" fill="#c84f00"/>
+<circle cx="558.6" cy="217.9" r="3" fill="#c84f00"/>
+<circle cx="640.0" cy="254.5" r="3" fill="#c84f00"/>
+<text x="648.0" y="258.5" font-size="11.5" fill="#c84f00" text-anchor="start" font-weight="600">korrigiert −250,3</text>
 <line x1="70.0" y1="145.0" x2="640.0" y2="145.0" stroke="#17211f" stroke-width="1.5"/>
 <text x="76.0" y="160.0" font-size="11" fill="#17211f" text-anchor="start">Überschuldung unter 0</text>
 <text x="70.0" y="63.8" font-size="11.5" fill="#17211f" text-anchor="middle" font-weight="600">162,8</text>

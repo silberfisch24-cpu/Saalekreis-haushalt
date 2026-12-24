@@ -20,4 +20,4 @@ Teil 6 legt offen, worauf die Zahlen der Teile 1 und 2 stehen, und zeigt, wie em
 
 > **Beispiel Musikschulen.** Gerechnet wird realistisch mit 40 % Kostendeckung durch Entgelte, im besten Fall mit 50 %, erreicht in fünf Stufen bis 2032. Das ist eine Maßnahme; die korrigierte Planung ohne Maßnahmen enthält sie nicht.
 
-[^1]: Modellrechnung [M] auf Basis HH 2027 (HH2027_T1) und Ist 2020–2025 der Teilergebnispläne; je Balken wird genau eine Annahme verändert, Bezug ist die korrigierte Planung ohne Maßnahmen (Ergebnis 2032 −104,3 Mio. EUR).
+[^1]: Modellrechnung [M] auf Basis HH 2027 (HH2027_T1) und Ist 2020–2025 der Teilergebnispläne; je Balken wird genau eine Annahme verändert, Bezug ist das Realszenario ohne Maßnahmen (Ergebnis 2032 −83,7 Mio. EUR).

@@ -7,7 +7,7 @@ status: Entwurf
 
 ## Kernaussage
 
-Jeder der üblichen Einwände hat einen wahren Kern, aber keiner erklärt mehr als einen kleinen Teil der Lücke von 76,0 Mio. EUR im Jahr 2030 [M]. Auch pauschale Kürzungen und Nullrunden tragen nicht. Der Weg ist ein dauerhaft gebremstes Wachstum des Zuschussbedarfs, angesetzt bei den eigenen Ausgaben [E].
+Jeder der üblichen Einwände hat einen wahren Kern, aber keiner erklärt mehr als einen kleinen Teil der Lücke von 64,1 Mio. EUR im Jahr 2030 [M]. Auch pauschale Kürzungen und Nullrunden tragen nicht. Der Weg ist ein dauerhaft gebremstes Wachstum des Zuschussbedarfs, angesetzt bei den eigenen Ausgaben [E].
 
 ## Befund
 
@@ -26,8 +26,8 @@ Wohin das Konzept führen soll, legt Teil 2 fest.
 
 ### Rechenweg
 
-- Ist besser als Plan: Jahresergebnisse Ist gegen Plan 2019–2025, Mittel 11,7 Mio. EUR (Jahresabschlüsse); 76,0 − 11,7 ≈ 64 Mio. EUR [M].
-- Hebesatzpunkt: 1 % von 287,3 Mio. EUR Umlagegrundlagen 2027 (HH2027_ANL3 S. 3), fortgeschrieben, 2032 rund 3,26 Mio. EUR; 104,3 / 3,26 ≈ 32 Punkte [M].
+- Ist besser als Plan: Jahresergebnisse Ist gegen Plan 2019–2025, Mittel 11,7 Mio. EUR (Jahresabschlüsse); 64,1 − 11,7 ≈ 52 Mio. EUR [M].
+- Hebesatzpunkt: 1 % von 287,3 Mio. EUR Umlagegrundlagen 2027 (HH2027_ANL3 S. 3), fortgeschrieben, 2032 rund 3,26 Mio. EUR; 83,7 / 3,26 ≈ 26 Punkte [M].
 - 10 %: 0,10 × 236,3 Mio. EUR Zuschussbedarf 2027 = 23,6; Zuwachs bei 8,2 %: 19,5 Mio. EUR im Jahr [R]. Dämpfung: 333,4 (korrigiert 2032) − 236,3 × 1,035⁵ = 52,8 Mio. EUR [M].
 - Personal 2020–2025: 55,3 → 73,8 Mio. EUR, 5,9 % je Jahr [R].
 

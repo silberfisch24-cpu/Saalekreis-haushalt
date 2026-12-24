@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 466" width="760" height="466" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12" role="img" aria-labelledby="t d">
 <title id="t">Haushalte 2020–2027 erfasst, 2021/2022 je Produkt abgeleitet</title>
-<desc id="d">Matrix Datenbestand je Haushaltsjahr 2019–2027 und Unterlage: direkt aus dem beschlossenen Dokument, abgeleitet, lückenhaft, fehlt. Quelle: db/haushalt_2020–2026.sqlite, db/haushalt.sqlite (2027), data/ja/ja_eckwerte.csv, raw/pdf, data/texte; Erfassungsberichte data/hh2020–hh2023, data/ja/README.md. Stand 21.12.2026.</desc>
+<desc id="d">Matrix Datenbestand je Haushaltsjahr 2019–2027 und Unterlage: direkt aus dem beschlossenen Dokument, abgeleitet, lückenhaft, fehlt. Quelle: eigene Auswertung der Haushaltsdaten 2020–2027 und der Jahresabschlüsse 2019–2024.</desc>
 <rect width="760" height="466" fill="#ffffff"/>
 <text x="249.0" y="60.0" font-size="12" fill="#17211f" text-anchor="middle" font-weight="600">2019</text>
 <text x="307.0" y="60.0" font-size="12" fill="#17211f" text-anchor="middle" font-weight="600">2020</text>

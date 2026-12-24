@@ -197,8 +197,7 @@ def a01(con):
         svg.text(x + 8, ly, "" if len(z) > 1 else z, 11, tf, "middle", 600)
         svg.text(x + 22, ly, lab, 11.5, INK)
         x += 40 + 6.6 * len(lab)
-    svg.quelle("Quelle: db/haushalt_2020–2026.sqlite, db/haushalt.sqlite (2027), data/ja/ja_eckwerte.csv, raw/pdf, data/texte;",
-               "Erfassungsberichte data/hh2020–hh2023, data/ja/README.md. Stand 21.12.2026.")
+    svg.quelle("Quelle: eigene Auswertung der Haushaltsdaten 2020–2027 und der Jahresabschlüsse 2019–2024.")
     speichere("A_datenlage", "AH-A", {"matrix": {n: {str(j): list(w[j]) for j in jahre} for n, w in zeilen},
                                       "werte_je_ebene": {str(j): ebenen[j] for j in ebenen}}, svg)
     return {n: w for n, w in zeilen}

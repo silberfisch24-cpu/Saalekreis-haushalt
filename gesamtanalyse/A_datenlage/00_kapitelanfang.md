@@ -8,7 +8,7 @@ anhang: AH-A
 
 ## Kernaussage
 
-Die Analyse stützt sich auf die beschlossenen Haushalte 2020 bis 2027 und die Jahresabschlüsse 2019 bis 2024. Der Plan 2027 ist rechnerisch richtig, aber nicht unbedingt realistisch; Entwicklungen misst die Analyse deshalb am Ist. Für die Aussage zur Konsolidierung fehlen vor allem verlässliche Angaben, wie stark das Land seine Zuweisungen erhöht, Angaben zur Steuerkraft Leunas, der Jahresabschluss 2025 und die Verträge mit den Verkehrsunternehmen.
+Die Analyse stützt sich auf die beschlossenen Haushalte 2020 bis 2027 und die Jahresabschlüsse 2019 bis 2024. Der Plan 2027 ist rechnerisch richtig, aber nicht unbedingt realistisch; Entwicklungen misst die Analyse deshalb am Ist. Für die Aussage zur Konsolidierung fehlen vor allem verlässliche Angaben, wie stark das Land seine Zuweisungen erhöht, geprüfte Zahlen zur Gewerbesteuer Leunas, der Jahresabschluss 2025 und die Verträge mit den Verkehrsunternehmen.
 
 ## 1. Worauf stützt sich die Analyse?
 
@@ -20,7 +20,7 @@ Für 2021 und 2022 enthalten die beschlossenen Pläne keine Werte je Produkt. Di
 
 ## 2. Wie sicher sind die Zahlen?
 
-- **Der Plan 2027 ist rechnerisch richtig.** Alle Werte des Ergebnis- und Finanzplans sind nachgerechnet, ohne Abweichung. Das sagt nichts darüber, ob die Ansätze realistisch sind. Fehler finden sich nur in Nebenrechnungen, Kennzahlen und Texten, etwa zwei verschiedene Rücklagen für den Beginn 2027 (19,7 und 24,6 Mio. EUR); die Verwaltung hat den höheren Wert als Fehler bestätigt.[^q4] Den Haushalt 2027 hat der Kreistag am 09.12.2026 laut Presse mit den Summen der Vorlage beschlossen; die Analyse nutzt die Vorlage, weil Beschluss und Niederschrift noch nicht veröffentlicht sind.[^q9]
+- **Der Plan 2027 ist rechnerisch richtig.** Alle Werte des Ergebnis- und Finanzplans sind nachgerechnet, ohne Abweichung. Das sagt nichts darüber, ob die Ansätze realistisch sind. Fehler finden sich nur in Nebenrechnungen, Kennzahlen und Texten, etwa zwei verschiedene Rücklagen für den Beginn 2027 (19,7 und 24,6 Mio. EUR); die Verwaltung hat den höheren Wert als Fehler bestätigt.[^q4] Den Haushalt 2027 hat der Kreistag am 09.12.2026 beschlossen, laut Presse mit den Summen der Vorlage; die Analyse nutzt die Vorlage.[^q9]
 - **Maßstab ist das Ist.** Die Analyse übernimmt den Plan 2027 als Ausgangspunkt und schreibt ihn mit der Entwicklung des Ist 2020 bis 2025 fort. Das Ist 2025 ist vorläufig, bis der Jahresabschluss 2025 festgestellt ist. Alle Werte für 2028 bis 2032 sind Modellrechnungen nach den Annahmen in Teil 6, keine Prognosen.[^q5]
 - **Ein Begriff, eine Größe.** Zuschussbedarf heißt in allen Teilen: was ein Teilhaushalt nach Abzug seiner Erträge aus allgemeinen Deckungsmitteln braucht, mit Personal und internen Leistungen.[^q6]
 
@@ -29,10 +29,9 @@ Für 2021 und 2022 enthalten die beschlossenen Pläne keine Werte je Produkt. Di
 | Was fehlt | Folge für die Aussage zur Konsolidierung | Bitte an die Verwaltung |
 |---|---|---|
 | Angaben, wie stark das Land seine Zuweisungen erhöht | Die Analyse schreibt Auftragskostenpauschale und Ergänzungszuweisungen nach dem Trend fort (+3,8 Mio. EUR im Jahr); der Finanzplan rechnet fast ohne Anstieg. Ein ausbleibender Sprung kostet 2032 rund 7 bis 10 Mio. EUR.[^q8] | Mitteilen, welche Änderungen des Finanzausgleichs bekannt sind. |
-| Unterlagen der Stadt Leuna (Abschlüsse, aktueller Plan) | Die Analyse nimmt an, dass Leuna ab 2030 wieder rund 23 Mio. EUR Kreisumlage im Jahr zahlt. 5 Mio. EUR mehr oder weniger ändern das Ergebnis 2032 um gut 5 Mio. EUR.[^q7] | Den Stand zur Steuerkraft Leunas mitteilen, soweit bekannt. |
+| Geprüfte Zahlen zur Gewerbesteuer der Stadt Leuna (Ist 2021, 2023, 2025, Abschlüsse ab 2021) | Die Pläne Leunas liegen vor, ihre Ist-Werte sind ungeprüft. Die Analyse nimmt an, dass Leuna ab 2030 wieder rund 23 Mio. EUR Kreisumlage im Jahr zahlt. 5 Mio. EUR mehr oder weniger ändern das Ergebnis 2032 um gut 5 Mio. EUR.[^q7] | Den Stand zur Steuerkraft Leunas mitteilen, soweit bekannt. |
 | Jahresabschluss 2025 | Das Ist 2025 ist der letzte Punkt jedes Trends. Weicht der Abschluss vom vorläufigen Ist ab, verschieben sich die Trends und damit die Lücke 2032. | Den Abschluss bereitstellen, sobald er festgestellt ist (erwartet Anfang 2027). |
 | Verträge und Kosten der Verkehrsunternehmen Personennahverkehrsgesellschaft Merseburg-Querfurt (PNVG) und Omnibusbetrieb Saalekreis (OBS) | Einsparungen dort lassen sich nicht belegen und bleiben in Teil D offen. | Verträge und Kostenaufstellungen bereitstellen. |
-| Jahresrechnungsstatistik des Landes | Kein Vergleich mit allen Landkreisen je Einwohner. Vergleiche mit sechs Landkreisen und der Stadt Halle stützen sich nur auf deren Pläne 2026. | Mitteilen, ob Vergleichsringe oder Kennzahlen des Landkreistags vorliegen. |
 
 Nachweise, die vollständige Übersicht je Unterlage und Jahr sowie die Fehler im Planwerk stehen in Anhang A.
 
@@ -44,4 +43,4 @@ Nachweise, die vollständige Übersicht je Unterlage und Jahr sowie die Fehler i
 [^q6]: Ergebnisplan Zeile 25 nach interner Leistungsverrechnung, Teilhaushalte 01–09.
 [^q7]: Teil 6, Annahme 3.
 [^q8]: Teil 6, Annahme 2; HH2027_T1 S. 765.
-[^q9]: HH2027_T1 S. 9 (Vorlage BV 062/2026: Aufwendungen 515.281.700, Erträge 480.261.800 EUR); Presse: H@llAnzeiger vom 10.12.2026.
+[^q9]: Beschluss 177-20/26, Amtsblatt Saalekreis 56/2026 S. 3; HH2027_T1 S. 9 (Aufwendungen 515.281.700, Erträge 480.261.800 EUR); H@llAnzeiger vom 10.12.2026.

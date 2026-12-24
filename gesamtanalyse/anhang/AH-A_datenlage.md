@@ -18,7 +18,7 @@ Der Anhang belegt Teil A: welche Unterlage für welches Jahr in welcher Güte vo
 - **Abgeleitet:** Wert liegt vor, stammt aber nicht aus dem beschlossenen Dokument des Jahres. Werte je Produkt 2021 kommen aus dem Entwurf des Haushalts 2022, die Werte 2022 aus der Vorjahresspalte des Haushalts 2023; Kennzahlen 2021 und 2022 aus den Entwürfen 2021 und 2022. Die Summen je Teilhaushalt stimmen mit den Beschlüssen überein.[^q2]
 - **Lückenhaft:** Ein Teil fehlt. Für 2020 gibt es keinen eigenen Jahresabschluss; der Abschluss 2020/2021 enthält Bilanz und Rechenschaftsbericht 2020, die Anlagen 3 bis 5 nur für 2021. Im Abschluss 2024 ist Anlage 5 (übertragene Ermächtigungen) zu unscharf gedruckt, um sie zu übernehmen. Die Verwaltungstexte 2024 umfassen nur den Vorbericht.[^q3]
 - **Vorläufig:** Das Ist 2025 steht vor dem Jahresabschluss.
-- **Haushalt 2027:** Erfasst ist die Vorlage BV 062/2026. Der Kreistag hat sie am 09.12.2026 laut Presse mit denselben Summen beschlossen; Beschluss und Niederschrift sind noch nicht veröffentlicht, Verschiebungen innerhalb des Plans deshalb nicht ausgeschlossen.
+- **Haushalt 2027:** Erfasst ist die Vorlage BV 062/2026. Der Kreistag hat den Haushalt am 09.12.2026 beschlossen (Amtsblatt 56/2026 S. 3), laut Presse mit denselben Summen. Der beschlossene Plan und die Genehmigung sind noch nicht veröffentlicht; Verschiebungen innerhalb des Plans sind deshalb nicht ausgeschlossen.
 - **Fehlt:** 2019 liegt nur der Jahresabschluss vor; der Jahresabschluss 2025 ist aufgestellt, aber noch nicht festgestellt.[^q4]
 
 Das Ist je Produkt steht in der Spalte „Ergebnis“ des Plans zwei Jahre später: 2018 im Plan 2020, 2021 bis 2025 in den Plänen 2023 bis 2027. Für 2019 und 2020 stammt es aus den Entwürfen der Pläne 2021 und 2022, weil die Beschlüsse keine Produktpläne enthalten. Im Entwurf 2022 steht der ÖPNV noch im Teilhaushalt 04, im Beschluss in 06; Vergleiche der Teilhaushalte 04 und 06 beginnen deshalb mit dem Ist 2020 in der Zuordnung des Beschlusses.[^q5]
@@ -67,7 +67,9 @@ Dieser Teil sammelt Begriffe und Lücken, die die Aussage zur Konsolidierung nic
 
 - **Begriffe.** Ist: Jahresabschluss (2019–2024), 2025 das vorläufige „Ergebnis“ im Plan 2027. Rücklage: frei verfügbarer Teil der Rücklage aus Überschüssen, wie in den Vorberichten, nicht die Bilanzposition (Bilanz Ende 2024 73,0 Mio. EUR, davon für den Ausgleich verfügbar 31,2 Mio. EUR). Plan: Satzung; „Plan mit Nachtrag“ nur, wo genannt. Der Vorbericht rechnet je Amt ohne Personal, Abschreibungen und interne Leistungen; Aussagen „weniger Zuschuss“ gelten dort oft nur ohne Personal.[^q10]
 - **Vergleichsdaten.** Werte anderer Kreise stammen aus deren Haushalten 2026 (beschlossene Pläne; beim Burgenlandkreis und bei Anhalt-Bitterfeld der Entwurf mit eingearbeiteten Änderungen, abgeglichen mit der beschlossenen Satzung), werden getrennt geführt und nur Ansatz 2026 gegen Ansatz 2026 verglichen; sie gehen nie in das Modell des Saalekreises ein.
-- **Weitere fehlende Unterlagen.** Niederschriften des Finanzausschusses ab August 2026. Im Haushalt 2024 sind die Zeitreihen des Vorberichts und die Jugendhilfe-Tabellen S. 74, 76 und 81 nur als Bild gedruckt und noch nicht übernommen.
+- **Leuna.** Vorliegend: Haushaltspläne 2022/23, 2024/25 und 2026/27, Satzung 2026/27, Hebesatzsatzung, 1. Nachtrag 2026. Gewerbesteuer laut Vorberichten: Ergebnis 2020 34,8, 2022 64,8, 2024 71,6 Mio. EUR; Plan 2025 51,2, 2026 16,6, 2027 20,3 Mio. EUR. Es fehlen Ist 2021, 2023, 2025 und geprüfte Abschlüsse ab 2021.[^q11]
+- **Jahresrechnungsstatistik des Landes** (Statistisches Landesamt, 6L202) liegt für 2019 bis 2024 vor; ein Vergleich aller Landkreise je Einwohner ist damit möglich, aber noch nicht ausgewertet.
+- **Weitere fehlende Unterlagen.** Niederschriften des Finanzausschusses vom 25.08., 13.10. und 24.11.2026 (nicht öffentlich). Im Haushalt 2024 sind die Zeitreihen des Vorberichts und die Jugendhilfe-Tabellen S. 74, 76 und 81 nur als Bild gedruckt und noch nicht übernommen.
 
 [^q1]: Haushaltspläne 2020–2027, Jahresabschlüsse 2019–2024, Genehmigungsverfügungen 2020–2026, Verwaltungstexte der Pläne.
 [^q2]: HH2022_E S. 261–709; HH2023_HP; HH2021_E; HH2021_T1; HH2022_HP S. 112.
@@ -79,3 +81,4 @@ Dieser Teil sammelt Begriffe und Lücken, die die Aussage zur Konsolidierung nic
 [^q8]: REG_2020_2021_JA_Jahresabschluss S. 13; REG_2023_JA_Jahresabschluss S. 12.
 [^q9]: Genehmigungsverfügungen LVwA: HH 2021 S. 2–3, HH 2022 S. 3, HH 2023 S. 4, HH 2024 S. 2, HH 2025 S. 3, HH 2026 S. 3–4.
 [^q10]: HH2027_T1 S. 19, 92, 120; REG_2024_JA_Jahresabschluss S. 26.
+[^q11]: Haushaltspläne der Stadt Leuna 2022/23 S. 68, 2024/25 S. 38, 2026/27 S. 40 (Ergebnisse); Pläne 2025–2027 ebd.

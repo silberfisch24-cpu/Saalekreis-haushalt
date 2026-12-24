@@ -813,6 +813,33 @@ def _rs_jahre():
 
 
 RS_JAHRE = _rs_jahre()
+
+
+def _rs_csv():
+    """Zeilen wie t19_szenarien.csv (Szenario „B0-real“): Blöcke aus B1-a, Einmaleffekte je Block heraus, K1 in TH 07,
+    K2 bei den Deckungsmitteln, Zinsen aus dem Realszenario nach B0. Prüft, dass die Zeile das Ergebnis trifft."""
+    zeilen = []
+    for j in range(2026, 2033):
+        d = M['SZ'][S][j]
+        if j < 2028:
+            zeilen.append(['B0-real', j, *(round(d[k], 3) for k in ('PERS', 'NS07', 'NS06', 'NSR', 'Z10X', 'KU', 'ZINS', 'ERG')), 'F'])
+            continue
+        ew = {b: _EWB[b][0][j] if b in _EWB else 0.0 for b in ('NS07', 'NS06', 'NSR')}
+        k2 = zus_extra(j)
+        ns07, ns06, nsr = d['NS07'] + ew['NS07'] - k1_uvg(j), d['NS06'] + ew['NS06'], d['NSR'] + ew['NSR']
+        z10 = d['Z10X'] - k2
+        zins, erg = RS_B0['zins'][j], RS_B0['ergebnis'][j]
+        assert abs(-d['PERS'] + ns07 + ns06 + nsr + z10 - zins - erg - (-d['PERS'] + d['NS07'] + d['NS06'] + d['NSR'] + d['Z10X'] - d['ZINS'] - d['ERG'])) < 1e-6, j
+        zeilen.append(['B0-real', j, round(d['PERS'], 3), round(ns07, 3), round(ns06, 3), round(nsr, 3), round(z10, 3), round(d['KU'], 3),
+                       round(zins, 3), round(erg, 3), 'R'])
+    return zeilen
+
+
+with open(os.path.join(OUT, 't19_realszenario_b0.csv'), 'w', encoding='utf-8', newline='') as _fh:
+    _cw = csv.writer(_fh, delimiter=';')
+    _cw.writerow(['szenario', 'jahr', 'personal', 'jugend_ohne_personal', 'soziales_ohne_personal', 'uebrige_ohne_personal',
+                  'deckungsmittel_th10', 'kreisumlage', 'zins_kassenkredit', 'ergebnis', 'kennzeichnung'])
+    _cw.writerows(_rs_csv())
 _sub = {fl: _diff(SUBSTANZ, fl) for fl in ('realistisch', 'best')}
 _rn = {k_: _diff(d_, 'realistisch') for k_, d_ in RAHMEN_NICHT.items()}
 SP_FEST = [(n_, lo, hi, v) for n_, lo, hi, v in PARAMETER['spanne_qa']] + [

@@ -14,13 +14,13 @@ status: vorläufig abgeschlossen
 | Kosten und Landeszuweisungen wie im Ist, Kassenkreditzins, Leuna 2028 | ja | hoch | 29,1 | – |
 | Tarif oder Zins auf Kassenkredit 1 Punkt höher | nein | niedrig | 0–8,0 | – |
 | Steuerkraft und Asyl: Leuna ab 2030, Gemeinden, Landespauschale | nein | mittel bis niedrig | 1,7–17,1 | – |
-| Finanzausgleich: Land erhöht nicht weiter, Schlüsselzuweisung steigt nicht, Kürzung um 5 % | nein | mittel bzw. niedrig | 0–23,2 | Land |
+| Finanzausgleich: Land erhöht seltener oder gar nicht, Schlüsselzuweisung steigt nicht, Kürzung um 5 % | nein | mittel bzw. niedrig | 6,9–23,2 | Land |
 | Klinikum zahlt Darlehen nicht zurück | nein | mittel | 2029: 10 einmalig | – |
 | Förderprojekte weiterführen, Klinikum stützen, neue freiwillige Leistungen | nein | hoch bzw. mittel | 0–10,5 und offen | Kreistag, ab Haushalt 2028 |
 
 19 Einzelrisiken mit Spanne, Jahrespfad und Umständen: Register in Anhang C.[^1][^q1]
 
-**Finanzausgleich:** Rund 75 Mio. EUR im Jahr kommen vom Land. Das Realszenario lässt Pauschale und Ergänzungszuweisungen wie 2020–2025 um 3,8 Mio. EUR im Jahr steigen. Erhöht das Land nicht weiter, fehlen 2032 rund 20 Mio. EUR; jedes Prozent Kürzung kostet zusätzlich 0,75 Mio. EUR.[^q4]
+**Finanzausgleich:** Rund 75 Mio. EUR im Jahr kommen vom Land. Das Realszenario lässt Pauschale und Ergänzungszuweisungen wie 2020–2025 um 3,8 Mio. EUR im Jahr steigen; das Land erhöhte bisher in Sprüngen alle zwei bis drei Jahre. Bleibt bis 2032 ein Sprung aus, fehlen rund 7 bis 10 Mio. EUR, erhöht das Land gar nicht weiter, rund 20 Mio. EUR; jedes Prozent Kürzung kostet zusätzlich 0,75 Mio. EUR.[^q4]
 
 ## Politische Risiken: was der Kreistag wann entscheidet
 

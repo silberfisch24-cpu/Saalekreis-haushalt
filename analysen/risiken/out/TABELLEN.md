@@ -22,7 +22,7 @@
 | E6 | Schlüsselzuweisung und Übergangs-FAG | nein | teilweise (Anstieg ohne Herleitung) | mittel | 0,0 bis 1,0 | 0,0 bis 12,8 | – |
 | E7 | Klinikum zahlt das Liquiditätsdarlehen nicht zurück | nein | nein (Rückzahlung unterstellt) | mittel | 2029: 10,0 einmalig | 0,0 bis 10,0 | – |
 | E8 | Land kürzt die Leistungen aus dem Finanzausgleich | nein | nein (fast konstant fortgeschrieben) | niedrig | 0,0 bis 3,6 | 0,0 bis 18,3 | – |
-| E9 | Land erhöht Pauschale und Ergänzungszuweisungen nicht weiter | nein | nein (Plan fast konstant) | mittel | 0,0 bis 18,7 | 0,0 bis 55,7 | – |
+| E9 | Land erhöht Pauschale und Ergänzungszuweisungen nicht wie bisher | nein | nein (Plan fast konstant) | mittel | 6,9 bis 18,7 | 31,3 bis 55,7 | – |
 | **P** | **P – politische Risiken (Mehrbelastung nur durch Beschluss; Fortführung wahrscheinlicher als Beendigung)** | | | | | | |
 | P1 | Schulsozialarbeit nach Ende ESF+ weiterführen | nein | nein (Plan unterstellt Ende mit dem Programm) | hoch | 0,0 bis 3,3 | 0,0 bis 13,9 | Kreistag mit dem Haushalt 2028, spätestens vor dem Schuljahr 2028/29 |
 | P2 | Übrige Förderprojekte nach Förderende weiterführen | nein | nein (Plan unterstellt Ende mit dem Programm) | mittel | 0,0 bis 1,5 | 0,0 bis 6,3 | Kreistag mit den Haushalten 2028 und 2029, je Projekt vor Förderende |
@@ -108,7 +108,7 @@ Je Risiko oben, mit 3 % Kassenkreditzins aufgezinst; Eigenkapital = Minderung ge
 | E6 | Schlüsselzuweisung und Übergangs-FAG | 1,3 | −14,0 | – |
 | E7 | Klinikum zahlt das Liquiditätsdarlehen nicht zurück | 0,3 | −10,9 | – |
 | E8 | Land kürzt die Leistungen aus dem Finanzausgleich | 4,0 | −19,4 | – |
-| E9 | Land erhöht Pauschale und Ergänzungszuweisungen nicht weiter | 19,8 | −58,0 | – |
+| E9 | Land erhöht Pauschale und Ergänzungszuweisungen nicht wie bisher | 19,8 | −58,0 | – |
 
 ## R6 Gegenprobe: Werterhaltung und Förderende – im Trend oder zusätzlich? [R/E]
 

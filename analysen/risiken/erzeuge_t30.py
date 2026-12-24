@@ -322,12 +322,20 @@ pruefe(abs(zuw_schritt - (zuw_ist25 - zuw_ist20) / 5 + (T19[('B1-a', 2032)]['dec
 zuw_mehr = {j: zuw_plan[2027] + zuw_schritt * (j - 2027) - zuw_plan[j] for j in JAHRE}
 pruefe(abs(zuw_mehr[2032] - 18.7) < 0.05, 'Landeszuweisungen nach Trend 2032 weichen vom Realszenario B0 ab')
 F['fag']['zuweisungen_trend'] = {'ist_2020': zuw_ist20, 'ist_2025': zuw_ist25, 'schritt': zuw_schritt, 'mehrertrag': zuw_mehr}
-risiko('E9', 'E', 'Land erhöht Pauschale und Ergänzungszuweisungen nicht weiter', 'nein', 'mittel', null, zuw_mehr,
+# Unten: ein Sprung bleibt aus (der kleinere, 2022 netto) – Wirkung wächst mit dem Trend bis zur Höhe des Sprungs [A];
+# oben: das Land erhöht gar nicht weiter (Zuweisungen auf dem Stand des Plans)
+LZS = T19AD['landeszuweisungen_spruenge']
+sprung_klein = LZS['spruenge']['2022']['netto']
+pruefe(abs(sprung_klein - 6.89) < 0.01 and abs(LZS['spruenge']['2024']['netto'] - 9.745) < 0.01, 'Sprünge Landeszuweisungen geändert')
+risiko('E9', 'E', 'Land erhöht Pauschale und Ergänzungszuweisungen nicht wie bisher', 'nein', 'mittel',
+       {j: min(zuw_mehr[j], sprung_klein) for j in JAHRE}, zuw_mehr,
        f'Das Realszenario schreibt Auftragskostenpauschale und Ergänzungszuweisungen wie 2020–2025 fort ({de(zuw_ist20)} auf '
-       f'{de(zuw_ist25)} Mio. EUR, mit der Umbuchung der Landeserstattung im Ist 2020 rund {de(zuw_schritt)} Mio. EUR je Jahr; bisher kamen die Erhöhungen in Sprüngen alle zwei bis drei Jahre). Tritt ein, wenn das Land '
-       'nicht weiter erhöht und die Zuweisungen auf dem Stand des Plans bleiben. Die Erhöhungen 2022 und 2024 kamen mit '
-       'FAG-Revisionen, nicht automatisch. E8 (Kürzung) rechnet auf den Planstand und kommt hinzu.',
-       'T19 S4c; HH2022_E S. 707; HH2027_T1 S. 765', 'Plan fast konstant')
+       f'{de(zuw_ist25)} Mio. EUR, mit der Umbuchung der Landeserstattung im Ist 2020 rund {de(zuw_schritt)} Mio. EUR je Jahr). '
+       f'Das Land erhöhte in Sprüngen alle zwei bis drei Jahre (2022 {de(sprung_klein)} netto, 2024 {de(LZS["spruenge"]["2024"]["netto"])}), '
+       'jeweils mit einer FAG-Revision, nicht automatisch. Unten: ein Sprung bleibt bis 2032 aus; oben: das Land erhöht gar nicht '
+       'weiter, die Zuweisungen bleiben auf dem Stand des Plans. E8 (Kürzung) rechnet auf den Planstand und kommt hinzu.',
+       'T19 Abschlussrechnung (landeszuweisungen_spruenge); HH2022_E S. 707; HH2023_HP S. 727; HH2024_HP S. 767; '
+       'HH2025_T1 S. 773; HH2026_T1 S. 769; HH2027_T1 S. 765', 'Plan fast konstant')
 
 # Gruppe P – politische Risiken (nicht im Realszenario; Fortführung wahrscheinlicher als Beendigung)
 FP = os.path.join(ROOT, 'gesamtanalyse', 'V_vermoegen', 'eingabe', 'foerderprojekte_2027.csv')

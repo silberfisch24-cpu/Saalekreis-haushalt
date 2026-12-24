@@ -114,13 +114,13 @@ L += ['', 'Plan 2031/2032 fortgeschrieben; Anteil im Plan = wie viel vom Anstieg
       '**Fortschreibung der Landeszuweisungen [R][A]:** Kosten und Landeszuweisungen werden nach demselben Verlauf fortgeschrieben; Einnahmen, die an Fälle gebunden sind, und Gebühren nicht. Auftragskostenpauschale und Ergänzungszuweisungen stiegen von '
       + f'{de(LZ["ist"]["2020"]["wert"])} (2020, vorläufiges Ergebnis laut Entwurf Haushalt 2022) auf {de(LZ["ist"]["2025"]["wert"])} Mio. EUR (2025, vorläufig), nicht gleichmäßig, sondern in Sprüngen: '
       + f'2022 um {de(LZ["spruenge"]["2022"]["netto"])} (netto) und 2024 um {de(LZ["spruenge"]["2024"]["netto"])} Mio. EUR. Das Realszenario setzt ab 2028 den Plan 2027 ({de(LZ["trend"]["plan_2027"])}) plus '
-      + f'{de(LZ["trend"]["steigung_je_jahr"])} Mio. EUR je Jahr an; bis 2032 sind das {de(LZ["trend"]["anstieg_ab_plan_2027"])} Mio. EUR, etwa {de(LZ["trend"]["entspricht_spruengen"])} Sprünge in fünf Jahren wie bisher alle zwei bis drei Jahre. '
+      + f'{de(LZ["trend"]["steigung_je_jahr"])} Mio. EUR je Jahr an (Ist 2020 um die erst ab 2022 enthaltene Landeserstattung bereinigt); bis 2032 sind das {de(LZ["trend"]["anstieg_ab_plan_2027"])} Mio. EUR, etwa {de(LZ["trend"]["entspricht_spruengen"])} Sprünge in fünf Jahren wie bisher alle zwei bis drei Jahre. '
       + f'Die Finanzplanung rechnet nur mit {de(LZ["finanzplan"]["je_jahr"], 2)} Mio. EUR je Jahr. Die Schlüsselzuweisung folgt der Steuerkraft der Gemeinden und bleibt beim Plan.[^q8]', '',
       '| Landeszuweisungen | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 | Plan 2027 | Realszenario 2032 |', '|---|' + '---:|' * 8,
       '| Auftragskostenpauschale und Ergänzungszuweisungen | ' + ' | '.join(de(LZ['ist'][str(j)]['wert']) for j in range(2020, 2026))
       + f' | {de(LZ["trend"]["plan_2027"])} | {de(LZ["trend"]["wert_2032"])} |', '',
-      'Bleibt bis 2032 einer dieser Sprünge aus, fehlen 2032 '
-      + f'{de(-LZ["risiko_ein_sprung_bleibt_aus"]["kleiner Sprung"]["mit_zins_2032"])} bis {de(-LZ["risiko_ein_sprung_bleibt_aus"]["großer Sprung"]["mit_zins_2032"])} Mio. EUR mit Zins. Bleibt die Erhöhung ganz aus, ist das das erhöhte Risiko E9.', '',
+      'Kommen die Sprünge wie im Trend, bleibt der Fehlbetrag 2032 etwa gleich; nur das Eigenkapital der Zwischenjahre verschiebt sich. Bleibt bis 2032 einer dieser Sprünge aus, fehlen 2032 '
+      + f'{de(-LZ["risiko_ein_sprung_bleibt_aus"]["kleiner Sprung"]["mit_zins_2032"])} bis {de(-LZ["risiko_ein_sprung_bleibt_aus"]["großer Sprung"]["mit_zins_2032"])} Mio. EUR mit Zins (untere Spanne von E9). Bleibt die Erhöhung ganz aus, ist das die obere Spanne von E9.', '',
       '## 2 Risikoregister', '',
       '**Wahrscheinlichkeit:** hoch = schon eingetreten, seit mindestens fünf Jahren stabil oder vom Kreistag in gleicher Lage schon so entschieden; mittel = Ursache belegt, Eintritt hängt von Dritten ab (Land, Bund, Tarifparteien, Gemeinden, Beteiligungen); niedrig = nur wenn mehrere ungünstige Umstände zusammenkommen.', '',
       '| Nr. | Risiko | im Realszenario | Wahrscheinlichkeit | Wirkung 2032 | Summe 2028–2032 | Wer entscheidet wann? |', '|---|---|---|---|---:|---:|---|']

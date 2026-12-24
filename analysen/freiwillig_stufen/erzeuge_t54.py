@@ -68,6 +68,12 @@ for lab, gem, p, k, zl, start in A:
 HAUS = [('25212', 'Burg Querfurt', .15), ('25211', 'Museum Schloss Merseburg', .15), ('25213', 'Kreisbauernmuseum', .15),
         ('26311', 'Musikschule Merseburg', .40), ('26312', 'Musikschule Querfurt', .40), ('26313', 'Musikschule Halle', .40),
         ('28121', 'Kulturförderung (eigene Veranstaltungen)', 0.0), ('27111', 'Kreisvolkshochschule', 0.0)]
+OHNE_KUERZUNG = {'25212', '27111'}   # Burg: Festlegung 24.12.2026, keine Kürzung und kein Einfrieren; KVHS: nur Vergleich
+STEUERBAR = {'527100', '527101', '527102', '527103', '527117', '527123', '543106', '543112'}   # Veranstaltungen, Ausstellungen, Werbung [E]
+def sachart(p, k):
+    if k in STEUERBAR: return 'Sachmittel steuerbar'
+    if k == '525500' or (k == '529100' and p in ('25212', '25213')): return 'Sachmittel gebunden'   # Geräteprüfung, Kassendienst (S. 57)
+    return 'Sachmittel nicht erkennbar'
 def gruppe(p, k):
     if k[:2] in ('50',) or k == '545501': return 'Personal'                 # inkl. Personal ueber Eigenbetrieb fuer Arbeit
     if k[:4] in ('5211', '5241') or k == '523100': return 'Gebäude'
@@ -80,7 +86,7 @@ def gruppe(p, k):
     if k in ('525507', '526101'): return 'nicht gekürzt: ab 2027 zentral geplant'
     if k in ('544100', '544102', '526100', '541100', '541101', '541104', '542100') or k[:3] in ('545', '547', '549'):
         return 'nicht gekürzt: gebunden'
-    if k[:3] in ('523', '525', '527', '529', '542', '543'): return 'Sachmittel'
+    if k[:3] in ('523', '525', '527', '529', '542', '543'): return sachart(p, k)
     raise SystemExit(f'Konto ohne Gruppe {p} {k}')
 haus, kzeilen = [], []
 for p, lab, z in HAUS:
@@ -93,7 +99,7 @@ for p, lab, z in HAUS:
     ges = zeile(p, 17, 2025) + zeile(p, 24, 2025)
     diff = ges - sum(v[0] for v in g.values())
     assert abs(diff) < 1, (p, diff)
-    b = g['Sachmittel'][0]
+    b = g.get('Sachmittel steuerbar', [0, 0])[0]
     r = {'produkt': p, 'haus': lab, 'kosten': ges, 'zuschuss': -zeile(p, 25, 2025), 'gruppen': g, 'sach': b, 'ziel': z}
     for j in JAHRE:
         r[f'fest_{j}'] = b * KUERZ
@@ -105,22 +111,23 @@ for p, lab, z in HAUS:
 # --- C Rest Best Case
 ab = json.load(open('analysen/szenarien/out/t19_abschluss.json', encoding='utf-8'))['bereinigung_kultur_personal']
 rest = {}
+kern = [r for r in haus if r['produkt'] not in OHNE_KUERZUNG]
 for p in ab:
     h = json.load(open(f'gesamtanalyse/D_einzelanalysen/TH05/daten/D05-{p}.json', encoding='utf-8'))['hebel']
     alt = h['pfad_kuerzung_best']['2032'] - ab[p]['abzug']['2032']
-    basis = sum(r['ist_2025'] for r in zus if r['produkt'] == p) + sum(r['sach'] for r in haus if r['produkt'] == p)
+    basis = sum(r['ist_2025'] for r in zus if r['produkt'] == p) + sum(r['sach'] for r in kern if r['produkt'] == p)
     pfad = {j: h['pfad_kuerzung_best'][str(j)] - ab[p]['abzug'][str(j)] - KUERZ * FAKTOR_2032 * basis / 1e6 * (j - 2027) / 5 for j in JAHRE}
     rest[p] = {'pfad_neu': pfad, 'alt': alt, 'neu': alt - KUERZ * FAKTOR_2032 * basis / 1e6, 'basis': basis}
+    if p in OHNE_KUERZUNG: rest[p].update(pfad_neu={j: 0.0 for j in JAHRE}, neu=0.0)   # auch im Best Case keine Kürzung; Entgeltziel bleibt
 
 def s(liste, k): return sum(r[k] for r in liste)
-kern = [r for r in haus if r['produkt'] != '27111']
-erg = {'zuschuesse_ist': s(zus, 'ist_2025'), 'zuschuesse_plan': s(zus, 'plan_2027'), 'sach_ist': s(kern, 'sach'), 'sach_plan': sum(r['gruppen']['Sachmittel'][1] for r in kern),
+erg = {'zuschuesse_ist': s(zus, 'ist_2025'), 'zuschuesse_plan': s(zus, 'plan_2027'), 'sach_ist': s(kern, 'sach'), 'sach_plan': sum(r['gruppen']['Sachmittel steuerbar'][1] for r in kern),
        'weg1': {j: s(zus, f'w1_{j}') for j in JAHRE}, 'weg2': {j: s(zus, f'w2_{j}') for j in JAHRE}, 'weg2_heute': {j: s(zus, f'heute_{j}') for j in JAHRE},
        'sach_fest': {j: s(kern, f'fest_{j}') for j in JAHRE}, 'sach_heute': {j: s(kern, f'heute_{j}') for j in JAHRE}, 'sach_netto': {j: s(kern, f'netto_{j}') for j in JAHRE},
        'best_alt': sum(v['alt'] for v in rest.values()), 'best_neu': sum(v['neu'] for v in rest.values()), 'best_rest': rest}
 def th(p): return DB.execute('select budget_kz from produkt where produkt_nr=? and haushaltsjahr=2027', (p,)).fetchone()[0][:2]
 def r4(d): return {str(j): round(v, 4) for j, v in d.items()}
-ueb = {'einheit': 'Mio. EUR, Entlastung positiv', 'basis': 'Ist 2025 laut HH2027_T1', 'hinweis': 'Best-Rest ersetzt pfad_kuerzung_best (nach Abzug Personal) in TH 05',
+ueb = {'einheit': 'Mio. EUR, Entlastung positiv', 'basis': 'Ist 2025 laut HH2027_T1', 'hinweis': 'Best-Rest ersetzt pfad_kuerzung_best (nach Abzug Personal) in TH 05; Burg Querfurt (25212) ohne Kürzung, daher Best-Rest 0',
        'real': [], 'best_rest': {p: r4(v['pfad_neu']) for p, v in rest.items()}}
 for r in zus: ueb['real'].append({'th': th(r['produkt']), 'produkt': r['produkt'], 'art': 'zuschuss', 'posten': r['posten'], 'pfad': r4({j: r[f'w2_{j}'] / 1e6 for j in JAHRE})})
 for r in kern: ueb['real'].append({'th': th(r['produkt']), 'produkt': r['produkt'], 'art': 'sachmittel', 'posten': r['haus'], 'pfad': r4({j: r[f'netto_{j}'] / 1e6 for j in JAHRE})})
@@ -143,10 +150,13 @@ t += ['', 'Best Case, übrige Kürzung 2032: ' + f"{erg['best_neu']:.2f} statt {
       '## Zuschüsse an Dritte', '', '| Posten | Ort | Konto | Ist 2025 | Plan 2027 | ab | ' + ' | '.join(map(str, JAHRE)) + ' | Seite |', '|---|---|---|---|---|---|' + '---|' * 6]
 for r in zus:
     t.append(f"| {r['posten']} | {r['gemeinde']} | {r['produkt']}.{r['konten']} | {Z(r['ist_2025'])} | {Z(r['plan_2027'])} | {r['ab']} | " + ' | '.join(Z(r[f'w2_{j}']) for j in JAHRE) + f" | {r['seite']} |")
-t += ['', '## Eigene Kultureinrichtungen, Ist 2025', '', '| Einrichtung | Kosten | Personal | Gebäude | Abschreibung | Sachmittel | Sachmittel Plan 2027 | Zuschuss | Wirkung 2032 |', '|---|---|---|---|---|---|---|---|---|']
+t += ['', '## Eigene Kultureinrichtungen, Ist 2025', '', 'Steuerbar: Veranstaltungen, Ausstellungen, Werbung. Gebunden: Kassendienst, Geräteprüfung. Nicht erkennbar: Konto ohne Erläuterung im Plan. Die Zuordnung ist eine Einstufung.', '',
+      '| Einrichtung | Kosten | Personal | Gebäude | Sachmittel steuerbar | gebunden | nicht erkennbar | steuerbar Plan 2027 | Zuschuss | Wirkung 2032 |', '|---|---|---|---|---|---|---|---|---|---|']
 for r in haus:
-    t.append(f"| {r['haus']} | {Z(r['kosten'])} | " + ' | '.join(Z(r['gruppen'].get(g, [0])[0]) for g in ('Personal', 'Gebäude', 'Abschreibung', 'Sachmittel')) + f" | {Z(r['gruppen']['Sachmittel'][1])} | {Z(r['zuschuss'])} | {Z(r['netto_2032'])} |")
-t += ['', f"Sachmittel ohne Kreisvolkshochschule: Ist 2025 {Z(erg['sach_ist'])}, Plan 2027 {Z(erg['sach_plan'])}, Zielwert ab 2028 {Z(erg['sach_ist'] * (1 - KUERZ))} (gegen Plan 2027 −{100 * (1 - erg['sach_ist'] * (1 - KUERZ) / erg['sach_plan']):.0f} %).",
-      '', 'Die Kreisvolkshochschule ist nur zum Vergleich genannt und nicht in den Summen.', '']
+    G = lambda n, i=0: Z(r['gruppen'].get(n, [0, 0])[i])
+    t.append(f"| {r['haus']} | {Z(r['kosten'])} | " + ' | '.join(G(g) for g in ('Personal', 'Gebäude', 'Sachmittel steuerbar', 'Sachmittel gebunden', 'Sachmittel nicht erkennbar'))
+             + f" | {G('Sachmittel steuerbar', 1)} | {Z(r['zuschuss'])} | {'keine Kürzung' if r['produkt'] in OHNE_KUERZUNG else Z(r['netto_2032'])} |")
+t += ['', f"Steuerbare Sachmittel ohne Burg und Kreisvolkshochschule: Ist 2025 {Z(erg['sach_ist'])}, Plan 2027 {Z(erg['sach_plan'])}, Zielwert ab 2028 {Z(erg['sach_ist'] * (1 - KUERZ))} (gegen Plan 2027 −{100 * (1 - erg['sach_ist'] * (1 - KUERZ) / erg['sach_plan']):.0f} %).",
+      '', 'Burg Querfurt und Kreisvolkshochschule sind nur zum Vergleich genannt und nicht in den Summen.', '']
 open(os.path.join(OUT, 'TABELLEN.md'), 'w', encoding='utf-8').write('\n'.join(t))
 print('T54:', ueb['summe_real'])

@@ -7,12 +7,12 @@ Automatisch erzeugt aus `erzeuge_t54.py`. TEUR, Ist 2025 und Plan 2027 laut HH20
 | Schritt | 2028 | 2029 | 2030 | 2031 | 2032 |
 |---|---|---|---|---|---|
 | Zuschüsse an Dritte | 25,3 | 50,7 | 137,5 | 183,4 | 229,2 |
-| Sachmittel, nur Kürzung | 156,8 | 156,8 | 156,8 | 156,8 | 156,8 |
-| Sachmittel, Kürzung und Einfrieren, nach Rückwirkung auf Entgelte | 213,7 | 224,2 | 233,0 | 253,4 | 274,2 |
+| Sachmittel, nur Kürzung | 20,0 | 20,0 | 20,0 | 20,0 | 20,0 |
+| Sachmittel, Kürzung und Einfrieren, nach Rückwirkung auf Entgelte | 27,6 | 29,2 | 30,7 | 33,0 | 35,2 |
 | nachrichtlich: Zuschüsse gegenüber 3,5 % Steigerung im Jahr | 125,0 | 186,0 | 309,7 | 393,6 | 478,9 |
 | nachrichtlich: Goethe-Theater beginnt 2030 mit 5 % | 25,3 | 50,7 | 96,5 | 142,4 | 188,2 |
 
-Best Case, übrige Kürzung 2032: 0,39 statt 0,77 Mio. EUR.
+Best Case, übrige Kürzung 2032: 0,24 statt 0,77 Mio. EUR.
 
 ## Zuschüsse an Dritte
 
@@ -36,17 +36,19 @@ Best Case, übrige Kürzung 2032: 0,39 statt 0,77 Mio. EUR.
 
 ## Eigene Kultureinrichtungen, Ist 2025
 
-| Einrichtung | Kosten | Personal | Gebäude | Abschreibung | Sachmittel | Sachmittel Plan 2027 | Zuschuss | Wirkung 2032 |
-|---|---|---|---|---|---|---|---|---|
-| Burg Querfurt | 2.061,2 | 648,8 | 675,7 | 200,2 | 401,5 | 502,3 | 1.703,1 | 178,2 |
-| Museum Schloss Merseburg | 1.131,6 | 697,9 | 201,4 | 41,4 | 38,4 | 71,1 | 1.025,0 | 17,0 |
-| Kreisbauernmuseum | 405,3 | 175,8 | 59,9 | 9,3 | 117,6 | 137,7 | 371,9 | 52,2 |
-| Musikschule Merseburg | 1.527,5 | 1.370,1 | 27,1 | 9,9 | 21,2 | 19,3 | 933,8 | 6,6 |
-| Musikschule Querfurt | 1.241,2 | 974,7 | 107,3 | 71,0 | 13,9 | 18,7 | 776,9 | 4,4 |
-| Musikschule Halle | 1.142,4 | 967,2 | 75,6 | 9,6 | 11,2 | 18,1 | 755,0 | 3,5 |
-| Kulturförderung (eigene Veranstaltungen) | 876,2 | 180,6 | 0,0 | 0,9 | 23,4 | 30,2 | 870,8 | 12,2 |
-| Kreisvolkshochschule | 1.103,5 | 826,8 | 72,7 | 15,2 | 41,8 | 58,3 | 356,0 | 21,8 |
+Steuerbar: Veranstaltungen, Ausstellungen, Werbung. Gebunden: Kassendienst, Geräteprüfung. Nicht erkennbar: Konto ohne Erläuterung im Plan. Die Zuordnung ist eine Einstufung.
 
-Sachmittel ohne Kreisvolkshochschule: Ist 2025 627,2, Plan 2027 797,4, Zielwert ab 2028 470,4 (gegen Plan 2027 −41 %).
+| Einrichtung | Kosten | Personal | Gebäude | Sachmittel steuerbar | gebunden | nicht erkennbar | steuerbar Plan 2027 | Zuschuss | Wirkung 2032 |
+|---|---|---|---|---|---|---|---|---|---|
+| Burg Querfurt | 2.061,2 | 648,8 | 675,7 | 111,1 | 261,6 | 28,9 | 195,5 | 1.703,1 | keine Kürzung |
+| Museum Schloss Merseburg | 1.131,6 | 697,9 | 201,4 | 19,8 | 3,4 | 15,2 | 28,1 | 1.025,0 | 8,8 |
+| Kreisbauernmuseum | 405,3 | 175,8 | 59,9 | 20,2 | 94,7 | 2,6 | 37,3 | 371,9 | 9,0 |
+| Musikschule Merseburg | 1.527,5 | 1.370,1 | 27,1 | 6,6 | 9,6 | 5,0 | 7,3 | 933,8 | 2,1 |
+| Musikschule Querfurt | 1.241,2 | 974,7 | 107,3 | 8,5 | 2,7 | 2,7 | 12,6 | 776,9 | 2,6 |
+| Musikschule Halle | 1.142,4 | 967,2 | 75,6 | 1,7 | 4,4 | 5,1 | 4,7 | 755,0 | 0,5 |
+| Kulturförderung (eigene Veranstaltungen) | 876,2 | 180,6 | 0,0 | 23,4 | 0,0 | 0,0 | 30,0 | 870,8 | 12,2 |
+| Kreisvolkshochschule | 1.103,5 | 826,8 | 72,7 | 21,7 | 0,6 | 19,4 | 24,0 | 356,0 | keine Kürzung |
 
-Die Kreisvolkshochschule ist nur zum Vergleich genannt und nicht in den Summen.
+Steuerbare Sachmittel ohne Burg und Kreisvolkshochschule: Ist 2025 80,2, Plan 2027 120,0, Zielwert ab 2028 60,1 (gegen Plan 2027 −50 %).
+
+Burg Querfurt und Kreisvolkshochschule sind nur zum Vergleich genannt und nicht in den Summen.

@@ -5,38 +5,28 @@
 2. `docs/01_PHASENPLAN.md` – aktueller Stand, nächster Schritt
 3. `docs/threads/00_THREAD_PROTOKOLL.md` + `01_KENNUNGEN.md` – welcher Thread bist du, was darfst du schreiben
 4. Den eigenen Auftrag `docs/threads/Tx_AUFTRAG.md`
-5. **Gesamtanalyse-Threads zusätzlich:** `gesamtanalyse/00_steuerung/STEUERUNG.md` (vor Beginn, verbindlich), dann `DOKUPRAXIS.md` und `ARBEITSWEISE.md` im selben Ordner.
-Bei Bedarf: `docs/02_DATENMODELL.md`, `docs/03_ENTSCHEIDUNGEN.md`, `docs/04_QUELLEN.md`, `docs/05_OFFENE_PUNKTE.md`.
+5. **Gesamtanalyse-Threads zusätzlich:** `gesamtanalyse/00_steuerung/STEUERUNG.md` (verbindlich), dann `DOKUPRAXIS.md`, `ARBEITSWEISE.md`.
+Bei Bedarf: `docs/02_DATENMODELL.md`, `03_ENTSCHEIDUNGEN.md`, `04_QUELLEN.md`, `05_OFFENE_PUNKTE.md`.
 
 ## Feste Regeln
-- **Ziel nicht umdeuten.** Wenn eine Aufgabe dem Projektauftrag widerspricht oder ihn erweitert: anhalten und nachfragen.
-- **Belegpflicht:** Jede Zahl mit `dokument_id` und Seite. Keine Zahlen aus Erinnerung oder früheren Analysen.
+- **Ziel nicht umdeuten.** Widerspricht oder erweitert eine Aufgabe den Projektauftrag: anhalten und nachfragen.
+- **Belegpflicht:** Jede Zahl mit `dokument_id` und Seite, keine Zahlen aus Erinnerung oder früheren Analysen.
 - **Fakt ≠ Einstufung ≠ Bewertung** strikt trennen (siehe Projektauftrag).
-- Nur in den Pfaden des eigenen Threads schreiben; Befunde an T0 über die eigene STATUS-Datei.
-- Am Session-Ende: eigene `docs/threads/Tx_STATUS.md` aktualisieren, committen.
-- **Vor jedem PR:** `python3 -I scripts/pruefen.py` muss GRÜN sein; Prüfklasse `[A]`–`[D]` in den PR-Titel; neue Generatoren in `GENERATOREN` (`scripts/pruefen.py`) eintragen (`docs/pruefung/QA_SYSTEM.md`).
-- **Steuerungsdateien** (Liste in `STEUERUNG.md` Abschnitt 7): Wer eine ändert, erneuert nach dem Merge die Kopie in `/mnt/project-files/steuerung/` samt `00_STAND.md`.
-- **Gesamtanalyse:** Basis-Startjahr HH 2028 (2027 nur enge Ausnahmen), Zielpfad und Regeln laut `STEUERUNG.md`. Passt ein Auftrag nicht dazu: erst nachfragen, dann arbeiten.
-- **Lesefassungen** (Leser Landrat, Dezernentinnen, Kreistag): neue Teile und neue Versionen an Christian weitgehend aktuell, ein Durchgang der Checkliste in `STEUERUNG.md` Abschnitt 8; Kleines sammeln, kein Feinschliff.
-- **Werte anderer Kreise** nur nach `analysen/vergleichskreise/README.md` verwenden (getrennt von der eigenen DB, nur HH 2026, nie in Modell oder Szenarien). Der Umfang E-007 ist damit durch Christian erweitert (23.12.2026).
+- Nur in den eigenen Pfaden schreiben; Befunde über die eigene STATUS-Datei. Am Session-Ende `docs/threads/Tx_STATUS.md` aktualisieren, committen.
+- **Vor jedem PR:** `python3 -I scripts/pruefen.py` GRÜN; Prüfklasse `[A]`–`[D]` im PR-Titel; neue Generatoren in `GENERATOREN` eintragen (`docs/pruefung/QA_SYSTEM.md`).
+- **Steuerungsdateien** (Liste `STEUERUNG.md` Abschn. 7): Wer eine ändert, erneuert nach dem Merge die Kopie in `/mnt/project-files/steuerung/` samt `00_STAND.md`.
+- **Gesamtanalyse:** Basis-Startjahr HH 2028 (2027 nur enge Ausnahmen), Zielpfad und Regeln laut `STEUERUNG.md`; passt ein Auftrag nicht: erst fragen.
+- **Lesefassungen** (Landrat, Dezernentinnen, Kreistag): neue Teile/Versionen weitgehend aktuell an Christian, ein Durchgang Checkliste `STEUERUNG.md` Abschn. 8; Kleines sammeln, kein Feinschliff.
+- **Umfang:** HH 2019–2027 (Details E-007, E-021). Werte anderer Kreise nur nach `analysen/vergleichskreise/README.md` (getrennt von der eigenen DB, nur HH 2026, nie in Modell oder Szenarien; Christian 23.12.2026).
 - Ratsinfo (`ratsinfo.saalekreis.de`) nur einzeln und gezielt abrufen, keine ID-Scans.
-- Rollen: Koordinator (Master) vergibt Aufträge; ausführende Threads liefern auf eigenem Branch per PR (E-006).
-  Der Koordinator gibt PRs frei; Fragen, Karten und PRs aus dem Konzept-Thread K gibt nur Christian frei.
-- Aktueller Umfang (E-007): Datenaufnahme HH 2024–2027 freigegeben (2026: Satzung voll, 1. Nachtrag als Änderungsebene;
-  2024/2025 seit 03.12.2026 22:27 Uhr). Textauswertungen um historische Daten ergänzen.
+- Rollen: Koordinator vergibt Aufträge; Threads liefern auf eigenem Branch per PR (E-006). Freigabe durch den Koordinator (PRs ohne Zahlen: Autor nach grüner Prüfung, DOKUPRAXIS §9); Fragen, Karten und PRs aus K gibt nur Christian frei.
 
 ## Konventionen
-- Sprache: Deutsch, präzise Fachbegriffe (Doppik LSA, KomHVO, KVG LSA, SGB VIII …).
-- Versionierung nach Nutzbarkeitsgrad: 0.x nicht durchgängig nutzbar · x.0 nutzbare Stufe · x.y abgenommene Etappe;
-  reine Fehlerkorrekturen ohne neue Versionsnummer. Versions-Tags `v0.1`, `v0.2` …
-- Commit-Nachrichten auf Deutsch, Stichpunkte im Klartext – man muss Änderungen ohne Diff verstehen können.
+- Deutsch, präzise Fachbegriffe (Doppik LSA, KomHVO, KVG LSA, SGB VIII …).
+- Versionierung: 0.x nicht durchgängig nutzbar · x.0 nutzbare Stufe · x.y abgenommene Etappe; Fehlerkorrekturen ohne neue Nummer; Tags `v0.1` …
+- Commits auf Deutsch, Stichpunkte im Klartext.
 - Python: `pdfplumber`, `sqlite3`; Skripte mit `python3 -I scripts/<name>.py` aus dem Repo-Root.
 
 ## Struktur
-```
-docs/        Leitdokumente (00–05) + threads/ (Aufträge, Status)
-raw/pdf/     Original-PDFs (+ MANIFEST.csv)      raw/text/  Textextrakte
-scripts/     Extraktion & DB-Aufbau               db/        schema.sql, haushalt.sqlite
-data/        Zwischenergebnisse (CSV/JSONL)       analysen/  Berichte T3–T5
-dashboard/   Darstellung T6                       tests/     Plausibilitätsprüfungen
-```
+`docs/` Leitdokumente + `threads/` · `raw/` PDFs und Texte · `scripts/` Extraktion, DB, Prüfung · `db/` SQLite je Jahr ·
+`data/` Zwischenergebnisse · `analysen/` Berichte · `gesamtanalyse/` Konsolidierung · `dashboard/` Atlas

@@ -1,7 +1,7 @@
 # 01 – Phasenplan und Stand
 
-> **Leitdokument (≤ 3 KB).** Nur aktueller Stand und nächster Schritt; Historie in `docs/archiv/01_PHASENPLAN_bis_2026-12-16.md`
-> und `CHANGELOG.md`. Versionierung: 0.x nicht durchgängig nutzbar · x.0 nutzbare Stufe · x.y abgenommene Etappe.
+> **Leitdokument (≤ 3 KB).** Stand und nächster Schritt; Historie: `docs/archiv/01_PHASENPLAN_bis_2026-12-16.md`, `CHANGELOG.md`.
+> Versionierung: 0.x nicht durchgängig nutzbar · x.0 nutzbare Stufe · x.y abgenommene Etappe.
 
 ## Stand (24.12.2026)
 - **Version:** 0.1 im Repo (keine Tags). Neue Versionsnummer für den nutzbaren Stand HH 2027 vergibt der Koordinator mit Christian.

@@ -35,7 +35,7 @@ REPO = Path(__file__).resolve().parents[2]
 GA = REPO / "gesamtanalyse"
 WZ = Path(__file__).resolve().parent
 AUSGABE = GA / "F_gesamtdokument" / "muster"
-STAND = "Datenstand HH 2027 (Vorlage BV 062/2026)"
+STAND = "Datenstand HH 2027 (beschlossen 09.12.2026, laut Presse mit den Zahlen der Vorlage BV 062/2026)"
 LESER = "Entwurf für Landrat, Dezernentinnen und Kreistag"   # Leserkreis jeder Lesefassung (STEUERUNG Abschnitt 8)
 
 # Prüfung interner Begriffe (STEUERUNG Abschnitt 8 Punkt 4, DOKUPRAXIS A3): was der Leser nicht sehen darf, maschinell erkennbar.
@@ -468,7 +468,7 @@ def seiten_teil(buchstabe):
     if ordner is None:
         raise SystemExit(f"Teil {buchstabe}: kein Ordner gefunden")
     dateien = ([ordner / "00_kapitelanfang.md"] if (ordner / "00_kapitelanfang.md").exists() else []) + \
-        sorted(ordner.glob(f"{buchstabe}-*.md"))
+        sorted(ordner.glob(f"{buchstabe}-*.md")) + sorted(ANHANG.glob(f"AH-{buchstabe}_*.md"))   # Spiegelanhang (A6)
     inhalt, seiten, name = [], [], f"Teil {buchstabe}"
     for i, f in enumerate(dateien):
         t, h = dokument_lesen(f, band=f"Teil {buchstabe}" if i == 0 else None)

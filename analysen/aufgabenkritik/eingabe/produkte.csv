@@ -1,0 +1,26 @@
+produkt;kurzname;art;formen;ansatz;grenze;kapitel
+36331;Hilfen zur Erziehung;Fall;4 5 6;Hilfen prüfen, Pflegefamilie statt Heim, Entgelte verhandeln;Anspruch und Bedarf im Einzelfall (§ 27 SGB VIII);D07-HZE
+36111;Kindertagesbetreuung;Fall;6 10;Entgelte mit den Trägern, aktuelle Kinderzahlen;Betrag je Kind ist gesetzlich fest (§ 12a KiFöG);D07-KITA
+31211;Kosten der Unterkunft;Fall;3 4 10;Mietgrenzen und Heizkosten, Nachweise prüfen;Angemessene Kosten sind zu zahlen (§ 22 SGB II);D06-SOZ
+54711;Busverkehr;Vorhaltung;3 5 6 7;Angebot im Nahverkehrsplan, neue Verträge ab Mai 2029;„Ausreichende“ Bedienung (§ 8 PBefG), Verträge bis April 2029;D06-OEPNV
+24111;Schülerbeförderung;beides;3 5 6 7;Satzung, Touren bündeln, günstigeres Ticket;Zumutbarer Schulweg (§ 71 SchulG LSA);D06-OEPNV
+11161;Informationsverarbeitung;Vorhaltung;6 7 8 9;Weniger Programme, längere Nutzung, gemeinsamer Betrieb;Sicherheit und Onlinezugang;D01-VERW
+36343;Eingliederungshilfe für seelisch behinderte Kinder;Fall;4 5 6;Schulbegleitung, Stundenumfang, Entgelte;Anspruch und Bedarf im Einzelfall (§ 35a SGB VIII);D07-HZE
+24321;Zentrale schulbezogene Leistungen;Vorhaltung;3 7 8;Rahmen und Rangfolge für den Bau, Container;Schulen im erforderlichen Umfang (§ 64 SchulG LSA);D04-SCHULEN
+54211;Kreisstraßen;Vorhaltung;2 3 6 8;Straßen an Gemeinden, Preis der Straßenmeisterei;Verkehrssicherheit (§ 9 StrG LSA);D09-BAU
+11171;Gebäude der Verwaltung;Vorhaltung;6 7 8;Büroflächen, Mieten, Reinigung, Energie;Verträge, Arbeitsschutz;D09-BAU
+11141;Personalmanagement;Vorhaltung;9 10;Abläufe, gemeinsame Abrechnung;Der größte Posten, 2,9 Mio. EUR für die Versorgung der Beamten, ist kaum beeinflussbar;D01-VERW
+G-BRAND;Brandschutz und Leitstelle;Vorhaltung;3 8 9;Gemeinsame Leitstelle, Ausstattung;Pflichtaufgabe (§ 3 BrSchG), Vertrag mit Halle;D02-ORDG
+34111;Unterhaltsvorschuss;Fall;10 11;Unterhaltspflichtige zur Zahlung heranziehen;Beträge und Anteil von 30 % sind fest;D07-UEJ
+31111;Hilfe zum Lebensunterhalt;Fall;10 11;Vorrangige Leistungen klären;Der Bund legt die Höhe fest;D06-SOZ
+31411;Eingliederungshilfe, Bearbeitung;Bearbeitung;10;Abläufe;Das Land zahlt die Leistung, der Kreis das Personal;D06-SOZ
+22118;Förderschule Merseburg/Mücheln;Vorhaltung;6 7 8;Raumbedarf, Mieten, Bauumfang;Schulen im erforderlichen Umfang (§ 64 SchulG LSA);D04-SCHULEN
+23111;Berufsbildende Schulen;Vorhaltung;6 7 8 9;Bauumfang, Reinigung, Abstimmung mit Nachbarn;Schulen im erforderlichen Umfang (§ 64 SchulG LSA);D04-SCHULEN
+36341;Junge Volljährige, Inobhutnahme;Fall;4 5 6;Übergang ins eigene Leben, Klärung beschleunigen;Anspruch bis in der Regel 21 Jahre (§ 41 SGB VIII);D07-HZE
+41431;Gesundheitshilfe;Vorhaltung;3 9 11;Beratung, Zuschüsse, Anteil des Landes;Eigene Aufgabe nach finanziellem Leistungsvermögen (§ 19 GDG LSA);D02-ORDG
+G-JSD;Beistandschaft und Sonderdienste Jugend;Bearbeitung;10;Abläufe, digitale Akte;Pflichtaufgaben des Jugendamts;D07-UEJ
+21714;Burg-Gymnasium Wettin;Vorhaltung;6 7 8;Raumbedarf, Bauumfang, Reinigung;Schulen im erforderlichen Umfang (§ 64 SchulG LSA);D04-SCHULEN
+12281;Ausländerrecht;Bearbeitung;10 11;Abläufe, Erstattung durch das Land;Weisungen des Landes;–
+31141;Hilfe zur Gesundheit;Fall;10 11;Rechnungen prüfen, Zuständigkeit der Krankenkasse klären;Leistung wie bei Versicherten (§ 48 SGB XII);D06-SOZ
+11111;Verwaltungssteuerung und Kreistag;Vorhaltung;3 10;Sachkosten, Abläufe;Gewählte Organe sind gesetzlich vorgesehen;D01-VERW
+25212;Burg Querfurt;Vorhaltung;3 11;Angebot und Eintritt;Freiwillig, aber Denkmalschutz und Förderbedingungen;D05

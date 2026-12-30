@@ -119,6 +119,7 @@ analysen/szenarien/erzeuge_t19_zielpfad.py
 analysen/risiken/erzeuge_t30.py
 gesamtanalyse/werkzeuge/erzeuge_c_ris.py
 analysen/kostendaempfung/erzeuge_t53.py
+analysen/aufgabenkritik/erzeuge_t56.py
 analysen/freiwillig_stufen/erzeuge_t54.py
 analysen/burg_querfurt/erzeuge_t55.py
 """.split()

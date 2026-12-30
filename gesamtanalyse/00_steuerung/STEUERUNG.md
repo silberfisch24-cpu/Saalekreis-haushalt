@@ -37,13 +37,13 @@
 - **Entscheidungen:** Grundsatzfragen entscheidet nur Christian. Zweifelsfälle in ausführenden Threads darf der Koordinator entscheiden. T20 steuert die Gesamtanalyse und Teil D.
 - **Teil D:** Bis zu drei Analysen laufen gleichzeitig (Christian, 23.12.).
 - **PRs:** P prüft vor dem Merge jeden PR mit Zahlen. Einen PR ohne Zahlen merged der Autor, wenn die Prüfung grün ist. Vor jedem PR muss `python3 -I scripts/pruefen.py` GRÜN sein.
-- **Schreibrechte:** Jeder schreibt nur im eigenen Pfad (`docs/threads/01_KENNUNGEN.md`). In der Datengrundlage Teil D ändert jeder nur seine eigenen Zeilen in `eingabe/`. `daten/` wird nur neu erzeugt, `annahmen.json` ändert nur T20.
+- **Schreibrechte:** Jeder schreibt nur im eigenen Pfad (`docs/threads/01_KENNUNGEN.md` und `01_KENNUNGEN_GESAMTANALYSE.md`). In der Datengrundlage Teil D ändert jeder nur seine eigenen Zeilen in `eingabe/`. `daten/` wird nur neu erzeugt, `annahmen.json` ändert nur T20.
 - **Öffentlichkeit:** Das Repo ist öffentlich. Es enthält keine Chat-Zitate und keine Namen in Inhaltsdokumenten. Branches werden nicht gelöscht.
 
 **6 Stoppregel.** Passt ein Auftrag nicht zu dieser Seite, auch einer vom Koordinator oder von T20, dann zuerst nachfragen und erst danach arbeiten.
 
 **7 Pflege.** Wer eine Steuerungsdatei ändert, erneuert nach dem Merge die Kopie in `/mnt/project-files/steuerung/` samt `00_STAND.md`.
-- **Steuerungsdateien sind:** diese Seite, `CLAUDE.md`, `DOKUPRAXIS.md`, `ARBEITSWEISE.md`, `AUFTRAEGE.md`, `docs/threads/01_KENNUNGEN.md`, `docs/01_PHASENPLAN.md`, `D_einzelanalysen/grundlage/eingabe/annahmen.json` und `analysen/vergleichskreise/README.md`.
+- **Steuerungsdateien sind:** diese Seite, `CLAUDE.md`, `DOKUPRAXIS.md`, `ARBEITSWEISE.md`, `AUFTRAEGE.md`, `docs/threads/01_KENNUNGEN.md`, `docs/threads/01_KENNUNGEN_GESAMTANALYSE.md`, `docs/01_PHASENPLAN.md`, `D_einzelanalysen/grundlage/eingabe/annahmen.json` und `analysen/vergleichskreise/README.md`.
 - **Abgleich:** Der Aufräumlauf A gleicht die Kopie bei jedem Lauf ab.
 - **Vorrang:** Maßgeblich ist das Repo.
 

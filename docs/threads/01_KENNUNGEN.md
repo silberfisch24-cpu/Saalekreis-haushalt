@@ -15,13 +15,14 @@
 | T21 / T22 | Controlling vier Ebenen / Rahmenverträge Pflichtleistungen | `analysen/controlling/`, `rahmenvertraege/` |
 | T25 / T25.x | Personalkosten-Stellschrauben (T25.1 Stellenplan je Entgeltgruppe, T25.R Recherche) | `analysen/personalkosten/` |
 | T32 | Billigkeitsleistung OBS zum Deutschlandticket | Projektordner |
-| T34 | Kreistagsvorlagen ÖPNV und Linie 5 (Quellenbeschaffung) | `raw/`, Projektordner |
+| T34 | Quellenbeschaffung über Chrome für alle Threads | `raw/`, Projektordner `t34/` |
 | T28 / T30 / T31 | Kennzahlen der Produkte / Risiken bis 2032 / Tragbarkeit Investitionen | `analysen/kennzahlen/`, `risiken/`, `investitionen_tragbarkeit/` |
 | T53 | Belegte Kostendämpfung für Pflichtleistungen (Belege anderswo, kein Eingriff ins Modell) | `analysen/kostendaempfung/` |
 | T54 | Freiwillige Leistungen ab 2028 schrittweise senken (Zuschüsse an Dritte, Sachmittel Kultur) | `analysen/freiwillig_stufen/` |
 | T55 | Baumittel und Förderung der Burg Querfurt (kein Eingriff ins Modell) | `analysen/burg_querfurt/` |
+| T56 | Aufgaben- und Leistungskritik: Formen und Grenzen | `analysen/aufgabenkritik/` |
 | P | Unabhängige Prüfung (prüft und merged PRs) | `docs/pruefung/` |
-| Q | Tiefe QA und Gegenlesen jeder Lesefassung vor der Freigabe (Verständlichkeit, Widersprüche) | Projektordner `/mnt/project-files/p/` (QA-Listen); im Repo nur über die Autor-Threads |
+| Q | Tiefe QA und Gegenlesen jeder Lesefassung (Verständlichkeit, Widersprüche) | Projektordner `q/` (Gesamtliste mit P/P2 in `p/`) |
 | R | Rechtsgrundlagen LSA | `docs/06_RECHTSGRUNDLAGEN.md`, `docs/recht/` |
 | A | Aufräumlauf alle 2 Nächte (Struktur, keine Inhalte) | `docs/` (Struktur), `docs/archiv/` |
 | V | Vorjahre: Haushalte und Verwaltungstexte 20xx, Texte je Amt (E-021) | `data/hh20xx/`, `data/ja/`, `data/texte/`, `analysen/texte_chronologisch/` |

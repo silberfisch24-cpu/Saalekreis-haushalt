@@ -34,6 +34,8 @@ Wer eine Steuerungsdatei ändert (Liste in `STEUERUNG.md` Abschnitt 7), erneuert
 |---|---|---|---|---|
 | – | – | – | (keine offenen Vorschläge) | – |
 
+**Beschlossen 30.12.2026:** Maßstab drei Ziele plus Nebenziel statt Zielpfad; erwartetes und gedämpftes Wachstum (2,0 %); Rundung; keine Wiederholung und keine Querverweise, innere Verwaltung vorsichtig (A0, A8a, A8b); Pflicht inklusive Vorhalteleistungen über Aufgaben- und Leistungskritik (B4); zwei Leitfragen für Teil D (Umsetzung erst bei der Detailarbeit an Teil D).
+
 **Beschlossen 24.12.2026:** Checkliste für neue Versionen von Lesefassungen (A10, STEUERUNG 8); Realszenario nach B0-Methode als Basis; Landeszuweisungen nach Trend mit Sprüngen; Titel Teil 4–6; freiwillige Leistungen in Stufen, Burg ohne Kürzung; geprüfter Bilddruck gilt als direkt entnommen; keine Einzeldiskussionen um Kleinbeträge.
 
 **Beschlossen 22./23.12.2026:** Nebenziel Kassenkredite (Z1, C2); B0 Startjahr 2028 und Zielpfad; B4 Kostendämpfung statt pauschaler Sätze; B8 Früh wirken; Abschnitt K Klinikum nach Teil V; bis zu drei Analysen in Teil D parallel.

@@ -35,7 +35,7 @@ REPO = Path(__file__).resolve().parents[2]
 GA = REPO / "gesamtanalyse"
 WZ = Path(__file__).resolve().parent
 AUSGABE = GA / "F_gesamtdokument" / "muster"
-STAND = "Datenstand HH 2027 (Vorlage BV 062/2026)"
+STAND = "Datenstand HH 2027 (beschlossen, BV 062/2026)"
 LESER = "Entwurf für Landrat, Dezernentinnen und Kreistag"   # Leserkreis jeder Lesefassung (STEUERUNG Abschnitt 8)
 
 # Prüfung interner Begriffe (STEUERUNG Abschnitt 8 Punkt 4, DOKUPRAXIS A3): was der Leser nicht sehen darf, maschinell erkennbar.

@@ -282,10 +282,17 @@ def stellenplan(con):
                                ("\\(teil-\\)refinanzierte Projektstellen", "bereich='Nachwuchs' AND stellenart='Projektstellen'", None),
                                ("befristete Stellen [-–] haushaltsfinanziert", "bereich='Nachwuchs' AND stellenart='Befristete Stellen'", None)):
         m = re.search(label + r" ((?:\d+,\d{3} ?){6})", vb)
-        if not m:
-            out.append(_r("Abgleich", f"Vorbericht Stellenübersicht „{label}“", False, "Zeile im Vorbericht nicht gefunden"))
-            continue
-        vpj = float(m.group(1).split()[-1].replace(",", "."))
+        if m:
+            vpj = float(m.group(1).split()[-1].replace(",", "."))
+        else:
+            # Vorbericht nur als Bild (HH 2024): geprüfte Abschrift in kennzahl (Tabelle „Vorbericht Stellenübersicht“)
+            name = label.replace("\\", "").replace("[-–]", "-")
+            k = con.execute("SELECT wert FROM kennzahl WHERE tabelle='Vorbericht Stellenübersicht' AND kennzahl=? AND jahr=?",
+                            (name, PJ)).fetchone()
+            if not k:
+                out.append(_r("Abgleich", f"Vorbericht Stellenübersicht „{label}“", False, "Zeile im Vorbericht nicht gefunden"))
+                continue
+            vpj = k[0]
         r = con.execute(f"SELECT anzahl, seite FROM stelle WHERE {where} AND zeilentyp='Summe' AND jahr={PJ} AND art='Soll' ORDER BY seite DESC").fetchone()
         out.append(_r("Abgleich", f"Vorbericht Stellenübersicht „{label.replace(chr(92), '').replace('[-–]', '–')}“ {PJ} = Stellenplan", r is not None and abs(r[0] - vpj) <= 0.001,
                       f"Vorbericht {vpj} / Stellenplan {r and r[0]}", dokument_id=T1, seite=r and r[1]))

@@ -485,14 +485,14 @@ HH2026_T1,143,Kernverwaltung,Arbeitnehmer,,,,Fachkraft für haushaltsnahe Dienst
 HH2026_T1,143,Kernverwaltung,Arbeitnehmer,,,,SB Archiv/ Kurierdienste,03,0.0,0.0,0.0,30.06.2025,,,Detail
 HH2026_T1,143,Kernverwaltung,Arbeitnehmer,,,,Museumsaufsicht,02,4.308,4.308,3.769,30.06.2025,,,Detail
 HH2026_T1,143,Kernverwaltung,Arbeitnehmer,,,,Technische/ -r Mitarbeiter/ -in,02,1.0,1.0,1.0,30.06.2025,,,Detail
-HH2026_T1,143,Kernverwaltung,Arbeitnehmer,,,,insgesamt Beschäftigte: Teil A: Sondervermögen Beamte Anzahl der Anzahl der Anzahl der Wahlbeamte/ Besoldungs- Stellen des Stellen tatsächlich Laufbahngruppe/ gruppe Haushaltsjahres des Vorjahres besetzten Amtsbezeichnung 2026 2025 Stellen am 30.6 des Vorjahres,,883.599,863.497,754.408,30.06.2025,,Erläuterungen,Summe
-HH2026_T1,144,Kernverwaltung,Arbeitnehmer,,,Laufbahngruppe 2 - 2. Einstiegsamt,Leitende/-r Kreisverwaltungsdirektor/- in,A15,1.0,1.0,0.0,30.06.2025,,,Detail
-HH2026_T1,144,Kernverwaltung,Arbeitnehmer,,,Laufbahngruppe 2 - 1. Einstiegsamt,Kreisamtsrat/-rätin,A12,1.0,1.0,1.0,30.06.2025,,,Detail
-HH2026_T1,144,Kernverwaltung,Arbeitnehmer,,,Laufbahngruppe 2 - 1. Einstiegsamt,Kreisamtmann/-frau,A11,1.0,1.0,1.0,30.06.2025,,,Detail
-HH2026_T1,144,Kernverwaltung,Arbeitnehmer,,,Laufbahngruppe 2 - 1. Einstiegsamt,Kreisoberinspektor/-in,A10,3.0,3.0,2.75,30.06.2025,,,Detail
-HH2026_T1,144,Kernverwaltung,Arbeitnehmer,,,,Summe,,6.0,6.0,4.75,30.06.2025,,,Summe
-HH2026_T1,144,Kernverwaltung,Arbeitnehmer,,,,insgesamt Teil B: Sondervermögen Arbeitnehmer Anzahl der Anzahl der Anzahl der tatsächlich Stellen des Stellen besetzten Funktionsbezeichnung Entgeltgruppe Haushaltsjahres des Vorjahres Stellen am 2026 2025 30.6 des Vorjahres,,6.0,6.0,4.75,30.06.2025,,Erläuterungen,Summe
-HH2026_T1,145,Kernverwaltung,Arbeitnehmer,,,,insgesamt Beschäftigte:,,0.0,0.0,0.0,30.06.2025,,,Summe
+HH2026_T1,143,Kernverwaltung,Arbeitnehmer,,,,insgesamt Beschäftigte:,,883.599,863.497,754.408,30.06.2025,,,Summe
+HH2026_T1,144,Sondervermögen,Beamte,,,Laufbahngruppe 2 - 2. Einstiegsamt,Leitende/-r Kreisverwaltungsdirektor/- in,A15,1.0,1.0,0.0,30.06.2025,,,Detail
+HH2026_T1,144,Sondervermögen,Beamte,,,Laufbahngruppe 2 - 1. Einstiegsamt,Kreisamtsrat/-rätin,A12,1.0,1.0,1.0,30.06.2025,,,Detail
+HH2026_T1,144,Sondervermögen,Beamte,,,Laufbahngruppe 2 - 1. Einstiegsamt,Kreisamtmann/-frau,A11,1.0,1.0,1.0,30.06.2025,,,Detail
+HH2026_T1,144,Sondervermögen,Beamte,,,Laufbahngruppe 2 - 1. Einstiegsamt,Kreisoberinspektor/-in,A10,3.0,3.0,2.75,30.06.2025,,,Detail
+HH2026_T1,144,Sondervermögen,Beamte,,,,Summe,,6.0,6.0,4.75,30.06.2025,,,Summe
+HH2026_T1,144,Sondervermögen,Beamte,,,,insgesamt,,6.0,6.0,4.75,30.06.2025,,,Summe
+HH2026_T1,145,Sondervermögen,Arbeitnehmer,,,,insgesamt Beschäftigte:,,0.0,0.0,0.0,30.06.2025,,,Summe
 HH2026_T1,146,Teilplan,Beamte,11111,"Verwaltungssteuerung, Kreistag",Beamte auf Zeit,Landrat,B6,1.0,1.0,1.0,30.06.2025,,,Detail
 HH2026_T1,146,Teilplan,Beamte,11111,"Verwaltungssteuerung, Kreistag",Laufbahngruppe 2 - 2. Einstiegsamt,Leitende/-r Kreisverwaltungsdirektor/-in,A16,3.0,3.0,3.0,30.06.2025,,,Detail
 HH2026_T1,146,Teilplan,Beamte,11111,"Verwaltungssteuerung, Kreistag",,Insgesamt,,4.0,4.0,4.0,30.06.2025,,,Summe
@@ -1963,12 +1963,12 @@ HH2026_T1,285,Nachwuchs,Projektstellen,,,Projektstellen,Job-Koordinator/-in für
 HH2026_T1,285,Nachwuchs,Projektstellen,,,Projektstellen,Job-Koordinator/-in für Geflüchtete,09a,1.0,,1.0,01.10.2025,30.06.2028,REGIO AKTIV REGIO AKTIV,Detail
 HH2026_T1,285,Nachwuchs,Projektstellen,,,Projektstellen,Ausbildungsmanager/-in,09a,1.0,,0.0,01.10.2025,31.12.2027,REGIO AKTIV REGIO AKTIV,Detail
 HH2026_T1,285,Nachwuchs,Projektstellen,,,Projektstellen,Ausbildungsmanager/-in,09a,1.0,,0.0,01.10.2025,31.12.2027,REGIO AKTIV REGIO AKTIV,Detail
-HH2026_T1,285,Nachwuchs,Projektstellen,,,Projektstellen,Summe Summe Einarbeitungsstellen,,21.8,,17.659,01.10.2025,,,Summe
-HH2026_T1,285,Nachwuchs,Projektstellen,,,Projektstellen,Koordination Bildungsmanagement,10,1.0,,0.0,01.10.2025,31.10.2026,Einarbeitungsstelle ATZ 2249 Einarbeitungsstelle ATZ 2249,Detail
-HH2026_T1,285,Nachwuchs,Projektstellen,,,Projektstellen,Schulhausmeister/ -in,05,1.0,,0.0,01.10.2025,31.01.2026,Einarbeitungsstelle ATZ 2324 Einarbeitungsstelle ATZ 2324,Detail
-HH2026_T1,285,Nachwuchs,Projektstellen,,,Projektstellen,SB Kfz-Zulassung,06,1.0,,1.0,01.10.2025,30.06.2028,Einarbeitungsstelle 1996 Einarbeitungsstelle 1996,Detail
-HH2026_T1,285,Nachwuchs,Projektstellen,,,Projektstellen,SB Fahrerlaubniswesen,06,1.0,,1.0,01.10.2025,30.06.2027,Einarbeitungsstelle 1982 Einarbeitungsstelle 1982,Detail
-HH2026_T1,285,Nachwuchs,Projektstellen,,,Projektstellen,Summe,,4.0,,2.0,01.10.2025,,,Summe
+HH2026_T1,285,Nachwuchs,Projektstellen,,,Projektstellen,Summe,,21.8,,17.659,01.10.2025,,,Summe
+HH2026_T1,285,Nachwuchs,Einarbeitungsstellen,,,Einarbeitungsstellen,Koordination Bildungsmanagement,10,1.0,,0.0,01.10.2025,31.10.2026,Einarbeitungsstelle ATZ 2249 Einarbeitungsstelle ATZ 2249,Detail
+HH2026_T1,285,Nachwuchs,Einarbeitungsstellen,,,Einarbeitungsstellen,Schulhausmeister/ -in,05,1.0,,0.0,01.10.2025,31.01.2026,Einarbeitungsstelle ATZ 2324 Einarbeitungsstelle ATZ 2324,Detail
+HH2026_T1,285,Nachwuchs,Einarbeitungsstellen,,,Einarbeitungsstellen,SB Kfz-Zulassung,06,1.0,,1.0,01.10.2025,30.06.2028,Einarbeitungsstelle 1996 Einarbeitungsstelle 1996,Detail
+HH2026_T1,285,Nachwuchs,Einarbeitungsstellen,,,Einarbeitungsstellen,SB Fahrerlaubniswesen,06,1.0,,1.0,01.10.2025,30.06.2027,Einarbeitungsstelle 1982 Einarbeitungsstelle 1982,Detail
+HH2026_T1,285,Nachwuchs,Einarbeitungsstellen,,,Einarbeitungsstellen,Summe,,4.0,,2.0,01.10.2025,,,Summe
 HH2026_T1,285,Nachwuchs,Befristete Stellen,,,Befristete Stellen,SB Inventarisierung,5,1.0,,1.0,01.10.2025,31.12.2027,vorübergehender Mehrbedarf vorübergehender Mehrbedarf,Detail
 HH2026_T1,286,Nachwuchs,Befristete Stellen,,,Befristete Stellen,Mitarbeiter/in Reinigung,2,0.5,,0.0,01.10.2025,31.12.2027,vorübergehender Mehrbedarf vorübergehender Mehrbedarf,Detail
 HH2026_T1,286,Nachwuchs,Befristete Stellen,,,Befristete Stellen,SB IT-Fachadministration,10,1.0,,1.0,01.10.2025,30.06.2027,Übernahme Auszubildende Übernahme Auszubildende,Detail

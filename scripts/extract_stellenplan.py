@@ -58,13 +58,19 @@ def parse(pdf, dok, von=None, bis=None):
             t = line_text(l)
             if re.fullmatch(r"\d{1,3}", t) and l[0][1] > 450:
                 continue  # Seitenzahl
-            if t == "Teil A: Beamte":
+            # Überschriften: „Teil A: Beamte“; ab HH 2024 „Teil A: Beamte Sondervermögen“, ab HH 2025
+            # „Stellenplan Teil A: Sondervermögen Beamte“ / „Teil B: Sondervermögen Arbeitnehmer“
+            if re.fullmatch(r"(?:Stellenplan )?Teil A: (?:Sondervermögen )?Beamte(?: Sondervermögen)?", t):
                 teilA_count += 1
-                bereich = "Kernverwaltung" if teilA_count == 1 else "Sondervermögen"
-                teil, gruppe, cur = "Beamte", None, None
+                bereich = "Kernverwaltung" if teilA_count == 1 and "Sondervermögen" not in t else "Sondervermögen"
+                # HH 2024 S. 133: Teil B des Sondervermögens trägt die Kopfzeile „Teil A: Beamte“ (Druckfehler;
+                # Summenzeile „insgesamt Stellenplan Teil B: Arbeitnehmer“) – nur dort dritte Teil-A-Überschrift = Teil B
+                teil, gruppe, cur = ("Arbeitnehmer" if teilA_count > 2 and hj == 2024 else "Beamte"), None, None
                 cols = None
                 continue
-            if t == "Teil B: Arbeitnehmer":
+            if re.fullmatch(r"(?:Stellenplan )?Teil B: (?:Sondervermögen )?Arbeitnehmer(?: Sondervermögen)?", t):
+                if "Sondervermögen" in t:
+                    bereich = "Sondervermögen"
                 teil, gruppe, cur = "Arbeitnehmer", None, None
                 cols = None
                 continue
@@ -137,7 +143,7 @@ def parse(pdf, dok, von=None, bis=None):
     return out
 
 
-GRUPPEN_NW = ("Nachwuchskräfte", "Sonstige", "Projektstellen", "Befristete Stellen")
+GRUPPEN_NW = ("Nachwuchskräfte", "Sonstige", "Projektstellen", "Einarbeitungsstellen", "Befristete Stellen")
 
 
 def nachwuchs_page(lns, dok, pno, stichtag, gruppe):

@@ -40,10 +40,15 @@ JAHRE = {2027: dict(db="haushalt.sqlite", stand="Vorlage", t1="HH2027_T1"),
 # Freigabestand je Tabelle und Planjahr; ohne Angabe „nicht freigegeben“. Tabellen, deren Inhalt noch nicht geprüft ist (Hinweis P, 03.12.2026): als Prüfzeile
 # „nicht freigegeben“ in pruefung, damit kein Thread sie ungeprüft verwendet. Werte (wert, Ergebnis-/Finanzplan) sind geprüft.
 NICHT_FREI = {
-    2026: {"stelle": "Stellenplan-Parser: Sondervermögen, Summenzeile Arbeitnehmer, Projektstellen (für Stellen T4-Zeitreihe nutzen)",
+    # Stellenplan 2025/2026 freigegeben durch P (24.12.2026) nach Korrektur der Zuordnung (#485): Detailzeilen = Summenzeilen,
+    # Projekt-/Einarbeitungs-/befristete Stellen = Vorbericht; verbleibende Abweichungen sind Quellbefunde (Druck)
+    2026: {"stelle": ("freigegeben mit Einschränkung",
+                      "Geprüft 24.12.2026 (P). Quellbefund: Σ Teilstellenpläne Beamte Soll 2026 138,5 ≠ Gesamtstellenplan 138,0"),
            "anlage_zeile": "Anl. 1–4 des Vorberichts: Summenprüfungen offen (Druckbild 2026)",
            "kennzahl": "Kennzahlen der Produktblätter nicht unabhängig geprüft"},
-    2025: {"stelle": "Stellenplan-Parser: Sondervermögen, Summenzeile Arbeitnehmer, Projektstellen (für Stellen T4-Zeitreihe nutzen)",
+    2025: {"stelle": ("freigegeben mit Einschränkung",
+                      "Geprüft 24.12.2026 (P). Quellbefunde: Spalte Vorjahr Arbeitnehmer Σ Zeilen 824,010 ≠ gedruckt 823,996; "
+                      "Σ Teilstellenpläne Arbeitnehmer Ist-Besetzung 2024 731,878 ≠ Gesamtstellenplan 730,112"),
            "anlage_zeile": "Anl. 1–4 des Vorberichts: Summenprüfungen offen (Druckbild 2025)",
            "kennzahl": "Kennzahlen der Produktblätter nicht unabhängig geprüft"},
     2024: {"wert": ("freigegeben mit Einschränkung",

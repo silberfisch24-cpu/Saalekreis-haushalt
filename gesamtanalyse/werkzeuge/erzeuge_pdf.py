@@ -379,6 +379,22 @@ EINLEITUNG = GA / "0_einleitung"
 ANHANG = GA / "anhang"
 
 
+def anhang_klasse(pfad):
+    """Ganze Anhangdatei quer mit Kopf `format: quer`, einzelne Abschnitte mit `## Titel {.quer}` (nur Anhänge; Hauptteil streng Hochformat, R12)."""
+    quer = str(trenne_kopf(pfad.read_text(encoding="utf-8"))[0].get("format", "")).strip().lower() == "quer"
+    return "seite lesen quer" if quer else "seite lesen"
+
+
+def abschnitt_html(n, v, ordner):
+    """Ein Abschnitt „## Titel“. {.neue-seite} beginnt eine neue Druckseite; {.quer} setzt nur diesen Abschnitt
+    auf eigene Seiten im Querformat (breite Tabellen im Anhang, R12), danach geht es hoch weiter."""
+    quer = "{.quer}" in n
+    titel = inline(n.replace("{.neue-seite}", "").replace("{.quer}", "").strip())
+    klasse = ' class="neue-seite"' if "{.neue-seite}" in n and not quer else ""
+    h = f"<h2{klasse}>{titel}</h2>{md_html(v, ordner)}"
+    return f'<div class="quer-abschnitt">{h}</div>' if quer else h
+
+
 def dokument_lesen(pfad, band=None, wegweiser=None):
     """Ein Kapiteldokument als fortlaufender Lesetext: Titel aus dem Kopf, alle sichtbaren Abschnitte,
     Fußnoten am Ende des Dokuments, „Weitere Details“ weggelassen."""
@@ -396,8 +412,7 @@ def dokument_lesen(pfad, band=None, wegweiser=None):
     if m_id and m_id.group(2) != "00":
         titel = f"{m_id.group(1)}.{int(m_id.group(2))} {titel}"
     inhalt = md_html(rest, pfad.parent) + "".join(  # „## Titel {.neue-seite}“ beginnt wie im Kapitelanfang eine neue Druckseite
-        f"<h2{' class=' + chr(34) + 'neue-seite' + chr(34) if n.endswith('{.neue-seite}') else ''}>"
-        f"{inline(n.replace('{.neue-seite}', '').strip())}</h2>{md_html(v, pfad.parent)}" for n, v in ab.items())
+        abschnitt_html(n, v, pfad.parent) for n, v in ab.items())
     kopf = f'<div class="kapitelband">{html.escape(band)}</div><h1>{html.escape(titel)}</h1>' if band else \
         f'<h1 class="dok">{html.escape(titel)}</h1>'
     status = ""
@@ -446,7 +461,7 @@ def seiten_einleitung():
     for f in anhaenge:
         t, h = dokument_lesen(f, band="Anhang")
         inhalt.append((t, []))
-        seiten.append(f'<section class="seite lesen">{h}</section>')
+        seiten.append(f'<section class="{anhang_klasse(f)}">{h}</section>')
     from zoneinfo import ZoneInfo
     stand = datetime.datetime.now(ZoneInfo("Europe/Berlin")).strftime("%d.%m.%Y %H:%M")
     verz = "".join(f"<li><b>{html.escape(n)}</b>" + ("<ul>" + "".join(f"<li>{html.escape(t)}</li>" for t in ts) + "</ul>" if ts else "")
@@ -519,7 +534,7 @@ def seiten_sonder(kid):
     ah = dateien[0][1].get("anhang")
     for f in sorted(ANHANG.glob(f"{ah}_*.md")) if ah else []:
         _, h = dokument_lesen(f, band="Anhang")
-        seiten.append(f'<section class="seite lesen">{h}</section>')
+        seiten.append(f'<section class="{anhang_klasse(f)}">{h}</section>')
     return seiten, dateien[0][1]
 
 
@@ -604,7 +619,7 @@ def main():
         kurz.sort(key=lambda p: -trenne_kopf(p.read_text(encoding="utf-8"))[0].get("zuschussbedarf_2027_mio", 0))
         seiten = [seite_kapitel(d / "00_kapitelanfang.md")] + [seite_steckbrief(p) for p in voll] + kurz_paare(kurz)
         for f in sorted(ANHANG.glob(f"AH-D{a.th}_*.md")):     # Anhang des Kapitels (DOKUPRAXIS A6, Spiegelprinzip)
-            seiten.append(f'<section class="seite lesen">{dokument_lesen(f, band=f"Anhang D{a.th}")[1]}</section>')
+            seiten.append(f'<section class="{anhang_klasse(f)}">{dokument_lesen(f, band=f"Anhang D{a.th}")[1]}</section>')
         name, titel = f"TH{a.th}_Steckbriefe", f"Gesamtanalyse – Teil D, TH {a.th}"
     else:
         ap.error("--muster, --einleitung oder --th angeben")

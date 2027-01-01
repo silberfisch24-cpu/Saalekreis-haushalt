@@ -8,7 +8,7 @@ nicht oder nicht ausreichend ab, welchen Einfluss hätten sie auf die Haushalte 
 
 Aufbau ohne Doppelzählung (Abgrenzung Christian 21.12.2026):
   Gruppe A  im Realszenario (T19 B0-real: Trends nach Methode B0, Kassenkreditzins 3 %, Unterhaltsvorschuss nach Ist) → Zerlegung B0-real minus Plan B0
-  Gruppe E  erhöhte Risiken: schlechter als Trend oder heutiger Zins (nicht im Realszenario)
+  Gruppe E  Risiken von außen (früher „erhöhte Risiken“): schlechter als Trend oder heutiger Zins (nicht im Realszenario)
   Gruppe P  politische Risiken: Mehrbelastung nur durch Beschluss, Fortführung wahrscheinlicher (nicht im Realszenario)
 Wirkung je Jahr 2028–2032 als Spanne (unten/oben), nominal = Preisstand des jeweiligen Jahres (Regel B5).
 
@@ -388,10 +388,31 @@ risiko('P3', 'P', 'Klinikum stützen: Verlustausgleich', 'nein', 'hoch', null, k
        '2026–2031. Einzelheiten: Abschnitt K (K-00, AH-K).',
        'HH2027_T2WP S. 79, 82–83; HH2027_T1 S. 19, 301; K-00', 'kein Zuschuss ab 2026 geplant',
        'Kreistag als Gesellschafter, jährlich mit dem Wirtschaftsplan; Investitionen bei Antrag des Klinikums')
+# P5 Förderschule Merseburg (Christian 01.01.2027: politisches Risiko, Höchstbetrag 32 Mio. EUR Gesamtkosten [A]).
+# Mehrkosten gegenüber dem Plan 2027 als Investitionskredit je zur Hälfte 2028/2029; Folgekosten wie Teil V (V-06):
+# 3 % Zins auf die Restschuld, 25 Jahre Tilgung, 50 Jahre Nutzung (2 % Abschreibung), ab dem Folgejahr [A].
+FS_HOECHST, FS_PLAN, FS_ZINS, FS_TILG, FS_AFA = 32.0, 8.65, 0.03, 1 / 25, 1 / 50
+fs_mehr = FS_HOECHST - FS_PLAN
+fs = {j: sum(fs_mehr / 2 * (FS_ZINS * (1 - FS_TILG * (j - t - 1)) + FS_AFA) for t in (2028, 2029) if j > t) for j in JAHRE}
+pruefe(abs(fs[2032] - 1.10) < 0.02, 'Förderschule 2032 ≠ rund 1,1')
+risiko('P5', 'P', 'Förderschule Merseburg teurer als geplant', 'nein', 'mittel', null, fs,
+       f'Im Plan 2027 stehen {de(FS_PLAN, 2)} Mio. EUR, im Haushalt 2026 standen 31,1. Standort (vorgesehen Braunsbedra) und '
+       f'Kosten sind offen. Oben: Gesamtkosten bis {de(FS_HOECHST)} Mio. EUR, also {de(fs_mehr, 2)} mehr, finanziert über '
+       'Investitionskredit je zur Hälfte 2028 und 2029; Zins 3 % und Abschreibung über 50 Jahre ab dem Folgejahr.',
+       'HH2027_T1 S. 447; HH2026 Investitionsprogramm; Anhang V, Abschnitt V-06', 'Plan 8,65 Mio. EUR',
+       'Kreistag, frühestens im März 2027 (Standort und Kosten)')
 risiko('P4', 'P', 'Neue freiwillige Leistungen', 'nein', 'offen', null, null,
        'Kein Betrag: Jede neue oder erweiterte freiwillige Leistung erhöht die Lücke um ihren vollen Betrag, solange keine '
        'Deckung beschlossen wird.', 'Teil D; T19 Best Case B (freiwillige Leistungen)', 'nicht geplant',
        'Kreistag mit jedem Haushalt')
+
+# Risiken von außen: wer entscheidet (Christian 01.01.2027, Gegenstück zu „was der Kreistag wann entscheidet“)
+WER_AUSSEN = {'E1': 'Zinsmarkt', 'E2': 'Tarifpartner', 'E3': 'Wirtschaft (Gewerbesteuer Leuna)', 'E4': 'Wirtschaft in den Gemeinden',
+              'E5': 'Land (Erstattung Asyl)', 'E6': 'Land (Finanzausgleich)', 'E7': 'Klinikum', 'E8': 'Land (Finanzausgleich)',
+              'E9': 'Land (Finanzausgleich)'}
+for r in R:
+    if r['gruppe'] == 'E' and not r['entscheidung']:
+        r['entscheidung'] = WER_AUSSEN[r['id']]
 
 # ---------------------------------------------------------------------------
 # 4 Verdichtung: Fälle 2032 und Eigenkapital
@@ -520,7 +541,7 @@ L = ['# T30 – Tabellen Risiken der Finanzplanung bis 2032', '',
      '| Entscheidung (wann, wer) |',
      '|---|---|---|---|---|---:|---:|---|']
 GRN = {'A': f'A – im Realszenario enthalten (Lücke 2032 {de(LUECKE[REAL][2032])})',
-       'E': 'E – erhöhte Risiken (schlechter als Trend oder heutiger Zins)',
+       'E': 'E – Risiken von außen (schlechter als der bisherige Verlauf oder der heutige Zins)',
        'P': 'P – politische Risiken (Mehrbelastung nur durch Beschluss; Fortführung wahrscheinlicher als Beendigung)'}
 for gr in ('A', 'E', 'P'):
     L.append(f'| **{gr}** | **{GRN[gr]}** | | | | | | |')
@@ -546,7 +567,7 @@ for k, v in FAELLE.items():
     L.append(f'| {k} | ' + ' | '.join(de(v[j]) for j in JAHRE) + f' | {de(sum(v.values()))} |')
 L += ['', 'Plan = Finanzplanung HH 2027, 2031/32 fortgeschrieben (T19 B0). Realszenario = T19 B0-real (Trends nach Methode B0 fortgeschrieben, '
       'Kassenkreditzins 3 %, Unterhaltsvorschuss nach Ist). Realszenario + Fortführung = zusätzlich die politischen Risiken '
-      '„hoch“ und „mittel“ (P1–P3) oben. Ungünstig = zusätzlich alle erhöhten Risiken (E1–E9) oben, E7 nicht neben P3. '
+      '„hoch“ und „mittel“ (P1–P3, P5) oben. Ungünstig = dazu alle Risiken von außen (E1–E9) oben, E7 nicht neben P3. '
       'Zusätze mit 3 % Kassenkreditzins aufgezinst.', '',
       '## R4 Eigenkapital 31.12. [R]', '', '| Fall | ' + ' | '.join(map(str, JAHRE)) + ' | negativ ab |',
       '|---|' + '---:|' * len(JAHRE) + '---|']

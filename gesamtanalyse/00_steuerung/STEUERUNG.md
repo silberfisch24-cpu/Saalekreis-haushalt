@@ -1,6 +1,8 @@
 # Steuerungsseite der Gesamtanalyse
 
-> **Jeder Arbeitsthread liest diese Seite vor Beginn.** Freigegeben von Christian am 23.12.2026, ergänzt 24.12.2026 (Abschnitt 8 und Entscheidungen 23./24.12.). Sie ist kein zweites Regelwerk: Im Einzelnen gelten `DOKUPRAXIS.md` (Regeln A–D) und `ARBEITSWEISE.md`.
+> **Jeder Arbeitsthread liest diese Seite vor Beginn.** Freigegeben von Christian am 23.12.2026, ergänzt 24.12.2026 (Abschnitt 8 und Entscheidungen 23./24.12.) und 01.01.2027 (Leitsatz, Ton, Anhänge). Sie ist kein zweites Regelwerk: Im Einzelnen gelten `DOKUPRAXIS.md` (Regeln A–D) und `ARBEITSWEISE.md`.
+
+**Leitsatz (Entscheidung 01.01.2027).** Wir prüfen, ob und wie der Landkreis Saalekreis durch eine Konsolidierung in den Haushaltsjahren 2028 bis 2032 finanziell eigenständig handlungsfähig bleibt. Grundlage sind die Haushaltsentwicklung seit 2020 und die bestehenden Risiken. Die Ziele in Abschnitt 1 formulieren den Leitsatz aus.
 
 **1 Ziele.** Haushalt 2032 ausgeglichen; Eigenkapital in keinem Jahr negativ; Kreisumlage so gering und so spät wie möglich, höchstens 10 Punkte über 2027. **Nebenziel:** Kassenkredite vermeiden, mindestens so niedrig wie möglich halten. Gemessen werden der Höchststand und der Stand Ende 2032. Das Nebenziel ist nachrangig und rechtfertigt keine frühere oder höhere Kreisumlage.
 
@@ -48,6 +50,8 @@
 - **Vorrang:** Maßgeblich ist das Repo.
 
 **8 Lesefassungen (Entscheidung 24.12.2026).** Leser sind Landrat, Dezernentinnen und Kreistag. Maßstab: Hilft der Absatz, die Konsolidierung zu beurteilen? Allgemeine Teile: Hauptteil KISS, Zusatzinformation knapp und prägnant im Anhang.
+- **Ton (Entscheidung 30.12.2026):** lösungsorientiert, als Freund der Verwaltung. Keine Fehlerlisten zum Planwerk; Bitten und Fragen an die Verwaltung stehen in einem eigenen Dokument, nicht in der Lesefassung.
+- **Anhänge (Entscheidung 01.01.2027):** Jeder Abschnitt ist für den willigen und kundigen Leser selbsterklärend und bleibt KISS; Tabellen sind erwünscht. Im Anhang darf zwischen Hoch- und Querformat gewechselt werden, der Hauptteil bleibt streng im Hochformat. Umgesetzt wird das bei der nächsten Überarbeitung des jeweiligen Teils.
 - **Wann:** Nur wenn ein Teil neu erstellt wird oder nach Zwischenbearbeitung eine neue Version an Christian geht. Ziel ist „weitgehend aktuell“, nicht perfekt. Kein Feinschliff für jede kleine Änderung: Kleines wird gesammelt und kommt mit der nächsten Version, ohne eigene Meldung.
 - **Checkliste (ein Durchgang, keine Schleifen):**
   1. Aussagen aktuell (main von heute, Entscheidungen in Abschnitt 2 und 3)?

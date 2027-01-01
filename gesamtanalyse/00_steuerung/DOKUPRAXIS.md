@@ -28,6 +28,8 @@ Die Arbeitsweise (Prüfung, Merge, Sparregeln, Regelvorschläge, Rückwirkung ne
 - **A8a Keine Wiederholung, keine Querverweise** (30.12.2026, gilt für allgemeine Teile 1–6 und A–C): Kapitelanfang und erster Abschnitt sagen nicht dasselbe; eine Liste steht nur einmal; eine Kernaussage im Unterabschnitt nur, wenn sie Neues sagt. Keine Querverweise im Fließtext („Abschnitt 1.2“, „Teil 6“, „Anhang 3“), nötige Hinweise nur in Fußnoten. Keine Beispielkästen unter „Worum es geht“; Beispiele nur, wo sie die Aussage tragen.
 - **A8b Innere Verwaltung vorsichtig** (30.12.2026): Steuerung und Berichtswege sind Sache von Landrat und Dezernentinnen. Beschrieben wird bewährte Praxis anderswo, keine Vorgabe und keine festen Takte. Reihenfolge immer: Ämter → Kämmerei (ein Zahlenwerk) → interne Überwachung (Controlling, Dezernentinnen, Landrat) → Kreistag.
 - **A9 Fragen an die Verwaltung.** Gefragt wird nur, was Daten, Atlas und Haushaltstexte nicht beantworten. Die Fragen sind wenige, nummeriert und gesammelt.
+- **A9a Ton** (30.12.2026): lösungsorientiert, als Freund der Verwaltung; keine Fehlerlisten zum Planwerk, Unsicherheiten statt „fehlt“. Fragen nach A9 stehen in einem eigenen Dokument, nicht in der Lesefassung.
+- **A9b Anhänge selbsterklärend** (01.01.2027, alle Anhänge): Jeder Abschnitt ist für den willigen und kundigen Leser ohne den Hauptteil verständlich und bleibt KISS; Tabellen sind erwünscht. Breite Tabellen dürfen quer stehen (C1), der Hauptteil nie.
 - **A10 Neue Version einer Lesefassung** (24.12.2026): Wird ein Teil neu erstellt oder geht nach Zwischenbearbeitung eine neue Version an Christian, ist sie weitgehend aktuell und folgt A1–A9. Vorher ein Durchgang der Checkliste in `STEUERUNG.md` Abschnitt 8. Kleine Änderungen werden gesammelt und kommen mit der nächsten Version.
 
 ## B Wie wir rechnen
@@ -80,6 +82,7 @@ Die Arbeitsweise (Prüfung, Merge, Sparregeln, Regelvorschläge, Rückwirkung ne
   - Schrift, Farben und Grafikarten sind einheitlich.
   - Es gibt keine Ampel und keinen Prüfstand im Druck.
   - Tabellen werden nicht über einen Seitenumbruch geteilt; wo das nicht geht, wiederholt sich der Tabellenkopf.
+  - Querformat nur im Anhang: Kopf `format: quer` für die ganze Datei, `## Titel {.quer}` für einen Abschnitt.
   - Die Titelseite nennt Datum, Datenstand und „Entwurf für Landrat, Dezernentinnen und Kreistag“. Jeder Druck meldet interne Begriffe (A3, A10); mit `--freigabe` bricht er bei Treffern ohne PDF ab.
 - **C2 Abschlussrechnung:**
   - Wasserfall 2032

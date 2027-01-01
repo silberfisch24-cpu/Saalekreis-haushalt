@@ -29,7 +29,7 @@ for(const h of [...NS,...AU,...KA,...SO]){errs.length=0;
     const top5=app.querySelectorAll('.awk.top5').length;
     const lang2=[...app.querySelectorAll('details.ebene2 .tbl')].filter(t=>!t.closest('.ebene3')&&t.querySelectorAll('tr').length-1>30).length; // Ebene 2: keine Tabelle über 30 Zeilen
     const bw=[...app.querySelectorAll('.ki, .fcbox, .badge.warn')].filter(vis).filter(x=>!/kein Produktblatt/.test(x.textContent));const bewertungSichtbar=bw.length;window.__bw=bw.map(x=>x.outerHTML.slice(0,120));
-    return {h3,kernW:kt.split(/\s+/).filter(Boolean).length,kernS:(kt.replace(/\b(Mio|Mrd|S|Nr|bzw|z|B|u|a|lt|Abs|vgl|ca|i|d|v|H|Anl|Z|Tz|ggf|insb|Ziff)\./g,"$1").match(/[.!?](?=\s+[A-ZÄÖÜ„(]|\s*$)/g)||[]).length,graf:app.querySelectorAll('section.muster figure.graf').length,
+    return {h3,kernW:kt.split(/\s+/).filter(Boolean).length,kernS:(kt.replace(/\b(Mio|Mrd|S|Nr|bzw|z|B|u|a|lt|Abs|vgl|ca|i|d|v|H|Anl|Z|Tz|ggf|insb|Ziff|Kap)\./g,"$1").replace(/(^|[\s(„"])([A-ZÄÖÜ])\.(?=\s)/g,"$1$2").replace(/\b(\d{1,2})\.(?=\s+(Kap|Buch|Nachtrag|Änderung|Quartal|Halbjahr)\b)/g,"$1").match(/[.!?](?=\s+[A-ZÄÖÜ„(]|\s*$)/g)||[]).length,graf:app.querySelectorAll('section.muster figure.graf').length,
       offTab:tabs.length,offZeilen:tabs.reduce((t,x)=>t+x.querySelectorAll('tr').length,0),worte:all.split(/\s+/).filter(Boolean).length,
       spez:/Spezialisten/.test(app.innerText),kat,top5,lang2,pfeil:/-->|→/.test(all),muster:/\[Muster\]/.test(all),bew:bewertungSichtbar,sumsOhne};});
   if(['aenderungen',...AU,...KA].includes(h)) await p.waitForTimeout(150); // Sprungleiste wird nach musterAnwenden() gezeichnet

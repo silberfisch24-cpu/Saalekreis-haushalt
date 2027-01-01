@@ -36,7 +36,7 @@ Ende 2025: Jahresabschluss erstellt, noch nicht geprüft; Werte aus den Bilanzke
 - Förder- und Pauschalquote 2019–2025: 88,8 von 120,2 Mio. EUR = 74 % [R][^q1].
 - Förderquote 2027: projektbezogen 39 %, mit Landespauschalen 58 % [R].
 - Einzelmaßnahmen im erhöhten Erhaltungsaufwand Gebäude: 30 (2026), 35 (2027), 18 (2028), 10 (2029), 12 (2030)[^q3].
-- Sondervermögen: 13 Maßnahmen, 32,9 von 56,7 Mio. EUR eingeplant.
+- Sondervermögen: 13 Maßnahmen, 32,9 von 56,8 Mio. EUR eingeplant.
 
 ## 3. Rechenweg
 
@@ -100,6 +100,7 @@ Die Ansätze sind Steuerungsregeln ohne eigenen Einsparbetrag; sie gehören in T
 - Das Investitionsprogramm 2027–2030 nach Pflicht, Dringlichkeit und Folgekosten ordnen; Vorhaben ohne Förderung und ohne Pflichtbezug zurückstellen.
 - Erhalt von Gebäuden und Straßen als feste jährliche Pauschale nach Bestand planen.
 - Bei jedem Förderprogramm vor Beginn festlegen, ob die Aufgabe danach endet oder übernommen wird; für die Schulsozialarbeit fällt die Entscheidung spätestens mit dem Haushalt 2028, weil die ESF+-Förderung 07/2028 endet.
+- Die Förderfristen in die Übersicht der offenen Vorhaben aufnehmen.
 - Überträge jährlich bereinigen und Investitionen mit realistischer Abflussquote planen; das senkt Kreditaufnahme, Zinsen und Verpflichtungsermächtigungen, ohne ein Vorhaben aufzugeben.
 - Die projektbezogene Förderquote jährlich ausweisen und steigern; Vorhaben ohne Pflichtbezug starten nur mit Förderbescheid. Jede Million mehr Förderung senkt die Kreditaufnahme um eine Million.
 - Für jede Investition oberhalb der Wertgrenze die Angaben der folgenden Liste vorlegen.

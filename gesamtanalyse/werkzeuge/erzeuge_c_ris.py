@@ -3,13 +3,12 @@
 
 Rechnet nichts neu: liest die gemergten Ausgaben von T30 (analysen/risiken/out: t30_daten.json, risikoregister.csv)
 und T19 (analysen/szenarien/out/t19_szenarien.csv für Plan B0, t19_realszenario_b0.csv für das Realszenario nach
-Methode B0, t19_abschluss_d.json für die Landeszuweisungen). Die Seitentexte C-RIS_1–4 sind von Hand geschrieben
+Methode B0, t19_abschluss_d.json für die Landeszuweisungen). Die Seitentexte C-RIS_1, C-RIS_3 und C-RIS_4 sind von Hand geschrieben
 (Kernaussagen, Tabellen ≤ 6 Zeilen) und spiegeln die Abschnitte des Anhangs (DOKUPRAXIS A5/A6).
 
 Aufruf aus dem Repo-Root:  python3 -I gesamtanalyse/werkzeuge/erzeuge_c_ris.py
 Schreibt
   - gesamtanalyse/C_risiken_szenarien/grafiken/C-RIS_1.svg  Fehlbetrag 2032 je Fall
-  - gesamtanalyse/C_risiken_szenarien/grafiken/C-RIS-2_1.svg  Abstand Realszenario zu Plan 2032 je Block
   - gesamtanalyse/C_risiken_szenarien/grafiken/C-RIS-4_1.svg  Eigenkapital 2027–2032 je Fall
   - gesamtanalyse/anhang/AH-C_risiken.md                   Anhang C (Register, Rechenweg, Belege)
 Lesefassung:  python3 -I gesamtanalyse/werkzeuge/erzeuge_pdf.py --sonder C-RIS
@@ -41,27 +40,16 @@ v = lambda k, j=2032: F[k][str(j)]
 
 # 1 Lücke 2032 je Fall (Stapel: Plan, Realszenario-Aufschlag, Fortführung, erhöhte Risiken)
 plan, real, fort, ung = v('Plan (Finanzplanung)'), v('Realszenario'), v('Realszenario + Fortführung'), v('ungünstig')
-s = g.Svg(f'Im Realszenario fehlen 2032 rund {real:.0f} statt {plan:.0f} Mio. EUR', 'Fehlbetrag 2032 je Fall in Mio. EUR', h=190)
+s = g.Svg(f'Mit Fortführungen und erhöhten Risiken fehlen 2032 bis zu rund {ung:.0f} Mio. EUR', 'Fehlbetrag 2032 je Fall in Mio. EUR', h=190)
 x = g.balken_h(s, [
     dict(label='Finanzplanung', wert=plan, farbe=g.IST),
     dict(label='Realszenario', wert=real, farbe=g.IST, teile=[(real - plan, g.SCHLECHT)]),
     dict(label='+ Fortführung', wert=fort, farbe=g.IST, teile=[(fort - real, g.SCHLECHT_HELL), (real - plan, g.SCHLECHT)]),
     dict(label='ungünstig', wert=ung, farbe=g.IST, teile=[(ung - fort, '#f0b48a'), (fort - real, g.SCHLECHT_HELL), (real - plan, g.SCHLECHT)]),
-], oben=24, links=150, zeile=30, nk=1, schritt=20)
+], oben=24, links=150, zeile=30, nk=0, schritt=20)
 g.legende(s, 150, 178, [('Plan', g.IST, 'flaeche'), ('Trend und Zinsen', g.SCHLECHT, 'flaeche'),
                         ('politische Fortführung', g.SCHLECHT_HELL, 'flaeche'), ('erhöhte Risiken', '#f0b48a', 'flaeche')])
 s.schreibe(GRAF / 'C-RIS_1.svg')
-
-# 2 Abstand Realszenario zu Plan 2032 je Block
-bl = [('A4', 'übrige Bereiche'), ('A1', 'Personal'), ('A3', 'Soziales'), ('A6', 'Kassenkreditzins'), ('A2', 'Jugend'), ('A5', 'Deckungsmittel')]
-s = g.Svg('Der Plan rechnet in jedem großen Block mit zu wenig Wachstum', 'Abstand Realszenario zu Plan 2032, Mio. EUR', h=215)
-zeilen = []
-for i, name in bl:
-    w = float(REGD[i]['oben_2032'])
-    zeilen.append(dict(label=name, wert=max(w, 0.0) if w > 0 else None, farbe=g.SCHLECHT))
-g.balken_h(s, zeilen, oben=20, links=130, zeile=28, nk=1, schritt=5)
-s.text(135, 20 + 28 * 5 + 15, f'Entlastung {g.de(-float(REGD["A5"]["oben_2032"]), 1)} (Leuna ab 2030, Landeszuweisungen)', 11, g.GEDAEMPFT)
-s.schreibe(GRAF / 'C-RIS-2_1.svg')
 
 # 3 Eigenkapital 2027–2032 je Fall
 jahre = list(range(2027, 2033))
@@ -70,8 +58,8 @@ reihen = [dict(name='Plan', werte={2027: ek0, **{int(j): w for j, w in EK['Plan 
           dict(name='Real', werte={2027: ek0, **{int(j): w for j, w in EK['Realszenario'].items()}}, farbe=g.SCHLECHT, beschriftung='letzter'),
           dict(name='+ Fortf.', werte={2027: ek0, **{int(j): w for j, w in EK['Realszenario + Fortführung'].items()}}, farbe='#e08a50', beschriftung='letzter'),
           dict(name='ungünstig', werte={2027: ek0, **{int(j): w for j, w in EK['ungünstig'].items()}}, farbe='#8a3500', strich='2 3', beschriftung='letzter')]
-s = g.Svg('Das Eigenkapital ist im Realszenario Ende 2029 aufgebraucht', 'Eigenkapital zum 31.12., Mio. EUR', h=240)
-x, y = g.linien(s, reihen, jahre, vmin=-550, vmax=100, schritt=100, oben=15, unten=215, links=70, rechts=600)
+s = g.Svg(f'In jedem Fall ist das Eigenkapital spätestens Ende {max(D["ek_negativ_ab"].values())} aufgebraucht', 'Eigenkapital zum 31.12., Mio. EUR', h=240)
+x, y = g.linien(s, reihen, jahre, vmin=-550, vmax=100, schritt=100, oben=15, unten=215, links=70, rechts=600, nk=0)
 s.linie(70, y(0), 620, y(0), g.TEXT, 1.2)
 s.schreibe(GRAF / 'C-RIS-4_1.svg')
 
@@ -154,12 +142,12 @@ L += ['', '## 4 Gegenprobe 2026/2027', '',
       f'- **Werterhaltung (Teil V):** Gebäude und Kreisstraßen erklären {D["werterhaltung_anteil_trend"] * 100:.0f} % des Anstiegs der übrigen Bereiche 2020–2025. Im Realszenario liegt die Werterhaltung 2028 bis 2032 um ' + ', '.join(de(g['we_im_trend']) for g in GP) + ' Mio. EUR über dem Plan; das deckt den Mehrbedarf aus Teil V (3 bis 12 Mio. EUR im Jahr) größtenteils ab. Zusätzlich bleibt 2028 ein Rest bis ' + de(GP[0]['v02_zusaetzlich_hi']) + ', 2029 bis 2032 bis ' + de(max(g['v02_zusaetzlich_hi'] for g in GP[1:])) + ' Mio. EUR.[^q3]',
       '- **Förderende:** Die Mittel für Schulsozialarbeit gehen direkt an die Träger; im Ist stand nur der Eigenanteil, also steckt nur er im Trend. Die Weiterführung zählt deshalb zusätzlich (politisches Risiko).', '',
       '**Weitere Risiken ohne eigenen Betrag:** Förderschule Merseburg, vorgesehen in Braunsbedra (Plan 2027 8,65 Mio. EUR, Haushalt 2026 31,1; Beschluss zu Standort und Kosten frühestens März 2027 nach Auskunft aus dem Kreistag im Dezember 2026, eine Niederschrift lag noch nicht vor; kämen die 22,45 Mio. EUR Mehrkosten 2028/29 aus Kredit, belastete das das Ergebnis 2032 mit rund 1,1 Mio. EUR im Jahr; Teil V, V-06), dritte Stufe der inklusiven Kinder- und Jugendhilfe ab 2028 (Bundesgesetz steht aus), Begrenzung der Krankenhauserlöse ab 2027 (Klinikum), offener Preis des Deutschlandtickets in der Schülerbeförderung, Konnexität bei neuen Aufgaben von Bund und Land.', '',
-      '## 5 Fragen an die Verwaltung', '',
-      '1. Mit welchem Ausgleich rechnet die Verwaltung für das Klinikum ab 2027 (Verlustausgleich, Investitionen), und wie wird das Liquiditätsdarlehen von 10 Mio. EUR bis Ende 2029 zurückgeführt?',
-      '2. Worauf beruht der Rückgriff beim Unterhaltsvorschuss von 2,3 Mio. EUR (2027) und 2,8 Mio. EUR ab 2028, wenn 2025 nur 0,92 Mio. EUR eingingen?',
-      '3. Wie ist die Schlüsselzuweisung 2028/2029 von 26,0 Mio. EUR berechnet, und enthält sie schon den Ausgleich für den Rückgang aus Leuna?',
-      '4. Soll die Schulsozialarbeit nach Juli 2028 weitergeführt werden, und warum setzt der Plan ab 2029 nichts an? Ist für die übrigen geförderten Projekte entschieden, ob die Aufgabe mit der Förderung endet?',
-      '5. In welchem Zustand sind Gebäude und Kreisstraßen, und welche jährliche Werterhaltung folgt daraus ab 2028?', '',
+      '## 5 Finanzausgleich ab 2027', '',
+      'Stand der Recherche 01.01.2027; ein Gesetzentwurf für 2027 oder später war nicht zu finden.[^q9]', '',
+      '- **Gesetz:** Das Finanzausgleichsgesetz beziffert die Finanzausgleichsmasse und die Auftragskostenpauschale nur bis 2026; für die Jahre danach ist die Ausstattung rechtzeitig zu ermitteln und anzupassen (§ 2 Abs. 3 FAG LSA). Die Finanzplanung des Landes 2025–2029 rechnet mit einer gleichbleibenden Masse.',
+      '- **Haushalt 2027 des Kreises:** Für 2027/2028 ist zunächst ein Übergangsgesetz vorgesehen. Der Plan 2027 beruht auf vorläufigen Zahlen des Statistischen Landesamts vom 28.09.2026, gerechnet mit der Masse 2026.',
+      '- **Gutachten zur Neuordnung (Stand 10.09.2026):** Rechenweg, Gesamtbetrag und Verteilung der Auftragskostenpauschale bleiben; ihre Höhe folgt dem fortgeschriebenen Bedarf. Als andere Wege nennt das Gutachten einen Festbetrag, mit dem Risiko, Preissteigerungen zu vernachlässigen, oder einen Preisindex. Die besonderen Ergänzungszuweisungen für Jugendhilfe und Schülerbeförderung sollen bleiben. Der Anteil der Landkreise an der Schlüsselmasse sinkt um 2,7 Prozentpunkte; der Saalekreis gehört bei den Schlüsselzuweisungen zu den Kreisen mit den höchsten Verlusten, vor allem wegen seiner niedrigen SGB-II-Quote. Der Übergang dauert zwei Jahre, im ersten gilt altes und neues Recht je zur Hälfte.',
+      '- **Einordnung [E]:** Die Annahme des Realszenarios, dass Pauschale und Ergänzungszuweisungen weiter in Sprüngen steigen, folgt der empfohlenen Methode. Offen bleibt, ob und wann das Land den Bedarf fortschreibt (E9). Bei der Schlüsselzuweisung spricht das Gutachten eher für weniger (E6); einen Betrag für den Saalekreis nennt es nicht.', '',
       '## 6 Quellen', '',
       '- Haushalt 2027 Teil I: S. 9, 19, 37, 51, 64, 65–68, 79–86, 92–96, 120–122, 626, 765, 767; Teil II Wirtschaftspläne: Klinikum S. 79, 80, 87.',
       '- Haushalte und Jahresergebnisse 2018–2026 (Unterhaltsvorschuss Konto 421299, Werterhaltung, Kreisumlage).',
@@ -217,6 +205,7 @@ L += ['', '## 4 Gegenprobe 2026/2027', '',
       '[^q5]: Haushalt 2027 Teil I S. 37, 65–68, 79–86, 95–96, 278; Liste der geförderten Projekte (Anhang V)',
       '[^q8]: Modellrechnung der Haushaltsszenarien (Abschlussrechnung, Landeszuweisungen); Haushalt 2022 (Entwurf) S. 707, 2023 S. 727, 2024 S. 767, 2025 Teil I S. 773, 2026 Teil I S. 769, 2027 Teil I S. 765',
       '[^q6]: Vorberichte Haushalt 2022 S. 73–75; 2023 S. 25–26, 71–74; 2024 (Kurzfassung) S. 26, 30, 81; 2025 Teil I S. 26, 83–84, Nachtrag 2025 S. 7; 2026 Teil I S. 27, 87; 2027 Teil I S. 51, 92–94, 96',
-      '[^q7]: Gesamtergebnispläne Haushalt 2020 S. 103, 2023 S. 106, 2024 S. 116, 2026 S. 128, 2027 Teil I S. 120; Kreisumlage (Konto 418200) und Schlüsselzuweisungen (411101, 411107) Haushalt 2020 S. 690, 2023 S. 727, 2024 S. 767, 2025 S. 773, 2027 S. 765; Ist 2025 vorläufig; Modellrechnung der Haushaltsszenarien']
+      '[^q7]: Gesamtergebnispläne Haushalt 2020 S. 103, 2023 S. 106, 2024 S. 116, 2026 S. 128, 2027 Teil I S. 120; Kreisumlage (Konto 418200) und Schlüsselzuweisungen (411101, 411107) Haushalt 2020 S. 690, 2023 S. 727, 2024 S. 767, 2025 S. 773, 2027 S. 765; Ist 2025 vorläufig; Modellrechnung der Haushaltsszenarien',
+      '[^q9]: FAG LSA i. d. F. vom 20.03.2024 (GVBl. LSA S. 34) mit FAG 2025/2026 (GVBl. LSA S. 374), § 2 Abs. 1 und 3, § 4 Abs. 1; Mittelfristige Finanzplanung des Landes 2025–2029 S. 23, 29; Haushalt 2027 Teil I S. 27–28, 91; Hesse, Starke, Lenk: Gutachten zum kommunalen Finanzausgleich Sachsen-Anhalt im Auftrag des Ministeriums der Finanzen, Stand 10.09.2026, S. 2–3, 143–148 (Tabelle 12), 237–240, 245']
 (GA / 'anhang' / 'AH-C_risiken.md').write_text('\n'.join(L) + '\n', encoding='utf-8')
-print('C-RIS: Grafiken C-RIS_1, C-RIS-2_1, C-RIS-4_1 und Anhang AH-C geschrieben')
+print('C-RIS: Grafiken C-RIS_1, C-RIS-4_1 und Anhang AH-C geschrieben')

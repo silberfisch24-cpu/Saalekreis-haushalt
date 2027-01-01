@@ -7,36 +7,26 @@ status: vorläufig abgeschlossen
 
 # Was das bis 2032 bedeutet
 
-**Im Realszenario ist das Eigenkapital Ende 2029 aufgebraucht, nach Plan ein Jahr später. Ab 2030 braucht der Kassenkredit die Zustimmung der Kommunalaufsicht. Jedes Jahr Abwarten macht den Ausgleich teurer.**
+**In jedem Fall ist das Eigenkapital spätestens Ende 2030 aufgebraucht. Mit Fortführungen und erhöhten Risiken wächst der Kassenkredit bis 2032 auf 337 bis 516 Mio. EUR.**
 
-![Das Eigenkapital ist im Realszenario Ende 2029 aufgebraucht](grafiken/C-RIS-4_1.svg)[^q1]
+![In jedem Fall ist das Eigenkapital spätestens Ende 2030 aufgebraucht](grafiken/C-RIS-4_1.svg)[^q1]
 
 | Fall | Fehlbetrag 2028 | 2030 | 2032 | Eigenkapital Ende 2032 | Kassenkredit 2032 (Höchststand) |
 |---|---:|---:|---:|---:|---:|
-| Finanzplanung | 40,5 | 48,0 | 54,6 | −149,3 | 184,4 |
-| Realszenario | 55,6 | 64,1 | 83,7 | −250,3 | 289,3 |
-| mit Fortführung politischer Leistungen | 61,7 | 74,0 | 95,3 | −297,8 | 336,7 |
-| zusätzlich alle erhöhten Risiken | 81,6 | 110,6 | 147,5 | −476,6 | 515,6 |
+| Finanzplanung | 41 | 48 | 55 | −149 | 184 |
+| Realszenario | 56 | 64 | 84 | −250 | 289 |
+| mit Fortführung politischer Leistungen | 62 | 74 | 95 | −298 | 337 |
+| dazu alle erhöhten Risiken | 82 | 111 | 147 | −477 | 516 |
 
 ## Risiken ohne eigenen Betrag
 
-Sie vergrößern die Lücke nicht, gefährden aber den Weg aus ihr:
+Sie vergrößern die Lücke nicht, können aber den Weg aus ihr erschweren:
 
-- **Kredite:** Erlaubt sind 20 Mio. EUR Kassenkredit; im Realszenario 2028 überschritten, ab 2030 (rund 140 über 94,7 Mio. EUR) muss die Aufsicht zustimmen.[^q2] Für Investitionskredite gilt: Kredite sind nicht verboten, aber ab 2028 voraussichtlich kaum noch genehmigungsfähig (Teil V, V-06).
-- **Genehmigung:** Die Aufsicht genehmigte bisher, weil die Abschlüsse besser ausfielen als geplant, im Mittel um 11,7 Mio. EUR. Das lag vor allem an der Kreisumlage. Ohne dieses Polster drohen Auflagen oder eine Haushaltssperre.[^q3]
-- **Förderschule Merseburg, vorgesehen in Braunsbedra:** Im Plan 2027 stehen 8,65 Mio. EUR, im Haushalt 2026 waren es 31,1. Beschluss zum Standort und geprüfte Kosten fehlen; der Kreistag entscheidet frühestens im März 2027. Wird es teurer, steigen Kredit, Zinsen und Abschreibungen, bei 22,45 Mio. EUR mehr um rund 1,1 Mio. EUR im Jahr (Teil V, V-06).
-- **Kreisumlage:** Bei 10 Punkten mehr ab 2028 wären 2030 rechnerisch 7 Gemeinden überfordert; das Gesetz duldet höchstens 5.[^q4]
+- **Kredite:** Erlaubt sind 20 Mio. EUR Kassenkredit. Im Realszenario ist der Rahmen 2028 überschritten; ab 2030 liegt der Kassenkredit mit rund 140 Mio. EUR über der Grenze von 95 Mio. EUR, ab der die Aufsicht zustimmen muss.[^q2] Neue Investitionskredite sind ab 2028 voraussichtlich kaum noch genehmigungsfähig.[^q3]
+- **Genehmigung:** Bisher half, dass die Abschlüsse besser ausfielen als geplant, vor allem durch die Kreisumlage. Bleibt dieses Polster aus, sind Auflagen wahrscheinlicher.[^q4]
+- **Förderschule Merseburg, vorgesehen in Braunsbedra:** Im Plan 2027 stehen 8,65 Mio. EUR, im Haushalt 2026 waren es 31,1. Standort und Kosten sind noch offen; der Kreistag entscheidet frühestens im März 2027. Kämen 22 Mio. EUR mehr aus Kredit, belasteten Zinsen und Abschreibungen das Ergebnis um rund 1 Mio. EUR im Jahr.[^q3]
 
-Was ein Ausgleich verlangt: Teil D. Was Abwarten kostet: Einleitung 1.2.
-
-## Die wichtigsten Fragen an die Verwaltung
-
-1. Mit welchem Ausgleich rechnet die Verwaltung für das Klinikum ab 2027, und wie wird das Darlehen von 10 Mio. EUR bis Ende 2029 zurückgeführt?
-2. Soll die Schulsozialarbeit nach Juli 2028 weitergeführt werden, und warum setzt der Plan ab 2029 nichts dafür an?
-
-Weitere Fragen und alle Belege: Anhang C.
-
-[^q1]: Anhang C Abschnitt 1; Eigenkapital Ende 2027 89,7 Mio. EUR (Teil 6)
-[^q2]: Haushalt 2027 Teil I S. 9, 122; § 110 Abs. 3 KVG LSA; Teil B, Kassenkredit und Zinsen
-[^q3]: Genehmigungen des Landesverwaltungsamts 2021–2026; Langfristlinien Ist gegen Plan
-[^q4]: § 99 Abs. 3 KVG LSA; Einleitung 3.2 mit Anhang 2
+[^q1]: Anhang C Abschnitt 1; Eigenkapital Ende 2027 89,7 Mio. EUR (Einleitung, Teil 6)
+[^q2]: Haushalt 2027 Teil I S. 9, 122; § 110 Abs. 3 KVG LSA; Grenze 94,7 Mio. EUR; Kassenkredit je Jahr: Teil B
+[^q3]: Teil V, Abschnitt V-06; Förderschule: Anhang C Abschnitt 4
+[^q4]: Genehmigungen des Landesverwaltungsamts 2021–2026; Abschlüsse im Mittel 11,7 Mio. EUR besser als geplant (Langfristlinien Ist gegen Plan)

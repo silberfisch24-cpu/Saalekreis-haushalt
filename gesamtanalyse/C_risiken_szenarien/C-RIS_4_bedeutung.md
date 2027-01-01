@@ -18,6 +18,8 @@ status: vorläufig abgeschlossen
 | mit Fortführung politischer Leistungen | 62 | 75 | 96 | −302 | 341 |
 | dazu alle Risiken von außen | 82 | 112 | 149 | −481 | 520 |
 
+Nicht enthalten ist ein Rest beim Erhalt von Gebäuden und Kreisstraßen: bis 6 Mio. EUR 2028 und bis 3 Mio. EUR in jedem Jahr danach. Er braucht auch im gedämpften Wachstum eine eigene Deckung.[^q6]
+
 ## Risiken ohne eigenen Betrag
 
 Sie vergrößern die Lücke nicht, können aber den Weg aus ihr erschweren:
@@ -33,3 +35,4 @@ Sie vergrößern die Lücke nicht, können aber den Weg aus ihr erschweren:
 [^q3]: B-3
 [^q4]: Genehmigungen des Landesverwaltungsamts 2021–2026; Jahresergebnis 2019–2025 gegen Plan des Jahres mit Nachtrag, im Mittel +11,7 Mio. EUR, 2022 und 2024 vor allem aus Mehrerträgen (Langfristauswertung, Tabellen L1 und L6)
 [^q5]: Ziele und gedämpftes Wachstum von 2,0 % im Jahr: A-3; Rechenweg: Anhang A-5.3
+[^q6]: Anhang B-2, Abschnitt 4 (bis 5,8 bzw. 2,9 Mio. EUR); Einzelheiten: B-3

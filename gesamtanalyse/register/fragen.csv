@@ -1,10 +1,4 @@
 id,nr,frage,datei
-A-01,1,"Kann die Verwaltung den Jahresabschluss 2025 bereitstellen, sobald er festgestellt ist?",A_datenlage/A-01_datenbestand.md
-A-02,1,Bitte die Niederschriften des Finanzausschusses ab August 2026 bereitstellen.,A_datenlage/A-02_luecken_quellen.md
-A-03,1,"Wie erklärt sich der Unterschied von 4,9 Mio. EUR [R] beim Finanzmittelbestand Ende 2023 zwischen Plan 2025 und Jahresabschluss?",A_datenlage/A-03_fehler_planwerk.md
-A-03,2,Werden die Kennzahlen der Produktblätter künftig aus den Grundzahlen automatisch berechnet?,A_datenlage/A-03_fehler_planwerk.md
-A-04,1,Kann der Vorbericht je Amt zusätzlich den Zuschussbedarf mit Personal und internen Leistungen ausweisen?,A_datenlage/A-04_begriffe_abgrenzungen.md
-A-05,1,"Nutzt die Verwaltung Vergleichsringe oder Kennzahlen des Landkreistags, und kann sie diese dem Kreistag vorlegen?",A_datenlage/A-05_vergleichsdaten.md
 B-01,1,"Welche Jahresergebnisse 2027 bis 2030 erwartet die Verwaltung nach dem aktuellen Controlling, und mit welchen Annahmen zu Kreisumlage, Jugendhilfe und Personal?",B_gesamtlage/B-01_strukturelles_defizit.md
 B-01,2,"Welcher Teil des Defizits ist nach ihrer Einschätzung dauerhaft, welcher einmalig?",B_gesamtlage/B-01_strukturelles_defizit.md
 B-02,1,"Wie wird die Lücke 2027 geschlossen, wenn die Verbesserung 2026 kleiner ausfällt als 10 Mio. EUR: Haushaltssperre, Bewirtschaftung oder Nachtrag?",B_gesamtlage/B-02_haushaltsausgleich_2027.md

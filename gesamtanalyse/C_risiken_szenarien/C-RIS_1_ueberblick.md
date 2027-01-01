@@ -11,7 +11,7 @@ status: vorläufig abgeschlossen
 
 ## Kernaussage
 
-**Die wahrscheinlichsten Risiken sind im Realszenario schon berücksichtigt: höhere Kosten bei Personal (18 Mio. EUR 2032), Soziales (12), übrigen Bereichen (9), Jugend (5) und Zinsen für Kassenkredite (7), zusammen 52 Mio. EUR. Höhere Einnahmen aus Kreisumlage und Landeszuweisungen gleichen 23 davon aus; es bleiben 29 Mio. EUR mehr als im Plan. Zusätzlich möglich sind bis 13 Mio. EUR durch Leistungen, über die der Kreistag entscheidet, und bis 52 Mio. EUR durch Risiken von außen, vor allem beim Finanzausgleich des Landes. Treten alle ein, fehlen 2032 rund 149 statt 84 Mio. EUR.**
+**Die großen Kostentrends sind im Realszenario schon berücksichtigt: 2032 zusammen 52 Mio. EUR mehr als im Plan, davon gleichen höhere Einnahmen 23 aus. Nicht enthalten sind Leistungen, über die der Kreistag entscheidet (bis 13 Mio. EUR), und Risiken von außen (bis 52 Mio. EUR, vor allem beim Finanzausgleich des Landes). Treten alle ein, fehlen 2032 rund 149 statt 84 Mio. EUR.**
 
 ![Mit allen zusätzlichen Risiken fehlen 2032 bis zu rund 149 Mio. EUR](grafiken/C-RIS_1.svg)[^1][^q1]
 
@@ -31,7 +31,7 @@ Jedes Risiko zählt einmal, in genau einer Gruppe:
 
 Was 2020–2025 schon geschah, steckt im Realszenario. Als zusätzliches Risiko zählt nur, was darüber hinausgeht. Alle Risiken, die die Vorberichte 2022–2027 wiederholt nennen, sind erfasst.[^q2]
 
-[^1]: Finanzplanung ab 2031 fortgeschrieben. Zusätzliche Fehlbeträge sind als Kassenkredit mit 3 % verzinst. Beträge: Wirkung auf das Jahresergebnis 2032 in Mio. EUR.
-[^2]: Was das Realszenario enthält: Einleitung, Abschnitt 6.1.
-[^q1]: Anhang C Abschnitte 1 bis 3
-[^q2]: Anhang C Abschnitt 8
+[^1]: Kostentrends: Personal, Soziales, übrige Bereiche, Jugend und Zinsen für Kassenkredite; Summen aus ungerundeten Werten. Finanzplanung ab 2031 fortgeschrieben. Zusätzliche Fehlbeträge sind als Kassenkredit mit 3 % verzinst. Beträge: Wirkung auf das Jahresergebnis 2032 in Mio. EUR.
+[^2]: Was das Realszenario enthält: A-5.3.
+[^q1]: Anhang B-2, Abschnitte 1 bis 3
+[^q2]: Anhang B-2, Abschnitt 8

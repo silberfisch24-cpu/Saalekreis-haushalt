@@ -16,4 +16,4 @@ Wo Kreise und Städte ihren Haushalt verbessert haben, folgten sie wenigen Leitl
 
 Was getan wird, wie es gesteuert wird und welche naheliegenden Wege nicht tragen. Belege und Beispiele stehen im Anhang.
 
-[^q1]: Anhang 1; Einstufung [E].
+[^q1]: Anhang A-5.2; Einstufung [E].

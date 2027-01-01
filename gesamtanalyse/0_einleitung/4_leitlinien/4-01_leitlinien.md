@@ -9,7 +9,7 @@ massstab: [GG1, GG2, GG3, GG5, GG6, GG7, GG8, GG9, GG10, K2, K3, K4, K5, K6, L1,
 
 ## Kernaussage
 
-Erfolgreich waren Kreise, wenn der Kreistag ein klares Ziel beschlossen hat, jede Maßnahme einen Betrag und einen Verantwortlichen hatte und regelmäßig berichtet wurde [E].[^q7]
+Wo Konsolidierung gelang, etwa im hessischen Schutzschirm, gab es ein beschlossenes Ziel, bezifferte Maßnahmen mit Verantwortlichen und regelmäßige Berichte [E].[^q7] Sicher ist der Erfolg damit nicht: Vorpommern-Greifswald senkte seinen Fehlbetrag deutlich, schreibt inzwischen aber wieder hohe Defizite.[^q11]
 
 ## Was getan wird
 
@@ -33,3 +33,4 @@ Nicht tragen dagegen: auf Mehreinnahmen oder das Land warten, die Umlage als Hau
 [^q8]: BA Steglitz-Zehlendorf, Nachtrag HKK HzE, 16.02.2026, S. 8–13.
 [^q9]: §§ 26, 27 KomHVO LSA; LK Limburg-Weilburg, Controllingbericht 31.08.2022.
 [^q10]: MI-Hinweise HKK Nr. 2, 2.2.2; LVwA_GEN_HH2026 S. 5.
+[^q11]: HMdF Hessen, Der Kommunale Schutzschirm, Zwischenbilanz 2014, S. 16–22; LK Vorpommern-Greifswald, Konzept HSK 2025, S. 6 f.

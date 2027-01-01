@@ -38,3 +38,10 @@
 - Stufen jetzt 1,952 (neu: Landesmittel Linie 5 0,2; Linie 708 0,09), einmalig 0,231 (Endabrechnung OBS, Planwert). Die Rückzahlung der HAVAG für 2025 (0,1225, Nachtrag 2026 S. 11) ist nicht abgezogen.
 - Trend nach der neuesten Fassung von B0 ab Plan 2027 fortgeschrieben: Rate 7,57 %, Trend 2032 41,00; Pfad 40,10 / 37,60 Mio. EUR, 7,1 / 5,7 % im Jahr. Die Neuvergabe der Schülerbeförderung (1,92) ist nur noch `plan_niveau` und zählt nicht.
 - Einzelraten nur als Risiko (`ist_trend.risiko_einzelraten`): ÖPNV 13,4 %, Schülerbeförderung 3,3 % im Jahr, zusammen 2032 43,66 Mio. EUR.
+
+## Nachtrag 01.01.2027: Sonderrecherche ÖPNV allgemein und Schülerbeförderung
+- Ergebnis: `analysen/oepnv_schuelerbefoerderung/` (BERICHT, `daten/`, `out/`), Generator `erzeuge_t35.py` in `GENERATOREN`. Kapitel, Anhang, Modell und Zahlenstand unverändert.
+- Neu belegt: 651 Kinder im freigestellten Verkehr, Vergaben 2021 und 2026 je Los (2,29 auf 4,24 Mio. EUR je Schuljahr), Laufzeit bis 12.07.2030, Tarife für Schüler, Beschlüsse zu Nahverkehrsplan (142-17/26) und Deutschlandticket (167-19/26).
+- Im Kapitel später zu berichtigen: Der Nahverkehrsplan 2026 ist beschlossen, nicht nur Vorlage; Frage 5 ist weitgehend beantwortet.
+- Kein Sparbetrag abgeleitet, alle Höhen offen. Fragen liegen als eigenes Dokument in der Projektablage.
+- Offen: Nettowirkung eines günstigeren Schülertarifs auf PNVG und OBS, Wert Los 3 (2026), Kilometer je Tour.

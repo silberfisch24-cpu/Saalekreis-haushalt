@@ -1,0 +1,15 @@
+bezeichnung;groesse;wert;einheit;dokument_id;seite;hinweis
+Schüler mit Deutschlandticket;schueler_gesamt;9714;Schüler;BV 023/2026/1;Vorlagentext;
+davon nur Stadtverkehr;schueler_stadt;709;Schüler;BV 023/2026/1;Vorlagentext;Monatskarte Azubi Stadtverkehr genügt
+davon nur eine Tarifzone;schueler_zone1;6015;Schüler;BV 023/2026/1;Vorlagentext;Monatskarte Azubi für eine Zone genügt
+Deutschlandticket;dticket;66.80;EUR/Monat;BV 023/2026/1;Vorlagentext;ab 01.01.2027
+Monatskarte Azubi Stadtverkehr;monat_stadt;53.50;EUR/Monat;BV 023/2026/1;Vorlagentext;ab 08/2027 rund 57,25
+Monatskarte Azubi Stadtverkehr ab 08/2027;monat_stadt_08;57.25;EUR/Monat;BV 023/2026/1;Vorlagentext;
+Monatskarte Azubi, eine Zone;monat_zone1;63.20;EUR/Monat;BV 023/2026/1;Vorlagentext;ab 08/2027 rund 67,62
+Monatskarte Azubi, eine Zone ab 08/2027;monat_zone1_08;67.62;EUR/Monat;BV 023/2026/1;Vorlagentext;
+Monatskarte Azubi, zwei Zonen;monat_zone2;107.60;EUR/Monat;BV 023/2026/1;Vorlagentext;
+Mehrkosten Stadtverkehr;mehrkosten_stadt;99900;EUR 2027;BV 023/2026/1;Vorlagentext;freiwillige Leistung laut Vorlage
+Mehrkosten eine Zone;mehrkosten_zone1;152100;EUR 2027;BV 023/2026/1;Vorlagentext;freiwillige Leistung laut Vorlage
+Abo Azubi Stadtverkehr;abo_stadt;45.00;EUR/Monat;MDV Abo Azubi;Webseite;Mindestlaufzeit 12 Monate
+Abo Azubi, eine Zone;abo_zone1;52.70;EUR/Monat;MDV Abo Azubi;Webseite;Mindestlaufzeit 12 Monate
+Abo Azubi, zwei Zonen;abo_zone2;88.30;EUR/Monat;MDV Abo Azubi;Webseite;Mindestlaufzeit 12 Monate

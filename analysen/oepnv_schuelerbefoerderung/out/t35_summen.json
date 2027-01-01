@@ -1,0 +1,81 @@
+{
+ "Großkayna": {
+  "eur_jahr_alt": 200027,
+  "eur_jahr_neu": 522904,
+  "touren_alt": 14,
+  "touren_neu": 16,
+  "eur_tour_alt": 14288,
+  "eur_tour_neu": 32682,
+  "kinder": 94,
+  "eur_kind": 5563
+ },
+ "Mücheln": {
+  "eur_jahr_alt": 179180,
+  "eur_jahr_neu": 562228,
+  "touren_alt": 12,
+  "touren_neu": 20,
+  "eur_tour_alt": 14932,
+  "eur_tour_neu": 28111,
+  "kinder": 149,
+  "eur_kind": 3773
+ },
+ "Landsberg": {
+  "eur_jahr_alt": 270074,
+  "eur_jahr_neu": 667917,
+  "touren_alt": 6,
+  "touren_neu": 13,
+  "eur_tour_alt": 45012,
+  "eur_tour_neu": 51378,
+  "kinder": 83,
+  "eur_kind": 8047
+ },
+ "übrige Schulen": {
+  "eur_jahr_alt": 1639476,
+  "eur_jahr_neu": 2487724,
+  "touren_alt": 44,
+  "touren_neu": 47,
+  "eur_tour_alt": 37261,
+  "eur_tour_neu": 52930,
+  "kinder": 325,
+  "eur_kind": 7655
+ },
+ "Alle Lose": {
+  "eur_jahr_alt": 2288757,
+  "eur_jahr_neu": 4240773,
+  "touren_alt": 76,
+  "touren_neu": 96,
+  "eur_tour_alt": 30115,
+  "eur_tour_neu": 44175,
+  "kinder": 651,
+  "eur_kind": 6514
+ },
+ "Alle ohne Los 3": {
+  "eur_jahr_alt": 1984386,
+  "eur_jahr_neu": 4216296,
+  "touren_alt": 70,
+  "touren_neu": 92,
+  "eur_tour_alt": 28348,
+  "eur_tour_neu": 45829
+ },
+ "mehrkosten": {
+  "gesamt": 1952016,
+  "durch_touren": 602300,
+  "durch_preis_je_tour": 1349716
+ },
+ "haushalt": {
+  "plus_2025_2027_teur": 3548.0
+ },
+ "ticket": {
+  "gegen_monatskarte": 252000.0,
+  "nachgerechnet": 251441,
+  "gegen_abo": 1203212,
+  "gegen_abo_mit_erhoehung": 1081209,
+  "alle_tickets": 7786742,
+  "je_euro": 116568,
+  "je_kind": 801.6
+ },
+ "bus": {
+  "kosten_pnvg_linie_teur": 16344,
+  "eur_je_km": 3.24
+ }
+}

@@ -16,17 +16,17 @@ A-02,A,,,Datenlücken und gesperrte Quellen,kurz,AB,G4 T1 4; G4 Vorjahre 4; G1 Q
 A-03,A,,,Fehler und Widersprüche im Planwerk,voll,AB,G5 1.2 (Quellbefunde); G4 T0 3; G1 Querschnitt; G1 T3 2; G1 T4 2; G3 1.2; G1 T7 2 (BEF-T7-08/09),,,,,,,,geplant,,0,
 A-04,A,,,Begriffe Abgrenzungen vorläufige Ist-Werte,kurz,AB,G1 T3 2 (Abgrenzung TH/Teilbudget); G3 1.2 (Querbudgets); G4 HH 2020/2021 3; G4 HH 2022/2023 3; G3 2.2 A5,,,,,,,,geplant,,0,
 A-05,A,,,Vergleichsdaten anderer Landkreise,kurz,AB,G3 2.1/2.3; G1 T3 2-3 (Nachbarkreise); G4 T1 3 (Vergleichskreise),,,,,,,,geplant,,0,
-B-01,B,,,Strukturelles Defizit 2027 bis 2030,voll,AB,G3 2.2 (A1); G3 1.2; G6 2.1; ROH 1,,,,,,,GG1; GG2; K5,Entwurf,original,2,B_gesamtlage/B-01_strukturelles_defizit.md
-B-02,B,,,Haushaltsausgleich 2027 und Rücklage,voll,AB,G3 2.2 (A1); G3 4.2 (KV-Antwort 1 und 3); G1 T10 V1; G2 5.2; G6 2.1,,,,,,,GG2; K3,Entwurf,original,2,B_gesamtlage/B-02_haushaltsausgleich_2027.md
-B-03,B,,,Eigenkapitalverzehr und Überschuldung 2030,voll,AB,G1 T10 V4; G2 4.3; G6 2.1; ROH 2,,,,,,,GG2; K1,Entwurf,original,2,B_gesamtlage/B-03_eigenkapital_ueberschuldung.md
-B-04,B,,,Liquidität und Kassenkredite,voll,AB,G3 2.2 (A2); G1 T10 V3; G3 4.2 (Frage 7); G2 5.2; ROH 3; ROH Zusatz 2,,,,,,,GG2; GG4,Entwurf,original,2,B_gesamtlage/B-04_liquiditaet_kassenkredite.md
-B-05,B,,,Konsolidierungskonzept fehlt,voll,AB,G3 2.2 (A1 Abschnitt 3); G3 4.2 (KV-Antwort 2); G3 9 Nr. 1; G4 T1 3; G2 5.2; G2 6 Nr. 1; ROH 7; ROH Zusatz 1,,,,,,,GG3; K5,Entwurf,original,2,B_gesamtlage/B-05_konsolidierungskonzept_fehlt.md
-B-06,B,,,Ist regelmäßig besser als Plan,voll,AB,G3 2.2 (A3 A5); G3 5.2; G6 2.1; ROH 4,,,,,,,GG1; K1,Entwurf,original,2,B_gesamtlage/B-06_ist_besser_als_plan.md
-B-07,B,,,Finanzplanung zu flach und wandernd,voll,AB,G3 5.2; G1 T4 2 (wandernde FP); G2 4.3 (Planverschiebung); G3 1.2; ROH 6,,,,,,,GG1; GG6,Entwurf,original,2,B_gesamtlage/B-07_finanzplanung_flach.md
-B-08,B,,,Nachträge und Erheblichkeitsgrenzen,voll,AB,G3 5.2 (Nachträge); G3 5.3; G3 9 Nr. 7; G3 2.2 (A4 Nachträge); ROH 5; ROH Zusatz 4,,,,,,,GG4; GG1,Entwurf,original,3,B_gesamtlage/B-08_nachtraege_grenzen.md
-B-09,B,,,Planungsreserven in den Ansätzen,voll,AB,G1 T13; G3 1.2 (26 Produkte); G3 2.2 (A3); G6 2.8; ROH Zusatz 8,,,,,,,GG1; GG6,Entwurf,original,2,B_gesamtlage/B-09_planungsreserven.md
-B-10,B,,,Verwaltungsaussagen gegen Zahlen,kurz,AB,G2 4.3 (Faktencheck gesamt); G3 1.2 (Faktencheck Ämter); G2 1.2 (Faktencheck Kultur),,,,,,,GG1; GG9,Entwurf,original,1,B_gesamtlage/B-10_aussagen_gegen_zahlen.md
-B-11,B,,,Ankündigungen ohne Umsetzung seit 2020,voll,AB,G3 5.2; G3 5.5; G1 T4 (Org-Untersuchung); G6 2.9,,,,,,,GG3; GG5,Entwurf,original,2,B_gesamtlage/B-11_ankuendigungen_ohne_umsetzung.md
+B-01,B,,,Strukturelles Defizit 2027 bis 2030,voll,AB,G3 2.2 (A1); G3 1.2; G6 2.1; ROH 1,,,,,,,,geplant,,0,
+B-02,B,,,Haushaltsausgleich 2027 und Rücklage,voll,AB,G3 2.2 (A1); G3 4.2 (KV-Antwort 1 und 3); G1 T10 V1; G2 5.2; G6 2.1,,,,,,,,geplant,,0,
+B-03,B,,,Eigenkapitalverzehr und Überschuldung 2030,voll,AB,G1 T10 V4; G2 4.3; G6 2.1; ROH 2,,,,,,,,geplant,,0,
+B-04,B,,,Liquidität und Kassenkredite,voll,AB,G3 2.2 (A2); G1 T10 V3; G3 4.2 (Frage 7); G2 5.2; ROH 3; ROH Zusatz 2,,,,,,,,geplant,,0,
+B-05,B,,,Konsolidierungskonzept fehlt,voll,AB,G3 2.2 (A1 Abschnitt 3); G3 4.2 (KV-Antwort 2); G3 9 Nr. 1; G4 T1 3; G2 5.2; G2 6 Nr. 1; ROH 7; ROH Zusatz 1,,,,,,,,geplant,,0,
+B-06,B,,,Ist regelmäßig besser als Plan,voll,AB,G3 2.2 (A3 A5); G3 5.2; G6 2.1; ROH 4,,,,,,,,geplant,,0,
+B-07,B,,,Finanzplanung zu flach und wandernd,voll,AB,G3 5.2; G1 T4 2 (wandernde FP); G2 4.3 (Planverschiebung); G3 1.2; ROH 6,,,,,,,,geplant,,0,
+B-08,B,,,Nachträge und Erheblichkeitsgrenzen,voll,AB,G3 5.2 (Nachträge); G3 5.3; G3 9 Nr. 7; G3 2.2 (A4 Nachträge); ROH 5; ROH Zusatz 4,,,,,,,,geplant,,0,
+B-09,B,,,Planungsreserven in den Ansätzen,voll,AB,G1 T13; G3 1.2 (26 Produkte); G3 2.2 (A3); G6 2.8; ROH Zusatz 8,,,,,,,,geplant,,0,
+B-10,B,,,Verwaltungsaussagen gegen Zahlen,kurz,AB,G2 4.3 (Faktencheck gesamt); G3 1.2 (Faktencheck Ämter); G2 1.2 (Faktencheck Kultur),,,,,,,,geplant,,0,
+B-11,B,,,Ankündigungen ohne Umsetzung seit 2020,voll,AB,G3 5.2; G3 5.5; G1 T4 (Org-Untersuchung); G6 2.9,,,,,,,,geplant,,0,
 C-01,C,,,Kreisumlage Hebesatz und Belastungsgrenze,voll,C,G1 T7 2 (§ 99 Abs. 3); G1 T7 2 (Langfristreihe je Einwohner); G3 4.2; G3 4.5; G6 2.3; G2 5.2; ROH 8,,,,,,,,geplant,,0,
 C-02,C,,,Leuna-Effekt auf Kreisumlage 2028,voll,C,G1 T7 2 (Wirkungsmodell FC-5 FC-6); G1 T7 3; G3 4.2 (KV-Antwort 5); G3 5.2 (Leuna); G3 9 Nr. 2; G6 2.3; ROH 9,,,,,,,,geplant,,0,
 C-03,C,,,Finanzausgleich und Schlüsselzuweisungen,kurz,C,G1 T7 2 (FAG FC-4); G1 T7 3; G2 5.2; G6 2.3; ROH 10,,,,,,,,geplant,,0,

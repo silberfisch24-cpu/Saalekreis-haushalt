@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 466" width="760" height="466" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12" role="img" aria-labelledby="t d">
-<title id="t">Haushalte 2020–2027 gleich tief erfasst, 2021/2022 je Produkt aus den Entwürfen</title>
-<desc id="d">Matrix Datenbestand je Haushaltsjahr 2019–2027 und Unterlage: voll erfasst, teilweise, fehlt. Quelle: db/haushalt_2020–2026.sqlite, db/haushalt.sqlite (2027), data/ja/ja_eckwerte.csv, raw/pdf, data/texte; Erfassungsberichte data/hh2020–hh2023, data/ja/README.md. Stand 21.12.2026.</desc>
+<title id="t">Haushalte 2020–2027 erfasst, 2021/2022 je Produkt abgeleitet</title>
+<desc id="d">Matrix Datenbestand je Haushaltsjahr 2019–2027 und Unterlage: direkt aus dem beschlossenen Dokument, abgeleitet, lückenhaft, fehlt. Quelle: eigene Auswertung der Haushaltsdaten 2020–2027 und der Jahresabschlüsse 2019–2024.</desc>
 <rect width="760" height="466" fill="#ffffff"/>
 <text x="249.0" y="60.0" font-size="12" fill="#17211f" text-anchor="middle" font-weight="600">2019</text>
 <text x="307.0" y="60.0" font-size="12" fill="#17211f" text-anchor="middle" font-weight="600">2020</text>
@@ -12,16 +12,16 @@
 <text x="655.0" y="60.0" font-size="12" fill="#17211f" text-anchor="middle" font-weight="600">2026</text>
 <text x="713.0" y="60.0" font-size="12" fill="#17211f" text-anchor="middle" font-weight="600">2027</text>
 <text x="210.0" y="93.0" font-size="12" fill="#17211f" text-anchor="end">Plan Gesamt + Teilhaushalte</text>
-<rect x="222.0" y="72.0" width="54.0" height="34.0" rx="2" fill="#f6dcc9"/>
-<text x="249.0" y="94.0" font-size="14" fill="#c84f00" text-anchor="middle" font-weight="600">✗</text>
+<rect x="222.0" y="72.0" width="54.0" height="34.0" rx="2" fill="#c84f00"/>
+<text x="249.0" y="94.0" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="600">✗</text>
 <rect x="280.0" y="72.0" width="54.0" height="34.0" rx="2" fill="#0072b2"/>
 <text x="307.0" y="94.0" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="600">✓</text>
 <rect x="338.0" y="72.0" width="54.0" height="34.0" rx="2" fill="#0072b2"/>
 <text x="365.0" y="94.0" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="600">✓</text>
 <rect x="396.0" y="72.0" width="54.0" height="34.0" rx="2" fill="#0072b2"/>
 <text x="423.0" y="94.0" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="600">✓</text>
-<rect x="454.0" y="72.0" width="54.0" height="34.0" rx="2" fill="#cce3f0"/>
-<text x="481.0" y="94.0" font-size="11" fill="#17211f" text-anchor="middle" font-weight="600">teils</text>
+<rect x="454.0" y="72.0" width="54.0" height="34.0" rx="2" fill="#0072b2"/>
+<text x="481.0" y="94.0" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="600">✓</text>
 <rect x="512.0" y="72.0" width="54.0" height="34.0" rx="2" fill="#0072b2"/>
 <text x="539.0" y="94.0" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="600">✓</text>
 <rect x="570.0" y="72.0" width="54.0" height="34.0" rx="2" fill="#0072b2"/>
@@ -31,14 +31,14 @@
 <rect x="686.0" y="72.0" width="54.0" height="34.0" rx="2" fill="#0072b2"/>
 <text x="713.0" y="94.0" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="600">✓</text>
 <text x="210.0" y="131.0" font-size="12" fill="#17211f" text-anchor="end">Plan Produkte + Konten</text>
-<rect x="222.0" y="110.0" width="54.0" height="34.0" rx="2" fill="#f6dcc9"/>
-<text x="249.0" y="132.0" font-size="14" fill="#c84f00" text-anchor="middle" font-weight="600">✗</text>
+<rect x="222.0" y="110.0" width="54.0" height="34.0" rx="2" fill="#c84f00"/>
+<text x="249.0" y="132.0" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="600">✗</text>
 <rect x="280.0" y="110.0" width="54.0" height="34.0" rx="2" fill="#0072b2"/>
 <text x="307.0" y="132.0" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="600">✓</text>
 <rect x="338.0" y="110.0" width="54.0" height="34.0" rx="2" fill="#cce3f0"/>
-<text x="365.0" y="132.0" font-size="11" fill="#17211f" text-anchor="middle" font-weight="600">teils</text>
+<text x="365.0" y="132.0" font-size="11" fill="#17211f" text-anchor="middle" font-weight="600">abg.</text>
 <rect x="396.0" y="110.0" width="54.0" height="34.0" rx="2" fill="#cce3f0"/>
-<text x="423.0" y="132.0" font-size="11" fill="#17211f" text-anchor="middle" font-weight="600">teils</text>
+<text x="423.0" y="132.0" font-size="11" fill="#17211f" text-anchor="middle" font-weight="600">abg.</text>
 <rect x="454.0" y="110.0" width="54.0" height="34.0" rx="2" fill="#0072b2"/>
 <text x="481.0" y="132.0" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="600">✓</text>
 <rect x="512.0" y="110.0" width="54.0" height="34.0" rx="2" fill="#0072b2"/>
@@ -50,8 +50,8 @@
 <rect x="686.0" y="110.0" width="54.0" height="34.0" rx="2" fill="#0072b2"/>
 <text x="713.0" y="132.0" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="600">✓</text>
 <text x="210.0" y="169.0" font-size="12" fill="#17211f" text-anchor="end">Stellen je Produkt</text>
-<rect x="222.0" y="148.0" width="54.0" height="34.0" rx="2" fill="#f6dcc9"/>
-<text x="249.0" y="170.0" font-size="14" fill="#c84f00" text-anchor="middle" font-weight="600">✗</text>
+<rect x="222.0" y="148.0" width="54.0" height="34.0" rx="2" fill="#c84f00"/>
+<text x="249.0" y="170.0" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="600">✗</text>
 <rect x="280.0" y="148.0" width="54.0" height="34.0" rx="2" fill="#0072b2"/>
 <text x="307.0" y="170.0" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="600">✓</text>
 <rect x="338.0" y="148.0" width="54.0" height="34.0" rx="2" fill="#0072b2"/>
@@ -69,14 +69,14 @@
 <rect x="686.0" y="148.0" width="54.0" height="34.0" rx="2" fill="#0072b2"/>
 <text x="713.0" y="170.0" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="600">✓</text>
 <text x="210.0" y="207.0" font-size="12" fill="#17211f" text-anchor="end">Kennzahlen und Mengen</text>
-<rect x="222.0" y="186.0" width="54.0" height="34.0" rx="2" fill="#f6dcc9"/>
-<text x="249.0" y="208.0" font-size="14" fill="#c84f00" text-anchor="middle" font-weight="600">✗</text>
+<rect x="222.0" y="186.0" width="54.0" height="34.0" rx="2" fill="#c84f00"/>
+<text x="249.0" y="208.0" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="600">✗</text>
 <rect x="280.0" y="186.0" width="54.0" height="34.0" rx="2" fill="#0072b2"/>
 <text x="307.0" y="208.0" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="600">✓</text>
 <rect x="338.0" y="186.0" width="54.0" height="34.0" rx="2" fill="#cce3f0"/>
-<text x="365.0" y="208.0" font-size="11" fill="#17211f" text-anchor="middle" font-weight="600">teils</text>
+<text x="365.0" y="208.0" font-size="11" fill="#17211f" text-anchor="middle" font-weight="600">abg.</text>
 <rect x="396.0" y="186.0" width="54.0" height="34.0" rx="2" fill="#cce3f0"/>
-<text x="423.0" y="208.0" font-size="11" fill="#17211f" text-anchor="middle" font-weight="600">teils</text>
+<text x="423.0" y="208.0" font-size="11" fill="#17211f" text-anchor="middle" font-weight="600">abg.</text>
 <rect x="454.0" y="186.0" width="54.0" height="34.0" rx="2" fill="#0072b2"/>
 <text x="481.0" y="208.0" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="600">✓</text>
 <rect x="512.0" y="186.0" width="54.0" height="34.0" rx="2" fill="#0072b2"/>
@@ -106,47 +106,47 @@
 <text x="655.0" y="246.0" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="600">✓</text>
 <rect x="686.0" y="224.0" width="54.0" height="34.0" rx="2" fill="#ffffff" stroke="#d5dedb" stroke-width="1.5"/>
 <text x="713.0" y="246.0" font-size="14" fill="#5b6b67" text-anchor="middle" font-weight="600">–</text>
-<text x="210.0" y="283.0" font-size="12" fill="#17211f" text-anchor="end">Jahresabschluss (Eckwerte)</text>
+<text x="210.0" y="283.0" font-size="12" fill="#17211f" text-anchor="end">Jahresabschluss mit Anlagen</text>
 <rect x="222.0" y="262.0" width="54.0" height="34.0" rx="2" fill="#0072b2"/>
 <text x="249.0" y="284.0" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="600">✓</text>
-<rect x="280.0" y="262.0" width="54.0" height="34.0" rx="2" fill="#0072b2"/>
-<text x="307.0" y="284.0" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="600">✓</text>
+<rect x="280.0" y="262.0" width="54.0" height="34.0" rx="2" fill="#f6dcc9"/>
+<text x="307.0" y="284.0" font-size="11" fill="#c84f00" text-anchor="middle" font-weight="600">Lücke</text>
 <rect x="338.0" y="262.0" width="54.0" height="34.0" rx="2" fill="#0072b2"/>
 <text x="365.0" y="284.0" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="600">✓</text>
 <rect x="396.0" y="262.0" width="54.0" height="34.0" rx="2" fill="#0072b2"/>
 <text x="423.0" y="284.0" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="600">✓</text>
 <rect x="454.0" y="262.0" width="54.0" height="34.0" rx="2" fill="#0072b2"/>
 <text x="481.0" y="284.0" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="600">✓</text>
-<rect x="512.0" y="262.0" width="54.0" height="34.0" rx="2" fill="#0072b2"/>
-<text x="539.0" y="284.0" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="600">✓</text>
-<rect x="570.0" y="262.0" width="54.0" height="34.0" rx="2" fill="#f6dcc9"/>
-<text x="597.0" y="284.0" font-size="14" fill="#c84f00" text-anchor="middle" font-weight="600">✗</text>
+<rect x="512.0" y="262.0" width="54.0" height="34.0" rx="2" fill="#f6dcc9"/>
+<text x="539.0" y="284.0" font-size="11" fill="#c84f00" text-anchor="middle" font-weight="600">Lücke</text>
+<rect x="570.0" y="262.0" width="54.0" height="34.0" rx="2" fill="#c84f00"/>
+<text x="597.0" y="284.0" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="600">✗</text>
 <rect x="628.0" y="262.0" width="54.0" height="34.0" rx="2" fill="#ffffff" stroke="#d5dedb" stroke-width="1.5"/>
 <text x="655.0" y="284.0" font-size="14" fill="#5b6b67" text-anchor="middle" font-weight="600">–</text>
 <rect x="686.0" y="262.0" width="54.0" height="34.0" rx="2" fill="#ffffff" stroke="#d5dedb" stroke-width="1.5"/>
 <text x="713.0" y="284.0" font-size="14" fill="#5b6b67" text-anchor="middle" font-weight="600">–</text>
 <text x="210.0" y="321.0" font-size="12" fill="#17211f" text-anchor="end">Genehmigung Kommunalaufsicht</text>
-<rect x="222.0" y="300.0" width="54.0" height="34.0" rx="2" fill="#f6dcc9"/>
-<text x="249.0" y="322.0" font-size="14" fill="#c84f00" text-anchor="middle" font-weight="600">✗</text>
-<rect x="280.0" y="300.0" width="54.0" height="34.0" rx="2" fill="#cce3f0"/>
-<text x="307.0" y="322.0" font-size="11" fill="#17211f" text-anchor="middle" font-weight="600">teils</text>
-<rect x="338.0" y="300.0" width="54.0" height="34.0" rx="2" fill="#cce3f0"/>
-<text x="365.0" y="322.0" font-size="11" fill="#17211f" text-anchor="middle" font-weight="600">teils</text>
-<rect x="396.0" y="300.0" width="54.0" height="34.0" rx="2" fill="#cce3f0"/>
-<text x="423.0" y="322.0" font-size="11" fill="#17211f" text-anchor="middle" font-weight="600">teils</text>
-<rect x="454.0" y="300.0" width="54.0" height="34.0" rx="2" fill="#cce3f0"/>
-<text x="481.0" y="322.0" font-size="11" fill="#17211f" text-anchor="middle" font-weight="600">teils</text>
-<rect x="512.0" y="300.0" width="54.0" height="34.0" rx="2" fill="#cce3f0"/>
-<text x="539.0" y="322.0" font-size="11" fill="#17211f" text-anchor="middle" font-weight="600">teils</text>
-<rect x="570.0" y="300.0" width="54.0" height="34.0" rx="2" fill="#cce3f0"/>
-<text x="597.0" y="322.0" font-size="11" fill="#17211f" text-anchor="middle" font-weight="600">teils</text>
-<rect x="628.0" y="300.0" width="54.0" height="34.0" rx="2" fill="#cce3f0"/>
-<text x="655.0" y="322.0" font-size="11" fill="#17211f" text-anchor="middle" font-weight="600">teils</text>
+<rect x="222.0" y="300.0" width="54.0" height="34.0" rx="2" fill="#c84f00"/>
+<text x="249.0" y="322.0" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="600">✗</text>
+<rect x="280.0" y="300.0" width="54.0" height="34.0" rx="2" fill="#0072b2"/>
+<text x="307.0" y="322.0" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="600">✓</text>
+<rect x="338.0" y="300.0" width="54.0" height="34.0" rx="2" fill="#0072b2"/>
+<text x="365.0" y="322.0" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="600">✓</text>
+<rect x="396.0" y="300.0" width="54.0" height="34.0" rx="2" fill="#0072b2"/>
+<text x="423.0" y="322.0" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="600">✓</text>
+<rect x="454.0" y="300.0" width="54.0" height="34.0" rx="2" fill="#0072b2"/>
+<text x="481.0" y="322.0" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="600">✓</text>
+<rect x="512.0" y="300.0" width="54.0" height="34.0" rx="2" fill="#0072b2"/>
+<text x="539.0" y="322.0" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="600">✓</text>
+<rect x="570.0" y="300.0" width="54.0" height="34.0" rx="2" fill="#0072b2"/>
+<text x="597.0" y="322.0" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="600">✓</text>
+<rect x="628.0" y="300.0" width="54.0" height="34.0" rx="2" fill="#0072b2"/>
+<text x="655.0" y="322.0" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="600">✓</text>
 <rect x="686.0" y="300.0" width="54.0" height="34.0" rx="2" fill="#ffffff" stroke="#d5dedb" stroke-width="1.5"/>
 <text x="713.0" y="322.0" font-size="14" fill="#5b6b67" text-anchor="middle" font-weight="600">–</text>
 <text x="210.0" y="359.0" font-size="12" fill="#17211f" text-anchor="end">Verwaltungstexte</text>
-<rect x="222.0" y="338.0" width="54.0" height="34.0" rx="2" fill="#f6dcc9"/>
-<text x="249.0" y="360.0" font-size="14" fill="#c84f00" text-anchor="middle" font-weight="600">✗</text>
+<rect x="222.0" y="338.0" width="54.0" height="34.0" rx="2" fill="#c84f00"/>
+<text x="249.0" y="360.0" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="600">✗</text>
 <rect x="280.0" y="338.0" width="54.0" height="34.0" rx="2" fill="#0072b2"/>
 <text x="307.0" y="360.0" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="600">✓</text>
 <rect x="338.0" y="338.0" width="54.0" height="34.0" rx="2" fill="#0072b2"/>
@@ -155,8 +155,8 @@
 <text x="423.0" y="360.0" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="600">✓</text>
 <rect x="454.0" y="338.0" width="54.0" height="34.0" rx="2" fill="#0072b2"/>
 <text x="481.0" y="360.0" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="600">✓</text>
-<rect x="512.0" y="338.0" width="54.0" height="34.0" rx="2" fill="#cce3f0"/>
-<text x="539.0" y="360.0" font-size="11" fill="#17211f" text-anchor="middle" font-weight="600">teils</text>
+<rect x="512.0" y="338.0" width="54.0" height="34.0" rx="2" fill="#f6dcc9"/>
+<text x="539.0" y="360.0" font-size="11" fill="#c84f00" text-anchor="middle" font-weight="600">Lücke</text>
 <rect x="570.0" y="338.0" width="54.0" height="34.0" rx="2" fill="#0072b2"/>
 <text x="597.0" y="360.0" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="600">✓</text>
 <rect x="628.0" y="338.0" width="54.0" height="34.0" rx="2" fill="#0072b2"/>
@@ -165,14 +165,20 @@
 <text x="713.0" y="360.0" font-size="14" fill="#ffffff" text-anchor="middle" font-weight="600">✓</text>
 <rect x="20.0" y="387.0" width="16.0" height="14.0" rx="2" fill="#0072b2"/>
 <text x="28.0" y="398.0" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="600">✓</text>
-<text x="42.0" y="398.0" font-size="11.5" fill="#17211f" text-anchor="start">erfasst und geprüft</text>
-<rect x="181.6" y="387.0" width="16.0" height="14.0" rx="2" fill="#cce3f0"/>
-<text x="189.6" y="398.0" font-size="11" fill="#17211f" text-anchor="middle" font-weight="600"></text>
-<text x="203.6" y="398.0" font-size="11.5" fill="#17211f" text-anchor="start">teilweise</text>
-<rect x="279.2" y="387.0" width="16.0" height="14.0" rx="2" fill="#f6dcc9"/>
-<text x="287.2" y="398.0" font-size="11" fill="#c84f00" text-anchor="middle" font-weight="600">✗</text>
-<text x="301.2" y="398.0" font-size="11.5" fill="#17211f" text-anchor="start">fehlt</text>
-<rect x="351.2" y="387.0" width="16.0" height="14.0" rx="2" fill="#ffffff" stroke="#d5dedb" stroke-width="1.5"/>
-<text x="359.2" y="398.0" font-size="11" fill="#5b6b67" text-anchor="middle" font-weight="600">–</text>
-<text x="373.2" y="398.0" font-size="11.5" fill="#17211f" text-anchor="start">gibt es nicht / noch nicht</text>
+<text x="42.0" y="398.0" font-size="11.5" fill="#17211f" text-anchor="start">direkt</text>
+<rect x="99.6" y="387.0" width="16.0" height="14.0" rx="2" fill="#cce3f0"/>
+<text x="107.6" y="398.0" font-size="11" fill="#17211f" text-anchor="middle" font-weight="600"></text>
+<text x="121.6" y="398.0" font-size="11.5" fill="#17211f" text-anchor="start">abgeleitet</text>
+<rect x="205.6" y="387.0" width="16.0" height="14.0" rx="2" fill="#cce3f0"/>
+<text x="213.6" y="398.0" font-size="11" fill="#17211f" text-anchor="middle" font-weight="600"></text>
+<text x="227.6" y="398.0" font-size="11.5" fill="#17211f" text-anchor="start">vorläufig</text>
+<rect x="305.0" y="387.0" width="16.0" height="14.0" rx="2" fill="#f6dcc9"/>
+<text x="313.0" y="398.0" font-size="11" fill="#c84f00" text-anchor="middle" font-weight="600"></text>
+<text x="327.0" y="398.0" font-size="11.5" fill="#17211f" text-anchor="start">lückenhaft</text>
+<rect x="411.0" y="387.0" width="16.0" height="14.0" rx="2" fill="#c84f00"/>
+<text x="419.0" y="398.0" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="600">✗</text>
+<text x="433.0" y="398.0" font-size="11.5" fill="#17211f" text-anchor="start">fehlt</text>
+<rect x="484.0" y="387.0" width="16.0" height="14.0" rx="2" fill="#ffffff" stroke="#d5dedb" stroke-width="1.5"/>
+<text x="492.0" y="398.0" font-size="11" fill="#5b6b67" text-anchor="middle" font-weight="600">–</text>
+<text x="506.0" y="398.0" font-size="11.5" fill="#17211f" text-anchor="start">gibt es nicht / noch nicht</text>
 </svg>

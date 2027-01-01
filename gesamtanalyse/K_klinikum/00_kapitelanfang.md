@@ -25,7 +25,7 @@ status: vorläufig abgeschlossen
 
 ## Wie lange das Klinikum die Fehlbeträge selbst trägt
 
-Ohne Ausgleich sinkt sein Eigenkapital bis Ende 2031 auf 1 Mio. EUR; Kasse und Kreditrahmen (rund 11 Mio. EUR) reichen nicht für die Fehlbeträge 2027 bis 2029 (13 Mio. EUR). Für einen besseren Verlauf spricht, dass 2025 und 2026 um 4 und voraussichtlich 3 Mio. EUR besser ausfielen als geplant[^q2].
+Ohne Ausgleich sinkt sein Eigenkapital bis Ende 2031 auf 1 Mio. EUR; Kasse und Kreditrahmen (rund 11 Mio. EUR) reichen nicht für die Fehlbeträge 2027 bis 2029 (13 Mio. EUR). Die Verbesserung muss nach eigener Angabe bis Ende 2028 erreicht sein. Dafür spricht, dass 2025 und 2026 um 4 und voraussichtlich 3 Mio. EUR besser ausfielen als geplant; dagegen, dass der Ausblick für 2030 binnen eines Jahres von einem kleinen Überschuss auf 5 Mio. EUR Fehlbetrag fiel[^q2].
 
 Der Kreis muss die Krankenhausversorgung nach dem Krankenhausplan des Landes sicherstellen. Eine Pflicht, Fehlbeträge auszugleichen, nennt das Gesetz nicht; der Kreis haftet mit dem Stammkapital von 5 Mio. EUR[^q3]. Jede Zahlung muss an anderer Stelle eingespart werden. B-2 zählt dieselben Beträge als Risiken; sie werden nicht addiert.
 

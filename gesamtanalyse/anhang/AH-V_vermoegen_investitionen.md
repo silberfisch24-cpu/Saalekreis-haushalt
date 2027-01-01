@@ -33,6 +33,7 @@ Dieser Anhang belegt den Abschnitt Investitionen und Vermögen: Zeitreihen, Bila
 
 Ende 2025: Jahresabschluss erstellt, noch nicht geprüft; Werte aus den Bilanzkennzahlen des Vorberichts zurückgerechnet[^1][^q2].
 
+- Pensionsrückstellungen braucht der Kreis nicht, weil er im Versorgungsverband ist (§ 35 Abs. 1 Satz 3 KomHVO LSA; JA 2023 S. 40).
 - Förder- und Pauschalquote 2019–2025: 88,8 von 120,2 Mio. EUR = 74 % [R][^q1].
 - Förderquote 2027: projektbezogen 39 %, mit Landespauschalen 58 % [R].
 - Einzelmaßnahmen im erhöhten Erhaltungsaufwand Gebäude: 30 (2026), 35 (2027), 18 (2028), 10 (2029), 12 (2030)[^q3].

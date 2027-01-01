@@ -312,7 +312,7 @@ def v02():
     pruefe("ÖGD Zuweisung 2027", r2(oegd_zuw[2027]), 0.09, 0.01)
 
     jahre = sorted(gebaeude)
-    svg = g.Svg("Nach dem Abbau des Sanierungsstaus sinkt die geplante Werterhaltung ab 2028 wieder",
+    svg = g.Svg("Die geplante Werterhaltung sinkt ab 2028 wieder",
                 "Erhaltungsaufwand Gebäude (Konten 521100–521102) und Unterhalt Kreisstraßen (Konto 522100) in Mio. EUR; "
                 "Ist 2018–2025, Plan 2026–2030 HH 2027.", 760, 380)
     oben, unten, links, rechts = 40, 310, 60, 745

@@ -86,7 +86,8 @@ HH2027_T2WP S. 47, 48, 63, 65, 70, 72–80, 82–84, 87; HH2026_T2WP S. 66, 70; 
 | Investitionsbedarf | 31,75 Mio. EUR 2026–2031, nicht gesichert[^q6] | nicht enthalten, auch nicht beim Klinikum |
 
 - Kasse 5,6, freier Darlehensrahmen 1,0 und Kontokorrent 4,0 Mio. EUR reichten Ende 2025 für rund 10,6 Mio. EUR. Grob gerechnet: Teile der Kasse sind gebunden, das erwartete Plus 2026 (1,2) fehlt.
-- 2025 und 2026 fielen um 4,4 und voraussichtlich 2,7 Mio. EUR besser aus als geplant[^q7].
+- 2025 und 2026 fielen um 4,4 und voraussichtlich 2,7 Mio. EUR besser aus als geplant; der Ausblick für 2030 fiel binnen eines Jahres von +0,4 auf −5,0 Mio. EUR[^q7].
+- Weil das Darlehen Ende 2029 ausläuft, muss die Verbesserung nach Aussage des Klinikums bis Ende 2028 erreicht sein[^q19].
 
 ## Vertiefung: Spanne für den Kreis
 
@@ -139,6 +140,7 @@ Die Reihe belegt, dass der Kreditrahmen bisher verlängert und nicht dauerhaft z
 [^q12]: Jahresabschluss 2024 S. 22; HH2027_T2WP S. 48, 74
 [^q13]: HH2025_NT1 S. 17
 [^q14]: § 3 Abs. 1 Krankenhausgesetz Sachsen-Anhalt. Paragrafen ohne Zusatz in dieser Tabelle: Krankenhausfinanzierungsgesetz des Bundes
+[^q19]: HH2027_T2WP S. 80
 [^q15]: HH2027_T2WP S. 83; HH2027_T1 S. 96
 [^q16]: HH2025_NT1 S. 8, 18; HH2027_T1 S. 96; HH2027_T2WP S. 84
 [^q17]: HH2027_T2WP S. 79, 83; HH2027_T1 S. 121, 766; Abschnitt 3

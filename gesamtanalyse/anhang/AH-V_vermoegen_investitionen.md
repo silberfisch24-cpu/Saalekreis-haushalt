@@ -7,7 +7,7 @@ dient: "V"
 quellenstand: original
 ---
 
-Dieser Anhang belegt Teil V: Zeitreihen, Bilanzwerte, die Rechenwege der Folgelast, die Einzelfälle der nicht abgebildeten Vorhaben und die vollständigen Pflichtangaben für Investitionen.
+Dieser Anhang belegt den Abschnitt Investitionen und Vermögen: Zeitreihen, Bilanzwerte, Rechenwege, die Einzelfälle der nicht geplanten Vorhaben, Förderung und Bundesmittel sowie die vollständigen Angaben je Investition.
 
 ## 1. Zeitreihe
 
@@ -34,9 +34,9 @@ Dieser Anhang belegt Teil V: Zeitreihen, Bilanzwerte, die Rechenwege der Folgela
 Ende 2025: Jahresabschluss erstellt, noch nicht geprüft; Werte aus den Bilanzkennzahlen des Vorberichts zurückgerechnet[^1][^q2].
 
 - Förder- und Pauschalquote 2019–2025: 88,8 von 120,2 Mio. EUR = 74 % [R][^q1].
-- Förderquote 2027: projektbezogen 39 %, mit Landespauschalen 58 % [R] (V-05).
+- Förderquote 2027: projektbezogen 39 %, mit Landespauschalen 58 % [R].
 - Einzelmaßnahmen im erhöhten Erhaltungsaufwand Gebäude: 30 (2026), 35 (2027), 18 (2028), 10 (2029), 12 (2030)[^q3].
-- Sondervermögen: 13 Maßnahmen, 32,9 von 56,7 Mio. EUR eingeplant (V-04).
+- Sondervermögen: 13 Maßnahmen, 32,9 von 56,7 Mio. EUR eingeplant.
 
 ## 3. Rechenweg
 
@@ -46,30 +46,67 @@ Ende 2025: Jahresabschluss erstellt, noch nicht geprüft; Werte aus den Bilanzke
 - **Mittelabfluss** = Ist ÷ verfügbar (Ansatz plus Übertrag aus dem Vorjahr), Mittel 2019–2024 als einfacher Durchschnitt der Quoten; 2026 verfügbar 79,5 Mio. EUR laut Satzung, nach dem 1. Nachtrag 73,5 Mio. EUR[^q6].
 - **Sondervermögen** frei = 56,75 minus 32,89 = 23,9 Mio. EUR (Summe je Maßnahme aus Anlage 3)[^q7].
 - **Bilanz Ende 2025:** Sonderposten = (Eigenkapital + Sonderposten) minus Eigenkapital; Investitionskredite = Fremdkapital minus kurzfristige Verbindlichkeiten; kurzfristige Forderungen = (liquide Mittel + kurzfristige Forderungen) minus liquide Mittel[^q2].
-- Maßnahmen in Teil V sind Steuerungsregeln ohne eigenen Einsparbetrag; ihre Wirkung entsteht über den Kredit- und Zinspfad des Modells (Anhang 3; Abschlussrechnung).
+- Die Ansätze für Maßnahmen sind Steuerungsregeln ohne eigenen Einsparbetrag; ihre Wirkung entsteht über Kredit und Zinsen der Hochrechnung (Anhang A-5.3).
 
 ## 4. Gegenprobe 2026/2027
 
-- Netto-Belastung laut Kontenebene 6,35 (2026) und 6,81 Mio. EUR (2027), laut Vorbericht 6,53 und 6,98 Mio. EUR; der Unterschied sind die Wertveränderungen (0,18 und 0,17 Mio. EUR)[^q4]. Teil V nutzt die Werte des Vorberichts.
+- Netto-Belastung laut Kontenebene 6,35 (2026) und 6,81 Mio. EUR (2027), laut Vorbericht 6,53 und 6,98 Mio. EUR; der Unterschied sind die Wertveränderungen (0,18 und 0,17 Mio. EUR)[^q4]. Der Abschnitt nutzt die Werte des Vorberichts.
 - Erhaltungsaufwand Gebäude: Summe der Konten 521100–521102 = Anlage 2 „Werterhaltung gesamt“ in jedem Jahr 2026–2030 (10,6 / 12,3 / 6,6 / 3,9 / 5,3 Mio. EUR)[^q3].
 - Bilanz-Rückrechnung: dieselbe Rechnung trifft die Bilanz 2024 exakt[^q2].
 
-## 5. Fragen an die Verwaltung
-
-1. Liste der offenen Investitionsvorhaben zum 31.12.2025: übertragener Betrag, Fördermittel, Ende der Zweckbindung oder Verwendungsfrist, Auftrag vergeben ja oder nein (V-03).
-2. Mit welcher Abflussquote rechnet die Verwaltung 2026 und 2027 (V-03)?
-3. Ist der Rückgang von Werterhaltung und Straßenunterhalt ab 2028 Kürzung oder noch nicht geplanter Bedarf (V-02)?
-4. Für welche Vorhaben sollen die freien 23,9 Mio. EUR aus dem Sondervermögen eingesetzt werden (V-04)?
-5. Hat der Kreistag eine Wertgrenze für Wirtschaftlichkeitsvergleiche festgesetzt, und wo liegen die Vergleiche zu den Vorhaben 2027 (V-05)?
-6. Welche geförderten Projekte sollen nach Förderende weitergeführt werden, insbesondere die Schulsozialarbeit nach 07/2028, und mit welchem Eigenanteil (V-02)?
-
-## 6. Quellen
+## 5. Quellen
 
 HH2027_T1 S. 13, 22–25, 34, 35, 37, 92, 96, 97–102, 108, 120, 121 und Kontenebene der Teilergebnispläne; HH2020_HP, HH2022_HP S. 112, HH2023_HP, HH2025_T1, HH2026_T1 S. 748; Jahresabschlüsse 2019–2024; § 11 KomHVO LSA, § 35 KomHVO LSA, § 49a VwVfG.
 
+## Vertiefung: Feste Folgelast
+
+![Die feste Folgelast aus Anlagen und Zinsen verdoppelt sich von 2025 bis 2030](../V_vermoegen/grafiken/AH-V_2.svg)[^q1]
+
+- Die Abschreibungen steigen von 15,4 (2025) auf 23,9 Mio. EUR (2030), die Erträge aus Sonderposten einschließlich Investitionspauschale von 9,8 auf 16,0 Mio. EUR; nach Abzug bleiben 5,6 und 7,9 Mio. EUR [R][^q1].
+- Die Zinserträge fallen von 1,6 Mio. EUR (Ist 2025) auf 0,04 Mio. EUR ab 2028, die Zinsaufwendungen steigen von 0,6 auf 2,3 Mio. EUR [R][^q1]. 2027 deckt der Kreis 11,7 Mio. EUR der Investitionen über Kredit[^q5]; Kredite und Tilgung im Einzelnen: Anhang A-5.3, Abschnitt E.
+- Feste Folgelast zusammen: 4,6 (2025) und 10,2 Mio. EUR (2030), Anstieg 5,6 Mio. EUR (Rechenweg Abschnitt 3).
+
+## Vertiefung: Gebundenes Geld
+
+| Bindung | Mio. EUR | Stand |
+|---|---|---|
+| Übertragene Ermächtigungen für Investitionen | 51,3 | Ende 2025 |
+| davon aus der Sonderrücklage finanziert (Rücklage Ende 2026 nur noch 2,2) | 22,8 | Ende 2025 |
+| Verpflichtungsermächtigungen für Folgejahre, davon Hochbau 30,1 | 34,1 | HH 2027 |
+| Fördergeld für nicht abgeschlossene Projekte (Sonderposten aus Anzahlungen) | 51,8 | Ende 2024 |
+
+- Der Finanzmittelbestand sinkt nach Plan von 109,2 (Ende 2025) auf 31,7 (2027) und −7,2 Mio. EUR (2028) [R][^q2]; Liquidität im Einzelnen: Anhang A-5.3, Abschnitt E.
+- Die Verwaltung hat eine Liste der übertragenen Mittel 2025 nachgereicht: 11,1 Mio. EUR wandern ins Sondervermögen, beim Breitband werden 7,5 Mio. EUR weniger gebraucht[^q14].
+- Fördergeld, das nicht fristgerecht verwendet wird, kann mit 5 Prozentpunkten über dem Basiszins zurückgefordert werden (§ 49a Abs. 1, 3 und 4 VwVfG, in Sachsen-Anhalt über das VwVfG LSA).
+
+## Vertiefung: Förderquote und Wirtschaftlichkeitsvergleich
+
+![2027 ist nur gut ein Drittel der Investitionen projektbezogen gefördert, ein Drittel kommt aus Kredit](../V_vermoegen/grafiken/AH-V_1.svg)[^q5]
+
+- Von den 33,4 Mio. EUR Investitionen 2027 sind 12,9 Mio. EUR (39 %) projektbezogen gefördert; mit Landespauschalen sind es 58 %, 35 % kommen aus Kredit [R] (Rechenweg Abschnitt 3).
+- Bevor Investitionen und Instandsetzungen oberhalb einer vom Kreistag festgesetzten Wertgrenze beschlossen werden, soll ein Wirtschaftlichkeitsvergleich die wirtschaftlichste Lösung ermitteln, mindestens ein Vergleich der Anschaffungskosten mit den sorgfältig geschätzten Folgekosten; darunter genügt eine Wirtschaftlichkeitsbetrachtung (§ 11 Abs. 2 und 3 KomHVO LSA).
+- Die Unterlagen zum HH 2027 nennen Jahresraten und Zuschüsse Dritter. Eine Wirtschaftlichkeitsbetrachtung (Förderschule Merseburg, Sanierung oder Neubau) ist als Vorhaben eingeplant; die Wertgrenze von 250.000 EUR im Haushalt betrifft außerplanmäßige Maßnahmen[^q15].
+
+## Vertiefung: Bundesmittel aus dem Sondervermögen
+
+- Der Kreis erhält 56,8 Mio. EUR (genau 56,75) aus dem Infrastruktur-Sondervermögen des Bundes; 32,9 Mio. EUR sind 2026–2030 für 13 Maßnahmen eingeplant, 23,9 Mio. EUR noch frei [R][^q7].
+- Zwölf der Maßnahmen standen schon in früheren Plänen, teils eigen- oder kreditfinanziert; die Kreditaufnahme 2026 sank dadurch um 9,6 Mio. EUR[^q16]. Die Bundesmittel ersetzen bisher vor allem eigene Mittel und Kredite [E].
+- Welche Vorhaben die freien Mittel treffen, entscheidet der Kreistag. Die Hochrechnung setzt sie für bisher nicht geförderte Vorhaben an (Anhang A-5.3, Nr. 8).
+
+## Vertiefung: Ansätze für die Maßnahmen
+
+Die Ansätze sind Steuerungsregeln ohne eigenen Einsparbetrag; sie gehören in Teil C und wirken über Kredit und Zinsen.
+
+- Das Investitionsprogramm 2027–2030 nach Pflicht, Dringlichkeit und Folgekosten ordnen; Vorhaben ohne Förderung und ohne Pflichtbezug zurückstellen.
+- Erhalt von Gebäuden und Straßen als feste jährliche Pauschale nach Bestand planen.
+- Bei jedem Förderprogramm vor Beginn festlegen, ob die Aufgabe danach endet oder übernommen wird; für die Schulsozialarbeit fällt die Entscheidung spätestens mit dem Haushalt 2028, weil die ESF+-Förderung 07/2028 endet.
+- Überträge jährlich bereinigen und Investitionen mit realistischer Abflussquote planen; das senkt Kreditaufnahme, Zinsen und Verpflichtungsermächtigungen, ohne ein Vorhaben aufzugeben.
+- Die projektbezogene Förderquote jährlich ausweisen und steigern; Vorhaben ohne Pflichtbezug starten nur mit Förderbescheid. Jede Million mehr Förderung senkt die Kreditaufnahme um eine Million.
+- Für jede Investition oberhalb der Wertgrenze die Angaben der folgenden Liste vorlegen.
+
 ## Vertiefung: Vorhaben, die der Plan nicht nachhaltig abbildet
 
-Die Tabelle belegt V-02 im Einzelnen. Größen ab 2028 sind eigene Einschätzungen aus dem Abstand zum Ist [E].
+Die Tabelle belegt „Was der Plan nicht enthält“ im Einzelnen. Größen ab 2028 sind eigene Einschätzungen aus dem Abstand zum Ist [E].
 
 | Nr. | Vorhaben (Produkt) | Fakt | Warum nicht nachhaltig | Größe ab 2028 [E] |
 |---|---|---|---|---|
@@ -97,11 +134,11 @@ Die Liste erfasst alle Projekte mit Förderung aus Anlage 1 und Vorbericht HH 20
 - Vorbild für die Folgeentscheidung: Nach Kreistagsbeschluss vom Juli 2022 finanzierte der Kreis Schulsozialarbeit an vier vom Land nicht berücksichtigten Schulen zu 100 %, nach Beschluss vom Mai 2024 weitere 3,5 VbE an sechs abgelehnten Schulen[^q13]. Seit der SGB-VIII-Reform 2021 ist Schulsozialarbeit in § 13a SGB VIII verankert.
 - Gegenprobe: Das eigene Projektpersonal der Liste (12,8 VZÄ in A, 3,0 VZÄ Fachberatung Kita) ergibt die 15,8 Projektstellen 2027 des Stellenplans.
 - Stabsstelle Soziale Steuerung: Seit 2021 liefen mehrere Projekte aus (u. a. RÜMSA, Stabilisierung und Teilhabe, Rückkehrberatung, Bildungskoordination); die Dauerstellen blieben in allen erfassten Jahren 2020–2027 bei 4,1, es folgten Anschlussprojekte statt Übernahme. Die Psychiatriekoordination dagegen erhält 2027 eine Dauerstelle, obwohl das Projekt zu 100 % gefördert ist.
-- § 31 KJHG: Der Kreis plant 38 % Eigenanteil statt der vorgeschriebenen 30 %; der Unterschied beträgt rund 95 TEUR im Jahr [R].
+- § 31 KJHG: Geplant sind 38 % Eigenanteil, vorgeschrieben sind 30 %. Es lohnt sich zu prüfen, ob der Eigenanteil auf 30 % sinken kann; das wären rund 95 TEUR im Jahr weniger [R].
 
-## Vertiefung: Pflichtangaben für Investitionen (vollständig)
+## Vertiefung: Angaben je Investition (vollständig)
 
-Die Liste konkretisiert § 11 Abs. 2 KomHVO LSA für die Vorlagen an den Kreistag (V-05).
+Die Liste konkretisiert § 11 Abs. 2 KomHVO LSA für die Vorlagen an den Kreistag .
 
 | Bereich | Pflichtangabe |
 |---|---|
@@ -129,3 +166,6 @@ Die Liste konkretisiert § 11 Abs. 2 KomHVO LSA für die Vorlagen an den Kreista
 [^q11]: HH2027_T1 S. 96, 639–640.
 [^q12]: HH2027_T1 S. 40, 65–68, 79–86, 95–96, 128, 278–279; Projektkosten Schulsozialarbeit aus Eigenanteil und Eigenanteilsquote zurückgerechnet.
 [^q13]: HH 2023 S. 63; HH 2025 (Entwurf) S. 76; HH2027_T1 S. 79 (Beschluss AN 05/2024); Teilstellenpläne HH 2020–2027 (Produkt 35172).
+[^q14]: Antwort des Amts für Finanzwesen vom 07.12.2026.
+[^q15]: HH2027_T1 S. 13, S. 30–35, S. 108 (Maßnahme 01.0648).
+[^q16]: HH2027_T1 S. 22.

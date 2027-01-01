@@ -272,6 +272,7 @@ def v01(abschr, netto, sopo, zins, zert, zauf):
         "kreditaufnahme_2027_mio": r1(kredit / 1000),
         "beleg": f"{HH} S. 37 (Plan), S. 121 Z. 7/14 (Zinsen), S. 35 (Kredit); Ist 2019–2024 Jahresabschlüsse (Querbudget 99-2)",
     }, svg)
+    svg.schreibe(ZIEL / "grafiken" / "AH-V_2.svg")   # seit der Verdichtung 01.01.2027 im Anhang
 
 
 # ------------------------------------------------------------------ V-02 Was der Plan nicht enthält
@@ -463,6 +464,8 @@ def v05(ausz):
         "norm": "§ 11 Abs. 2 und 3 KomHVO LSA (Wirtschaftlichkeitsvergleich mit Folgekosten oberhalb der Wertgrenze)",
         "wertgrenze_hh2027": "nicht gefunden; einzige Wertgrenze S. 13 (250.000 EUR) betrifft außerplanmäßige Maßnahmen",
     }, svg)
+    # Seit der Verdichtung 01.01.2027 steht die Förderquote im Anhang: gleiche Grafik unter dem Anhangnamen
+    svg.schreibe(ZIEL / "grafiken" / "AH-V_1.svg")
 
 
 # ------------------------------------------------------------------ Geförderte Projekte Soziales, Jugend, Gesundheit (Nachhaltigkeit)

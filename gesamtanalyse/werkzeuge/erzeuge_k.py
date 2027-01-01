@@ -171,6 +171,8 @@ g.speichere(ZIEL, "K-00", dict(
 g.speichere(ZIEL, "K-01", dict(
     einheit="Mio. EUR", beleg=beleg, zins=ZINS, sonstige_einzahlungen_finanzplan=rueckfluss, darlehen_2029=DARLEHEN,
     faelle_zusatz=FAELLE, nebenrechnung=NEBENRECHNUNG, basis_kreis=BASIS), svg2, SKRIPT)
+# Seit der Verdichtung 01.01.2027 steht die Spanne im Anhang: gleiche Grafik unter dem Anhangnamen
+svg2.schreibe(ZIEL / "grafiken" / "AH-K_1.svg")
 
 if FEHLER:
     print("FEHLER:\n  " + "\n  ".join(FEHLER))

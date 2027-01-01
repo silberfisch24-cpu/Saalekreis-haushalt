@@ -7,7 +7,7 @@ dient: "K"
 quellenstand: original
 ---
 
-Dieser Anhang belegt Abschnitt K: Zahlen des Klinikums, Rechenweg der Spanne, die Klärung der drei Fehlbeträge und die offenen Fragen.
+Dieser Anhang belegt den Abschnitt Klinikum: Zahlen des Klinikums, was im Kreishaushalt steht, Rechenweg der Spanne, Gegenprobe und die Regeln von Bund und Land.
 
 ## 1. Zeitreihe
 
@@ -45,7 +45,7 @@ Dieser Anhang belegt Abschnitt K: Zahlen des Klinikums, Rechenweg der Spanne, di
 - **Ausgleich der Fehlbeträge:** 4,24 / 4,59 / 4,96 / 5,35 / 5,73 Mio. EUR (2028–2032). Rechnung ab 2028; den Fehlbetrag 2027 trägt das Eigenkapital des Klinikums.
 - **Investitionen:** 22,25 (Merseburg) plus 9,50 (Querfurt) = 31,75 Mio. EUR, gleichmäßig 7,94 im Jahr 2028–2031 [A]. Gebucht wie der bisherige Zuschuss als Aufwand[^q6].
 - **Darlehen:** Eine Verlängerung belastet nur die Kasse, nicht das Ergebnis; hinzu kommen die Zinsen. Zinszahlungen des Klinikums an den Kreis sind nicht gegengerechnet.
-- **Zinsen:** 3 % auf den zusätzlichen Kassenkredit des Vorjahres [A], wie in Teil C.
+- **Zinsen:** 3 % auf den zusätzlichen Kassenkredit des Vorjahres [A], wie bei den zusätzlichen Risiken (B-2).
 
 | Zusatz, Mio. EUR | Größe | 2028 | 2029 | 2030 | 2031 | 2032 |
 |---|---|---|---|---|---|---|
@@ -60,31 +60,52 @@ Dieser Anhang belegt Abschnitt K: Zahlen des Klinikums, Rechenweg der Spanne, di
 
 ## 4. Gegenprobe 2026/2027
 
-**Die drei Fehlbeträge für 2027** stehen alle im selben Wirtschaftsplan:
+**Für 2027** nennt der Wirtschaftsplan drei Fehlbeträge; verwendet wird der des Erfolgsplans:
 
-| Betrag | Fundstelle | Ergebnis der Prüfung |
+| Betrag | Fundstelle | Verwendung |
 |---|---|---|
-| 4,301 Mio. EUR | Erfolgsplan S. 82–83 | Erträge 174,267 minus Aufwendungen 178,567 geht auf. **Gilt.** |
-| 3,228 Mio. EUR | Übersicht S. 87 | Alle sechs Jahreswerte gleichen dem Vorjahresplan (HH2026_T2WP S. 70). Veraltet. |
-| 2,873 Mio. EUR | Text S. 78 | Die Summen im selben Text (172,994 und 177,990) ergäben 4,996. Herkunft nicht belegt. |
+| 4,301 Mio. EUR | Erfolgsplan S. 82–83 | Erträge 174,267 minus Aufwendungen 178,567; **verwendet** |
+| 3,228 Mio. EUR | Übersicht S. 87 | alle sechs Jahreswerte wie im Vorjahresplan (HH2026_T2WP S. 70) |
+| 2,873 Mio. EUR | Text S. 78 | die Summen im selben Text (172,994 und 177,990) ergäben 4,996 |
 
 - Die Übersicht S. 87 zeigt für 2023 außerdem einen Überschuss von 0,8 Mio. EUR; der Erfolgsplan nennt einen Fehlbetrag in gleicher Höhe.
 - Erträge minus Aufwendungen ergibt im Erfolgsplan in allen zehn Spalten das ausgewiesene Ergebnis.
 - Plan und Ist: 2025 geplant −2,7, Ist +1,7; 2026 geplant −1,5, erwartet +1,2 Mio. EUR[^q7].
 
-## 5. Fragen an die Verwaltung
-
-1. Gilt für 2027 der Fehlbetrag von 4,3 Mio. EUR, und woher stammen die 2,9 im Text?
-2. Wer trägt die Fehlbeträge ab 2027, und ab welchem Punkt ist ein Ausgleich durch den Kreis vorgesehen?
-3. Ist die Mehreinzahlung von 10,0 Mio. EUR im Finanzplan 2029 die Rückzahlung des Darlehens, und woraus soll das Klinikum sie leisten?
-4. Vom Zuschuss über 4,5 Mio. EUR sind 2,0 bis Ende 2025 gebucht. Sind die übrigen 2,5 Mio. EUR als Haushaltsrest nach 2026 übertragen?
-5. Welchen Teil der 31,75 Mio. EUR Investitionsbedarf erwartet das Klinikum vom Kreis, welchen vom Land, und was ist 2026 schon bezahlt?
-6. Wann liegt das Strukturgutachten vor, auf das der Wirtschaftsplan verweist?
-7. Mit welchem Wert steht das Klinikum in der Bilanz des Kreises, und wird dieser Wert bei anhaltenden Fehlbeträgen überprüft?
-
-## 6. Quellen
+## 5. Quellen
 
 HH2027_T2WP S. 47, 48, 63, 65, 70, 72–80, 82–84, 87; HH2026_T2WP S. 66, 70; HH2027_T1 S. 9, 92, 96, 121, 300, 766–768; HH2025_NT1 S. 8, 17, 18; Jahresabschluss 2024 S. 22; Beteiligungsbericht 2025 S. 15–18; Krankenhausfinanzierungsgesetz §§ 4, 6, 6a, 8, 9, 12b, 37 (Stand 14.12.2026); Krankenhausgesetz Sachsen-Anhalt §§ 3, 12–15 (Stand 22.07.2026).
+
+## Vertiefung: Was im Kreishaushalt steht
+
+| Verbindung | Stand | Im Haushalt bis 2030 |
+|---|---|---|
+| Fehlbeträge | 4,3 Mio. EUR 2027; 19,1 Mio. EUR 2028–2031 | kein Ausgleich angesetzt[^q15] |
+| Darlehen | 10,0 Mio. EUR bis Ende 2029, Ende 2025 9,0 abgerufen[^q12] | Rückzahlung 2029 rechnerisch enthalten (Abschnitt 3) |
+| Investitionszuschuss | 4,5 Mio. EUR bewilligt, 2,0 gebucht[^q16] | ab 2026 kein Ansatz |
+| Investitionsbedarf | 31,75 Mio. EUR 2026–2031, nicht gesichert[^q6] | nicht enthalten, auch nicht beim Klinikum |
+
+- Kasse 5,6, freier Darlehensrahmen 1,0 und Kontokorrent 4,0 Mio. EUR reichten Ende 2025 für rund 10,6 Mio. EUR. Grob gerechnet: Teile der Kasse sind gebunden, das erwartete Plus 2026 (1,2) fehlt.
+- 2025 und 2026 fielen um 4,4 und voraussichtlich 2,7 Mio. EUR besser aus als geplant[^q7].
+
+## Vertiefung: Spanne für den Kreis
+
+![Je nach Entscheidung braucht der Kreis bis 2032 zusätzlich 0 bis rund 71 Mio. EUR Kassenkredit](../K_klinikum/grafiken/AH-K_1.svg)[^q17]
+
+| Zusätzlich, Mio. EUR | Ergebnis 2030 | Ergebnis 2032 | Eigenkapital 2032 | Kassenkredit 2032 |
+|---|---:|---:|---:|---:|
+| Planung geht auf, Darlehen kommt zurück | 0 | 0 | 0 | 0 |
+| Darlehen bleibt über 2029 hinaus | −0,3 | −0,3 | −0,9 | +10,9 |
+| Kreis gleicht Fehlbeträge ab 2028 aus | −5,2 | −6,3 | −26,3 | +26,3 |
+| Beides und alle Investitionen | −13,9 | −7,6 | −61,4 | +71,4 |
+
+Zusätzlicher Kassenkredit mit 3 % verzinst; Fehlbetrag 2032 fortgeschrieben, Investitionen gleichmäßig 2028–2031 und wie bisher als Zuschuss gebucht. Zum Vergleich: Ohne diese Beträge steht der Kassenkredit Ende 2032 nach Plan bei 184, im Realszenario bei 289 Mio. EUR; erlaubt sind heute 20[^q18].
+
+| Wer | Was | Wann |
+|---|---|---|
+| Kreistag | Darlehen, Ausgleich der Fehlbeträge, Zuschüsse; der Kreditrahmen wurde schon für 2024 bis 2026 und 2025 erneut bis Ende 2029 verlängert | Darlehen bis Ende 2029 |
+| Land | Krankenhausplan, Leistungsgruppen, Investitionsförderung | Leistungsgruppen beantragt, Ergebnis offen |
+| Bund | Vergütung: Grundfinanzierung ab 2028, Erlösanstieg begrenzt | beschlossen, voll wirksam ab 2030 |
 
 ## Vertiefung: Was Bund und Land regeln
 
@@ -118,3 +139,7 @@ Die Reihe belegt, dass der Kreditrahmen bisher verlängert und nicht dauerhaft z
 [^q12]: Jahresabschluss 2024 S. 22; HH2027_T2WP S. 48, 74
 [^q13]: HH2025_NT1 S. 17
 [^q14]: § 3 Abs. 1 Krankenhausgesetz Sachsen-Anhalt. Paragrafen ohne Zusatz in dieser Tabelle: Krankenhausfinanzierungsgesetz des Bundes
+[^q15]: HH2027_T2WP S. 83; HH2027_T1 S. 96
+[^q16]: HH2025_NT1 S. 8, 18; HH2027_T1 S. 96; HH2027_T2WP S. 84
+[^q17]: HH2027_T2WP S. 79, 83; HH2027_T1 S. 121, 766; Abschnitt 3
+[^q18]: Anhang A-5.3, Abschnitt E; HH2027_T1 S. 9

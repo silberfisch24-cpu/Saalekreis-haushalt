@@ -8,35 +8,22 @@ quellenstand: original
 
 ## Kernaussage
 
-Die Finanzplanung enthält den Substanzerhalt für Gebäude, Kreisstraßen und Ersatz ab 2028 nicht; das Realszenario deckt ihn ab 2029 über den Verlauf der übrigen Bereiche ab, weil die Werterhaltung 2025 schon auf 20,5 Mio. EUR gestiegen ist [R]. Zusätzlich kommt das Ende von Förderprogrammen: die Schulsozialarbeit nach ESF+ mit rund 3 Mio. EUR im Jahr ab 2029 (2028 anteilig) und die übrigen Projekte mit 0 bis 1,5 Mio. EUR [E]. Ob darüber hinaus Substanz fehlt, hängt vom Zustand der Gebäude und Straßen ab und ist eine Frage an die Verwaltung.
+Die Finanzplanung senkt den Erhalt von Gebäuden und Kreisstraßen ab 2028 deutlich, weil begonnene Maßnahmen auslaufen und noch keine neuen eingeplant sind [E]. Das Realszenario schreibt den Erhalt dagegen wie im Verlauf 2020 bis 2025 fort und deckt den Mehrbedarf damit größtenteils. Offen bleiben bis 6 Mio. EUR 2028 und bis 3 Mio. EUR in jedem Jahr danach [R][^q1].
 
-![Nach dem Abbau des Sanierungsstaus sinkt die geplante Werterhaltung ab 2028 wieder](grafiken/V-02_1.svg)[^q1]
+![Nach dem Abbau des Sanierungsstaus sinkt die geplante Werterhaltung ab 2028 wieder](grafiken/V-02_1.svg)[^q2]
 
-## Befund
+## Was fehlt
 
-- Für Gebäude gab der Kreis bis 2023 jährlich 2,4 bis 3,4 Mio. EUR aus, 2024 8,6 und 2025 10,4 Mio. EUR. Geplant sind 12,3 Mio. EUR für 2027, danach 6,6, 3,9 und 5,3 Mio. EUR; die Zahl der Einzelmaßnahmen sinkt von 35 auf 10 [R][^q1]. Die Kreisstraßen erhielten 2025 10,2 Mio. EUR Unterhalt, geplant sind 4,2 bis 5,8 Mio. EUR [R][^q2].
-- Bewertung: Ab 2028 laufen Maßnahmen aus, ohne dass neue nachrücken. Das spricht für noch nicht geplanten Bedarf, nicht für eine bewusste Kürzung [E].
-- Einschränkung: Teil D setzt für einzeln benannte Bauvorhaben an Schulen und Verwaltungsgebäuden ab 2028 einen festen Rahmen nach dem Durchschnitt 2020 bis 2024 statt des Trends an (Schulen: D04-SCHULEN). Mit dieser Maßnahme ist ein höherer Bedarf an diesen Gebäuden nicht mehr über den Trend abgedeckt [A].
+| Was im Plan fehlt | Größe ab 2028 [E] |
+|---|---|
+| Erhalt der Gebäude nach ihrem Zustand (Immobilien und Schulen) | 3 bis 6 Mio. EUR im Jahr |
+| Unterhalt der Kreisstraßen nach ihrem Zustand | bis 5 Mio. EUR im Jahr |
+| Ersatz nach Ende der Nutzungsdauer, etwa Schul-IT ab 2029 | rund 1 Mio. EUR im Jahr, übriger Ersatz offen |
 
-| Was im Plan fehlt | Produkte | Größe ab 2028 [E] (die ersten drei Zeilen ab 2029 im Trend des Realszenarios enthalten) |
-|---|---|---|
-| Werterhaltung nach Gebäudezustand | Immobilien und Schulen (TH 09, TH 04) | 3–6 Mio. EUR im Jahr |
-| Unterhalt nach Straßenzustand | Kreisstraßen 54211 (TH 09) | bis 5 Mio. EUR im Jahr |
-| Ersatz nach Ende der Nutzungsdauer | Investitionen 2030, Schul-IT 24321 (TH 04) | Schul-IT ~1 Mio. EUR, Rest offen |
-| Entscheidung nach Förderende (zusätzlich zur Lücke) | Schulsozialarbeit ESF+, weitere Projekte Soziales und Jugend, Gesundheitsamt ÖGD-Pakt, befristete Musikschulstellen | Schulsozialarbeit ~3 Mio. EUR ab 2029, übrige 0–1,5 Mio. EUR; Musikschule im Personalkapitel |
+Für Gebäude gab der Kreis bis 2023 jährlich 2 bis 3 Mio. EUR aus, 2025 schon 10 Mio. EUR. Geplant sind 12 Mio. EUR für 2027, danach 7, 4 und 5 Mio. EUR; die Zahl der Einzelmaßnahmen sinkt von 35 auf 10 [R][^q2]. Die Kreisstraßen erhielten 2025 10 Mio. EUR Unterhalt, geplant sind 4 bis 6 Mio. EUR [R][^q3].
 
-Die Einzelfälle mit Zahlen und Belegen stehen in AH-V.
+Wie viel Substanz tatsächlich fehlt, hängt vom Zustand der Gebäude und Straßen ab; eine Übersicht dazu liegt nicht vor. Enden Förderprogramme, etwa die Schulsozialarbeit 2028, ist das kein Erhalt von Vermögen, sondern eine Entscheidung über die Aufgabe; sie steht bei den politischen Risiken (B-2.2). Einzelfälle mit Belegen: Anhang B-3.
 
-## Maßnahmen
-
-- Werterhaltung als feste jährliche Pauschale nach Gebäude- und Straßenbestand planen.
-- Bei jedem Förderprogramm vor Beginn festlegen, ob die Aufgabe danach endet oder übernommen wird; für die Schulsozialarbeit fällt die Entscheidung spätestens mit dem Haushalt 2028, weil die ESF+-Förderung 07/2028 endet.
-- Beides sind Planungsregeln ohne Einsparbetrag; sie verschieben Aufwand in die Planung, der sonst später überrascht [E].
-
-## Fragen an die Verwaltung
-
-1. Welche geförderten Projekte, vor allem die Schulsozialarbeit, sollen nach Förderende weiterlaufen?
-2. Ist der Rückgang der Werterhaltung und des Straßenunterhalts ab 2028 eine beschlossene Kürzung oder noch nicht geplanter Bedarf, und welcher Bedarf ergibt sich aus Gebäude- und Straßenzustand?
-
-[^q1]: Konten 521100–521102 aller Teilergebnispläne: HH2020_HP, HH2023_HP, HH2025_T1, HH2026_T1 (Ist 2018–2024), HH2027_T1 (Ist 2025, Plan); Anlage 2 S. 97–102.
-[^q2]: Konto 522100: HH2026_T1 S. 748; HH2027_T1 S. 743.
+[^q1]: Anhang B-2, Abschnitt 4 (Werterhaltung im Realszenario 2028–2032 über dem Plan).
+[^q2]: Konten 521100–521102 aller Teilergebnispläne: HH2020_HP, HH2023_HP, HH2025_T1, HH2026_T1 (Ist 2018–2024), HH2027_T1 (Ist 2025, Plan); Anlage 2 S. 97–102.
+[^q3]: Konto 522100: HH2026_T1 S. 748; HH2027_T1 S. 743.

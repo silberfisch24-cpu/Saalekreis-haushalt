@@ -32,13 +32,10 @@
        {"nr": "B-2.2", "titel": "Politische Risiken", "datei": "C_risiken_szenarien/C-RIS_3_politisch.md"},
        {"nr": "B-2.3", "titel": "Was das bis 2032 bedeutet", "datei": "C_risiken_szenarien/C-RIS_4_bedeutung.md"},
        {"nr": "B-3", "titel": "Investitionen und Vermögen", "datei": "V_vermoegen/00_kapitelanfang.md"},
-       {"nr": "B-3.1", "titel": "Feste Folgelast aus Investitionen", "datei": "V_vermoegen/V-01_feste_folgelast.md"},
-       {"nr": "B-3.2", "titel": "Was der Plan nicht enthält", "datei": "V_vermoegen/V-02_nicht_im_plan.md"},
-       {"nr": "B-3.3", "titel": "Gebundenes Geld und Mittelabfluss", "datei": "V_vermoegen/V-03_mittelabfluss_gebundenes_geld.md"},
-       {"nr": "B-3.4", "titel": "Sondervermögen Infrastruktur", "datei": "V_vermoegen/V-04_sondervermoegen.md"},
-       {"nr": "B-3.5", "titel": "Förderquote und Pflichtangaben", "datei": "V_vermoegen/V-05_foerderquote_pflichtangaben.md"},
-       {"nr": "B-4", "titel": "Klinikum", "datei": "K_klinikum/00_kapitelanfang.md"},
-       {"nr": "", "titel": "Was auf den Kreis zukommen kann", "datei": "K_klinikum/K-01_spanne_und_entscheidungen.md"}
+       {"nr": "B-3.1", "titel": "Feste Folgelast", "datei": "V_vermoegen/V-01_feste_folgelast.md", "seite": "weiter"},
+       {"nr": "B-3.2", "titel": "Erhalt von Gebäuden und Straßen", "datei": "V_vermoegen/V-02_nicht_im_plan.md"},
+       {"nr": "B-3.3", "titel": "Gebundenes Geld und Förderung", "datei": "V_vermoegen/V-03_mittelabfluss_gebundenes_geld.md"},
+       {"nr": "B-4", "titel": "Klinikum", "datei": "K_klinikum/00_kapitelanfang.md"}
      ]},
     {"teil": "C", "titel": "Maßnahmen",
      "leitfrage": "Wie kann die Konsolidierung 2028–2032 gelingen?",

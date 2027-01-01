@@ -395,11 +395,22 @@ def abschnitt_html(n, v, ordner):
     return f'<div class="quer-abschnitt">{h}</div>' if quer else h
 
 
-def dokument_lesen(pfad, band=None, wegweiser=None, titel_neu=None, vorsatz=""):
+def fn_hoechste(pfad):
+    """Höchste Anmerkungs- und Quellennummer eines Dokuments, z. B. (2, 4) für [^2] und [^q4]."""
+    t = pfad.read_text(encoding="utf-8")
+    n = [int(x) for x in re.findall(r"\[\^(\d+)\]", t)]
+    q = [int(x) for x in re.findall(r"\[\^q(\d+)\]", t)]
+    return max(n, default=0), max(q, default=0)
+
+
+def dokument_lesen(pfad, band=None, wegweiser=None, titel_neu=None, vorsatz="", versatz=(0, 0), fuss_getrennt=False):
     """Ein Kapiteldokument als fortlaufender Lesetext: Titel aus dem Kopf, alle sichtbaren Abschnitte,
     Fußnoten am Ende des Dokuments, „Weitere Details“ weggelassen. titel_neu (Gesamtdruck): Nummer und Titel
     aus gliederung.json statt Kopf, Leitfrage-Zeile entfällt; vorsatz = HTML vor dem Titel."""
     k, rumpf = trenne_kopf(pfad.read_text(encoding="utf-8"))
+    if versatz != (0, 0):   # zweites Dokument auf derselben Seite: Fußnoten weiterzählen (gliederung.json „seite: weiter“)
+        rumpf = re.sub(r"\[\^(\d+)\]", lambda m: f"[^{int(m.group(1)) + versatz[0]}]", rumpf)
+        rumpf = re.sub(r"\[\^q(\d+)\]", lambda m: f"[^q{int(m.group(1)) + versatz[1]}]", rumpf)
     rumpf, noten = fussnoten(rumpf)
     vorspann, ab, _ = teile(rumpf)
     titel = str(k.get("titel") or (re.sub(r"^#\s*", "", vorspann.strip().splitlines()[0]) if vorspann.strip() else pfad.stem))
@@ -427,6 +438,8 @@ def dokument_lesen(pfad, band=None, wegweiser=None, titel_neu=None, vorsatz=""):
     if wegweiser and wegweiser.exists():     # kleiner Wegweiser (Raster, Teil hervorgehoben) am Kopf des Kapitelanfangs
         svg = re.sub(r'\swidth="\d+"\sheight="\d+"', ' width="100%"', wegweiser.read_text(encoding="utf-8"), count=1)
         kopf += f'<div class="wegweiser">{svg}</div>'
+    if fuss_getrennt:
+        return titel, f"{kopf}{status}{inhalt}", fussnoten_html(noten) if noten else ""
     fuss = f'<div class="fuss lesen">{fussnoten_html(noten)}</div>' if noten else ""
     return titel, f'<div class="lesedok">{kopf}{status}{inhalt}{fuss}</div>'
 
@@ -584,12 +597,21 @@ def seiten_gesamt():
                            f'<h1>{html.escape(nt(e))}</h1>')
                 continue
             f = GA / e["datei"]
-            _, h = dokument_lesen(f, band=None if vorsatz else band, titel_neu=nt(e), vorsatz=vorsatz or leit)
+            weiter = e.get("seite") == "weiter" and teilseiten and not vorsatz   # kurz: auf derselben Seite wie der Vorgänger
+            vs = tuple(sum(x) for x in zip(*[fn_hoechste(d) for d in teilseiten[-1][2]])) if weiter else (0, 0)
+            _, h, fu = dokument_lesen(f, band=None if (vorsatz or weiter) else band, titel_neu=nt(e),
+                                      vorsatz=vorsatz or leit, versatz=vs, fuss_getrennt=True)
             vorsatz = ""
-            teilseiten.append(h)
+            if weiter:
+                alt = teilseiten[-1]
+                teilseiten[-1] = (alt[0] + '<div class="gleiche-seite">' + h + "</div>", alt[1] + fu, alt[2] + [f])
+            else:
+                teilseiten.append((h, fu, [f]))
         if t.get("ueberleitung") and teilseiten:     # Überleitung am Ende des Teils
-            teilseiten[-1] = teilseiten[-1] + f'<p class="ueberleitung">{html.escape(t["ueberleitung"])}</p>'
-        seiten += [f'<section class="seite lesen">{h}</section>' for h in teilseiten]
+            h, fu, fs = teilseiten[-1]
+            teilseiten[-1] = (h + f'<p class="ueberleitung">{html.escape(t["ueberleitung"])}</p>', fu, fs)
+        seiten += [f'<section class="seite lesen"><div class="lesedok">{h}'
+                   + (f'<div class="fuss lesen">{fu}</div>' if fu else "") + "</div></section>" for h, fu, _ in teilseiten]
     for e in g.get("anhaenge", []):
         f = GA / e["datei"]
         _, h = dokument_lesen(f, band=e["nr"] or "Anhang", titel_neu=nt(e))

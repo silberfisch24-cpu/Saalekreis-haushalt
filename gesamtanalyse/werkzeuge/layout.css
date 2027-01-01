@@ -117,3 +117,8 @@ h2.neue-seite{break-before:page}
 .kurz .grundrechnung .gr-notiz{font-size:7pt}
 .kurz .kern p{margin:0 0 1mm}
 .rb-zeile{font-size:9pt;color:var(--muted);margin:-2mm 0 3mm}
+
+/* Gesamtdruck A–D (--gesamt) */
+.leitsatz{font-family:var(--f-head);font-size:13pt;line-height:1.35;border-left:3px solid var(--accent);padding:2mm 0 2mm 4mm;margin:3mm 0 6mm}
+.teileingang .leitfrage{font-family:var(--f-head);font-size:14pt;color:var(--accent);margin:4mm 0 6mm}
+.teileingang .ueberleitung{margin-top:auto;color:var(--muted);font-style:italic}

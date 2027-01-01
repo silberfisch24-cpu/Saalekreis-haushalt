@@ -9,7 +9,7 @@
 <text x="34" y="82" font-size="13" font-weight="600" fill="#17211f">freiwillig</text>
 <rect x="192" y="42" width="181" height="70" fill="#cce3f0" stroke="#d5dedb" stroke-width="1"/>
 <text x="282" y="77" text-anchor="middle" font-size="12.5" fill="#17211f">ab 2028 kürzbar</text>
-<text x="282" y="95" text-anchor="middle" font-size="11.5" fill="#5b6b67">Best Case 25 %</text>
+<text x="282" y="95" text-anchor="middle" font-size="11.5" fill="#5b6b67">−25 % bis 2032 in Stufen</text>
 <rect x="377" y="42" width="181" height="70" fill="#e7ecea" stroke="#d5dedb" stroke-width="1"/>
 <text x="468" y="77" text-anchor="middle" font-size="12.5" fill="#17211f">nur über Abgänge</text>
 <text x="468" y="95" text-anchor="middle" font-size="11.5" fill="#5b6b67">langsam, bis 2032</text>
@@ -19,10 +19,10 @@
 <text x="34" y="156" font-size="13" font-weight="600" fill="#17211f">Pflicht mit Spielraum</text>
 <rect x="192" y="116" width="181" height="70" fill="#cce3f0" stroke="#d5dedb" stroke-width="1"/>
 <text x="282" y="151" text-anchor="middle" font-size="12.5" fill="#17211f">Preis, Menge, Form, Dauer</text>
-<text x="282" y="169" text-anchor="middle" font-size="11.5" fill="#5b6b67">Plan auf Ist-Niveau</text>
+<text x="282" y="169" text-anchor="middle" font-size="11.5" fill="#5b6b67">Ansätze auf tatsächlichen Verbrauch</text>
 <rect x="377" y="116" width="181" height="70" fill="#e7ecea" stroke="#d5dedb" stroke-width="1"/>
 <text x="468" y="151" text-anchor="middle" font-size="12.5" fill="#17211f">nur über Abgänge</text>
-<text x="468" y="169" text-anchor="middle" font-size="11.5" fill="#5b6b67">Fallpersonal ausgenommen</text>
+<text x="468" y="169" text-anchor="middle" font-size="11.5" fill="#5b6b67">Fallbearbeitung ausgenommen</text>
 <rect x="562" y="116" width="181" height="70" fill="#ffffff" stroke="#d5dedb" stroke-width="1"/>
 <text x="652" y="156" text-anchor="middle" font-size="12.5" fill="#17211f">kein kurzfristiger Hebel</text>
 <rect x="20" y="190" width="6" height="70" fill="#6e7b77"/>

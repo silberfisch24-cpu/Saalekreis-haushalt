@@ -99,12 +99,12 @@ Der Landrat bereitet die Beschlüsse vor und legt sie mit dem Haushaltsentwurf v
 |---|---:|---:|---:|---:|---:|---|
 | Finanzplanung | 40,5 | 48,0 | 54,6 | 239,0 | −149,3 | 2030 |
 | Realszenario | 55,6 | 64,1 | 83,7 | 340,0 | −250,3 | 2029 |
-| Realszenario + Fortführung | 61,7 | 74,0 | 95,3 | 387,5 | −297,8 | 2029 |
-| ungünstig | 81,6 | 110,6 | 147,5 | 566,3 | −476,6 | 2029 |
+| Realszenario + Fortführung | 61,7 | 75,1 | 96,5 | 391,6 | −301,9 | 2029 |
+| ungünstig | 81,6 | 111,7 | 148,7 | 570,5 | −480,8 | 2029 |
 
 So sind die Fälle gebildet [R][A]:
 - **Realszenario:** Trends der Kosten und Landeszuweisungen fortgeschrieben, Kassenkreditzins 3 %, Unterhaltsvorschuss nach Ist, Bundesmittel statt Kredit, ohne belegte Einmaleffekte (T19, Realszenario nach Methode B0).
-- **Realszenario + Fortführung:** zusätzlich die politischen Risiken P1–P3.
+- **Realszenario + Fortführung:** zusätzlich die politischen Risiken P1–P3 und P5.
 - **Ungünstig:** zusätzlich alle erhöhten Risiken E1–E9 voll; E7 nicht neben dem vollen Verlustausgleich P3.
 
 Zusätzliche Fehlbeträge werden mit 3 % Kassenkreditzins aufgezinst. Einzeln je Risiko: `out/TABELLEN.md` R7.
@@ -115,8 +115,8 @@ Kassenkredit je Fall (Nebenziel „Kassenkredite vermeiden“) [R][^28]:
 |---|---:|---:|---:|
 | Finanzplanung | 85,1 | 184,4 | 1,6 / 3,2 |
 | Realszenario | 139,7 | 289,3 | 2,5 / 5,0 |
-| Realszenario + Fortführung | 164,8 | 336,7 | 2,9 / 5,8 |
-| ungünstig | 247,3 | 515,6 | 4,4 / 8,9 |
+| Realszenario + Fortführung | 166,5 | 340,8 | 2,9 / 5,9 |
+| ungünstig | 249,1 | 519,7 | 4,5 / 8,9 |
 
 In keinem Fall wird der Kassenkredit bis 2032 abgebaut. Höherer Zins trifft nur, wer Kassenkredit hat: Jeder Euro weniger Kassenkredit senkt auch das Zinsrisiko [E].
 
@@ -128,7 +128,7 @@ Diese Risiken bedrohen nicht die Lücke, sondern den Weg zu ihrer Schließung [E
 - **Kreisumlage:** Es gibt keine feste Punktgrenze. Nach § 99 Abs. 3 KVG LSA darf die Festsetzung aber höchstens bei 5 von 20 Gemeinden dazu führen, dass sie weniger als drei ausgeglichene Salden in neun Jahren haben. Bei 10 Punkten mehr ab 2028 wären es 2030 rechnerisch 7 Gemeinden [R][^13]. Je später die Lücke über Aufwand geschlossen wird, desto mehr verschiebt sich die Last auf die Umlage.
 - **Genehmigung:** Die Kommunalaufsicht hat die Haushalte 2020–2025 ohne Auflagen genehmigt. Ihre Milde begründet sie jedes Jahr damit, dass die Jahresabschlüsse besser ausfallen als die Planung. Seit 2026 verlangt sie ein Konsolidierungskonzept nach § 100 Abs. 5 KVG LSA [F][^20]. Schrumpft das Polster zwischen Plan und Ist weiter (siehe Gegenrisiken), entfällt diese Begründung. Dann ist mit Auflagen zu rechnen, etwa zu Krediten, Verpflichtungsermächtigungen oder einer Haushaltssperre [E]. Schon 2021 hielt die Aufsicht die Ansätze für den Finanzausgleich 2022–2024 für rund 12,5 Mio. EUR zu hoch. Das stützt die Einstufung von E6 [F][^20].
 - **Kreditrahmen und Liquidität (Folge des Realszenarios, Wahrscheinlichkeit hoch):** Die Satzung 2027 erlaubt höchstens 20 Mio. EUR Kassenkredit. Nach Plan wird dieser Betrag 2029 überschritten, im Realszenario schon 2028. Im Realszenario übersteigt der Kassenkredit 2030 auch die Grenze des § 110 Abs. 3 KVG LSA (2029 79,4 bei 92,8 Mio. EUR Grenze, 2030 139,7 bei 94,7). Ab dieser Grenze muss die Kommunalaufsicht zustimmen [R][^21]. Die Verwaltung räumt ein, dass der Höchstbetrag 2030 überschritten wird [F][^14]. Ohne Gegensteuern entscheidet damit spätestens ab 2030 die Aufsicht über die Zahlungsfähigkeit mit. Das verstärkt das Genehmigungsrisiko [E]. Gering ist der Puffer auch, weil rund 80 % des Finanzmittelbestands Ende 2025 gebunden waren [F][^21].
-- **Förderschule Merseburg (Standort Braunsbedra):** Im Plan 2027 stehen 8,65 Mio. EUR, im Haushalt 2026 waren es 31,1. Standort und geprüfte Kosten fehlen; der Kreistag entscheidet frühestens im März 2027 [F][^27]. Wird es teurer, steigen Kredit, Zinsen und Abschreibungen. Kämen die Mehrkosten von 22,45 Mio. EUR 2028/29 aus Kredit, belasteten sie das Ergebnis 2032 mit rund 1,1 Mio. EUR [R][^27]. Die Szenarien rechnen mit den Zahlen des Haushalts 2027 [A].
+- **Förderschule Merseburg (Standort Braunsbedra), jetzt politisches Risiko P5 im Register (Höchstbetrag 32 Mio. EUR):** Im Plan 2027 stehen 8,65 Mio. EUR, im Haushalt 2026 waren es 31,1. Standort und geprüfte Kosten fehlen; der Kreistag entscheidet frühestens im März 2027 [F][^27]. Wird es teurer, steigen Kredit, Zinsen und Abschreibungen. Kämen die Mehrkosten von 22,45 Mio. EUR 2028/29 aus Kredit, belasteten sie das Ergebnis 2032 mit rund 1,1 Mio. EUR [R][^27]. Die Szenarien rechnen mit den Zahlen des Haushalts 2027 [A].
 - **Bundes- und Landesrecht:**
   - Die dritte Stufe der inklusiven Kinder- und Jugendhilfe ist für 2028 vorgesehen, das Bundesgesetz dazu steht noch aus [F][^15].
   - Das GKV-Beitragssatzstabilisierungsgesetz begrenzt ab 2027 die Krankenhauserlöse (P3, E7) [F][^11].
@@ -207,5 +207,5 @@ Für die Haushaltsplanung 2028 [E]:
 [^24]: T30 `out/TABELLEN.md` R7 (je Risiko oben, mit 3 % aufgezinst); Entscheidungstermine nach Förderende laut Projektliste T26 und Wirtschaftsplan Klinikum (HH2027_T2WP S. 79–80).
 [^25]: T19 `out/t19_abschluss_d.json` (landeszuweisungen_spruenge); T19 `out/TABELLEN.md` S4c; HH2027_T1 S. 765 (Konten 411101, 411104–411106, 413101); Ist 2018–2024: HH2020_HP S. 690, HH2021_E S. 709, HH2022_E S. 707, HH2023_HP S. 727, HH2024_HP S. 767, HH2025_T1 S. 773, HH2026_T1 S. 769; Leuna-Modell T19 (PR #377).
 [^26]: T19 `out/TABELLEN.md` S4d; HH2027_T1 S. 121–124 (Finanzplan Z. 23, 25, Investitionskredite); Teil V V-06 (T31).
-[^27]: Anhang V, Abschnitt V-06 (T31); HH2027_T1 S. 447; Standortentscheidung: Auskunft aus dem Kreistag im Dezember 2026, eine Niederschrift lag noch nicht vor.
+[^27]: Anhang V, Abschnitt V-06 (T31); HH2027_T1 S. 31; Standortentscheidung: Auskunft aus dem Kreistag im Dezember 2026, eine Niederschrift lag noch nicht vor.
 [^28]: T30 `out/TABELLEN.md` R8; Plan und Realszenario aus T19 `out/KASSENKREDIT_VORAB.md` (B-04); Fortführung und ungünstig: Realszenario plus die zusätzlichen Fehlbeträge samt Zins.

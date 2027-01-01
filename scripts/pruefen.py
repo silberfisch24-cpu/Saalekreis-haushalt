@@ -101,6 +101,7 @@ gesamtanalyse/werkzeuge/erzeuge_3-03.py
 gesamtanalyse/werkzeuge/erzeuge_einleitung_raster.py
 gesamtanalyse/werkzeuge/erzeuge_e_ertr_bet.py
 gesamtanalyse/werkzeuge/erzeuge_einleitung_12.py
+gesamtanalyse/werkzeuge/erzeuge_1-00_anlass.py
 gesamtanalyse/werkzeuge/erzeuge_steckbrief_daten.py
 gesamtanalyse/werkzeuge/erzeuge_d06_oepnv.py
 gesamtanalyse/werkzeuge/erzeuge_d07_hze.py
@@ -119,6 +120,7 @@ analysen/szenarien/erzeuge_t19_zielpfad.py
 analysen/risiken/erzeuge_t30.py
 gesamtanalyse/werkzeuge/erzeuge_c_ris.py
 analysen/kostendaempfung/erzeuge_t53.py
+analysen/aufgabenkritik/erzeuge_t56.py
 analysen/freiwillig_stufen/erzeuge_t54.py
 analysen/burg_querfurt/erzeuge_t55.py
 """.split()
@@ -156,6 +158,10 @@ def abgleich_bekannt(bereich, gefunden):
     bk = {k[1]: r for k, r in bekannte().items() if k[0] == bereich}
     heute = datetime.date.today().isoformat()
     neu = [f"{k}: {t}" for k, t in gefunden.items() if k not in bk]
+    # Zeilen mit falscher Spaltenzahl oder ungültiger Frist verschieben „bis“ unbemerkt → rot
+    kaputt = [k for k, r in bk.items() if None in r or (r.get("bis") and not re.fullmatch(r"\d{4}-\d{2}-\d{2}", r["bis"]))]
+    for k in kaputt:
+        print(f"   !! Eintrag in {BEKANNT.name} fehlerhaft (Spaltenzahl oder Frist): {k}")
     abgelaufen = [k for k in gefunden if k in bk and bk[k].get("bis") and bk[k]["bis"] < heute]
     erledigt = [k for k in bk if k not in gefunden]
     for t in neu:
@@ -165,9 +171,10 @@ def abgleich_bekannt(bereich, gefunden):
     if erledigt:
         print(f"   Hinweis {bereich}: {len(erledigt)} bekannte Befunde treten nicht mehr auf – aus {BEKANNT.name} streichen: "
               + "; ".join(erledigt[:5]))
-    melde(bereich, not neu and not abgelaufen,
+    melde(bereich, not neu and not abgelaufen and not kaputt,
           f"{len(gefunden)} Befunde, davon {len(gefunden) - len(neu)} bekannt und dokumentiert, {len(neu)} neu"
-          + (f", {len(abgelaufen)} über Frist" if abgelaufen else ""))
+          + (f", {len(abgelaufen)} über Frist" if abgelaufen else "")
+          + (f", {len(kaputt)} Einträge fehlerhaft" if kaputt else ""))
 
 
 def plausi_2027():

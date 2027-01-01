@@ -3,7 +3,7 @@
  "erzeugt_von": "gesamtanalyse/werkzeuge/erzeuge_6.py",
  "einheit": "Mio. EUR",
  "vorzeichen": "Ergebnis: + Überschuss, − Fehlbetrag",
- "kennzeichnung": "[M] Modell T19 (B0 = Plan HH 2027 mit Finanzplanung, 2031/32 fortgeschrieben; B1 = korrigiert nach Ist-Trend 2020–2025); 2025 = Ist vorläufig",
+ "kennzeichnung": "[M] Modellrechnung (B0 = Plan HH 2027 mit Finanzplanung, 2031/32 fortgeschrieben; B1 = korrigiert nach Ist-Trend 2020–2025); 2025 = Ist vorläufig",
  "b0_ergebnis": {
   "2025": 28.7,
   "2026": -38.11,

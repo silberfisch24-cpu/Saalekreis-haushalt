@@ -8,7 +8,7 @@ nicht oder nicht ausreichend ab, welchen Einfluss hätten sie auf die Haushalte 
 
 Aufbau ohne Doppelzählung (Abgrenzung Christian 21.12.2026):
   Gruppe A  im Realszenario (T19 B0-real: Trends nach Methode B0, Kassenkreditzins 3 %, Unterhaltsvorschuss nach Ist) → Zerlegung B0-real minus Plan B0
-  Gruppe E  erhöhte Risiken: schlechter als Trend oder heutiger Zins (nicht im Realszenario)
+  Gruppe E  Risiken von außen (früher „erhöhte Risiken“): schlechter als Trend oder heutiger Zins (nicht im Realszenario)
   Gruppe P  politische Risiken: Mehrbelastung nur durch Beschluss, Fortführung wahrscheinlicher (nicht im Realszenario)
 Wirkung je Jahr 2028–2032 als Spanne (unten/oben), nominal = Preisstand des jeweiligen Jahres (Regel B5).
 
@@ -222,7 +222,7 @@ risiko('A3', 'A', 'Soziales wächst wie im Ist', 'nein', 'hoch', {j: HALB * soz[
        'unter der Preissteigerung.', 'T19 S1, t19_bloecke.csv', f'Finanzplanung +1,6 %/J statt {de(rate_real("soziales_ohne_personal"))} %')
 ueb = g('uebrige_ohne_personal', 1)
 risiko('A4', 'A', 'Übrige Bereiche: Werterhaltung und Sachkosten', 'nein', 'mittel', null, ueb,
-       'Plan senkt den Bedarf ab 2028, vor allem durch weniger Werterhaltung bei Gebäuden und Kreisstraßen (Teil V). '
+       'Plan senkt den Bedarf ab 2028, vor allem durch weniger Werterhaltung bei Gebäuden und Kreisstraßen (B-3). '
        'Ob der Bedarf wie 2020–2025 weiter steigt, hängt davon ab, ob die hohe Werterhaltung 2024/25 Nachholbedarf war.',
        'T19 S1, S3 (Empfindlichkeit „übrige wie Plan“); V-02', 'Finanzplanung sinkt −2,5 %/J')
 dm = g('deckungsmittel_th10', 1)
@@ -274,15 +274,16 @@ risiko('E5', 'E', 'Asyl: Landespauschale nicht auskömmlich', 'nein', 'mittel', 
        'HH2027_T1 S. 64', 'Erstattung wie Kosten geplant')
 sz_hi = {j: max(0.0, (sz[min(j, 2030)] - sz[2027])) for j in JAHRE}
 risiko('E6', 'E', 'Schlüsselzuweisung und Übergangs-FAG', 'teilweise', 'mittel', null, sz_hi,
-       f'Plan erhöht die Schlüsselzuweisung 2028/29 von {de(sz[2027])} auf {de(sz[2028])} Mio. EUR, ohne die Rechnung zu nennen; '
-       'ein FAG für 2027 liegt nicht vor. Tritt ein, wenn das Übergangs-FAG den Leuna-Rückgang nicht oder später ausgleicht.',
-       'HH2027_T1 S. 765 (Konto 411101), S. 27', 'Anstieg ohne Herleitung')
+       f'Der Plan erhöht die Schlüsselzuweisung 2028/29 von {de(sz[2027])} auf {de(sz[2028])} Mio. EUR; die Herleitung ist nicht veröffentlicht. '
+       'Für 2027/2028 ist ein Übergangs-FAG vorgesehen; nach dem Gutachten zur Neuordnung verliert der Saalekreis bei den '
+       'Schlüsselzuweisungen eher. Tritt ein, wenn das Übergangs-FAG den Leuna-Rückgang nicht oder später ausgleicht.',
+       'HH2027_T1 S. 765 (Konto 411101), S. 27–28, 91; Gutachten Novellierung FAG LSA (Hesse, Starke, Lenk, Endfassung August 2026) S. 237–240, 245', 'Anstieg ohne Herleitung')
 kl_darl = {j: 10.0 if j == 2029 else 0.0 for j in JAHRE}
 risiko('E7', 'E', 'Klinikum zahlt das Liquiditätsdarlehen nicht zurück', 'nein', 'mittel', null, kl_darl,
        f'Das Darlehen des Kreises über 10 Mio. EUR läuft Ende 2029 aus. Der Wirtschaftsplan zeigt Fehlbeträge ab 2027 '
        f'und {de(kl_inv, 2)} Mio. EUR Investitionen ohne gesicherte Finanzierung; ohne Rückzahlung ist das Darlehen 2029 '
        'abzuschreiben (einmalig). Der Finanzplan rechnet 2029 mit der Rückzahlung: Zeile 25 liegt 2029 genau 10,0 Mio. EUR '
-       'über der Kreditaufnahme. Im Fall ungünstig nicht neben P3 (voller Verlustausgleich).',
+       'über der Kreditaufnahme. Im Fall ungünstig nicht neben dem vollen Verlustausgleich.',
        'HH2027_T2WP S. 79, 80, 82–83; HH2027_T1 S. 121, 766', 'Rückzahlung unterstellt')
 
 # Finanzausgleich des Landes: Leistungen nach FAG im Plan (TH 10, S. 765), ab 2030 konstant fortgeschrieben
@@ -300,7 +301,7 @@ risiko('E8', 'E', 'Land kürzt die Leistungen aus dem Finanzausgleich', 'nein', 
        'Schlüsselzuweisung, Auftragskostenpauschale, Ergänzungszuweisungen); das Realszenario übernimmt sie, die Kosten wachsen. '
        'Tritt ein, wenn das Land die Finanzausgleichsmasse kürzt; gerechnet mit 5 % ab 2028. Auftragskostenpauschale und '
        'Ergänzungszuweisungen wurden 2018–2025 nie gekürzt, nur in Stufen erhöht (2022, 2024); 2021 hielt die Aufsicht die '
-       'FAG-Ansätze aber für rund 12,5 Mio. EUR zu hoch. Unabhängig von E3 und E6 (Steuerkraft).',
+       'FAG-Ansätze aber für rund 12,5 Mio. EUR zu hoch. Unabhängig von Leuna und Schlüsselzuweisung (Steuerkraft).',
        'HH2027_T1 S. 765 (Konten 411101, 411104–411106, 413101); Haushalte 2020–2026 Gesamtplan TH 10', 'fast konstant fortgeschrieben')
 
 # Landeszuweisungen ohne Schlüsselzuweisung: im Realszenario nach linearem Ist-Trend 2020–2025 (T19 S4c, Vorgabe 22.12.2026)
@@ -333,8 +334,10 @@ risiko('E9', 'E', 'Land erhöht Pauschale und Ergänzungszuweisungen nicht wie b
        f'{de(zuw_ist25)} Mio. EUR, mit der Umbuchung der Landeserstattung im Ist 2020 rund {de(zuw_schritt)} Mio. EUR je Jahr). '
        f'Das Land erhöhte in Sprüngen alle zwei bis drei Jahre (2022 {de(sprung_klein)} netto, 2024 {de(LZS["spruenge"]["2024"]["netto"])}), '
        'jeweils mit einer FAG-Revision, nicht automatisch. Unten: ein Sprung bleibt bis 2032 aus; oben: das Land erhöht gar nicht '
-       'weiter, die Zuweisungen bleiben auf dem Stand des Plans. E8 (Kürzung) rechnet auf den Planstand und kommt hinzu.',
-       'T19 Abschlussrechnung (landeszuweisungen_spruenge); HH2022_E S. 707; HH2023_HP S. 727; HH2024_HP S. 767; '
+       'weiter, die Zuweisungen bleiben auf dem Stand des Plans. Das Gutachten zur Neuordnung empfiehlt, die Pauschale weiter '
+       'nach dem fortgeschriebenen Bedarf zu bemessen; einen Betrag für 2027 oder später nennt es nicht. '
+       'Die Kürzung um 5 % rechnet auf den Planstand und kommt hinzu.',
+       'T19 Abschlussrechnung (landeszuweisungen_spruenge); Gutachten Novellierung FAG LSA (Hesse, Starke, Lenk, Endfassung August 2026) S. 143–148; HH2022_E S. 707; HH2023_HP S. 727; HH2024_HP S. 767; '
        'HH2025_T1 S. 773; HH2026_T1 S. 769; HH2027_T1 S. 765', 'Plan fast konstant')
 
 # Gruppe P – politische Risiken (nicht im Realszenario; Fortführung wahrscheinlicher als Beendigung)
@@ -380,15 +383,36 @@ kl_stuetz = {j: -kl_ep[j] for j in JAHRE}
 risiko('P3', 'P', 'Klinikum stützen: Verlustausgleich', 'nein', 'hoch', null, kl_stuetz,
        f'Erfolgsplan des Wirtschaftsplans: Fehlbeträge {de(-kl_ep[2027])} (2027) bis {de(-kl_ep[2031])} Mio. EUR (2031), '
        f'2032 fortgeschrieben {de(-kl_ep[2032])} [A]; der Kreis zahlte 2025 zusätzlich 2,5 Mio. EUR (Nachtrag). Oben: '
-       'Fehlbetrag jedes Jahres voll ausgeglichen. Nicht addiert mit E7: Wer die Verluste ausgleicht, rechnet nicht zugleich '
+       'Fehlbetrag jedes Jahres voll ausgeglichen. Nicht addiert mit dem Darlehensausfall: Wer die Verluste ausgleicht, rechnet nicht zugleich '
        f'mit dem Ausfall des Darlehens. Nicht beziffert: Anteil an {de(kl_inv, 2)} Mio. EUR ungedeckten Investitionen '
-       '2026–2031. Einzelheiten: Abschnitt K (K-00, AH-K).',
+       '2026–2031. Einzelheiten: B-4.',
        'HH2027_T2WP S. 79, 82–83; HH2027_T1 S. 19, 301; K-00', 'kein Zuschuss ab 2026 geplant',
        'Kreistag als Gesellschafter, jährlich mit dem Wirtschaftsplan; Investitionen bei Antrag des Klinikums')
+# P5 Förderschule Merseburg (Christian 01.01.2027: politisches Risiko, Höchstbetrag 32 Mio. EUR Gesamtkosten [A]).
+# Mehrkosten gegenüber dem Plan 2027 als Investitionskredit je zur Hälfte 2028/2029; Folgekosten wie Teil V (V-06):
+# 3 % Zins auf die Restschuld, 25 Jahre Tilgung, 50 Jahre Nutzung (2 % Abschreibung), ab dem Folgejahr [A].
+FS_HOECHST, FS_PLAN, FS_ZINS, FS_TILG, FS_AFA = 32.0, 8.65, 0.03, 1 / 25, 1 / 50
+fs_mehr = FS_HOECHST - FS_PLAN
+fs = {j: sum(fs_mehr / 2 * (FS_ZINS * (1 - FS_TILG * (j - t - 1)) + FS_AFA) for t in (2028, 2029) if j > t) for j in JAHRE}
+pruefe(abs(fs[2032] - 1.10) < 0.02, 'Förderschule 2032 ≠ rund 1,1')
+risiko('P5', 'P', 'Förderschule Merseburg teurer als geplant', 'nein', 'mittel', null, fs,
+       f'Im Plan 2027 stehen {de(FS_PLAN, 2)} Mio. EUR, im Haushalt 2026 standen 31,1. Standort (vorgesehen Braunsbedra) und '
+       f'Kosten sind offen. Oben: Gesamtkosten bis {de(FS_HOECHST)} Mio. EUR, also {de(fs_mehr, 2)} mehr, finanziert über '
+       'Investitionskredit je zur Hälfte 2028 und 2029; Zins 3 % und Abschreibung über 50 Jahre ab dem Folgejahr.',
+       'HH2027_T1 S. 31; HH2026 Investitionsprogramm; B-3', 'Plan 8,65 Mio. EUR',
+       'Kreistag, frühestens im März 2027 (Standort und Kosten)')
 risiko('P4', 'P', 'Neue freiwillige Leistungen', 'nein', 'offen', null, null,
        'Kein Betrag: Jede neue oder erweiterte freiwillige Leistung erhöht die Lücke um ihren vollen Betrag, solange keine '
        'Deckung beschlossen wird.', 'Teil D; T19 Best Case B (freiwillige Leistungen)', 'nicht geplant',
        'Kreistag mit jedem Haushalt')
+
+# Risiken von außen: wer entscheidet (Christian 01.01.2027, Gegenstück zu „was der Kreistag wann entscheidet“)
+WER_AUSSEN = {'E1': 'Zinsmarkt', 'E2': 'Tarifpartner', 'E3': 'Wirtschaft (Gewerbesteuer Leuna)', 'E4': 'Wirtschaft in den Gemeinden',
+              'E5': 'Land (Erstattung Asyl)', 'E6': 'Land (Finanzausgleich)', 'E7': 'Klinikum', 'E8': 'Land (Finanzausgleich)',
+              'E9': 'Land (Finanzausgleich)'}
+for r in R:
+    if r['gruppe'] == 'E' and not r['entscheidung']:
+        r['entscheidung'] = WER_AUSSEN[r['id']]
 
 # ---------------------------------------------------------------------------
 # 4 Verdichtung: Fälle 2032 und Eigenkapital
@@ -517,7 +541,7 @@ L = ['# T30 – Tabellen Risiken der Finanzplanung bis 2032', '',
      '| Entscheidung (wann, wer) |',
      '|---|---|---|---|---|---:|---:|---|']
 GRN = {'A': f'A – im Realszenario enthalten (Lücke 2032 {de(LUECKE[REAL][2032])})',
-       'E': 'E – erhöhte Risiken (schlechter als Trend oder heutiger Zins)',
+       'E': 'E – Risiken von außen (schlechter als der bisherige Verlauf oder der heutige Zins)',
        'P': 'P – politische Risiken (Mehrbelastung nur durch Beschluss; Fortführung wahrscheinlicher als Beendigung)'}
 for gr in ('A', 'E', 'P'):
     L.append(f'| **{gr}** | **{GRN[gr]}** | | | | | | |')
@@ -543,7 +567,7 @@ for k, v in FAELLE.items():
     L.append(f'| {k} | ' + ' | '.join(de(v[j]) for j in JAHRE) + f' | {de(sum(v.values()))} |')
 L += ['', 'Plan = Finanzplanung HH 2027, 2031/32 fortgeschrieben (T19 B0). Realszenario = T19 B0-real (Trends nach Methode B0 fortgeschrieben, '
       'Kassenkreditzins 3 %, Unterhaltsvorschuss nach Ist). Realszenario + Fortführung = zusätzlich die politischen Risiken '
-      '„hoch“ und „mittel“ (P1–P3) oben. Ungünstig = zusätzlich alle erhöhten Risiken (E1–E9) oben, E7 nicht neben P3. '
+      '„hoch“ und „mittel“ (P1–P3, P5) oben. Ungünstig = dazu alle Risiken von außen (E1–E9) oben, E7 nicht neben P3. '
       'Zusätze mit 3 % Kassenkreditzins aufgezinst.', '',
       '## R4 Eigenkapital 31.12. [R]', '', '| Fall | ' + ' | '.join(map(str, JAHRE)) + ' | negativ ab |',
       '|---|' + '---:|' * len(JAHRE) + '---|']

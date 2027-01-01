@@ -31,6 +31,7 @@ PARAMETER = {
     'ku_gestuft': {2028: 4, 2029: 4, 2030: 7, 2031: 7, 2032: 10},
     'ku_stufen': [4, 4, 7, 7, 10],           # Punkte im 1.–5. Jahr ab Beginn (Tabelle nach Beginnjahr)
     'zielpfad': 0.035,                       # Steuerungsseite: höchstens 3,5 % je Jahr
+    'daempfung': (0.025, 0.020),             # Tabelle 1.2 neu (Rückmeldung zu Teil 1–6, 30.12.2026): 2,5 % gedämpft, 2,0 % für EK nie negativ
     # Landeszuweisungen nach Trend (Entscheidung 24.12.2026: bleibt): Auftragskostenpauschale 413101 und Ergänzungszuweisungen
     # 411104–411106, Produkt 61111, Ist je Jahr aus der Jahres-DB (Spalte Ergebnis); Belege in der DB (dokument_id, seite)
     'zuw_konten': ('413101', '411104', '411105', '411106'),
@@ -536,6 +537,19 @@ for _st in (2028, 2029, 2030, 2031):
                                          'ek_min': round(min(_x['ek'].values()), 4),
                                          'kassenkredit_jahresende': {str(j): round(_x['kk'][j], 4) for j in J},
                                          'zinsen_kk': {str(j): round(_x['zins'][j], 4) for j in J}}}
+    for _g in PARAMETER['daempfung']:
+        _y = lauf_real(g=_g, start=_st, ku=True)
+        _neg = [j for j in J if _y['ek'][j] < 0]
+        EINE_BEGINN[str(_st)][f'bei_{_g * 100:.1f}'.replace('.', '_')] = {
+            'rate': _g, 'ergebnis_2032': round(_y['ergebnis'][2032], 4),
+            'ek_jahresende': {str(j): round(_y['ek'][j], 4) for j in J},
+            'ek_min': round(min(_y['ek'].values()), 4), 'ek_erstmals_negativ': _neg[0] if _neg else None,
+            'kassenkredit_2032': round(_y['kk'][2032], 4),
+            'kassenkredit_jahresende': {str(j): round(_y['kk'][j], 4) for j in J},
+            'zinsen_kk': {str(j): round(_y['zins'][j], 4) for j in J},    # Modell: Satz auf das Jahresmittel des Kassenkredits
+            'zinsen_auf_jahresende': {str(j): round(M['A']['zins_kassenkredit'] * _y['kk'][j], 4) for j in J},
+            'fehlbetraege_bis_beginn': round(sum(_y['ergebnis'][j] for j in J if j < _st), 4),
+            'ergebnis_jahre': {str(j): round(_y['ergebnis'][j], 4) for j in J}}
 EINE_BEZUG = ('Wachstum des Zuschussbedarfs TH 01–09 nach ILV je Jahr; Rate ab Beginn auf den Zuschussbedarf des Vorjahres nach dem '
               'Realszenario (Methode B0: B1-a ohne die belegten Einmaleffekte, mit den Prüfungskorrekturen; Entscheidung 24.12.2026); '
               'alle Maßnahmen innerhalb der Rate, kein Sparbündel zusätzlich; Kreisumlage gestuft +4/+4/+7/+7/+10 Punkte ab Beginn; '

@@ -35,7 +35,7 @@ REPO = Path(__file__).resolve().parents[2]
 GA = REPO / "gesamtanalyse"
 WZ = Path(__file__).resolve().parent
 AUSGABE = GA / "F_gesamtdokument" / "muster"
-STAND = "Datenstand HH 2027 (Vorlage BV 062/2026)"
+STAND = "Datenstand HH 2027 (beschlossen, BV 062/2026)"
 LESER = "Entwurf für Landrat, Dezernentinnen und Kreistag"   # Leserkreis jeder Lesefassung (STEUERUNG Abschnitt 8)
 
 # Prüfung interner Begriffe (STEUERUNG Abschnitt 8 Punkt 4, DOKUPRAXIS A3): was der Leser nicht sehen darf, maschinell erkennbar.
@@ -362,12 +362,12 @@ def seite_kapitel(pfad):
 def seite_titel():
     heute = datetime.date.today().strftime("%d.%m.%Y")
     platz = lambda t: f'<div class="platz">{t}</div>'
-    befunde = "".join(f"<li>{platz(f'Befund {i} – folgt aus Teil B–E')}</li>" for i in range(1, 6))
+    befunde = "".join(f"<li>{platz(f'Befund {i} – folgt aus Teil C–E')}</li>" for i in range(1, 6))
     return f"""<section class="seite titelseite">
 <div class="eyebrow">Landkreis Saalekreis · Haushaltskonsolidierung 2028–2032</div>
 <h1 class="gross">Gesamtanalyse Haushaltskonsolidierung</h1>
 <div class="untertitel">Auf einen Blick · Entwurf {heute} · {STAND}</div>
-<h2>Kernaussage</h2>{platz('Drei Sätze: Lücke bis 2032, was sie schließt, was wir vorschlagen (folgt aus Teil B und C).')}
+<h2>Kernaussage</h2>{platz('Drei Sätze: Lücke bis 2032, was sie schließt, was wir vorschlagen (folgt aus Teil C und D).')}
 <h2>Lücke bis 2032 und was sie schließt</h2>{platz('Wasserfall-Grafik: Defizit 2032 → Hebel je Teil → verbleibende Lücke (folgt aus Teil C/E).')}
 <h2>Die fünf wichtigsten Befunde</h2><ol class="befunde">{befunde}</ol>
 <div class="muster-hinweis">MUSTER – Titelseite mit Platzhaltern (Pilot T20.D05)</div>
@@ -379,9 +379,26 @@ EINLEITUNG = GA / "0_einleitung"
 ANHANG = GA / "anhang"
 
 
-def dokument_lesen(pfad, band=None, wegweiser=None):
+def anhang_klasse(pfad):
+    """Ganze Anhangdatei quer mit Kopf `format: quer`, einzelne Abschnitte mit `## Titel {.quer}` (nur Anhänge; Hauptteil streng Hochformat, R12)."""
+    quer = str(trenne_kopf(pfad.read_text(encoding="utf-8"))[0].get("format", "")).strip().lower() == "quer"
+    return "seite lesen quer" if quer else "seite lesen"
+
+
+def abschnitt_html(n, v, ordner):
+    """Ein Abschnitt „## Titel“. {.neue-seite} beginnt eine neue Druckseite; {.quer} setzt nur diesen Abschnitt
+    auf eigene Seiten im Querformat (breite Tabellen im Anhang, R12), danach geht es hoch weiter."""
+    quer = "{.quer}" in n
+    titel = inline(n.replace("{.neue-seite}", "").replace("{.quer}", "").strip())
+    klasse = ' class="neue-seite"' if "{.neue-seite}" in n and not quer else ""
+    h = f"<h2{klasse}>{titel}</h2>{md_html(v, ordner)}"
+    return f'<div class="quer-abschnitt">{h}</div>' if quer else h
+
+
+def dokument_lesen(pfad, band=None, wegweiser=None, titel_neu=None, vorsatz=""):
     """Ein Kapiteldokument als fortlaufender Lesetext: Titel aus dem Kopf, alle sichtbaren Abschnitte,
-    Fußnoten am Ende des Dokuments, „Weitere Details“ weggelassen."""
+    Fußnoten am Ende des Dokuments, „Weitere Details“ weggelassen. titel_neu (Gesamtdruck): Nummer und Titel
+    aus gliederung.json statt Kopf, Leitfrage-Zeile entfällt; vorsatz = HTML vor dem Titel."""
     k, rumpf = trenne_kopf(pfad.read_text(encoding="utf-8"))
     rumpf, noten = fussnoten(rumpf)
     vorspann, ab, _ = teile(rumpf)
@@ -389,17 +406,23 @@ def dokument_lesen(pfad, band=None, wegweiser=None):
     rest = "\n".join(z for z in vorspann.strip().splitlines()[1:]) if vorspann.strip().startswith("#") else vorspann
     # Lesefassung (Christian 18.12.2026): Leitfrage des Kapitels in dieselbe Zeile wie der Titel, Dokumente nummeriert
     m_frage = re.search(r"^\*([^*]+\?)\*\s*$", rest, flags=re.M)
+    if titel_neu is not None:
+        if m_frage:
+            rest = rest.replace(m_frage.group(0), "")
+        m_frage = None
     if m_frage:
         rest = rest.replace(m_frage.group(0), "")
         titel = f"{titel}: {m_frage.group(1).strip()}"
-    m_id = re.fullmatch(r"(\d)-(\d\d)", str(k.get("id", "")))
+    m_id = None if titel_neu is not None else re.fullmatch(r"(\d)-(\d\d)", str(k.get("id", "")))
+    if titel_neu is not None:
+        titel = titel_neu
     if m_id and m_id.group(2) != "00":
         titel = f"{m_id.group(1)}.{int(m_id.group(2))} {titel}"
     inhalt = md_html(rest, pfad.parent) + "".join(  # „## Titel {.neue-seite}“ beginnt wie im Kapitelanfang eine neue Druckseite
-        f"<h2{' class=' + chr(34) + 'neue-seite' + chr(34) if n.endswith('{.neue-seite}') else ''}>"
-        f"{inline(n.replace('{.neue-seite}', '').strip())}</h2>{md_html(v, pfad.parent)}" for n, v in ab.items())
+        abschnitt_html(n, v, pfad.parent) for n, v in ab.items())
     kopf = f'<div class="kapitelband">{html.escape(band)}</div><h1>{html.escape(titel)}</h1>' if band else \
         f'<h1 class="dok">{html.escape(titel)}</h1>'
+    kopf = vorsatz + kopf
     status = ""
     if wegweiser and wegweiser.exists():     # kleiner Wegweiser (Raster, Teil hervorgehoben) am Kopf des Kapitelanfangs
         svg = re.sub(r'\swidth="\d+"\sheight="\d+"', ' width="100%"', wegweiser.read_text(encoding="utf-8"), count=1)
@@ -446,7 +469,7 @@ def seiten_einleitung():
     for f in anhaenge:
         t, h = dokument_lesen(f, band="Anhang")
         inhalt.append((t, []))
-        seiten.append(f'<section class="seite lesen">{h}</section>')
+        seiten.append(f'<section class="{anhang_klasse(f)}">{h}</section>')
     from zoneinfo import ZoneInfo
     stand = datetime.datetime.now(ZoneInfo("Europe/Berlin")).strftime("%d.%m.%Y %H:%M")
     verz = "".join(f"<li><b>{html.escape(n)}</b>" + ("<ul>" + "".join(f"<li>{html.escape(t)}</li>" for t in ts) + "</ul>" if ts else "")
@@ -468,7 +491,7 @@ def seiten_teil(buchstabe):
     if ordner is None:
         raise SystemExit(f"Teil {buchstabe}: kein Ordner gefunden")
     dateien = ([ordner / "00_kapitelanfang.md"] if (ordner / "00_kapitelanfang.md").exists() else []) + \
-        sorted(ordner.glob(f"{buchstabe}-*.md"))
+        sorted(ordner.glob(f"{buchstabe}-*.md")) + sorted(ANHANG.glob(f"AH-{buchstabe}_*.md"))   # Spiegelanhang (A6)
     inhalt, seiten, name = [], [], f"Teil {buchstabe}"
     for i, f in enumerate(dateien):
         t, h = dokument_lesen(f, band=f"Teil {buchstabe}" if i == 0 else None)
@@ -519,8 +542,71 @@ def seiten_sonder(kid):
     ah = dateien[0][1].get("anhang")
     for f in sorted(ANHANG.glob(f"{ah}_*.md")) if ah else []:
         _, h = dokument_lesen(f, band="Anhang")
-        seiten.append(f'<section class="seite lesen">{h}</section>')
+        seiten.append(f'<section class="{anhang_klasse(f)}">{h}</section>')
     return seiten, dateien[0][1]
+
+
+# ------------------------------------------------------------------ Gesamtdruck nach gliederung.json (Teile A–D)
+GLIEDERUNG = GA / "F_gesamtdokument" / "gliederung.json"
+
+
+def seiten_gesamt():
+    """Gesamtdokument nach der Gliederung A–D (Vorschlag 01.01.2027): Titelseite mit Inhalt, Vorspann mit Leitsatz,
+    je Teil eine Eingangsseite (Leitfrage, Abschnitte, Überleitung), Haupt- und Unterabschnitte mit Nummer und Titel aus
+    gliederung.json, Teile ohne Dateien nur als Struktur, danach die Anhänge. Dateien und Köpfe bleiben unverändert."""
+    import json
+    g = json.loads(GLIEDERUNG.read_text(encoding="utf-8"))
+    nt = lambda e: (f"{e['nr']} " if e.get("nr") else "") + (e.get("titel") or "")
+    seiten, inhalt = [], []
+    vorspann = [dokument_lesen(GA / e["datei"], titel_neu=e["titel"])[1] for e in g.get("vorspann", [])]
+    offen = [t for t in g["teile"] if not t.get("eintraege")]
+    if offen:     # Teile ohne Inhalt nur als Absatz im Vorspann (Gegenlesen Stufe 2)
+        vorspann.append('<div class="lesedok"><h2>Was noch folgt</h2>' + "".join(
+            f'<p><b>Teil {t["teil"]} – {html.escape(t["titel"])}:</b> {html.escape(t["leitfrage"])} '
+            f'Geplant: {html.escape(", ".join(t.get("folgt", [])))}.</p>' for t in offen) + "</div>")
+    seiten.append(f'<section class="seite lesen">{"".join(vorspann)}</section>')
+    inhalt.append(("So ist die Analyse aufgebaut", []))
+    for t in g["teile"]:
+        kopf = f"Teil {t['teil']} – {t['titel']}"
+        punkte = [nt(e) for e in t.get("eintraege", []) if e.get("nr") and "." not in e["nr"]]
+        inhalt.append((kopf, punkte or ["folgt"]))
+        if not t.get("eintraege"):
+            continue
+        vorsatz = ""
+        teilseiten = []
+        for i, e in enumerate(t["eintraege"]):
+            erste = not teilseiten and not vorsatz
+            leit = (f'<div class="teilkopf"><span>{html.escape(kopf)}</span> · {html.escape(t["leitfrage"])}</div>'
+                    if erste else "")
+            band = f"Teil {t['teil']} · {e['nr']}" if e.get("nr") and "." not in e["nr"] else None
+            if e.get("datei") is None or not (GA / e["datei"]).exists():   # ohne (vorhandene) Datei: Überschrift vor dem nächsten Eintrag
+                vorsatz = (leit + f'<div class="kapitelband">Teil {t["teil"]} · {html.escape(e["nr"])}</div>'
+                           f'<h1>{html.escape(nt(e))}</h1>')
+                continue
+            f = GA / e["datei"]
+            _, h = dokument_lesen(f, band=None if vorsatz else band, titel_neu=nt(e), vorsatz=vorsatz or leit)
+            vorsatz = ""
+            teilseiten.append(h)
+        if t.get("ueberleitung") and teilseiten:     # Überleitung am Ende des Teils
+            teilseiten[-1] = teilseiten[-1] + f'<p class="ueberleitung">{html.escape(t["ueberleitung"])}</p>'
+        seiten += [f'<section class="seite lesen">{h}</section>' for h in teilseiten]
+    for e in g.get("anhaenge", []):
+        f = GA / e["datei"]
+        _, h = dokument_lesen(f, band=e["nr"] or "Anhang", titel_neu=nt(e))
+        seiten.append(f'<section class="{anhang_klasse(f)}">{h}</section>')
+    inhalt.append(("Anhänge", [nt(e) for e in g.get("anhaenge", [])]))
+    from zoneinfo import ZoneInfo
+    stand = datetime.datetime.now(ZoneInfo("Europe/Berlin")).strftime("%d.%m.%Y %H:%M")
+    verz = "".join(f"<li><b>{html.escape(n)}</b>" + ("<ul>" + "".join(f"<li>{html.escape(x)}</li>" for x in ts) + "</ul>" if ts else "")
+                   + "</li>" for n, ts in inhalt)
+    titelseite = f"""<section class="seite titelseite">
+<div class="eyebrow">Landkreis Saalekreis · Haushaltskonsolidierung 2028–2032</div>
+<h1 class="gross">Gesamtanalyse Haushaltskonsolidierung</h1>
+<div class="untertitel">Lesefassung, Entwurf, Stand {stand} Uhr · Teil A und B, Teil C und D folgen · {STAND}</div>
+<h2>Inhalt</h2><ol class="inhalt kompakt">{verz}</ol>
+<div class="muster-hinweis">{LESER}</div>
+</section>"""
+    return [titelseite] + seiten
 
 
 # ------------------------------------------------------------------ Dokument
@@ -578,6 +664,7 @@ def main():
                     help="Lesefassung für die Freigabe: bei Treffern der Freigabeprüfung Abbruch ohne PDF (Exit 1)")
     ap.add_argument("--sonder", help="Sonderkapitel Teil C/D/E nach id der ersten Seite, z. B. D07-HZE oder C-RIS")
     ap.add_argument("--teil", help="Lese-PDF eines Buchstabenteils, z. B. A oder B")
+    ap.add_argument("--gesamt", action="store_true", help="Gesamtdokument nach F_gesamtdokument/gliederung.json")
     a = ap.parse_args()
     if a.muster:
         d = GA / "D_einzelanalysen" / "TH05"
@@ -586,6 +673,9 @@ def main():
                   seite_steckbrief(d / "25212_burg_querfurt.md"),
                   *kurz_paare([d / "26312_musikschule_querfurt.md", d / "28121_kulturfoerderung.md"])]
         name, titel = "MUSTER_Pilot_TH05", "Muster Gesamtanalyse – Pilot Kultur (TH 05)"
+    elif a.gesamt:
+        seiten = seiten_gesamt()
+        name, titel = "GESAMT_A-D_Lesefassung", "Gesamtanalyse Haushaltskonsolidierung"
     elif a.einleitung:
         seiten = seiten_einleitung()
         name, titel = "EINLEITUNG_Teile_1-6_Lesefassung", "Gesamtanalyse – Einleitung Teil 1–6 und Anhänge"
@@ -604,7 +694,7 @@ def main():
         kurz.sort(key=lambda p: -trenne_kopf(p.read_text(encoding="utf-8"))[0].get("zuschussbedarf_2027_mio", 0))
         seiten = [seite_kapitel(d / "00_kapitelanfang.md")] + [seite_steckbrief(p) for p in voll] + kurz_paare(kurz)
         for f in sorted(ANHANG.glob(f"AH-D{a.th}_*.md")):     # Anhang des Kapitels (DOKUPRAXIS A6, Spiegelprinzip)
-            seiten.append(f'<section class="seite lesen">{dokument_lesen(f, band=f"Anhang D{a.th}")[1]}</section>')
+            seiten.append(f'<section class="{anhang_klasse(f)}">{dokument_lesen(f, band=f"Anhang D{a.th}")[1]}</section>')
         name, titel = f"TH{a.th}_Steckbriefe", f"Gesamtanalyse – Teil D, TH {a.th}"
     else:
         ap.error("--muster, --einleitung oder --th angeben")

@@ -159,7 +159,7 @@ def g1(bedarf, deckung, plan_z, korr_z, korr_d):
     g.legende(svg, 70, 418, [("Ist", g.TEXT, "linie"), ("Plan", g.IST, "linie_plan"),
                              ("Realszenario (ohne Maßnahmen)", g.SCHLECHT, "linie_plan"), ("Deckungsmittel", g.GUT, "linie")])
     svg.quelle("Teilergebnispläne Zeile 18 (in der Summe der Teilhaushalte gleich Zeile 25); Plan HH 2027, ab 2031 fortgeschrieben;",
-               "Realszenario nach Methode B0, Modell T19 [M].")
+               "Realszenario, Modellrechnung [M].")
     return svg
 
 
@@ -168,23 +168,22 @@ def g1(bedarf, deckung, plan_z, korr_z, korr_d):
 # nötig für den Ausgleich 2032, mit allen Maßnahmen und gestufter Kreisumlage (%), Ergebnis 2032 und Eigenkapital Ende 2032
 # bei 3,5 % mit allen Maßnahmen und Kreisumlage (Mio. EUR) [M]. Fehlbeträge bis zum Beginn rechnet dieses Skript aus B1-a nach.
 EZ = json.loads((ROOT / "analysen" / "szenarien" / "out" / "t19_zielpfad.json").read_text(encoding="utf-8"))["eine_zaehlweise"]
+# Lesefassung ohne interne Vermerke (Regel-/PR-Nummern): Bezugstext der Szenarien bereinigt
+BEZUG = re.sub(r"\s*\(Regel #\d+\)", "", EZ["bezug"]).replace("Methode B0: B1-a ohne die belegten Einmaleffekte, mit den Prüfungskorrekturen; Entscheidung 24.12.2026",
+                                                           "ohne die belegten Einmaleffekte, mit den Prüfungskorrekturen")
 ABWARTEN = {int(j): (round(b["noetig_ausgleich_2032"] * 100, 1), round(b["bei_3_5"]["ergebnis_2032"], 1), round(b["bei_3_5"]["ek_2032"], 1))
             for j, b in sorted(EZ["beginn"].items())}
-ZIEL_STEIGERUNG = 3.5
+GEDAEMPFT = 2.0   # gedämpftes Wachstum: höchstens zulässig mit allen Maßnahmen, alle drei Ziele (Entscheidung 30.12.2026)
+BEI_20 = {int(j): b["bei_2_0"] for j, b in sorted(EZ["beginn"].items())}
 
 
-def g_abwarten(ist_wachstum):   # Linie: Wachstum im Realszenario ab Plan 2027 (gleicher Bezug wie die Säulen)
-    svg = g.Svg("Je später der Kreis beginnt, desto weniger darf der Zuschussbedarf danach noch wachsen",
-                "Säulen: Wachstum des Zuschussbedarfs TH 01–09 je Jahr, nötig für den Ausgleich 2032, mit allen Maßnahmen "
-                "und gestufter Kreisumlage, nach Beginn der Konsolidierung", h=355)
-    werte = [(f"Start {s}", v[0], "Ist") for s, v in ABWARTEN.items()]
-    yy = g.saeulen(svg, werte, vmin=-10, vmax=10, schritt=2.5, einheit="% je Jahr", rechts=600)
-    svg.linie(70, yy(ist_wachstum), 600, yy(ist_wachstum), g.TEXT, 1.5, "4 3")
-    svg.text(606, yy(ist_wachstum) + 4, f"Realszenario: {g.de(ist_wachstum)} %", 12, g.TEXT, "start", 600)
-    svg.text(606, yy(0) + 4, "keine Steigerung", 12, g.GEDAEMPFT, "start", 600)
-    svg.linie(70, yy(ZIEL_STEIGERUNG), 600, yy(ZIEL_STEIGERUNG), g.GUT, 1.5, "4 3")
-    svg.text(606, yy(ZIEL_STEIGERUNG) + 4, f"Zielpfad: {g.de(ZIEL_STEIGERUNG)} %", 12, g.GUT, "start", 600)
-    svg.quelle("Modellrechnung T19, eine Zählweise: " + EZ["bezug"] + " [M].")
+def g_abwarten():   # Säulen: Eigenkapital Ende 2032 beim gedämpften Wachstum, je Beginn der Konsolidierung
+    svg = g.Svg("Je später der Kreis beginnt, desto tiefer sinkt das Eigenkapital",
+                "Säulen: Eigenkapital Ende 2032 in Mio. EUR, wenn der Zuschussbedarf TH 01–09 ab dem Beginn höchstens "
+                f"{g.de(GEDAEMPFT)} % im Jahr wächst, mit allen Maßnahmen und gestufter Kreisumlage", h=355)
+    werte = [(f"Beginn {s}", round(b["ek_jahresende"]["2032"], 1), "Ist") for s, b in BEI_20.items()]
+    g.saeulen(svg, werte, vmin=-200, vmax=50, schritt=50, einheit="Mio. EUR", rechts=600, nk=0)
+    svg.quelle("Modellrechnung: " + BEZUG + " [M].")
     return svg
 
 
@@ -198,35 +197,36 @@ def prognose_2025():
     return out
 
 
-def g2(ek_plan, ek_korr, ek_pfad_ziel):
+def g2(ek_plan, ek_korr, ek_gedaempft):
     jahre = list(range(2025, 2033))
     svg = g.Svg("Ohne Gegensteuern ist das Eigenkapital 2029 oder 2030 aufgezehrt",
                 "Linien Eigenkapital Ende 2025–2032: Plan HH 2027 (ab 2031 fortgeschrieben), Realszenario nach Ist-Trend, "
-                "Orientierungspfad bis 2032; Nulllinie = Überschuldung.", 760, 400)
+                "gedämpftes Wachstum 2,0 % ab 2028 mit gestufter Kreisumlage; Nulllinie = Überschuldung.", 760, 400)
     x, y = g.linien(svg, [
-        dict(name="Orientierungspfad", werte=ek_pfad_ziel, farbe=g.GUT, strich=g.STRICH_PLAN, beschriftung="letzter"),
+        dict(name="2,0 %", werte=ek_gedaempft, farbe=g.GUT, strich=g.STRICH_PLAN, beschriftung="letzter"),
         dict(name="Plan", werte=ek_plan, farbe=g.IST, strich=g.STRICH_PLAN, hohl=True, beschriftung="letzter"),
         dict(name="Realszenario", werte=ek_korr, farbe=g.SCHLECHT, strich=g.STRICH_PLAN, beschriftung="letzter"),
-    ], jahre, vmin=-360, vmax=200, schritt=80, oben=40, unten=320, links=70, rechts=640)
+    ], jahre, vmin=-360, vmax=200, schritt=80, oben=40, unten=320, links=70, rechts=640, nk=0)
     svg.linie(70, y(0), 640, y(0), g.TEXT, 1.5)
     svg.text(76, y(0) + 15, "Überschuldung unter 0", 11, g.TEXT)
-    svg.text(x(2025), y(ek_plan[2025]) - 10, g.de(ek_plan[2025]), 11.5, g.TEXT, "middle", 600)
-    g.legende(svg, 70, 352, [("Orientierungspfad (Fehlbetrag bis 2032 auf 0)", g.GUT, "linie_plan"),
+    svg.text(x(2025), y(ek_plan[2025]) - 10, g.de(ek_plan[2025], 0), 11.5, g.TEXT, "middle", 600)
+    g.legende(svg, 70, 352, [("gedämpftes Wachstum 2,0 % ab 2028", g.GUT, "linie_plan"),
                              ("Plan HH 2027", g.IST, "linie_plan"), ("Realszenario (ohne Maßnahmen)", g.SCHLECHT, "linie_plan")])
     svg.quelle("Quelle: Eigenkapital Ende 2025 HH2027_T1 S. 22 abzüglich Haushaltsreste S. 92; Ergebnisse Plan S. 120,",
-               "ab 2031 und Realszenario Modell T19 [M].")
+               "ab 2031 und Realszenario Modellrechnung [M].")
     return svg
 
 
 # ------------------------------------------------------------------ Teil 2
 def g4(ziele):
-    svg = g.Svg("Bei allen drei Zielen ist der Abstand heute groß",
+    svg = g.Svg("Ohne Gegensteuern werden Ausgleich und Eigenkapital weit verfehlt",
                 "Tafel: je Ziel Prüfgröße, Wert heute, Plan und Realszenario 2032, Zielwert 2032; "
                 "vierte Zeile schwächer: Nebenziel Kassenkredite.", 760, 260)
     kopf = ["Ziel", "Ausgangswert", "Plan 2032", "Realszenario 2032", "Ziel 2032"]
     xs = [20, 330, 440, 560, 680]
     for xx, k in zip(xs, kopf):
-        svg.text(xx, 34, k, 12, g.GEDAEMPFT, "start" if xx == 20 else "middle", 600)
+        svg.text(xx, 24, k, 12, g.GEDAEMPFT, "start" if xx == 20 else "middle", 600)
+    svg.text(xs[3], 38, "ohne Maßnahmen, Umlage unverändert", 9.5, g.GEDAEMPFT, "middle")
     for i, z in enumerate(ziele):
         yy = 70 + i * 50
         neben = z.get("neben", False)  # Nebenziel: schwächer gesetzt (kleiner, gedämpft, ohne Fettung)
@@ -241,7 +241,7 @@ def g4(ziele):
             t = z["ziel_text"] if (k == "ziel" and "ziel_text" in z) else z["fmt"](v)
             svg.text(xx, yy + 6, t, 12 if neben else 13, farbe, "middle", None if neben else 600)
     svg.quelle("Ausgangswert: Ergebnis Plan 2027, Eigenkapital Ende 2025 nach Haushaltsresten, Hebesätze 2027, Kassenkredit Ende 2027.",
-               "Quelle: HH2027_T1 S. 22, 92, 120; HH2027_VORLAGE S. 2; 2032 Fortschreibung und Realszenario Modell T19 [M].")
+               "Quelle: HH2027_T1 S. 22, 92, 120; HH2027_VORLAGE S. 2; 2032 Fortschreibung und Realszenario, Modellrechnung [M].")
     return svg
 
 
@@ -261,6 +261,9 @@ def main():
     ek_plan, ek_korr = ek_pfad(sz["B0"]), ek_pfad(sz[REAL])
     pfad = {j: sz["B0"][2027] * max(0, 2032 - j) / 5 for j in range(2028, 2033)}
     ek_ziel = ek_pfad({**sz["B0"], **pfad})
+    # Eigenkapital beim gedämpften Wachstum 2,0 % ab 2028 (Modelldaten, Block bei_2_0); bis 2027 wie Plan
+    ek_daempf = {j: v for j, v in ek_plan.items() if j <= 2027}
+    ek_daempf.update({int(j): v for j, v in EZ["beginn"]["2028"]["bei_2_0"]["ek_jahresende"].items()})
     pruefe("EK Plan 2029", nah(ek_plan[2029], 4.5), ek_plan[2029])
     pruefe("EK Plan 2030", nah(ek_plan[2030], -43.5), ek_plan[2030])
     pruefe("EK korr 2029", nah(ek_korr[2029], -29.2), ek_korr[2029])
@@ -281,8 +284,8 @@ def main():
     pruefe("T12 Kreis trägt 2027", nah(k["alle"]["2027"]["luecke_nach_akp"] / 1e6, 168.1), "")
     einwaende = [
         dict(label="Konnexität übertragene Aufgaben (max.)", wert=round(konnex_2030, 1), beleg="T12: Lücke übertragene Aufgaben 2030 nach Auftragskostenpauschale, Obergrenze [M]"),
-        dict(label="Ist besser als Plan (Mittel)", wert=11.7, beleg="T15 L1, B-06 [R]"),
-        dict(label="10 Hebesatzpunkte Kreisumlage", wert=30.2, beleg="T19 S5 H3: 5 Punkte 2030 = 15,1, verdoppelt [M]"),
+        dict(label="Ist besser als Plan (Mittel)", wert=11.7, beleg="T15 L1 [R]"),
+        dict(label="10 Hebesatzpunkte Kreisumlage", wert=30.2, beleg="Modellrechnung: 5 Punkte 2030 = 15,1, verdoppelt [M]"),
     ]
 
     d1 = dict(bedarf_th01_09={str(j): round(v, 3) for j, v in sorted(bedarf.items())},
@@ -309,7 +312,7 @@ def main():
               deckungsmittel_korrigiert={str(j): round(v, 2) for j, v in sorted(korr_d.items())},
               wachstum_plan_2027_2030=round(w_plan, 4),
               personal_2032={"plan": round(pers["B0"][2032], 1), "trend": round(pers[REAL][2032], 1),
-                             "beleg": "Plan HH 2027 ab 2031 fortgeschrieben; Trend 5,9 % je Jahr (T19 B1-a, gleich T25-Projektion)"},
+                             "beleg": "Plan HH 2027 ab 2031 fortgeschrieben; Trend 5,9 % je Jahr (Modellrechnung)"},
               finanzplanung_hh2022_fuer_2025=prog,
               zerlegung_korrigiert_minus_plan={"2028": {k: round(v, 1) + 0.0 for k, v in zerlegung(2028).items()},
                                                "2032": {k: round(v, 1) + 0.0 for k, v in zerlegung(2032).items()}},
@@ -319,29 +322,36 @@ def main():
     pruefe("Fehlbeträge bis Start 2030", nah(fehl[2030], -118.9), fehl)
     z27 = plan_z[2027]
     daempf = dict(pauschal_10_prozent=round(0.10 * z27, 1), zuwachs_je_jahr_bei_ist=round(z27 * wachstum, 1),
-                  differenz_2032_bei_3_5=round(korr_z[2032] - z27 * 1.035 ** 5, 1))
+                  differenz_2032_gedaempft=round(korr_z[2032] - z27 * (1 + GEDAEMPFT / 100) ** 5, 1))
     pruefe("10 % pauschal", nah(daempf["pauschal_10_prozent"], 23.6), daempf)
-    pruefe("Dämpfung 3,5 %", nah(daempf["differenz_2032_bei_3_5"], 32.7, 0.1), daempf)
+    pruefe("Dämpfung 2,0 %", nah(daempf["differenz_2032_gedaempft"], 52.5, 0.1), daempf)
     g.speichere(ORD1, "1-02", dict(
-        kosten_des_abwartens={str(s): dict(noetig_fuer_ausgleich_2032_prozent=v[0], fehlbetraege_bis_start=fehl[s],
-                                          ergebnis_2032_bei_3_5=v[1], eigenkapital_2032_bei_3_5=v[2]) for s, v in ABWARTEN.items()},
-        ziel_steigerung_prozent=ZIEL_STEIGERUNG, ist_steigerung_prozent=round(wachstum * 100, 1),
+        kosten_des_abwartens={str(s): dict(
+            noetig_fuer_ausgleich_2032_prozent=v[0],
+            noetig_ek_nie_negativ_prozent=None if EZ["beginn"][str(s)]["noetig_ek_nie_negativ"] is None
+            else round(EZ["beginn"][str(s)]["noetig_ek_nie_negativ"] * 100, 1),
+            fehlbetraege_bis_start=fehl[s],
+            ergebnis_2032_gedaempft=round(BEI_20[s]["ergebnis_2032"], 1),
+            eigenkapital_2032_gedaempft=round(BEI_20[s]["ek_jahresende"]["2032"], 1),
+            eigenkapital_erstmals_negativ_gedaempft=BEI_20[s]["ek_erstmals_negativ"],
+            kassenkredit_2032_gedaempft=round(BEI_20[s]["kassenkredit_2032"], 1)) for s, v in ABWARTEN.items()},
+        gedaempftes_wachstum_prozent=GEDAEMPFT, ist_steigerung_prozent=round(wachstum * 100, 1),
         realszenario_wachstum_prozent=round(EZ["realszenario_ohne_massnahmen"]["wachstum"] * 100, 1),
-        bezug=EZ["bezug"],
-        kassenkredit_bei_3_5={str(j): {k: round(v, 1) for k, v in b["bei_3_5"]["kassenkredit_jahresende"].items()} for j, b in EZ["beginn"].items()},
-        zinsen_bei_3_5_beginn_2028={k: round(v, 1) for k, v in EZ["beginn"]["2028"]["bei_3_5"]["zinsen_kk"].items()},
-        herkunft="Szenarienrechnung T19, analysen/szenarien/out/t19_zielpfad.json, Block eine_zaehlweise (Regel #466) [M]",
-        kennzeichnung="[M]"), g_abwarten(round(EZ["realszenario_ohne_massnahmen"]["wachstum"] * 100, 1)), VON)
+        bezug=BEZUG,
+        kassenkredit_gedaempft={str(j): {k: round(v, 1) for k, v in b["kassenkredit_jahresende"].items()} for j, b in BEI_20.items()},
+        herkunft="Modellrechnung, gedämpftes Wachstum je Beginnjahr [M]",
+        kennzeichnung="[M]"), g_abwarten(), VON)
     d2 = dict(ergebnis_plan={str(j): round(v, 2) for j, v in sz["B0"].items()},
               ergebnis_korrigiert={str(j): round(v, 2) for j, v in sz[REAL].items()},
               eigenkapital_plan={str(j): round(v, 1) for j, v in ek_plan.items()},
               eigenkapital_korrigiert={str(j): round(v, 1) for j, v in ek_korr.items()},
-              eigenkapital_orientierungspfad={str(j): round(v, 1) for j, v in ek_ziel.items()},
-              orientierungspfad={str(j): round(v, 1) for j, v in pfad.items()},
+              eigenkapital_gedaempft_2028={str(j): round(v, 1) for j, v in ek_daempf.items()},
               jahresabschluss_ergebnis={str(j): [round(v, 1), d, s] for j, (v, d, s) in sorted(ja.items())},
               summe_fehlbetraege_2027_2030=round(-sum(erg27[j] for j in range(2027, 2031)), 1),
-              kennzeichnung="Plan bis 2030 Fakt (HH2027_T1 S. 120), 2031/2032 und korrigiert Modell T19 [M]")
-    g.speichere(ORD1, "1-00", d2, g2(ek_plan, ek_korr, ek_ziel), VON)
+              kennzeichnung="Plan bis 2030 Fakt (HH2027_T1 S. 120), 2031/2032 und korrigiert Modellrechnung [M]")
+    g.speichere(ORD1, "1-00", d2, None, VON)
+    # Grafik gehört zur Seite „Problem“ (id 1-00b); Daten bleiben in daten/1-00.json
+    g2(ek_plan, ek_korr, ek_daempf).schreibe(ORD1 / "grafiken" / "1-00b_1.svg")
     rr = json.loads((GA / "0_einleitung" / "6_grundannahmen" / "daten" / "6-01.json").read_text(encoding="utf-8"))[
         "rueckrechnung_trend_2020_2023_auf_2025"]
     pruefe("Rückrechnung 15,6", nah(-rr["summe_fehler_mio"], 15.6), rr["summe_fehler_mio"])
@@ -350,7 +360,7 @@ def main():
                                    punkt_mio_2032=punkt_2032, punkte_fuer_luecke_2032=round(-sz[REAL][2032] / punkt_2032, 0),
                                    daempfung=daempf), None, VON)
 
-    mio = lambda v: g.de(v) + " Mio."
+    mio = lambda v: g.de(v, 0) + " Mio."
     # Nebenziel Kassenkredite (Christian 23.12.2026): Kassenkredit Ende 2032 aus der Vorabrechnung T19 (erzeuge_t19_kassenkredit.py) [M]
     kk = json.loads((ROOT / "analysen" / "szenarien" / "out" / "t19_kassenkredit.json").read_text(encoding="utf-8"))["faelle"]
     # Realszenario nach B0: Jahreswerte aus der Abschlussrechnung T19 (t19_abschluss_d.json, realszenario_b0_jahre)
@@ -361,10 +371,10 @@ def main():
     ziele = [
         dict(name="1 Haushalt 2032 ausgeglichen", pruefgroesse="ordentliches Ergebnis im Jahr 2032",
              heute=erg27[2027], plan_2032=sz["B0"][2032], korr_2032=sz[REAL][2032], ziel=0.0, fmt=mio, schlecht=lambda v: v < 0),
-        dict(name="2 Eigenkapital 2032 nicht negativ", pruefgroesse="Eigenkapital zum 31.12., in keinem Jahr negativ",
+        dict(name="2 Eigenkapital in keinem Jahr negativ", pruefgroesse="Eigenkapital zum 31.12., in keinem Jahr negativ",
              heute=ek_plan[2025], plan_2032=ek_plan[2032], korr_2032=ek_korr[2032], ziel=0.0, fmt=mio, schlecht=lambda v: v < 0),
         dict(name="3 Kreisumlage höchstens +10 Punkte", pruefgroesse="Hebesatzpunkte über 2027 (39/41/45 %)",
-             heute=0.0, plan_2032=0.0, korr_2032=round(-sz[REAL][2032] / punkt_2032), ziel=10.0,
+             heute=0.0, plan_2032=0.0, korr_2032=0.0, ziel=10.0,
              fmt=lambda v: g.de(v, 0) + " Punkte", schlecht=lambda v: v > 10),
         dict(name="Nebenziel: Kassenkredite vermeiden", pruefgroesse="Kassenkredit zum 31.12., Höchststand und Ende 2032",
              heute=0.0, plan_2032=kk["Plan HH 2027"]["kassenkredit"]["2032"],
@@ -376,7 +386,8 @@ def main():
                                                     "gewerbesteuer": hebe[-1], "beleg": "HH2027_VORLAGE S. 2"},
                                    umlagegrundlagen_2027=round(grundl, 1),
                                    hinweis_ziel3="Plan 2032 = 0 Punkte: die Finanzplanung unterstellt gleichbleibende Hebesätze; "
-                                                 "korrigiert = Punkte, die die Lücke 2032 allein über die Kreisumlage schließen würden [R]"),
+                                                 "Realszenario ebenfalls ohne Erhöhung; allein über die Kreisumlage verlangte der Ausgleich 2032 "
+                                                 f"rund {round(-sz[REAL][2032] / punkt_2032):.0f} Punkte [M]"),
                 g4(ziele), VON)
 
     if FEHLER:

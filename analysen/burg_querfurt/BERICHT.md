@@ -16,17 +16,18 @@ Einzelwerte mit Dokument und Seite: [`out/TABELLEN.md`](out/TABELLEN.md), Eingab
 - **Fürstenhaus:** 1.200 TEUR im Jahr 2030, keine Förderung im Plan (HH2027_T1 S. 98).
 - **Städtebauförderung:** Die Stadt Querfurt zahlt dem Kreis 85 % der förderfähigen Kosten, der Kreis zahlt der Stadt 20 % davon als Eigenanteil (HH2027_T1 S. 108–109). Der Kreis trägt damit rund 32 % der Baukosten.
 - **Wege und Plätze:** Gesamtkosten im Plan von 4.068,2 TEUR (HH2020_HP S. 33) auf 5.837,7 TEUR gestiegen, Förderung 3.806,2 TEUR (HH2024_HP S. 28). Beschluss 2018: 3.465 TEUR, Eigenanteil 1.108 (BV 663/2018 S. 1).
+- **Gebuchte Förderung „Wege und Plätze“:** nach Abzug des Anteils an die Stadt 2019 bis 2024 zusammen 2.866,7 TEUR (JA2019 S. 29, JA2020_2021 S. 28, JA2022 S. 24, JA2023 S. 27, JA2024 S. 30). Ende 2022 waren für die Burg noch 1.048,0 TEUR offen (JA2022 S. 17).
 - **Seit der Wende:** rund 16 Mio. EUR investiert, davon 8,2 Mio. EUR aus der Städtebauförderung (Präsentation Bauausschuss 02.04.2025 S. 3). 2017 waren es laut Auskunft im Kreistag „über 11 Mio. €“ (Niederschrift 12.04.2017 S. 35).
 - **Gutachten 2024:** 41,9 Mio. EUR für Sanierung und Ausbau bis 2038 (Anlage 11 zu BV 668/2024/1 S. 2–6, Summe der Abschnitte; gleicher Betrag in Anlage 09 S. 2–3). Die Verwaltung sieht es als Anregung, nicht als verbindlichen Plan (Präsentation 02.04.2025 S. 10).
 
 ## Grenzen
 
 - Die Bauinvestitionen in Tabelle 1 gelten für den ganzen Teilhaushalt Kultur. Soweit erläutert, betreffen sie die Burg und das Bauernmuseum.
-- Erhaltene Zuwendungen sind ab 2021 nicht von der Breitbandförderung trennbar. 2018 bis 2020 waren es 2.036,0 TEUR bei 2.735,7 TEUR Auszahlungen.
+- Erhaltene Zuwendungen sind im Haushaltsplan ab 2021 nicht von der Breitbandförderung trennbar (Finanzplan nur je Teilhaushalt, HH2027_T1 S. 496). Für „Wege und Plätze“ nennen die Jahresabschlüsse die gebuchte Förderung, nicht den Geldeingang und nicht die Aufteilung nach Bund und Land. 2018 bis 2020 waren es 2.036,0 TEUR bei 2.735,7 TEUR Auszahlungen.
 - Zahlung und Ergebnis im Jahresabschluss weichen in einzelnen Jahren ab; Investition und Erhaltung nicht je Jahr addieren (Rückstellungen, Überträge).
 - Der Jahresabschluss 2025 liegt nicht vor. Die Seiten HH2023_HP S. 489, HH2024_HP S. 505 und JA2024 S. 46 und 48 sind Bildseiten und von Hand abgelesen.
 - Vorlagen (BV), Niederschriften, Präsentationen und Amtsblatt stammen aus dem Ratsinformationssystem und liegen in der Projektablage, nicht in `raw/pdf`.
 
 ## Offen
 
-Öffentlich nicht auffindbar: Zuflüsse je Jahr und Fördergeber; Entscheidung des Landes zu den Mauern; Bescheide der Städtebauförderung ab 2027; Entscheidung der Investitionsbank zu Dauerausstellung und Veranstaltungsreihe; Gründe für die fehlende Förderung des Fürstenhauses und für den Wegfall der 401 TEUR.
+Öffentlich nicht auffindbar: tatsächliche Zuflüsse je Jahr, Vorhaben und Fördergeber; Entscheidung des Landes zu den Mauern; Bescheide der Städtebauförderung ab 2027; Entscheidung der Investitionsbank zu Dauerausstellung und Veranstaltungsreihe; Gründe für die fehlende Förderung des Fürstenhauses und für den Wegfall der 401 TEUR.

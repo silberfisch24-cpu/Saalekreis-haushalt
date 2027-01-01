@@ -1,0 +1,107 @@
+{
+ "id": "1-00-ANLASS",
+ "erzeugt_von": "gesamtanalyse/werkzeuge/erzeuge_1-00_anlass.py",
+ "einheit_stellen": "Vollzeitstellen (Soll laut Stellenplan)",
+ "stellen": {
+  "2020": {
+   "gesamt": 932.7,
+   "befristet": 26.1,
+   "beleg": "HH2025_T1 S. 33; befristet HH2025_T1 S. 35"
+  },
+  "2021": {
+   "gesamt": 944.9,
+   "befristet": 38.8,
+   "beleg": "HH2026_T1 S. 34; befristet HH2026_T1 S. 36"
+  },
+  "2022": {
+   "gesamt": 959.7,
+   "befristet": 27.5,
+   "beleg": "HH2027_T1 S. 38; befristet HH2027_T1 S. 40"
+  },
+  "2023": {
+   "gesamt": 974.2,
+   "befristet": 35.1,
+   "beleg": "HH2027_T1 S. 38; befristet HH2027_T1 S. 40"
+  },
+  "2024": {
+   "gesamt": 997.6,
+   "befristet": 32.6,
+   "beleg": "HH2027_T1 S. 38; befristet HH2027_T1 S. 40"
+  },
+  "2025": {
+   "gesamt": 1059.3,
+   "befristet": 56.8,
+   "beleg": "HH2027_T1 S. 38; befristet HH2027_T1 S. 40"
+  },
+  "2026": {
+   "gesamt": 1074.1,
+   "befristet": 52.5,
+   "beleg": "HH2027_T1 S. 38; befristet HH2027_T1 S. 40"
+  },
+  "2027": {
+   "gesamt": 1074.6,
+   "befristet": 53.0,
+   "beleg": "HH2027_T1 S. 38; befristet HH2027_T1 S. 40"
+  }
+ },
+ "einheit_ergebnis": "Mio. EUR",
+ "jahresergebnis_gegen_plan": {
+  "2019": {
+   "plan": 0.0,
+   "ergebnis": 2.898,
+   "abweichung": 2.898,
+   "weniger_ausgegeben": 9.962,
+   "mehr_eingenommen": -7.064,
+   "beleg": "REG_2019_JA_Jahresabschluss S. 53"
+  },
+  "2020": {
+   "plan": -3.603,
+   "ergebnis": 10.449,
+   "abweichung": 14.052,
+   "weniger_ausgegeben": 13.418,
+   "mehr_eingenommen": 0.634,
+   "beleg": "REG_2020_2021_JA_Jahresabschluss S. 55"
+  },
+  "2021": {
+   "plan": -6.55,
+   "ergebnis": 5.801,
+   "abweichung": 12.351,
+   "weniger_ausgegeben": 14.905,
+   "mehr_eingenommen": -2.554,
+   "beleg": "REG_2020_2021_JA_Jahresabschluss S. 62"
+  },
+  "2022": {
+   "plan": -5.609,
+   "ergebnis": 5.439,
+   "abweichung": 11.048,
+   "weniger_ausgegeben": -0.59,
+   "mehr_eingenommen": 11.638,
+   "beleg": "REG_2022_JA_Jahresabschluss S. 47"
+  },
+  "2023": {
+   "plan": -17.755,
+   "ergebnis": -1.233,
+   "abweichung": 16.522,
+   "weniger_ausgegeben": 21.433,
+   "mehr_eingenommen": -4.911,
+   "beleg": "REG_2023_JA_Jahresabschluss S. 52"
+  },
+  "2024": {
+   "plan": -2.111,
+   "ergebnis": 5.481,
+   "abweichung": 7.592,
+   "weniger_ausgegeben": -4.147,
+   "mehr_eingenommen": 11.74,
+   "beleg": "REG_2024_JA_Jahresabschluss S. 55"
+  },
+  "2025": {
+   "plan": 11.502,
+   "ergebnis": 28.697,
+   "abweichung": 17.195,
+   "weniger_ausgegeben": 11.514,
+   "mehr_eingenommen": 5.682,
+   "beleg": "HH2027_T1 S. 120"
+  }
+ },
+ "kennzeichnung": "Stellen und Jahresergebnisse Fakt [R]; 2025 vorläufig"
+}

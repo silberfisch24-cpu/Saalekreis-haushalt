@@ -7,17 +7,17 @@ dient: "4"
 quellenstand: teilweise
 ---
 
-Dieser Anhang zeigt, worauf Handlungsrahmen und bewährte Praxis in Teil 3 und 4 beruhen: was Gesetz und Land in Sachsen-Anhalt verlangen, was Rechnungshöfe anderer Länder festgestellt haben und was Kreise und Städte tatsächlich erreicht haben. Er belegt die Leitlinien, sagt offen, wo die Belege dünn sind, und beantwortet die häufigsten Einwände gegen ein Konzept. Wer nur Teil 3 und 4 liest, versteht alles Wesentliche; hier steht die Begründung.
+Dieser Anhang zeigt, worauf Handlungsrahmen und bewährte Praxis in A-4 und A-5.2 beruhen: was Gesetz und Land in Sachsen-Anhalt verlangen, was Rechnungshöfe anderer Länder festgestellt haben und was Kreise und Städte tatsächlich erreicht haben. Er belegt die Leitlinien, sagt offen, wo die Belege dünn sind, und beantwortet die häufigsten Einwände gegen ein Konzept. Wer nur A-4 und A-5.2 liest, versteht alles Wesentliche; hier steht die Begründung.
 
 ## 1. Wie die Quellen ausgewählt sind
 
-Die Quellen beantworten zwei Fragen: Was bindet den Saalekreis, und was hat anderswo nachweislich gewirkt? Was Gesetz und Land verlangen, bildet den Handlungsrahmen in Teil 3; was sich anderswo bewährt hat, die Leitlinien in Teil 4. Herangezogen wurden Gesetze und Erlasse, Berichte von Rechnungshöfen und Aufsicht sowie Konzepte und Beschlüsse anderer Kreise und Städte. Fast alle Aussagen sind im Volltext der Quelle nachgelesen; wo nur eine Zusammenfassung oder ein Auszug vorlag, steht das Zeichen ◇.
+Die Quellen beantworten zwei Fragen: Was bindet den Saalekreis, und was hat anderswo nachweislich gewirkt? Was Gesetz und Land verlangen, bildet den Handlungsrahmen in A-4; was sich anderswo bewährt hat, die Leitlinien in A-5.2. Herangezogen wurden Gesetze und Erlasse, Berichte von Rechnungshöfen und Aufsicht sowie Konzepte und Beschlüsse anderer Kreise und Städte. Fast alle Aussagen sind im Volltext der Quelle nachgelesen; wo nur eine Zusammenfassung oder ein Auszug vorlag, steht das Zeichen ◇.
 
 ## 2. Was das Land Sachsen-Anhalt verlangt
 
 **Gesetz.** Wird der Haushaltsausgleich verfehlt, ist ein Konsolidierungskonzept aufzustellen. Der Ausgleich ist zum nächstmöglichen Zeitpunkt wiederherzustellen, spätestens im fünften Jahr nach dem Finanzplanungszeitraum, und die Maßnahmen sind grundsätzlich verbindlich.[^q1] Der Kreistag ist mehrmals im Jahr über den Haushaltsvollzug zu unterrichten, sofort bei wesentlicher Verschlechterung; Kosten- und Leistungsrechnung und ein unterjähriges Berichtswesen sind Pflicht.[^q2] Entgelte für Leistungen gehen vor Steuern und Umlagen.[^q3]
 
-**Hinweise des Innenministeriums.** Die Hinweise zum Haushaltskonsolidierungskonzept (2024, geändert 2026) machen daraus eine Prüfliste: Das Ausgleichsjahr ist zwingend zu nennen. Der Kreistag beschließt das Konzept selbst und kann das nicht delegieren. Maßnahmen sind produktbezogen und beziffert; „abstrakte Prüfungsaufträge“ genügen nicht. Jedes Jahr folgt ein prüffähiger Umsetzungsbericht. Verlangt werden außerdem Aufgaben- und Produktkritik mit Kosten- und Leistungsrechnung, auch bei Pflichtaufgaben, eine Organisationsuntersuchung und der Vorrang der Entgelte vor Steuern.[^q4] An dieser Liste misst Teil 3 (Abschnitt 3.1) den Saalekreis.
+**Hinweise des Innenministeriums.** Die Hinweise zum Haushaltskonsolidierungskonzept (2024, geändert 2026) machen daraus eine Prüfliste: Das Ausgleichsjahr ist zwingend zu nennen. Der Kreistag beschließt das Konzept selbst und kann das nicht delegieren. Maßnahmen sind produktbezogen und beziffert; „abstrakte Prüfungsaufträge“ genügen nicht. Jedes Jahr folgt ein prüffähiger Umsetzungsbericht. Verlangt werden außerdem Aufgaben- und Produktkritik mit Kosten- und Leistungsrechnung, auch bei Pflichtaufgaben, eine Organisationsuntersuchung und der Vorrang der Entgelte vor Steuern.[^q4] An dieser Liste misst A-4 (A-4.1) den Saalekreis.
 
 **Aufsicht.** Das Landesverwaltungsamt hat die Haushalte 2026 fast aller Landkreise nur mit Auflagen genehmigt, nach einem festen Muster:[^q5]
 
@@ -77,13 +77,13 @@ Für den Saalekreis heißt das: Ein Konzept kann die Kostenentwicklung dämpfen 
 
 ## 7. Einwände gegen ein Konzept
 
-Gegen ein Konsolidierungskonzept selbst kommen sechs Einwände immer wieder. Jeder hat einen wahren Kern, keiner trägt als Grund, nicht zu handeln. Die Einwände zur Größe der Lücke beantwortet Teil 1.
+Gegen ein Konsolidierungskonzept selbst kommen sechs Einwände immer wieder. Jeder hat einen wahren Kern, keiner trägt als Grund, nicht zu handeln. Die Einwände zur Größe der Lücke beantwortet A-2.
 
 1. **„Eigene Konsolidierung ist vergeblich, nur das Land kann helfen.“** Hilfe von außen setzt eigene Anstrengung voraus. Vorpommern-Greifswald hält eigene Konsolidierung für aussichtslos, schreibt aber selbst, wer Hilfe wolle, müsse eigene Bemühungen belegen. In Hessen reichte das Landesgeld allein nicht; den Ausschlag gaben Pfad, Maßnahmen und Beratung.[^q27]
 2. **„Ein Konzept schadet den Leistungen für die Bürger.“** Die Alternative ist nicht „keine Kürzung“, sondern die Sperre, wie sie die Aufsicht 2025 und 2026 bei fast allen Kreisen verlangt hat. Ein Konzept entscheidet, wo gespart wird und wo nicht, und wahrt die Rechtsansprüche.[^q28]
 3. **„Erst die Organisationsuntersuchung, dann das Konzept.“** Die Untersuchung ist Teil des Konzepts, nicht seine Voraussetzung. Sie ist seit 2020 angekündigt, die Mittel wurden auf 2027 verschoben; die Aufsicht erwartet das Konzept schon mit dem Haushalt 2027.[^q29]
 4. **„Bei den freiwilligen Leistungen sind wir schon sparsam.“** Das stimmt: 2023 gab der Saalekreis 35,98 EUR je Einwohner für freiwillige Zuschüsse aus, den drittniedrigsten Wert der Landkreise. Gerade deshalb muss das Konzept an die großen Blöcke.[^q11]
-5. **„Personal abbauen heißt Entlassungen.“** Gemeint ist Personal nach Bedarf und Abbau über Abgänge und Befristungen; als Obergrenze rechnet Teil 5 mit dem Stellenstand 2022 nach fünf Jahren. Fachpersonal für die Fallsteuerung bleibt ausgenommen.[^q30]
+5. **„Personal abbauen heißt Entlassungen.“** Gemeint ist Personal nach Bedarf und Abbau über Abgänge und Befristungen; als Obergrenze rechnet A-5.1 mit dem Stellenstand 2022 nach fünf Jahren. Fachpersonal für die Fallsteuerung bleibt ausgenommen.[^q30]
 6. **„Andere haben es auch nicht geschafft.“** Einige schon: Sechs von vierzehn hessischen Kreisen verließen den Schutzschirm vorzeitig, weil sie ihren Kurs hielten. Gemeinsam waren den Erfolgen ein fester Pfad, bezifferte Maßnahmen, breiter Rückhalt und laufendes Controlling.[^q14]
 
 [^1]: Das Ausgleichsjahr 2034 des Burgenlandkreises ist nur aus einer Mitteilung des Kreises bekannt ◇.
@@ -94,7 +94,7 @@ Gegen ein Konsolidierungskonzept selbst kommen sechs Einwände immer wieder. Jed
 [^q4]: MI Sachsen-Anhalt, Hinweise HKK, MBl. LSA 2024 S. 764, geänd. 2026 S. 183, Nr. 1.2–2.2.2.
 [^q5]: LVwA, PM 53/2024, 6/2025, 80/2025, 16/2026, 22/2026, 46/2026, 78/2026; Meldungen 22.12.2025, 09.03.2026, 04.05.2026, 12.05.2026.
 [^q6]: LVwA_GEN_HH2026 S. 3–4; LVwA, PM 8/2025, 29/2026.
-[^q7]: LRH LSA, Jahresbericht Teil 3: 2020 S. 53, 2022 S. 62, 2023 S. 64 f., 2024 S. 48 f.
+[^q7]: LRH LSA, Jahresbericht A-4: 2020 S. 53, 2022 S. 62, 2023 S. 64 f., 2024 S. 48 f.
 [^q8]: LRH LSA, Jahresbericht 2024 Teil 3, S. 47, 49.
 [^q9]: LRH LSA, Jahresbericht 2021 Teil 3, S. 74.
 [^q10]: LRH LSA, Jahresbericht 2022 Teil 3, S. 103.
@@ -117,11 +117,11 @@ Gegen ein Konsolidierungskonzept selbst kommen sechs Einwände immer wieder. Jed
 [^q27]: LK Vorpommern-Greifswald (wie Fn. q20), S. 103–106; HMdF Hessen (wie Fn. q19), S. 20 f.
 [^q28]: LVwA (wie Fn. q5); LRH LSA, Jahresbericht 2022 Teil 3, S. 103; § 27 KomHVO LSA.
 [^q29]: § 100 Abs. 3 KVG LSA; LVwA_GEN_HH2026 S. 3–4; HH2027_T1 S. 47.
-[^q30]: LVwA_GEN_HH2026 S. 3; Abschlussrechnung (vorläufig `analysen/szenarien/out/ABSCHLUSS_VORLAEUFIG.md`).
+[^q30]: LVwA_GEN_HH2026 S. 3; Abschlussrechnung (vorläufiger Stand, Modellrechnung).
 
 <details><summary>Prüfstand der Quellen</summary>
 
-- Ausführliche Fassung mit Prüfstand je Aussage: `analysen/konsolidierung_vergleich/BERICHT.md`, `analysen/jugendhilfe_konzepte/BERICHT.md`, `analysen/good_governance/BERICHT.md` (je Abschnitt „Quellenstand nach Originalprüfung“), `analysen/controlling/BERICHT.md`, `analysen/rahmenvertraege/BERICHT.md`.
+- Ausführliche Fassungen mit Prüfstand je Aussage liegen in den Rechercheberichten zu Konsolidierungen anderer Kommunen, Jugendhilfe-Konzepten, guter Haushaltsführung, Controlling und Rahmenverträgen (je Abschnitt „Quellenstand nach Originalprüfung“).
 - Gegenüber früheren Fassungen berichtigt: Das Zitat, Konzepte würden „nicht zeitnah und nicht immer konsequent“ umgesetzt, stammt aus 2008. Der Befund zur Stadt Burg stammt aus 2007; „Ausgliederungen mitzählen“ betrifft die Landesverwaltung. Zwischen Kreisumlage und Grundsteuer B besteht nur ein mittlerer Zusammenhang. Die hessische Erfolgsfaktoren-Prüfung betraf kleine Gemeinden, keine Kreise.
 - Nur Suchauszug ◇: Regel „drei ausgeglichene Abschlüsse“ im Schutzschirm, RH Mecklenburg-Vorpommern, gpaNRW, Sächsischer RH 2017, LK Lüneburg, LK Leipzig.
 - Zuordnung zu den Prüfmaßstäben: Land Sachsen-Anhalt GG1–GG5, GG8, K4, K5, S1, S2, S5, L6; Hessen GG1, K1–K3; Niedersachsen L2; Sachsen GG7, L3; Rheinland-Pfalz GG5; Vergleichsring L1, L3, L5; Schutzschirm GG3, GG8, K5; Vorpommern-Greifswald K5, K6; Steglitz-Zehlendorf L1, L4, S4; Stendal L1, L5; Controlling-Praxis S1–S5; Verträge GG7, L3.

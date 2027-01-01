@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 400" width="760" height="400" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12" role="img" aria-labelledby="t d">
+<title id="t">Die Zahl der Stellen steigt seit 2020 jedes Jahr</title>
+<desc id="d">Vollzeitstellen laut Stellenplan (Soll) 2020–2027, Linie; darunter davon befristet Stellenpläne (Soll): HH2025_T1 S. 33, 35; HH2026_T1 S. 34, 36; HH2027_T1 S. 38, 40.</desc>
+<rect width="760" height="400" fill="#ffffff"/>
+<line x1="70.0" y1="300.0" x2="740.0" y2="300.0" stroke="#d5dedb" stroke-width="1"/>
+<text x="62.0" y="304.0" font-size="11" fill="#5b6b67" text-anchor="end">900</text>
+<line x1="70.0" y1="240.0" x2="740.0" y2="240.0" stroke="#d5dedb" stroke-width="1"/>
+<text x="62.0" y="244.0" font-size="11" fill="#5b6b67" text-anchor="end">950</text>
+<line x1="70.0" y1="180.0" x2="740.0" y2="180.0" stroke="#d5dedb" stroke-width="1"/>
+<text x="62.0" y="184.0" font-size="11" fill="#5b6b67" text-anchor="end">1.000</text>
+<line x1="70.0" y1="120.0" x2="740.0" y2="120.0" stroke="#d5dedb" stroke-width="1"/>
+<text x="62.0" y="124.0" font-size="11" fill="#5b6b67" text-anchor="end">1.050</text>
+<line x1="70.0" y1="60.0" x2="740.0" y2="60.0" stroke="#d5dedb" stroke-width="1"/>
+<text x="62.0" y="64.0" font-size="11" fill="#5b6b67" text-anchor="end">1.100</text>
+<text x="62.0" y="30.0" font-size="11" fill="#5b6b67" text-anchor="start">Vollzeitstellen laut Stellenplan (Soll), Achse beginnt bei 900</text>
+<polyline points="111.9,260.8 195.6,246.1 279.4,228.4 363.1,211.0 446.9,182.9 530.6,108.8 614.4,91.1 698.1,90.5" fill="none" stroke="#c84f00" stroke-width="2.5"/>
+<circle cx="111.9" cy="260.8" r="4.5" fill="#c84f00"/>
+<text x="111.9" y="248.8" font-size="11.5" fill="#17211f" text-anchor="middle">933</text>
+<text x="111.9" y="320.0" font-size="11.5" fill="#17211f" text-anchor="middle">2020</text>
+<text x="111.9" y="338.0" font-size="10.5" fill="#5b6b67" text-anchor="middle">davon 26</text>
+<text x="111.9" y="352.0" font-size="10.5" fill="#5b6b67" text-anchor="middle">befristet</text>
+<circle cx="195.6" cy="246.1" r="4.5" fill="#c84f00"/>
+<text x="195.6" y="234.1" font-size="11.5" fill="#17211f" text-anchor="middle">945</text>
+<text x="195.6" y="320.0" font-size="11.5" fill="#17211f" text-anchor="middle">2021</text>
+<text x="195.6" y="338.0" font-size="10.5" fill="#5b6b67" text-anchor="middle">davon 39</text>
+<text x="195.6" y="352.0" font-size="10.5" fill="#5b6b67" text-anchor="middle">befristet</text>
+<circle cx="279.4" cy="228.4" r="4.5" fill="#c84f00"/>
+<text x="279.4" y="216.4" font-size="11.5" fill="#17211f" text-anchor="middle">960</text>
+<text x="279.4" y="320.0" font-size="11.5" fill="#17211f" text-anchor="middle">2022</text>
+<text x="279.4" y="338.0" font-size="10.5" fill="#5b6b67" text-anchor="middle">davon 28</text>
+<text x="279.4" y="352.0" font-size="10.5" fill="#5b6b67" text-anchor="middle">befristet</text>
+<circle cx="363.1" cy="211.0" r="4.5" fill="#c84f00"/>
+<text x="363.1" y="199.0" font-size="11.5" fill="#17211f" text-anchor="middle">974</text>
+<text x="363.1" y="320.0" font-size="11.5" fill="#17211f" text-anchor="middle">2023</text>
+<text x="363.1" y="338.0" font-size="10.5" fill="#5b6b67" text-anchor="middle">davon 35</text>
+<text x="363.1" y="352.0" font-size="10.5" fill="#5b6b67" text-anchor="middle">befristet</text>
+<circle cx="446.9" cy="182.9" r="4.5" fill="#c84f00"/>
+<text x="446.9" y="170.9" font-size="11.5" fill="#17211f" text-anchor="middle">998</text>
+<text x="446.9" y="320.0" font-size="11.5" fill="#17211f" text-anchor="middle">2024</text>
+<text x="446.9" y="338.0" font-size="10.5" fill="#5b6b67" text-anchor="middle">davon 33</text>
+<text x="446.9" y="352.0" font-size="10.5" fill="#5b6b67" text-anchor="middle">befristet</text>
+<circle cx="530.6" cy="108.8" r="4.5" fill="#c84f00"/>
+<text x="530.6" y="96.8" font-size="11.5" fill="#17211f" text-anchor="middle">1.059</text>
+<text x="530.6" y="320.0" font-size="11.5" fill="#17211f" text-anchor="middle">2025</text>
+<text x="530.6" y="338.0" font-size="10.5" fill="#5b6b67" text-anchor="middle">davon 57</text>
+<text x="530.6" y="352.0" font-size="10.5" fill="#5b6b67" text-anchor="middle">befristet</text>
+<circle cx="614.4" cy="91.1" r="4.5" fill="#c84f00"/>
+<text x="614.4" y="79.1" font-size="11.5" fill="#17211f" text-anchor="middle">1.074</text>
+<text x="614.4" y="320.0" font-size="11.5" fill="#17211f" text-anchor="middle">2026</text>
+<text x="614.4" y="338.0" font-size="10.5" fill="#5b6b67" text-anchor="middle">davon 53</text>
+<text x="614.4" y="352.0" font-size="10.5" fill="#5b6b67" text-anchor="middle">befristet</text>
+<circle cx="698.1" cy="90.5" r="4.5" fill="#c84f00"/>
+<text x="698.1" y="78.5" font-size="11.5" fill="#17211f" text-anchor="middle">1.075</text>
+<text x="698.1" y="320.0" font-size="11.5" fill="#17211f" text-anchor="middle">2027</text>
+<text x="698.1" y="338.0" font-size="10.5" fill="#5b6b67" text-anchor="middle">davon 53</text>
+<text x="698.1" y="352.0" font-size="10.5" fill="#5b6b67" text-anchor="middle">befristet</text>
+<text x="70.0" y="384.0" font-size="10.5" fill="#5b6b67" text-anchor="start">Stellen aus dem Haushalt: Dauerstellen und befristete Stellen; ohne Projekt- und Drittmittelstellen.</text>
+</svg>

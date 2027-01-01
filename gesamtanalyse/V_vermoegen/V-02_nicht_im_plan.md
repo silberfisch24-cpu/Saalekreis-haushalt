@@ -8,7 +8,7 @@ quellenstand: original
 
 ## Kernaussage
 
-Die Finanzplanung enthält den Substanzerhalt für Gebäude, Kreisstraßen und Ersatz ab 2028 nicht; das Realszenario (C-RIS-2) deckt ihn ab 2029 über den Verlauf der übrigen Bereiche ab, weil die Werterhaltung 2025 schon auf 20,5 Mio. EUR gestiegen ist [R]. Zusätzlich kommt das Ende von Förderprogrammen: die Schulsozialarbeit nach ESF+ mit rund 3 Mio. EUR im Jahr ab 2029 (2028 anteilig) und die übrigen Projekte mit 0 bis 1,5 Mio. EUR [E]. Ob darüber hinaus Substanz fehlt, hängt vom Zustand der Gebäude und Straßen ab und ist eine Frage an die Verwaltung.
+Die Finanzplanung enthält den Substanzerhalt für Gebäude, Kreisstraßen und Ersatz ab 2028 nicht; das Realszenario deckt ihn ab 2029 über den Verlauf der übrigen Bereiche ab, weil die Werterhaltung 2025 schon auf 20,5 Mio. EUR gestiegen ist [R]. Zusätzlich kommt das Ende von Förderprogrammen: die Schulsozialarbeit nach ESF+ mit rund 3 Mio. EUR im Jahr ab 2029 (2028 anteilig) und die übrigen Projekte mit 0 bis 1,5 Mio. EUR [E]. Ob darüber hinaus Substanz fehlt, hängt vom Zustand der Gebäude und Straßen ab und ist eine Frage an die Verwaltung.
 
 ![Nach dem Abbau des Sanierungsstaus sinkt die geplante Werterhaltung ab 2028 wieder](grafiken/V-02_1.svg)[^q1]
 

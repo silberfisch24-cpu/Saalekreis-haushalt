@@ -198,11 +198,9 @@ def vergleich_plan_real():
     aus["darin_landeszuweisungen"] = {"plan_2027": r(M["ZUW_PLAN"][2027], 1), "plan_2032": r(M["ZUW_PLAN"][2032], 1),
                                       "real_2032": r(lz["wert_2032"] + 1e-9, 1),
                                       "hinweis": "Auftragskostenpauschale und Ergänzungszuweisungen (61111.413101, 411104–411106; "
-                                                 "HH2027_T1 S. 765); real: Plan 2027 + linearer Ist-Trend 2020–2025, "
-                                                 "Ist 2020 korrigiert (T19 landeszuweisungen_spruenge) [M]"}
+                                                 "HH2027_T1 S. 765); real: Plan 2027 + linearer Ist-Trend 2020–2025, Ist 2020 korrigiert [M]"}
     aus["darin_entlastung_bundesmittel"] = {"plan_2027": 0.0, "plan_2032": 0.0, "real_2032": r(M["inv"](2032), 1),
-                                            "hinweis": "freie Bundesmittel 23,9 statt Investitionskredite: Zins und Abschreibung "
-                                                       "(T31 V-06, T19 S4d) [M]"}
+                                            "hinweis": "freie Bundesmittel 23,9 statt Investitionskredite: Zins und Abschreibung [M]"}
     aus["fehlbetrag"] = {"plan_2027": r(-wert("B0", 2027, "ergebnis"), 1), "plan_2032": r(-wert("B0", 2032, "ergebnis"), 1),
                          "real_2032": r(-wert("B0-real", 2032, "ergebnis"), 1)}
     kosten = sum(wert("B0-real", 2032, s) - wert("B0", 2032, s) for s in bloecke.values())
@@ -216,7 +214,7 @@ def vergleich_plan_real():
                                           + wert("B0-real", j, "zins_kassenkredit") - wert("B0", j, "zins_kassenkredit"), 1)
                                       for j in (2028, 2029, 2030)}
     aus["abstand_2032"] = r(abstand, 1)
-    aus["quelle"] = "analysen/szenarien/out/t19_szenarien.csv (B0 Plan fortgeschrieben) und t19_realszenario_b0.csv (B0-real Realszenario)"
+    aus["quelle"] = "Modellrechnung: Plan fortgeschrieben und Realszenario [M]"
     return aus
 
 
@@ -242,7 +240,7 @@ def belege_bloecke():
 def modellzahlen():
     jahre = list(range(2025, 2033))
     out = {"einheit": "Mio. EUR", "vorzeichen": "Ergebnis: + Überschuss, − Fehlbetrag",
-           "kennzeichnung": "[M] Modell T19 (B0 = Plan HH 2027 mit Finanzplanung, 2031/32 fortgeschrieben; "
+           "kennzeichnung": "[M] Modellrechnung (B0 = Plan HH 2027 mit Finanzplanung, 2031/32 fortgeschrieben; "
                             "B1 = korrigiert nach Ist-Trend 2020–2025); 2025 = Ist vorläufig",
            "b0_ergebnis": {j: r(M["erg_b0"](j)) for j in jahre},
            "b0_eigenkapital": {j: r(v) for j, v in M["ek_pfad"]({j: M["erg_b0"](j) for j in range(2026, 2033)}).items()},
@@ -393,7 +391,7 @@ def main():
     rb0 = b0["realszenario_b0_2032"]
     gemeinsam = {"bezug_b1_a": {k: r(v) if isinstance(v, float) else v for k, v in basis.items()},
                  "bezug_b0": {"erg_2032": r(rb0["ergebnis"]), "ek_2032": r(rb0["ek"]), "kk_2032": r(rb0["kk"])},
-                 "kennzeichnung": "[M] Realszenario nach Methode B0 ohne Maßnahmen (T19 empfindlichkeit_b0); "
+                 "kennzeichnung": "[M] Realszenario ohne Maßnahmen; "
                                   "je Variante genau eine Annahme verändert"}
     g.speichere(ZIEL, "6-00", {**gemeinsam, "fuenf_annahmen": spannen,
                                "ek_negativ_ab_in_allen_varianten": sorted({z["ek_negativ_ab"] for z in zeilen}),

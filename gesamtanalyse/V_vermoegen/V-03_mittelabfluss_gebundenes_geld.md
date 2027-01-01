@@ -23,23 +23,23 @@ Seit 2019 fließt höchstens die Hälfte der verfügbaren Investitionsmittel ab,
 | Verpflichtungsermächtigungen für Folgejahre, davon Hochbau 30,1 | 34,1 | HH 2027 |
 | Fördergeld für nicht abgeschlossene Projekte (Sonderposten aus Anzahlungen)[^1] | 51,8 | Ende 2024 |
 
-- Der Finanzmittelbestand sinkt nach Plan von 109,2 (Ende 2025) auf 31,7 (2027) und −7,2 Mio. EUR (2028) [R][^q2]; Liquidität im Einzelnen: B-04.
+- Der Finanzmittelbestand sinkt nach Plan von 109,2 (Ende 2025) auf 31,7 (2027) und −7,2 Mio. EUR (2028) [R][^q2]; Liquidität im Einzelnen: Anhang 3, Abschnitt E.
 - Die Verwaltung hat eine Liste der übertragenen Mittel 2025 nachgereicht: 11,1 Mio. EUR wandern ins Sondervermögen, beim Breitband werden 7,5 Mio. EUR weniger gebraucht[^q4].
 - Wird Fördergeld nicht fristgerecht verwendet, kann es mit 5 Prozentpunkten über dem Basiszins zurückgefordert werden[^q5].
 - Bewertung: Das Risiko liegt nicht in der Bilanz, sondern im Tempo der Umsetzung [E].
 
 ## Maßnahmen
 
-- Überträge jährlich bereinigen: Was nicht beauftragt ist, entfällt oder wird neu veranschlagt. Investitionen mit realistischer Abflussquote planen; das senkt Kreditaufnahme, Zinsen und Verpflichtungsermächtigungen, ohne ein Vorhaben aufzugeben [KI]. Die Wirkung auf Zinsen und Kassenkredit rechnet das Modell aus dem Jahrespfad (B-04; Abschlussrechnung).
+- Überträge jährlich bereinigen: Was nicht beauftragt ist, entfällt oder wird neu veranschlagt. Investitionen mit realistischer Abflussquote planen; das senkt Kreditaufnahme, Zinsen und Verpflichtungsermächtigungen, ohne ein Vorhaben aufzugeben [KI]. Die Wirkung auf Zinsen und Kassenkredit rechnet das Modell aus dem Jahrespfad (Anhang 3; Abschlussrechnung).
 
 ## Fragen an die Verwaltung
 
 1. Liste der offenen Investitionsvorhaben zum 31.12.2025: übertragener Betrag, Fördermittel, Ende der Zweckbindung oder Verwendungsfrist, Auftrag vergeben ja oder nein (zuerst im Jahresabschluss 2025 nachsehen).
 2. Mit welcher Abflussquote rechnet die Verwaltung 2026 und 2027?
 
-[^1]: Neuere Aufteilung erst mit dem Jahresabschluss 2025; die Sonderposten insgesamt lagen Ende 2025 mit 167,8 Mio. EUR auf Vorjahresniveau (AH-V).
-[^q1]: HH2027_T1 S. 20; T9 A4 aus Vorberichten und Jahresabschlüssen.
+[^1]: Neuere Aufteilung erst mit dem Jahresabschluss 2025; die Sonderposten insgesamt lagen Ende 2025 mit 167,8 Mio. EUR auf Vorjahresniveau (Anhang).
+[^q1]: HH2027_T1 S. 20; Vorberichte und Jahresabschlüsse 2019–2025.
 [^q2]: HH2027_T1 S. 34, 35, 92; JA 2024 S. 13.
-[^q3]: T9 A4; HH2027_T1 S. 20.
+[^q3]: Vorberichte und Jahresabschlüsse 2019–2025; HH2027_T1 S. 20.
 [^q4]: Antwort des Amts für Finanzwesen vom 07.12.2026.
 [^q5]: § 49a Abs. 1, 3 und 4 VwVfG, in Sachsen-Anhalt über das VwVfG LSA.

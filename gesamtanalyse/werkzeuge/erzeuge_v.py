@@ -393,11 +393,11 @@ def v03():
     svg.text(38, 392, "verfügbar (Ansatz + Übertrag)", 11.5)
     svg.rect(250, 382, 12, 12, g.GUT)
     svg.text(268, 392, "ausgezahlt (Ist) · Prozent = Abflussquote", 11.5)
-    svg.quelle("Quelle: T9 A4 (analysen/hauptbefunde/out/a4_mittelabfluss.csv) aus Vorberichten und Jahresabschlüssen,",
+    svg.quelle("Quelle: Vorberichte und Jahresabschlüsse,",
                "2025: HH2027_T1 S. 20. Quote = Ist ÷ verfügbar [R].")
     speichere("V-03", {"investitionen_mio": reihe, "quote_mittel_2019_2024_pct": round(mittel),
                        "verfuegbar_2026_mio": {"satzung": 79.5, "nach_1_nachtrag": 73.5,
-                                               "beleg": "HH2027_T1 S. 20; HH2026_NT1 S. 52 (T9 A4)"},
+                                               "beleg": "HH2027_T1 S. 20; HH2026_NT1 S. 52; Vorberichte und Jahresabschlüsse"},
                        "ansatz_2027_mio": 33.4, "beleg_2027": "HH2027_T1 S. 9",
                        "zahlungsmittel_31_12_2025_mio": r1(fmb / 1000), "gebunden_pct": 80,
                        "finanzmittelbestand_mio": {str(j): r1(v / 1000) for j, v in zip(JAHRE_PLAN, fmb_reihe)},
@@ -421,9 +421,9 @@ def v04():
     pruefe("V-04 Maßnahmen Anlage 3", in_anlage, 13, 0)
     speichere("V-04", {
         "zuteilung_mio": 56.7, "eingeplant_2026_2030_mio": r1(sv), "frei_mio": r1(56.752675 - sv), "massnahmen": n,
-        "massnahmen_beleg": "Konto 234600 in HH2027_T1 S. 106–112 13-mal; 12 davon in früheren Plänen (T10 V2 Abschnitt 3.1)",
-        "beleg": "HH2027_T1 S. 94, Anlage 3 S. 106–112 (T10 V2, out/sv_massnahmen.csv) [R]",
-        "kreditaufnahme_2026_gesenkt_mio": 9.6, "beleg_kredit": "HH2027_T1 S. 22 (T10 V2)",
+        "massnahmen_beleg": "Konto 234600 in HH2027_T1 S. 106–112 13-mal; 12 davon in früheren Plänen",
+        "beleg": "HH2027_T1 S. 94, Anlage 3 S. 106–112; frühere Investitionsprogramme [R]",
+        "kreditaufnahme_2026_gesenkt_mio": 9.6, "beleg_kredit": "HH2027_T1 S. 22",
     })
 
 

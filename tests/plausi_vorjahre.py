@@ -12,10 +12,13 @@ die nur für die Vorjahre Sinn ergeben:
 Aufruf (Repo-Root): python3 -I tests/plausi_vorjahre.py <jahr> [ja_eckwerte.csv]
 Exit-Code 0 auch bei Befunden – Befunde sind Prüfergebnisse, keine Programmfehler.
 """
-import csv, pathlib, re, sqlite3, sys
+import collections, csv, pathlib, re, sqlite3, sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 TOL = 1.0
+# Konten ohne Zahlungswirkung (KomHVO LSA Kontenrahmen): 416 Erträge aus der Auflösung von Sonderposten,
+# 547 Wertveränderungen/Wertberichtigungen, 57 Abschreibungen – für den Nachtragsabgleich im Finanzplan (Prüfung 6)
+NICHT_ZAHLUNGSWIRKSAM = ("416", "547", "57")
 JA_FR = {  # Finanzrechnung JA → (Zeile Gesamtfinanzplan)
     ("Laufende Verwaltungstätigkeit", "Einzahlungen"): 8, ("Laufende Verwaltungstätigkeit", "Auszahlungen"): 15,
     ("Laufende Verwaltungstätigkeit", "Saldo"): 16, ("Investitionstätigkeit", "Einzahlungen"): 19,
@@ -154,7 +157,37 @@ def main(jahr, ja_csv):
         erg(5, "Nachtrag „bisheriger Ansatz“ je Teilhaushalt (Z. 9/17) = Plan-Druck", not abw,
             f"{len(abw)} Abweichungen: " + "; ".join(abw[:8]) if abw else "alle stimmen")
 
-    # 6. Folgejahr: Spalte Ansatz Vorjahr
+    # 6. Folgejahr: Spalte Ansatz Vorjahr. Hat der Nachtrag keine Gesamtzeilen (nur Veränderungsliste, z. B. HH 2025),
+    #    wird der Plan um die Veränderungen ergänzt: Ergebnisplan Z. 9/17/22 aus Erträgen/Aufwendungen, Finanzplan
+    #    Z. 8/15 ohne nicht zahlungswirksame Konten (NICHT_ZAHLUNGSWIRKSAM), Z. 19/22 aus dem Investitionsplan,
+    #    Z. 25/26 aus der Finanzierungstätigkeit. Σ Einzelposten muss der gedruckten Veränderungssumme entsprechen.
+    nt_delta, nt_seiten = {}, set()
+    if not nt_neu:
+        zuord = {("Ergebnisplan", "Erträge"): [("Ergebnisplan", 9, 1), ("Ergebnisplan", 22, 1), ("Finanzplan", 8, 1)],
+                 ("Ergebnisplan", "Aufwendungen"): [("Ergebnisplan", 17, 1), ("Ergebnisplan", 22, -1), ("Finanzplan", 15, 1)],
+                 ("Investitionsplan", "Einzahlungen"): [("Finanzplan", 19, 1)],
+                 ("Investitionsplan", "Auszahlungen"): [("Finanzplan", 22, 1)],
+                 ("Finanzierungstätigkeit", "Einzahlungen"): [("Finanzplan", 25, 1)],
+                 ("Finanzierungstätigkeit", "Auszahlungen"): [("Finanzplan", 26, 1)]}
+        detail, summe = collections.defaultdict(float), collections.defaultdict(float)
+        for ab, teil, konto, d, typ, s in con.execute(
+                """SELECT abschnitt, teil, sachkonto, differenz, zeilentyp, seite FROM planaenderung
+                   WHERE stand_neu='Nachtrag1' AND zeilentyp IN ('Detail', 'Summe')"""):
+            if (ab, teil) not in zuord:
+                continue
+            nt_seiten.add(s)
+            if typ == "Summe":
+                summe[(ab, teil)] += d
+                continue
+            detail[(ab, teil)] += d
+            for plan, z, f_ in zuord[(ab, teil)]:
+                if plan == "Finanzplan" and z in (8, 15) and str(konto or "").startswith(NICHT_ZAHLUNGSWIRKSAM):
+                    continue
+                nt_delta[(plan, z)] = nt_delta.get((plan, z), 0.0) + f_ * d
+        if detail:
+            bad = [k for k in set(detail) | set(summe) if abs(detail[k] - summe[k]) > TOL]
+            erg(6, "Nachtrag: Σ Einzelveränderungen = gedruckte Veränderungssumme", not bad,
+                f"{len(detail)} Abschnitte, {len(bad)} Abweichungen {bad}")
     f = ROOT / "db" / f"haushalt_{jahr + 1}.sqlite"
     if f.exists():
         c2 = sqlite3.connect(f)
@@ -167,6 +200,9 @@ def main(jahr, ja_csv):
                 else:
                     v1, dok, s = gesamt(con, plan, z, jahr, "Ansatz")
                     q = f"{dok} S. {s}"
+                    if nt_delta and v1 is not None:
+                        v1 += nt_delta.get((plan, z), 0.0)
+                        q += f" + Veränderungen 1. Nachtrag S. {'/'.join(map(str, sorted(nt_seiten)))}"
                 if v2 is None or v1 is None:
                     continue
                 ok = abs(v1 - v2[0]) <= TOL

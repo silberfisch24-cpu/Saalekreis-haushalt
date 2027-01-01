@@ -1,0 +1,5 @@
+bezeichnung;groesse;wert;einheit;dokument_id;seite;hinweis
+Zulässiger Gewinnaufschlag PNVG 2025;gewinnaufschlag;817.2;TEUR;HH2027_T2WP;148;5 % der Kosten des Linienverkehrs PNVG 2025
+Fahrplankilometer PNVG 2025;km_2025;5044;Tkm;HH2027_T2WP;147;Fahrplankilometer PNVG 2025
+Weiterführung der fünf StadtLand+-Linien 2025;foerderung_stadtland;1300;TEUR;HH2025_T1;61;OBS 800, PNVG 500
+Zusätzliche Fahrgäste im Jahr, Ziel StadtLand+;stadtland_fahrgaeste;416000;Fahrgäste;BV 234/2021/1 Anl. 2;34;erwartet im dritten vollen Jahr für das ganze Teilprojekt 2, nicht nur für die fünf Linien

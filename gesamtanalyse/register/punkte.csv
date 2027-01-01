@@ -1,13 +1,14 @@
 id,teil,th,produkt,titel,stufe,paket,fundstellen,rechtsbindung,zuschussbedarf_2027_mio,hebel_real_mio,hebel_best_mio,hebel_ab,hebel_voll,massstab,status,quellenstand,fragen,datei
+1-00b,1,,,Problem,,,,,,,,,,,Entwurf,,0,0_einleitung/1_problemstellung/00b_problem.md
 1-01,1,,,"Ursache – die Kosten wachsen schneller, als der Plan annimmt",,,,,,,,,,,Entwurf,,0,0_einleitung/1_problemstellung/1-01_ursache.md
 1-02,1,,,Was Abwarten kostet,,,,,,,,,,,Entwurf,,0,0_einleitung/1_problemstellung/1-02_abwarten.md
 1-03,1,,,Erwartbare Einwände und was die Zahlen dazu sagen,,,,,,,,,,,Entwurf,,0,0_einleitung/1_problemstellung/1-03_einwaende.md
-2-01,2,,,"Ziele, Prüfgrößen und Abstand heute",,,,,,,,,,,Entwurf,,0,0_einleitung/2_zielsetzung/2-01_ziele.md
+2-01,2,,,Die drei Ziele und das Nebenziel,,,,,,,,,,,Entwurf,,0,0_einleitung/2_zielsetzung/2-01_ziele.md
 3-01,3,,,Konzeptpflicht und Mindestanforderungen,,,,,,,,,,GG3; GG4; GG5; GG8; GG9; K1; K4; K5; S1,Entwurf,original,0,0_einleitung/3_handlungsrahmen/3-01_konzeptpflicht.md
 3-02,3,,,Kreisumlage – was das Recht erlaubt und wie belastbar „nie über 10 Punkte“ ist,,,,,,,,,,K2; K4,Entwurf,original,0,0_einleitung/3_handlungsrahmen/3-02_kreisumlage.md
 4-01,4,,,Was anderen Kommunen geholfen hat,,,,,,,,,,GG1; GG2; GG3; GG5; GG6; GG7; GG8; GG9; GG10; K2; K3; K4; K5; K6; L1; L2; L3; L4; L5; L6; S1; S2; S3; S4; S5,Entwurf,teilweise,0,0_einleitung/4_leitlinien/4-01_leitlinien.md
 5-01,5,,,Die sechs Regeln,,,,,,,,,,,Entwurf,teilweise,0,0_einleitung/5_grundprinzipien/5-01_grundprinzipien.md
-6-01,6,,,"Die fünf Annahmen, die das Ergebnis bewegen",,,,,,,,,,,Entwurf,original,0,0_einleitung/6_grundannahmen/6-01_fuenf_annahmen.md
+6-01,6,,,Hochrechnung bis 2032: womit wir rechnen,,,,,,,,,,,Entwurf,original,0,0_einleitung/6_grundannahmen/6-01_fuenf_annahmen.md
 0-01,0,,,Maßstab Konsolidierung,voll,0,G3 6; G3 7; G3 8; G6 2.4; G6 2.9; G5 übergreifend 10; ROH 28,,,,,,,,Entwurf,teilweise,0,0_massstab/MASSSTAB.md
 0-02,0,,,Drei Rechtsbindungsstufen,kurz,0,G0 K (E-010 E-012); G2 1.1; G2 5.2; G6 3; KONZEPT 2,,,,,,,,Entwurf,original,0,0_massstab/RECHTSBINDUNG.md
 0-03,0,,,Vertiefung am PC,kurz,0,G3 6.3; G3 7.3; G3 8.3; G5 übergreifend 10; G6 4 (Daten),,,,,,,,Entwurf,teilweise,0,0_massstab/VERTIEFUNG.md

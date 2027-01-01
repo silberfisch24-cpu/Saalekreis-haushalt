@@ -16,7 +16,7 @@ Einzelwerte mit Fundstelle: [`out/TABELLEN.md`](out/TABELLEN.md), Eingaben in `d
 - **Laufzeit:** 17.08.2026 bis 12.07.2030. Danach verlängert sich der Vertrag um je ein Schuljahr, wenn er nicht bis zum 31.12. des Vorjahres gekündigt wird (307987-2026).
 - **Gründe laut Kreis:** mehr Kinder, dadurch mehr Touren, und höhere Preise (Präsentation S. 8). Ob ein Kind diese Beförderung braucht, stellt ein Arzt fest; der Kreis hat darauf keinen Einfluss (HH2027_T1 S. 51).
 - **Haushalt:** Ist 2025 10,4 Mio. EUR, Plan 2027 13,9 Mio. EUR (HH2027_T1 S. 52).
-- **Deutschlandticket 2027:** 66,80 EUR im Monat. Für 6.724 von 9.714 Schülern würde eine Karte für den Stadtverkehr oder eine Zone genügen. Die Mehrkosten gegenüber der Monatskarte Azubi, rund 0,25 Mio. EUR, sind eine freiwillige Leistung bis 31.12.2027 (Vorlage 023/2026/1; Beschluss 167-19/26, Amtsblatt 48/2026 S. 2).
+- **Deutschlandticket 2027:** 66,80 EUR im Monat. Für 6.724 von 9.714 Schülern (Stand Herbst 2026; im Februar waren es 9.764) würde eine Karte für den Stadtverkehr oder eine Zone genügen. Die Mehrkosten gegenüber der Monatskarte Azubi, rund 0,25 Mio. EUR, sind eine freiwillige Leistung bis 31.12.2027 (Vorlage 023/2026/1; Beschluss 167-19/26, Amtsblatt 48/2026 S. 2).
 - **Günstigerer Tarif:** Das Abo Azubi kostet 45,00 EUR (Stadtverkehr) oder 52,70 EUR (eine Zone) im Monat bei zwölf Monaten Laufzeit (mdv.de, 01.01.2027). Der Kreis kennt diesen Tarif; er verweist auf die Vorteile des Deutschlandtickets (Vorlage 780/2025 S. 2).
 
 ### ÖPNV allgemein

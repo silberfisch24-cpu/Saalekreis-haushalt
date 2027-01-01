@@ -2,15 +2,15 @@
 
 > Automatisch erzeugt mit `python3 -I gesamtanalyse/werkzeuge/register.py`. Nicht von Hand ändern.
 
-**Kernaussage:** 191 Punkte im Register, davon 124 mit Dokument und 67 noch ohne Dokument. 33 Fragen an die Verwaltung gesammelt. Keine Form- oder Ablagefehler.
+**Kernaussage:** 190 Punkte im Register, davon 123 mit Dokument und 67 noch ohne Dokument. 33 Fragen an die Verwaltung gesammelt. Keine Form- oder Ablagefehler.
 
 | Zählung | Verteilung |
 |---|---|
-| Teil | 1: 3 · 2: 1 · 3: 2 · 4: 1 · 5: 1 · 6: 1 · 0: 3 · A: 5 · B: 11 · C: 13 · V: 5 · K: 1 · D: 128 · E: 16 |
+| Teil | 1: 3 · 2: 1 · 3: 2 · 4: 1 · 5: 1 · 6: 1 · 0: 3 · A: 5 · B: 11 · C: 12 · V: 5 · K: 1 · D: 128 · E: 16 |
 | Teilhaushalt (Teil D) | 01: 6 · 02: 12 · 03: 5 · 04: 36 · 05: 11 · 06: 21 · 07: 17 · 08: 6 · 09: 14 |
-| Status | geplant: 67 · Entwurf: 32 · vorläufig abgeschlossen: 23 · im Sonderkapitel D01-VERW: 4 · im Sonderkapitel D02-ORDG: 2 · im Sonderkapitel D04-SCHULEN: 33 · im Sonderkapitel D06-OEPNV: 1 · im Sonderkapitel D06-SOZ: 7 · im Sonderkapitel D07-HZE: 3 · im Sonderkapitel D07-KITA: 1 · im Sonderkapitel D07-UEJ: 9 · im Sonderkapitel D09-BAU: 9 |
+| Status | geplant: 67 · Entwurf: 32 · vorläufig abgeschlossen: 22 · im Sonderkapitel D01-VERW: 4 · im Sonderkapitel D02-ORDG: 2 · im Sonderkapitel D04-SCHULEN: 33 · im Sonderkapitel D06-OEPNV: 1 · im Sonderkapitel D06-SOZ: 7 · im Sonderkapitel D07-HZE: 3 · im Sonderkapitel D07-KITA: 1 · im Sonderkapitel D07-UEJ: 9 · im Sonderkapitel D09-BAU: 9 |
 | Rechtsbindung (Steckbriefe: 89) | echte Pflicht: 1 · Pflicht mit Spielraum: 8 · freiwillig: 10 · –: 70 |
-| Stufe | voll: 76 · kurz: 80 · Sammelzeile: 10 · Sonderkapitel: 9 · –: 16 |
+| Stufe | voll: 76 · kurz: 80 · Sammelzeile: 10 · Sonderkapitel: 9 · –: 15 |
 
 Dateien: `punkte.csv` (alle Punkte) · `fragen.csv` (alle Fragen an die Verwaltung).
 

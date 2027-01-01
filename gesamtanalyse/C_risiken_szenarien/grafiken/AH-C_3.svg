@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 200" width="760" height="200" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12" role="img" aria-labelledby="t d">
+<title id="t">Gegenüber der Finanzplanung zwei bis drei Jahre vorher lagen die Aufwendungen jedes Mal höher</title>
+<desc id="d">Aufwendungen Ist minus Finanzplanung, Mio. EUR (Finanzplanung aufgestellt 2020, 2023, 2024)</desc>
+<rect width="760" height="200" fill="#ffffff"/>
+<line x1="170.0" y1="20.0" x2="170.0" y2="164.0" stroke="#d5dedb" stroke-width="1"/>
+<text x="170.0" y="178.0" font-size="11" fill="#5b6b67" text-anchor="middle">0,0</text>
+<line x1="276.0" y1="20.0" x2="276.0" y2="164.0" stroke="#d5dedb" stroke-width="1"/>
+<text x="276.0" y="178.0" font-size="11" fill="#5b6b67" text-anchor="middle">10,0</text>
+<line x1="382.0" y1="20.0" x2="382.0" y2="164.0" stroke="#d5dedb" stroke-width="1"/>
+<text x="382.0" y="178.0" font-size="11" fill="#5b6b67" text-anchor="middle">20,0</text>
+<line x1="488.0" y1="20.0" x2="488.0" y2="164.0" stroke="#d5dedb" stroke-width="1"/>
+<text x="488.0" y="178.0" font-size="11" fill="#5b6b67" text-anchor="middle">30,0</text>
+<line x1="594.0" y1="20.0" x2="594.0" y2="164.0" stroke="#d5dedb" stroke-width="1"/>
+<text x="594.0" y="178.0" font-size="11" fill="#5b6b67" text-anchor="middle">40,0</text>
+<line x1="700.0" y1="20.0" x2="700.0" y2="164.0" stroke="#d5dedb" stroke-width="1"/>
+<text x="700.0" y="178.0" font-size="11" fill="#5b6b67" text-anchor="middle">50,0</text>
+<text x="148.0" y="178.0" font-size="11" fill="#5b6b67" text-anchor="end">Mio. EUR</text>
+<text x="162.0" y="39.0" font-size="12" fill="#17211f" text-anchor="end">Plan 2020 → Ist 2022</text>
+<rect x="170.0" y="28.0" width="153.7" height="20.0" rx="0" fill="#c84f00"/>
+<text x="328.7" y="39.0" font-size="12" fill="#17211f" text-anchor="start" font-weight="600">14</text>
+<text x="162.0" y="67.0" font-size="12" fill="#17211f" text-anchor="end">Plan 2020 → Ist 2023</text>
+<rect x="170.0" y="56.0" width="344.5" height="20.0" rx="0" fill="#c84f00"/>
+<text x="519.5" y="67.0" font-size="12" fill="#17211f" text-anchor="start" font-weight="600">32</text>
+<text x="162.0" y="95.0" font-size="12" fill="#17211f" text-anchor="end">Plan 2023 → Ist 2024</text>
+<rect x="170.0" y="84.0" width="152.6" height="20.0" rx="0" fill="#c84f00"/>
+<text x="327.6" y="95.0" font-size="12" fill="#17211f" text-anchor="start" font-weight="600">14</text>
+<text x="162.0" y="123.0" font-size="12" fill="#17211f" text-anchor="end">Plan 2023 → Ist 2025</text>
+<rect x="170.0" y="112.0" width="505.6" height="20.0" rx="0" fill="#c84f00"/>
+<text x="680.6" y="123.0" font-size="12" fill="#17211f" text-anchor="start" font-weight="600">48</text>
+<text x="162.0" y="151.0" font-size="12" fill="#17211f" text-anchor="end">Plan 2024 → Ist 2025</text>
+<rect x="170.0" y="140.0" width="303.2" height="20.0" rx="0" fill="#c84f00"/>
+<text x="478.2" y="151.0" font-size="12" fill="#17211f" text-anchor="start" font-weight="600">29</text>
+</svg>

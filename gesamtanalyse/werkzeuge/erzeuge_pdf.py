@@ -195,9 +195,9 @@ def md_html(text, basis):
         if tabelle:
             kopf, *rumpf = [z for z in tabelle if not re.match(r"^\|?\s*:?-{3,}", z)]
             zellen = lambda z: [c.strip() for c in z.strip().strip("|").split("|")]
-            aus.append("<table><tr>" + "".join(f"<th>{inline(c)}</th>" for c in zellen(kopf)) + "</tr>"
+            aus.append("<table><thead><tr>" + "".join(f"<th>{inline(c)}</th>" for c in zellen(kopf)) + "</tr></thead><tbody>"
                        + "".join("<tr>" + "".join(f"<td>{inline(c)}</td>" for c in zellen(z)) + "</tr>" for z in rumpf)
-                       + "</table>")
+                       + "</tbody></table>")
             tabelle = []
 
     block = None                         # offener Block `::: grundrechnung …` (DOKUPRAXIS §12)

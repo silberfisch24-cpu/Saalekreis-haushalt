@@ -54,7 +54,9 @@ NICHT_FREI = {
     2024: {"wert": ("freigegeben mit Einschränkung",
                     "Vollständiger Plan (HH2024_HP). Teilergebnisplan Budget 10 S. 764–765 nur als Grafik ohne Textebene: "
                     "Budgetebene 10 fehlt, Budget 10 über die Produkte 61111/61211 belegt (Gesamt = Σ Budgets 01–09 + Produkte)"),
-           "stelle": "Stellenplan-Parser: Sondervermögen, Summenzeile Arbeitnehmer, Projektstellen (für Stellen T4-Zeitreihe nutzen)",
+           "stelle": ("freigegeben mit Einschränkung",
+                      "Geprüft 24.12.2026 (P), Vorbericht-Abgleich über die Abschrift S. 33/35. Quellbefund: Σ Teilstellenpläne "
+                      "Arbeitnehmer Soll 2023 798,2 ≠ Gesamtstellenplan 798,146 (Druckrundung)"),
            "anlage_zeile": "Anl. 1–4 des Vorberichts: Summenprüfungen offen (Druckbild 2024)",
            "kennzahl": "Kennzahlen der Produktblätter nicht unabhängig geprüft"},
     # Kennzahlen/Mengen der Vorjahre (Freigabe 21.12.2026): Produktblätter HH 2020, Entwurf HH 2021 (HH2021_E,

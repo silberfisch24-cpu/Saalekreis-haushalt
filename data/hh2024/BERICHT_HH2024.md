@@ -11,7 +11,7 @@ bleibt als Dokument mit Seitentext in der DB (Volltextsuche, alte Belege).
 | Ergebnis- und Finanzplan | 55.014 Werte: gesamt, Budgets 01–09, 152 Produkte, Sachkonten; Spalten Ergebnis 2022, Ansatz 2023/2024, Finanzplanung 2025–2027 |
 | Finanzplan | nur Gesamtfinanzplan (S. 117–118); der Plan 2024 enthält keine Teilfinanzpläne und keine Verpflichtungsermächtigungen je Budget |
 | Produkte | 152 Produkte, 1.063 Abschnitte Produktinformation, 2.954 Kennzahlwerte (12 verworfen, Druckfehler) |
-| Stellenplan | 5.799 Stellenwerte; seit 24.12.2026 Sondervermögen und Einarbeitungsstellen richtig zugeordnet, alle Summenzeilen und der Vorbericht stimmen (s. u.); Tabelle bleibt gesperrt bis zur Freigabe |
+| Stellenplan | 5.799 Stellenwerte; seit 24.12.2026 Sondervermögen und Einarbeitungsstellen richtig zugeordnet, alle Summenzeilen und der Vorbericht stimmen (s. u.); freigegeben mit Einschränkung (24.12.2026) |
 | Anlagen 1–4 des Vorberichts | 844 Zeilen, 3.954 Werte (Summenprüfungen offen → Tabelle gesperrt) |
 | Ämter/Budgets | S. 15: 24 Berechtigungsbudgets, 6 Querbudgets, 146 Zuordnungen Amt → Produkt |
 | Vorbericht-Zeitreihen | 301 Werte aus 7 Bildtabellen (S. 33, 35, 65, 67, 71), von Hand abgeschrieben, 220 davon geprüft (s. u.) |
@@ -72,7 +72,8 @@ Fällen die Zuordnung der Zeilen, nicht die Werte:
 Nach der Korrektur (`extract_stellenplan.py`) gilt für 2024, 2025 und 2026: Detailzeilen = gedruckte Summenzeile für Beamte,
 Arbeitnehmer und Sondervermögen; Projektstellen, Einarbeitungsstellen und befristete Stellen = Vorbericht (2024: 17,6 / 3,5 / 32,59,
 S. 35). Die Stellen je Produkt (Teilpläne) sind unverändert. Offen: HH 2025 Spalte Vorjahr Arbeitnehmer Σ 824,010 gegen gedruckt
-823,996; HH 2026 Teilpläne Beamte 138,5 gegen Gesamt 138,0. Die Tabelle bleibt gesperrt, bis P die Freigabe bestätigt.
+823,996; HH 2026 Teilpläne Beamte 138,5 gegen Gesamt 138,0. Freigabe 2024–2026 durch P am 24.12.2026 (2024 nach Vorbericht-Abgleich
+über die Abschrift); Quellbefund 2024: Teilpläne Arbeitnehmer Soll 2023 798,2 gegen 798,146 (Druckrundung).
 
 Beim Neubau der DB kamen 23 Dokumentzeilen hinzu (Register `dokument` für PDFs, die schon im Repo liegen).
 
@@ -82,7 +83,7 @@ Beim Neubau der DB kamen 23 Dokumentzeilen hinzu (Register `dokument` für PDFs,
   Die Budgetebene 10 fehlt deshalb. Budget 10 ist über seine Produkte 61111 und 61211 belegt (S. 766 ff.):
   Gesamt = Σ Budgets 01–09 + Σ dieser Produkte, 132 Werte ohne Abweichung; Texterkennung von S. 764 (nur Gegenprobe, nicht in der DB)
   bestätigt Zeilen 1–22.
-- Stellenplan (bis zur Freigabe), Anlagen und Kennzahlen gesperrt wie 2025 (`pruefung`, pruef_art „Freigabe“).
+- Anlagen und Kennzahlen gesperrt wie 2025 (`pruefung`, pruef_art „Freigabe“).
 - Produktbezeichnungen über zwei Zeilen sind wie in den Plänen 2025–2027 nach der ersten Zeile abgeschnitten.
 
 ## Überleitung auf die Produkte 2027

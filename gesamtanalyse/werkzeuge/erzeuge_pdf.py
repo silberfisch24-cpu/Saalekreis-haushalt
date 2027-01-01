@@ -379,6 +379,12 @@ EINLEITUNG = GA / "0_einleitung"
 ANHANG = GA / "anhang"
 
 
+def anhang_klasse(pfad):
+    """Anhangseite im Querformat, wenn der Kopf `format: quer` trägt (nur Anhänge; Hauptteil streng Hochformat, R12)."""
+    quer = str(trenne_kopf(pfad.read_text(encoding="utf-8"))[0].get("format", "")).strip().lower() == "quer"
+    return "seite lesen quer" if quer else "seite lesen"
+
+
 def dokument_lesen(pfad, band=None, wegweiser=None):
     """Ein Kapiteldokument als fortlaufender Lesetext: Titel aus dem Kopf, alle sichtbaren Abschnitte,
     Fußnoten am Ende des Dokuments, „Weitere Details“ weggelassen."""
@@ -446,7 +452,7 @@ def seiten_einleitung():
     for f in anhaenge:
         t, h = dokument_lesen(f, band="Anhang")
         inhalt.append((t, []))
-        seiten.append(f'<section class="seite lesen">{h}</section>')
+        seiten.append(f'<section class="{anhang_klasse(f)}">{h}</section>')
     from zoneinfo import ZoneInfo
     stand = datetime.datetime.now(ZoneInfo("Europe/Berlin")).strftime("%d.%m.%Y %H:%M")
     verz = "".join(f"<li><b>{html.escape(n)}</b>" + ("<ul>" + "".join(f"<li>{html.escape(t)}</li>" for t in ts) + "</ul>" if ts else "")
@@ -519,7 +525,7 @@ def seiten_sonder(kid):
     ah = dateien[0][1].get("anhang")
     for f in sorted(ANHANG.glob(f"{ah}_*.md")) if ah else []:
         _, h = dokument_lesen(f, band="Anhang")
-        seiten.append(f'<section class="seite lesen">{h}</section>')
+        seiten.append(f'<section class="{anhang_klasse(f)}">{h}</section>')
     return seiten, dateien[0][1]
 
 
@@ -604,7 +610,7 @@ def main():
         kurz.sort(key=lambda p: -trenne_kopf(p.read_text(encoding="utf-8"))[0].get("zuschussbedarf_2027_mio", 0))
         seiten = [seite_kapitel(d / "00_kapitelanfang.md")] + [seite_steckbrief(p) for p in voll] + kurz_paare(kurz)
         for f in sorted(ANHANG.glob(f"AH-D{a.th}_*.md")):     # Anhang des Kapitels (DOKUPRAXIS A6, Spiegelprinzip)
-            seiten.append(f'<section class="seite lesen">{dokument_lesen(f, band=f"Anhang D{a.th}")[1]}</section>')
+            seiten.append(f'<section class="{anhang_klasse(f)}">{dokument_lesen(f, band=f"Anhang D{a.th}")[1]}</section>')
         name, titel = f"TH{a.th}_Steckbriefe", f"Gesamtanalyse – Teil D, TH {a.th}"
     else:
         ap.error("--muster, --einleitung oder --th angeben")

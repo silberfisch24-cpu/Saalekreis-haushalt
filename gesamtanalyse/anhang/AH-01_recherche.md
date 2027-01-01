@@ -117,11 +117,11 @@ Gegen ein Konsolidierungskonzept selbst kommen sechs Einwände immer wieder. Jed
 [^q27]: LK Vorpommern-Greifswald (wie Fn. q20), S. 103–106; HMdF Hessen (wie Fn. q19), S. 20 f.
 [^q28]: LVwA (wie Fn. q5); LRH LSA, Jahresbericht 2022 Teil 3, S. 103; § 27 KomHVO LSA.
 [^q29]: § 100 Abs. 3 KVG LSA; LVwA_GEN_HH2026 S. 3–4; HH2027_T1 S. 47.
-[^q30]: LVwA_GEN_HH2026 S. 3; Abschlussrechnung (vorläufig `analysen/szenarien/out/ABSCHLUSS_VORLAEUFIG.md`).
+[^q30]: LVwA_GEN_HH2026 S. 3; Abschlussrechnung (vorläufiger Stand, Modellrechnung).
 
 <details><summary>Prüfstand der Quellen</summary>
 
-- Ausführliche Fassung mit Prüfstand je Aussage: `analysen/konsolidierung_vergleich/BERICHT.md`, `analysen/jugendhilfe_konzepte/BERICHT.md`, `analysen/good_governance/BERICHT.md` (je Abschnitt „Quellenstand nach Originalprüfung“), `analysen/controlling/BERICHT.md`, `analysen/rahmenvertraege/BERICHT.md`.
+- Ausführliche Fassungen mit Prüfstand je Aussage liegen in den Rechercheberichten zu Konsolidierungen anderer Kommunen, Jugendhilfe-Konzepten, guter Haushaltsführung, Controlling und Rahmenverträgen (je Abschnitt „Quellenstand nach Originalprüfung“).
 - Gegenüber früheren Fassungen berichtigt: Das Zitat, Konzepte würden „nicht zeitnah und nicht immer konsequent“ umgesetzt, stammt aus 2008. Der Befund zur Stadt Burg stammt aus 2007; „Ausgliederungen mitzählen“ betrifft die Landesverwaltung. Zwischen Kreisumlage und Grundsteuer B besteht nur ein mittlerer Zusammenhang. Die hessische Erfolgsfaktoren-Prüfung betraf kleine Gemeinden, keine Kreise.
 - Nur Suchauszug ◇: Regel „drei ausgeglichene Abschlüsse“ im Schutzschirm, RH Mecklenburg-Vorpommern, gpaNRW, Sächsischer RH 2017, LK Lüneburg, LK Leipzig.
 - Zuordnung zu den Prüfmaßstäben: Land Sachsen-Anhalt GG1–GG5, GG8, K4, K5, S1, S2, S5, L6; Hessen GG1, K1–K3; Niedersachsen L2; Sachsen GG7, L3; Rheinland-Pfalz GG5; Vergleichsring L1, L3, L5; Schutzschirm GG3, GG8, K5; Vorpommern-Greifswald K5, K6; Steglitz-Zehlendorf L1, L4, S4; Stendal L1, L5; Controlling-Praxis S1–S5; Verträge GG7, L3.

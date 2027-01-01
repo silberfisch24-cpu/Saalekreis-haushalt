@@ -222,7 +222,7 @@ risiko('A3', 'A', 'Soziales wächst wie im Ist', 'nein', 'hoch', {j: HALB * soz[
        'unter der Preissteigerung.', 'T19 S1, t19_bloecke.csv', f'Finanzplanung +1,6 %/J statt {de(rate_real("soziales_ohne_personal"))} %')
 ueb = g('uebrige_ohne_personal', 1)
 risiko('A4', 'A', 'Übrige Bereiche: Werterhaltung und Sachkosten', 'nein', 'mittel', null, ueb,
-       'Plan senkt den Bedarf ab 2028, vor allem durch weniger Werterhaltung bei Gebäuden und Kreisstraßen (Teil V). '
+       'Plan senkt den Bedarf ab 2028, vor allem durch weniger Werterhaltung bei Gebäuden und Kreisstraßen (B-3). '
        'Ob der Bedarf wie 2020–2025 weiter steigt, hängt davon ab, ob die hohe Werterhaltung 2024/25 Nachholbedarf war.',
        'T19 S1, S3 (Empfindlichkeit „übrige wie Plan“); V-02', 'Finanzplanung sinkt −2,5 %/J')
 dm = g('deckungsmittel_th10', 1)
@@ -283,7 +283,7 @@ risiko('E7', 'E', 'Klinikum zahlt das Liquiditätsdarlehen nicht zurück', 'nein
        f'Das Darlehen des Kreises über 10 Mio. EUR läuft Ende 2029 aus. Der Wirtschaftsplan zeigt Fehlbeträge ab 2027 '
        f'und {de(kl_inv, 2)} Mio. EUR Investitionen ohne gesicherte Finanzierung; ohne Rückzahlung ist das Darlehen 2029 '
        'abzuschreiben (einmalig). Der Finanzplan rechnet 2029 mit der Rückzahlung: Zeile 25 liegt 2029 genau 10,0 Mio. EUR '
-       'über der Kreditaufnahme. Im Fall ungünstig nicht neben P3 (voller Verlustausgleich).',
+       'über der Kreditaufnahme. Im Fall ungünstig nicht neben dem vollen Verlustausgleich.',
        'HH2027_T2WP S. 79, 80, 82–83; HH2027_T1 S. 121, 766', 'Rückzahlung unterstellt')
 
 # Finanzausgleich des Landes: Leistungen nach FAG im Plan (TH 10, S. 765), ab 2030 konstant fortgeschrieben
@@ -301,7 +301,7 @@ risiko('E8', 'E', 'Land kürzt die Leistungen aus dem Finanzausgleich', 'nein', 
        'Schlüsselzuweisung, Auftragskostenpauschale, Ergänzungszuweisungen); das Realszenario übernimmt sie, die Kosten wachsen. '
        'Tritt ein, wenn das Land die Finanzausgleichsmasse kürzt; gerechnet mit 5 % ab 2028. Auftragskostenpauschale und '
        'Ergänzungszuweisungen wurden 2018–2025 nie gekürzt, nur in Stufen erhöht (2022, 2024); 2021 hielt die Aufsicht die '
-       'FAG-Ansätze aber für rund 12,5 Mio. EUR zu hoch. Unabhängig von E3 und E6 (Steuerkraft).',
+       'FAG-Ansätze aber für rund 12,5 Mio. EUR zu hoch. Unabhängig von Leuna und Schlüsselzuweisung (Steuerkraft).',
        'HH2027_T1 S. 765 (Konten 411101, 411104–411106, 413101); Haushalte 2020–2026 Gesamtplan TH 10', 'fast konstant fortgeschrieben')
 
 # Landeszuweisungen ohne Schlüsselzuweisung: im Realszenario nach linearem Ist-Trend 2020–2025 (T19 S4c, Vorgabe 22.12.2026)
@@ -336,7 +336,7 @@ risiko('E9', 'E', 'Land erhöht Pauschale und Ergänzungszuweisungen nicht wie b
        'jeweils mit einer FAG-Revision, nicht automatisch. Unten: ein Sprung bleibt bis 2032 aus; oben: das Land erhöht gar nicht '
        'weiter, die Zuweisungen bleiben auf dem Stand des Plans. Das Gutachten zur Neuordnung empfiehlt, die Pauschale weiter '
        'nach dem fortgeschriebenen Bedarf zu bemessen; einen Betrag für 2027 oder später nennt es nicht. '
-       'E8 (Kürzung) rechnet auf den Planstand und kommt hinzu.',
+       'Die Kürzung um 5 % rechnet auf den Planstand und kommt hinzu.',
        'T19 Abschlussrechnung (landeszuweisungen_spruenge); Gutachten Novellierung FAG LSA (Hesse, Starke, Lenk, Endfassung August 2026) S. 143–148; HH2022_E S. 707; HH2023_HP S. 727; HH2024_HP S. 767; '
        'HH2025_T1 S. 773; HH2026_T1 S. 769; HH2027_T1 S. 765', 'Plan fast konstant')
 
@@ -383,9 +383,9 @@ kl_stuetz = {j: -kl_ep[j] for j in JAHRE}
 risiko('P3', 'P', 'Klinikum stützen: Verlustausgleich', 'nein', 'hoch', null, kl_stuetz,
        f'Erfolgsplan des Wirtschaftsplans: Fehlbeträge {de(-kl_ep[2027])} (2027) bis {de(-kl_ep[2031])} Mio. EUR (2031), '
        f'2032 fortgeschrieben {de(-kl_ep[2032])} [A]; der Kreis zahlte 2025 zusätzlich 2,5 Mio. EUR (Nachtrag). Oben: '
-       'Fehlbetrag jedes Jahres voll ausgeglichen. Nicht addiert mit E7: Wer die Verluste ausgleicht, rechnet nicht zugleich '
+       'Fehlbetrag jedes Jahres voll ausgeglichen. Nicht addiert mit dem Darlehensausfall: Wer die Verluste ausgleicht, rechnet nicht zugleich '
        f'mit dem Ausfall des Darlehens. Nicht beziffert: Anteil an {de(kl_inv, 2)} Mio. EUR ungedeckten Investitionen '
-       '2026–2031. Einzelheiten: Abschnitt K (K-00, AH-K).',
+       '2026–2031. Einzelheiten: B-4.',
        'HH2027_T2WP S. 79, 82–83; HH2027_T1 S. 19, 301; K-00', 'kein Zuschuss ab 2026 geplant',
        'Kreistag als Gesellschafter, jährlich mit dem Wirtschaftsplan; Investitionen bei Antrag des Klinikums')
 # P5 Förderschule Merseburg (Christian 01.01.2027: politisches Risiko, Höchstbetrag 32 Mio. EUR Gesamtkosten [A]).
@@ -399,7 +399,7 @@ risiko('P5', 'P', 'Förderschule Merseburg teurer als geplant', 'nein', 'mittel'
        f'Im Plan 2027 stehen {de(FS_PLAN, 2)} Mio. EUR, im Haushalt 2026 standen 31,1. Standort (vorgesehen Braunsbedra) und '
        f'Kosten sind offen. Oben: Gesamtkosten bis {de(FS_HOECHST)} Mio. EUR, also {de(fs_mehr, 2)} mehr, finanziert über '
        'Investitionskredit je zur Hälfte 2028 und 2029; Zins 3 % und Abschreibung über 50 Jahre ab dem Folgejahr.',
-       'HH2027_T1 S. 31; HH2026 Investitionsprogramm; Anhang V, Abschnitt V-06', 'Plan 8,65 Mio. EUR',
+       'HH2027_T1 S. 31; HH2026 Investitionsprogramm; B-3', 'Plan 8,65 Mio. EUR',
        'Kreistag, frühestens im März 2027 (Standort und Kosten)')
 risiko('P4', 'P', 'Neue freiwillige Leistungen', 'nein', 'offen', null, null,
        'Kein Betrag: Jede neue oder erweiterte freiwillige Leistung erhöht die Lücke um ihren vollen Betrag, solange keine '

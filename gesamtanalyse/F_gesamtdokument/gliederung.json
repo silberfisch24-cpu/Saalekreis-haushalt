@@ -1,5 +1,5 @@
 {
-  "_hinweis": "Gesamtgliederung A–D (Vorschlag 01.01.2027, review/INHALTSVERZEICHNIS_A-D). Einzige Stelle für Nummern und Titel im Gesamtdruck (erzeuge_pdf.py --gesamt); Dateien, ids und Köpfe bleiben. datei null = nur Überschrift, folgt auf der Seite des nächsten Eintrags.",
+  "_hinweis": "Gesamtgliederung A–D (Vorschlag 01.01.2027, review/INHALTSVERZEICHNIS_A-D). Einzige Stelle für Nummern und Titel im Gesamtdruck (erzeuge_pdf.py --gesamt); Dateien, ids und Köpfe bleiben. datei null = nur Überschrift, folgt auf der Seite des nächsten Eintrags. \"seite\": \"weiter\" = kurzer Eintrag auf derselben Seite wie der vorige (Fußnoten zählen weiter).",
   "vorspann": [
     {"datei": "0_einleitung/00_uebersicht.md", "titel": "So ist die Analyse aufgebaut"}
   ],
@@ -15,7 +15,7 @@
        {"nr": "A-3", "titel": "Ziele", "datei": "0_einleitung/2_zielsetzung/00_kapitelanfang.md"},
        {"nr": "", "titel": "Die drei Ziele und das Nebenziel", "datei": "0_einleitung/2_zielsetzung/2-01_ziele.md"},
        {"nr": "A-4", "titel": "Rahmen", "datei": "0_einleitung/3_handlungsrahmen/00_kapitelanfang.md"},
-       {"nr": "A-4.1", "titel": "Konzeptpflicht und Mindestanforderungen", "datei": "0_einleitung/3_handlungsrahmen/3-01_konzeptpflicht.md"},
+       {"nr": "A-4.1", "titel": "Konzeptpflicht und Mindestanforderungen", "datei": "0_einleitung/3_handlungsrahmen/3-01_konzeptpflicht.md", "seite": "weiter"},
        {"nr": "A-4.2", "titel": "Kreisumlage: was das Recht erlaubt", "datei": "0_einleitung/3_handlungsrahmen/3-02_kreisumlage.md"},
        {"nr": "A-5", "titel": "Regeln und Annahmen", "datei": "0_einleitung/5_grundprinzipien/00_kapitelanfang.md"},
        {"nr": "A-5.1", "titel": "Was als Einsparung zählt", "datei": "0_einleitung/5_grundprinzipien/5-01_grundprinzipien.md"},
@@ -52,7 +52,7 @@
   ],
   "anhaenge": [
     {"nr": "Anhang A-2", "titel": "Erwartbare Einwände und was die Zahlen dazu sagen", "datei": "0_einleitung/1_problemstellung/1-03_einwaende.md"},
-    {"nr": "Anhang A-4.2", "titel": "Kreisumlage: Gesetz, Rechtsprechung und Belastbarkeit der Gemeinden", "datei": "anhang/AH-02_kreisumlage.md"},
+    {"nr": "Anhang A-4.2", "titel": "Mindestanforderungen und Kreisumlage: Stand, Recht und Belastbarkeit der Gemeinden", "datei": "anhang/AH-02_kreisumlage.md"},
     {"nr": "Anhang A-5.2", "titel": "Was andere Kommunen, Rechnungshöfe und das Land lehren", "datei": "anhang/AH-01_recherche.md"},
     {"nr": "Anhang A-5.3", "titel": "Annahmen und Rechenregeln", "datei": "anhang/AH-03_annahmen.md"},
     {"nr": "Anhang B-1", "titel": "Zahlenbasis", "datei": "anhang/AH-A_datenlage.md"},

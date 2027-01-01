@@ -15,7 +15,7 @@ Gezählt wird nur, was die Kostensteigerung gegenüber dem Realszenario dämpft.
 1. **Gemessen wird am Realszenario.** Das Realszenario startet beim Plan 2027; der Betrag einer Maßnahme wird am Ist 2025 bemessen. Maßnahmen beginnen mit dem Haushalt 2028; 2027 sind nur enge Ausnahmen des Landrats möglich: bei der Besetzung von Stellen und bei direkten Auszahlungen für freiwillige Leistungen. Eine Maßnahme zählt mit dem Betrag, um den sie die Kosten unter das Realszenario drückt. Was der Plan 2027 schon einspart, zählt nicht noch einmal. Das Realszenario schreibt Kosten und Landeszuweisungen nach demselben Verlauf fort, fallbezogene Einnahmen und Gebühren nicht.[^q3]
 2. **Die Rechtsbindung bestimmt, wie viel möglich ist.** Bei echter Pflicht legt das Gesetz die Höhe fest, dort wird nichts eingespart. Bei Pflicht mit Spielraum ist die Aufgabe fest, wie und zu welchen Kosten sie erfüllt wird, gestaltet der Kreis. Bei freiwilligen Leistungen entscheidet er auch, ob. Das Land verlangt, auch Pflichtaufgaben zu prüfen.[^q1]
 3. **Wo eine Pflicht Spielraum lässt, wird er durch Aufgaben- und Leistungskritik voll genutzt,** bei Fallleistungen wie bei Vorhalteleistungen (Schulen, Ausstattung, Personal, Erhaltung). Bei Pflichtleistungen heißt das Kostendämpfung, nicht Kürzung.[^q4]
-4. **Die Kostenart bestimmt, wie schnell es wirkt.** Sachkosten und Zuschüsse an Dritte lassen sich ab 2028 senken, Personal nur langsam, Abschreibungen kurzfristig gar nicht. Freiwillige Zuschüsse sinken realistisch in Stufen ab 2028 bis 2032 um 25 %, die Burg Querfurt ausgenommen.[^1]
+4. **Die Kostenart bestimmt, wie schnell es wirkt.** Sachkosten und Zuschüsse an Dritte lassen sich ab 2028 senken, Personal nur langsam, Abschreibungen kurzfristig gar nicht. Zuschüsse an Dritte sinken ab 2028 in Stufen um 25 % bis 2032. Sachmittel eigener Kultureinrichtungen sinken 2028 um 25 %, die Burg Querfurt ausgenommen.[^1]
 5. **Personal: ab April 2027 Netto-Stopp, danach sinkt es nur über Abgänge, ohne Entlassungen.** Frei werden Stellen durch Ruhestand und sonstige Abgänge, höchstens bis zum Stellenstand 2022. Die Fallsteuerung im Jugendamt wird immer nachbesetzt.[^q2][^2]
 6. **Erst eigene Einsparung, dann Entgelte, zuletzt die Kreisumlage.** Was der Kreis selbst einspart und was er über die Kreisumlage holt, steht nie in einer Zahl.[^q5]
 
@@ -40,7 +40,7 @@ Ein Rechtsanspruch macht eine Leistung nicht zur echten Pflicht. Ob geholfen wir
 
 - *echte Pflicht:* realistisch und im besten Fall 0; nur Fragen zu Erstattung und Konnexität.
 - *Pflicht mit Spielraum:* Wirkung gegenüber dem Trendpfad über Preis, Menge, Form und Dauer; ein Plan über dem erwartbaren Ist ist nur ein Befund ohne Betrag. Im besten Fall dazu der Wert, den Vergleichskreise oder Standards belegen.
-- *freiwillig:* realistisch die Kostendeckung durch Entgelte nach den Vorgaben (Musikschulen 40 %) und Zuschüsse an Dritte in Stufen bis 2032 um 25 % weniger (Burg Querfurt ausgenommen); im besten Fall ein höheres Entgeltziel (Musikschulen 50 %).
+- *freiwillig:* realistisch die Kostendeckung durch Entgelte nach den Vorgaben (Musikschulen 40 %) Zuschüsse an Dritte in Stufen bis 2032 um 25 % weniger, Sachmittel eigener Kultureinrichtungen 2028 um 25 % weniger (Burg Querfurt ausgenommen); im besten Fall ein höheres Entgeltziel (Musikschulen 50 %).
 
 ### Prüfkürzel für die Steckbriefe
 

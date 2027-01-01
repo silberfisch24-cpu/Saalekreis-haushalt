@@ -29,8 +29,8 @@ Nicht tragen dagegen: auf Mehreinnahmen oder das Land warten, die Umlage als Hau
 [^q4]: § 20 KomHVO LSA; LRH LSA, JB 2021 Teil 3, S. 74.
 [^q5]: LRH Niedersachsen, Kommunalbericht 2019, S. 42 f.; § 78e SGB VIII.
 [^q6]: Bertelsmann Stiftung, Analysen und Konzepte 4/2017, S. 16.
-[^q7]: LK Vorpommern-Greifswald, Konzept HSK 2025, S. 99–108; Begründungen und weitere Beispiele im Anhang zu diesem Abschnitt.
+[^q7]: HMdF Hessen, Der Kommunale Schutzschirm, Zwischenbilanz 2014, S. 16–22; LK Vorpommern-Greifswald, Konzept HSK 2025, S. 99–108; Begründungen und weitere Beispiele im Anhang zu diesem Abschnitt.
 [^q8]: BA Steglitz-Zehlendorf, Nachtrag HKK HzE, 16.02.2026, S. 8–13.
 [^q9]: §§ 26, 27 KomHVO LSA; LK Limburg-Weilburg, Controllingbericht 31.08.2022.
 [^q10]: MI-Hinweise HKK Nr. 2, 2.2.2; LVwA_GEN_HH2026 S. 5.
-[^q11]: HMdF Hessen, Der Kommunale Schutzschirm, Zwischenbilanz 2014, S. 16–22; LK Vorpommern-Greifswald, Konzept HSK 2025, S. 6 f.
+[^q11]: LK Vorpommern-Greifswald, Konzept HSK 2025, S. 6 f.

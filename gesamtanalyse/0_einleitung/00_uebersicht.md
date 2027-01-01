@@ -16,4 +16,6 @@ Wir prüfen, ob und wie der Landkreis Saalekreis durch eine Konsolidierung in de
 3. **Maßnahmen:** für jeden Bereich, ob die Fortschreibung gerechtfertigt ist und wie viel er zur Dämpfung beitragen kann.
 4. **Ergebnis und Fahrplan:** ob die Maßnahmen zusammen reichen und was wann zu tun ist.
 
-Der Maßstab steht fest: Gesetz, Aufsicht und die Erfahrung anderer Kommunen. Die Annahmen legen wir selbst offen, und darüber lässt sich reden.
+Der Maßstab steht fest: Gesetz, Aufsicht und die Erfahrung anderer Kommunen. Die Annahmen legen wir selbst offen, und darüber lässt sich reden. Teil C und D folgen; erst sie beantworten, ob und wie das Ziel erreichbar ist.
+
+*Kennzeichen an Zahlen und Aussagen: [R] aus dem Haushalt oder Jahresabschluss gerechnet · [M] Modellrechnung · [E] eigene Einschätzung · [A] Annahme · [F] Fakt aus einer Quelle.*

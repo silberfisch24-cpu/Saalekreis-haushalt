@@ -9,16 +9,16 @@ status: Entwurf
 
 ## Kernaussage
 
-Der Landkreis plant ab 2026 jedes Jahr 35 bis 48 Mio. EUR Fehlbetrag, weil der Bedarf seiner Fachbereiche schneller wächst als seine allgemeinen Deckungsmittel.[^1] Die Rücklage ist 2027 verbraucht, das Eigenkapital nach dem eigenen Plan Ende 2030 aufgezehrt; das ist Überschuldung [R]. Wachsen die Kosten weiter wie 2020 bis 2025, ist das Eigenkapital schon Ende 2029 negativ [M].
+Der Landkreis plant ab 2026 jedes Jahr 35 bis 48 Mio. EUR Fehlbetrag, weil der Zuschussbedarf seiner Fachbereiche, also was sie mehr ausgeben als einnehmen, schneller wächst als seine allgemeinen Deckungsmittel.[^1] Die Rücklage ist 2027 verbraucht, das Eigenkapital nach dem eigenen Plan Ende 2030 aufgezehrt; das ist Überschuldung [R]. Das Realszenario zeigt, wie sich der Haushalt entwickelt, wenn nichts geschieht: Wachsen die Kosten weiter wie 2020 bis 2025, ist das Eigenkapital schon Ende 2029 negativ [M].
 
 ![Ohne Gegensteuern ist das Eigenkapital 2029 oder 2030 aufgezehrt](grafiken/1-00b_1.svg)[^1]
 
 ## Worum es geht
 
-Die Kosten der Fachbereiche wachsen seit Jahren schneller als die Mittel, die sie decken, und schneller, als der Plan annimmt. Jedes Jahr, das der Kreis wartet, macht die Ziele schwerer erreichbar.[^2]
+Die Kosten der Fachbereiche wachsen seit Jahren schneller als die Mittel, die sie decken, und schneller, als der Plan annimmt. Die folgenden Abschnitte zeigen, warum, und was Abwarten kostet.[^2]
 
-[^1]: HH2027_T1 S. 120 (Ergebnisse), S. 22 und 92 (Eigenkapital, Haushaltsreste); ab 2031 und Realszenario Modellrechnung nach den Annahmen bis 2032 [M]; Rechenweg unter „Weitere Details“.
-[^2]: Erwartbare Einwände und was die Zahlen dazu sagen: Anhang zu diesem Abschnitt.
+[^1]: HH2027_T1 S. 120 (Ergebnisse), S. 22 und 92 (Eigenkapital, Haushaltsreste); ab 2031 und Realszenario Modellrechnung nach den Annahmen bis 2032 [M].
+[^2]: Erwartbare Einwände und was die Zahlen dazu sagen: Anhang A-2.
 
 <details><summary>Weitere Details</summary>
 

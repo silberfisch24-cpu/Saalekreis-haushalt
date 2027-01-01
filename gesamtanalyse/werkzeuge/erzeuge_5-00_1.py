@@ -7,11 +7,11 @@ SCHNELL, LANGSAM, KEIN = '#cce3f0', '#e7ecea', '#ffffff'
 RB = {'echte Pflicht': '#6e7b77', 'Pflicht mit Spielraum': '#0c6466', 'freiwillig': '#6b4c9a'}
 SPALTEN = ['Sach- und Transferaufwand', 'Personal', 'Abschreibungen, Verrechnung']
 ZEILEN = [  # Stufe, Zellen (Text Zeile 1, Text Zeile 2, Füllung)
- ('freiwillig', [('ab 2028 kürzbar', 'Best Case 25 %', SCHNELL),
+ ('freiwillig', [('ab 2028 kürzbar', '−25 % bis 2032 in Stufen', SCHNELL),
                  ('nur über Abgänge', 'langsam, bis 2032', LANGSAM),
                  ('kein kurzfristiger Hebel', '', KEIN)]),
- ('Pflicht mit Spielraum', [('Preis, Menge, Form, Dauer', 'Plan auf Ist-Niveau', SCHNELL),
-                            ('nur über Abgänge', 'Fallpersonal ausgenommen', LANGSAM),
+ ('Pflicht mit Spielraum', [('Preis, Menge, Form, Dauer', 'Ansätze auf tatsächlichen Verbrauch', SCHNELL),
+                            ('nur über Abgänge', 'Fallbearbeitung ausgenommen', LANGSAM),
                             ('kein kurzfristiger Hebel', '', KEIN)]),
  ('echte Pflicht', [('kein eigener Hebel', 'nur Fragen an Bund/Land', KEIN),
                     ('nur über Abgänge', 'langsam, bis 2032', LANGSAM),

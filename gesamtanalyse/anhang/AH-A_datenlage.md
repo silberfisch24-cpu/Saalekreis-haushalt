@@ -8,7 +8,7 @@ status: Entwurf
 
 # Anhang A – Datenlage
 
-Der Anhang belegt Teil A: welche Unterlage für welches Jahr in welcher Güte vorliegt, wie die Zahlen geprüft sind und was die Kommunalaufsicht 2020 bis 2026 verlangt hat.
+Der Anhang belegt B-1: welche Unterlage für welches Jahr in welcher Güte vorliegt, wie die Zahlen geprüft sind und was die Kommunalaufsicht 2020 bis 2026 verlangt hat.
 
 ## 1. Datenbestand je Unterlage und Jahr
 

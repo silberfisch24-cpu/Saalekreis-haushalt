@@ -19,9 +19,9 @@ Die Kreisumlage ist der Teil ihrer Steuerkraft und Schlüsselzuweisungen, den di
 
 ## Was das für „nie über 10 Punkte“ heißt
 
-Zehn Punkte bringen 2028 rund 26 Mio. EUR, das sind 141 EUR je Einwohner [M].[^1] Kommen sie auf einmal schon 2028, haben 2030 sieben Gemeinden zu wenige ausgeglichene Jahre; die gesetzliche Grenze ist überschritten. Kommen dieselben zehn Punkte in Stufen, +4 ab 2028, +7 ab 2030 und +10 ab 2032, sind es höchstens vier [M].
+Zehn Punkte bringen 2028 rund 26 Mio. EUR, das sind 141 EUR je Einwohner [M].[^1] Kommen sie auf einmal schon 2028, haben 2030 sieben und 2032 acht Gemeinden zu wenige ausgeglichene Jahre; die gesetzliche Grenze ist überschritten. Kommen dieselben zehn Punkte in Stufen, +4 ab 2028, +7 ab 2030 und +10 ab 2032, sind es höchstens vier [M].
 
-**Bewertung.** „Nie über 10 Punkte“ ist keine Rechtsgrenze, sondern eine Obergrenze, die sich der Kreistag selbst setzt. Sie ist gut zu begründen, wenn die Erhöhung spät oder in Stufen kommt und jedes Jahr mit aktuellen Zahlen der Gemeinden neu abgewogen wird. Gegenüber der Aufsicht trägt sie nur, wenn der Kreis vorher eigene Einsparungen beschlossen hat und belegen kann. Sonst kann die Aufsicht auf eine frühere oder höhere Umlage drängen, denn der Kreis muss sein Defizit so gering wie möglich halten [KI].[^q4]
+**Bewertung.** „Nie über 10 Punkte“ ist keine Rechtsgrenze, sondern eine Obergrenze, die sich der Kreistag selbst setzt. Sie ist gut zu begründen, wenn die Erhöhung spät oder in Stufen kommt und jedes Jahr mit aktuellen Zahlen der Gemeinden neu abgewogen wird. Gegenüber der Aufsicht trägt sie nur, wenn der Kreis vorher eigene Einsparungen beschlossen hat und belegen kann. Sonst kann die Aufsicht auf eine frühere oder höhere Umlage drängen, denn der Kreis muss sein Defizit so gering wie möglich halten.[^q4]
 
 
 <details><summary>Weitere Details</summary>
@@ -36,4 +36,4 @@ Neunjahresfenster je Gemeinde mit den Salden 2019–2027, ab 2028 fortgeschriebe
 [^q2]: HH2027_ANL3_ANH2 S. 1; HH2027_ANL3 S. 3; ab 2028 Fortschreibung [M].
 [^q3]: HH2027_ANL3 S. 2–3.
 [^q4]: OVG LSA, 4 L 30/21, Rn. 98–99.
-[^1]: Wert eines Hebesatzpunkts je Jahr wie in der Hochrechnung bis 2032 (Einnahmen wie bisher): 2028 2,56, 2030 3,02 und 2032 3,26 Mio. EUR.
+[^1]: Wert eines Hebesatzpunkts je Jahr wie in A-5.3 (Einnahmen wie bisher): 2028 2,56, 2030 3,02 und 2032 3,26 Mio. EUR.

@@ -7,7 +7,29 @@ dient: "3-02"
 quellenstand: teilweise
 ---
 
-Dieser Anhang belegt das Kapitel zur Kreisumlage im Handlungsrahmen: wie sich die Umlage entwickelt hat, wie stark eine Erhöhung um bis zu 10 Punkte die 20 Gemeinden belastet und welche Grenzen Gesetz, Gerichte und Aufsicht in Sachsen-Anhalt ziehen. Wer nur das Kapitel liest, versteht das Wesentliche; hier stehen Herleitung und Rechnung.
+Dieser Anhang zeigt zuerst, wie weit der Saalekreis die Mindestanforderungen an ein Konzept heute erfüllt. Danach belegt er das Kapitel zur Kreisumlage: wie sich die Umlage entwickelt hat, wie stark eine Erhöhung um bis zu 10 Punkte die 20 Gemeinden belastet und welche Grenzen Gesetz, Gerichte und Aufsicht in Sachsen-Anhalt ziehen. Wer nur das Kapitel liest, versteht das Wesentliche; hier stehen Herleitung und Rechnung.
+
+## Mindestanforderungen an das Konzept: Stand des Saalekreises
+
+![Von zehn Mindestanforderungen erfüllt der Saalekreis heute eine weitgehend](grafiken/AH-02_1.svg)[^m1]
+
+| Nr. | Anforderung | Grundlage | Stand Saalekreis | Was noch zu tun ist |
+|---|---|---|---|---|
+| 1 | Konzept, sobald der Ausgleich verfehlt wird | § 100 Abs. 3–5 KVG LSA; Aufsicht: spätestens mit dem Haushalt 2027 | offen: geplant mit dem Haushalt 2028 | Konzept mit dem nächsten Haushalt, Eckpunkte vorher |
+| 2 | Ausgleichsjahr, spätestens im 5. Jahr nach dem Finanzplanungszeitraum | § 100 Abs. 3 KVG LSA; MI-Hinweise Nr. 1.2 | offen | ein Jahr und ein Pfad (Ziel: 2032) |
+| 3 | Maßnahmen je Produkt mit Betrag und Jahr | § 100 Abs. 6 KVG LSA; MI-Hinweise Nr. 1.3, 2 | offen | Maßnahmenliste bis zum Ausgleichsjahr |
+| 4 | Beschluss durch den Kreistag, nicht delegierbar | MI-Hinweise Nr. 1.3 | offen | Beschluss mit der Haushaltssatzung |
+| 5 | Aufgaben- und Produktkritik, auch bei Pflichtaufgaben | MI-Hinweise Nr. 2.1, 2.2 | teilweise | Kritik der großen Produkte mit Standard und Kosten |
+| 6 | Personal nach Bedarf (Organisationsuntersuchung) | MI-Hinweise Nr. 2.2.1.1; Aufsicht befürwortet | teilweise: Untersuchung vorgesehen | Ergebnis mit Stellenziel je Jahr |
+| 7 | Entgelte vor Umlage und Steuern | § 99 Abs. 2 KVG LSA; MI-Hinweise Nr. 2.2.2 | nicht veröffentlicht | Prüfung der Entgelte und Kostendeckung |
+| 8 | Kosten- und Leistungsrechnung, Kennzahlen je Produkt | § 4 Abs. 2, § 20 KomHVO; Landesrechnungshof | teilweise | KLR für die großen Produkte, Vergleich mit anderen Kreisen |
+| 9 | Kreistag mehrmals im Jahr unterrichten, Umsetzungsbericht | § 26 KomHVO; MI-Hinweise Nr. 2 | offen | Berichtstermine und Schwelle per Beschluss |
+| 10 | Zeitnahe Jahresabschlüsse | §§ 118, 120 KVG LSA; Landesrechnungshof | weitgehend: 2025 aufgestellt, Beschluss Anfang 2027 erwartet | Abschluss 2025 beschließen |
+
+**Lesart.** Grün heißt erfüllt oder weitgehend erfüllt, gelb begonnen oder teilweise, rot noch offen. Die Einstufung beruht auf den öffentlichen Unterlagen [E]; was die Verwaltung intern hat, kann abweichen. Den Haushalt 2026 hat die Aufsicht ohne Auflagen genehmigt, auch weil die Abschlüsse bisher besser ausfielen als geplant.[^m2]
+
+[^m1]: § 100 Abs. 3–6 KVG LSA; §§ 4, 20, 26 KomHVO LSA; §§ 118, 120 KVG LSA; MI-Hinweise HKK, MBl. LSA 2024 S. 764, geänd. 2026 S. 183, Nr. 1.2–2.2.2; HH2027_T1 S. 14, 22, 47, 306. Einstufung [E].
+[^m2]: LVwA_GEN_HH2026 S. 3–4.
 
 ## 1. Zeitreihe
 
@@ -55,14 +77,7 @@ Die Abwägung zum Haushalt 2027 stützt sich auf die Rechtsprechung von Bundesve
 
 Die Gemeinden planen deutlich vorsichtiger, als es dann kommt. Für 2025 planten 8 von 19 einen positiven Saldo, tatsächlich waren es 13; nur in einem Fall war der Plan besser als das Ergebnis.[^q8] Schreibt man ihre Pläne für 2027 fort, wäre die Grenze 2030 schon ohne Erhöhung überschritten [M]. Dann käme es darauf an, ob das „durch die Festsetzung“ geschieht; ein Gericht hat das bisher nicht ausgelegt.
 
-## 5. Fragen an die Verwaltung
-
-1. Mit welchem Satzpfad rechnet die Finanzplanung 2028 bis 2030, und wie viele Gemeinden lägen damit im Neunjahresfenster unter drei ausgeglichenen Jahren?
-2. Wie wird „durch die Festsetzung“ ausgelegt, wenn Gemeinden die Grenze schon ohne Erhöhung reißen würden?
-3. Ist nach Auffassung der Aufsicht jede Erhöhung gegenüber dem Vorjahr genehmigungspflichtig oder nur eine im laufenden Jahr?
-4. Welche eigenen Einsparungen will der Kreis als „ausgeschöpft“ nachweisen, bevor er erhöht?
-
-## 6. Quellen
+## 5. Quellen
 
 Gesetze: KVG LSA § 99 (gültig ab 08.07.2025); FAG LSA §§ 19–21, 24 (Neufassung 20.03.2024). Rechtsprechung: OVG LSA 4 L 30/21 und 4 L 98/21 (22.11.2022), 4 L 236/23.Z (06.05.2024); BVerwG 8 C 29.20 (27.09.2021), 8 B 8/23 (20.09.2023); LVerfG LSA LVG 6/23 (21.01.2025), LVG 17/24 (19.08.2025); nur über Zitate: BVerwG 10 C 6.18, 8 C 1.12, 10 C 13.14 ◇. Aufsicht: Genehmigung des Landesverwaltungsamts zum Haushalt 2026; Pressemitteilungen 22/2026 und 78/2026, Mitteilung vom 12.05.2026. Haushalt: HH2027_ANL3 mit Anhängen 1 und 2; Abwägungen zu den Haushalten 2020 bis 2026.
 
@@ -106,4 +121,4 @@ Dieser Teil belegt die rechtlichen Aussagen des Kapitels im Einzelnen.
 [^q20]: LVerfG LSA, LVG 17/24, Rn. 27.
 [^q21]: LVwA, Genehmigung HH 2026, S. 2–3, 7.
 [^q22]: LVwA, PM 22/2026, PM 78/2026; Mitteilung vom 12.05.2026.
-[^1]: Wert eines Punkts je Jahr wie in Teil 6 (Einnahmen wie bisher): 2028 2,56, 2029 2,66, 2030 3,02, 2031 3,14, 2032 3,26 Mio. EUR.
+[^1]: Wert eines Punkts je Jahr wie in A-5.3 (Einnahmen wie bisher): 2028 2,56, 2029 2,66, 2030 3,02, 2031 3,14, 2032 3,26 Mio. EUR.

@@ -197,20 +197,20 @@ def prognose_2025():
     return out
 
 
-def g2(ek_plan, ek_korr, ek_pfad_ziel):
+def g2(ek_plan, ek_korr, ek_gedaempft):
     jahre = list(range(2025, 2033))
     svg = g.Svg("Ohne Gegensteuern ist das Eigenkapital 2029 oder 2030 aufgezehrt",
                 "Linien Eigenkapital Ende 2025–2032: Plan HH 2027 (ab 2031 fortgeschrieben), Realszenario nach Ist-Trend, "
-                "Orientierungspfad bis 2032; Nulllinie = Überschuldung.", 760, 400)
+                "gedämpftes Wachstum 2,0 % ab 2028 mit gestufter Kreisumlage; Nulllinie = Überschuldung.", 760, 400)
     x, y = g.linien(svg, [
-        dict(name="Orientierungspfad", werte=ek_pfad_ziel, farbe=g.GUT, strich=g.STRICH_PLAN, beschriftung="letzter"),
+        dict(name="2,0 %", werte=ek_gedaempft, farbe=g.GUT, strich=g.STRICH_PLAN, beschriftung="letzter"),
         dict(name="Plan", werte=ek_plan, farbe=g.IST, strich=g.STRICH_PLAN, hohl=True, beschriftung="letzter"),
         dict(name="Realszenario", werte=ek_korr, farbe=g.SCHLECHT, strich=g.STRICH_PLAN, beschriftung="letzter"),
-    ], jahre, vmin=-360, vmax=200, schritt=80, oben=40, unten=320, links=70, rechts=640)
+    ], jahre, vmin=-360, vmax=200, schritt=80, oben=40, unten=320, links=70, rechts=640, nk=0)
     svg.linie(70, y(0), 640, y(0), g.TEXT, 1.5)
     svg.text(76, y(0) + 15, "Überschuldung unter 0", 11, g.TEXT)
-    svg.text(x(2025), y(ek_plan[2025]) - 10, g.de(ek_plan[2025]), 11.5, g.TEXT, "middle", 600)
-    g.legende(svg, 70, 352, [("Orientierungspfad (Fehlbetrag bis 2032 auf 0)", g.GUT, "linie_plan"),
+    svg.text(x(2025), y(ek_plan[2025]) - 10, g.de(ek_plan[2025], 0), 11.5, g.TEXT, "middle", 600)
+    g.legende(svg, 70, 352, [("gedämpftes Wachstum 2,0 % ab 2028", g.GUT, "linie_plan"),
                              ("Plan HH 2027", g.IST, "linie_plan"), ("Realszenario (ohne Maßnahmen)", g.SCHLECHT, "linie_plan")])
     svg.quelle("Quelle: Eigenkapital Ende 2025 HH2027_T1 S. 22 abzüglich Haushaltsreste S. 92; Ergebnisse Plan S. 120,",
                "ab 2031 und Realszenario Modellrechnung [M].")
@@ -219,7 +219,7 @@ def g2(ek_plan, ek_korr, ek_pfad_ziel):
 
 # ------------------------------------------------------------------ Teil 2
 def g4(ziele):
-    svg = g.Svg("Bei allen drei Zielen ist der Abstand heute groß",
+    svg = g.Svg("Ohne Gegensteuern werden Ausgleich und Eigenkapital weit verfehlt",
                 "Tafel: je Ziel Prüfgröße, Wert heute, Plan und Realszenario 2032, Zielwert 2032; "
                 "vierte Zeile schwächer: Nebenziel Kassenkredite.", 760, 260)
     kopf = ["Ziel", "Ausgangswert", "Plan 2032", "Realszenario 2032", "Ziel 2032"]
@@ -261,6 +261,9 @@ def main():
     ek_plan, ek_korr = ek_pfad(sz["B0"]), ek_pfad(sz[REAL])
     pfad = {j: sz["B0"][2027] * max(0, 2032 - j) / 5 for j in range(2028, 2033)}
     ek_ziel = ek_pfad({**sz["B0"], **pfad})
+    # Eigenkapital beim gedämpften Wachstum 2,0 % ab 2028 (Modelldaten, Block bei_2_0); bis 2027 wie Plan
+    ek_daempf = {j: v for j, v in ek_plan.items() if j <= 2027}
+    ek_daempf.update({int(j): v for j, v in EZ["beginn"]["2028"]["bei_2_0"]["ek_jahresende"].items()})
     pruefe("EK Plan 2029", nah(ek_plan[2029], 4.5), ek_plan[2029])
     pruefe("EK Plan 2030", nah(ek_plan[2030], -43.5), ek_plan[2030])
     pruefe("EK korr 2029", nah(ek_korr[2029], -29.2), ek_korr[2029])
@@ -342,14 +345,13 @@ def main():
               ergebnis_korrigiert={str(j): round(v, 2) for j, v in sz[REAL].items()},
               eigenkapital_plan={str(j): round(v, 1) for j, v in ek_plan.items()},
               eigenkapital_korrigiert={str(j): round(v, 1) for j, v in ek_korr.items()},
-              eigenkapital_orientierungspfad={str(j): round(v, 1) for j, v in ek_ziel.items()},
-              orientierungspfad={str(j): round(v, 1) for j, v in pfad.items()},
+              eigenkapital_gedaempft_2028={str(j): round(v, 1) for j, v in ek_daempf.items()},
               jahresabschluss_ergebnis={str(j): [round(v, 1), d, s] for j, (v, d, s) in sorted(ja.items())},
               summe_fehlbetraege_2027_2030=round(-sum(erg27[j] for j in range(2027, 2031)), 1),
               kennzeichnung="Plan bis 2030 Fakt (HH2027_T1 S. 120), 2031/2032 und korrigiert Modellrechnung [M]")
     g.speichere(ORD1, "1-00", d2, None, VON)
     # Grafik gehört zur Seite „Problem“ (id 1-00b); Daten bleiben in daten/1-00.json
-    g2(ek_plan, ek_korr, ek_ziel).schreibe(ORD1 / "grafiken" / "1-00b_1.svg")
+    g2(ek_plan, ek_korr, ek_daempf).schreibe(ORD1 / "grafiken" / "1-00b_1.svg")
     rr = json.loads((GA / "0_einleitung" / "6_grundannahmen" / "daten" / "6-01.json").read_text(encoding="utf-8"))[
         "rueckrechnung_trend_2020_2023_auf_2025"]
     pruefe("Rückrechnung 15,6", nah(-rr["summe_fehler_mio"], 15.6), rr["summe_fehler_mio"])

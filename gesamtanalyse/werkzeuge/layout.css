@@ -25,6 +25,8 @@ code{font-family:var(--f-body);font-size:inherit;color:var(--muted)}
 .eyebrow{font-size:8pt;text-transform:uppercase;letter-spacing:.08em;color:var(--muted)}
 .zahl{font-variant-numeric:tabular-nums;font-weight:600}
 table{border-collapse:collapse;width:100%;margin:1mm 0 3mm;font-size:9pt}
+table,figure{break-inside:avoid}
+h2,h3{break-after:avoid}
 th,td{padding:1.2mm 2mm;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
 th{color:var(--muted);font-weight:600}
 figure{margin:2mm 0 0}

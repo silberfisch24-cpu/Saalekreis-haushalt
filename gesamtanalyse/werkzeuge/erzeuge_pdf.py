@@ -36,8 +36,6 @@ GA = REPO / "gesamtanalyse"
 WZ = Path(__file__).resolve().parent
 AUSGABE = GA / "F_gesamtdokument" / "muster"
 STAND = "Datenstand HH 2027 (beschlossen, BV 062/2026)"
-LEITSATZ = ("Wir prüfen, ob und wie der Landkreis Saalekreis durch eine Konsolidierung in den Haushaltsjahren 2028 bis 2032 "
-            "finanziell eigenständig handlungsfähig bleibt. Grundlage sind die Haushaltsentwicklung seit 2020 und die bestehenden Risiken.")   # STEUERUNG, Entscheidung 01.01.2027
 LESER = "Entwurf für Landrat, Dezernentinnen und Kreistag"   # Leserkreis jeder Lesefassung (STEUERUNG Abschnitt 8)
 
 # Prüfung interner Begriffe (STEUERUNG Abschnitt 8 Punkt 4, DOKUPRAXIS A3): was der Leser nicht sehen darf, maschinell erkennbar.
@@ -397,11 +395,22 @@ def abschnitt_html(n, v, ordner):
     return f'<div class="quer-abschnitt">{h}</div>' if quer else h
 
 
-def dokument_lesen(pfad, band=None, wegweiser=None, titel_neu=None, vorsatz=""):
+def fn_hoechste(pfad):
+    """Höchste Anmerkungs- und Quellennummer eines Dokuments, z. B. (2, 4) für [^2] und [^q4]."""
+    t = pfad.read_text(encoding="utf-8")
+    n = [int(x) for x in re.findall(r"\[\^(\d+)\]", t)]
+    q = [int(x) for x in re.findall(r"\[\^q(\d+)\]", t)]
+    return max(n, default=0), max(q, default=0)
+
+
+def dokument_lesen(pfad, band=None, wegweiser=None, titel_neu=None, vorsatz="", versatz=(0, 0), fuss_getrennt=False):
     """Ein Kapiteldokument als fortlaufender Lesetext: Titel aus dem Kopf, alle sichtbaren Abschnitte,
     Fußnoten am Ende des Dokuments, „Weitere Details“ weggelassen. titel_neu (Gesamtdruck): Nummer und Titel
     aus gliederung.json statt Kopf, Leitfrage-Zeile entfällt; vorsatz = HTML vor dem Titel."""
     k, rumpf = trenne_kopf(pfad.read_text(encoding="utf-8"))
+    if versatz != (0, 0):   # zweites Dokument auf derselben Seite: Fußnoten weiterzählen (gliederung.json „seite: weiter“)
+        rumpf = re.sub(r"\[\^(\d+)\]", lambda m: f"[^{int(m.group(1)) + versatz[0]}]", rumpf)
+        rumpf = re.sub(r"\[\^q(\d+)\]", lambda m: f"[^q{int(m.group(1)) + versatz[1]}]", rumpf)
     rumpf, noten = fussnoten(rumpf)
     vorspann, ab, _ = teile(rumpf)
     titel = str(k.get("titel") or (re.sub(r"^#\s*", "", vorspann.strip().splitlines()[0]) if vorspann.strip() else pfad.stem))
@@ -429,6 +438,8 @@ def dokument_lesen(pfad, band=None, wegweiser=None, titel_neu=None, vorsatz=""):
     if wegweiser and wegweiser.exists():     # kleiner Wegweiser (Raster, Teil hervorgehoben) am Kopf des Kapitelanfangs
         svg = re.sub(r'\swidth="\d+"\sheight="\d+"', ' width="100%"', wegweiser.read_text(encoding="utf-8"), count=1)
         kopf += f'<div class="wegweiser">{svg}</div>'
+    if fuss_getrennt:
+        return titel, f"{kopf}{status}{inhalt}", fussnoten_html(noten) if noten else ""
     fuss = f'<div class="fuss lesen">{fussnoten_html(noten)}</div>' if noten else ""
     return titel, f'<div class="lesedok">{kopf}{status}{inhalt}{fuss}</div>'
 
@@ -560,35 +571,47 @@ def seiten_gesamt():
     g = json.loads(GLIEDERUNG.read_text(encoding="utf-8"))
     nt = lambda e: (f"{e['nr']} " if e.get("nr") else "") + (e.get("titel") or "")
     seiten, inhalt = [], []
-    leitsatz = ('<div class="lesedok"><div class="kapitelband">Leitsatz</div><h1 class="dok">Leitsatz</h1>'
-                f'<p class="leitsatz">{html.escape(g.get("leitsatz", LEITSATZ))}</p></div>')
-    vorspann = [leitsatz]
-    for e in g.get("vorspann", []):
-        vorspann.append(dokument_lesen(GA / e["datei"], titel_neu=e["titel"])[1])
+    vorspann = [dokument_lesen(GA / e["datei"], titel_neu=e["titel"])[1] for e in g.get("vorspann", [])]
+    offen = [t for t in g["teile"] if not t.get("eintraege")]
+    if offen:     # Teile ohne Inhalt nur als Absatz im Vorspann (Gegenlesen Stufe 2)
+        vorspann.append('<div class="lesedok"><h2>Was noch folgt</h2>' + "".join(
+            f'<p><b>Teil {t["teil"]} – {html.escape(t["titel"])}:</b> {html.escape(t["leitfrage"])} '
+            f'Geplant: {html.escape(", ".join(t.get("folgt", [])))}.</p>' for t in offen) + "</div>")
     seiten.append(f'<section class="seite lesen">{"".join(vorspann)}</section>')
-    inhalt.append(("Leitsatz und Aufbau", []))
+    inhalt.append(("So ist die Analyse aufgebaut", []))
     for t in g["teile"]:
         kopf = f"Teil {t['teil']} – {t['titel']}"
-        punkte = [nt(e) for e in t.get("eintraege", []) if e.get("nr") and "." not in e["nr"]] or t.get("folgt", [])
-        eingang = (f'<section class="seite lesen teileingang"><div class="kapitelband">{html.escape(kopf)}</div>'
-                   f'<h1 class="gross">{html.escape(kopf)}</h1><p class="leitfrage">{html.escape(t["leitfrage"])}</p>'
-                   f'<ol class="inhalt">' + "".join(f"<li>{html.escape(x)}</li>" for x in punkte) + "</ol>"
-                   + ('' if t.get("eintraege") else '<p class="platz">Folgt.</p>')
-                   + (f'<p class="ueberleitung">{html.escape(t["ueberleitung"])}</p>' if t.get("ueberleitung") else "")
-                   + "</section>")
-        seiten.append(eingang)
-        inhalt.append((kopf, punkte))
+        punkte = [nt(e) for e in t.get("eintraege", []) if e.get("nr") and "." not in e["nr"]]
+        inhalt.append((kopf, punkte or ["folgt"]))
+        if not t.get("eintraege"):
+            continue
         vorsatz = ""
-        for e in t.get("eintraege", []):
+        teilseiten = []
+        for i, e in enumerate(t["eintraege"]):
+            erste = not teilseiten and not vorsatz
+            leit = (f'<div class="teilkopf"><span>{html.escape(kopf)}</span> · {html.escape(t["leitfrage"])}</div>'
+                    if erste else "")
             band = f"Teil {t['teil']} · {e['nr']}" if e.get("nr") and "." not in e["nr"] else None
             if e.get("datei") is None or not (GA / e["datei"]).exists():   # ohne (vorhandene) Datei: Überschrift vor dem nächsten Eintrag
-                vorsatz = (f'<div class="kapitelband">Teil {t["teil"]} · {html.escape(e["nr"])}</div>'
+                vorsatz = (leit + f'<div class="kapitelband">Teil {t["teil"]} · {html.escape(e["nr"])}</div>'
                            f'<h1>{html.escape(nt(e))}</h1>')
                 continue
             f = GA / e["datei"]
-            _, h = dokument_lesen(f, band=None if vorsatz else band, titel_neu=nt(e), vorsatz=vorsatz)
+            weiter = e.get("seite") == "weiter" and teilseiten and not vorsatz   # kurz: auf derselben Seite wie der Vorgänger
+            vs = tuple(sum(x) for x in zip(*[fn_hoechste(d) for d in teilseiten[-1][2]])) if weiter else (0, 0)
+            _, h, fu = dokument_lesen(f, band=None if (vorsatz or weiter) else band, titel_neu=nt(e),
+                                      vorsatz=vorsatz or leit, versatz=vs, fuss_getrennt=True)
             vorsatz = ""
-            seiten.append(f'<section class="seite lesen">{h}</section>')
+            if weiter:
+                alt = teilseiten[-1]
+                teilseiten[-1] = (alt[0] + '<div class="gleiche-seite">' + h + "</div>", alt[1] + fu, alt[2] + [f])
+            else:
+                teilseiten.append((h, fu, [f]))
+        if t.get("ueberleitung") and teilseiten:     # Überleitung am Ende des Teils
+            h, fu, fs = teilseiten[-1]
+            teilseiten[-1] = (h + f'<p class="ueberleitung">{html.escape(t["ueberleitung"])}</p>', fu, fs)
+        seiten += [f'<section class="seite lesen"><div class="lesedok">{h}'
+                   + (f'<div class="fuss lesen">{fu}</div>' if fu else "") + "</div></section>" for h, fu, _ in teilseiten]
     for e in g.get("anhaenge", []):
         f = GA / e["datei"]
         _, h = dokument_lesen(f, band=e["nr"] or "Anhang", titel_neu=nt(e))
@@ -601,8 +624,8 @@ def seiten_gesamt():
     titelseite = f"""<section class="seite titelseite">
 <div class="eyebrow">Landkreis Saalekreis · Haushaltskonsolidierung 2028–2032</div>
 <h1 class="gross">Gesamtanalyse Haushaltskonsolidierung</h1>
-<div class="untertitel">Lesefassung, Entwurf, Stand {stand} Uhr · Teil A und B, Teil C und D als Struktur · {STAND}</div>
-<h2>Inhalt</h2><ol class="inhalt">{verz}</ol>
+<div class="untertitel">Lesefassung, Entwurf, Stand {stand} Uhr · Teil A und B, Teil C und D folgen · {STAND}</div>
+<h2>Inhalt</h2><ol class="inhalt kompakt">{verz}</ol>
 <div class="muster-hinweis">{LESER}</div>
 </section>"""
     return [titelseite] + seiten

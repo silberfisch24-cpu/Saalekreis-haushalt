@@ -13,6 +13,6 @@ Welche Möglichkeiten der Landkreis bei einem Produkt hat und wie stark er den K
 
 ## Worum es geht
 
-Ohne Maßnahmen wächst der Zuschussbedarf der Teilhaushalte 01–09 um rund 6 % im Jahr (erwartetes Wachstum). Damit alle drei Ziele erreicht werden, darf er ab 2028 höchstens um 2,0 % im Jahr wachsen (gedämpftes Wachstum); jede Maßnahme ist ein Teil dieser Dämpfung und zählt nur einmal [M]. Die folgenden Abschnitte legen fest, was als Einsparung zählt, was sich anderswo bewährt hat und mit welchen Annahmen bis 2032 gerechnet wird.
+Jede Maßnahme ist ein Teil der Dämpfung von rund 6 % auf 2,0 % im Jahr und zählt nur einmal [M]. Die folgenden Abschnitte legen fest, was als Einsparung zählt, was sich anderswo bewährt hat und mit welchen Annahmen bis 2032 gerechnet wird.
 
 [^1]: Einstufung nach Rechtsbindung und Kostenart [E]. Wo ein Kapitel einen begründeten eigenen Wert hat, etwa aus einem Vergleich mit anderen Kreisen, geht dieser der Regel vor.

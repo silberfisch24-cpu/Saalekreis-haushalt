@@ -108,9 +108,9 @@ FN = {'Plan (Finanzplanung)': 'Finanzplanung', 'Realszenario': 'Realszenario',
       'Realszenario + Fortführung': 'mit Fortführung politischer Leistungen', 'ungünstig': 'dazu alle Risiken von außen'}
 GR = {'A': 'Im Realszenario enthalten', 'E': 'Risiken von außen', 'P': 'Politische Risiken'}
 sp = lambda lo, hi: de(hi) if abs(lo - hi) < 0.05 else f'{de(lo)}–{de(hi)}'
-L = ['---', 'id: AH-C', 'teil: AH', 'titel: Anhang C – Zusätzliche Risiken bis 2032', 'dient: C-RIS', 'status: vorläufig abgeschlossen', '---', '',
-     '# Anhang C – Zusätzliche Risiken bis 2032', '',
-     'Der Anhang belegt die Zahlen von Teil C für Leser, die nachrechnen wollen. Jeder Abschnitt beginnt mit seiner Frage und seinem Ergebnis. Beträge in Mio. EUR im Preisstand des jeweiligen Jahres; „Wirkung“ heißt Mehrbelastung des Jahresergebnisses.', '',
+L = ['---', 'id: AH-C', 'teil: AH', 'titel: Anhang B-2 – Zusätzliche Risiken bis 2032', 'dient: C-RIS', 'status: vorläufig abgeschlossen', '---', '',
+     '# Anhang B-2 – Zusätzliche Risiken bis 2032', '',
+     'Der Anhang belegt die Zahlen von B-2 für Leser, die nachrechnen wollen. Jeder Abschnitt beginnt mit seiner Frage und seinem Ergebnis. Beträge in Mio. EUR im Preisstand des jeweiligen Jahres; „Wirkung“ heißt Mehrbelastung des Jahresergebnisses.', '',
      '## 1 Fehlbetrag, Eigenkapital und Kassenkredit je Fall', '',
      'Wie entwickeln sich die vier Fälle bis 2032? In jedem Fall ist das Eigenkapital spätestens Ende 2030 aufgebraucht; der Kassenkredit steigt bis 2032 auf 184 bis ' + f'{D["kassenkredit_je_fall"]["ungünstig"]["2032"]:.0f}' + ' Mio. EUR.', '',
      '| Fehlbetrag | Ansatz 2026 | Plan 2027 | ' + ' | '.join(map(str, J)) + ' | Summe 2028–2032 |', '|---|' + '---:|' * 8]
@@ -142,20 +142,20 @@ L += ['', 'Plan 2031/2032 fortgeschrieben; Anteil im Plan = wie viel vom Anstieg
       '| Landeszuweisungen | 2020 | 2021 | 2022 | 2023 | 2024 | 2025 | Plan 2027 | Realszenario 2032 |', '|---|' + '---:|' * 8,
       '| Auftragskostenpauschale und Ergänzungszuweisungen | ' + ' | '.join(de(LZ['ist'][str(j)]['wert']) for j in range(2020, 2026))
       + f' | {de(LZ["trend"]["plan_2027"])} | {de(LZ["trend"]["wert_2032"])} |', '',
-      'Kommen die Sprünge so oft wie bisher, bleibt der Fehlbetrag 2032 etwa gleich; nur das Eigenkapital der Zwischenjahre verschiebt sich. Bleibt bis 2032 einer dieser Sprünge aus, fehlen 2032 '
-      + f'{de(-LZ["risiko_ein_sprung_bleibt_aus"]["kleiner Sprung"]["mit_zins_2032"])} bis {de(-LZ["risiko_ein_sprung_bleibt_aus"]["großer Sprung"]["mit_zins_2032"])} Mio. EUR mit Zins (untere Spanne des Risikos „Land erhöht nicht wie bisher“). Bleibt die Erhöhung ganz aus, ist das die obere Spanne.', '',
+      'Kommen die Sprünge so oft wie bisher, bleibt der Fehlbetrag 2032 etwa gleich; nur das Eigenkapital der Zwischenjahre verschiebt sich. Bleibt bis 2032 ein Sprung aus, fehlen 2032 rund '
+      + f'{-LZ["risiko_ein_sprung_bleibt_aus"]["kleiner Sprung"]["mit_zins_2032"]:.0f} Mio. EUR mit Zins; das ist die untere Spanne des Risikos „Land erhöht nicht wie bisher“. Bleibt die Erhöhung ganz aus, ist das die obere Spanne (bis rund 19 ohne Zins).[^q11]', '',
       '## 2 Risikoregister {.quer}', '',
       'Welche Risiken gibt es, wie wahrscheinlich sind sie und wer entscheidet? Die Tabelle nennt alle ' + f'{len(REG)}' + ' Risiken, in drei Gruppen. Was schon im Realszenario steckt, zählt außerhalb nicht noch einmal.', '',
       '**Wahrscheinlichkeit:** hoch = schon eingetreten, seit mindestens fünf Jahren stabil oder vom Kreistag in gleicher Lage schon so entschieden; mittel = Ursache belegt, Eintritt hängt von Dritten ab (Land, Bund, Tarifparteien, Gemeinden, Beteiligungen); niedrig = nur wenn mehrere ungünstige Umstände zusammenkommen.', '',
-      '| Nr. | Risiko | im Realszenario | Wahrscheinlichkeit | Wirkung 2032 | Summe 2028–2032 | Wer entscheidet wann? |', '|---|---|---|---|---:|---:|---|']
+      '| Risiko | im Realszenario | Wahrscheinlichkeit | Wirkung 2032 | Summe 2028–2032 | Wer entscheidet wann? |', '|---|---|---|---:|---:|---|']
 for g in 'AEP':
-    L.append(f'| | **{GR[g]}** | | | | | |')
+    L.append(f'| **{GR[g]}** | | | | | |')
     for r in [x for x in REG if x['gruppe'] == g]:
         lo, hi = float(r['unten_2032']), float(r['oben_2032'])
         w = sp(lo, hi) if (lo or hi) else ('2029: 10,0 einmalig' if r['id'] == 'E7' else 'ohne Betrag')
         s = sp(float(r['summe_2028_2032_unten']), float(r['summe_2028_2032_oben'])) if float(r['summe_2028_2032_oben']) else '–'
-        L.append(f'| {r["id"]} | {r["risiko"]} | {r["im_realszenario"]} | {r["wahrscheinlichkeit"]} | {w} | {s} | {r["entscheidung"] or "–"} |')
-L += ['', 'Untere Werte: belegte Mindestwirkung bzw. Beendigung der Leistung; obere Werte: voller Eintritt bzw. Fortführung. Die Gruppe „im Realszenario“ zerlegt den Abstand Realszenario minus Plan 2032 von ' + f'{de(real - plan)} Mio. EUR ({de(real)} − {de(plan)}). ' + 'Die Deckungsmittel (A5) sind 2028 eine Belastung, ab 2029 eine Entlastung (Leuna ab 2030, Landeszuweisungen nach Trend). Klinikum: Der Ausfall des Darlehens (E7) und der Verlustausgleich (P3) sind zwei verschiedene Risiken; gleicht der Kreis die Verluste aus, fällt das Darlehen nicht aus, deshalb zählt im ungünstigen Fall nur der Verlustausgleich.', '',
+        L.append(f'| {r["risiko"]} | {r["im_realszenario"]} | {r["wahrscheinlichkeit"]} | {w} | {s} | {r["entscheidung"] or "–"} |')
+L += ['', 'Untere Werte: belegte Mindestwirkung bzw. Beendigung der Leistung; obere Werte: voller Eintritt bzw. Fortführung. Die Gruppe „im Realszenario“ zerlegt den Abstand Realszenario minus Plan 2032 von ' + f'{de(real - plan)} Mio. EUR ({de(real)} − {de(plan)}). ' + 'Die Deckungsmittel (Kreisumlage und Landeszuweisungen) sind 2028 eine Belastung, ab 2029 eine Entlastung (Leuna ab 2030, Landeszuweisungen nach Trend). Klinikum: Der Ausfall des Darlehens und der Verlustausgleich sind zwei verschiedene Risiken; gleicht der Kreis die Verluste aus, fällt das Darlehen nicht aus, deshalb zählt im ungünstigen Fall nur der Verlustausgleich.', '',
       '## 3 Verlauf je Risiko 2028–2032', '',
       'Wie wächst jedes Risiko bis 2032? Die Tabelle zeigt die Mehrbelastung des Jahresergebnisses gegenüber dem Plan (Realszenario) bzw. gegenüber dem Realszenario (übrige Gruppen), jeweils den oberen Wert, ohne Zins. Negative Werte sind Entlastungen.', '',
       '![Die Risiken von außen wachsen bis 2032 am stärksten, vor allem durch das Land](../C_risiken_szenarien/grafiken/AH-C_2.svg)', '',
@@ -164,19 +164,19 @@ for g in 'AEP':
     rs = [r for r in REG if r['gruppe'] == g and any(float(r[f'oben_{j}']) for j in J)]
     L.append(f'| **{GR[g]}** | ' + ' | '.join('**' + de(sum(float(r[f"oben_{j}"]) for r in rs if not (g == 'E' and r['id'] == 'E7'))) + '**' for j in J) + ' |')
     for r in rs:
-        L.append(f'| {r["id"]} {r["risiko"]} | ' + ' | '.join(de(float(r[f"oben_{j}"])) for j in J) + ' |')
-L += ['', 'Lesehilfe: Die übrigen Bereiche (A4) liegen 2028/29 am weitesten über dem Plan und nähern sich danach, weil der Plan ab 2030 wieder mehr Erhaltung ansetzt. Die Summe der Risiken von außen ist ohne den einmaligen Darlehensausfall 2029 (E7) gebildet.']
+        L.append(f'| {r["risiko"]} | ' + ' | '.join(de(float(r[f"oben_{j}"])) for j in J) + ' |')
+L += ['', 'Lesehilfe: Die übrigen Bereiche liegen 2028/29 am weitesten über dem Plan und nähern sich danach, weil der Plan ab 2030 wieder mehr Erhaltung ansetzt. Die Summe der Risiken von außen ist ohne den einmaligen Darlehensausfall des Klinikums 2029 gebildet.']
 L += ['', 'Umstände und Rechenweg je Risiko:', '']
 for r in REG:
-    L.append(f'- **{r["id"]} {r["risiko"]}** ({r["wahrscheinlichkeit"]}): {r["umstaende"]}')
+    L.append(f'- **{r["risiko"]}** ({r["wahrscheinlichkeit"]}): {r["umstaende"]}')
 L += ['', 'Zusätzliche Fehlbeträge der Risiken von außen und der politischen Risiken werden als Kassenkredit mit 3 % verzinst. Wirkung auf Lücke 2032 und Eigenkapital je Risiko:', '',
-      '| Nr. | Lücke 2032 | Eigenkapital Ende 2032 |', '|---|---:|---:|']
+      '| Risiko | Lücke 2032 | Eigenkapital Ende 2032 |', '|---|---:|---:|']
 ZINS = 0.03
 for r in [x for x in REG if x['gruppe'] in 'PE']:
     kum, z = 0.0, {}
     for j in J:
         z[j] = float(r[f'oben_{j}']) + kum * ZINS; kum += z[j]
-    L.append(f'| {r["id"]} | {de(z[2032]) if kum else "ohne Betrag"} | {de(-kum) if kum else "ohne Betrag"} |')
+    L.append(f'| {r["risiko"]} | {de(z[2032]) if kum else "ohne Betrag"} | {de(-kum) if kum else "ohne Betrag"} |')
 GP = D['gegenprobe_werterhaltung']
 L += ['', '## 4 Warum die Risiken nicht doppelt zählen', '',
       'Steckt ein Risiko schon im Plan oder im Realszenario? 2026 und 2027 sind Plan und Realszenario gleich (Fehlbetrag 38,1 bzw. 35,0 Mio. EUR); alle Risiken wirken erst ab 2028. Drei Punkte könnten doppelt wirken, tun es aber nicht:', '',
@@ -189,41 +189,43 @@ L += ['', '## 4 Warum die Risiken nicht doppelt zählen', '',
       '- **Gesetz:** Das Finanzausgleichsgesetz beziffert die Finanzausgleichsmasse und die Auftragskostenpauschale nur bis 2026; für die Jahre danach ist die Ausstattung rechtzeitig zu ermitteln und anzupassen (§ 2 Abs. 3 FAG LSA). Die Finanzplanung des Landes 2025–2029 rechnet mit einer gleichbleibenden Masse.',
       '- **Haushalt 2027 des Kreises:** Für 2027/2028 ist zunächst ein Übergangsgesetz vorgesehen. Der Plan 2027 beruht auf vorläufigen Zahlen des Statistischen Landesamts vom 28.09.2026, gerechnet mit der Masse 2026.',
       '- **Gutachten zur Neuordnung (Endfassung August 2026):** Rechenweg, Gesamtbetrag und Verteilung der Auftragskostenpauschale bleiben; ihre Höhe folgt dem fortgeschriebenen Bedarf. Als andere Wege nennt das Gutachten einen Festbetrag, mit dem Risiko, Preissteigerungen zu vernachlässigen, oder einen Preisindex. Die besonderen Ergänzungszuweisungen für Jugendhilfe und Schülerbeförderung sollen bleiben. Der Anteil der Landkreise an der Schlüsselmasse sinkt um 2,7 Prozentpunkte; der Saalekreis gehört bei den Schlüsselzuweisungen zu den Kreisen mit den höchsten Verlusten, vor allem wegen seiner niedrigen SGB-II-Quote. Der Übergang dauert zwei Jahre, im ersten gilt altes und neues Recht je zur Hälfte.',
-      '- **Einordnung [E]:** Das Realszenario lässt Pauschale und Ergänzungszuweisungen weiter steigen, gleichmäßig mit rund 4 Mio. EUR im Jahr, weil der Zeitpunkt der nächsten Erhöhung offen ist. Das folgt der empfohlenen Methode; tatsächlich erhöhte das Land bisher in Sprüngen. Offen bleibt, ob und wann das Land den Bedarf fortschreibt (E9). Bei der Schlüsselzuweisung spricht das Gutachten eher für weniger (E6); einen Betrag für den Saalekreis nennt es nicht.', '',
+      '- **Einordnung [E]:** Das Realszenario lässt Pauschale und Ergänzungszuweisungen weiter steigen, gleichmäßig mit rund 4 Mio. EUR im Jahr, weil der Zeitpunkt der nächsten Erhöhung offen ist. Das folgt der empfohlenen Methode; tatsächlich erhöhte das Land bisher in Sprüngen. Offen bleibt, ob und wann das Land den Bedarf fortschreibt (Risiko „Land erhöht nicht wie bisher“). Bei der Schlüsselzuweisung spricht das Gutachten eher für weniger (Risiko „Schlüsselzuweisung“); einen Betrag für den Saalekreis nennt es nicht.', '',
       '## 6 Quellen', '',
       '- Haushalt 2027 Teil I: S. 9, 19, 37, 51, 64, 65–68, 79–86, 92–96, 120–122, 626, 765, 767; Teil II Wirtschaftspläne: Klinikum S. 79, 80, 87.',
       '- Haushalte und Jahresergebnisse 2018–2026 (Unterhaltsvorschuss Konto 421299, Werterhaltung, Kreisumlage).',
-      '- Modellrechnung der Haushaltsszenarien (Plan und Realszenario, Varianten Leuna und Gemeinden), Kassenkredit und Zinsen je Jahr (Anhang 3, Abschnitt E).',
-      '- Liste der geförderten Projekte (Anhang V); Genehmigungen des Landesverwaltungsamts 2021–2026; §§ 99, 100, 110 KVG LSA; § 13a SGB VIII.', '',
+      '- Modellrechnung der Haushaltsszenarien (Plan und Realszenario, Varianten Leuna und Gemeinden), Kassenkredit und Zinsen je Jahr (Anhang A-5.3, Abschnitt E).',
+      '- Liste der geförderten Projekte (Anhang B-3); Genehmigungen des Landesverwaltungsamts 2021–2026; §§ 99, 100, 110 KVG LSA; § 13a SGB VIII.', '',
       '## 7 Befristete Stellen, Entfristung und Förderprojekte', '',
       'Sind befristete Stellen ein Risiko? Nur soweit Förderung wegfällt: Der mögliche Zuwachs an Dauerstellen steckt schon im Realszenario.', '',
       '| Weiche Stellen im Plan 2027 | Stellen | Frist endet | Kosten 2032 brutto | Förderung, die wegfallen kann |',
       '|---|---:|---|---:|---:|',
       '| befristet, aus dem Haushalt | 37,5 | 27,0 Stellen 2027, Rest bis 2030 | 4,0 | – |',
       '| Musikschullehrkräfte (seit 2025 statt Honoraren) | 15,5 | 31.12.2027 | 1,4 | keine (Landesförderung rund 0,59 läuft weiter) |',
-      '| Projektstellen | 15,8 | 14,5 Stellen 2027/2028 | 1,7 | 1,3 (Förderanteil, im politischen Risiko P2) |',
+      '| Projektstellen | 15,8 | 14,5 Stellen 2027/2028 | 1,7 | 1,3 (Förderanteil, politisches Risiko „übrige Förderprojekte“) |',
       '| **zusammen** | **68,8** | | **7,1** | **1,3** |', '',
       'Kosten je besetzter Stelle 83,9 TEUR (Ist 2025) × 1,035 je Jahr = 106,7 TEUR 2032; Musikschule nach dem Querschnitt Personal (1,15 Mio. EUR 2027). Nach Abzug beider Förderungen bleiben 5,2 Mio. EUR.[^q4]', '',
       '**Bisherige Praxis [F]:** Die befristeten, aus dem Haushalt bezahlten Stellen stiegen von 27,5 (2022) auf 53,0 (2027, mit Musikschule), die Projektstellen sanken von 24,1 auf 15,8. Entfristet wurden 2022 14,55, 2024 12, 2025 11 und 2026 7 Stellen. Von den Stellen, deren Frist 2024 bis 2026 endete (57,8), standen 38,8 im Folgeplan wieder, also zwei von drei.[^q4] Nach Förderende weitergeführt wurden die Schulsozialarbeit (Kreistag 2022 und 2024) und die Psychiatriekoordination (Dauerstelle ab 2027).', '',
-      '**Abgrenzung ohne Doppelzählung [R]:** Alle weichen Stellen stehen im Plan 2027, von dem das Realszenario ausgeht; ihr Fortbestand und weiterer Stellenaufbau wie 2020–2025 sind im Personaltrend (A1) enthalten. Zusätzlich zählt nur, was an Förderung wegfällt, wenn die Aufgabe bleibt: die Projektstellen des Kreises im politischen Risiko P2, die Schulsozialarbeit der Träger in P1. Läuft keine weiche Stelle aus, entfällt allerdings ein Teil der Personalmaßnahme in Teil D (Querschnitt Personal: Hälfte der weichen Stellen auslaufen lassen, 26 Stellen, rund 2,8 Mio. EUR 2032). Das ist ein Risiko für die Maßnahme, nicht für die Lücke.', '',
+      '**Abgrenzung ohne Doppelzählung [R]:** Alle weichen Stellen stehen im Plan 2027, von dem das Realszenario ausgeht; ihr Fortbestand und weiterer Stellenaufbau wie 2020–2025 sind im Personaltrend enthalten. Zusätzlich zählt nur, was an Förderung wegfällt, wenn die Aufgabe bleibt: die Projektstellen des Kreises und die Schulsozialarbeit der Träger, beide als politisches Risiko. Läuft keine weiche Stelle aus, entfällt allerdings ein Teil der Personalmaßnahme in Teil C (Personal: Hälfte der weichen Stellen auslaufen lassen, 26 Stellen, rund 2,8 Mio. EUR 2032). Das ist ein Risiko für die Maßnahme, nicht für die Lücke.', '',
+      '**Was daraus für die Planung folgt [E]:** Ein Fristende ist keine Einsparung. Zwei von drei befristeten Stellen blieben bisher; die Planung rechnet deshalb besser mit ihrem Fortbestand und legt Fortführungen nach Förderende dem Kreistag früh zur Entscheidung vor.', '',
       '**Vollständigkeit der Förderprogramme:** Der Pakt für den Öffentlichen Gesundheitsdienst ist ausgelaufen; die Stellen laufen weiter, der Wegfall der Erträge (Personalbudget 2,7 Mio. EUR 2025, 1,8 Mio. EUR Plan 2027) ist im Plan schon enthalten und damit kein offenes Risiko. Die Fachberatung Kita wird dauerhaft gesetzlich erstattet. Offen bleibt nur „Demokratie leben“ (Bundesprogramm bis Ende 2027, 0,5 Stellen, Träger) mit geringem Betrag. Weitere Förderprogramme mit Personal des Kreises enthält der Haushalt 2027 nicht.[^q5]', '',
       '## 8 Rückschau: Risiken in den Vorberichten 2022–2027', '',
       'Hat die Verwaltung Risiken genannt, die hier fehlen? Nein: Alle wiederkehrenden Risiken aus den Vorberichten der Haushalte 2022 bis 2027 stehen im Realszenario oder im Register. Die Tabelle zeigt, was daraus wurde und wo sie stehen. Gelesen wurden die Abschnitte Mittelfristige Finanzplanung und Mehrbedarf/Belastung.[^q6]', '',
-      '| Von der Verwaltung genanntes Risiko | genannt | was daraus wurde [F] | in Teil C |',
+      '| Von der Verwaltung genanntes Risiko | genannt | was daraus wurde [F] | in B-2 |',
       '|---|---|---|---|',
-      '| Tarif: 2 % im Jahr „kaum ausreichend“, Ausgleich über unbesetzte Stellen | 2022–2027 jährlich | Personal lag 2 bis 3 Jahre später 7 bis 17 % über dem Plan | im Realszenario (A1); darüber E2 |',
-      '| Jugend: steigende Fallzahlen und Kosten, 2023 mit 2,0 Mio. EUR Mehrbedarf im Jahr angesetzt | 2023–2027 jährlich | Planansatz Jugendamt 2022–2026 von 41,6 auf 56,3 Mio. EUR, rund 3,7 im Jahr | im Realszenario (A2) |',
-      '| Soziale Leistungen „schwer einschätzbar“ (Bürgergeld, Ukraine, Chancen-Aufenthaltsrecht) | 2023–2027 | jährlich gestiegen, Mehrbedarf SGB II 2023 +1,7 Mio. EUR | im Realszenario (A3); Asyl E5 |',
-      '| Gewerbesteuer Leuna schwankt, wirkt zwei Jahre später auf die Kreisumlage | 2022–2027 jährlich | beide Richtungen: Kreisumlage 2023 −8,3 Mio. EUR, 2025 +69,2 Mio. EUR (Einmaleffekt) | E3 (Rückgang); Anstieg nur als Gegenrisiko |',
-      '| Land finanziert nicht auskömmlich; Sonder-Bundesergänzungszuweisung SGB II „gegen Null“ | 2022–2027 jährlich | Zuweisung SGB II 6,7 → 4,2 Mio. EUR (2022–2024); Finanzausgleich 2026 aber +21,5 Mio. EUR | E6, E8, E9 |',
+      '| Tarif: 2 % im Jahr „kaum ausreichend“, Ausgleich über unbesetzte Stellen | 2022–2027 jährlich | Personal lag 2 bis 3 Jahre später 7 bis 17 % über dem Plan | im Realszenario; darüber höherer Tarif |',
+      '| Jugend: steigende Fallzahlen und Kosten, 2023 mit 2,0 Mio. EUR Mehrbedarf im Jahr angesetzt | 2023–2027 jährlich | Planansatz Jugendamt 2022–2026 von 41,6 auf 56,3 Mio. EUR, rund 3,7 im Jahr | im Realszenario |',
+      '| Soziale Leistungen „schwer einschätzbar“ (Bürgergeld, Ukraine, Chancen-Aufenthaltsrecht) | 2023–2027 | jährlich gestiegen, Mehrbedarf SGB II 2023 +1,7 Mio. EUR | im Realszenario; dazu Asyl |',
+      '| Gewerbesteuer Leuna schwankt, wirkt zwei Jahre später auf die Kreisumlage | 2022–2027 jährlich | beide Richtungen: Kreisumlage 2023 −8,3 Mio. EUR, 2025 +69,2 Mio. EUR (Einmaleffekt) | Leuna bleibt schwach; Anstieg nur als Gegenrisiko |',
+      '| Land finanziert nicht auskömmlich; Sonder-Bundesergänzungszuweisung SGB II „gegen Null“ | 2022–2027 jährlich | Zuweisung SGB II 6,7 → 4,2 Mio. EUR (2022–2024); Finanzausgleich 2026 aber +21,5 Mio. EUR | Schlüsselzuweisung, Kürzung Finanzausgleich, Land erhöht nicht wie bisher |',
       '| Energiepreise | 2023 | Bewirtschaftung 2022–2023 von 6,3 auf 9,0 Mio. EUR | im Trend der übrigen Bereiche |',
       '| ÖPNV, Schülerbeförderung, Deutschlandticket-Preis | 2023–2027 jährlich | Mehrbedarf 2023, 2024 und 2026 je 0,7 bis 2,4 Mio. EUR; Ticketpreis 2027 noch offen | im Trend der übrigen Bereiche |',
-      '| Neue Aufgaben ohne Ausgleich durch das Land | 2022–2027 jährlich | Stellenaufbau und Entfristungen (Abschnitt 7) | im Realszenario (A1); kein eigener Betrag |',
-      '| Klinikum: Kreditrahmen, Investitionszuschüsse | 2022–2027 | Kreditrahmen 2022–2025; Zuschüsse 2024 2,0 (außerplanmäßig) und 2025 (Ist 2,0); 2027 Darlehen 10 Mio. EUR | P3, E7 |',
-      '| Liquidität läuft ins Minus, Kassenkredite | 2022–2027 jährlich | angekündigt für 2024, dann 2028, 2027, jetzt 2028/29; verschoben nur durch die Kreisumlage aus Leuna | im Realszenario (A6); Zins E1 |',
-      '| Kredite für Investitionen nur mit Genehmigung; Straßenbaumittel des Landes nach 2027 „erwartet“ | 2023, 2027 | noch offen | ohne Betrag (Kapitel 4, Teil V V-06) |', '',
+      '| Neue Aufgaben ohne Ausgleich durch das Land | 2022–2027 jährlich | Stellenaufbau und Entfristungen (Abschnitt 7) | im Realszenario; kein eigener Betrag |',
+      '| Klinikum: Kreditrahmen, Investitionszuschüsse | 2022–2027 | Kreditrahmen 2022–2025; Zuschüsse 2024 2,0 (außerplanmäßig) und 2025 (Ist 2,0); 2027 Darlehen 10 Mio. EUR | Verlustausgleich und Darlehen Klinikum |',
+      '| Liquidität läuft ins Minus, Kassenkredite | 2022–2027 jährlich | angekündigt für 2024, dann 2028, 2027, jetzt 2028/29; verschoben nur durch die Kreisumlage aus Leuna | im Realszenario; dazu höherer Zins |',
+      '| Kredite für Investitionen nur mit Genehmigung; Straßenbaumittel des Landes nach 2027 „erwartet“ | 2023, 2027 | noch offen | ohne Betrag (B-3) |', '',
+      '**Was daraus für die Planung folgt [E]:** Die Verwaltung hat die Risiken jedes Jahr früh und zutreffend benannt. Einen Betrag dafür enthielt die Finanzplanung meist nicht; ein Puffer in Höhe der bisherigen Abweichungen würde sie belastbarer machen.', '',
       '![Gegenüber der Finanzplanung zwei bis drei Jahre vorher lagen die Aufwendungen jedes Mal höher](../C_risiken_szenarien/grafiken/AH-C_3.svg)[^q7]', '',
-      '**Treffsicherheit der Finanzplanung [F]:** Verglichen wird die Finanzplanung, die ein bis drei Jahre vorher aufgestellt wurde, mit dem Ist. Die Aufwendungen lagen 3 bis 11 % über dem Plan. Gemessen an der Finanzplanung früherer Jahre lagen die Ergebnisse trotzdem meist besser, wegen Kreisumlage und Schlüsselzuweisungen. Gegen den Haushaltsplan desselben Jahres sieht es anders aus: Dort kam das bessere Ergebnis meist aus weniger Aufwand, nur 2022 und 2024 vor allem aus Mehrerträgen (Abbildung der Jahresabschlüsse in der Einleitung).', '',
+      '**Treffsicherheit der Finanzplanung [F]:** Verglichen wird die Finanzplanung, die ein bis drei Jahre vorher aufgestellt wurde, mit dem Ist. Die Aufwendungen lagen 3 bis 11 % über dem Plan. Gemessen an der Finanzplanung früherer Jahre lagen die Ergebnisse trotzdem meist besser, wegen Kreisumlage und Schlüsselzuweisungen. Gegen den Haushaltsplan desselben Jahres sieht es anders aus: Dort kam das bessere Ergebnis meist aus weniger Aufwand, nur 2022 und 2024 vor allem aus Mehrerträgen.[^q10]', '',
       '| Plan von → Jahr | Aufwendungen Plan / Ist | Kreisumlage und Schlüsselzuweisung Plan / Ist | Ergebnis Plan / Ist | ohne Kreisumlage und Schlüsselzuweisung |',
       '|---|---:|---:|---:|---:|',
       '| 2020 → 2022 | 360,2 / 374,7 | 105,8 / 106,9 | −1,7 / 5,4 | +6,0 |',
@@ -232,15 +234,18 @@ L += ['', '## 4 Warum die Risiken nicht doppelt zählen', '',
       '| 2023 → 2025 | 423,1 / 470,8 | 113,0 / 177,5 | −18,4 / 28,7 | −17,4 |',
       '| 2024 → 2025 | 442,2 / 470,8 | 138,7 / 177,5 | 0,0 / 28,7 | −10,1 |', '',
       'Ohne Kreisumlage und Schlüsselzuweisung lagen die Ergebnisse bis zu 17,4 Mio. EUR schlechter als geplant, zuletzt mit wachsendem Abstand. Das Realszenario setzt ohne Kreisumlage und Schlüsselzuweisung 2028 bis 2030 ' + ', '.join(f'{OHNE_KU[j]:.0f}' for j in (2028, 2029)) + f' und {OHNE_KU[2030]:.0f} Mio. EUR schlechter an als der Plan.[^q7] ' + 'Es liegt damit in der Größe der bisherigen Abweichungen. Es enthält aber Kassenkreditzinsen, die es früher nicht gab, und keine Einnahmen aus Leuna über der Planung der Stadt.', '',
-      '**Folgerung für das Register [R]:** Alle wiederkehrenden Risiken der Vorberichte stehen schon im Realszenario oder im Register. Bestätigt werden die Einstufungen Tarif, Jugend und Kassenkredit (Realszenario) sowie Klinikum (P3 hoch: Stützung 2024, 2025 und 2027). Neu, aber ohne eigenen Betrag: Straßenbaumittel des Landes nach 2027 und die Genehmigung der Investitionskredite; beides wirkt auf Kredite und Zinsen, nicht direkt auf die Lücke. Das größte Gegenrisiko zeigt die Rückschau ebenfalls: Ein neuer Gewerbesteuersprung in Leuna hat 2024 und 2025 jede Planung übertroffen. Er ist nicht planbar und deshalb nicht eingerechnet.', '',
+      '**Was daraus für die Planung folgt [E]:** Die Finanzplanung setzte die Aufwendungen bisher zu niedrig an; besser gedeckt wurde das nur durch Kreisumlage und Schlüsselzuweisungen. Ein Ansatz nach dem Verlauf der Vorjahre, wie im Realszenario, trifft das Ist besser.', '',
+      '**Folgerung für das Register [R]:** Alle wiederkehrenden Risiken der Vorberichte stehen schon im Realszenario oder im Register. Bestätigt werden die Einstufungen Tarif, Jugend und Kassenkredit (Realszenario) sowie den Verlustausgleich des Klinikums (hoch: Stützung 2024, 2025 und 2027). Neu, aber ohne eigenen Betrag: Straßenbaumittel des Landes nach 2027 und die Genehmigung der Investitionskredite; beides wirkt auf Kredite und Zinsen, nicht direkt auf die Lücke. Das größte Gegenrisiko zeigt die Rückschau ebenfalls: Ein neuer Gewerbesteuersprung in Leuna hat 2024 und 2025 jede Planung übertroffen. Er ist nicht planbar und deshalb nicht eingerechnet.', '',
       '[^q1]: Haushalt 2027 Teil I S. 120; Modellrechnung der Haushaltsszenarien',
       '[^q2]: Haushalt 2027 Teil I S. 37, 92, 93, 767',
-      '[^q3]: Anhang V; Haushalt 2027 Teil I Anlage 2, S. 743',
-      '[^q4]: Haushalt 2027 Teil I S. 37, 40, 278–279; Haushalte 2022 S. 36, 2024 S. 33, 269–271, 2025 S. 33, 279–282, 2026 S. 34, 285–287; Querschnitt Personal Vertiefung C',
-      '[^q5]: Haushalt 2027 Teil I S. 37, 65–68, 79–86, 95–96, 278; Liste der geförderten Projekte (Anhang V)',
+      '[^q3]: Anhang B-3; Haushalt 2027 Teil I Anlage 2, S. 743',
+      '[^q4]: Haushalt 2027 Teil I S. 37, 40, 278–279; Haushalte 2022 S. 36, 2024 S. 33, 269–271, 2025 S. 33, 279–282, 2026 S. 34, 285–287; Auswertung Personalkosten',
+      '[^q5]: Haushalt 2027 Teil I S. 37, 65–68, 79–86, 95–96, 278; Liste der geförderten Projekte (Anhang B-3)',
       '[^q8]: Modellrechnung der Haushaltsszenarien (Abschlussrechnung, Landeszuweisungen); Haushalt 2022 (Entwurf) S. 707, 2023 S. 727, 2024 S. 767, 2025 Teil I S. 773, 2026 Teil I S. 769, 2027 Teil I S. 765',
       '[^q6]: Vorberichte Haushalt 2022 S. 73–75; 2023 S. 25–26, 71–74; 2024 (Kurzfassung) S. 26, 30, 81; 2025 Teil I S. 26, 83–84, Nachtrag 2025 S. 7; 2026 Teil I S. 27, 87; 2027 Teil I S. 51, 92–94, 96',
       '[^q7]: Gesamtergebnispläne Haushalt 2020 S. 103, 2023 S. 106, 2024 S. 116, 2026 S. 128, 2027 Teil I S. 120; Kreisumlage (Konto 418200) und Schlüsselzuweisungen (411101, 411107) Haushalt 2020 S. 690, 2023 S. 727, 2024 S. 767, 2025 S. 773, 2027 S. 765; Ist 2025 vorläufig; Modellrechnung der Haushaltsszenarien',
+      '[^q10]: Abbildung der Jahresabschlüsse gegen den Haushaltsplan desselben Jahres: A-1',
+      '[^q11]: Modellrechnung der Haushaltsszenarien (Landeszuweisungen); B-2.1',
       '[^q9]: FAG LSA i. d. F. vom 20.03.2024 (GVBl. LSA S. 34) mit FAG 2025/2026 (GVBl. LSA S. 374), § 2 Abs. 1 und 3, § 4 Abs. 1; Mittelfristige Finanzplanung des Landes 2025–2029 S. 23, 29; Haushalt 2027 Teil I S. 27–28, 91; Hesse, Starke, Lenk: Novellierung des kommunalen Finanzausgleichs in Sachsen-Anhalt, Gutachten im Auftrag des Ministeriums der Finanzen, Endfassung August 2026, S. 2–3, 143–148 (Tabelle 12), 237–240, 245']
 (GA / 'anhang' / 'AH-C_risiken.md').write_text('\n'.join(L) + '\n', encoding='utf-8')
 print('C-RIS: Grafiken C-RIS_1, C-RIS-4_1, AH-C_1–3 und Anhang AH-C geschrieben')

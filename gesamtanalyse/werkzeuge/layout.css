@@ -12,6 +12,7 @@ body{margin:0}
 .seite{break-after:page;display:flex;flex-direction:column;min-height:262mm}
 @page quer{size:A4 landscape}
 .seite.quer{page:quer;min-height:176mm}   /* nur Anhang, Kopf format: quer (R12) */
+.quer-abschnitt{page:quer;break-before:page;break-after:page}   /* nur Anhang, ## Titel {.quer} (R12) */
 .seite:last-child{break-after:auto}
 h1,h2,h3{font-family:var(--f-head);font-weight:600;margin:0}
 h1{font-size:20pt;line-height:1.15;margin:2mm 0 4mm}

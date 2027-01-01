@@ -380,9 +380,19 @@ ANHANG = GA / "anhang"
 
 
 def anhang_klasse(pfad):
-    """Anhangseite im Querformat, wenn der Kopf `format: quer` trägt (nur Anhänge; Hauptteil streng Hochformat, R12)."""
+    """Ganze Anhangdatei quer mit Kopf `format: quer`, einzelne Abschnitte mit `## Titel {.quer}` (nur Anhänge; Hauptteil streng Hochformat, R12)."""
     quer = str(trenne_kopf(pfad.read_text(encoding="utf-8"))[0].get("format", "")).strip().lower() == "quer"
     return "seite lesen quer" if quer else "seite lesen"
+
+
+def abschnitt_html(n, v, ordner):
+    """Ein Abschnitt „## Titel“. {.neue-seite} beginnt eine neue Druckseite; {.quer} setzt nur diesen Abschnitt
+    auf eigene Seiten im Querformat (breite Tabellen im Anhang, R12), danach geht es hoch weiter."""
+    quer = "{.quer}" in n
+    titel = inline(n.replace("{.neue-seite}", "").replace("{.quer}", "").strip())
+    klasse = ' class="neue-seite"' if "{.neue-seite}" in n and not quer else ""
+    h = f"<h2{klasse}>{titel}</h2>{md_html(v, ordner)}"
+    return f'<div class="quer-abschnitt">{h}</div>' if quer else h
 
 
 def dokument_lesen(pfad, band=None, wegweiser=None):
@@ -402,8 +412,7 @@ def dokument_lesen(pfad, band=None, wegweiser=None):
     if m_id and m_id.group(2) != "00":
         titel = f"{m_id.group(1)}.{int(m_id.group(2))} {titel}"
     inhalt = md_html(rest, pfad.parent) + "".join(  # „## Titel {.neue-seite}“ beginnt wie im Kapitelanfang eine neue Druckseite
-        f"<h2{' class=' + chr(34) + 'neue-seite' + chr(34) if n.endswith('{.neue-seite}') else ''}>"
-        f"{inline(n.replace('{.neue-seite}', '').strip())}</h2>{md_html(v, pfad.parent)}" for n, v in ab.items())
+        abschnitt_html(n, v, pfad.parent) for n, v in ab.items())
     kopf = f'<div class="kapitelband">{html.escape(band)}</div><h1>{html.escape(titel)}</h1>' if band else \
         f'<h1 class="dok">{html.escape(titel)}</h1>'
     status = ""

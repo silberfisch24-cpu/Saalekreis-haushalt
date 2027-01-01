@@ -19,7 +19,7 @@ Dieser Anhang belegt Teil V: Zeitreihen, Bilanzwerte, die Rechenwege der Folgela
 | Netto-Belastung aus Anlagen | 5,8 | 5,3 | 5,2 | 5,3 | 5,3 | 5,3 | 5,6 | 6,5 | 7,0 | 7,3 | 7,5 | 7,9 |
 | Zinssaldo (Erträge minus Aufwand) | – | – | – | – | – | – | +1,0 | +0,7 | +0,5 | −1,6 | −2,3 | −2,3 |
 
-2019–2025 Ist, 2026 Ansatz, 2027 Plan, 2028–2030 Finanzplanung HH 2027[^q1]. Zinssaldo vor 2025 nicht erhoben (Kredite und Zinsen der Vorjahre: T10 V3).
+2019–2025 Ist, 2026 Ansatz, 2027 Plan, 2028–2030 Finanzplanung HH 2027[^q1]. Zinssaldo vor 2025 nicht erhoben (Kredite und Zinsen der Vorjahre: eigene Auswertung der Jahresabschlüsse).
 
 ## 2. Kennzahlen und Mengen
 
@@ -75,7 +75,7 @@ Die Tabelle belegt V-02 im Einzelnen. Größen ab 2028 sind eigene Einschätzung
 |---|---|---|---|---|
 | N1 | Werterhaltung Gebäude (11171 u. a.) | 12,3 Mio. EUR 2027, danach 6,6 / 3,9 / 5,3; Einzelmaßnahmen 35 → 10[^q3] | Maßnahmen laufen aus, keine neuen eingeplant | 3–6 Mio. EUR im Jahr |
 | N2 | Unterhalt Kreisstraßen (54211) | Ist 2024 5,1, 2025 10,2; Plan 4,2–5,8 Mio. EUR[^q8] | Plan am unteren Rand; Bedarf nach Straßenzustand nicht ausgewiesen | bis 5 Mio. EUR im Jahr |
-| N3 | Investitionen 2030 (gesamt) | 7,4 Mio. EUR bei 23,9 Mio. EUR Abschreibungen[^q1] | letztes Planjahr als Platzhalter; Ersatz fehlt | Eigenanteil offen |
+| N3 | Investitionen 2030 (gesamt) | 7,4 Mio. EUR bei 23,9 Mio. EUR Abschreibungen[^q1] | letztes Planjahr mit geringem Ansatz; Ersatz der Abschreibungen fehlt | Eigenanteil offen |
 | N4 | Schul-IT Digitalpakt (24321) | Investitionen nur 2026 und 2027 (je 0,9 Mio. EUR, 80 % gefördert); Abschreibung 1,62, Auflösung Sonderposten 0,67 Mio. EUR (2030)[^q9] | IT hält etwa fünf Jahre; Ersatz ab etwa 2029 ohne Förderung nicht geplant | ~1 Mio. EUR im Jahr |
 | N5 | Gesundheitsamt, ÖGD-Pakt (41411, 41431, 41441) | Landeszuweisung 0,89 (2026) → 0,09 Mio. EUR (2027); Personal 3,39 → 2,92 → 3,11 Mio. EUR (2030)[^q10] | Förderung endet, Personal sinkt nur zum Teil; Aufgaben sind übertragene Pflicht | ~0,3 Mio. EUR im Jahr |
 | N6 | Geförderte Projekte Soziales, Jugend, Gesundheit (35172, 36311, 41431 u. a.) | 14 Projekte mit befristeter Förderung, Förderanteil 4,1 Mio. EUR (2027), davon Schulsozialarbeit 2,8 Mio. EUR; Förderende bis 2028 oder offen[^q12] | Plan unterstellt Ende der Leistung mit dem Programm (Schulsozialarbeit 2029: 0); der Kreistag hat Schulsozialarbeit 2022 und 2024 nach Förderwegfall selbst weiterfinanziert | Schulsozialarbeit ~3 Mio. EUR ab 2029, übrige 0–1,5 Mio. EUR, falls fortgeführt |
@@ -121,8 +121,8 @@ Die Liste konkretisiert § 11 Abs. 2 KomHVO LSA für die Vorlagen an den Kreista
 [^q3]: HH2027_T1 Anlage 2 Erhaltungsaufwand S. 97–102.
 [^q4]: Jahresabschlüsse 2019–2024 (JA 2019 S. 53, JA 2020/21 S. 55 und 62, JA 2022 S. 50, JA 2023 S. 55, JA 2024 S. 58); HH2027_T1 S. 37 und Kontenebene.
 [^q5]: HH2027_T1 S. 35.
-[^q6]: HH2027_T1 S. 9, 20; HH2026_NT1 S. 52; T9 A4.
-[^q7]: HH2027_T1 S. 94, Anlage 3 S. 106–112; T10 V2.
+[^q6]: HH2027_T1 S. 9, 20; HH2026_NT1 S. 52; Vorberichte und Jahresabschlüsse 2019–2025.
+[^q7]: HH2027_T1 S. 94, Anlage 3 S. 106–112; frühere Investitionsprogramme.
 [^q8]: HH2026_T1 S. 748; HH2027_T1 S. 743.
 [^q9]: HH2027_T1 S. 108, 459–460.
 [^q10]: HH2027_T1 S. 691, 697, 702.

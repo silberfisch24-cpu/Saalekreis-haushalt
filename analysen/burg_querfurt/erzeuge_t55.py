@@ -72,6 +72,15 @@ def main():
                     de(z(r["rest_eur"]) / 1000) if r["rest_eur"] else "–",
                     f'{r["dokument_id"]} S. {r["seite"]}', r["hinweis"]] for r in lies("ist_massnahmen.csv")])
 
+    md += ["", "### Gebuchte Städtebauförderung „Wege und Plätze“ (TEUR)", "",
+           "Nach Abzug des Anteils an die Stadt Querfurt. Zugang zum Sonderposten, nicht Geldeingang.", ""]
+    wege = lies("ist_foerderung_wege.csv")
+    netto = [z(r["netto_eur"]) or z(r["erhalten_eur"]) - z(r["anteil_stadt_eur"]) for r in wege]
+    md += tabelle(["Jahr", "Förderung netto", "Beleg", "Hinweis"],
+                  [[r["jahr"], de(n / 1000), f'{r["dokument_id"]} S. {r["seite"]}', r["hinweis"]]
+                   for r, n in zip(wege, netto)] + [["Summe", de(sum(netto) / 1000), "", ""]])
+    summen["foerderung_wege_2019_2024_netto"] = round(sum(netto) / 1000, 1)
+
     md += ["", "## 4 Geplant 2026 bis 2030 je Vorhaben (TEUR)", ""]
     zeilen, je = [], {}
     for r in plan:

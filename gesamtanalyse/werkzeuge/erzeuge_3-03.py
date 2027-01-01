@@ -233,7 +233,7 @@ def main():
     daten = {
         "titel": "Kreisumlage: rechtliche Grenze und Belastbarkeit der Gemeinden",
         "punktwert_mio": {str(k): round(v, 2) for k, v in punkt.items()},
-        "punktwert_beleg": {"2027": "[R] 1 % der Umlagegrundlagen 2027 (HH2027_ANL3 S. 3)", "2028_2032": "[M] Teil 6 Grundannahmen (6-ZAHLEN.json, Szenario a; Szenariomodell T19)"},
+        "punktwert_beleg": {"2027": "[R] 1 % der Umlagegrundlagen 2027 (HH2027_ANL3 S. 3)", "2028_2032": "[M] Teil 6 Grundannahmen (Modellrechnung)"},
         "kreisumlage_2027_mio": round(ku_gesamt / 1000, 1),
         "umlagegrundlagen_2027_mio": round(grundlagen / 1000, 1),
         "kreis_ergebnisplan_mio": {str(k): round(v / 1000, 1) for k, v in kreis.items()},
@@ -263,11 +263,11 @@ def main():
     # ------------------------------------------------------------------ Grafik
     svg = g.Svg("Je später die Erhöhung kommt, desto mehr Spielraum lässt das Gesetz",
                 "Linien: Zahl der Gemeinden mit weniger als drei ausgeglichenen Salden im Neunjahresfenster je "
-                "Festsetzungsjahr 2027–2032 bei Fortschreibung auf Ist-Niveau, für vier Erhöhungspfade; "
+                "Festsetzungsjahr 2027–2032 bei Fortschreibung auf Ist-Niveau, für drei Erhöhungspfade; "
                 "waagerechte Linie: zulässig sind höchstens 5 von 20 Gemeinden.", b=760, h=400)
     jahre = JAHRE_TEST
     linien = [("ohne Erhöhung", g.IST, None), ("+10 ab 2028", g.SCHLECHT, None),
-              ("+4 ab 2028, +7 ab 2030, +10 ab 2032", g.GUT, g.STRICH_PLAN), ("+10 ab 2030", g.GUT, None)]
+              ("+4 ab 2028, +7 ab 2030, +10 ab 2032", g.GUT, g.STRICH_PLAN)]
     oben, unten, links, rechts = 40, 320, 70, 560
     vmax = 10
     x = lambda i: links + (rechts - links) * i / (len(jahre) - 1)
@@ -295,7 +295,11 @@ def main():
         while any(abs(ty - t) < 13 for t in belegt):
             ty += 13
         belegt.append(ty)
-        kurz = {"+4 ab 2028, +7 ab 2030, +10 ab 2032": "Stufen +4/+7/+10 bis 2032"}.get(name, name)
+        kurz = {"+4 ab 2028, +7 ab 2030, +10 ab 2032": "Stufen +4/+7/+10"}.get(name, name)
+        if name in PFADE and len(PFADE[name]) > 1:   # Stufen an der Linie beschriften
+            for jj, pp in PFADE[name].items():
+                i = jahre.index(jj)
+                svg.text(pkt[i][0], pkt[i][1] + 18, f"+{pp}", 11, farbe, "middle", 600)
         svg.text(pkt[-1][0] + 8, ty, f"{kurz}: {werte[-1]}", 11.5, farbe, w=600)
     svg.quelle("Quelle: HH2027_ANL3_ANH2 S. 1 (Salden); HH2027_ANL3 S. 3 (Anteile); ab 2028 Median Ist 2019–2025 [M]")
     daten["grafik_1"] = {"variante": "ist_median", "reihen": grafikwerte}

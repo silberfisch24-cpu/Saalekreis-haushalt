@@ -1,39 +1,25 @@
 ---
 id: 2-01
 teil: "2"
-titel: Ziele, Prüfgrößen und Abstand heute
+titel: Die drei Ziele und das Nebenziel
 status: Entwurf
 ---
 
-## Kernaussage
-
-Jedes der drei Ziele hat eine Prüfgröße, die in jedem Haushaltsplan und Jahresabschluss steht, und einen Zielwert für 2032. Das Ergebnisziel gilt nur für 2032; das Eigenkapital darf in keinem Jahr negativ werden, die Kreisumlage in keinem Jahr mehr als 10 Punkte über 2027 liegen.
-
 ## Die drei Ziele
 
-1. **Haushalt 2032 ausgeglichen.** Prüfgröße: ordentliches Ergebnis in Plan und Jahresabschluss. Das Ziel ist allein ein Ergebnis von mindestens 0 im Jahr 2032; zur Orientierung, ob der Weg trägt, dient ein Pfad in fünf gleichen Schritten, der keine Sparvorgabe je Jahr ist [M].[^2] Abstand heute: Plan 2027 −35,0 Mio. EUR[^q1]; 2032 nach Plan −54,6, im Realszenario −83,7 Mio. EUR [M].[^1]
-2. **Eigenkapital Ende 2032 nicht negativ.** Prüfgröße: Eigenkapital zum 31.12. in Plan und Jahresabschluss; da Überschuldung in keinem Jahr zulässig ist, gilt sie jährlich als „Eigenkapital ≥ 0“ (Begründung in Teil 3).[^3] Abstand heute: 162,8 Mio. EUR Ende 2025 nach Haushaltsresten [R]; wann es ohne Gegensteuern aufgezehrt ist, zeigt Teil 1.
-3. **Kreisumlage so gering und so spät wie möglich, höchstens 10 Punkte über 2027.** Prüfgröße: Hebesätze in Punkten über den Sätzen 2027 von 39 % (Schlüsselzuweisungen), 41 % (Grundsteuern, Einkommen- und Umsatzsteueranteil) und 45 % (Gewerbesteuer)[^q2]. Abstand heute: 0 Punkte; die Lücke 2032 allein über die Umlage zu schließen, verlangte rund 26 Punkte [M].[^4] Die rechtliche Abwägung steht in Abschnitt 3.2.
+| Ziel | Prüfgröße | Zielwert 2032 |
+|---|---|---|
+| 1 Haushalt 2032 ausgeglichen | ordentliches Ergebnis in Plan und Jahresabschluss | mindestens 0 |
+| 2 Eigenkapital in keinem Jahr negativ | Eigenkapital zum 31.12. in Plan und Jahresabschluss | in jedem Jahr mindestens 0 |
+| 3 Kreisumlage so gering und so spät wie möglich | Hebesatzpunkte über den Sätzen 2027 von 39, 41 und 45 % | höchstens 10 Punkte |
+| Nebenziel: Kassenkredite vermeiden | Kassenkredit zum 31.12., Höchststand und Stand Ende 2032 | möglichst 0 |
 
-**Nebenziel Kassenkredite.** Der Kreis soll Kassenkredite vermeiden, mindestens aber so niedrig wie möglich halten. Ab 2028 bezahlt er Fehlbeträge und Tilgung mit Kassenkredit; jeder Euro kostet Zins und verschiebt die Last nach hinten. Prüfgröße: Kassenkredit zum 31.12., sein Höchststand und der Stand Ende 2032. Abstand heute: Ende 2027 kein Kassenkredit, Ende 2032 nach Plan 184, im Realszenario 289 Mio. EUR [M].[^5] Das Nebenziel tritt hinter die drei Ziele zurück: Es rechtfertigt keine frühere oder höhere Kreisumlage.
+1. **Haushalt 2032 ausgeglichen.** Das Ergebnisziel gilt für 2032; bis dahin sind Fehlbeträge möglich, solange Ziel 2 hält.
+2. **Eigenkapital in keinem Jahr negativ.** Ein negatives Eigenkapital ist Überschuldung und in keinem Jahr zulässig.[^1]
+3. **Kreisumlage so gering und so spät wie möglich.** Die Umlage trägt einen Teil, aber nur in Stufen und mit Rücksicht auf die Gemeinden.[^2]
 
-Was der Kreis auf diesem Weg muss und was er darf, zeigt Teil 3.
+**Nebenziel Kassenkredite.** Ab 2028 bezahlt der Kreis Fehlbeträge und Tilgung mit Kassenkredit; jeder Euro kostet Zins und verschiebt die Last nach hinten. Das Nebenziel tritt hinter die drei Ziele zurück: Es rechtfertigt keine frühere oder höhere Kreisumlage.[^3]
 
-[^1]: Werte 2031/2032 nur als Fortschreibung des Plans bzw. Realszenario (Annahmen in Teil 6) [M].
-[^2]: Orientierungspfad (Modellwahl): Fehlbetrag 2027 in fünf gleichen Schritten auf 0 bis 2032 [M]; Werte unten.
-[^3]: § 98 Abs. 5 KVG LSA; HH2027_T1 S. 22, 92 [R].
-[^4]: 1 Hebesatzpunkt 2032 rund 3,26 Mio. EUR [M]; Rechenweg unten.
-[^5]: Kassenkredit = negativer Finanzmittelbestand zum Jahresende; Plan HH2027_T1 S. 122, Realszenario Modellrechnung (Teil 6). Jahreswerte und Grenzen: Anhang 3, Abschnitt E.
-
-[^q1]: HH2027_T1 S. 120.
-[^q2]: HH2027_VORLAGE S. 2.
-
-<details><summary>Weitere Details</summary>
-
-### Rechenweg
-
-- Eigenkapital heute: 168,5 − 5,7 = 162,8 Mio. EUR [R].
-- Orientierungspfad: −35,0 × (2032 − Jahr) / 5, also 2028 −28,0, 2029 −21,0, 2030 −14,0, 2031 −7,0 Mio. EUR; Eigenkapital-Tiefpunkt Ende 2031 19,7 Mio. EUR [M].
-- Punkte 2032: 1 % der Umlagegrundlagen 2027 von 287,3 Mio. EUR (HH2027_ANL3 S. 3), fortgeschrieben ≈ 3,26; 83,7 / 3,26 ≈ 26 [M].
-
-</details>
+[^1]: § 98 Abs. 5 KVG LSA.
+[^2]: Hebesätze 2027: 39 % Schlüsselzuweisungen, 41 % Grundsteuern, Einkommen- und Umsatzsteueranteil, 45 % Gewerbesteuer (HH2027_VORLAGE S. 2). Rechtliche Abwägung: „Kreisumlage: was das Recht erlaubt“.
+[^3]: Kassenkredit = negativer Finanzmittelbestand zum Jahresende; Jahreswerte und Grenzen im Anhang zu den Annahmen bis 2032.

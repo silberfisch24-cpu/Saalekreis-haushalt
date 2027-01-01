@@ -11,7 +11,7 @@
   "ek_2032": -250.31,
   "kk_2032": 289.26
  },
- "kennzeichnung": "[M] Realszenario nach Methode B0 ohne Maßnahmen (T19 empfindlichkeit_b0); je Variante genau eine Annahme verändert",
+ "kennzeichnung": "[M] Realszenario ohne Maßnahmen; je Variante genau eine Annahme verändert",
  "fuenf_annahmen": [
   {
    "name": "Kostenwachstum insgesamt",
@@ -142,13 +142,13 @@
    "plan_2027": 49.2,
    "plan_2032": 49.6,
    "real_2032": 68.4,
-   "hinweis": "Auftragskostenpauschale und Ergänzungszuweisungen (61111.413101, 411104–411106; HH2027_T1 S. 765); real: Plan 2027 + linearer Ist-Trend 2020–2025, Ist 2020 korrigiert (T19 landeszuweisungen_spruenge) [M]"
+   "hinweis": "Auftragskostenpauschale und Ergänzungszuweisungen (61111.413101, 411104–411106; HH2027_T1 S. 765); real: Plan 2027 + linearer Ist-Trend 2020–2025, Ist 2020 korrigiert [M]"
   },
   "darin_entlastung_bundesmittel": {
    "plan_2027": 0.0,
    "plan_2032": 0.0,
    "real_2032": 1.1,
-   "hinweis": "freie Bundesmittel 23,9 statt Investitionskredite: Zins und Abschreibung (T31 V-06, T19 S4d) [M]"
+   "hinweis": "freie Bundesmittel 23,9 statt Investitionskredite: Zins und Abschreibung [M]"
   },
   "fehlbetrag": {
    "plan_2027": 35.0,
@@ -161,6 +161,6 @@
    "2030": 33.4
   },
   "abstand_2032": 29.1,
-  "quelle": "analysen/szenarien/out/t19_szenarien.csv (B0 Plan fortgeschrieben) und t19_realszenario_b0.csv (B0-real Realszenario)"
+  "quelle": "Modellrechnung: Plan fortgeschrieben und Realszenario [M]"
  }
 }

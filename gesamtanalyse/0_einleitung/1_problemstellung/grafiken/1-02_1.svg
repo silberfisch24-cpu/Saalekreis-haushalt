@@ -1,41 +1,30 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 355" width="760" height="355" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12" role="img" aria-labelledby="t d">
-<title id="t">Je später der Kreis beginnt, desto weniger darf der Zuschussbedarf danach noch wachsen</title>
-<desc id="d">Säulen: Wachstum des Zuschussbedarfs TH 01–09 je Jahr, nötig für den Ausgleich 2032, mit allen Maßnahmen und gestufter Kreisumlage, nach Beginn der Konsolidierung Modellrechnung T19, eine Zählweise: Wachstum des Zuschussbedarfs TH 01–09 nach ILV je Jahr; Rate ab Beginn auf den Zuschussbedarf des Vorjahres nach dem Realszenario (Methode B0: B1-a ohne die belegten Einmaleffekte, mit den Prüfungskorrekturen; Entscheidung 24.12.2026); alle Maßnahmen innerhalb der Rate, kein Sparbündel zusätzlich; Kreisumlage gestuft +4/+4/+7/+7/+10 Punkte ab Beginn; Zins 3 % auf den ganzen Kassenkredit (Regel #466) [M].</desc>
+<title id="t">Je später der Kreis beginnt, desto tiefer sinkt das Eigenkapital</title>
+<desc id="d">Säulen: Eigenkapital Ende 2032 in Mio. EUR, wenn der Zuschussbedarf TH 01–09 ab dem Beginn höchstens 2,0 % im Jahr wächst, mit allen Maßnahmen und gestufter Kreisumlage Modellrechnung: Wachstum des Zuschussbedarfs TH 01–09 nach ILV je Jahr; Rate ab Beginn auf den Zuschussbedarf des Vorjahres nach dem Realszenario (ohne die belegten Einmaleffekte, mit den Prüfungskorrekturen); alle Maßnahmen innerhalb der Rate, kein Sparbündel zusätzlich; Kreisumlage gestuft +4/+4/+7/+7/+10 Punkte ab Beginn; Zins 3 % auf den ganzen Kassenkredit [M].</desc>
 <rect width="760" height="355" fill="#ffffff"/>
 <line x1="70.0" y1="330.0" x2="600.0" y2="330.0" stroke="#d5dedb" stroke-width="1"/>
-<text x="62.0" y="334.0" font-size="11" fill="#5b6b67" text-anchor="end">−10,0</text>
-<line x1="70.0" y1="296.2" x2="600.0" y2="296.2" stroke="#d5dedb" stroke-width="1"/>
-<text x="62.0" y="300.2" font-size="11" fill="#5b6b67" text-anchor="end">−7,5</text>
-<line x1="70.0" y1="262.5" x2="600.0" y2="262.5" stroke="#d5dedb" stroke-width="1"/>
-<text x="62.0" y="266.5" font-size="11" fill="#5b6b67" text-anchor="end">−5,0</text>
-<line x1="70.0" y1="228.8" x2="600.0" y2="228.8" stroke="#d5dedb" stroke-width="1"/>
-<text x="62.0" y="232.8" font-size="11" fill="#5b6b67" text-anchor="end">−2,5</text>
-<line x1="70.0" y1="195.0" x2="600.0" y2="195.0" stroke="#5b6b67" stroke-width="1"/>
-<text x="62.0" y="199.0" font-size="11" fill="#5b6b67" text-anchor="end">0,0</text>
-<line x1="70.0" y1="161.2" x2="600.0" y2="161.2" stroke="#d5dedb" stroke-width="1"/>
-<text x="62.0" y="165.2" font-size="11" fill="#5b6b67" text-anchor="end">2,5</text>
-<line x1="70.0" y1="127.5" x2="600.0" y2="127.5" stroke="#d5dedb" stroke-width="1"/>
-<text x="62.0" y="131.5" font-size="11" fill="#5b6b67" text-anchor="end">5,0</text>
-<line x1="70.0" y1="93.8" x2="600.0" y2="93.8" stroke="#d5dedb" stroke-width="1"/>
-<text x="62.0" y="97.8" font-size="11" fill="#5b6b67" text-anchor="end">7,5</text>
+<text x="62.0" y="334.0" font-size="11" fill="#5b6b67" text-anchor="end">−200</text>
+<line x1="70.0" y1="276.0" x2="600.0" y2="276.0" stroke="#d5dedb" stroke-width="1"/>
+<text x="62.0" y="280.0" font-size="11" fill="#5b6b67" text-anchor="end">−150</text>
+<line x1="70.0" y1="222.0" x2="600.0" y2="222.0" stroke="#d5dedb" stroke-width="1"/>
+<text x="62.0" y="226.0" font-size="11" fill="#5b6b67" text-anchor="end">−100</text>
+<line x1="70.0" y1="168.0" x2="600.0" y2="168.0" stroke="#d5dedb" stroke-width="1"/>
+<text x="62.0" y="172.0" font-size="11" fill="#5b6b67" text-anchor="end">−50</text>
+<line x1="70.0" y1="114.0" x2="600.0" y2="114.0" stroke="#5b6b67" stroke-width="1"/>
+<text x="62.0" y="118.0" font-size="11" fill="#5b6b67" text-anchor="end">0</text>
 <line x1="70.0" y1="60.0" x2="600.0" y2="60.0" stroke="#d5dedb" stroke-width="1"/>
-<text x="62.0" y="64.0" font-size="11" fill="#5b6b67" text-anchor="end">10,0</text>
-<text x="62.0" y="48.0" font-size="11" fill="#5b6b67" text-anchor="end">% je Jahr</text>
-<text x="136.2" y="348.0" font-size="11.5" fill="#17211f" text-anchor="middle">Start 2028</text>
-<rect x="93.8" y="161.2" width="84.8" height="33.8" rx="2" fill="#0072b2"/>
-<text x="136.2" y="156.2" font-size="11" fill="#17211f" text-anchor="middle">2,5</text>
-<text x="268.8" y="348.0" font-size="11.5" fill="#17211f" text-anchor="middle">Start 2029</text>
-<rect x="226.3" y="185.6" width="84.8" height="9.4" rx="2" fill="#0072b2"/>
-<text x="268.8" y="180.6" font-size="11" fill="#17211f" text-anchor="middle">0,7</text>
-<text x="401.2" y="348.0" font-size="11.5" fill="#17211f" text-anchor="middle">Start 2030</text>
-<rect x="358.9" y="195.0" width="84.8" height="14.8" rx="2" fill="#c84f00"/>
-<text x="401.2" y="223.8" font-size="11" fill="#17211f" text-anchor="middle">−1,1</text>
-<text x="533.8" y="348.0" font-size="11.5" fill="#17211f" text-anchor="middle">Start 2031</text>
-<rect x="491.4" y="195.0" width="84.8" height="86.4" rx="2" fill="#c84f00"/>
-<text x="533.8" y="210.0" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="600">−6,4</text>
-<line x1="70.0" y1="116.7" x2="600.0" y2="116.7" stroke="#17211f" stroke-width="1.5" stroke-dasharray="4 3"/>
-<text x="606.0" y="120.7" font-size="12" fill="#17211f" text-anchor="start" font-weight="600">Realszenario: 5,8 %</text>
-<text x="606.0" y="199.0" font-size="12" fill="#5b6b67" text-anchor="start" font-weight="600">keine Steigerung</text>
-<line x1="70.0" y1="147.8" x2="600.0" y2="147.8" stroke="#0072b2" stroke-width="1.5" stroke-dasharray="4 3"/>
-<text x="606.0" y="151.8" font-size="12" fill="#0072b2" text-anchor="start" font-weight="600">Zielpfad: 3,5 %</text>
+<text x="62.0" y="64.0" font-size="11" fill="#5b6b67" text-anchor="end">50</text>
+<text x="62.0" y="48.0" font-size="11" fill="#5b6b67" text-anchor="end">Mio. EUR</text>
+<text x="136.2" y="348.0" font-size="11.5" fill="#17211f" text-anchor="middle">Beginn 2028</text>
+<rect x="93.8" y="105.9" width="84.8" height="8.1" rx="2" fill="#0072b2"/>
+<text x="136.2" y="100.9" font-size="11" fill="#17211f" text-anchor="middle">8</text>
+<text x="268.8" y="348.0" font-size="11.5" fill="#17211f" text-anchor="middle">Beginn 2029</text>
+<rect x="226.3" y="114.0" width="84.8" height="77.5" rx="2" fill="#c84f00"/>
+<text x="268.8" y="129.0" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="600">−72</text>
+<text x="401.2" y="348.0" font-size="11.5" fill="#17211f" text-anchor="middle">Beginn 2030</text>
+<rect x="358.9" y="114.0" width="84.8" height="146.1" rx="2" fill="#c84f00"/>
+<text x="401.2" y="129.0" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="600">−135</text>
+<text x="533.8" y="348.0" font-size="11.5" fill="#17211f" text-anchor="middle">Beginn 2031</text>
+<rect x="491.4" y="114.0" width="84.8" height="205.6" rx="2" fill="#c84f00"/>
+<text x="533.8" y="129.0" font-size="11" fill="#ffffff" text-anchor="middle" font-weight="600">−190</text>
 </svg>

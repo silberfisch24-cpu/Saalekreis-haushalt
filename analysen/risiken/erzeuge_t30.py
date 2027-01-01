@@ -399,7 +399,7 @@ risiko('P5', 'P', 'Förderschule Merseburg teurer als geplant', 'nein', 'mittel'
        f'Im Plan 2027 stehen {de(FS_PLAN, 2)} Mio. EUR, im Haushalt 2026 standen 31,1. Standort (vorgesehen Braunsbedra) und '
        f'Kosten sind offen. Oben: Gesamtkosten bis {de(FS_HOECHST)} Mio. EUR, also {de(fs_mehr, 2)} mehr, finanziert über '
        'Investitionskredit je zur Hälfte 2028 und 2029; Zins 3 % und Abschreibung über 50 Jahre ab dem Folgejahr.',
-       'HH2027_T1 S. 447; HH2026 Investitionsprogramm; Anhang V, Abschnitt V-06', 'Plan 8,65 Mio. EUR',
+       'HH2027_T1 S. 31; HH2026 Investitionsprogramm; Anhang V, Abschnitt V-06', 'Plan 8,65 Mio. EUR',
        'Kreistag, frühestens im März 2027 (Standort und Kosten)')
 risiko('P4', 'P', 'Neue freiwillige Leistungen', 'nein', 'offen', null, null,
        'Kein Betrag: Jede neue oder erweiterte freiwillige Leistung erhöht die Lücke um ihren vollen Betrag, solange keine '

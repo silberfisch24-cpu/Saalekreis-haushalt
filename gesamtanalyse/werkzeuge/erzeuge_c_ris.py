@@ -144,7 +144,7 @@ L += ['', 'Plan 2031/2032 fortgeschrieben; Anteil im Plan = wie viel vom Anstieg
       + f' | {de(LZ["trend"]["plan_2027"])} | {de(LZ["trend"]["wert_2032"])} |', '',
       'Kommen die Sprünge so oft wie bisher, bleibt der Fehlbetrag 2032 etwa gleich; nur das Eigenkapital der Zwischenjahre verschiebt sich. Bleibt bis 2032 einer dieser Sprünge aus, fehlen 2032 '
       + f'{de(-LZ["risiko_ein_sprung_bleibt_aus"]["kleiner Sprung"]["mit_zins_2032"])} bis {de(-LZ["risiko_ein_sprung_bleibt_aus"]["großer Sprung"]["mit_zins_2032"])} Mio. EUR mit Zins (untere Spanne des Risikos „Land erhöht nicht wie bisher“). Bleibt die Erhöhung ganz aus, ist das die obere Spanne.', '',
-      '## 2 Risikoregister', '',
+      '## 2 Risikoregister {.quer}', '',
       'Welche Risiken gibt es, wie wahrscheinlich sind sie und wer entscheidet? Die Tabelle nennt alle ' + f'{len(REG)}' + ' Risiken, in drei Gruppen. Was schon im Realszenario steckt, zählt außerhalb nicht noch einmal.', '',
       '**Wahrscheinlichkeit:** hoch = schon eingetreten, seit mindestens fünf Jahren stabil oder vom Kreistag in gleicher Lage schon so entschieden; mittel = Ursache belegt, Eintritt hängt von Dritten ab (Land, Bund, Tarifparteien, Gemeinden, Beteiligungen); niedrig = nur wenn mehrere ungünstige Umstände zusammenkommen.', '',
       '| Nr. | Risiko | im Realszenario | Wahrscheinlichkeit | Wirkung 2032 | Summe 2028–2032 | Wer entscheidet wann? |', '|---|---|---|---|---:|---:|---|']

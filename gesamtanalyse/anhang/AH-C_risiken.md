@@ -59,7 +59,7 @@ Plan 2031/2032 fortgeschrieben; Anteil im Plan = wie viel vom Anstieg des Realsz
 
 Kommen die Sprünge so oft wie bisher, bleibt der Fehlbetrag 2032 etwa gleich; nur das Eigenkapital der Zwischenjahre verschiebt sich. Bleibt bis 2032 einer dieser Sprünge aus, fehlen 2032 7,4 bis 10,5 Mio. EUR mit Zins (untere Spanne des Risikos „Land erhöht nicht wie bisher“). Bleibt die Erhöhung ganz aus, ist das die obere Spanne.
 
-## 2 Risikoregister
+## 2 Risikoregister {.quer}
 
 Welche Risiken gibt es, wie wahrscheinlich sind sie und wer entscheidet? Die Tabelle nennt alle 20 Risiken, in drei Gruppen. Was schon im Realszenario steckt, zählt außerhalb nicht noch einmal.
 

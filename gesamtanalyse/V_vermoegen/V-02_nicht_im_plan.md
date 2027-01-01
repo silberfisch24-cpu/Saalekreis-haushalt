@@ -8,7 +8,7 @@ quellenstand: original
 
 ## Kernaussage
 
-Die Finanzplanung senkt den Erhalt von Gebäuden und Kreisstraßen ab 2028 deutlich, weil begonnene Maßnahmen auslaufen und noch keine neuen eingeplant sind [E]. Das Realszenario schreibt den Erhalt dagegen wie im Verlauf 2020 bis 2025 fort und deckt den Mehrbedarf damit größtenteils. Offen bleiben bis 6 Mio. EUR 2028 und bis 3 Mio. EUR in jedem Jahr danach [R][^q1].
+Die Finanzplanung senkt den Erhalt von Gebäuden und Kreisstraßen ab 2028 deutlich, weil begonnene Maßnahmen auslaufen und noch keine neuen eingeplant sind [E]. Das Realszenario schreibt den Erhalt dagegen wie im Verlauf 2020 bis 2025 fort und deckt den Mehrbedarf damit größtenteils. Offen bleiben bis 6 Mio. EUR 2028 und bis 3 Mio. EUR in jedem Jahr danach [R][^q1]. Das gilt für das Realszenario: Setzen Maßnahmen in Teil C für einzelne Bauvorhaben an Schulen und Verwaltungsgebäuden einen festen Rahmen an, ist ein höherer Bedarf dort nicht mehr gedeckt.
 
 ![Nach dem Abbau des Sanierungsstaus sinkt die geplante Werterhaltung ab 2028 wieder](grafiken/V-02_1.svg)[^q2]
 

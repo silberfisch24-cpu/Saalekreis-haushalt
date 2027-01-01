@@ -51,6 +51,19 @@ Das Ergebnis im Jahresabschluss weicht in einzelnen Jahren von der Zahlung in Ta
 | Ausstellung Ritterorden | 2023 | 11,4 | – | JA2023 S. 44 |  |
 | Ausstellung Ritterorden | 2024 | 136,6 | – | JA2024 S. 48 | Bildseite, von Hand abgelesen |
 
+### Gebuchte Städtebauförderung „Wege und Plätze“ (TEUR)
+
+Nach Abzug des Anteils an die Stadt Querfurt. Zugang zum Sonderposten, nicht Geldeingang.
+
+| Jahr | Förderung netto | Beleg | Hinweis |
+|---|---|---|---|
+| 2019 | 312,4 | JA2019 S. 29 | Erhalten und Anteil an die Stadt getrennt genannt |
+| 2020/2021 | 1.314,5 | JA2020_2021 S. 28 | Beide Jahre nur zusammen genannt |
+| 2022 | 1.122,3 | JA2022 S. 24 | Ende 2022 Forderung Burg 1.048.013,92 EUR offen (JA2022 S. 17) |
+| 2023 | 46,2 | JA2023 S. 27 |  |
+| 2024 | 71,3 | JA2024 S. 30 |  |
+| Summe | 2.866,7 |  |  |
+
 ## 4 Geplant 2026 bis 2030 je Vorhaben (TEUR)
 
 | Vorhaben | Art | Jahr | Kosten mit Anteil an Stadt | Förderung | Eigenanteil Kreis | Stand Förderung | Beleg |

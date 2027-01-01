@@ -40,4 +40,4 @@ Das Realszenario unterstellt, dass diese Leistungen enden. Bisher hat der Kreist
 [^1]: Wirkung 2032 ohne Zinsen. Untere Werte: belegte Mindestwirkung bzw. Beendigung der Leistung; obere Werte: voller Eintritt bzw. Fortführung. Zweite Tabelle mit 3 % Zins auf den zusätzlichen Kassenkredit. Register: Anhang C Abschnitte 2 und 3.
 [^q2]: Haushalt 2027 Teil I S. 65–68, 79–86, 95–96; Anhang V
 [^q3]: Haushalt 2027 Teil II, Wirtschaftsplan Klinikum S. 79–83; Teil I S. 19; Abschnitt K
-[^q4]: Haushalt 2027 Teil I S. 27–28, 91, 765; § 2 Abs. 3 FAG LSA; Gutachten zum Finanzausgleich im Auftrag des Ministeriums der Finanzen, 10.09.2026; Anhang C Abschnitt 5, Register E6, E8, E9
+[^q4]: Haushalt 2027 Teil I S. 27–28, 91, 765; § 2 Abs. 3 FAG LSA; Gutachten zur Novellierung des Finanzausgleichs im Auftrag des Ministeriums der Finanzen, August 2026; Anhang C Abschnitt 5, Register E6, E8, E9

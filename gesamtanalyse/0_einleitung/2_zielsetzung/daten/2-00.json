@@ -11,7 +11,7 @@
    "ziel": 0.0
   },
   {
-   "name": "2 Eigenkapital 2032 nicht negativ",
+   "name": "2 Eigenkapital in keinem Jahr negativ",
    "pruefgroesse": "Eigenkapital zum 31.12., in keinem Jahr negativ",
    "heute": 162.8391,
    "plan_2032": -149.2859,
@@ -23,7 +23,7 @@
    "pruefgroesse": "Hebesatzpunkte über 2027 (39/41/45 %)",
    "heute": 0.0,
    "plan_2032": 0.0,
-   "korr_2032": 26,
+   "korr_2032": 0.0,
    "ziel": 10.0
   },
   {
@@ -44,5 +44,5 @@
   "beleg": "HH2027_VORLAGE S. 2"
  },
  "umlagegrundlagen_2027": 287.3,
- "hinweis_ziel3": "Plan 2032 = 0 Punkte: die Finanzplanung unterstellt gleichbleibende Hebesätze; korrigiert = Punkte, die die Lücke 2032 allein über die Kreisumlage schließen würden [R]"
+ "hinweis_ziel3": "Plan 2032 = 0 Punkte: die Finanzplanung unterstellt gleichbleibende Hebesätze; Realszenario ebenfalls ohne Erhöhung; allein über die Kreisumlage verlangte der Ausgleich 2032 rund 26 Punkte [M]"
 }

@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 440" width="760" height="440" font-family="IBM Plex Sans, Arial, sans-serif" font-size="12" role="img" aria-labelledby="t d">
 <title id="t">Die Kosten laufen den Deckungsmitteln davon, der Plan schreibt zu flach fort</title>
-<desc id="d">Linien 2020–2032: Zuschussbedarf der Teilhaushalte 01–09 (Ist, Plan HH 2027, Realszenario) und Deckungsmittel Teilhaushalt 10; Deckungsmittel 2022 nicht erfasst. Teilergebnispläne Zeile 18 (in der Summe der Teilhaushalte gleich Zeile 25); Plan HH 2027, ab 2031 fortgeschrieben; Realszenario nach Methode B0, Modell T19 [M].</desc>
+<desc id="d">Linien 2020–2032: Zuschussbedarf der Teilhaushalte 01–09 (Ist, Plan HH 2027, Realszenario) und Deckungsmittel Teilhaushalt 10; Deckungsmittel 2022 nicht erfasst. Teilergebnispläne Zeile 18 (in der Summe der Teilhaushalte gleich Zeile 25); Plan HH 2027, ab 2031 fortgeschrieben; Realszenario, Modellrechnung [M].</desc>
 <rect width="760" height="440" fill="#ffffff"/>
 <line x1="70.0" y1="330.0" x2="610.0" y2="330.0" stroke="#d5dedb" stroke-width="1"/>
 <text x="62.0" y="334.0" font-size="11" fill="#5b6b67" text-anchor="end">100</text>

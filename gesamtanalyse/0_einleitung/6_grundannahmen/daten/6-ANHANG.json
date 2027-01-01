@@ -11,7 +11,7 @@
   "ek_2032": -250.31,
   "kk_2032": 289.26
  },
- "kennzeichnung": "[M] Realszenario nach Methode B0 ohne Maßnahmen (T19 empfindlichkeit_b0); je Variante genau eine Annahme verändert",
+ "kennzeichnung": "[M] Realszenario ohne Maßnahmen; je Variante genau eine Annahme verändert",
  "empfindlichkeit": [
   {
    "annahme": 4,

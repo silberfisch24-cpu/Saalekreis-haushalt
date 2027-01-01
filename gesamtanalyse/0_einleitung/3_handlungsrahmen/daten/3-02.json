@@ -12,7 +12,7 @@
  },
  "punktwert_beleg": {
   "2027": "[R] 1 % der Umlagegrundlagen 2027 (HH2027_ANL3 S. 3)",
-  "2028_2032": "[M] Teil 6 Grundannahmen (6-ZAHLEN.json, Szenario a; Szenariomodell T19)"
+  "2028_2032": "[M] Teil 6 Grundannahmen (Modellrechnung)"
  },
  "kreisumlage_2027_mio": 123.7,
  "umlagegrundlagen_2027_mio": 287.3,
@@ -1700,14 +1700,6 @@
     "2029": 3,
     "2030": 4,
     "2031": 4,
-    "2032": 4
-   },
-   "+10 ab 2030": {
-    "2027": 0,
-    "2028": 1,
-    "2029": 2,
-    "2030": 2,
-    "2031": 2,
     "2032": 4
    }
   }

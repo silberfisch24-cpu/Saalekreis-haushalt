@@ -23,14 +23,14 @@ Seit 2019 fließt höchstens die Hälfte der verfügbaren Investitionsmittel ab,
 | Verpflichtungsermächtigungen für Folgejahre, davon Hochbau 30,1 | 34,1 | HH 2027 |
 | Fördergeld für nicht abgeschlossene Projekte (Sonderposten aus Anzahlungen)[^1] | 51,8 | Ende 2024 |
 
-- Der Finanzmittelbestand sinkt nach Plan von 109,2 (Ende 2025) auf 31,7 (2027) und −7,2 Mio. EUR (2028) [R][^q2]; Liquidität im Einzelnen: B-04.
+- Der Finanzmittelbestand sinkt nach Plan von 109,2 (Ende 2025) auf 31,7 (2027) und −7,2 Mio. EUR (2028) [R][^q2]; Liquidität im Einzelnen: Anhang 3, Abschnitt E.
 - Die Verwaltung hat eine Liste der übertragenen Mittel 2025 nachgereicht: 11,1 Mio. EUR wandern ins Sondervermögen, beim Breitband werden 7,5 Mio. EUR weniger gebraucht[^q4].
 - Wird Fördergeld nicht fristgerecht verwendet, kann es mit 5 Prozentpunkten über dem Basiszins zurückgefordert werden[^q5].
 - Bewertung: Das Risiko liegt nicht in der Bilanz, sondern im Tempo der Umsetzung [E].
 
 ## Maßnahmen
 
-- Überträge jährlich bereinigen: Was nicht beauftragt ist, entfällt oder wird neu veranschlagt. Investitionen mit realistischer Abflussquote planen; das senkt Kreditaufnahme, Zinsen und Verpflichtungsermächtigungen, ohne ein Vorhaben aufzugeben [KI]. Die Wirkung auf Zinsen und Kassenkredit rechnet das Modell aus dem Jahrespfad (B-04; Abschlussrechnung).
+- Überträge jährlich bereinigen: Was nicht beauftragt ist, entfällt oder wird neu veranschlagt. Investitionen mit realistischer Abflussquote planen; das senkt Kreditaufnahme, Zinsen und Verpflichtungsermächtigungen, ohne ein Vorhaben aufzugeben [KI]. Die Wirkung auf Zinsen und Kassenkredit rechnet das Modell aus dem Jahrespfad (Anhang 3; Abschlussrechnung).
 
 ## Fragen an die Verwaltung
 

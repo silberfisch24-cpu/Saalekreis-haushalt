@@ -12,7 +12,7 @@ quellenstand: original
 
 Die Finanzplanung schreibt die großen Aufwandsblöcke zu flach fort: Personal wuchs 2020–2025 um 5,9 % im Jahr, die Finanzplanung rechnet mit gut 2 %; der Jugend-Zuschuss wuchs um 7,5 %, der Plan 2027 rechnet mit 4,7 %[^q1] [R]. Deshalb wandert dasselbe Jahr von Plan zu Plan: Das Defizit 2027 erwarteten die Pläne 2024 und 2025 mit 16,9 und 15,8, der Plan 2026 mit 39,7 und der Plan 2027 mit 35,0 Mio. EUR[^q2].
 
-![Dasselbe Jahr 2027 erwarteten vier Pläne mit 16 bis 40 Mio. EUR Defizit](grafiken/B-07_1.svg)[^q3]
+![Dasselbe Jahr 2027 erwarteten vier Pläne mit 16 bis 40 Mio. EUR Defizit](../grafiken/B-07_1.svg)[^q3]
 
 ## Befund
 

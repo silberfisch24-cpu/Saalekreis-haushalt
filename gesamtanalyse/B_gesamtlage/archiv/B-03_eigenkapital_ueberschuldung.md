@@ -12,7 +12,7 @@ quellenstand: original
 
 Die geplanten Fehlbeträge 2026 bis 2030 von 206,3 Mio. EUR[^q1] zehren das Eigenkapital von 168,5 Mio. EUR Ende 2025[^q2] auf: Ende 2029 bleiben 4,5 Mio. EUR, Ende 2030 fehlen 43,5 Mio. EUR [R][^q3]. Der Kreis wäre 2030 überschuldet, was § 98 Abs. 5 KVG LSA verbietet. Auch mit 10 Mio. EUR Verbesserung 2026 tritt die Überschuldung 2030 ein [R].
 
-![Das Eigenkapital ist nach Plan 2030 aufgebraucht: Überschuldung](grafiken/B-03_1.svg)[^q4]
+![Das Eigenkapital ist nach Plan 2030 aufgebraucht: Überschuldung](../grafiken/B-03_1.svg)[^q4]
 
 ## Befund
 

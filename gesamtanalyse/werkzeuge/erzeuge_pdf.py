@@ -362,12 +362,12 @@ def seite_kapitel(pfad):
 def seite_titel():
     heute = datetime.date.today().strftime("%d.%m.%Y")
     platz = lambda t: f'<div class="platz">{t}</div>'
-    befunde = "".join(f"<li>{platz(f'Befund {i} – folgt aus Teil B–E')}</li>" for i in range(1, 6))
+    befunde = "".join(f"<li>{platz(f'Befund {i} – folgt aus Teil C–E')}</li>" for i in range(1, 6))
     return f"""<section class="seite titelseite">
 <div class="eyebrow">Landkreis Saalekreis · Haushaltskonsolidierung 2028–2032</div>
 <h1 class="gross">Gesamtanalyse Haushaltskonsolidierung</h1>
 <div class="untertitel">Auf einen Blick · Entwurf {heute} · {STAND}</div>
-<h2>Kernaussage</h2>{platz('Drei Sätze: Lücke bis 2032, was sie schließt, was wir vorschlagen (folgt aus Teil B und C).')}
+<h2>Kernaussage</h2>{platz('Drei Sätze: Lücke bis 2032, was sie schließt, was wir vorschlagen (folgt aus Teil C und D).')}
 <h2>Lücke bis 2032 und was sie schließt</h2>{platz('Wasserfall-Grafik: Defizit 2032 → Hebel je Teil → verbleibende Lücke (folgt aus Teil C/E).')}
 <h2>Die fünf wichtigsten Befunde</h2><ol class="befunde">{befunde}</ol>
 <div class="muster-hinweis">MUSTER – Titelseite mit Platzhaltern (Pilot T20.D05)</div>

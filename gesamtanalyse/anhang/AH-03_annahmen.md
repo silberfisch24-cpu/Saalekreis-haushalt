@@ -7,7 +7,7 @@ dient: "6"
 quellenstand: original
 ---
 
-Dieser Anhang nennt alle Annahmen hinter den Zahlen des Konzepts, mit Begründung und Beleg. Teil A enthält die Annahmen des Realszenarios, also der Rechnung ohne Gegensteuern. Teil B enthält die Regeln, nach denen Teil D die Maßnahmen rechnet; am Realszenario ändern sie nichts. Teil 6 erklärt davon nur die fünf Annahmen, die das Ergebnis spürbar bewegen.
+Dieser Anhang nennt alle Annahmen hinter den Zahlen des Konzepts, mit Begründung und Beleg. Abschnitt A enthält die Annahmen des Realszenarios, also der Rechnung ohne Gegensteuern. Abschnitt B enthält die Regeln, nach denen Teil D die Maßnahmen rechnet; am Realszenario ändern sie nichts. Abschnitt E zeigt Kassenkredit und Zinsen je Jahr. Teil 6 erklärt davon nur die fünf Annahmen, die das Ergebnis spürbar bewegen.
 
 ## A. Annahmen des Realszenarios
 
@@ -36,7 +36,7 @@ Diese Regeln bestimmen, was Teil D als erreichbar rechnet. Das Realszenario änd
 | 12 | **Leistungen ohne Spielraum:** 22 Leistungen mit 23,9 Mio. EUR Sach- und Transferaufwand im Ist 2025 gibt der Kreis nur in fest vorgegebener Höhe weiter. Dort rechnet Teil D keine Einsparung. | Vorläufige Liste nach Leistungen [E]; die genaue Abgrenzung folgt in Teil D. |
 | 13 | **Wie stark sich gegensteuern lässt:** Freiwillige Leistungen lassen sich am stärksten verändern, Pflichtaufgaben mit Spielraum nur teilweise. Bei Leistungen mit Rechtsanspruch, etwa den Hilfen zur Erziehung, wirkt nur der Preis und die Art der Hilfe. Vorbeugung wird nicht als Einsparung gerechnet. | Teil 5. |
 | 14 | **Umfang der Darstellung:** Teil D stellt jeden Bereich ab 1 Mio. EUR Zuschussbedarf ausführlich dar, Bereiche ab 0,25 Mio. EUR kurz. | Damit sind 99 % des Zuschussbedarfs erfasst [R]. |
-| 15 | **Kassenkredite:** Was Kassenkredit spart, zählt als Vorteil einer Maßnahme. Das Nebenziel tritt hinter die drei Ziele zurück und rechtfertigt keine frühere oder höhere Kreisumlage. | Nebenziel in Abschnitt 2.1; Kassenkredit je Jahr in Teil B. |
+| 15 | **Kassenkredite:** Was Kassenkredit spart, zählt als Vorteil einer Maßnahme. Das Nebenziel tritt hinter die drei Ziele zurück und rechtfertigt keine frühere oder höhere Kreisumlage. | Nebenziel in Abschnitt 2.1; Kassenkredit je Jahr in Abschnitt E. |
 
 ## C. Feste Rechenregeln
 
@@ -67,6 +67,19 @@ Von 2023 bis 2025 stiegen die drei Blöcke sogar um 8,1 %, 10,9 % und 15,3 % im 
 
 **Risiken aus den Vorberichten 2022 bis 2027.** Die Verwaltung nennt jedes Jahr dieselben Risiken: Tarif, Jugendhilfe, soziale Leistungen, Gewerbesteuer Leuna, Finanzausgleich des Landes, Nahverkehr, neue Aufgaben ohne Ausgleich, Klinikum (Abschnitt K) und Kassenkredite. Alle stecken schon im Trend des Realszenarios oder stehen in der Risikoanalyse (Teil C).[^15]
 
+## E. Kassenkredit und Zinsen je Jahr
+
+Der Kassenkredit ist der negative Finanzmittelbestand zum Jahresende. Ab 2028 zahlt der Kreis daraus nicht nur Fehlbeträge, sondern auch die Tilgung seiner Darlehen. Die Tabelle misst das Nebenziel Kassenkredite [M].[^19]
+
+| Mio. EUR | 2027 | 2028 | 2029 | 2030 | 2031 | 2032 | Zinsen 2028–2032 |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Plan HH 2027: Kassenkredit | 0,0 | 7,2 | 40,4 | 85,1 | 133,1 | 184,4 | |
+| Zinsen 3 % | 0,0 | 0,2 | 1,2 | 2,6 | 4,0 | 5,5 | 13,5 |
+| Realszenario (ohne Maßnahmen): Kassenkredit | 0,0 | 27,8 | 79,4 | 139,7 | 209,3 | 289,3 | |
+| Zinsen 3 % | 0,0 | 0,8 | 2,4 | 4,2 | 6,3 | 8,7 | 22,4 |
+
+Der Höchstbetrag für Kassenkredite in der Satzung 2027 liegt bei 20 Mio. EUR; nach Plan wird er ab 2029 überschritten, im Realszenario schon 2028. Die Grenze des § 110 Abs. 3 KVG LSA, ab der die Aufsicht zustimmen muss, überschreitet der Kassenkredit im Realszenario ab 2030; 2029 liegt er mit 79,4 Mio. EUR noch darunter (Grenze 92,8 Mio. EUR) [R]. Jeder Prozentpunkt mehr Zins kostet 2032 im Realszenario weitere 2,9 Mio. EUR [M].
+
 [^1]: § 100 Abs. 3 KVG LSA; Hinweise des Innenministeriums zum Haushaltskonsolidierungskonzept (MBl. LSA 2024 S. 764).
 [^2]: Teil 2: Ergebnis 2032 mindestens null; in jedem Jahr Eigenkapital nicht negativ und Kreisumlage höchstens 10 Punkte über 2027. Fehlbetrag 2027: HH2027_T1 S. 120.
 [^3]: Teilergebnispläne TH 01–10 der Haushalte 2022–2027, u. a. HH2022_HP S. 262 ff. (Ist 2020); weitere Fundstellen zu Teil 6.
@@ -85,3 +98,4 @@ Von 2023 bis 2025 stiegen die drei Blöcke sogar um 8,1 %, 10,9 % und 15,3 % im 
 [^16]: Schlüsselzuweisungen und Kreisumlage HH2027_T1 S. 765, Kreisumlage Leuna 2027 HH2027_ANL3 S. 3; Mechanik nach dem Finanzausgleichsgesetz LSA in der heutigen Fassung, zwei Rechenweisen der Steuerkraft, mit und ohne Nachwirkung der Finanzausgleichsumlage; Vergleichsrechnung analysen/szenarien/out/LEUNA_T7_VERGLEICH.md.
 [^17]: Konten 61111.413101 und 411104–411106: Ist 2018 HH2020_HP S. 690, Ist 2020 HH2022_E S. 707, Ist 2025 und Plan 2027–2030 HH2027_T1 S. 765; Vorgabe 22.12.2026; Rechnung analysen/szenarien/out/TABELLEN.md (S4c).
 [^18]: Teil V (V-04, V-06): Investitionskredite 2027–2030 HH2027_T1 S. 35, 123–124; Bundesmittel verteilt wie die Kredite, 3 % Zins, 25 Jahre Tilgung, 50 Jahre Nutzung; Vorgabe 22.12.2026; Rechnung analysen/szenarien/out/TABELLEN.md (S4d).
+[^19]: Start Ende 2025 mit 109,2 Mio. EUR Finanzmittelbestand, Investitionen und Finanzierung wie Plan, 2031 und 2032 wie 2030; Plan HH2027_T1 S. 9, 121–122; Realszenario eigene Modellrechnung zum Saldo der laufenden Verwaltungstätigkeit. Zinsen hier auf den Stand zum Jahresende; das Realszenario rechnet mit dem Jahresmittel (2032: 7,4 Mio. EUR) und enthält sie im Jahresergebnis.

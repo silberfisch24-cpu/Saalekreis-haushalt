@@ -12,7 +12,7 @@ quellenstand: original
 
 Seit 2020 kündigen die Vorberichte Konsolidierung, Stellenabbau und eine Organisationsuntersuchung an; beziffert oder umgesetzt wurde keine dieser Ankündigungen[^q1]. Die Dauerstellen stiegen von 906,1 (2021) auf 1.021,6 VZÄ (2027), die befristeten haushaltsfinanzierten Stellen von 27,5 (2022) auf 53,0 VZÄ[^q2]. Messbar gewirkt haben nur die Sperren 2021 und 2022[^q3].
 
-![Angekündigt waren Abbau und Untersuchung, gewachsen sind die Stellen um 115 VZÄ](grafiken/B-11_1.svg)[^q4]
+![Angekündigt waren Abbau und Untersuchung, gewachsen sind die Stellen um 115 VZÄ](../grafiken/B-11_1.svg)[^q4]
 
 ## Befund
 

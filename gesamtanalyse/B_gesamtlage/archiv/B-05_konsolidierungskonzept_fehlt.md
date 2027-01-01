@@ -12,7 +12,7 @@ quellenstand: original
 
 Die Kommunalaufsicht erwartet ein Haushaltskonsolidierungskonzept spätestens mit dem Beschluss über den Haushalt 2027 und sieht die Pflicht schon für 2026[^q1]. Die Vorlage 2027 enthält keines; die Verwaltung will es erst mit dem Haushalt 2028 auf Grundlage der Organisationsuntersuchung vorlegen (Antwort Amt für Finanzwesen vom 07.12.2026). Nach dem Plan selbst liegen die Auslöser des § 100 KVG LSA vor: Ausgleich 2027 verfehlt (B-02), Überschuldung 2030 (B-03) [E].
 
-![Die Aufsicht erwartet das Konzept ein Jahr früher, als die Verwaltung es liefern will](grafiken/B-05_1.svg)[^q2]
+![Die Aufsicht erwartet das Konzept ein Jahr früher, als die Verwaltung es liefern will](../grafiken/B-05_1.svg)[^q2]
 
 ## Befund
 

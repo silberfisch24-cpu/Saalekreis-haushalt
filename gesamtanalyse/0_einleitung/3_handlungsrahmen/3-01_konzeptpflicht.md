@@ -13,7 +13,7 @@ Verfehlt der Haushalt den Ausgleich, muss der Kreis ein Konsolidierungskonzept a
 
 ## Wann ein Konzept Pflicht ist
 
-Ein Konzept ist aufzustellen, sobald der Haushaltsausgleich verfehlt wird. Der Ausgleich ist zum nächstmöglichen Zeitpunkt wiederherzustellen, spätestens im fünften Jahr nach dem Finanzplanungszeitraum, und die Maßnahmen sind verbindlich.[^q1] Für den Saalekreis liegen die Auslöser vor: Der Plan 2027 ist nicht ausgeglichen, für 2030 ist eine Überschuldung geplant (Teil 1). Die Aufsicht erwartet das Konzept spätestens mit dem Haushalt 2027.[^q2] Für Kassenkredite gelten zwei Grenzen: Den Höchstbetrag der Haushaltssatzung von 20 Mio. EUR überschreitet der Kassenkredit nach Plan ab 2029, im Realszenario schon 2028; die Grenze des § 110 Abs. 3 KVG LSA, ab der die Aufsicht zustimmen muss, im Realszenario ab 2030 (Teil B) [M].
+Ein Konzept ist aufzustellen, sobald der Haushaltsausgleich verfehlt wird. Der Ausgleich ist zum nächstmöglichen Zeitpunkt wiederherzustellen, spätestens im fünften Jahr nach dem Finanzplanungszeitraum, und die Maßnahmen sind verbindlich.[^q1] Für den Saalekreis liegen die Auslöser vor: Der Plan 2027 ist nicht ausgeglichen, für 2030 ist eine Überschuldung geplant (Teil 1). Die Aufsicht erwartet das Konzept spätestens mit dem Haushalt 2027.[^q2] Für Kassenkredite gelten zwei Grenzen: Den Höchstbetrag der Haushaltssatzung von 20 Mio. EUR überschreitet der Kassenkredit nach Plan ab 2029, im Realszenario schon 2028; die Grenze des § 110 Abs. 3 KVG LSA, ab der die Aufsicht zustimmen muss, im Realszenario ab 2030 (Anhang 3) [M].
 
 ## Die zehn Mindestanforderungen
 
@@ -56,6 +56,6 @@ Die Aufsicht hat 2024 bis 2026 fast alle Landkreise in Sachsen-Anhalt nur mit Au
 </details>
 
 [^q1]: § 100 Abs. 3–6 KVG LSA.
-[^q2]: LVwA_GEN_HH2026 S. 3–4; B-05.
-[^q3]: MI-Hinweise HKK, MBl. LSA 2024 S. 764, geänd. 2026 S. 183, Nr. 1.2–2.2.2; § 99 Abs. 2 KVG LSA; §§ 4, 20, 26 KomHVO LSA; §§ 118, 120 KVG LSA; HH2027_T1 S. 14, 22, 47, 306; B-11.
+[^q2]: LVwA_GEN_HH2026 S. 3–4.
+[^q3]: MI-Hinweise HKK, MBl. LSA 2024 S. 764, geänd. 2026 S. 183, Nr. 1.2–2.2.2; § 99 Abs. 2 KVG LSA; §§ 4, 20, 26 KomHVO LSA; §§ 118, 120 KVG LSA; HH2027_T1 S. 14, 22, 47, 306.
 [^q4]: LVwA, PM 53/2024, 6/2025, 80/2025, 16/2026, 22/2026, 46/2026, 78/2026; Meldungen 22.12.2025, 09.03.2026, 04.05.2026, 12.05.2026.

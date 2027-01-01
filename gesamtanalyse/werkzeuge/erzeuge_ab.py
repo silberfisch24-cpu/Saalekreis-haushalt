@@ -270,7 +270,7 @@ def b00():
     """Kapitelanfang Teil B: alle Punkte mit Ampel aus den Köpfen der Kapiteldokumente."""
     farbe = g.AMPEL
     punkte = []
-    for f in sorted((GA / "B_gesamtlage").glob("B-[0-9][0-9]_*.md")):
+    for f in sorted((GA / "B_gesamtlage" / "archiv").glob("B-[0-9][0-9]_*.md")):
         kopf = dict(re.findall(r"^(id|titel|ampel): *(.+)$", f.read_text(encoding="utf-8").split("\n---", 1)[0], re.M))
         punkte.append(kopf)
     punkte.sort(key=lambda k: (["rot", "gelb", "grün"].index(k["ampel"]), k["id"]))

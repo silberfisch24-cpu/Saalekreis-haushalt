@@ -12,7 +12,7 @@ quellenstand: original
 
 Nachträge gab es 2020, 2022, 2025 und 2026; nach den Nachträgen 2020 und 2025 schloss das Jahr 14,1 und 17,2 Mio. EUR besser ab als der Nachtrag[^q1] [R]. Seit 2024 gelten bis zu 5 Mio. EUR mehr Fehlbetrag und bis zu 10 Mio. EUR Mehraufwand als nicht erheblich[^q2]. 2024 lag der Transferaufwand 13,8 Mio. EUR über dem Ansatz, ohne Nachtrag[^q3] [R].
 
-![Nach jedem Nachtrag schloss das Jahr 14 bis 17 Mio. EUR besser ab als der Nachtrag](grafiken/B-08_1.svg)[^q4]
+![Nach jedem Nachtrag schloss das Jahr 14 bis 17 Mio. EUR besser ab als der Nachtrag](../grafiken/B-08_1.svg)[^q4]
 
 ## Befund
 

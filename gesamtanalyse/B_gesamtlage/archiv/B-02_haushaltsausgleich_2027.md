@@ -12,7 +12,7 @@ quellenstand: original
 
 Das Defizit 2027 von 35,0 Mio. EUR[^q1] übersteigt die ordentliche Rücklage von voraussichtlich 19,7 Mio. EUR[^q2]; der Haushalt ist nach § 98 Abs. 3 KVG LSA nicht ausgeglichen, es fehlen 15,4 Mio. EUR [R]. Auch mit der erhofften Verbesserung 2026 von rund 10 Mio. EUR[^q2] bleiben 5,4 Mio. EUR ungedeckt [R]. Ab 2028 gibt es keine Rücklage mehr[^q3].
 
-![Die Rücklage deckt das Defizit 2027 nur gut zur Hälfte](grafiken/B-02_1.svg)[^q4]
+![Die Rücklage deckt das Defizit 2027 nur gut zur Hälfte](../grafiken/B-02_1.svg)[^q4]
 
 ## Befund
 

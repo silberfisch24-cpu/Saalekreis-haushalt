@@ -12,7 +12,7 @@ quellenstand: original
 
 Der Kreis plant ab 2026 in jedem Jahr ein Defizit, 2027 von 35,0 und 2030 von 48,0 Mio. EUR[^q1]; 2027 bis 2030 fehlen zusammen 168,2 Mio. EUR [R]. Das Defizit ist strukturell: Von 2027 bis 2030 wachsen die Aufwendungen um 24,3, die Erträge nur um 11,4 Mio. EUR[^q2] [R]. Das Polster der Vorjahre (B-06) verkleinert die Lücke, schließt sie aber nicht [KI].
 
-![Ab 2026 plant der Kreis jedes Jahr 35 bis 48 Mio. EUR Defizit](grafiken/B-01_1.svg)[^q3]
+![Ab 2026 plant der Kreis jedes Jahr 35 bis 48 Mio. EUR Defizit](../grafiken/B-01_1.svg)[^q3]
 
 ## Befund
 

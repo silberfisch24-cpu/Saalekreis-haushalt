@@ -12,7 +12,7 @@ quellenstand: original
 
 Das Jahresergebnis fiel 2019 bis 2025 in jedem Jahr besser aus als geplant, im Mittel um 11,7 Mio. EUR[^q1] [R]. Das Polster kam überwiegend aus nicht ausgegebenen Mitteln, nicht aus Konsolidierung. Seine Quellen schrumpfen, und für 2026 ist es mit rund 10 Mio. EUR schon für den Ausgleich 2027 eingeplant[^q2].
 
-![Sieben Jahre in Folge schloss der Kreis besser ab als geplant, im Mittel um 11,7 Mio. EUR](grafiken/B-06_1.svg)[^q3]
+![Sieben Jahre in Folge schloss der Kreis besser ab als geplant, im Mittel um 11,7 Mio. EUR](../grafiken/B-06_1.svg)[^q3]
 
 ## Befund
 

@@ -12,7 +12,7 @@ quellenstand: original
 
 Bei 26 Produkten liegt der Ansatz 2027 zusammen 41,7 Mio. EUR über dem Ist 2025 (Ergebnisplan Zeile 25)[^q1] [R]. 13 davon schlossen 2024 und 2025 besser ab als geplant; auf sie entfallen 17,8 Mio. EUR, dort spricht viel für vorsichtige Planung [KI]. 8,8 Mio. EUR sind Spitzen 2027, die 2028 wieder sinken [R].
 
-![17,8 der 41,7 Mio. EUR Mehransatz liegen bei Produkten mit zwei guten Jahren](grafiken/B-09_1.svg)[^q2]
+![17,8 der 41,7 Mio. EUR Mehransatz liegen bei Produkten mit zwei guten Jahren](../grafiken/B-09_1.svg)[^q2]
 
 ## Befund
 

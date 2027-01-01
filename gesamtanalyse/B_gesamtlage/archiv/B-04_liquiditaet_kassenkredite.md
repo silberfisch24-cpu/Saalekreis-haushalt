@@ -12,7 +12,7 @@ quellenstand: original
 
 Der Finanzmittelbestand fällt von 109,2 Mio. EUR Ende 2025 auf −85,1 Mio. EUR Ende 2030[^q1]; 92 % des Rückgangs kommen aus der laufenden Verwaltung, nicht aus Investitionen [R][^q2]. Ab 2028 bezahlt der Kreis laufende Ausgaben mit Kassenkrediten, und 2030 liegt der Bedarf nur noch 9,6 Mio. EUR unter der Genehmigungsgrenze des § 110 Abs. 3 KVG LSA [R]. Wächst der Zuschussbedarf weiter wie bisher (Realszenario, ohne Maßnahmen), steigt der Kassenkredit bis Ende 2032 auf 289,3 Mio. EUR und kostet dann rund 8,7 Mio. EUR Zinsen im Jahr [M].
 
-![Ab 2028 bezahlt der Kreis laufende Ausgaben mit Kassenkrediten](grafiken/B-04_1.svg)[^q3]
+![Ab 2028 bezahlt der Kreis laufende Ausgaben mit Kassenkrediten](../grafiken/B-04_1.svg)[^q3]
 
 ## Befund
 

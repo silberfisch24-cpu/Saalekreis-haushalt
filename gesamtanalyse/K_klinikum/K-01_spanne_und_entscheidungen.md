@@ -39,7 +39,7 @@ Jede Zahlung erhöht den Zuschussbedarf des Kreises. Soll das Ziel 2032 gehalten
 [^1]: Zusätzlicher Kassenkredit mit 3 % verzinst. Annahmen: Fehlbetrag 2032 fortgeschrieben, Investitionen gleichmäßig 2028–2031 und wie bisher als Zuschuss gebucht.
 [^2]: Verlängert wurde der Kreditrahmen bereits für 2024 bis 2026 und 2025 erneut bis Ende 2029.
 [^q1]: Wirtschaftsplan 2027 S. 79, 83; Haushalt 2027 Teil I S. 121, 766; Anhang K Abschnitt 3
-[^q2]: Teil B, Kassenkredit und Zinsen; Haushalt 2027 Teil I S. 9
+[^q2]: Anhang 3, Kassenkredit und Zinsen je Jahr; Haushalt 2027 Teil I S. 9
 [^q3]: §§ 6, 6a, 8, 9 Krankenhausfinanzierungsgesetz; §§ 12–15 Krankenhausgesetz Sachsen-Anhalt; Wirtschaftsplan 2027 S. 76
 [^q4]: § 37 Krankenhausfinanzierungsgesetz; Wirtschaftsplan 2027 S. 72, 80
 [^q5]: Beteiligungsbericht 2025 S. 17; Haushalt 2027 Teil I S. 768

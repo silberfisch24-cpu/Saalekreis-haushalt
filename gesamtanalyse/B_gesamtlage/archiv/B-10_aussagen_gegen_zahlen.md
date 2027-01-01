@@ -12,7 +12,7 @@ quellenstand: original
 
 Von 19 mehrjährigen Aussagen der Vorberichte 2020–2027 trafen 3 zu, 5 teilweise und 8 nicht; 3 sind offen (T15 Faktencheck) [E]. Im Planjahr treffen die Ansätze gut, daneben liegen die Fortschreibungen, die Warnungen zu Rücklage und Liquidität und die Erklärung der Jugendhilfe über Fallzahlen.
 
-![Von 19 Aussagen der Vorberichte 2020–2027 trafen 3 zu, 8 nicht](grafiken/B-10_1.svg)[^q1]
+![Von 19 Aussagen der Vorberichte 2020–2027 trafen 3 zu, 8 nicht](../grafiken/B-10_1.svg)[^q1]
 
 ## Befund · Fragen · Chancen
 

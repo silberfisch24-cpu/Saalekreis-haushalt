@@ -281,7 +281,7 @@ def main():
     pruefe("T12 Kreis trägt 2027", nah(k["alle"]["2027"]["luecke_nach_akp"] / 1e6, 168.1), "")
     einwaende = [
         dict(label="Konnexität übertragene Aufgaben (max.)", wert=round(konnex_2030, 1), beleg="T12: Lücke übertragene Aufgaben 2030 nach Auftragskostenpauschale, Obergrenze [M]"),
-        dict(label="Ist besser als Plan (Mittel)", wert=11.7, beleg="T15 L1, B-06 [R]"),
+        dict(label="Ist besser als Plan (Mittel)", wert=11.7, beleg="T15 L1 [R]"),
         dict(label="10 Hebesatzpunkte Kreisumlage", wert=30.2, beleg="T19 S5 H3: 5 Punkte 2030 = 15,1, verdoppelt [M]"),
     ]
 

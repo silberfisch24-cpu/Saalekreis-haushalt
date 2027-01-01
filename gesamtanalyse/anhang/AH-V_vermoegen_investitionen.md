@@ -46,7 +46,7 @@ Ende 2025: Jahresabschluss erstellt, noch nicht geprüft; Werte aus den Bilanzke
 - **Mittelabfluss** = Ist ÷ verfügbar (Ansatz plus Übertrag aus dem Vorjahr), Mittel 2019–2024 als einfacher Durchschnitt der Quoten; 2026 verfügbar 79,5 Mio. EUR laut Satzung, nach dem 1. Nachtrag 73,5 Mio. EUR[^q6].
 - **Sondervermögen** frei = 56,75 minus 32,89 = 23,9 Mio. EUR (Summe je Maßnahme aus Anlage 3)[^q7].
 - **Bilanz Ende 2025:** Sonderposten = (Eigenkapital + Sonderposten) minus Eigenkapital; Investitionskredite = Fremdkapital minus kurzfristige Verbindlichkeiten; kurzfristige Forderungen = (liquide Mittel + kurzfristige Forderungen) minus liquide Mittel[^q2].
-- Maßnahmen in Teil V sind Steuerungsregeln ohne eigenen Einsparbetrag; ihre Wirkung entsteht über den Kredit- und Zinspfad des Modells (B-04; Abschlussrechnung).
+- Maßnahmen in Teil V sind Steuerungsregeln ohne eigenen Einsparbetrag; ihre Wirkung entsteht über den Kredit- und Zinspfad des Modells (Anhang 3; Abschlussrechnung).
 
 ## 4. Gegenprobe 2026/2027
 

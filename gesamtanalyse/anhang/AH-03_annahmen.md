@@ -77,8 +77,10 @@ Der Kassenkredit ist der negative Finanzmittelbestand zum Jahresende. Ab 2028 za
 | Zinsen 3 % | 0,0 | 0,2 | 1,2 | 2,6 | 4,0 | 5,5 | 13,5 |
 | Realszenario (ohne Maßnahmen): Kassenkredit | 0,0 | 27,8 | 79,4 | 139,7 | 209,3 | 289,3 | |
 | Zinsen 3 % | 0,0 | 0,8 | 2,4 | 4,2 | 6,3 | 8,7 | 22,4 |
+| Gedämpftes Wachstum 2,0 % ab 2028, mit allen Maßnahmen und gestufter Kreisumlage: Kassenkredit | 0,0 | 8,7 | 30,4 | 38,6 | 42,3 | 31,4 | |
+| Zinsen 3 % | 0,0 | 0,3 | 0,9 | 1,2 | 1,3 | 0,9 | 4,5 |
 
-Der Höchstbetrag für Kassenkredite in der Satzung 2027 liegt bei 20 Mio. EUR; nach Plan wird er ab 2029 überschritten, im Realszenario schon 2028. Die Grenze des § 110 Abs. 3 KVG LSA, ab der die Aufsicht zustimmen muss, überschreitet der Kassenkredit im Realszenario ab 2030; 2029 liegt er mit 79,4 Mio. EUR noch darunter (Grenze 92,8 Mio. EUR) [R]. Jeder Prozentpunkt mehr Zins kostet 2032 im Realszenario weitere 2,9 Mio. EUR [M].
+Der Höchstbetrag für Kassenkredite in der Satzung 2027 liegt bei 20 Mio. EUR; nach Plan wird er ab 2029 überschritten, im Realszenario schon 2028. Die Grenze des § 110 Abs. 3 KVG LSA, ab der die Aufsicht zustimmen muss, überschreitet der Kassenkredit im Realszenario ab 2030; 2029 liegt er mit 79,4 Mio. EUR noch darunter (Grenze 92,8 Mio. EUR) [R]. Jeder Prozentpunkt mehr Zins kostet 2032 im Realszenario weitere 2,9 Mio. EUR [M]. Beim gedämpften Wachstum von 2,0 % bleibt der Kassenkredit unter 45 Mio. EUR und sinkt ab 2032 wieder [M].
 
 [^1]: § 100 Abs. 3 KVG LSA; Hinweise des Innenministeriums zum Haushaltskonsolidierungskonzept (MBl. LSA 2024 S. 764).
 [^2]: Teil 2: Ergebnis 2032 mindestens null; in jedem Jahr Eigenkapital nicht negativ und Kreisumlage höchstens 10 Punkte über 2027. Fehlbetrag 2027: HH2027_T1 S. 120.
@@ -98,4 +100,4 @@ Der Höchstbetrag für Kassenkredite in der Satzung 2027 liegt bei 20 Mio. EUR; 
 [^16]: Schlüsselzuweisungen und Kreisumlage HH2027_T1 S. 765, Kreisumlage Leuna 2027 HH2027_ANL3 S. 3; Mechanik nach dem Finanzausgleichsgesetz LSA in der heutigen Fassung, zwei Rechenweisen der Steuerkraft, mit und ohne Nachwirkung der Finanzausgleichsumlage; Vergleichsrechnung analysen/szenarien/out/LEUNA_T7_VERGLEICH.md.
 [^17]: Konten 61111.413101 und 411104–411106: Ist 2018 HH2020_HP S. 690, Ist 2020 HH2022_E S. 707, Ist 2025 und Plan 2027–2030 HH2027_T1 S. 765; Vorgabe 22.12.2026; Rechnung analysen/szenarien/out/TABELLEN.md (S4c).
 [^18]: Teil V (V-04, V-06): Investitionskredite 2027–2030 HH2027_T1 S. 35, 123–124; Bundesmittel verteilt wie die Kredite, 3 % Zins, 25 Jahre Tilgung, 50 Jahre Nutzung; Vorgabe 22.12.2026; Rechnung analysen/szenarien/out/TABELLEN.md (S4d).
-[^19]: Start Ende 2025 mit 109,2 Mio. EUR Finanzmittelbestand, Investitionen und Finanzierung wie Plan, 2031 und 2032 wie 2030; Plan HH2027_T1 S. 9, 121–122; Realszenario eigene Modellrechnung zum Saldo der laufenden Verwaltungstätigkeit. Zinsen hier auf den Stand zum Jahresende; das Realszenario rechnet mit dem Jahresmittel (2032: 7,4 Mio. EUR) und enthält sie im Jahresergebnis.
+[^19]: Start Ende 2025 mit 109,2 Mio. EUR Finanzmittelbestand, Investitionen und Finanzierung wie Plan, 2031 und 2032 wie 2030; Plan HH2027_T1 S. 9, 121–122; Realszenario und gedämpftes Wachstum eigene Modellrechnung zum Saldo der laufenden Verwaltungstätigkeit (gedämpftes Wachstum wie Teil 2). Zinsen hier auf den Stand zum Jahresende; das Realszenario rechnet mit dem Jahresmittel (2032: 7,4 Mio. EUR) und enthält sie im Jahresergebnis.

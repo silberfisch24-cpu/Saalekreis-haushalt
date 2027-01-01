@@ -545,6 +545,9 @@ for _st in (2028, 2029, 2030, 2031):
             'ek_jahresende': {str(j): round(_y['ek'][j], 4) for j in J},
             'ek_min': round(min(_y['ek'].values()), 4), 'ek_erstmals_negativ': _neg[0] if _neg else None,
             'kassenkredit_2032': round(_y['kk'][2032], 4),
+            'kassenkredit_jahresende': {str(j): round(_y['kk'][j], 4) for j in J},
+            'zinsen_kk': {str(j): round(_y['zins'][j], 4) for j in J},    # Modell: Satz auf das Jahresmittel des Kassenkredits
+            'zinsen_auf_jahresende': {str(j): round(M['A']['zins_kassenkredit'] * _y['kk'][j], 4) for j in J},
             'fehlbetraege_bis_beginn': round(sum(_y['ergebnis'][j] for j in J if j < _st), 4),
             'ergebnis_jahre': {str(j): round(_y['ergebnis'][j], 4) for j in J}}
 EINE_BEZUG = ('Wachstum des Zuschussbedarfs TH 01–09 nach ILV je Jahr; Rate ab Beginn auf den Zuschussbedarf des Vorjahres nach dem '

@@ -1,0 +1,64 @@
+{
+  "_hinweis": "Gesamtgliederung A–D (Vorschlag 01.01.2027, review/INHALTSVERZEICHNIS_A-D). Einzige Stelle für Nummern und Titel im Gesamtdruck (erzeuge_pdf.py --gesamt); Dateien, ids und Köpfe bleiben. datei null = nur Überschrift, folgt auf der Seite des nächsten Eintrags.",
+  "vorspann": [
+    {"datei": "0_einleitung/00_uebersicht.md", "titel": "So ist die Analyse aufgebaut"}
+  ],
+  "teile": [
+    {"teil": "A", "titel": "Ziel und Rahmen",
+     "leitfrage": "Was heißt „finanziell eigenständig handlungsfähig“, und woran messen wir es?",
+     "ueberleitung": "Der Maßstab steht fest. Teil B zeigt, wie belastbar die Zahlen sind und welche Risiken bestehen.",
+     "eintraege": [
+       {"nr": "A-1", "titel": "Anlass", "datei": "0_einleitung/1_problemstellung/00_kapitelanfang.md"},
+       {"nr": "A-2", "titel": "Problem", "datei": "0_einleitung/1_problemstellung/00b_problem.md"},
+       {"nr": "A-2.1", "titel": "Die Kosten wachsen schneller als geplant", "datei": "0_einleitung/1_problemstellung/1-01_ursache.md"},
+       {"nr": "A-2.2", "titel": "Was Abwarten kostet", "datei": "0_einleitung/1_problemstellung/1-02_abwarten.md"},
+       {"nr": "A-3", "titel": "Ziele", "datei": "0_einleitung/2_zielsetzung/00_kapitelanfang.md"},
+       {"nr": "", "titel": "Ziele, Prüfgrößen und Abstand heute", "datei": "0_einleitung/2_zielsetzung/2-01_ziele.md"},
+       {"nr": "A-4", "titel": "Rahmen", "datei": "0_einleitung/3_handlungsrahmen/00_kapitelanfang.md"},
+       {"nr": "A-4.1", "titel": "Konzeptpflicht und Mindestanforderungen", "datei": "0_einleitung/3_handlungsrahmen/3-01_konzeptpflicht.md"},
+       {"nr": "A-4.2", "titel": "Kreisumlage: was das Recht erlaubt", "datei": "0_einleitung/3_handlungsrahmen/3-02_kreisumlage.md"},
+       {"nr": "A-5", "titel": "Regeln und Annahmen", "datei": "0_einleitung/5_grundprinzipien/00_kapitelanfang.md"},
+       {"nr": "A-5.1", "titel": "Was als Einsparung zählt", "datei": "0_einleitung/5_grundprinzipien/5-01_grundprinzipien.md"},
+       {"nr": "A-5.2", "titel": "Was anderen Kommunen geholfen hat", "datei": "0_einleitung/4_leitlinien/4-01_leitlinien.md"},
+       {"nr": "A-5.3", "titel": "Hochrechnung bis 2032: womit wir rechnen", "datei": "0_einleitung/6_grundannahmen/6-01_fuenf_annahmen.md"}
+     ]},
+    {"teil": "B", "titel": "Zahlen und Risiken",
+     "leitfrage": "Wie belastbar sind die Zahlen, und welche Risiken bestehen?",
+     "ueberleitung": "Die Lücke und ihre Spannweite sind bekannt. Teil C zeigt, wo der Kreis selbst gegensteuern kann.",
+     "eintraege": [
+       {"nr": "B-1", "titel": "Zahlenbasis", "datei": "A_datenlage/00_kapitelanfang.md"},
+       {"nr": "B-2", "titel": "Zusätzliche Risiken bis 2032", "datei": "C_risiken_szenarien/C-RIS_1_ueberblick.md"},
+       {"nr": "B-2.1", "titel": "Risiken von außen", "datei": "C_risiken_szenarien/C-RIS_2_aussen.md"},
+       {"nr": "B-2.2", "titel": "Politische Risiken", "datei": "C_risiken_szenarien/C-RIS_3_politisch.md"},
+       {"nr": "B-2.3", "titel": "Was das bis 2032 bedeutet", "datei": "C_risiken_szenarien/C-RIS_4_bedeutung.md"},
+       {"nr": "B-3", "titel": "Investitionen und Vermögen", "datei": "V_vermoegen/00_kapitelanfang.md"},
+       {"nr": "B-3.1", "titel": "Feste Folgelast aus Investitionen", "datei": "V_vermoegen/V-01_feste_folgelast.md"},
+       {"nr": "B-3.2", "titel": "Was der Plan nicht enthält", "datei": "V_vermoegen/V-02_nicht_im_plan.md"},
+       {"nr": "B-3.3", "titel": "Gebundenes Geld und Mittelabfluss", "datei": "V_vermoegen/V-03_mittelabfluss_gebundenes_geld.md"},
+       {"nr": "B-3.4", "titel": "Sondervermögen Infrastruktur", "datei": "V_vermoegen/V-04_sondervermoegen.md"},
+       {"nr": "B-3.5", "titel": "Förderquote und Pflichtangaben", "datei": "V_vermoegen/V-05_foerderquote_pflichtangaben.md"},
+       {"nr": "B-4", "titel": "Klinikum", "datei": "K_klinikum/00_kapitelanfang.md"},
+       {"nr": "", "titel": "Was auf den Kreis zukommen kann", "datei": "K_klinikum/K-01_spanne_und_entscheidungen.md"}
+     ]},
+    {"teil": "C", "titel": "Maßnahmen",
+     "leitfrage": "Wie kann die Konsolidierung 2028–2032 gelingen?",
+     "ueberleitung": "Die Wirkung je Bereich steht fest. Teil D prüft, ob sie zusammen reicht und was wann zu tun ist.",
+     "folgt": ["C-1 Hilfen zur Erziehung", "C-2 Übrige Jugend", "C-3 Kita", "C-4 Soziales", "C-5 ÖPNV und Schülerbeförderung",
+               "C-6 Schulen", "C-7 Straßen und Immobilien", "C-8 Kultur und freiwillige Zuschüsse", "C-9 Ordnung und Gesundheit",
+               "C-10 Verwaltung und Digitalisierung", "C-11 Personal", "C-12 Gebühren und Beteiligungen"]},
+    {"teil": "D", "titel": "Ergebnis und Fahrplan",
+     "leitfrage": "Was ist wann und in welchem Bereich zu tun?",
+     "folgt": ["D-1 Abschlussrechnung", "D-2 Fahrplan", "D-3 Fazit"]}
+  ],
+  "anhaenge": [
+    {"nr": "Anhang A-2", "titel": "Erwartbare Einwände und was die Zahlen dazu sagen", "datei": "0_einleitung/1_problemstellung/1-03_einwaende.md"},
+    {"nr": "Anhang A-4.2", "titel": "Kreisumlage: Gesetz, Rechtsprechung und Belastbarkeit der Gemeinden", "datei": "anhang/AH-02_kreisumlage.md"},
+    {"nr": "Anhang A-5.2", "titel": "Was andere Kommunen, Rechnungshöfe und das Land lehren", "datei": "anhang/AH-01_recherche.md"},
+    {"nr": "Anhang A-5.3", "titel": "Annahmen und Rechenregeln", "datei": "anhang/AH-03_annahmen.md"},
+    {"nr": "Anhang B-1", "titel": "Zahlenbasis", "datei": "anhang/AH-A_datenlage.md"},
+    {"nr": "Anhang B-2", "titel": "Zusätzliche Risiken", "datei": "anhang/AH-C_risiken.md"},
+    {"nr": "Anhang B-3", "titel": "Investitionen und Vermögen", "datei": "anhang/AH-V_vermoegen_investitionen.md"},
+    {"nr": "Anhang B-4", "titel": "Klinikum", "datei": "anhang/AH-K_klinikum.md"},
+    {"nr": "", "titel": "Begriffe", "datei": "anhang/AH-04_begriffe.md"}
+  ]
+}

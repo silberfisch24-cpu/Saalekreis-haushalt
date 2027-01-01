@@ -32,7 +32,8 @@ Abnahmekriterien je Phase (gelten weiter): Archivfassung.
 ## Nächste Schritte
 1. QA-Gate für Code und Daten (Vorschlag `/mnt/project-files/qa/QA_ANALYSE_2026-12-16.md`) – wartet auf Christian.
 2. Gesamtanalyse Haushaltskonsolidierung (T20, E-022; Steuerung `gesamtanalyse/00_steuerung/STEUERUNG.md`):
-   Reihenfolge Einleitung 1–6, A, B, C, V, K, D, E, Abschlussrechnung, Fahrplan, Anhänge.
+   Leitsatz (01.01.2027): finanziell eigenständig handlungsfähig bleiben; Ziele in STEUERUNG Abschnitt 1.
+   Reihenfolge Einleitung 1–6, A, C, V, K, D, E, Abschlussrechnung, Fahrplan, Anhänge (Teil B aufgelöst 01.01.2027, PR #499).
    Teil D: alle Kapitel auf B0, eine Zählweise; Hauptrechnung und Realszenario von T19 (nur `analysen/szenarien/out/`). C, V-01–05, K, E vorläufig abgeschlossen; V-06 Entwurf.
    **Nächste Schritte:** neue Lesefassungen weitgehend aktuell (STEUERUNG Abschnitt 8):
    Teil 1–6 (v19), Teil A neu (höchstens zwei Seiten), Teil B; danach Seite Abschlussrechnung, Fahrplan,

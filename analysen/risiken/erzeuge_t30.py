@@ -274,9 +274,10 @@ risiko('E5', 'E', 'Asyl: Landespauschale nicht auskömmlich', 'nein', 'mittel', 
        'HH2027_T1 S. 64', 'Erstattung wie Kosten geplant')
 sz_hi = {j: max(0.0, (sz[min(j, 2030)] - sz[2027])) for j in JAHRE}
 risiko('E6', 'E', 'Schlüsselzuweisung und Übergangs-FAG', 'teilweise', 'mittel', null, sz_hi,
-       f'Plan erhöht die Schlüsselzuweisung 2028/29 von {de(sz[2027])} auf {de(sz[2028])} Mio. EUR, ohne die Rechnung zu nennen; '
-       'ein FAG für 2027 liegt nicht vor. Tritt ein, wenn das Übergangs-FAG den Leuna-Rückgang nicht oder später ausgleicht.',
-       'HH2027_T1 S. 765 (Konto 411101), S. 27', 'Anstieg ohne Herleitung')
+       f'Der Plan erhöht die Schlüsselzuweisung 2028/29 von {de(sz[2027])} auf {de(sz[2028])} Mio. EUR; die Herleitung ist nicht veröffentlicht. '
+       'Für 2027/2028 ist ein Übergangs-FAG vorgesehen; nach dem Gutachten zur Neuordnung verliert der Saalekreis bei den '
+       'Schlüsselzuweisungen eher. Tritt ein, wenn das Übergangs-FAG den Leuna-Rückgang nicht oder später ausgleicht.',
+       'HH2027_T1 S. 765 (Konto 411101), S. 27–28, 91; Gutachten Novellierung FAG LSA (Hesse, Starke, Lenk, Endfassung August 2026) S. 237–240, 245', 'Anstieg ohne Herleitung')
 kl_darl = {j: 10.0 if j == 2029 else 0.0 for j in JAHRE}
 risiko('E7', 'E', 'Klinikum zahlt das Liquiditätsdarlehen nicht zurück', 'nein', 'mittel', null, kl_darl,
        f'Das Darlehen des Kreises über 10 Mio. EUR läuft Ende 2029 aus. Der Wirtschaftsplan zeigt Fehlbeträge ab 2027 '
@@ -333,8 +334,10 @@ risiko('E9', 'E', 'Land erhöht Pauschale und Ergänzungszuweisungen nicht wie b
        f'{de(zuw_ist25)} Mio. EUR, mit der Umbuchung der Landeserstattung im Ist 2020 rund {de(zuw_schritt)} Mio. EUR je Jahr). '
        f'Das Land erhöhte in Sprüngen alle zwei bis drei Jahre (2022 {de(sprung_klein)} netto, 2024 {de(LZS["spruenge"]["2024"]["netto"])}), '
        'jeweils mit einer FAG-Revision, nicht automatisch. Unten: ein Sprung bleibt bis 2032 aus; oben: das Land erhöht gar nicht '
-       'weiter, die Zuweisungen bleiben auf dem Stand des Plans. E8 (Kürzung) rechnet auf den Planstand und kommt hinzu.',
-       'T19 Abschlussrechnung (landeszuweisungen_spruenge); HH2022_E S. 707; HH2023_HP S. 727; HH2024_HP S. 767; '
+       'weiter, die Zuweisungen bleiben auf dem Stand des Plans. Das Gutachten zur Neuordnung empfiehlt, die Pauschale weiter '
+       'nach dem fortgeschriebenen Bedarf zu bemessen; einen Betrag für 2027 oder später nennt es nicht. '
+       'E8 (Kürzung) rechnet auf den Planstand und kommt hinzu.',
+       'T19 Abschlussrechnung (landeszuweisungen_spruenge); Gutachten Novellierung FAG LSA (Hesse, Starke, Lenk, Endfassung August 2026) S. 143–148; HH2022_E S. 707; HH2023_HP S. 727; HH2024_HP S. 767; '
        'HH2025_T1 S. 773; HH2026_T1 S. 769; HH2027_T1 S. 765', 'Plan fast konstant')
 
 # Gruppe P – politische Risiken (nicht im Realszenario; Fortführung wahrscheinlicher als Beendigung)

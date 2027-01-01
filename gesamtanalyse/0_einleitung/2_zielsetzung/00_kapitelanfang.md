@@ -15,7 +15,7 @@ Finanziell eigenständig handlungsfähig ist der Kreis, wenn er drei Ziele errei
 
 ## Worum es geht
 
-Ohne Gegensteuern wächst der Zuschussbedarf der Fachbereiche um rund 6 % im Jahr (erwartetes Wachstum). Damit alle drei Ziele erreicht werden, darf er ab 2028 höchstens um 2,0 % im Jahr wachsen (gedämpftes Wachstum), zusammen mit einer bis 2032 auf +10 Punkte gestuften Kreisumlage. Jede Maßnahme ist Teil dieser Dämpfung und zählt einmal [M]. Die Maßnahmen beginnen mit dem Haushalt 2028.
+Ohne Gegensteuern wächst der Zuschussbedarf der Fachbereiche um rund 6 % im Jahr (erwartetes Wachstum). Damit alle drei Ziele erreicht werden, darf er ab 2028 höchstens um 2,0 % im Jahr wachsen (gedämpftes Wachstum), zusammen mit einer bis 2032 auf +10 Punkte gestuften Kreisumlage.
 
 [^1]: HH2027_T1 S. 22, 92, 120; HH2027_VORLAGE S. 2; Werte 2032 Fortschreibung des Plans und Realszenario, Modellrechnung [M].
 [^2]: 1 Hebesatzpunkt 2032 rund 3,26 Mio. EUR; 83,7 / 3,26 ≈ 26 [M].

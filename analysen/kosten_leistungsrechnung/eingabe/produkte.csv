@@ -1,0 +1,148 @@
+produkt;typ;kosten_stand;kosten_hinweis;beste_kennzahl;status;vorhanden;muster;fehlt;kritisch;zweifel;bruch;je_einheit
+11111;I;1;Enthält Entschädigungen und Fraktionsmittel;Kosten je Einwohner;ersatz;Einwohner;einw;;nein;;;nein
+11112;I;1;;Kosten je Beschäftigten;ersatz;Dauerstellen;stellen;Beschäftigte nach Köpfen;nein;;;nein
+11114;P;1;;Kosten je Projekt;fehlt;;;Projekte und Teilnehmende;nein;;;nein
+11115;I;1;Umlage auf alle Ämter;Kosten je 100 Stellen;ersatz;Dauerstellen;stellen;;nein;;bis 2023 Teil der Organisation (11162);nein
+11121;I;1;Umlage auf alle Ämter;Kosten je Buchungsfall;ersatz;Mahnungen;Mahnungen;Buchungen und Rechnungen je Jahr;nein;;;nein
+11122;B;1;Prüfungen für Gemeinden getrennt zeigen;Kosten je Prüfungstag;ersatz;Prüfungen nach Art;;Prüfungstage je Prüfungsart;nein;;;nein
+11131;I;1;Umlage auf alle Ämter;Kosten je betreutem Arbeitsplatz;ersatz;Dauerstellen;stellen;Arbeitsplätze;nein;;;nein
+11132;I;1;;Kosten je Vergabeverfahren;vorhanden;Vergabeverfahren;Vergabeverfahren;;nein;;;ja
+11141;I;2;Ab 2027 Versorgungskasse (2,9 Mio. EUR) gesondert zeigen, sie gehört zu den Ämtern mit Beamten;Kosten je betreuter Stelle;vorhanden;Dauerstellen;stellen;;nein;;2027 Versorgungskasse zentral gebucht;nein
+11142;I;1;;Kosten je Verfahren und je Beratung;ersatz;Gerichtsverfahren;Gerichtsverfahren;Zahl der Beratungen;nein;;;nein
+11151;B;1;;Kosten je beaufsichtigter Gemeinde;ersatz;Einwohner;einw;Geprüfte Haushalte und Verfahren;nein;;;nein
+11161;I;2;Fachverfahren stehen im Plan hier, im Ist bei den Ämtern (rund 0,7 Mio. EUR), Schul-IT ab 2027 getrennt zeigen;Kosten je IT-Arbeitsplatz;fehlt;;;IT-Arbeitsplätze, getrennt nach Verwaltung und Schulen;ja;;2027 Schul-IT von 24322 übernommen;nein
+11162;I;1;;Kosten je 100 Stellen;ersatz;Dauerstellen;stellen;;nein;;bis 2023 mit Controlling, Datenschutz, Informationssicherheit;nein
+11163;I;1;;Kosten je 100 Stellen;ersatz;Dauerstellen;stellen;;nein;;bis 2022 Teil der Organisation (11162);nein
+11164;I;1;;Kosten je 100 Stellen;ersatz;Dauerstellen;stellen;;nein;;bis 2022 Teil der Organisation (11162);nein
+11171;I;2;Einmaliger Gebäudeerhalt (2025 1,0 Mio. EUR) getrennt zeigen, Umlage nach Fläche;Kosten je m² und m² je Arbeitsplatz;vorhanden;Fläche in m²;Bruttogrundfläche;Fläche und Arbeitsplätze je Amt;wichtig;;;ja
+11172;I;1;Gehört zu den Kosten der einzelnen Bauvorhaben;Kosten je Mio. EUR betreutem Bauvolumen;ersatz;Bauausgaben im Haushalt;;Bauvolumen je Projekt und Jahr;nein;;;nein
+11182;B;1;;Kosten je Anliegen;fehlt;;;Zahl der Anliegen nach Art;nein;;;nein
+11183;P;1;;Kosten je Einwohner;ersatz;Einwohner;einw;;nein;;;nein
+12121;B;2;Kosten schwanken mit den Wahljahren, Mittel über mehrere Jahre;Kosten je Wahlberechtigtem und Wahl;ersatz;Einwohner;einw;Wahlberechtigte je Wahl;nein;;;nein
+12211;B;1;;Kosten je Verfahren;fehlt;;;Verfahren nach Art und Bearbeitungszeit;nein;;;nein
+12212;B;1;Gebühren gegenüberstellen;Kosten je Erlaubnis und Überprüfung;fehlt;;;Erlaubnisse Waffen, Jagd, Fischerei;nein;;;nein
+12231;B;1;Gebühren gegenüberstellen;Kosten je Kontrolle;vorhanden;Kontrollen (daneben Proben);Lebensmittelkontrollen;;nein;;;ja
+12232;B;1;Gebühren gegenüberstellen;Kosten je untersuchtem Tier;vorhanden;Schlachtungen;Schlachtungen;;nein;;;nein
+12241;B;2;Tierfortnahme 2025 (0,3 Mio. EUR) getrennt zeigen;Kosten je Kontrolle;fehlt;;;Kontrollen und Verfahren nach Art;nein;;;nein
+12251;B;1;Gebühren gegenüberstellen;Kosten je Vorgang, nach Zeitaufwand gewichtet;ersatz;acht Vorgangsarten;;Bearbeitungszeit je Vorgangsart;nein;;;nein
+12261;B;1;Gebühren gegenüberstellen, Zulassung und Führerschein trennen;Kosten je Zulassung und je Führerscheinvorgang;ersatz;zwölf Vorgangsarten;;Bearbeitungszeit je Vorgangsart, Kosten je Stelle getrennt;nein;;;nein
+12271;B;1;;Kosten je Vorgang;fehlt;;;Vorgänge der Standesamtsaufsicht;nein;;;nein
+12272;B;1;Gebühren gegenüberstellen;Kosten je Einbürgerung;vorhanden;Einbürgerungen;Einbürgerungen;Offene Anträge;nein;;;ja
+12281;B;1;Gebühren gegenüberstellen;Kosten je Aufenthaltstitel;vorhanden;Aufenthaltserlaubnisse, Unionsbürger;Aufenthaltserlaubnisse|Unionsb;;nein;;;nein
+12621;V;3;Leitstelle, Technische Zentrale und Ausbildung stehen in einem Topf;Kosten je Einwohner, Leitstelle je Notruf;ersatz;Einwohner;einw;Kosten je Teilaufgabe, Notrufe;ja;;;nein
+12622;B;1;;Kosten je Brandsicherheitsschau;ersatz;Schauen, Begehungen, Stellungnahmen;;Bearbeitungszeit je Art;nein;;neu gebildet, Ist ab 2022;nein
+12711;V;1;Nur Kosten des Trägers, die Retter rechnen direkt mit den Kassen ab;Kosten je Einsatz;vorhanden;Abrechenbare Einsätze (Vorbericht);fest;;nein;;;nein
+12811;V;1;;Kosten je Einwohner;ersatz;Einwohner;einw;Erfüllte Ausstattung und Helferzahl;nein;;;nein
+21611;E;2;Gesamtkosten mit Abschreibung und Anteil an 24321, einmaligen Bauunterhalt abziehen;Kosten je Schüler und je m²;vorhanden;Schüler, Fläche, Klassen;Schülerzahl;;nein;;2027 Bauunterhalt an 24321 abgegeben;ja
+21612;E;2;Gesamtkosten mit Abschreibung und Anteil an 24321, einmaligen Bauunterhalt abziehen;Kosten je Schüler und je m²;vorhanden;Schüler, Fläche, Klassen;Schülerzahl;;nein;;2027 Bauunterhalt an 24321 abgegeben;ja
+21613;E;2;Gesamtkosten mit Abschreibung und Anteil an 24321, einmaligen Bauunterhalt abziehen;Kosten je Schüler und je m²;vorhanden;Schüler, Fläche, Klassen;Schülerzahl;;nein;;2027 Bauunterhalt an 24321 abgegeben;ja
+21615;E;2;Gesamtkosten mit Abschreibung und Anteil an 24321, einmaligen Bauunterhalt abziehen;Kosten je Schüler und je m²;vorhanden;Schüler, Fläche, Klassen;Schülerzahl;;nein;;2027 Bauunterhalt an 24321 abgegeben;ja
+21616;E;2;Gesamtkosten mit Abschreibung und Anteil an 24321, einmaligen Bauunterhalt abziehen;Kosten je Schüler und je m²;vorhanden;Schüler, Fläche, Klassen;Schülerzahl;;nein;;2027 Bauunterhalt an 24321 abgegeben;ja
+21619;E;2;Gesamtkosten mit Abschreibung und Anteil an 24321, einmaligen Bauunterhalt abziehen;Kosten je Schüler und je m²;vorhanden;Schüler, Fläche, Klassen;Schülerzahl;;nein;;2027 Bauunterhalt an 24321 abgegeben;ja
+21620;E;2;Gesamtkosten mit Abschreibung und Anteil an 24321, einmaligen Bauunterhalt abziehen;Kosten je Schüler und je m²;vorhanden;Schüler, Fläche, Klassen;Schülerzahl;;nein;;2027 Bauunterhalt an 24321 abgegeben;ja
+21621;E;2;Gesamtkosten mit Abschreibung und Anteil an 24321, einmaligen Bauunterhalt abziehen;Kosten je Schüler und je m²;vorhanden;Schüler, Fläche, Klassen;Schülerzahl;;nein;;2027 Bauunterhalt an 24321 abgegeben;ja
+21622;E;2;Gesamtkosten mit Abschreibung und Anteil an 24321, einmaligen Bauunterhalt abziehen;Kosten je Schüler und je m²;vorhanden;Schüler, Fläche, Klassen;Schülerzahl;;nein;;2027 Bauunterhalt an 24321 abgegeben;ja
+21624;E;2;Gesamtkosten mit Abschreibung und Anteil an 24321, einmaligen Bauunterhalt abziehen;Kosten je Schüler und je m²;vorhanden;Schüler, Fläche, Klassen;Schülerzahl;;nein;Im Ist 2025 stehen fast nur die Werte von 2024;2027 Bauunterhalt an 24321 abgegeben;ja
+21625;E;2;Gesamtkosten mit Abschreibung und Anteil an 24321, einmaligen Bauunterhalt abziehen;Kosten je Schüler und je m²;vorhanden;Schüler, Fläche, Klassen;Schülerzahl;;nein;;2027 Bauunterhalt an 24321 abgegeben;ja
+21711;E;2;Gesamtkosten mit Abschreibung und Anteil an 24321, einmaligen Bauunterhalt abziehen;Kosten je Schüler und je m²;vorhanden;Schüler, Fläche, Klassen;Schülerzahl;;nein;;2027 Bauunterhalt an 24321 abgegeben;ja
+21712;E;2;Gesamtkosten mit Abschreibung und Anteil an 24321, einmaligen Bauunterhalt abziehen;Kosten je Schüler und je m²;vorhanden;Schüler, Fläche, Klassen;Schülerzahl;;nein;;2027 Bauunterhalt an 24321 abgegeben;ja
+21713;E;2;Gesamtkosten mit Abschreibung und Anteil an 24321, einmaligen Bauunterhalt abziehen;Kosten je Schüler und je m²;vorhanden;Schüler, Fläche, Klassen;Schülerzahl;;nein;;2027 Bauunterhalt an 24321 abgegeben;ja
+21714;E;2;Gesamtkosten mit Abschreibung und Anteil an 24321, einmaligen Bauunterhalt abziehen;Kosten je Schüler und je m²;vorhanden;Schüler, Fläche, Klassen;Schülerzahl;;nein;;2027 Bauunterhalt an 24321 abgegeben;ja
+21715;E;2;Gesamtkosten mit Abschreibung und Anteil an 24321, einmaligen Bauunterhalt abziehen;Kosten je Schüler und je m²;vorhanden;Schüler, Fläche, Klassen;Schülerzahl;;nein;;2027 Bauunterhalt an 24321 abgegeben;ja
+21911;E;2;Gesamtkosten mit Abschreibung und Anteil an 24321, einmaligen Bauunterhalt abziehen;Kosten je Schüler und je m²;vorhanden;Schüler, Fläche, Klassen;Schülerzahl;;nein;;2027 Bauunterhalt an 24321 abgegeben;ja
+21912;E;2;Gesamtkosten mit Abschreibung und Anteil an 24321, einmaligen Bauunterhalt abziehen;Kosten je Schüler und je m²;vorhanden;Schüler, Fläche, Klassen;Schülerzahl;;nein;;2027 Bauunterhalt an 24321 abgegeben;ja
+21913;E;2;Gesamtkosten mit Abschreibung und Anteil an 24321, einmaligen Bauunterhalt abziehen;Kosten je Schüler und je m²;vorhanden;Schüler, Fläche, Klassen;^Schülerzahl;;nein;;2027 Bauunterhalt an 24321 abgegeben;ja
+21914;E;2;Gesamtkosten mit Abschreibung und Anteil an 24321, einmaligen Bauunterhalt abziehen;Kosten je Schüler und je m²;vorhanden;Schüler, Fläche, Klassen;Schülerzahl;;nein;;2027 Bauunterhalt an 24321 abgegeben;ja
+22111;E;2;Gesamtkosten mit Abschreibung und Anteil an 24321, einmaligen Bauunterhalt abziehen;Kosten je Schüler und je m², nur mit Förderschulen vergleichen;vorhanden;Schüler, Fläche, Klassen;Schülerzahl;;nein;;2027 Bauunterhalt an 24321 abgegeben;ja
+22116;E;2;Gesamtkosten mit Abschreibung und Anteil an 24321, einmaligen Bauunterhalt abziehen;Kosten je Schüler und je m², nur mit Förderschulen vergleichen;vorhanden;Schüler, Fläche, Klassen;Schülerzahl;;nein;;2027 Bauunterhalt an 24321 abgegeben;ja
+22117;E;2;Gesamtkosten mit Abschreibung und Anteil an 24321, einmaligen Bauunterhalt abziehen;Kosten je Schüler und je m², nur mit Förderschulen vergleichen;vorhanden;Schüler, Fläche, Klassen;Schülerzahl;;nein;;2027 Bauunterhalt an 24321 abgegeben;ja
+22118;E;2;Gesamtkosten mit Abschreibung und Anteil an 24321, einmaligen Bauunterhalt abziehen;Kosten je Schüler und je m², nur mit Förderschulen vergleichen;vorhanden;Schüler, Fläche, Klassen;Schülerzahl;;nein;;neu gebildet, Ist ab 2021;ja
+23111;E;2;Gesamtkosten mit Abschreibung und Anteil an 24321, einmaligen Bauunterhalt abziehen;Kosten je Schüler, Teilzeit umgerechnet in Vollzeit;ersatz;Schüler, Fläche, Klassen;Schülerzahl;Vollzeit- und Teilzeitschüler;wichtig;Schülerzahl springt von 1.334 (Ist 2025) auf 1.970 (Plan 2027);2027 Bauunterhalt an 24321 abgegeben;ja
+24111;F;3;Tickets und bestellte Fahrten sind nicht getrennt;Kosten je Fahrschüler, getrennt nach Ticket und bestellter Fahrt;ersatz;Fahrschüler gesamt;Fahrschüler;Tickets und Tourschüler mit Kosten, Kilometer je Tour;ja;Werte 2023 und 2024 gleich, 2025 und Plan 2026 gleich gedruckt;;ja
+24211;B;1;Die Leistung zahlt der Bund direkt;Kosten je Antrag;fehlt;;;Anträge;nein;;;nein
+24321;E;3;Sammeltopf: gehört nach Schülerzahl oder Gebäude auf die Schulen verteilt;Kosten je Schüler aller Schulen;ersatz;Schüler aller Schulen;schulen;Aufteilung auf die einzelnen Schulen;ja;;2027 Bauunterhalt der Schulen hierher verlagert;nein
+24322;E;2;Schul-IT bis 2026 herausrechnen;Kosten je Ausleihe;fehlt;;;Ausleihen und Nutzer;nein;;2027 Schul-IT an 11161 abgegeben;nein
+25211;E;1;;Zuschuss je Besucher;vorhanden;Besucher;Besucherzahlen;Zahlende Besucher;nein;;;ja
+25212;E;2;Einmaliger Gebäudeerhalt (2025 0,3 Mio. EUR) getrennt zeigen;Zuschuss je Besucher;vorhanden;Besucher;Besucherzahlen;Zahlende Besucher;nein;;;ja
+25213;E;1;;Zuschuss je Besucher;vorhanden;Besucher;Besucherzahlen;Zahlende Besucher;nein;;;ja
+26311;E;1;;Kosten je Unterrichtsstunde;ersatz;Schüler;^Schüler;Erteilte Wochenstunden, Einzel- und Gruppenunterricht;ja;;;ja
+26312;E;1;;Kosten je Unterrichtsstunde;ersatz;Schüler;^Schüler;Erteilte Wochenstunden, Einzel- und Gruppenunterricht;ja;;;ja
+26313;E;1;;Kosten je Unterrichtsstunde;vorhanden;Schüler, 350 Wochenstunden (Text);^Schüler;Einzel- und Gruppenunterricht;wichtig;;;ja
+27111;E;1;;Kosten je Kursstunde;vorhanden;Kursstunden, Teilnehmende;kursstunden;;nein;;;ja
+28121;P;1;Der Zuschuss selbst ist der Preis der Leistung;Zuschuss je Besucher oder Projekt;ersatz;Zuschuss je Empfänger;;Besucher der geförderten Häuser;wichtig;;;nein
+31111;F;1;Leistung und Bearbeitung trennen;Leistung je Haushalt, Bearbeitung je Haushalt;ersatz;Haushalte außerhalb von Einrichtungen;Bedarfsgemeinschaften;Fälle in Einrichtungen;nein;;;nein
+31121;B;1;Die Leistung zahlt das Land;Bearbeitungskosten je Fall;vorhanden;Fälle;Anzahl der (Fälle|Personen);;nein;;;ja
+31141;F;2;Kassen rechnen verspätet ab, Mittel über drei Jahre;Leistung je Fall;vorhanden;Fälle;^Fälle;;nein;;;ja
+31151;F;1;Nach drei Hilfearten trennen;Leistung je Fall und Hilfeart;ersatz;Fälle je Hilfeart;;Kosten je Hilfeart;nein;;;nein
+31161;F;1;Der Bund erstattet die Leistung, beim Kreis bleibt die Bearbeitung;Bearbeitungskosten je Haushalt;vorhanden;Haushalte;Bedarfsgemeinschaft;;nein;;;nein
+31211;F;1;Nach Abzug des Bundesanteils;Unterkunftskosten je Haushalt;vorhanden;Haushalte;^Bedarfsgemeinschaft ?\(BG\)$|^Bedarfsgemeinschaften ?\(BG\)$;;nein;;;ja
+31221;F;1;;Leistung je Fall;fehlt;;;Beratungsfälle;nein;;;nein
+31231;F;1;;Leistung je Haushalt;ersatz;Haushalte aus 31211;bg;Bewilligte Einzelfälle;nein;;;nein
+31241;X;1;Bund zahlt alles, läuft beim Eigenbetrieb für Arbeit;–;entfällt;;;;nein;;;nein
+31251;X;1;Bund zahlt alles, läuft beim Eigenbetrieb für Arbeit;–;entfällt;;;;nein;;;nein
+31261;F;1;Wird fast ganz erstattet;Leistung je Kind;fehlt;;;Kinder mit Leistung;nein;;;nein
+31311;F;2;Erträge stehen zentral bei 31311 und 31321, Zuschuss nur als Gruppe 313 aussagekräftig;Leistung je Person;vorhanden;Leistungsberechtigte;Leistungsb;;nein;;;nein
+31321;F;2;Erträge stehen zentral bei 31311 und 31321, Zuschuss nur als Gruppe 313 aussagekräftig;Leistung je Person;vorhanden;Leistungsberechtigte;Leistungsb;;nein;;für 2020 kein Ansatz auf dem heutigen Zuschnitt;nein
+31322;X;1;Kein Aufwand mehr;–;entfällt;;;;nein;;;nein
+31331;F;2;Erträge stehen zentral bei 31311 und 31321, Zuschuss nur als Gruppe 313 aussagekräftig;Krankenkosten je Person;vorhanden;Leistungsberechtigte;Leistungsb;;nein;;für 2020 kein Ansatz auf dem heutigen Zuschnitt;ja
+31341;F;2;Erträge stehen zentral bei 31311 und 31321, Zuschuss nur als Gruppe 313 aussagekräftig;Kosten je Teilnehmer;vorhanden;Leistungsberechtigte;Leistungsb;;nein;;;nein
+31342;X;1;Kein Aufwand mehr;–;entfällt;;;;nein;;;nein
+31351;F;2;Erträge stehen zentral bei 31311 und 31321, Zuschuss nur als Gruppe 313 aussagekräftig;Leistung je Person;vorhanden;Leistungsberechtigte;Leistungsb;;nein;;für 2020 kein Ansatz auf dem heutigen Zuschnitt;nein
+31411;B;1;Die Leistung zahlt das Land;Bearbeitungskosten je Person;vorhanden;Personen;Personen;;nein;;;ja
+33111;P;1;Der Zuschuss selbst ist der Preis der Leistung;Zuschuss je Beratungsfall;ersatz;Zuschuss je Empfänger;;Beratungsfälle der Träger;nein;;;nein
+34111;F;1;Erstattung und Rückholung abziehen, Bearbeitung getrennt;Nettokosten je Kind, Rückholquote;vorhanden;Zahlfälle, Rückholquote;Zahlfälle;Gedruckte Rückholquote 2027 passt nicht zu den Beträgen;nein;;Fallzahl 2022 und 2023 nicht gedruckt, aus Kosten je Fall ableitbar;nein
+34311;B;1;;Kosten je Betreuungsverfahren;fehlt;;;Verfahren und Stellungnahmen;nein;;;nein
+34411;B;1;;Kosten je Fall;fehlt;;;Fälle;nein;;;nein
+34511;F;1;Leistung wird erstattet, beim Kreis bleibt die Bearbeitung;Bearbeitungskosten je Fall;vorhanden;Bearbeitete Fälle;bearbeiteten Fälle|Anzahl der Kinder;;nein;;;ja
+34611;B;1;Die Leistung zahlt das Land;Bearbeitungskosten je Bescheid;ersatz;Zahlfälle;^Zahlfälle;Anträge und Bescheide je Jahr;ja;1.157 Zahlfälle im Plan, rund 2.500 Fälle laut Ausschuss;;ja
+35171;B;1;;Kosten je beratenem Haushalt;ersatz;Insolvenzfälle, Gläubiger;Insolvenz;Beratene Haushalte;nein;;;nein
+35172;P;2;Mehrere Förderprogramme in einem Topf;Kosten je Teilnehmer und Programm;fehlt;;;Teilnehmer je Programm;nein;;;nein
+36111;F;1;Ohne durchlaufendes Landesgeld rechnen;Nettokosten je betreutem Kind;vorhanden;Betreute Kinder (Statistik);fest;;nein;;;nein
+36231;P;1;;Kosten je Teilnehmertag;ersatz;Projekte;Projekte;Teilnehmertage;nein;;;nein
+36251;P;1;;Kosten je Teilnehmertag;ersatz;Projekte;geförderte Projekte;Teilnehmertage, geförderte Stellen;nein;;;nein
+36311;P;2;Auslaufende Förderung getrennt zeigen;Kosten je Stelle Schulsozialarbeit;ersatz;Stellen Schulsozialarbeit;;Kosten je Angebot;nein;;;nein
+36321;F;1;;Kosten je Hilfe und Monat;vorhanden;Hilfen in Wohnformen;Wohnform;Dauer der Hilfe;nein;;;nein
+36331;F;1;Nach Hilfeart trennen, Bearbeitung getrennt;Kosten je Hilfe und Monat, dazu die Dauer;vorhanden;Hilfen und Kosten je Hilfeart;^(Ambulante|Stationäre|Teilstationäre|Vollzeit);Dauer und Zahl neuer Hilfen;wichtig;;Fallzahlen je Hilfeart erst ab 2024 im Plan;nein
+36332;F;1;Land erstattet, beim Kreis bleibt der Rest;Kosten je Jugendlichem und Monat;vorhanden;Hilfen und Inobhutnahmen;^(Hilfen UMA|Inobhutnahmen UMA);;nein;;Fallzahlen je Hilfeart erst ab 2024 im Plan;nein
+36341;F;1;Nach Hilfeart trennen;Kosten je Hilfe und Monat;vorhanden;Hilfen und Kosten je Hilfeart;^(Ambulante Hilfen|Station.re Hilfen|Pfleg);Dauer der Hilfe;nein;;Fallzahlen je Hilfeart erst ab 2024 im Plan;nein
+36342;F;1;;Kosten je Tag der Inobhutnahme;ersatz;Inobhutnahmen;^Inobhutnahmen;Tage je Fall für das ganze Jahr;ja;;Fallzahlen je Hilfeart erst ab 2024 im Plan;nein
+36343;F;1;Nach Hilfeart trennen;Kosten je Hilfe und Monat, Stunden der Schulbegleitung;vorhanden;Hilfen und Kosten je Hilfeart;^(Ambulante Ein|Sationäre Ein|Stationäre Ein);Stunden der Schulbegleitung;wichtig;;Fallzahlen je Hilfeart erst ab 2024 im Plan;nein
+36351;B;1;;Fälle je Stelle, Kosten je Fall;vorhanden;Beistandschaften;Beistandschaften$;;nein;;;ja
+36352;B;1;;Kosten je Verfahren;ersatz;Anträge, Abschlüsse, Beratungen;;Bearbeitungszeit je Art;nein;;;nein
+36353;B;1;;Kosten je Verfahren;ersatz;Verfahren nach Art;;Bearbeitungszeit je Art;nein;;;nein
+36354;B;1;;Mündel je Stelle, Kosten je Mündel;vorhanden;Amtsvormundschaften;vormundschaften;;nein;;;nein
+36363;B;1;;Kosten je Fall;fehlt;;;Inhalt und Fälle;nein;;neu seit 2024;nein
+36371;B;1;Die Leistung zahlt der Bund;Kosten je Antrag;vorhanden;Anträge;^Anträge;;nein;;;ja
+36711;E;1;;Kosten je belegtem Platz;ersatz;110 Plätze (Text);;Belegte Plätze;wichtig;;;nein
+36712;E;1;;Kosten je belegtem Platz;ersatz;38 Plätze (Text);;Belegte Plätze;wichtig;;;nein
+41411;B;2;Landesgeld für Personal läuft aus, getrennt zeigen;Kosten je Untersuchung;ersatz;Untersuchungen, Prophylaxe;;Bearbeitungszeit je Art;nein;;;nein
+41431;B;2;Landesgeld für Personal läuft aus, Zuschuss an Beratungsstellen getrennt;Kosten je betreuter Person;ersatz;16 Zahlen nach Aufgabe;;Bearbeitungszeit je Art;nein;;;nein
+41441;B;2;Landesgeld für Personal läuft aus;Kosten je Kontrolle;ersatz;Bestand und Kontrollquote;;Kontrollen gesamt;nein;Kontrollquoten 2024 und 2025 gleich gedruckt;;nein
+41442;X;1;Kein Aufwand mehr;–;entfällt;;;;nein;;für 2020 kein Ansatz auf dem heutigen Zuschnitt;nein
+42111;P;1;Der Zuschuss selbst ist der Preis der Leistung;Zuschuss je Vereinsmitglied;ersatz;Zuschuss je Empfänger;;Mitglieder;nein;;;nein
+42411;E;2;Gesamtkosten mit Abschreibung, Nutzung durch eigene Schulen herausrechnen;Kosten je belegter Stunde;ersatz;Fläche;;Belegte und verfügbare Stunden;wichtig;;;nein
+42412;E;2;Gesamtkosten mit Abschreibung, Nutzung durch eigene Schulen herausrechnen;Kosten je belegter Stunde;ersatz;Fläche;;Belegte und verfügbare Stunden;wichtig;;;nein
+42413;E;1;Gesamtkosten mit Abschreibung, Nutzung durch eigene Schulen herausrechnen;Kosten je belegter Stunde;ersatz;Kosten je m²;;Fläche, belegte und verfügbare Stunden;wichtig;;;nein
+42414;E;2;Gesamtkosten mit Abschreibung, Nutzung durch eigene Schulen herausrechnen;Kosten je belegter Stunde;ersatz;Fläche;;Belegte und verfügbare Stunden;wichtig;;;nein
+42415;E;1;Gesamtkosten mit Abschreibung, Nutzung durch eigene Schulen herausrechnen;Kosten je belegter Stunde;ersatz;Fläche;;Belegte und verfügbare Stunden;wichtig;;;nein
+42416;E;1;Gesamtkosten mit Abschreibung, Nutzung durch eigene Schulen herausrechnen;Kosten je belegter Stunde;ersatz;Fläche;;Belegte und verfügbare Stunden;wichtig;;;nein
+51111;B;1;;Kosten je Stellungnahme;fehlt;;;Stellungnahmen und Verfahren;nein;;;nein
+51151;B;1;;Kosten je Vorgang;ersatz;Landpachtverträge;Landpacht;Übrige Vorgänge;nein;;;nein
+52111;B;2;Gutachterkosten (2025 1,6 Mio. EUR) getrennt, Gebühren gegenüberstellen;Kosten je Bauantrag und Gebührendeckung;ersatz;sieben Vorgangsarten;;Bearbeitungszeit je Vorgangsart;nein;;;nein
+52211;B;1;;Kosten je Antrag;fehlt;;;Anträge;nein;;;nein
+52311;B;1;;Kosten je Genehmigung;vorhanden;Genehmigungen, Förderanträge;Genehmigungen;;nein;;;nein
+53611;V;1;Fast nur Abschreibung, weitgehend durch Fördermittel gedeckt;Zuschuss je angeschlossener Adresse;fehlt;;;Anschlüsse und tatsächliche Nutzer;nein;;;nein
+53710;V;1;Kosten und Gebühren gleichen sich über mehrere Jahre aus;Kosten je Haushalt und je Tonne;vorhanden;Haushalte, Mengen, Behälter;Haushalte;;nein;;;ja
+53711;V;1;Erlöse der dualen Systeme gegenüberstellen;Kosten je Tonne;ersatz;Papiermenge (bei 53710);;Mengen der dualen Systeme;nein;;bis 2020 in 53710;nein
+54211;V;2;Unterhaltung 2025 einmalig rund doppelt so hoch, mehrere Jahre mitteln;Kosten je km, abhängig vom Zustand;ersatz;348,81 km;Länge;Zustandsnoten der Straßen;ja;Gedruckter Wert je km für 2027 ist falsch (163.225 statt 13.225 EUR);;ja
+54711;V;2;Landesgeld abziehen, Ausgleich Deutschlandticket getrennt;Zuschuss je Fahrgast und je Fahrplankilometer;ersatz;Kilometer für einen Teil der Verträge;;Fahrgäste je Linie, Kilometer und Erlöse aller Verträge;ja;;;nein
+55211;B;1;Gebühren gegenüberstellen;Kosten je Vorgang, nach Zeitaufwand gewichtet;ersatz;elf Vorgangsarten;;Bearbeitungszeit je Vorgangsart;nein;;;nein
+55411;B;1;Gebühren gegenüberstellen;Kosten je Vorgang, nach Zeitaufwand gewichtet;ersatz;zwölf Vorgangsarten;;Bearbeitungszeit je Vorgangsart;nein;;;nein
+55511;B;1;;Kosten je Vorgang, nach Zeitaufwand gewichtet;ersatz;fünf Vorgangsarten;;Bearbeitungszeit je Vorgangsart;nein;;;nein
+56141;B;1;Gebühren gegenüberstellen;Kosten je überwachter Anlage;ersatz;elf Vorgangsarten;Genehmigungsbedürftige Anlagen;Bearbeitungszeit je Vorgangsart;nein;Plan 2027 ist das unveränderte Ist 2025;;nein
+56151;B;1;Gebühren gegenüberstellen;Kosten je Vorgang, nach Zeitaufwand gewichtet;ersatz;sieben Vorgangsarten;;Bearbeitungszeit je Vorgangsart;nein;;;nein
+57111;P;1;;Kosten je betreutem Unternehmen;fehlt;;;Betreute Unternehmen und Projekte;nein;;;nein
+57311;X;2;Beteiligungen rechnen in eigenen Wirtschaftsplänen, 2025 einmalig 2,0 Mio. EUR für das Klinikum;–;entfällt;;;;nein;;;nein
+57511;P;1;;Kosten je Übernachtung;fehlt;;;Übernachtungen, geförderte Projekte;nein;;für 2020 kein Ansatz auf dem heutigen Zuschnitt;nein
+61111;X;1;Steuern und Umlagen, keine Leistung;–;entfällt;;;;nein;;;nein
+61211;X;1;Zinsen und Finanzierung, keine Leistung;–;entfällt;;;;nein;;;nein

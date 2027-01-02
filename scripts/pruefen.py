@@ -121,6 +121,7 @@ analysen/risiken/erzeuge_t30.py
 gesamtanalyse/werkzeuge/erzeuge_c_ris.py
 analysen/kostendaempfung/erzeuge_t53.py
 analysen/aufgabenkritik/erzeuge_t56.py
+analysen/kosten_leistungsrechnung/erzeuge_t57.py
 analysen/freiwillig_stufen/erzeuge_t54.py
 analysen/burg_querfurt/erzeuge_t55.py
 analysen/oepnv_schuelerbefoerderung/erzeuge_t35.py

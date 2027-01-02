@@ -1,6 +1,6 @@
 # A – Status (Aufräumlauf)
 
-**Stand:** 31.12.2026 · Thread „A – Aufräumlauf alle 2 Nächte“ · Konzept `/mnt/project-files/a/KONZEPT_Aufraeumlauf.md` (E-020)
+**Stand:** 02.01.2027 · Thread „A – Aufräumlauf alle 2 Nächte“ · Konzept `/mnt/project-files/a/KONZEPT_Aufraeumlauf.md` (E-020)
 Berichte: `/mnt/project-files/a/BERICHT_JJJJ-MM-TT.md`. Lauf nur, wenn seit dem letzten Bericht auf `main` gearbeitet wurde (Christian 17.12.).
 
 ## Regeln (Kurzfassung)
@@ -14,7 +14,8 @@ Berichte: `/mnt/project-files/a/BERICHT_JJJJ-MM-TT.md`. Lauf nur, wenn seit dem 
 - 21.12.: Kennungen T25 und T27, Phasenplan um Personalkostenmodell ergänzt (PR #337).
 - 23.12.: Kennungen T29 und T33 nachgetragen, Kennungsdatei gestrafft; Phasenplan: HH 2024 voll, Genehmigungen 2020–2025 vorhanden (PR #394).
 - 25.12.: CLAUDE.md (3,7 → 3,0 KB) gestrafft, alle Regeln erhalten, Umfang auf E-021 aktualisiert; Kennungen geteilt in `01_KENNUNGEN.md` und `01_KENNUNGEN_GESAMTANALYSE.md`; Phasenplan unter 3 KB. (PR #489)
-- 31.12.: Phasenplan wieder unter 3 KB (Zeile HH 2027 und Teil D gekürzt, Stand 30.12.).
+- 31.12.: Phasenplan wieder unter 3 KB (Zeile HH 2027 und Teil D gekürzt, Stand 30.12.). (PR #494)
+- 02.01.: Phasenplan erneut unter 3 KB; Nächste Schritte aktualisiert: QA-Gate umgesetzt, Teil 1–6 jetzt Teil A, Gesamtdruck A–D.
 
 ## Offen für die nächsten Läufe
 - Zu groß (Arbeitsdokumente): `05_OFFENE_PUNKTE.md` 10 KB (offen/erledigt trennen), `03_ENTSCHEIDUNGEN.md` 23 KB (Kurzindex),

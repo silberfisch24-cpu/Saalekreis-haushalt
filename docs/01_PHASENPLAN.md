@@ -3,7 +3,7 @@
 > **Leitdokument (≤ 3 KB).** Stand und nächster Schritt; Historie: `docs/archiv/01_PHASENPLAN_bis_2026-12-16.md`, `CHANGELOG.md`.
 > Versionierung: 0.x nicht durchgängig nutzbar · x.0 nutzbare Stufe · x.y abgenommene Etappe.
 
-## Stand (30.12.2026)
+## Stand (01.01.2027)
 - **Version:** 0.1 im Repo (keine Tags). Neue Versionsnummer für den nutzbaren Stand HH 2027 vergibt der Koordinator mit Christian.
 - **HH 2027** (BV 062/2026, unverändert beschlossen; Dateien/DB weiter Planstand „Vorlage“, Inhalt gleich; Rücklage rund 20 Mio. EUR bestätigt, 30.12.2026): voll in der DB, Atlas online,
   Auswertungen in 5 Kategorien, Prüfung durch P.
@@ -30,13 +30,12 @@
 Abnahmekriterien je Phase (gelten weiter): Archivfassung.
 
 ## Nächste Schritte
-1. QA-Gate für Code und Daten (Vorschlag `/mnt/project-files/qa/QA_ANALYSE_2026-12-16.md`) – wartet auf Christian.
-2. Gesamtanalyse Haushaltskonsolidierung (T20, E-022; Steuerung `gesamtanalyse/00_steuerung/STEUERUNG.md`):
-   Leitsatz (01.01.2027): finanziell eigenständig handlungsfähig bleiben; Ziele in STEUERUNG Abschnitt 1.
-   Reihenfolge Einleitung 1–6, A, C, V, K, D, E, Abschlussrechnung, Fahrplan, Anhänge (Teil B aufgelöst 01.01.2027, PR #499).
+1. QA-Gate für Code und Daten: umgesetzt (`docs/pruefung/QA_SYSTEM.md`).
+2. Gesamtanalyse Haushaltskonsolidierung (T20, E-022; `gesamtanalyse/00_steuerung/STEUERUNG.md`):
+   Leitsatz (01.01.2027) und Ziele: STEUERUNG Abschnitt 1.
+   Reihenfolge Einleitung 1–6, A, C, V, K, D, E, Abschlussrechnung, Fahrplan, Anhänge (Teil B aufgelöst, PR #499).
    Teil D: alle Kapitel auf B0, eine Zählweise; Hauptrechnung und Realszenario von T19 (nur `analysen/szenarien/out/`). C, V-01–05, K, E vorläufig abgeschlossen; V-06 Entwurf.
-   **Nächste Schritte:** neue Lesefassungen weitgehend aktuell (STEUERUNG Abschnitt 8):
-   Teil 1–6 (v19), Teil A neu (höchstens zwei Seiten), Teil B; danach Seite Abschlussrechnung, Fahrplan,
-   Personalkapitel im Querschnitt, Gesamtdokument.
+   **Nächste Schritte:** Lesefassungen weitgehend aktuell (STEUERUNG Abschnitt 8), Gesamtdruck A–D
+   (`F_gesamtdokument/`, Vorschlag 01.01.2027; Teil 1–6 jetzt Teil A, #507); danach Seite Abschlussrechnung, Fahrplan, Personalkapitel im Querschnitt.
 3. Offene Punkte und Fragen an die Kämmerei: `05_OFFENE_PUNKTE.md`.
-4. Aufräumlauf alle 2 Nächte (Thread A), Berichte in `/mnt/project-files/a/`.
+4. Aufräumlauf (Thread A), Berichte in `/mnt/project-files/a/`.
